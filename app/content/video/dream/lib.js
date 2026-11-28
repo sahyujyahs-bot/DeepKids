@@ -43,61 +43,48 @@ function limb(pts, w0, w1, col, shadeCol) {
 }
 
 
-// a hand that holds something: g = {a: angle of the held rod to the hand's x axis (deg), w: rod width, c: rod colour}
-// order: palm and thumb base behind, the rod across the palm, then four fingers and the thumb wrapped over the front
+// ---- mitten hands: one smooth silhouette per pose (round palm, fat thumb, no separate fingers) ----
+// drawn pointing DOWN from the wrist at (0,0). kinds: open | limp | fist | point | cup | {wa,w,c} = grip around a held thing
+function mitt(parts, skin, extra = '') {
+  // parts: [{d:'svg path', w:'stroke width for a capsule'}|{pts,w}] drawn ink-first then colour so the outline is one clean shape
+  const ink = parts.map((p) => (p.d ? `<path d="${p.d}" fill="${INK}" stroke="${INK}" stroke-width="9" stroke-linejoin="round"/>` : `<path d="${p.pts}" fill="none" stroke="${INK}" stroke-width="${p.w + 9}" stroke-linecap="round" stroke-linejoin="round"/>`)).join('');
+  const col = parts.map((p) => (p.d ? `<path d="${p.d}" fill="${skin}" stroke="none"/>` : `<path d="${p.pts}" fill="none" stroke="${skin}" stroke-width="${p.w}" stroke-linecap="round" stroke-linejoin="round"/>`)).join('');
+  return ink + col + extra;
+}
+function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
+  const crease = (d) => path(d, 'none', 3.2, INK, 'opacity=".55"');
+  const shd = (d) => shade(d, '#000', 0.13);
+  let o = '';
+  if (kind && typeof kind === 'object') return gripHand(kind, skin, sh, s);
+  if (kind === 'fist') {
+    o = mitt([{ d: 'M-23 4 C-30 30 -26 58 0 62 C26 58 30 30 23 4 Z' }, { pts: 'M-20 34 Q-34 40 -24 54 Q-14 60 -6 48', w: 17 }], skin, crease('M-6 30 q-2 14 2 26 M8 28 q0 14 4 24') + shd('M8 6 Q28 30 12 60 L4 60 Z'));
+  } else if (kind === 'point') {
+    o = mitt([{ d: 'M-23 4 C-30 30 -26 50 -4 54 C20 52 28 30 23 4 Z' }, { pts: 'M-4 44 L-4 88', w: 17 }, { pts: 'M-20 30 Q-32 38 -22 50', w: 16 }], skin, crease('M8 30 q2 12 6 20') + shd('M8 6 Q28 30 12 50 L4 50 Z'));
+  } else if (kind === 'cup') {
+    // palm up, a shallow bowl with the thumb to the side: for carrying a bead
+    o = mitt([{ d: 'M-26 8 C-34 40 -14 60 6 58 C28 56 38 30 26 8 Z' }, { pts: 'M-24 14 Q-40 26 -32 46', w: 16 }], skin, crease('M-6 36 Q6 46 18 34') + shd('M12 10 Q32 34 14 54 L6 54 Z'));
+  } else if (kind === 'limp') {
+    o = mitt([{ d: 'M-21 2 C-26 30 -20 56 6 64 C26 62 30 34 22 4 Z' }, { pts: 'M-18 12 Q-32 28 -22 46', w: 16 }], skin, crease('M-4 40 q6 12 14 16') + shd('M10 6 Q30 34 14 60 L6 60 Z'));
+  } else {
+    // open: flat mitt, thumb out, three little scallops at the tip to say "fingers"
+    o = mitt([{ d: 'M-22 2 C-28 26 -26 46 -18 58 Q-12 70 -4 62 Q0 72 8 64 Q16 70 20 56 C28 40 28 20 22 2 Z' }, { pts: 'M-18 12 Q-38 24 -36 46', w: 17 }], skin, crease('M-4 62 L-4 42 M8 64 L8 44') + shd('M10 6 Q30 30 20 56 L12 62 Z'));
+  }
+  return `<g transform="scale(${s})">${o}</g>`;
+}
+// grip: palm behind, the held thing across it, then one fat rounded finger-wrap and the thumb in front
 function gripHand(g, skin, sh, s) {
   const a = (g.a || 0) * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], v = [-u[1], u[0]], cy = 30, w = g.w ?? 20;
   const P0 = (k, d) => [k * u[0] + d * v[0], cy + k * u[1] + d * v[1]];
   const ln = (p, q, wd, col) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"/>`;
-  let o = '';
-  // palm (behind) and the heel of the hand toward the wrist
-  o += `<ellipse cx="0" cy="22" rx="27" ry="26" fill="${skin}" ${ST(6)}/>` + shade('M6 0 Q30 20 18 46 L8 40 Z', '#000', 0.12);
-  // the held thing, passing across the palm
-  if (w > 0) o += ln(P0(-38, 0), P0(38, 0), w + 8, INK) + ln(P0(-38, 0), P0(38, 0), w, g.c || '#fff');
-  // fingers over the front: 4 bars across the rod, stacked along it, fingertips past the far edge
-  const len = Math.max(w, 14) + 26, bars = [-17.5, -6, 5.5, 17];
-  const bar = (k, d0, d1, wd, col) => ln(P0(k, d0), P0(k, d1), wd, col);
-  o += bars.map((k, i) => bar(k, -len / 2 + 2, len / 2 + (i % 2 ? 4 : 8), 14 + 8, INK)).join('');
-  o += bars.map((k, i) => bar(k, -len / 2 + 2, len / 2 + (i % 2 ? 4 : 8), 14, skin)).join('');
-  o += bars.slice(1).map((k) => `<line x1="${P0(k - 5.7, -len / 2 + 6)[0]}" y1="${P0(k - 5.7, -len / 2 + 6)[1]}" x2="${P0(k - 5.7, len / 2 - 2)[0]}" y2="${P0(k - 5.7, len / 2 - 2)[1]}" stroke="${INK}" stroke-width="2.5" opacity=".5"/>`).join('');
-  // thumb wraps over the front at the near end of the fingers
-  o += ln(P0(-30, -len / 2 + 2), P0(-24, len / 4), 17, INK) + ln(P0(-30, -len / 2 + 2), P0(-24, len / 4), 11, skin);
-  return `<g transform="scale(${s})">${o}</g>`;
-}
-
-// cartoon hand, drawn pointing DOWN from the wrist at (0,0). kind: open | limp | fist | point
-// all parts are drawn as ink first, then colour, so the outline is one clean silhouette
-function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
-  if (kind && typeof kind === 'object') return gripHand(kind, skin, sh, s);
-  const parts = []; // {pts:[a,b] or [a,b,c], w}
-  const add = (pts, w) => parts.push({ pts, w });
-  const line = (a, b, c) => (c ? [a, b, c] : [a, b]);
-  let extra = '';
-  if (kind === 'fist' || kind === 'point') {
-    add([[0, 6], [0, 30]], 46);
-    [-14, -5, 5, 14].forEach((x, i) => { if (kind === 'point' && i === 1) return; add([[x, 36], [x, 40]], 15); });
-    if (kind === 'point') add([[-5, 30], [-3, 72]], 14);
-    add([[-17, 30], [-6, 38], [8, 34]], 13); // thumb folded across the fingers
-    extra = path('M-9 36 q0 6 1 10 M2 36 q0 6 1 10 M12 34 q1 6 2 10', 'none', 3, INK, 'opacity=".55"');
-  } else {
-    const limp = kind === 'limp';
-    add([[0, 8], [0, 26]], 42);
-    const L = [30, 38, 40, 32], X = [-15, -5, 5, 15];
-    X.forEach((x, i) => {
-      const bend = limp ? 6 + i : x * 0.12, len = L[i] - (limp ? 4 : 0);
-      add(line([x, 26], [x + bend * 0.5, 26 + len * 0.55], [x + bend, 26 + len]), 13);
-    });
-    add(line([-17, 10], [-30, 20], [-33, 40]), 14); // thumb out to the side
-    extra = path('M-10 44 L-10 60 M0 44 L0 66 M10 44 L10 58', 'none', 3, INK, 'opacity=".5"');
-  }
-  const pt = (p, t) => {
-    if (p.length === 2) return [p[0][0] + (p[1][0] - p[0][0]) * t, p[0][1] + (p[1][1] - p[0][1]) * t];
-    const u = 1 - t;
-    return [u * u * p[0][0] + 2 * u * t * p[1][0] + t * t * p[2][0], u * u * p[0][1] + 2 * u * t * p[1][1] + t * t * p[2][1]];
-  };
-  const seg = (p, w, col) => { let o = '', n = p.length === 2 ? 1 : 8; for (let i = 0; i < n; i++) { const a = pt(p, i / n), b = pt(p, (i + 1) / n); o += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`; } return o; };
-  let o = parts.map((q) => seg(q.pts, q.w + 8, INK)).join('') + parts.map((q) => seg(q.pts, q.w, skin)).join('');
-  o += shade('M6 6 Q22 30 12 60 L4 60 Z', '#000', 0.12) + extra;
+  let o = `<ellipse cx="0" cy="24" rx="27" ry="27" fill="${skin}" stroke="${INK}" stroke-width="6"/>`;
+  if (w > 0) o += ln(P0(-40, 0), P0(40, 0), w + 8, INK) + ln(P0(-40, 0), P0(40, 0), w, g.c || '#fff');
+  const len = Math.max(w, 14) + 28;
+  o += ln(P0(-17, -len / 2), P0(-17, len / 2), 36 + 9, INK) + ln(P0(-17, -len / 2), P0(-17, len / 2), 36, skin) * 0;
+  // finger wrap: one fat rounded bar across the thing, with three creases for the fingers
+  o = o.replace(/<line[^>]*stroke-width="45"[^>]*\/>/, '');
+  o += ln(P0(2, -len / 2), P0(2, len / 2 + 6), 40 + 9, INK) + ln(P0(2, -len / 2), P0(2, len / 2 + 6), 40, skin);
+  [-9, 2, 13].forEach((k) => (o += `<line x1="${P0(k, -len / 2 + 4)[0]}" y1="${P0(k, -len / 2 + 4)[1]}" x2="${P0(k, len / 2 + 2)[0]}" y2="${P0(k, len / 2 + 2)[1]}" stroke="${INK}" stroke-width="3.2" opacity=".6"/>`));
+  o += ln(P0(-26, -len / 2 + 2), P0(-22, len / 4), 20 + 9, INK) + ln(P0(-26, -len / 2 + 2), P0(-22, len / 4), 20, skin);
   return `<g transform="scale(${s})">${o}</g>`;
 }
 
