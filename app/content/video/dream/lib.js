@@ -3,6 +3,7 @@
 const INK = '#1F2440';
 let LOOK = [0, 0];
 let GOG = false;
+let MOUTH = 0.5;
 const goggles = (y) => circ(-34, y, 25, 'rgba(150,215,255,.5)', 6) + circ(34, y, 25, 'rgba(150,215,255,.5)', 6) + path(`M-9 ${y} h18`, 'none', 6) + path(`M-88 ${y - 4} H-59 M59 ${y - 4} H88`, 'none', 10, '#2B2F55');
 const coatShape = (k) => path(`M-98 ${-400 * k} Q-122 ${-280 * k} -118 ${-110 * k} L-58 ${-100 * k} L-28 ${-330 * k} L0 ${-300 * k} L28 ${-330 * k} L58 ${-100 * k} L118 ${-110 * k} Q122 ${-280 * k} 98 ${-400 * k} Q0 ${-440 * k} -98 ${-400 * k} Z`, '#F4F6FF', 6);
 const COL = {
@@ -102,7 +103,7 @@ function mouth(kind, y) {
     case 'grin': return path(`M-30 ${y - 4} Q0 ${y + 30} 30 ${y - 4} Z`, '#fff', 6) + path(`M-26 ${y} H26`, 'none', 3);
     case 'O': return ell(0, y + 6, 14, 20, '#5A1D2B', 6);
     case 'laugh': return path(`M-34 ${y - 8} Q0 ${y + 48} 34 ${y - 8} Z`, '#5A1D2B', 6) + path(`M-18 ${y + 22} Q0 ${y + 6} 18 ${y + 22} Q0 ${y + 40} -18 ${y + 22}`, '#E8697A', 0);
-    case 'snore': return `<g transform="rotate(7 4 ${y})">` + path(`M-22 ${y + 1} Q-10 ${y - 7} 0 ${y - 3} Q10 ${y - 7} 22 ${y + 1} Q16 ${y + 16} 0 ${y + 17} Q-16 ${y + 16} -22 ${y + 1} Z`, '#5A1D2B', 6) + `<path d="M-14 ${y - 1} Q0 ${y - 4} 14 ${y - 1} L12 ${y + 5} Q0 ${y + 3} -12 ${y + 5} Z" fill="#fff"/>` + `</g>`;
+    case 'snore': return `<g transform="rotate(7 4 ${y})">` + path(`M-22 ${y + 1} Q-10 ${y - 7} 0 ${y - 3} Q10 ${y - 7} 22 ${y + 1} Q16 ${y + 4 + 14 * MOUTH} 0 ${y + 5 + 14 * MOUTH} Q-16 ${y + 4 + 14 * MOUTH} -22 ${y + 1} Z`, '#5A1D2B', 6) + `<path d="M-14 ${y - 1} Q0 ${y - 4} 14 ${y - 1} L12 ${y + 5} Q0 ${y + 3} -12 ${y + 5} Z" fill="#fff"/>` + `</g>`;
     case 'flat': return path(`M-16 ${y + 4} q16 -6 32 0`, 'none', 6);
     default: return path(`M-14 ${y} q14 8 28 0`, 'none', 6);
   }
