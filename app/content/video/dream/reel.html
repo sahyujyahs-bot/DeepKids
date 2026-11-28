@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block;width:1080px;height:1920px}</style></head><body>
+<svg id="v" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <filter id="calm" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence id="tc" type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+ <filter id="trip" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence id="tt" type="fractalNoise" baseFrequency="0.009 0.014" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="2"/><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.08  0 0 0 0 0.2  0 0 0 0.5 -0.17"/></filter>
+ <filter id="edge" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence id="te" type="fractalNoise" baseFrequency="0.006 0.008" numOctaves="3" seed="1"/><feDisplacementMap in="SourceGraphic" scale="260"/></filter>
+ <radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
+ <linearGradient id="dreamSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".45" stop-color="#7B2E8C"/><stop offset=".8" stop-color="#E4572E"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".5" stop-color="#7B2E8C"/><stop offset="1" stop-color="#E4572E"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E7C0"/><stop offset="1" stop-color="#F0D49A"/></linearGradient>
+ <mask id="reveal" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2300" height="3100"><g filter="url(#edge)"><circle id="mc" cx="230" cy="1060" r="0" fill="#fff"/></g></mask>
+</defs>
+<g id="A"></g><g id="G"></g><g id="B" mask="url(#reveal)"></g><g id="C"></g><g id="D"></g><g id="E"></g>
+</svg>
+<script src="lib.js"></script><script src="dream-scenes.js"></script><script src="reel-dna.js"></script>
+<script>
+// camera keys: [t, zoom, cx, cy]; eased between keys
+function cam(keys, t) {
+  if (t <= keys[0][0]) return keys[0].slice(1);
+  for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) { const a = keys[i - 1], b = keys[i], k = sm(a[0], b[0], t); return [mix(a[1], b[1], k), mix(a[2], b[2], k), mix(a[3], b[3], k)]; }
+  return keys[keys.length - 1].slice(1);
+}
+const panelG = (inner, [z, cx, cy]) => `<g transform="scale(2)"><g transform="translate(270 480) scale(${z}) translate(${-cx} ${-cy})">${inner}</g></g>`;
+const CAM_A = [[11, 1.4, 270, 720], [13.4, 1.0, 270, 560], [15, 1.0, 270, 540], [15.6, 1.2, 320, 580], [18.2, 1.05, 300, 560]];
+const CAM_B = [[17.6, 2.1, 320, 760], [19.4, 2.1, 320, 760], [20.5, 1.0, 270, 560]];
+const CAM_C = [[20.6, 1.0, 270, 700], [24.3, 1.1, 270, 420]];
+const CAM_D = [[23.8, 1.0, 270, 600], [27, 1.4, 270, 640]];
+function frame(t) {
+  const k = Math.floor((t * 15) / 2) + 1;
+  document.getElementById('tt').setAttribute('seed', k); document.getElementById('tc').setAttribute('seed', k);
+  const br = Math.sin((2 * Math.PI * t) / 2.4), m = 0.5 + 0.5 * Math.sin((2 * Math.PI * t) / 2.4 + 1.2);
+  // ---- sleep: wide push-in, close-up, then toward the laptop, melting into the dream ----
+  const A = document.getElementById('A'), G = document.getElementById('G');
+  if (t < 12.3) {
+    let z, cx, cy;
+    if (t < 4.5) { const e = sm(0, 4.5, t); z = mix(1, 1.45, e); cx = mix(540, 540, e); cy = mix(960, 1040, e); }
+    else if (t < 8.5) { const e = sm(4.5, 8.5, t); z = mix(3.0, 3.4, e); cx = 560; cy = mix(1130, 1120, e); }
+    else { const e = sm(8.5, 12, t); z = mix(2.2, 4.0, e); cx = mix(300, 235, e); cy = mix(1060, 1060, e); }
+    A.innerHTML = `<g transform="translate(540 960) scale(${z}) translate(${-cx} ${-cy})">${scene1({ b: br, m, t })}</g>`;
+    const g = sm(8.6, 11.0, t);
+    G.innerHTML = `<circle cx="${540 + (235 - cx) * z}" cy="${960 + (1060 - cy) * z}" r="${120 + 800 * g}" fill="url(#sunGlow)" opacity="${0.9 * g * (1 - sm(11.4, 12.2, t))}"/>`;
+    const mc = document.getElementById('mc'); mc.setAttribute('r', Math.pow(sm(9.6, 11.9, t), 1.3) * 2300); mc.setAttribute('cx', 540 + (235 - cx) * z); mc.setAttribute('cy', 960 + (1060 - cy) * z);
+  } else { A.innerHTML = ''; G.innerHTML = ''; const mc = document.getElementById('mc'); mc.setAttribute('r', 2400); }
+  const clear = (id) => (document.getElementById(id).innerHTML = '');
+  // scene A (unzip + RNA copied) shows through the melt, then runs until B takes over
+  const Bl = document.getElementById('B');
+  if (t >= 9.5 && t < 18.8) Bl.innerHTML = panelG(sceneA(t, br), cam(CAM_A, t)); else Bl.innerHTML = '';
+  const fade = (a, b, x) => sm(a, b, x);
+  const C = document.getElementById('C'), D = document.getElementById('D'), E = document.getElementById('E');
+  if (t >= 17.5 && t < 21.4) { C.innerHTML = `<g opacity="${fade(17.5, 18.1, t) * (1 - fade(20.6, 21.2, t))}">${panelG(sceneB(t), cam(CAM_B, t))}</g>`; } else C.innerHTML = '';
+  if (t >= 20.5 && t < 24.6) { D.innerHTML = `<g opacity="${fade(20.5, 21.1, t) * (1 - fade(23.8, 24.4, t))}">${panelG(sceneC(t), cam(CAM_C, t))}</g>`; } else D.innerHTML = '';
+  if (t >= 23.7) { E.innerHTML = `<g opacity="${fade(23.7, 24.3, t)}">${panelG(sceneD(t), cam(CAM_D, t))}</g>`; } else E.innerHTML = '';
+  // the grain over everything
+  document.getElementById('E').insertAdjacentHTML('beforeend', `<rect width="1080" height="1920" filter="url(#grain)" opacity=".45" style="mix-blend-mode:multiply"/>`);
+}
+window.frame = frame;
+</script></body></html>
