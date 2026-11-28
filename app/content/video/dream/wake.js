@@ -26,8 +26,13 @@ function sceneWakeBack(t) {
   s += ell(560, 1060, 34, 54, COL.skinM, 8) + circ(560, 1104, 8, COL.gold, 4);
   s += path('M566 1000 Q630 1050 612 1150 Q600 1210 540 1240', 'none', 10, COL.skinM) + path('M566 1000 Q630 1050 612 1150 Q600 1210 540 1240', 'none', 4, INK, 'opacity=".0"');
   // her arms reach forward to the keyboard; mitten hands tap (the left one comes out from behind her head)
-  s += sleeved([[660, 1440], [800, 1340], [868, 1190 + bob]], 60, 40, COL.skinM, COL.maroon, 0.78) + sleeved([[600, 1330], [640, 1260], [708, 1185 - bob]], 50, 38, COL.skinM, COL.maroon, 0.7);
-  s += at(868, 1190 + bob, 1.0, 160, hand('limp')) + at(708, 1185 - bob, 1.0, 200, hand('limp'));
+  // typing hands seen from behind: flat, small, fingers pointing at the screen, wrists low (forearms slope down to the keys)
+  const key = (x, y, ph) => { const dip = 5 * Math.max(0, Math.sin(tb * 20 + ph)) * (n > 0 && n < type.length ? 1 : 0); return [x, y + dip]; };
+  const R = key(870, 1190, 0), L = key(730, 1200, 2);
+  s += limb([[560, 1440], [800, 1470], [R[0] + 6, R[1] + 70]], 70, 48, COL.maroon) + limb([[470, 1440], [640, 1380], [L[0] - 6, L[1] + 70]], 60, 44, COL.maroon);
+  s += limb([[R[0] + 6, R[1] + 64], [R[0], R[1] + 44], [R[0], R[1] + 22]], 42, 36, COL.skinM) + limb([[L[0] - 6, L[1] + 64], [L[0], L[1] + 44], [L[0], L[1] + 22]], 40, 34, COL.skinM);
+  const flat = (x, y) => { const f = (dx, len) => hcap([x + dx, y + 8], [x + dx * 1.15, y - len], 22, INK) + hcap([x + dx, y + 8], [x + dx * 1.15, y - len], 15, COL.skinM); return f(-20, 46) + f(-7, 60) + f(6, 62) + f(19, 50) + `<ellipse cx="${x}" cy="${y + 12}" rx="34" ry="24" fill="${COL.skinM}" stroke="${INK}" stroke-width="5"/>`; };
+  s += flat(R[0], R[1]) + flat(L[0], L[1]);
   return s;
 }
 function wakeFrame(t) {
