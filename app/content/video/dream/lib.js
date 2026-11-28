@@ -1,6 +1,7 @@
 // Drawing library for the dream reel: characters, hands, faces, props. All code, no images.
 // Strokes keep their screen width when scaled (vector-effect), so line weight is the same everywhere.
 const INK = '#1F2440';
+let LOOK = [0, 0];
 const COL = {
   skinM: '#C98A5B', skinMs: '#A8693F', skinD: '#D79A68', skinDs: '#B87A4C',
   hair: '#2A1B2E', hairHi: '#5A3A5E', blush: '#E0735F',
@@ -64,7 +65,7 @@ function eyes(kind, x, y, big = 1, lashes = false) {
     if (kind === 'tired') return ell(ex, ey, 16 * big, 11 * big, '#fff', 5) + circ(ex, ey + 2, 7 * big, '#3A2418', 0) + path(`M${ex - 17 * big} ${ey - 3} Q${ex} ${ey - 15 * big} ${ex + 17 * big} ${ey - 3}`, COL.skinM, 6) +
       path(`M${ex - 14} ${ey + 16} q14 8 28 0`, 'none', 3.5, COL.skinMs);
     const open = kind === 'wide' ? 1.15 : 1;
-    return ell(ex, ey, 16 * big * open, 20 * big * open, '#fff', 5) + circ(ex + sx * -1, ey + 2, 9 * big, '#3A2418', 0) + circ(ex + sx * -1 + 3, ey - 3, 3 * big, '#fff', 0) +
+    return ell(ex, ey, 16 * big * open, 20 * big * open, '#fff', 5) + circ(ex + sx * -1 + LOOK[0] * 7, ey + 2 + LOOK[1] * 7, 9 * big, '#3A2418', 0) + circ(ex + sx * -1 + 3 + LOOK[0] * 7, ey - 3 + LOOK[1] * 7, 3 * big, '#fff', 0) +
       (lashes ? path(`M${ex + sx * 15 * big} ${ey - 10 * big} l${sx * 8} -6`, 'none', 4) : '');
   };
   return L(-1) + L(1);
@@ -142,8 +143,9 @@ function girlHead(mood = 'happy') {
 }
 
 // full bodies, origin at the feet, ~5 heads tall
-function momBody(arms = 'awe', mood = 'awe') {
+function momBody(arms = 'awe', mood = 'awe', o = {}) {
   let s = '';
+  LOOK = o.look || [0, 0];
   // churidar legs
   s += limb([[-30, -230], [-34, -120], [-40, -14]], 44, 34, COL.turmeric) + limb([[30, -230], [34, -120], [40, -14]], 44, 34, COL.turmeric);
   s += path('M-80 8 Q-40 -22 -10 8 Q-40 22 -80 8 Z', COL.maroonS, 6) + path('M10 8 Q40 -22 80 8 Q40 22 10 8 Z', COL.maroonS, 6);
@@ -151,7 +153,8 @@ function momBody(arms = 'awe', mood = 'awe') {
   const A = {
     awe: [[[-86, -390], [-150, -430], [-180, -520]], [[86, -390], [150, -430], [180, -520]]],
     down: [[[-86, -390], [-110, -320], [-100, -250]], [[86, -390], [110, -320], [100, -250]]],
-  }[arms];
+  }[arms] || [];
+  if (typeof arms === 'object') s += customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, COL.maroon, 1.2);
   A.forEach((a, i) => {
     const sx = i ? 1 : -1;
     s += limb(a, 38, 28, COL.skinM);
@@ -170,14 +173,17 @@ function momBody(arms = 'awe', mood = 'awe') {
   s += path('M-112 -180 q8 8 14 -2 M-104 -210 q6 6 12 -2', 'none', 3, COL.gold);
   // neck + head
   s += rect(-20, -440, 40, 50, 14, COL.skinMs, 6);
-  s += at(0, -520, 0.9, 0, momHead(mood));
-  return s;
+  s += at(0, -520, 0.9, o.tilt || 0, momHead(mood));
+  LOOK = [0, 0];
+  return o.lean ? at(0, 0, 1, o.lean, s) : s;
 }
-function girlBody(arms = 'up', mood = 'happy') {
+function girlBody(arms = 'up', mood = 'happy', o = {}) {
   let s = '';
+  LOOK = o.look || [0, 0];
   s += limb([[-20, -150], [-24, -76], [-30, -12]], 30, 24, COL.red) + limb([[20, -150], [24, -76], [30, -12]], 30, 24, COL.red);
   s += path('M-62 6 Q-30 -22 -6 6 Q-30 20 -62 6 Z', COL.maroonS, 6) + path('M6 6 Q30 -22 62 6 Q30 20 6 6 Z', COL.maroonS, 6);
-  const A = arms === 'up' ? [[[-58, -250], [-120, -290], [-140, -380]], [[58, -250], [120, -290], [140, -380]]] : [[[-58, -250], [-80, -190], [-74, -140]], [[58, -250], [80, -190], [74, -140]]];
+  const A = typeof arms === 'object' ? [] : arms === 'up' ? [[[-58, -250], [-120, -290], [-140, -380]], [[58, -250], [120, -290], [140, -380]]] : [[[-58, -250], [-80, -190], [-74, -140]], [[58, -250], [80, -190], [74, -140]]];
+  if (typeof arms === 'object') s += customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, COL.gold, 0.95);
   A.forEach((a, i) => {
     const sx = i ? 1 : -1;
     s += limb(a, 28, 22, COL.skinD);
@@ -188,8 +194,9 @@ function girlBody(arms = 'up', mood = 'happy') {
   s += shade('M22 -284 Q62 -272 62 -266 L84 -118 Q50 -102 22 -100 Z', '#000', 0.16);
   s += path('M-24 -276 Q0 -254 24 -276', 'none', 5, COL.red) + path('M-84 -118 Q0 -92 84 -118 L82 -102 Q0 -76 -82 -102 Z', COL.red, 4);
   s += rect(-14, -310, 28, 40, 12, COL.skinDs, 6);
-  s += at(0, -380, 0.76, 0, girlHead(mood));
-  return s;
+  s += at(0, -380, 0.76, o.tilt || 0, girlHead(mood));
+  LOOK = [0, 0];
+  return o.lean ? at(0, 0, 1, o.lean, s) : s;
 }
 
 // ---- props ----
@@ -249,3 +256,20 @@ function openBook() {
 }
 function pencil() { return path('M0 0 H120', 'none', 18, INK) + path('M0 0 H120', 'none', 9, COL.gold) + path('M120 -5 L146 0 L120 5 Z', '#E7C79C', 4) + path('M-6 0 h-12', 'none', 16, '#E8697A'); }
 function glasses() { return circ(0, 0, 26, 'rgba(180,210,240,.35)', 6) + circ(66, 0, 26, 'rgba(180,210,240,.35)', 6) + path('M26 -4 q7 -8 14 0', 'none', 5) + path('M-26 -2 l-30 -12 M92 -2 l30 -12', 'none', 5); }
+
+// arms given as wrist targets: {L:[x,y], R:[x,y], hl:'open', hr:'point', bend:30}
+function customArms(a, shL, shR, w0, w1, skin, sh, sleeve, hs) {
+  let s = '';
+  [['L', shL, -1], ['R', shR, 1]].forEach(([k, sp, sx]) => {
+    const to0 = a[k]; if (!to0) return;
+    const mxl = hs > 1 ? 300 : 215, d0 = Math.hypot(to0[0] - sp[0], to0[1] - sp[1]) || 1, cl = Math.min(1, mxl / d0), to = [sp[0] + (to0[0] - sp[0]) * cl, sp[1] + (to0[1] - sp[1]) * cl];
+    const dx = to[0] - sp[0], dy = to[1] - sp[1], len = Math.hypot(dx, dy) || 1, b = (a.bend ?? 30) * (k === 'L' ? 1 : -1);
+    const el = [sp[0] + dx / 2 - dy / len * b, sp[1] + dy / 2 + dx / len * b];
+    const f = 0.55, mx = (p, q, t) => p + (q - p) * t;
+    s += limb([sp, el, to], w0, w1, skin);
+    s += limb([sp, [mx(sp[0], el[0], .5), mx(sp[1], el[1], .5)], [mx(sp[0], el[0], .9), mx(sp[1], el[1], .9)]], w0 + 8, w0 + 4, sleeve);
+    const ang = Math.atan2(to[1] - el[1], to[0] - el[0]) * 180 / Math.PI - 90;
+    s += at(to[0], to[1], hs, ang, hand(a['h' + k.toLowerCase()] || 'open', skin, sh));
+  });
+  return s;
+}

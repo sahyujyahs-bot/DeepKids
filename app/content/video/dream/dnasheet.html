@@ -24,40 +24,35 @@ function helix(lo,hi,open,skipCopy){
   const st=(p,c)=>ribbon('M'+p.map(q=>q[0].toFixed(0)+' '+q[1]).join(' L'),26,c);
   return r+st(sa,'#FF5C7A')+st(sb,'#3ED3C6');
 }
-const people=(x=0)=>at(120+x,950,.46,0,momBody('awe','awe'))+at(430+x,950,.6,0,girlBody('up','laugh'));
-function enzyme(x,y,c='#8E6BE0'){return `<ellipse cx="${x}" cy="${y}" rx="86" ry="58" fill="${c}" ${ST(7)}/>`+eyesBlob(x,y)+path(`M${x-18} ${y+16} q18 14 36 0`,'none',5);}
+const enzyme=(x,y,c='#8E6BE0')=>`<ellipse cx="${x}" cy="${y}" rx="86" ry="58" fill="${c}" ${ST(7)}/>`+eyesBlob(x,y)+path(`M${x-18} ${y+16} q18 14 36 0`,'none',5);
+const SH=x=>`<g transform="translate(0,150)">${x}</g>`;
+// who: 'm' mom / 'g' girl; L,R = where the hands go, in panel pixels
+const A={m:{x:110,y:1085,s:.8,f:momBody},g:{x:430,y:1105,s:1.05,f:girlBody}};
+const P=(who,L,R,hl,hr,mood,o={},bend=26)=>{const c=A[who],cv=p=>p&&[(p[0]-c.x)/c.s,(p[1]-c.y)/c.s];return at(c.x,c.y,c.s,0,c.f({L:cv(L),R:cv(R),hl,hr,bend},mood,o));};
 const panels=[];
-// 1 DNA unzips
-panels.push(()=>bg()+`<g filter="url(#trip)">`+helix(260,600,95)+`</g>`+enzyme(270,430)+T(270,340,'unzip!',30,'middle','#fff')+people());
-// 2 RNA is copied: orange copy grows along the pink strand, then peels away
-panels.push(()=>{let s=bg()+`<g filter="url(#trip)">`+helix(260,600,95);
-  s+=ribbon('M200 600 Q190 520 200 440 Q215 380 300 350 Q420 330 470 230 Q500 160 430 100',24,COL.turmeric);
-  for(let i=0;i<5;i++)s+=T(206+ (i%2?10:0),560-i*30,['U','A','G','C','A'][i],26,'middle',INK);
-  s+=`</g>`+enzyme(250,430,'#8E6BE0')+T(430,60,'RNA copy',28,'middle','#fff')+T(270,330,'copying…',28,'middle','#fff')+people();return s;});
-// 3 ribosome reads the RNA
-panels.push(()=>{let s=bg()+`<g filter="url(#trip)">`;
-  s+=ribbon('M-20 540 Q120 500 200 540 T400 530 T580 520',22,COL.turmeric);
-  [['AUG','#FFE17A'],['GCU','#7FE3D6'],['UUC','#FF8FA3'],['GAA','#B9A6FF']].forEach(([c,col],i)=>s+=T(40+i*120,500+(i%2?10:0),c,26,'middle','#fff'));
-  s+=`<ellipse cx="270" cy="470" rx="130" ry="78" fill="${COL.teal}" ${ST(8)}/><ellipse cx="270" cy="578" rx="105" ry="48" fill="#FF8FA3" ${ST(8)}/>`+eyesBlob(270,470);
-  s+=path('M150 520 Q270 560 390 520','none',0);
-  // tRNA tadpole bringing a bead
-  s+=ribbon('M120 700 Q150 650 190 610',14,'#FFB36B')+bead(114,712,24,'#7FE3D6');
-  s+=ribbon('M430 720 Q410 660 360 620',14,'#FFB36B')+bead(436,732,24,'#B9A6FF');
-  s+=ribbon('M270 400 Q250 330 280 270 Q320 220 290 160',16,'#fff')+[[270,380],[262,330],[270,280],[300,235],[300,185]].map((p,i)=>bead(p[0],p[1],20,[ '#FFE17A','#7FE3D6','#FF8FA3','#B9A6FF','#FFB36B'][i])).join('');
-  return s+`</g>`+T(270,70,'ribosome reads the RNA',28,'middle','#fff')+people();});
-// 4 protein chain grows
-panels.push(()=>{let s=bg()+`<g filter="url(#trip)">`;
-  s+=`<ellipse cx="270" cy="760" rx="120" ry="70" fill="${COL.teal}" ${ST(8)}/><ellipse cx="270" cy="850" rx="95" ry="40" fill="#FF8FA3" ${ST(8)}/>`+eyesBlob(270,760);
-  const cols=['#FFE17A','#7FE3D6','#FF8FA3','#B9A6FF','#FFB36B'];let pts=[];
-  for(let i=0;i<16;i++){const y=700-i*38,x=270+Math.sin(i*.9)*(40+i*7);pts.push([x,y]);}
-  s+=ribbon('M'+pts.map(p=>p[0].toFixed(0)+' '+p[1]).join(' L'),10,'#fff')+pts.map((p,i)=>bead(p[0],p[1],19,cols[i%5])).join('');
-  return s+`</g>`+T(270,70,'a protein chain grows',28,'middle','#fff')+people();});
-// 5 the chain folds into a protein
-panels.push(()=>{let s=bg()+`<circle cx="270" cy="400" r="260" fill="url(#sunGlow)"/><g filter="url(#trip)">`;
-  s+=ribbon('M170 560 Q110 440 200 400 Q260 380 220 310 Q190 240 280 220 Q380 210 360 300 Q340 380 400 400 Q470 440 400 520 Q330 580 270 520 Q220 470 290 440',34,COL.indigo);
-  s+=ribbon('M200 400 Q260 380 220 310',34,'#FF5C7A')+ribbon('M360 300 Q340 380 400 400',34,COL.teal)+ribbon('M400 520 Q330 580 270 520',34,COL.turmeric);
-  s+=`</g>`+[[130,260],[430,210],[460,560],[110,520]].map(([x,y])=>`<path d="M${x} ${y-22} L${x+7} ${y-7} L${x+22} ${y} L${x+7} ${y+7} L${x} ${y+22} L${x-7} ${y+7} L${x-22} ${y} L${x-7} ${y-7} Z" fill="#fff" stroke="${INK}" stroke-width="4"/>`).join('');
-  return s+T(270,70,'it folds into a protein',28,'middle','#fff')+people();});
+// 1 DNA unzips: mom pulls the strand open, daughter points at the enzyme
+panels.push(()=>bg()+SH(`<g filter="url(#trip)">`+helix(260,600,95)+`</g>`+enzyme(270,430))+T(270,70,'1. DNA unzips',30,'middle','#fff')+
+  P('m',[175,690],[200,640],'fist','fist','pumped',{look:[1,-.2],lean:5})+P('g',[345,610],[480,860],'point','open','surprise',{look:[-.6,-1]}));
+// 2 RNA is copied: mom holds the new RNA, daughter catches the letters
+panels.push(()=>{let s=bg()+SH(`<g filter="url(#trip)">`+helix(260,600,95)+ribbon('M200 600 Q190 520 200 440 Q215 380 300 350 Q420 330 470 230 Q500 160 430 100',24,COL.turmeric)+
+  [0,1,2,3,4].map(i=>T(206+(i%2?10:0),560-i*30,['U','A','G','C','A'][i],26,'middle',INK)).join('')+`</g>`+enzyme(250,430));
+  return s+T(270,70,'2. RNA is copied',30,'middle','#fff')+P('m',[196,690],[205,625],'open','fist','awe',{look:[.8,-.7],lean:4})+P('g',[360,580],[400,640],'open','open','laugh',{look:[-.5,-1]});});
+// 3 ribosome reads the RNA: mom feeds the RNA in, daughter carries a bead
+panels.push(()=>{let s=bg()+SH(`<g filter="url(#trip)">`+ribbon('M-20 540 Q120 500 200 540 T400 530 T580 520',22,COL.turmeric)+
+  [['AUG'],['GCU'],['UUC'],['GAA']].map(([c],i)=>T(40+i*120,500+(i%2?10:0),c,26,'middle','#fff')).join('')+
+  `<ellipse cx="270" cy="470" rx="130" ry="78" fill="${COL.teal}" ${ST(8)}/><ellipse cx="270" cy="578" rx="105" ry="48" fill="#FF8FA3" ${ST(8)}/>`+eyesBlob(270,470)+
+  ribbon('M270 400 Q250 330 280 270 Q320 220 290 160',16,'#fff')+[[270,380],[262,330],[270,280],[300,235],[300,185]].map((p,i)=>bead(p[0],p[1],20,['#FFE17A','#7FE3D6','#FF8FA3','#B9A6FF','#FFB36B'][i])).join('')+`</g>`);
+  return s+T(270,70,'3. the ribosome reads it',30,'middle','#fff')+P('m',[90,690],[150,690],'fist','fist','pumped',{look:[1,-.3],lean:5})+P('g',[345,740],[420,800],'open','open','mischief',{look:[-.8,-.8]})+bead(385,770,22,'#7FE3D6');});
+// 4 chain grows: both pull the chain up like a rope
+panels.push(()=>{let s=bg()+`<g filter="url(#trip)">`+`<ellipse cx="270" cy="800" rx="120" ry="70" fill="${COL.teal}" ${ST(8)}/><ellipse cx="270" cy="890" rx="95" ry="40" fill="#FF8FA3" ${ST(8)}/>`+eyesBlob(270,800);
+  const cols=['#FFE17A','#7FE3D6','#FF8FA3','#B9A6FF','#FFB36B'];let pts=[];for(let i=0;i<16;i++){pts.push([270+Math.sin(i*.9)*(30+i*7),740-i*40]);}
+  s+=ribbon('M'+pts.map(p=>p[0].toFixed(0)+' '+p[1]).join(' L'),10,'#fff')+pts.map((p,i)=>bead(p[0],p[1],19,cols[i%5])).join('')+`</g>`;
+  return s+T(270,70,'4. the protein chain grows',30,'middle','#fff')+P('m',[pts[3][0]-8,pts[3][1]],[pts[5][0]-6,pts[5][1]],'fist','fist','laugh',{look:[.8,-1],lean:6})+P('g',[pts[4][0]+8,pts[4][1]+10],[pts[6][0]+6,pts[6][1]],'fist','fist','laugh',{look:[-.6,-1]});});
+// 5 it folds: they cradle the new protein
+panels.push(()=>{let s=bg()+`<circle cx="270" cy="470" r="260" fill="url(#sunGlow)"/>`+SH(`<g filter="url(#trip)">`+ribbon('M170 560 Q110 440 200 400 Q260 380 220 310 Q190 240 280 220 Q380 210 360 300 Q340 380 400 400 Q470 440 400 520 Q330 580 270 520 Q220 470 290 440',34,COL.indigo)+
+  ribbon('M200 400 Q260 380 220 310',34,'#FF5C7A')+ribbon('M360 300 Q340 380 400 400',34,COL.teal)+ribbon('M400 520 Q330 580 270 520',34,COL.turmeric)+`</g>`)+
+  [[130,260],[430,210],[460,560],[110,520]].map(([x,y])=>`<path d="M${x} ${y-22} L${x+7} ${y-7} L${x+22} ${y} L${x+7} ${y+7} L${x} ${y+22} L${x-7} ${y+7} L${x-22} ${y} L${x-7} ${y-7} Z" fill="#fff" stroke="${INK}" stroke-width="4"/>`).join('');
+  return s+T(270,70,'5. it folds into a protein',30,'middle','#fff')+P('m',[215,700],[285,720],'open','open','awe',{look:[1,-.8],lean:4},-30)+P('g',[330,730],[390,700],'open','open','surprise',{look:[-1,-.8]},30);});
 const page=+new URLSearchParams(location.search).get('p')||1;
 let s=`<rect width="1620" height="1020" fill="#FCFCF8"/>`;
 const idx=page===1?[0,1,2]:[3,4];
