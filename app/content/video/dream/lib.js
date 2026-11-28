@@ -1,0 +1,250 @@
+// Drawing library for the dream reel: characters, hands, faces, props. All code, no images.
+// Strokes keep their screen width when scaled (vector-effect), so line weight is the same everywhere.
+const INK = '#1F2440';
+const COL = {
+  skinM: '#C98A5B', skinMs: '#A8693F', skinD: '#D79A68', skinDs: '#B87A4C',
+  hair: '#2A1B2E', hairHi: '#5A3A5E', blush: '#E0735F',
+  maroon: '#A8324A', maroonS: '#7E2237', gold: '#F4C531', teal: '#0F8E88', tealS: '#0A6662',
+  turmeric: '#E8A317', red: '#D7372B', indigo: '#5B4BB7', paper: '#FFF8E4',
+};
+const ST = (w = 6, c = INK) => `stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"`;
+const path = (d, fill = 'none', w = 6, c = INK, extra = '') => `<path d="${d}" fill="${fill}" ${w ? ST(w, c) : ''} ${extra}/>`;
+const circ = (x, y, r, fill, w = 6, extra = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${w ? ST(w) : ''} ${extra}/>`;
+const ell = (x, y, rx, ry, fill, w = 6, extra = '') => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" ${w ? ST(w) : ''} ${extra}/>`;
+const rect = (x, y, w, h, r, fill, sw = 6, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${sw ? ST(sw) : ''} ${extra}/>`;
+const at = (x, y, s, rot, inner) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${inner}</g>`;
+const shade = (d, col = '#000', op = 0.14) => `<path d="${d}" fill="${col}" opacity="${op}"/>`;
+
+// tapered limb: ink outline under flat colour. pts = [a, b, c] (quadratic) or [a, b] (line); w0 -> w1 width
+function limb(pts, w0, w1, col, shadeCol) {
+  const seg = (extra) => {
+    const d = pts.length === 3 ? `M${pts[0].join(' ')} Q${pts[1].join(' ')} ${pts[2].join(' ')}` : `M${pts[0].join(' ')} L${pts[1].join(' ')}`;
+    return d;
+  };
+  // draw as a chain of short round-capped pieces with interpolated width (cheap taper)
+  let out = '', n = 14;
+  const pt = (t) => {
+    if (pts.length === 2) return [pts[0][0] + (pts[1][0] - pts[0][0]) * t, pts[0][1] + (pts[1][1] - pts[0][1]) * t];
+    const u = 1 - t;
+    return [u * u * pts[0][0] + 2 * u * t * pts[1][0] + t * t * pts[2][0], u * u * pts[0][1] + 2 * u * t * pts[1][1] + t * t * pts[2][1]];
+  };
+  let ink = '', fill = '';
+  for (let i = 0; i < n; i++) {
+    const a = pt(i / n), b = pt((i + 1) / n), w = w0 + (w1 - w0) * ((i + 0.5) / n);
+    ink += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="${w + 9}" stroke-linecap="round"/>`;
+    fill += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+  }
+  return ink + fill;
+}
+
+// a hand with five fingers. kind: open | limp | fist | point. Drawn pointing DOWN; rotate with `at`.
+function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
+  const f = (x, len, bend) => limb([[x, 22], [x + bend * 0.5, 22 + len * 0.6], [x + bend, 22 + len]], 11, 9, skin);
+  let o = '';
+  if (kind === 'fist') {
+    o += `<g>${path('M-20 -4 Q-24 36 0 42 Q24 36 20 -4 Z', skin, 6)}${path('M-12 24 q6 -6 12 0 M0 24 q6 -6 12 0', 'none', 4)}${path('M-20 14 Q-34 22 -22 34', skin, 6)}</g>`;
+  } else if (kind === 'point') {
+    o += path('M-18 -4 Q-22 30 0 34 Q22 30 18 -4 Z', skin, 6) + f(-5, 44, 0) + `<g>${path('M10 20 q8 6 4 20', 'none', 8, INK)}</g>` + f(6, 16, 3) + f(-14, 16, -3);
+  } else {
+    const sp = kind === 'limp' ? 5 : 9, curl = kind === 'limp' ? 8 : 0;
+    o += path('M-19 -6 Q-23 24 -12 26 L12 26 Q23 24 19 -6 Z', skin, 6);
+    o += f(-13, 30, -sp * 0.6 + curl) + f(-4.5, 38, -sp * 0.2 + curl) + f(4.5, 36, sp * 0.2 + curl) + f(13, 28, sp * 0.6 + curl);
+    o += limb([[-16, 2], [-30, 14], [-26, 32]], 12, 10, skin);
+  }
+  return `<g transform="scale(${s})">${o}</g>`;
+}
+
+// ---- faces: mom (adult) and daughter (child). centre (0,0); expressions drawn on top ----
+function eyes(kind, x, y, big = 1, lashes = false) {
+  const L = (sx) => {
+    const ex = sx * x, ey = y;
+    if (kind === 'closed') return path(`M${ex - 17 * big} ${ey} q${17 * big} ${14 * big} ${34 * big} 0`, 'none', 6) + (lashes ? path(`M${ex + sx * 17 * big} ${ey} l${sx * 7} 6`, 'none', 4) : '');
+    if (kind === 'happy') return path(`M${ex - 17 * big} ${ey + 4} q${17 * big} -${20 * big} ${34 * big} 0`, 'none', 6);
+    if (kind === 'tired') return ell(ex, ey, 16 * big, 11 * big, '#fff', 5) + circ(ex, ey + 2, 7 * big, '#3A2418', 0) + path(`M${ex - 17 * big} ${ey - 3} Q${ex} ${ey - 15 * big} ${ex + 17 * big} ${ey - 3}`, COL.skinM, 6) +
+      path(`M${ex - 14} ${ey + 16} q14 8 28 0`, 'none', 3.5, COL.skinMs);
+    const open = kind === 'wide' ? 1.15 : 1;
+    return ell(ex, ey, 16 * big * open, 20 * big * open, '#fff', 5) + circ(ex + sx * -1, ey + 2, 9 * big, '#3A2418', 0) + circ(ex + sx * -1 + 3, ey - 3, 3 * big, '#fff', 0) +
+      (lashes ? path(`M${ex + sx * 15 * big} ${ey - 10 * big} l${sx * 8} -6`, 'none', 4) : '');
+  };
+  return L(-1) + L(1);
+}
+function brows(kind, x, y, w = 1) {
+  const up = kind === 'up' ? -10 : kind === 'sad' ? 6 : 0, tilt = kind === 'sad' ? -8 : kind === 'cross' ? 8 : 0;
+  const b = (sx) => path(`M${sx * (x + 20)} ${y + up - tilt * sx * -0.3} q${-sx * 20} ${-10 + up * 0.3} ${-sx * 40} ${tilt * sx * 0.3 + 2}`, 'none', 7 * w);
+  return b(-1) + b(1);
+}
+// mouth: closed | smile | grin | O | snore | laugh | flat
+function mouth(kind, y) {
+  switch (kind) {
+    case 'smile': return path(`M-22 ${y} Q0 ${y + 18} 22 ${y}`, 'none', 6);
+    case 'grin': return path(`M-30 ${y - 4} Q0 ${y + 30} 30 ${y - 4} Z`, '#fff', 6) + path(`M-26 ${y} H26`, 'none', 3);
+    case 'O': return ell(0, y + 6, 14, 20, '#5A1D2B', 6);
+    case 'laugh': return path(`M-34 ${y - 8} Q0 ${y + 48} 34 ${y - 8} Z`, '#5A1D2B', 6) + path(`M-18 ${y + 22} Q0 ${y + 6} 18 ${y + 22} Q0 ${y + 40} -18 ${y + 22}`, '#E8697A', 0);
+    case 'snore': return path(`M-22 ${y - 4} Q0 ${y + 14} 22 ${y - 4} Q26 ${y + 36} 0 ${y + 40} Q-26 ${y + 36} -22 ${y - 4} Z`, '#5A1D2B', 6);
+    case 'flat': return path(`M-16 ${y + 4} q16 -6 32 0`, 'none', 6);
+    default: return path(`M-14 ${y} q14 8 28 0`, 'none', 6);
+  }
+}
+
+// `mood` picks the whole expression
+function momHead(mood = 'tired') {
+  let s = '';
+  s += circ(0, -128, 38, COL.hair, 6) + path('M-24 -138 q24 -16 48 0', 'none', 4, COL.hairHi); // bun
+  s += path('M-90 20 Q-98 -90 0 -112 Q98 -90 90 20 Q84 -20 0 -40 Q-84 -20 -90 20 Z', COL.hair, 6);  // back hair
+  s += ell(-86, 14, 14, 20, COL.skinM, 6) + ell(86, 14, 14, 20, COL.skinM, 6);                       // ears
+  s += circ(-86, 42, 6, COL.gold, 4) + circ(86, 42, 6, COL.gold, 4);                                   // jhumkas
+  s += path('M-82 -18 C-86 60 -52 112 0 114 C52 112 86 60 82 -18 C80 -84 40 -104 0 -104 C-40 -104 -80 -84 -82 -18 Z', COL.skinM, 6); // face
+  s += shade('M30 -100 C70 -90 84 -40 82 -10 C86 60 52 112 0 114 C40 100 60 40 52 -20 Z');         // cheek shade
+  // front hair with a centre parting
+  s += path('M-86 -16 C-98 -92 -40 -118 0 -116 C40 -118 98 -92 86 -16 C78 -56 46 -82 4 -92 C-4 -90 -4 -90 -4 -92 C-46 -82 -78 -56 -86 -16 Z', COL.hair, 6);
+  s += path('M-60 -80 q20 -14 44 -16 M30 -96 q24 6 40 24', 'none', 3, COL.hairHi);
+  if (mood === 'tired' || mood === 'snore') s += path('M-70 -10 q-8 40 -2 70 M70 -10 q8 40 2 70', 'none', 5, COL.hair); // loose strands
+  s += circ(0, -70, 6, COL.red, 0);                                                                    // bindi
+  s += path('M-5 34 Q0 44 10 38', 'none', 5, COL.skinMs);                                              // nose
+  s += ell(-52, 46, 16, 9, COL.blush, 0, 'opacity=".5"') + ell(52, 46, 16, 9, COL.blush, 0, 'opacity=".5"');
+  const M = {
+    tired: [eyes('tired', 34, 0, 1, true), brows('sad', 34, -34), mouth('flat', 74)],
+    snore: [eyes('closed', 34, 4, 1, true), brows('sad', 34, -30), mouth('snore', 70)],
+    awe: [eyes('wide', 34, 0, 1.05, true), brows('up', 34, -34), mouth('O', 72)],
+    laugh: [eyes('happy', 34, 4, 1, true), brows('up', 34, -34), mouth('laugh', 66)],
+    pumped: [eyes('open', 34, 0, 1, true), brows('up', 34, -32, 1), mouth('grin', 70)],
+  }[mood];
+  s += M.join('');
+  if (mood === 'snore') s += path('M20 84 Q26 120 22 150', 'none', 9, '#BFE3F2') + path('M20 84 Q26 120 22 150', 'none', 3.5, INK) + path('M22 150 q-9 12 0 20 q9 -8 0 -20', '#BFE3F2', 3.5) + circ(36, 36, 17, 'rgba(210,235,250,.6)', 3.5) + path('M27 30 q4 -8 12 -8', 'none', 3, '#fff');
+  if (mood === 'tired') s += path('M-52 20 q12 8 24 0 M28 20 q12 8 24 0', 'none', 3, COL.skinMs);       // eye bags
+  return s;
+}
+function girlHead(mood = 'happy') {
+  let s = '';
+  // two pigtail braids hang behind the face
+  const br = (sx) => path(`M${sx * 70} -30 Q${sx * 116} 20 ${sx * 96} 90 Q${sx * 92} 130 ${sx * 100} 160`, 'none', 34, INK) + path(`M${sx * 70} -30 Q${sx * 116} 20 ${sx * 96} 90 Q${sx * 92} 130 ${sx * 100} 160`, 'none', 22, COL.hair) +
+    path(`M${sx * 96} 60 l${sx * 8} 8 M${sx * 100} 96 l${sx * 6} 8 M${sx * 98} 128 l${sx * 6} 8`, 'none', 3, COL.hairHi) + circ(sx * 100, 166, 12, COL.red, 5);
+  s += br(-1) + br(1);
+  s += ell(-84, 12, 12, 18, COL.skinD, 6) + ell(84, 12, 12, 18, COL.skinD, 6);
+  s += path('M-80 -14 C-84 58 -52 110 0 112 C52 110 84 58 80 -14 C78 -78 40 -100 0 -100 C-40 -100 -78 -78 -80 -14 Z', COL.skinD, 6);
+  s += shade('M30 -96 C68 -86 82 -40 80 -10 C84 58 52 110 0 112 C40 98 58 40 50 -20 Z');
+  // fringe (bangs) + side hair + clips
+  s += path('M-84 -10 C-96 -88 -40 -116 0 -114 C40 -116 96 -88 84 -10 C76 -40 50 -52 20 -56 C10 -44 -20 -44 -34 -58 C-58 -50 -76 -34 -84 -10 Z', COL.hair, 6);
+  s += path('M-54 -78 q22 -14 46 -14', 'none', 3, COL.hairHi);
+  s += path('M-60 -48 l22 -14 M60 -48 l-22 -14', 'none', 7, COL.gold);
+  s += circ(0, -44, 5, COL.red, 0);
+  s += path('M-4 30 Q0 38 8 33', 'none', 4.5, COL.skinDs);
+  s += ell(-52, 44, 15, 9, COL.blush, 0, 'opacity=".55"') + ell(52, 44, 15, 9, COL.blush, 0, 'opacity=".55"');
+  const M = {
+    happy: [eyes('open', 33, 2, 1.15), brows('up', 33, -30, .9), mouth('smile', 72)],
+    awe: [eyes('wide', 33, 2, 1.25), brows('up', 33, -32, .9), mouth('O', 70)],
+    laugh: [eyes('happy', 33, 6, 1.1), brows('up', 33, -30, .9), mouth('laugh', 64)],
+    mischief: [eyes('open', 33, 4, 1.1), brows('cross', 33, -26, .9), mouth('grin', 68)],
+    surprise: [eyes('wide', 33, 2, 1.3), brows('up', 33, -36, .9), mouth('O', 74)],
+  }[mood];
+  return s + M.join('');
+}
+
+// full bodies, origin at the feet, ~5 heads tall
+function momBody(arms = 'awe', mood = 'awe') {
+  let s = '';
+  // churidar legs
+  s += limb([[-30, -230], [-34, -120], [-40, -14]], 44, 34, COL.turmeric) + limb([[30, -230], [34, -120], [40, -14]], 44, 34, COL.turmeric);
+  s += path('M-80 8 Q-40 -22 -10 8 Q-40 22 -80 8 Z', COL.maroonS, 6) + path('M10 8 Q40 -22 80 8 Q40 22 10 8 Z', COL.maroonS, 6);
+  // arms
+  const A = {
+    awe: [[[-86, -390], [-150, -430], [-180, -520]], [[86, -390], [150, -430], [180, -520]]],
+    down: [[[-86, -390], [-110, -320], [-100, -250]], [[86, -390], [110, -320], [100, -250]]],
+  }[arms];
+  A.forEach((a, i) => {
+    const sx = i ? 1 : -1;
+    s += limb(a, 38, 28, COL.skinM);
+    s += limb([a[0], [a[0][0] + (a[1][0] - a[0][0]) * 0.5, a[0][1] + (a[1][1] - a[0][1]) * 0.5], [a[0][0] + (a[1][0] - a[0][0]) * 0.9, a[0][1] + (a[1][1] - a[0][1]) * 0.9]], 46, 40, COL.maroon);
+    s += at(a[2][0], a[2][1], 1.2, arms === 'awe' ? 180 + sx * 8 : 0, hand(arms === 'awe' ? 'open' : 'limp'));
+    s += path(`M${a[2][0] - 16} ${a[2][1] + (arms === 'awe' ? 30 : -22)} h32`, 'none', 7, COL.gold);
+  });
+  // kurta with embroidered neckline and side slits
+  s += path('M-92 -392 Q0 -432 92 -392 Q108 -320 94 -270 Q104 -240 112 -208 Q0 -176 -112 -208 Q-104 -240 -94 -270 Q-108 -320 -92 -392 Z', COL.maroon, 6);
+  s += shade('M30 -410 Q92 -396 92 -392 L112 -208 Q60 -190 30 -188 Z', '#000', 0.16);
+  s += path('M-34 -406 Q0 -380 34 -406', 'none', 6, COL.gold) + path('M-26 -400 Q0 -372 26 -400', 'none', 3, COL.gold);
+  s += path('M-112 -208 Q0 -176 112 -208 L108 -190 Q0 -160 -108 -190 Z', COL.gold, 4);
+  s += path('M0 -380 V-200', 'none', 3, COL.maroonS);
+  // dupatta: teal scarf over the shoulders
+  s += path('M-96 -396 Q-130 -300 -118 -170 Q-96 -260 -58 -390 Z', COL.teal, 6) + path('M96 -396 Q70 -310 84 -220 Q112 -300 100 -392 Z', COL.teal, 6);
+  s += path('M-112 -180 q8 8 14 -2 M-104 -210 q6 6 12 -2', 'none', 3, COL.gold);
+  // neck + head
+  s += rect(-20, -440, 40, 50, 14, COL.skinMs, 6);
+  s += at(0, -520, 0.9, 0, momHead(mood));
+  return s;
+}
+function girlBody(arms = 'up', mood = 'happy') {
+  let s = '';
+  s += limb([[-20, -150], [-24, -76], [-30, -12]], 30, 24, COL.red) + limb([[20, -150], [24, -76], [30, -12]], 30, 24, COL.red);
+  s += path('M-62 6 Q-30 -22 -6 6 Q-30 20 -62 6 Z', COL.maroonS, 6) + path('M6 6 Q30 -22 62 6 Q30 20 6 6 Z', COL.maroonS, 6);
+  const A = arms === 'up' ? [[[-58, -250], [-120, -290], [-140, -380]], [[58, -250], [120, -290], [140, -380]]] : [[[-58, -250], [-80, -190], [-74, -140]], [[58, -250], [80, -190], [74, -140]]];
+  A.forEach((a, i) => {
+    const sx = i ? 1 : -1;
+    s += limb(a, 28, 22, COL.skinD);
+    s += limb([a[0], [a[0][0] + (a[1][0] - a[0][0]) * 0.5, a[0][1] + (a[1][1] - a[0][1]) * 0.5], [a[0][0] + (a[1][0] - a[0][0]) * 0.6, a[0][1] + (a[1][1] - a[0][1]) * 0.6]], 34, 30, COL.gold);
+    s += at(a[2][0], a[2][1], 0.95, arms === 'up' ? 180 + sx * 8 : 0, hand(arms === 'up' ? 'open' : 'limp', COL.skinD, COL.skinDs));
+  });
+  s += path('M-62 -266 Q0 -296 62 -266 Q72 -210 62 -180 Q76 -150 84 -118 Q0 -92 -84 -118 Q-76 -150 -62 -180 Q-72 -210 -62 -266 Z', COL.gold, 6);
+  s += shade('M22 -284 Q62 -272 62 -266 L84 -118 Q50 -102 22 -100 Z', '#000', 0.16);
+  s += path('M-24 -276 Q0 -254 24 -276', 'none', 5, COL.red) + path('M-84 -118 Q0 -92 84 -118 L82 -102 Q0 -76 -82 -102 Z', COL.red, 4);
+  s += rect(-14, -310, 28, 40, 12, COL.skinDs, 6);
+  s += at(0, -380, 0.76, 0, girlHead(mood));
+  return s;
+}
+
+// ---- props ----
+function laptop(open = 1) {
+  // three-quarter view: base (keyboard) and screen glowing with a weekly plan
+  let s = '';
+  s += path('M0 60 L230 30 L330 70 L100 108 Z', '#B9BCD2', 6);                       // base top
+  s += path('M0 60 L100 108 L100 126 L0 78 Z', '#8D90AC', 6) + path('M100 108 L330 70 L330 88 L100 126 Z', '#A5A8C4', 6);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++) {
+    const u = (c + 0.5) / 8, v = (r + 0.5) / 5 + 0.1;
+    const x = 18 + u * 220 + v * 80 - u * 0 , y = 62 - u * 24 + v * 40 + u * 6;
+    s += path(`M${x} ${y} l18 -3 l5 6 l-18 3 Z`, '#E8EAF6', 2.5, INK);
+  }
+  s += path('M150 84 L210 76 L216 88 L156 96 Z', '#D4D6E6', 3);                         // trackpad
+  // screen (hinged at the back edge of the base)
+  s += path('M0 60 L230 30 L238 -190 L-6 -170 Z', '#2B2F55', 7);                       // lid / bezel
+  s += path('M12 48 L218 22 L226 -176 L6 -156 Z', '#FFF3C4', 0);                        // glowing display
+  const TL = [6, -156], TR = [226, -176], BL = [12, 48], BR = [218, 22];
+  const lp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  const Q = (u, v) => { const t = lp(TL, TR, u), bo = lp(BL, BR, u); return lp(t, bo, v); };
+  const cell = (u0, v0, u1, v1, c, w = 2.5) => `<path d="M${Q(u0, v0).join(' ')} L${Q(u1, v0).join(' ')} L${Q(u1, v1).join(' ')} L${Q(u0, v1).join(' ')} Z" fill="${c}" ${ST(w)}/>`;
+  s += cell(0.06, 0.05, 0.94, 0.16, COL.indigo);                 // title bar
+  const cols = [COL.teal, COL.turmeric, COL.indigo, COL.red, COL.teal];
+  for (let c = 0; c < 5; c++) {
+    const u0 = 0.06 + c * 0.18, u1 = u0 + 0.16;
+    s += cell(u0, 0.22, u1, 0.34, '#fff');
+    s += cell(u0, 0.38, u1, 0.62, cols[c]) + cell(u0, 0.66, u1, 0.78, cols[(c + 2) % 5]) + cell(u0, 0.82, u1, 0.94, c % 2 ? '#fff' : cols[(c + 3) % 5]);
+  }
+  s += `<ellipse cx="116" cy="-60" rx="190" ry="150" fill="url(#sunGlow)" opacity=".5"/>`;
+  return s;
+}
+function chai() {
+  let s = '';
+  s += ell(0, 28, 74, 20, '#fff', 6) + ell(0, 22, 56, 13, '#E7E2F2', 4);                // saucer
+  s += path('M-44 -22 Q-44 30 0 32 Q44 30 44 -22 Z', '#fff', 6);
+  s += shade('M18 -22 Q18 26 0 32 Q44 30 44 -22 Z', '#000', .1);
+  s += path('M44 -8 Q76 -8 70 14 Q64 30 40 24', 'none', 7);
+  s += ell(0, -22, 44, 13, '#B5703A', 6);                                                 // chai
+  s += path('M-26 -34 q8 -26 -6 -46 q-12 -18 4 -36 M6 -34 q10 -24 -4 -42 q-12 -18 4 -34', 'none', 6, '#fff', 'opacity=".9"');
+  s += path('M-26 -34 q8 -26 -6 -46 q-12 -18 4 -36 M6 -34 q10 -24 -4 -42 q-12 -18 4 -34', 'none', 2.5, '#C7CCE0', 'opacity=".9"');
+  return s;
+}
+function books() {
+  let s = '', y = 0;
+  [[COL.teal, 230, 36], [COL.red, 206, 34], [COL.indigo, 220, 38], [COL.turmeric, 188, 32]].forEach(([c, w, h], i) => {
+    const o = i % 2 ? 8 : -6;
+    s += `<g transform="translate(${o} ${y - h})">` + rect(0, 0, w, h, 6, c, 6) + rect(w - 12, 6, 12, h - 12, 3, '#FFF8E4', 4) + path(`M18 ${h / 2} H${w - 36}`, 'none', 4, '#fff', 'opacity=".6"') + `</g>`;
+    y -= h;
+  });
+  return s;
+}
+function openBook() {
+  return path('M0 36 Q60 4 120 30 V96 Q60 70 0 100 Z', '#FFF8E4', 6) + path('M240 36 Q180 4 120 30 V96 Q180 70 240 100 Z', '#FFF8E4', 6) +
+    path('M0 100 Q60 74 120 100 Q180 74 240 100 V112 Q180 86 120 112 Q60 86 0 112 Z', '#E7DDBF', 5) +
+    path('M16 46 Q50 28 104 46 M16 60 Q50 42 104 60 M16 74 Q50 56 104 74 M136 46 Q190 28 224 46 M136 60 Q190 42 224 60 M136 74 Q190 56 224 74', 'none', 3, '#7E86B8') +
+    circ(60, 58, 0, 'none', 0) + path('M150 52 q18 -10 40 -2', 'none', 9, COL.turmeric, 'opacity=".5"');
+}
+function pencil() { return path('M0 0 H120', 'none', 18, INK) + path('M0 0 H120', 'none', 9, COL.gold) + path('M120 -5 L146 0 L120 5 Z', '#E7C79C', 4) + path('M-6 0 h-12', 'none', 16, '#E8697A'); }
+function glasses() { return circ(0, 0, 26, 'rgba(180,210,240,.35)', 6) + circ(66, 0, 26, 'rgba(180,210,240,.35)', 6) + path('M26 -4 q7 -8 14 0', 'none', 5) + path('M-26 -2 l-30 -12 M92 -2 l30 -12', 'none', 5); }

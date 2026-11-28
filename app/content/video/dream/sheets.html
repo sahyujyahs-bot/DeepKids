@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
+<filter id="calm"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+<g id="s"></g></svg>
+<script src="lib.js"></script>
+<script>
+const T=(x,y,t,sz=30,anchor='start')=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="${sz}" fill="${INK}" text-anchor="${anchor}">${t}</text>`;
+const sheet=new URLSearchParams(location.search).get('sheet')||'mom';
+let s=`<rect width="1600" height="1200" fill="#FCFCF8"/>`;
+if(sheet==='mom'){
+  s+=T(40,60,'MOM  (name to choose)  ·  Indian, 30s, warm, tired but fierce',34);
+  s+=`<g filter="url(#calm)">`+at(330,1130,1.05,0,momBody('awe','awe'))+`</g>`;
+  s+=T(330,1180,'dream: awe',24,'middle');
+  [['tired','awake, tired'],['snore','asleep, snoring'],['awe','dream: awe'],['laugh','laughing'],['pumped','wakes up, pumped']].forEach(([m,l],i)=>{
+    const x=760+(i%3)*270,y=250+Math.floor(i/3)*400;
+    s+=`<g filter="url(#calm)">`+at(x,y,1,0,momHead(m))+`</g>`+T(x,y+175,l,24,'middle');
+  });
+  s+=T(700,880,'hands',26);
+  [['open',0],['limp',1],['fist',2],['point',3]].forEach(([k,i])=>s+=at(790+i*125,930,1.1,0,hand(k))+T(790+i*125,1080,k,20,'middle'));
+  s+=T(1250,880,'colours',26);
+  [COL.maroon,COL.teal,COL.turmeric,COL.gold,COL.skinM,COL.hair].forEach((c,i)=>s+=rect(1250+(i%3)*110,910+Math.floor(i/3)*100,90,80,10,c,5));
+}
+if(sheet==='girl'){
+  s+=T(40,60,'DAUGHTER  ·  age 8, curious, bouncy, two braids',34);
+  s+=`<g filter="url(#calm)">`+at(330,1130,1.7,0,girlBody('up','laugh'))+`</g>`;
+  [['happy','happy'],['awe','dream: awe'],['laugh','laughing'],['mischief','mischief'],['surprise','surprise']].forEach(([m,l],i)=>{
+    const x=800+(i%3)*270,y=220+Math.floor(i/3)*330;
+    s+=`<g filter="url(#calm)">`+at(x,y,1.05,0,girlHead(m))+`</g>`+T(x,y+205,l,24,'middle');
+  });
+  s+=T(1130,1010,'next to mom, to scale',24);
+  s+=at(1180,1140,.62,0,girlBody('down','happy'))+at(1380,1140,.62,0,momBody('down','pumped'));
+}
+if(sheet==='props'){
+  s+=T(40,60,'PROPS  ·  the dining table',34);
+  s+=at(120,360,1.2,0,laptop())+T(300,580,'laptop: 3/4 view, plan glowing on screen',22,'middle');
+  s+=at(760,340,1.3,0,chai())+T(780,470,'chai cup on saucer',22,'middle');
+  s+=at(1160,520,1.1,0,books())+T(1260,560,'books stack',22,'middle');
+  s+=at(120,840,1.3,0,openBook())+T(270,1030,'open book',22,'middle');
+  s+=at(600,860,1.5,0,pencil())+T(700,920,'pencil',22,'middle');
+  s+=at(960,860,1.4,0,glasses())+T(1030,930,'her glasses, pushed up',22,'middle');
+  s+=rect(1230,760,200,240,8,COL.paper,6)+path('M1250 800 H1410 M1250 840 H1390 M1250 880 H1410',  'none',3,'#9AA0C8')+rect(1330,930,70,50,4,COL.gold,4)+T(1330,1040,'notebook + sticky note',22,'middle');
+}
+document.getElementById('s').innerHTML=s;
+</script></body></html>
