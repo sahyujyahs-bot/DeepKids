@@ -9,11 +9,15 @@
  <linearGradient id="dreamSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".45" stop-color="#7B2E8C"/><stop offset=".8" stop-color="#E4572E"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".5" stop-color="#7B2E8C"/><stop offset="1" stop-color="#E4572E"/></linearGradient>
  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E7C0"/><stop offset="1" stop-color="#F0D49A"/></linearGradient>
+ <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B4BB7"/><stop offset=".5" stop-color="#E8697A"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
+ <mask id="mF" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2300" height="3100"><g filter="url(#edge)"><circle id="mcF" cx="540" cy="900" r="0" fill="#fff"/></g></mask>
+ <mask id="mH" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2300" height="3100"><g filter="url(#edge)"><circle id="mcH" cx="540" cy="900" r="0" fill="#fff"/></g></mask>
+ <mask id="mK" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2300" height="3100"><g filter="url(#edge)"><circle id="mcK" cx="540" cy="900" r="0" fill="#fff"/></g></mask>
  <mask id="reveal" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2300" height="3100"><g filter="url(#edge)"><circle id="mc" cx="230" cy="1060" r="0" fill="#fff"/></g></mask>
 </defs>
-<g id="A"></g><g id="G"></g><g id="B" mask="url(#reveal)"></g><g id="C"></g><g id="D"></g><g id="E"></g>
+<g id="A"></g><g id="G"></g><g id="B" mask="url(#reveal)"></g><g id="C"></g><g id="D"></g><g id="E"></g><g id="F" mask="url(#mF)"></g><g id="H" mask="url(#mH)"></g><g id="K" mask="url(#mK)"></g><g id="I"></g><g id="W"></g><g id="Z"></g>
 </svg>
-<script src="lib.js"></script><script src="dream-scenes.js"></script><script src="reel-dna.js"></script>
+<script src="lib.js"></script><script src="dream-scenes.js"></script><script src="reel-dna.js"></script><script src="reel2.js"></script>
 <script>
 // camera keys: [t, zoom, cx, cy]; eased between keys
 function cam(keys, t) {
@@ -50,7 +54,18 @@ function frame(t) {
   const C = document.getElementById('C'), D = document.getElementById('D'), E = document.getElementById('E');
   if (t >= 17.5 && t < 21.4) { C.innerHTML = `<g opacity="${fade(17.5, 18.1, t) * (1 - fade(20.6, 21.2, t))}">${panelG(sceneB(t), cam(CAM_B, t))}</g>`; } else C.innerHTML = '';
   if (t >= 20.5 && t < 24.6) { D.innerHTML = `<g opacity="${fade(20.5, 21.1, t) * (1 - fade(23.8, 24.4, t))}">${panelG(sceneC(t), cam(CAM_C, t))}</g>`; } else D.innerHTML = '';
-  if (t >= 23.7) { E.innerHTML = `<g opacity="${fade(23.7, 24.3, t)}">${panelG(sceneD(t), cam(CAM_D, t))}</g>`; } else E.innerHTML = '';
+  if (t >= 23.7 && t < 29.5) { E.innerHTML = `<g opacity="${fade(23.7, 24.3, t)}">${panelG(sceneD(t), cam(CAM_D, t))}</g>`; } else E.innerHTML = '';
+  // ---- stage 2 ----
+  const rv = (id, mid, cx, cy, a, b) => { const r = Math.pow(sm(a, b, t), 1.3) * 2300; const c = document.getElementById(mid); c.setAttribute('r', r); c.setAttribute('cx', cx); c.setAttribute('cy', cy); };
+  const F = document.getElementById('F'), H = document.getElementById('H'), K = document.getElementById('K'), I = document.getElementById('I'), W = document.getElementById('W');
+  const CAM_F = [[27, 1.15, 270, 700], [31, 1.0, 270, 560], [33.4, 1.0, 270, 560], [34.2, 2.3, 150, 820], [35.4, 2.3, 150, 820], [36.2, 1.1, 270, 600], [38, 1.0, 270, 560]];
+  const CAM_H = [[38, 1.0, 270, 560], [41.5, 1.12, 200, 560], [44, 1.0, 270, 540], [46.5, 1.15, 270, 480], [50, 1.0, 270, 520]];
+  const CAM_K = [[48, 1.9, 270, 640], [51.2, 1.9, 270, 600], [53.4, 1.0, 270, 480], [57.5, 1.0, 270, 480]];
+  if (t >= 26.8 && t < 40.2) { rv('F', 'mcF', 540, 800, 27.0, 29.0); F.innerHTML = panelG(sceneBoat(t), cam(CAM_F, t)); } else F.innerHTML = '';
+  if (t >= 37.8 && t < 50.2) { rv('H', 'mcH', 540, 900, 38.0, 40.0); H.innerHTML = panelG(sceneNums(t), cam(CAM_H, t)); } else H.innerHTML = '';
+  if (t >= 47.8 && t < 58) { rv('K', 'mcK', 540, 1000, 48.0, 50.0); K.innerHTML = panelG(sceneChem(t), cam(CAM_K, t)); } else K.innerHTML = '';
+  if (t >= 56 && t < 63) { I.innerHTML = `<g opacity="${sm(56, 56.8, t) * (1 - 0 * sm(62.4, 63, t))}">${panelG(sceneIAm(t), [1, 270, 480])}</g>`; } else I.innerHTML = '';
+  if (t >= 63) { W.innerHTML = panelG(sceneWake(t), cam([[63, 1.0, 270, 560], [66.5, 1.1, 270, 600], [70, 1.9, 255, 850], [73, 2.0, 255, 850]], t)); } else W.innerHTML = '';
   // the grain over everything
   document.getElementById('E').insertAdjacentHTML('beforeend', `<rect width="1080" height="1920" filter="url(#grain)" opacity=".45" style="mix-blend-mode:multiply"/>`);
 }

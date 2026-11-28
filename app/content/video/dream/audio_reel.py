@@ -2,7 +2,7 @@
 import sys, numpy as np
 from scipy.signal import butter, lfilter
 from scipy.io import wavfile
-sr = 44100; T = float(sys.argv[2]) if len(sys.argv) > 2 else 27.0; n = int(sr * T); t = np.arange(n) / sr
+sr = 44100; T = float(sys.argv[2]) if len(sys.argv) > 2 else 73.0; n = int(sr * T); t = np.arange(n) / sr
 rng = np.random.default_rng(7)
 def lp(x, f, o=2): b, a = butter(o, f / (sr / 2), 'low'); return lfilter(b, a, x)
 def bp(x, lo, hi, o=2): b, a = butter(o, [lo / (sr / 2), hi / (sr / 2)], 'band'); return lfilter(b, a, x)
@@ -27,11 +27,13 @@ for c in (-0.17, 2.23, 4.63, 7.03, 9.43):
 # dream pad (chord changes every 6 s) and bell chimes at each bleed
 chords = [(220, 261.6, 329.6, 392), (196, 246.9, 293.7, 392), (220, 277.2, 329.6, 440), (174.6, 220, 261.6, 349.2)]
 pad = np.zeros(n)
-for i, ch in enumerate(chords):
-    w = sm(9.5 + 5 * i - 0.8, 9.5 + 5 * i + 0.8, t) * (1 - sm(9.5 + 5 * (i + 1) - 0.8, 9.5 + 5 * (i + 1) + 0.8, t)) if i < 3 else sm(9.5 + 15 - 0.8, 9.5 + 15 + 0.8, t)
+nch = int((T - 9.5) // 5) + 1
+for i in range(nch):
+    ch = chords[i % 4]; a0, a1 = 9.5 + 5 * i, 9.5 + 5 * (i + 1)
+    w = (sm(a0 - 0.8, a0 + 0.8, t) if i else sm(a0 - 0.8, a0 + 0.8, t)) * (1 - (sm(a1 - 0.8, a1 + 0.8, t) if i < nch - 1 else 0))
     pad += sum(np.sin(2 * np.pi * f * t + p) for p, f in enumerate(ch)) * w
 x += pad * 0.04 * sm(9.4, 11.5, t)
-for tc, f in ((9.6, 880), (10.5, 1318.5), (11.4, 1760), (17.6, 1318.5), (20.6, 1760), (23.8, 1318.5)): put(x, tc, bell(f), 0.12)
+for tc, f in ((9.6, 880), (10.5, 1318.5), (11.4, 1760), (17.6, 1318.5), (20.6, 1760), (23.8, 1318.5), (27.4, 1318.5), (38.4, 1760), (48.4, 1318.5), (56.2, 1760)): put(x, tc, bell(f), 0.12)
 # 12-15 unzip: little zipper ticks speeding up and a soft shimmer
 tz = 12.4
 while tz < 14.4:
@@ -48,6 +50,31 @@ for i in range(14): put(x, 20.9 + i * 0.19, tone(PENT[i % 8] * (1 if i < 8 else 
 env = np.exp(-((t - 24.6) / 0.6) ** 2); x += bp(rng.standard_normal(n), 300, 4000) * env * 0.15
 x += sum(np.sin(2 * np.pi * f * t) for f in (261.6, 329.6, 392, 523.25)) * 0.05 * sm(24.4, 25.4, t) * (1 - sm(26.6, 27.0, t))
 for tc, f in ((25.6, 2093), (26.0, 2637), (26.4, 3136)): put(x, tc, bell(f, 1.2), 0.07)
-x *= sm(0, 0.15, t) * (1 - sm(T - 0.2, T, t))
+if T > 28:
+    # 28-38 boat: water wash, oar creaks, a gasp when she points at the tree
+    wash = bp(rng.standard_normal(n), 200, 1800) * 0.05 * sm(27.5, 29, t) * (1 - sm(38, 39.5, t)) * (0.7 + 0.3 * np.sin(t * 1.7))
+    x += wash
+    for k in range(5): put(x, 30.0 + k * 1.96, tone(180 + 40 * (k % 3), 0.35, 0.05, 0.2), 0.05); put(x, 30.0 + k * 1.96, tone(260, 0.2, 0.02, 0.1), 0.03)
+    put(x, 35.1, np.sin(2 * np.pi * (500 + 400 * np.arange(int(sr * 0.4)) / (sr * 0.4)) * np.arange(int(sr * 0.4)) / sr) * np.hanning(int(sr * 0.4)), 0.12)
+    # 40-48 numbers: a soft thump when picked up, a whoosh at each throw, boings, then clapping
+    for tp in (40.5, 42.9, 45.3, 45.5): put(x, tp, tone(110, 0.15, 0.003, 0.05), 0.35)
+    for tp in (41.9, 44.15, 46.45, 46.55):
+        e = np.exp(-((t - (tp + 0.15)) / 0.18) ** 2); x += bp(rng.standard_normal(n), 400, 4000) * e * 0.16
+    for tp in (42.2, 44.6): put(x, tp, np.sin(2 * np.pi * (700 - 500 * np.arange(int(sr * 0.25)) / (sr * 0.25)) * np.arange(int(sr * 0.25)) / sr) * np.exp(-np.arange(int(sr * 0.25)) / (sr * 0.1)), 0.18)
+    for k in range(7): put(x, 47.35 + k * 0.2, bp(rng.standard_normal(int(sr * 0.04)), 1000, 5000) * np.exp(-np.arange(int(sr * 0.04)) / (sr * 0.008)), 0.3)
+    # 50-57 chemistry: rumble, fizz, a big whoosh as it erupts
+    x += lp(rng.standard_normal(n), 150) * 0.25 * np.exp(-((t - 51.8) / 1.2) ** 2)
+    x += bp(rng.standard_normal(n), 3000, 9000) * 0.05 * sm(51.2, 52.0, t) * (1 - sm(55.5, 57, t))
+    x += bp(rng.standard_normal(n), 300, 3500) * 0.2 * np.exp(-((t - 51.7) / 0.35) ** 2)
+    for k in range(10): put(x, 52.2 + k * 0.3, tone(900 + 90 * (k % 4), 0.06, 0.003, 0.02), 0.1)
+    # 56-63 IAm: a warm swell and a shimmer, quiet room for her voice
+    x += sum(np.sin(2 * np.pi * f * t) for f in (196, 293.7, 392, 493.9)) * 0.045 * sm(56, 57.5, t) * (1 - sm(62, 63.2, t))
+    for tc, f in ((57.0, 1568), (57.5, 2093), (58.0, 2637)): put(x, tc, bell(f, 1.5), 0.07)
+    # 63-73 she wakes: birds, a typing click per letter, a final ping
+    for k, tb0 in enumerate((63.3, 63.9, 64.4)):
+        for j in range(3): put(x, tb0 + j * 0.09, np.sin(2 * np.pi * (2800 + 600 * ((j + k) % 3)) * np.arange(int(sr * 0.08)) / sr) * np.hanning(int(sr * 0.08)), 0.05)
+    for k in range(15): put(x, 67.9 + k * 0.213, bp(rng.standard_normal(int(sr * 0.03)), 1500, 6000) * np.exp(-np.arange(int(sr * 0.03)) / (sr * 0.006)), 0.25); put(x, 67.9 + k * 0.213, tone(1800, 0.03, 0.001, 0.008), 0.15)
+    put(x, 71.3, bell(1760, 2.2), 0.2)
+x *= sm(0, 0.15, t) * (1 - sm(T - 0.4, T, t))
 x = x / np.max(np.abs(x)) * 0.8
 wavfile.write(sys.argv[1], sr, (x * 32767).astype(np.int16))
