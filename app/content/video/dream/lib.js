@@ -154,7 +154,6 @@ function momBody(arms = 'awe', mood = 'awe', o = {}) {
     awe: [[[-86, -390], [-150, -430], [-180, -520]], [[86, -390], [150, -430], [180, -520]]],
     down: [[[-86, -390], [-110, -320], [-100, -250]], [[86, -390], [110, -320], [100, -250]]],
   }[arms] || [];
-  if (typeof arms === 'object') s += customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, COL.maroon, 1.2);
   A.forEach((a, i) => {
     const sx = i ? 1 : -1;
     s += limb(a, 38, 28, COL.skinM);
@@ -171,6 +170,7 @@ function momBody(arms = 'awe', mood = 'awe', o = {}) {
   // dupatta: teal scarf over the shoulders
   s += path('M-96 -396 Q-130 -300 -118 -170 Q-96 -260 -58 -390 Z', COL.teal, 6) + path('M96 -396 Q70 -310 84 -220 Q112 -300 100 -392 Z', COL.teal, 6);
   s += path('M-112 -180 q8 8 14 -2 M-104 -210 q6 6 12 -2', 'none', 3, COL.gold);
+  if (typeof arms === 'object') s += customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, COL.maroon, 1.2);
   // neck + head
   s += rect(-20, -440, 40, 50, 14, COL.skinMs, 6);
   s += at(0, -520, 0.9, o.tilt || 0, momHead(mood));
@@ -183,7 +183,6 @@ function girlBody(arms = 'up', mood = 'happy', o = {}) {
   s += limb([[-20, -150], [-24, -76], [-30, -12]], 30, 24, COL.red) + limb([[20, -150], [24, -76], [30, -12]], 30, 24, COL.red);
   s += path('M-62 6 Q-30 -22 -6 6 Q-30 20 -62 6 Z', COL.maroonS, 6) + path('M6 6 Q30 -22 62 6 Q30 20 6 6 Z', COL.maroonS, 6);
   const A = typeof arms === 'object' ? [] : arms === 'up' ? [[[-58, -250], [-120, -290], [-140, -380]], [[58, -250], [120, -290], [140, -380]]] : [[[-58, -250], [-80, -190], [-74, -140]], [[58, -250], [80, -190], [74, -140]]];
-  if (typeof arms === 'object') s += customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, COL.gold, 0.95);
   A.forEach((a, i) => {
     const sx = i ? 1 : -1;
     s += limb(a, 28, 22, COL.skinD);
@@ -193,6 +192,7 @@ function girlBody(arms = 'up', mood = 'happy', o = {}) {
   s += path('M-62 -266 Q0 -296 62 -266 Q72 -210 62 -180 Q76 -150 84 -118 Q0 -92 -84 -118 Q-76 -150 -62 -180 Q-72 -210 -62 -266 Z', COL.gold, 6);
   s += shade('M22 -284 Q62 -272 62 -266 L84 -118 Q50 -102 22 -100 Z', '#000', 0.16);
   s += path('M-24 -276 Q0 -254 24 -276', 'none', 5, COL.red) + path('M-84 -118 Q0 -92 84 -118 L82 -102 Q0 -76 -82 -102 Z', COL.red, 4);
+  if (typeof arms === 'object') s += customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, COL.gold, 0.95);
   s += rect(-14, -310, 28, 40, 12, COL.skinDs, 6);
   s += at(0, -380, 0.76, o.tilt || 0, girlHead(mood));
   LOOK = [0, 0];
