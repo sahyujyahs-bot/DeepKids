@@ -41,21 +41,38 @@ function limb(pts, w0, w1, col, shadeCol) {
   return ink + fill;
 }
 
-// a hand with five fingers. kind: open | limp | fist | point. Drawn pointing DOWN; rotate with `at`.
+// cartoon hand, drawn pointing DOWN from the wrist at (0,0). kind: open | limp | fist | point
+// all parts are drawn as ink first, then colour, so the outline is one clean silhouette
 function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
-  const f = (x, len, bend) => limb([[x, 22], [x + bend * 0.5, 22 + len * 0.6], [x + bend, 22 + len]], 11, 9, skin);
-  let o = '';
-  if (kind === 'fist') {
-    o += `<g>${path('M-20 -4 Q-24 36 0 42 Q24 36 20 -4 Z', skin, 6)}${path('M-12 24 q6 -6 12 0 M0 24 q6 -6 12 0', 'none', 4)}${path('M-20 14 Q-34 22 -22 34', skin, 6)}</g>`;
-  } else if (kind === 'point') {
-    o += path('M-18 -4 Q-22 30 0 34 Q22 30 18 -4 Z', skin, 6) + f(-5, 44, 0) + `<g>${path('M10 20 q8 6 4 20', 'none', 8, INK)}</g>` + f(6, 16, 3) + f(-14, 16, -3);
+  const parts = []; // {pts:[a,b] or [a,b,c], w}
+  const add = (pts, w) => parts.push({ pts, w });
+  const line = (a, b, c) => (c ? [a, b, c] : [a, b]);
+  let extra = '';
+  if (kind === 'fist' || kind === 'point') {
+    add([[0, 6], [0, 30]], 46);
+    [-14, -5, 5, 14].forEach((x, i) => { if (kind === 'point' && i === 1) return; add([[x, 36], [x, 40]], 15); });
+    if (kind === 'point') add([[-5, 30], [-3, 72]], 14);
+    add([[-17, 30], [-6, 38], [8, 34]], 13); // thumb folded across the fingers
+    extra = path('M-9 36 q0 6 1 10 M2 36 q0 6 1 10 M12 34 q1 6 2 10', 'none', 3, INK, 'opacity=".55"');
   } else {
-    const sp = kind === 'limp' ? 7 : 11, curl = kind === 'limp' ? 10 : 0, g = (x, len, bend) => limb([[x, 14], [x + bend * 0.5, 14 + len * 0.6], [x + bend, 14 + len]], 15, 12, skin);
-    o += g(-15, 34, -sp * 0.7 + curl) + g(-5, 42, -sp * 0.25 + curl) + g(5, 40, sp * 0.25 + curl) + g(15, 32, sp * 0.7 + curl);
-    o += limb([[-14, 4], [-30, 12], [-30, 34]], 15, 12, skin);
-    o += ell(0, 8, 23, 24, skin, 6) + `<path d="M-14 0 q-4 -14 14 -14 q18 0 14 14" fill="${skin}" stroke="none"/>`;
-    o += path('M-10 20 q-2 10 -2 14 M0 22 q0 10 0 16 M10 20 q2 10 2 14', 'none', 3, INK, 'opacity=".55"');
+    const limp = kind === 'limp';
+    add([[0, 8], [0, 26]], 42);
+    const L = [30, 38, 40, 32], X = [-15, -5, 5, 15];
+    X.forEach((x, i) => {
+      const bend = limp ? 6 + i : x * 0.12, len = L[i] - (limp ? 4 : 0);
+      add(line([x, 26], [x + bend * 0.5, 26 + len * 0.55], [x + bend, 26 + len]), 13);
+    });
+    add(line([-17, 10], [-30, 20], [-33, 40]), 14); // thumb out to the side
+    extra = path('M-10 44 L-10 60 M0 44 L0 66 M10 44 L10 58', 'none', 3, INK, 'opacity=".5"');
   }
+  const pt = (p, t) => {
+    if (p.length === 2) return [p[0][0] + (p[1][0] - p[0][0]) * t, p[0][1] + (p[1][1] - p[0][1]) * t];
+    const u = 1 - t;
+    return [u * u * p[0][0] + 2 * u * t * p[1][0] + t * t * p[2][0], u * u * p[0][1] + 2 * u * t * p[1][1] + t * t * p[2][1]];
+  };
+  const seg = (p, w, col) => { let o = '', n = p.length === 2 ? 1 : 8; for (let i = 0; i < n; i++) { const a = pt(p, i / n), b = pt(p, (i + 1) / n); o += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`; } return o; };
+  let o = parts.map((q) => seg(q.pts, q.w + 8, INK)).join('') + parts.map((q) => seg(q.pts, q.w, skin)).join('');
+  o += shade('M6 6 Q22 30 12 60 L4 60 Z', '#000', 0.12) + extra;
   return `<g transform="scale(${s})">${o}</g>`;
 }
 
