@@ -82,7 +82,7 @@ function mouth(kind, y) {
     case 'grin': return path(`M-30 ${y - 4} Q0 ${y + 30} 30 ${y - 4} Z`, '#fff', 6) + path(`M-26 ${y} H26`, 'none', 3);
     case 'O': return ell(0, y + 6, 14, 20, '#5A1D2B', 6);
     case 'laugh': return path(`M-34 ${y - 8} Q0 ${y + 48} 34 ${y - 8} Z`, '#5A1D2B', 6) + path(`M-18 ${y + 22} Q0 ${y + 6} 18 ${y + 22} Q0 ${y + 40} -18 ${y + 22}`, '#E8697A', 0);
-    case 'snore': return path(`M-26 ${y - 6} Q0 ${y - 14} 26 ${y - 6} Q30 ${y + 38} 0 ${y + 42} Q-30 ${y + 38} -26 ${y - 6} Z`, '#5A1D2B', 6) + ell(0, y + 28, 14, 9, '#D8566A', 0) + path(`M-22 ${y - 5} H22`, 'none', 4, '#fff');
+    case 'snore': return `<g transform="rotate(7 4 ${y})">` + path(`M-22 ${y + 1} Q-10 ${y - 7} 0 ${y - 3} Q10 ${y - 7} 22 ${y + 1} Q16 ${y + 16} 0 ${y + 17} Q-16 ${y + 16} -22 ${y + 1} Z`, '#5A1D2B', 6) + `<path d="M-14 ${y - 1} Q0 ${y - 4} 14 ${y - 1} L12 ${y + 5} Q0 ${y + 3} -12 ${y + 5} Z" fill="#fff"/>` + `</g>`;
     case 'flat': return path(`M-16 ${y + 4} q16 -6 32 0`, 'none', 6);
     default: return path(`M-14 ${y} q14 8 28 0`, 'none', 6);
   }
@@ -106,13 +106,13 @@ function momHead(mood = 'tired') {
   s += ell(-52, 46, 16, 9, COL.blush, 0, 'opacity=".5"') + ell(52, 46, 16, 9, COL.blush, 0, 'opacity=".5"');
   const M = {
     tired: [eyes('tired', 34, 0, 1, true), brows('sad', 34, -34), mouth('flat', 74)],
-    snore: [eyes('closed', 34, 4, 1, true), brows('sad', 34, -30), mouth('snore', 70)],
+    snore: [eyes('closed', 34, 4, 1, true), brows('none', 34, -30), mouth('snore', 70)],
     awe: [eyes('wide', 34, 0, 1.05, true), brows('up', 34, -34), mouth('O', 72)],
     laugh: [eyes('happy', 34, 4, 1, true), brows('up', 34, -34), mouth('laugh', 66)],
     pumped: [eyes('open', 34, 0, 1, true), brows('up', 34, -32, 1), mouth('grin', 70)],
   }[mood];
   s += M.join('');
-  if (mood === 'snore') s += path('M24 92 Q28 118 24 140', 'none', 5, 'rgba(190,225,245,.9)') + circ(24, 146, 7, 'rgba(190,225,245,.9)', 2.5) + circ(36, 36, 17, 'rgba(210,235,250,.6)', 3.5) + path('M27 30 q4 -8 12 -8', 'none', 3, '#fff');
+  if (mood === 'snore') s += path('M26 84 Q30 98 27 110', 'none', 4, 'rgba(190,225,245,.95)') + circ(27, 114, 5, 'rgba(190,225,245,.95)', 2);
   if (mood === 'tired') s += path('M-52 20 q12 8 24 0 M28 20 q12 8 24 0', 'none', 3, COL.skinMs);       // eye bags
   return s;
 }
