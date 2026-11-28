@@ -1,0 +1,284 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#1E1436}
+svg{display:block;width:1080px;height:1920px}
+</style></head>
+<body>
+<svg id="v" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <!-- boiling line: strokes and fills wobble; seed changes every 2 frames -->
+  <filter id="calm" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence id="tc" type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="3"/>
+    <feDisplacementMap in="SourceGraphic" scale="5"/>
+  </filter>
+  <filter id="trip" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence id="tt" type="fractalNoise" baseFrequency="0.009 0.014" numOctaves="2" seed="7"/>
+    <feDisplacementMap in="SourceGraphic" scale="26"/>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="2" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.08  0 0 0 0 0.2  0 0 0 0.55 -0.18"/>
+  </filter>
+  <radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
+  <linearGradient id="dreamSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2B1B63"/><stop offset=".45" stop-color="#7B2E8C"/><stop offset=".8" stop-color="#E4572E"/><stop offset="1" stop-color="#F4A62A"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E7C0"/><stop offset="1" stop-color="#F0D49A"/></linearGradient>
+</defs>
+<g id="scene"></g>
+</svg>
+<script>
+const INK = '#1F2440';
+const SKIN_M = '#C98A5B', SKIN_M_S = '#A86B40';   // mom
+const SKIN_D = '#D79A68', SKIN_D_S = '#B87A4C';   // daughter
+const HAIR = '#2A1B2E';
+// seeded noise so the drift is reproducible per frame
+function rnd(s){ s = Math.sin(s*127.1+311.7)*43758.5453; return s-Math.floor(s); }
+
+// ---- small drawing helpers (flat fill, wet darker edge, ink outline) ----
+const P = (d, fill, o = {}) =>
+  `<path d="${d}" fill="${fill}" stroke="${o.stroke || INK}" stroke-width="${o.w ?? 7}" stroke-linejoin="round" stroke-linecap="round" ${o.extra || ''}/>`;
+const C = (x, y, r, fill, o = {}) =>
+  `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${o.stroke || INK}" stroke-width="${o.w ?? 7}" ${o.extra || ''}/>`;
+const E = (x, y, rx, ry, fill, o = {}) =>
+  `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" stroke="${o.stroke || INK}" stroke-width="${o.w ?? 7}" ${o.extra || ''}/>`;
+const R = (x, y, w, h, r, fill, o = {}) =>
+  `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${o.stroke || INK}" stroke-width="${o.w ?? 7}" ${o.extra || ''}/>`;
+// a tube limb: ink outline underneath, flat colour on top (squash-and-stretch friendly)
+const tube = (pts, w, col) => {
+  const d = pts.length === 3 ? `M${pts[0].join(' ')} Q${pts[1].join(' ')} ${pts[2].join(' ')}` : `M${pts[0].join(' ')} L${pts[1].join(' ')}`;
+  return `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w + 14}" stroke-linecap="round" stroke-linejoin="round"/>` +
+         `<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+};
+
+// ---------- characters (local coords, origin at the feet) ----------
+// Mom: dark hair bun, red bindi, maroon kurta, teal dupatta, bangles
+function mom(o = {}) {
+  const arms = o.arms || 'awe';     // awe: both arms up and open
+  const mouth = o.mouth || 'O';
+  let s = '';
+  // legs (salwar in turmeric)
+  s += tube([[-26, -190], [-30, -90], [-34, -8]], 34, '#E8A317');
+  s += tube([[26, -190], [30, -90], [34, -8]], 34, '#E8A317');
+  s += E(-40, 4, 30, 14, '#7A2230', { w: 6 }) + E(40, 4, 30, 14, '#7A2230', { w: 6 });
+  // arms behind kurta
+  if (arms === 'awe') {
+    s += tube([[-66, -300], [-120, -330], [-150, -420]], 28, '#8E2B3D');
+    s += tube([[66, -300], [120, -330], [150, -420]], 28, '#8E2B3D');
+  }
+  // kurta
+  s += P('M-72 -318 Q0 -352 72 -318 L88 -170 Q0 -146 -88 -170 Z', '#B3364A');
+  s += P('M-72 -318 Q-40 -300 0 -300 Q40 -300 72 -318', 'none', { w: 5 });
+  s += P('M-12 -300 L0 -200 L12 -300', 'none', { w: 4 });
+  // dupatta draped over shoulders, teal
+  s += P('M-76 -322 Q-110 -240 -100 -150 Q-84 -230 -50 -296 Z', '#0F8E88');
+  s += P('M76 -322 Q60 -250 70 -180 Q94 -250 84 -318 Z', '#0F8E88');
+  // hands
+  if (arms === 'awe') {
+    s += C(-152, -432, 21, SKIN_M, { w: 6 });
+    s += C(152, -432, 21, SKIN_M, { w: 6 });
+    s += `<path d="M-156 -418 q4 8 12 6 M156 -418 q-4 8 -12 6" stroke="#F4C531" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  }
+  // neck + head
+  s += R(-17, -352, 34, 40, 14, SKIN_M_S, { w: 6 });
+  s += P('M-52 -438 Q-70 -392 -40 -358 Q0 -332 40 -358 Q70 -392 52 -438 Q0 -480 -52 -438 Z', SKIN_M);
+  // hair: cap + bun
+  s += P('M-58 -432 Q-70 -492 0 -498 Q70 -492 58 -432 Q40 -462 0 -464 Q-40 -462 -58 -432 Z', HAIR);
+  s += C(0, -520, 28, HAIR, { w: 6 });
+  s += `<path d="M-22 -520 q22 -14 44 0" stroke="#5A3A5E" stroke-width="5" fill="none"/>`;
+  // bindi
+  s += C(0, -452, 6, '#D7372B', { w: 0, stroke: 'none' });
+  // eyes: wide with highlights (awe)
+  s += E(-22, -424, 14, 17, '#fff', { w: 5 }) + E(22, -424, 14, 17, '#fff', { w: 5 });
+  s += C(-20, -421, 7, INK, { w: 0 }) + C(24, -421, 7, INK, { w: 0 });
+  s += C(-17, -425, 2.6, '#fff', { w: 0 }) + C(27, -425, 2.6, '#fff', { w: 0 });
+  s += `<path d="M-40 -452 q18 -14 34 -2 M40 -452 q-18 -14 -34 -2" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  // cheeks + mouth
+  s += E(-36, -396, 11, 7, '#E0735F', { w: 0, stroke: 'none', extra: 'opacity=".55"' });
+  s += E(36, -396, 11, 7, '#E0735F', { w: 0, stroke: 'none', extra: 'opacity=".55"' });
+  s += mouth === 'O' ? E(0, -382, 11, 15, '#5A1D2B', { w: 6 }) : `<path d="M-20 -386 Q0 -364 20 -386" fill="#fff" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>`;
+  return s;
+}
+// Daughter: ~8 years old, two braids, yellow kurta, red leggings
+function daughter(o = {}) {
+  let s = '';
+  s += tube([[-18, -120], [-22, -60], [-26, -6]], 24, '#D7372B');
+  s += tube([[18, -120], [22, -60], [26, -6]], 24, '#D7372B');
+  s += E(-30, 4, 24, 12, '#7A2230', { w: 6 }) + E(30, 4, 24, 12, '#7A2230', { w: 6 });
+  s += tube([[-44, -200], [-96, -250], [-120, -330]], 22, '#F4C531');
+  s += tube([[44, -200], [96, -250], [120, -330]], 22, '#F4C531');
+  s += P('M-48 -214 Q0 -236 48 -214 L62 -110 Q0 -92 -62 -110 Z', '#F4C531');
+  s += P('M-48 -214 Q-24 -200 0 -200 Q24 -200 48 -214', 'none', { w: 5 });
+  s += C(-122, -340, 17, SKIN_D, { w: 6 }) + C(122, -340, 17, SKIN_D, { w: 6 });
+  // braids
+  s += P('M-48 -318 Q-92 -290 -84 -230 Q-80 -200 -92 -176', 'none', { w: 22, stroke: INK });
+  s += P('M-48 -318 Q-92 -290 -84 -230 Q-80 -200 -92 -176', 'none', { w: 12, stroke: HAIR });
+  s += P('M48 -318 Q92 -290 84 -230 Q80 -200 92 -176', 'none', { w: 22, stroke: INK });
+  s += P('M48 -318 Q92 -290 84 -230 Q80 -200 92 -176', 'none', { w: 12, stroke: HAIR });
+  s += C(-92, -172, 9, '#D7372B', { w: 5 }) + C(92, -172, 9, '#D7372B', { w: 5 });
+  s += R(-12, -240, 24, 28, 10, SKIN_D_S, { w: 6 });
+  s += P('M-54 -318 Q-64 -262 -34 -240 Q0 -222 34 -240 Q64 -262 54 -318 Q0 -352 -54 -318 Z', SKIN_D);
+  s += P('M-58 -312 Q-66 -362 0 -366 Q66 -362 58 -312 Q38 -340 0 -342 Q-38 -340 -58 -312 Z', HAIR);
+  s += C(0, -326, 5, '#D7372B', { w: 0, stroke: 'none' });
+  s += E(-20, -296, 14, 17, '#fff', { w: 5 }) + E(20, -296, 14, 17, '#fff', { w: 5 });
+  s += C(-18, -294, 7, INK, { w: 0 }) + C(22, -294, 7, INK, { w: 0 });
+  s += C(-15, -298, 2.6, '#fff', { w: 0 }) + C(25, -298, 2.6, '#fff', { w: 0 });
+  s += `<path d="M-36 -322 q16 -12 30 -2 M36 -322 q-16 -12 -30 -2" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  s += `<path d="M-22 -266 Q0 -240 22 -266 Z" fill="#fff" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>`;
+  return s;
+}
+const at = (x, y, sc, rot, inner) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})">${inner}</g>`;
+
+// ---------- SCENE 1: day, dining table, mom asleep (calm line) ----------
+function scene1() {
+  let s = `<g filter="url(#calm)">`;
+  s += `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+  // window with daylight
+  s += R(110, 170, 360, 480, 18, '#BFE3F2', { w: 9 });
+  s += `<path d="M290 170 V650 M110 410 H470" stroke="${INK}" stroke-width="9"/>`;
+  s += `<path d="M150 560 q60 -50 120 -10 t140 -30" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" opacity=".8"/>`;
+  s += C(400, 250, 34, '#FFE17A', { w: 0, stroke: 'none' });
+  // light beam across the floor
+  s += `<path d="M110 650 L470 650 L760 1500 L120 1500 Z" fill="#FFF6C8" opacity=".38"/>`;
+  // curtains
+  s += P('M70 150 Q130 420 80 700 L40 700 L40 150 Z', '#E8A317');
+  s += P('M510 150 Q450 420 500 700 L540 700 L540 150 Z', '#E8A317');
+  // wall clock
+  s += C(800, 300, 90, '#fff', { w: 9 });
+  s += `<path d="M800 300 V240 M800 300 L848 326" stroke="${INK}" stroke-width="9" stroke-linecap="round"/>`;
+  s += `<text x="800" y="420" font-family="Mukta,sans-serif" font-size="30" fill="${INK}" text-anchor="middle" opacity=".6">tick … tock</text>`;
+  // shelf with books
+  s += R(640, 520, 380, 14, 4, '#9C6232', { w: 6 });
+  [['#D7372B', 650, 430, 40], ['#0F6E6B', 694, 446, 36], ['#5B4BB7', 734, 420, 44], ['#E8A317', 782, 452, 34]].forEach(b =>
+    (s += R(b[1], b[2], b[3], 520 - b[2], 4, b[0], { w: 6 })));
+  // floor
+  s += `<rect y="1450" width="1080" height="470" fill="#C99A62"/>`;
+  for (let i = 0; i < 6; i++) s += `<path d="M0 ${1500 + i * 75} H1080" stroke="#A97A44" stroke-width="5"/>`;
+  // chair back behind mom
+  s += P('M300 1010 Q290 760 340 700 Q540 660 740 700 Q790 760 780 1010 Z', '#7A4A2A');
+  s += P('M300 1010 Q290 760 340 700 Q540 660 740 700 Q790 760 780 1010', 'none', { w: 7 });
+  // mom's back / shoulders slumped (kurta)
+  s += P('M340 1060 Q330 890 430 840 Q540 810 650 840 Q760 890 750 1060 Z', '#B3364A');
+  s += P('M420 850 Q540 800 660 850', 'none', { w: 5 });
+  // dupatta slipping off shoulder
+  s += P('M652 846 Q760 920 750 1090 Q700 990 640 900 Z', '#0F8E88');
+  // head resting on folded arms (tilted)
+  s += `<g transform="translate(540 1010) rotate(-12)">`;
+  s += P('M-80 -4 Q-100 -120 0 -140 Q100 -120 80 -4 Q40 40 0 44 Q-40 40 -80 -4 Z', SKIN_M);
+  s += P('M-92 -22 Q-110 -150 0 -160 Q110 -150 92 -22 Q60 -96 0 -100 Q-60 -96 -92 -22 Z', HAIR);
+  s += C(-8, -176, 40, HAIR, { w: 7 });
+  s += `<path d="M-40 -176 q32 -20 64 0" stroke="#5A3A5E" stroke-width="6" fill="none"/>`;
+  s += C(0, -108, 7, '#D7372B', { w: 0, stroke: 'none' });
+  // closed eyes + soft smile of exhaustion
+  s += `<path d="M-46 -62 q18 14 34 0 M14 -62 q18 14 34 0" stroke="${INK}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  s += `<path d="M-52 -80 q22 -10 40 -2 M16 -82 q20 -8 40 2" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  s += `<path d="M-14 -4 Q2 8 18 -4" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  s += E(-52, -28, 14, 9, '#E0735F', { w: 0, stroke: 'none', extra: 'opacity=".55"' });
+  s += E(52, -28, 14, 9, '#E0735F', { w: 0, stroke: 'none', extra: 'opacity=".55"' });
+  s += `</g>`;
+  // the table
+  s += R(120, 1130, 840, 70, 16, '#B9783E', { w: 9 });          // top edge
+  s += P('M90 1130 L990 1130 L930 1088 L150 1088 Z', '#D39254');  // table surface (receding)
+  s += R(170, 1200, 60, 360, 10, '#9C6232', { w: 8 }) + R(850, 1200, 60, 360, 10, '#9C6232', { w: 8 });
+  // arms folded on the table under her head
+  s += tube([[360, 1120], [470, 1060], [640, 1090]], 50, SKIN_M);
+  s += tube([[720, 1120], [620, 1070], [470, 1100]], 44, SKIN_M);
+  s += `<path d="M380 1096 q8 14 22 6 M424 1080 q8 14 22 6" stroke="#F4C531" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+  // books: open book left, stack, laptop right, chai, pencil
+  s += P('M150 1086 L300 1058 L450 1086 L300 1112 Z', '#fff', { w: 6 });
+  s += `<path d="M300 1058 V1112 M190 1086 h90 M320 1086 h100" stroke="${INK}" stroke-width="4" opacity=".6"/>`;
+  [['#0F6E6B', 700, 1030, 220], ['#D7372B', 716, 996, 200], ['#5B4BB7', 706, 962, 210], ['#E8A317', 724, 928, 180]].forEach(b =>
+    (s += R(b[1], b[2], b[3], 38, 6, b[0], { w: 7 })));
+  s += R(790, 1130 - 4, 40, 0, 0, 'none', { w: 0 });
+  // laptop (glowing) at right
+  s += P('M800 1100 L1040 1100 L1020 1076 L820 1076 Z', '#3B3F66');
+  s += `<ellipse cx="925" cy="1030" rx="170" ry="120" fill="url(#sunGlow)" opacity=".7"/>`;
+  s += P('M846 1006 L1012 1006 L1000 1080 L832 1080 Z', '#FFF0B8', { w: 5 });
+  for (let i = 0; i < 4; i++) s += `<path d="M862 ${1024 + i * 14} H${980 - i * 18}" stroke="#0F6E6B" stroke-width="5" stroke-linecap="round"/>`;
+  s += `<text x="1010" y="990" font-family="Mukta,sans-serif" font-size="26" fill="${INK}" text-anchor="end" opacity=".7">plan…</text>`;
+  // chai cup + steam
+  s += R(90, 1050, 70, 56, 12, '#fff', { w: 6 });
+  s += `<path d="M160 1064 q26 0 22 20 q-4 16 -22 14" stroke="${INK}" stroke-width="6" fill="none"/>`;
+  s += `<path d="M110 1036 q-14 -22 0 -40 q14 -18 0 -36 M138 1036 q-14 -22 0 -40" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/>`;
+  // pencil
+  s += `<path d="M180 1140 L330 1156" stroke="${INK}" stroke-width="18" stroke-linecap="round"/><path d="M180 1140 L330 1156" stroke="#F4C531" stroke-width="10" stroke-linecap="round"/>`;
+  s += `</g>`;
+  // Z z Z (outside the wobble so they stay crisp)
+  s += `<g font-family="Rozha One,serif" fill="${INK}"><text x="640" y="840" font-size="70" opacity=".9">Z</text><text x="700" y="770" font-size="52" opacity=".7">z</text><text x="746" y="716" font-size="38" opacity=".5">z</text></g>`;
+  // paper grain
+  s += `<rect width="1080" height="1920" filter="url(#grain)" opacity=".5" style="mix-blend-mode:multiply"/>`;
+  return s;
+}
+
+// ---------- SCENE 2: the DNA world (trippy: heavy boil, sloshing colour) ----------
+function scene2(t = 0) {
+  let s = '';
+  s += `<g filter="url(#trip)">`;
+  s += `<rect x="-60" y="-60" width="1200" height="2040" fill="url(#dreamSky)"/>`;
+  // sloshing colour bands that drift and bleed
+  const bands = ['#5B4BB7', '#0F8E88', '#D7372B', '#E8A317', '#7B2E8C'];
+  for (let i = 0; i < 9; i++) {
+    const y = 120 + i * 210, a = 60 + 40 * rnd(i + 1), ph = rnd(i + 9) * 6.28 + t;
+    const d = `M-60 ${y} Q${200} ${y - a * Math.sin(ph)} 540 ${y + 30} T1140 ${y - 20} V${y + 180} Q800 ${y + 140 + a} 540 ${y + 200} T-60 ${y + 170} Z`;
+    s += `<path d="${d}" fill="${bands[i % 5]}" opacity=".28"/>`;
+  }
+  // laptop-glow sun melting into the sky
+  s += `<circle cx="820" cy="300" r="260" fill="url(#sunGlow)"/>`;
+  s += R(740, 238, 170, 120, 22, '#FFF0B8', { w: 8, extra: 'transform="rotate(8 820 300)"' });
+  // stars and floating cells + books drifting
+  for (let i = 0; i < 26; i++) {
+    const x = 40 + rnd(i * 3) * 1000, y = 60 + rnd(i * 5 + 1) * 1800, r = 4 + rnd(i) * 9;
+    s += C(x, y, r, '#FFE9A0', { w: 0, stroke: 'none', extra: 'opacity=".8"' });
+  }
+  [[150, 520, 70], [930, 1010, 60], [120, 1500, 54]].forEach(([x, y, r]) => {
+    s += C(x, y, r, 'rgba(255,255,255,.18)', { w: 6 }) + C(x + r * .2, y - r * .1, r * .32, '#7B2E8C', { w: 5 });
+  });
+  s += at(950, 560, 1, 18, R(-60, -42, 120, 84, 8, '#E8A317', { w: 7 }) + `<path d="M0 -42 V42" stroke="${INK}" stroke-width="6"/>`);
+  s += at(110, 1020, 1, -22, R(-54, -38, 108, 76, 8, '#0F8E88', { w: 7 }) + `<path d="M0 -38 V38" stroke="${INK}" stroke-width="6"/>`);
+  // the giant double helix (strands + glowing base-pair rungs), leaning and sloshing
+  const cx = 540, A = 230, lam = 330, y0 = 60, y1 = 1860;
+  const strandA = [], strandB = [];
+  for (let y = y0; y <= y1; y += 20) {
+    const ph = (y / lam) * Math.PI * 2 + t * 0.6, sway = 60 * Math.sin(y / 500 + t * 0.4);
+    strandA.push([cx + sway + A * Math.sin(ph), y]);
+    strandB.push([cx + sway - A * Math.sin(ph), y]);
+  }
+  const letters = ['A', 'T', 'C', 'G'], rcol = ['#FFE17A', '#7FE3D6', '#FF8FA3', '#B9A6FF'];
+  let ri = 0;
+  for (let y = y0 + 40; y <= y1; y += 80, ri++) {
+    const ph = (y / lam) * Math.PI * 2 + t * 0.6, sway = 60 * Math.sin(y / 500 + t * 0.4);
+    const xa = cx + sway + A * Math.sin(ph), xb = cx + sway - A * Math.sin(ph), mid = (xa + xb) / 2;
+    const k = ri % 4, k2 = (k + 2) % 4;
+    s += `<path d="M${xa} ${y} L${mid} ${y}" stroke="${INK}" stroke-width="34" stroke-linecap="round"/><path d="M${xa} ${y} L${mid} ${y}" stroke="${rcol[k]}" stroke-width="22" stroke-linecap="round"/>`;
+    s += `<path d="M${xb} ${y} L${mid} ${y}" stroke="${INK}" stroke-width="34" stroke-linecap="round"/><path d="M${xb} ${y} L${mid} ${y}" stroke="${rcol[k2]}" stroke-width="22" stroke-linecap="round"/>`;
+    s += `<text x="${(xa + mid) / 2}" y="${y + 12}" font-family="Rozha One,serif" font-size="34" fill="${INK}" text-anchor="middle">${letters[k]}</text>`;
+    s += `<text x="${(xb + mid) / 2}" y="${y + 12}" font-family="Rozha One,serif" font-size="34" fill="${INK}" text-anchor="middle">${letters[k2]}</text>`;
+  }
+  const strand = (pts, col) => {
+    const d = 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1]).join(' L');
+    return `<path d="${d}" fill="none" stroke="${INK}" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${col}" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".45" transform="translate(-6 -6)"/>`;
+  };
+  s += strand(strandA, '#FF5C7A') + strand(strandB, '#3ED3C6');
+  // wood-grain floor of the dining table, bending up into the dream
+  for (let i = 0; i < 7; i++)
+    s += `<path d="M-40 ${1780 + i * 24} Q270 ${1730 + i * 20 - 40 * Math.sin(t + i)} 540 ${1790 + i * 24} T1120 ${1770 + i * 24}" stroke="#7A4A2A" stroke-width="9" fill="none" opacity=".55"/>`;
+  // mom and daughter on the glowing rungs, awed
+  s += `<ellipse cx="540" cy="1760" rx="470" ry="46" fill="#FFE9A0" stroke="${INK}" stroke-width="8"/>`;
+  s += at(330, 1740, 1.5, -5, mom({}));
+  s += at(760, 1740, 1.9, 6, daughter({}));
+  // sparkle glints
+  [[470, 1000], [640, 980], [250, 1000], [960, 1000]].forEach(([x, y]) =>
+    (s += `<path d="M${x} ${y - 26} L${x + 8} ${y - 8} L${x + 26} ${y} L${x + 8} ${y + 8} L${x} ${y + 26} L${x - 8} ${y + 8} L${x - 26} ${y} L${x - 8} ${y - 8} Z" fill="#fff" stroke="${INK}" stroke-width="4"/>`));
+  s += `</g>`;
+  s += `<rect width="1080" height="1920" filter="url(#grain)" opacity=".5" style="mix-blend-mode:multiply"/>`;
+  return s;
+}
+
+const q = new URLSearchParams(location.search);
+const sc = q.get('scene') || '1', t = parseFloat(q.get('t') || '0'), seed = Math.floor(t * 15 / 2) + 1;
+document.getElementById('scene').innerHTML = sc === '1' ? scene1() : scene2(t);
+document.getElementById('tc').setAttribute('seed', seed);
+document.getElementById('tt').setAttribute('seed', seed);
+</script>
+</body></html>
