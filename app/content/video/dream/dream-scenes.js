@@ -7,7 +7,7 @@ function sleeved(pts, w0, w1, skin, sleeve, frac) {
 }
 
 function scene1(p = {}) {
-  const br = p.b || 0, tt = p.t || 0;
+  const br = p.b || 0, tt = p.t || 0, up = p.up || 0, arm = p.arm || 0, lap = p.lap || 0, UP = (v) => mix(0, v, up);
   let s = `<g filter="url(#calm)">`;
   s += `<rect width="1080" height="1920" fill="url(#wall)"/>`;
   // window, curtains, daylight
@@ -28,36 +28,41 @@ function scene1(p = {}) {
   s += limb([[450, 1400], [436, 1540], [440, 1684]], 66, 46, COL.turmeric) + limb([[640, 1400], [654, 1540], [650, 1684]], 66, 46, COL.turmeric);
   s += path('M372 1694 Q440 1650 500 1694 Q440 1716 372 1694 Z', COL.maroonS, 7) + path('M580 1694 Q650 1650 710 1694 Q650 1716 580 1694 Z', COL.maroonS, 7);
   s += path('M360 1330 Q350 1400 380 1450 Q540 1480 700 1450 Q730 1400 720 1330 Z', COL.maroon, 7);
-  // slumped torso behind the table
+  // slumped torso behind the table (sits up when she wakes)
+  s += `<g transform="translate(0 ${-up * 34})">`;
   s += path('M310 1140 Q300 990 400 950 Q540 925 680 950 Q780 990 770 1140 L720 1340 L360 1340 Z', COL.maroon, 7);
   s += shade('M620 940 Q780 990 770 1140 L720 1340 L630 1340 Z', '#000', .16);
   s += path('M660 950 Q800 1010 780 1140 Q730 1040 650 990 Z', COL.teal, 7);
+  s += `</g>`;
   // table (narrower, so the hands can hang past its ends)
   s += path('M120 1040 H960 L990 1270 H90 Z', '#D8995A', 8);
   for (let i = 0; i < 4; i++) s += path(`M${130 + i * 8} ${1075 + i * 52} H${950 - i * 8}`, 'none', 3, '#B9783E');
   s += rect(90, 1270, 900, 64, 14, '#B9783E', 8);
   s += rect(130, 1334, 64, 370, 10, '#9C6232', 8) + rect(886, 1334, 64, 370, 10, '#9C6232', 8);
   // props, all well inside the table
-  s += at(140, 1108, 0.78, 0, laptop());
+  s += at(mix(140, 330, lap), mix(1108, 1150, lap), mix(0.78, 0.92, lap), 0, laptop());
   s += at(380, 1112, 0.62, 0, openBook());
   s += at(700, 1112, 0.8, 0, books()) + at(668, 1010, 0.46, -4, openBook());
   s += at(880, 1138, 0.6, 0, chai());
   s += at(430, 1070, 0.5, 0, glasses());
   // her back and shoulders slumped forward onto the table
-  s += `<g transform="translate(0 ${-br * 4})">` + path('M330 1160 Q316 1050 410 1018 Q540 996 670 1018 Q764 1050 750 1160 Z', COL.maroon, 7) + shade('M640 1016 Q764 1050 750 1160 L640 1160 Z', '#000', .16) + path('M440 1030 Q540 1052 640 1030', 'none', 5, COL.gold) + `</g>`;
+  s += `<g opacity="${1 - cl(up * 2.2)}" transform="translate(0 ${-br * 4 - up * 40})">` + path('M330 1160 Q316 1050 410 1018 Q540 996 670 1018 Q764 1050 750 1160 Z', COL.maroon, 7) + shade('M640 1016 Q764 1050 750 1160 L640 1160 Z', '#000', .16) + path('M440 1030 Q540 1052 640 1030', 'none', 5, COL.gold) + `</g>`;
   // arms flopped across the table, hands hanging off the ends
-  s += sleeved([[385, 1100], [250, 1175], [130, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
-  s += sleeved([[695, 1100], [830, 1175], [950, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
-  s += at(104, 1250, 1.6, 14, hand('limp'));
-  s += at(976, 1250, 1.6, -14, hand('limp'));
+  const shy = mix(1100, 985, up), eL = lp2([130, 1236], [330, 1180], arm), eR = lp2([950, 1236], [580, 1150], arm);
+  const cL = [mix(250, 275, arm), mix(1175, 1135, arm)], cR = [mix(830, 810, arm), mix(1175, 1115, arm)];
+  s += sleeved([[385, shy], cL, eL], 46, 36, COL.skinM, COL.maroon, .5) + sleeved([[695, shy], cR, eR], 46, 36, COL.skinM, COL.maroon, .5);
+  const hAng = (c, e) => Math.atan2(e[1] - c[1], e[0] - c[0]) * 180 / Math.PI - 90;
+  s += at(eL[0], eL[1] + 6, 1.15, hAng(cL, eL), hand(arm > 0.8 ? 'open' : 'limp')) + at(eR[0], eR[1] + 6, 1.15, hAng(cR, eR), hand(arm > 0.8 ? 'open' : 'limp'));
   s += at(300, 1246, 0.9, -3, pencil());
   // head flat on the table, tilted, snoring + a puddle of drool
   s += ell(612, 1243, 14, 4, '#BFE3F2', 2.5, 'opacity=".9"');
   MOUTH = p.m ?? 0.5;
-  s += at(540, 1120 - br * 6, 1.12, -9 + br * 0.5, momHead('snore'));
+  const hy = mix(1120, 720, up) - br * 6 * (1 - up), mood = up < 0.18 ? 'snore' : up < 0.6 ? 'tired' : 'pumped';
+  if (up > 0.2) s += rect(512, hy + 60, 56, 150 * sm(0.2, 0.6, up), 14, COL.skinMs, 6);
+  s += at(540, hy, mix(1.12, 1.0, up), mix(-9, 0, up) + br * 0.5 * (1 - up), momHead(mood));
   s += `</g>`;
-  s += [0, 1, 2].map((i) => { const u = ((tt / 2.4 + i / 3) % 1), o = Math.sin(u * Math.PI); return `<text x="${660 + i * 60 + u * 30}" y="${1000 - u * 190 - i * 40}" font-family="Rozha One,serif" font-size="${84 - i * 20}" fill="${INK}" opacity="${o * 0.85}">${i ? 'z' : 'Z'}</text>`; }).join('');
-  s += `<text x="560" y="630" font-family="Mukta,sans-serif" font-weight="700" font-size="48" fill="${INK}" opacity=".75" transform="rotate(-5 560 630)">khrrrr…</text>`;
+  s += [0, 1, 2].map((i) => { const u = ((tt / 2.4 + i / 3) % 1), o = Math.sin(u * Math.PI); return `<text x="${660 + i * 60 + u * 30}" y="${1000 - u * 190 - i * 40}" font-family="Rozha One,serif" font-size="${84 - i * 20}" fill="${INK}" opacity="${o * 0.85 * (1 - cl(up * 4))}">${i ? 'z' : 'Z'}</text>`; }).join('');
+  s += `<text x="560" y="630" font-family="Mukta,sans-serif" font-weight="700" font-size="48" fill="${INK}" opacity="${0.75 * (1 - cl(up * 4))}" transform="rotate(-5 560 630)">khrrrr…</text>`;
   s += `<rect width="1080" height="1920" filter="url(#grain)" opacity=".5" style="mix-blend-mode:multiply"/>`;
   return s;
 }

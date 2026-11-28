@@ -8,7 +8,7 @@
  <linearGradient id="dreamSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".45" stop-color="#7B2E8C"/><stop offset=".8" stop-color="#E4572E"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E7C0"/><stop offset="1" stop-color="#F0D49A"/></linearGradient>
 </defs><g id="scene"></g></svg>
-<script src="lib.js"></script>
+<script src="util.js"></script><script src="lib.js"></script>
 <script src="dream-scenes.js"></script>
 <script>
 const q = new URLSearchParams(location.search), sc = q.get('scene') || '1', t = parseFloat(q.get('t') || '0'), seed = Math.floor(t * 15 / 2) + 1;

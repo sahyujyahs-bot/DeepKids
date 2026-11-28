@@ -1,6 +1,4 @@
 // DNA world scenes for the reel: everything is a function of time. Panel coordinates are 540 x 960 (drawn at 2x).
-const ez = (x) => x * x * (3 - 2 * x), cl = (x) => Math.min(1, Math.max(0, x)), sm = (a, b, x) => ez(cl((x - a) / (b - a))), mix = (a, b, k) => a + (b - a) * k;
-const lp2 = (p, q, k) => [mix(p[0], q[0], k), mix(p[1], q[1], k)];
 const T = (x, y, t, sz = 28, a = 'middle', c = '#fff') => `<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="${sz}" fill="${c}" text-anchor="${a}">${t}</text>`;
 const ribbon = (d, w, c, extra = '') => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w + 10}" stroke-linecap="round" stroke-linejoin="round" ${extra}/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
 const poly = (pts) => 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
