@@ -31,30 +31,36 @@ function scene1() {
   [[COL.red, 650, 420, 40], [COL.teal, 694, 436, 36], [COL.indigo, 734, 410, 44], [COL.turmeric, 782, 442, 34]].forEach(b => (s += rect(b[1], b[2], b[3], 500 - b[2], 4, b[0], 6)));
   s += `<rect y="1520" width="1080" height="400" fill="#C99A62"/>`;
   for (let i = 0; i < 5; i++) s += path(`M0 ${1580 + i * 80} H1080`, 'none', 4, '#A97A44');
-  // chair back
+  // back table legs, chair (legs, seat, back), her lower body: all visible under the table
+  s += rect(235, 1300, 44, 270, 8, '#8A5528', 7) + rect(800, 1300, 44, 270, 8, '#8A5528', 7);
+  s += rect(330, 1380, 22, 330, 6, '#6B3F22', 7) + rect(728, 1380, 22, 330, 6, '#6B3F22', 7);
   s += path('M300 1000 Q290 740 340 680 Q540 640 740 680 Q790 740 780 1000 Z', '#7A4A2A', 7);
-  // slumped torso behind the table: kurta, shoulders rounded forward
-  s += path('M330 1130 Q310 930 420 880 Q540 850 660 880 Q770 930 750 1130 Z', COL.maroon, 7);
-  s += shade('M600 870 Q770 930 750 1130 L620 1130 Z', '#000', .16);
+  s += rect(320, 1360, 440, 34, 10, '#8A5528', 7);
+  s += limb([[450, 1400], [436, 1540], [440, 1684]], 66, 46, COL.turmeric) + limb([[640, 1400], [654, 1540], [650, 1684]], 66, 46, COL.turmeric);
+  s += path('M372 1694 Q440 1650 500 1694 Q440 1716 372 1694 Z', COL.maroonS, 7) + path('M580 1694 Q650 1650 710 1694 Q650 1716 580 1694 Z', COL.maroonS, 7);
+  s += path('M360 1330 Q350 1400 380 1450 Q540 1480 700 1450 Q730 1400 720 1330 Z', COL.maroon, 7);
+  // slumped torso behind the table
+  s += path('M330 1130 Q310 930 420 880 Q540 850 660 880 Q770 930 750 1130 L720 1340 L360 1340 Z', COL.maroon, 7);
+  s += shade('M600 870 Q770 930 750 1130 L720 1340 L620 1340 Z', '#000', .16);
   s += path('M440 886 Q540 930 640 886', 'none', 5, COL.gold);
-  s += path('M652 884 Q790 960 770 1130 Q720 1010 640 930 Z', COL.teal, 7);        // dupatta slipping off
-  // table
-  s += path('M60 1040 H1020 L1060 1270 H20 Z', '#D8995A', 8);                              // top surface
-  for (let i = 0; i < 4; i++) s += path(`M${70 + i * 8} ${1075 + i * 52} H${1010 - i * 8}`, 'none', 3, '#B9783E');
-  s += rect(20, 1270, 1040, 64, 14, '#B9783E', 8);                                      // apron
-  s += rect(80, 1334, 70, 360, 10, '#9C6232', 8) + rect(930, 1334, 70, 360, 10, '#9C6232', 8);
-  // props on the far part of the table, all well inside the edges
-  s += at(90, 1112, 0.86, 0, laptop());
-  s += at(690, 1118, 0.8, 0, books());
-  s += at(900, 1140, 0.62, 0, chai());
-  s += at(640, 1236, 0.55, -8, glasses());
-  // arms flopped out across the table, hands hanging over both edges
-  s += sleeved([[430, 1170], [250, 1190], [110, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
-  s += sleeved([[650, 1170], [830, 1190], [970, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
-  s += path('M100 1200 q-16 14 -18 34 M978 1200 q16 14 18 34', 'none', 7, COL.gold);
-  s += at(70, 1262, 1.45, 8, hand('limp'));
-  s += at(1004, 1262, 1.45, -8, hand('limp'));
-  s += at(300, 1262, 1, -4, pencil());                                                       // pencil rolled away
+  s += path('M652 884 Q790 960 770 1130 Q720 1010 640 930 Z', COL.teal, 7);
+  // table (narrower, so the hands can hang past its ends)
+  s += path('M120 1040 H960 L990 1270 H90 Z', '#D8995A', 8);
+  for (let i = 0; i < 4; i++) s += path(`M${130 + i * 8} ${1075 + i * 52} H${950 - i * 8}`, 'none', 3, '#B9783E');
+  s += rect(90, 1270, 900, 64, 14, '#B9783E', 8);
+  s += rect(130, 1334, 64, 370, 10, '#9C6232', 8) + rect(886, 1334, 64, 370, 10, '#9C6232', 8);
+  // props, all well inside the table
+  s += at(140, 1108, 0.78, 0, laptop());
+  s += at(380, 1112, 0.62, 0, openBook());
+  s += at(700, 1112, 0.8, 0, books()) + at(668, 1010, 0.46, -4, openBook());
+  s += at(880, 1138, 0.6, 0, chai());
+  s += at(430, 1070, 0.5, 0, glasses());
+  // arms flopped across the table, hands hanging off the ends
+  s += sleeved([[430, 1170], [270, 1190], [130, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
+  s += sleeved([[650, 1170], [810, 1190], [950, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
+  s += at(104, 1250, 1.6, 14, hand('limp'));
+  s += at(976, 1250, 1.6, -14, hand('limp'));
+  s += at(300, 1246, 0.9, -3, pencil());
   // head flat on the table, tilted, snoring + a puddle of drool
   s += ell(600, 1250, 70, 14, '#BFE3F2', 4, 'opacity=".9"');
   s += at(540, 1120, 1.12, -9, momHead('snore'));

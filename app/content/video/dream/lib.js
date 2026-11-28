@@ -46,10 +46,11 @@ function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
   } else if (kind === 'point') {
     o += path('M-18 -4 Q-22 30 0 34 Q22 30 18 -4 Z', skin, 6) + f(-5, 44, 0) + `<g>${path('M10 20 q8 6 4 20', 'none', 8, INK)}</g>` + f(6, 16, 3) + f(-14, 16, -3);
   } else {
-    const sp = kind === 'limp' ? 5 : 9, curl = kind === 'limp' ? 8 : 0;
-    o += path('M-19 -6 Q-23 24 -12 26 L12 26 Q23 24 19 -6 Z', skin, 6);
-    o += f(-13, 30, -sp * 0.6 + curl) + f(-4.5, 38, -sp * 0.2 + curl) + f(4.5, 36, sp * 0.2 + curl) + f(13, 28, sp * 0.6 + curl);
-    o += limb([[-16, 2], [-30, 14], [-26, 32]], 12, 10, skin);
+    const sp = kind === 'limp' ? 7 : 11, curl = kind === 'limp' ? 10 : 0, g = (x, len, bend) => limb([[x, 14], [x + bend * 0.5, 14 + len * 0.6], [x + bend, 14 + len]], 15, 12, skin);
+    o += g(-15, 34, -sp * 0.7 + curl) + g(-5, 42, -sp * 0.25 + curl) + g(5, 40, sp * 0.25 + curl) + g(15, 32, sp * 0.7 + curl);
+    o += limb([[-14, 4], [-30, 12], [-30, 34]], 15, 12, skin);
+    o += ell(0, 8, 23, 24, skin, 6) + `<path d="M-14 0 q-4 -14 14 -14 q18 0 14 14" fill="${skin}" stroke="none"/>`;
+    o += path('M-10 20 q-2 10 -2 14 M0 22 q0 10 0 16 M10 20 q2 10 2 14', 'none', 3, INK, 'opacity=".55"');
   }
   return `<g transform="scale(${s})">${o}</g>`;
 }
@@ -80,7 +81,7 @@ function mouth(kind, y) {
     case 'grin': return path(`M-30 ${y - 4} Q0 ${y + 30} 30 ${y - 4} Z`, '#fff', 6) + path(`M-26 ${y} H26`, 'none', 3);
     case 'O': return ell(0, y + 6, 14, 20, '#5A1D2B', 6);
     case 'laugh': return path(`M-34 ${y - 8} Q0 ${y + 48} 34 ${y - 8} Z`, '#5A1D2B', 6) + path(`M-18 ${y + 22} Q0 ${y + 6} 18 ${y + 22} Q0 ${y + 40} -18 ${y + 22}`, '#E8697A', 0);
-    case 'snore': return path(`M-22 ${y - 4} Q0 ${y + 14} 22 ${y - 4} Q26 ${y + 36} 0 ${y + 40} Q-26 ${y + 36} -22 ${y - 4} Z`, '#5A1D2B', 6);
+    case 'snore': return path(`M-26 ${y - 6} Q0 ${y - 14} 26 ${y - 6} Q30 ${y + 38} 0 ${y + 42} Q-30 ${y + 38} -26 ${y - 6} Z`, '#5A1D2B', 6) + ell(0, y + 28, 14, 9, '#D8566A', 0) + path(`M-22 ${y - 5} H22`, 'none', 4, '#fff');
     case 'flat': return path(`M-16 ${y + 4} q16 -6 32 0`, 'none', 6);
     default: return path(`M-14 ${y} q14 8 28 0`, 'none', 6);
   }
@@ -110,7 +111,7 @@ function momHead(mood = 'tired') {
     pumped: [eyes('open', 34, 0, 1, true), brows('up', 34, -32, 1), mouth('grin', 70)],
   }[mood];
   s += M.join('');
-  if (mood === 'snore') s += path('M20 84 Q26 120 22 150', 'none', 9, '#BFE3F2') + path('M20 84 Q26 120 22 150', 'none', 3.5, INK) + path('M22 150 q-9 12 0 20 q9 -8 0 -20', '#BFE3F2', 3.5) + circ(36, 36, 17, 'rgba(210,235,250,.6)', 3.5) + path('M27 30 q4 -8 12 -8', 'none', 3, '#fff');
+  if (mood === 'snore') s += path('M24 92 Q28 118 24 140', 'none', 5, 'rgba(190,225,245,.9)') + circ(24, 146, 7, 'rgba(190,225,245,.9)', 2.5) + circ(36, 36, 17, 'rgba(210,235,250,.6)', 3.5) + path('M27 30 q4 -8 12 -8', 'none', 3, '#fff');
   if (mood === 'tired') s += path('M-52 20 q12 8 24 0 M28 20 q12 8 24 0', 'none', 3, COL.skinMs);       // eye bags
   return s;
 }
