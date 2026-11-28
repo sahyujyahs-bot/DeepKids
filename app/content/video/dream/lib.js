@@ -204,7 +204,7 @@ function momBody(arms = 'awe', mood = 'awe', o = {}) {
   s += path('M-112 -180 q8 8 14 -2 M-104 -210 q6 6 12 -2', 'none', 3, COL.gold);
   if (typeof arms === 'object') s += (o.coat ? coatShape(1) : '') + customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, o.coat ? '#F4F6FF' : COL.maroon, 1.2);
   // neck + head
-  s += rect(-20, -440, 40, 50, 14, COL.skinMs, 6);
+  s += path('M-24 -452 Q-22 -420 -42 -388 L42 -388 Q22 -420 24 -452 Z', COL.skinMs, 6);
   s += at(0, -520, 0.9, o.tilt || 0, momHead(mood));
   LOOK = [0, 0]; GOG = false;
   return o.lean ? at(0, 0, 1, o.lean, s) : s;
@@ -225,7 +225,7 @@ function girlBody(arms = 'up', mood = 'happy', o = {}) {
   s += shade('M22 -284 Q62 -272 62 -266 L84 -118 Q50 -102 22 -100 Z', '#000', 0.16);
   s += path('M-24 -276 Q0 -254 24 -276', 'none', 5, COL.red) + path('M-84 -118 Q0 -92 84 -118 L82 -102 Q0 -76 -82 -102 Z', COL.red, 4);
   if (typeof arms === 'object') s += (o.coat ? coatShape(.64) : '') + customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, o.coat ? '#F4F6FF' : COL.gold, 0.95);
-  s += rect(-14, -310, 28, 40, 12, COL.skinDs, 6);
+  s += path('M-17 -318 Q-15 -292 -30 -266 L30 -266 Q15 -292 17 -318 Z', COL.skinDs, 6);
   s += at(0, -380, 0.76, o.tilt || 0, girlHead(mood));
   LOOK = [0, 0]; GOG = false;
   return o.lean ? at(0, 0, 1, o.lean, s) : s;
@@ -318,7 +318,7 @@ function sideHead(kind, mood = 'smile') {
     const br = 'M-60 -10 Q-98 40 -84 100 Q-80 130 -90 160';
     s += path(br, 'none', 34, INK) + path(br, 'none', 22, COL.hair) + path('M-86 60 l8 8 M-84 100 l7 8', 'none', 3, COL.hairHi) + circ(-90, 166, 11, COL.red, 5);
   }
-  s += path('M-24 60 Q-22 110 -24 140 L26 140 Q24 110 28 60 Z', sk, 6) + shade('M-24 60 Q-22 110 -24 140 L-4 140 Q-8 100 -4 60 Z', '#000', .1);
+  s += path('M-26 62 Q-24 100 -54 146 L48 146 Q24 100 30 62 Z', sk, 6) + shade('M-26 62 Q-24 100 -54 146 L-20 146 Q-14 100 -10 62 Z', '#000', .1) + shade('M-20 70 Q10 96 30 72 L30 62 L-26 62 Z', '#000', .16);
   s += path('M-70 -20 C-74 -80 -30 -104 14 -100 C60 -92 74 -60 74 -36 C76 -24 90 -8 96 10 C100 20 88 26 80 26 C82 34 80 40 78 44 C80 52 76 58 72 62 C72 78 56 96 30 100 C-10 104 -56 90 -66 50 C-70 30 -70 0 -70 -20 Z', sk, 6);
   s += shade('M-30 60 C0 98 56 96 72 62 C72 78 56 96 30 100 C-10 104 -40 90 -30 60 Z');
   s += ell(-14, 16, 14, 20, sk, 6) + circ(-14, 40, 5, COL.gold, 3.5);

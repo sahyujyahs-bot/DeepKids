@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1620" height="1100" viewBox="0 0 1620 1100" xmlns="http://www.w3.org/2000/svg"><g id="s"></g></svg>
+<script src="util.js"></script><script src="lib.js"></script>
+<script>
+const SK=COL.skinM, SS=COL.skinMs, IW=6;
+const cap=(a,b,w,col)=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+const two=(parts,skin,iw)=>parts.map(p=>cap(p[0],p[1],p[2]+iw,INK)).join('')+parts.map(p=>cap(p[0],p[1],p[2],skin)).join('');
+const ell2=(cx,cy,rx,ry,skin,iw)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${skin}" stroke="${INK}" stroke-width="${iw}"/>`;
+// STYLE A: glove hand, 3 round fingers + thumb (old-cartoon)
+function handA(k,skin=SK){
+  const iw=4.5; let o='';
+  const fing=(xs,tips,w=12)=>xs.map((x,i)=>[[x,18],[x*1.15,tips[i]],w]);
+  if(k==='open')o=two([...fing([-9,0,9],[58,66,58]),[[-14,16],[-30,38],12]],skin,iw)+ell2(0,22,16,17,skin,iw);
+  else if(k==='relaxed')o=two([[[-8,18],[-8,54],12],[[1,18],[5,62],12],[[10,18],[17,52],12],[[-13,16],[-26,38],12]],skin,iw)+ell2(0,22,16,17,skin,iw);
+  else if(k==='fist')o=ell2(0,26,19,19,skin,iw)+two([[[-12,40],[-12,42],12],[[0,44],[0,46],12],[[12,40],[12,42],12],[[-16,24],[6,38],11]],skin,iw);
+  else if(k==='point')o=ell2(0,24,18,18,skin,iw)+two([[[-5,34],[-5,72],11],[[8,40],[9,44],11],[[-15,26],[-3,42],10]],skin,iw);
+  else if(k==='grip')o=ell2(0,24,18,19,skin,iw)+cap([-44,28],[44,28],22+iw,INK)+cap([-44,28],[44,28],22,COL.teal)+two([[[-9,6],[-9,52],12.5],[[2,6],[2,52],12.5],[[13,6],[13,52],12.5],[[-17,12],[-13,44],12]],skin,iw);
+  return o;
+}
+// STYLE B: the mitten I made, smaller
+function handB(k,skin=SK){ return `<g transform="scale(.8)">${k==='grip'?hand({wa:0,w:22,c:COL.teal},skin,SS,1):hand(k==='relaxed'?'limp':k,skin,SS,1)}</g>`; }
+// STYLE C: tapered four-finger hand, light outline
+function handC(k,skin=SK){
+  const iw=4; let o='';
+  const fing=(spec)=>spec.map(([x,tip,bend])=>[[x,18],[x+bend,tip],10.5]);
+  if(k==='open')o=two([...fing([[-12,54,-3],[-4,64,-1],[4,66,1],[12,56,3]]),[[-16,14],[-31,36],12]],skin,iw)+ell2(0,21,18,17,skin,iw);
+  else if(k==='relaxed')o=two([...fing([[-12,50,-1],[-4,60,2],[4,60,5],[12,50,8]]),[[-16,14],[-28,38],11]],skin,iw)+ell2(0,21,18,17,skin,iw);
+  else if(k==='fist')o=ell2(0,26,19,18,skin,iw)+two([[[-13,38],[-12,46],11],[[-4,40],[-3,49],11],[[5,40],[6,49],11],[[13,38],[14,46],11],[[-16,24],[6,34],10]],skin,iw);
+  else if(k==='point')o=ell2(0,24,18,17,skin,iw)+two([[[-6,32],[-6,70],10],[[3,36],[4,48],10],[[11,34],[12,46],10],[[-15,26],[-2,40],9]],skin,iw);
+  else if(k==='grip')o=ell2(0,24,19,19,skin,iw)+cap([-44,28],[44,28],22+iw,INK)+cap([-44,28],[44,28],22,COL.teal)+two([[[-13,8],[-13,50],11],[[-4,8],[-4,53],11],[[5,8],[5,53],11],[[14,8],[14,48],11],[[-20,14],[-17,42],11]],skin,iw);
+  return o;
+}
+const T=(x,y,t,sz=24)=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="${sz}" fill="${INK}" text-anchor="middle">${t}</text>`;
+let s=`<rect width="1620" height="1100" fill="#FCFCF8"/><text x="40" y="52" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="34" fill="${INK}">HANDS: pick one style (shown at the size they appear in the scenes, then bigger)</text>`;
+const styles=[['A  glove: 3 round fingers + thumb',handA],['B  mitten (smaller)',handB],['C  tapered four fingers, thin line',handC]];
+const poses=['open','relaxed','fist','point','grip'];
+styles.forEach(([name,fn],r)=>{const y=330+r*330;s+=T(110,y-230,name,28).replace('text-anchor="middle"','text-anchor="start"').replace('x="110"','x="40"');
+  poses.forEach((p,i)=>{const x=200+i*300;
+    s+=`<g transform="translate(${x} ${y-120}) scale(2.2)">`+cap([0,-34],[0,4],20,INK)+cap([0,-34],[0,4],14,SK)+cap([0,-34],[0,-14],32,INK)+cap([0,-34],[0,-14],26,COL.maroon)+fn(p)+`</g>`+T(x,y+70,p,22);
+  });
+});
+document.getElementById('s').innerHTML=s;
+</script></body></html>

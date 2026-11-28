@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1620" height="700" viewBox="0 0 1620 700" xmlns="http://www.w3.org/2000/svg"><g id="s"></g></svg>
+<script src="util.js"></script><script src="lib.js"></script><script>
+const T=(x,y,t)=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="26" fill="${INK}" text-anchor="middle">${t}</text>`;
+let s=`<rect width="1620" height="700" fill="#FCFCF8"/>`;
+s+=at(220,660,0.78,0,sideBody('mom',{L:[60,-300],R:[40,-320],hl:'open',hr:'open',bend:24},'laugh',{}))+T(220,40,'mom, side');
+s+=at(560,660,0.95,0,sideBody('girl',{L:[60,-180],R:[40,-200],hl:'open',hr:'open',bend:24},'laugh',{}))+T(560,40,'daughter, side');
+s+=at(900,660,0.78,0,momBody('down','pumped',{}))+T(900,40,'mom, front');
+s+=at(1250,660,0.95,0,girlBody('down','happy',{}))+T(1250,40,'daughter, front');
+document.getElementById('s').innerHTML=s;
+</script></body></html>
