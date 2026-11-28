@@ -40,10 +40,9 @@ function scene1() {
   s += path('M372 1694 Q440 1650 500 1694 Q440 1716 372 1694 Z', COL.maroonS, 7) + path('M580 1694 Q650 1650 710 1694 Q650 1716 580 1694 Z', COL.maroonS, 7);
   s += path('M360 1330 Q350 1400 380 1450 Q540 1480 700 1450 Q730 1400 720 1330 Z', COL.maroon, 7);
   // slumped torso behind the table
-  s += path('M330 1130 Q310 930 420 880 Q540 850 660 880 Q770 930 750 1130 L720 1340 L360 1340 Z', COL.maroon, 7);
-  s += shade('M600 870 Q770 930 750 1130 L720 1340 L620 1340 Z', '#000', .16);
-  s += path('M440 886 Q540 930 640 886', 'none', 5, COL.gold);
-  s += path('M652 884 Q790 960 770 1130 Q720 1010 640 930 Z', COL.teal, 7);
+  s += path('M310 1140 Q300 990 400 950 Q540 925 680 950 Q780 990 770 1140 L720 1340 L360 1340 Z', COL.maroon, 7);
+  s += shade('M620 940 Q780 990 770 1140 L720 1340 L630 1340 Z', '#000', .16);
+  s += path('M660 950 Q800 1010 780 1140 Q730 1040 650 990 Z', COL.teal, 7);
   // table (narrower, so the hands can hang past its ends)
   s += path('M120 1040 H960 L990 1270 H90 Z', '#D8995A', 8);
   for (let i = 0; i < 4; i++) s += path(`M${130 + i * 8} ${1075 + i * 52} H${950 - i * 8}`, 'none', 3, '#B9783E');
@@ -55,9 +54,11 @@ function scene1() {
   s += at(700, 1112, 0.8, 0, books()) + at(668, 1010, 0.46, -4, openBook());
   s += at(880, 1138, 0.6, 0, chai());
   s += at(430, 1070, 0.5, 0, glasses());
+  // her back and shoulders slumped forward onto the table
+  s += path('M330 1160 Q316 1050 410 1018 Q540 996 670 1018 Q764 1050 750 1160 Z', COL.maroon, 7) + shade('M640 1016 Q764 1050 750 1160 L640 1160 Z', '#000', .16) + path('M440 1030 Q540 1052 640 1030', 'none', 5, COL.gold);
   // arms flopped across the table, hands hanging off the ends
-  s += sleeved([[430, 1170], [270, 1190], [130, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
-  s += sleeved([[650, 1170], [810, 1190], [950, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
+  s += sleeved([[385, 1100], [250, 1175], [130, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
+  s += sleeved([[695, 1100], [830, 1175], [950, 1236]], 46, 36, COL.skinM, COL.maroon, .5);
   s += at(104, 1250, 1.6, 14, hand('limp'));
   s += at(976, 1250, 1.6, -14, hand('limp'));
   s += at(300, 1246, 0.9, -3, pencil());
