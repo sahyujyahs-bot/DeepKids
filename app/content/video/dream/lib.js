@@ -2,6 +2,9 @@
 // Strokes keep their screen width when scaled (vector-effect), so line weight is the same everywhere.
 const INK = '#1F2440';
 let LOOK = [0, 0];
+let GOG = false;
+const goggles = (y) => circ(-34, y, 25, 'rgba(150,215,255,.5)', 6) + circ(34, y, 25, 'rgba(150,215,255,.5)', 6) + path(`M-9 ${y} h18`, 'none', 6) + path(`M-88 ${y - 4} H-59 M59 ${y - 4} H88`, 'none', 10, '#2B2F55');
+const coatShape = (k) => path(`M-98 ${-400 * k} Q-122 ${-280 * k} -118 ${-110 * k} L-58 ${-100 * k} L-28 ${-330 * k} L0 ${-300 * k} L28 ${-330 * k} L58 ${-100 * k} L118 ${-110 * k} Q122 ${-280 * k} 98 ${-400 * k} Q0 ${-440 * k} -98 ${-400 * k} Z`, '#F4F6FF', 6);
 const COL = {
   skinM: '#C98A5B', skinMs: '#A8693F', skinD: '#D79A68', skinDs: '#B87A4C',
   hair: '#2A1B2E', hairHi: '#5A3A5E', blush: '#E0735F',
@@ -139,13 +142,13 @@ function girlHead(mood = 'happy') {
     mischief: [eyes('open', 33, 4, 1.1), brows('cross', 33, -26, .9), mouth('grin', 68)],
     surprise: [eyes('wide', 33, 2, 1.3), brows('up', 33, -36, .9), mouth('O', 74)],
   }[mood];
-  return s + M.join('');
+  return s + M.join('') + (GOG ? goggles(4) : '');
 }
 
 // full bodies, origin at the feet, ~5 heads tall
 function momBody(arms = 'awe', mood = 'awe', o = {}) {
   let s = '';
-  LOOK = o.look || [0, 0];
+  LOOK = o.look || [0, 0]; GOG = !!o.goggles; GOG = !!o.goggles;
   // churidar legs
   s += limb([[-30, -230], [-34, -120], [-40, -14]], 44, 34, COL.turmeric) + limb([[30, -230], [34, -120], [40, -14]], 44, 34, COL.turmeric);
   s += path('M-80 8 Q-40 -22 -10 8 Q-40 22 -80 8 Z', COL.maroonS, 6) + path('M10 8 Q40 -22 80 8 Q40 22 10 8 Z', COL.maroonS, 6);
@@ -170,16 +173,16 @@ function momBody(arms = 'awe', mood = 'awe', o = {}) {
   // dupatta: teal scarf over the shoulders
   s += path('M-96 -396 Q-130 -300 -118 -170 Q-96 -260 -58 -390 Z', COL.teal, 6) + path('M96 -396 Q70 -310 84 -220 Q112 -300 100 -392 Z', COL.teal, 6);
   s += path('M-112 -180 q8 8 14 -2 M-104 -210 q6 6 12 -2', 'none', 3, COL.gold);
-  if (typeof arms === 'object') s += customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, COL.maroon, 1.2);
+  if (typeof arms === 'object') s += (o.coat ? coatShape(1) : '') + customArms(arms, [-86, -390], [86, -390], 38, 28, COL.skinM, COL.skinMs, o.coat ? '#F4F6FF' : COL.maroon, 1.2);
   // neck + head
   s += rect(-20, -440, 40, 50, 14, COL.skinMs, 6);
   s += at(0, -520, 0.9, o.tilt || 0, momHead(mood));
-  LOOK = [0, 0];
+  LOOK = [0, 0]; GOG = false;
   return o.lean ? at(0, 0, 1, o.lean, s) : s;
 }
 function girlBody(arms = 'up', mood = 'happy', o = {}) {
   let s = '';
-  LOOK = o.look || [0, 0];
+  LOOK = o.look || [0, 0]; GOG = !!o.goggles;
   s += limb([[-20, -150], [-24, -76], [-30, -12]], 30, 24, COL.red) + limb([[20, -150], [24, -76], [30, -12]], 30, 24, COL.red);
   s += path('M-62 6 Q-30 -22 -6 6 Q-30 20 -62 6 Z', COL.maroonS, 6) + path('M6 6 Q30 -22 62 6 Q30 20 6 6 Z', COL.maroonS, 6);
   const A = typeof arms === 'object' ? [] : arms === 'up' ? [[[-58, -250], [-120, -290], [-140, -380]], [[58, -250], [120, -290], [140, -380]]] : [[[-58, -250], [-80, -190], [-74, -140]], [[58, -250], [80, -190], [74, -140]]];
@@ -192,10 +195,10 @@ function girlBody(arms = 'up', mood = 'happy', o = {}) {
   s += path('M-62 -266 Q0 -296 62 -266 Q72 -210 62 -180 Q76 -150 84 -118 Q0 -92 -84 -118 Q-76 -150 -62 -180 Q-72 -210 -62 -266 Z', COL.gold, 6);
   s += shade('M22 -284 Q62 -272 62 -266 L84 -118 Q50 -102 22 -100 Z', '#000', 0.16);
   s += path('M-24 -276 Q0 -254 24 -276', 'none', 5, COL.red) + path('M-84 -118 Q0 -92 84 -118 L82 -102 Q0 -76 -82 -102 Z', COL.red, 4);
-  if (typeof arms === 'object') s += customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, COL.gold, 0.95);
+  if (typeof arms === 'object') s += (o.coat ? coatShape(.64) : '') + customArms(arms, [-58, -250], [58, -250], 28, 22, COL.skinD, COL.skinDs, o.coat ? '#F4F6FF' : COL.gold, 0.95);
   s += rect(-14, -310, 28, 40, 12, COL.skinDs, 6);
   s += at(0, -380, 0.76, o.tilt || 0, girlHead(mood));
-  LOOK = [0, 0];
+  LOOK = [0, 0]; GOG = false;
   return o.lean ? at(0, 0, 1, o.lean, s) : s;
 }
 

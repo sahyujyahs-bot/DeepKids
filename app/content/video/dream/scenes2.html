@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1620" height="1020" viewBox="0 0 1620 1020" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1B63"/><stop offset=".5" stop-color="#7B2E8C"/><stop offset="1" stop-color="#E4572E"/></linearGradient>
+<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B4BB7"/><stop offset=".5" stop-color="#E8697A"/><stop offset="1" stop-color="#F4A62A"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E7C0"/><stop offset="1" stop-color="#F0D49A"/></linearGradient>
+<filter id="trip"><feTurbulence type="fractalNoise" baseFrequency="0.01 0.015" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter></defs>
+<g id="s"></g></svg>
+<script src="lib.js"></script>
+<script>
+const T=(x,y,t,sz=28,a='middle',c='#fff')=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="${sz}" fill="${c}" text-anchor="${a}">${t}</text>`;
+const ribbon=(d,w,c)=>`<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w+10}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const stars=(n=20)=>{let s='';for(let i=0;i<n;i++)s+=circ(20+((i*97)%500),30+((i*211)%900),3+(i%4),'#FFE9A0',0,'opacity=".7"');return s;};
+const sparkle=(x,y,r=22)=>`<path d="M${x} ${y-r} L${x+r*.3} ${y-r*.3} L${x+r} ${y} L${x+r*.3} ${y+r*.3} L${x} ${y+r} L${x-r*.3} ${y+r*.3} L${x-r} ${y} L${x-r*.3} ${y-r*.3} Z" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
+const A={m:{x:150,y:1000,s:.7,f:momBody},g:{x:380,y:1000,s:.85,f:girlBody}};
+const P=(who,L,R,hl,hr,mood,o={},bend=26,anchor)=>{const c=Object.assign({},A[who],anchor||{}),cv=p=>p&&[(p[0]-c.x)/c.s,(p[1]-c.y)/c.s];return at(c.x,c.y,c.s,0,c.f({L:cv(L),R:cv(R),hl,hr,bend},mood,o));};
+// number with a thick 3D extrusion
+const num=(t,x,y,sz,col,dark,rot=0)=>{let s='';for(let i=14;i>0;i--)s+=`<text x="${x+i*1.6}" y="${y+i*1.6}" font-family="Rozha One,Georgia,serif" font-size="${sz}" fill="${dark}" stroke="${INK}" stroke-width="4" text-anchor="middle">${t}</text>`;
+  return `<g transform="rotate(${rot} ${x} ${y})">${s}<text x="${x}" y="${y}" font-family="Rozha One,Georgia,serif" font-size="${sz}" fill="${col}" stroke="${INK}" stroke-width="6" text-anchor="middle">${t}</text></g>`;};
+const panels={};
+// b) rowing boat; the tree on the shore slides backwards
+panels.b=()=>{let s=`<rect width="540" height="960" fill="url(#dusk)"/>`+stars(14)+circ(420,200,70,'#FFE9A0',0,'opacity=".9"');
+  s+=`<g filter="url(#trip)">`+`<path d="M0 520 Q140 480 270 520 T540 500 V960 H0 Z" fill="#3ED3C6" opacity=".9"/>`+[0,1,2,3,4,5].map(i=>`<path d="M-20 ${560+i*60} Q140 ${520+i*60} 270 ${560+i*60} T560 ${550+i*60}" fill="none" stroke="#fff" stroke-width="6" opacity=".5"/>`).join('')+`</g>`;
+  // shore + tree on the left
+  s+=`<path d="M0 470 Q90 440 170 480 L170 530 L0 530 Z" fill="#6AA84F" stroke="${INK}" stroke-width="7"/>`+rect(70,330,26,150,6,'#7A4A2A',6)+circ(84,300,70,'#3C8A3F',7)+circ(44,330,44,'#4FA14A',6)+circ(124,334,44,'#4FA14A',6);
+  s+=ribbon('M200 400 H120',6,'#fff')+`<path d="M122 400 l16 -12 v24 Z" fill="#fff" stroke="${INK}" stroke-width="4"/>`+T(250,392,'the tree slides BACK!',26);
+  s+=P('m',[56,760],[96,810],'fist','fist','pumped',{look:[1,0],lean:6},26,{x:170,y:900,s:.68})+P('g',[400,800],[450,850],'fist','fist','laugh',{look:[.8,0]},26,{x:380,y:930,s:.82});
+  s+=ribbon('M96 810 L20 930',10,'#8A5528')+ribbon('M450 850 L520 940',10,'#8A5528');
+  s+=`<path d="M60 840 Q270 900 480 840 L440 930 Q270 960 100 930 Z" fill="${COL.red}" stroke="${INK}" stroke-width="8"/><path d="M70 860 Q270 910 470 860" fill="none" stroke="${COL.gold}" stroke-width="8"/>`;
+  s+=ribbon('M500 740 H440',6,'#fff')+T(270,70,'b. rowing: relative motion',28);return s;};
+// c) giant numbers: push, throw, laugh
+panels.c=()=>{let s=`<rect width="540" height="960" fill="url(#sky)"/>`+stars(20);
+  s+=`<g filter="url(#trip)">`+num('7',170,420,300,COL.turmeric,'#B97A0E',-8)+num('3',400,330,260,COL.teal,'#0A6662',10)+num('+',290,600,300,COL.red,'#8E1F18',0)+`</g>`;
+  s+=ribbon('M360 420 Q420 480 470 420',6,'#fff')+ribbon('M90 520 q-40 20 -56 60',6,'#fff')+sparkle(480,200)+sparkle(60,260);
+  s+=P('m',[130,640],[210,610],'open','open','laugh',{look:[1,-.3],lean:8},26,{x:90,y:1000,s:.78})+P('g',[390,580],[440,520],'open','fist','laugh',{look:[-.2,-1],tilt:-6},26,{x:440,y:1000,s:.95});
+  s+=T(270,70,'c. throw the giant numbers',28);return s;};
+// d) chemistry: the flask erupts like a volcano
+panels.d=()=>{let s=`<rect width="540" height="960" fill="#2A2150"/>`+stars(10);
+  s+=`<rect y="760" width="540" height="200" fill="#C99A62"/>`+path('M0 760 H540','none',7);
+  s+=`<g filter="url(#trip)">`+ribbon('M270 600 Q250 450 300 330 Q330 230 260 140',46,'#FF5C7A')+ribbon('M300 600 Q340 470 400 400',34,'#FFB36B')+ribbon('M240 600 Q190 480 140 420',34,'#7FE3D6')+
+   [[250,120,26],[310,190,22],[200,260,24],[390,320,20],[120,380,22],[340,90,18],[420,420,18]].map(([x,y,r],i)=>circ(x,y,r,['#FFE17A','#FF8FA3','#7FE3D6'][i%3],5)).join('')+`</g>`;
+  s+=`<path d="M215 760 L225 560 L190 560 L190 530 H350 V560 L315 560 L325 760 Z" fill="rgba(190,225,245,.6)" stroke="${INK}" stroke-width="8"/>`+`<path d="M222 650 Q270 620 320 650 L325 760 H215 Z" fill="#FF5C7A" opacity=".85"/>`+circ(240,600,12,'#fff',3)+circ(290,640,9,'#fff',3);
+  s+=P('m',[110,520],[150,470],'open','open','awe',{look:[1,-1],goggles:1,coat:1,lean:-4},26,{x:90,y:1010,s:.8})+P('g',[430,520],[470,480],'open','open','laugh',{look:[-1,-1],goggles:1,coat:1},26,{x:450,y:1010,s:.95});
+  s+=sparkle(60,200)+sparkle(480,130);s+=T(270,70,'d. chemistry: it erupts!',28);return s;};
+// e) IAm arrives
+panels.e=()=>{let s=`<rect width="540" height="960" fill="url(#sky)"/>`+stars(24)+`<circle cx="270" cy="420" r="260" fill="url(#sunGlow)"/>`;
+  s+=`<image href="../../media/ui/iam.webp" x="85" y="170" width="370" height="436"/>`;
+  s+=`<g transform="translate(270 100)"><path d="M-230 -20 H230 Q250 -20 250 0 V90 Q250 110 230 110 H60 L30 150 L20 110 H-230 Q-250 110 -250 90 V0 Q-250 -20 -230 -20 Z" fill="#fff" stroke="${INK}" stroke-width="7"/><text x="0" y="62" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="40" fill="${INK}" text-anchor="middle">Try app.deepkids.in</text></g>`;
+  s+=P('m',[100,660],[170,700],'open','open','awe',{look:[0,-1]},26,{x:130,y:1020,s:.74})+P('g',[360,700],[430,660],'open','open','surprise',{look:[0,-1]},26,{x:400,y:1030,s:.9});
+  return s+sparkle(60,300)+sparkle(490,330)+T(270,950,'e. IAm arrives',28);};
+// f) she wakes, pumped, and types the address
+panels.f=()=>{let s=`<rect width="540" height="960" fill="url(#wall)"/>`+rect(30,60,200,260,10,'#BFE3F2',7)+path('M130 60 V320 M30 190 H230','none',6)+circ(190,110,18,'#FFE17A',0)+circ(420,150,56,'#fff',7)+path('M420 150 V112 M420 150 L448 166','none',6);
+  s+=`<rect y="760" width="540" height="200" fill="#C99A62"/>`;
+  s+=path('M20 620 H520 L540 760 H0 Z','#D8995A',8)+rect(0,760,540,50,10,'#B9783E',8);
+  s+=P('m',[220,640],[320,630],'open','open','pumped',{look:[0,.3]},30,{x:270,y:980,s:.9});
+  s+=at(170,790,.85,0,laptop().replace(/<ellipse[^>]*sunGlow[^>]*\/>/,''));
+  s+=`<g transform="translate(268 727) rotate(-6)"><rect x="-92" y="-44" width="184" height="88" rx="8" fill="#FFF3C4" stroke="${INK}" stroke-width="4"/><text x="0" y="8" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="23" fill="${INK}" text-anchor="middle">app.deepkids.in</text></g>`;
+  s+=at(250,818,.8,72,hand('limp'))+at(330,806,.8,72,hand('limp'));
+  return s+T(270,935,'she wakes, smiles, types it',26,'middle',INK);};
+const page=+new URLSearchParams(location.search).get('p')||1;
+const lay=page===1?['b','c','d']:['e','f'];
+let s=`<rect width="1620" height="1020" fill="#FCFCF8"/>`;
+lay.forEach((k,j)=>{s+=`<svg x="${j*540}" y="0" width="540" height="960" viewBox="0 0 540 960">${panels[k]()}</svg>`;});
+document.getElementById('s').innerHTML=s;
+</script></body></html>
