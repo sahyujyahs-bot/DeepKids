@@ -9,6 +9,7 @@
 const T=(x,y,t,sz=28,a='middle',c='#fff')=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="${sz}" fill="${c}" text-anchor="${a}">${t}</text>`;
 const num=(t,x,y,sz,col,dark,rot=0)=>{let s='';for(let i=10;i>0;i--)s+=`<text x="${x+i*1.4}" y="${y+i*1.4}" font-family="Rozha One,Georgia,serif" font-size="${sz}" fill="${dark}" stroke="${INK}" stroke-width="3" text-anchor="middle">${t}</text>`;
   return `<g transform="rotate(${rot} ${x} ${y})">${s}<text x="${x}" y="${y}" font-family="Rozha One,Georgia,serif" font-size="${sz}" fill="${col}" stroke="${INK}" stroke-width="5" text-anchor="middle">${t}</text></g>`;};
+const ribbon=(d,w,c)=>`<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w+10}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const C={7:[COL.turmeric,'#B97A0E'],3:[COL.teal,'#0A6662'],'+':[COL.red,'#8E1F18'],10:[COL.indigo,'#3A2F85']};
 const N=(k,x,y,sz,rot)=>num(k,x,y,sz,C[k][0],C[k][1],rot);
 const trail=(x,y,len,a=0)=>`<g transform="rotate(${a} ${x} ${y})">`+[0,1,2].map(i=>`<path d="M${x-len} ${y-24+i*24} h${len*.7}" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>`).join('')+`</g>`;
@@ -25,15 +26,43 @@ const P=(who,near,far,hn,hf,mood,o={})=>{const c=A[who],mir=h=>h&&typeof h==='ob
   return `<g transform="translate(${c.x} ${c.y-(o.jump||0)}) scale(${c.f*c.s} ${c.s*(o.squash||1)})">${body}</g>`;};
 const bg=(extra='')=>`<rect width="540" height="960" fill="url(#sky)"/>`+[...Array(16)].map((_,i)=>circ(20+((i*97)%500),30+((i*211)%800),3+(i%4),'#FFE9A0',0,'opacity=".7"')).join('')+
   `<g filter="url(#trip)"><path d="M-20 ${GY+4} Q270 ${GY-30} 560 ${GY+4} V980 H-20 Z" fill="#E8A317" opacity=".9"/>`+pile()+extra+`</g>`;
+// number held by a gripping hand (its stroke passes through the fingers), throw arc swoosh
+const swoosh=(x0,y0,x1,y1,bulge=-80)=>`<path d="M${x0} ${y0} Q${(x0+x1)/2} ${(y0+y1)/2+bulge} ${x1} ${y1}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16" opacity=".85"/>`;
+// chemistry: lab coats and goggles, facing us behind the lab table, test tube erupting like a volcano
+function eruption(cx,y0){let s='';const cols=['#FF5C7A','#FF8A3D','#FFC24A'];
+  for(let i=0;i<5;i++)s+=circ(cx-140+i*70+(i%2)*14,y0-400-(i%3)*20,44+(i%2)*14,'#9AA0B8',6,'opacity=".92"');                  // smoke cloud on top
+  // lava jets: arc up and outward, then fall, with a glob at the end
+  [[-210,300],[-150,380],[-80,430],[80,430],[150,380],[210,300]].forEach(([dx,h],i)=>{const ex=cx+dx*1.15,ey=y0-h*0.15;
+    s+=ribbon(`M${cx+dx*0.05} ${y0-30} Q${cx+dx*0.55} ${y0-h*1.25} ${ex} ${ey}`,22-Math.abs(dx)/30,cols[i%3])+circ(ex,ey,20,cols[(i+1)%3],5);});
+  // the gush itself: narrow at the mouth, bulging as it climbs
+  [[0,0,34],[4,-50,40],[-6,-100,46],[8,-150,54],[-8,-205,62],[10,-262,70],[-4,-320,60]].forEach(([dx,dy,r],i)=>s+=circ(cx+dx,y0+dy,r,cols[(i+1)%3],6));
+  [[-70,-250,14],[60,-300,12],[-40,-340,10],[90,-210,12]].forEach(([dx,dy,r],i)=>s+=circ(cx+dx,y0+dy,r,'#FFE9A0',4));
+  [[-200,-300],[190,-290],[-110,-420],[120,-440],[-250,-120],[250,-100]].forEach(([dx,dy])=>s+=sparkle(cx+dx,y0+dy,15));
+  return s;}
+const chem=()=>{let s=`<rect width="540" height="960" fill="#CFEAE0"/>`+rect(30,150,200,12,3,'#9C6232',5)+rect(310,230,200,12,3,'#9C6232',5);
+  [[60,95,'#FF8FA3'],[110,80,'#7FE3D6'],[160,100,'#FFE17A'],[340,175,'#B9A6FF'],[400,160,'#FF8FA3'],[450,180,'#7FE3D6']].forEach(([x,y,c])=>s+=path(`M${x} ${y} h26 l-4 -30 h-18 Z`,c,5)+circ(x+13,y,2,c,0));
+  const m=at(150,905,.62,0,momBody({L:[-125,-470],R:[150,-480],hl:'open',hr:'open',bend:30},'awe',{coat:1,goggles:1,look:[.7,-.6]}));
+  const g=at(405,905,.8,0,girlBody({L:[-95,-330],R:[105,-345],hl:'open',hr:'open',bend:28},'laugh',{coat:1,goggles:1,look:[-.7,-.6]}));
+  s+=m+g;
+  s+=`<g filter="url(#trip)">`+eruption(270,520)+`</g>`;                                                              // erupts from the tube
+  s+=path('M-20 740 H560 L580 790 H-40 Z','#2F7F86',8)+rect(-40,790,620,200,0,'#245F66',8);                           // lab table in front of them
+  s+=rect(244,520,52,230,14,'rgba(200,235,250,.55)',7)+path('M244 640 H296 V736 Q296 750 270 750 Q244 750 244 736 Z','#FF5C7A',0)+rect(244,520,52,230,14,'none',7)+ellipse(270,520);
+  s+=`<path d="M246 560 q-14 60 -6 130 M296 560 q14 70 6 140" fill="none" stroke="#FF5C7A" stroke-width="12" stroke-linecap="round"/><ellipse cx="270" cy="756" rx="90" ry="12" fill="#FF8A3D" opacity=".9"/>`;  // drips down the tube and a puddle
+  s+=rect(190,752,160,14,4,'#9C6232',5);
+  s+=T(270,935,'chemistry: it erupts like a volcano',28,'middle',INK);
+  return s;};
+function ellipse(x,y){return ell(x,y,26,8,'rgba(200,235,250,.7)',5);}
 const panels=[
- ()=>bg()+P('m',[205,845],[228,850],GR(90,28,COL.turmeric),GR(90,28,COL.turmeric),'laugh',{bend:50})+P('g',[395,790],[405,780],'open','open','laugh')+N(7,225,780,130,-10)+T(270,70,'1. mom picks up the 7',30)+sparkle(110,200),
- ()=>bg()+N(7,350,520,150,-20)+trail(280,520,90)+P('m',[215,560],[200,600],'open','open','pumped',{bend:-8})+P('g',[430,690],[440,700],'open','open','laugh',{bend:55,squash:.85})+T(270,70,'2. she throws it. daughter ducks!',30),
- ()=>bg()+N(7,500,330,90,-30)+trail(480,330,60,-10)+N(3,340,540,140,12)+trail(270,540,90)+P('m',[215,570],[200,610],'open','open','pumped',{bend:-8})+P('g',[430,700],[440,710],'open','open','laugh',{bend:58,squash:.82})+T(270,70,'3. a 3 comes. she ducks again!',30),
- ()=>bg()+P('m',[215,850],[238,855],GR(30,26,COL.red),GR(30,26,COL.red),'laugh',{bend:50})+P('g',[345,865],[375,860],GR(90,28,COL.indigo),GR(90,28,COL.indigo),'laugh',{bend:62})+N('+',235,790,120,-8)+N(10,360,800,95,8)+T(270,70,'4. mom takes +, she takes 10',30),
- ()=>bg()+N('+',320,540,130,25)+trail(250,540,80)+P('m',[210,550],[195,590],'open','open','pumped',{bend:-8})+N(10,420,250,130,-12)+trail(420,330,0)+P('g',[430,440],[445,450],'open','open','laugh')+sparkle(470,150)+sparkle(330,200)+T(270,70,'5. +  flies, and she tosses the 10 up!',30),
- ()=>bg(N(10,270,300,170,0)+sparkle(110,230)+sparkle(430,210)+sparkle(270,120)+N(7,120,420,70,-20)+N(3,420,430,70,18)+N('+',270,470,60,0))+P('m',[165,560],[172,572],'open','open','laugh',{jump:70})+P('g',[375,640],[368,652],'open','open','laugh',{jump:70})+T(270,70,'6. 7 + 3 = 10! jump, clap, laugh',30)];
+ ()=>bg()+N(7,225,800,130,-10)+P('m',[205,845],[228,850],GR(90,28,COL.turmeric),GR(90,28,COL.turmeric),'laugh',{bend:50})+P('g',[395,790],[405,780],'open','open','laugh')+T(270,70,'1. mom picks up the 7',30),
+ ()=>bg()+N(7,105,385,125,-20)+P('m',[98,392],[110,470],GR(80,28,COL.turmeric),'open','pumped',{lean:-8})+P('g',[430,760],[440,770],'open','open','surprise',{bend:25})+T(270,70,'2. wind-up',30),
+ ()=>bg()+swoosh(60,400,330,300,-130)+N(7,400,330,150,18)+trail(300,330,70,0)+P('m',[300,540],[150,640],'open','open','pumped',{lean:10})+P('g',[430,700],[440,710],'open','open','laugh',{bend:58,squash:.82})+T(270,70,'3. release! daughter ducks',30),
+ ()=>bg()+N(7,500,250,80,-30)+trail(480,250,50,-10)+swoosh(60,420,330,330,-120)+N(3,390,340,140,12)+P('m',[300,545],[150,645],'open','open','pumped',{lean:10})+P('g',[430,700],[440,710],'open','open','laugh',{bend:58,squash:.82})+T(270,70,'4. now the 3. she ducks again',30),
+ ()=>bg()+N('+',235,810,120,-8)+N(10,360,815,95,8)+P('m',[215,850],[238,855],GR(30,26,COL.red),GR(30,26,COL.red),'laugh',{bend:50})+P('g',[345,865],[375,860],GR(90,28,COL.indigo),GR(90,28,COL.indigo),'laugh',{bend:62})+T(270,70,'5. mom takes the +, she takes the 10',28),
+ ()=>bg()+swoosh(60,430,330,330,-120)+N('+',390,340,130,25)+N(10,420,230,120,-12)+trail(420,310,0)+P('m',[300,545],[150,645],'open','open','pumped',{lean:10})+P('g',[430,440],[445,450],'open','open','laugh')+sparkle(470,150)+T(270,70,'6. + flies; she tosses the 10 up!',28),
+ ()=>bg(N(10,270,300,170,0)+sparkle(110,230)+sparkle(430,210)+sparkle(270,120)+N(7,120,420,70,-20)+N(3,420,430,70,18)+N('+',270,470,60,0))+P('m',[165,560],[172,572],'open','open','laugh',{jump:70})+P('g',[375,640],[368,652],'open','open','laugh',{jump:70})+T(270,70,'7. 7 + 3 = 10! jump, clap, laugh',28),
+ chem];
 const page=+new URLSearchParams(location.search).get('p')||1;
 let s=`<rect width="1620" height="1020" fill="#FCFCF8"/>`;
-[0,1,2].forEach(j=>{s+=`<svg x="${j*540}" y="0" width="540" height="960" viewBox="0 0 540 960">${panels[(page-1)*3+j]()}</svg>`;});
+[0,1,2].forEach(j=>{const f=panels[(page-1)*3+j];if(f)s+=`<svg x="${j*540}" y="0" width="540" height="960" viewBox="0 0 540 960">${f()}</svg>`;});
 document.getElementById('s').innerHTML=s;
 </script></body></html>
