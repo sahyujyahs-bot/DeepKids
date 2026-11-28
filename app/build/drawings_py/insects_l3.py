@@ -4,7 +4,7 @@ add with app/build/add_drawing.py."""
 import math, os, sys
 INK = '#1f2440'
 CSS = ('.o{stroke:#1f2440;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.n{fill:none}'
-       '.t{font:700 26px sans-serif;fill:#1f2440}.s{font:600 21px sans-serif;fill:#1f2440}')
+       '.t{font:700 26px sans-serif;fill:#1f2440}.s{font:600 21px sans-serif;fill:#1f2440}.t,.s{paint-order:stroke;stroke:#fff6e0;stroke-width:6px;stroke-linejoin:round}')
 
 def wrap(body):
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><defs>'
@@ -163,6 +163,7 @@ out['expl.9'] = wrap(
     + cut_cocoon(400, 470, 52, 80).replace('#fffdf5', '#f2b81e') + text(400, 585, 'Cocoon cut open: pupa inside', 's')
     + moth(150, 300) + text(150, 380, 'Moth', 's')
     + curve('M500 130 Q620 130 650 200') + curve('M690 380 Q660 470 520 480') + curve('M290 490 Q170 480 150 410') + curve('M120 230 Q160 140 290 130'))
-os.makedirs(sys.argv[1], exist_ok=True)
-for k, v in out.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
-print(len(out), 'drawn')
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in out.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(out), 'drawn')
