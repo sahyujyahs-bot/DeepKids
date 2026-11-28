@@ -276,3 +276,48 @@ function customArms(a, shL, shR, w0, w1, skin, sh, sleeve, hs) {
   });
   return s;
 }
+
+// ---- side (profile) views, facing right; flip with scale(-1,1) ----
+function sideHead(kind, mood = 'smile') {
+  const girl = kind === 'girl', sk = girl ? COL.skinD : COL.skinM, ss = girl ? COL.skinDs : COL.skinMs;
+  let s = '';
+  if (!girl) s += circ(-62, -92, 34, COL.hair, 6) + path('M-84 -104 q22 -16 44 0', 'none', 4, COL.hairHi);
+  else {
+    const br = 'M-60 -10 Q-98 40 -84 100 Q-80 130 -90 160';
+    s += path(br, 'none', 34, INK) + path(br, 'none', 22, COL.hair) + path('M-86 60 l8 8 M-84 100 l7 8', 'none', 3, COL.hairHi) + circ(-90, 166, 11, COL.red, 5);
+  }
+  s += path('M-24 60 Q-22 110 -24 140 L26 140 Q24 110 28 60 Z', sk, 6) + shade('M-24 60 Q-22 110 -24 140 L-4 140 Q-8 100 -4 60 Z', '#000', .1);
+  s += path('M-70 -20 C-74 -80 -30 -104 14 -100 C60 -92 74 -60 74 -36 C76 -24 90 -8 96 10 C100 20 88 26 80 26 C82 34 80 40 78 44 C80 52 76 58 72 62 C72 78 56 96 30 100 C-10 104 -56 90 -66 50 C-70 30 -70 0 -70 -20 Z', sk, 6);
+  s += shade('M-30 60 C0 98 56 96 72 62 C72 78 56 96 30 100 C-10 104 -40 90 -30 60 Z');
+  s += ell(-14, 16, 14, 20, sk, 6) + circ(-14, 40, 5, COL.gold, 3.5);
+  s += path('M72 -50 C62 -98 6 -112 -44 -92 C-92 -70 -88 4 -68 48 C-60 64 -56 74 -62 84 L-26 74 L-30 0 C-24 -30 40 -52 72 -50 Z', COL.hair, 6);
+  if (girl) s += path('M30 -86 l22 12', 'none', 8, COL.gold) + path('M70 -48 q10 8 4 22 q-18 -10 -20 -26 Z', COL.hair, 5);
+  s += circ(76, -28, 5, COL.red, 0);
+  s += ell(46, 36, 15, 9, COL.blush, 0, 'opacity=".5"');
+  const wide = mood === 'awe' || mood === 'surprise', shut = mood === 'laugh';
+  if (shut) s += path('M38 -12 q12 -14 26 0', 'none', 6) + path('M34 -38 q18 -12 36 -2', 'none', 6);
+  else s += ell(52, -14, 12, wide ? 17 : 14, '#fff', 5) + circ(58, -12, 7, '#3A2418', 0) + circ(61, -17, 2.6, '#fff', 0) + path(`M34 ${wide ? -46 : -38} q18 -10 36 -2`, 'none', 6);
+  if (mood === 'awe' || mood === 'surprise') s += ell(88, 54, 8, 11, '#5A1D2B', 6);
+  else if (mood === 'laugh') s += path('M70 48 Q88 80 100 46 Z', '#5A1D2B', 6) + ell(88, 62, 8, 5, '#E8697A', 0);
+  else if (mood === 'pumped') s += path('M68 50 Q86 72 98 46 Z', '#fff', 5);
+  else s += path('M72 54 Q86 62 96 50', 'none', 5);
+  return s;
+}
+function sideBody(kind, arms = {}, mood = 'smile', o = {}) {
+  const girl = kind === 'girl';
+  let s = '';
+  LOOK = [0, 0];
+  const legC = girl ? COL.red : COL.turmeric, w = girl ? [30, 24] : [44, 34], k = girl ? 0.62 : 1;
+  s += limb([[-8, -230 * k], [-16, -120 * k], [-10, -14]], w[0], w[1], legC) + limb([[2, -230 * k], [8, -120 * k], [18, -14]], w[0], w[1], legC);
+  s += ell(0, 8, girl ? 30 : 38, 13, COL.maroonS, 6) + ell(34, 8, girl ? 34 : 42, 14, COL.maroonS, 6);
+  const sh = girl ? [[-2, -258], [8, -258]] : [[-4, -386], [10, -388]], sl = girl ? COL.gold : (o.coat ? '#F4F6FF' : COL.maroon), sk = girl ? COL.skinD : COL.skinM, ss = girl ? COL.skinDs : COL.skinMs;
+  const farArm = { R: arms.R, hr: arms.hr, bend: arms.bend }, nearArm = { L: arms.L, hl: arms.hl, bend: arms.bend };
+  s += customArms(farArm, sh[0], sh[1], girl ? 28 : 38, girl ? 22 : 28, sk, ss, sl, girl ? 0.95 : 1.2);
+  if (girl) s += path('M-36 -268 Q0 -292 38 -268 Q46 -200 42 -170 Q48 -140 50 -118 Q0 -96 -50 -118 Q-46 -140 -42 -170 Q-46 -220 -36 -268 Z', COL.gold, 6) + path('M-50 -118 Q0 -96 50 -118 L48 -104 Q0 -82 -48 -104 Z', COL.red, 4);
+  else s += (o.coat ? path('M-56 -396 Q-70 -300 -64 -180 Q0 -160 66 -180 Q70 -300 56 -396 Q0 -424 -56 -396 Z', '#F4F6FF', 6) : path('M-50 -396 Q0 -424 52 -396 Q62 -300 56 -250 Q60 -228 62 -200 Q0 -178 -62 -200 Q-58 -230 -56 -260 Q-60 -330 -50 -396 Z', COL.maroon, 6) + shade('M20 -410 Q52 -396 52 -396 Q62 -300 56 -250 L62 -200 Q30 -190 20 -190 Z', '#000', .16) + path('M-62 -200 Q0 -178 62 -200 L58 -184 Q0 -162 -58 -184 Z', COL.gold, 4) + path('M-48 -396 Q-92 -300 -82 -180 Q-60 -260 -28 -380 Z', COL.teal, 6));
+  s += customArms(nearArm, sh[0], sh[1], girl ? 28 : 38, girl ? 22 : 28, sk, ss, sl, girl ? 0.95 : 1.2);
+  GOG = !!o.goggles;
+  s += at(girl ? 2 : 4, girl ? -380 : -520, girl ? 0.76 : 0.9, o.tilt || 0, sideHead(kind, mood));
+  GOG = false;
+  return o.lean ? at(0, 0, 1, o.lean, s) : s;
+}
