@@ -1,0 +1,105 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block;width:1080px;height:1920px}</style></head><body>
+<svg id="v" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+ <filter id="calm" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence id="tc" type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+ <filter id="trip" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence id="tt" type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+ <filter id="water" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence id="tw" type="fractalNoise" baseFrequency="0.004 0.02" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+ <filter id="edge" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence id="te" type="fractalNoise" baseFrequency="0.006 0.008" numOctaves="3" seed="1"/><feDisplacementMap in="SourceGraphic" scale="300"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="40"/></filter>
+ <radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
+ <mask id="m1" maskUnits="userSpaceOnUse" x="-800" y="-800" width="2700" height="3500"><g filter="url(#edge)"><circle id="c1" cx="0" cy="0" r="0" fill="#fff"/></g></mask>
+</defs>
+<g id="L0"></g><g id="L1" mask="url(#m1)"></g><g id="FX"></g>
+</svg>
+<script src="util.js"></script>
+<script>
+const IW = 1536, IH = 2752, S0 = 1080 / IW;
+const IMG = (n) => `art/${n}.jpg`;
+// camera keys per shot: [t, zoom, cx, cy] with image coordinates normalised 0..1
+// shots: id, image, start, end, entry melt focus (screen px) or null, camera keys, filter
+const SHOTS = [
+  { id: 'sleep', img: '01', t0: 0, t1: 11.2, f: 'calm', cam: [[0, 1.0, .5, .5], [4.6, 1.22, .45, .46], [5.4, 2.1, .37, .35], [8.6, 2.5, .37, .34], [11, 3.4, .1, .42]] },
+  { id: 'dna1', img: '04', t0: 11, t1: 15.2, f: 'trip', focus: [150, 790], cam: [[11, 1.0, .5, .55], [15.2, 1.16, .5, .42]] },
+  { id: 'rna', img: '05', t0: 15, t1: 18.7, f: 'trip', focus: [800, 640], cam: [[15, 1.05, .6, .5], [18.7, 1.25, .6, .52]] },
+  { id: 'ribo', img: '06', t0: 18.5, t1: 22.2, f: 'trip', focus: [540, 900], cam: [[18.5, 1.0, .5, .6], [22.2, 1.3, .5, .58]] },
+  { id: 'fold', img: '07', t0: 22, t1: 26.5, f: 'trip', focus: [540, 760], cam: [[22, 1.0, .5, .45], [26.5, 1.35, .45, .55]] },
+  { id: 'boat', img: '08', t0: 26.2, t1: 34.4, f: 'calm', focus: [540, 900], cam: [[26.2, 1.0, .5, .55], [34.4, 1.12, .55, .6]] },
+  { id: 'nums', img: '09', t0: 34, t1: 44.4, f: 'trip', focus: [540, 960], cam: [[34, 1.25, .5, .17], [36.6, 1.3, .5, .17], [37.6, 1.3, .5, .5], [40.2, 1.3, .5, .5], [41.2, 1.3, .5, .83], [44.4, 1.35, .5, .83]] },
+  { id: 'volc', img: '10', t0: 44, t1: 51.4, f: 'trip', focus: [570, 880], cam: [[44, 1.0, .5, .55], [46.5, 1.5, .55, .45], [51.4, 1.0, .5, .5]] },
+  { id: 'iam', img: '11-bg', t0: 51, t1: 58.4, f: 'trip', focus: [540, 700], cam: [[51, 1.0, .5, .5], [58.4, 1.18, .5, .4]] },
+  { id: 'wake', img: '02', t0: 58, t1: 62.4, f: 'calm', flash: 1, cam: [[58, 1.0, .45, .45], [62.4, 1.25, .42, .35]] },
+  { id: 'type', img: '03', t0: 62.2, t1: 70.4, f: 'calm', flash: 1, cam: [[62.2, 1.0, .5, .55], [65.5, 1.1, .6, .52], [67.4, 1.5, .73, .45], [70.4, 2.4, .72, .449]] },
+];
+const cam = (keys, t) => { if (t <= keys[0][0]) return keys[0].slice(1); for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) { const a = keys[i - 1], b = keys[i], k = sm(a[0], b[0], t); return [mix(a[1], b[1], k), mix(a[2], b[2], k), mix(a[3], b[3], k)]; } return keys[keys.length - 1].slice(1); };
+const view = (z, cx, cy) => { z = Math.max(z, 1.06); cx = Math.min(Math.max(cx, 0.5 / z + 0.01), 1 - 0.5 / z - 0.01); cy = Math.min(Math.max(cy, 0.497 / z + 0.01), 1 - 0.497 / z - 0.01); return view2(z, cx, cy); };
+const view2 = (z, cx, cy) => `translate(540 960) scale(${S0 * z}) translate(${-cx * IW} ${-cy * IH})`;
+const norm = (nx, ny) => [nx * IW, ny * IH];
+let lastSeed = 0;
+function shotSvg(s, t) {
+  const [z, cx, cy] = cam(s.cam, t);
+  let shake = '';
+  if (s.id === 'volc' && t > 45.6 && t < 49) shake = `translate(${Math.sin(t * 70) * 4 * (1 - sm(48, 49, t))} ${Math.cos(t * 83) * 3})`;
+  if (s.id === 'nums') { for (const th of [36.5, 40.2]) { const u = t - th; if (u > 0 && u < 0.6) shake = `translate(${Math.sin(u * 60) * 10 * (1 - u / 0.6)} ${Math.cos(u * 52) * 7 * (1 - u / 0.6)})`; } }
+  const v = view(z, cx, cy);
+  let body = `<image href="${IMG(s.img)}" width="${IW}" height="${IH}"/>`;
+  let over = '';
+  if (s.id === 'sleep') {
+    const b = Math.sin((2 * Math.PI * t) / 2.4), bx = 0.36 * IW, by = 0.34 * IH;
+    // head + shoulders breathe on their own copy, feathered into the picture
+    body += `<g clip-path="url(#hb)" transform="translate(${bx} ${by}) scale(${1 + 0.012 * b}) rotate(${0.4 * b}) translate(${-bx} ${-by}) translate(0 ${-4 * b})"><image href="${IMG('01')}" width="${IW}" height="${IH}"/></g>`;
+    over += [0, 1, 2].map((i) => { const u = (t / 2.6 + i / 3) % 1, o = Math.sin(u * Math.PI) * (1 - sm(8.8, 10, t)); return `<text x="${0.58 * IW + i * 60 + u * 40}" y="${0.3 * IH - u * 280 - i * 40}" font-family="Rozha One,serif" font-size="${110 - i * 26}" fill="#5A3E2B" opacity="${o * 0.85}">${i ? 'z' : 'Z'}</text>`; }).join('');
+  }
+  if (s.id === 'boat') {
+    const b = Math.sin(t * 1.9);
+    body = `<g transform="translate(0 ${b * 7}) rotate(${b * 0.35} ${IW / 2} ${IH * 0.6})"><image href="${IMG('08')}" width="${IW}" height="${IH}"/></g>` +
+      `<g clip-path="url(#wt)" filter="url(#water)"><image href="${IMG('08')}" width="${IW}" height="${IH}"/></g>`;
+    over += [0, 1, 2].map((i) => { const u = ((t * 0.9) + i / 3) % 1; return `<ellipse cx="${0.9 * IW}" cy="${0.745 * IH}" rx="${40 + u * 150}" ry="${12 + u * 38}" fill="none" stroke="#fff" stroke-width="${6 * (1 - u)}" opacity="${(1 - u) * 0.8}"/>`; }).join('');
+    over += [0, 1, 2, 3, 4].map((i) => { const u = ((t * 1.1) + i / 5) % 1; return `<circle cx="${0.9 * IW + (i - 2) * 26}" cy="${0.735 * IH - u * 140 * (0.5 + 0.5 * Math.sin(i))}" r="${7 - u * 5}" fill="#fff" opacity="${(1 - u) * 0.85}"/>`; }).join('');
+  }
+  if (s.id === 'volc') {
+    over += [...Array(26)].map((_, i) => { const u = ((t * 0.55) + i / 26) % 1, a = (i * 2.399) % 6.283, r = u * 520; return `<circle cx="${0.62 * IW + Math.cos(a) * r * 0.6}" cy="${0.46 * IH - Math.abs(Math.sin(a)) * r * 1.1 + u * u * 260}" r="${14 + (i % 4) * 7}" fill="${['#FF5C7A', '#FFC24A', '#7FE3D6', '#B9A6FF'][i % 4]}" opacity="${(1 - u) * Math.min(1, (t - 45.2) * 1.2 > 0 ? 1 : 0)}" stroke="#fff" stroke-width="2"/>`; }).join('');
+  }
+  if (s.id === 'iam') {
+    const k = sm(0.2, 1.8, t - 51), bob = Math.sin(t * 1.8) * 10, W2 = 1000, H2 = 1000 * 404 / 343;
+    const ix = IW * 0.5 - W2 / 2, iy = IH * 0.445 - H2 + bob;
+    const talk = t > 53 && t < 57 && Math.floor(t * 7) % 2 === 0, blink = Math.floor(t * 1.7) % 4 === 0 && (t * 1.7 % 1) < 0.12;
+    over += `<g opacity="${k}" transform="translate(${IW / 2} ${IH * 0.40}) scale(${0.7 + 0.3 * k}) translate(${-IW / 2} ${-IH * 0.40})">` +
+      `<ellipse cx="${IW / 2}" cy="${IH * 0.285}" rx="${W2 * 0.62}" ry="${W2 * 0.7}" fill="url(#sunGlow)" opacity=".8"/>` +
+      `<image href="../../media/ui/iam.webp" x="${ix}" y="${iy}" width="${W2}" height="${H2}"/>` +
+      (blink ? `<image href="../../media/ui/iam-blink.webp" x="${ix + W2 * 0.4046}" y="${iy + H2 * 0.1224}" width="${W2 * 0.1868}"/>` : '') +
+      (talk ? `<image href="../../media/ui/iam-talk.webp" x="${ix + W2 * 0.4308}" y="${iy + H2 * 0.2166}" width="${W2 * 0.1401}"/>` : '') + `</g>`;
+    if (t > 54 && t < 57.6) over += `<g opacity="${sm(54, 54.4, t) * (1 - sm(57, 57.6, t))}"><path d="M${IW * 0.1} ${IH * 0.015} H${IW * 0.9} Q${IW * 0.94} ${IH * 0.015} ${IW * 0.94} ${IH * 0.03} V${IH * 0.075} Q${IW * 0.94} ${IH * 0.09} ${IW * 0.9} ${IH * 0.09} H${IW * 0.6} L${IW * 0.52} ${IH * 0.115} L${IW * 0.5} ${IH * 0.09} H${IW * 0.1} Q${IW * 0.06} ${IH * 0.09} ${IW * 0.06} ${IH * 0.075} V${IH * 0.03} Q${IW * 0.06} ${IH * 0.015} ${IW * 0.1} ${IH * 0.015} Z" fill="#fff" stroke="#1F2440" stroke-width="8"/><text x="${IW / 2}" y="${IH * 0.063}" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="92" fill="#1F2440" text-anchor="middle">Try app.deepkids.in</text></g>`;
+  }
+  if (s.id === 'type') {
+    const type = 'app.deepkids.in', n = Math.floor(cl((t - 64.6) / 3.2) * type.length), cur = n < type.length && Math.floor(t * 3) % 2 === 0;
+    const [ax, ay] = norm(0.617, 0.4485);
+    over += `<g font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="40" fill="#1F2440"><rect x="${ax - 6}" y="${ay - 36}" width="${0.26 * IW}" height="62" rx="12" fill="#FFFDF4" opacity="${n > 0 ? 1 : 0}"/><text x="${ax}" y="${ay + 10}">${type.slice(0, n)}${cur && t > 64.4 ? '|' : ''}</text></g>`;
+    if (t > 68.4) over += `<g opacity="${sm(68.4, 69.6, t)}"><rect x="${0.43 * IW}" y="${0.455 * IH}" width="${0.42 * IW}" height="${0.145 * IH}" rx="10" fill="#FCFCF8"/><text x="${0.64 * IW}" y="${0.505 * IH}" font-family="Rozha One,serif" font-size="70" fill="#1F2440" text-anchor="middle">DeepKids</text><text x="${0.64 * IW}" y="${0.545 * IH}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="34" fill="#646985" text-anchor="middle">a homeschool app for curious kids</text><rect x="${0.54 * IW}" y="${0.563 * IH}" width="${0.2 * IW}" height="56" rx="14" fill="#D7372B"/><text x="${0.64 * IW}" y="${0.563 * IH + 38}" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="32" fill="#fff" text-anchor="middle">Try free</text></g>`;
+  }
+  const flt = s.f === 'trip' ? 'url(#trip)' : 'url(#calm)';
+  return `<g transform="${v}"><g transform="${shake}"><g filter="${flt}">${body}</g>${over}</g></g>`;
+}
+const defsExtra = `<clipPath id="hb"><ellipse cx="${0.4 * IW}" cy="${0.31 * IH}" rx="${0.26 * IW}" ry="${0.16 * IH}"/></clipPath><clipPath id="wt"><rect x="0" y="${0.745 * IH}" width="${IW}" height="${0.26 * IH}"/></clipPath>`;
+document.querySelector('defs').insertAdjacentHTML('beforeend', defsExtra);
+function frame(t) {
+  const k = Math.floor((t * 15) / 2) + 1;
+  ['tc', 'tt', 'tw'].forEach((id) => document.getElementById(id).setAttribute('seed', k));
+  // find current and previous shot
+  let ci = SHOTS.findIndex((s, i) => t >= s.t0 && (i === SHOTS.length - 1 || t < SHOTS[i + 1].t0));
+  if (ci < 0) ci = 0;
+  const cur = SHOTS[ci], prev = SHOTS[ci - 1];
+  const L0 = document.getElementById('L0'), L1 = document.getElementById('L1'), c1 = document.getElementById('c1');
+  const dur = 1.8, k2 = prev ? cl((t - cur.t0) / dur) : 1;
+  if (prev && k2 < 1) {
+    L0.innerHTML = shotSvg(prev, Math.min(t, prev.t1));
+    L1.innerHTML = shotSvg(cur, t);
+    const [fx, fy] = cur.focus || [540, 960];
+    c1.setAttribute('cx', fx); c1.setAttribute('cy', fy); c1.setAttribute('r', Math.pow(ez(k2), 1.1) * 2300);
+    if (cur.flash) { L1.removeAttribute('mask'); L1.setAttribute('opacity', ez(k2)); } else { L1.setAttribute('mask', 'url(#m1)'); L1.removeAttribute('opacity'); }
+  } else { L0.innerHTML = shotSvg(cur, t); L1.innerHTML = ''; }
+  // soft light bloom pulse at every melt, and a film grain
+  const bl = prev && cur.t0 <= t ? Math.sin(Math.PI * cl((t - cur.t0) / dur)) * 0.35 : 0;
+  document.getElementById('FX').innerHTML = `<rect width="1080" height="1920" fill="#FFF3C8" opacity="${bl}"/><rect width="1080" height="1920" fill="#000" opacity="${0.5 * (sm(0, 0.5, 0 - t) + sm(69.6, 70.4, t))}"/>`;
+}
+window.frame = frame;
+</script></body></html>
