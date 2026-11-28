@@ -26,6 +26,7 @@ node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/addflow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/findbar.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/khan.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/whiteboard.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/iamlog.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/worklists.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/ontrack.js" http://127.0.0.1:8777/app.html

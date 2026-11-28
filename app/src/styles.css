@@ -7597,3 +7597,105 @@ select.inp {
   outline-offset: 4px;
   border-radius: var(--r-lg);
 }
+/* "Draw it out": the whiteboard player. A notebook page on the night sky, with IAm beside what is being said */
+.wbpage {
+  height: 100%;
+  overflow-y: auto;
+  padding: 12px 16px 24px;
+  background: var(--night);
+  color: #fff;
+}
+.wbtop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 720px;
+  margin: 0 auto 10px;
+  font-family: var(--display);
+  font-size: var(--fs-5);
+}
+.wbboard {
+  max-width: 720px;
+  margin: 0 auto;
+  border-radius: var(--r-card);
+  background: repeating-linear-gradient(var(--surface) 0 27px, var(--rule) 27px 28px);
+  border-left: 3px solid var(--margin);
+  box-shadow: var(--shadow);
+}
+.wbboard svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--hand);
+  font-weight: 600;
+}
+.wbc-ink {
+  color: var(--ink);
+}
+.wbc-peri {
+  color: var(--peri);
+}
+.wbc-tang {
+  color: var(--tang);
+}
+.wbc-aqua {
+  color: var(--aqua);
+}
+.wbc-sun {
+  color: var(--sun);
+}
+.wbboard text {
+  fill: currentColor;
+}
+.wbink {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+}
+.wblive {
+  stroke-dashoffset: 1;
+  animation: wbdraw var(--ms) var(--d) ease-out forwards;
+}
+@keyframes wbdraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.wbtalk {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 14px auto 0;
+}
+.wbiam {
+  flex: none;
+}
+.wbiam .iam.big {
+  width: 72px;
+}
+.wbsay {
+  flex: 1;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--fs-4);
+  line-height: 1.4;
+}
+.wbbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 720px;
+  margin: 14px auto 0;
+}
+.wbbar .fxsm {
+  margin-left: auto;
+  color: #fff;
+}
