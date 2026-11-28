@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#FCFCF8;font-family:Mukta,Arial,sans-serif;color:#1F2440}
+.row{display:flex;gap:20px;padding:16px 20px;border-bottom:3px solid #DCE0EA;height:320px;box-sizing:content-box}
+.th{width:180px;height:320px;flex:none;border:3px solid #1F2440;border-radius:8px;background-repeat:no-repeat}
+.t{font-weight:800;font-size:34px;color:#D7372B}.s{font-size:27px;line-height:1.25;margin-top:4px}
+.h{font-weight:800;font-size:30px;padding:16px 20px;background:#1E1436;color:#fff}
+b{color:#0F6E6B}
+</style></head><body>
+<div id="o"></div>
+<script>
+const S='stills/', IM={s1:[S+'scene1-v5.jpg',1080,1920],d1:[S+'dna-sheet-1.jpg',1620,1020],d2:[S+'dna-sheet-2.jpg',1620,1020],bcd:[S+'scenes-bcd.jpg',1620,1020],ef:[S+'scenes-ef.jpg',1080,1020]};
+// thumb: image key, panel x offset in the sheet, panel size, focus point (panel coords), zoom
+function th(k,px,pw,ph,cx,cy,z){const [u,w,h]=IM[k],f=(180/(pw/z)),bw=w*f,bh=h*f;return `<div class="th" style="background-image:url(${u});background-size:${bw}px ${bh}px;background-position:${-(px+cx-pw/(2*z))*f}px ${-(cy-ph/(2*z))*f}px"></div>`;}
+const R=[
+['0:00 to 0:05','1  SLEEP: WIDE',th('s1',0,1080,1920,540,960,1),'<b>Wide, slow push-in</b> from the window toward her. Clock ticks. Her back rises and falls (breathing), she snores, her mouth opens and closes a little.','Room tone, clock tick, soft snore each breath.'],
+['0:05 to 0:09','2  SLEEP: CLOSE-UP',th('s1',0,1080,1920,560,1130,3.2),'<b>Close-up of her face.</b> Tiny drool, one eyelid flutters, snore bubble of breath. Hold, then the glow starts at the edge of frame.','Snore up close, a distant dream chime.'],
+['0:09 to 0:12','MELT to the dream',th('s1',0,1080,1920,230,1050,3.2),'<b>Push into the laptop glow.</b> The glow becomes the sun; the table wood grain bends and turns into the DNA ladder; her kurta colour becomes the sky.','Room fades out, airy dream music in, bell chime.'],
+['0:12 to 0:15','3  DNA UNZIPS: LOW ANGLE',th('d1',0,540,960,270,500,1),'<b>Low angle</b> looking up the giant helix; the two of them are small, in profile, at its base. Camera tilts up as it unzips and the enzyme arrives.','Zipper sound turned soft and magical.'],
+['0:15 to 0:18','4  RNA IS COPIED: TWO-SHOT',th('d1',540,540,960,270,640,1.3),'<b>Medium two-shot in profile.</b> Camera tracks sideways with the orange RNA as it peels away; mom steadies it, daughter catches letters.','Little "plip" for each letter.'],
+['0:18 to 0:21','5  RIBOSOME: INSERT',th('d1',1080,540,960,360,720,2.2),'<b>Close-up insert:</b> daughter\'s hand slots a bead in. Pull back to wide: the ribosome reads the RNA.','Click, click, click as codons are read.'],
+['0:21 to 0:24','6  CHAIN GROWS: BACK VIEW',th('d2',0,540,960,270,700,1.1),'<b>Over their shoulders, from behind.</b> Camera cranes up following the bead chain as they pull it like a rope and look up.','Rising notes as beads stack.'],
+['0:24 to 0:27','7  IT FOLDS: REVERSE SHOT',th('d2',540,540,960,270,620,1.4),'<b>Reverse shot:</b> close-ups of their awed faces lit by the glow, then the protein folds and spins. Sparkles.','Whoosh, then a warm chord.'],
+['0:27 to 0:38','MELT + 8  BOAT',th('bcd',0,540,960,270,640,1),'The glowing protein becomes the sun; helix rungs become oars. <b>Wide side shot:</b> boat crosses frame, the tree slides BACKWARDS. Insert on the oar blade, then they point at the tree and gasp.','Water, oar creak, a surprised "ooh".'],
+['0:38 to 0:47','MELT + 9  GIANT NUMBERS',th('bcd',540,540,960,270,420,1),'River lines turn into a number line and the numbers rise from the water. <b>Low-angle hero shot</b> of the giant numbers. A 7 bonks mom (squash and stretch), daughter laughs in close-up, they toss numbers about.','Boing, bonk, laughing. Tom-and-Jerry timing.'],
+['0:47 to 0:56','MELT + 10  CHEMISTRY',th('bcd',1080,540,960,270,520,1),'Number bubbles become flask bubbles. <b>Medium-wide</b> in white coats and goggles; insert of the flask fizzing; <b>whip pan</b> to the eruption; they duck and laugh as foam falls.','Fizz, rumble, big whoosh, foam plops.'],
+['0:56 to 1:02','11  IAm ARRIVES',th('ef',0,540,960,270,420,1),'The mist clears and <b>IAm glows in, low angle, hero shot.</b> The two look up. He says: "Try app.deepkids.in" (her recording).','Chime, then her voice, music swells.'],
+['1:02 to 1:12','12  SHE WAKES: END',th('ef',540,540,960,270,600,1),'<b>Hard cut to bright real life.</b> Her head lifts slowly, a smile; push-in. She pulls the laptop close. <b>Over-the-shoulder</b> as she types. <b>End on a close-up of the typed address.</b>','Birds, typing clicks, a final ping.']];
+const per=+new URLSearchParams(location.search).get('p')||1,rows=R.slice((per-1)*5,per*5);
+document.getElementById('o').innerHTML=`<div class="h">DREAM REEL STORYBOARD (about 72 s, vertical) page ${per} of 3</div>`+rows.map(r=>`<div class="row">${r[2]}<div><div class="t">${r[0]}</div><div class="t" style="color:#1F2440;font-size:30px">${r[1]}</div><div class="s">${r[3]}</div><div class="s" style="color:#646985">Sound: ${r[4]}</div></div></div>`).join('');
+</script></body></html>
