@@ -42,9 +42,33 @@ function limb(pts, w0, w1, col, shadeCol) {
   return ink + fill;
 }
 
+
+// a hand that holds something: g = {a: angle of the held rod to the hand's x axis (deg), w: rod width, c: rod colour}
+// order: palm and thumb base behind, the rod across the palm, then four fingers and the thumb wrapped over the front
+function gripHand(g, skin, sh, s) {
+  const a = (g.a || 0) * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], v = [-u[1], u[0]], cy = 30, w = g.w ?? 20;
+  const P0 = (k, d) => [k * u[0] + d * v[0], cy + k * u[1] + d * v[1]];
+  const ln = (p, q, wd, col) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"/>`;
+  let o = '';
+  // palm (behind) and the heel of the hand toward the wrist
+  o += `<ellipse cx="0" cy="22" rx="27" ry="26" fill="${skin}" ${ST(6)}/>` + shade('M6 0 Q30 20 18 46 L8 40 Z', '#000', 0.12);
+  // the held thing, passing across the palm
+  if (w > 0) o += ln(P0(-38, 0), P0(38, 0), w + 8, INK) + ln(P0(-38, 0), P0(38, 0), w, g.c || '#fff');
+  // fingers over the front: 4 bars across the rod, stacked along it, fingertips past the far edge
+  const len = Math.max(w, 14) + 26, bars = [-17.5, -6, 5.5, 17];
+  const bar = (k, d0, d1, wd, col) => ln(P0(k, d0), P0(k, d1), wd, col);
+  o += bars.map((k, i) => bar(k, -len / 2 + 2, len / 2 + (i % 2 ? 4 : 8), 14 + 8, INK)).join('');
+  o += bars.map((k, i) => bar(k, -len / 2 + 2, len / 2 + (i % 2 ? 4 : 8), 14, skin)).join('');
+  o += bars.slice(1).map((k) => `<line x1="${P0(k - 5.7, -len / 2 + 6)[0]}" y1="${P0(k - 5.7, -len / 2 + 6)[1]}" x2="${P0(k - 5.7, len / 2 - 2)[0]}" y2="${P0(k - 5.7, len / 2 - 2)[1]}" stroke="${INK}" stroke-width="2.5" opacity=".5"/>`).join('');
+  // thumb wraps over the front at the near end of the fingers
+  o += ln(P0(-30, -len / 2 + 2), P0(-24, len / 4), 17, INK) + ln(P0(-30, -len / 2 + 2), P0(-24, len / 4), 11, skin);
+  return `<g transform="scale(${s})">${o}</g>`;
+}
+
 // cartoon hand, drawn pointing DOWN from the wrist at (0,0). kind: open | limp | fist | point
 // all parts are drawn as ink first, then colour, so the outline is one clean silhouette
 function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
+  if (kind && typeof kind === 'object') return gripHand(kind, skin, sh, s);
   const parts = []; // {pts:[a,b] or [a,b,c], w}
   const add = (pts, w) => parts.push({ pts, w });
   const line = (a, b, c) => (c ? [a, b, c] : [a, b]);
@@ -287,10 +311,13 @@ function customArms(a, shL, shR, w0, w1, skin, sh, sleeve, hs) {
     const dx = to[0] - sp[0], dy = to[1] - sp[1], len = Math.hypot(dx, dy) || 1, b = (a.bend ?? 30) * (k === 'L' ? 1 : -1);
     const el = [sp[0] + dx / 2 - dy / len * b, sp[1] + dy / 2 + dx / len * b];
     const f = 0.55, mx = (p, q, t) => p + (q - p) * t;
-    s += limb([sp, el, to], w0, w1, skin);
-    s += limb([sp, [mx(sp[0], el[0], .5), mx(sp[1], el[1], .5)], [mx(sp[0], el[0], .9), mx(sp[1], el[1], .9)]], w0 + 8, w0 + 4, sleeve);
+    const hk = a['h' + k.toLowerCase()] || 'open', grip = hk && typeof hk === 'object';
     const ang = Math.atan2(to[1] - el[1], to[0] - el[0]) * 180 / Math.PI - 90;
-    s += at(to[0], to[1], hs, ang, hand(a['h' + k.toLowerCase()] || 'open', skin, sh));
+    let wr = to;
+    if (grip) { const dl = Math.hypot(to[0] - el[0], to[1] - el[1]) || 1; wr = [to[0] - (to[0] - el[0]) / dl * 30 * hs, to[1] - (to[1] - el[1]) / dl * 30 * hs]; }
+    s += limb([sp, el, wr], w0, w1, skin);
+    s += limb([sp, [mx(sp[0], el[0], .5), mx(sp[1], el[1], .5)], [mx(sp[0], el[0], .9), mx(sp[1], el[1], .9)]], w0 + 8, w0 + 4, sleeve);
+    s += at(wr[0], wr[1], hs, ang, hand(grip && hk.wa !== undefined ? { ...hk, a: hk.wa - ang } : hk, skin, sh));
   });
   return s;
 }
@@ -328,6 +355,8 @@ function sideBody(kind, arms = {}, mood = 'smile', o = {}) {
   const legC = girl ? COL.red : COL.turmeric, w = girl ? [30, 24] : [44, 34], k = girl ? 0.62 : 1;
   s += limb([[-8, -230 * k], [-16, -120 * k], [-10, -14]], w[0], w[1], legC) + limb([[2, -230 * k], [8, -120 * k], [18, -14]], w[0], w[1], legC);
   s += ell(0, 8, girl ? 30 : 38, 13, COL.maroonS, 6) + ell(34, 8, girl ? 34 : 42, 14, COL.maroonS, 6);
+  const hipY = girl ? -143 : -230;
+  s += `<g transform="rotate(${o.bendDeg || 0} 0 ${hipY})">`;
   const sh = girl ? [[-2, -258], [8, -258]] : [[-4, -386], [10, -388]], sl = girl ? COL.gold : (o.coat ? '#F4F6FF' : COL.maroon), sk = girl ? COL.skinD : COL.skinM, ss = girl ? COL.skinDs : COL.skinMs;
   const farArm = { R: arms.R, hr: arms.hr, bend: arms.bend }, nearArm = { L: arms.L, hl: arms.hl, bend: arms.bend };
   s += customArms(farArm, sh[0], sh[1], girl ? 28 : 38, girl ? 22 : 28, sk, ss, sl, girl ? 0.95 : 1.2);
@@ -337,5 +366,6 @@ function sideBody(kind, arms = {}, mood = 'smile', o = {}) {
   GOG = !!o.goggles;
   s += at(girl ? 2 : 4, girl ? -380 : -520, girl ? 0.76 : 0.9, o.tilt || 0, sideHead(kind, mood));
   GOG = false;
+  s += `</g>`;
   return o.lean ? at(0, 0, 1, o.lean, s) : s;
 }
