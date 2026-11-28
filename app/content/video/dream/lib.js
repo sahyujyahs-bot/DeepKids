@@ -43,48 +43,31 @@ function limb(pts, w0, w1, col, shadeCol) {
 }
 
 
-// ---- mitten hands: one smooth silhouette per pose (round palm, fat thumb, no separate fingers) ----
-// drawn pointing DOWN from the wrist at (0,0). kinds: open | limp | fist | point | cup | {wa,w,c} = grip around a held thing
-function mitt(parts, skin, extra = '') {
-  // parts: [{d:'svg path', w:'stroke width for a capsule'}|{pts,w}] drawn ink-first then colour so the outline is one clean shape
-  const ink = parts.map((p) => (p.d ? `<path d="${p.d}" fill="${INK}" stroke="${INK}" stroke-width="9" stroke-linejoin="round"/>` : `<path d="${p.pts}" fill="none" stroke="${INK}" stroke-width="${p.w + 9}" stroke-linecap="round" stroke-linejoin="round"/>`)).join('');
-  const col = parts.map((p) => (p.d ? `<path d="${p.d}" fill="${skin}" stroke="none"/>` : `<path d="${p.pts}" fill="none" stroke="${skin}" stroke-width="${p.w}" stroke-linecap="round" stroke-linejoin="round"/>`)).join('');
-  return ink + col + extra;
-}
+// ---- hands: tapered four fingers and a thumb, thin line. Drawn pointing DOWN from the wrist at (0,0). ----
+// kinds: open | limp | fist | point | cup | {wa, w, c} = grip around a held thing of width w and colour c
+const hcap = (p, q, w, col) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+const htwo = (parts, skin, iw) => parts.map((p) => hcap(p[0], p[1], p[2] + iw, INK)).join('') + parts.map((p) => hcap(p[0], p[1], p[2], skin)).join('');
+const hell = (cx, cy, rx, ry, skin, iw) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${skin}" stroke="${INK}" stroke-width="${iw}"/>`;
 function hand(kind = 'open', skin = COL.skinM, sh = COL.skinMs, s = 1) {
-  const crease = (d) => path(d, 'none', 3.2, INK, 'opacity=".55"');
-  const shd = (d) => shade(d, '#000', 0.13);
-  let o = '';
   if (kind && typeof kind === 'object') return gripHand(kind, skin, sh, s);
-  if (kind === 'fist') {
-    o = mitt([{ d: 'M-23 4 C-30 30 -26 58 0 62 C26 58 30 30 23 4 Z' }, { pts: 'M-20 34 Q-34 40 -24 54 Q-14 60 -6 48', w: 17 }], skin, crease('M-6 30 q-2 14 2 26 M8 28 q0 14 4 24') + shd('M8 6 Q28 30 12 60 L4 60 Z'));
-  } else if (kind === 'point') {
-    o = mitt([{ d: 'M-23 4 C-30 30 -26 50 -4 54 C20 52 28 30 23 4 Z' }, { pts: 'M-4 44 L-4 88', w: 17 }, { pts: 'M-20 30 Q-32 38 -22 50', w: 16 }], skin, crease('M8 30 q2 12 6 20') + shd('M8 6 Q28 30 12 50 L4 50 Z'));
-  } else if (kind === 'cup') {
-    // palm up, a shallow bowl with the thumb to the side: for carrying a bead
-    o = mitt([{ d: 'M-26 8 C-34 40 -14 60 6 58 C28 56 38 30 26 8 Z' }, { pts: 'M-24 14 Q-40 26 -32 46', w: 16 }], skin, crease('M-6 36 Q6 46 18 34') + shd('M12 10 Q32 34 14 54 L6 54 Z'));
-  } else if (kind === 'limp') {
-    o = mitt([{ d: 'M-21 2 C-26 30 -20 56 6 64 C26 62 30 34 22 4 Z' }, { pts: 'M-18 12 Q-32 28 -22 46', w: 16 }], skin, crease('M-4 40 q6 12 14 16') + shd('M10 6 Q30 34 14 60 L6 60 Z'));
-  } else {
-    // open: flat mitt, thumb out, three little scallops at the tip to say "fingers"
-    o = mitt([{ d: 'M-22 2 C-28 26 -26 46 -18 58 Q-12 70 -4 62 Q0 72 8 64 Q16 70 20 56 C28 40 28 20 22 2 Z' }, { pts: 'M-18 12 Q-38 24 -36 46', w: 17 }], skin, crease('M-4 62 L-4 42 M8 64 L8 44') + shd('M10 6 Q30 30 20 56 L12 62 Z'));
-  }
+  const iw = 4, fing = (spec) => spec.map(([x, tip, bend]) => [[x, 18], [x + bend, tip], 10.5]);
+  let o = '';
+  if (kind === 'fist') o = hell(0, 26, 19, 18, skin, iw) + htwo([[[-13, 38], [-12, 46], 11], [[-4, 40], [-3, 49], 11], [[5, 40], [6, 49], 11], [[13, 38], [14, 46], 11], [[-16, 24], [6, 34], 10]], skin, iw);
+  else if (kind === 'point') o = hell(0, 24, 18, 17, skin, iw) + htwo([[[-6, 32], [-6, 70], 10], [[3, 36], [4, 48], 10], [[11, 34], [12, 46], 10], [[-15, 28], [-2, 40], 9]], skin, iw);
+  else if (kind === 'limp') o = htwo([...fing([[-12, 50, -1], [-4, 60, 2], [4, 60, 5], [12, 50, 8]]), [[-16, 14], [-28, 38], 11]], skin, iw) + hell(0, 21, 18, 17, skin, iw);
+  else if (kind === 'cup') o = htwo([...fing([[-12, 44, 3], [-4, 52, 5], [4, 52, 7], [12, 44, 9]]), [[-16, 14], [-30, 32], 12]], skin, iw) + hell(0, 21, 19, 17, skin, iw);
+  else o = htwo([...fing([[-12, 54, -3], [-4, 64, -1], [4, 66, 1], [12, 56, 3]]), [[-16, 14], [-31, 36], 12]], skin, iw) + hell(0, 21, 18, 17, skin, iw);
   return `<g transform="scale(${s})">${o}</g>`;
 }
-// grip: palm behind, the held thing across it, then one fat rounded finger-wrap and the thumb in front
+// grip: the palm is behind, the held thing passes across it, then four fingers and the thumb wrap over the front
 function gripHand(g, skin, sh, s) {
-  const a = (g.a || 0) * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], v = [-u[1], u[0]], cy = 30, w = g.w ?? 20;
+  const a = (g.a || 0) * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], v = [-u[1], u[0]], cy = 28, w = g.w ?? 20, iw = 4;
   const P0 = (k, d) => [k * u[0] + d * v[0], cy + k * u[1] + d * v[1]];
-  const ln = (p, q, wd, col) => `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"/>`;
-  let o = `<ellipse cx="0" cy="24" rx="27" ry="27" fill="${skin}" stroke="${INK}" stroke-width="6"/>`;
-  if (w > 0) o += ln(P0(-40, 0), P0(40, 0), w + 8, INK) + ln(P0(-40, 0), P0(40, 0), w, g.c || '#fff');
-  const len = Math.max(w, 14) + 28;
-  o += ln(P0(-17, -len / 2), P0(-17, len / 2), 36 + 9, INK) + ln(P0(-17, -len / 2), P0(-17, len / 2), 36, skin) * 0;
-  // finger wrap: one fat rounded bar across the thing, with three creases for the fingers
-  o = o.replace(/<line[^>]*stroke-width="45"[^>]*\/>/, '');
-  o += ln(P0(2, -len / 2), P0(2, len / 2 + 6), 40 + 9, INK) + ln(P0(2, -len / 2), P0(2, len / 2 + 6), 40, skin);
-  [-9, 2, 13].forEach((k) => (o += `<line x1="${P0(k, -len / 2 + 4)[0]}" y1="${P0(k, -len / 2 + 4)[1]}" x2="${P0(k, len / 2 + 2)[0]}" y2="${P0(k, len / 2 + 2)[1]}" stroke="${INK}" stroke-width="3.2" opacity=".6"/>`));
-  o += ln(P0(-26, -len / 2 + 2), P0(-22, len / 4), 20 + 9, INK) + ln(P0(-26, -len / 2 + 2), P0(-22, len / 4), 20, skin);
+  let o = hell(0, 24, 19, 19, skin, iw);
+  if (w > 0) o += hcap(P0(-40, 0), P0(40, 0), w + iw, INK) + hcap(P0(-40, 0), P0(40, 0), w, g.c || '#fff');
+  const half = Math.max(w, 12) / 2 + 12;
+  o += htwo([-13.5, -4.5, 4.5, 13.5].map((k, i) => [P0(k, -half + 2), P0(k, half + (i % 2 ? 0 : 4)), 11]), skin, iw);
+  o += htwo([[P0(-21, -half + 4), P0(-18, half * 0.4), 11]], skin, iw);
   return `<g transform="scale(${s})">${o}</g>`;
 }
 
@@ -290,20 +273,27 @@ function pencil() { return path('M0 0 H120', 'none', 18, INK) + path('M0 0 H120'
 function glasses() { return circ(0, 0, 26, 'rgba(180,210,240,.35)', 6) + circ(66, 0, 26, 'rgba(180,210,240,.35)', 6) + path('M26 -4 q7 -8 14 0', 'none', 5) + path('M-26 -2 l-30 -12 M92 -2 l30 -12', 'none', 5); }
 
 // arms given as wrist targets: {L:[x,y], R:[x,y], hl:'open', hr:'point', bend:30}
+function ik(S, T, L1, L2) {
+  const dx = T[0] - S[0], dy = T[1] - S[1], d = Math.hypot(dx, dy) || 1, c = Math.min(d, (L1 + L2) * 0.999), ux = dx / d, uy = dy / d;
+  const a = (L1 * L1 - L2 * L2 + c * c) / (2 * c), h = Math.sqrt(Math.max(0, L1 * L1 - a * a));
+  const w = [S[0] + ux * c, S[1] + uy * c], e1 = [S[0] + ux * a - uy * h, S[1] + uy * a + ux * h], e2 = [S[0] + ux * a + uy * h, S[1] + uy * a - ux * h];
+  return { el: e1[1] > e2[1] ? e1 : e2, wr: w };   // the elbow bends downward, like a real one
+}
+// arms given as wrist targets: {L:[x,y], R:[x,y], hl:'open', hr:'grip...'}; bones keep their length, so nothing stretches
 function customArms(a, shL, shR, w0, w1, skin, sh, sleeve, hs) {
   let s = '';
-  [['L', shL, -1], ['R', shR, 1]].forEach(([k, sp, sx]) => {
-    const to0 = a[k]; if (!to0) return;
-    const mxl = hs > 1 ? 300 : 215, d0 = Math.hypot(to0[0] - sp[0], to0[1] - sp[1]) || 1, cl = Math.min(1, mxl / d0), to = [sp[0] + (to0[0] - sp[0]) * cl, sp[1] + (to0[1] - sp[1]) * cl];
-    const dx = to[0] - sp[0], dy = to[1] - sp[1], len = Math.hypot(dx, dy) || 1, b = (a.bend ?? 30) * (k === 'L' ? 1 : -1);
-    const el = [sp[0] + dx / 2 - dy / len * b, sp[1] + dy / 2 + dx / len * b];
-    const f = 0.55, mx = (p, q, t) => p + (q - p) * t;
+  const girl = hs < 1.1, L1 = girl ? 70 : 116, L2 = girl ? 62 : 102;
+  [['L', shL], ['R', shR]].forEach(([k, sp]) => {
+    const to = a[k]; if (!to) return;
+    const { el, wr: w } = ik(sp, to, L1, L2);
     const hk = a['h' + k.toLowerCase()] || 'open', grip = hk && typeof hk === 'object';
-    const ang = Math.atan2(to[1] - el[1], to[0] - el[0]) * 180 / Math.PI - 90;
-    let wr = to;
-    if (grip) { const dl = Math.hypot(to[0] - el[0], to[1] - el[1]) || 1; wr = [to[0] - (to[0] - el[0]) / dl * 30 * hs, to[1] - (to[1] - el[1]) / dl * 30 * hs]; }
-    s += limb([sp, el, wr], w0, w1, skin);
-    s += limb([sp, [mx(sp[0], el[0], .5), mx(sp[1], el[1], .5)], [mx(sp[0], el[0], .9), mx(sp[1], el[1], .9)]], w0 + 8, w0 + 4, sleeve);
+    const ang = Math.atan2(w[1] - el[1], w[0] - el[0]) * 180 / Math.PI - 90;
+    let wr = w;
+    if (grip) { const dl = Math.hypot(w[0] - el[0], w[1] - el[1]) || 1; wr = [w[0] - (w[0] - el[0]) / dl * 26 * hs, w[1] - (w[1] - el[1]) / dl * 26 * hs]; }
+    const mid = (p, q, t) => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
+    s += limb([el, mid(el, wr, 0.5), wr], w1 + 2, w1 - 4, skin);                                   // forearm
+    s += limb([sp, mid(sp, el, 0.5), el], w0, w1 + 6, sleeve);                                    // sleeved upper arm
+    s += circ(el[0], el[1], (w1 + 8) / 2, sleeve, 0) ;
     s += at(wr[0], wr[1], hs, ang, hand(grip && hk.wa !== undefined ? { ...hk, a: hk.wa - ang } : hk, skin, sh));
   });
   return s;

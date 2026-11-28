@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1620" height="1000" viewBox="0 0 1620 1000" xmlns="http://www.w3.org/2000/svg"><g id="s"></g></svg>
+<script src="util.js"></script><script src="lib.js"></script><script>
+const T=(x,y,t)=>`<text x="${x}" y="${y}" font-family="Mukta,Arial,sans-serif" font-weight="700" font-size="24" fill="${INK}" text-anchor="middle">${t}</text>`;
+const G=(wa,w,c)=>({wa,w,c});
+let s=`<rect width="1620" height="1000" fill="#FCFCF8"/><text x="40" y="46" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="32" fill="${INK}">NEW ARMS: fixed-length bones with real elbows, new hands, shorter neck</text>`;
+const m=(x,arms,mood,o,sc=0.78)=>at(x,900,sc,0,momBody(arms,mood,o));
+// front: reaching forward-down to type, holding up, relaxed, hands on hips
+s+=m(160,{L:[-70,-230],R:[70,-230],hl:'open',hr:'open'},'pumped',{})+T(160,960,'typing / hands on table');
+s+=m(400,{L:[-190,-420],R:[190,-420],hl:'open',hr:'open'},'awe',{})+T(400,960,'awe, hands up');
+s+=m(640,{L:[-75,-250],R:[70,-250],hl:'limp',hr:'limp'},'laugh',{})+T(640,960,'relaxed');
+s+=m(880,{L:[-110,-400],R:[100,-300],hl:'point',hr:'fist'},'pumped',{})+T(880,960,'point and fist');
+// side: reach to a rod, wind-up overhead, relaxed down, forward throw
+const sd=(x,arms,mood,o={},k='mom',sc=0.78,f=1)=>`<g transform="translate(${x} 900) scale(${f*sc} ${sc})">${sideBody(k,arms,mood,o)}</g>`;
+s+=sd(1140,{L:[120,-330],R:[90,-300],hl:G(90,24,COL.turmeric),hr:'open',bend:24},'pumped')+T(1140,960,'side: grip a rod');
+s+=sd(1370,{L:[30,-560],R:[60,-420],hl:G(80,26,COL.red),hr:'open',bend:24},'pumped')+T(1370,960,'side: wind-up');
+s+=sd(1560,{L:[200,-430],R:[90,-300],hl:'open',hr:'open',bend:24},'laugh',{},'girl',0.95,1)+T(1560,960,'daughter: reach');
+document.getElementById('s').innerHTML=s;
+</script></body></html>
