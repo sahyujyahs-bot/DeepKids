@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#FCFCF8}svg{display:block}</style></head><body>
+<svg id="v" width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg"><g id="s"></g></svg>
+<script src="momrig.js"></script><script>
+const INK='#2B2230';
+function armTo(k,S,T,hand,hs){const A=ARM[k];let {el,wr}=ik2(S,T,A.lu*AS,A.lf*AS,k==='L'?-1:1);const o=ik2(S,T,A.lu*AS,A.lf*AS,k==='L'?1:-1);if(o.el[1]>el[1])el=o.el;
+  const r1=deg(Math.atan2(el[1]-S[1],el[0]-S[0]))-90,r2=deg(Math.atan2(wr[1]-el[1],wr[0]-el[0]))-90;
+  const hk=HAND[hand],hr=deg(Math.atan2(wr[1]-el[1],wr[0]-el[0]))-hk.dir;
+  return img(A.up,S[0],S[1],SZ[A.up][0]*AS,SZ[A.up][1]*AS,A.upv[0]*AS,A.upv[1]*AS,r1)+img(A.fa,el[0],el[1],SZ[A.fa][0]*AS,SZ[A.fa][1]*AS,A.fav[0]*AS,A.fav[1]*AS,r2)+
+   `<g transform="translate(${wr[0]} ${wr[1]}) rotate(${hr}) scale(${hs})"><image href="${MP}${hk.img}.png" x="${-hk.piv[0]}" y="${-hk.piv[1]}" width="${SZ[hk.img][0]}" height="${SZ[hk.img][1]}"/></g>`;}
+function sleeping(t){
+  const br=Math.sin(t*2.6), mo=0.5+0.5*Math.sin(t*2.6+1.2);
+  let s=`<rect width="1080" height="1080" fill="#F3E4C6"/><rect y="0" width="1080" height="420" fill="#F8EBD0"/>`;
+  s+=`<g transform="translate(540 760) scale(.82)">`;
+  // chair back
+  s+=`<rect x="-250" y="-560" width="500" height="520" rx="60" fill="#7A4A2A" stroke="${INK}" stroke-width="7"/>`;
+  // torso, foreshortened (leaning forward), breathing
+  s+=`<g transform="translate(0 ${-3*br}) scale(1 ${0.52+0.005*br})"><image href="${MP}torso_body.png" x="-255" y="-453" width="511" height="453"/></g>`;
+  // head resting, tilted, bobbing a little with each breath
+  s+=`<g transform="translate(-30 ${-150+br*4}) rotate(${-24+br*0.8})"><image href="${MP}head_asleep.png" x="-215" y="-410" width="430" height="410"/><path d="M14 -104 q-3 16 1 30" stroke="#BFE3F2" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="15" cy="-72" r="5" fill="#BFE3F2"/></g>`;
+  // table top in front of the torso
+  s+=`<path d="M-640 -118 H640 L690 40 H-690 Z" fill="#D8A869" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/><path d="M-660 -40 H660 M-675 0 H675" stroke="#B9843F" stroke-width="3"/><rect x="-690" y="40" width="1380" height="46" rx="10" fill="#B9843F" stroke="${INK}" stroke-width="7"/>`;
+  // arms flopped out across the table, hands hanging off the ends
+  const S1=[-255+102,-453*0.52+92*0.52],S2=[-255+409,S1[1]];
+  s+=armTo('L',S1,[-585,-84+br*2],'relax1',0.5)+armTo('R',S2,[585,-80+br*2],'relax2',0.5);
+  s+=`</g>`;
+  // a z floating up
+  s+=[0,1,2].map(i=>{const u=((t/2.6)+i/3)%1;return `<text x="${700+i*55+u*30}" y="${450-u*200-i*30}" font-family="Rozha One,serif" font-size="${86-i*22}" fill="#5A3E2B" opacity="${Math.sin(u*Math.PI)*.85}">${i?'z':'Z'}</text>`}).join('');
+  return s;
+}
+window.frame=(t)=>{document.getElementById('s').innerHTML=sleeping(t);};
+frame(0.4);
+</script></body></html>
