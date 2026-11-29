@@ -3,7 +3,7 @@
  "title": "White tigers, white seedlings, white pomegranates: why 'white' has many causes",
  "level": 4,
  "summary": {
-  "text": "A white rabbit, a white tiger, a white egret, a white maize seedling and a white pomegranate all look white. Do they share one cause? In this lesson you grow moong sprouts in a dark cupboard and by a window, and you watch pale sprouts turn green, and you find that white can mean no melanin, no pigment cells in the skin, no chlorophyll, little red pigment, or only trapped air. You meet albinism in people and other animals, with the real facts about eyesight, sunlight and unkind beliefs, and then you ask why some living beings lose a colour and go on living.",
+  "text": "A white rabbit, a white tiger, a white egret, a white maize seedling and a white pomegranate all look white, so do they share one cause? In this lesson you grow moong sprouts in a dark cupboard and by a window, and you watch pale sprouts turn green. You find that white can mean no melanin, no pigment cells in the skin, no chlorophyll, little red pigment, or only trapped air. You meet albinism in people and other animals, with the real facts about eyesight, sunlight and unkind beliefs, Then you ask why some living beings lose a colour and go on living.",
   "art": "A row of five white beings on a windowsill: a white rabbit with pink eyes, a white egret with dark eyes, a pale maize seedling, a white pomegranate cut open, and a jasmine flower."
  },
  "intro": {
@@ -723,7 +723,7 @@
   ]
  },
  "playtest": {
-  "note": "Checked that the main investigation works in a city flat in any season with moong, water, a cup and a cupboard. Dark-grown moong are reliably pale yellow with long white stems in 3 to 4 days, and green up in 1 to 2 days by a bright window. In cold weather sprouting takes a day or two longer, so allow 5 days. The petal-pressing test on the first card works with any thick white petal, such as jasmine, nandiyavattai or a white rose.",
+  "note": "Checked that the main investigation works in a city flat in any season with moong, water, a cup and a cupboard. Dark-grown moong are reliably pale yellow with long white stems in 3 to 4 days, and green up in 1 to 2 days by a bright window. In cold weather sprouting takes a day or two longer, so allow 5 days. The petal-pressing test on the first card works with any thick white petal, such as jasmine, nandiyavattai or a white rose. The sprout test runs over 6 days in two sittings of about 30 minutes. The oil spot test, the cut apple test (slow apple varieties may need an hour) and the coin game work in any season. The maths and worksheet counts use the rates listed under verify as given numbers, and no quiz answer rests on them. The white tiger, white peafowl and white jamun facts are used only in the explanations, and the game uses no jamun or peafowl card.",
   "main_investigation": "Pale Sprouts, Green Sprouts",
   "investigation_outline": "Soak a handful of moong overnight. Put half on wet cotton in a cup inside a closed dark cupboard, and half on wet cotton by a bright window. Keep the water the same. The child guesses what colour each will be and why. After 3 to 4 days compare colour and stem length. Then move the cupboard cup to the window and look twice a day until the sprouts are green. Ask: were the pale sprouts albino? How could you tell a dark-grown sprout from an albino one?",
   "verify": [
@@ -2123,7 +2123,7 @@
     {
      "id": "a4s1",
      "mins": 3,
-     "do": "Write three false beliefs, one on each card. First: 'You can catch albinism by touching a person who has it.' Second: 'A child with albinism is a punishment for something the family did.' Third: 'A person with albinism cannot study or work like others.' Tell the child that all three are false.",
+     "do": "Write three false beliefs, one on each card. First: 'You can catch albinism by touching a person.' Second: 'A child with albinism is a punishment for something the family did.' Third: 'A person with albinism cannot study or work.' Tell the child that all three are false.",
      "say": "These three beliefs are false. They hurt people. Your job is to answer each with a fact.",
      "kid": "Write each false belief on a card. All three are false.",
      "adult": false,
@@ -2374,7 +2374,7 @@
     {
      "id": "ch1s1",
      "mins": 7,
-     "do": "Stand the figure on the table. Hold the torch about 30 centimetres away and shine it from straight above, then from halfway up, then from low to the side. Look at the places on the face, neck and arms that are lit each time. Write them down.",
+     "do": "Stand the figure on the table. Hold the torch about 30 centimetres away. Shine it from straight above, then from halfway up, then from low to the side. Look at the places on the face, neck and arms that are lit each time. Write them down.",
      "say": "Where does the light reach her at each height? Which height is hardest to shade?",
      "kid": "Shine the torch from three heights. Write which parts are lit.",
      "adult": false,
@@ -2538,11 +2538,11 @@
      "t": "mcq",
      "p": "One salt grain is clear, yet a heap of salt looks white. Why?",
      "opts": [
-      "Light bounces off the many tiny faces and comes back mixed",
       "Each grain has a thin white paint on it",
-      "Salt holds a white pigment that soaks up light"
+      "Salt holds a white pigment that soaks up light",
+      "Light bounces off the many tiny faces and comes back mixed"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Scattering makes the heap white. If you chose a white paint or pigment, remember that nothing white was added. Look at one grain beside the heap to check.",
      "outcome": 0
     },
@@ -2579,10 +2579,10 @@
      "p": "In albinism, what are the melanocytes doing?",
      "opts": [
       "They are missing from the skin",
-      "They are alive, but cannot finish making melanin",
-      "They make too much melanin"
+      "They make too much melanin",
+      "They are alive, but cannot finish making melanin"
      ],
-     "a": 1,
+     "a": 2,
      "why": "The melanocytes are present and alive, but a changed gene means the worker for one step is not made properly. If you chose missing, that is vitiligo or leucism, which are different.",
      "outcome": 1
     },
@@ -2640,10 +2640,10 @@
      "p": "A white tiger has black stripes and blue eyes. Why is she not albino?",
      "opts": [
       "Her stripes are painted on",
-      "The black pigment is made. Only the orange is not",
-      "Her eyes are too dark"
+      "Her eyes are too dark",
+      "The black pigment is made. Only the orange is not"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A tiger with albinism would make no melanin at all, and would have no dark stripes. The white tiger lacks only the orange pigment. If you chose dark eyes, note that her eyes are blue.",
      "outcome": 2
     },
@@ -2712,10 +2712,10 @@
      "p": "Which statement about a carrier is true?",
      "opts": [
       "A carrier has albinism but hides it",
-      "A carrier has one changed and one working copy, and makes melanin as usual",
-      "A carrier catches albinism from a child"
+      "A carrier catches albinism from a child",
+      "One changed copy, one working copy, melanin as usual"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A carrier has typical colouring. One working copy makes enough melanin. A carrier can pass the changed copy on, by chance. If you chose hiding, a carrier has no albinism to hide.",
      "outcome": 6
     },
@@ -2770,11 +2770,11 @@
      "t": "mcq",
      "p": "Why does a person with albinism need a hat and long sleeves outdoors?",
      "opts": [
-      "Skin with little melanin burns quickly in ultraviolet light",
       "Their skin is sick and cannot cool down",
-      "Sunlight turns their hair white"
+      "Sunlight turns their hair white",
+      "Skin with little melanin burns quickly in ultraviolet light"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Melanin is the body's own sunshade. With little of it, ultraviolet light reaches the DNA of skin cells. Years of sunburn can lead to skin cancer, so hats, sleeves and shade matter.",
      "outcome": 5
     },
@@ -2953,11 +2953,11 @@
      "t": "mcq",
      "p": "Why can albinism appear when 'nobody in our family had this'?",
      "opts": [
-      "A hidden copy can pass through many generations without showing",
       "The child must have been sick as a baby",
-      "A mother's fright caused it"
+      "A mother's fright caused it",
+      "A hidden copy can pass through many generations without showing"
      ],
-     "a": 0,
+     "a": 2,
      "why": "A carrier has one working copy, so nothing shows. Two carriers can meet by chance. The old belief that a fright caused it has no evidence.",
      "outcome": 6
     },
@@ -2988,11 +2988,11 @@
      "t": "mcq",
      "p": "Which statement is true about albinism and vitiligo?",
      "opts": [
-      "Albinism is present from birth, and vitiligo patches appear later",
       "Both spread by touch",
-      "Vitiligo is the same as albinism"
+      "Vitiligo is the same as albinism",
+      "Albinism is present from birth, and vitiligo patches appear later"
      ],
-     "a": 0,
+     "a": 2,
      "why": "In albinism, the melanocytes are present and cannot make melanin. In vitiligo, melanocytes in some patches are lost during life, and the eyes are not affected. Neither spreads by touch.",
      "outcome": 5
     },
@@ -3158,11 +3158,11 @@
    "t": "mcq",
    "p": "A white sparrow has dark eyes. What does that point to?",
    "opts": [
-    "Albinism",
     "Leucism, because pigment cells did not reach her feathers",
+    "Albinism",
     "A cold coat"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Pink or pale eyes point to albinism. Dark eyes in a white animal point to leucism or to being naturally white, because the eyes are made by other cells.",
    "outcome": 2
   },
@@ -3170,11 +3170,11 @@
    "t": "mcq",
    "p": "A white tiger has black stripes. What is missing?",
    "opts": [
-    "Only the orange pigment",
     "All of her melanin",
-    "Her melanocytes"
+    "Her melanocytes",
+    "Only the orange pigment"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The black melanin is made, and the orange is not. A tiger with albinism would have no dark stripes.",
    "outcome": 2
   },
@@ -3182,11 +3182,11 @@
    "t": "mcq",
    "p": "Why does an albino seedling die when a white pomegranate tree lives?",
    "opts": [
-    "The seedling cannot make chlorophyll, and the tree's leaves can",
     "Fruit does not need food",
+    "The seedling cannot make chlorophyll, and the tree's leaves can",
     "The seedling is too young to eat"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A plant feeds with chlorophyll. The seedling has none and dies when the seed store runs out. The pomegranate tree has green leaves, and only the red pigment of the fruit is low.",
    "outcome": 3
   },
@@ -3195,10 +3195,10 @@
    "p": "White maize seedlings appear in a nursery tray. What happens in two weeks?",
    "opts": [
     "They turn green with more water",
-    "They die when their seed store is used up",
-    "They keep growing as white plants"
+    "They keep growing as white plants",
+    "They die when their seed store is used up"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Without chlorophyll they cannot make sugar. The seed store feeds them for about one to two weeks. If you chose more water, water does not give them chlorophyll.",
    "outcome": 3
   },
@@ -3206,11 +3206,11 @@
    "t": "mcq",
    "p": "Sprouts grown in a cupboard are pale. Which test tells if they are albino?",
    "opts": [
-    "Move them to a window and see if they turn green",
     "Count how many seeds there are",
-    "Smell them"
+    "Smell them",
+    "Move them to a window and see if they turn green"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A plant with albinism never turns green. If the pale sprouts turn green in light, their chlorophyll gene works, and they only needed light.",
    "outcome": 4
   },
@@ -3218,11 +3218,11 @@
    "t": "mcq",
    "p": "The two cups of sprouts got the same water. Why does that matter?",
    "opts": [
-    "Water would be a second difference, and so only light should differ",
     "Sprouts like the same amount of water",
-    "It saves water"
+    "It saves water",
+    "Water would be a second difference, and so only light should differ"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A fair test changes one thing. If water also differed, we could not say that light made the colour.",
    "outcome": 4
   },
@@ -3230,11 +3230,11 @@
    "t": "mcq",
    "p": "A classmate says, 'Do not touch her. Albinism spreads.' Which fact answers this?",
    "opts": [
-    "Albinism is born in the genes and cannot spread by touch",
     "Albinism spreads only by air",
-    "It spreads only in the monsoon"
+    "It spreads only in the monsoon",
+    "Albinism is born in the genes and cannot spread by touch"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A person is born with two changed gene copies. Nobody can catch it from another person, by touch, by sharing or by air.",
    "outcome": 5
   },
@@ -3242,11 +3242,11 @@
    "t": "mcq",
    "p": "A person says a child with albinism is a punishment. Which reply uses evidence?",
    "opts": [
-    "Two hidden gene copies were passed on by chance, and nobody did anything wrong",
     "Maybe, but we cannot be sure",
-    "It is the mother's fault"
+    "It is the mother's fault",
+    "Two hidden gene copies were passed on by chance, and nobody did anything wrong"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Each parent hands on one gene copy by chance, and the mother and father have equal parts. Nothing either parent did or thought caused it.",
    "outcome": 5
   },
@@ -3261,11 +3261,11 @@
    "t": "mcq",
    "p": "The first child of two carriers has albinism. What is the chance for the second child?",
    "opts": [
-    "1 in 4, the same as the first",
     "0, because it already happened",
+    "1 in 4, the same as the first",
     "1 in 2, because one of each is left"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Chance has no memory. Each child starts again with the same 1 in 4. If you chose 0, remember that a coin keeps no record of the last toss.",
    "outcome": 6
   },
@@ -3273,11 +3273,11 @@
    "t": "mcq",
    "p": "Which question about lost colour has no agreed answer yet?",
    "opts": [
-    "Why cave animals lose their pigment",
     "What melanin is made of",
+    "Why cave animals lose their pigment",
     "Which pigment makes a leaf green"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Scientists disagree about whether losing pigment helped cave animals or simply did them no harm. The other two questions have clear answers.",
    "outcome": 7
   },
@@ -3345,7 +3345,7 @@
   "Plant breeders watch for seedlings that cannot make chlorophyll. In a nursery of maize or rice, a few white seedlings show that the parent plants carried a hidden changed copy of a gene.",
   "Plant scientists use white leaves as a signal. A new tool for changing genes can be aimed at a gene that the green colour needs. A white leaf then shows that the tool worked, with no machine needed to check.",
   "Researchers use the casper zebrafish, which has almost no pigment, to watch cells move inside a living fish. The fish stays clear all her life, so a microscope can look straight through her.",
-  "Zoos and sanctuaries can choose not to breed white tigers by mating close relatives, since Shu-Jin Luo's team found that the health problems come from the close mating, and not from the colour gene."
+  "Zoos can choose not to breed white tigers by mating close relatives. Shu-Jin Luo's team found that the health problems come from the close mating, and not from the colour gene."
  ],
  "spotted": [
   {
@@ -3583,7 +3583,7 @@
    "id": "b-book",
    "item": "A field guide to Indian birds, such as The Book of Indian Birds by Salim Ali",
    "kind": "book",
-   "why": "To look at birds that are white, such as the cattle egret and the ibis. About 600 to 1,200 rupees. A library copy is fine.",
+   "why": "To look at birds that are white, such as the cattle egret and the ibis. It costs 600 to 1,200 rupees. A library copy is fine.",
    "url": "https://www.amazon.in/s?k=book+of+indian+birds+salim+ali",
    "used_in": [
     "p1"
