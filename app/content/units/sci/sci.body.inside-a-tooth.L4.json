@@ -721,5 +721,1541 @@
    "mammal",
    "cell"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Crown",
+   "meaning": "The part of a tooth that shows above the gum.",
+   "example": "When you smile, you see the crowns of your teeth.",
+   "art": "A smiling mouth with the visible tops of the teeth marked."
+  },
+  {
+   "term": "Root",
+   "meaning": "The part of a tooth below the gum, set in the jaw bone.",
+   "example": "A front tooth has one root, and a back tooth has two or three.",
+   "art": "A tooth drawn in cross-section with the root buried in a jaw."
+  },
+  {
+   "term": "Socket",
+   "meaning": "The hole in the jaw bone that holds the root of a tooth.",
+   "example": "When a milk tooth falls out, your tongue finds the gap where the socket was.",
+   "art": "A jaw bone with a tooth-shaped hole in it."
+  },
+  {
+   "term": "Gum",
+   "meaning": "The firm pink skin that wraps round each tooth where the crown meets the root.",
+   "example": "When you brush, the bristles should touch the line where the gum meets the tooth.",
+   "art": "A row of teeth with the pink gum drawn round each neck."
+  },
+  {
+   "term": "Incisor",
+   "meaning": "A flat front tooth with a thin edge, made for cutting.",
+   "example": "You use your incisors to bite a piece off a guava.",
+   "art": "A child biting a guava with the front teeth."
+  },
+  {
+   "term": "Canine",
+   "meaning": "A pointed tooth next to the incisors, made for gripping and tearing.",
+   "example": "Tearing a piece off a hard roti uses your canines.",
+   "art": "A mouth with the pointed canine teeth coloured."
+  },
+  {
+   "term": "Premolar",
+   "meaning": "A wide tooth behind the canine, made for crushing.",
+   "example": "A premolar crushes a roasted peanut before the molars grind it.",
+   "art": "Two bumpy premolars drawn beside a peanut."
+  },
+  {
+   "term": "Molar",
+   "meaning": "A wide back tooth with bumps and grooves on top, made for grinding.",
+   "example": "Your molars grind a mouthful of rice and dal until it is soft.",
+   "art": "A molar seen from above with deep grooves."
+  },
+  {
+   "term": "Milk teeth",
+   "meaning": "The first set of 20 teeth, which loosen and fall out in childhood.",
+   "example": "A child of nine often has a mix of milk teeth and adult teeth.",
+   "art": "A child's smile with some small milk teeth and some larger adult teeth."
+  },
+  {
+   "term": "Adult teeth",
+   "meaning": "The second set of teeth, up to 32, which have to last a whole life. They are also called permanent teeth.",
+   "example": "The new teeth that come up behind and under your milk teeth are adult teeth.",
+   "art": "An adult tooth pushing up under a milk tooth in the jaw."
+  },
+  {
+   "term": "Wisdom teeth",
+   "meaning": "The last four molars, which come between about 17 and 25 years. Some people never grow them.",
+   "example": "A teenager's wisdom teeth come up at the very back of the mouth.",
+   "art": "The back of a jaw with a late tooth just appearing."
+  },
+  {
+   "term": "Enamel",
+   "meaning": "The hard white outer layer of a tooth. It has no living cells, blood or nerves.",
+   "example": "Enamel is the part you tap with a fingernail and it sounds like a stone.",
+   "art": "A tooth cut in half with the thin white outer coat coloured."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A hard substance that is not alive, of the kind that rocks are made of.",
+   "example": "A piece of chalk or a lump of rock salt is a mineral.",
+   "art": "A piece of chalk, a lump of salt and a tooth side by side."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose tiny parts are packed in a neat, repeating pattern.",
+   "example": "Look at table salt with a torch and a magnifying glass. Each grain is a small cube-shaped crystal.",
+   "art": "A grain of salt enlarged to show flat shiny faces."
+  },
+  {
+   "term": "Calcium",
+   "meaning": "A substance that makes bones and teeth hard. It is also found in eggshells, chalk, milk and ragi.",
+   "example": "The white of an eggshell is mostly a compound of calcium.",
+   "art": "A glass of milk, a bowl of ragi and an eggshell with the word calcium."
+  },
+  {
+   "term": "Dentine",
+   "meaning": "The yellow layer under the enamel that makes up most of a tooth. It is run through by tiny tubes.",
+   "example": "A cold drink hurts when the gum has pulled back and bare dentine is showing.",
+   "art": "A tooth cut in half with the yellow middle layer coloured and fine tubes drawn in it."
+  },
+  {
+   "term": "Pulp",
+   "meaning": "The soft centre of a tooth, with blood tubes and nerves.",
+   "example": "A toothache that throbs means the pulp is being squeezed.",
+   "art": "A tooth cut in half with a small pink centre and thin canals down the roots."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A bundle of thin fibres that carries signals between a part of the body and the brain.",
+   "example": "The nerve in a tooth sends a pain signal to the brain.",
+   "art": "A thin line from a tooth to a brain."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Living beings that are each a single cell, far too small to see without a microscope.",
+   "example": "Hundreds of kinds of bacteria live in a human mouth, and most do no harm.",
+   "art": "A tooth surface with many tiny round and rod-shaped bacteria drawn on it."
+  },
+  {
+   "term": "Plaque",
+   "meaning": "A soft, sticky film of bacteria living together in a slime they make. It grows on teeth.",
+   "example": "The furry feeling on your teeth in the morning is plaque.",
+   "art": "A tooth with a pale fuzzy coat along the gum line."
+  },
+  {
+   "term": "Saliva",
+   "meaning": "The watery liquid in your mouth. It washes teeth and carries mineral that repairs them.",
+   "example": "Your mouth waters when you smell hot pakoras. That is saliva.",
+   "art": "A child smelling food with drops of liquid drawn around the mouth."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A sweet substance found in jaggery, honey, fruit, white sugar and sweets. Bacteria feed on it.",
+   "example": "Jaggery, honey and a ripe mango all hold sugar.",
+   "art": "A bowl of jaggery, a spoon of honey and a mango."
+  },
+  {
+   "term": "Acid",
+   "meaning": "A sour substance that can dissolve some solids.",
+   "example": "Lemon juice and vinegar are acids. Both taste sour.",
+   "art": "A lemon and a bottle of vinegar with a piece of chalk fizzing beside them."
+  },
+  {
+   "term": "pH",
+   "meaning": "A number scale that tells how acid a liquid is. Plain water is 7, and lower numbers mean more acid.",
+   "example": "Vinegar and lemon juice have pH numbers far below 7.",
+   "art": "A scale from 0 to 14 with water in the middle and lemon at the low end."
+  },
+  {
+   "term": "Dissolve",
+   "meaning": "To break up into a liquid and spread through it, so that the solid is gone.",
+   "example": "Sugar dissolves in hot tea. Acid slowly dissolves the mineral in enamel.",
+   "art": "A spoon of sugar disappearing into a glass of water."
+  },
+  {
+   "term": "Cavity",
+   "meaning": "A hole in a tooth made when mineral has been lost.",
+   "example": "A cavity often starts in the deep grooves of a back tooth.",
+   "art": "A molar with a dark hole in one groove."
+  },
+  {
+   "term": "Decay",
+   "meaning": "The slow breaking down of a tooth. It begins as a white spot and can grow into a cavity.",
+   "example": "A dull chalky white spot near the gum is the first sign of decay.",
+   "art": "A tooth with a chalky white patch near the gum."
+  },
+  {
+   "term": "Remineralisation",
+   "meaning": "The putting back of mineral into a tooth surface, mostly by saliva.",
+   "example": "Between meals, saliva repairs tiny gaps that the last meal's acid made.",
+   "art": "Dots of mineral settling back into a tooth's surface from saliva."
+  },
+  {
+   "term": "Fluoride",
+   "meaning": "A natural substance in rocks and water. A little of it makes enamel resist acid. Too much harms growing teeth.",
+   "example": "Many toothpastes carry fluoride, and some wells in India hold too much of it.",
+   "art": "A tube of toothpaste next to a hand pump."
+  },
+  {
+   "term": "Fluorosis",
+   "meaning": "White or brown patches on teeth, caused by swallowing too much fluoride while the teeth are forming.",
+   "example": "Children who drink high-fluoride well water for years can get fluorosis.",
+   "art": "A child's front teeth with brown patches, beside a village well."
+  },
+  {
+   "term": "Toothpaste",
+   "meaning": "A paste used with a brush. It adds fluoride and a fresh taste, and a little grit helps to lift plaque.",
+   "example": "A pea-sized blob is enough for a child.",
+   "art": "A toothbrush with a pea-sized blob of paste."
+  },
+  {
+   "term": "Datun",
+   "meaning": "A chewing twig, often neem or babool, with one end chewed into a brush, used in India to clean teeth.",
+   "example": "Many families in villages and towns still start the day with a neem datun.",
+   "art": "A neem twig with the end frayed into fine fibres."
+  },
+  {
+   "term": "Miswak",
+   "meaning": "A chewing stick from the Arak tree, used in West Asia and parts of Africa to clean teeth.",
+   "example": "Miswak is used much as a datun is, with the end chewed into a brush.",
+   "art": "A short twig with a frayed end held between two fingers."
+  },
+  {
+   "term": "Dentist",
+   "meaning": "A doctor for teeth, gums and the mouth.",
+   "example": "A dentist looks at every tooth with a small mirror and a bright light.",
+   "art": "A dentist with a mirror and lamp, leaning over a child in a chair."
+  },
+  {
+   "term": "Filling",
+   "meaning": "A hard patch that a dentist puts into a cleaned-out cavity.",
+   "example": "A filling closes a hole, but it is not new enamel.",
+   "art": "A tooth with a grey patch in one groove."
+  },
+  {
+   "term": "Sealant",
+   "meaning": "A thin plastic coat that a dentist paints into the deep grooves of a molar.",
+   "example": "A sealant stops food and plaque from settling in the groove.",
+   "art": "A molar with a shiny coat painted over its grooves."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "A picture made with invisible rays that pass through soft parts and are stopped by hard parts.",
+   "example": "A dentist uses an X-ray to see a hole between two teeth.",
+   "art": "A grey picture of teeth with a dark patch between two of them."
+  },
+  {
+   "term": "Braces",
+   "meaning": "Wires and brackets that push crooked teeth slowly into place.",
+   "example": "Braces can move a tooth about a millimetre in a month.",
+   "art": "A smile with a thin wire across the teeth."
+  },
+  {
+   "term": "Root canal",
+   "meaning": "A thin tunnel inside a root where the nerve and blood tubes run. It is also the name of the treatment that cleans it.",
+   "example": "In a root canal treatment, a dentist cleans out the infected pulp and fills the tunnel.",
+   "art": "A tooth root with its thin canal coloured."
+  },
+  {
+   "term": "Tusk",
+   "meaning": "A very long front tooth that keeps growing. Elephants have them.",
+   "example": "An elephant's tusk is a front tooth that sticks out past her lips.",
+   "art": "An elephant with a tusk and a label pointing to the root hidden in the skull."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The shape or remains of a living being from long ago, kept in rock.",
+   "example": "Teeth make good fossils because enamel lasts a very long time.",
+   "art": "A rock with the outline of a shark's tooth in it."
+  },
+  {
+   "term": "Mammal",
+   "meaning": "An animal who feeds her young on milk, such as a cow, a squirrel, an elephant or a person.",
+   "example": "People, cows and elephants are all mammals.",
+   "art": "A mother cow with a calf drinking."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit of a body.",
+   "example": "Special cells in your jaw built your enamel layer by layer.",
+   "art": "A round cell with a dot at the centre."
+  },
+  {
+   "term": "Brittle",
+   "meaning": "Hard but easily broken or chipped, as glass is.",
+   "example": "Enamel is hard and also brittle, so a stone in the rice can chip it.",
+   "art": "A tooth with a small chip, beside a stone in a plate of rice."
+  },
+  {
+   "term": "Gizzard",
+   "meaning": "A strong muscular part of a bird's stomach that grinds food, in birds who have no teeth.",
+   "example": "A crow swallows grains and her gizzard grinds them.",
+   "art": "A crow's body with the muscular stomach marked."
+  },
+  {
+   "term": "Microscope",
+   "meaning": "A tool with lenses that makes tiny things look large enough to see.",
+   "example": "Antonie van Leeuwenhoek used a microscope to see the bacteria on his own teeth.",
+   "art": "A child looking into a small microscope."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "A very thin thread. Tooth fibres hold a tooth in its socket like a hammock.",
+   "example": "Thousands of tiny fibres hang each tooth in its socket.",
+   "art": "A tooth hanging in a net of thin threads inside a jaw bone."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Eggshell Test: which liquid softens a shell?",
+   "mins": 35,
+   "days": 2,
+   "context": "In this experiment you put pieces of eggshell into four liquids and see which one softens the mineral. An eggshell is a model of enamel: both are hard mineral.",
+   "materials": [
+    {
+     "item": "the shell of a boiled egg, or 4 small pieces of white blackboard chalk",
+     "qty": 1
+    },
+    {
+     "item": "small clear plastic cups or small steel bowls",
+     "qty": 4
+    },
+    {
+     "item": "2 teaspoons of sugar",
+     "qty": 1
+    },
+    {
+     "item": "half a lemon",
+     "qty": 1
+    },
+    {
+     "item": "half a cup of white vinegar",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a marker and 4 paper labels",
+     "qty": 1
+    },
+    {
+     "item": "a tray and a plate to cover the cups",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A boiled eggshell broken into twelve thumbnail-sized pieces on a plate, sorted into four small heaps.",
+     "caption": "1. Break the shell into 12 pieces. Make 4 groups of 3."
+    },
+    {
+     "art": "Four clear cups in a row labelled water, sugar water, lemon water and vinegar, each with three shell pieces at the bottom.",
+     "caption": "2. Pour in the four liquids. Add 3 pieces to each cup at the same moment."
+    },
+    {
+     "art": "A close view of a cup of vinegar with tiny bubbles rising from a piece of shell.",
+     "caption": "3. After 10 minutes, look for bubbles on the shell."
+    },
+    {
+     "art": "A hand pressing a shell piece with the back of a spoon, with four cups lined up beside a results table.",
+     "caption": "4. After 1 hour and again after 24 hours, press one piece from each cup and write what it feels like."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Take the shell of an egg that has been cooked and eaten. Rinse it under the tap and pat it dry. Break it into 12 pieces, each about the size of a thumbnail. Put the pieces in 4 groups of 3. Label four cups: water, sugar water, lemon water and vinegar.",
+     "say": "We will test four liquids on pieces of the same shell. A tooth is hard mineral, and so is an eggshell. If a liquid can soften the shell, it can probably soften a tooth too.",
+     "kid": "Break the shell into 12 small pieces and put 3 pieces in each of four groups. Label the four cups.",
+     "adult": false,
+     "parent": "The shell of a boiled egg is easiest to handle. If you have only raw-egg shells, wash them well and wash your hands after. If you have no eggshell at all, use 4 small pieces of white blackboard chalk, which is also a calcium mineral. Use clear plastic cups if you can, because bubbles are easy to see in them. Wash hands after touching the shell."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Half-fill cup 1 with plain water. In cup 2, stir 2 teaspoons of sugar into half a cup of water until it dissolves. In cup 3, mix the juice of half a lemon with half a cup of water. Fill cup 4 with half a cup of white vinegar. Drop 3 shell pieces into each cup at the same moment. Do not stir.",
+     "say": "Before we drop in the shell, guess. For each cup, will the shell stay hard or go soft? Say why you think so. Do not correct a guess. It is a guess.",
+     "kid": "Say what you think will happen in each cup, and why. Then pour the four liquids and drop in the shell pieces.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cup do you think will do the most to the shell? Why?",
+       "good": [
+        "Any guess with a reason, such as 'vinegar, because it is sour' or 'sugar, because sweets spoil teeth'."
+       ]
+      }
+     ],
+     "parent": "Write each guess on the results table before the test starts. Use the same amount of liquid in each cup, enough to cover the pieces. Do not taste any of the liquids."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Wait 10 minutes. Then look closely at the pieces in each cup. Look for tiny bubbles on the shell. Write 'none', 'few' or 'many' for each cup in the table.",
+     "say": "Which cups have bubbles on the shell? What do you think the bubbles mean?",
+     "kid": "Wait 10 minutes. Look for tiny bubbles on the shell in each cup. Write down what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cups show bubbles, and what could the bubbles mean?",
+       "good": [
+        "The vinegar cup, and perhaps the lemon cup. Something is happening to the shell there.",
+        "The bubbles are a gas coming off the shell as it is eaten away."
+       ]
+      }
+     ],
+     "parent": "Bubbles are carbon dioxide gas, released as the shell mineral dissolves. In vinegar you should see a steady fizz within a minute. Lemon water bubbles less. Plain water and sugar water should not bubble. In a cold room the fizz is slower, so wait 15 minutes.",
+     "wait": "Wait 10 minutes"
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "After about 1 hour, lift one piece from each cup with a spoon. Press each one gently with the back of the spoon and write 'hard', 'a little soft' or 'soft'. Put the pieces back. Leave the other two pieces in each cup.",
+     "say": "Press each piece. Is it still as hard as at the start? Does a piece from one cup feel different from a piece from another cup?",
+     "kid": "Wait 1 hour. Lift one piece from each cup. Press it with the back of a spoon. Write what it feels like. Put it back.",
+     "adult": false,
+     "parent": "One piece from each cup is pressed now, one tomorrow, and one is kept just for looking. Pieces from the vinegar cup may already look thin or feel soft at the edges. Cover the cups with a plate and leave them on a tray overnight where no one will drink them.",
+     "wait": "Wait 1 hour"
+    },
+    {
+     "id": "s5",
+     "mins": 10,
+     "do": "The next day, about 24 hours after the start, look at each cup. Lift one piece from each cup and press it with the back of a spoon. Compare it with the third piece that you only looked at. Write what you find in the table. Then rinse the pieces and pour the liquids down the sink.",
+     "say": "What do you see in each cup now? Which shell is hard, which is soft, and which has almost gone? Does that match what you guessed?",
+     "kid": "Next day, look at all four cups. Press one piece from each. Write 'hard', 'a little soft' or 'soft'. Then rinse everything.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which liquids changed the shell, and which did nothing?",
+       "good": [
+        "The vinegar changed it most. Lemon water changed it a little or a lot. Plain water and sugar water did not change it.",
+        "Only the sour liquids softened it."
+       ]
+      }
+     ],
+     "parent": "Expect: plain water and sugar water, shell still hard and unchanged. Lemon water, some softening and thinning, though the amount depends on the lemon. Vinegar, the shell soft, rubbery or crumbling, much thinner, and sometimes mostly gone with only the thin skin left. If the vinegar shell is still hard after 24 hours, the vinegar was weak or the pieces were thick. Replace it with fresh vinegar and look again after one more day. Pour the liquids away and wash hands.",
+     "wait": "Next day"
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Say aloud what you think, what you saw and why. Then talk about what this test cannot tell you.",
+     "say": "The sugar water had sugar in it and did nothing. A sweet food makes a hole in a tooth only when bacteria turn the sugar into acid. This cup had no bacteria. What else is different between a shell in a cup and a tooth in a mouth?",
+     "kid": "Say what you thought, what you saw, and why. Then think: how is a tooth in a mouth different from a shell in a cup?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is different between a shell in a cup and a tooth in a mouth?",
+       "good": [
+        "A mouth has bacteria that make acid from sugar.",
+        "A mouth has saliva that washes acid away and puts mineral back.",
+        "Enamel is a different mineral from eggshell."
+       ]
+      }
+     ],
+     "parent": "This test shows that acid, and not sugar, dissolves mineral. It leaves out the bacteria, the saliva and the time. Eggshell is calcium carbonate and fizzes in acid. Enamel is a different calcium mineral that does not fizz and dissolves far more slowly. So the shell is a model that shows the idea, not a measure of how fast a real tooth wears. Never test a real tooth with acid, and never hold a sour drink in the mouth to see what happens.",
+     "think": "Eggshell fizzes in acid and enamel does not, and enamel dissolves far more slowly. So what does the test show, and what does it leave out?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the four cups, look for bubbles at 10 minutes, and press one piece at 1 hour."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Check each cup at about 24 hours, press one piece, record, and say what the test cannot tell us."
+    }
+   ],
+   "record": "Fill in the table for each cup: bubbles at 10 minutes, the feel at 1 hour, and the feel at 24 hours. Then write one sentence each for what you think, what you saw and why.",
+   "question": "A tooth is hard mineral, and so is an eggshell. Which of these liquids softens a piece of shell: plain water, sugar water, lemon water or vinegar?",
+   "predict": "Guess for each cup whether the shell will stay hard or go soft. Say why you think so.",
+   "fair_test": "The pieces come from the same shell and are about the same size. Each cup holds the same amount of liquid, in the same room, for the same time. Only the liquid changes. There are three pieces in each cup, because one piece can be a fluke. The pieces are not stirred or touched except to press them at the checks.",
+   "results_table": [
+    "Cup",
+    "My guess",
+    "Bubbles at 10 minutes (none, few, many)",
+    "Feel at 1 hour",
+    "Feel at 24 hours"
+   ],
+   "safety": "Do not taste or drink anything in the cups. Wash your hands after touching eggshell, because eggs can carry germs."
+  },
+  {
+   "id": "e2",
+   "title": "Front teeth or back teeth: which ones grind better?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this experiment you chew the same food with your front teeth and with your back teeth, and count how many chews it takes to make it soft. You find out that the shapes of teeth really do different jobs.",
+   "materials": [
+    {
+     "item": "a carrot",
+     "qty": 1
+    },
+    {
+     "item": "a tissue",
+     "qty": 1
+    },
+    {
+     "item": "a cup of water",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    },
+    {
+     "item": "a clock or timer",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child sitting upright at a table with six small carrot cubes on a plate, a tissue and a cup of water.",
+     "caption": "1. Sit up straight. A grown-up cuts six small carrot cubes."
+    },
+    {
+     "art": "A child chewing with the front teeth only, with a hand counting on the fingers.",
+     "caption": "2. Chew a cube with only the front teeth. Count the chews up to 40."
+    },
+    {
+     "art": "A child chewing at the side of the mouth with the back teeth, counting on the fingers.",
+     "caption": "3. Chew a cube with only the back teeth. Count the chews."
+    },
+    {
+     "art": "A results table with two columns, front teeth and back teeth, and three rows for the three tries.",
+     "caption": "4. Write the three counts for each set of teeth and find the middle number."
+    }
+   ],
+   "flow": [
+    {
+     "id": "t1",
+     "mins": 5,
+     "do": "Wash your hands. A grown-up cuts a carrot into 6 cubes, each about the size of your fingertip. Sit upright at a table. Have a tissue and a cup of water ready.",
+     "say": "Your front teeth are flat and thin. Your back teeth are wide with bumps. Which do you think will make the carrot soft in fewer chews? Say why you think so.",
+     "kid": "Sit up straight. Guess which teeth will need fewer chews to make a carrot cube soft. Say why.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which teeth do you think need fewer chews, front or back? Why?",
+       "good": [
+        "Back teeth, because they are wide and bumpy like a grinding stone.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "An adult cuts the carrot with a knife, so this step is marked for a grown-up. Cubes about 1 centimetre across are small enough to be safe. A child sits still while chewing and does not talk or laugh with food in the mouth. If a child has loose teeth, use the back teeth that are firm and skip any wobbly tooth."
+    },
+    {
+     "id": "t2",
+     "mins": 7,
+     "do": "Put one cube on your front teeth only. Chew with the front teeth until the cube is soft enough to swallow, counting each chew. Stop at 40 chews if it is still hard, and write '40 and still hard'. Do this 3 times with 3 cubes. Rinse with water between tries.",
+     "say": "Count aloud. One chew means closing your teeth once and opening them. Do not use your back teeth at all, even a little.",
+     "kid": "Chew a cube with only your front teeth. Count each chew. Stop at 40. Do it 3 times.",
+     "adult": false,
+     "parent": "Front-only chewing is awkward. Most children need many more chews than with the back teeth. Some stop at 40. That is a real result, so write it down. If a piece feels stuck, spit it into the tissue."
+    },
+    {
+     "id": "t3",
+     "mins": 5,
+     "do": "Now put one cube on your back teeth only, on the side of your mouth. Chew until it is soft enough to swallow, counting each chew. Do this 3 times with the 3 other cubes. Rinse with water between tries.",
+     "say": "Same food, same size, same counting. Only the teeth change. Count aloud again.",
+     "kid": "Chew a cube with only your back teeth. Count each chew. Do it 3 times.",
+     "adult": false,
+     "parent": "Expect about 10 to 20 chews with the back teeth. Your numbers will differ with the carrot and the child. The fair-test rule is that the cubes are the same size and the only difference is which teeth do the work."
+    },
+    {
+     "id": "t4",
+     "mins": 3,
+     "do": "Work out the middle number of the three counts for the front teeth and for the back teeth. Write both in the table.",
+     "say": "Which teeth needed fewer chews? Was it what you guessed? Why do you think the back teeth can do this job better?",
+     "kid": "Find the middle of your three numbers for each set of teeth. Which set needed fewer chews?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might back teeth be better at making food soft?",
+       "good": [
+        "They are wide and have bumps and grooves, so they crush and grind.",
+        "Front teeth have a thin edge made for cutting."
+       ]
+      }
+     ],
+     "parent": "This test shows that the shape of a tooth fits its job. It does not show why humans have four shapes while a shark has one. Scientists explain tooth shapes by what each animal eats, and some details are still being studied. After this test, ask the child what else they could test, such as cutting a banana with front and back teeth.",
+     "think": "A cow has no upper front teeth. How might she eat grass, do you think?"
+    }
+   ],
+   "record": "Write the three counts for the front teeth and the three for the back teeth. Circle the middle number in each column. Then write one sentence each for what you think, what you saw and why.",
+   "question": "The front teeth are thin and flat. The back teeth are wide with bumps. Which ones make a carrot cube soft in fewer chews?",
+   "predict": "Guess whether the front teeth or the back teeth will need fewer chews, and say why you think so.",
+   "fair_test": "The cubes are cut from the same carrot and are the same size. The same child chews each one. Only the set of teeth changes. Each is tried 3 times, because one try can be a fluke, and the middle number is used.",
+   "results_table": [
+    "Try",
+    "Chews with the front teeth (stop at 40)",
+    "Chews with the back teeth"
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Teeth map: count, name and draw your own teeth",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you look at your own teeth in a mirror, name the four shapes, and draw a map of your mouth. You find which of your teeth are milk teeth and which are adult teeth.",
+   "materials": [
+    {
+     "item": "a small mirror",
+     "qty": 1
+    },
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "paper",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils: yellow, red, blue and green",
+     "qty": 1
+    },
+    {
+     "item": "a slice of apple or cucumber",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child at a window holding a small mirror up to an open mouth, with a torch on the table.",
+     "caption": "1. Look at your teeth in a mirror and count each row."
+    },
+    {
+     "art": "A paper with two curved rows of boxes coloured yellow, red, blue and green, with a few crosses and dots.",
+     "caption": "2. Draw your teeth. Colour each shape and mark the gaps and the milk teeth."
+    },
+    {
+     "art": "A child biting a slice of apple with the front teeth, then chewing with a hand on the cheek.",
+     "caption": "3. Bite with the front teeth. Chew with the back teeth."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Wash your hands. Sit near a window or hold a torch. With a small mirror, look at your top teeth, then your bottom teeth. Count each row from the middle outward.",
+     "say": "Count the teeth in the top row and then the bottom row. Which ones are flat at the front? Which one is pointed?",
+     "kid": "Look at your teeth in the mirror. Count the top row and the bottom row.",
+     "adult": false,
+     "parent": "If a tooth is loose, look at it but do not pull or twist it. It will fall when the adult tooth below pushes it out. Some children have gaps because a tooth has just fallen. Count those as gaps."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Draw two curved rows of boxes on paper, one for the top teeth and one for the bottom teeth. Colour the incisors yellow, the canines red, the premolars blue and the molars green. Put a cross on each gap. Put a dot on any tooth that is still a milk tooth.",
+     "say": "A milk tooth is smaller and whiter. An adult tooth is larger and a little more yellow. Which of your teeth do you think are milk teeth, and which are adult teeth?",
+     "kid": "Draw your top teeth and bottom teeth. Colour each shape a different colour. Put a dot on each milk tooth.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many teeth have you got now, and how many are adult teeth?",
+       "good": [
+        "Any honest count, for example 24 teeth with 12 adult and 12 milk. A child of nine often has a mix.",
+        "Adult teeth are usually larger and more yellow, and the first four back molars are adult teeth."
+       ]
+      }
+     ],
+     "parent": "A child of about nine often has 20 to 28 teeth. The four molars at the very back that came at about six are adult teeth, even though nothing fell out to make room. Make sure the child does not feel behind if more or fewer teeth show than a friend has. Teeth come at different times."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "A grown-up cuts a slice of apple or cucumber. Bite a piece off with your front teeth. Then chew it with your back teeth. Say which teeth did each job.",
+     "say": "What job did the front teeth do? What job did the back teeth do? What would happen if you tried to bite the slice off with your back teeth?",
+     "kid": "Bite a piece off with your front teeth. Chew it with your back teeth. Which teeth did which job?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which teeth cut the food, and which ones ground it?",
+       "good": [
+        "The front teeth cut and the back teeth grind.",
+        "The flat edged teeth cut, and the wide bumpy teeth crush."
+       ]
+      }
+     ],
+     "think": "Where on your map is the place that you think food gets stuck most easily?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Look, count, draw and bite."
+    }
+   ],
+   "record": "Keep the map. Write the total number of teeth, the number of milk teeth and the number of adult teeth."
+  },
+  {
+   "id": "a2",
+   "title": "Furry or smooth: a plaque check through one day",
+   "mins": 12,
+   "days": 1,
+   "context": "In this activity you check how furry your teeth feel at four times of one day. You find when plaque builds up fastest, and what brushing does to it.",
+   "materials": [
+    {
+     "item": "a clean fingernail",
+     "qty": 1
+    },
+    {
+     "item": "a mirror",
+     "qty": 1
+    },
+    {
+     "item": "a toothbrush",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the score table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child scraping a back tooth with a fingernail and looking at the white film on the nail.",
+     "caption": "1. Scrape a back tooth with a nail. Look at the nail."
+    },
+    {
+     "art": "A chart with four times of day across the top and scores from 0 to 3 down the side, with a dot in each column.",
+     "caption": "2. Score your teeth at four times: before brushing, after brushing, after a snack, and at bedtime."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 3,
+     "do": "Before you brush in the morning, wash your hands. Run your tongue over your back teeth. Then scrape a clean fingernail along a back tooth near the gum. Look at the nail. Give your teeth a score: 0 is smooth, 1 is a thin film, 2 is furry, 3 is thick and pasty. Write the score.",
+     "say": "Is it smooth or furry? What do you think you are feeling? What would happen if the furry layer stayed there?",
+     "kid": "Before brushing, run your tongue over your teeth. Scrape a back tooth with a nail. Write a score from 0 to 3.",
+     "adult": false,
+     "parent": "The white paste on the nail is plaque. It is not dirt and not a sign that anyone is careless. Every mouth makes it every day. Wash the hand after."
+    },
+    {
+     "id": "a2s2",
+     "mins": 3,
+     "do": "Brush for two minutes, then give your teeth a score again in the same way.",
+     "say": "What is different now? What did the brush take away?",
+     "kid": "Brush your teeth. Then score them again. What changed?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed after brushing?",
+       "good": [
+        "The film was rubbed off, so the teeth feel smooth.",
+        "The score came down, and it feels squeaky."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 3,
+     "do": "After a meal or a snack in the middle of the day, give your teeth a score again.",
+     "say": "Is the furry layer back already? How long do you think it took?",
+     "kid": "After a meal or snack, score your teeth again.",
+     "adult": false,
+     "parent": "Plaque begins to grow again within minutes. By the middle of the day a thin film is normal. A score of 1 is typical."
+    },
+    {
+     "id": "a2s4",
+     "mins": 3,
+     "do": "At bedtime, before you brush, give your teeth a score again. Then brush well. Look at your four scores in a row.",
+     "say": "Which time of day had the highest score? Why do you think the night brush matters most?",
+     "kid": "At bedtime, score your teeth, then brush. Look at your four scores. When was the furry layer thickest?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When did the furry layer build up most, and why might that be?",
+       "good": [
+        "Often in the morning, because very little saliva flows in sleep.",
+        "Any honest answer from the child's own scores."
+       ]
+      }
+     ],
+     "think": "If plaque grows back every day, what would happen to a mouth that was never cleaned?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Score your teeth four times in one day: morning before brushing, after brushing, after a meal or snack, and at bedtime."
+    }
+   ],
+   "record": "Make a small chart with four times across and scores up the side. Mark a dot for each score and join the dots."
+  },
+  {
+   "id": "a3",
+   "title": "Plaque on a fork: does rinsing, wiping or brushing clean best?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make a model of plaque on a steel fork and try four ways of cleaning it. You find what really takes a stuck layer off, and why the gaps are the hard part.",
+   "materials": [
+    {
+     "item": "a tablespoon of besan or atta",
+     "qty": 1
+    },
+    {
+     "item": "4 steel forks of the same kind",
+     "qty": 1
+    },
+    {
+     "item": "a cup of water",
+     "qty": 1
+    },
+    {
+     "item": "an old soft toothbrush",
+     "qty": 1
+    },
+    {
+     "item": "a neem or babool twig with one end chewed into fibres, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a small wet cloth",
+     "qty": 1
+    },
+    {
+     "item": "a fan",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Four steel forks laid on a plate with a thin grey-yellow paste smeared over the tines.",
+     "caption": "1. Smear paste on the tines of four forks. Let it dry for 20 minutes."
+    },
+    {
+     "art": "Four forks labelled swish, cloth, brush and twig, each beside the tool that will clean it.",
+     "caption": "2. Clean each fork in its own way, with 10 rubs or strokes."
+    },
+    {
+     "art": "Four forks in a row ordered from cleanest to dirtiest with paste still in the gaps of one.",
+     "caption": "3. Line up the forks and rank them from cleanest to dirtiest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Mix 1 tablespoon of besan or atta with 2 to 3 teaspoons of water to make a thick paste. Smear a thin layer on the tines of 4 steel forks, so that it fills the gaps between the tines too. Label them swish, cloth, brush and twig. Leave them for 20 minutes in front of a fan, until the paste looks dry and dull.",
+     "say": "This paste is our model of plaque. It is sticky and it dries to a crust. The gaps between the tines are like the gaps between your teeth. Which way of cleaning do you think will get the paste out of the gaps?",
+     "kid": "Make a thick paste of besan and water. Smear it on four forks, between the tines too. Let it dry.",
+     "adult": false,
+     "parent": "If you have only two forks, test two ways first, then wash the forks, smear again and test the other two. Use forks of the same kind so that the test is fair. In humid weather the paste may need 30 minutes to dry. Leave the twig fork out if you have no twig.",
+     "wait": "Leave the forks to dry for 20 minutes"
+    },
+    {
+     "id": "a3s2",
+     "mins": 4,
+     "do": "While the paste dries, guess which fork will end up the cleanest and which will end up the dirtiest. Draw how you think each fork will look afterwards.",
+     "say": "Which way do you think works best? Why? Which will fail?",
+     "kid": "Guess which fork will be cleanest and which will be dirtiest. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way of cleaning do you think works best, and why?",
+       "good": [
+        "Any guess with a reason, such as 'the brush, because the bristles get into the gaps'."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Clean each fork in its own way. Swish: dip the fork in a cup of water and swirl for 30 seconds, with no rubbing. Cloth: wipe with a wet cloth for 10 rubs. Brush: brush with an old soft toothbrush for 10 strokes. Twig: rub with the frayed end of a chewed neem or babool twig for 10 strokes.",
+     "say": "Every way gets the same number of tries, so the test is fair. Keep count aloud.",
+     "kid": "Clean each fork in its own way. Swish, cloth, brush and twig. Count 10 rubs or strokes for each.",
+     "adult": false,
+     "parent": "A neem or babool twig can come from a neem tree in a park or from a market. If you have none, leave that fork out. Expected result: the swish leaves most paste in place. The cloth takes the paste off the tops but leaves some between the tines. The brush gets almost all of it out. A twig end with fine fibres does well, but gaps may still keep a little."
+    },
+    {
+     "id": "a3s4",
+     "mins": 4,
+     "do": "Line up the four forks. Look at the gaps between the tines. Rank the forks from cleanest to dirtiest and write the order.",
+     "say": "Which fork is cleanest? What did the swish do? Which way got into the gaps best? What does this tell you about plaque on real teeth?",
+     "kid": "Line up the forks. Put them in order from cleanest to dirtiest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What took the paste off, and what did not?",
+       "good": [
+        "Rubbing took it off. Swirling in water did very little.",
+        "Bristles reached the gaps, and a cloth did not."
+       ]
+      }
+     ],
+     "parent": "This is a model. Plaque on a real tooth is alive, sticks harder, and grows back in minutes. The model shows why rubbing matters. It does not show how well a twig works on real teeth. Small studies suggest a chewing stick used with care can remove about as much plaque as a brush, and a stick has no fluoride.",
+     "think": "A real tooth has grooves and gaps. What would you add to the test to make it more like a mouth?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the model plaque, let it dry, clean the forks and rank them."
+    }
+   ],
+   "record": "Draw the four forks in the order of cleanest to dirtiest. Under each, write what was used and what was left in the gaps."
+  },
+  {
+   "id": "a4",
+   "title": "Build a tooth from dough and look inside",
+   "mins": 18,
+   "days": 1,
+   "context": "In this activity you build a model tooth from dough in its layers and cut it in half. You see how thin the enamel is, where the pulp sits, and why a hole that reaches the dentine grows fast.",
+   "materials": [
+    {
+     "item": "yellow, white and pink play dough, or maida and atta dough with a pinch of turmeric and a few drops of beetroot juice",
+     "qty": 1
+    },
+    {
+     "item": "a length of strong thread, about 30 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a plate or tray",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A yellow dough tooth shape with a round crown and a long root, with a thin pink thread running down the middle.",
+     "caption": "1. Shape the yellow dentine and press in a pink thread for the pulp."
+    },
+    {
+     "art": "The same tooth with a thin white sheet of dough wrapped round the crown only and a dough ring round the neck.",
+     "caption": "2. Wrap thin white enamel round the crown only."
+    },
+    {
+     "art": "A thread being pulled down through a dough tooth, with the two halves showing white, yellow and pink layers.",
+     "caption": "3. Cut the tooth in half with a thread and look inside."
+    },
+    {
+     "art": "A thumb pressing a dent into the white layer, with a small dough patch beside it.",
+     "caption": "4. Make a hole, then patch it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "Take a lump of yellow dough about the size of a lemon. Make atta dough yellow with a pinch of turmeric if you have no coloured dough. Shape it like a tooth, with a round top for the crown and a longer, tapering root. Press a thin pink thread of dough through the middle from the root tip up into the crown, for the pulp.",
+     "say": "The yellow dough is the dentine. It makes up most of a tooth. The pink thread is the pulp, with the nerve and blood. Which part of the tooth will it be hardest to see from outside?",
+     "kid": "Shape yellow dough into a tooth. Make the root longer than the crown. Press a pink thread through the middle.",
+     "adult": false,
+     "parent": "Coloured play dough works best. For pink in atta dough, knead in a few drops of beetroot juice. Keep the root longer than the crown, because in real teeth the root is longer than the part you see."
+    },
+    {
+     "id": "a4s2",
+     "mins": 5,
+     "do": "Roll white dough into a thin flat sheet. Wrap it round the crown only, thicker on top and thinner near the neck. Do not cover the root. Press a ring of any colour round the neck for the gum.",
+     "say": "The white layer is the enamel. Is it thick or thin compared with the yellow dentine? Does it cover the root?",
+     "kid": "Wrap thin white dough round the crown. Do not cover the root. Add a ring of dough for the gum.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the enamel thick or thin compared with the dentine?",
+       "good": [
+        "Thin. It is a hard coat, thicker only on the tops of the bumps."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Hold a thread tight and pull it down through the middle of the tooth, from the top to the root tip, to cut it in half. Open the two halves and look inside.",
+     "say": "Point to the enamel, the dentine and the pulp. Which layer is on the outside? Which has the nerve?",
+     "kid": "Cut the tooth in half with a thread. Point to the enamel, the dentine and the pulp.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which layer is on the outside, and which is in the centre?",
+       "good": [
+        "Enamel is outside, dentine is under it, and the pulp is in the centre."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s4",
+     "mins": 3,
+     "do": "Press a dent through the white layer with a fingertip, a little way into the yellow. Then try to smooth the dent shut with the dough itself. Then press a small piece of new dough into the hole as a patch.",
+     "say": "Can the tooth fill the hole itself? What does a filling do? Is a filling new enamel?",
+     "kid": "Make a hole through the white layer. Can the tooth fill it? Put in a patch. Is the patch new enamel?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can the tooth fill its own hole? What is a filling?",
+       "good": [
+        "No. The enamel cells are gone, so the hole stays. A filling is a patch put in by a dentist, and it is not new enamel."
+       ]
+      }
+     ],
+     "parent": "This is a model, so the dough can be pushed back into a dent, which a real tooth cannot do. Make that point plainly. The dent shows how a hole that reaches soft dentine can grow quickly, and that enamel has no cells to rebuild it.",
+     "think": "Where would you want to put a coat to protect your model tooth?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 18,
+     "what": "Build the tooth, cut it in half, and make and patch a hole."
+    }
+   ],
+   "record": "Draw the two halves. Label the enamel, the dentine, the pulp, the root, the crown and the gum."
+  },
+  {
+   "id": "a5",
+   "title": "Draw an acid day: five sweets, two ways to eat them",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw a strip of paper that shows an afternoon, and colour in the minutes a tooth spends under attack. You see why spreading sweets out costs the teeth more than eating them together.",
+   "materials": [
+    {
+     "item": "a long strip of paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper strip drawn into twelve boxes with times from 12:00 to 6:00 written above.",
+     "caption": "1. Draw a strip of 12 boxes. Each box is 30 minutes."
+    },
+    {
+     "art": "Two strips: one with a single box coloured at 3:00 and one with five separate boxes coloured.",
+     "caption": "2. Colour the boxes for five sweets eaten together and for five sweets eaten one at a time."
+    },
+    {
+     "art": "A third strip with a long run of coloured boxes from 2:00 to 3:30.",
+     "caption": "3. Colour the strip for a drink that is sipped over an hour."
+    },
+    {
+     "art": "The three strips side by side with a child pointing at the longest coloured one.",
+     "caption": "4. Compare the strips."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 5,
+     "do": "Cut a strip of paper about 40 centimetres long. Draw 12 equal boxes along it, each about 3 centimetres wide. Each box is 30 minutes. Write the times along the top: 12:00, 12:30, 1:00, and so on up to 6:00. Make three strips like this, one above the other.",
+     "say": "Each box is half an hour of the afternoon. We will colour the boxes when a tooth is under attack. After a sweet bite, the plaque makes acid for about half an hour.",
+     "kid": "Draw a strip of 12 boxes. Write the times from 12:00 to 6:00 along the top. Draw it three times.",
+     "adult": false,
+     "parent": "The 30 minutes is a simple round number. Real measurements show that it takes between 30 and 60 minutes for plaque to recover, so the real attacks are often longer. A new sweet inside the 30 minutes restarts the clock."
+    },
+    {
+     "id": "a5s2",
+     "mins": 6,
+     "do": "On strip 1, a child eats five sweets together at 3:00. Colour the box from 3:00 to 3:30 as attack time. On strip 2, a child eats the same five sweets one at a time, at 12:30, 1:30, 2:30, 3:30 and 4:30. Colour a box for each sweet. Count the coloured boxes on each strip.",
+     "say": "The two children ate the same five sweets. Which strip has more colour? What does that mean for the teeth?",
+     "kid": "Colour the boxes for each strip. Count them. Which has more colour?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which child's teeth spent longer under attack, and by how much?",
+       "good": [
+        "The one who ate the sweets one at a time. Five boxes against one box, so 150 minutes against 30."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a5s3",
+     "mins": 5,
+     "do": "On strip 3, a child sips a sweet drink at 2:00, 2:15, 2:30, 2:45 and 3:00. Each sip starts 30 minutes of attack time, and a new sip starts it again. Colour the boxes from 2:00 until 30 minutes after the last sip. Count them.",
+     "say": "Every sip restarts the half hour. When does the attack end? How many boxes is that?",
+     "kid": "Colour strip 3 from the first sip until 30 minutes after the last sip. Count the boxes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long are the teeth under attack in strip 3, and what does that tell you about sipping?",
+       "good": [
+        "From 2:00 to 3:30, which is 3 boxes or 90 minutes. Sipping keeps the attack going all the time.",
+        "A slow sipped drink is worse than the same drink finished fast."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a5s4",
+     "mins": 4,
+     "do": "Look at all three strips. Write one sentence about how often matters more than how much. Then say one thing you could do so a sweet treat harms the teeth less.",
+     "say": "What is the same about all three strips, and what is different? What would you change about when sweet things are eaten?",
+     "kid": "Look at all three strips. Write one sentence about what matters most. Say one change you could try.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could you change so that a sweet treat harms the teeth less?",
+       "good": [
+        "Eat the sweet at the end of a meal instead of between meals.",
+        "Finish a sweet drink quickly, rather than sipping for an hour.",
+        "Rinse with water after, and brush at bedtime."
+       ]
+      }
+     ],
+     "think": "Does it matter what the sweet is called, if the bacteria use all kinds of sugar in the same way?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw three strips, colour them and compare."
+    }
+   ],
+   "record": "Keep the three strips. Under each, write the total minutes of attack time."
+  },
+  {
+   "id": "a6",
+   "title": "A fallen tooth: what do people do with it?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you ask grown-ups you know what happens to a fallen milk tooth in their family or place. You find how many different customs there are, and what they have in common.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone, if you want to call someone",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child holding a paper with three questions beside an older relative on a sofa.",
+     "caption": "1. Write three questions and choose a grown-up to ask."
+    },
+    {
+     "art": "A child writing answers while a grown-up talks and points to a window and a roof.",
+     "caption": "2. Ask the questions and write the answers."
+    },
+    {
+     "art": "A paper with four groups of small pictures: roof, ground, animal and box.",
+     "caption": "3. Draw your favourite custom and sort the customs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a6s1",
+     "mins": 5,
+     "do": "Write three questions on paper. What happens to a fallen tooth where you grew up? Who is asked to bring a new tooth? Is there a wish? Choose one or two grown-ups to ask, in person or by phone.",
+     "say": "People in many places have a custom for a fallen tooth. Some throw it on a roof, some bury it, some leave it for a mouse or a fairy. What do you think people in our area do?",
+     "kid": "Write three questions. Choose a grown-up you know to ask.",
+     "adult": false,
+     "parent": "Ask a grandparent, an older relative, a neighbour or a teacher, whoever your child can reach. If your family has no tooth custom, that is a fine answer too. Do not push if a grown-up does not want to share."
+    },
+    {
+     "id": "a6s2",
+     "mins": 6,
+     "do": "Ask the questions and write down the answers in a few words. Ask where the custom came from, if the person knows.",
+     "say": "Does your family's custom match the ones you heard? What do you think the custom is for?",
+     "kid": "Ask your questions. Write each answer in a few words.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the custom for, do you think?",
+       "good": [
+        "To mark a small loss and a growing child, and to wish for a strong new tooth.",
+        "To help a child feel less afraid."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a6s3",
+     "mins": 4,
+     "do": "Draw a small picture of the custom you liked best. Sort all the customs you found into groups: thrown, buried, left for an animal, kept, or something else.",
+     "say": "Which custom was most common? What do all of them have in common?",
+     "kid": "Draw your favourite custom. Sort the customs into groups.",
+     "adult": false,
+     "parent": "Some people prefer to tell children plainly that the tooth fairy is a game. Others like the story. Both are fine. The real story of the tooth, that the body dissolved the root to make room for the next tooth, is wonderful on its own.",
+     "think": "A custom does not change the tooth. So what does it change?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Ask, write down and sort the customs."
+    }
+   ],
+   "record": "Write a list of the customs you found, with the place or family each one is from."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "My sweet-time diary: how often do my teeth face an attack?",
+   "mins": 45,
+   "days": 5,
+   "context": "In this project you keep a diary of every time you eat or drink something sweet for four days, and then work out how long your teeth spent under attack. You learn that how often matters more than how much.",
+   "materials": [
+    {
+     "item": "paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A diary page folded into four columns, with times written down the left side and a few sweet things listed.",
+     "caption": "1. Make a diary page with four columns, one for each day."
+    },
+    {
+     "art": "A child writing a snack and a time in the diary after tea.",
+     "caption": "2. Days 2 to 4: write each sweet thing and its time."
+    },
+    {
+     "art": "Four strips of coloured boxes, one for each day, with different amounts of colour.",
+     "caption": "3. Day 5: colour a strip for each day and count the attack time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Fold a sheet of paper into four columns, one for each day. Down the side, write the times from morning to bedtime. For day 1, write down every sweet thing you eat or drink, such as sweets, biscuits, jaggery, sweet tea, juice or fruit. Write the time and what it was.",
+     "say": "This diary is only to find out. Nobody is in trouble, and nobody changes what they eat this week. We just want to see what really happens.",
+     "kid": "Make a diary with four columns. Write each sweet thing you eat or drink today, with the time.",
+     "adult": false,
+     "parent": "Say plainly that there are no right or wrong answers, and no shame. Festivals and birthdays are part of life. Fruit counts, because the sugar in fruit feeds bacteria too. Whole fruit eaten with a meal is a good thing. We are counting only to see the pattern."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "On each of days 2, 3 and 4, write every sweet thing you eat or drink, with the time. Each evening, check that nothing is missing.",
+     "say": "What did you eat today that you forgot to write? Did sweet things come mostly with meals or between meals?",
+     "kid": "For three more days, write each sweet thing and the time. Check your diary each evening.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did your sweet things come mostly with meals or between meals?",
+       "good": [
+        "Any honest answer from the diary."
+       ]
+      }
+     ],
+     "wait": "Keep the diary on days 2, 3 and 4"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 5, for each day, draw a strip of 30-minute boxes from morning to bedtime. Colour a box for each sweet thing. If the next one comes inside 30 minutes, keep colouring without a gap. Count the boxes for each day. Write the minutes of attack time under each strip.",
+     "say": "Which day had the most attack time? What was different about that day? What is one change you could try next week?",
+     "kid": "Colour a strip for each day. Count the boxes. Which day had the most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which day had the most attack time, and what made it so?",
+       "good": [
+        "The day with sweet things spread through the day, or sips of sweet drinks.",
+        "A day with a festival or a party may have had more."
+       ]
+      },
+      {
+       "q": "What is one small change you could try?",
+       "good": [
+        "Have the sweet thing with a meal rather than between meals.",
+        "Finish a sweet drink quickly instead of sipping.",
+        "Rinse with water after a sweet, and brush at bedtime."
+       ]
+      }
+     ],
+     "parent": "Compare days, not children. No child should compare their diary with someone else's. Keep the diary private if the child wishes.",
+     "think": "If a friend had a day with only one big sweet, and you had five small ones, whose teeth had it easier?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Make the diary page and start writing."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Write each sweet thing and its time."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Write each sweet thing and its time."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Write each sweet thing and its time."
+    },
+    {
+     "day": 5,
+     "mins": 20,
+     "what": "Colour the strips, count the attack time and find the pattern."
+    }
+   ],
+   "record": "Write the minutes of attack time for each of the four days. Write one sentence about the pattern, and one change to try."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A coat for a tooth: protect a shell from vinegar",
+   "mins": 30,
+   "context": "This is a design problem. A dentist paints a thin sealant into the grooves of a molar to keep plaque and acid away. You test home coatings on pieces of eggshell, which stand in for enamel.",
+   "problem": "Find a thin coat that keeps a piece of eggshell safe when it is dipped in vinegar for 10 minutes, using only things you find at home.",
+   "constraints": [
+    "Use only things you can find at home. The coat must be thin, like a coat of paint, and cover the whole piece.",
+    "The test is the same for every piece: the same amount of vinegar, the same size of piece, and the same time.",
+    "No coated piece goes in the mouth, and nothing in the test is tasted.",
+    "Test at least 3 different coats against a bare piece."
+   ],
+   "materials": [
+    "6 pieces of eggshell, each about the size of a thumbnail, or 6 small pieces of blackboard chalk",
+    "half a cup of white vinegar and a small cup",
+    "a wax crayon",
+    "a little petroleum jelly or coconut oil",
+    "school glue or flour paste",
+    "a paper towel",
+    "a spoon, paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A bare piece of shell in a cup of vinegar with bubbles all over it.",
+     "caption": "1. First, test a bare piece to see what the fizz looks like."
+    },
+    {
+     "art": "Three shell pieces laid out and coated differently: one with crayon, one with jelly and one with glue.",
+     "caption": "2. Coat three pieces in three different ways. Let the glue dry."
+    },
+    {
+     "art": "The coated pieces in a cup of vinegar with bubbles showing only at small gaps in the coat.",
+     "caption": "3. Put them in vinegar and look for bubbles. Bubbles show where the coat has gaps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Smear a thin layer of school glue over one piece and leave it to dry for 30 minutes. While it dries, drop a bare piece into a small cup of vinegar. Watch it for 2 minutes. Draw the bubbles.",
+     "say": "This is the problem. The bare shell fizzes in the vinegar because the vinegar is an acid and it is dissolving the mineral. What would you need to stop that?",
+     "kid": "Coat one piece with glue. Put a bare piece in vinegar and watch the bubbles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the bubbles tell you?",
+       "good": [
+        "The vinegar is dissolving the shell. The fizz shows the shell is changing."
+       ]
+      }
+     ],
+     "parent": "The bubbles are carbon dioxide gas coming off the shell. This bare piece is the comparison for the whole test. Wait 30 minutes for the glue before step 3, or leave it overnight. If the glue is still sticky, the vinegar will lift it.",
+     "wait": "Let the glue dry for 30 minutes"
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Coat a second piece with a thick layer of wax crayon, rubbing until the whole surface is waxy. Coat a third piece with a thick smear of petroleum jelly or oil. Wipe off any thick lumps with a paper towel so the coat is thin.",
+     "say": "These are the usual coatings. Each one tries to keep the vinegar away from the shell. Where do you think a coat is most likely to fail?",
+     "kid": "Rub crayon on one piece. Smear jelly on another. Which will keep the vinegar out best?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think a coat is most likely to fail?",
+       "good": [
+        "At the edges and the corners, or where it is thin.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Drop the coated pieces into the vinegar, one in each small cup, with the same amount of vinegar. Look at each at 2 minutes and at 10 minutes. Draw where bubbles form, if any. Rank the coats from best to worst.",
+     "say": "Where are the bubbles? What does a bubble in one spot tell you about the coat? Which coat kept the vinegar out best?",
+     "kid": "Put the coated pieces in vinegar. Look at 2 minutes and at 10 minutes. Which coat was best? Where did bubbles form?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which coat kept the vinegar out best, and where did bubbles show?",
+       "good": [
+        "Answers will vary. Bubbles show a gap in the coat, often at an edge or a thin patch."
+       ]
+      }
+     ],
+     "parent": "Expected: the bare piece fizzes at once. The crayon and jelly coats mostly stay clear of bubbles, with small fizzing spots at gaps. Glue may peel at the edges. If you see no difference at all, use stronger vinegar, or check that the bare piece really fizzes."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Now try to improve one coat. Try two layers, or glue then crayon, or add a few drops of food colour to the glue so gaps show. Test it in vinegar for 10 minutes.",
+     "say": "Many designs can work. Which of your ideas gave the fewest bubbles? Why do you think so?",
+     "kid": "Make one better coat and test it. Did it do better?",
+     "adult": false,
+     "think": "A dentist's sealant is a plastic coat that wears away in time and is checked at every visit. Why might no coat last forever?"
+    }
+   ],
+   "general": [
+    "Rub a thick layer of wax crayon over the whole piece, then wipe off lumps. Wax keeps water-based liquids away.",
+    "Smear petroleum jelly or coconut oil over the piece. Oil and water do not mix, so the vinegar cannot easily reach the shell.",
+    "Paint on a thin layer of school glue and let it dry hard before testing."
+   ],
+   "creative": [
+    "Use two layers, for example glue first and crayon on top, so a gap in one is covered by the other.",
+    "Add a few drops of food colour to the glue. Gaps show up as pale patches, and you can fix them before you test.",
+    "Cover only the grooves and leave the smooth parts bare, as a dentist does, to see if that is enough.",
+    "Dust a very thin layer of flour on wet glue for a rough coat that grips the shell."
+   ],
+   "your_turn": "Design your own coat from things at home, test it against a bare piece, and say what you changed after the first test. Which gaps did you find, and how would a dentist keep them from showing up?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Whose Teeth? A matching game about animals and their teeth",
+   "mins": 22,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a memory game. You turn over cards to find each animal and the plan of teeth that goes with her. You see that two sets of teeth is only one plan among many.",
+   "setup": [
+    {
+     "art": "Eighteen cards cut out from a sheet, mixed and laid face down in three rows of six on a table.",
+     "caption": "1. Cut out the 18 cards. Mix them and lay them face down in 3 rows of 6."
+    },
+    {
+     "art": "Two players sitting at the table with two cards turned up, one animal card and one plan card.",
+     "caption": "2. On your turn, turn over two cards, one at a time, so that everyone sees them."
+    },
+    {
+     "art": "A pile of matched pairs in front of one player with a talk card turned up in the middle.",
+     "caption": "3. Keep your pairs. When a talk card appears, everyone answers it together."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 animal and plan cards",
+     "items": [
+      "Animal card: Shark",
+      "Plan card: I use thousands of teeth in my life. When a front tooth is lost, the one behind it moves up, like a belt.",
+      "Animal card: Mugger crocodile",
+      "Plan card: Each of my teeth is replaced many times in my life.",
+      "Animal card: Indian palm squirrel",
+      "Plan card: My front teeth never stop growing. Gnawing wears them down as fast as they grow.",
+      "Animal card: Elephant",
+      "Plan card: I have six sets of huge grinding teeth that move forward one after another. My tusks are front teeth that keep growing.",
+      "Animal card: Cow",
+      "Plan card: I have no upper front teeth. I have a hard pad that I press grass against.",
+      "Animal card: Crow",
+      "Plan card: I have no teeth at all. My food is ground in a strong muscular part of my stomach.",
+      "Animal card: Garden snail",
+      "Plan card: My tongue is a ribbon covered with thousands of tiny teeth, and I scrape my food with it.",
+      "Animal card: You, a human",
+      "Plan card: I grow two sets of teeth, and the second set is the last."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "2 talk cards",
+     "items": [
+      "Talk card: A shark gets thousands of teeth and you get two sets. Is anything gained by having only two? Everyone answers and gives one reason.",
+      "Talk card: A squirrel's front teeth never stop growing. What would happen to a squirrel who stopped gnawing? What would happen to you if your teeth did not stop growing?"
+     ]
+    }
+   ],
+   "rules": [
+    "The game is for 2, 3 or 4 players. A parent and a child are enough.",
+    "Cut out the 16 animal and plan cards and the 2 talk cards. Mix all 18 and lay them face down in 3 rows of 6.",
+    "Each animal card goes with one plan card that says how that animal's teeth work. An animal card and its own plan card make a pair.",
+    "On your turn, turn over two cards, one at a time, so that everyone can see them.",
+    "If the two cards are a pair, read them both aloud and keep them. Then take another turn.",
+    "If they are not a pair, say one thing you notice about them, then turn them face down again in the same places. The next player goes.",
+    "Two plan cards sound alike, because both say that teeth are replaced. Look for the clue, a moving belt of rows or each tooth replaced many times, and say why you chose.",
+    "If you turn over a talk card, read it aloud. Everyone answers and gives one reason. Then put the talk card in the box. If you had turned over another card, turn it back face down. Your turn ends.",
+    "The game ends when all 8 pairs have been found. The player with the most pairs wins. If it is a tie, share the win. With 4 players, ties are common, and a shared win is a good win.",
+    "For a young child, play the first round with all the cards face up and match them by looking."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 18 cards. Mix them and lay them face down in 3 rows of 6. Read the rules aloud.",
+     "say": "Each animal has a plan for her teeth. We will find each animal and the plan that belongs to her. Do you know any animal who has no teeth?",
+     "kid": "Cut out the cards. Mix them and lay them face down. Read the rules.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope. The plan cards use only what the lesson taught, so they can be read as clues."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play. Take turns turning over two cards. Keep every pair you find. When all 8 pairs are found, count your pairs.",
+     "say": "Which two cards do you think belong together? Why? If the plan card says 'no teeth', which animal could it be?",
+     "kid": "Take turns. Turn over two cards. Find the animal and her plan.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The shark card and the mugger crocodile card both say that teeth are replaced. How can you tell which plan is which?",
+       "good": [
+        "The shark's teeth move forward like a belt, and the crocodile replaces each tooth many times.",
+        "Look for the clue in the card."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count your pairs and say who won, or that it was shared. Talk about the plan that surprised you most.",
+     "say": "Which plan surprised you most? Which animal's plan would you want, and why?",
+     "kid": "Count your pairs. Which plan surprised you most?",
+     "adult": false,
+     "parent": "This game does not teach that humans are better or worse than other animals. Each plan fits an animal's body and food. Scientists have ideas about why most mammals have only two sets, and none is proved.",
+     "think": "You have only two sets of teeth. Is that a loss, or does it do something for you that a shark's teeth cannot?"
+    }
+   ]
+  }
+ ]
 }

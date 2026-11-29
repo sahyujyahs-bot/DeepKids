@@ -1,0 +1,20 @@
+{
+ "unit": "sci.air.fresh-air-in-the-house.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "A 30 cubic metre kitchen has 3 air changes an hour. A second window doubles that. How many cubic metres an hour?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1998 Richard de Dear and Gail Brager gathered about 21,000 sets of measurements across 160 buildings around the world. People in buildings with open windows accepted warmer rooms on warm days, dressed for the weather and reported being comfortable. People in sealed buildings expected one narrow temperature all year. Later studies in Indian offices by Sanyogita Manu and Rajan Rawal found the same pattern."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "A bedroom holds 27 cubic metres. Two windows bring 270 cubic metres an hour into it. How many air changes is that?"
+  }
+ ]
+}

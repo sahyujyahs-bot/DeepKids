@@ -1,0 +1,25 @@
+{
+ "unit": "sci.plants.new-plants-without-seeds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A friend sees plantlets grow on a Bryophyllum leaf. She says any leaf can do this. What do you say?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Sugarcane, potato and tapioca are planted as pieces. The Food and Agriculture Organization of the United Nations counts them among the largest crops in the world by weight. Sweet potato, yam and banana are planted as slips, pieces or suckers too."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.flow.3.think",
+   "value": "Which farm would you choose? One earns 75 points when all is well but may lose most of them. The other earns about 48 every time."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can name plants that start from a stem, an underground stem, a root or a leaf, and say why a carrot top is not a new plant from a root."
+  }
+ ]
+}

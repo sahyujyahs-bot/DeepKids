@@ -776,5 +776,2335 @@
    "ancestor",
    "chromosome"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Species",
+   "meaning": "One kind of living being, such as dogs, mango trees or house crows.",
+   "example": "A Rajapalayam hound and a Pomeranian are both dogs, so they are one species.",
+   "art": "A simple labelled drawing of this scene: A Rajapalayam hound and a Pomeranian are both dogs, so they are one species."
+  },
+  {
+   "term": "Variation",
+   "meaning": "The differences among members of the same species.",
+   "example": "Thirty rajma beans from one packet differ a little in length.",
+   "art": "A simple labelled drawing of this scene: Thirty rajma beans from one packet differ a little in length."
+  },
+  {
+   "term": "Feature",
+   "meaning": "Any part, shape, colour or way of behaving that you can notice in a living being.",
+   "example": "The stripes of a tiger and the height of a child are features.",
+   "art": "A simple labelled drawing of this scene: The stripes of a tiger and the height of a child are features."
+  },
+  {
+   "term": "Average",
+   "meaning": "A middle value that you work out by adding all the measurements and dividing by how many there are.",
+   "example": "Beans of 14, 15 and 16 millimetres have an average of 15 millimetres.",
+   "art": "A simple labelled drawing of this scene: Beans of 14, 15 and 16 millimetres have an average of 15 millimetres."
+  },
+  {
+   "term": "Tally",
+   "meaning": "A count kept with marks, one mark for each thing, so you can see how many fall in each group.",
+   "example": "You make one mark in the 15 millimetre box for each bean that is 15 millimetres long.",
+   "art": "A simple labelled drawing of this scene: You make one mark in the 15 millimetre box for each bean that is 15 millimetres long."
+  },
+  {
+   "term": "Blood group",
+   "meaning": "The kind of blood a person has, named A, B, AB or O.",
+   "example": "A hospital checks your blood group before giving you blood.",
+   "art": "A simple labelled drawing of this scene: A hospital checks your blood group before giving you blood."
+  },
+  {
+   "term": "Inheritance",
+   "meaning": "The passing of features from birth parents to their young.",
+   "example": "A rajma seed grows into a rajma plant because of inheritance.",
+   "art": "A simple labelled drawing of this scene: A rajma seed grows into a rajma plant because of inheritance."
+  },
+  {
+   "term": "Birth parent",
+   "meaning": "A parent from whose body, or from whose egg cell or pollen, a young one began.",
+   "example": "A kitten has two birth parents, a mother cat and a father cat.",
+   "art": "A simple labelled drawing of this scene: A kitten has two birth parents, a mother cat and a father cat."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit that every body is built from.",
+   "example": "A bean seedling is made of millions of cells too small to see.",
+   "art": "A simple labelled drawing of this scene: A bean seedling is made of millions of cells too small to see."
+  },
+  {
+   "term": "Egg cell",
+   "meaning": "The large cell that a mother, or a flower's seed-making part, provides to start a new life.",
+   "example": "A hen's egg yolk begins as one egg cell.",
+   "art": "A simple labelled drawing of this scene: A hen's egg yolk begins as one egg cell."
+  },
+  {
+   "term": "Sperm cell",
+   "meaning": "The tiny swimming cell from a father that joins an egg cell to start a new life.",
+   "example": "A sperm cell is far smaller than the egg cell it joins.",
+   "art": "A simple labelled drawing of this scene: A sperm cell is far smaller than the egg cell it joins."
+  },
+  {
+   "term": "Pollen",
+   "meaning": "The tiny grains of a flower that carry the father's half of the genes in plants.",
+   "example": "Yellow dust on a bee's legs in a marigold flower is pollen.",
+   "art": "A simple labelled drawing of this scene: Yellow dust on a bee's legs in a marigold flower is pollen."
+  },
+  {
+   "term": "Generation",
+   "meaning": "All the members of a family line who are at the same step from a common ancestor.",
+   "example": "You, your cousins and your friends' siblings may be one generation, and your grandparents are another.",
+   "art": "A simple labelled drawing of this scene: You, your cousins and your friends' siblings may be one generation, and your grandparents are another."
+  },
+  {
+   "term": "Gene",
+   "meaning": "An inherited instruction, a stretch of DNA, that helps build or run a living body.",
+   "example": "One gene carries the instruction for keratin, the material of hair and nails.",
+   "art": "A simple labelled drawing of this scene: One gene carries the instruction for keratin, the material of hair and nails."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A very long molecule inside cells, with a code of four letters, that carries genes.",
+   "example": "A human cell holds about 3 billion DNA letters.",
+   "art": "A simple labelled drawing of this scene: A human cell holds about 3 billion DNA letters."
+  },
+  {
+   "term": "Allele",
+   "meaning": "One version of a gene.",
+   "example": "The gene for blood group has three versions: A, B and O.",
+   "art": "A simple labelled drawing of this scene: The gene for blood group has three versions: A, B and O."
+  },
+  {
+   "term": "Dominant",
+   "meaning": "A gene version that shows even when only one copy is present.",
+   "example": "In peas, the round version shows even when a plant also carries a wrinkled version.",
+   "art": "A simple labelled drawing of this scene: In peas, the round version shows even when a plant also carries a wrinkled version."
+  },
+  {
+   "term": "Recessive",
+   "meaning": "A gene version that shows only when both copies are the same.",
+   "example": "A pea seed is wrinkled only when two wrinkled copies are present.",
+   "art": "A simple labelled drawing of this scene: A pea seed is wrinkled only when two wrinkled copies are present."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule that does a job in the body, such as cutting food, carrying oxygen or building hair.",
+   "example": "Lactase is a protein that cuts the sugar in milk.",
+   "art": "A simple labelled drawing of this scene: Lactase is a protein that cuts the sugar in milk."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, too small to see.",
+   "example": "Water is made of molecules, and so are DNA and proteins.",
+   "art": "A simple labelled drawing of this scene: Water is made of molecules, and so are DNA and proteins."
+  },
+  {
+   "term": "Melanin",
+   "meaning": "The dark colour in skin, hair and eyes, made by cells with the help of proteins.",
+   "example": "People with more melanin in their skin have darker skin.",
+   "art": "A simple labelled drawing of this scene: People with more melanin in their skin have darker skin."
+  },
+  {
+   "term": "Lactase",
+   "meaning": "A protein in the gut that cuts milk sugar into smaller pieces that the body can use.",
+   "example": "Adults who can drink a glass of milk without a stomach ache still make lactase.",
+   "art": "A simple labelled drawing of this scene: Adults who can drink a glass of milk without a stomach ache still make lactase."
+  },
+  {
+   "term": "Identical twins",
+   "meaning": "Two people who grew from one fertilised egg cell, so they start with the same genes.",
+   "example": "Identical twins can still differ, for example in height or in a scar.",
+   "art": "A simple labelled drawing of this scene: Identical twins can still differ, for example in height or in a scar."
+  },
+  {
+   "term": "Surroundings",
+   "meaning": "Everything outside a gene that shapes how a body grows: food, light, warmth, illness and what a being does.",
+   "example": "A money plant by a bright window grows bigger leaves than one in a dim corner.",
+   "art": "A simple labelled drawing of this scene: A money plant by a bright window grows bigger leaves than one in a dim corner."
+  },
+  {
+   "term": "Mutation",
+   "meaning": "A change in the letters of DNA.",
+   "example": "A seedless orange began as a mutation on one branch.",
+   "art": "A simple labelled drawing of this scene: A seedless orange began as a mutation on one branch."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The protein in red blood cells that carries oxygen around the body.",
+   "example": "Haemoglobin is what makes blood red.",
+   "art": "A simple labelled drawing of this scene: Haemoglobin is what makes blood red."
+  },
+  {
+   "term": "Sickle cell disease",
+   "meaning": "A condition in which red blood cells can bend into a curve and block small blood vessels, caused by two copies of one haemoglobin gene version.",
+   "example": "People with this condition need care all their life, and India has a national programme to find and help them.",
+   "art": "A simple labelled drawing of this scene: People with this condition need care all their life, and India has a national programme to find and help them."
+  },
+  {
+   "term": "Malaria",
+   "meaning": "An illness that mosquitoes spread, which makes people very ill with fever.",
+   "example": "Malaria was once common in the hills of the Nilgiris.",
+   "art": "A simple labelled drawing of this scene: Malaria was once common in the hills of the Nilgiris."
+  },
+  {
+   "term": "Variety",
+   "meaning": "A kind within a species that people grow or keep, such as a kind of rice or banana.",
+   "example": "Nendran and Poovan are two varieties of banana.",
+   "art": "A simple labelled drawing of this scene: Nendran and Poovan are two varieties of banana."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being, such as a mushroom, a mould or yeast, that is neither a plant nor an animal.",
+   "example": "A fungus in the soil can kill banana plants.",
+   "art": "A simple labelled drawing of this scene: A fungus in the soil can kill banana plants."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of genes that can copy only inside a living cell.",
+   "example": "A virus was once destroying rice across Asia.",
+   "art": "A simple labelled drawing of this scene: A virus was once destroying rice across Asia."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Tiny parts inside cells that release energy from food, with a few genes of their own.",
+   "example": "A child's mitochondria come from the egg cell.",
+   "art": "A simple labelled drawing of this scene: A child's mitochondria come from the egg cell."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings of one cell that make young by dividing in two.",
+   "example": "Bacteria in curd turn milk into curd.",
+   "art": "A simple labelled drawing of this scene: Bacteria in curd turn milk into curd."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A medicine that kills bacteria or stops them from growing.",
+   "example": "A doctor asks you to finish the whole course of antibiotic medicine.",
+   "art": "A simple labelled drawing of this scene: A doctor asks you to finish the whole course of antibiotic medicine."
+  },
+  {
+   "term": "Epigenetics",
+   "meaning": "The study of chemical marks on DNA that switch genes up or down without changing the letters.",
+   "example": "A mother mouse's food changed the marks on a gene in her pups.",
+   "art": "A simple labelled drawing of this scene: A mother mouse's food changed the marks on a gene in her pups."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A molecule much like DNA, which copies a gene's message and does other jobs in the cell.",
+   "example": "Some genes do their work as RNA and never make a protein.",
+   "art": "A simple labelled drawing of this scene: Some genes do their work as RNA and never make a protein."
+  },
+  {
+   "term": "Breeding",
+   "meaning": "Choosing which plants or animals become parents so that chosen features become more common.",
+   "example": "Farmers saved seed from the best paddy plants for thousands of years.",
+   "art": "A simple labelled drawing of this scene: Farmers saved seed from the best paddy plants for thousands of years."
+  },
+  {
+   "term": "Gene editing",
+   "meaning": "Changing chosen letters of DNA directly in a living cell.",
+   "example": "CRISPR is a tool for gene editing.",
+   "art": "A simple labelled drawing of this scene: CRISPR is a tool for gene editing."
+  },
+  {
+   "term": "Ancestor",
+   "meaning": "A person or other being from whom a later one is descended, such as a great-great-grandparent.",
+   "example": "Every dog has wolves among the ancestors.",
+   "art": "A simple labelled drawing of this scene: Every dog has wolves among the ancestors."
+  },
+  {
+   "term": "Chromosome",
+   "meaning": "A long, coiled thread of DNA, packed with genes, inside a cell.",
+   "example": "A human cell holds 46 chromosomes.",
+   "art": "A simple labelled drawing of this scene: A human cell holds 46 chromosomes."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "Change in the kinds of living beings over many generations.",
+   "example": "Dogs today differ from their wolf ancestors because of changes over thousands of years.",
+   "art": "A line of animals from a wolf on the left to a Rajapalayam hound on the right."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Thirty Beans Test: how do beans of one kind differ?",
+   "mins": 35,
+   "days": 1,
+   "question": "Thirty rajma beans come from one packet. Are they all the same length? If they differ, how do the lengths pile up, and does tossing six coins make the same shape?",
+   "predict": "Before you measure, guess. Will the thirty beans all be the same length, or spread out? Where will most of them be? Say why you think so.",
+   "fair_test": "Take all thirty beans from one packet. Pour them out and take thirty without choosing, because choosing the biggest would spoil the test. The same ruler is used, the same long side of each bean is measured, and every length is read to the nearest whole millimetre. The coin tosses use the same six coins thrown from the same height onto the same plate, thirty times, because a few tosses can mislead.",
+   "results_table": [
+    "Length of the bean in millimetres, or number of heads out of six",
+    "Tally marks",
+    "How many"
+   ],
+   "materials": [
+    {
+     "item": "dry rajma beans from one packet, 30 of them (chana or groundnut kernels also work)",
+     "qty": 30
+    },
+    {
+     "item": "a ruler with millimetre marks",
+     "qty": 1
+    },
+    {
+     "item": "squared paper or a squared notebook page, for the tally",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coins of the same kind, 6 of them",
+     "qty": 6
+    },
+    {
+     "item": "a steel plate or a tray with a rim, for tossing the coins",
+     "qty": 1
+    }
+   ],
+   "safety": "Beans and coins are small. Keep them away from any child under 5, who might swallow them.",
+   "record": "Fill in the length tally for 30 beans and the heads tally for 30 tosses. Write the average length. Circle the tallest pile in each tally. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you measure thirty beans of one kind and tally their lengths. Then you toss six coins thirty times and tally the heads, to see whether many small chances make the same shape as your beans.",
+   "setup": [
+    {
+     "art": "Thirty rajma beans spread on a steel plate beside a ruler with millimetre marks and a pencil.",
+     "caption": "1. Pour out the beans and take thirty, without choosing."
+    },
+    {
+     "art": "A bean lying along a ruler with one end exactly at the zero line, and a finger holding it flat.",
+     "caption": "2. Put one end at zero and read the length to the nearest whole millimetre."
+    },
+    {
+     "art": "A squared paper chart with lengths along the bottom and stacked crosses above each length, forming a hill.",
+     "caption": "3. Make one cross in the right column for each bean. Stack the crosses upwards."
+    },
+    {
+     "art": "Six coins in a steel plate and a second chart with the numbers 0 to 6 along the bottom.",
+     "caption": "4. Toss six coins, count the heads and make one cross. Do this thirty times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 3,
+     "do": "Pour out the packet of beans. Take thirty without choosing. Put the rest away. Ask your child to guess before measuring.",
+     "say": "Look at these beans. They are all rajma. What do you think we will find when we measure each one? Will they all be the same length? Why do you think so?",
+     "kid": "Take thirty beans without choosing. Guess how the lengths will look.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think most of the beans will be, near the shortest, the longest or somewhere in between?",
+       "good": [
+        "any guess with a reason, for example 'in the middle, because very big and very small ones are rare'"
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. A guess is a starting point, and the measurements will answer it."
+    },
+    {
+     "id": "e1s2",
+     "mins": 10,
+     "do": "Measure the longest side of each bean. Put one end of the side at the zero line and read the other end to the nearest whole millimetre. Write the number on a list. Most packets give lengths from about 11 to 19 millimetres. Measure all thirty.",
+     "say": "Line one end up with the zero. Read where the other end stops. Write the number down. We use the longest side of every bean, so the test is fair.",
+     "kid": "Measure all 30 beans. Write each length on your list.",
+     "adult": false,
+     "parent": "If beans look the same to the ruler, that is real information. Do not round up or down to make a tidy result. Ask the child to help read the line, and swap jobs after ten beans.",
+     "think": "Is it hard to say exactly where one bean ends? What does that tell you about every measurement?"
+    },
+    {
+     "id": "e1s3",
+     "mins": 6,
+     "do": "Draw a column for each length, from the shortest to the longest you found, with no gaps. For each bean, make one cross in the right column and stack the crosses upwards, one square for each bean.",
+     "say": "Each cross is one bean. Put it in the column for its length. Stack them up. Let us see what shape the beans make.",
+     "kid": "Make one cross for each bean in the column for that length.",
+     "adult": false,
+     "parent": "A neat stack needs one square for each cross. If a column in the middle is empty, leave it empty. Do not move crosses to make a smoother shape."
+    },
+    {
+     "id": "e1s4",
+     "mins": 4,
+     "do": "Find the tallest pile. Add up all thirty lengths and divide by thirty to find the average. A calculator is fine. Then check the bowl for a bean exactly as long as the average.",
+     "say": "Which column is tallest? Now we work out the average, which is all thirty lengths added up and divided by thirty. Is there a bean exactly that long?",
+     "kid": "Find the tallest pile. Work out the average length. Look for a bean of exactly that length.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the average the length of one of the beans?",
+       "good": [
+        "maybe not. It is a number we worked out"
+       ]
+      }
+     ],
+     "parent": "Often no bean matches the average exactly, and that is the point. The average is something we work out, and it is not a bean."
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Draw a second chart with the numbers 0 to 6 along the bottom. Put all six coins on the plate, shake them and tip them onto the plate. Count the heads and make one cross over that number. Do this thirty times.",
+     "say": "Each coin lands heads or tails. Count the heads out of six. Is it the same every time? Make a cross for each toss.",
+     "kid": "Toss six coins thirty times. Make a cross for the number of heads each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which number of heads comes up most often?",
+       "good": [
+        "three, or near three"
+       ]
+      }
+     ],
+     "parent": "A toss takes about 15 seconds. If a coin rolls away, toss again. If the shape looks rough, do thirty more tosses and add them, because chance needs many tries."
+    },
+    {
+     "id": "e1s6",
+     "mins": 4,
+     "do": "Put the two charts side by side. Ask your child to say or write what they think, what they saw and why.",
+     "say": "Look at both charts. What do you notice about their shapes? What do you think the coins have to do with the beans? What did we not test?",
+     "kid": "Compare your two hills. Say what you think, what you saw and why.",
+     "adult": false,
+     "parent": "Say that each coin stands for one small push, and that real beans are shaped by many small pushes too. The test cannot show how beans are really made. It shows that many small chances add up to a hill. Ask what else the child would test, for example beans from a second packet or measuring the same beans a second time.",
+     "think": "Why might beans from a different packet make a different hill?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "One coin, two coins, four coins: how many small chances make a hill?",
+   "mins": 25,
+   "days": 1,
+   "question": "When you toss one coin, two coins or four coins and count the heads, how does the shape of the tally change?",
+   "predict": "Guess which tally will look most like a hill, the one for one coin, two coins or four coins. Say why you think so.",
+   "fair_test": "The same coins are thrown from the same height onto the same plate. Only the number of coins changes. Each tally uses thirty tosses, because a few tosses can mislead.",
+   "results_table": [
+    "Heads",
+    "Tally marks for one coin",
+    "Tally marks for two coins",
+    "Tally marks for four coins"
+   ],
+   "materials": [
+    {
+     "item": "coins of the same kind, 4 of them",
+     "qty": 4
+    },
+    {
+     "item": "a steel plate or a tray with a rim",
+     "qty": 1
+    },
+    {
+     "item": "squared paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "the six-coin tally from the Thirty Beans Test, if you did it",
+     "qty": 1
+    }
+   ],
+   "safety": "Coins are small. Keep them away from any child under 5, who might swallow them.",
+   "record": "Draw three small charts side by side, for one coin, two coins and four coins. Write which looks most like a hill and why.",
+   "context": "In this experiment you toss one, two and four coins thirty times each and compare the shapes of the tallies. You find out how many small chances it takes before a hill appears.",
+   "setup": [
+    {
+     "art": "Three small empty charts side by side, labelled one coin with columns 0 and 1, two coins with columns 0 to 2, and four coins with columns 0 to 4.",
+     "caption": "1. Draw three charts, one for each number of coins."
+    },
+    {
+     "art": "A hand tipping two coins onto a steel plate with a pencil and a chart beside them.",
+     "caption": "2. Toss the coins onto the plate and count the heads each time."
+    },
+    {
+     "art": "The three finished charts beside the six-coin chart, with the hill getting rounder from left to right.",
+     "caption": "3. Put all charts in a row and compare their shapes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 3,
+     "do": "Draw the three charts. Ask your child to guess which chart will look most like a hill.",
+     "say": "We will toss one coin, then two, then four, and count the heads each time. Which one do you think will look most like a hill? Why?",
+     "kid": "Draw three charts. Guess which will look like a hill.",
+     "adult": false,
+     "parent": "A guess with a reason is all that is needed."
+    },
+    {
+     "id": "e2s2",
+     "mins": 4,
+     "do": "Toss one coin thirty times. Make a cross in the 0 column for a tail and in the 1 column for a head.",
+     "say": "One coin gives heads or tails. Make a cross each time. Keep going to thirty.",
+     "kid": "Toss one coin 30 times. Make a cross each time.",
+     "adult": false,
+     "parent": "About half and half is expected, but 12 and 18 are quite normal."
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Toss two coins together thirty times. Count the heads each time, which can be 0, 1 or 2, and make a cross.",
+     "say": "Now toss two coins together and count the heads. Zero, one or two. Make a cross each time.",
+     "kid": "Toss two coins 30 times. Count the heads each time.",
+     "adult": false,
+     "parent": "The 1-head column is usually the tallest because there are two ways to get it, head and tail or tail and head."
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Toss four coins together thirty times. Count the heads, from 0 to 4, and make a cross.",
+     "say": "Four coins now. Count the heads each time. Is the shape changing?",
+     "kid": "Toss four coins 30 times. Count the heads each time.",
+     "adult": false,
+     "parent": "If your child gets tired, toss twenty and say so on the chart."
+    },
+    {
+     "id": "e2s5",
+     "mins": 7,
+     "do": "Put the one-coin, two-coin and four-coin charts beside the six-coin chart from the Thirty Beans Test. If you did not do it, toss six coins thirty times now, which takes about 8 minutes. Then compare all four shapes.",
+     "say": "Look at the four charts from one coin to six. What happens to the shape as the number of coins grows? What does this suggest about features made by many small effects?",
+     "kid": "Put the charts in a row. Say what changes in the shape as the number of coins grows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which chart was the most like a hill, and why?",
+       "good": [
+        "the one with the most coins, because there are more ways to get a middle number"
+       ]
+      }
+     ],
+     "parent": "Each coin stands for one small effect. A feature shaped by one effect has two kinds with nothing between them, and a feature shaped by many effects spreads out smoothly. The test cannot show how many genes shape any real feature.",
+     "think": "How many coins would you need for a really smooth hill?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Ten fingers, ten different prints",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you take a print of each of your fingertips and compare them. You find out that even the ten fingers of one person do not match.",
+   "materials": [
+    {
+     "item": "a soft pencil, 2B or darker",
+     "qty": 1
+    },
+    {
+     "item": "white paper",
+     "qty": 2
+    },
+    {
+     "item": "clear sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass, or a phone camera zoom",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Take prints of all ten fingers, look closely and sort them by pattern."
+    }
+   ],
+   "record": "Stick the ten tape prints in two rows on a card. Under each, write whether the lines make a loop, a swirl or an arch.",
+   "setup": [
+    {
+     "art": "A child scribbling a thick patch of pencil on paper and rubbing a fingertip on it.",
+     "caption": "1. Scribble a dark patch with the pencil. Rub one fingertip on it."
+    },
+    {
+     "art": "A strip of clear tape pressed on a fingertip and then stuck on white paper.",
+     "caption": "2. Press tape on the finger, lift it off and stick it on paper."
+    },
+    {
+     "art": "Ten finger prints in two rows, with the lines clearly visible through a magnifying glass.",
+     "caption": "3. Put all ten prints in a row and look closely."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 3,
+     "do": "Scribble a thick dark patch with the pencil on a spare sheet. Ask your child to guess whether any two of their ten fingertips will leave the same print.",
+     "say": "Do you think any two of your fingers have the same pattern? Why do you think so? Let us look.",
+     "kid": "Scribble a dark patch. Guess if any two fingers match.",
+     "adult": false,
+     "parent": "Do not correct the guess."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Rub one fingertip on the dark patch. Press a piece of tape onto the finger, lift the tape off and stick it on white paper. Do this for all ten fingers. Write the finger's name under each print.",
+     "say": "Rub, press, lift, stick. One finger at a time. Write which finger it is.",
+     "kid": "Take a print of each finger. Stick them in a row.",
+     "adult": false,
+     "parent": "Press firmly but do not slide. If a print is smudgy, make another. Tape off a fingertip with a quick lift."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at the ten prints with the magnifying glass. Sort them into loops, swirls and arches. Then compare any two prints line by line.",
+     "say": "Look at the lines. Which prints make a loop, a swirl or an arch? Are any two exactly the same? What would you need to check?",
+     "kid": "Sort your prints by pattern. Find two that look alike, then check closely.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do two of your fingers match exactly?",
+       "good": [
+        "no, the lines differ even when the pattern kind is the same"
+       ]
+      }
+     ],
+     "parent": "Two fingers can both be loops and still not match. Fingerprints are one of many features that vary within one person and between people.",
+     "think": "If every finger is different, what does that tell you about 'one correct pattern'?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The hidden copy: two parents, two cards each",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you use paper cards to show how two parents who both show A can have a child with only O.",
+   "materials": [
+    {
+     "item": "small pieces of paper or card, 4 of them",
+     "qty": 4
+    },
+    {
+     "item": "two cups or bowls",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for a tally",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make four cards, draw twenty children and tally the results."
+    }
+   ],
+   "record": "Write a tally of the twenty children in two rows, one for children who show A and one for children who show only O. Write the fraction of each.",
+   "setup": [
+    {
+     "art": "Four small cards, two marked A and two marked O, arranged in two pairs, A with O each.",
+     "caption": "1. Make four cards. Put one A and one O in each cup, one cup for each parent."
+    },
+    {
+     "art": "A hand taking one card from each cup without looking.",
+     "caption": "2. Without looking, take one card from each cup. This is the child."
+    },
+    {
+     "art": "A tally with two rows, one for 'shows A' and one for 'only O', with crosses.",
+     "caption": "3. Write the result. Put the cards back. Do it twenty times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Make four cards: two marked A and two marked O. Put one A and one O in each cup. Each cup is one birth parent, who carries one hidden O. Remember that A hides O, so a child with at least one A shows blood group A.",
+     "say": "Each cup is a parent who carries two gene versions, A and O. A child gets one card from each parent. A hides O. So what do you think will happen with twenty children?",
+     "kid": "Make four cards and two cups. Each cup holds an A and an O.",
+     "adult": false,
+     "parent": "This is a game, using made-up parents who both carry A and O. Do not ask about anyone's real blood group."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Without looking, take one card from each cup. Write down the pair. The child shows A if there is at least one A, and shows only O if both cards are O. Put the cards back and mix them. Do this twenty times.",
+     "say": "Take one card from each cup. Is there an A? Then the child shows A. Two Os? Then the child has group O. Mark it, put them back and go again.",
+     "kid": "Draw one card from each cup, twenty times. Tally who shows A and who has only O.",
+     "adult": false,
+     "parent": "Shake the cups between children so that every draw is fresh."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Count both rows. Say the fractions. Compare them with the 3 to 1 that Mendel counted in his peas. If your numbers are far off, such as 18 to 2, do twenty more children and add them.",
+     "say": "How many showed A, and how many only O? About how many A for each O? Two parents who both show A had a child who only has O. How could that happen?",
+     "kid": "Count the two rows. Say how many A for each O.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Two parents who both show A can have a child with O. How?",
+       "good": [
+        "each carried a hidden O and passed it on"
+       ]
+      }
+     ],
+     "parent": "Expect about 15 showing A and 5 only O, but 12 to 18 showing A is normal. In real families the chances are the same for each child, and one child does not change the next.",
+     "think": "What would the tally look like if one parent carried A and A, and the other A and O?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "One name, many kinds: measuring grains of rice",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you measure rice grains of two or three kinds. You compare the differences inside one kind and between kinds.",
+   "materials": [
+    {
+     "item": "grains of two or three kinds of rice, such as basmati, ponni and red rice",
+     "qty": 3
+    },
+    {
+     "item": "a ruler with millimetre marks",
+     "qty": 1
+    },
+    {
+     "item": "a plate",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Measure ten grains of each kind, write the lengths and compare the ranges."
+    }
+   ],
+   "record": "Write the ten lengths for each kind. Circle the shortest and longest of each. Write whether the ranges overlap.",
+   "setup": [
+    {
+     "art": "Three small heaps of different rice grains on a plate, labelled with the name of each kind.",
+     "caption": "1. Put a small heap of each kind on a plate."
+    },
+    {
+     "art": "A grain of rice lying next to a ruler with a pencil noting its length.",
+     "caption": "2. Measure ten grains of each kind, to the nearest millimetre."
+    },
+    {
+     "art": "Three rows of ten lengths written on paper with the shortest and longest circled.",
+     "caption": "3. Write the lengths in rows and circle the shortest and longest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 4,
+     "do": "Put a small heap of each kind of rice on a plate. If you have only one kind, ask a neighbour or a shop for a few grains of another kind. Ask your child to guess which kind will have the longest grains, and whether any kinds will overlap.",
+     "say": "All of these are rice. Do you think every grain of one kind is the same length? Do you think the kinds will overlap? Why?",
+     "kid": "Look at your rice kinds. Guess the lengths.",
+     "adult": false,
+     "parent": "All cultivated rice belongs to one species, with tens of thousands of varieties grown over time, many of them in India."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Take ten grains of one kind without choosing. Measure each along its length to the nearest millimetre and write the numbers in a row. Repeat for the other kinds.",
+     "say": "Take ten grains. Measure each one. Write the lengths in a row. Then do the next kind.",
+     "kid": "Measure ten grains of each kind. Write the lengths.",
+     "adult": false,
+     "parent": "Grains are small, so the work is easier with a magnifying glass. Measure the same way every time."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Circle the shortest and longest in each row. Compare the rows. Do the ranges overlap? Is the difference inside one kind smaller or larger than the difference between kinds?",
+     "say": "Look at your three rows. Are all grains of one kind the same? Do the kinds overlap? What does this tell you about what 'one kind' means?",
+     "kid": "Circle the shortest and longest in each row. Do the rows overlap?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are all grains of one kind the same length?",
+       "good": [
+        "no, there is variation inside one kind too"
+       ]
+      }
+     ],
+     "parent": "Variation inside a variety is real, and so is variation between varieties. Both are part of why India has so many kinds of rice. Never rank one kind as the best.",
+     "think": "Why might a family grow more than one kind of rice?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Read a gene: from letters to a chain of beads",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you read a gene in a made-up code and colour a chain of beads. Then you change one letter to see a mutation.",
+   "materials": [
+    {
+     "item": "coloured pencils or pens in five colours",
+     "qty": 5
+    },
+    {
+     "item": "paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read the gene three letters at a time, colour in the chain, change one letter and colour the new chain."
+    }
+   ],
+   "record": "Draw the first chain and the changed chain one below the other, with the letters of the gene above each.",
+   "setup": [
+    {
+     "art": "A code card showing six three-letter words and the colour of the bead each stands for.",
+     "caption": "1. Copy the code card onto paper."
+    },
+    {
+     "art": "A strip of letters CAT TAC GGA TTC TAC cut into five three-letter words with a chain of five coloured circles below.",
+     "caption": "2. Read the gene three letters at a time and colour the chain."
+    },
+    {
+     "art": "The same strip with one letter changed and a second chain with one circle a different colour.",
+     "caption": "3. Change one letter and colour a second chain. Compare the two chains."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Copy this code card onto paper. CAT is red. TAC is blue. GGA is green. GGC is also green. TTC is yellow. CAA is orange. Say that a cell reads genes three letters at a time, as this code does. The real code has 64 three-letter words for 20 building blocks. Some words give the same building block, as GGA and GGC do here.",
+     "say": "A cell reads a gene three letters at a time. Each three-letter word means one building block. We will use a small made-up code, with colours for building blocks.",
+     "kid": "Copy the code card. Each word means one colour.",
+     "adult": false,
+     "parent": "The code is made up, but the way a cell reads the letters is real. Do not say that this code is the real one."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "Write the gene CAT TAC GGA TTC TAC on paper. Read it one word at a time and colour a circle for each word to make a chain of five circles: red, blue, green, yellow, blue.",
+     "say": "Read the gene one word at a time. Each word gives one colour. Colour the chain. In a cell, a chain like this folds up into a protein.",
+     "kid": "Read the gene. Colour one circle for each word.",
+     "adult": false,
+     "parent": "The real chain has hundreds of building blocks, and the way it folds decides the job of the protein. Help your child read three letters at a time."
+    },
+    {
+     "id": "a4s3",
+     "mins": 7,
+     "do": "Now change one letter: write CAA instead of CAT, as the first word. Colour a second chain. Then change GGA to GGC and colour a third chain. Compare all three chains.",
+     "say": "Now one letter changes, and the first word is CAA. What happens to the chain? Now change GGA to GGC. What happens this time? What does this tell you about mutations?",
+     "kid": "Change one letter. Colour the new chain. Compare.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did one letter change the chain and the other did not?",
+       "good": [
+        "the first gives a different building block, the second gives the same one"
+       ]
+      }
+     ],
+     "parent": "The first change gives orange for red, a different building block. The second change gives the same green, so the chain is the same. Both are mutations. Some changes matter, and some make no difference. Real proteins fold, so one changed block can matter a lot or very little.",
+     "think": "Could a changed building block ever be useful? When?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Same packet, different surroundings: sprouts in light and in dark",
+   "days": 6,
+   "mins": 80,
+   "context": "In this project you sprout ten moong seeds near a window and ten in the dark, measure them for four days and compare the averages. The seeds come from one packet, so any difference comes mainly from surroundings.",
+   "materials": [
+    {
+     "item": "whole green moong seeds, 20 of them (methi seeds also work)",
+     "qty": 20
+    },
+    {
+     "item": "two shallow plates or lids",
+     "qty": 2
+    },
+    {
+     "item": "kitchen tissue or cotton cloth",
+     "qty": 1
+    },
+    {
+     "item": "a steel pot or box that blocks light, to turn upside down over one plate",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetre marks",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper for the record",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "In the evening, soak the twenty seeds in a bowl of water overnight."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Drain the seeds. Put ten on damp tissue on each plate, label one 'light' and one 'dark'. Put both on a shelf near a window, out of direct hot sun, and cover the dark plate with the steel pot."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Sprinkle a spoon of water on each plate. Measure every sprout that has started, in millimetres, and write the numbers."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Sprinkle water. Measure each sprout again and write the numbers."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Sprinkle water. Measure each sprout again and write the numbers."
+    },
+    {
+     "day": 6,
+     "mins": 20,
+     "what": "Measure for the last time. Work out the average length for each plate. Note the colour of the sprouts. Compare the two plates, then put the sprouts in the compost."
+    }
+   ],
+   "record": "Keep a table with one row for each sprout and one column for each day, for both plates. At the end, work out the average length for each plate and write what you think, what you saw and why.",
+   "setup": [
+    {
+     "art": "Two plates with damp tissue and ten moong seeds each, labelled light and dark, on a shelf near a window.",
+     "caption": "1. Put ten seeds on each plate and cover the dark plate with an upside-down steel pot."
+    },
+    {
+     "art": "A child sprinkling a spoon of water on a plate of sprouts.",
+     "caption": "2. Sprinkle a little water each day on both plates."
+    },
+    {
+     "art": "A ruler measuring a pale sprout next to a greener, shorter one, with a table of lengths.",
+     "caption": "3. Measure each sprout on the same days and write the numbers in a table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "On day 1 soak the seeds. On day 2 set up both plates as in the schedule. Ask your child to guess how the two plates will differ after four days.",
+     "say": "These twenty seeds are from one packet. We will give ten light and ten dark. Do you think they will grow the same? Why do you think so?",
+     "kid": "Soak twenty seeds. Next day, set up two plates, one for light and one for dark. Guess what will happen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will all ten seeds on one plate grow the same length?",
+       "good": [
+        "no, seeds from one packet still differ a little"
+       ]
+      }
+     ],
+     "parent": "Keep both plates on the same shelf so that warmth is the same and only light differs. If your home is cool, below about 18 degrees, sprouting takes one or two days longer. Wait for them. If fewer than six seeds on a plate sprout, start again with fresh seeds."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "On days 3, 4 and 5, sprinkle both plates with water and measure every sprout in millimetres. The dark plate is uncovered only for measuring and covered again straight away. Write the numbers in the table.",
+     "say": "Lift the pot, measure quickly and cover again. Write each length in the table. Watch how the two plates are changing.",
+     "kid": "Water both plates. Measure every sprout and write the numbers. Cover the dark plate again.",
+     "adult": false,
+     "parent": "A sprout's length is measured from the seed to the tip of the sprout. Gently straighten a curly sprout along the ruler. Keep the dark plate uncovered for only a minute or two."
+    },
+    {
+     "id": "p1s3",
+     "mins": 35,
+     "do": "On day 6, measure every sprout one last time. Work out the average length for each plate by adding the lengths and dividing by how many sprouts there are. Look at the colours. Then write what you think, what you saw and why.",
+     "say": "Which plate has the longer sprouts on average? What colour are they? Why do you think the dark sprouts differ? Was every sprout on one plate the same?",
+     "kid": "Measure for the last time. Work out the average for each plate. Compare the colours.",
+     "adult": false,
+     "parent": "Usually the dark sprouts are longer and paler and the light sprouts shorter and greener. The seeds are not exactly the same, so the average of ten is used and not one sprout. The test cannot show what is happening inside the sprouts. An extra for patient families: root two cuttings of one money plant in water, one in bright light and one in a dim corner. Compare them after three to four weeks. The cuttings have the same genes.",
+     "think": "If the genes of the seeds are not identical, what could you change in this test to remove the doubt?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A field that sickness cannot sweep: lay out three rice varieties",
+   "mins": 30,
+   "context": "This is a design problem. A sickness can spread from plot to plot of the same variety. You plan a field of three varieties so that the sickness cannot spread far, and then think about what else a farmer needs.",
+   "problem": "A paddy field has 36 plots in 6 rows of 6. A farmer will plant three varieties, called red, green and blue here, with 12 plots of each. A sickness starts in one plot and, each day, passes to every touching plot of the same variety, up, down, left or right. Lay out the three varieties so that the sickness reaches as few plots as possible, wherever it starts.",
+   "constraints": [
+    "Use all 36 plots, with exactly 12 of each variety.",
+    "Touching means sharing a side. Plots that touch only at a corner do not count.",
+    "Test your plan by starting the sickness in three different plots and counting how many plots it reaches.",
+    "The farmer must be able to harvest, so write one thing that makes your layout easy or hard to harvest."
+   ],
+   "materials": [
+    {
+     "item": "squared paper, a 6 by 6 grid",
+     "qty": 2
+    },
+    {
+     "item": "three coloured pencils: red, green and blue",
+     "qty": 3
+    },
+    {
+     "item": "a pencil and an eraser",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A 6 by 6 grid on squared paper with a few boxes coloured in three colours.",
+     "caption": "1. Draw a 6 by 6 grid. Each square is a plot."
+    },
+    {
+     "art": "A grid with one square circled and the touching squares of the same colour shaded to show the spread.",
+     "caption": "2. Circle one plot as sick. Shade all the touching plots of its colour, then the ones touching those."
+    },
+    {
+     "art": "Two layouts side by side, with the spread area shaded on each.",
+     "caption": "3. Compare layouts by the number of shaded plots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Read the problem together. Draw the grid. Colour one row all red, then circle a plot in it, and shade where the sickness spreads. Ask how many plots it reaches.",
+     "say": "A sickness passes from a plot to its touching neighbours of the same colour. If a whole row is red, how far does it go? Can you do better?",
+     "kid": "Draw the grid. Colour a first plan. Start a sickness and see how far it spreads.",
+     "adult": false,
+     "parent": "Stripes are a good first try, and the spread is six plots. The child may already be inventing better plans."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions: rows of red, green and blue, then blocks. For each plan, circle three different start plots and count the spread.",
+     "say": "Try rows, then try blocks. For each plan, count the most plots the sickness can reach. Which plan gives the smallest number?",
+     "kid": "Try rows and blocks. Count the biggest spread for each.",
+     "adult": false,
+     "parent": "Rows give a spread of 6 and blocks give far more. Write each score under its plan."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Now try a creative plan. Colour a plan where no two touching plots share a colour. Count the spread again. Then discuss what a farmer might not like about each plan.",
+     "say": "Can you colour the grid so that no plot touches one of its own colour? How far does the sickness go then? What might be hard for the farmer?",
+     "kid": "Find a layout where no two touching plots share a colour. Count the spread.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is hard about the best plan for the farmer?",
+       "good": [
+        "varieties ripen at different times, so harvest is mixed and slow"
+       ]
+      }
+     ],
+     "parent": "A diagonal pattern works: colour each plot by its row number plus its column number, counted in threes. Each plot has different neighbours, so the sickness reaches one plot. Harvesting three varieties that ripen at different times may be harder in this pattern, so there is no single best answer."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Ask your child to choose a layout and give it a name. Then ask what they would plant between the plots, such as a path or a different crop.",
+     "say": "Which layout would you choose, and why? What would you give up?",
+     "kid": "Choose your layout. Say what it gives and what it costs.",
+     "adult": false,
+     "parent": "There is no single right layout. Farmers also use mixed cropping, borders and gaps to slow sicknesses."
+    }
+   ],
+   "general": [
+    "Plant rows of red, green and blue. The sickness is stopped by the next row of a different variety, and the biggest spread is six plots.",
+    "Plant blocks of one variety in each corner of the field. Harvesting is easy, but the biggest spread is a whole block."
+   ],
+   "creative": [
+    "Use a diagonal pattern, so that no two touching plots share a variety. The sickness reaches one plot, wherever it starts.",
+    "Plant a narrow strip of a fourth crop, such as a pulse, between the varieties. The strip stops the spread, and the soil is helped too.",
+    "Use mixed seed in every plot, with the three varieties scattered together. The spread is slow, and the harvest is mixed."
+   ],
+   "your_turn": "Draw your own 6 by 6 layout, using any idea you like, and test it with three different start plots. Write one thing it gives and one thing it costs."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "One Field or Many Kinds? A card game about variety and risk",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this game every player plants a field of six plots with four made-up rice varieties, and then season cards decide which varieties are lost. You find out why growing only one kind is a gamble.",
+   "setup": [
+    {
+     "art": "Ten season cards cut out from the printed sheet and shuffled into one pile, face down.",
+     "caption": "1. Cut out the 10 season cards and shuffle them."
+    },
+    {
+     "art": "Players each drawing a row of six squares on a sheet of paper and writing letters A to D in them behind a hand.",
+     "caption": "2. Each player draws six squares and secretly writes a variety letter in each."
+    },
+    {
+     "art": "Three season cards turned over one at a time with crosses on the fields of varieties they name.",
+     "caption": "3. Turn over three season cards and cross out the plots of the varieties they name."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "4 season cards that bring trouble",
+     "items": [
+      "Flood. Every plot of variety A and variety B is lost.",
+      "Drought. Every plot of variety B and variety C is lost.",
+      "Pest swarm. Every plot of variety C and variety D is lost.",
+      "Fungus in the soil. Every plot of variety D and variety A is lost."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "6 season cards for good seasons",
+     "items": [
+      "Gentle rain through the month. Nothing is lost.",
+      "A cool, bright season. Nothing is lost.",
+      "The monsoon comes on time. Nothing is lost.",
+      "Steady breeze, no sickness. Nothing is lost.",
+      "A warm winter harvest. Nothing is lost.",
+      "Good rain and good sun. Nothing is lost."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 variety cards, to read before playing",
+     "items": [
+      "Variety A. A tall rice with deep roots.",
+      "Variety B. A short rice that ripens early.",
+      "Variety C. A red rice with thick husks.",
+      "Variety D. A black rice that grows slowly."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: three rows for rounds 1 to 3, with one column for each player, and a last row for the totals",
+     "items": [
+      "Round 1. Plots saved, points.",
+      "Round 2. Plots saved, points.",
+      "Round 3. Plots saved, points.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Each player draws six squares in a row on paper. Each square is one plot of the field. In each plot, write one letter, A, B, C or D, so that nobody else can see. A field can have one letter in every plot, or a mix.",
+    "The four varieties are made up for this game. Read the variety cards first.",
+    "Shuffle the ten season cards face down. Turn over three, one at a time, and read each aloud.",
+    "A trouble card names two varieties. Every plot of those varieties in every field is lost, so cross it out. A good-season card loses nothing.",
+    "Each plot that is still standing is worth 2 points. If every plot in your field is lost, you lose 4 points, because there is no harvest at all.",
+    "Play 3 rounds. Write a new field each round and shuffle all ten cards again for each round.",
+    "The player with the most points after three rounds wins. If there is a tie, play one more round.",
+    "If you play alone, try to score 15 or more in three rounds. With two, three or four players everyone uses the same three cards, so nobody ever waits."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the ten season cards, read the four variety cards, and draw the first field. Say that the varieties are made up.",
+     "say": "In this game you are a farmer. You choose which varieties to plant in six plots. Then the seasons come, and trouble can come too. Would you plant one kind or several?",
+     "kid": "Cut out the cards. Draw six squares. Write a letter in each.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play round 1. Turn over three season cards, cross out lost plots, count the plots left and write the points. Play rounds 2 and 3 the same way, each time with a fresh field.",
+     "say": "Turn over a card. Which varieties does it hit? Cross out the plots. Count what is left. How many points? Now a new field for the next round.",
+     "kid": "Turn over three cards. Cross out lost plots. Count points. Do three rounds.",
+     "adult": false,
+     "parent": "A round takes about four minutes. A player with one letter in all six plots often scores 12 or loses 4. A player with a mix scores less, but is rarely left with nothing."
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Add up the scores. Ask who won the most rounds and who never lost all plots. Ask what the game says about growing one variety.",
+     "say": "Who scored the most points? Who never lost everything? What does this say about planting one kind or many kinds? Could there be a good reason to plant one kind?",
+     "kid": "Add up the scores. Talk about what worked.",
+     "adult": false,
+     "parent": "There is no single best plan. One kind can give a big harvest, and many kinds give safety. Real farmers weigh both, and also think about the market, the soil and their seed.",
+     "think": "What would you plant in real life if you had six plots and could not afford to lose them all?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Variation and the hill shape (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what variation is, read a tally, and tell how genes and surroundings shape a feature.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A packet holds 100 chana seeds. What will you find if you measure every seed?",
+     "opts": [
+      "Every seed exactly the same length",
+      "Small differences in length, with no two exactly alike",
+      "Each seed is a different species"
+     ],
+     "a": 1,
+     "why": "Seeds from one packet are one kind, and they still differ a little. Choosing 'all the same' ignores variation. Choosing 'different species' mixes up a kind with a single member. Try measuring ten seeds to check.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Differences among the members of one species are called ____.",
+     "a": [
+      "variation"
+     ],
+     "why": "Variation is the word for the differences among members of one kind, such as the lengths of beans from one packet.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "In a tally of lengths, the average is always the length of one real seed.",
+     "a": false,
+     "why": "False. The average is a number you work out by adding and dividing. Often no seed has exactly that length.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each feature by what mostly shapes it.",
+     "cats": [
+      "Mostly one gene",
+      "Many genes and surroundings"
+     ],
+     "items": [
+      [
+       "ABO blood group",
+       "Mostly one gene"
+      ],
+      [
+       "a child's height",
+       "Many genes and surroundings"
+      ],
+      [
+       "round or wrinkled pea seed",
+       "Mostly one gene"
+      ],
+      [
+       "the length of a rice grain",
+       "Many genes and surroundings"
+      ],
+      [
+       "skin colour",
+       "Many genes and surroundings"
+      ]
+     ],
+     "a": "as given",
+     "why": "Blood group and pea shape are decided by the versions of one gene. Height, grain length and skin colour come from many small gene effects, and food, light or health also play a part.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "gene",
+       "an inherited instruction that helps build a body"
+      ],
+      [
+       "DNA",
+       "a long molecule that carries genes"
+      ],
+      [
+       "protein",
+       "a molecule that does a job in the body"
+      ],
+      [
+       "mutation",
+       "a change in the letters of DNA"
+      ]
+     ],
+     "a": "as given",
+     "why": "A gene is an instruction. DNA is where genes are written. A protein is a worker that the instruction builds. A mutation is a change in the letters.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from smallest to largest.",
+     "a": [
+      "One letter of DNA",
+      "A gene",
+      "A cell",
+      "A whole body"
+     ],
+     "why": "A letter is one piece of a gene. A gene is a stretch of DNA letters. Cells hold the genes, and a body is made of millions of cells.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two parents both show a dominant feature. Their child shows the hidden one. What must be true?",
+     "opts": [
+      "The feature blended together in the child",
+      "The child changed it after birth",
+      "Each parent carried a hidden copy and passed it on"
+     ],
+     "a": 2,
+     "why": "Each parent holds two copies. A hidden copy can sit beside a dominant one and still be passed on. Blending would not bring a hidden feature back whole.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A farmer can plant one kind of millet or three kinds. Give one reason to plant three.",
+     "lines": 3,
+     "a": "A good answer says that one kind may be harmed by a disease, flood or dry spell. The other kinds may still grow, so the harvest is not all lost.",
+     "why": "The reason is safety through variation. A strong answer may also say that the three kinds ripen at different times.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A feature that does not show in a parent cannot be passed to a child.",
+     "a": false,
+     "why": "False. A gene version can be carried and hidden, and it can show up whole in a child.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two grown identical twins live in different cities and differ in height by 3 centimetres. Why?",
+     "opts": [
+      "Food, health and surroundings also shape height",
+      "Their genes changed when they moved",
+      "One twin's genes were the weaker ones"
+     ],
+     "a": 0,
+     "why": "Identical twins start with the same genes. Height also depends on food, illness in childhood and much more. Genes and surroundings always act together.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a tally chart for 20 pea pods of length 4 to 8 centimetres that makes a hill. Mark the middle.",
+     "a": "Columns for 4, 5, 6, 7 and 8 centimetres. The stack is tallest at 6 and shorter at 4, 5, 7 and 8. The middle column is marked.",
+     "why": "A hill has a tall middle and low ends, because middle lengths are the most common and very short or long ones are few.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways to think about the average rajma bean.",
+     "views": [
+      {
+       "who": "A seed seller (an imagined view)",
+       "says": "The average bean is the true bean. Beans that differ are slightly faulty copies."
+      },
+      {
+       "who": "A seed saver (an imagined view)",
+       "says": "The differences are the real thing. The average is only a sum, and some beans that differ will be the ones that survive a bad year."
+      }
+     ],
+     "ask": "Which view helps more when a drought comes? Which helps when you buy beans by weight?",
+     "a": "Answers vary. A strong answer sees that the average helps for packing and selling, and the differences help a kind survive change. Neither view is wrong for every purpose.",
+     "why": "Scientists use averages and differences for different jobs. Both views have a real use.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Five beans measure 14, 15, 15, 16 and 15 millimetres. What is the average in millimetres?",
+     "a": "15",
+     "why": "14 + 15 + 15 + 16 + 15 = 75, and 75 ÷ 5 = 15 millimetres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What does one gene most directly give instructions for?",
+     "opts": [
+      "A whole feature, such as tallness",
+      "Building one protein",
+      "A whole organ, such as the heart"
+     ],
+     "a": 1,
+     "why": "A gene says how to build a protein. Features such as height come later, from many proteins and surroundings acting together.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A flamingo who eats no pink food grows pale feathers. Genes and ____ act together.",
+     "a": [
+      "surroundings",
+      "food",
+      "diet"
+     ],
+     "why": "The pink comes from the food the flamingo eats, so surroundings help to make a feature.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Hidden versions, chance and surroundings (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work out how hidden gene versions pass on, and to weigh up claims about genes.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pea plant carries one purple (dominant) and one white copy. Two such plants are crossed. How many seeds grow white?",
+     "opts": [
+      "About half",
+      "None of them",
+      "About one in four"
+     ],
+     "a": 2,
+     "why": "Each parent passes on purple or white with equal chance, so white-white happens in 1 of 4 pairings. 'None' forgets that hidden copies can meet.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A person who holds one A copy and one O copy has blood group ____.",
+     "a": [
+      "A",
+      "group A"
+     ],
+     "why": "A is dominant and hides O, so A with O shows as group A.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "The same gene can be read in some cells of a body and switched off in others.",
+     "a": true,
+     "why": "True. Cells choose which genes to read, which is how a skin cell and a gut cell differ although they hold the same set of genes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A village keeps twelve kinds of millet seed. A new pest arrives. What is the likely gain?",
+     "opts": [
+      "Some kinds may resist the pest, so some harvest stays",
+      "All twelve kinds will resist equally",
+      "The pest cannot harm any millet"
+     ],
+     "a": 0,
+     "why": "Variation means no single weakness harms every kind. It does not promise that every kind will resist.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Toss four coins many times. Put these in order, from least often to most often.",
+     "a": [
+      "0 heads",
+      "1 head",
+      "2 heads"
+     ],
+     "why": "There is one way to get 0 heads and four ways to get 1 head. There are six ways to get 2 heads, so 2 heads is the most common.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each feature to its main cause.",
+     "pairs": [
+      [
+       "ABO blood group",
+       "versions of one gene"
+      ],
+      [
+       "height",
+       "many genes with food and health"
+      ],
+      [
+       "a mugger crocodile's sex",
+       "warmth of the nest"
+      ],
+      [
+       "sickle cell disease",
+       "two copies of one gene version"
+      ]
+     ],
+     "a": "as given",
+     "why": "Different features have different causes. A feature may come from one gene, many genes together, surroundings, or both.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: can it be passed to a child through genes?",
+     "cats": [
+      "Can be passed on in genes",
+      "Not passed on in genes"
+     ],
+     "items": [
+      [
+       "a gene version for round seeds",
+       "Can be passed on in genes"
+      ],
+      [
+       "a scar from a fall",
+       "Not passed on in genes"
+      ],
+      [
+       "skill at cricket from practice",
+       "Not passed on in genes"
+      ],
+      [
+       "blood group O",
+       "Can be passed on in genes"
+      ],
+      [
+       "knowing how to cook sambar",
+       "Not passed on in genes"
+      ]
+     ],
+     "a": "as given",
+     "why": "Genes are passed on in egg cells, sperm cells and pollen. Skills, scars and recipes are passed on by learning and by care, which is a different kind of passing on.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A news story says 'Scientists find the gene for being clever.' Write two questions you would ask first.",
+     "lines": 3,
+     "a": "Good questions ask how many genes were found. They ask how big each effect is and how cleverness was measured. They ask if food and schooling were counted, and if many kinds of people were tested.",
+     "why": "Most features come from many genes plus surroundings, so 'the gene for' a feature is almost always too simple.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw two parents who each hold an A card and an O card, and show how their child could have group O.",
+     "a": "Two parents, each with one A and one O. Arrows from an O in each parent to a child holding two O cards, labelled group O.",
+     "why": "A child has group O only when both copies are O, so each parent must pass on the O they carry.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "A district must choose seed for next year.",
+     "views": [
+      {
+       "who": "A farm officer (an imagined view)",
+       "says": "Give every farmer the one variety with the biggest harvest in test fields. This feeds more people this year."
+      },
+      {
+       "who": "A woman seed keeper (an imagined view)",
+       "says": "Keep several old varieties alive. When a flood or disease comes, at least one of them will survive."
+      }
+     ],
+     "ask": "What would you need to know before you decided? Could both views be partly right?",
+     "a": "Answers vary. A strong answer asks how often disasters come, how large the loss would be and whether farmers can switch back to old seed. Both views have a real point.",
+     "why": "Big harvests and safety can pull in different directions. Real choices weigh them.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Many schoolchildren today are taller than their great-grandparents were. What explains it best?",
+     "opts": [
+      "The gene for height was switched on in everyone",
+      "Better food and less illness in childhood",
+      "Tall people had more children for many generations"
+     ],
+     "a": 1,
+     "why": "Genes hardly change in a hundred years. Food and health in childhood changed a great deal, and they shape height.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "20 pods: 2 are 20, 5 are 22, 8 are 24, 4 are 26, 1 is 28 millimetres. Find the average.",
+     "a": "23.7",
+     "why": "Total = 2×20 + 5×22 + 8×24 + 4×26 + 1×28 = 40 + 110 + 192 + 104 + 28 = 474. Then 474 ÷ 20 = 23.7.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The word 'gene' has one exact definition that every biologist uses in the same way.",
+     "a": false,
+     "why": "False. Scientists have a working meaning. But one stretch of DNA can be read in several ways, and some genes work as RNA. So the edges of the word are still argued over.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A banana plantation grown from cuttings of one plant has ____ copies of the same genes.",
+     "a": [
+      "identical",
+      "exact",
+      "the same"
+     ],
+     "why": "Cuttings are made from one plant, so every new plant carries the same genes.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about DNA is right?",
+     "opts": [
+      "A gene is a stretch of DNA with instructions",
+      "Each DNA letter is a whole gene",
+      "DNA is made of proteins"
+     ],
+     "a": 0,
+     "why": "DNA is a long molecule with a four-letter code. A gene is a stretch of it. DNA is not made of protein, and a single letter is not a gene.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to test claims about genes, and to think about what scientists still do not know.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two parents without a feature have a child who shows it. Which idea explains this best?",
+     "opts": [
+      "Features blend, so the child is a mix of both",
+      "Each carried a hidden version and passed it on",
+      "The feature began in the child's body by chance every time"
+     ],
+     "a": 1,
+     "why": "A hidden version can sit unseen beside a dominant one and meet its copy in the child. Blending would never bring a feature back whole.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If two identical twins differ in one feature, their genes must differ.",
+     "a": false,
+     "why": "False. They start with the same genes, and food, illness, chance and later changes in cells can make them differ.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A hill-shaped tally from tossing six coins has its tallest pile at ____ heads.",
+     "a": [
+      "3",
+      "three"
+     ],
+     "why": "With six coins, 3 heads can happen in the most ways, so it is the most common result.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Someone says 'DNA is a blueprint, so genes alone decide a body.' What is the strongest reply?",
+     "opts": [
+      "DNA has no letters, so it carries nothing",
+      "Genes play no part at all",
+      "Cells choose which genes to read, and surroundings matter too"
+     ],
+     "a": 2,
+     "why": "Genes matter a lot, but the cell decides which to read and when, and surroundings shape the result. Saying genes do nothing goes too far.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says the average bean is the real bean and the others are mistakes. Answer using what you know.",
+     "lines": 3,
+     "a": "A good answer says the average is worked out and may match no bean. Every bean was real and different. The differences are what let a kind survive changes.",
+     "why": "A strong answer treats differences as real and useful, and says the average is a sum.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the DNA letters to the feature you see.",
+     "a": [
+      "Letters of a gene in DNA",
+      "A protein is built",
+      "Many proteins work together",
+      "A feature such as hair appears"
+     ],
+     "why": "A cell reads the letters, builds a protein, and thousands of proteins together build the feature.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each claim to what scientists decided.",
+     "pairs": [
+      [
+       "Features of parents blend like paint",
+       "rejected after Mendel's counts"
+      ],
+      [
+       "Genes are made of DNA",
+       "agreed after experiments on bacteria and viruses"
+      ],
+      [
+       "Tongue rolling is one gene",
+       "rejected after tests on identical twins"
+      ],
+      [
+       "Marks on genes pass from parent to young in humans",
+       "still argued over"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each claim was tested. Some were rejected, some are agreed, and some are still open.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A dairy farm breeds only from the one cow who gives the most milk. What is the main risk?",
+     "opts": [
+      "Fewer gene versions remain, so one illness could harm all",
+      "The cows will give less milk next year for certain",
+      "The cows will stop having calves"
+     ],
+     "a": 0,
+     "why": "Fewer versions mean less safety. Milk may go up in the short run. The risk is in a new illness or a hot, dry year.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Water, lactase, haemoglobin, keratin.",
+     "a": "Water, because it is not a protein. Lactase, haemoglobin and keratin are all proteins built from genes.",
+     "why": "Genes carry instructions for proteins, and water is made of small molecules that no gene builds.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about genes that nobody can answer yet. Say how someone could start to find out.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks something open, such as what exactly a gene is, and suggests a test such as comparing DNA of many beings.",
+     "why": "A good question has no answer yet and can start a test.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A farmers' group is offered rice with an edited gene that survives floods.",
+     "views": [
+      {
+       "who": "A plant scientist (an imagined view)",
+       "says": "Floods are getting worse. Edited rice can save harvests, and it may be done faster than by breeding."
+      },
+      {
+       "who": "A seed keeper (an imagined view)",
+       "says": "Who will own the seed, and will old varieties disappear? Farmers must stay free to save and swap their own seed."
+      }
+     ],
+     "ask": "What would you ask both of them? Could the farmers use both?",
+     "a": "Answers vary. A strong answer asks about cost, seed ownership, safety tests and keeping old varieties. Both views raise real points.",
+     "why": "Gene editing is new, and thoughtful people disagree about who benefits.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw three generations of pea plants where a white-flower version is hidden in the middle generation and shows again in the grandchildren.",
+     "a": "A grandparent with white flowers, then a purple parent with a hidden white version marked. Then a grandchild with white flowers again.",
+     "why": "The version is passed on whole and unchanged, even when it does not show.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A feature is shaped by 8 gene places. Each adds 1 unit or 0. How many different totals can a body have?",
+     "a": "9",
+     "why": "The total can be 0, 1, 2, up to 8. That is 9 different totals, so the feature varies smoothly.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A crop where every plant is a copy of one strong plant is safe, because the plant is the strongest.",
+     "a": false,
+     "why": "False. Strong against one problem is not strong against all. A new disease can harm every copy at once.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which fact shows that 'one gene, one protein' is too simple?",
+     "opts": [
+      "Genes are written in letters",
+      "One stretch of DNA can be read in several ways",
+      "Proteins do jobs in the body"
+     ],
+     "a": 1,
+     "why": "Reading one stretch in several ways can give several proteins, so the neat rule has exceptions. The other two facts are true but do not break the rule.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Fifty marigold seedlings grow from one seed packet. What will a careful measurer find?",
+   "opts": [
+    "All the same height, because the seeds are one kind",
+    "No two exactly alike, though all are marigolds",
+    "Each seedling is a different species"
+   ],
+   "a": 1,
+   "why": "Variation is found in every feature of every kind. 'All the same' ignores it, and 'different species' mistakes variation for a different kind.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair shows variation within one species?",
+   "opts": [
+    "Two street dogs with different coats and ears",
+    "A crow and a sparrow",
+    "A mango tree and a neem tree"
+   ],
+   "a": 0,
+   "why": "Both dogs are one species and differ. A crow and a sparrow, or a mango and a neem, are different species.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Shoe sizes of 60 children are tallied, and the tallest pile is at size 4. What shows at sizes 1 and 7?",
+   "opts": [
+    "Piles as tall as at size 4",
+    "No children at all",
+    "Short piles, with few children at each end"
+   ],
+   "a": 2,
+   "why": "Measured features usually pile up near the middle and thin out on both sides.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The average weight of a farmer's mangoes is 250 grams. What does this mean?",
+   "opts": [
+    "Every mango weighs exactly 250 grams",
+    "It is worked out from all, and no mango need weigh exactly 250",
+    "The heaviest mango weighs 250 grams"
+   ],
+   "a": 1,
+   "why": "An average is a sum you work out. It is a middle value, and may match no real mango.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which description of a gene is best?",
+   "opts": [
+    "An instruction in DNA, often for building one protein",
+    "A tiny copy of one body part",
+    "One whole feature, such as tallness"
+   ],
+   "a": 0,
+   "why": "A gene says how to build a protein. Features come from many proteins and surroundings together.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "DNA is written in four letters, A, T, C and G. What do they do?",
+   "opts": [
+    "They name the four blood groups",
+    "They show which parent a gene came from",
+    "Their order spells instructions for building proteins"
+   ],
+   "a": 2,
+   "why": "The order of the letters is the instruction. The letters are not blood groups, and they do not mark parents.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two purple-flowered pea plants (purple dominant) have a seed that grows white. What does this show?",
+   "opts": [
+    "The white version was made by blending",
+    "Each parent carried a hidden white version",
+    "The purple version turned white"
+   ],
+   "a": 1,
+   "why": "A recessive version can hide beside a dominant one, and it shows when two copies meet.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A feature skips a generation, then shows again. Which idea explains it best?",
+   "opts": [
+    "Features blend and slowly fade",
+    "The child never received any gene from that parent",
+    "A gene version can be carried unseen and passed on"
+   ],
+   "a": 2,
+   "why": "Genes pass whole. A version that does not show can still be passed on.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two young trees grown from cuttings of one mango tree get different water. One grows taller. Why?",
+   "opts": [
+    "Same genes, different surroundings",
+    "The cuttings must have had different genes",
+    "Mutation always makes one cutting taller"
+   ],
+   "a": 0,
+   "why": "Cuttings carry the same genes, so a difference points to surroundings. Genes and surroundings act together.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which feature is most likely shaped by many genes plus food and health?",
+   "opts": [
+    "ABO blood group",
+    "A child's height",
+    "Round or wrinkled pea seed"
+   ],
+   "a": 1,
+   "why": "Blood group and pea shape come from one gene. Height comes from many genes, with food and health.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A plantation grows one banana variety from cuttings. Why is that risky?",
+   "opts": [
+    "Bananas cannot grow from cuttings",
+    "The plants will all grow too tall",
+    "All plants share one weakness, so one disease can harm all"
+   ],
+   "a": 2,
+   "why": "Cuttings are copies. If one is open to a fungus, every plant is.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A seed bank stores old rice varieties that nobody grows now. Why keep them?",
+   "opts": [
+    "One may carry a version that resists a future drought or disease",
+    "Old rice always tastes better",
+    "They never change, so they are safe"
+   ],
+   "a": 0,
+   "why": "Variation is a store of answers to problems that have not come yet.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question do scientists still argue about?",
+   "opts": [
+    "Whether DNA carries genes",
+    "Where exactly to draw the edges of 'a gene'",
+    "Whether pea features blend like paint"
+   ],
+   "a": 1,
+   "why": "DNA carrying genes and the failure of blending are settled. The edges of the word 'gene' are still debated.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A book says tongue rolling is one dominant gene. What is the best test?",
+   "opts": [
+    "Count how many classmates can roll",
+    "Ask which parent can roll",
+    "See whether identical twins always match"
+   ],
+   "a": 2,
+   "why": "Identical twins start with the same genes. If one gene decided it, they would always match.",
+   "outcome": 6
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name two ways your hand differs from a friend's hand, though both are human hands.",
+   "a": "Size, lines on the palm, shape of the nails, length of fingers. Any real difference is fine."
+  },
+  {
+   "q": "What is the word for the differences among members of one kind of living being?",
+   "a": "Variation."
+  },
+  {
+   "q": "Do you think an apple seed grows into a tree exactly like the parent tree? Why?",
+   "a": "Answers vary. It grows into an apple tree, but with small differences, because of the genes it was given and the surroundings."
+  },
+  {
+   "q": "What is a cell?",
+   "a": "The tiny living unit that every body is built from."
+  },
+  {
+   "q": "If you toss one coin ten times, how many heads do you expect? Will it be exactly that every time?",
+   "a": "About five, but not exactly. Chance makes the number change."
+  },
+  {
+   "q": "A recipe and a gene both carry instructions. What would a cook need to follow a recipe? What does a cell need?",
+   "a": "A cook needs ingredients and a kitchen. A cell needs a reader and building blocks. Any sensible answer is good."
+  },
+  {
+   "q": "Can you think of a food in India that comes in many varieties?",
+   "a": "Rice, banana, mango, millet, chilli, brinjal and many more. Any is fine."
+  }
+ ],
+ "warm": {
+  "words": [
+   "GENES",
+   "BEANS",
+   "TALLY",
+   "CELLS",
+   "SEEDS"
+  ],
+  "quiz": [
+   [
+    "All the beans in one packet are exactly the same length.",
+    false,
+    "Beans from one packet differ a little in length, as do members of every kind."
+   ],
+   [
+    "The average of a set of measurements is worked out by adding them up and dividing.",
+    true,
+    "You add the measurements, then divide by how many there are."
+   ],
+   [
+    "A gene can be carried in a parent and never show.",
+    true,
+    "A hidden version can sit beside a dominant one and still be passed on."
+   ],
+   [
+    "Every gene decides one whole feature, such as height.",
+    false,
+    "Most features come from many genes and surroundings acting together."
+   ],
+   [
+    "A mutation is a change in the letters of DNA.",
+    true,
+    "A mutation can be harmless, harmful or helpful."
+   ],
+   [
+    "Cuttings taken from one money plant carry the same genes.",
+    true,
+    "Each cutting is a piece of one plant, so the genes are copies."
+   ],
+   [
+    "Seeds from one packet grown in the dark and in the light will look exactly the same.",
+    false,
+    "Light changes how the same kind of seed grows."
+   ],
+   [
+    "Growing many varieties of one crop can make a harvest safer.",
+    true,
+    "A problem that harms one variety may leave another untouched."
+   ],
+   [
+    "A virus can leave genes behind in the cells that the virus enters.",
+    true,
+    "About 8 percent of human DNA comes from the remains of old viruses."
+   ],
+   [
+    "Scientists agree on exactly what counts as one gene.",
+    false,
+    "The word has a working meaning, but its edges are still argued over."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Rice",
+     "Banana",
+     "Mango",
+     "Copper"
+    ],
+    "Copper",
+    "Rice, banana and mango are living kinds with varieties. Copper is a metal."
+   ],
+   [
+    [
+     "Egg cell",
+     "Sperm cell",
+     "Pollen",
+     "Mitochondria"
+    ],
+    "Mitochondria",
+    "The first three carry genes from a birth parent into a new life. Mitochondria are parts inside cells."
+   ],
+   [
+    [
+     "A, B, AB, O",
+     "Round, wrinkled",
+     "Purple, white",
+     "Short, medium, tall"
+    ],
+    "Short, medium, tall",
+    "The first three are separate kinds with nothing between them. Height changes smoothly."
+   ],
+   [
+    [
+     "Insulin",
+     "Haemoglobin",
+     "Lactase",
+     "Water"
+    ],
+    "Water",
+    "The first three are proteins that genes tell cells to build. Water is a small molecule."
+   ],
+   [
+    [
+     "Breeding",
+     "Gene editing",
+     "DNA matching",
+     "Photosynthesis"
+    ],
+    "Photosynthesis",
+    "The first three are ways that people use genes and variation. Photosynthesis is how a plant makes food."
+   ]
+  ]
+ },
+ "ask_kids": [
+  "Look at your own ten fingertips today. Can you find two that match exactly?",
+  "At the market, how many kinds of banana or rice can you count?",
+  "If a feature skips a generation, who in your street or school might have the same hidden version? Why would you not know?",
+  "Why do you think a recipe can be copied and still taste a little different each time?",
+  "If you could keep one old variety of seed for a hundred years, what would you choose and why?",
+  "What would be lost if every dog in the world looked identical?",
+  "Why do you think people argue over what to call a gene?",
+  "Which surroundings today have shaped you: light, food, play?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the farmer plant five kinds of banana?",
+   "a": "She did not want all her bananas in one bunch."
+  },
+  {
+   "j": "What do you call a recessive gene at a party?",
+   "a": "A wallflower. Hidden at the side, but ready to dance if two turn up."
+  },
+  {
+   "j": "Why was the pea so wrinkled?",
+   "a": "Everyone kept counting on them."
+  },
+  {
+   "j": "Why did one twin plant grow bigger than the other?",
+   "a": "She sat by the window and always looked on the bright side."
+  },
+  {
+   "j": "What did the tall gene say to the short gene?",
+   "a": "Let us add up. Between us we make a medium."
+  },
+  {
+   "j": "What did one mango say to the other at the market?",
+   "a": "We come from the same tree, and look how different we turned out."
+  },
+  {
+   "j": "Why do coins make good scientists?",
+   "a": "They always give both sides of the story."
+  },
+  {
+   "j": "Why was the bean at the back of the tally so proud?",
+   "a": "Because nobody else looked like it."
+  },
+  {
+   "j": "What did the DNA letter say when it joined the line?",
+   "a": "Don't count me out, I'm part of the word!"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Mendel counted 5,474 round and 1,850 wrinkled pea seeds. Divide the round by the wrinkled. How close is this to 3 to 1?",
+   "answer": "About 2.96, which is close to 3. For 1,850 wrinkled, exactly 3 to 1 would give 5,550 round, so the count is 76 short.",
+   "explain": "5,474 ÷ 1,850 is about 2.96. Three times 1,850 is 5,550. The difference is 5,550 − 5,474 = 76.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses a real count to check a ratio.",
+   "why_maths": "The 3 to 1 ratio is the evidence that features come back whole. Checking how close counts are to a ratio is how scientists test an idea."
+  },
+  {
+   "problem": "Two parents each hold one A card and one O card. A child gets one card from each. List all the pairs. What fraction of the pairs show only O? If 200 such children are born, about how many have only O?",
+   "answer": "Four pairs: A+A, A+O, O+A, O+O. One of four, so one fourth, shows only O. About 50 of 200.",
+   "explain": "Each parent gives A or O with equal chance, so there are 2 × 2 = 4 equally likely pairs. Only O+O has no A. 200 ÷ 4 = 50.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a2",
+   "context": "This problem lists the pairs from the hidden copy activity.",
+   "why_maths": "Listing all equally likely pairs shows why the chance of the hidden version is one in four, and it is the same reasoning as Mendel's counts."
+  }
+ ],
+ "applications": [
+  "Hospitals check your blood group before giving blood, because a wrong group can make blood clump. Ask what the four groups are called at a blood donation camp near you.",
+  "Seed banks and seed keepers in India, such as women farmers in Telangana, store hundreds of old rice and millet varieties. Ask a shopkeeper how many kinds of rice are sold in your market.",
+  "Doctors ask you to finish a full course of antibiotic medicine. Stopping early leaves bacteria that may pass on their resistance genes to others.",
+  "A police lab or court can match DNA from a hair or a drop of blood to a person, because the pattern of DNA letters differs between people and is shared in families.",
+  "Banana growers in India plant many varieties, such as Nendran and Poovan. If one is hit by a disease, others still give fruit.",
+  "Plant breeders cross rice varieties to bring a flood-tolerant version into a high-yield one. They count the seedlings in each group, just as you counted beans."
+ ],
+ "spotted": [
+  {
+   "text": "In a lane, watch the street dogs. Notice how coat colour, ear shape and size all differ, though they are one species.",
+   "art": "Three street dogs of different sizes and coats in a lane, with arrows pointing at ears, coats and size."
+  },
+  {
+   "text": "At a fruit stall, look at a pile of one kind of banana or mango. Notice that no two have the same size or colour, yet all are the same kind.",
+   "art": "A fruit stall with a heap of bananas of slightly different sizes and a hand pointing at two."
+  },
+  {
+   "text": "In a row of marigold or tulsi plants, watch for which flower first. Notice that plants from one packet do not flower on the same day.",
+   "art": "A row of marigold plants of different heights, with one in flower and others still in bud."
+  },
+  {
+   "text": "On a neem tree or a banyan, pick five leaves. Notice that no two are the same size or shape.",
+   "art": "Five neem leaves arranged in a row, each slightly different."
+  },
+  {
+   "text": "In a school class photo, count how many children are tall, middle or short. Notice the hill shape: most are in the middle.",
+   "art": "A class lined up by height with a hill-shaped outline drawn above their heads."
+  },
+  {
+   "text": "At a rice shop, look at the sacks of different kinds. Notice the grain lengths, widths and colours.",
+   "art": "Three open sacks of rice with different grain shapes and colours."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetre marks",
+   "kind": "tool",
+   "why": "Measures beans, rice grains and sprouts in whole millimetres. About ₹10 to ₹30 at any stationery shop.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler+school",
+   "used_in": [
+    "e1",
+    "a3",
+    "p1"
+   ],
+   "plan": "Instead, mark a strip of paper in millimetres by laying it against any ruler."
+  },
+  {
+   "id": "b-squared",
+   "item": "Squared paper or a squared notebook",
+   "kind": "material",
+   "why": "Makes the tally charts neat. About ₹30 to ₹60 for a notebook, from any stationery shop.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Instead, draw a grid on plain paper with a ruler."
+  },
+  {
+   "id": "b-moong",
+   "item": "Whole green moong seeds for sprouting",
+   "kind": "material",
+   "why": "For the sprouts project. About ₹20 to ₹40 for 250 grams at a provision shop.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong+sprouting",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Instead, use methi (fenugreek) seeds or whole chana from the kitchen."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A set of coloured pencils",
+   "kind": "material",
+   "why": "For colouring the gene chains and field layouts. About ₹40 to ₹120, any stationery shop.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+set",
+   "used_in": [
+    "a4",
+    "ch1"
+   ],
+   "plan": "Instead, use pens or crayons already at home."
+  },
+  {
+   "id": "b-lens",
+   "item": "A small magnifying glass",
+   "kind": "tool",
+   "why": "To look at fingerprints and rice grains closely. About ₹60 to ₹150, or at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a1",
+    "a3"
+   ],
+   "plan": "Instead, use the zoom of a phone camera."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear sticky tape",
+   "kind": "material",
+   "why": "Lifts fingerprints from the pencil patch. About ₹20 to ₹30 a roll, any stationery shop.",
+   "url": "https://www.amazon.in/s?k=transparent+tape+roll",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, press a finger on an ink pad or a smudged pencil patch and then on paper."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "print",
+   "why": "The game needs 2 pages, and the three worksheets need about 8 pages. About ₹2 to ₹5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards and sheets by hand onto paper."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Gregor Mendel and his pea plants",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see peas crossed and counted, and why a hidden feature comes back.",
+   "check": "Choose a short video that shows Mendel's crosses and the 3 to 1 count, and check that it says features do not blend."
+  },
+  {
+   "title": "From DNA to protein, explained simply",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a cell reading a gene and building a protein.",
+   "check": "Choose a short video that shows DNA letters read in threes and a chain folding into a protein."
+  },
+  {
+   "title": "Why variety in crops keeps a harvest safe",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how one disease can harm a field of identical plants and how mixed varieties protect harvests.",
+   "check": "Choose a video about banana or rice varieties, ideally from India, that explains the risk of one kind."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.evolution.L4",
+  "title": "Alike and Different",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "cards_mins": 20
 }

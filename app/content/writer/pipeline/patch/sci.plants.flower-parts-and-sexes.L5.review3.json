@@ -1,0 +1,25 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A pumpkin vine can open twenty flowers and still give no pumpkin. Why? In this lesson you open real flowers and find their four kinds of parts: sepals, petals, stamens and the carpel. You find out why a hibiscus keeps the pollen-making and seed-making parts in one flower, while a pumpkin, a papaya and a coconut keep them apart. Then you follow one pollen grain as a bee, a bird, a bat or the wind carries the grain to a flower, where a seed and a fruit begin."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the flower-opening investigation, the tape showed pollen and the cut base showed ovules in the same hibiscus flower. A pumpkin vine gave pollen in one flower and ovules in another. You can check each of these by opening the flowers yourself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Each kind of plant makes pollen with a shape and pattern of their own. People who test honey can tell which flowers the bees visited by looking at the pollen grains in the honey."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.meaning",
+   "value": "A kind of crop plant that has a look and taste of their own, bred by people. A mango variety such as Alphonso is one example."
+  }
+ ]
+}

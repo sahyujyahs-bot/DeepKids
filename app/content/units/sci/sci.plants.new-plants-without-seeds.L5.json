@@ -13,7 +13,7 @@
  },
  "outcomes": [
   "I can say what vegetative reproduction is, and how it differs from sexual reproduction by seeds.",
-  "I can give examples of new plants that grow from stems, underground stems, roots and leaves, such as rose, sugarcane, potato, ginger, sweet potato, carrot and Bryophyllum.",
+  "I can name plants that start from a stem, an underground stem, a root or a leaf. I can say why a carrot top is not a new plant from a root.",
   "I can test which piece of a plant can grow into a new plant, and explain why a bud is needed.",
   "I can explain what a new plant grown from a piece inherits, and why a plant grown from seed is different from both parents.",
   "I can give reasons why gardeners and farmers grow plants from pieces, and what grafting is.",
@@ -78,7 +78,7 @@
   {
    "concept": "Stems above the ground: cuttings of rose, hibiscus, sugarcane and tapioca",
    "status": "defined",
-   "definition": "A cutting is a piece of stem with one or more nodes, cut from a plant and placed in soil or water so that it grows roots and becomes a new plant.",
+   "definition": "A cutting is a piece of stem with one or more nodes. It is cut from a plant and placed in soil or water, where it grows roots and becomes a new plant.",
    "description": "Rose growers do not sow rose seeds. They cut a healthy stem about as long as a pencil, with three or four nodes. They push the lower half into damp soil. In a few weeks roots grow from the buried nodes and leaves from the upper ones. Hibiscus, jasmine, money plant, betel vine and pepper vine are all grown this way. So are two of India's largest crops. A sugarcane field is planted with pieces of cane, each with two or three buds, laid flat in a furrow. Tapioca, grown across Kerala and Tamil Nadu, is planted as stem pieces pushed upright into the soil.",
    "examples": [
     "A drumstick tree is often started by pushing a thick branch, as long as an arm, into the ground.",
@@ -94,7 +94,7 @@
    "concept": "Runners and suckers: plants that spread by sending stems sideways",
    "status": "defined",
    "definition": "A runner is a thin stem that grows along the ground and puts down roots at its nodes, making a new plant at each one. A sucker is a new shoot that comes up from the base or the underground parts of the parent.",
-   "description": "Some plants take their own cuttings. Doob grass sends thin stems along the soil. At every node a tuft of roots goes down and a tuft of leaves comes up. If the stem between them is cut or rots, each tuft lives on alone. Mint does the same just under the soil. A banana plant does it from below. The banana's true stem is a swollen lump underground. A banana 'trunk' is made of rolled leaf bases, flowers once, gives one bunch and dies. Before that, new shoots called suckers come up around the base. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.",
+   "description": "Some plants take their own cuttings. Doob grass sends thin stems along the soil. At every node a tuft of roots goes down and a tuft of leaves comes up. If the stem between them is cut or rots, each tuft lives on alone. Mint does the same just under the soil. A banana plant spreads from below. The banana's true stem is a swollen lump underground. A banana 'trunk' is made of rolled leaf bases, flowers once, gives one bunch and dies. Before that, new shoots called suckers come up around the base. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.",
    "examples": [
     "Vallarai, the Indian pennywort eaten as a green in Tamil Nadu, creeps by runners over damp ground.",
     "Water hyacinth floats on ponds and sends out short runners with a new plant at each tip. A patch can double in about two weeks, which is how these plants cover a whole lake.",
@@ -156,7 +156,7 @@
    "concept": "Leaves that make new plants: Bryophyllum and begonia",
    "status": "defined",
    "definition": "A few plants can grow whole new plants from a leaf. A Bryophyllum leaf has buds in the notches along its edge, and each bud can grow roots and leaves of its own.",
-   "description": "A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. In about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves. One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off. A begonia does it differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut.",
+   "description": "A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. In about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves. One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off. A begonia works differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut.",
    "examples": [
     "A Bryophyllum leaf pressed inside a notebook will often sprout plantlets in the dark, using only the water stored in the leaf.",
     "The snake plant kept in many flats can be grown from a piece of leaf pushed upright into soil.",
@@ -193,7 +193,7 @@
    "concept": "What the new plant inherits: the same genes as the parent, which makes it a clone",
    "status": "defined",
    "definition": "A plant grown from a piece has the same genes as the parent plant. Such a plant is called a clone of the parent. To inherit means to receive from a parent.",
-   "description": "A plant grown from a cutting did not get a new mix of genes from two parents. The cutting's cells simply went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide: the colour and scent of the flower, the taste of the fruit, the shape of the leaf, and also any weakness to a disease. A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower. A grower who has found one excellent plant can have a thousand more just like that one.",
+   "description": "A plant grown from a cutting did not get a new mix of genes from two parents. The cutting's cells simply went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease. A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower. A grower who has found one excellent plant can have a thousand more just like that one.",
    "examples": [
     "Every sugarcane plant of one named variety is a clone, grown from pieces of pieces of one first plant.",
     "All the mint in a pot grown from one stem is one clone.",
@@ -232,7 +232,7 @@
    "perspectives": [
     {
      "who": "Varahamihira, in the Brihat Samhita, in the chapter on the care of trees, written in the 6th century CE at Ujjain",
-     "explanation": "The text describes joining a cut branch of one tree to the cut stem or root of another, sealing the join with mud and binding it. It lists trees suited to this, and the seasons for doing it. So grafting was written down in India about 1,500 years ago."
+     "explanation": "Scholars read this chapter as describing ways of joining a cut branch of one tree to another tree. If they are right, grafting was written down in India about 1,500 years ago."
     },
     {
      "who": "Mango growers of Goa and the Konkan coast, from the 1500s",
@@ -260,7 +260,7 @@
   {
    "concept": "Why growers choose pieces: speed, sameness and seedless plants",
    "status": "defined",
-   "definition": "Growers use vegetative reproduction because the new plants are the same as a chosen parent, grow and bear sooner than seedlings, and can be made from plants that have no seeds.",
+   "definition": "Growers use vegetative reproduction for three reasons. The new plants are the same as a chosen parent. They grow and bear sooner than seedlings. And they can be made from plants that have no seeds.",
    "description": "A farmer has three strong reasons to plant pieces. The first is sameness. A whole field of one potato variety ripens together, cooks alike and sells at one price. The second is speed. A piece starts with a large store of food and a ready-made bud, and a cutting from a grown plant is already grown-up enough to flower. The third is that some plants leave no choice. Shop bananas are seedless. Sugarcane and garlic seldom make good seed. A plant with no seeds can be kept going only from pieces. Gardeners add a fourth reason: it costs nothing. A cutting from a neighbour is free.",
    "examples": [
     "A seed potato weighs about 40 grams. A true potato seed is smaller than a mustard seed. The piece starts with thousands of times more food.",
@@ -291,7 +291,7 @@
    "concept": "When every plant is the same, one disease can take them all",
    "status": "defined",
    "definition": "Plants of one clone share every weakness. A germ that can attack one of them can attack all of them, so a disease can spread through a whole crop.",
-   "description": "Until the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone. Then a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist. Growers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them, and it reached India in the 2010s.",
+   "description": "Until the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone. Then a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist. Growers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them. This new form reached India in the 2010s.",
    "examples": [
     "In Ireland in the 1840s, most poor families lived on one potato variety, the Lumper. A disease called blight rotted the crop for several years. About a million people died of hunger and sickness, and about a million more left the country.",
     "India grows many kinds of banana: Poovan, Nendran, Rasthali, Karpuravalli, the red banana and the small Elakki. A disease that takes one kind may spare the others.",
@@ -328,7 +328,7 @@
   {
    "concept": "Tissue culture grows thousands of plants from one small shoot tip",
    "status": "defined",
-   "definition": "Tissue culture is growing plant cells or tiny pieces of a plant in clean jars, on a jelly that holds food and plant signals, until they become whole small plants.",
+   "definition": "Tissue culture is growing tiny pieces of a plant, or single cells, in clean jars. Each jar holds a jelly with food and plant signals. The pieces grow until they become whole small plants.",
    "description": "A banana plant gives only a few suckers a year. A laboratory can do far better. A worker cuts out the growing tip of one healthy sucker, a piece smaller than a grain of rice. The tip is cleaned of all germs and placed in a jar on a jelly that holds sugar, minerals and plant signals. The tip grows into a clump of shoots. The clump is divided, and each bit is given a new jar. After several rounds, one tip has become thousands of small plants. Many banana farmers in Maharashtra, Tamil Nadu and Gujarat now buy such plants. The very tip of a shoot is usually free of viruses, so the plants start clean.",
    "examples": [
     "Orchids, which are slow to multiply, are grown by tissue culture for flower markets.",
@@ -348,8 +348,8 @@
   {
    "concept": "Other living beings copy themselves too: hydra, aphids, twins and Dolly the sheep",
    "status": "defined",
-   "definition": "Reproduction from one parent, with no joining of cells from two, is called asexual reproduction. Many animals, fungi and all bacteria can do it.",
-   "description": "Plants are not alone in this. A hydra is a small pond animal like a thread with arms. A bump grows on the side of the hydra's body, forms a mouth and arms, and drops off as a new hydra. Yeast, the fungus in bread dough, buds in the same way. A bacterium simply grows and divides in two. In warm months, female aphids on a rose bush give birth to daughters with no father, and the daughters are clones of their mother. Humans do it once, by chance. Identical twins come from one fertilised egg that split in two. And in 1996 scientists in Scotland raised a sheep, Dolly, from one body cell of a grown ewe.",
+   "definition": "Reproduction from one parent, with no joining of cells from two, is called asexual reproduction. Many animals, fungi and all bacteria can do this.",
+   "description": "Plants are not alone in this. A hydra is a small pond animal like a thread with arms. A bump grows on the side of the hydra's body, forms a mouth and arms, and drops off as a new hydra. Yeast, the fungus in bread dough, buds in the same way. A bacterium simply grows and divides in two. In warm months, female aphids on a rose bush give birth to daughters with no father, and the daughters are clones of their mother. Humans do this too, by chance. Identical twins come from one fertilised egg that split in two. And in 1996 scientists in Scotland raised a sheep, Dolly, from one body cell of a grown ewe.",
    "examples": [
     "A flatworm called a planarian can be cut into several pieces, and each piece regrows a whole worm.",
     "Some sea stars can regrow a whole body from one arm, if a part of the centre comes with the arm.",
@@ -424,8 +424,8 @@
    "evidence": "In 2009 Sandra Stegemann and Ralph Bock in Germany grafted two tobacco plants, each marked with a different gene. Cells right at the join were found to carry both marker genes. So genes had moved between the two partners across the graft, though only close to the join."
   },
   {
-   "text": "Many of the crops that feed the most people in hungry seasons are grown from pieces and not from seeds.",
-   "evidence": "Potato, sweet potato, tapioca, yam, banana, plantain and sugarcane are all planted as tubers, stem pieces or suckers. Counts by the Food and Agriculture Organization of the United Nations place several of these among the world's largest crops by weight."
+   "text": "Several of the world's largest crops are grown from pieces and not from seeds.",
+   "evidence": "Sugarcane, potato and tapioca are planted as pieces. The Food and Agriculture Organization of the United Nations counts them among the largest crops in the world by weight. Sweet potato, yam and banana are planted as slips, pieces or suckers too."
   }
  ],
  "challenging": [
@@ -433,7 +433,7 @@
    "claim": "A plant that spreads by pieces is one individual, however many separate pieces there are.",
    "who": "John Harper in 1977, and biologists who count by genes",
    "for": "All the pieces grew from one seed and share one set of genes. For questions about how life changes over time, the whole clone lives or dies as one.",
-   "against": "The pieces are not joined, do not share food, and can die separately. Over time their genes drift apart a little. Other biologists, such as those who follow Ellen Clarke's work from 2012, argue that an individual is whatever unit lives and competes as a whole, and that the answer differs from plant to plant.",
+   "against": "The pieces are not joined, do not share food, and can die separately. Over time their genes drift apart a little. Other biologists, such as those who follow Ellen Clarke's work from 2012, argue that an individual is whatever unit lives and competes as a whole. They say the answer differs from plant to plant.",
    "status": "debated",
    "context": "Biologists disagree about how to count plants that spread by pieces. It is here because the lesson's own experiment raises the question."
   },
@@ -447,7 +447,7 @@
   },
   {
    "claim": "The way to save the shop banana from disease is to change the plant's genes in a laboratory.",
-   "who": "James Dale and his team in Australia, who added a gene from a wild banana to the Cavendish, and reported in 2017 that the plants resisted the fungus",
+   "who": "James Dale and his team in Australia, who in 2017 reported Cavendish plants with a wild banana gene that resisted the fungus",
    "for": "The Cavendish has no seeds and cannot be bred in the usual way. Adding one resistance gene keeps the fruit that buyers know and protects it now.",
    "against": "Farmers' groups and many plant scientists reply that a single new clone, planted everywhere, sets up the same risk again. They argue for growing many varieties. Some people also do not want to eat plants with added genes.",
    "status": "debated",
@@ -564,7 +564,7 @@
    "what_is_life": "A cutting shows that life is passed on without ever being switched off and on again. No dead piece of a plant has been seen to come back to life. Life comes from life, and each living being is the present end of a very long unbroken thread.",
    "what_is_this_world": "A lawn, a banana garden and a forest of aspens may each be one being in many places. The world holds fewer separate things than our counting suggests. Where we see many, the roots or the genes often say one."
   },
-  "thread": "Cut a plant in two, and you do not get two halves. You get two wholes. Each cell held the full plan all along, so the whole was present in every part. That is a finding of biology, tested with carrots and tobacco. It also changes how a part and a whole look. A part of a living being is not a fragment of the being, the way a piece of a broken pot is. Consciousness is the ground from which every living being arises, and it is whole in each of them in the way the plan of the plant is whole in each cell. Many scientists do not take this last step, and their view is given below.",
+  "thread": "Cut a mint stem into pieces, and you do not get broken fragments. You get new wholes. Each cell held the full plan all along, so the whole was present in every part. That is a finding of biology, tested with carrots and tobacco. It also changes how a part and a whole look. A part of a living being is not a fragment of the being, the way a piece of a broken pot is. Consciousness is the ground from which every living being arises. It is whole in each of them, in the way the plan of the plant is whole in each cell. Many scientists do not take this last step, and their view is given below.",
   "teachings": [
    {
     "source": "The peace verse that opens the Isha Upanishad, also found at Brihadaranyaka Upanishad 5.1.1",
@@ -573,7 +573,7 @@
    },
    {
     "source": "Milinda Panha, 'The Questions of King Milinda', a Buddhist text of about 2,000 years ago",
-    "teaching": "The monk Nagasena tells the king that when one lamp is lit from another, the flame does not cross over, and yet the second flame comes from the first. In the same way, he says, what is born again is neither the same as before nor another.",
+    "teaching": "The monk Nagasena tells the king that when one lamp is lit from another, the flame does not cross over. Yet the second flame comes from the first. In the same way, he says, what is born again is neither the same as before nor another.",
     "link": "A plant grown from a piece is neither the same plant as the parent in every way nor a different one. Biologists reached for two separate words, genet and ramet, to say what the monk said with a lamp."
    },
    {
@@ -624,11 +624,11 @@
   },
   {
    "q": "What is one individual?",
-   "why_open": "For animals such as cows the answer seems plain. For a grass, a banyan or an aspen forest, counting by genes, by bodies or by shared roots gives different answers, and biologists and philosophers have not agreed on one."
+   "why_open": "For animals such as cows the answer seems plain. For a grass, a banyan or an aspen forest, counting by genes, by bodies or by shared roots gives different answers. Biologists and philosophers have not agreed on one."
   },
   {
    "q": "Will the Cavendish banana survive the new form of Panama disease?",
-   "why_open": "The fungus stays alive in soil for decades and no spray removes it. Plants with added resistance genes exist, and so do other varieties, but nobody knows yet which answer farmers and buyers around the world will take up, or how fast."
+   "why_open": "The fungus stays alive in soil for decades and no spray removes it. Plants with added resistance genes exist, and so do other varieties. Nobody knows yet which answer farmers and buyers around the world will take up, or how fast."
   }
  ],
  "sources": {
@@ -736,7 +736,7 @@
  "terms": [
   {
    "term": "Reproduction",
-   "meaning": "Making new living beings of the same kind. A plant can do it by seeds or by pieces of itself.",
+   "meaning": "Making new living beings of the same kind. A plant can do this by seeds or by pieces of itself.",
    "example": "A banana plant makes new banana plants, and so does a mango tree.",
    "art": "A plant with a small new plant growing beside it."
   },
@@ -754,7 +754,7 @@
   },
   {
    "term": "Asexual reproduction",
-   "meaning": "Making young from one parent only, with no joining of cells from two parents. Plants, animals, fungi and bacteria can all do it.",
+   "meaning": "Making young from one parent only, with no joining of cells from two parents. Plants, animals, fungi and bacteria can all do this.",
    "example": "A bacterium dividing in two, and a hydra growing a bud.",
    "art": "A single cell pinching in two."
   },
@@ -922,7 +922,7 @@
   },
   {
    "term": "Virus",
-   "meaning": "A tiny germ, much smaller than a cell, that can live inside a plant and make it ill.",
+   "meaning": "A tiny germ, much smaller than a cell, that can live inside a plant and make the plant ill.",
    "example": "A virus can build up in potatoes planted year after year.",
    "art": "A tiny spiky ball drawn inside a potato cell."
   },
@@ -1533,7 +1533,7 @@
      "say": "Look at a mint stem. Where do the leaves join it? That joint is called a node. We will cut some pieces with a node and some without.",
      "kid": "Find the nodes on the mint stem. Count five pieces with a node and five without.",
      "adult": true,
-     "parent": "Choose stems that are fresh, green and firm. Tired mint from the back of a stall may not root at all. Keep the pieces the same length so that the test is fair. If the bare stem is short, cut every piece 3 centimetres long."
+     "parent": "Choose stems that are fresh, green and firm. Tired mint from the back of a stall may not root at all. If you cannot find mint, use money plant stem pieces, which also root in water. Keep the pieces the same length so that the test is fair. If the bare stem is short, cut every piece 3 centimetres long."
     },
     {
      "id": "s2",
@@ -1742,7 +1742,7 @@
     {
      "id": "e2s1",
      "mins": 15,
-     "do": "A grown-up cuts the potato in two. One half has an eye and the other has a flat cut with no eye. Put each potato piece on a damp cloth in a saucer. Put the ginger on a damp cloth in a saucer. Stand the onion with its base in a cup of water. Put the garlic clove base-down in 1 centimetre of water. Cut the top 2 centimetres off the carrot and stand it cut-side down in 1 centimetre of water. If you have a sweet potato, stand it half in a cup of water with its pointed end up.",
+     "do": "A grown-up cuts the potato in two. One half has an eye and the other has a flat cut with no eye. Put each potato piece on a damp cloth in a saucer. Put the ginger on a damp cloth in a saucer. Stand the onion with its base in a cup of water. Put the garlic clove base-down in 1 centimetre of water. Cut the top 2 centimetres off the carrot and stand it cut-side down in 1 centimetre of water. If you have a sweet potato, stand it half in a cup of water with its pointed end down.",
      "say": "Look at each piece. Where do you think a new plant could start? Where are the buds?",
      "kid": "Set each piece in its saucer. Find the eye on the potato and the bud on the ginger.",
      "adult": true,
@@ -1886,7 +1886,7 @@
        ]
       }
      ],
-     "parent": "If you cannot find Bryophyllum, use a jade plant leaf laid flat on damp soil. It roots in a few weeks, though it grows no plantlets in the notches. If cocopeat is too wet, the leaf rots, so keep it just damp."
+     "parent": "If you have no cocopeat, use damp garden soil or a folded wet kitchen towel. If you cannot find Bryophyllum, use a jade plant leaf laid flat on damp soil. It roots in a few weeks, though it grows no plantlets in the notches. If cocopeat is too wet, the leaf rots, so keep it just damp."
     },
     {
      "id": "a1s2",
@@ -2073,7 +2073,7 @@
      "say": "If a disease took the most popular kind, how many kinds would still be left? What would the sellers do?",
      "kid": "Write one sentence: what would happen if a disease took one kind?",
      "adult": false,
-     "parent": "This links to the lesson on why fields of plants that are all the same are at risk. Many kinds is safer, but one kind is easier to grow and sell.",
+     "parent": "This links to the card on why a field of identical plants is at risk from one disease. Many kinds is safer, but one kind is easier to grow and sell.",
      "think": "Is it safer to grow many kinds or one? What would you lose by growing many?"
     }
    ]
@@ -2339,7 +2339,7 @@
      "say": "What score does the all-red farm earn with no disease? What does it earn after the disease?",
      "kid": "Test the all-red farm with three starting squares. Write the scores.",
      "adult": false,
-     "parent": "All red earns 75 points with no disease and 0 after any disease, because every square touches a red square. That is the risk of sameness."
+     "parent": "All red earns 75 points with no disease. A disease that starts in the middle square reaches every square in 4 rounds and leaves 0 points. One that starts in a corner leaves 10 squares, which is 30 points. That is the risk of sameness."
     },
     {
      "id": "ch2s3",
@@ -2367,7 +2367,7 @@
      "kid": "Which plan would you choose? Write why.",
      "adult": false,
      "parent": "There is no single right answer. Weigh the points with no disease against the points after one.",
-     "think": "Where else in life do people choose sameness and take on a hidden risk?"
+     "think": "Which farm would you choose? One earns 75 points when all is well but may lose most of them. The other earns about 48 every time."
     }
    ],
    "general": [
@@ -2628,7 +2628,7 @@
     },
     {
      "t": "truefalse",
-     "p": "Ten cuttings taken from one hibiscus plant all have the same genes.",
+     "p": "Four cuttings taken from one money plant all have the same genes.",
      "a": true,
      "why": "True. A cutting's cells copy the genes of the parent again and again, so the cuttings are clones of the parent and of each other.",
      "outcome": 3
@@ -2869,19 +2869,19 @@
     },
     {
      "t": "mcq",
-     "p": "A friend lays a mango leaf on damp soil and says a mango tree will grow. What do you say?",
+     "p": "A friend sees plantlets grow on a Bryophyllum leaf. She says any leaf can do this. What do you say?",
      "opts": [
-      "It will grow if watered every day",
-      "It will grow only in the dark",
-      "A mango leaf has no bud, so it dries"
+      "Only some leaves, such as Bryophyllum, have buds that can grow",
+      "Any leaf will, if the soil is damp enough",
+      "Leaves grow plants only in the dark"
      ],
-     "a": 2,
-     "why": "Most leaves cannot grow new plants. A Bryophyllum leaf has buds at its notches, and a mango leaf does not.",
+     "a": 0,
+     "why": "Most leaves cannot grow new plants. A Bryophyllum leaf has buds at its notches, and a mango or hibiscus leaf does not.",
      "outcome": 2
     },
     {
      "t": "count",
-     "p": "A farm has blocks of 20, 15 and 10 banana plants. One block dies. What fraction of the 45 is lost at most?",
+     "p": "Banana blocks hold 20, 15 and 10 plants. One block dies. At most, what fraction of all 45 plants is lost?",
      "a": "4/9",
      "why": "The biggest block is 20 plants. 20 out of 45 is 4/9, after dividing both numbers by 5.",
      "outcome": 5
@@ -3060,9 +3060,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Scientists agree exactly where one plant ends and the next begins when a plant spreads by pieces.",
-     "a": false,
-     "why": "False. Biologists have no single agreed way of counting individuals for plants that spread by pieces, and different counts give different numbers.",
+     "p": "A banana plant grown in a tissue culture jar has the same genes as the shoot tip it began from.",
+     "a": true,
+     "why": "True. The tip's cells divided again and again, copying the same genes each time. So every plant from one tip is a clone of the parent plant.",
      "outcome": 6
     },
     {

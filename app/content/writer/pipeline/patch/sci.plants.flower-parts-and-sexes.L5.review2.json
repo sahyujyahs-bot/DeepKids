@@ -1,0 +1,65 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Open a hibiscus, a mustard flower or a brinjal flower. Each one has stamens with pollen and a carpel with ovules. Botanists call such a flower bisexual, which means 'of two sexes'. Most kinds of flowering plants make flowers like this, more than seven in every ten. It is a thrifty design. One visit from one bee can bring pollen in and take pollen out. A plant standing alone, with no partner nearby, can still make seeds with their own pollen. So why would any plant do things differently? Many do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "If mixing were always better, every plant would mix. Many do not. A pea flower pollinates itself in the bud. So does a groundnut flower, who then pushes the young fruit down into the soil. Rice and wheat mostly use their own pollen. These plants never fail for want of a bee or a partner. That is a real advantage for a plant growing alone on new ground. The cost is that the seedlings are nearly alike, so one disease that harms one may harm all. There is a deeper puzzle underneath. Mixing is costly, and nobody has fully explained why so much of life does it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "Count the flowers on a pumpkin vine in a dry month. You will usually find many pollen flowers for each one with a baby pumpkin under the petals. Making a pumpkin costs the vine far more than making pollen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Hand pollination means a person moves pollen from an anther to a stigma. Growers do this where the natural carrier is missing, and plant breeders do this to choose both parents of a seed."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.meaning",
+   "value": "The match that books claim between a flower's shape, colour and smell and the animal that visits most. Botanists argue about how well the match works."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "Many books teach that each kind of pollinator has a matching kind of flower. For example, red tubes are said to suit birds. Botanists call these matches pollination syndromes, and they disagree about how reliable the matches are."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow about 5 centimetres, which is about five hundred times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "Stebbins argued that self-pollination helps for a while and then traps the plant. With little variety, a line of plants that pollinate themselves cannot keep up when diseases and weather change, and tends to die out sooner. Picture a field of 1,000 plants that are nearly copies of each other. One new disease that kills one of them can kill all 1,000."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Flowering plants and their pollinators have changed each other's bodies over more than a hundred million years. Biologists call this coevolution. Fossils of early flowers and insects support it."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2013 Dominic Clarke, Daniel Robert and a team at the University of Bristol gave artificial flowers different electric charges. Bumblebees learned to tell the flowers apart by charge alone. A bee picks up a positive charge as she flies. A flower is slightly negative, which also helps pollen jump to her hairs."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A gardener covers a seed-making gourd flower with thin cloth before it opens. What most likely happens?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A book says red tubes suit birds. One red tube flower gets mostly bees. What should you do next?"
+  }
+ ]
+}

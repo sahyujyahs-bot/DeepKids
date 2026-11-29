@@ -1,0 +1,55 @@
+{
+ "unit": "sci.air.fresh-air-in-the-house.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "Tissue strips hang at the top and bottom of a door gap between a warm kitchen and a cooler hall. What happens?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A 40 cubic metre room gets 200 cubic metres of outside air an hour. That is ____ air changes an hour."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "One study finds lower scores at 1,000 parts per million of carbon dioxide. Another finds none at 3,000. What can we conclude?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "A 30 cubic metre kitchen has 3 air changes an hour. A second window doubles that. How many cubic metres pass per hour?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Air trapped in bubbles in old ice shows roughly 280 parts per million of carbon dioxide before the year 1750. Charles David Keeling began measuring the air directly on a mountain in Hawaii in 1958 and found 315. The same station now records more than 420. So the 'fresh air' that comes in through a window today is different from the fresh air of 1750."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1998 Richard de Dear and Gail Brager gathered about 21,000 sets of measurements taken in 160 buildings around the world. People in buildings with open windows accepted warmer rooms on warm days, dressed for the weather and reported being comfortable. People in sealed buildings expected one narrow temperature all year. Later studies in Indian offices by Sanyogita Manu and Rajan Rawal found the same pattern."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A bedroom is 3 metres long, 3 metres wide and 3 metres high. A breeze through two windows brings 243 cubic metres of outside air through in an hour. How many air changes is that in one hour? How many minutes does one air change take, to the nearest minute?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Richard de Dear, Gail Brager and many architects in warm countries disagree. They say people are comfortable and healthy in open buildings across a wide range of temperatures. Machines need electricity, money and upkeep, and when they fail a sealed house has no air at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Every card so far has treated outside air as fresh. Often it is. But there are times when it is not. On a November morning in Delhi, or beside a busy road in any city, the air outside may be smokier than a shut room's air. It may hold more fine particles. Opening the window then trades carbon dioxide, damp and germs for smoke. Shutting it does the opposite. There is no setting that removes everything. Some families run a machine that pulls room air through a fine filter, which traps particles and does nothing for carbon dioxide. So people who study air give different advice, and each is looking at a different harm."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.context",
+   "value": "This sheet asks you to use what you know in new situations. Examples are a stairwell, a bathroom with no gap and a mosquito coil."
+  }
+ ]
+}

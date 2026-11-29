@@ -1,0 +1,254 @@
+{
+ "unit": "sci.air.fresh-air-in-the-house.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Shut the door and windows of a room, and after a few hours the air feels heavy. What has changed in it? In this lesson you find out which way air moves through a gap at the top of a door and at the bottom. You learn what people, cooking and burning add to the air, and how windows, ventilators and fans swap it for fresh air. Then you look at how courtyards, jaalis and wind catchers kept houses fresh long before electricity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "Air is a mixture of gases. Out of every 100 parts of air, about 78 are nitrogen, about 21 are oxygen, and a tiny share, about 0.04, is carbon dioxide. Out of every 100 parts of the air a person breathes out, about 16 are oxygen and about 4 are carbon dioxide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A bedroom of 3 metres by 3 metres by 3 metres holds 27,000 litres of air. Two sleeping people breathe about 7,000 litres in one night, roughly a quarter of the air in the room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "Black found a gas in breath that is different from ordinary air, the gas we now call carbon dioxide. The Lavoisiers measured people and other animals breathing in closed vessels. Marie-Anne drew the experiments and kept the records. They showed that breathing uses up oxygen much as a slow fire does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "People often say a closed room has 'no oxygen left'. Measure it, and the room says otherwise. After a whole night with two sleepers and the door shut, oxygen has dropped from 21 parts out of every 100 to a little over 20. People live in good health in Leh, high in Ladakh, where each breath holds about one-third less oxygen than in Chennai. So the small drop in a bedroom is not what you feel. Carbon dioxide, meanwhile, may have risen to several times the outdoor level. The air is also warmer and damper, and carries smells from skin, breath, clothes and furniture. Stuffiness comes from what has been added to the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Scientists write the amount of carbon dioxide as 'parts per million'. Outdoor air has a little over 400. A shut bedroom in the morning often has 1,500 to 3,000."
+  },
+  {
+   "op": "set",
+   "path": "terms.7.example",
+   "value": "Outdoor air has a little over 400 parts per million of carbon dioxide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Air moves from where it is pressed harder to where it is pressed less. Wind blowing on a wall presses the air there a little harder. On the sheltered side of the house the air is pressed a little less. Open a window on each side, and air flows through the room from one to the other. Open only one window, and very little happens. Air cannot keep coming in unless the same amount goes out. This is why a room with windows on two walls feels fresh. A room with one window on one wall does not, however large that window is. The door counts as an opening too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "In a flat with windows on one side only, open the front door a hand-width. The curtains at the window may begin to move."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Many houses on the Kerala and Konkan coasts are built one room deep. Every room then has an opening to the sea breeze on one side and to the land on the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Air is made of tiny particles that are always moving. Warm them, and they move faster and spread further apart. So a litre of warm air has fewer particles in it and weighs less. Air at 30 degrees Celsius is about 3 parts out of every 100 lighter than air at 20 degrees. That small difference is enough. The cooler, heavier air nearby slides underneath and pushes the warm air up, the way water pushes up a cork. In a room, the air warmed by people, lamps and cooking collects under the ceiling. Stand on a stool on a hot day and you will feel it. The freshest, coolest air lies near the floor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "They warned that above about 35 degrees Celsius a fan may not help and could do harm. The reason given was that the fan blows air hotter than the skin onto the body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They tested people in hot rooms. In humid heat, they found, a fan still helps at temperatures well above 35 degrees, because it keeps sweat drying. In very hot, dry air a fan can make things worse unless the skin is kept wet. They argue that the single cut-off number was too simple."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "When wood, dung, coal, oil or wax burns, not everything burns up. Some is thrown into the air as particles too small to see one by one. Together they look like haze. The nose and throat catch large dust. The smallest particles get past. Scientists call them PM2.5, because each is under 2.5 thousandths of a millimetre across. Many are far thinner than a hair, which is about 0.075 millimetres wide. Particles this small go down to the tiny air sacs of the lungs, where oxygen crosses into the blood, and some cross over too. Breathed day after day, they harm the lungs, the heart and growing children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "The World Health Organization advises a limit over one day. The air should hold no more than 15 millionths of a gram of PM2.5 in each cubic metre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "A chimney that carries the smoke up and out through the roof lowers the smoke in the kitchen. In the 1950s S. P. Raju, an engineer in Hyderabad, published a design for a smokeless chulha with a chimney."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "A study of old hospital wards in Lima, Peru, was published in 2007. Wards with high ceilings and open windows had more air changes than modern wards with machines. Their estimated chance of passing on tuberculosis was lower."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Lidia Morawska, Linsey Marr, Kimberly Prather and over 200 other scientists, in an open letter in July 2020"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.concept",
+   "value": "A courtyard moves air through a traditional house: hot air rises out by day, and cool air sinks in at night"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They argued that the idea can be kept without the land. Baker built low-cost houses and offices in Thiruvananthapuram over many years. He used small open shafts, stairwells and brick screens to do the courtyard's work in a smaller space."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "The stone jaali of the Sidi Saiyyed mosque in Ahmedabad, was carved in 1573 in the pattern of a tree. It is one of the most famous in India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "They explain that air speeds up through the narrow holes, and that this squeezing cools it. They name the effect after the Italian scientist Giovanni Venturi."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The Eastgate Centre is an office building in Harare, Zimbabwe, finished in 1996. Mick Pearce designed it with shafts and chimneys modelled on a termite mound. It uses less energy for cooling than its neighbours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Lüscher proposed a steady loop. The heat of the termites' own bodies, he said, drives air up the centre of the mound and down the outer channels. Engineers used his picture for decades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Every card so far has treated outside air as fresh. Often it is. But on a November morning in Delhi, or beside a busy road in any city, the air outside may be smokier than the air in a shut room. It may hold more fine particles. Opening the window then trades carbon dioxide, damp and germs for smoke. Shutting it does the opposite. There is no setting that removes everything. Some families run a machine that pulls room air through a fine filter, which traps particles and does nothing for carbon dioxide. So people who study air give different advice, and each is looking at a different harm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "They measure particles. They advise keeping windows shut during the worst hours of outdoor smog, and airing the house when outdoor levels fall. Where a family can afford one, a filter cleans the room air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "They point out that a shut room with many people lets germs build up. For a classroom or a clinic, they say, the risk from stale air can outweigh the risk from outdoor smoke."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Plants take in carbon dioxide in light and can take up some chemical vapours. Some say a few potted plants change the air of a real room by an amount that matters. Most scientists now think they do not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In 1989 Bill Wolverton worked for the American space agency NASA. He sealed potted plants in small chambers with chemical vapours of the kind given off by paints and glues. Over a day the vapours fell. Lists of 'air-purifying plants' have been printed ever since. In 2019 Bryan Cummings and Michael Waring looked again at the numbers from many such tests. A real room is not sealed. Ordinary leaks swap its air many times faster than plants can clean it. They worked out that matching plain ventilation would take between 10 and 1,000 plants on every square metre of floor. Plants do many good things in a home. Replacing an open window is not among them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "They do not dispute the chamber results. They show that the rate is far too slow to matter in a room that has any ventilation at all. An open window does more in minutes."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2014 Zoë Chafe and her team made an estimate. Cooking with wood, dung and crop stalks produced about a quarter of the fine particles in the outdoor air of South Asia. Later studies of India also found household burning to be one of the largest sources. So the smoke one family sends out of a kitchen becomes part of what every neighbour breathes."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Other teams, including Pawel Wargocki's in Denmark and a study of submarine crews, added pure carbon dioxide up to 3,000 parts per million. They found no change in test scores. They suggest that other things people give off, which rise together with carbon dioxide, may be the cause."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The babies in the gas-stove group were not born clearly heavier. They also did not have clearly fewer cases of severe lung infection. The smoke the women still breathed, from neighbours' fires and outdoor air, may have been too much. The stove may also have come too late in pregnancy."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Think about what warms the air in the first place. Then think about what happens to a parcel of air as it climbs to where less air presses on it."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, many doctors held that diseases such as cholera and malaria came from bad air. They thought it rose off swamps, rubbish and crowded rooms. In Europe the idea was called miasma. It was believable. Sickness really was worst where the smells were worst. In 1859 Florence Nightingale published her 'Notes on Nursing'. She had nursed soldiers in filthy army hospitals. Her first rule was to keep the air a patient breathes as pure as the air outside. Hospitals were rebuilt with tall windows on both sides of each ward, and deaths fell. Yet the reason was mistaken. In the 1860s to 1880s Louis Pasteur and Robert Koch showed that living germs, and not smells, cause these diseases. Then what makes a stuffy room feel bad? Many blamed carbon dioxide as a poison. In about 1913 Leonard Hill sealed students in a chamber and showed that their distress came mostly from trapped heat and damp. So fresh air turned out to matter for several separate reasons, and the smell had only been the signal."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "At the bathroom door your tissue strip blew outward at the top and inward at the bottom. Air was leaving and arriving through one gap at the same moment. So the air in a room is always being traded with the air outside. Some of the breath you gave out an hour ago is already out in the street. A wall slows this trade, and no wall stops it."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'indoor air', 'outdoor air' and 'the air in my room'. These words treat a wall as if it divided the air into separate lots with separate owners. The words follow the walls, because walls are what we can see. They hide the fact that every room leaks, and that what one house lets out, the next takes in."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the door-gap test, the strip showed air moving out near the top of the opening and in near the bottom. The lesson also says that even a shut room trades its air through cracks. And kitchen smoke makes up a share of a whole region's outdoor air."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your chest is a room with one door. About fifteen times a minute you trade its air with the room around you, and the room trades with the street. Some of the air now inside you was inside someone else a short while ago. You are not sealed off from anything that breathes."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A room feels like a container, and the air in it feels like the room's own. The door test shows something else. The room is a place that air passes through, slowly or quickly. The same holds for a lung, and for a house, a lane and a city. Each is a stretch of one moving body of air that every breathing being shares. This is plain physics, and it leaves no clear place to draw a line around 'mine'. Consciousness is the ground from which the air, the breather and the house all arise. The one air moving through all of them is a picture of it that you can feel on your skin. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The student greets the powers of the world, and says to the wind: 'Salutations to you, Vayu. You are indeed the Brahman that can be perceived.' Moving air is named as the form of the whole that we can feel directly."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit by an open window. Breathe out slowly. Imagine your breath going into the room, then out of the window. Breathe in and ask: where was this air a minute ago? Do this for five breaths."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "A large trial found that switching to gas cut the smoke women breathed by about two-thirds. It still could not show a clear gain for their babies. It may be that the remaining smoke was still too high, or that outdoor smoke from the whole village mattered more. Nobody knows the level at which the harm really falls."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Courtyards, shade, thick walls and night airing work well in many climates. Nobody knows whether they will be enough in crowded cities as heat waves grow longer. How to build them into small, low-cost flats is also an open problem for architects and engineers."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "A tower on the roof with an opening facing the wind. An arrow goes down the shaft into the room. Another arrow leaves through an opening on another side or a high window."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "If the room you rated is one where someone sleeps, sleeping with a window or a ventilator open, if it is safe, changes the numbers."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "count",
+    "p": "A 30 cubic metre kitchen has 3 air changes an hour. A second window doubles that. How many cubic metres pass each hour?",
+    "a": "180",
+    "why": "3 × 30 = 90 cubic metres an hour. Doubling gives 180 cubic metres an hour.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "What did the stale air say to the ventilator?",
+    "a": "'Thanks for the lift!'"
+   }
+  }
+ ]
+}

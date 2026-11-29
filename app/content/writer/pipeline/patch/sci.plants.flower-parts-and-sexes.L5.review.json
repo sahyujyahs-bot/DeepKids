@@ -1,0 +1,194 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A pumpkin vine can open twenty flowers and still give no pumpkin. Why? In this lesson you open real flowers and find their four kinds of parts: sepals, petals, stamens and the carpel. You find out why a hibiscus keeps the pollen-making and seed-making parts in one flower, while a pumpkin, a papaya and a coconut keep them apart. Then you follow one pollen grain. A bee, a bird, a bat or the wind carries the grain to a flower, and down inside the flower a seed and a fruit begin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.2.explanation",
+   "value": "Kapilar's poem Kurinjipattu names 99 different flowers, one after another. Tamil poets of that time knew each flower by its place and season. They named whole landscapes after flowers: kurinji for the mountains, mullai for the forest and neythal for the seashore."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Open a hibiscus, a mustard flower or a brinjal flower. Each one has stamens with pollen and a carpel with ovules. Botanists call such a flower bisexual, which means 'of two sexes'. Most kinds of flowering plants make flowers like this, more than seven in every ten. It is a thrifty design. One visit from one bee can bring pollen in and take pollen out. A plant standing alone, with no partner nearby, can still make seeds with their own pollen. So why would any plant do it differently? Many do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.one_view",
+   "value": "Whether a flower has both parts can be checked by opening the flower, so there is one view. The share of 'more than seven in ten' is an estimate from counts of plant species."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "Pollination is a delivery: a carrier brings pollen to a stigma"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The last three cards gave a tidy picture. Blue and yellow flowers are for bees. Red tubes are for birds. Pale night flowers are for bats and moths. Dull flowers are for wind. The picture is useful, and it is not a rule. A honeybee sees blue and green light, and also ultraviolet, a light our eyes cannot see. She sees red poorly. Yet bees visit plenty of red flowers. Hibiscus looks like a bird flower, and bees and butterflies visit hibiscus all day. When botanists sit and count every visitor to a flower, they often find a crowd of different animals. So does the shape of a flower tell you who the main carrier is? Two careful studies gave two answers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "Many plants avoid self-pollination. They keep stamens and carpels in separate flowers or on separate plants. Or they ripen the two at different times. Or the stigma stops the plant's own pollen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "Stebbins argued that self-pollination helps for a while and then traps the plant. With little variety, a line of plants that pollinate themselves cannot keep up when diseases and weather change, and tends to die out sooner. Picture a field of plants that are nearly copies of each other. One new disease that kills one of them can kill every one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow about 5 centimetres, which is about 500 times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "The white part of a rice grain is mostly this food store. The embryo is the tiny piece at one end, which is polished off to make white rice."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Theophrastus described how fig growers hung branches of wild figs in their orchards. Small insects came out of the wild figs, and the garden figs then ripened. Growers knew that it worked. The reason was understood more than two thousand years later."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "Count the flowers on a pumpkin vine in a dry month. You will usually find many pollen flowers for each one with a baby pumpkin under it. Making a pumpkin costs the vine far more than making pollen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "E. K. Janaki Ammal was a botanist born in Thalassery in Kerala in 1897. In the 1930s she crossed sugarcanes by hand at Coimbatore, to breed canes suited to Indian fields."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "They wrote that plants respond through chemistry that took millions of years to shape. Words such as choose and decide, they said, suggest an inner experience, and nobody has shown that in plants."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "About three-quarters of the world's main food crops give more when animals pollinate them. Yet those crops make up only about one-third of the food we grow by weight."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Who are the parents of a mango seed? Is it the tree that bore the fruit and the tree that sent the pollen, or also the fly who carried the pollen between them?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The hibiscus you opened had stamens and a carpel in one flower. Pumpkin flowers had one or the other, on one vine. Papaya comes in three kinds of plant."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The Vietnamese Buddhist teacher wrote about a sheet of paper. Look deeply, he said, and you see the cloud, the rain, the tree and the logger in it. Nothing exists by itself alone. He called this 'interbeing', and often said that a flower is made only of things that are not the flower."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time most scholars held that plants have no sexes. It fitted what they saw. Plants do not move, do not seek a mate, and most flowers look alike. Farmers knew better in practice. Date growers in West Asia dusted fruit-bearing palms with flowers from other palms more than 2,500 years ago. Theophrastus wrote about it in about 300 BCE. Still, nobody tested the idea. In 1682 Nehemiah Grew in England suggested that stamens are the male parts, and he credited the thought to a doctor, Thomas Millington. In 1694 Rudolf Jakob Camerarius in Tübingen, Germany, did the experiments. He cut the tassels off maize plants, and the cobs set no grain. He removed the pollen flowers from castor plants, and the seed pods stayed empty. He kept a seed-bearing mulberry tree far from any pollen-bearing tree, and the berries held no living seed. So pollen was needed. In 1793 Christian Konrad Sprengel showed that insects carry it. In 1823 Giovanni Battista Amici saw the pollen tube. In 1898 Sergei Nawaschin saw the two male cells join two cells in the ovule."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "'Will there? The powder is in that flower. The seeds-to-be are in this one. They are an arm's length apart, and neither can walk. Who carries the powder across?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.27",
+   "value": "'Then both flowers made it,' said Faizal. 'And the vine made the flowers. And Ammu carried.' He stopped. 'And if a bee had carried, the bee would have made the pumpkin too. But the bee would only have wanted breakfast.'"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.2",
+   "value": "A bee carries the male cell down"
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.art",
+   "value": "A hibiscus bush with a bee, a butterfly and a sunbird near the bush and a tally sheet in a child's hand."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "a gourd, pumpkin or cucumber flower, or a baby gourd or cucumber that still has the flower on"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The third flower is the hardest to find. Pumpkin flowers sold for cooking in some markets are the pollen flowers. A vegetable seller may have a baby ridge gourd, bitter gourd or cucumber that still has a yellow flower at the tip. If you cannot find a gourd flower today, use a baby gourd or cucumber from the kitchen and look at its tip in step 5. If you cannot find a hibiscus, use a bhindi, brinjal, lily or gulmohar flower for the first one. Do not use a marigold or a sunflower, because each of those heads is a crowd of small flowers."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.think",
+   "value": "A tube grows only from its tip. Why might that be a good way to grow a long way through a soft style?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.1",
+   "value": "More than seven in ten flowering plant species have flowers with both parts, and about one in twenty species keep the sexes on separate plants."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "A gardener ties thin cloth over a seed-making gourd flower before it opens, so no visitor can touch it. What most likely happens?",
+    "opts": [
+     "A fruit with seeds grows as usual",
+     "The baby gourd drops off with no seeds",
+     "The fruit grows with no ovary"
+    ],
+    "a": 1,
+    "why": "No pollen reaches the stigma, so no ovule is fertilised and the baby gourd falls off. A fruit with seeds needs pollen. A fruit always grows from an ovary.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A book says red tube flowers suit birds. You watch one red tube flower for an hour and mostly bees come. What is the best next step?",
+    "opts": [
+     "Say the book is wrong about every red flower",
+     "Decide bees are the only true pollinators",
+     "Keep watching to see who carries the most pollen"
+    ],
+    "a": 2,
+    "why": "Shape is a clue, not a rule. Many visitors can come to one flower, so only counting and watching shows who does most of the carrying.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 25,
+   "item": {
+    "term": "Ultraviolet",
+    "meaning": "A kind of light that bees can see and our eyes cannot. Many petals have patterns in ultraviolet that point to the nectar.",
+    "example": "To a bee, a flower can show a bright landing pattern that looks plain to you.",
+    "art": "A plain yellow flower beside the same flower with a dark centre that only a bee can see."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 26,
+   "item": {
+    "term": "Pollination syndrome",
+    "meaning": "The match that books claim between a flower's shape, colour and smell and the animal that visits it most. Botanists argue about how well the match works.",
+    "example": "A red tube flower with thin nectar and no scent is a bird flower in the books.",
+    "art": "A red tube flower with a sunbird beside a pale night flower with a bat."
+   }
+  }
+ ]
+}
