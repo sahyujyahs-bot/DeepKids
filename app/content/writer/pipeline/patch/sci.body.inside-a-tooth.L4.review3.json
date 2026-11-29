@@ -1,0 +1,17 @@
+{
+ "unit": "sci.body.inside-a-tooth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "False. A datun rubs plaque off, and neem may slow some bacteria, but a datun carries no fluoride."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Enamel is a mineral, the kind of thing rocks are made of, laid down by living cells. Saliva, which is alive with cells and bacteria, repairs enamel every day. In a tooth the living and the non-living are worked into each other so closely that it is hard to say where one stops. Science has no final definition of life, only working ones, and a tooth sits right at the edge of that question. What would you test to decide?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

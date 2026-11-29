@@ -1,0 +1,35 @@
+{
+ "unit": "sci.body.bones-and-joints.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "India's nutrition guide of 2020 advises about 650 milligrams of calcium a day for children of seven to nine. For children of ten to twelve it advises roughly 850. A glass of milk, 200 millilitres, gives about 240 milligrams. Milk is only one source. Ragi, the finger millet of Karnataka and Tamil Nadu, holds roughly 340 milligrams per 100 grams of flour, more than any other common grain. Sesame seeds, drumstick leaves, amaranth greens, curd, paneer and small fish eaten with their bones are all rich in calcium. Protein comes from dals, milk, eggs, fish, meat, groundnuts and soya. A plate with a grain, a dal and a green covers much of what bones ask for."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "A plate can be any food culture. Milk and ragi flour are both rich in calcium. A glass gives roughly 240 milligrams, and 100 grams of flour gives roughly 340. Do not worry about exact amounts."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "Ragi flour has about 340 milligrams of calcium per 100 grams. How many milligrams are in 50 grams?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "A baby's skull has soft gaps between the plates. Give one reason this helps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "The bones most people have seen are dry ones, on a plate after a meal or in a museum. Those bones are what is left when the living part has gone. Inside your body a bone is pinkish, because blood runs through it. A bone bleeds when it breaks, and hurts, because it has nerves. Tiny canals run through even the hardest part, carrying blood to cells who live walled inside. A cell is the smallest living unit of a body. So a bone is not like a steel rod inside a concrete pillar. A bone is alive in the way your skin and heart are alive. Scientists have no single agreed definition of life. Here 'alive' means what bone does: it takes in material, answers forces and mends itself."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Stand barefoot with your child, feet a little apart. Say: 'Close your eyes. Feel your weight going down through your leg bones into the floor.' Wait for three breaths. Say: 'Now feel the floor pushing back up, just as hard. Feel it in your feet, shins, thighs and back, up to the top of your head.' Wait for three breaths. Say: 'Your bones are listening to that push right now. Rise slowly onto your toes, and come down gently. Do it three times.'"
+  }
+ ]
+}

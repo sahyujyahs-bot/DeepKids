@@ -1,0 +1,17 @@
+{
+ "unit": "sci.electricity.circuits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Some physicists think the total energy of the universe may add up to zero. The energy of matter would cancel against the energy of gravity. This is a proposal that depends on how energy is defined for the whole universe, and it is not agreed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Nick Holonyak made the first LED that gave visible light in 1962. It was red. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made blue LEDs in Japan in the early 1990s. Blue LEDs made white LED lamps possible."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

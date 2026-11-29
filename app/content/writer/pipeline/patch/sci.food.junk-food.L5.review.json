@@ -1,0 +1,345 @@
+{
+ "unit": "sci.food.junk-food.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Nobody would eat fifteen teaspoons of sugar from a bowl, yet a bottle of cola that holds that much goes down easily. How does that happen? In this lesson you weigh out the sugar and salt that packet labels report, and compare the heaps with your guesses. Then you follow junk food from the factory and the advert to your teeth and your choices. You also meet the arguments that scientists are still having about it."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "With rice, most people stop when the stomach feels full. With the packet, most people stop when the packet is empty. That difference is not an accident, and it is not a weakness in you. Some foods are made in a way that gets past the body's signal to stop. Today you will read what is inside a few packets and measure it out so that you can see it. Then you will find out how such foods are designed, sold and handled by your body."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can read the back of a packet: the ingredient order, the numbers per 100 grams and per serving, and the names of sugar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "FSSAI's school rules of 2020 say that HFSS foods may not be sold or advertised in school canteens. The same holds within 50 metres of a school gate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "A 50 gram bag of crisps holds about as much energy as two or three small boiled potatoes, which few people could eat in one go."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A boiled potato is about four-fifths water. Every 100 grams holds roughly 80 to 90 kilocalories of energy, almost no fat, and some fibre, vitamin C and potassium. A kilocalorie is the unit of food energy printed on packets. To make crisps, a factory slices the potato thin and fries the slices. The water boils away and oil soaks in. Then salt is added. Now 100 grams hold roughly 540 kilocalories, and about a third of the weight is fat. So the same potato has become six times as rich in energy, bite for bite. Much of the vitamin C has been lost to the heat. A small bag disappears fast, because there is little water or fibre to fill the stomach."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "An orange has about 9 grams of sugar per 100 grams, packed inside fibre and water. Orange-flavoured drink has a similar amount of sugar with the fibre left out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "One level teaspoon of sugar weighs about 4 grams. So you can turn any label into teaspoons by dividing the grams of sugar by 4. A cola with 10 to 11 grams of sugar in every 100 millilitres has about 63 grams in a 600 millilitre bottle. That is about 15 teaspoons. The World Health Organization advises that free sugars should give less than a tenth of a person's daily energy. Half of that is better still. For a child of your age, the lower mark comes to about 5 or 6 teaspoons in a whole day. One bottle goes well past it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The World Health Organization advises grown-ups to eat less than 5 grams of salt a day, which is about one level teaspoon. Children need less. Labels do not usually say 'salt'. They print sodium, in milligrams, and 1,000 milligrams make 1 gram. A packet of instant noodles may show 800 to 1,000 milligrams of sodium. Multiply by 2.5 and you have 2 to 2.5 grams of salt, close to half a grown-up's day in one bowl. Salt is also in foods that do not taste salty. Biscuits, bread, breakfast flakes and sauces all hold some, because salt makes flavours stronger and helps food keep."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Baking soda and many additives that keep packet food fresh contain sodium too. So a sweet biscuit can add to your sodium for the day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.one_view",
+   "value": "The sum that turns sodium into salt is plain chemistry. How low salt intake should go is a real argument among scientists."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Your body needs fat. Groundnuts, coconut, sesame, ghee, fish and seeds all carry fat. The trouble with junk food is the amount, and for many years it was also the kind. About a hundred years ago factories learnt to harden cheap liquid oil into a solid fat, sold in India as vanaspati. It was cheap, it kept for months, and it made biscuits crisp. The hardening made trans fats. In 1957 Fred Kummerow, a scientist in the United States, looked at the blocked blood vessels of people who had died of heart disease. He reported trans fats in them. For decades few listened. He kept at it until governments acted. India limited trans fats to 2 percent of any oil or fat from January 2022."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "Oil that is heated again and again for frying also forms harmful substances. So reused oil, at a stall or at home, is best avoided."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Instant noodles are made from maida dough that is steamed and then usually fried in palm oil. The frying dries the noodles, so that they cook in two minutes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Ultra-processed foods are factory products made mostly from parts taken out of foods. They have added flavours, colours and other substances that home kitchens do not use. The term comes from a system of sorting called NOVA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "In 2009 Carlos Monteiro, a doctor in Brazil, noticed something odd. Families in Brazil were buying less sugar, salt and oil than before, and yet more people were becoming very heavy and ill. They were buying ready-made products with the sugar, salt and oil already inside. He proposed sorting foods by how they are made into four groups, and named the fourth 'ultra-processed'. In 2019 Kevin Hall tested the idea in the United States. Twenty grown-ups lived in a research centre for a month. For two weeks they were offered ultra-processed meals, and for two weeks unprocessed meals, matched for sugar, fat, salt and fibre. They could eat as much as they liked. On the ultra-processed meals they ate roughly 500 kilocalories more each day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "They hold that the kind of processing matters, beyond the nutrients. Foods rebuilt from parts are soft, quick to eat and made to be over-eaten. They push fresh foods and shared meals out of people's lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "In one study of 2018, people were offered real money to buy snacks. They paid most for snacks that mixed fat and carbohydrate, more than for either kind alone with the same energy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "They say they are doing what every good cook does: finding what people enjoy. Nobody is forced to buy. A snack that people did not like would be a failure for the company and of no use to the buyer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Tinbergen found that a bird will leave her own egg to sit on a far larger painted dummy. A sign that once guided the bird well can be exaggerated until the sign misleads her. Many scientists see heavily designed food as the same trick played on our own old liking for sweet, salt and fat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Many people say they are 'addicted' to crisps or chocolate. Is that only a way of speaking? In 2009 Ashley Gearhardt, a psychologist in the United States, wrote a set of questions. They were based on the signs doctors use for addiction to tobacco and alcohol. Some people's answers about food matched those signs: strong craving, eating more than they meant to, and failing when they tried to cut down. The foods named were nearly always sweet and fatty packet foods, and hardly ever plain rice or fruit. Other scientists accept that the craving is real and doubt that 'addiction' is the right word for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "They hold that some heavily processed foods can produce true addiction in some people. Saying so, they add, would shift blame from the eater to the product, as happened with tobacco."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "They say that a very large share of food adverts aimed at children are for foods high in sugar, salt or fat. They hold that children should be protected from these by law, as they are from tobacco adverts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In April 2024 the Government of India told shopping websites to stop listing malt drink powders under 'health drinks'. The food law has no such category."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "A rule of thumb from the United Kingdom's colour labels: more than 22.5 grams of sugar per 100 grams is high. Five grams or less is low. For salt, more than 1.5 grams per 100 grams is high."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A front-of-pack label is a simple sign on the front of a packet. It tells buyers at a glance whether the food is high in sugar, salt or fat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "They favour stars. A star rating can count the good things in a food, like protein and fibre, together with the sugar, salt and fat. They say warning signs would unfairly mark traditional sweets and savouries too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Public health groups in India, and researchers in India who tested labels with shoppers"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Junk foods pack much energy into little space, are eaten fast and do not fill the stomach for long. So it is easy to take in more energy than the body uses, and the extra is stored. Sweet drinks do this most of all. In tests, people who drink their energy feel less full than people who eat the same energy as solid food. They do not eat less later to make up. Over years, the stored energy adds weight, and in some people that raises the risk of illnesses in later life. Bodies also differ for reasons that have nothing to do with food. Genes, sleep, illness and medicines all shape a person's size."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "A 250 millilitre glass of sweet drink a day adds roughly 100 kilocalories, which the body does not notice as food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "They agree about shaming. They add that body weight has risen across whole countries in forty years. That is too fast for genes to explain. It must come from changes in food and movement, which can be changed back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In the 1950s and 1960s heart disease was rising in rich countries. Ancel Keys, an American scientist, compared seven countries and blamed saturated fat, the kind in butter and fatty meat. John Yudkin, a British scientist, compared sugar intake and blamed sugar. In 1972 he set out his case in a book. Keys's view won, Yudkin was pushed aside, and for thirty years people were told to cut fat. Many low-fat products were then made tasty with extra sugar. In 2016 Cristin Kearns, a dentist turned researcher, found old letters in a library. They showed that in 1967 a sugar industry group had paid three Harvard scientists to write a review. The review played down sugar and pointed at fat. The payment was not mentioned in the review."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "In his data, sugar tracked heart disease as well as fat did, and sugar was the newer food in the human diet. His view was dismissed for decades. Since about 2010 many scientists have taken his warnings about sugar more seriously, as one cause among several."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Steamed snacks like idli, kozhukattai, puttu and dhokla are neither fried nor sweet. Neither are roasted or boiled ones like sundal, corn on the cob and roasted chana."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "The guide asks families to limit all foods high in fat, sugar and salt. It counts fried savouries and sweets made at home among them. It also asks for fewer ultra-processed foods. It asks for more freshly cooked meals too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "Achaya recorded how sweets and fried foods were tied to seasons, harvests and festivals across India. On this view a food is part of a way of living. The same laddu means something different on Deepavali and from a packet every afternoon."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "One samosa does nothing to a healthy body. Neither does one packet of crisps. What counts is the pattern, which is how much and how often. A useful sorting is 'often foods' and 'sometimes foods'. Often foods are those a body can be built from day after day: grains, dals, vegetables, fruit, curd, eggs, fish, nuts. Sometimes foods are enjoyed for taste and company, and are best kept for occasions. Three questions help with any snack. What is in it? Read the back. How much of it will I eat? Pour it into a bowl and close the packet. How often do I eat it? Banning a food outright tends to make people want it more, so most researchers advise against calling any food forbidden."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.context",
+   "value": "This card gives a way to choose snacks that depends on how much and how often, with no food and no person called bad."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "People eat crisps from a bowl at the table more slowly, and in smaller amounts, than crisps from the bag in front of a screen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.explanation",
+   "value": "They hold that such taxes take a larger share of a poor family's income than of a rich family's. They add that people simply switch to other sweet foods. They prefer education and clear labels, and leaving the choice to the buyer."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "Monosodium glutamate, called MSG or ajinomoto, gives the savoury taste known as umami. It is the same substance that occurs naturally in tomatoes, cheese and seaweed."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "A review by Gareth Hollands and colleagues in 2015 combined dozens of trials. It found that larger portions and packages consistently led people to eat more."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "In Kevin Hall's trial of 2019, people ate roughly 500 kilocalories more a day on ultra-processed meals. The meals were matched for sugar, fat, salt and fibre. Large studies link these foods with more illness."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of the 1900s, nutrition science worked on one idea: a food is the sum of its nutrients. If two meals had the same sugar, fat, salt, fibre and energy, they were taken to be the same for the body. It was a reasonable idea. It had explained scurvy, rickets and other illnesses of shortage, each cured by one missing nutrient. In 2009 Carlos Monteiro in São Paulo looked at what Brazilian families bought over thirty years. Sugar, salt and oil bought for the kitchen had fallen, yet weight and illness had risen, along with purchases of ready-made products. He proposed that how a food is made matters in itself. Many scientists doubted him. One was Kevin Hall, a physicist turned nutrition researcher in the United States. In 2019 Hall ran a strict trial to test the idea, and expected to find nothing. Twenty people lived in his research centre and ate ultra-processed meals for two weeks and unprocessed meals for two weeks, matched nutrient for nutrient. On the processed meals they ate roughly 500 kilocalories more each day and gained weight. Hall reported the result against his own expectation. Why it happens is still not known."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.8.q",
+   "value": "Suppose a snack tasted as good as crisps and was as nourishing as sundal. Would there be anything left to worry about?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "A food is only the sum of its nutrients. So two meals with the same sugar, fat, salt and fibre must have the same effect on how much a person eats."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "This lesson began with a packet and ended with a question about who chooses. The science shows that a person's eating is shaped by many things. These are taste buds formed in distant ancestors, cooks and factories, adverts and prices, and the person. These cannot be pulled fully apart. That is a finding about food, and it reaches further. The line we draw around 'my own choice' is less sharp than it feels. What is inside a person and what is outside are woven together. Consciousness is the ground in which the eater, the food and the maker all arise, and in the plain act of eating they meet. Many scientists would grant the weaving and stop before that last sentence, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Science has no final definition of life. Here we mean any being who takes in energy, answers the signs around her and passes on her kind. Every living being seeks energy and follows signs that point to it. A bee follows colour and scent. A bird follows the look of her egg. Life runs on such signs, and any sign can be copied and exaggerated. To be alive is to be someone who can be led, and someone who can learn to look again."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Give your child one piece of a snack they like, and take one yourself. Say: 'Before we eat, look at it for five breaths. Notice its colour and shape.' Then: 'Smell it for three breaths. Notice what your mouth does.' Then: 'Put it on your tongue and do not chew for five breaths. Notice the wanting.' Then: 'Now chew slowly and swallow. Sit for five more breaths. Notice whether you want another, and where in your body you feel that.' Do not say whether to have another. Ask only what they noticed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.predict",
+   "value": "Before you read any label, guess how many teaspoons of sugar and pinches of salt each packet or bottle holds in all. Write your guesses down. Say why you think so."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "When sugar or maida comes first or second, most of the food is that. A short list of foods you know is a sign of simple processing. A long list of strange names is a sign of heavy processing."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "A packet may call 30 grams a serving when it holds 90 grams. So every number in the serving column is a third of the packet. The per 100 grams column is the fair way to compare two packets."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Put the two snacks side by side. Draw a table with two columns and six rows. The first rows are what it is made of, how it is made and how long it keeps. The others are how much sugar, salt and fat it seems to hold. The last two are when it is usually eaten and what a handful costs. Fill in what you can by looking, asking and reading."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Draw a tally chart with six rows. The rows are a cartoon, a famous person and bright colours. The others are a free toy or card, a claim such as 'real fruit', and a low price. Ask your child to guess which trick will come up most."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.context",
+   "value": "In this activity you eat one piece of a snack that your family already has, very slowly. You notice how the taste and your hunger change."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Read the problem together. Make your own rule for high, medium and low amounts of sugar, salt and fat per 100 grams. Write the rule on the back of a sheet. Sketch two or three different ideas for the sign."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual solutions first. Use colours for low, medium and high, as in traffic lights. Or use a star rating, or a black warning shape for high. Draw your sign for each of the three packets. Check that it does not use colour alone."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Draw sugar cubes in a row, one cube for each 4 grams of sugar per 100 grams, so that the count can be seen."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "Do not argue about which food is good. The reason is what counts. Good reasons are plain things such as how much, how often, what comes with it or how it is made."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Answers vary. A good answer asks something open, such as whether a certain additive affects the gut. It also suggests a careful test with groups of people over time."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "The nutrition table says how many grams of sugar are in each 100 grams."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.art",
+   "value": "A simple labelled drawing of this scene: The nutrition table says how many grams of sugar are in each 100 grams."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A whole guava and guava juice hold similar sugar. Why is only the juice's sugar 'free sugar'?",
+    "opts": [
+     "Guava is not sweet at all",
+     "In whole fruit the sugar sits inside fibre and cells",
+     "The sugar in juice is a different molecule"
+    ],
+    "a": 1,
+    "why": "Juicing breaks the fruit's cells and leaves the fibre behind, so the sugar is loose and quick. In whole fruit the same sugar sits wrapped in fibre and cells. It is the same molecule in both.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why did the packet of puffs look half empty?",
+    "a": "Nitrogen was sitting in the seats the puffs were saving."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations.19.examples",
+   "after": -1,
+   "item": "A child who has a samosa at a fair once a month eats about 12 in a year. A child who has crisps and a cola every afternoon eats that kind of food about 350 times."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "unit": "sci.body.gut-and-bladder-health.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Fibre is the part of a plant that your body cannot digest at all. So why does every doctor tell you to eat it? In this lesson you soak sugar, puffed rice, oats and isabgol in water, and find out which one holds on to the water. You learn what the large intestine and the bladder do with water, why going to the toilet regularly matters, and which habits keep these organs well. Then you follow waste on its way out, to germs, soap, toilets, the people who clean them, and the question of whether waste is really waste."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets. Fibre adds bulk, and so do the bacteria who feed on it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.2.explanation",
+   "value": "They put together 185 studies of people followed for years. Those who ate about 25 to 29 grams of fibre a day had less heart disease, less diabetes and less bowel cancer. The comparison was with people who ate little fibre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A nerve cell is a cell that carries signals. Most people know that the brain is made of them. Fewer know that the gut wall has its own network, with hundreds of millions. In 1899 two English scientists, William Bayliss and Ernest Starling, cut every nerve from the brain to a piece of gut. The piece of gut kept making its ordered waves. The gut senses, decides and acts. It also talks with the brain all the time. That is why fear before an exam can bring a stomach ache or a sudden urge. It is also why a child who feels shy or unsafe in a school toilet may find the urge simply stops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day, On a hot day in Chennai or after an hour of football, the body needs extra. Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count. The simplest check is in the toilet. Pale yellow urine, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more. When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Germs are living beings too small to see, some of which can make us ill. The stool of a person with a gut illness carries huge numbers of them. A trace too small to see is enough to pass the illness on. In 1958 two sanitation engineers, Edmund Wagner and Joseph Lanoix, drew the routes as a chart. Stool reaches fingers, flies, fields, and fluids such as well water. From these it reaches food, and then a new mouth. A toilet blocks the first step. Soap blocks the fingers. Water alone does not, because germs cling in the skin's natural oil. Soap loosens the oil, and rubbing for 20 seconds lifts the germs so that water carries them away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 1959 Sambhu Nath De, working in Kolkata, showed that the cholera germ harms by making a poison. The poison makes the gut wall pour out water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Good toilet use means answering the body's signals in time and taking a position that lets the body empty fully. It also means cleaning the body the safe way and leaving the toilet fit for the next person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Go when you first feel the urge, for stool or urine. Give yourself time. For stool, the body empties best with the knees higher than the hips and the body leaning a little forward. A squat toilet gives this position by itself. On a seat toilet, a child whose feet dangle can put them on a low stool. Do not push hard or hold your breath. Let the urine finish fully. Clean with water or paper, front to back. Flush, or pour water, and look that the toilet is clean. Then wash your hands with soap. None of this is shameful. Every person and every other animal passes waste, every day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "These organs stay healthy with enough fibre and water, movement, and answering the urge in time. Unhurried toilet time, clean hands, and clean, safe food and water also help."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A day that fits could be ragi dosa with sambar, a guava at school, and rice with dal and two vegetables. Add curd, a banana, and a water bottle that comes home empty."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Each habit follows from something this lesson has shown. One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long. Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water. Some of these need soap, clean water or a toilet, and not every family has all three. That is not the family's fault. Do the ones you can, and ask your school or village to help with the rest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.concept",
+   "value": "Seven habits for a healthy gut and bladder"
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You found that the undigested part of food does a job, and that stool is mostly water, bacteria and your own worn-out cells. Then you followed waste out of the body, to germs, soil and crops. Each step showed the same thing: what looks like an end is a handing on. Consciousness is the ground from which eater, eaten and soil all arise. The passing of food and waste is that one ground moving through its own forms. The handing on is measured science. The last sentence is a way of understanding it that many scientists do not share, and their view is below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "A person should not hold back the natural urges of the body. These include the urge to pass urine, to pass stool, to sneeze, to drink when thirsty and to sleep. Holding each one back is said to bring its own illness."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Studies in mice show strong effects. In people the findings are weaker and often disagree. It is hard to tell whether a change in bacteria causes an illness, or the illness changes the bacteria."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.context",
+   "value": "In this experiment you cover your hands with a thin film of oil and some brown powder, which stand in for germs. Then you wash them with water alone or with soap. You find out why soap is needed."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "ORS saves water in the body. It does not stop the diarrhoea. Seek a doctor or health worker early for babies and young children. Also seek one whenever the person is very sleepy, cannot drink, or has blood in the stool or a high fever. Keep one packet at home. Pour away the leftover drink after 24 hours."
+  },
+  {
+   "op": "set",
+   "path": "activities.5.context",
+   "value": "In this activity you blow up a balloon to half its size and hold its neck shut. Your fingers do what the ring of muscle at the end of the bladder does. You feel the stretch and the way it is let out."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you make a colour card and use it for three days. You see how the colour of your urine changes with what you drink. You keep the results private. They are for you."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Red blood cells carry oxygen in your blood. Each one lasts about four months. Then the body breaks the worn cell down and saves the useful parts. One part cannot be used again. It is a yellow-green colouring. The liver, a large organ beside the stomach, sends it into the gut with a digestive juice. There, gut bacteria change the colouring into a brown one, and this leaves in the stool. A small share goes back into the blood, is taken out by the kidneys, and gives urine its yellow. So both wastes carry something that food never brought in. They carry out what is left when the body renews itself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.one_view",
+   "value": "What fibre is and that our own juices do not digest it are agreed. How gut bacteria break some of it down is described in the cards below."
+  },
+  {
+   "op": "set",
+   "path": "terms.40.example",
+   "value": "Idli batter rises overnight because yeast and bacteria have worked in the batter."
+  },
+  {
+   "op": "set",
+   "path": "terms.41.art",
+   "value": "A small bottle of drink with tiny bacteria drawn beside the bottle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Urine drips into the bladder from the kidneys all day and night. The bladder wall is muscle, folded like an empty cloth bag. As it fills, the folds open out. A nine-year-old's bladder holds about 300 millilitres, which is one large tumbler. A grown-up's holds between 400 and 600. When it is about half full, stretch sensors send the first signal, and you notice a mild need. At the outlet, a ring of muscle stays tight. When you sit on the toilet and relax that ring, the bladder wall squeezes and the urine flows down a short tube and out. A healthy child passes urine about four to seven times a day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by. Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often. Then the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one during childhood."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the mid-1800s, most doctors in Europe and many in India held that illnesses such as cholera spread through bad-smelling air. It was a reasonable belief, because sickness was worst where the stench was worst. In 1854 John Snow, a London doctor, marked each cholera death on a street map and found them clustered round one water pump. He argued that something in water fouled by sewage was the cause. In the same year Filippo Pacini in Italy saw comma-shaped bacteria in the guts of people who had died, and was ignored. In 1883 and 1884 Robert Koch grew the same bacteria from patients in Egypt and Kolkata. In 1959 Sambhu Nath De in Kolkata showed how they harm: they make a poison that causes the gut to pour out water. In 1971 Dilip Mahalanabis proved in refugee camps near the Bangladesh border that a drink of sugar, salt and water could replace that loss. Fewer than 4 out of every 100 of his patients died, where about 30 out of every 100 had been dying."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Low in your belly, the bladder sits just in front of the rectum. There is not much spare room. When the rectum is packed with held stool, it pushes into the bladder's space. The bladder cannot fill properly, so the child needs to pass urine more often and in a hurry. It also may not empty fully, and a little urine left behind gives germs a place to grow. Doctors have found that children with constipation have more wetting accidents, more bed-wetting, and also more bladder infections. When the constipation is treated, the bladder trouble often gets better too. So the two organs in this lesson are neighbours, and the health of one depends on the other."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "A child with constipation mainly needs extra fibre and extra water."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Things pass through you all day: water, food, and the worn parts of your own blood. Some of what does you the most good never becomes you at all. So you are less like a container that keeps things and closer to a place that things move through. Asking 'who am I?' includes asking what you let go of."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.why",
+   "value": "This is a circle. The fear of pain leads to holding, and holding leads to harder stool, and so to still more pain."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "A child with constipation needs only extra fibre and extra water to be cured."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Every plant is built of tiny units called cells, and each cell has a firm wall. The walls give a carrot its crunch and a spinach stalk its strings. This wall material is fibre. Your digestive juices break down the starch, sugar, fat and protein in food, and those pass into the blood. They cannot break down fibre. So fibre travels on, mostly unchanged, to the large intestine. There are two main kinds. One kind soaks up water and turns into a soft gel. Oats, dal, fruit and isabgol are rich in it. The other kind stays stringy or flaky. The skins of vegetables and the brown outer coat of grains are rich in it. Fibre comes from plant foods. Mushrooms and seaweed carry a kind of it too. Milk, eggs, meat and fish have none."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "Fibre comes from plant foods. Do not say that a food without fibre is bad. It means that the meal needs plants too."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.why",
+   "value": "Fibre comes from plant foods, and whole grains such as ragi keep the most. Milk and eggs carry none."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.why",
+   "value": "Fibre comes from plant foods. Isabgol is a seed husk, oats and ragi are grains, and an egg is not a plant."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.2",
+   "value": "Fibre comes from plant foods, so milk has none"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1.2",
+   "value": "Fibre comes from plant foods. Milk and eggs carry none."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.7.2",
+   "value": "ORS works because sugar and salt help the gut pull water in, even during diarrhoea."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Towns in Europe and later elsewhere built clean piped water and sewers in the late 1800s and 1900s. Cholera and typhoid deaths fell sharply, long before there were medicines for them."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2",
+   "value": {
+    "text": "A baby's gut gets its first bacteria from the people and the world around her, starting at birth.",
+    "evidence": "Studies that tested babies' stool found many of the same kinds of bacteria as in their mothers. Babies born in different ways start with different mixes. These settle over the first year or two, as the baby begins to eat family food."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations.17.examples",
+   "after": "end",
+   "item": "Not every home or school has a toilet, and not every toilet is clean or has a door. If that is true for you, it is not your fault or your family's fault. If you must go outside, choose a place far from water that people drink and away from where children play. Wash your hands afterwards with soap, or with ash and water if there is no soap."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.17.examples",
+   "after": "end",
+   "item": "Everyone is owed a safe, clean toilet. If your school's toilet is broken or has no door, telling a trusted teacher is a good thing to do, because it is the school's job to mend it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Choose your own home or a place you are welcome in. If you have no toilet at home or school, look at one you can use with a grown-up, such as one at a health centre, or draw the toilet you would want. Do not walk into someone else's toilet. A school toilet can be looked at with a teacher's permission. If a toilet is unsafe, say so kindly to the person who looks after it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If your family has no toilet, look at the colour as it falls on dry ground. Do not ask to see the sheet. Keep it as the child's own page. First-morning urine is usually darker. Some vitamins make urine bright yellow, and beetroot and some medicines change the colour, so tell the child about this. If urine is red or brown, or there is pain or fever, see a doctor."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "Holding urine all day, because it is the one habit that works against the body's signals. The other three work with them. Many children hold on because there is no safe toilet near them, and that is never the child's fault."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "fill",
+    "p": "The brown colour of stool comes from worn-out ____ blood cells.",
+    "a": [
+     "red"
+    ],
+    "why": "Old red blood cells are broken down. Their coloured waste leaves in stool, where gut bacteria turn it brown.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "write",
+    "p": "Lakshmi eats ragi mudde and dal every day but drinks only one tumbler of water. Predict what may happen to her stool, and say why.",
+    "lines": 3,
+    "a": "It may get hard and dry. Fibre can only hold water if there is water to hold, and with too little to drink the large intestine takes more water out of the stool.",
+    "why": "A strong answer says that fibre and water work together, and that too little water makes stool harder even when fibre is plenty.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "write",
+    "p": "Ria says, 'I will drink only when I am thirsty.' Is that a good plan on a hot sports day? Use what you know about thirst.",
+    "lines": 3,
+    "a": "Thirst arrives a little late. On a hot day a headache and tiredness can come first. So sip water through the day and check that the urine is pale. On ordinary days, thirst and urine colour are a good guide.",
+    "why": "A strong answer says that thirst can lag behind the body's need, and names urine colour as a second check.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4",
+   "value": {
+    "t": "fill",
+    "p": "Our own digestive juices cannot break fibre down, but gut ____ can break some of it down.",
+    "a": [
+     "bacteria",
+     "microbes"
+    ],
+    "why": "Gut bacteria feed on fibre, and in doing so they make gas and add soft bulk to the stool.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "A school has 200 children and one tap. Which change protects most children?",
+    "opts": [
+     "Keep the soap on a high shelf",
+     "Put soap and water beside the toilet and the dining place",
+     "Ask children to wash once a day"
+    ],
+    "a": 1,
+    "why": "Germs travel from stool to fingers to food. Soap and water where children actually go makes washing easy to do every time.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why did the ORS packet never worry in an emergency?",
+    "a": "Because it always had a solution."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Mushrooms and seaweed carry a kind of fibre (explanations.4)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Babies' first gut bacteria come from the mother and surroundings, and differ by birth (agreed.2)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Cholera and typhoid deaths falling after clean water and sewers (agreed.0)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Bayliss and Starling 1899 cutting the nerves to a piece of gut (explanations.8)."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,14 +1,14 @@
 # Bones, joints and strong bones: what bone is made of, how it grows, heals and stays strong
 `sci.body.bones-and-joints.L5`
 
-**Summary.** A bone in a museum is dry, white and still. The bones inside you are pink, wet and busy, and by the time you are twenty most of the bone you have today will have been taken apart and built again. In this lesson you test how a hollow tube of paper can carry a stack of notebooks, and find out why your thigh bone is a tube too. Then you follow bone inwards to minerals, protein and living cells, and outwards to joints, healing, food, sunshine, posture and the bones of old age. Some of what bones do is still being argued about.
+**Summary.** A bone in a museum is dry, white and still. Inside you, bones are pink, wet and busy, and most of your bone will be rebuilt by the time you are twenty. In this lesson you test how a hollow paper tube carries a stack of notebooks, and find out why your thigh bone is a tube too. Then you follow bone inwards to minerals, protein and living cells, and outwards to joints, healing, food, sunshine, posture and old age. Some of what bones do is still being argued about.
 
 **Intro.** *Press a fingernail into the bone on the back of your hand. Now press it into the tip of your nose and bend the tip from side to side. Both hold a shape. Why is one hard and the other bendy?* The back of your hand is bone. The tip of your nose is cartilage, a firm, springy material with no hard mineral in it. Before you were born, most of your skeleton was made of cartilage like your nose. Bit by bit, living cells replaced it with bone, and they are still at work in you now. Today you will find out what those cells build with, why they build tubes, and what they need from you.
 
 ## Learning outcomes
 0. I can say what bone is made of: a hard mineral that holds calcium, a stretchy protein called collagen, and living cells.
 1. I can explain, from my own test, why a hollow tube is a strong shape for a bone.
-2. I can describe how a hinge joint, a ball and socket joint and a pivot joint each move, and find one of each on my body.
+2. I can describe how hinge, ball and socket, and pivot joints each move, and find one of each on my body.
 3. I can explain how bones grow longer and how a broken bone mends.
 4. I can name foods on an Indian plate that give calcium and protein, and say how sunshine and jumping help bones.
 5. I can sit and stand so that my bones carry my weight, and do four simple exercises for my back and bones.
@@ -48,6 +48,7 @@
 - **Hinge joint**: A joint that bends and straightens in one direction only, like a door. *e.g.* Your elbow and the middle of each finger are hinge joints.
 - **Ball and socket joint**: A joint in which a round end of one bone sits in a cup in another, so the bone can swing in every direction. *e.g.* Your shoulder and your hip are ball and socket joints.
 - **Pivot joint**: A joint in which one bone turns around a peg or beside another bone. *e.g.* The joint in your neck that lets you shake your head to say no is a pivot joint.
+- **Pressure**: How hard a gas or a liquid pushes on whatever is around it. *e.g.* The air inside a bicycle tyre is under pressure, and it pushes back when you press the tyre.
 - **Sprain**: A ligament that has been stretched or torn. *e.g.* A twisted ankle often swells because of a sprain, though no bone is broken.
 - **Nutrient**: A substance in food that the body needs. *e.g.* Calcium and protein are two nutrients that bones need.
 - **Vitamin D**: A substance the body needs in small amounts to take in calcium from food. *e.g.* Skin makes vitamin D when the Sun shines on it.
@@ -55,9 +56,10 @@
 - **Peak bone mass**: The greatest amount of bone a person ever has, reached in the twenties. *e.g.* Childhood play with running and jumping helps to fill the bone bank before peak bone mass.
 - **Posture**: The way you hold your body when you sit, stand or move. *e.g.* Standing with your back to a wall shows what balanced posture feels like.
 - **Disc**: A soft, springy cushion between two neighbouring bones of the backbone. *e.g.* The discs in your backbone are fed when you move, and so it helps to get up and move often.
-- **Osteoporosis**: A condition in which bones have lost so much mineral and inner structure that they break easily. *e.g.* A grandparent's wrist may break after a small fall if they have osteoporosis.
+- **Osteoporosis**: A condition in which bones have lost so much mineral and inner structure that they break easily. *e.g.* An older person's wrist may break after a small fall if they have osteoporosis.
 - **Rickets**: A condition of childhood in which growing bones stay soft for want of vitamin D or calcium. *e.g.* Rickets can bow the leg bones of a child, and it can be prevented and treated.
 - **Oestrogen**: A hormone made in larger amounts in girls and women, which also helps to keep bone dissolving in check. *e.g.* When oestrogen levels fall after the late forties or fifties, bone is lost faster.
+- **Energy**: What lets things move, grow, get warm or change. Food gives your body energy. *e.g.* A child who runs, plays and grows uses the energy in food.
 - **Density**: How much material is packed into a space. *e.g.* A dense bone has more mineral in the same space than a thin one.
 - **Prosthesis**: A made part that replaces a missing or worn part of the body. *e.g.* The Jaipur Foot is a prosthesis that lets a person walk and squat.
 - **Arthritis**: Pain and swelling in a joint. It can come from many causes. *e.g.* Wear of the cartilage in an old knee is one kind of arthritis.
@@ -69,7 +71,7 @@
 ### Bone is living tissue, not a dry frame · *defined*
 **Definition:** A tissue is a group of cells of a similar kind, together with the material they make around themselves, doing one job in the body. Bone is a tissue with blood vessels, nerves and living cells.
 
-The bones most people have seen are dry ones, on a plate after a meal or in a museum. Those bones are what is left when the living part has gone. Inside your body a bone is pinkish, because blood runs through it. A bone bleeds when it breaks, and hurts, because it has nerves. Tiny canals run through even the hardest part, carrying blood to cells who live walled inside. A cell is the smallest living unit of a body. So a bone is not like a steel rod inside a concrete pillar. A bone is alive in the way your skin and heart are alive.
+The bones most people have seen are dry ones, on a plate after a meal or in a museum. Those bones are what is left when the living part has gone. Inside your body a bone is pinkish, because blood runs through it. A bone bleeds when it breaks, and hurts, because it has nerves. Tiny canals run through even the hardest part, carrying blood to cells who live walled inside. A cell is the smallest living unit of a body. So a bone is not like a steel rod inside a concrete pillar. A bone is alive in the way your skin and heart are alive. Scientists have no single agreed definition of life. Here 'alive' means what bone does: it takes in material, answers forces and mends itself.
 - e.g. In 1691 the English doctor Clopton Havers looked at bone under a microscope and described fine canals running along it. Blood vessels pass through these canals.
 - e.g. About a tenth of the blood your heart pumps while you rest goes to your bones.
 - e.g. A tooth's outer layer, the enamel, has no living cells in it. That is why a chipped tooth cannot mend and a broken bone can.
@@ -81,43 +83,43 @@ The bones most people have seen are dry ones, on a plate after a meal or in a mu
 
 A mineral is a hard substance of the kind found in rocks. A protein is a large molecule that living cells build, and collagen is the protein that makes fibres like fine rope. Bone cells first lay down collagen fibres. Then crystals of mineral form in and around the fibres. By weight, roughly two-thirds of dry bone is mineral and most of the rest is collagen. Each material alone would fail. Mineral alone is like a stick of chalk: hard, and quick to snap. Collagen alone is like rubber: tough, and too bendy to stand on. Together they make a material that is stiff and also hard to break.
 - e.g. If your home uses chicken, soak a cleaned leg bone in vinegar for about five days. The acid dissolves the mineral and the bone turns rubbery, because only collagen is left.
-- e.g. A bone that has been in a fire for a long time keeps its shape and crumbles at a touch, because the collagen has burnt away and only mineral is left.
+- e.g. A bone that has been in a fire for a long time keeps its shape. It crumbles at a touch, because the collagen has burnt away and only mineral is left.
 - e.g. Builders do the same thing when they set steel rods inside concrete. Village builders did it long before, by mixing straw into mud for walls.
 - e.g. Your body needs vitamin C to make collagen, which is one reason amla, guava and lemon matter to your bones.
 ### A long bone is a tube: hard outside, a sponge of struts at the ends, marrow within · *defined*
 **Definition:** Compact bone is the dense outer layer. Spongy bone is a mesh of fine struts found mostly at the ends. Marrow is the soft tissue that fills the spaces inside.
 
-Your thigh bone is not solid. The middle part is a thick-walled tube of compact bone. The ends are filled with spongy bone, a network of thin bars with spaces between, like the inside of a loofah. Your Hollow Tube Test shows why this shape works. A sheet of paper rolled into a wide tube carries far more than the same sheet rolled tight, because material placed far from the centre resists bending best. So a tube gives the most strength for the least weight. The spaces are not wasted either. They hold marrow, and red marrow is where your blood cells are made.
+Your thigh bone is not solid. The middle part is a thick-walled tube of compact bone. The ends are filled with spongy bone, a network of thin bars with spaces between, like the inside of a loofah. Your Hollow Tube Test shows why this shape works. A sheet of paper rolled into a wide tube carries far more than the same sheet rolled tight. This is because material placed far from the centre resists bending best. So a tube gives the most strength for the least weight. The spaces are not wasted either. They hold marrow, and red marrow is where your blood cells are made.
 - e.g. Red marrow makes about two million new red blood cells every second.
 - e.g. Bicycle frames, bamboo scaffolding on Indian building sites and the legs of steel chairs are all tubes, for the same reason.
-- e.g. Many bird bones have large air spaces crossed by struts. Yet a bird's whole skeleton is about as heavy for the bird's size as a mammal's, because the bone itself is denser.
+- e.g. Many bird bones have large air spaces crossed by struts. Yet a bird's whole skeleton is about as heavy for the bird's size as a mammal's, because the bone is denser.
 ### Three kinds of cells look after bone: builders, dissolvers and sensors · *defined*
 **Definition:** Osteoblasts are cells who build new bone. Osteoclasts are cells who dissolve old bone. Osteocytes are cells who live inside the bone and sense the loads on it.
 
 An osteoblast lays down collagen and helps mineral to form on it. As the bone grows around her, the osteoblast becomes walled in and changes into an osteocyte. Osteocytes are by far the most common bone cells. Each sits in a tiny chamber and reaches out through hair-fine channels to touch her neighbours, so the whole bone is wired with living cells. When a bone bends a little under load, fluid moves in these channels, and the osteocytes sense the movement. They then signal where bone is needed and where it can be spared. Osteoclasts are large cells who stick to old bone and dissolve it with acid, clearing the way for builders.
 - e.g. An osteocyte can live for decades, which makes these cells among the longest-lived in the body.
-- e.g. One osteoclast can dissolve in a few weeks what many osteoblasts take months to rebuild.
+- e.g. Dissolving a patch of bone takes a few weeks. Rebuilding it takes a few months.
 - e.g. The names come from Greek: 'osteo' means bone, 'blast' a bud, 'clast' a breaker and 'cyte' a cell.
 - **Most cell biologists:** They describe what osteocytes do as mechanical sensing followed by chemical signalling. On this account, words like 'decide' are a convenient shorthand.
 - **Biologists who study how single cells behave, such as Michael Levin at Tufts University:** They argue that cells take in information, compare it and act on it together, and that this is a real form of problem solving. On this account the cells of a bone think about loads in their own way.
 ### Your skeleton is taken apart and rebuilt all your life · *defined*
 **Definition:** Remodelling is the steady removal of old bone and building of new bone in the same place.
 
-At millions of small sites in your skeleton, dissolver cells are removing a patch of old bone right now, and builder cells are filling an earlier patch with new bone. In a grown-up, roughly a tenth of the skeleton is replaced each year. In a growing child the work is faster still. Remodelling repairs the tiny cracks that everyday loads make. It also lets the body use bone as a store. Almost all of the body's calcium, about 99 parts in 100, is kept in bones and teeth. Nerves, muscles and the heart need a little calcium in the blood at every moment. When the blood runs low, bone is dissolved to top it up.
+At millions of small sites in your skeleton, dissolver cells are removing a patch of old bone right now. At the same time, builder cells are filling an earlier patch with new bone. In a grown-up, roughly a tenth of the skeleton is replaced each year. In a growing child the work is faster still. Remodelling repairs the tiny cracks that everyday loads make. It also lets the body use bone as a store. Almost all of the body's calcium, about 99 percent, is kept in bones and teeth. Nerves, muscles and the heart need a little calcium in the blood at every moment. When the blood runs low, bone is dissolved to top it up.
 - e.g. If you eat too little calcium, your blood level still stays steady for a long time. The cost is paid quietly by your bones.
 - e.g. A woman who is breastfeeding lends calcium from her bones to her milk, and her bones rebuild after the baby is weaned.
 - e.g. A hen takes calcium from special bone inside her leg bones to build each eggshell.
 ### Bone grows thicker where it is loaded and thinner where it is not · *defined*
 **Definition:** A load is a force that presses, pulls or bends something. Bone adds material where loads are large and removes it where loads are small. This rule is known as Wolff's law.
 
-In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. They lose about 1 part in 100 of the bone in their hips each month, even though they are healthy and well fed. Back on Earth, most of it slowly returns.
+In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. They lose about 1 percent of the bone in their hips each month, even though they are healthy and well fed. Back on Earth, most of it slowly returns.
 - e.g. The bones of a tennis player's racket arm are noticeably thicker than the bones of the other arm.
 - e.g. An arm kept in a plaster cast for six weeks comes out with thinner bone and smaller muscles, and both recover with use.
 - e.g. Astronauts on the space station exercise against springs and straps for about two hours a day to slow their bone loss.
 - **Plant scientists who study how trees grow:** A tree that sways in the wind grows a thicker trunk and stronger roots than a tree tied to a stake. Trees, like bones, put material where the loads are. Living beings with no bones follow the same rule.
-- **Bone researchers since Harold Frost, an American surgeon, in the 1960s to 1980s:** Frost refined Wolff's rule. He proposed that bone cells respond to how much the bone bends, with one level that triggers building and a lower level below which bone is removed. Sharp, varied loads count for more than long gentle ones.
+- **Bone researchers since Harold Frost, an American surgeon, in the 1960s to 1980s:** Frost refined Wolff's rule. He proposed that bone cells respond to how much the bone bends. Bending above one level triggers building, and bending below a lower level lets bone be removed. Sharp, varied loads count for more than long gentle ones.
 ### Bones grow longer at growth plates of cartilage near their ends · *defined*
-**Definition:** A growth plate is a thin layer of cartilage near each end of a long bone, where new cells are made and then replaced by bone.
+**Definition:** A growth plate is a thin layer of cartilage near each end of a long bone. New cells are made there and then replaced by bone.
 
 A bone cannot stretch, because mineral does not stretch. So how does a thigh bone get longer? Near each end is a growth plate. Cartilage cells there divide and pile up in columns, pushing the end of the bone away from the middle. Behind them, the older cartilage is replaced by bone. The plate stays about the same thickness while the bone lengthens. In the late teens the plates themselves turn to bone, and growth in height stops. Growth hormone, a chemical messenger made in a small gland under the brain, drives the plates. Most of it is released during deep sleep.
 - e.g. On an X-ray of a child's wrist or knee, growth plates show as dark gaps near the ends of the bones. A doctor can judge from them how much growing is left.
@@ -126,12 +128,12 @@ A bone cannot stretch, because mineral does not stretch. So how does a thigh bon
 ### How many bones do you have? The answer depends on your age and on how you count · *defined*
 **Definition:** A grown-up human usually has 206 bones. A newborn baby has many more separate pieces, which join as the child grows.
 
-A baby is born with about 270 to 300 pieces of bone and cartilage. Many join over the years. The skull begins as separate plates with soft gaps between, which lets the head squeeze through at birth and gives the brain room to grow. The plates knit together later. Five separate bones at the base of the backbone fuse into one. So the count falls as you grow. Even the grown-up number is not the same for everyone. Some people have an extra rib, and the small bones set inside tendons, like the kneecap, vary in number from person to person.
+A baby is born with between 270 and 300 pieces of bone and cartilage. Many join over the years. The skull begins as separate plates with soft gaps between, which lets the head squeeze through at birth and gives the brain room to grow. The plates knit together later. Five separate bones at the base of the backbone fuse into one. So the count falls as you grow. Even the grown-up number is not the same for everyone. Some people have an extra rib, and the small bones set inside tendons, like the kneecap, vary in number from person to person.
 - e.g. You can feel a soft spot on top of a young baby's head, where the skull plates have not yet met. It must be touched very gently.
 - e.g. A giraffe has seven bones in the neck, the same number as you. Each giraffe neck bone is far longer.
 - e.g. More than half of your bones are in your hands and feet.
 - **The Sushruta Samhita, Sharira Sthana, chapter 5:** This surgeons' text counts 300 bones in the body. It notes that another tradition counts 360, and says that surgeons recognise 300.
-- **The Charaka Samhita, Sharira Sthana, chapter 7:** This physicians' text gives 360. Scholars who have compared the lists find that the old counts included teeth, nails and pieces of cartilage as 'bones', and may also reflect the unjoined bones of children.
+- **The Charaka Samhita, Sharira Sthana, chapter 7:** This physicians' text gives 360. Scholars who have compared the lists find that the old counts included teeth, nails and pieces of cartilage as 'bones'. The counts may also reflect the unjoined bones of children.
 - **Modern anatomy books:** They count 206 by a fixed rule: a typical grown-up, with teeth and cartilage left out and fused bones counted as one. The number is a result of that rule as much as of the body.
 ### A broken bone mends itself in four stages · *defined*
 **Definition:** A fracture is a break or crack in a bone. A callus is the lump of new tissue that forms around a fracture and joins the broken ends.
@@ -140,13 +142,13 @@ Stage one takes hours. Blood from torn vessels clots around the break. Stage two
 - e.g. Children's bones mend faster than grown-ups' bones, and their remodelling can even straighten a bone that healed with a slight bend.
 - e.g. Young bone can bend and crack on one side only, like a green twig. Doctors call this a greenstick fracture.
 - e.g. The plaster bandage, cloth filled with plaster of Paris that sets hard when wet, was introduced by the Dutch army surgeon Antonius Mathijsen in 1851.
-- **The Sushruta Samhita, in its chapters on bhagna, which means fracture:** This text sorts breaks and joint slips into kinds, and tells the surgeon to pull the limb straight, set the ends, wrap them and hold them with splints of bark or bamboo. Pulling, setting and holding still remain the three steps today.
+- **The Sushruta Samhita, in its chapters on bhagna, which means fracture:** This text sorts breaks and joint slips into kinds. It tells the surgeon to pull the limb straight, set the ends, wrap them and hold them with splints of bark or bamboo. Pulling, setting and holding still remain the three steps today.
 - **The traditional bone setters of Puttur in Andhra Pradesh, working since the 1880s:** They set breaks by hand and bind them with a herb paste, cloth and bamboo splints. Many families trust them and go first to them. They have great skill in simple breaks of the arm and leg.
-- **Orthopaedic surgeons, the doctors of bones and joints:** They agree that the bone heals itself once held. They warn that without an X-ray, a break that enters a joint or a growth plate can be missed, and then the bone may heal crooked. They ask for an X-ray first, whoever sets the bone.
+- **Orthopaedic surgeons, the doctors of bones and joints:** They agree that the bone heals itself once held. They warn that without an X-ray, a break that enters a joint or a growth plate can be missed. Then the bone may heal crooked. They ask for an X-ray first, whoever sets the bone.
 ### A joint is where two bones meet, and cartilage and fluid let them slide · *defined*
 **Definition:** A joint is a place where two or more bones meet. In a joint that moves freely, the bone ends are capped with smooth cartilage and held in a bag of slippery fluid.
 
-If bone rubbed on bone, the ends would grind away. So in a moving joint each bone end wears a cap of cartilage a few millimetres thick. The joint is wrapped in a bag, and the lining of the bag makes synovial fluid, which looks like raw egg white. Wet cartilage sliding on wet cartilage is more slippery than ice sliding on ice. Ligaments, strong bands of collagen, tie the two bones together so that the joint moves only in the ways it should. Not every joint moves freely. The plates of your skull meet in joints that do not move, and the bones of your backbone are joined by discs that allow only a little bending each.
+If bone rubbed on bone, the ends would grind away. So in a moving joint each bone end wears a cap of cartilage a few millimetres thick. The joint is wrapped in a bag, and the lining of the bag makes synovial fluid, which looks like raw egg white. Wet cartilage sliding on wet cartilage is more slippery than ice sliding on ice. Ligaments, strong bands of collagen, tie the two bones together so that the joint moves only in the ways it should. Not every joint moves freely. The plates of your skull meet in joints that do not move. The bones of your backbone are joined by discs that allow only a little bending each.
 - e.g. Cartilage has no blood vessels of its own. Joint cartilage is fed by the fluid, and movement pumps the fluid in and out, so joints are fed by being used.
 - e.g. A sprain is a ligament stretched or torn, which is why a twisted ankle swells though no bone is broken.
 - e.g. Your backbone has 33 bones when counted at birth, and the small bending between each pair adds up to a deep bow.
@@ -158,7 +160,7 @@ Hold your upper arm still and bend your elbow. Your forearm swings up and down l
 - e.g. The knee works mostly as a hinge and is the largest joint in your body. When bent, it can also twist a little, which is how you turn your foot while sitting cross-legged.
 - e.g. The two shells of a mussel or clam open and shut on a hinge of springy protein.
 ### A ball and socket joint turns in every direction, and pays for that freedom · *defined*
-**Definition:** In a ball and socket joint the round end of one bone sits in a cup in another, so the bone can swing in all directions and also spin.
+**Definition:** In a ball and socket joint the round end of one bone sits in a cup in another. The bone can swing in all directions and also spin.
 
 Swing one arm in a full circle. Your shoulder allows it because the top of the upper arm bone is a ball that sits in a cup on the shoulder blade. Your hip is the same kind of joint. Now compare the two. The shoulder's cup is shallow, like a saucer. The arm can reach almost anywhere, and the shoulder is the joint most often pulled out of place. The hip's cup is deep, and strong ligaments wrap it. The leg moves less freely than the arm, and the hip is very hard to pull out. A body cannot have the most movement and the most steadiness in the same joint.
 - e.g. A bowler in cricket and a Bharatanatyam dancer both depend on the wide reach of the shoulder.
@@ -183,7 +185,7 @@ Joint fluid has gas dissolved in it, as a fizzy drink has. When you pull or bend
 ### Bones are built from food: calcium and protein on an Indian plate · *defined*
 **Definition:** A nutrient is a substance in food that the body needs. Bones need calcium for their mineral and protein for their collagen, every day.
 
-India's nutrition guide of 2020 advises about 650 milligrams of calcium a day for children of seven to nine, and about 850 for children of ten to twelve. A glass of milk, 200 millilitres, gives about 240 milligrams. Milk is only one source. Ragi, the finger millet of Karnataka and Tamil Nadu, holds about 340 milligrams in 100 grams of flour, more than any other common grain. Sesame seeds, drumstick leaves, amaranth greens, curd, paneer and small fish eaten with their bones are all rich in calcium. Protein comes from dals, milk, eggs, fish, meat, groundnuts and soya. A plate with a grain, a dal and a green covers much of what bones ask for.
+India's nutrition guide of 2020 advises about 650 milligrams of calcium a day for children of seven to nine. For children of ten to twelve it advises roughly 850. A glass of milk, 200 millilitres, gives about 240 milligrams. Milk is only one source. Ragi, the finger millet of Karnataka and Tamil Nadu, holds roughly 340 milligrams per 100 grams of flour, more than any other common grain. Sesame seeds, drumstick leaves, amaranth greens, curd, paneer and small fish eaten with their bones are all rich in calcium. Protein comes from dals, milk, eggs, fish, meat, groundnuts and soya. A plate with a grain, a dal and a green covers much of what bones ask for.
 - e.g. Two ragi dosas or a bowl of ragi porridge can give as much calcium as a glass of milk.
 - e.g. Spinach holds plenty of calcium, and your gut absorbs very little of it. A substance in spinach called oxalate locks the calcium up. So a number on a food chart is not always what reaches your bones.
 - e.g. A til laddu or ellu urundai, made of sesame and jaggery, is an old winter sweet that happens to be rich in calcium.
@@ -197,12 +199,12 @@ Without vitamin D, most of the calcium you eat passes straight through. Few food
 - e.g. Eggs, oily fish and milk with added vitamin D give some. A doctor can prescribe drops or tablets when a blood test shows a shortage.
 - e.g. From 1919 to 1922 Harriette Chick and her team worked in a children's hospital in Vienna. They showed that sunlight or cod liver oil cured the soft bones of children with rickets.
 - **Many Indian bone doctors:** They see low vitamin D in most patients they test and advise sunshine, fortified foods and supplements widely.
-- **Researchers who question the cut-off, such as JoAnn Manson and colleagues in 2016:** They argue that the blood level used to call someone 'low' was set too high, so that healthy people are labelled as short of vitamin D. On their reading, true shortage is real but less common than the surveys say.
+- **Researchers who question the cut-off, such as JoAnn Manson and colleagues in 2016:** They argue that the blood level used to call someone 'low' was set too high. Healthy people are then labelled as short of vitamin D. On their reading, true shortage is real but less common than the surveys say.
 ### Bones need jumps and loads, and childhood is when the bone bank is filled · *defined*
 **Definition:** Peak bone mass is the greatest amount of bone a person ever has. It is reached in the twenties, and most of it is built before the end of the teens.
 
 Bone builds in answer to load. So the exercise that helps bones most is the kind that jolts them: jumping, skipping, running, climbing, dancing and games with sudden turns. Swimming and cycling are excellent for the heart and lungs and load the bones less, because water or a saddle carries the body's weight. Timing matters too. Through childhood and the teens, builders work faster than dissolvers, and the skeleton gains bone every year. After the twenties the balance slowly tips the other way. A person who reaches a high peak has more to spare in old age.
-- e.g. In school trials, children who did a few minutes of jumping several times a week gained more bone at the hip than classmates who did not.
+- e.g. In school trials, children who did a few minutes of jumping several times a week gained more hip bone than classmates who did not.
 - e.g. Skipping rope, kabaddi, kho-kho, football, badminton and most kinds of dance are all bone-loading.
 - e.g. Carrying your own body weight on your hands also counts: hanging from a bar, crawling like a bear, climbing a tree.
 ### Posture: sitting and standing so that bones carry your weight, with four exercises to practise · *defined*
@@ -211,10 +213,10 @@ Bone builds in answer to load. So the exercise that helps bones most is the kind
 Stand with your back to a wall. Let your heels, bottom, shoulder blades and the back of your head touch it. Your ears are now above your shoulders, and your shoulders above your hips. Step away and keep that shape, with weight on both feet and knees soft. That is balanced standing. For sitting, put both feet flat on the floor or on a stool. Sit back so the chair holds your lower back. Keep the book or screen high enough that your head does not hang forward. A head is heavy, about 4 to 5 kilograms. When it hangs forward, neck muscles must hold it all the time, and they tire and ache.
 - e.g. Wall stand: hold the wall position for ten slow breaths.
 - e.g. Tadasana, the mountain pose: stand tall, rise onto your toes with arms stretched up, hold for five breaths, and come down slowly.
-- e.g. Cat and cow: on hands and knees, round your back up like a cat, then let it dip like a cow, ten times.
+- e.g. Cat and cow: on hands and knees, round your back up like a cat, then let your back dip like a cow, ten times.
 - e.g. Twenty jumps on the spot, landing softly with bent knees. Then get up from your seat and move for two minutes after every half hour of sitting.
 - **Patanjali, Yoga Sutra 2.46:** The sutra says 'sthira sukham asanam': a posture should be steady and comfortable. It asks for both together, firmness without strain.
-- **India's School Bag Policy of 2020:** It advises that a school bag should weigh no more than about a tenth of the child's weight and be carried on both shoulders, so that the backbone is not pulled to one side day after day.
+- **India's School Bag Policy of 2020:** It advises that a school bag should weigh no more than about a tenth of the child's weight. It also advises carrying the bag on both shoulders, so that the backbone is not pulled to one side day after day.
 ### Is there one correct posture? Researchers disagree · *debated*
 **Definition:** Many people hold that sitting up straight prevents back pain. Studies have not been able to show this clearly.
 
@@ -226,7 +228,7 @@ The posture on the last card is a good place to start from. Is it the only right
 - **Peter O'Sullivan and other physiotherapy researchers, in 2019:** They hold that fear of 'bad posture' does more harm than slouching does. They advise comfortable, varied positions and plenty of movement, and no worry over sitting straight.
 - **Teachers of yoga and of floor-sitting traditions:** They hold that an upright spine matters during practice, for breath and attention, and that the body should otherwise move through many shapes every day.
 ### Osteoporosis and rickets: when bone loses more than it gains · *defined*
-**Definition:** Osteoporosis is a condition in which bones have lost so much mineral and inner structure that they break easily. Rickets is a condition of childhood in which growing bones stay soft for want of vitamin D or calcium.
+**Definition:** Osteoporosis is a condition in which bones have grown thin and weak because they have lost mineral and inner struts. They break easily. Rickets is a condition of childhood in which growing bones stay soft for want of vitamin D or calcium.
 
 In osteoporosis the dissolvers have outpaced the builders for many years. The struts of spongy bone grow thin and some break through, and the outer wall thins. Nothing is felt. The first sign is often a broken wrist or hip after a small fall. It is more common in older women. The hormone oestrogen holds the dissolver cells in check, and its level drops in a woman's late forties or fifties. Men get osteoporosis too, usually later. Rickets is the other end of life. A growing child's new bone does not harden properly, and the leg bones may bow under the child's weight. Both conditions can be prevented in large part, and both can be treated.
 - e.g. A scan that uses very weak X-rays measures how dense a person's bones are, so thinning can be found before any break.
@@ -244,7 +246,7 @@ For a long time bone was seen as a receiver of messages only. In 2007 Gerard Kar
 ### Engineers learn from bone and build for joints: cranes, new hips and the Jaipur Foot · *defined*
 **Definition:** A prosthesis is a made part that replaces a missing or worn part of the body.
 
-In 1866 the Swiss engineer Karl Culmann saw a drawing by the anatomist Hermann von Meyer of the struts inside the top of a thigh bone. Culmann recognised the pattern. The struts ran along the same curved lines of force that he had worked out for a loaded crane. Bone had already solved the engineer's problem. Traffic now runs the other way too. In the 1960s the English surgeon John Charnley made a working replacement for a worn hip: a metal ball on a stem, turning in a plastic cup. And in Jaipur, in 1968, the craftsman Ram Chandra Sharma and the surgeon P. K. Sethi made an artificial foot of rubber and wood for people who had lost a leg.
+In 1866 the Swiss engineer Karl Culmann saw the anatomist Hermann von Meyer's drawing of the struts inside the top of a thigh bone. Culmann recognised the pattern. The struts ran along the same curved lines of force that he had worked out for a loaded crane. Bone had already solved the engineer's problem. Traffic now runs the other way too. In the 1960s the English surgeon John Charnley made a working replacement for a worn hip. It was a metal ball on a stem, turning in a plastic cup. And in Jaipur, in 1968, the craftsman Ram Chandra Sharma and the surgeon P. K. Sethi made an artificial foot of rubber and wood for people who had lost a leg.
 - e.g. Earlier artificial feet were stiff and needed a shoe. The Jaipur Foot bends at the ankle, so the wearer can squat, sit cross-legged, walk barefoot in a field and climb a tree. It costs very little and has been fitted to people in many countries.
 - e.g. Titanium plates and screws hold badly broken bones in line. Bone cells grow onto titanium and grip it.
 - e.g. Engineers now print light metal parts with inner struts copied from spongy bone.
@@ -268,7 +270,7 @@ In 1866 the Swiss engineer Karl Culmann saw a drawing by the anatomist Hermann v
   Against: Two other teams bred mice without osteocalcin in 2020 and found normal sugar control. The effect may depend on the strain of mouse or on the method.
 - **Everyone should take calcium tablets to prevent broken bones.** (Much health advice and advertising from the 1980s onwards; *minority*)  
   For: Bone mineral needs calcium, and people who eat very little calcium do lose bone.  
-  Against: Large reviews, such as one by Mark Bolland and colleagues in New Zealand in 2015, found that calcium tablets in healthy older people prevent few fractures. Food sources, sunshine and loading the bones do more. Tablets help people whom a doctor has found to be short.
+  Against: Large reviews found that calcium tablets prevent few fractures in healthy older people. One example is a review by Mark Bolland and colleagues in New Zealand in 2015. Food sources, sunshine and loading the bones do more. Tablets help people whom a doctor has found to be short.
 - **Bones are a lifeless frame that only holds the body up.** (A common belief in many places until the 1700s; *rejected*)  
   For: Dry bones outlast everything else in the body and look like stone.  
   Against: Dye experiments in the 1700s showed bone being added and removed in living animals. Microscopes show living cells and blood vessels throughout.
@@ -284,15 +286,15 @@ You have tested a paper tube and learnt how living cells build, mend and reshape
 - *what is life:* A crystal of mineral in a rock stays as it is. The same kind of crystal in a bone is watched over by cells, who remove it and replace it as the need changes. Life here is a steady making and unmaking that holds a shape.
 - *what is this world:* The calcium in your bones was made in stars and came to you through rock, soil, plants and food. The Earth's pull tells your cells where to put it. Sunlight helps your gut take it in. A bone is a meeting of star, Earth, Sun and living cell.
 
-Bone looks like the most separate and lasting part of a person. This lesson shows that bone is borrowed, rebuilt and shaped from outside. The calcium is on loan from the Earth and goes back to it. The shape answers the ground under your feet. The strength needs the Sun on your skin. So the firmest part of 'me' turns out to be a place where the world passes through and takes a form for a while. Consciousness is the ground from which the mineral, the cell and the one who jumps all arise, and in a bone they are plainly one work. Many scientists would accept every step except that last sentence, and their view is given below.
+Bone looks like the most separate and lasting part of a person. This lesson shows that bone is borrowed, rebuilt and shaped from outside. The calcium is on loan from the Earth and goes back to it. The shape answers the ground under your feet. The strength needs the Sun on your skin. So the firmest part of 'me' turns out to be a place where the world passes through and takes a form for a while. Consciousness is the ground from which the mineral, the cell and the one who jumps all arise. In a bone they are plainly one work. Many scientists would accept every step except that last sentence, and their view is given below.
 
-- **Brihadaranyaka Upanishad 3.9.28:** The sage Yajnavalkya compares a person to a great tree. The hairs are the leaves, the skin is the bark, the flesh is the sapwood, and the bones are the hard wood within, with marrow like the pith. Then he asks: when a tree is cut, it grows again from the root. From what root does a person grow again? (The sage is asking about what lies beneath a person, which science does not measure. His comparison holds in the science too: wood and bone are both living tubes that thicken where the loads fall.)
+- **Brihadaranyaka Upanishad 3.9.28:** The sage Yajnavalkya compares a person to a great tree. The hairs are the leaves, the skin is the bark and the flesh is the sapwood. The bones are the hard wood within, with marrow like the pith. Then he asks: a tree that is cut grows again from the root. From what root does a person grow again? (The sage is asking about what lies beneath a person, which science does not measure. His comparison holds in the science too: wood and bone are both living tubes that thicken where the loads fall.)
 - **Tao Te Ching, chapter 76:** Laozi says that a living being is soft and supple, and a dead one is hard and stiff. So the hard and unbending belongs with death, and the soft and yielding belongs with life. (Bone seems to go against this, being hard and alive. The lesson shows that it does not. Bone is tough only because soft collagen runs through the hard mineral, and a bone with the soft part gone snaps like chalk.)
 - **Heraclitus, as reported by Plato in the 'Cratylus' 402a, about 500 BCE:** Heraclitus, a Greek thinker, said that you cannot step twice into the same river, because fresh water is always flowing in. (A skeleton is like his river, only slower. The form stays and the material flows through, about a tenth of it each year in a grown-up.)
 - Science (settled): Bone is removed and rebuilt throughout life, and its structure follows the loads placed on it.
 - Science (debated): Whether the sensing and signalling of bone cells should be called a simple form of thinking is not agreed among scientists.
 - Other view, Physicalism, the view of most biologists and doctors: On this view a bone is a material with cells that follow chemical rules, and nothing more needs to be said. Calling it 'a meeting of star, Earth and Sun' is poetry laid over mechanics. The mechanics are what mend a broken arm, and they work the same whatever one believes about the ground of things.
-- Practice, Standing on the Earth (3 min): Stand barefoot with your child, feet a little apart. Say: 'Close your eyes. Feel your weight going down through your leg bones into the floor.' Wait for three breaths. Say: 'Now feel the floor pushing back up, just as hard, through your feet, your shins, your thighs, your back, up to the top of your head.' Wait for three breaths. Say: 'Your bones are listening to that push right now. Rise slowly onto your toes, and come down gently. Do it three times.'
+- Practice, Standing on the Earth (3 min): Stand barefoot with your child, feet a little apart. Say: 'Close your eyes. Feel your weight going down through your leg bones into the floor.' Wait for three breaths. Say: 'Now feel the floor pushing back up, just as hard. Feel it in your feet, shins, thighs and back, up to the top of your head.' Wait for three breaths. Say: 'Your bones are listening to that push right now. Rise slowly onto your toes, and come down gently. Do it three times.'
 - Ask: If your bones are rebuilt from food, shaped by the ground and helped by the Sun, where does your body stop and the world begin?
 - Ask: What have you done this week that your bones will remember?
 - Ask: A dry bone in a museum and a living bone in you are made of the same mineral. What is the difference between them?
@@ -516,9 +518,9 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
   *Parent does:* Draw three plates, for breakfast, lunch and dinner, using foods you choose. Put at least one calcium food and one protein food on every plate if you can.  
   *Parent says:* Plan a day of meals. Put a calcium food and a protein food on each plate if you can. You choose the foods.  
   *Child mode:* Plan three meals. Put a calcium food and a protein food on each.
-  - Note: A plate can be any food culture. Milk and ragi flour are both rich in calcium. A glass gives about 240 milligrams and 100 grams of flour about 340. Do not worry about exact amounts.
+  - Note: A plate can be any food culture. Milk and ragi flour are both rich in calcium. A glass gives roughly 240 milligrams, and 100 grams of flour gives roughly 340. Do not worry about exact amounts.
 - **a3s3 (6 min)**  
-  *Parent does:* Work out the calcium in these. A 200 millilitre glass of milk gives about 240 milligrams. 100 grams of ragi flour gives about 340. How much calcium is in two glasses of milk? How much in 50 grams of ragi flour? How much if you have both?  
+  *Parent does:* Work out the calcium in these. A 200 millilitre glass of milk gives about 240 milligrams. 100 grams of ragi flour gives roughly 340 milligrams. How much calcium is in two glasses of milk? How much in 50 grams of ragi flour? How much if you have both?  
   *Parent says:* Two glasses of milk give how many milligrams? Half of 100 grams of ragi gives how many? Now add them together.  
   *Child mode:* Add up the calcium: two glasses of milk, plus 50 grams of ragi flour.
   - Ask: Why do bones need sunshine and jumping as well as calcium? (good: sunshine makes vitamin D to absorb calcium, and jumping tells bone to build)
@@ -637,13 +639,13 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 7. (mcq) One amount of metal is made into a thin rod, a flat strip or a wide hollow pipe. Which resists bending best?  
    Options: The wide hollow pipe / The thin solid rod / The flat strip laid flat  
    **Answer:** The wide hollow pipe. *Why:* Material placed far from the middle resists bending best. That is why a tube is strong for its weight, and why a thigh bone is a tube.
-8. (write) Why do bicycle frames and bamboo scaffolds use tubes and not solid thin rods?  
-   **Answer:** A good answer says tubes put the material far from the middle. So they resist bending with little weight.. *Why:* A good answer links the shape to strength for little weight, which is also why a thigh bone is hollow.
+8. (write) A baby's skull has soft gaps between the plates. Give one reason this helps.  
+   **Answer:** A good answer says the gaps let the head squeeze through at birth. They also give the brain room to grow.. *Why:* The plates knit together later, once the head has been born and the brain has grown.
 9. (truefalse) Once you are grown up, your bones are no longer taken apart and rebuilt.  
    **Answer:** False. *Why:* False. Remodelling goes on all your life, and about a tenth of a grown-up's skeleton is replaced each year.
-10. (mcq) Which choice gives the most calcium?  
-   Options: A plate of plain boiled rice / A cup of black tea / Ragi porridge with a glass of milk  
-   **Answer:** Ragi porridge with a glass of milk. *Why:* Ragi and milk are both rich in calcium. Plain rice and tea hold very little.
+10. (mcq) A chart shows that spinach holds plenty of calcium. What is the best reply?  
+   Options: Spinach has no calcium at all / The chart number is all that counts / Its calcium is locked up, so the gut absorbs little  
+   **Answer:** Its calcium is locked up, so the gut absorbs little. *Why:* A substance in spinach called oxalate holds the calcium, so little reaches the bones. A number on a food chart is not always what the body gets.
 11. (draw) Draw a hinge joint and a ball and socket joint as simple pictures. Label how each one can move.  
    **Answer:** A hinge drawn like a door with an arrow showing swing in one line. A ball sitting in a cup with arrows pointing in many directions.. *Why:* The shape of a joint decides its movement. A spool in a notch swings one way, and a ball in a cup moves in every direction.
 12. (perspective) Two ways to teach children about sitting.  
@@ -681,7 +683,7 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 11. (mcq) Why do many older women get osteoporosis?  
    Options: Their bones have stopped being alive / Oestrogen falls, and it had held bone-dissolving cells back / Their cells run out of calcium to make  
    **Answer:** Oestrogen falls, and it had held bone-dissolving cells back. *Why:* Oestrogen holds the dissolver cells in check. When it falls, bone is lost faster. Bones stay alive, and the body does not run out of calcium to make.
-12. (count) Ragi flour has about 340 milligrams of calcium in 100 grams. How many milligrams are in 50 grams?  
+12. (count) Ragi flour has about 340 milligrams of calcium per 100 grams. How many milligrams are in 50 grams?  
    **Answer:** 170. *Why:* 50 grams is half of 100 grams, so half of 340 is 170 milligrams.
 13. (truefalse) Children's broken bones usually mend faster than grown-ups' broken bones.  
    **Answer:** True. *Why:* True. Children's bones remodel faster and can even straighten a healing bone.
@@ -698,9 +700,9 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
    **Answer:** False. *Why:* False. The shoulder is the freest and is often pulled out of place. The hip is steadier and moves less. A joint cannot give the most of both.
 3. (fill) A greenstick fracture is a break where young bone bends and cracks on ____ side only.  
    **Answer:** ['one']. *Why:* Young bone is springy, so it can bend and crack on one side only, like a green twig.
-4. (mcq) A bone with no collagen would behave most like what?  
-   Options: Rubber: tough, and too bendy to stand on / A solid steel rod / Chalk: hard, and quick to snap  
-   **Answer:** Chalk: hard, and quick to snap. *Why:* Mineral gives hardness and collagen gives toughness. Without collagen, bone would be like chalk.
+4. (mcq) The calcium in the blood runs low. What does the body do?  
+   Options: Stops all bone building for good / Makes new calcium out of nothing / Dissolves a little bone to top up the blood  
+   **Answer:** Dissolves a little bone to top up the blood. *Why:* Bone is the body's calcium store, and remodelling lets it top up the blood. The body cannot make calcium, and it does not stop building bone for good.
 5. (write) A friend says hollow bones must be weaker than solid ones. Answer using what a paper tube shows.  
    **Answer:** A good answer says the same paper carries more as a wide tube than as a roll. The material is far from the middle. A hollow bone is strong for its weight, and the space holds marrow.. *Why:* A strong answer says strength depends on where the material is placed and not only on how much there is.
 6. (order) Put these steps in order for how a long bone grows longer.  
@@ -713,7 +715,7 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 9. (odd) Which is the odd one out, and why? Elbow, knee, finger, shoulder.  
    **Answer:** The shoulder, because it is a ball and socket joint. The other three are hinge joints.. *Why:* A hinge swings one way only, and the shoulder swings in every direction.
 10. (write) Write one question about bones or posture that nobody can answer yet. Say how someone might begin to find out.  
-   **Answer:** Answers vary. A good answer asks something open, such as whether one sitting posture is best, and suggests a fair test with many children over a long time.. *Why:* A good question can be tested and has no agreed answer yet.
+   **Answer:** Answers vary. A good answer asks something open, such as whether one sitting posture is best. It also suggests a fair test with many children over a long time.. *Why:* A good question can be tested and has no agreed answer yet.
 11. (perspective) A doctor is asked whether every child should take calcium tablets.  
    **Answer:** Answers vary. A strong answer says a doctor should check each child's food and blood. Both views are reasonable for different children.. *Why:* The best choice depends on the child, so it is a question for a doctor.
 12. (draw) Draw four small pictures that show a broken bone mending, with a label under each.  
@@ -780,16 +782,16 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 
 ## Applications
 - Doctors use X-rays to look inside a limb, because bone mineral stops the rays and shows as a shadow. Ask a doctor or a nurse how a doctor reads an X-ray of a wrist.
-- Bone setters, such as the traditional bone setters of Puttur in Andhra Pradesh, and surgeons both hold a broken limb still so that it can mend. Look at how a splint or a plaster keeps the joints above and below still.
-- The Jaipur Foot, made in Jaipur from 1968, is a replacement foot that bends at the ankle, so that a person can squat and sit cross-legged. Look at how it copies the foot's own movement.
+- Traditional bone setters, such as those of Puttur in Andhra Pradesh, and surgeons both hold a broken limb still so that it can mend. Look at how a splint or a plaster keeps the joints above and below still.
+- The Jaipur Foot, made in Jaipur from 1968, is a replacement foot that bends at the ankle. A person can squat and sit cross-legged. Look at how it copies the foot's own movement.
 - Cranes, bridges and bicycle frames use hollow tubes, which are strong for little weight, as a thigh bone is. Look at a bicycle frame or the steel legs of a school bench.
-- A school bag with two straps worn high on the back spreads the load over both shoulders and keeps it close to the spine. Look at how other children carry theirs.
+- A school bag with two straps worn high on the back spreads the load over both shoulders and keeps it close to the spine. Look at how you carry yours.
 - Ragi, sesame, curd and drumstick leaves are traditional foods that give calcium. Ask at a market how many kinds of calcium-rich foods you can find.
 
 ## Spotted around us
 - On the playground, watch children play kho-kho or kabaddi. Notice the jolts that loads bring to the legs and hips, and which joints swing and turn.
 - In a kitchen, look at the hinge of a cupboard door and at a steel tap that turns. Notice which one swings one way only and which one turns around.
-- At a bus stop or in a bus, watch how people stand. Notice who stands with ears over shoulders and shoulders over hips, and who leans.
+- While you wait at a bus stop or in a queue, notice how you stand. Are your ears over your shoulders, and your shoulders over your hips? Try the wall stand shape.
 - At a building site, look at the bamboo scaffolding and the steel pipes. Notice that they are tubes, and think about why.
 - In your own hands, bend each finger. Notice that each finger bends in one direction only, at two joints.
 - On a meal plate, look for the foods with calcium: curd, ragi, sesame, greens or small fish. Notice what a plate can hold for your bones.
@@ -816,7 +818,7 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 - What did the elbow say to the shoulder? *You get to go round and round. I only get to go up and down!*
 - Why are bones so good at keeping secrets? *Because they are hard to crack, unless you are a knuckle.*
 - What did the hinge say to the door? *Don't worry, I've got your back.*
-- Why did the bone go to the doctor? *She had a bit of a crack-up.*
+- What did the knuckle say when it was asked to stay quiet? *I will try, but I tend to crack under pressure.*
 - What kind of music do bones like? *Anything with a good backbone.*
 - Why was the paper tube so calm during the weight test? *It knew how to hold its own, even when it was empty inside.*
 - What is a skeleton's favourite instrument? *The trom-bone.*
@@ -825,7 +827,7 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
 ## Connected maths
 - A sheet of paper is 21 centimetres wide. Rolled across that width into a wide tube, it makes a circle of 21 centimetres round. About how wide is the tube? Use the rule that the distance round a circle is about 3 times its width. **About 7 centimetres wide. 21 ÷ 3 = 7. The exact value is 21 ÷ 3.14, which is about 6.7.**. Round the circle is 21 centimetres. Distance round ≈ 3 × width, so width ≈ 21 ÷ 3 = 7 centimetres. (queues `math.shapes-2d.circles.L5`)
 - In the Hollow Tube Test a wide tube carries 9 notebooks and a flat strip carries 1. How many times as many does the tube carry? If the tight roll carries 3, how many times as many does the tube carry compared with the roll? **9 times as many as the strip, and 3 times as many as the roll.**. 9 ÷ 1 = 9. 9 ÷ 3 = 3. Your numbers will differ, but comparing as a ratio works the same. (queues `math.fractions.ratio-and-proportion.L4`)
-- A glass of milk has about 240 milligrams of calcium and 100 grams of ragi flour about 340. A child wants about 650 milligrams in a day. How many milligrams are still needed after one glass of milk and 100 grams of ragi flour? **About 70 milligrams. 240 + 340 = 580. 650 − 580 = 70.**. Add the two foods, 240 + 340 = 580. Then take it from 650, which leaves 70 milligrams to come from other foods. (queues `math.addition-subtraction.L5`)
+- A glass of milk has about 240 milligrams of calcium and 100 grams of ragi flour roughly 340. A child wants about 650 milligrams in a day. How many milligrams are still needed after one glass of milk and 100 grams of ragi flour? **About 70 milligrams. 240 + 340 = 580. 650 − 580 = 70.**. Add the two foods, 240 + 340 = 580. Then work out 650 − 580. That leaves 70 milligrams to come from other foods. (queues `math.addition-subtraction.L5`)
 
 ## Song
 Strong Bones, Moving Joints (sci.body.L5): Topic-level song

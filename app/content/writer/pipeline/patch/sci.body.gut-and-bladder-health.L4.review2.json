@@ -1,0 +1,82 @@
+{
+ "unit": "sci.body.gut-and-bladder-health.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day. On a hot day in Chennai or after an hour of football, the body needs extra. Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count. The simplest check is in the toilet. Pale yellow urine, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more. When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day. On a hot day in Chennai or after an hour of football, the body needs extra. Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count. The simplest check is the colour of your urine. Pale yellow urine, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more. When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The cities of the Indus valley, such as Mohenjo-daro and Lothal, had house toilets and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time. Today around 350 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long. Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water. Some of these need soap, clean water or a toilet, and not every family has all three. That is not the family's fault. Do the ones you can, and ask your school or village to help with the rest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long. Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water. Some of these need soap, clean water or a toilet. Not every family has all three, and that is not their fault. Do what you can, and ask your school or village to help."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Lakshmi eats ragi and dal daily but drinks one tumbler of water. What may happen to her stool, and why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "Ria drinks only when thirsty. Is that a good plan on a hot sports day? Say why."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "Old red blood cells are broken down. Their coloured waste goes into the gut, and the stool turns brown there."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "A baby's gut first meets bacteria from the people and the world around her, starting at birth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.one_view",
+   "value": "What fibre is and that our own juices do not digest it are agreed. How gut bacteria break some of that fibre down is described in the cards below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.art",
+   "value": "A bladder with a few small bacteria near the outlet, shown twice: washed out by a strong stream in one picture, and multiplying in still urine in the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.3",
+   "value": "Everyone is owed a safe, clean toilet. If your school's toilet is broken or has no door, tell a trusted teacher. It is the school's job to mend it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Choose your own home or a place you are welcome in. If you have no toilet at home or school, look at one you can use with a grown-up. Or draw the toilet you would want. Do not walk into someone else's toilet. A school toilet can be looked at with a teacher's permission. If a toilet is unsafe, say so kindly to the person who looks after it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.2.explanation",
+   "value": "The bacteria you already have may gain more from fibre than from new bacteria you swallow. Fibre from many kinds of plants feeds them. A small study at Stanford University in 2021 found that fermented foods made the gut's bacteria more varied. It needs repeating."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Ragi mudde in Karnataka, jowar roti in Maharashtra and bajra roti in Rajasthan are whole-grain foods. They bring fibre to a meal. Look at the grain your family eats most. Is it whole or polished?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

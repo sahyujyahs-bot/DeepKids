@@ -1,0 +1,22 @@
+{
+ "unit": "sci.body.gut-and-bladder-health.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets. Fibre adds bulk, and so do the bacteria who feed on fibre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The cities of the Indus valley, such as Mohenjo-daro and Lothal, had house toilets and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time. Today more than 300 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "It may get hard and dry. Fibre can only hold water if there is water to hold. With too little to drink, the large intestine takes more water out of the stool."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

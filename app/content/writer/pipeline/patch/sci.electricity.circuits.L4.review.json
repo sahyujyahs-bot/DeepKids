@@ -1,0 +1,281 @@
+{
+ "unit": "sci.electricity.circuits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Put two fresh cells in a torch with one of them the wrong way round, and the torch stays dark. Both cells are full, so where has their push gone? You build circuits with one, two and three cells and with one or two bulbs, and find the rule for how bright a bulb is. You learn what volts, amps and ohms measure, why a bulb can burn out, and why a brighter circuit runs its cells down sooner. Then you follow the same rule to LED lamps, solar panels, electric cars and an electric eel, and to what nobody yet knows about electric charge."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can explain why too many cells burn out a bulb, and why a bare wire across a cell is unsafe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A cell is the small metal cylinder that many people call a battery. A torch bulb is a small glass bulb with a very thin wire inside, called the filament, which glows when electricity passes through it. Join one end of a cell to a bulb with a wire. Then join the bulb back to the other end of the cell with a second wire. The bulb lights. That loop is a circuit, and the cell, the bulb and the wires are its components. Add a second cell, or a second bulb, and the first bulb changes its brightness, though nobody has touched it. This lesson is about that change. Use only cells for these tests. Never use a wall socket."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A door bell, a toy car and a wall clock are circuits too. They have a buzzer, a motor and a tiny clock motor in place of the bulb."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Push one end of a long row of marbles in a groove, and the marble at the far end moves at once. Each marble has barely moved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "When Alessandro Volta built his stack of discs in 1800, he compared it to the electric organ of a ray. He called it an artificial electric organ."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "A bulb that needs eight sheets of paper to hide it is giving much more light than one that needs four. It may not look twice as bright."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.explanation",
+   "value": "The charge of the electron and the charge of the proton, a particle in the centre of every atom, are exactly equal and opposite. That looks too neat to be an accident. It may be a clue to something underneath that has not been found."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Chemists can take apart new and used cells. In a used zinc cell, the zinc metal has been turned into a zinc compound. The reaction that drives the charge can then take place no more. The total charge inside is unchanged."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Measurements show an LED giving light at close to room temperature. Each material gives one colour. Makers change the colour by changing the material. A white LED lamp is a blue LED with a coating that glows yellow."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.context",
+   "value": "This claim comes from outside India and has the same weakness. An object that could work as a cell is not proof that it was used as one."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Some physicists have calculated that the total energy of the universe may add up to zero. The energy of matter would be balanced by the energy of gravity. This is a proposal that depends on how energy is defined for the whole universe, and it is not agreed."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Scientists have partial answers. Most of the current leaves through the water, and the shock is very brief. The eel's vital organs are packed near the head and wrapped in fat. Nobody has measured exactly what the eel's own nerves and heart receive."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.concept",
+   "value": "More push through the same bulb means more current, so more light, up to the bulb's limit"
+  },
+  {
+   "op": "set",
+   "path": "videos.1.why",
+   "value": "To see how adding cells and adding bulbs change the glow, as in the test."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "One bulb needs 1 cell, two need 2, and the pattern goes on up to six bulbs and six cells. The rule is that cells equal bulbs. For 9 bulbs, 9 cells give 9 × 1.5 = 13.5 volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A filament starts to glow a dull red when it reaches 500 to 600 degrees Celsius. Below that it gives off heat that eyes cannot see."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A bulb turns the energy carried by the current into light and heat. How much it turns over each second is its power. A torch bulb with 2.5 volts across it and 0.3 amps through it uses 2.5 times 0.3, which is 0.75 watts. More volts or more amps means more watts. But watts do not tell you the light. A filament bulb turns only about 5 parts out of every 100 of its energy into light, and the rest into heat. An LED lamp of 9 watts gives about as much light as an old filament bulb of 60 watts. Energy is a word that science counts with great care and has never finally defined. Nobody can say what energy is made of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "No single cell gives a large voltage. The chemicals inside set the push, and for common kinds it is between 1 and 4 volts. So engineers do what you did in the test. They join cells in a row. A rectangular 9 volt battery holds six small 1.5 volt cells. A car battery holds six cells of about 2 volts each, making 12. One cell of a rooftop solar panel gives only about half a volt in sunlight, so a panel has 60 or 72 cells in a row. An electric car joins hundreds or thousands of cells to reach close to 400 volts. In every case, each cell must face the right way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Put three bulbs in a row on one cell. None of them glows. It looks as if the circuit is broken. It is not. A current is going round, far less than what one bulb alone would carry. Each filament warms a little, far below the temperature at which it would glow. You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light. So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Draw a plan for a lamp. It has 2 cells in a row, one 2.5 V bulb, a foil switch and a shade. Draw the loop with arrows. Write which way each cell faces. List what you need, such as a small box, thin card and tape."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Put a short pencil lead into the loop and slide a foil clip along it. A short stretch of graphite gives a brighter light and a long stretch gives a dimmer one."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until about 1800, the only electricity people could make came from rubbing things, and it was gone in one spark. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani saw a dead frog's leg kick when two metals touched the leg. Luigi Galvani believed the electricity was stored in the animal. It was a fair conclusion, because electric fish were already known to give shocks. Alessandro Volta doubted it. He thought the two metals did the pushing. In 1800 he stacked discs of zinc and silver with brine-soaked card between each pair. The stack gave a steady current, and a taller stack gave a stronger one. That was the first battery, and the first proof that cells in a row add up. In 1827 Georg Ohm measured how current depends on the push and on the wire. In 1845 Gustav Kirchhoff showed that current is the same all round a single loop and that the pushes round it must balance. With those rules, people could design a circuit on paper before building it."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.17.perspectives",
+   "after": "end",
+   "item": {
+    "who": "Engineers who copy the electric eel",
+    "explanation": "Researchers have built a soft power source from small blobs of gel set in rows, so that their tiny voltages add up like the eel's cells. It is still a laboratory idea, and it gives far less power than a real eel."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "Rahul turns one of three cells round in a row. Compared with two cells facing the same way, the bulb is...",
+    "opts": [
+     "Brighter",
+     "The same",
+     "Dimmer"
+    ],
+    "a": 2,
+    "why": "Two cells one way and one the other leave a net push of one cell. Two cells the same way give a net push of two, so the first loop is dimmer.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "In the rope loop, which circuit part is like a person pulling the rope round?",
+    "opts": [
+     "The bulb",
+     "The cell",
+     "The wire"
+    ],
+    "a": 1,
+    "why": "The cell is the part that pushes. A grip on the rope is like a bulb, which holds the movement back.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "truefalse",
+    "p": "Adding a second bulb in the row makes each bulb brighter.",
+    "a": false,
+    "why": "False. The same cells now push through two filaments. Less current goes round, so each bulb is dimmer.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4",
+   "value": {
+    "t": "truefalse",
+    "p": "A bulb marked 3.8 V will shine brightly on one 1.5 volt cell.",
+    "a": false,
+    "why": "False. A 3.8 V bulb is made for a bigger push. On one cell it glows very faintly or not at all.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "mcq",
+    "p": "A white LED stays dark on one cell but lights on two. Why?",
+    "opts": [
+     "One cell is empty",
+     "Two cells make it hotter",
+     "It needs a minimum push before it lights"
+    ],
+    "a": 2,
+    "why": "An LED gives no light until the push reaches about 3 volts for white. One cell gives 1.5, and two give 3.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "Which job would run one AA cell flat soonest?",
+    "opts": [
+     "A torch bulb left on all night",
+     "A wall clock for a month",
+     "A remote used a few times a day"
+    ],
+    "a": 0,
+    "why": "A bulb draws a large current, so it spends the cell's chemicals fast. A clock and a remote draw very little.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "A current of 0.3 amps means 0.3 electrons pass a point each second.",
+    "a": false,
+    "why": "False. One amp counts a huge number of electrons each second. For 0.3 amps it is more than a million million million.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "In the water picture of a circuit, what does a narrow pipe stand for?",
+    "opts": [
+     "A bulb or other resistance",
+     "A cell",
+     "A switch"
+    ],
+    "a": 0,
+    "why": "A narrow pipe holds the water back, as a thin filament holds back the current. The pump is the cell.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out, and why? A torch, a solar panel, an electric eel, a rubber band.",
+    "a": "A rubber band, because it has no cells joined in a row. The other three join cells in a row to add up their pushes.",
+    "why": "A torch uses cells, a solar panel uses solar cells and an eel uses living cells. A rubber band has no cells at all.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "What did the open switch say to the bulb?",
+    "a": "'Sorry, there is a gap in our relationship.'"
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Soft power source made from stacked gel blobs, copying the electric eel (Schroeder, Mayer and colleagues, 2017) (explanations.17, second view)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Three 2.5 V bulbs in a row on one cell draw much less current than one bulb alone (explanations.11). Check with a meter if one is at hand."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "A 3.8 V torch bulb on one cell glows very faintly or not at all (worksheet stretch item 5)."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

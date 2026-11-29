@@ -174,7 +174,7 @@
    "definition": "Some plaque bacteria feed on sugar and give out acid as their waste. Acid takes mineral out of enamel. This is how a cavity begins.",
    "description": "An acid is a sour substance that can dissolve some solids. Lemon juice and vinegar are acids. Sugar is not an acid, and sugar alone does not harm enamel. The harm comes in two steps. First, bacteria in plaque take in sugar from your food as their own food. As they use it, they give out acid. Second, the acid, held against the tooth by the sticky plaque, pulls mineral out of the enamel. Scientists measure how acid something is on a scale called pH. Plain water is 7, and lower numbers are more acid. Enamel starts to lose mineral when the plaque drops below about 5.5.",
    "examples": [
-    "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar harms enamel only when plaque bacteria are there to make acid from it.",
+    "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar alone leaves enamel untouched. The harm starts when plaque bacteria make acid from that sugar.",
     "Jaggery, honey, glucose biscuits, sweet tea, fruit juice and white sugar all feed the bacteria. Bacteria feed on every kind of sugar.",
     "Sour drinks such as cola and packaged lemon drinks are acid already. They can take mineral from enamel directly, with no help from bacteria."
    ],
@@ -256,7 +256,7 @@
    "description": "When saliva puts mineral back into enamel and fluoride is present, the new crystals take some fluoride in. These crystals do not dissolve until the acid is much stronger. So a tooth cleaned with fluoride toothpaste twice a day slowly gains a tougher surface. A child needs only a pea-sized amount, and should spit it out. Fluoride is also a lesson in amounts. In many districts of India, for example in Telangana, Andhra Pradesh, Rajasthan and Gujarat, well water naturally carries too much fluoride. Children who drink it while their teeth are forming get teeth with white or brown patches. This is called dental fluorosis. Over many years the same water can stiffen and bend bones.",
    "examples": [
     "The limit for drinking water set by the World Health Organization is 1.5 milligrams of fluoride in a litre.",
-    "In the 1970s scientists at a national laboratory in Nagpur developed a low-cost way to take extra fluoride out of water using alum and lime. It is named the Nalgonda technique, after a badly affected district in Telangana.",
+    "In the 1970s, scientists at a national laboratory in Nagpur found a cheap way to take extra fluoride out of water. They used alum and lime. The method is called the Nalgonda technique, after a badly affected district in Telangana.",
     "Tea leaves take up fluoride from soil, so strong tea adds to the fluoride a person swallows."
    ],
    "perspectives": [
@@ -353,7 +353,7 @@
     },
     {
      "who": "Biologists who compare how teeth are fixed to the jaw",
-     "explanation": "A shark's teeth sit in soft gum on a jaw of cartilage and are not set in bony sockets, so they come loose easily and are replaced. A mammal's tooth is locked in a bony socket by fibres, which suits chewing hard food but makes replacing it hard. Whether this is a cause or only a result of two sets is not settled."
+     "explanation": "A shark's jaw is made of cartilage, and her teeth sit in soft gum. They are not set in bony sockets, so they come loose easily and are replaced. A mammal's tooth is locked in a bony socket by fibres, which suits chewing hard food but makes replacing it hard. Whether this is a cause or only a result of two sets is not settled."
     }
    ],
    "art": "Five jaws in a row: a shark with rows of teeth, a squirrel with long curved front teeth, an elephant with one huge ridged molar and a tusk, a cow with a pad instead of upper front teeth, and a bird's beak with none.",
@@ -566,7 +566,7 @@
   },
   "three": {
    "who_am_i": "The hardest part of you was built by cells who are no longer there, before you could remember. On it lives a community of hundreds of kinds of other beings, and your mouth is their whole world. When you ask 'who am I?', your teeth suggest that the answer includes a past you never saw and companions you never chose.",
-   "what_is_life": "Enamel is a mineral, the kind of thing rocks are made of, laid down by living cells. Saliva, which is alive with cells and bacteria, repairs it every day. In a tooth the living and the non-living are worked into each other so closely that it is hard to say where one stops.",
+   "what_is_life": "Enamel is a mineral, the kind of thing rocks are made of, laid down by living cells. Saliva, which is alive with cells and bacteria, repairs enamel every day. In a tooth the living and the non-living are worked into each other so closely that it is hard to say where one stops. Science has no final definition of life, only working ones, and a tooth sits right at the edge of that question. What would you test to decide?",
    "what_is_this_world": "A cavity cannot be traced to one thing. It arises when tooth, bacteria, sugar and time come together. Much of the world is like that. A flood, a harvest and a friendship also have no single cause. Looking for the one thing to blame often hides how things really happen."
   },
   "thread": "You tested sugar by itself and it did nothing. The harm appeared only where four things met. This is a small, checkable case of a large pattern: what happens in the world arises from things together. The bacteria are not enemies who invaded. They are a community that changes with the home they are given, and you are that home. Consciousness is the ground from which tooth, bacteria and child all arise, and none of them stands apart from the others. Many scientists would accept the first four sentences and not the last, and their view is given below.",
@@ -842,7 +842,7 @@
    "term": "Bacteria",
    "meaning": "Living beings that are each a single cell, far too small to see without a microscope.",
    "example": "Hundreds of kinds of bacteria live in a human mouth, and most do no harm.",
-   "art": "A tooth surface with many tiny round and rod-shaped bacteria drawn on it."
+   "art": "A tooth surface with many tiny round and rod-shaped bacteria drawn all over the surface."
   },
   {
    "term": "Plaque",
@@ -2221,7 +2221,7 @@
    "rules": [
     "The game is for 2, 3 or 4 players. A parent and a child are enough.",
     "Cut out the 16 animal and plan cards and the 2 talk cards. Mix all 18 and lay them face down in 3 rows of 6.",
-    "Each animal card goes with one plan card that says how that animal's teeth work. An animal card and its own plan card make a pair.",
+    "Each animal card goes with one plan card that says how that animal's teeth work. Each animal card has one plan card that belongs to that animal. Together they make a pair.",
     "On your turn, turn over two cards, one at a time, so that everyone can see them.",
     "If the two cards are a pair, read them both aloud and keep them. Then take another turn.",
     "If they are not a pair, say one thing you notice about them, then turn them face down again in the same places. The next player goes.",
@@ -2244,7 +2244,7 @@
      "id": "g1s2",
      "mins": 12,
      "do": "Play. Take turns turning over two cards. Keep every pair you find. When all 8 pairs are found, count your pairs.",
-     "say": "Which two cards do you think belong together? Why? If the plan card says 'no teeth', which animal could it be?",
+     "say": "Which two cards do you think belong together? Why? If the plan card says 'no teeth', which animal has that plan?",
      "kid": "Take turns. Turn over two cards. Find the animal and her plan.",
      "adult": false,
      "ask": [
@@ -2792,7 +2792,7 @@
      "t": "truefalse",
      "p": "A neem datun gives fluoride to the teeth, as toothpaste does.",
      "a": false,
-     "why": "False. A datun rubs plaque off, and neem may slow some bacteria, but it carries no fluoride.",
+     "why": "False. A datun rubs plaque off, and neem may slow some bacteria, but a datun carries no fluoride.",
      "outcome": 5
     },
     {
@@ -2992,7 +2992,7 @@
  "applications": [
   "Dentists find holes with an X-ray picture and a small mirror before any pain starts. At your next check-up, ask the dentist to show you the picture and point to the dark patches.",
   "Fluoride toothpaste puts fluoride on your enamel twice a day. Look at a tube or its box, find the word fluoride, and look at how little a pea-sized blob really is.",
-  "In districts of Telangana, Andhra Pradesh, Rajasthan and Gujarat, the water in some wells holds too much fluoride. Water testing and the Nalgonda method, which uses alum and lime to take fluoride out of water, were made for this problem.",
+  "In some wells in Telangana, Andhra Pradesh, Rajasthan and Gujarat, the water holds too much fluoride. Families can have the water tested. The Nalgonda method uses alum and lime to take the fluoride out.",
   "A dentist can paint a sealant into the deep grooves of the new molars that come at about six. If your molars have deep grooves, ask whether a sealant would help them.",
   "Scientists such as Tanya Smith read the daily lines in ancient children's teeth to work out their ages and the hard times they lived through. A tooth is the part of a body that lasts longest.",
   "Food labels list sugar by many names, such as glucose, fructose, jaggery, honey and syrup. Pick a packet of biscuits or a sweet drink and look for them, remembering that the bacteria use every one.",

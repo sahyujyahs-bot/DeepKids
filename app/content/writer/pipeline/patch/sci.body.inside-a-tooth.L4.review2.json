@@ -1,0 +1,47 @@
+{
+ "unit": "sci.body.inside-a-tooth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar alone leaves enamel untouched. The harm starts when plaque bacteria make acid from that sugar."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.art",
+   "value": "A tooth surface with many tiny round and rod-shaped bacteria drawn all over the surface."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "Each animal card goes with one plan card that says how that animal's teeth work. Each animal card has one plan card that belongs to that animal. Together they make a pair."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.say",
+   "value": "Which two cards do you think belong together? Why? If the plan card says 'no teeth', which animal has that plan?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In the 1970s, scientists at a national laboratory in Nagpur found a cheap way to take extra fluoride out of water. They used alum and lime. The method is called the Nalgonda technique, after a badly affected district in Telangana."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "In some wells in Telangana, Andhra Pradesh, Rajasthan and Gujarat, the water holds too much fluoride. Families can have the water tested. The Nalgonda method uses alum and lime to take the fluoride out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "A shark's jaw is made of cartilage, and her teeth sit in soft gum. They are not set in bony sockets, so they come loose easily and are replaced. A mammal's tooth is locked in a bony socket by fibres, which suits chewing hard food but makes replacing it hard. Whether this is a cause or only a result of two sets is not settled."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Enamel is a mineral, the kind of thing rocks are made of, laid down by living cells. Saliva, which is alive with cells and bacteria, repairs it every day. In a tooth the living and the non-living are worked into each other so closely that it is hard to say where one stops. Science has no final definition of life, only working ones, and a tooth sits right at the edge of that question. What would you test to decide?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
