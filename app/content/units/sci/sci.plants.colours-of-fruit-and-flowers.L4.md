@@ -987,7 +987,6 @@ Plants of India (sci.plants.L4): Topic-level song
 
 ## Links
 - [pH Scale (PhET simulation)](https://phet.colorado.edu/en/simulations/ph-scale) · simulation: A free interactive for trying acids and bases and seeing how they differ, to support the lemon and baking soda test.
-- [pH Scale (PhET simulation)](https://phet.colorado.edu/en/simulations/ph-scale) · simulation: A free interactive for trying acids and bases and seeing how they differ, to support the lemon and baking soda test.
 
 ## Things to buy
 - [A purple (red) cabbage, a quarter or a small one](https://www.amazon.in/s?k=red+cabbage) (material): The indicator in Three Pigments, Three Cups and the paper messages. About ₹30 to ₹80 at a vegetable shop or a supermarket. Used in e1, a1, a2, ch1, p2. If it is not sold nearby, soak red hibiscus petals, the skins of two red onions, or black grape skins in warm water instead.

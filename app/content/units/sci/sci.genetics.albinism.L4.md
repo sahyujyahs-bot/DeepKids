@@ -931,7 +931,6 @@ Two Copies, One Colour (sci.genetics.L4): Topic-level song
 
 ## Links
 - [Gene Expression Essentials (PhET simulation)](https://phet.colorado.edu/en/simulations/gene-expression-essentials) · simulation: A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea.
-- [Gene Expression Essentials (PhET simulation)](https://phet.colorado.edu/en/simulations/gene-expression-essentials) · simulation: A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea.
 
 ## Things to buy
 - [Whole green moong (green gram), 250 grams](https://www.amazon.in/s?k=whole+green+moong+250g) (material): For the sprout investigation and the sprout maths. About 30 to 60 rupees at any grocery shop. Used in e1. Any whole pulse that sprouts, such as chana or fenugreek seeds, also works. Split dal will not sprout.
