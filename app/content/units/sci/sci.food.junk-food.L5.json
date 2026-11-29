@@ -782,5 +782,1313 @@
    "tax",
    "portion"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Junk food",
+   "meaning": "An everyday name for food that has a lot of sugar, salt or fat and little else that a body needs.",
+   "example": "A bottle of cola has sugar and nothing else that a body needs.",
+   "art": "A simple labelled drawing of this scene: A bottle of cola has sugar and nothing else that a body needs."
+  },
+  {
+   "term": "Nutrient",
+   "meaning": "A substance in food that the body needs.",
+   "example": "Protein, fibre, vitamins and minerals are nutrients.",
+   "art": "A simple labelled drawing of this scene: Protein, fibre, vitamins and minerals are nutrients."
+  },
+  {
+   "term": "Energy",
+   "meaning": "In food, the fuel that the body gets from what it eats, to move, grow and keep warm. Science has no single final definition of what energy is. We use the word for a quantity that can change form and is never lost.",
+   "example": "A banana gives you energy to run, and the same energy later leaves your body as movement and warmth.",
+   "art": "A simple labelled drawing of this scene: A banana gives you energy to run, and the same energy later leaves your body as movement and warmth."
+  },
+  {
+   "term": "Kilocalorie",
+   "meaning": "The unit that food packets use to say how much energy the food holds.",
+   "example": "A boiled potato holds about 80 to 90 kilocalories in each 100 grams.",
+   "art": "A simple labelled drawing of this scene: A boiled potato holds about 80 to 90 kilocalories in each 100 grams."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule that does a job in the body, such as building muscle.",
+   "example": "Dal, eggs, fish, curd and groundnuts give you protein.",
+   "art": "A simple labelled drawing of this scene: Dal, eggs, fish, curd and groundnuts give you protein."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "The part of plants that the gut cannot break down. It slows eating and digestion.",
+   "example": "Sundal and whole fruits give fibre, and a cola gives none.",
+   "art": "A simple labelled drawing of this scene: Sundal and whole fruits give fibre, and a cola gives none."
+  },
+  {
+   "term": "Vitamin",
+   "meaning": "A substance the body needs in tiny amounts to stay well.",
+   "example": "An orange gives vitamin C.",
+   "art": "A simple labelled drawing of this scene: An orange gives vitamin C."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A hard, rock-like substance that the body needs in small amounts, such as calcium, iron and salt.",
+   "example": "Ragi gives calcium, a mineral that makes bones hard.",
+   "art": "A simple labelled drawing of this scene: Ragi gives calcium, a mineral that makes bones hard."
+  },
+  {
+   "term": "HFSS",
+   "meaning": "Short for 'high in fat, sugar or salt'. It is the term that India's food authority uses.",
+   "example": "A school canteen may not sell HFSS foods under FSSAI's rules.",
+   "art": "A simple labelled drawing of this scene: A school canteen may not sell HFSS foods under FSSAI's rules."
+  },
+  {
+   "term": "Energy density",
+   "meaning": "The amount of energy in each gram of a food.",
+   "example": "Crisps have far more energy in each gram than a boiled potato, because the water has gone and oil has gone in.",
+   "art": "A simple labelled drawing of this scene: Crisps have far more energy in each gram than a boiled potato, because the water has gone and oil has gone in."
+  },
+  {
+   "term": "Free sugars",
+   "meaning": "Sugars that are added to food and drink, plus the sugars in honey, syrups and fruit juice. The sugar inside whole fruit, vegetables and plain milk is not counted.",
+   "example": "The sugar spooned into tea is a free sugar, and the sugar inside a guava is not.",
+   "art": "A simple labelled drawing of this scene: The sugar spooned into tea is a free sugar, and the sugar inside a guava is not."
+  },
+  {
+   "term": "Sodium",
+   "meaning": "A part of salt that labels print instead of the word 'salt'. Multiply the sodium by 2.5 to get the salt.",
+   "example": "A label showing 800 milligrams of sodium means about 2 grams of salt.",
+   "art": "A simple labelled drawing of this scene: A label showing 800 milligrams of sodium means about 2 grams of salt."
+  },
+  {
+   "term": "Fat",
+   "meaning": "A nutrient that stores energy and helps build every cell in the body.",
+   "example": "Groundnuts, coconut, sesame, ghee and fish all carry fat.",
+   "art": "A simple labelled drawing of this scene: Groundnuts, coconut, sesame, ghee and fish all carry fat."
+  },
+  {
+   "term": "Trans fat",
+   "meaning": "A kind of fat made when liquid oil is hardened in a factory, which raises the risk of heart disease.",
+   "example": "Old vanaspati was full of trans fat.",
+   "art": "A simple labelled drawing of this scene: Old vanaspati was full of trans fat."
+  },
+  {
+   "term": "Vanaspati",
+   "meaning": "A solid cooking fat made by hardening liquid oil.",
+   "example": "Vanaspati was cheap, kept for months and was used in many sweets and snacks.",
+   "art": "A simple labelled drawing of this scene: Vanaspati was cheap, kept for months and was used in many sweets and snacks."
+  },
+  {
+   "term": "Processing",
+   "meaning": "Changing a food from its raw state.",
+   "example": "Grinding rice into batter, boiling milk and frying potato slices are all processing.",
+   "art": "A simple labelled drawing of this scene: Grinding rice into batter, boiling milk and frying potato slices are all processing."
+  },
+  {
+   "term": "Extrusion",
+   "meaning": "Pushing a paste through a hot, narrow hole so that it puffs up as the water turns to steam.",
+   "example": "A puffed corn snack is made by extrusion.",
+   "art": "A simple labelled drawing of this scene: A puffed corn snack is made by extrusion."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "A gas that makes up most of the air. Packets are filled with it to keep crisps fresh.",
+   "example": "A crisp packet is puffed up with nitrogen, so that it does not crush and the oil stays fresh.",
+   "art": "A simple labelled drawing of this scene: A crisp packet is puffed up with nitrogen, so that it does not crush and the oil stays fresh."
+  },
+  {
+   "term": "Flavourist",
+   "meaning": "A chemist who mixes flavours.",
+   "example": "A flavourist builds the 'tomato' or 'cheese' taste of a snack.",
+   "art": "A simple labelled drawing of this scene: A flavourist builds the 'tomato' or 'cheese' taste of a snack."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see, such as a bacterium or a yeast.",
+   "example": "Microbes ferment idli batter and make curd.",
+   "art": "A simple labelled drawing of this scene: Microbes ferment idli batter and make curd."
+  },
+  {
+   "term": "Fermenting",
+   "meaning": "Letting microbes change a food, such as batter or milk.",
+   "example": "Idli batter rises overnight because microbes ferment it.",
+   "art": "A simple labelled drawing of this scene: Idli batter rises overnight because microbes ferment it."
+  },
+  {
+   "term": "Pasteurising",
+   "meaning": "Heating food, such as milk, for a short time to kill harmful microbes.",
+   "example": "Pasteurising milk has saved many lives.",
+   "art": "A simple labelled drawing of this scene: Pasteurising milk has saved many lives."
+  },
+  {
+   "term": "Ultra-processed food",
+   "meaning": "A factory product made mostly from parts taken out of foods, with flavours, colours and other substances that home kitchens do not use. Scientists still argue about how useful this group is.",
+   "example": "Many packet snacks and fizzy drinks are called ultra-processed.",
+   "art": "A simple labelled drawing of this scene: Many packet snacks and fizzy drinks are called ultra-processed."
+  },
+  {
+   "term": "Bliss point",
+   "meaning": "The amount of sugar, salt or fat in a product at which most people say they like it best.",
+   "example": "A drink company tests dozens of recipes to find the bliss point.",
+   "art": "A simple labelled drawing of this scene: A drink company tests dozens of recipes to find the bliss point."
+  },
+  {
+   "term": "Craving",
+   "meaning": "A strong wish for a particular food.",
+   "example": "A craving for something salty may come on a long afternoon.",
+   "art": "A simple labelled drawing of this scene: A craving for something salty may come on a long afternoon."
+  },
+  {
+   "term": "Addiction",
+   "meaning": "A condition in which a person keeps taking something despite harm and finds it very hard to stop. Scientists argue whether any food fits this.",
+   "example": "People are addicted to tobacco, and scientists argue about whether food can work the same way.",
+   "art": "A simple labelled drawing of this scene: People are addicted to tobacco, and scientists argue about whether food can work the same way."
+  },
+  {
+   "term": "Marketing",
+   "meaning": "Everything a company does to make people want and buy a product, apart from making it.",
+   "example": "Bright packets, cartoons and cricket stars are marketing.",
+   "art": "A simple labelled drawing of this scene: Bright packets, cartoons and cricket stars are marketing."
+  },
+  {
+   "term": "Advert",
+   "meaning": "A message that is paid for, to make you want something.",
+   "example": "A cricketer drinking a cola in a TV advert is paid to do it.",
+   "art": "A simple labelled drawing of this scene: A cricketer drinking a cola in a TV advert is paid to do it."
+  },
+  {
+   "term": "Claim",
+   "meaning": "A statement on a packet that makes the food sound good for you. It can be true and still leave out what matters.",
+   "example": "'No added sugar' can sit on a juice that is naturally full of sugar.",
+   "art": "A simple labelled drawing of this scene: 'No added sugar' can sit on a juice that is naturally full of sugar."
+  },
+  {
+   "term": "Ingredient list",
+   "meaning": "The list on a packet of everything in the food, starting with what there is most of.",
+   "example": "If sugar is first on the list, the food is mostly sugar.",
+   "art": "A simple labelled drawing of this scene: If sugar is first on the list, the food is mostly sugar."
+  },
+  {
+   "term": "Nutrition table",
+   "meaning": "A table on a packet that gives measured amounts of energy, sugar, fat and salt, per 100 grams and per serving.",
+   "example": "The nutrition table says how many grams of sugar are in 100 grams.",
+   "art": "A simple labelled drawing of this scene: The nutrition table says how many grams of sugar are in 100 grams."
+  },
+  {
+   "term": "Serving size",
+   "meaning": "The amount of food that the packet calls one serving.",
+   "example": "A packet may call 30 grams one serving when it holds 90 grams.",
+   "art": "A simple labelled drawing of this scene: A packet may call 30 grams one serving when it holds 90 grams."
+  },
+  {
+   "term": "Front-of-pack label",
+   "meaning": "A simple sign on the front of a packet that tells you whether the food is high in sugar, salt or fat.",
+   "example": "Chile prints black warning signs on the front of high-sugar packets.",
+   "art": "A simple labelled drawing of this scene: Chile prints black warning signs on the front of high-sugar packets."
+  },
+  {
+   "term": "Enamel",
+   "meaning": "The hard outer layer of a tooth.",
+   "example": "Acid wears away enamel.",
+   "art": "A simple labelled drawing of this scene: Acid wears away enamel."
+  },
+  {
+   "term": "Tooth decay",
+   "meaning": "The slow dissolving of a tooth by acid.",
+   "example": "Tooth decay begins when acid takes mineral from enamel.",
+   "art": "A simple labelled drawing of this scene: Tooth decay begins when acid takes mineral from enamel."
+  },
+  {
+   "term": "Acid",
+   "meaning": "A sour substance that can dissolve things such as the mineral in teeth.",
+   "example": "Lemon juice and vinegar are acids, and bacteria on teeth make acid from sugar.",
+   "art": "A simple labelled drawing of this scene: Lemon juice and vinegar are acids, and bacteria on teeth make acid from sugar."
+  },
+  {
+   "term": "Saliva",
+   "meaning": "The wet liquid in the mouth that washes acid away and puts mineral back on teeth.",
+   "example": "Saliva helps your teeth recover between snacks.",
+   "art": "A simple labelled drawing of this scene: Saliva helps your teeth recover between snacks."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings of one cell.",
+   "example": "Bacteria in the mouth feed on sugar and make acid.",
+   "art": "A simple labelled drawing of this scene: Bacteria in the mouth feed on sugar and make acid."
+  },
+  {
+   "term": "Blood sugar",
+   "meaning": "The amount of glucose carried in the blood.",
+   "example": "A sweet drink makes blood sugar rise fast.",
+   "art": "A simple labelled drawing of this scene: A sweet drink makes blood sugar rise fast."
+  },
+  {
+   "term": "Glucose",
+   "meaning": "A simple sugar that the body uses as fuel.",
+   "example": "Starch in rice breaks down into glucose in the gut.",
+   "art": "A simple labelled drawing of this scene: Starch in rice breaks down into glucose in the gut."
+  },
+  {
+   "term": "Umami",
+   "meaning": "The savoury taste of foods such as tomato, cheese, mushrooms and seaweed.",
+   "example": "MSG, or ajinomoto, gives the umami taste.",
+   "art": "A simple labelled drawing of this scene: MSG, or ajinomoto, gives the umami taste."
+  },
+  {
+   "term": "Sweetener",
+   "meaning": "A substance that tastes sweet but holds little or no energy, used instead of sugar.",
+   "example": "Many 'diet' drinks use a sweetener.",
+   "art": "A simple labelled drawing of this scene: Many 'diet' drinks use a sweetener."
+  },
+  {
+   "term": "Tax",
+   "meaning": "Money that people pay to the government. A tax on a food makes the food cost more.",
+   "example": "Some countries put a tax on sugary drinks.",
+   "art": "A simple labelled drawing of this scene: Some countries put a tax on sugary drinks."
+  },
+  {
+   "term": "Portion",
+   "meaning": "The amount of food that you take or are given at one time.",
+   "example": "People eat more from a bigger packet or plate.",
+   "art": "A simple labelled drawing of this scene: People eat more from a bigger packet or plate."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sugar Heap Test: how much sugar and salt is in a packet?",
+   "mins": 40,
+   "days": 1,
+   "question": "Labels give sugar in grams and salt as sodium in milligrams. What do those numbers look like as heaps of real sugar and salt, and are they what you guessed?",
+   "predict": "Before you read any label, guess for each packet or bottle how many teaspoons of sugar and how many pinches of salt it holds in all. Write your guesses down. Say why you think so.",
+   "fair_test": "Every guess is written down before the label is read. Every heap is measured with the same level teaspoon, filled flat with the back of a knife. The amounts come from the label numbers for the whole packet and not only one serving. The same sugar and the same salt are used for all five.",
+   "results_table": [
+    "Packet or bottle",
+    "My guess in teaspoons of sugar",
+    "Sugar on the label, per 100 grams or millilitres",
+    "Size of the whole packet",
+    "Sugar in the whole packet, in grams",
+    "Teaspoons of sugar (grams divided by 4)",
+    "Sodium in the packet, in milligrams",
+    "Grams of salt (sodium multiplied by 2.5)"
+   ],
+   "materials": [
+    {
+     "item": "packets or bottles with labels from your kitchen, such as a cola or sweet drink, biscuits, a snack, ketchup, instant noodles, juice, malt powder",
+     "qty": 5
+    },
+    {
+     "item": "sugar",
+     "qty": 1
+    },
+    {
+     "item": "salt",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon and a knife to level it",
+     "qty": 1
+    },
+    {
+     "item": "small katoris or saucers for the heaps",
+     "qty": 10
+    },
+    {
+     "item": "paper, a pencil and a calculator",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for five packets. Draw each sugar heap beside its guess. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you guess how much sugar and salt is in five packets from your kitchen. Then you work it out from the labels and measure real heaps to compare with your guesses.",
+   "setup": [
+    {
+     "art": "Five packets and bottles in a row on a table, each with a paper slip showing a guess.",
+     "caption": "1. Line up five packets and write a guess for each."
+    },
+    {
+     "art": "A hand holding a packet and pointing at the nutrition table, with a pencil and a calculator beside it.",
+     "caption": "2. Read each label and work out the sugar and salt in the whole packet."
+    },
+    {
+     "art": "Five katoris each holding a different-sized heap of sugar beside each packet.",
+     "caption": "3. Measure the sugar heap for each packet with a level teaspoon."
+    },
+    {
+     "art": "Small saucers with a few grains or a pinch of salt beside the sugar heaps.",
+     "caption": "4. Measure the salt for each packet and compare all heaps with the guesses."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Choose five packets or bottles from your kitchen. For each, ask your child to guess the teaspoons of sugar and the pinches of salt in the whole thing. Write the guesses on paper before any label is read.",
+     "say": "Here are five foods. Guess how many teaspoons of sugar are inside each whole packet. Guess the salt too. Write your guesses first. Why do you think so?",
+     "kid": "Pick five packets. Guess the sugar and salt in each. Write your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which packet do you think has the most sugar, and which the most salt?",
+       "good": [
+        "any guess with a reason"
+       ]
+      }
+     ],
+     "parent": "Do not correct the guesses. Include at least one drink and one snack that does not taste sweet. If you do not have five packets at home, copy the labels at a shop and use those numbers."
+    },
+    {
+     "id": "e1s2",
+     "mins": 10,
+     "do": "For each packet, find the line that says 'sugars' in the nutrition table, per 100 grams or 100 millilitres. Find the size of the whole packet. Work out the sugar in the whole packet, which is the number per 100 multiplied by the size and divided by 100. Divide the grams by 4 to get teaspoons. Then find the sodium in milligrams, multiply it by 2.5 to get milligrams of salt, and divide by 1,000 for grams.",
+     "say": "Find the sugar line. Find how big the packet is. Work out how many grams of sugar in the whole packet. Divide by 4 for teaspoons. Now the sodium. Multiply by 2.5 for the salt.",
+     "kid": "Read the label. Work out the grams of sugar and salt in the whole packet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which number surprised you so far?",
+       "good": [
+        "any honest answer"
+       ]
+      }
+     ],
+     "parent": "Labels differ by brand and year, so the label in front of you is the real data. Use 'total sugars' if there is no separate line for added sugar. A teaspoon of sugar weighs about 4 grams and a level teaspoon of salt about 5 grams. If a packet has no sugar line, choose another packet."
+    },
+    {
+     "id": "e1s3",
+     "mins": 13,
+     "do": "For each packet, measure the sugar into a katori with a level teaspoon. Measure the salt too. Round to the nearest half teaspoon for sugar. For salt, use a quarter teaspoon, or a pinch if the amount is smaller. Put each heap beside its packet.",
+     "say": "Spoon the sugar for each packet into a katori. Level each spoon. Spoon the salt on a saucer. Look at the heaps beside the packets.",
+     "kid": "Measure the real sugar and salt for each packet into katoris. Put them beside the packets.",
+     "adult": false,
+     "parent": "A cola of 600 millilitres may give a heap of about 15 teaspoons. Keep the heaps clean. Do not eat them. Afterwards, sugar and salt from clean, dry katoris can go back in the jars, and anything else goes in the bin."
+    },
+    {
+     "id": "e1s4",
+     "mins": 7,
+     "do": "Compare each guess with the real heap. Ask your child which was nearest and which was furthest from the guess. Ask in which packet the sugar or salt was in a food that does not taste sweet or salty.",
+     "say": "Look at your guesses and at the heaps. Where were you close? Where were you far off? Which one surprised you most? Why do you think a food can hold sugar without tasting very sweet?",
+     "kid": "Compare the heaps with your guesses. Find the biggest surprise.",
+     "adult": false,
+     "parent": "Sugar can hide in foods that taste sour or salty, such as ketchup. A drink hides its sugar because it is dissolved and cold and fizzy. Be kind about wrong guesses, since nearly everyone guesses too low.",
+     "think": "If you had to eat the sugar heap from a katori with a spoon, would you finish it? Why is a bottle different?"
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "Ask your child to say what they think, what they saw and why. Then say what the test cannot tell us.",
+     "say": "What do you think now? What did you see? Why do you think the heaps were bigger or smaller than your guesses? What does this not tell you about whether a food is good or bad?",
+     "kid": "Say what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The test shows how much sugar and salt are in a packet. It does not say a food is bad, how much a person eats, or what else is in the packet. The numbers also vary between brands. Ask what else the child would test, for example the same drink from two makers.",
+     "think": "Why is it different to see the sugar than to read a number?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Bliss Point Test: how sweet is 'just right'?",
+   "mins": 30,
+   "days": 1,
+   "question": "If five drinks have different amounts of sugar and nobody knows which is which, which amount do people like best?",
+   "predict": "Guess which of the five cups most people will like best, the least sweet or the sweetest or one in the middle. Say why you think so.",
+   "fair_test": "Every cup has the same amount of water and the same lemon juice. Only the sugar changes, from 1 to 5 teaspoons in a 200 millilitre cup. Cups are labelled with letters in a secret order made by a helper. Each taster rinses their mouth with water between cups, scores each cup from 1 to 5 before the order is revealed, and uses a clean spoon for each cup.",
+   "results_table": [
+    "Cup letter",
+    "Score from taster 1",
+    "Score from taster 2",
+    "Score from taster 3",
+    "Total",
+    "Secret: teaspoons of sugar"
+   ],
+   "materials": [
+    {
+     "item": "clear plastic glasses or steel katoris",
+     "qty": 5
+    },
+    {
+     "item": "water, 200 millilitres for each cup",
+     "qty": 1
+    },
+    {
+     "item": "juice of one lemon",
+     "qty": 1
+    },
+    {
+     "item": "sugar",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "paper labels with the letters A to E",
+     "qty": 5
+    },
+    {
+     "item": "paper for the score sheet",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table with each taster's scores. Add the totals. Circle the cup with the highest total, then reveal how much sugar it had. Write what you think, what you saw and why.",
+   "context": "In this experiment you make five lemon drinks with different amounts of sugar and ask people to score them without knowing which is which. You find out how companies look for the bliss point.",
+   "setup": [
+    {
+     "art": "Five cups in a row labelled A to E in a mixed order, with a lemon and a sugar jar beside them.",
+     "caption": "1. A helper makes five cups with 1 to 5 teaspoons of sugar and labels them in a secret order."
+    },
+    {
+     "art": "A taster taking one sip from a clean spoon, with a cup of water for rinsing beside them.",
+     "caption": "2. Take one spoonful sip of each cup and rinse with water."
+    },
+    {
+     "art": "A score sheet with five rows and a bar chart of the total scores.",
+     "caption": "3. Write the scores and add them. Make a bar chart of the totals."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "A helper (not the taster) squeezes the lemon into a large jug of 1 litre of water, stirs it, and pours 200 millilitres into each of five cups. The helper adds 1, 2, 3, 4 and 5 level teaspoons of sugar, one amount to each cup, and stirs each well with a clean spoon. The helper labels the cups with the letters A to E in a secret order and writes down the secret.",
+     "say": "I will make five lemon drinks. Each has a different amount of sugar. You will not know which is which. Guess first. Which one do you think will be liked best?",
+     "kid": "A helper makes five cups. Guess which will be liked best.",
+     "adult": false,
+     "parent": "If there is only one grown-up and one child, the grown-up makes the cups while the child is out of the room. Taste only a spoonful sip of each. Do not drink whole cups. Pour all the cups down the drain at the end. Brush your teeth later as usual."
+    },
+    {
+     "id": "e2s2",
+     "mins": 12,
+     "do": "Each taster takes a clean spoonful sip from each cup, in order A to E, and rinses with plain water between cups. After each sip, the taster scores the cup from 1 (did not like it) to 5 (liked it a lot). Scores are written on the sheet before anyone is told the secret.",
+     "say": "Take one small sip from cup A. Now rinse. Score it from one to five. Then B. Keep going. Do not say aloud what you think until all five are done.",
+     "kid": "Sip each cup. Rinse with water. Score each from 1 to 5.",
+     "adult": false,
+     "parent": "Tastes differ. Some people like the less sweet cups best, and some like the sweetest. Either is normal. Scores are about taste and not about right or wrong."
+    },
+    {
+     "id": "e2s3",
+     "mins": 6,
+     "do": "Add up the scores for each cup. Find the cup with the highest total. Reveal the secret and write the teaspoons of sugar beside each cup. Draw a bar chart of the totals.",
+     "say": "Add the scores for each cup. Which cup won? Now we see the secret. How much sugar was in the winner? Was it the sweetest or in the middle?",
+     "kid": "Add the scores. Find the winner. Reveal the secret.",
+     "adult": false,
+     "parent": "Often the highest total is a middle cup, but your result may differ. If two cups are close, the bliss point is somewhere between them."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Ask your child to say what they think, what they saw and why. Then say what the test cannot tell us.",
+     "say": "Which sweetness did people like best? Did everyone like the same one? How might a company use a test like this on hundreds of people?",
+     "kid": "Say what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a company run this test on hundreds of people?",
+       "good": [
+        "to find the amount that most people like best, so more will buy it"
+       ]
+      }
+     ],
+     "parent": "A company tests many more people, and also tests salt, fat and crunch. The test cannot show whether liking a taste is good or bad, or how taste changes if a person eats less sugar for a while. Ask what else the child would test.",
+     "think": "If people can learn to like less sweet food, what would happen to the 'bliss point' over time?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Label detective: reading the back of a packet",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you read the back of two packets like a detective. You find what comes first, what sugar is called, and how the serving size can change the numbers.",
+   "materials": [
+    {
+     "item": "two packets with labels from your kitchen, such as two kinds of biscuit or two kinds of drink",
+     "qty": 2
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read the ingredient lists, find the other names of sugar, compare serving sizes and compare the two packets per 100 grams."
+    }
+   ],
+   "record": "Write the first three ingredients of each packet, the other names of sugar you found, and which packet has more sugar per 100 grams.",
+   "setup": [
+    {
+     "art": "Two biscuit packets turned over with a finger pointing at the ingredient list on each.",
+     "caption": "1. Turn the packets over and find the ingredient list."
+    },
+    {
+     "art": "A pencil underlining words such as glucose syrup, dextrose and maltodextrin on a list.",
+     "caption": "2. Underline every other name for sugar."
+    },
+    {
+     "art": "A nutrition table with two columns, per serving and per 100 grams, and a finger on each.",
+     "caption": "3. Compare the per serving and the per 100 grams columns."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Turn two packets over. Read the first three ingredients on each. The ingredients are listed from most to least by weight, under India's rules. Ask your child which one comes first, and what that means for the food.",
+     "say": "Look at the back. The first thing on the list is what there is most of. What is first on this packet? What is first on the other?",
+     "kid": "Read the first three ingredients. The first is what there is most of.",
+     "adult": false,
+     "parent": "If sugar or maida is first or second, the food is mostly that. A short list of foods you know is a sign of simple processing, and a long list of strange names is a sign of heavy processing."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Look through both lists for the other names of sugar: glucose syrup, invert syrup, dextrose, fructose, maltodextrin, honey, jaggery and fruit juice concentrate. Underline each one. Count how many each packet has.",
+     "say": "Sugar has many names. Find any of these in your lists: glucose syrup, invert syrup, dextrose, fructose, maltodextrin, honey, jaggery. Underline them.",
+     "kid": "Find other names for sugar. Underline each one.",
+     "adult": false,
+     "parent": "A food can list sugar under several names so that no single one comes first, but together they add up. Honey and jaggery are free sugars too."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Find the serving size. Compare it with the size of the whole packet. Then compare the two packets using the per 100 grams column and not the per serving column. Ask which has more sugar per 100 grams.",
+     "say": "The packet calls this one serving. How many servings are in the whole packet? Now compare the two packets using the per 100 grams numbers. Which has more sugar?",
+     "kid": "Find the serving size. Compare the two packets per 100 grams.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the per 100 grams column the fair way to compare two packets?",
+       "good": [
+        "because serving sizes can differ, and per 100 grams measures both the same way"
+       ]
+      }
+     ],
+     "parent": "A packet may call 30 grams a serving when it holds 90 grams, so every number in the serving column is a third of the packet. The per 100 grams column is the fair way to compare two packets.",
+     "think": "Why would a maker choose a small serving size?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Snack face-off: a home snack and a packet snack, compared fairly",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you compare one traditional snack and one packet snack on the same questions, and say what is the same and what is different, without choosing a winner.",
+   "materials": [
+    {
+     "item": "a packet snack with a label",
+     "qty": 1
+    },
+    {
+     "item": "a traditional snack that your family knows, such as murukku, sundal, chikki or puffed rice mix",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Fill in a table of six questions for both snacks and write two sentences about what is the same and what is different."
+    }
+   ],
+   "record": "A table with six rows, one for each question, and two columns, one for the home snack and one for the packet snack. Then two sentences below.",
+   "setup": [
+    {
+     "art": "A murukku on a plate beside a crisp packet.",
+     "caption": "1. Put the two snacks side by side."
+    },
+    {
+     "art": "A table on paper with six question rows and two snack columns.",
+     "caption": "2. Draw the table and fill in the first two rows."
+    },
+    {
+     "art": "A hand writing two sentences below the table.",
+     "caption": "3. Write what is the same and what is different."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Put the two snacks side by side. Draw a table with two columns and six rows. The rows are: what it is made of, how it is made, how long it keeps, how much sugar, salt and fat it seems to hold, when and with whom it is usually eaten, and what it costs for a handful. Fill in what you can by looking, asking and reading.",
+     "say": "Let us compare two snacks fairly. What is each made of? How is each one made? How long does each keep? Fill in your table.",
+     "kid": "Draw the table. Fill in what each snack is made of and how it is made.",
+     "adult": false,
+     "parent": "For the home snack, use the recipe or ask the cook. For the packet, use the ingredient list. Do not say one is better. Some families have neither snack, and any two snacks will do."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Fill in the other rows of the table. Look at the ingredients for sugar, ghee, oil and salt. Note when each snack is usually eaten, for example at a festival, at tea time or on a journey.",
+     "say": "How much sugar, salt and fat does each seem to hold? When do you eat each one? Who makes or buys it?",
+     "kid": "Fill in the other rows. Say when each snack is eaten.",
+     "adult": false,
+     "parent": "A murukku is fried and salty, and a packet of crisps is fried and salty. By the numbers they can be alike. What differs is often how the snack is made, shared and eaten."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask your child to write one sentence about what is the same and one about what is different. Ask what a fair question is that the table does not answer.",
+     "say": "What is the same about these two snacks? What is different? What is a question the table cannot answer?",
+     "kid": "Write one sentence for same and one for different.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same about the two snacks?",
+       "good": [
+        "both can be high in fat, sugar or salt"
+       ]
+      }
+     ],
+     "parent": "There is no winner. A fair comparison names both likenesses and differences. Tradition does not make a snack light, and a packet does not make it bad. Both can be eaten in a way that suits the day.",
+     "think": "What would you want to know before saying which is better for a school lunchbox?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Advert watch: how snacks and drinks try to be noticed",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you collect or watch some food adverts and tally the tricks they use. You then write one of them again with only the plain facts.",
+   "materials": [
+    {
+     "item": "a children's channel or a cricket match for 15 minutes, or a magazine, or 5 packet fronts from your kitchen",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Watch or look at five or more food adverts, tally the tricks and rewrite one honestly."
+    }
+   ],
+   "record": "A tally chart with one row for each trick: a cartoon or character, a sports star or film star, bright colours, a free toy, a claim, a low price. Then your honest rewrite.",
+   "setup": [
+    {
+     "art": "A child watching an advert on a screen with a notebook and a pencil.",
+     "caption": "1. Watch or look at the adverts with a tally chart ready."
+    },
+    {
+     "art": "A tally chart with rows for cartoon, star, colours, free toy, claim and price.",
+     "caption": "2. Make a tally mark for each trick you see."
+    },
+    {
+     "art": "A plain version of an advert written on paper under the original packet front.",
+     "caption": "3. Rewrite one advert with only plain facts."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Draw a tally chart with six rows: a cartoon or character, a famous person, bright colours, a free toy or card, a claim such as 'real fruit' or 'baked', and a low price. Ask your child to guess which trick will come up most.",
+     "say": "Adverts want you to notice and want. What tricks do you think they use? Which will we see most?",
+     "kid": "Draw the tally chart. Guess which trick is most common.",
+     "adult": false,
+     "parent": "Do not preach. The goal is to notice, and noticing is the skill."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Watch 15 minutes of a children's channel or a cricket match, or look at a magazine or five packet fronts. For every food or drink advert, put a tally mark in each row that applies. Count how many adverts there were in all.",
+     "say": "Make a mark each time you see a trick. How many adverts? Which trick is most common? Who do you think each advert is made for?",
+     "kid": "Watch the adverts. Make a mark for each trick.",
+     "adult": false,
+     "parent": "If there is no screen, five packet fronts from the kitchen are enough. Most people say that adverts work on others and not on themselves. Researchers call this the third-person effect."
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "Choose one advert or packet front. Rewrite it with only plain facts about what is in the food. Ask your child whether the plain version would make them want it as much.",
+     "say": "Pick one advert. Rewrite it using only plain facts. What does your version say? Would it make you want the food as much?",
+     "kid": "Rewrite one advert with only plain facts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which trick was the most common, and who is it aimed at?",
+       "good": [
+        "answers will vary, such as characters or famous people aimed at children"
+       ]
+      }
+     ],
+     "parent": "A plain version is not a rule. The advert tells how the food will make you feel, and the plain version tells what is in it. Both are true in different ways. The test cannot show how much adverts change what a person chooses.",
+     "think": "Is an advert lying if every word is true but it leaves things out?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Slow eating: one piece, five minutes",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you eat one piece of a snack that your family already has, very slowly, and notice how the taste and your hunger change.",
+   "materials": [
+    {
+     "item": "one small piece of any snack your family has, such as a biscuit, a piece of fruit or a bit of chikki",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a watch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Rate hunger, eat one piece slowly in five stages, and rate hunger and taste after."
+    }
+   ],
+   "record": "Write your hunger before and after, from 1 (not hungry) to 5 (very hungry). Write three words for how the taste changed from the first bite to the last.",
+   "setup": [
+    {
+     "art": "A child holding a small piece of snack on a plate and looking at it closely.",
+     "caption": "1. Look at the piece, smell it and rate your hunger."
+    },
+    {
+     "art": "A child taking a small bite and closing the eyes.",
+     "caption": "2. Take one small bite and chew slowly."
+    },
+    {
+     "art": "A paper with hunger scores before and after and three taste words.",
+     "caption": "3. Write your hunger scores and the taste words."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 4,
+     "do": "Give your child one small piece of a snack the family already has. Look at it for 30 seconds. Smell it. Rate hunger from 1 to 5. Do not use food that anyone is allergic to.",
+     "say": "Look at this piece. What do you see? What do you smell? How hungry are you, from one to five?",
+     "kid": "Look at the piece. Smell it. Rate your hunger.",
+     "adult": false,
+     "parent": "This is a practice of paying attention. It is not a diet and is never used to tell a child to eat less. If a child is unwell or has a medical diet, skip it."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "Take one small bite. Chew slowly for about 20 chews. Notice the taste at the start, in the middle and at the end. Then take the next bite the same way until the piece is done, taking about five minutes in all.",
+     "say": "Take a small bite. Chew slowly. What do you taste at first? What do you taste after ten chews? Does the taste change?",
+     "kid": "Eat the piece slowly. Notice how the taste changes.",
+     "adult": false,
+     "parent": "Taste often fades or changes after a few chews, and the first bite is often the strongest. There is no right feeling."
+    },
+    {
+     "id": "a4s3",
+     "mins": 3,
+     "do": "Rate hunger again. Write three words for how the taste changed. Ask how this differs from eating the same snack while watching a screen.",
+     "say": "How hungry are you now? What three words describe the taste? How is this different from eating while you watch something?",
+     "kid": "Rate your hunger. Write three taste words.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed as you ate slowly?",
+       "good": [
+        "answers will vary, such as noticing the taste fade or feeling less hungry"
+       ]
+      }
+     ],
+     "parent": "Eating fast or while distracted means a person may notice less. Slow practice is one tool among many, and nobody needs to eat this way every time.",
+     "think": "When might you like to eat slowly, and when might you not need to?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Snack notes: a week of looking, with no judging",
+   "days": 7,
+   "mins": 75,
+   "context": "In this project you keep a snack diary for a week. You write what, when and why you ate or drank, and how it tasted. The aim is to notice, and nobody is told what to eat.",
+   "materials": [
+    {
+     "item": "a notebook or paper for the diary",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw the diary table. Write what you had, when, where, with whom and how hungry you were before, from 1 to 5."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Write the day's snacks and drinks in the table."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Write the day's snacks and drinks in the table."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Write the day's snacks and drinks in the table."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Write the day's snacks and drinks in the table."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Write the day's snacks and drinks in the table."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Look at the whole week. Find your pattern and write three sentences."
+    }
+   ],
+   "record": "A table with one row for each snack or drink and columns for day, what, where, with whom, how hungry before from 1 to 5, and how it tasted. At the end, three sentences: what I noticed, what surprised me and one thing I might do the same or differently.",
+   "setup": [
+    {
+     "art": "A diary table with columns for what, when, where, with whom, hungry and taste.",
+     "caption": "1. Draw the diary table."
+    },
+    {
+     "art": "A child writing in a diary at the end of a day with a snack beside them.",
+     "caption": "2. Write each snack or drink as soon as you can."
+    },
+    {
+     "art": "A pencil circling the snack eaten most often in the table.",
+     "caption": "3. At the end of the week, circle the snack you had most often."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "On day 1, draw the table and explain that there are no right or wrong entries. Ask your child to write what they had so far today. Say clearly that the aim is to notice.",
+     "say": "This week, you are a food scientist. Write down each snack or drink, when you had it, where, with whom and how hungry you felt before. You are not being checked.",
+     "kid": "Draw the diary table. Write today's snacks and drinks.",
+     "adult": false,
+     "parent": "Do not comment on entries. If the child hides a snack, the project fails. If a family cannot buy snacks every day, a day with none is a real entry too. Never ask what the family cannot afford."
+    },
+    {
+     "id": "p1s2",
+     "mins": 50,
+     "do": "On days 2 to 6, write each snack or drink in the table as soon after as possible. On any day, if there is a label on a snack, also write the teaspoons of sugar if you wish.",
+     "say": "What did you have today? Where? With whom? How hungry were you before? How did it taste? Is there a label with sugar numbers?",
+     "kid": "Write each snack or drink. Add the sugar if there is a label.",
+     "adult": false,
+     "parent": "Keep it light. Missing a few is normal. Do not use it to add up or compare with other children. A few entries are better than none."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "On day 7, look at the whole week. Ask your child to find which snack came up most often, which time of day had the most, and whether hunger or something else seemed to start the eating. Write three sentences.",
+     "say": "Look at the week. What did you have most? At what time of day? Were you hungry, or bored, or with friends? What did you notice? What surprised you?",
+     "kid": "Look at your week. Write three sentences about what you noticed.",
+     "adult": false,
+     "parent": "Hunger is only one of the reasons that people eat. Boredom, company, the time of day and adverts also matter. The diary cannot show what is good or bad for a child. It shows a pattern, and a pattern is something the family can talk about.",
+     "think": "If you could change one small thing about your snack pattern, what would it be, and who might help you?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A label a child can read in three seconds",
+   "mins": 35,
+   "context": "This is a design problem. A packet needs a sign on the front that shows at a glance whether the food is high in sugar, salt or fat. You design one and test it on three people.",
+   "problem": "Design a front-of-pack sign, in a square of 5 centimetres by 5 centimetres, for packets of biscuits. It must show the amount of sugar, salt and fat so that a person who cannot read yet can say which of two packets has more sugar after seeing it for three seconds. Test it on three people.",
+   "constraints": [
+    "The sign fits in a 5 centimetre square.",
+    "It shows sugar, salt and fat, each in its own way.",
+    "It works for a person who cannot read and for a person who cannot see colours, so it must not rely on colour alone.",
+    "Make your own simple rule for 'high', 'medium' and 'low', and write the rule on the back. Countries choose different cut-offs, and there is no single right set.",
+    "Test with three people. Show each of them two signs for three seconds and ask which packet has more sugar."
+   ],
+   "materials": [
+    {
+     "item": "paper and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils or pens",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "these three packets, made up for the test. Packet X: sugar 30 grams, salt 0.8 grams, fat 20 grams per 100 grams. Packet Y: sugar 5 grams, salt 1.5 grams, fat 25 grams. Packet Z: sugar 10 grams, salt 0.3 grams, fat 6 grams.",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Three 5 centimetre squares on paper, one for each packet, with a different mix of signs drawn in each.",
+     "caption": "1. Draw a sign for each of the three made-up packets."
+    },
+    {
+     "art": "A timer on a table with a child looking at two squares for three seconds.",
+     "caption": "2. Show two signs for three seconds."
+    },
+    {
+     "art": "A tally of correct and wrong answers for three people.",
+     "caption": "3. Tally how many answered correctly."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Read the problem together. Make your own rule for high, medium and low for sugar, salt and fat per 100 grams, and write it on the back of a sheet. Sketch two or three different ideas for the sign.",
+     "say": "How could a sign tell a person in three seconds whether a food has a lot of sugar? What would you draw? What would you draw for salt, and for fat?",
+     "kid": "Make a rule for high, medium and low. Sketch two or three ideas.",
+     "adult": false,
+     "parent": "There is no right rule. The made-up packets are only for testing. Do not use the sign to judge real packets until the numbers are checked."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual solutions first: colours for low, medium and high, as in traffic lights, or a star rating, or a black warning shape for high. Draw your sign for each of the three packets. Check that it does not use colour alone.",
+     "say": "Draw a traffic-light sign for each packet. Now draw one more way. Can someone who cannot see colour read it? How?",
+     "kid": "Draw a sign for each of the three packets in a usual way.",
+     "adult": false,
+     "parent": "Traffic lights are quick but depend on colour. Stars give one number and can hide a high sugar. A warning shape only warns when a food is high."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Try a creative idea, such as one sugar cube for every 4 grams, bars whose height shows the amount, or faces that show how much. Draw it for each packet and compare it with the usual one.",
+     "say": "Try a new idea. What if the sign showed teaspoons of sugar as little cubes? What if it used bar heights? Which one is easier to read in three seconds?",
+     "kid": "Draw a creative sign. Compare it with the usual one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does your sign tell a person who cannot read?",
+       "good": [
+        "answers vary, such as the number of cubes or the height of a bar"
+       ]
+      }
+     ],
+     "parent": "A sign that shows a quantity can be easier than a sign that shows a verdict. A teaspoon picture is clear, and it takes room. There is no single best sign."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Show your best sign to three people for three seconds, with two packets side by side, and ask which has more sugar. Tally the correct answers. Ask what would make the sign easier.",
+     "say": "Show two signs for three seconds. Ask which food has more sugar. Count the right answers. What would make it clearer?",
+     "kid": "Test your sign on three people. Tally their answers.",
+     "adult": false,
+     "parent": "Three people is a small test. If two of three are right, the sign is promising. If not, change it and test again.",
+     "think": "What should a sign for a food with very little of everything look like?"
+    }
+   ],
+   "general": [
+    "Use a traffic-light sign with a letter for each of sugar, salt and fat, and a colour that shows low, medium or high.",
+    "Use a star rating, with five stars for a food that is low in all three and one star for high in all three."
+   ],
+   "creative": [
+    "Draw sugar cubes in a row, one cube for each 4 grams in 100 grams, so that the count can be seen.",
+    "Use bars of three different heights side by side for sugar, salt and fat, with a line across at the 'high' level.",
+    "Use a face with a mouth that grows wider for more sugar. Test whether children and grown-ups read it the same way."
+   ],
+   "your_turn": "Design a sign of your own for a drink instead of biscuits, test it on three people and write one thing it does well and one thing it hides."
+  },
+  {
+   "id": "ch2",
+   "title": "A snack mix that is tasty, cheap and needs no stove",
+   "mins": 30,
+   "context": "This is a design problem. You make a snack mix from things in the kitchen that three people like, that costs less than ten rupees for a handful, and that keeps for a day without a fridge.",
+   "problem": "Make a snack mix of at least four ingredients from your kitchen, with no stove or flame. At least three tasters must score it 4 or more out of 5. A portion must cost less than ten rupees, and it must keep for a day without a fridge.",
+   "constraints": [
+    "No flame or stove. Use ready-to-eat ingredients such as roasted chana, groundnuts, puffed rice, coconut pieces, cut fruit or cucumber, spices and lemon.",
+    "At least four ingredients.",
+    "Work out the cost of one handful, about 30 grams, using the price of the ingredients.",
+    "Three tasters score each mix from 1 to 5, without being told who made it.",
+    "There is more than one good answer."
+   ],
+   "materials": [
+    {
+     "item": "ready-to-eat ingredients such as roasted chana, groundnuts, puffed rice, coconut pieces, chaat masala and lemon",
+     "qty": 1
+    },
+    {
+     "item": "a bowl and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a small kitchen scale or a cup for measuring",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A bowl with four ingredients in small heaps beside it.",
+     "caption": "1. Lay out four or more ingredients."
+    },
+    {
+     "art": "A hand mixing the snack in a bowl with a spoon.",
+     "caption": "2. Mix the ingredients and taste."
+    },
+    {
+     "art": "A score sheet with three tasters' scores and a cost line.",
+     "caption": "3. Ask three tasters to score the mix from 1 to 5."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch2s1",
+     "mins": 8,
+     "do": "Lay out ingredients that are ready to eat. Ask your child to choose at least four, and to guess the best mix. Write the amount of each, such as 2 spoons.",
+     "say": "What would you put in a snack mix? Which four things? How much of each? What would make it tasty and also give your body protein and fibre?",
+     "kid": "Choose at least four ingredients. Write how much of each.",
+     "adult": false,
+     "parent": "Check that nobody who will taste is allergic. Groundnuts are a common allergy. Use only ingredients the family already has."
+    },
+    {
+     "id": "ch2s2",
+     "mins": 12,
+     "do": "Mix the ingredients. Taste and change the amounts. Work out the cost of one handful by adding the cost of the amounts used and dividing by the number of handfuls. Ask three tasters to score the mix from 1 to 5 without knowing who made it.",
+     "say": "Mix the ingredients. Taste. Is it too dry? Too salty? What would you add? Now let three people taste and give a score from one to five.",
+     "kid": "Mix and taste. Ask three people to score it.",
+     "adult": false,
+     "parent": "A common mix is roasted chana, groundnuts and puffed rice with a pinch of salt, chaat masala and lemon. Taste often changes with a squeeze of lemon."
+    },
+    {
+     "id": "ch2s3",
+     "mins": 10,
+     "do": "Compare the scores with the goal of 4 or more. If a score is lower, change the mix and try again. Work out the cost of one handful. Ask what you would change if you wanted to make it for a class of 30.",
+     "say": "Did it score 4 or more? What would you change? How much does a handful cost? What would you do for 30 children?",
+     "kid": "Check the scores. Change the mix if you need to. Work out the cost.",
+     "adult": false,
+     "parent": "A good snack mix is a trade between taste, cost and what it brings. There is more than one good answer, and nobody has a single best one. The test cannot show whether the mix suits every child, since tastes and needs differ.",
+     "think": "What would your mix need to be sold at a school fair?"
+    }
+   ],
+   "general": [
+    "Mix roasted chana, groundnuts and puffed rice with a pinch of salt and chaat masala.",
+    "Mix cut cucumber and carrot with roasted chana, lemon and a little salt."
+   ],
+   "creative": [
+    "Add dry coconut slivers and a few raisins.",
+    "Mix puffed rice with sundal and a squeeze of lemon, with a few curry leaves on top.",
+    "Make two bowls, a sweet mix and a salty mix, and let each taster choose."
+   ],
+   "your_turn": "Design your own mix for a school picnic. Write the ingredients, the cost of a handful, the average score from three tasters and one thing you would change."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Snack Table: a card game of 24 snacks and the reasons that matter",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this game you draw a card with a snack or a drink and say 'often', 'sometimes' or 'it depends', and give a reason. There are no forbidden foods. The points are for good reasons.",
+   "setup": [
+    {
+     "art": "Twenty-four snack cards and four reason cards cut out from the printed sheet.",
+     "caption": "1. Cut out the 24 snack cards and the 4 reason cards."
+    },
+    {
+     "art": "The four reason cards laid out in a row: AMOUNT, OFTEN, WITH WHAT and MADE HOW.",
+     "caption": "2. Lay out the four reason cards where everyone can see them."
+    },
+    {
+     "art": "A player holding a snack card and pointing at one reason card.",
+     "caption": "3. Draw a card, read it aloud, say your answer and give a reason."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 snack cards",
+     "items": [
+      {
+       "f": "Idli with sambar for breakfast.",
+       "b": "Often. MADE HOW: the batter is fermented, and the plate brings grain, dal and vegetables together."
+      },
+      {
+       "f": "A 600 millilitre bottle of cola, all drunk by one person.",
+       "b": "Sometimes. AMOUNT: it holds about 15 teaspoons of sugar, and a drink does not fill you as food does."
+      },
+      {
+       "f": "A glass of buttermilk with salt and curry leaves.",
+       "b": "Often. WITH WHAT: it brings protein, calcium and water along with a little salt."
+      },
+      {
+       "f": "A packet of salted crisps, shared at a cricket match.",
+       "b": "Sometimes. AMOUNT and OFTEN: crisps are high in fat and salt, and a shared bag now and then is different from a daily bag alone."
+      },
+      {
+       "f": "A handful of roasted chana.",
+       "b": "Often. WITH WHAT: protein and fibre come with the energy."
+      },
+      {
+       "f": "Instant noodles for dinner a few times a week.",
+       "b": "It depends. WITH WHAT: with an egg or vegetables stirred in, it is a fuller meal. Alone and often, it is mostly maida, oil and salt."
+      },
+      {
+       "f": "A jalebi at a festival.",
+       "b": "Sometimes. OFTEN: a jalebi is fried and soaked in syrup, high in fat and sugar, and its place is the festival."
+      },
+      {
+       "f": "Tender coconut water on a hot day.",
+       "b": "Often. It gives water and a little natural sweetness, with no sugar added."
+      },
+      {
+       "f": "Murukku made at home for Diwali.",
+       "b": "Sometimes. MADE HOW: fried and salty, like a packet snack by the numbers, and its place is the festival, made and shared."
+      },
+      {
+       "f": "A packet of murukku from a shop, eaten every afternoon.",
+       "b": "Sometimes. OFTEN: by the numbers it is the same snack, and eaten daily from a packet the amount adds up."
+      },
+      {
+       "f": "Two cream biscuits with tea.",
+       "b": "Sometimes. AMOUNT: two biscuits hold about 2 teaspoons of sugar, so two is different from half a packet."
+      },
+      {
+       "f": "A bowl of sundal at the beach.",
+       "b": "Often. WITH WHAT: pulses bring protein and fibre, and coconut and spices add taste."
+      },
+      {
+       "f": "A mango milkshake with sugar added.",
+       "b": "It depends. AMOUNT: ripe mango and milk bring nutrients, and the added sugar is the part to look at."
+      },
+      {
+       "f": "A ripe mango eaten whole in season.",
+       "b": "Often, in season. WITH WHAT: the sugar comes wrapped in fibre, and the mango brings vitamins."
+      },
+      {
+       "f": "A malt drink powder stirred into milk.",
+       "b": "It depends. WITH WHAT: the milk is nourishing, and many powders are mostly sugar. Read the back of the tin."
+      },
+      {
+       "f": "A packet of banana chips.",
+       "b": "Sometimes. MADE HOW: banana chips are fried in oil, so they are high in fat, and they keep for months."
+      },
+      {
+       "f": "A groundnut chikki.",
+       "b": "It depends. WITH WHAT: jaggery is a free sugar, and the groundnuts add protein. A small piece is a treat."
+      },
+      {
+       "f": "A boiled egg.",
+       "b": "Often. WITH WHAT: it brings protein and other nutrients with little sugar or salt."
+      },
+      {
+       "f": "A gulab jamun at a wedding.",
+       "b": "Sometimes. OFTEN: it is fried and soaked in syrup, high in fat and sugar, and the wedding makes it a celebration."
+      },
+      {
+       "f": "A glass of carton juice every morning.",
+       "b": "Sometimes. AMOUNT and OFTEN: juice has the sugar of fruit with the fibre taken out, so it is quick sugar. A whole fruit is different."
+      },
+      {
+       "f": "A samosa from a street stall.",
+       "b": "Sometimes. MADE HOW: a samosa is fried pastry, so it is high in fat, and one now and then is fine."
+      },
+      {
+       "f": "A bowl of curd rice at lunch.",
+       "b": "Often. WITH WHAT: grain and curd together bring energy, protein and calcium."
+      },
+      {
+       "f": "A chocolate bar as a birthday treat.",
+       "b": "Sometimes. OFTEN: a special-day treat is a small part of a whole pattern of eating."
+      },
+      {
+       "f": "A bag of puffed corn snack, eaten from the packet in front of a screen.",
+       "b": "It depends. AMOUNT: people eat more from a big packet than from a small bowl, without feeling fuller. Pour a bowl and eat it at the table."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 reason cards",
+     "items": [
+      "AMOUNT. How much is eaten at one time.",
+      "OFTEN. How often it is eaten, every day or now and then.",
+      "WITH WHAT. What else comes in the same food or the same meal.",
+      "MADE HOW. How the food was made and what was done to it."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for reasons accepted and bonus points",
+     "items": [
+      "Reasons accepted.",
+      "Bonus points for a reason on the back.",
+      "Total points."
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 24 snack cards and the 4 reason cards. Shuffle the snack cards face down in one pile and lay the reason cards where everyone can see them.",
+    "On your turn, draw a snack card and read the front aloud. Say 'often', 'sometimes' or 'it depends', and give one reason, using one of the four reason words.",
+    "The group decides if your reason is a good one. If so, you score 1 point.",
+    "Another player may add a second reason that is different. If the group accepts it, that player scores 1 point.",
+    "Now turn the card over and read the back aloud. If your reason is on the back, you score 1 bonus point.",
+    "No answer is wrong, since the same food can be an often food or a sometimes food depending on the amount, how often it is eaten, what comes with it and how it is made. If a card shows a food your family does not eat, skip it and draw again.",
+    "The game ends when all the cards have been used. The player with the most points wins. If there is a tie, both win. With 2, 3 or 4 players, 24 cards share out evenly.",
+    "If you play alone, score a point for every good reason you give, and try to beat your last total."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards. Lay out the four reason cards. Read them aloud together. Explain that often foods are those a body can be built from day after day, and sometimes foods are enjoyed for taste and company.",
+     "say": "In this game no food is forbidden. We talk about patterns. A card shows a food or a drink. You say if it is an often food, a sometimes food or it depends, and why.",
+     "kid": "Cut out the cards. Read the four reason cards.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. If anyone in the family has a medical diet, follow their doctor's advice. This game is about patterns and not rules."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through the deck. On each turn, draw a card, say your answer and one reason, let others add a reason, then read the back and score points.",
+     "say": "Read your card. What do you say? Often, sometimes or it depends? Which reason word fits? Now read the back. Did you have the same reason?",
+     "kid": "Draw a card. Say your answer and a reason. Check the back.",
+     "adult": false,
+     "parent": "Do not argue about which food is good. The reason is what counts, and good reasons are plain things such as how much, how often, what comes with it or how it is made."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Ask what the group learnt about the same food in different situations.",
+     "say": "Add your points. Which card gave us the most talk? Why can the same food be an often food one day and a sometimes food another?",
+     "kid": "Add up the points. Pick the card that gave the most talk.",
+     "adult": false,
+     "parent": "A pattern over weeks matters more than any one bite. The cards that made people think are the ones where the answer was 'it depends'.",
+     "think": "Which card in this game would you change? What would you write on it?"
+    }
+   ]
+  }
+ ]
 }

@@ -4,12 +4,12 @@
  "level": 4,
  "summary": {
   "text": "The outside of a tooth is the hardest thing in your body, harder than bone. So how can a soft sweet make a hole in it? In this lesson you put pieces of eggshell in water, sugar water and vinegar, and find out which one really does the damage. You look inside a tooth at its three layers, and you learn why a broken bone heals and a hole in a tooth does not. Then you meet fluoride, neem sticks, sharks who never run out of teeth, the mouse who takes milk teeth, and the questions about teeth that scientists still argue over.",
-  "art": "A tooth cut in half to show a white outer layer, a yellow middle layer and a pink centre, beside three small bowls each holding a piece of eggshell."
+  "art": "A cross-section of a tooth with its three layers, a small sweet and a toothbrush beside it."
  },
  "intro": {
   "hook": "Run the tip of your tongue slowly over your teeth, front and back. Are they all smooth? Is any tooth a little rough or furry near the gum? Now tap a front tooth gently with a fingernail. What does it sound like, and what else in your body sounds like that?",
   "text": "A tooth sounds like a stone when you tap it, and no other part of you does. Yet a tooth is not a stone. It was built by living cells, it has blood and nerves inside, and something living is growing on it right now. That is the furry feeling. Today you will find out what a tooth is made of, who lives on it, and how a hole begins.",
-  "art": "A child tapping a front tooth with a fingernail while looking into a small mirror."
+  "art": "A child tapping a front tooth with a fingernail while looking in a small mirror."
  },
  "outcomes": [
   "I can name the three layers of a tooth, enamel, dentine and pulp, and say what each one is like.",
@@ -1000,6 +1000,12 @@
    "art": "A child looking into a small microscope."
   },
   {
+   "term": "Pressure",
+   "meaning": "A push on a surface. When a swollen part is squeezed inside a closed space, the pressure rises.",
+   "example": "A swollen pulp pushes on the nerves inside the hard walls of a tooth, so a deep toothache throbs.",
+   "art": "A tooth cut in half with arrows pushing inwards on a red, swollen centre."
+  },
+  {
    "term": "Fibre",
    "meaning": "A very thin thread. Tooth fibres hold a tooth in its socket like a hammock.",
    "example": "Thousands of tiny fibres hang each tooth in its socket.",
@@ -1075,7 +1081,7 @@
      "mins": 5,
      "do": "Take the shell of an egg that has been cooked and eaten. Rinse it under the tap and pat it dry. Break it into 12 pieces, each about the size of a thumbnail. Put the pieces in 4 groups of 3. Label four cups: water, sugar water, lemon water and vinegar.",
      "say": "We will test four liquids on pieces of the same shell. A tooth is hard mineral, and so is an eggshell. If a liquid can soften the shell, it can probably soften a tooth too.",
-     "kid": "Break the shell into 12 small pieces and put 3 pieces in each of four groups. Label the four cups.",
+     "kid": "Break the shell into 12 small pieces. Make four groups of 3. Label the four cups.",
      "adult": false,
      "parent": "The shell of a boiled egg is easiest to handle. If you have only raw-egg shells, wash them well and wash your hands after. If you have no eggshell at all, use 4 small pieces of white blackboard chalk, which is also a calcium mineral. Use clear plastic cups if you can, because bubbles are easy to see in them. Wash hands after touching the shell."
     },
@@ -1369,11 +1375,11 @@
        "q": "How many teeth have you got now, and how many are adult teeth?",
        "good": [
         "Any honest count, for example 24 teeth with 12 adult and 12 milk. A child of nine often has a mix.",
-        "Adult teeth are usually larger and more yellow, and the first four back molars are adult teeth."
+        "Adult teeth are usually larger and a little yellower, and the first four back molars are adult teeth."
        ]
       }
      ],
-     "parent": "A child of about nine often has 20 to 28 teeth. The four molars at the very back that came at about six are adult teeth, even though nothing fell out to make room. Make sure the child does not feel behind if more or fewer teeth show than a friend has. Teeth come at different times."
+     "parent": "A child of about nine often has 20 to 28 teeth. The four molars at the very back that came at about six are adult teeth, even though nothing fell out to make room. Remind the child that no number is better, if more or fewer teeth show than a friend's. Teeth come at different times."
     },
     {
      "id": "a1s3",
@@ -1423,7 +1429,7 @@
      "qty": 1
     },
     {
-     "item": "paper and a pencil for the score table",
+     "item": "paper and a pencil for the score chart",
      "qty": 1
     }
    ],
@@ -1683,7 +1689,7 @@
     {
      "id": "a4s3",
      "mins": 4,
-     "do": "Hold a thread tight and pull it down through the middle of the tooth, from the top to the root tip, to cut it in half. Open the two halves and look inside.",
+     "do": "Hold a thread tight and pull it down through the middle of the tooth. Start at the top and end at the root tip. Open the two halves and look inside.",
      "say": "Point to the enamel, the dentine and the pulp. Which layer is on the outside? Which has the nerve?",
      "kid": "Cut the tooth in half with a thread. Point to the enamel, the dentine and the pulp.",
      "adult": false,
@@ -1770,7 +1776,7 @@
     {
      "id": "a5s1",
      "mins": 5,
-     "do": "Cut a strip of paper about 40 centimetres long. Draw 12 equal boxes along it, each about 3 centimetres wide. Each box is 30 minutes. Write the times along the top: 12:00, 12:30, 1:00, and so on up to 6:00. Make three strips like this, one above the other.",
+     "do": "Cut a strip of paper about 40 centimetres long. Draw 12 equal boxes along it, each about 3 centimetres wide. Each box is 30 minutes. Write the times along the top, from 12:00 to 6:00. Make three strips like this, one above the other.",
      "say": "Each box is half an hour of the afternoon. We will colour the boxes when a tooth is under attack. After a sweet bite, the plaque makes acid for about half an hour.",
      "kid": "Draw a strip of 12 boxes. Write the times from 12:00 to 6:00 along the top. Draw it three times.",
      "adult": false,
@@ -1779,7 +1785,7 @@
     {
      "id": "a5s2",
      "mins": 6,
-     "do": "On strip 1, a child eats five sweets together at 3:00. Colour the box from 3:00 to 3:30 as attack time. On strip 2, a child eats the same five sweets one at a time, at 12:30, 1:30, 2:30, 3:30 and 4:30. Colour a box for each sweet. Count the coloured boxes on each strip.",
+     "do": "On strip 1, a child eats five sweets together at 3:00. Colour the box from 3:00 to 3:30 as attack time. On strip 2, a child eats the same five sweets at 12:30, 1:30, 2:30, 3:30 and 4:30. Colour a box for each sweet. Count the coloured boxes on each strip.",
      "say": "The two children ate the same five sweets. Which strip has more colour? What does that mean for the teeth?",
      "kid": "Colour the boxes for each strip. Count them. Which has more colour?",
      "adult": false,
@@ -1821,8 +1827,7 @@
        "q": "What could you change so that a sweet treat harms the teeth less?",
        "good": [
         "Eat the sweet at the end of a meal instead of between meals.",
-        "Finish a sweet drink quickly, rather than sipping for an hour.",
-        "Rinse with water after, and brush at bedtime."
+        "Finish a sweet drink quickly, rather than sipping for an hour."
        ]
       }
      ],
@@ -1922,7 +1927,7 @@
    "title": "My sweet-time diary: how often do my teeth face an attack?",
    "mins": 45,
    "days": 5,
-   "context": "In this project you keep a diary of every time you eat or drink something sweet for four days, and then work out how long your teeth spent under attack. You learn that how often matters more than how much.",
+   "context": "In this project you keep a diary of every sweet thing you eat or drink for four days. Then you work out how long your teeth spent under attack, and you learn that how often matters more than how much.",
    "materials": [
     {
      "item": "paper",
@@ -2002,7 +2007,7 @@
        "good": [
         "Have the sweet thing with a meal rather than between meals.",
         "Finish a sweet drink quickly instead of sipping.",
-        "Rinse with water after a sweet, and brush at bedtime."
+        "Rinse your mouth with water after a sweet, and brush at bedtime."
        ]
       }
      ],
@@ -2180,11 +2185,11 @@
      "title": "16 animal and plan cards",
      "items": [
       "Animal card: Shark",
-      "Plan card: I use thousands of teeth in my life. When a front tooth is lost, the one behind it moves up, like a belt.",
+      "Plan card: Over my life I use thousands of teeth. Each lost tooth is replaced by the next one in line, like a belt.",
       "Animal card: Mugger crocodile",
       "Plan card: Each of my teeth is replaced many times in my life.",
       "Animal card: Indian palm squirrel",
-      "Plan card: My front teeth never stop growing. Gnawing wears them down as fast as they grow.",
+      "Plan card: My front teeth keep growing, and my gnawing files them down.",
       "Animal card: Elephant",
       "Plan card: I have six sets of huge grinding teeth that move forward one after another. My tusks are front teeth that keep growing.",
       "Animal card: Cow",
@@ -2201,7 +2206,7 @@
      "kind": "cards",
      "title": "2 talk cards",
      "items": [
-      "Talk card: A shark gets thousands of teeth and you get two sets. Is anything gained by having only two? Everyone answers and gives one reason.",
+      "Talk card: Would you swap your two sets of teeth for a shark's endless supply? Everyone answers and gives one reason.",
       "Talk card: A squirrel's front teeth never stop growing. What would happen to a squirrel who stopped gnawing? What would happen to you if your teeth did not stop growing?"
      ]
     }
@@ -2257,5 +2262,1162 @@
     }
    ]
   }
- ]
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Layers, bacteria, acid and fluoride (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the three layers of a tooth, how a cavity starts, why timing matters, and what fluoride does.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which layer of a tooth is soft, with blood tubes and nerves?",
+     "opts": [
+      "Enamel",
+      "Pulp",
+      "Dentine"
+     ],
+     "a": 1,
+     "why": "The pulp is the soft centre. Choosing enamel mixes up the outer coat, which has no nerves. Dentine is the yellow layer between the two.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part to what it is like.",
+     "pairs": [
+      [
+       "Enamel",
+       "hard and white, with no nerves"
+      ],
+      [
+       "Dentine",
+       "yellow and softer, with tiny tubes"
+      ],
+      [
+       "Pulp",
+       "soft centre with blood and nerves"
+      ],
+      [
+       "Root",
+       "the part buried in the jaw bone"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each layer has its own job. Enamel guards the surface, dentine cushions it, and the pulp keeps the tooth alive.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A tooth is a kind of bone.",
+     "a": false,
+     "why": "False. Bone is living all the way through and can mend. Enamel has no cells and cannot.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What is plaque?",
+     "opts": [
+      "A film of living bacteria on a tooth",
+      "A hard layer of mineral inside a tooth",
+      "A kind of sugar in sweets"
+     ],
+     "a": 0,
+     "why": "Plaque is a sticky film of bacteria and the slime they make. It is not mineral and not sugar, though it feeds on sugar.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from first to last, for how a hole begins.",
+     "a": [
+      "A child eats something sweet",
+      "Plaque bacteria feed on the sugar",
+      "The bacteria give out acid",
+      "Acid pulls mineral out of the enamel",
+      "After many days, a hole forms in the enamel"
+     ],
+     "why": "Sugar alone does nothing. Bacteria turn it into acid, and the acid, held on the tooth by plaque, dissolves mineral.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Plain water has a pH of ____. A lower number means more acid.",
+     "a": [
+      "7",
+      "seven"
+     ],
+     "why": "Plain water is 7 on the pH scale. Enamel starts to lose mineral when the plaque falls below about 5.5.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each habit by how many acid attacks it gives in a day.",
+     "cats": [
+      "One attack",
+      "Many attacks"
+     ],
+     "items": [
+      [
+       "eating three laddoos together after dinner",
+       "One attack"
+      ],
+      [
+       "sipping sweet tea for an hour",
+       "Many attacks"
+      ],
+      [
+       "eating a biscuit at 10, 11, 12 and 1 o'clock",
+       "Many attacks"
+      ],
+      [
+       "having a sweet at the end of lunch",
+       "One attack"
+      ],
+      [
+       "nibbling toffee all afternoon",
+       "Many attacks"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each sweet bite starts about half an hour of acid. Spreading sweets out starts many attacks, and eating them together starts one.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which job does saliva do for teeth?",
+     "opts": [
+      "It makes enamel cells grow back",
+      "It makes acid from sugar",
+      "It carries mineral that settles back into enamel"
+     ],
+     "a": 2,
+     "why": "Saliva washes away sugar and acid and carries calcium and phosphate. If you chose cell growth, remember that the cells who built enamel are gone.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A small chalky white spot can sometimes be repaired by saliva and fluoride.",
+     "a": true,
+     "why": "True. While the surface is still whole, mineral can be put back. Once the surface has broken into a hole, it cannot.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A broken bone mends, but a hole in a tooth does not. Explain why.",
+     "lines": 3,
+     "a": "Bone has living cells and blood all through it, and they rebuild it. Enamel has no cells or blood, and the cells who built it were lost when the tooth came through the gum.",
+     "why": "A strong answer says what bone has and what enamel lacks, and ties it to who builds each one.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about fluoride is true?",
+     "opts": [
+      "More fluoride is always better for teeth",
+      "A little helps, and too much marks growing teeth",
+      "Fluoride has no effect on teeth at all"
+     ],
+     "a": 1,
+     "why": "A small amount makes enamel resist acid. Swallowed in large amounts for years it causes fluorosis, which is why some well waters are a problem.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should a town add fluoride to everyone's drinking water?",
+     "views": [
+      {
+       "who": "A public health official (an imagined view)",
+       "says": "Water reaches every family. Early studies found fewer cavities where fluoride was added."
+      },
+      {
+       "who": "A parent (an imagined view)",
+       "says": "A review in 2024 linked high fluoride to lower scores on thinking tests, and the safe level is still being studied. I would want to know more first."
+      }
+     ],
+     "ask": "Which would you want to know more about before deciding, and what would you test?",
+     "a": "Answers vary. A strong answer says that fluoride on the teeth is well supported. It adds that some wells in India already hold too much, and that the effect at low levels in water is argued over.",
+     "why": "Both views use real evidence. Scientists still argue about the benefit now that most people use fluoride toothpaste, and about the level that is safe.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a tooth cut from top to bottom. Label the crown, root, enamel, dentine and pulp.",
+     "a": "A tooth with a crown above a gum line and a root below it. A thin white outer layer on the crown, a thick yellow layer inside it, and a small pink centre that runs down through the root.",
+     "why": "The picture should show the enamel as thin and the dentine as thick, with the pulp in the middle.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Sweets at 10, 11 and 12 o'clock each start 30 minutes of acid. How many minutes of acid in all?",
+     "a": "90",
+     "why": "The sweets are an hour apart, so the attacks do not overlap. 3 attacks of 30 minutes make 3 × 30 = 90 minutes.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A soft brush, a neem datun, a miswak, a rinse with plain water.",
+     "a": "A rinse with plain water, because it does not rub the plaque off. The other three rub.",
+     "why": "Plaque is sticky and has to be rubbed off. Swishing water moves very little of it.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Fluoride, brushing, animals and dentists (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further: bedtime, fluorosis, tooth plans in other animals, the stages of a cavity, and what a dentist does.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why is a sweet milk drink at bedtime, with no brushing, worse than the same drink at lunch?",
+     "opts": [
+      "Milk loses its calcium at night",
+      "Teeth are softer at night",
+      "Little saliva flows in sleep, so acid stays"
+     ],
+     "a": 2,
+     "why": "Saliva washes and repairs teeth by day. In sleep very little flows, so the attack lasts longer. Milk and teeth are not softer at night.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Jaggery is better for teeth than white sugar, so sweets made with jaggery cannot cause cavities.",
+     "a": false,
+     "why": "False. Plaque bacteria feed on any sugar, including jaggery and honey. How often they are fed matters more than which sugar it is.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Children who swallow too much fluoride while their teeth form can get patches called dental ____.",
+     "a": [
+      "fluorosis"
+     ],
+     "why": "The word is fluorosis. It shows as white or brown patches, and in some districts of India it comes from well water.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each tooth by what happens to it over an animal's life.",
+     "cats": [
+      "Keeps growing",
+      "Replaced again and again",
+      "Not there at all"
+     ],
+     "items": [
+      [
+       "a squirrel's front teeth",
+       "Keeps growing"
+      ],
+      [
+       "a shark's teeth",
+       "Replaced again and again"
+      ],
+      [
+       "a crow's jaws",
+       "Not there at all"
+      ],
+      [
+       "an elephant's tusk",
+       "Keeps growing"
+      ],
+      [
+       "a mugger crocodile's teeth",
+       "Replaced again and again"
+      ],
+      [
+       "a rat's front teeth",
+       "Keeps growing"
+      ]
+     ],
+     "a": "as given",
+     "why": "Two sets of teeth is only one plan. Each animal's plan fits the food she eats and the way she lives.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each dentist's tool or job to what it does.",
+     "pairs": [
+      [
+       "A mirror and a bright light",
+       "lets the dentist see every tooth"
+      ],
+      [
+       "An X-ray picture",
+       "shows a hole between two teeth"
+      ],
+      [
+       "A sealant",
+       "a plastic coat in the grooves of a molar"
+      ],
+      [
+       "A filling",
+       "a patch that closes a cleaned-out hole"
+      ]
+     ],
+     "a": "as given",
+     "why": "Most of a dentist's work is finding trouble early and protecting teeth. Patching comes after the hole has formed.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the first sign to the worst stage of a cavity.",
+     "a": [
+      "A dull chalky white spot on the enamel",
+      "A small hole in the enamel, with no pain",
+      "A hole that reaches the dentine, and sweet or cold things hurt",
+      "Bacteria reach the pulp, and the tooth throbs"
+     ],
+     "why": "Decay moves inward through the layers. Only the first stage can be undone, and pain comes late.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Maya says, 'Sugar makes holes in teeth.' What is missing from her sentence?",
+     "lines": 3,
+     "a": "Bacteria. Bacteria in plaque turn the sugar into acid, and acid dissolves mineral from the enamel. Sugar alone does little to enamel.",
+     "why": "A strong answer names the bacteria and the acid, and says that sugar needs them before it can do harm.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A child says, 'My tooth does not hurt, so it is healthy.' Give two reasons this may be wrong.",
+     "lines": 3,
+     "a": "Enamel has no nerves, so a hole in it does not hurt. Pain comes only when decay reaches the dentine or the pulp, which is late. A dentist can find trouble at the painless stage.",
+     "why": "A strong answer says that pain comes late, and that early decay can be found and treated before it hurts.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "A neem datun or a toothbrush with fluoride toothpaste?",
+     "views": [
+      {
+       "who": "A dentist who prefers brushes (an imagined view)",
+       "says": "A soft brush with fluoride toothpaste has the strongest evidence, and fluoride helps enamel resist acid."
+      },
+      {
+       "who": "A grandmother who uses a neem datun (an imagined view)",
+       "says": "A datun cleans the teeth every morning and costs almost nothing. Small studies suggest it can remove about as much plaque as a brush."
+      }
+     ],
+     "ask": "Which would you choose, and what would you want tested?",
+     "a": "Answers vary. A strong answer notes that a datun has no fluoride and the studies are few and short. Many dentists accept a chewing stick used with care where brushes are hard to get.",
+     "why": "Both are real. Rubbing is what removes plaque, and fluoride adds protection that a stick does not give.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Most mammals have only two sets of teeth. Which statement is honest?",
+     "opts": [
+      "Scientists have one idea, but it is not proved",
+      "Scientists proved that chewing needs two sets",
+      "Nobody has ever thought about it"
+     ],
+     "a": 0,
+     "why": "One idea is that chewing needs upper and lower teeth that fit each other exactly. Nobody has proved it, and this is still an open question.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A filling is new enamel that the body has grown.",
+     "a": false,
+     "why": "False. A filling is a patch of hard material that a dentist puts in. The body cannot grow new enamel.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "One village has children with brown-patched teeth and the next village does not. What could explain it?",
+     "opts": [
+      "One village brushes with a datun",
+      "Their wells draw water from rocks with different fluoride",
+      "The children in one village eat more fruit"
+     ],
+     "a": 1,
+     "why": "Fluoride is in rocks, and wells take it up. Different rocks give different fluoride, so the water in two villages can differ.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a timeline from 2 to 6 o'clock. A child sips sweet tea at 2, 3 and 4. Colour each 30-minute attack.",
+     "a": "A line from 2:00 to 6:00 with three separate coloured blocks, 2:00 to 2:30, 3:00 to 3:30 and 4:00 to 4:30, with gaps between.",
+     "why": "Each sip starts an attack of about half an hour. The sips are an hour apart, so the blocks do not join.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Five sweets are eaten one every hour. Each starts 30 minutes of acid. How many minutes of acid in all?",
+     "a": "150",
+     "why": "The attacks are an hour apart, so they do not overlap. 5 × 30 = 150 minutes. The same five eaten together would make only 30 minutes.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Enamel, dentine, pulp, plaque.",
+     "a": "Plaque, because it is a film of bacteria on a tooth and not a layer of the tooth.",
+     "why": "The first three are layers of a tooth. Plaque grows on the outside.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Debates, designs and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet works on the arguments: what causes decay, whether to trust pain, how animals differ, and how to read a tooth's history.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A toothpaste advert says it 'kills all mouth bacteria'. Why might a scientist doubt that this is a good aim?",
+     "opts": [
+      "Toothpaste cannot kill bacteria",
+      "Bacteria make teeth shine",
+      "Most mouth bacteria do no harm, and some keep harmful germs out"
+     ],
+     "a": 2,
+     "why": "Hundreds of kinds of bacteria live in a healthy mouth, and many protect it. The aim is to break up plaque, not to sterilise.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If scientists find Streptococcus mutans in a mouth, that person will get cavities.",
+     "a": false,
+     "why": "False. Many people carry these bacteria and have no cavities. Some cavities have few of them.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A child sips sweet tea at 2:00, 2:20 and 2:40. Each sip restarts 30 minutes of attack. How many minutes of attack?",
+     "a": "70",
+     "why": "The attack runs from the first sip until 30 minutes after the last. From 2:00 to 3:10 is 70 minutes. The sips are closer than 30 minutes, so the attack never stops.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A teacher says, 'Milk teeth fall out anyway, so holes in them do not matter.' Which reply is best?",
+     "opts": [
+      "A deep hole can hurt, and can crook the adult tooth",
+      "She is right, because the tooth is replaced",
+      "Milk teeth have no enamel, so holes cannot form"
+     ],
+     "a": 0,
+     "why": "A milk tooth holds the space for the adult tooth. A deep hole can hurt, infect the gum and bone, and make the tooth be lost too early.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each animal to her plan for teeth.",
+     "pairs": [
+      [
+       "Elephant",
+       "six sets of grinding teeth, one after another"
+      ],
+      [
+       "Garden snail",
+       "a ribbon tongue with thousands of tiny teeth"
+      ],
+      [
+       "Squirrel",
+       "front teeth that never stop growing"
+      ],
+      [
+       "Cow",
+       "a hard pad where upper front teeth would be"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each plan fits a way of eating. Nothing here is better or worse than a human's two sets.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from first to last, in the life of one milk tooth.",
+     "a": [
+      "Cells in the jaw lay down enamel layer by layer",
+      "The tooth comes through the gum and the builder cells are lost",
+      "The body dissolves the root of the milk tooth",
+      "The milk tooth falls out"
+     ],
+     "why": "Enamel is built first and cannot be rebuilt. The body dissolves the root to make room for the adult tooth below.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'I can feel my enamel, so it must be alive.' Is she right? Use what enamel contains.",
+     "lines": 3,
+     "a": "Enamel has no cells, blood or nerves, so it has no way to sense anything. What she feels comes from the dentine and the nerves under it, and the fibres that hold the tooth. The cells who built the enamel are gone.",
+     "why": "A strong answer says that enamel has no nerves, and names where the feeling comes from.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "What matters more for cavities: which bacteria are present, or how often sugar comes?",
+     "views": [
+      {
+       "who": "A scientist who studies particular bacteria (an imagined view)",
+       "says": "A few kinds, such as Streptococcus mutans, make most of the acid. Reduce them and cavities should fall."
+      },
+      {
+       "who": "A scientist who studies whole mouth communities (an imagined view)",
+       "says": "Many kinds can make acid. Frequent sugar changes the balance, so change the conditions and the community returns to health."
+      }
+     ],
+     "ask": "What evidence would help decide between them?",
+     "a": "Answers vary. A strong answer notes that people with no cavities often carry S. mutans, which fits the second view. It adds that a vaccine against one kind has not worked, and asks for tests that change only the timing of sugar.",
+     "why": "Scientists still argue about this. Each view fits some evidence, and neither explains everything.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why is 'more fluoride is better' a poor rule?",
+     "opts": [
+      "Fluoride is always harmless in water",
+      "Too much over years harms growing teeth and bones",
+      "Fluoride only works in very large amounts"
+     ],
+     "a": 1,
+     "why": "Small amounts protect and large amounts swallowed over years cause fluorosis. The same substance helps or harms depending on how much.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A neem datun gives fluoride to the teeth, as toothpaste does.",
+     "a": false,
+     "why": "False. A datun rubs plaque off, and neem may slow some bacteria, but it carries no fluoride.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A cow has no upper front teeth. Predict how she eats grass, and say how you could check by watching.",
+     "lines": 3,
+     "a": "She presses the grass against the hard pad with her lower front teeth and pulls it, rather than snipping it with a top and bottom set. You could watch a cow graze, or look at a video, and see whether she tears the grass.",
+     "why": "A strong answer uses the pad and the lower teeth, and gives a way to look.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw four boxes with arrows from a sweet snack to a hole in the enamel. Mark where saliva helps.",
+     "a": "Boxes such as: sweet snack, bacteria make acid, acid takes mineral, hole forms. A note that saliva washes away acid and puts mineral back, drawn between the second and third boxes.",
+     "why": "The picture should show that the harm happens in steps, and that saliva can interrupt them early.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An X-ray shows a dark patch between two molars. A mirror shows nothing. What does the patch most likely mean?",
+     "opts": [
+      "A shadow from the gum",
+      "A healthy gap that every tooth has",
+      "A hole where mineral has been lost between the teeth"
+     ],
+     "a": 2,
+     "why": "Less mineral lets more of the X-rays through, so a hole shows as a dark patch. This is how a dentist finds holes that a mirror cannot see.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "Rinsing with water does not shift plaque because the slime is ____ to the tooth.",
+     "a": [
+      "stuck",
+      "glued",
+      "stuck on",
+      "sticky"
+     ],
+     "why": "Plaque is a slime that bacteria make to glue themselves down, so plaque has to be rubbed off.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A sealant, a filling, an X-ray picture, braces.",
+     "a": "An X-ray picture, because it only shows what is there. The other three change the tooth or its place: a coat, a patch and a push.",
+     "why": "A sealant coats, a filling patches and braces move teeth. An X-ray changes nothing.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why does a dentist's scraper not hurt on healthy enamel?",
+   "opts": [
+    "The scraper is too soft to touch it",
+    "Enamel has no nerves in it",
+    "Enamel is thick, so pain cannot get through"
+   ],
+   "a": 1,
+   "why": "Enamel has no cells, blood or nerves. Pain comes from the dentine and the pulp below. Thickness does not block pain, nerves are what matter.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Cold water gives a sharp pain where the gum has pulled back. Which layer is bare?",
+   "opts": [
+    "Enamel",
+    "Pulp",
+    "Dentine"
+   ],
+   "a": 2,
+   "why": "The root has no enamel coat, so the dentine shows. Its tiny tubes carry the cold to nerve endings. Pulp is deep inside and is not bare.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "How does sugar in a sweet end up making a hole in enamel?",
+   "opts": [
+    "Bacteria turn the sugar into acid, which dissolves mineral",
+    "Sugar crystals scratch the enamel like sand",
+    "Sugar soaks in and softens the tooth from inside"
+   ],
+   "a": 0,
+   "why": "Sugar alone does not harm enamel. Bacteria make acid from it, and the acid takes out mineral. Scratching and soaking are not what happens.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A sour fizzy drink is already acid. Can it harm enamel with no bacteria?",
+   "opts": [
+    "No, only bacteria can make acid in a mouth",
+    "Yes, its acid can pull mineral out directly",
+    "No, enamel is too hard for any acid"
+   ],
+   "a": 1,
+   "why": "Acid dissolves mineral wherever it comes from. Enamel is hard, but it is not safe from acid.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Rina drinks a sweet sherbet in two minutes. Tara sips the same glass for an hour. Whose teeth are under attack longer?",
+   "opts": [
+    "Tara's, because each sip restarts the attack",
+    "Rina's, because she took all the sugar at once",
+    "Both the same, because the glass is the same"
+   ],
+   "a": 0,
+   "why": "Each sip starts about half an hour of acid, so an hour of sips keeps the attack going. How often matters more than how much.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a sticky sweet such as toffee do more harm than one that is swallowed fast?",
+   "opts": [
+    "Sticky sweets are always sweeter",
+    "Sticky sweets are harder than enamel",
+    "It clings and feeds bacteria for longer"
+   ],
+   "a": 2,
+   "why": "A sweet that clings in the grooves keeps feeding the bacteria. It is the time on the tooth that counts.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cut on the skin closes in a week. Why can a hole in enamel not close?",
+   "opts": [
+    "Skin is soft and enamel is too hard",
+    "Enamel has no cells left to rebuild it",
+    "Saliva cannot reach a hole"
+   ],
+   "a": 1,
+   "why": "Skin has living cells that divide and fill the gap. The cells who built enamel were lost when the tooth came through, so nobody is left to rebuild.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A dentist finds a dull white spot on a tooth, with no hole. What can still help?",
+   "opts": [
+    "Saliva and fluoride can put mineral back",
+    "Nothing helps until a hole forms",
+    "The spot must be drilled out at once"
+   ],
+   "a": 0,
+   "why": "Before the surface breaks, lost mineral can be put back. That is why finding the spot early matters.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "One village's children have brown-patched teeth. Their well holds too much fluoride. What helps most?",
+   "opts": [
+    "Brushing harder with more toothpaste",
+    "Eating fewer sweets",
+    "Safer water with less fluoride"
+   ],
+   "a": 2,
+   "why": "The patches come from swallowing too much fluoride while the teeth form, so the answer is to change the water. Sweets and brushing are not the cause here.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does rinsing with water alone leave most plaque on the teeth?",
+   "opts": [
+    "Plaque is sticky, so it needs rubbing to come off",
+    "Water is too weak to touch bacteria",
+    "Plaque is made of water and dissolves"
+   ],
+   "a": 0,
+   "why": "Plaque is a slime that glues the bacteria down. Rubbing, with a brush or a chewing stick, breaks it up.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A rat gnaws hard things all day, yet her front teeth stay the same length. Why?",
+   "opts": [
+    "Rat teeth stop growing in infancy",
+    "Gnawing wears them down as fast as they grow",
+    "Hard food makes them grow slowly"
+   ],
+   "a": 1,
+   "why": "Her front teeth never stop growing. Gnawing files them down at the same rate. A rat who could not gnaw would be in trouble.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a dentist check teeth every six months to a year, even with no pain?",
+   "opts": [
+    "Pain tells us at once when a hole starts",
+    "A check is needed only after a toothache",
+    "Pain comes late, so a check finds trouble earlier"
+   ],
+   "a": 2,
+   "why": "Enamel has no nerves, so pain begins only when decay is deep. A dentist can find and treat the early, painless stage.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Dentists find holes with an X-ray picture and a small mirror before any pain starts. At your next check-up, ask the dentist to show you the picture and point to the dark patches.",
+  "Fluoride toothpaste puts fluoride on your enamel twice a day. Look at a tube or its box, find the word fluoride, and look at how little a pea-sized blob really is.",
+  "In districts of Telangana, Andhra Pradesh, Rajasthan and Gujarat, the water in some wells holds too much fluoride. Water testing and the Nalgonda method, which uses alum and lime to take fluoride out of water, were made for this problem.",
+  "A dentist can paint a sealant into the deep grooves of the new molars that come at about six. If your molars have deep grooves, ask whether a sealant would help them.",
+  "Scientists such as Tanya Smith read the daily lines in ancient children's teeth to work out their ages and the hard times they lived through. A tooth is the part of a body that lasts longest.",
+  "Food labels list sugar by many names, such as glucose, fructose, jaggery, honey and syrup. Pick a packet of biscuits or a sweet drink and look for them, remembering that the bacteria use every one.",
+  "Where toothbrushes and toothpaste are hard to buy, a neem or babool datun, or a miswak, is a cheap way to rub plaque off. Ask a grown-up if anyone near you still uses one.",
+  "Chai and sherbet are often sipped slowly through a long conversation. Notice how long one cup lasts, and how many sips it holds, and work out how long the teeth are in attack."
+ ],
+ "spotted": [
+  {
+   "text": "Open your mouth in front of a mirror and look at the biting surface of a back molar. Notice the deep, narrow grooves where food hides. Most children's cavities start in these.",
+   "art": "A child with an open mouth and a small mirror, with an arrow to the grooves of a back molar."
+  },
+  {
+   "text": "Time a cup of sweet chai or sherbet at home from the first sip to the last. Notice how many minutes it takes and how many sips it holds. Each sip is a new push on your teeth.",
+   "art": "A hand holding a small glass of chai next to a clock, with a few sips marked."
+  },
+  {
+   "text": "Read the back of a toothpaste tube or box and find the word fluoride. Notice how small the pea-sized blob drawn on the box is compared with the whole brush.",
+   "art": "A toothpaste box with a pea-sized blob drawn on a brush and the word fluoride circled."
+  },
+  {
+   "text": "Watch a cow chewing at a roadside or a farm. Notice that her jaw moves from side to side, and look at her upper front gum. There are no teeth in the upper front, only a hard pad.",
+   "art": "A cow standing by a road with her mouth open and her upper front gum marked with an arrow."
+  },
+  {
+   "text": "If you see an Indian palm squirrel holding a nut or a bit of coconut, notice her front teeth as she gnaws. Notice that they are long and curved, and that the gnawing wears them to a chisel edge.",
+   "art": "A palm squirrel on a branch holding a nut, with her front teeth shown in a close-up circle."
+  },
+  {
+   "text": "Look at a fallen milk tooth, if you have one. Notice the bottom end, which is hollow and rough. This is where your body dissolved the root before the tooth fell.",
+   "art": "A milk tooth held between two fingers with an arrow pointing to the rough hollow root end."
+  }
+ ],
+ "ask_kids": [
+  "Which of your teeth do you use to bite a guava, and which to chew rice? How do you know which is which?",
+  "A friend says that a tooth that does not hurt cannot have a hole. What would you ask her to find out?",
+  "Bacteria in your mouth only make acid when they are fed sugar. When do you think your teeth get the longest rest in a day?",
+  "Your enamel was built before you were born and can never be rebuilt. How would you look after something that you cannot replace?",
+  "If you could choose a second set of teeth like a shark's, that comes again and again, what would you want to be different about your life?"
+ ],
+ "jokes": [
+  {
+   "j": "What time do you go to the dentist?",
+   "a": "Tooth-hurty! (2:30)"
+  },
+  {
+   "j": "Why did the shark never worry about losing a tooth?",
+   "a": "Because there was always another one coming up behind it, like a queue at a tea stall."
+  },
+  {
+   "j": "Why was the molar so good at maths?",
+   "a": "She was great at grinding out the answers."
+  },
+  {
+   "j": "Why does the crow never visit the dentist?",
+   "a": "She says, 'No teeth, no problem.' (Then she tells everyone about her gizzard.)"
+  },
+  {
+   "j": "What did the plaque say to the bacteria on the tooth?",
+   "a": "'Welcome home. The sugar bowl is just next door.'"
+  },
+  {
+   "j": "Why did the squirrel bring a file to the dentist?",
+   "a": "Her front teeth kept growing and she was tired of filing them on the walnut tree."
+  },
+  {
+   "j": "Why are wisdom teeth always late?",
+   "a": "They come at 17 and nobody sends them a reminder."
+  },
+  {
+   "j": "Why did the toothbrush get a job at the post office?",
+   "a": "She was great at delivering clean smiles."
+  },
+  {
+   "j": "What did the tooth say to the bacteria who wanted to throw a party?",
+   "a": "'No sugar, no party, and the brush is coming at bedtime.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A child takes sweet sips at 12:30, 1:00 and 1:50. Each sip starts 30 minutes of attack, and a new sip restarts the 30 minutes. How many minutes are the teeth under attack? How many would it be if the same three sips came together at 12:30?",
+   "answer": "90 minutes. If the three sips came together, 30 minutes.",
+   "explain": "The first sip runs from 12:30 to 1:00. The second sip, at 1:00, starts a new 30 minutes, to 1:30. So the first two sips make 60 minutes of attack, from 12:30 to 1:30. The third sip, at 1:50, is after 1:30, so it starts a new attack from 1:50 to 2:20, which is 30 more minutes. The total is 60 + 30 = 90. Three sips together would share one attack of 30 minutes.",
+   "math_unit": "math.time.duration.L4",
+   "context": "This problem works out how long teeth stay under attack when sweet sips come at different times.",
+   "why_maths": "The attacks join when sips come close together and stay apart when they are far. Counting the minutes shows how timing, and not the amount, decides how long the teeth are under attack."
+  },
+  {
+   "problem": "A child has 20 milk teeth and a grown-up has up to 32 teeth. Each milk tooth is replaced by one adult tooth. How many adult teeth have no milk tooth before them? What are they called?",
+   "answer": "12 teeth. They are the molars at the back, including the wisdom teeth.",
+   "explain": "Each of the 20 milk teeth is replaced by one adult tooth, so 20 of the adult teeth have a milk tooth before them. The rest are 32 - 20 = 12. These are the 12 back molars, which come up behind the milk teeth with nothing falling out to make room.",
+   "math_unit": "math.addition-subtraction.word-problems.L4",
+   "context": "This problem counts the teeth that come with no milk tooth to replace.",
+   "why_maths": "A subtraction finds the teeth that are new, and it shows why the first molars at about six are adult teeth that need care for a lifetime."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.body.L4",
+  "title": "This Body Is a Universe",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Inside a tooth: enamel, dentine and pulp",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a tooth cut in half and each layer named, to go with the dough tooth.",
+   "check": "Search for a short video that shows the three layers and does not claim that enamel can regrow. Check the id and the length before use."
+  },
+  {
+   "title": "How a cavity forms: bacteria, sugar and acid",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see plaque bacteria and acid acting on enamel, which the eggshell test cannot show.",
+   "check": "Search for a video that explains the steps and the loss and return of mineral. Check that it does not blame sugar alone."
+  },
+  {
+   "title": "Teeth of different animals: sharks, elephants and squirrels",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see shark tooth rows, elephant teeth and a gnawing rodent's front teeth, for the matching game.",
+   "check": "Search for a short, accurate video on animal teeth. Check that it matches the facts on the cards before use."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-vinegar",
+   "item": "White vinegar, 500 millilitres",
+   "kind": "material",
+   "why": "The sour liquid for the Eggshell Test and the coat challenge. About ₹30 to ₹60 at any grocery shop.",
+   "url": "https://www.amazon.in/s?k=white+vinegar+500+ml",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Strong lemon juice works more slowly. The shell may need two days instead of one."
+  },
+  {
+   "id": "b-cups",
+   "item": "Small clear plastic cups, a pack of 25",
+   "kind": "material",
+   "why": "So bubbles on the shell can be seen. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=small+clear+plastic+cups",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Small steel bowls work. The bubbles are harder to see."
+  },
+  {
+   "id": "b-chalk",
+   "item": "White blackboard chalk, one box",
+   "kind": "material",
+   "why": "A stand-in for eggshell if there is none. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=white+chalk+box",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use shells from eggs the family has already eaten."
+  },
+  {
+   "id": "b-brush",
+   "item": "A soft toothbrush kept for tests",
+   "kind": "tool",
+   "why": "To clean the model plaque off the forks. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=soft+toothbrush",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use a worn-out brush you have replaced."
+  },
+  {
+   "id": "b-datun",
+   "item": "A neem or babool datun",
+   "kind": "material",
+   "why": "To try one of the old Indian ways of cleaning teeth. About ₹10 to ₹30 in a market, or a fresh twig from a neem tree.",
+   "url": "https://www.amazon.in/s?k=neem+datun",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Leave the twig fork out of the test."
+  },
+  {
+   "id": "b-dough",
+   "item": "Play dough in white, yellow and pink",
+   "kind": "material",
+   "why": "For the model tooth. About ₹60 to ₹150.",
+   "url": "https://www.amazon.in/s?k=play+dough+set",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Make dough from maida and atta, with a pinch of turmeric for yellow and a few drops of beetroot juice for pink."
+  },
+  {
+   "id": "b-crayon",
+   "item": "A pack of wax crayons",
+   "kind": "material",
+   "why": "A wax coat for the shell challenge. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=wax+crayons",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use petroleum jelly or coconut oil alone."
+  },
+  {
+   "id": "b-jelly",
+   "item": "A small jar of petroleum jelly",
+   "kind": "material",
+   "why": "An oily coat for the shell challenge. About ₹30 to ₹50.",
+   "url": "https://www.amazon.in/s?k=petroleum+jelly+small",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Coconut oil from the kitchen works as well."
+  },
+  {
+   "id": "b-glue",
+   "item": "School glue, a small bottle",
+   "kind": "material",
+   "why": "A glue coat for the shell challenge. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=school+glue+small",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Flour mixed with a little water makes a paste that you can dry."
+  },
+  {
+   "id": "b-mirror",
+   "item": "A small pocket mirror",
+   "kind": "tool",
+   "why": "To look at your own teeth. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=small+pocket+mirror",
+   "used_in": [
+    "a1",
+    "a2"
+   ],
+   "plan": "Use the selfie camera of a phone."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A box of coloured pencils",
+   "kind": "tool",
+   "why": "For the tooth map, the attack strips and the diary. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils",
+   "used_in": [
+    "a1",
+    "a5",
+    "p1"
+   ],
+   "plan": "Any four colours of pen or crayon work."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: 2 pages of game cards and 3 worksheets of about 2 pages each",
+   "kind": "print",
+   "why": "The matching game needs its cards printed, and the worksheets are easier on paper. About ₹2 to ₹5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 18 cards by hand onto small pieces of paper, and answer the worksheets on plain paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do you think your teeth are made of?",
+   "a": "Mostly hard mineral, built by living cells. The outside is the hardest thing in the body."
+  },
+  {
+   "q": "How many teeth does a grown-up usually have, and how many does a young child have?",
+   "a": "Up to 32 for a grown-up. A young child has 20 milk teeth."
+  },
+  {
+   "q": "Is sugar alone enough to put a hole in a tooth? What do you think?",
+   "a": "Not alone. Bacteria turn sugar into acid first. This lesson finds out how."
+  },
+  {
+   "q": "What is a bacterium?",
+   "a": "A living being made of one cell, too small to see without a microscope."
+  },
+  {
+   "q": "Name two things you do to look after your teeth.",
+   "a": "Brushing, rinsing or visiting a dentist are all good answers."
+  },
+  {
+   "q": "What happens to a milk tooth before it falls out?",
+   "a": "The body dissolves its root, and an adult tooth pushes up from below."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CROWN",
+   "MOLAR",
+   "ROOTS",
+   "ACIDS",
+   "DATUN"
+  ],
+  "quiz": [
+   [
+    "An adult has up to 32 teeth.",
+    true,
+    "A child's first set has 20 teeth, and an adult can have up to 32."
+   ],
+   [
+    "Wisdom teeth come at about six years old.",
+    false,
+    "They come between about 17 and 25 years. The molars at six are different."
+   ],
+   [
+    "Healthy teeth are slightly yellow.",
+    true,
+    "The yellow dentine shows through the enamel. Pure white is not a sign of health."
+   ],
+   [
+    "Enamel is the softest part of a tooth.",
+    false,
+    "Enamel is the hardest part of the body."
+   ],
+   [
+    "A crow chews her food with her teeth.",
+    false,
+    "A crow has no teeth. She grinds food in a muscular part of her stomach."
+   ],
+   [
+    "A tooth is hung in its socket by thousands of tiny fibres.",
+    true,
+    "The fibres let a tooth sink a hair's width when you bite, and spring back."
+   ],
+   [
+    "The root of a tooth is usually longer than the crown.",
+    true,
+    "Most of a tooth is hidden below the gum."
+   ],
+   [
+    "The tooth fairy custom is older than the roof custom.",
+    false,
+    "The fairy story is a recent one. Roof customs are much older."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Incisor",
+     "Canine",
+     "Premolar",
+     "Plaque"
+    ],
+    "Plaque",
+    "The other three are kinds of tooth. Plaque is a film of bacteria on a tooth."
+   ],
+   [
+    [
+     "Vinegar",
+     "Lemon juice",
+     "Cola",
+     "Plain water"
+    ],
+    "Plain water",
+    "The other three are acid. Plain water has a pH of 7."
+   ],
+   [
+    [
+     "Crown",
+     "Root",
+     "Gum",
+     "Tusk"
+    ],
+    "Tusk",
+    "The other three belong to a human tooth. A tusk is an elephant's long front tooth."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "e2",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "a6",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
 }

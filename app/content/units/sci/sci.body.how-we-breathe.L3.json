@@ -724,5 +724,2848 @@
    "stethoscope",
    "mask"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "breathing",
+   "meaning": "Moving air into the lungs and out of them.",
+   "example": "You breathe when you play, eat and sleep, about 20 times in a minute when sitting quietly.",
+   "art": "A child sitting still with a small arrow showing air going in and out."
+  },
+  {
+   "term": "breath",
+   "meaning": "One move of air in and one move out.",
+   "example": "You can count one breath each time your tummy rises and falls.",
+   "art": "A tummy rising and falling with a number one beside it."
+  },
+  {
+   "term": "nostril",
+   "meaning": "One of the two openings of the nose through which air passes.",
+   "example": "You have a nostril on the left and one on the right.",
+   "art": "A close picture of a nose with two openings."
+  },
+  {
+   "term": "mucus",
+   "meaning": "A sticky, wet liquid that coats the inside of the nose and the air tubes and traps dust and germs.",
+   "example": "Dust that lands on the wet wall of your nose sticks to the mucus.",
+   "art": "The inside wall of a nose with specks stuck to a shiny sticky layer."
+  },
+  {
+   "term": "germ",
+   "meaning": "A living being too small to see that can make a body ill.",
+   "example": "Germs in the air can stick to the mucus in your nose.",
+   "art": "A very large drawing of a tiny round germ next to a grain of sand."
+  },
+  {
+   "term": "nasal cycle",
+   "meaning": "The way the two sides of the nose take turns to let more air through every few hours.",
+   "example": "One of your nostrils is narrower now, and in a few hours the other will be narrower.",
+   "art": "Two nostrils, one drawn wide and one narrow, with an arrow swapping them."
+  },
+  {
+   "term": "windpipe",
+   "meaning": "The tube that carries air from the throat down towards the lungs.",
+   "example": "You can feel the bumps of the windpipe at the front of your neck.",
+   "art": "A neck outline showing a tube with rings at the front."
+  },
+  {
+   "term": "cartilage",
+   "meaning": "The firm, bendy material in your ears, the tip of your nose and the rings of your windpipe.",
+   "example": "Bend the top of your ear and feel the cartilage spring back.",
+   "art": "A hand bending an ear."
+  },
+  {
+   "term": "food pipe",
+   "meaning": "The tube that carries food from the mouth down to the stomach.",
+   "example": "The food pipe lies behind the windpipe in your neck.",
+   "art": "A neck outline showing the food pipe behind the windpipe."
+  },
+  {
+   "term": "voice box",
+   "meaning": "The part at the top of the windpipe that makes the sound of your voice.",
+   "example": "Hum with two fingers on your throat and feel the voice box buzz.",
+   "art": "A child humming with two fingers on the throat."
+  },
+  {
+   "term": "vocal cords",
+   "meaning": "Two small folds in the voice box that shake when air passes between them and make sound.",
+   "example": "The vocal cords come together when you sing and stay apart when you only breathe.",
+   "art": "Two small folds in a tube, one open and one closed."
+  },
+  {
+   "term": "lungs",
+   "meaning": "The two soft, stretchy parts in the chest where oxygen passes into the blood.",
+   "example": "You have a lung on each side of your chest, with your heart between them.",
+   "art": "A chest outline with two lungs and a heart between them."
+  },
+  {
+   "term": "air tubes",
+   "meaning": "The branching tubes inside the lungs that carry air from the windpipe to the air sacs.",
+   "example": "The air tubes divide again and again, like a tree turned upside down.",
+   "art": "A branching tree drawn upside down inside a lung shape."
+  },
+  {
+   "term": "air sac",
+   "meaning": "A tiny thin-walled bag at the end of the smallest air tube, where oxygen passes into the blood.",
+   "example": "A bunch of air sacs looks like a bunch of grapes.",
+   "art": "A bunch of small grape-like bags at the tip of a thin tube."
+  },
+  {
+   "term": "oxygen",
+   "meaning": "A gas in the air that every living part of your body needs.",
+   "example": "About 21 parts in every 100 parts of the air around you are oxygen.",
+   "art": "A blue dot for oxygen entering a small red blood tube."
+  },
+  {
+   "term": "carbon dioxide",
+   "meaning": "A gas that your body makes and breathes out.",
+   "example": "There is more carbon dioxide in the air you breathe out than in the air you breathe in.",
+   "art": "A yellow dot leaving a red blood tube."
+  },
+  {
+   "term": "nitrogen",
+   "meaning": "The most common gas in the air, which your body does not use and breathes out again.",
+   "example": "About 78 parts in every 100 parts of air are nitrogen.",
+   "art": "A large circle with 78 dots shaded to show the share of nitrogen in the air."
+  },
+  {
+   "term": "gas",
+   "meaning": "A kind of matter that spreads out to fill any space and that we usually cannot see.",
+   "example": "Air is a mixture of gases.",
+   "art": "A balloon with arrows showing a gas spreading outwards."
+  },
+  {
+   "term": "surfactant",
+   "meaning": "A slippery liquid inside the air sacs that stops the wet walls from sticking together.",
+   "example": "Surfactant works like soap and lets the air sacs open easily with every breath.",
+   "art": "A tiny bag with a thin soapy layer on its inside wall."
+  },
+  {
+   "term": "diaphragm",
+   "meaning": "A sheet of muscle under the lungs, shaped like an upturned bowl, that flattens and moves down when you breathe in.",
+   "example": "Put a hand on your tummy and feel it push out as the diaphragm moves down.",
+   "art": "A chest outline showing a curved muscle under the lungs flattening."
+  },
+  {
+   "term": "ribs",
+   "meaning": "The curved bones that make the cage of your chest.",
+   "example": "You can feel your ribs on the sides of your chest.",
+   "art": "A rib cage with curved bones round a chest."
+  },
+  {
+   "term": "rib muscles",
+   "meaning": "Small muscles between the ribs that lift the ribs up and out when you breathe in.",
+   "example": "Put your hands on your sides and feel your ribs move out as you breathe in.",
+   "art": "Two hands on the sides of the chest with arrows going outwards."
+  },
+  {
+   "term": "air pressure",
+   "meaning": "The push that air makes on everything it touches.",
+   "example": "The air presses on your skin all the time, but you do not feel it.",
+   "art": "A person with small arrows pressing on all sides."
+  },
+  {
+   "term": "cell",
+   "meaning": "A tiny living part that every body is made of.",
+   "example": "Your body is made of many lakh crore cells.",
+   "art": "A single cell drawn very large inside a body outline."
+  },
+  {
+   "term": "respiration",
+   "meaning": "What happens inside every cell: oxygen is used to get energy from food, and carbon dioxide and water are made.",
+   "example": "Respiration goes on in every cell of your body, even in your toes.",
+   "art": "A cell with oxygen going in and carbon dioxide going out."
+  },
+  {
+   "term": "energy",
+   "meaning": "A word scientists use for what lets things move, grow, warm up or change. We can measure how much of it changes hands, but there is no simple picture of what energy is.",
+   "example": "A runner uses energy that came from food.",
+   "art": "A girl running with a small sandwich icon beside her."
+  },
+  {
+   "term": "cilia",
+   "meaning": "Tiny waving hairs on the cells of the air tubes that sweep mucus and dust upwards.",
+   "example": "The cilia of your windpipe move mucus up about a centimetre a minute.",
+   "art": "A row of tiny waving hairs on a wall with a stream of mucus above."
+  },
+  {
+   "term": "cough",
+   "meaning": "A strong blast of air from the lungs that pushes mucus and dust out of the air tubes.",
+   "example": "You cough when a crumb tickles your windpipe.",
+   "art": "A child coughing with small lines coming from the mouth."
+  },
+  {
+   "term": "sneeze",
+   "meaning": "A strong blast of air through the nose that pushes dust out.",
+   "example": "You sneeze when dust tickles the inside of your nose.",
+   "art": "A child sneezing into the elbow with tiny dots flying out."
+  },
+  {
+   "term": "smoke",
+   "meaning": "A mix of gases and very small specks made when something burns.",
+   "example": "Smoke from burning rubbish drifts over a lane.",
+   "art": "A pile of burning rubbish with a plume of smoke."
+  },
+  {
+   "term": "fine dust (PM2.5)",
+   "meaning": "Specks about 30 times thinner than a hair, which float past the nose and mucus and settle deep in the lungs.",
+   "example": "Vehicle exhaust, burning rubbish and cooking fires make fine dust.",
+   "art": "A hair beside a very tiny speck, much thinner."
+  },
+  {
+   "term": "asthma",
+   "meaning": "A condition in which the air tubes swell and narrow, so that breathing is harder.",
+   "example": "A child with asthma may wheeze when the air has dust or smoke.",
+   "art": "A child using an inhaler with a doctor beside."
+  },
+  {
+   "term": "inhaler",
+   "meaning": "A small device that puffs medicine into the air tubes, to help a person with asthma breathe more easily.",
+   "example": "A child with asthma takes a puff from an inhaler.",
+   "art": "A small inhaler held by a child."
+  },
+  {
+   "term": "gills",
+   "meaning": "Feathery red folds behind a fish's head that take oxygen from the water into the blood.",
+   "example": "A fish opens and closes the gill covers as water flows over the gills.",
+   "art": "A fish with the gill cover lifted to show red folds."
+  },
+  {
+   "term": "pores (stomata)",
+   "meaning": "Tiny openings, mostly on the underside of leaves, through which gases pass in and out.",
+   "example": "A patch of leaf the size of your fingernail has thousands of pores.",
+   "art": "A leaf underside magnified with tiny oval openings."
+  },
+  {
+   "term": "guard cells",
+   "meaning": "The two cells beside each leaf pore that open and close it.",
+   "example": "Guard cells close the pore when the plant needs to save water.",
+   "art": "A pore drawn between two curved cells, open and closed."
+  },
+  {
+   "term": "mangrove",
+   "meaning": "A kind of tree that grows in salty mud on the coast, with roots that stand up out of the mud to take in air.",
+   "example": "Mangroves grow at Pichavaram in Tamil Nadu and in the Sundarbans.",
+   "art": "Mangrove trees at low tide with their roots standing up out of the mud."
+  },
+  {
+   "term": "yawn",
+   "meaning": "A slow, deep breath in with the mouth wide open, followed by a shorter breath out.",
+   "example": "Nobody is sure why we yawn, and a yawn can spread from person to person.",
+   "art": "A child yawning with a hand over the mouth."
+  },
+  {
+   "term": "hiccup",
+   "meaning": "A sudden jerk of the diaphragm that snaps the voice box shut and makes a short sound.",
+   "example": "A hiccup makes a short 'hic' sound that you cannot stop at once.",
+   "art": "A child with a small 'hic' in a speech bubble."
+  },
+  {
+   "term": "prana",
+   "meaning": "The old Sanskrit word for breath and also for the force of life.",
+   "example": "In the Chandogya Upanishad, the breath is the one that stays when speech, sight and hearing leave.",
+   "art": "A circle with a line of breath flowing through a body outline."
+  },
+  {
+   "term": "ventilator",
+   "meaning": "A machine that gently pushes air into the lungs of a person who cannot breathe well alone, and then lets it out.",
+   "example": "A ventilator in a hospital helps a patient breathe while the lungs heal.",
+   "art": "A hospital machine with a tube to a patient's mask."
+  },
+  {
+   "term": "stethoscope",
+   "meaning": "A tool with two earpieces and a flat disc, which lets a doctor hear sounds inside the body.",
+   "example": "A doctor puts the stethoscope on your back to hear your breath moving.",
+   "art": "A doctor listening to a child's chest with a stethoscope."
+  },
+  {
+   "term": "mask",
+   "meaning": "A cover for the nose and mouth made of layers of cloth or special material that catches specks before they reach the lungs.",
+   "example": "A mask with several layers of cloth catches more fine dust than one thin layer.",
+   "art": "A child wearing a mask with layers cut open."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Bottle Chest: what really fills the balloon?",
+   "mins": 30,
+   "days": 1,
+   "question": "When you pull the bottom sheet of the bottle chest down, does the balloon fill because you blew into it, or because something else pushed air in? What happens if there is a hole in the bottle?",
+   "predict": "Before you pull, guess what will happen to the balloon when you pull the sheet down, push it up, and pull it down with a hole open in the bottle. Say why you think so.",
+   "fair_test": "Each arm is tried three times with the same bottle, the same balloon and the same pull. Only one thing changes from arm to arm: the direction of the sheet, or whether the hole is open. You judge the balloon each time in the same way, by measuring its widest part with a ruler.",
+   "results_table": [
+    "Arm",
+    "Try 1: width of the balloon (centimetres)",
+    "Try 2: width (centimetres)",
+    "Try 3: width (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "a clear plastic bottle of 1 litre",
+     "qty": 1
+    },
+    {
+     "item": "a small balloon",
+     "qty": 1
+    },
+    {
+     "item": "a big balloon or a piece of a rubber glove",
+     "qty": 1
+    },
+    {
+     "item": "two rubber bands",
+     "qty": 2
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "scissors, for a grown-up only",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the bottle and makes the hole, and tapes the cut edge, because cut plastic is sharp.",
+   "record": "Fill in the table for the three arms. Draw the bottle chest with the balloon inside. Then write three lines: what I think, what I saw, why.",
+   "context": "In this experiment you build a model of the chest from a bottle and balloons. You find out what really fills the balloon, which is what really fills your lungs. It takes about 30 minutes.",
+   "setup": [
+    {
+     "caption": "A plastic bottle with its bottom cut off, a small balloon hanging inside from the neck, and a stretched sheet over the cut end.",
+     "art": "A cut plastic bottle with a small balloon hanging inside from the neck and a stretched balloon sheet fixed over the cut bottom with a rubber band."
+    },
+    {
+     "caption": "Pulling the sheet down makes the small balloon fill.",
+     "art": "A hand pulling down a rubber sheet on the bottom of the bottle, with the small balloon inside now filled."
+    },
+    {
+     "caption": "A pencil-wide hole in the side of the bottle, open and then covered with a finger.",
+     "art": "A bottle with a small hole in its side and a finger covering the hole in a second picture."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 10,
+     "do": "A grown-up cuts the bottom off the bottle and tapes the cut edge. Push the small balloon through the neck so that it hangs inside, and fold its mouth over the bottle's mouth. Cut a piece from the big balloon, stretch it over the cut bottom, and fix it with a rubber band. A grown-up then makes a pencil-wide hole in the side of the bottle, a hand's width above the sheet, with the tip of the scissors.",
+     "say": "We are going to build a model of the chest. The bottle is the chest, the small balloon is a lung and the stretched sheet is the diaphragm.",
+     "kid": "A grown-up cuts the bottle. Then you put the small balloon in the neck. Stretch the sheet over the bottom and fix it with a rubber band.",
+     "adult": true,
+     "parent": "Check that the sheet is tight and the balloon mouth is folded over the bottle's mouth without a gap. A leak is the most common problem. If the balloon does not fill in the first test, re-tape the sheet, or use a smaller bottle or a stronger piece of glove."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask your child to guess what will happen in each of the three arms, and to say why. Write the guesses in the notebook.",
+     "say": "Arm A: you pull the sheet down with the hole covered. Arm B: you push it up with the hole covered. Arm C: you pull it down with the hole open. What will happen to the balloon each time?",
+     "kid": "Guess what happens in each arm. Say why.",
+     "adult": false,
+     "parent": "Do not give the answer. Let the test answer it.",
+     "ask": [
+      {
+       "q": "What will happen to the balloon, and why?",
+       "good": [
+        "It will fill when the sheet goes down, because there is more room.",
+        "It will fill when you pull, because the sheet pulls the balloon open.",
+        "It will not fill with the hole open. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s3",
+     "mins": 5,
+     "do": "Arm A. Cover the hole with a finger. Pull the sheet down gently by the middle, as far as it goes, and measure the widest part of the small balloon. Let go and repeat. Do it three times and write down the three widths.",
+     "say": "Arm A. Hold your finger on the hole. Pull the sheet down. How wide does the balloon get?",
+     "kid": "Arm A: finger on the hole. Pull the sheet down. Measure the balloon three times.",
+     "adult": false,
+     "parent": "Measure with the ruler across the widest part of the balloon, at about the same pull each time. The balloon usually swells to about 4 to 8 centimetres. A smaller bottle gives a smaller balloon."
+    },
+    {
+     "id": "e1s4",
+     "mins": 3,
+     "do": "Arm B. Keep your finger on the hole. Push the sheet gently up into the bottle and look at the balloon. Do it three times and write down what you see.",
+     "say": "Arm B. Push the sheet up. What happens to the balloon?",
+     "kid": "Arm B: finger on the hole. Push the sheet up. Look at the balloon.",
+     "adult": false,
+     "parent": "The balloon shrinks or stays crumpled when the sheet goes up. Air is pushed out of the balloon and through the neck."
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "Arm C. Take the finger off the hole. Pull the sheet down as far as before, three times, and measure the balloon each time. Then cover the hole again and pull once more to check.",
+     "say": "Arm C. Leave the hole open. Pull the sheet down. What happens to the balloon now?",
+     "kid": "Arm C: leave the hole open. Pull the sheet down. Measure the balloon.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did the balloon stay flat with the hole open?",
+       "good": [
+        "With the hole open, air came in through the hole and not through the neck.",
+        "The balloon fills only when the sheet makes more room in a closed space."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s6",
+     "mins": 4,
+     "do": "Ask your child to say or write three lines: what I think, what I saw, why. Then ask what the test cannot tell us about lungs.",
+     "say": "Which arm filled the balloon? What pushed the air into the balloon? You never blew into it.",
+     "kid": "Say what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "Say honestly that the model is a drawing that explains. It shows that more room lets air in, and does not copy a real chest. The answer is that the air around us pushes in when the chest makes more room.",
+     "ask": [
+      {
+       "q": "What does the model not show?",
+       "good": [
+        "Real lungs are not balloons in a bottle.",
+        "Real lungs sit in a chest that is sealed by a thin wet sheet, and the model has no ribs.",
+        "In the model the diaphragm is pulled by hand, and in the body it is a muscle."
+       ]
+      }
+     ],
+     "think": "If the air outside pushes air into your lungs, what is the work of your muscles?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Count My Breaths: resting, running and getting back",
+   "mins": 25,
+   "days": 1,
+   "question": "How many breaths do you take in one minute when you are resting? How does that change after one minute of jogging on the spot, and how long does it take to settle back?",
+   "predict": "Before you start, guess how many breaths you take in one minute at rest. Then guess what will happen to the number after jogging, and how many minutes it will take to settle. Say why you think so.",
+   "fair_test": "The same child is counted each time, sitting in the same chair, with the same grown-up counting. The child does not count their own breaths, because counting changes how you breathe. One breath is one rise and fall of the tummy. The jog is the same for the same time.",
+   "results_table": [
+    "Moment",
+    "Breaths counted in 30 seconds",
+    "Breaths in one minute (times 2)"
+   ],
+   "materials": [
+    {
+     "item": "a clock or a phone timer with seconds",
+     "qty": 1
+    },
+    {
+     "item": "a paper and pencil",
+     "qty": 1
+    },
+    {
+     "item": "a chair and a clear patch of floor",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for: resting (two counts), straight after jogging, and each minute after until you are back to resting. Then write three lines: what I think, what I saw, why.",
+   "context": "In this experiment a grown-up counts your breaths when you are resting and after jogging, and you find how fast your breathing changes and settles. It shows what your body does with carbon dioxide. It takes about 25 minutes.",
+   "setup": [
+    {
+     "caption": "A child sits and draws while the grown-up watches the tummy rise and fall and counts with a timer.",
+     "art": "A child sitting and drawing while a grown-up looks at the child's tummy with a timer in hand."
+    },
+    {
+     "caption": "A child jogging on the spot for one minute.",
+     "art": "A child jogging on the spot in a clear patch of floor."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Show your child how to see one breath: one rise and one fall of the tummy. Practise counting your own tummy for 15 seconds. Then ask your child to sit and draw a picture while you count their breathing.",
+     "say": "One breath is one rise and one fall of the tummy. I will count your breaths while you draw, because counting your own breaths makes them change.",
+     "kid": "Learn what one breath is. Then sit and draw while a grown-up counts.",
+     "adult": false,
+     "parent": "Look at the child's tummy or the side of the chest. Do not tell the child you are counting at the start of each count. Count out loud only after the time is up."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess before anything is counted. Write the guess down.",
+     "say": "How many breaths do you take in a minute sitting still? How many after jogging? How many minutes until you are calm again?",
+     "kid": "Guess the three numbers. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will happen, and why?",
+       "good": [
+        "It will be faster after jogging, because the muscles need more oxygen.",
+        "It will take about two or three minutes to settle. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "Count the child's breaths for 30 seconds while the child draws. Multiply by 2. Wait one minute, and count again. Write both.",
+     "say": "Draw quietly for two minutes. I will count your tummy for 30 seconds, twice.",
+     "kid": "Draw quietly. The grown-up counts twice.",
+     "adult": false
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Ask the child to jog on the spot for one minute with high knees. Straight away, sit down and count for 30 seconds. Multiply by 2 and write it.",
+     "say": "Jog on the spot for one minute. Now sit. I will count right now.",
+     "kid": "Jog for one minute. Then sit down at once.",
+     "adult": false,
+     "parent": "Stop if your child feels dizzy or unwell. A light jog is enough, and the child should still be able to talk."
+    },
+    {
+     "id": "e2s5",
+     "mins": 6,
+     "do": "Count again for 30 seconds at the end of each minute after jogging, until the count is back to the resting number. Write each count. The child keeps drawing.",
+     "say": "Keep drawing. I count again each minute until you are back to where you started.",
+     "kid": "Keep drawing. The grown-up counts each minute until you are calm.",
+     "adult": false,
+     "wait": "Two to five minutes"
+    },
+    {
+     "id": "e2s6",
+     "mins": 4,
+     "do": "Ask your child to say or write three lines: what I think, what I saw, why. Then ask what the test cannot tell us.",
+     "say": "How did your breathing change? How long did it take to settle? Why do you think the body does that?",
+     "kid": "Say what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "Say that a child at rest takes about 20 breaths a minute, and that this may be 15 to 25 on a calm day. After a minute of jogging, 30 to 45 is usual. Settling takes a few minutes.",
+     "ask": [
+      {
+       "q": "What did the test not show?",
+       "good": [
+        "It was one child counted by eye.",
+        "A different jog or a different day may give different numbers.",
+        "We did not measure how deep each breath was."
+       ]
+      }
+     ],
+     "think": "What is your body sensing when it makes you breathe faster?"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "title": "The Breath Bottle: how much air is in one breath?",
+   "mins": 30,
+   "days": 1,
+   "question": "How much air does one quiet breath move, and how much does your biggest breath move?",
+   "predict": "Before you start, guess how many cups of air your biggest breath will push into the bottle, and how many cups one quiet breath will push. Say why you think so.",
+   "fair_test": "The same child breathes out into the same bottle each time. Each measure uses the same cup and the same bucket of water. For a quiet breath, you blow out four quiet breaths and divide by 4, because one quiet breath is too little to measure by itself.",
+   "results_table": [
+    "Breath",
+    "Cups of water pushed out",
+    "Litres of air (cups times the cup size)",
+    "Per breath"
+   ],
+   "materials": [
+    {
+     "item": "a 2 litre plastic bottle with a cap",
+     "qty": 1
+    },
+    {
+     "item": "a bucket or a large steel pot, half full of water",
+     "qty": 1
+    },
+    {
+     "item": "a clean bendy straw for each person",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup or a small cup of a known size, such as 100 millilitres or 200 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen, a paper and a pencil, and an old towel",
+     "qty": 1
+    }
+   ],
+   "safety": "Breathe in through your nose, and only breathe out through the straw. Rest between big breaths, and stop if you feel dizzy. Use a new straw for each person.",
+   "record": "Fill in the table for four quiet breaths and for your biggest breath. Then work out the air in one quiet breath. Write three lines: what I think, what I saw, why.",
+   "context": "In this experiment you catch your breath in a bottle of water and measure how much air moves in one quiet breath and in your biggest breath. It shows how much of your lungs you use at rest. It takes about 30 minutes.",
+   "setup": [
+    {
+     "caption": "A bottle full of water turned upside down in a bucket, with a straw going up into the bottle.",
+     "art": "A 2 litre bottle full of water turned upside down in a bucket with a bendy straw going up into its neck."
+    },
+    {
+     "caption": "Air from a breath goes in and pushes the water out of the bottle.",
+     "art": "The same bottle half empty with bubbles of air at the top and the water level lower inside."
+    },
+    {
+     "caption": "The water that was pushed out is measured by topping up the bottle with cups.",
+     "art": "A hand pouring a measured cup of water into a bottle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e3s1",
+     "mins": 8,
+     "do": "Half fill the bucket with water in the bathroom or on a tray with a towel. Fill the bottle to the top with water and screw on the cap. Turn it upside down in the bucket and take off the cap under the water, keeping the neck under the surface. Slip a clean straw up into the bottle's neck. Hold the bottle upright.",
+     "say": "We are going to catch a breath in a bottle. The air will push the water out.",
+     "kid": "Fill the bottle. Turn it upside down in the bucket. Put the straw in.",
+     "adult": false,
+     "parent": "Do the whole test over a tray or in the bathroom. Keep the neck under the water so that the water does not drop out. If the bottle loses water before you start, fill it again."
+    },
+    {
+     "id": "e3s2",
+     "mins": 3,
+     "do": "Ask your child to guess how many cups of air each kind of breath will push into the bottle. Write the guesses down.",
+     "say": "How many cups of air will your biggest breath fill? How many for one quiet breath?",
+     "kid": "Guess the cups for a big breath and a quiet breath.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much air do you think moves?",
+       "good": [
+        "A quiet breath moves less than a cup or two.",
+        "A big breath moves several cups. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e3s3",
+     "mins": 7,
+     "do": "Breathe in through your nose and out through the straw, four quiet breaths in a row, with a pause between. Then put the cap on under the water, lift the bottle out and top it up to the brim by pouring measured cups. Count the cups.",
+     "say": "Breathe in through your nose. Breathe out gently through the straw. Do it four times.",
+     "kid": "Do four quiet breaths into the bottle. Then measure the water you pushed out.",
+     "adult": false,
+     "parent": "A quiet breath moves about as much as a small cup or two, so four quiet breaths usually fill about 1 to 2 litres, depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
+    },
+    {
+     "id": "e3s4",
+     "mins": 7,
+     "do": "Fill the bottle again and turn it over in the bucket. Take in your biggest breath through the nose and blow it all out through the straw. Cap the bottle, lift it out and measure by cups.",
+     "say": "Take the biggest breath you can. Blow it all out. How much water did it push out?",
+     "kid": "Take your biggest breath. Blow it all out. Measure the water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much air was in your biggest breath?",
+       "good": [
+        "Roughly 1 to 2 litres for a child of this age. If all the water went out, the breath was more than 2 litres, and you say so."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e3s5",
+     "mins": 5,
+     "do": "Divide the four quiet breaths by 4 to get the air in one quiet breath. Compare it with the big breath. Ask your child to say or write three lines: what I think, what I saw, why.",
+     "say": "How many quiet breaths would fit in your biggest breath? Why do we not use all our lungs when we are sitting still?",
+     "kid": "Work out one quiet breath. Compare it with the big one. Say what you saw and why.",
+     "adult": false,
+     "parent": "Numbers vary a lot from child to child. A result well away from the figures in the notes is not wrong. Say that the air left in the lungs after a big breath out is not measured by this test.",
+     "ask": [
+      {
+       "q": "What did the test not show?",
+       "good": [
+        "It does not show how much air stays in the lungs after a big breath out.",
+        "It was one child, and straws and bottles are only a rough measure."
+       ]
+      }
+     ],
+     "think": "Why does the body keep some of its lung room in reserve?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Breath Journey: a path game with 14 squares and 18 question cards",
+   "mins": 27,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a board game for 2 to 4 players. Each player is one breath, travelling from the nostril to an air sac. Squares help you, slow you down or ask you a question about the air path. It helps you remember what the nose, windpipe and tubes do.",
+   "setup": [
+    {
+     "caption": "The 14 squares laid out in a line from the nostril to the air sac, with one marker for each player on square 1.",
+     "art": "A paper strip of 14 squares from Nostril to Air sac with small paper markers on the first square."
+    },
+    {
+     "caption": "The move cards and the question cards in two piles, face down.",
+     "art": "Two piles of cards face down beside the paper board."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "The path board: 14 squares",
+     "items": [
+      "Square 1, Nostril: you have taken a breath in. Start here.",
+      "Square 2, Nose hairs: they catch big dust. Move forward 1.",
+      "Square 3, Mucus walls: dust and germs stick to the mucus. Move forward 2.",
+      "Square 4, Warm, wet nose: the air is warmed and wetted. Draw a question card. If you are right, move forward 1.",
+      "Square 5, The throat: a flap keeps food out of the windpipe. Draw a question card. If you are right, move forward 1.",
+      "Square 6, Voice box: hum a note for 3 seconds. Then move forward 1.",
+      "Square 7, Windpipe: rings hold the tube open. Move forward 1.",
+      "Square 8, Smoke! Smoke slows the cilia. Go back 2 squares, unless you answer a question card right.",
+      "Square 9, Two lungs: the windpipe splits in two. Move forward 1.",
+      "Square 10, Branching tubes: the tubes split again and again. Draw a question card. If you are right, move forward 2.",
+      "Square 11, Cilia sweep: a carpet of mucus moves up. Move forward 2.",
+      "Square 12, Fine dust slips past the guards. Cough! Go back 1 square.",
+      "Square 13, Smallest tubes: they are thinner than a hair. Draw a question card. If you are right, move forward 1.",
+      "Square 14, Air sac: oxygen passes into the blood. You have arrived. Reach or pass this square to finish."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 move cards",
+     "items": [
+      "Move 1",
+      "Move 1",
+      "Move 1",
+      "Move 1",
+      "Move 2",
+      "Move 2",
+      "Move 2",
+      "Move 2",
+      "Move 3",
+      "Move 3",
+      "Move 3",
+      "Move 3"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "18 question cards (front: the question, back: the answer)",
+     "items": [
+      {
+       "f": "True or false: your lungs have muscles that pull them wider.",
+       "b": "False. A lung is soft and stretchy. The diaphragm and the rib muscles do the moving."
+      },
+      {
+       "f": "Which part under the lungs flattens and moves down when you breathe in?",
+       "b": "The diaphragm."
+      },
+      {
+       "f": "Why does a cold steel plate fog up when you breathe out on it?",
+       "b": "The warm, wet air meets the cold plate, and the water turns into tiny drops."
+      },
+      {
+       "f": "Is the air you breathe out the same as the air you breathe in?",
+       "b": "No. It has less oxygen, about 16 parts in 100 instead of 21, and more carbon dioxide. It is also warmer and wetter."
+      },
+      {
+       "f": "Why do you breathe faster when you run?",
+       "b": "The muscles make more carbon dioxide. A part at the base of the brain senses it and speeds up the breathing."
+      },
+      {
+       "f": "What do the tiny hairs called cilia do?",
+       "b": "They wave together and sweep mucus, with the dust stuck in it, up towards the throat."
+      },
+      {
+       "f": "What is surfactant for?",
+       "b": "It is a soapy film that stops the wet air sacs from sticking shut."
+      },
+      {
+       "f": "How does an earthworm take in oxygen?",
+       "b": "Through its thin, damp skin."
+      },
+      {
+       "f": "What do gills do for a fish?",
+       "b": "They take oxygen that is dissolved in the water into the fish's blood."
+      },
+      {
+       "f": "True or false: plants do not breathe at all.",
+       "b": "False. Gases pass in and out through tiny pores, and every plant cell respires day and night."
+      },
+      {
+       "f": "Why is breathing harder at the top of a high mountain?",
+       "b": "The air is still 21 parts oxygen, but each breath holds less air, so it holds less oxygen."
+      },
+      {
+       "f": "Name one thing that makes fine dust.",
+       "b": "Vehicle exhaust, burning rubbish, firecrackers, factory chimneys or cooking fires."
+      },
+      {
+       "f": "What shape do the air tubes make inside a lung?",
+       "b": "A tree turned upside down, with the windpipe as the trunk."
+      },
+      {
+       "f": "True or false: you can hold your breath for as long as you decide.",
+       "b": "False. You can hold it for a while, but the brain soon makes you breathe."
+      },
+      {
+       "f": "What is the word for what cells do with oxygen to get energy from food?",
+       "b": "Respiration."
+      },
+      {
+       "f": "Which machine pushes air gently into the lungs of a person who cannot breathe well alone?",
+       "b": "A ventilator."
+      },
+      {
+       "f": "True or false: you breathe equally through both nostrils all day.",
+       "b": "False. One side is narrower, and the two sides swap every few hours. This is the nasal cycle."
+      },
+      {
+       "f": "What happens in the voice box when you speak?",
+       "b": "Two small folds close together and shake as air passes between them, making sound."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "4 paper markers, one for each player",
+     "items": [
+      "Marker 1: red",
+      "Marker 2: blue",
+      "Marker 3: green",
+      "Marker 4: yellow"
+     ]
+    }
+   ],
+   "rules": [
+    "Each player puts a paper marker on square 1. Use paper markers or bottle caps. Keep small things away from children under 5.",
+    "Shuffle the 12 move cards and the 18 question cards into two face-down piles.",
+    "On your turn, take the top move card and move your marker forward that many squares. Then do what the square says.",
+    "When a square says to draw a question card, the player on your left reads the question from the front. If you answer right, you take the bonus. If not, you stay where you are.",
+    "If the move pile or the question pile runs out, shuffle the used cards and make a new pile.",
+    "You cannot go back past square 1.",
+    "The first player to reach or pass square 14 wins. The others carry on, so that everybody ends in an air sac. Or play together and try to get all the markers to square 14 in 12 rounds.",
+    "If two answers are both true, say why in one sentence. If the others agree, you count as right."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 14 squares, the move cards, the question cards and the markers from the printed sheets. A grown-up cuts for a child under 8. Lay the squares in a line, with square 1 on the left. Shuffle the cards into two piles.",
+     "say": "Today we play a game about the path air takes into the lungs. First we cut out the pieces.",
+     "kid": "Cut out the pieces with a grown-up. Lay the squares in a line.",
+     "adult": true,
+     "parent": "Scissors are for the grown-up if the child is under 8. Keep the pieces in an envelope for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 3,
+     "do": "Read the 14 squares aloud together from the nostril to the air sac and say what each part does.",
+     "say": "Here is the path of one breath. Which part comes next?",
+     "kid": "Read the 14 squares together.",
+     "adult": false
+    },
+    {
+     "id": "g1s3",
+     "mins": 15,
+     "do": "Play the game with the rules above. After each question, say the answer in one more sentence of your own.",
+     "say": "Take a move card. Move. What does the square say?",
+     "kid": "Take turns. Move your marker and follow the square.",
+     "adult": false,
+     "parent": "For a child under 9, read the question twice. For a game for one child, play against a second marker that you move for 'the smoke' and see if the child gets to the air sac first."
+    },
+    {
+     "id": "g1s4",
+     "mins": 4,
+     "do": "Talk about the squares that helped and the squares that slowed you down. Ask which part of the air path guards the lungs best.",
+     "say": "Which square helped most? Which one slowed you down? Why?",
+     "kid": "Talk about the squares. Which helped most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part guards the lungs best?",
+       "good": [
+        "The nose with its hairs and mucus catches most dust.",
+        "The cilia keep sweeping the dust out of the tubes.",
+        "Fine dust slips past all of the guards, which is why clean air matters."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two nostrils: the cold plate test",
+   "mins": 22,
+   "days": 1,
+   "context": "In this activity you breathe out onto a cold steel plate and see two foggy patches, one for each nostril. You find that the two sides do not let the same amount of air through, which is the nasal cycle.",
+   "materials": [
+    {
+     "item": "a steel plate or a small mirror",
+     "qty": 1
+    },
+    {
+     "item": "a paper and pencil",
+     "qty": 1
+    }
+   ],
+   "record": "A drawing of the two foggy patches with the bigger one marked, and a note of the time.",
+   "setup": [
+    {
+     "caption": "A cold plate held flat under the nose.",
+     "art": "A child holding a flat steel plate under the nose and breathing out gently."
+    },
+    {
+     "caption": "Two foggy patches on the plate, one bigger than the other.",
+     "art": "A steel plate with two oval foggy patches, the left one bigger than the right one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 12,
+     "do": "Put the plate in the fridge for 10 minutes before you start, and talk about the nose while you wait. In hot weather, this step matters. Ask your child where they think the air goes when they breathe in.",
+     "say": "While the plate cools, tell me: where does air go when you breathe in? Do you think both nostrils do the same job?",
+     "kid": "Put the plate in the fridge for 10 minutes. Guess whether both nostrils do the same work.",
+     "adult": false,
+     "parent": "A steel plate or a small mirror works. A plate from the fridge gives a clearer fog than a warm one.",
+     "wait": "10 minutes in the fridge"
+    },
+    {
+     "id": "a1s2",
+     "mins": 3,
+     "do": "Hold the cold plate flat just under the nose and breathe out gently through the nose, not the mouth. Look at the fog.",
+     "say": "Breathe out gently onto the plate. What do you see?",
+     "kid": "Hold the plate under your nose. Breathe out gently. Look at the fog.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you see?",
+       "good": [
+        "Two foggy patches, because there are two nostrils.",
+        "One patch is bigger, because one side lets more air through."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Draw the two patches and mark the bigger one. Breathe out onto the plate again and see if it is the same side. Wipe the plate between turns.",
+     "say": "Which side is bigger? Is it the same each time?",
+     "kid": "Draw the two patches. Mark the bigger one.",
+     "adult": false,
+     "parent": "If the two patches look equal, look at the next turn. One side is usually bigger. The sides swap every few hours, and this is called the nasal cycle. A cold or an allergy can make both narrow."
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Ask your child to do it again after a few hours, if possible, to see if the bigger side has changed.",
+     "say": "What do you think will happen if we do this again after lunch?",
+     "kid": "Guess if the bigger side will swap.",
+     "adult": false,
+     "think": "Why would the body keep swapping which nostril does more of the work?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Follow one breath: the air path laid out in wool and paper",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you lay out the path of air from the nose to the air sacs on a big sheet, using wool for the windpipe and paper for the lungs. You see the whole path in one picture.",
+   "materials": [
+    {
+     "item": "a big sheet of paper, or two taped together",
+     "qty": 1
+    },
+    {
+     "item": "wool or string, 1 metre",
+     "qty": 1
+    },
+    {
+     "item": "small paper slips for labels",
+     "qty": 10
+    },
+    {
+     "item": "pencil and crayons",
+     "qty": "a few"
+    }
+   ],
+   "record": "A big picture of the air path with ten labels, and a tree with five splits and the number of ends.",
+   "setup": [
+    {
+     "caption": "An outline of a child on a big sheet with a line of wool running down from the nose to the chest.",
+     "art": "A body outline on a big sheet with a line of wool going from the nose down the neck to the chest."
+    },
+    {
+     "caption": "Two lungs drawn with branching tubes ending in tiny bunches of air sacs.",
+     "art": "Two lungs drawn on a body outline with branching tubes ending in bunches of tiny circles."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Draw a large body outline on the sheet, or trace a doll or a child lying down. Tape the wool from the nose down the neck to the middle of the chest. Label the nose, throat, voice box and windpipe on paper slips.",
+     "say": "The wool is the windpipe. Where does the air go first? What does it pass on the way?",
+     "kid": "Draw a body. Tape the wool from the nose to the chest. Label the parts.",
+     "adult": false,
+     "parent": "Check the order with your child: nostril, nose space, throat, voice box, windpipe. The food pipe lies behind the windpipe, so you can add it in a different colour."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "At the end of the wool, draw two lungs, one on each side of the chest. Draw the windpipe splitting in two, and each of those splitting in two, five times in all. At the end of each twig, draw a tiny bunch of circles for air sacs.",
+     "say": "Draw the windpipe splitting into two. Each of those splits again. How many twigs after five splits?",
+     "kid": "Draw the tree. Split the tube five times. Draw air sacs at the ends.",
+     "adult": false,
+     "parent": "A real lung splits about 23 times, and each doubling gives twice as many tubes. A grown-up has about 48 crore air sacs.",
+     "ask": [
+      {
+       "q": "How many twigs after five splits?",
+       "good": [
+        "32 twigs, because 1, 2, 4, 8, 16, 32 doubles each time."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Colour the blood tubes wrapped round the air sacs in red. Draw an arrow for oxygen going into the blood and an arrow for carbon dioxide coming out.",
+     "say": "Where does the oxygen go from the air sac? Where does the carbon dioxide go?",
+     "kid": "Colour the blood tubes red. Draw the two arrows.",
+     "adult": false
+    },
+    {
+     "id": "a2s4",
+     "mins": 3,
+     "do": "Look at the whole picture and ask your child to trace one breath with a finger, saying each part.",
+     "say": "Trace one breath from the nose to the air sac. Say each part.",
+     "kid": "Trace one breath with a finger. Say each part.",
+     "adult": false,
+     "think": "Why is the air path shaped like a tree, and not like one wide tube?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Feel the diaphragm and the ribs, and measure a chest",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you feel your diaphragm and your ribs move when you breathe, and measure how much your chest grows with a string. You see what the muscles do, even though you cannot see them.",
+   "materials": [
+    {
+     "item": "a light book",
+     "qty": 1
+    },
+    {
+     "item": "a piece of string 1 metre long",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "record": "A note of how much the chest grew, in centimetres, and a drawing of the diaphragm up and down.",
+   "setup": [
+    {
+     "caption": "A child lying on the back with a light book resting on the tummy.",
+     "art": "A child lying on the floor with a thin book resting on the tummy."
+    },
+    {
+     "caption": "A string round the chest with a pencil mark after a big breath in and after a big breath out.",
+     "art": "A string round a child's chest with two pencil marks on it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Ask your child to lie on their back and rest a light book on the tummy. Ask them to breathe slowly and watch the book. It goes up and down.",
+     "say": "Lie down with the book on your tummy. Breathe slowly. What does the book do?",
+     "kid": "Put a book on your tummy. Watch it rise and fall.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the book go up?",
+       "good": [
+        "The diaphragm tightens and moves down, and it pushes the tummy out a little.",
+        "The tummy moves because the muscle under the lungs moves."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Ask your child to sit and put their hands on the sides of their chest, low down. Breathe in and out. Ask what moves.",
+     "say": "Put your hands on your sides. Breathe in. What do your hands do?",
+     "kid": "Put your hands on your sides. Breathe in and feel the ribs move out.",
+     "adult": false,
+     "parent": "The rib muscles lift the ribs up and out as the diaphragm moves down. Both help the chest get bigger."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Wrap the string round the chest just under the armpits. After a big breath in, a grown-up marks the string with a pencil. After a big breath out, mark again. Lay the string flat and measure between the marks.",
+     "say": "Breathe in as big as you can. I mark the string. Now breathe out as much as you can. I mark it again.",
+     "kid": "Breathe in big and out big. A grown-up marks the string each time. Measure the difference.",
+     "adult": false,
+     "parent": "Children's chests usually grow by about 2 to 5 centimetres between a big breath out and a big breath in. A tight string gives a smaller reading. Do not pull the string tight.",
+     "ask": [
+      {
+       "q": "How much did your chest grow?",
+       "good": [
+        "A few centimetres. The size varies from child to child."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s4",
+     "mins": 3,
+     "do": "Ask your child to draw the diaphragm in two small pictures: breathing in and breathing out.",
+     "say": "Draw the diaphragm when you breathe in and when you breathe out. Where is it?",
+     "kid": "Draw the diaphragm in two pictures.",
+     "adult": false,
+     "think": "Which muscles are you using right now without having to think about them?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "How do they take in air? Sort ten living beings",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort ten living beings by the body part they use to take in oxygen. You find that lungs are one way among several, and that all of them use a thin, wet surface.",
+   "materials": [
+    {
+     "item": "ten small paper slips",
+     "qty": 10
+    },
+    {
+     "item": "five sheets or bowls for piles",
+     "qty": 5
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Five piles of slips: lungs, gills, damp skin, air tubes and holes, pores and air roots.",
+   "setup": [
+    {
+     "caption": "Ten slips with the names of living beings and five piles labelled lungs, gills, damp skin, air holes and pores.",
+     "art": "Ten paper slips with names in the middle of a table and five labelled cards around them."
+    },
+    {
+     "caption": "One slip held up for the group to explain its pile.",
+     "art": "A child holding up a slip that reads earthworm above the pile labelled damp skin."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 3,
+     "do": "Write each name on a slip: a goat, a person, a rohu fish, an earthworm, a cockroach, a frog, a mudskipper at Pichavaram, a mango leaf, a mangrove tree, and a tadpole.",
+     "say": "Write the ten names on slips. We will sort them by how they take in air.",
+     "kid": "Write the ten names on slips.",
+     "adult": false
+    },
+    {
+     "id": "a4s2",
+     "mins": 7,
+     "do": "Ask your child to put each slip on a pile: lungs, gills, damp skin, air holes and tubes, or pores and air roots. Some may fit two piles. Do not correct the first try.",
+     "say": "Where does this one go? How does it take in air?",
+     "kid": "Sort the slips into piles. Say why each one goes there.",
+     "adult": false,
+     "parent": "A goat and a person use lungs. A rohu fish and a tadpole use gills. An earthworm uses damp skin. A cockroach uses small holes and air tubes. A frog uses lungs and wet skin, and a mudskipper uses wet skin. A mango leaf uses pores, and a mangrove tree uses pores and air roots. Say the answers after your child has tried."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Check the piles together. Ask what all of them have in common.",
+     "say": "What do all of these ways have in common? What is the same about a gill, a damp skin and an air sac?",
+     "kid": "Look at the piles. What is the same in all of them?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same?",
+       "good": [
+        "All of them are a thin, wet surface with body fluid close behind it.",
+        "Oxygen passes through a thin, wet wall."
+       ]
+      }
+     ],
+     "think": "Why does a dry skin stop an earthworm from breathing?"
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "Yawn notes: five people, two questions",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you ask five people two questions about yawning and write down their answers. You find that nobody knows for certain why we yawn.",
+   "materials": [
+    {
+     "item": "a paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "A table of five people, their answers and your own guess about why we yawn.",
+   "setup": [
+    {
+     "caption": "A table with five rows and two columns, one for each question.",
+     "art": "A page with a table of five rows and two question columns."
+    },
+    {
+     "caption": "Two people sitting together, one writing the other's answer.",
+     "art": "A child writing while an older person answers a question."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 3,
+     "do": "Write the two questions at the top of a page: 'When do you yawn the most?' and 'Do you yawn when you see or hear someone else yawn?'",
+     "say": "Here are two questions. Who will you ask? Pick five people you know.",
+     "kid": "Write the two questions. Choose five people.",
+     "adult": false
+    },
+    {
+     "id": "a5s2",
+     "mins": 8,
+     "do": "Ask the five people the two questions and write down what each says. Do not make anyone yawn on purpose.",
+     "say": "Please may I ask you two questions about yawning? Thank you.",
+     "kid": "Ask five people the two questions. Write their answers.",
+     "adult": false,
+     "parent": "A grown-up goes with the child if the people are not in your home. Answers are what people say, not what was measured."
+    },
+    {
+     "id": "a5s3",
+     "mins": 4,
+     "do": "Count how many of the five say they yawn when they see someone else yawn. Say what the answers tell you, and what they do not.",
+     "say": "How many said yes? Do you think that is true for everyone? What would we need to test it?",
+     "kid": "Count the answers. Write your own guess for why we yawn.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the answers tell us, and what not?",
+       "good": [
+        "They tell us what five people say about themselves.",
+        "They do not tell us why we yawn. Scientists still do not agree."
+       ]
+      }
+     ],
+     "think": "If extra oxygen did not stop yawns in the test of 1987, what else could a yawn be for?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Dust catchers: four cards for three days",
+   "days": 3,
+   "mins": 45,
+   "context": "In this project you make four sticky cards and leave them in four places for three days. You count the specks that settle on each, and find out where the air at home carries the most dust.",
+   "materials": [
+    {
+     "item": "four white cards or pieces of stiff paper, the same size",
+     "qty": 4
+    },
+    {
+     "item": "petroleum jelly",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a magnifier, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a closed box or a plastic tub with a lid",
+     "qty": 1
+    }
+   ],
+   "record": "A table with four rows (window, kitchen, bedroom, closed box) and the number of specks in a 2 centimetre square on each card. A drawing of the card with the most specks.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the four cards, smear a thin layer of jelly on each, and put them in four places."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Look at the cards without touching them. Write what you see."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Count the specks in the 2 centimetre square on each card, fill in the table and compare."
+    }
+   ],
+   "setup": [
+    {
+     "caption": "Four cards, each with a 2 centimetre square drawn on it and a thin layer of jelly.",
+     "art": "Four white cards each with a small square in the middle drawn in marker and a thin shiny layer."
+    },
+    {
+     "caption": "Three cards in three places in the home and one card in a closed box.",
+     "art": "A home with a card at the window, a card in the kitchen, a card in the bedroom and a card in a closed box."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Draw a 2 centimetre square in the middle of each card with a marker. Smear a thin, even layer of petroleum jelly over each card with a finger. Put one card at the window nearest the lane, one in the kitchen, one in a bedroom far from the window, and one in a closed box. Tape each card flat at about the height of a table. Write the place on the back.",
+     "say": "Four cards, four places. The jelly is sticky, so it will catch any dust that falls. Which place do you think will catch the most? Why?",
+     "kid": "Draw a square on each card. Smear on a thin layer of jelly. Put the cards in four places.",
+     "adult": false,
+     "parent": "Wash hands after using jelly. If the home has no closed box, tape a card inside a closed cupboard. Keep the cards where nobody will brush against them. If the jelly seems too thin or too thick, use a thin layer: you should still see the card through it.",
+     "ask": [
+      {
+       "q": "Which card will catch the most dust, and why?",
+       "good": [
+        "The window card, because dust comes in with the air from the lane.",
+        "The kitchen card, because cooking makes smoke and fine dust. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 5,
+     "do": "After one day, look at the cards without touching them. Write what you see.",
+     "say": "Do you see anything on the cards yet? Which one has more?",
+     "kid": "Look at the cards. Write what you see.",
+     "adult": false,
+     "wait": "Leave the cards for three days in all"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "After three days, take the cards down and look at each with a magnifier or a bright light. Count the specks inside the 2 centimetre square. Write the numbers in the table. Compare the four places.",
+     "say": "Which card caught the most? Which caught the least? Why do you think so?",
+     "kid": "Count the specks in each square. Fill in the table. Compare.",
+     "adult": false,
+     "parent": "If all the cards look the same, that is a result: dust settles everywhere. If there are almost no specks, leave the cards one more day or use a darker card. A card cannot count the finest dust, which is smaller than the eye can see. Say that.",
+     "ask": [
+      {
+       "q": "What did the cards show?",
+       "good": [
+        "The cards in open places caught more specks than the one in the closed box.",
+        "Dust is everywhere, and a closed box keeps it out."
+       ]
+      }
+     ],
+     "think": "If a card catches dust, what catches it in your nose? What does your nose do about the specks?"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Breaths through the day: a three-day log",
+   "days": 3,
+   "mins": 45,
+   "context": "In this project a grown-up counts your breaths four times a day for three days, and you look for a pattern. You find out how your breathing changes through a day, and how much it changes from one day to the next.",
+   "materials": [
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "A table with three days and four moments each, with the breaths in one minute. A line graph or a bar chart of the 12 counts, and one sentence about the pattern.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Count at four moments: waking, after play, in the afternoon, before bed. Learn the method."
+    },
+    {
+     "day": 2,
+     "mins": 12,
+     "what": "Count at the same four moments."
+    },
+    {
+     "day": 3,
+     "mins": 21,
+     "what": "Count at the same four moments, then draw the graph and write the pattern."
+    }
+   ],
+   "setup": [
+    {
+     "caption": "A table with three days across and four moments down.",
+     "art": "A notebook table with three day columns and four moment rows."
+    },
+    {
+     "caption": "A bar chart of the twelve counts, with the days marked.",
+     "art": "A bar chart with twelve bars grouped in threes under four moment labels."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p2s1",
+     "mins": 12,
+     "do": "On day 1, count your child's breaths for 30 seconds at four moments: just after waking, after active play, in the afternoon when resting, and before bed. Multiply by 2. Write the numbers. Do not tell your child when you start to count.",
+     "say": "I will count your breaths quietly at four moments today. One breath is one rise and fall of the tummy.",
+     "kid": "Learn what one breath is. A grown-up will count four times today.",
+     "adult": false,
+     "parent": "Count at about the same times each day. If your child has been very active, say so in the notes. A child at rest takes about 20 breaths a minute, and this may vary from 15 to 25.",
+     "ask": [
+      {
+       "q": "When will the count be highest?",
+       "good": [
+        "After play, because the muscles use more oxygen.",
+        "Before bed it may be the lowest. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p2s2",
+     "mins": 12,
+     "do": "On day 2, count at the same four moments in the same way. Write the numbers.",
+     "say": "Do you think today's numbers will be the same as yesterday's?",
+     "kid": "The grown-up counts again at the same four moments.",
+     "adult": false,
+     "wait": "Same moments, next day"
+    },
+    {
+     "id": "p2s3",
+     "mins": 21,
+     "do": "On day 3, count again. Then put all twelve numbers in a table and draw a bar chart. Look for a pattern. Which moment is highest and which is lowest? Do the three days look alike?",
+     "say": "Look at your chart. What is the pattern? What would you expect for a fourth day?",
+     "kid": "Count a third time. Draw your chart. Write the pattern.",
+     "adult": false,
+     "parent": "Say that small differences are normal and that a count by eye may be off by one or two. If a pattern is not clear, say so. That is a real result.",
+     "ask": [
+      {
+       "q": "What pattern do you see?",
+       "good": [
+        "The highest count is after play on each day.",
+        "The three days have about the same counts, with small differences."
+       ]
+      }
+     ],
+     "think": "What would you expect on a day when you were ill or running a fever?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A cloth filter that stops the most fine dust",
+   "mins": 30,
+   "context": "This is a design problem. Fine dust slips past the nose and the mucus, so people wear masks. You test layers of cloth to find which stops the most flour, a model of fine dust, and design a better filter.",
+   "problem": "Find a cloth or a layering of cloths that stops the most flour passing through when a cup full of flour is turned over and tapped ten times. A better filter lets less flour through.",
+   "constraints": [
+    "Use only cloth, paper tissue and rubber bands you have at home.",
+    "Use the same cup, the same amount of flour and the same ten taps every time.",
+    "Do each filter three times.",
+    "Do not breathe in the flour dust. Tap gently over black paper and never blow on it."
+   ],
+   "materials": [
+    "a clear plastic cup",
+    "a teaspoon of fine flour for each try",
+    "pieces of thin cotton, thick cotton and tissue paper",
+    "two rubber bands",
+    "a sheet of black paper or a dark tray",
+    "a grown-up to cut the cloth"
+   ],
+   "safety": "Do not breathe in the flour dust. Work gently over the paper and never blow on it.",
+   "setup": [
+    {
+     "caption": "A cup with a teaspoon of flour inside and cloth stretched over its mouth with a rubber band.",
+     "art": "A clear plastic cup with white flour at the bottom and a cloth stretched over the mouth with a rubber band."
+    },
+    {
+     "caption": "The cup turned over black paper and tapped, leaving a patch of flour.",
+     "art": "An upside-down cup over a sheet of black paper, with a small white patch of flour below it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "A grown-up cuts the cloth into squares big enough to cover the mouth of the cup. Put a teaspoon of flour into the cup, stretch the first cloth over the mouth and fix it with a rubber band.",
+     "say": "Which cloth do you think will stop the most flour? Why?",
+     "kid": "Put flour in the cup. Fix the thin cotton over the mouth.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which cloth will stop the most flour?",
+       "good": [
+        "The thick cotton, because it has more threads.",
+        "Two layers, because each layer catches more. Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Turn the cup over above the black paper and tap its side ten times. Lift the cup. Look at the white patch on the black paper. Write 'none', 'a little', 'some' or 'a lot', and measure the widest part of the patch. Do it three times.",
+     "say": "Tap ten times. Lift the cup. How much flour came through?",
+     "kid": "Tap ten times. Look at the patch on the black paper. Write what you see.",
+     "adult": false,
+     "parent": "Work over a tray. Keep your face away from the paper. If the flour comes through in a puff, hold the cup lower."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Try the thick cotton, the thin cotton in two layers, and the tissue paper in the same way. Record each.",
+     "say": "Which filter lets the least flour through? What changes?",
+     "kid": "Test the other filters in the same way. Record each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you notice?",
+       "good": [
+        "More layers let less flour through.",
+        "A close weave stops more than a loose one."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Design a better filter by combining cloths. Test it three times and compare it with the best one so far.",
+     "say": "Can you make a filter that is better than all of them? What will you put together?",
+     "kid": "Design a better filter. Test it three times.",
+     "adult": false,
+     "think": "A filter that stops everything would also stop the air. How would you balance the two?"
+    }
+   ],
+   "general": [
+    "Use two or more layers of close-woven cotton, because each layer catches more specks.",
+    "Press the cloth firmly against the cup with a rubber band, so that there is no gap at the edge.",
+    "Use a thicker cloth, such as a dense cotton."
+   ],
+   "creative": [
+    "Put a layer of tissue paper between two layers of cotton, so that the middle layer catches the finest specks.",
+    "Cut the cloth in a curved shape so that no air can leak round the edge.",
+    "Make the filter in a cone, so that it has more surface to catch specks."
+   ],
+   "your_turn": "Design your own filter from cloth and paper. Test it three times, and explain why it works."
+  },
+  {
+   "id": "ch2",
+   "title": "A breathing guide you can see: slow breaths with a pacing tool",
+   "mins": 30,
+   "context": "This is a design problem. A person who is upset can breathe more slowly if they follow something that moves at the right pace. You design a pacing tool and test it with a friend by counting breaths.",
+   "problem": "Design a tool that someone can follow with their eyes to breathe in for about 4 seconds and out for about 6 seconds. Test it: does a friend take about 6 breaths in a minute when following it?",
+   "constraints": [
+    "Use only paper, string, a pencil, a ruler and things from home.",
+    "The tool must be easy to follow without being told the numbers.",
+    "Test it with one person for one minute and count their breaths.",
+    "The tester must stay seated and relaxed."
+   ],
+   "materials": [
+    "paper and a pencil",
+    "string",
+    "a ruler",
+    "a clock or timer",
+    "a friend or family member to test"
+   ],
+   "setup": [
+    {
+     "caption": "A path drawn on paper with a short climb for the breath in and a long slope for the breath out.",
+     "art": "A page with a line that rises over 4 steps and falls over 6 steps, repeated three times."
+    },
+    {
+     "caption": "A friend following the path with a finger while another person counts breaths.",
+     "art": "A person tracing a path on paper with a finger while a second person watches a timer."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch2s1",
+     "mins": 8,
+     "do": "Draw the first tool: a line that climbs in 4 steps and drops in 6 steps, repeated five times. Say 'in, two, three, four' and 'out, two, three, four, five, six' as you trace it with a finger.",
+     "say": "Draw a path that climbs for the breath in and slopes down for the breath out. Which should be longer?",
+     "kid": "Draw a path that climbs in 4 steps and drops in 6 steps.",
+     "adult": false
+    },
+    {
+     "id": "ch2s2",
+     "mins": 10,
+     "do": "Ask the friend to sit and follow the path with a finger for one minute while you count their breaths. Write the number.",
+     "say": "Follow the path with your finger. Breathe in as it climbs. Breathe out as it falls.",
+     "kid": "Test the path with a friend for one minute. Count their breaths.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many breaths did your friend take in a minute?",
+       "good": [
+        "About 6, if the path worked. More than 10 means the path needs work."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch2s3",
+     "mins": 8,
+     "do": "Change one thing, such as making a longer slope or adding a moving marker on a string, and test again.",
+     "say": "What could make the path easier to follow? Try one change.",
+     "kid": "Change one thing. Test again.",
+     "adult": false,
+     "parent": "Change one thing at a time so that you can say which change helped. The aim is a calm, not a perfect, breath."
+    },
+    {
+     "id": "ch2s4",
+     "mins": 4,
+     "do": "Explain how your tool works and which version worked best.",
+     "say": "Which version worked best? Why?",
+     "kid": "Say which version worked best and why.",
+     "adult": false,
+     "think": "When would you use a pacing tool, and when would you not need one?"
+    }
+   ],
+   "general": [
+    "Draw a line that rises for the breath in and falls for the breath out, with numbers along it.",
+    "Use a marker that slides along a string at a steady pace.",
+    "Colour the 'in' part blue and the 'out' part red."
+   ],
+   "creative": [
+    "Use a paper cone that opens slowly and closes more slowly, like a lung.",
+    "Make a rhythm of taps that goes 'in, in, in, in, out, out, out, out, out, out'.",
+    "Use a toy boat that rises and falls on a hand-drawn wave."
+   ],
+   "your_turn": "Design your own pacing tool and test it with a grown-up, counting the breaths for one minute."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-balloon",
+   "item": "A pack of balloons, a few big and small (₹20 to ₹40)",
+   "kind": "material",
+   "why": "Used in The Bottle Chest, for the lung and for the stretched sheet.",
+   "url": "https://www.amazon.in/s?k=balloons+assorted",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a thin plastic bag for the sheet, or a piece of a rubber glove."
+  },
+  {
+   "id": "b-bottle",
+   "item": "A clear plastic bottle of 1 litre and one of 2 litres with caps (₹20 each, or reuse from home)",
+   "kind": "material",
+   "why": "Used in The Bottle Chest and in The Breath Bottle.",
+   "url": "https://www.amazon.in/s?k=plastic+bottle+1+litre",
+   "used_in": [
+    "e1",
+    "e3"
+   ],
+   "plan": "Reuse a clean mineral-water bottle."
+  },
+  {
+   "id": "b-straw",
+   "item": "Bendy straws, a pack (₹20 to ₹40)",
+   "kind": "material",
+   "why": "Used in The Breath Bottle. Each person needs a new straw.",
+   "url": "https://www.amazon.in/s?k=bendy+straws",
+   "used_in": [
+    "e3"
+   ],
+   "plan": "Use a clean length of thin plastic tubing."
+  },
+  {
+   "id": "b-cup",
+   "item": "A measuring cup or a small medicine cup with marks (₹30 to ₹60)",
+   "kind": "tool",
+   "why": "Used in The Breath Bottle to measure the water.",
+   "url": "https://www.amazon.in/s?k=measuring+cup+100+ml",
+   "used_in": [
+    "e3"
+   ],
+   "plan": "Use any small cup and measure its size once with a measuring spoon."
+  },
+  {
+   "id": "b-tape",
+   "item": "A tape measure, or a metre of string and a ruler (₹30 to ₹60)",
+   "kind": "tool",
+   "why": "Used to measure the chest.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+body",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use a string and a ruler."
+  },
+  {
+   "id": "b-jelly",
+   "item": "Petroleum jelly, a small tub (₹25 to ₹40)",
+   "kind": "material",
+   "why": "Used for the sticky cards in the dust catchers project.",
+   "url": "https://www.amazon.in/s?k=petroleum+jelly+small",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a thin layer of cooking oil on a card."
+  },
+  {
+   "id": "b-magnifier",
+   "item": "A magnifier (₹50 to ₹150)",
+   "kind": "tool",
+   "why": "Used to see the specks on the dust cards.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use the camera of a phone, zoomed in."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: the path board, the move cards and the question cards (about 5 pages, ₹15 to ₹40)",
+   "kind": "print",
+   "why": "The pieces of The Breath Journey are printed on card paper and cut out.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Draw the 14 squares by hand on a long strip of paper and write the questions on slips."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "a2",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a2",
+   "story",
+   "a3",
+   "e2",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "e3",
+   "a4",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a5",
+   "p1",
+   "p2",
+   "ch2",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A speck of dust gets past the nose hairs. What catches it next?",
+   "opts": [
+    "The air sacs",
+    "The sticky mucus on the walls of the nose",
+    "The voice box"
+   ],
+   "a": 1,
+   "why": "The nose hairs catch big specks, and the mucus catches smaller ones and germs. If you chose the air sacs, remember that the nose is the first guard and the air sacs are at the very end of the path.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "In the chest, what happens to the windpipe?",
+   "opts": [
+    "It splits into two tubes, one for each lung",
+    "It stays one wide tube",
+    "It ends at the heart"
+   ],
+   "a": 0,
+   "why": "The windpipe divides into two tubes, and each divides again and again, like a tree turned upside down. It does not stay as one tube.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What does the diaphragm do when you breathe in?",
+   "opts": [
+    "It relaxes and moves up",
+    "It squeezes the lungs",
+    "It tightens, flattens and moves down"
+   ],
+   "a": 2,
+   "why": "The diaphragm is a sheet of muscle under the lungs. It tightens and flattens, so the chest gets more room. A diaphragm moving up is what happens when you breathe out.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can the lungs not fill themselves with air?",
+   "opts": [
+    "They have no muscle that can make them bigger",
+    "They are too heavy",
+    "They are made of bone"
+   ],
+   "a": 0,
+   "why": "A lung is soft and stretchy, like a sponge. The diaphragm and the rib muscles around it do the moving.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend pulls the bottom sheet of the bottle chest down and the balloon inside fills. What filled the balloon?",
+   "opts": [
+    "Air that came from the sheet",
+    "Air that the friend blew in",
+    "Air from outside, pushed in through the neck"
+   ],
+   "a": 2,
+   "why": "The sheet made more room, and the air around us pushed in. Nobody blew into the balloon.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "When your chest gets bigger, the air inside the lungs presses less than the air outside. What happens?",
+   "opts": [
+    "The air inside leaves",
+    "The outside air pushes in",
+    "Nothing happens"
+   ],
+   "a": 1,
+   "why": "Air moves from where it presses harder to where it presses less. So the outside air pushes into your lungs, through the nose.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which gas is greater in the air you breathe out than in the air you breathe in?",
+   "opts": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "a": 2,
+   "why": "Cells make carbon dioxide when they use oxygen, so there is about a hundred times more of it in breathed-out air. Oxygen is a little less, and nitrogen is about the same.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which is true of the air you breathe out?",
+   "opts": [
+    "It still holds most of its oxygen",
+    "It has no oxygen left",
+    "It is pure carbon dioxide"
+   ],
+   "a": 0,
+   "why": "Breathed-out air has about 16 parts of oxygen in 100, compared with 21 in the air you breathed in. Your body only takes some of the oxygen.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do you breathe faster when you run?",
+   "opts": [
+    "Your lungs get smaller",
+    "The muscles make more carbon dioxide, and the brain senses it",
+    "Your nose gets blocked"
+   ],
+   "a": 1,
+   "why": "A part at the base of the brain senses the rise in carbon dioxide and speeds up the breathing. The lungs do not shrink.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A runner stops, and still breathes hard for a minute. Why?",
+   "opts": [
+    "The lungs are tired",
+    "The air is thinner",
+    "The extra carbon dioxide takes time to clear from the blood"
+   ],
+   "a": 2,
+   "why": "The extra carbon dioxide must be breathed out first, and then the breathing slows. The lungs are not tired in this way.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Rani counts 18 breaths in one minute sitting and 36 after running on the spot. What does this show?",
+   "opts": [
+    "Her breathing about doubled",
+    "Her breathing halved",
+    "Her breathing did not change"
+   ],
+   "a": 0,
+   "why": "36 is twice 18, so the rate about doubled. Running makes the muscles use more oxygen and make more carbon dioxide.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Two friends count breaths for 15 seconds and get 5 and 6. What is the best way to find breaths in one minute?",
+   "opts": [
+    "Add the two counts",
+    "Multiply each count by 4",
+    "Divide each count by 4"
+   ],
+   "a": 1,
+   "why": "There are four 15-second parts in a minute, so 5 × 4 = 20 and 6 × 4 = 24. Adding or dividing does not give a count for a whole minute.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why is very fine dust, PM2.5, more worrying than big dust?",
+   "opts": [
+    "It is heavier than big dust",
+    "It smells worse than big dust",
+    "It slips past the nose and mucus and settles deep in the lungs"
+   ],
+   "a": 2,
+   "why": "The finest specks are about 30 times thinner than a hair and get past every guard. Big dust is caught by the nose hairs and the mucus.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "What does smoke do to the cilia in the air tubes?",
+   "opts": [
+    "It speeds them up",
+    "It slows them, so that mucus and germs stay in the tubes longer",
+    "It turns them into mucus"
+   ],
+   "a": 1,
+   "why": "Cilia sweep the mucus and the dust upwards. When smoke slows them, the tubes are less clean and breathing gets harder.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "How does an earthworm take in oxygen?",
+   "opts": [
+    "Through her thin, damp skin",
+    "Through lungs",
+    "Through gills"
+   ],
+   "a": 0,
+   "why": "An earthworm has no lungs and no gills. Oxygen passes through the damp skin, which is why an earthworm on a dry road is in danger.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "How does a plant take in and give out gases?",
+   "opts": [
+    "Through a nose in the stem",
+    "Through the roots only",
+    "Through tiny pores, mostly on the underside of the leaves"
+   ],
+   "a": 2,
+   "why": "A plant has no lungs. Gases drift in and out through the pores, called stomata, and guard cells open and close them.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The air path and what moves it (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet checks that you can follow the path of air, say what the diaphragm and ribs do, and explain why the air outside pushes in and why we breathe faster when we run.",
+   "items": [
+    {
+     "t": "order",
+     "p": "Put the path of air in order, from the outside to the blood.",
+     "a": [
+      "Nostril",
+      "The nose space with sticky walls",
+      "The throat",
+      "The windpipe",
+      "The smaller air tubes",
+      "The air sac"
+     ],
+     "why": "Air passes the nostril and the nose first, where it is cleaned, warmed and wetted. Then it goes down the windpipe and its branches to the air sacs, where oxygen passes into the blood.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Air sacs sit at the very end of the smallest air ____.",
+     "a": [
+      "tubes",
+      "air tubes",
+      "tube"
+     ],
+     "why": "The smallest air tubes end in bunches of tiny bags called air sacs, like a bunch of grapes.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part to its job.",
+     "pairs": [
+      [
+       "nose hairs",
+       "catch big dust"
+      ],
+      [
+       "mucus",
+       "traps dust and germs"
+      ],
+      [
+       "rings of cartilage",
+       "hold the windpipe open"
+      ],
+      [
+       "air sac",
+       "oxygen passes into the blood"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has one job. Together they clean the air and carry it deep into the lungs.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "When you breathe in, what do the small muscles between your ribs do?",
+     "opts": [
+      "They pull the lungs wider",
+      "They lift the ribs up and out",
+      "They squeeze the air out"
+     ],
+     "a": 1,
+     "why": "The rib muscles lift the ribs up and out, and the diaphragm moves down. Both give the chest more room. The lungs are not pulled by any muscle.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The lungs have muscles that pull them open.",
+     "a": false,
+     "why": "False. A lung is soft and stretchy. The diaphragm and the rib muscles around it make the chest bigger.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A baby gasps and her chest gets bigger. What pushes air into her lungs?",
+     "opts": [
+      "The air around her, pushing in",
+      "The air in her tummy",
+      "The baby's cheeks"
+     ],
+     "a": 0,
+     "why": "A bigger chest gives the lungs more room, and the air outside, which presses on everything, pushes in. Cheeks and tummy do not push the air.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into more in breathed-out air, or the same or less.",
+     "cats": [
+      "More in the air you breathe out",
+      "The same or less in the air you breathe out"
+     ],
+     "items": [
+      [
+       "carbon dioxide",
+       "More in the air you breathe out"
+      ],
+      [
+       "oxygen",
+       "The same or less in the air you breathe out"
+      ],
+      [
+       "water",
+       "More in the air you breathe out"
+      ],
+      [
+       "nitrogen",
+       "The same or less in the air you breathe out"
+      ],
+      [
+       "warmth",
+       "More in the air you breathe out"
+      ]
+     ],
+     "a": "as given",
+     "why": "Your body uses some oxygen and adds carbon dioxide, water and warmth. Nitrogen is a gas your body does not use, so it comes out about the same.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Kavya counts 6 breaths in 15 seconds. How many breaths is that in one minute?",
+     "a": "24",
+     "why": "There are four 15-second parts in a minute, so 6 × 4 = 24 breaths.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A girl holds her breath for 20 seconds and then gasps. What made her gasp?",
+     "opts": [
+      "Her lungs ran out of air",
+      "Her nose got blocked",
+      "Carbon dioxide built up in her blood, and her brain sensed it"
+     ],
+     "a": 2,
+     "why": "While she held her breath, her cells went on making carbon dioxide. The base of the brain sensed it and made her breathe, even though she wished to hold on.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says that running makes you tired, which is why you pant. Explain in two sentences why you breathe faster after running.",
+     "lines": 3,
+     "a": "Your muscles use more oxygen and make more carbon dioxide when you run. A part at the base of the brain senses the carbon dioxide in the blood and makes the diaphragm and the rib muscles work faster, so you breathe faster and deeper.",
+     "why": "A strong answer names carbon dioxide and the brain, and does not stop at 'tired'.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the air path as an upside-down tree. Label the windpipe, the two lungs and the air sacs.",
+     "a": "A drawing with the windpipe as the trunk, two lungs, branching tubes that get thinner, and bunches of air sacs at the tips, all labelled.",
+     "why": "The air path branches again and again, and air sacs sit at the very tips.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What is a cough for?",
+     "opts": [
+      "To make the lungs bigger",
+      "To blast dust and mucus out of the air tubes",
+      "To warm the air"
+     ],
+     "a": 1,
+     "why": "The cilia sweep the mucus up, and a cough blasts out what is left. It cleans the tubes. It does not enlarge the lungs or warm the air.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to how she takes in oxygen.",
+     "pairs": [
+      [
+       "a rohu fish",
+       "gills"
+      ],
+      [
+       "an earthworm",
+       "damp skin"
+      ],
+      [
+       "a cockroach",
+       "small holes and air tubes"
+      ],
+      [
+       "a mango leaf",
+       "tiny pores"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each one uses a thin, wet surface. Lungs are one way among several.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Should we stop bursting firecrackers at festivals?",
+     "views": [
+      {
+       "who": "A family that keeps its festival customs (an imagined view)",
+       "says": "The noise and the lights are part of our festival, and we have always celebrated this way."
+      },
+      {
+       "who": "A doctor who treats breathing problems (an imagined view)",
+       "says": "Firecrackers make fine dust and smoke that slow the cilia and can make breathing harder, most of all for children and people with asthma."
+      }
+     ],
+     "ask": "What could the festival keep, and what could change? What would you want to know first?",
+     "a": "Answers vary. A strong answer takes both views seriously, and may suggest lamps, flowers, music or fewer crackers, or ask how much fine dust one night adds.",
+     "why": "Both views care about people. No view is marked right, because families weigh custom and health differently.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'I pull air into my lungs with my chest.' What would you tell your friend about what really happens?",
+     "lines": 3,
+     "a": "The chest muscles make more room, and the air around us, which presses on everything, pushes in. The lungs have no muscle of their own and do not pull anything.",
+     "why": "A strong answer says that the muscles make room and the outside air pushes in.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Reasons and numbers about breathing (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet asks you to use what you know about air pressure, gases and breath counts in new situations.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Pull the plunger of a syringe whose tip is under water, and water rises into the syringe. Which idea from breathing explains it?",
+     "opts": [
+      "The syringe sucks the water up",
+      "Air outside pushes on the water when there is more room",
+      "The water wants to go in"
+     ],
+     "a": 1,
+     "why": "The plunger makes more room inside, and the air outside presses on the water, so the water is pushed in. It is the same as the air pushing into the lungs.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "At the top of a high mountain, the air has less oxygen in every 100 parts than at the sea.",
+     "a": false,
+     "why": "False. The air there is still about 21 parts oxygen in 100. But each breath holds less air, so it holds less oxygen.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a mirror fog when you breathe on it?",
+     "opts": [
+      "Breathed-out air is warm and wet, and the water turns to drops on the cold mirror",
+      "The mirror is dirty",
+      "Breath is made of smoke"
+     ],
+     "a": 0,
+     "why": "Your breath carries water vapour. When it meets something cold, the water turns into tiny drops.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "When you stop running, you still breathe fast for a while, because the extra ____ must be cleared from the blood.",
+     "a": [
+      "carbon dioxide"
+     ],
+     "why": "The extra carbon dioxide made by the muscles takes time to breathe out, and breathing slows only when it is cleared.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A child at rest takes 20 breaths in a minute. How many breaths is that in 10 minutes?",
+     "a": "200",
+     "why": "20 × 10 = 200 breaths. Over a whole day it comes to more than 25,000.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is NOT a source of fine dust? Vehicle exhaust, burning rubbish, a drop of rain, cooking fires.",
+     "a": "A drop of rain, because rain is water. It can even wash fine dust out of the air.",
+     "why": "Vehicle exhaust, burning rubbish and cooking fires all make fine specks. A drop of rain makes none.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each living being by how she takes in oxygen.",
+     "cats": [
+      "Lungs",
+      "Gills",
+      "Damp skin"
+     ],
+     "items": [
+      [
+       "a goat",
+       "Lungs"
+      ],
+      [
+       "a rohu fish",
+       "Gills"
+      ],
+      [
+       "an earthworm",
+       "Damp skin"
+      ],
+      [
+       "a person",
+       "Lungs"
+      ],
+      [
+       "a tadpole",
+       "Gills"
+      ]
+     ],
+     "a": "as given",
+     "why": "Mammals use lungs, fish and tadpoles use gills, and an earthworm uses her damp skin.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each moment to what the diaphragm does.",
+     "pairs": [
+      [
+       "breathing in",
+       "tightens and moves down"
+      ],
+      [
+       "breathing out",
+       "relaxes and moves up"
+      ],
+      [
+       "a hiccup",
+       "jerks suddenly"
+      ]
+     ],
+     "a": "as given",
+     "why": "A diaphragm moving down gives the lungs room, and moving up pushes air out. A hiccup is a sudden jerk, and the voice box snaps shut.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Predict how many breaths a minute you would take after a minute of jumping jacks, compared with resting. Explain your guess.",
+     "lines": 3,
+     "a": "A good answer predicts roughly double the resting rate, for example 20 at rest and about 40 after jumping, and explains that the muscles make more carbon dioxide, which the brain senses.",
+     "why": "A strong answer gives a number, compares it with rest, and gives a reason.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the chest in two small pictures, one when breathing in and one when breathing out. Show the diaphragm.",
+     "a": "Two chest pictures. In the first the diaphragm is flat and low and the ribs are lifted out. In the second the diaphragm is curved upward like a bowl and the ribs are lower.",
+     "why": "Breathing in makes the chest bigger, and breathing out makes it smaller.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A mask of several layers of cloth helps because",
+     "opts": [
+      "The cloth makes the air warmer",
+      "The cloth makes the lungs bigger",
+      "Each layer catches more of the specks before they reach the lungs"
+     ],
+     "a": 2,
+     "why": "The cloth works like the nose hairs and the mucus: it catches specks. More layers catch more. A mask cannot make air warmer or the lungs bigger.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why would a windpipe made only of soft flesh not work well?",
+     "opts": [
+      "It would be too heavy",
+      "It would flatten when you breathe in",
+      "It would make the voice too loud"
+     ],
+     "a": 1,
+     "why": "The rings of cartilage hold the windpipe open, so that it does not flatten when the air pressure falls. Soft flesh alone would close.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is breath only moving air, or is it also the life in a living being?",
+     "views": [
+      {
+       "who": "A scientist who studies lungs (an imagined view)",
+       "says": "Breath is air moving in and out, and oxygen and carbon dioxide passing through thin walls. That can be measured."
+      },
+      {
+       "who": "A yoga teacher who uses the idea of prana (an imagined view)",
+       "says": "Breath is also a sign of life. The word prana means both breath and the force of life, and it deserves to be respected."
+      }
+     ],
+     "ask": "What would you want to know before you chose one view? Could both be true?",
+     "a": "Answers vary. A strong answer says that science can describe what air does and has no agreed definition of life, and that old traditions point to something science has not settled.",
+     "why": "Neither view is marked right. Science says what is solid and where it ends.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says that we breathe in oxygen and breathe out only carbon dioxide. What is missing from this?",
+     "lines": 3,
+     "a": "The air we breathe out still holds most of its oxygen, about 16 parts in 100. It also holds nitrogen, which the body does not use, and water and warmth.",
+     "why": "A strong answer says that air is a mixture, and that the body uses only some of the oxygen.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Smoke makes the cilia move faster, so the air path is cleaned quicker.",
+     "a": false,
+     "why": "False. Smoke slows the cilia, so the mucus and germs stay in the tubes for longer.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Fair tests and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to plan fair tests, read claims carefully, and think about questions about breath that nobody has settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A balloon in a sealed bottle fills when you pull its bottom sheet. A friend says the sheet sucks the balloon open. Which is closest to the truth?",
+     "opts": [
+      "Nothing pulls, and the balloon grows alone",
+      "The sheet blows air in",
+      "The air outside pushes in when there is more room"
+     ],
+     "a": 2,
+     "why": "A suck is really a push from the air on the other side. The sheet makes more room, and the air outside pushes the air into the balloon.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Air presses on every part of your body all the time, though you do not feel it.",
+     "a": true,
+     "why": "True. It presses on all sides and inside you too, so you feel nothing.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Air breathed in has 21 parts oxygen in 100. Your body takes 5 parts of oxygen from every 100 parts. How many parts does it take from 400 parts of air?",
+     "a": "20",
+     "why": "400 is four times 100, so the body takes 4 × 5 = 20 parts.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A runner's blood has more carbon dioxide. Which part of the body senses it first?",
+     "opts": [
+      "A part at the base of the brain",
+      "The nose",
+      "The ribs"
+     ],
+     "a": 0,
+     "why": "The base of the brain senses the carbon dioxide and sends faster signals to the diaphragm and rib muscles.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Plan a fair test to find out if one minute of jogging doubles your breathing. Say what you keep the same.",
+     "lines": 4,
+     "a": "Count the breaths in one minute at rest and again right after one minute of jogging. Keep the same child, the same counter, the same chair, the same time of day, and have the child not count their own breaths.",
+     "why": "A fair test changes one thing, the jogging, and keeps the rest the same.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which does not belong? Gills, lungs, stomata, mucus.",
+     "a": "Mucus. Gills, lungs and stomata take in oxygen, and mucus is a sticky liquid that traps dust.",
+     "why": "Three are ways of taking in oxygen across a thin, wet surface. Mucus is part of the cleaning system.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each guard to what it does.",
+     "pairs": [
+      [
+       "nose hairs",
+       "catch the bigger specks"
+      ],
+      [
+       "mucus",
+       "traps dust and germs"
+      ],
+      [
+       "cilia",
+       "sweep mucus upwards"
+      ],
+      [
+       "a cough",
+       "blasts out what is left"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each guard does one job. Fine dust slips past all of them, which is why clean air matters.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "On a smoky day, why does staying indoors with the windows closed help, and what are its limits?",
+     "lines": 3,
+     "a": "Indoors there may be less smoke and fine dust than outside, so fewer specks reach the lungs. But fine dust can get in through gaps, cooking can make more, and a closed room needs some fresh air.",
+     "why": "A strong answer gives a reason and a limit.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Do indoor plants clean the air in a home?",
+     "views": [
+      {
+       "who": "People who quote an old space-agency study of plants in sealed chambers (an imagined view)",
+       "says": "Plants took pollutants out of the air in the chambers, so a few plants at home should help."
+      },
+      {
+       "who": "Scientists who tested whole rooms (an imagined view)",
+       "says": "A room has air coming in and going out all the time, and the effect of a few plants is far too small to notice."
+      }
+     ],
+     "ask": "What could you test at home to find out?",
+     "a": "Answers vary. A strong answer suggests two similar rooms, one with plants and one without, with a way to measure fine dust, kept the same in every other way.",
+     "why": "Neither view is marked right in a lesson, because the test needs real measurements. Plants have other good effects as well.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw an air sac with a blood tube wrapped round it. Show oxygen going in and carbon dioxide coming out.",
+     "a": "A small bag at the end of a thin tube, a red blood tube wrapped round it, one arrow labelled oxygen pointing into the blood and one arrow labelled carbon dioxide pointing out.",
+     "why": "Oxygen and carbon dioxide cross a very thin wall in opposite directions.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is it useful that the air path splits again and again, rather than staying as one wide tube?",
+     "lines": 3,
+     "a": "Splitting many times gives a huge number of tiny ends, so there is a very large thin wall where oxygen can pass into the blood, all packed into a small chest.",
+     "why": "A strong answer says that branching gives a very large surface in a small space.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A grown-up at rest takes about 14 breaths a minute. In one hour she takes ____ breaths.",
+     "a": [
+      "840"
+     ],
+     "why": "14 × 60 = 840 breaths in an hour.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is an earthworm on a hot dry road in danger?",
+     "opts": [
+      "Her lungs fill with dust",
+      "Her skin dries, and oxygen can no longer pass through it",
+      "Her gills get hot"
+     ],
+     "a": 1,
+     "why": "An earthworm breathes through damp skin. When the skin dries, it cannot pass oxygen. She has no lungs and no gills.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "You can decide to hold your breath for as long as you like.",
+     "a": false,
+     "why": "False. You can hold it for a while, but the base of the brain senses the carbon dioxide and makes you breathe.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why does breathing out with a long slow breath calm many people, and what can science not yet say?",
+     "lines": 3,
+     "a": "A long breath out slows the heartbeat a little, and many people find that it calms them. Science has measured that, but has not fully explained how breathing and feelings are linked.",
+     "why": "A strong answer says what has been measured and where the explanation ends.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch a sleeping cat, a dog or a baby breathe. Notice how the tummy rises and falls, and count ten breaths. Notice if the pace stays the same.",
+   "art": "A sleeping cat curled on a cushion with the tummy rising and a small arrow."
+  },
+  {
+   "text": "At a bus stop, notice a person sneezing or coughing into their elbow. Notice the way the sneeze blasts out of the nose and mouth in one rush.",
+   "art": "A person at a bus stop sneezing into an elbow, with small dots flying."
+  },
+  {
+   "text": "On a smoky morning, such as the day after Diwali or when rubbish is burnt, look at the sky near a streetlight. Notice the haze and how far you can see.",
+   "art": "A street lamp in a haze with a faint sun behind it."
+  },
+  {
+   "text": "At a fish market or an aquarium, watch a fish's gill covers open and close. Notice how often they move.",
+   "art": "A rohu fish with its gill cover lifted at a market stall."
+  },
+  {
+   "text": "Look at the underside of a curry leaf or a mango leaf with a magnifier. Notice the veins, and remember that the pores are too small to see.",
+   "art": "A mango leaf turned over with a magnifier above it."
+  },
+  {
+   "text": "After rain, look for an earthworm on a path. Notice the damp, shiny skin. If an earthworm is on a dry road, move her gently with a leaf to damp soil.",
+   "art": "An earthworm on a wet path beside a leaf."
+  },
+  {
+   "text": "Look at a doctor's stethoscope, or ask to listen to your own breath with one. Notice what you hear when you breathe in and out.",
+   "art": "A doctor holding a stethoscope near a child's chest."
+  }
+ ],
+ "applications": [
+  "Doctors use a ventilator to push air gently into the lungs of a patient who cannot breathe well alone. It follows the rule of the bottle chest: change the push of the air, and air moves.",
+  "Players of the nadaswaram and the shehnai breathe in through the nose while still blowing out through the mouth, so that the note never stops. They have learnt to control a breath that usually runs by itself.",
+  "Yoga teachers teach pranayama, slow breathing in which the breath out is long. Many people find that it calms them, and doctors have measured a small slowing of the heartbeat.",
+  "An inhaler gives a child with asthma a puff of medicine straight into the air tubes, so that it reaches the swollen walls.",
+  "A mask or a filter in an air purifier works like the nose hairs and the mucus: cloth layers catch specks before they reach the lungs.",
+  "A visitor to Leh in Ladakh is told to rest for a day or two before climbing, because each breath holds less air and the body needs time to adjust.",
+  "A stethoscope lets a doctor hear the air moving in the air tubes. A whistling or a crackling sound tells the doctor where a tube has narrowed."
+ ],
+ "ask_kids": [
+  "When did you last notice your own breathing today? What were you doing?",
+  "If your friend got a cold and could not breathe through the nose, what would change about the air that reaches the lungs?",
+  "Where do you think the air goes after it has passed the voice box? Draw the path in the air with a finger.",
+  "Which of the guards in your air path do you think works hardest on a smoky day?",
+  "Why do you think a fish does not need a nose like ours?",
+  "What do you notice about your breathing just before you fall asleep?"
+ ],
+ "jokes": [
+  {
+   "j": "What did one lung say to the other?",
+   "a": "'You take my breath away!'"
+  },
+  {
+   "j": "What did the windpipe say to the food pipe?",
+   "a": "'Stay on your own side of the road!'"
+  },
+  {
+   "j": "Why did the sneeze get a medal?",
+   "a": "It blasted out the dust in record time."
+  },
+  {
+   "j": "Why did the hiccup go to the doctor?",
+   "a": "It kept coming back."
+  },
+  {
+   "j": "Why was the diaphragm the best dancer?",
+   "a": "It always knew when to go up and down in time."
+  },
+  {
+   "j": "What do you call a yawn at a school assembly?",
+   "a": "A wide-mouthed announcement."
+  },
+  {
+   "j": "Why do plants never run out of breath?",
+   "a": "They take their time and breathe through every leaf."
+  },
+  {
+   "j": "What did the oxygen say to the blood?",
+   "a": "'Hop on, I need a lift to the toes!'"
+  },
+  {
+   "j": "Why did the balloon not breathe?",
+   "a": "It had no chest to make room."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In your drawing of the air path, the windpipe splits into 2, and each of those splits into 2, and so on. How many tubes are there after 3 splits? After 5 splits? A real lung splits about 23 times. Does the number double each time?",
+   "answer": "After 3 splits there are 8 tubes. After 5 splits there are 32. Yes, the number doubles each time.",
+   "explain": "1 → 2 → 4 → 8 → 16 → 32. Each split doubles the number, so after 3 splits it is 8 and after 5 it is 32. After 23 splits, there are more than 80 lakh tubes.",
+   "math_unit": "math.patterns.number-patterns.L3",
+   "how": "a2",
+   "context": "This problem uses the tree of air tubes that you draw in the air path activity.",
+   "why_maths": "The air path is a doubling pattern, and doubling is how a small chest can hold so many air sacs."
+  },
+  {
+   "problem": "A child at rest takes 20 breaths in a minute. How many breaths is that in one hour? In one whole day of 24 hours?",
+   "answer": "1,200 breaths in an hour. 28,800 breaths in a day.",
+   "explain": "20 × 60 = 1,200. 1,200 × 24 = 28,800. This is a little more than the 25,000 that a rough guess gives.",
+   "math_unit": "math.multiplication.equal-groups.L3",
+   "context": "This problem uses the breath count from Count My Breaths.",
+   "why_maths": "Multiplying a count for a short time shows how many breaths the body takes without being asked."
+  },
+  {
+   "problem": "Imagine you did the Breath Bottle test. Four quiet breaths pushed 1,200 millilitres of water out. Your biggest breath pushed 1,500 millilitres. How much air is in one quiet breath? How many quiet breaths would fit in your biggest breath?",
+   "answer": "One quiet breath is 300 millilitres. 5 quiet breaths fit into the biggest breath.",
+   "explain": "1,200 ÷ 4 = 300 millilitres. 1,500 ÷ 300 = 5. These numbers are imagined, to practise the sum.",
+   "math_unit": "math.division.L3",
+   "how": "e3",
+   "context": "This problem uses imagined numbers like those in The Breath Bottle.",
+   "why_maths": "Dividing the air of four breaths by 4 gives one breath, which is too small to measure alone."
+  },
+  {
+   "problem": "Imagine you counted breaths for 30 seconds. At rest you counted 11. After jogging you counted 21. How many breaths a minute is each? How many more a minute after jogging?",
+   "answer": "22 breaths a minute at rest and 42 after jogging. 20 more a minute after jogging.",
+   "explain": "11 × 2 = 22. 21 × 2 = 42. 42 − 22 = 20. These numbers are imagined, to practise the sum.",
+   "math_unit": "math.addition-subtraction.word-problems.L3",
+   "how": "e2",
+   "context": "This problem uses imagined numbers like those in Count My Breaths.",
+   "why_maths": "Doubling a count for 30 seconds gives a rate per minute, and subtracting shows how much the jog changed breathing."
+  },
+  {
+   "problem": "On the sea coast, one breath holds 3 cups of air. In Leh, each breath holds about two-thirds as much air. How many cups of air does one breath hold in Leh?",
+   "answer": "2 cups.",
+   "explain": "Two-thirds of 3 is 3 ÷ 3 × 2 = 2 cups. The cups of oxygen are also two-thirds as many.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L3",
+   "context": "This problem uses the mountain air idea from the explanations, with imagined cups.",
+   "why_maths": "A fraction of a quantity shows why a visitor to Leh breathes faster to get the same oxygen."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.body.L3",
+  "title": "This Body Is a Universe",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How the lungs work: from the nose to the air sacs (find a clear animated explainer)",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the path of air and the branching tubes moving in a picture.",
+   "check": "Find a short animated video that shows the air path and the air sacs. Open it and check that it is accurate before using it."
+  },
+  {
+   "title": "Why we breathe faster when we exercise (find a clear explainer)",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how carbon dioxide in the blood tells the brain to speed up breathing.",
+   "check": "Find a short video that explains the carbon dioxide signal, not just 'we need more oxygen'. Open it and check that it is accurate before using it."
+  },
+  {
+   "title": "How a fish breathes: gills at work (find a clear video with real fish)",
+   "channel": "to be found",
+   "mins": 3,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the gill covers open and close and the red folds inside.",
+   "check": "Find a short video of a fish's gills. Open it and check that it is accurate before using it."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Where does the air go after the windpipe splits in two?",
+   "a": "Into the two lungs, then into smaller and smaller tubes."
+  },
+  {
+   "q": "Name two parts of the nose that clean the air.",
+   "a": "The hairs and the sticky mucus."
+  },
+  {
+   "q": "Which gas does your body need from the air?",
+   "a": "Oxygen."
+  },
+  {
+   "q": "How many breaths do you think you take in a minute sitting still?",
+   "a": "About 20 for a child, though 15 to 25 is normal."
+  },
+  {
+   "q": "Put your hand on your tummy and breathe in. What moves?",
+   "a": "The tummy moves out a little, because the diaphragm moves down."
+  },
+  {
+   "q": "What do fish use instead of lungs?",
+   "a": "Gills."
+  },
+  {
+   "q": "What word means moving air in and out?",
+   "a": "Breathing."
+  },
+  {
+   "q": "What do you breathe out that you could see on a cold mirror?",
+   "a": "Water, in the warm, wet air of your breath."
+  }
+ ],
+ "warm": {
+  "words": [
+   "BREATH",
+   "LUNGS",
+   "NOSE",
+   "GILLS",
+   "AIR"
+  ],
+  "quiz": [
+   [
+    "The windpipe is held open by rings of cartilage.",
+    true,
+    "The rings keep the windpipe from flattening when you breathe in."
+   ],
+   [
+    "Your nose warms and wets the air before it reaches the lungs.",
+    true,
+    "The walls of the nose are warm and wet, because blood runs close beneath them."
+   ],
+   [
+    "The two nostrils always let the same amount of air through.",
+    false,
+    "One side is narrower, and the two take turns every few hours."
+   ],
+   [
+    "The voice box makes the sound of your voice.",
+    true,
+    "Two small folds in it shake when air passes between them."
+   ],
+   [
+    "There are more than a lakh crore cells in your body.",
+    true,
+    "The body has many lakh crore cells, and each respires."
+   ],
+   [
+    "Your lungs have a muscle that makes them bigger.",
+    false,
+    "The diaphragm and the rib muscles make the chest bigger."
+   ],
+   [
+    "Nitrogen is the most common gas in the air.",
+    true,
+    "About 78 parts in every 100 parts of air are nitrogen."
+   ],
+   [
+    "A yawn always brings in extra oxygen.",
+    false,
+    "A test in 1987 found that more oxygen did not change yawning. Nobody is sure what a yawn is for."
+   ],
+   [
+    "Plants have cells that respire day and night.",
+    true,
+    "Plant cells use oxygen and give out carbon dioxide all the time."
+   ],
+   [
+    "Fine dust is caught by the nose hairs.",
+    false,
+    "The finest dust slips past the nose hairs and mucus and settles deep in the lungs."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Nostril",
+     "Windpipe",
+     "Air sac",
+     "Rib"
+    ],
+    "Rib",
+    "The nostril, windpipe and air sac are on the air path. A rib is a bone."
+   ],
+   [
+    [
+     "Gills",
+     "Lungs",
+     "Stomata",
+     "Cilia"
+    ],
+    "Cilia",
+    "Gills, lungs and stomata take in oxygen. Cilia sweep mucus."
+   ],
+   [
+    [
+     "Oxygen",
+     "Nitrogen",
+     "Carbon dioxide",
+     "Mucus"
+    ],
+    "Mucus",
+    "The first three are gases in air or breath. Mucus is a sticky liquid."
+   ],
+   [
+    [
+     "Diaphragm",
+     "Rib muscles",
+     "Heart",
+     "Lungs"
+    ],
+    "Heart",
+    "The other three are in the breathing story, and the heart pumps blood."
+   ],
+   [
+    [
+     "Cough",
+     "Sneeze",
+     "Hiccup",
+     "Yawn"
+    ],
+    "Yawn",
+    "A cough, a sneeze and a hiccup are quick bursts of breath. A yawn is slow."
+   ]
+  ]
+ },
+ "cards_mins": 10
 }
