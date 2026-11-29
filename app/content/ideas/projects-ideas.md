@@ -31,3 +31,39 @@ Windowsill Farm, Where Does Our Water Go?, Shadow Clock, Light Up a Room, Who Li
 - No age-gating: the same project at every level; younger children draw and sort, older children measure, research and write.
 - Works in a city flat, no special kit.
 - Works without AI.
+
+## From the earlier chat "Session overview" (29 Nov 2026)
+The founder asked "What are some project based learning we can implement?", then "Solar punk projects & biomimicry projects?". These are the ideas that chat gave. Not chosen yet, none written.
+
+The older chat's point: the app's units already carry short projects (2 days to 3 weeks). What is missing is the longer, child-led kind: one question a family chases for 4–8 weeks across maths, science, language and art, ending in something real the child made or found out. Each would be one file: a question, a weekly rhythm, what to record each week, the units it draws on, and the thing the family ends up with. Today would show "this week's project step", and the life log can mark the days worked.
+
+### Long family projects (4–8 weeks)
+- **Who lives on our street?** Census of every living being within fifty steps of the door; map, sketchbook, a printed "street book".
+- **Grow one meal.** Methi, coriander and chillies in pots, seed to plate; height chart, watering diary, cost against market price.
+- **A year of the sky.** Sun against the balcony rail each week, moon's shape each night for a month; a hand-drawn calendar that predicts the next full moon.
+- **The water that reaches our tap.** Where it comes from, who cleans it, where it goes; interviews, pipe map, a one-day water count, a family water rule.
+- **The scientist nobody named.** Pick an Underdog science card (many Indian women) and make a small book or a five-minute play.
+- **Design something for someone who is not a person.** Water station for crows, shade for pot plants, ramp for a tortoise; a challenge with constraints and redesign.
+- **The thousand dots, continued.** A lakh of something counted and shown (rice weighed, not counted).
+- **Waste is not waste.** Weigh the house's rubbish for a week, sort it, follow one item, compost the kitchen part.
+
+### Solarpunk projects
+- **Cook with the sun.** Box cooker from a carton, foil and glass; temperature every half hour; cook rice or warm rotis.
+- **A balcony that feeds itself.** One pot of greens, a bucket of kitchen compost, a bottle for rain or AC drip water; drawing of the loop.
+- **Light one room with no switch.** Moser bottle lamp (invented by a Brazilian mechanic), a balcony mirror, a taken-apart solar garden light.
+- **Cool the house like the old houses did.** Room temperature with curtain open, closed, wet cloth, clay pot; compare with a Rajasthani haveli or a Kerala home.
+- **Redraw our street.** What is for cars, people, trees and birds; redraw it the solarpunk way; a letter to the building society.
+- **The free electricity diary.** Small solar panel and bulb; brightness at 8, 12 and 4, clear day and cloudy.
+
+### Biomimicry projects (the living being is credited as the first inventor)
+- **Velcro from the dog's coat.** Burrs under a magnifier; design a fastener from household things.
+- **The lotus leaf and the dirty wall.** Water on lotus or taro, cabbage, notebook cover, waxed surface; a self-cleaning test.
+- **The termite tower.** Two cardboard towers, with and without chimneys; measure inside.
+- **A roof like a banana leaf.** Test leaves against cloth; design a rain hat.
+- **Walk like a gecko, grip like an ant.** Sticky tapes, suction cups, friction grips, levers.
+- **The bee's hexagon.** Pack circles, squares and hexagons with the same card; which holds most?
+- **Seeds that fly.** Drop winged seeds, drumstick seeds and dandelion fluff; design the slowest paper seed.
+- **Copy a fish, copy a kingfisher.** The Japanese bullet-train nose was shaped like a kingfisher's beak; race paper boats and darts with different noses.
+
+## About StayQrious (for reference)
+`app/content/sources/stayqrious.json`: StayQrious Neoschool, live online pods of 8 children with 1 coach, 4 hours a day, Cambridge pathway, fully project-based, classes 3–8. We compete on a different footing: homeschool at home, India first, works without AI.
