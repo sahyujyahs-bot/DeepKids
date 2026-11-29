@@ -1,0 +1,789 @@
+{
+ "id": "sci.genetics.albinism.L4",
+ "title": "White tigers, white seedlings, white pomegranates: why 'white' has many causes",
+ "level": 4,
+ "summary": {
+  "text": "A white rabbit, a white tiger, a white egret, a white maize seedling and a white pomegranate all look white. Do they share one cause? In this lesson you grow moong sprouts in a dark cupboard and by a window, and you watch pale sprouts turn green. You find that white can mean no melanin, no pigment cells in the skin, no chlorophyll, little red pigment, or only trapped air. You meet albinism in people and other animals, with the real facts about eyesight, sunlight and unkind beliefs. Then you ask why some living beings lose a colour and go on living.",
+  "art": "A row of five white beings on a windowsill: a white rabbit with pink eyes, a white egret with dark eyes, a pale maize seedling, a white pomegranate cut open, and a jasmine flower."
+ },
+ "intro": {
+  "hook": "Take a pinch of salt and look at one grain closely. The grain is clear, like a tiny piece of glass. So why is the heap white?",
+  "text": "Light bounces off the many small faces of the grains and comes back to your eye mixed together. Nothing white was added to the salt. So a white thing does not always hold a white substance. Living beings can be white for at least five different reasons. Two white animals side by side may have nothing in common inside. Today you become a detective of white. For each white being you ask two questions. What is missing or built here? And does this being still have what they need to live?",
+  "art": "A child's finger pushing one clear salt grain away from a white heap, with a magnifying glass above the grain."
+ },
+ "outcomes": [
+  "I can say what a pigment is, and name melanin, chlorophyll and anthocyanin and where each is found.",
+  "I can explain albinism: a change in a gene means the body makes little or no melanin.",
+  "I can tell an animal with albinism from a leucistic animal and from an animal whose kind is white.",
+  "I can explain why an albino seedling dies and a white pomegranate is healthy.",
+  "I can grow sprouts in the dark and in light, and say what the result shows about chlorophyll.",
+  "I can say three true things about people with albinism, and answer three false beliefs with facts.",
+  "I can explain how two parents with typical colouring can have a child with albinism.",
+  "I can give one question about lost colour that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "White is what we see when a surface sends back nearly all the colours of light",
+   "status": "defined",
+   "definition": "A surface looks white when it sends back nearly all the colours of the light that falls on it, scattered in every direction.",
+   "description": "Sunlight is a mix of all the colours of the rainbow. A red hibiscus petal keeps most of those colours and sends back the red. A jasmine petal sends back nearly all of them, mixed, so you see white. Now look at salt. One grain is clear. A heap of grains is white, because light bounces off thousands of tiny faces and comes back mixed. This bouncing in all directions is called scattering. So there are two ways to be white. One is to have nothing that soaks up light. The other is to be built of many tiny clear pieces with air between them.",
+   "examples": [
+    "A block of ice is clear. Crushed ice and snow are white, because of the many small surfaces.",
+    "Milk is white because light scatters off tiny drops of fat and protein floating in water.",
+    "The froth on filter coffee is whiter than the coffee, because the froth is full of tiny air bubbles.",
+    "Press a white jasmine or nandiyavattai petal hard between two fingers. The pressed spot turns clear, because you pushed out the air between the petal's cells."
+   ],
+   "perspectives": [],
+   "one_view": "How white light and scattering work is measured and agreed. The different ways living beings come to be white fill the rest of the cards.",
+   "art": "One clear salt grain beside a white heap of salt, with thin arrows of light bouncing off the heap in all directions.",
+   "context": "This card says what white is, so that the rest of the lesson can ask why a living being is white."
+  },
+  {
+   "concept": "Living beings get most of their colours from pigments, so white often means a pigment is absent",
+   "status": "defined",
+   "definition": "A pigment is a substance that soaks up some colours of light and sends back the rest. Where a living being has no pigment, we usually see white.",
+   "description": "The green of a curry leaf, the black of a crow and the red of a pomegranate seed come from three different pigments. Chlorophyll is the green pigment of plants. Melanin is the brown and black pigment of animals. Anthocyanin is a red and purple pigment of many fruits and flowers. Take the pigment away, and what remains is the stuff underneath: hair, feather, leaf or juice. Without pigment, these scatter light and look white or clear. So 'white' is not one condition. The detective's first question is always: which pigment is absent here, and why?",
+   "examples": [
+    "A grandparent's white hair grows from hair roots that have stopped putting melanin into the hair.",
+    "A crow's feather is black with melanin. An egret's feather has none.",
+    "The white part of a money plant leaf has no chlorophyll. The green part beside it has plenty.",
+    "A white hen's egg has a shell with no pigment. A brown egg has a brown pigment laid on the shell just before the hen lays the egg."
+   ],
+   "perspectives": [],
+   "one_view": "That pigments give most colours in living beings is agreed. Later cards give the cases where scientists disagree.",
+   "art": "Three small jars labelled chlorophyll (green), melanin (dark brown) and anthocyanin (red-purple), each beside the leaf, feather and fruit they colour, and the same three shown white with the jar empty.",
+   "context": "This card introduces pigments, the substances whose absence causes most of the whiteness in this lesson."
+  },
+  {
+   "concept": "Melanin is the brown and black pigment of animals, made inside cells called melanocytes",
+   "status": "defined",
+   "definition": "Melanin is a pigment that animals make in special cells called melanocytes. It colours skin, hair, fur, feathers, scales and eyes.",
+   "description": "Look at the back of your hand. The colour you see comes mostly from melanin. Melanin is made by cells called melanocytes, who live in the bottom layer of your outer skin. Each melanocyte has long arms. The cell packs melanin into tiny parcels and passes them along the arms to about thirty or forty neighbouring skin cells. There are two main kinds of melanin. One is brown to black. The other is yellow to red. A tiger's orange coat has the yellow-red kind, and the stripes have the black kind. Melanocytes also live in hair roots, in the coloured ring of the eye and in the inner ear.",
+   "examples": [
+    "A mole on your skin is a small crowd of melanocytes.",
+    "A koel's black feathers, a buffalo's dark hide and the black spot on a rohu's scale are all melanin.",
+    "The ink a squid or octopus squirts is mostly melanin.",
+    "Many fungi and bacteria make melanin too. So this pigment is very old, and many kinds of beings share it."
+   ],
+   "perspectives": [],
+   "one_view": "What melanin is and which cells make it has been seen under microscopes and is agreed.",
+   "art": "A zoom-in of the bottom layer of skin: one star-shaped melanocyte with long arms passing dark parcels to the ordinary skin cells around them.",
+   "context": "This card introduces melanin and the cells who make it, because albinism is about this one pigment."
+  },
+  {
+   "concept": "People of every skin shade have about the same number of melanocytes, and melanin is the body's own sunshade",
+   "status": "defined",
+   "definition": "Skin shade depends on how much melanin the melanocytes make and which kind, not on how many melanocytes a person has. Melanin soaks up ultraviolet light before it can harm the cells below.",
+   "description": "A person with very dark skin and a person with very light skin have about the same number of melanocytes. The difference is how busy those cells are. Why make melanin at all? Sunlight carries ultraviolet light, which our eyes cannot see. Ultraviolet light can break DNA, the instruction molecule inside each cell. Melanin parcels sit like small umbrellas over the DNA of skin cells and soak up the ultraviolet light. When you spend days in strong sun, your melanocytes make more melanin, and your skin turns darker. That darkening is the body protecting itself. So no shade is better or worse. Each is an amount of the same sunshade.",
+   "examples": [
+    "After a summer of cricket, the skin under a watch strap is lighter than the skin around it.",
+    "About one in ten cells in the bottom layer of the outer skin is a melanocyte, in people of every shade.",
+    "People whose ancestors lived for a very long time under strong sun, as in South India or central Africa, usually have more active melanocytes."
+   ],
+   "perspectives": [
+    {
+     "who": "Nina Jablonski and George Chaplin, anthropologists, in 2000",
+     "explanation": "They compared maps of ultraviolet light with maps of people's skin shades and found a close match. Their explanation is a balance. Strong sun destroys a vitamin called folate in the blood, so dark skin protects folate. Weak sun makes it hard to produce vitamin D in the skin, so lighter skin lets more light in."
+    },
+    {
+     "who": "Mel Greaves, a cancer scientist, in 2014",
+     "explanation": "He argued that skin cancer was a stronger reason than folate. His evidence was the many people with albinism in sunny parts of Africa who fall ill with skin cancer while still young. Most researchers think both reasons played a part, and the question is not closed."
+    },
+    {
+     "who": "Many advertisements and marriage columns in India, for a long time",
+     "explanation": "They treated lighter skin as more beautiful or more successful. The science gives this no support. Shade only records how much sunshade a person's ancestors needed. In 2020 one of India's best-known skin creams dropped the word 'fair' from its name after years of protest, much of it led by women."
+    }
+   ],
+   "art": "Two patches of skin in cross-section, one light and one dark, each with the same number of star-shaped melanocytes, but with many more dark parcels in the second.",
+   "context": "This card explains what melanin does for the body and why skin shade says nothing about a person's worth."
+  },
+  {
+   "concept": "A gene is an instruction for building a protein, and melanin is made in steps by proteins called enzymes",
+   "status": "defined",
+   "definition": "A gene is a stretch of DNA that carries the instruction for one protein. An enzyme is a protein that carries out one step of a chemical job in the body.",
+   "description": "Making melanin is like making dosa batter into a dosa. There are steps, and each step needs a worker. The starting material is tyrosine, which comes from the protein in your food, such as dal, milk or egg. An enzyme called tyrosinase does the first steps of changing tyrosine into melanin. Other proteins carry materials and keep the melanin parcels in good order. Each of these proteins is built from the instruction in one gene. Now think about what follows. If the instruction for one worker is changed, that worker may not do the job. The steps after that cannot happen, and little or no melanin is made.",
+   "examples": [
+    "A cut apple or brinjal turns brown in air. A plant enzyme very like tyrosinase is making brown pigment there.",
+    "Tyrosinase needs a tiny amount of copper to work.",
+    "A person has about 20,000 genes. Only a small number are needed for making melanin."
+   ],
+   "perspectives": [],
+   "one_view": "The steps from tyrosine to melanin have been worked out in laboratories since the 1890s and are agreed.",
+   "art": "A kitchen-style assembly line: a pile labelled tyrosine, three workers in a row each labelled as an enzyme, and dark melanin coming off the end. Above each worker floats a small card labelled 'gene'.",
+   "context": "This card shows how melanin is made step by step, so that the next card can show what happens when one step is missing."
+  },
+  {
+   "concept": "Albinism: a changed gene means the body makes little or no melanin",
+   "status": "defined",
+   "definition": "Albinism is a condition a being is born with, in which a change in one of the melanin genes means little or no melanin is made in the skin, hair and eyes.",
+   "description": "In albinism the melanocytes are all present and alive. They have a changed instruction, so they cannot finish making melanin. The skin and hair are then white or very pale, and the eyes are pale too. Changes in at least seven different genes are known to do this in people. One of those genes carries the instruction for tyrosinase. Albinism is found in every country and in people of every community. Across the world it happens in about 1 of every 17,000 to 20,000 people. It is also found in other animals with backbones: rabbits, mice, snakes, fish, frogs, birds and gorillas. The same broken step gives the same result in all of them.",
+   "examples": [
+    "A white rabbit with pink eyes has albinism. A white rabbit with dark eyes has a different cause of whiteness.",
+    "Snowflake, a gorilla who lived at Barcelona Zoo until 2003, had albinism. In 2013 scientists found the changed gene in his DNA.",
+    "Some people with albinism have yellow or light brown hair, because their melanocytes still make a small amount of melanin."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors who treat skin and eyes",
+     "explanation": "They describe albinism as a medical condition, because it brings low vision and a higher risk of sunburn and skin cancer. Naming it this way helps a person get eye care, sunscreen and help at school."
+    },
+    {
+     "who": "Many people with albinism and disability-rights groups",
+     "explanation": "They say albinism is one of the ways a human body can be. Much of the difficulty comes from outside: strong sun, small print, and other people's unkindness. Change those, and most of the difficulty goes."
+    },
+    {
+     "who": "Biologists who compare animals",
+     "explanation": "They see one old recipe shared by fish, frogs, birds and mammals. The recipe has a few steps that can stop. Albinism in a child and in a rabbit are the same event in the same recipe, which shows how closely we are related."
+    }
+   ],
+   "art": "A melanocyte drawn twice: on the left passing dark parcels to neighbours, on the right the same cell with the same arms passing empty, pale parcels.",
+   "context": "This card says exactly what albinism is: melanocytes who are present but cannot make melanin."
+  },
+  {
+   "concept": "How two parents with typical colouring can have a child with albinism",
+   "status": "defined",
+   "definition": "A person has two copies of each gene, one from each parent. Albinism of the usual kinds appears only when both copies of a melanin gene are changed. A person with one changed copy is called a carrier and makes melanin as usual.",
+   "description": "You have two copies of the tyrosinase gene, one from your mother and one from your father. One working copy is enough to make melanin. So a person can carry one changed copy all their life and never know. About 1 person in 70 is such a carrier. Now suppose two carriers have a child. Each parent passes on one copy, chosen by chance. Picture each parent tossing a coin. The child gets two changed copies only if both coins land the same way. That is 1 chance in 4, for each child, every time. Nobody chooses which copy is passed on. Nothing either parent ate, said, did or thought plays any part.",
+   "examples": [
+    "Toss two coins 20 times. Count how often both land heads. It will be close to 5 times, which is 1 in 4.",
+    "Two carrier parents with four children may have none with albinism, or one, or more. Chance has no memory.",
+    "If both parents have albinism from the same gene, all their children will have albinism."
+   ],
+   "perspectives": [],
+   "one_view": "This pattern of inheritance has been checked in thousands of family trees since the early 1900s and is agreed.",
+   "art": "Two parents each holding two cards, one dark and one pale. Four children below show the four possible pairs: dark-dark, dark-pale, pale-dark and pale-pale, with only the last child drawn with white hair.",
+   "context": "This card explains why albinism can appear in a family with no earlier sign, which is the fact that answers most false beliefs."
+  },
+  {
+   "concept": "Melanin also helps to build the eye, so albinism always affects eyesight",
+   "status": "defined",
+   "definition": "Melanin in the growing eye guides how the centre of the retina forms and how the eye's nerves connect to the brain. With little melanin, a person sees less sharply and is dazzled by bright light.",
+   "description": "The retina is the layer at the back of the eye that catches light. At the centre of the retina is a small pit where sight is sharpest. In a baby growing before birth, melanin helps this pit to form. Melanin also helps to guide the eye's nerve fibres to the correct side of the brain. With little melanin, the pit does not form fully, and some nerve fibres cross to the other side. So a person with albinism sees less sharply, and spectacles improve this only partly. Their eyes often make small, quick movements that they cannot stop. Bright light dazzles them, because the coloured ring of the eye lets light leak through.",
+   "examples": [
+    "A child with albinism may read the board easily from the front row and not at all from the back.",
+    "Most people with albinism have blue, grey or light brown eyes. In some light the eyes can look pinkish.",
+    "A rabbit with albinism has pink eyes because the coloured ring has no pigment, so the red of the blood inside shows through.",
+    "A cap with a brim, dark glasses, large print and a seat near the board solve most everyday problems."
+   ],
+   "perspectives": [],
+   "one_view": "Eye doctors agree on these effects. How exactly melanin guides the growing nerves is still being worked out, and that part is in the open questions.",
+   "art": "Two eyes in cross-section: one with a dark lining and a clear central pit in the retina, one with a pale lining, a shallow pit and light scattering inside.",
+   "context": "This card explains the effect of albinism that matters most in daily life, which is eyesight and not skin."
+  },
+  {
+   "concept": "People with albinism are people: the real difficulties are sun, eyesight and other people's beliefs",
+   "status": "defined",
+   "definition": "A person with albinism has the same mind, feelings and abilities as anyone else. The condition is not an illness that spreads, and it does not shorten life when the skin and eyes are cared for.",
+   "description": "We say 'a person with albinism', because the person comes first. Three difficulties are real. Without melanin the skin burns quickly, and years of sunburn can lead to skin cancer. Eyesight is weaker. And many people stare, tease or keep away. In India, children with albinism are often called names at school. Some families are told that the child is a punishment. In parts of East Africa, people with albinism have been attacked because of false beliefs about their bodies. Here are the facts. Albinism cannot spread from one person to another. It is nobody's fault. Full sleeves, a hat, sunscreen, spectacles and a fair chance at school are what is needed.",
+   "examples": [
+    "13 June each year is International Albinism Awareness Day, declared by the United Nations in 2014.",
+    "In Tanzania about 1 person in 1,400 has albinism, far more than the world average.",
+    "A classmate with albinism may hold a book close to read. That is the eyes working in their own way, not a sign of slow thinking."
+   ],
+   "perspectives": [
+    {
+     "who": "Ikponwosa Ero, a lawyer from Nigeria who has albinism",
+     "explanation": "From 2015 to 2021 she was the first United Nations expert on the rights of persons with albinism. She showed governments that the worst harm comes from false beliefs and neglect, and that both can be ended by law, teaching and health care."
+    },
+    {
+     "who": "Salif Keita, a singer from Mali who has albinism",
+     "explanation": "He was shunned as a child because of his colouring. He became one of Africa's best-known musicians and set up a foundation that gives sunscreen, care and schooling to people with albinism."
+    },
+    {
+     "who": "Thando Hopa, a lawyer and model from South Africa who has albinism",
+     "explanation": "She has said that she was never the problem. The problem was that the pictures people saw every day had no one who looked like her. She works to change which faces are shown."
+    }
+   ],
+   "art": "A girl with albinism in a school uniform, wearing a brimmed cap and spectacles, sitting in the front row and explaining something on the board to a classmate.",
+   "context": "This card gives the honest facts about living with albinism and names people with albinism who lead."
+  },
+  {
+   "concept": "People in many times and places explained a pale-born child in their own ways",
+   "status": "defined",
+   "definition": "Before genes were known, every culture had to explain why two parents with typical colouring could have a pale child. Their explanations were honest attempts, and the evidence now shows which parts do not hold.",
+   "description": "Think how puzzling it was. Two dark-haired parents have a child with white hair. Nobody in the family remembers anyone like this. Nothing visible caused it. So people reached for causes they could think of: a mother's fright, a deed in a past life, the Moon, a god's sign. Some cultures treated such children with fear. Others gave them honour. We now know the cause is a hidden gene copy from each parent, passed on by chance. That knowledge removes blame from the family. It does not make the old thinkers foolish. They reasoned with what they could see.",
+   "examples": [
+    "A hidden copy can travel through ten generations without showing. So 'nobody in our family had this' is exactly what we should expect.",
+    "Old explanations that blamed the mother are common around the world. Both parents pass on one copy each, so the mother and father have equal parts."
+   ],
+   "perspectives": [
+    {
+     "who": "The Mahabharata, Adi Parva",
+     "explanation": "King Pandu, whose name means 'pale', is said to have been born pale because his mother Ambalika turned pale with fear. The story gives a mother's feeling as the cause. Genetics has found no way for a feeling to change a child's melanin genes."
+    },
+    {
+     "who": "The Charaka Samhita, Chikitsasthana, chapter 7, an Ayurvedic text compiled about 2,000 years ago",
+     "explanation": "In discussing white patches of skin, the text lists wrong foods and also untruthful speech, ingratitude and deeds of a past life among the causes. The same chapter carefully describes and sorts skin conditions. Doctors today accept the careful describing and find no evidence for the moral causes."
+    },
+    {
+     "who": "The Book of Enoch, chapter 106, a Jewish text from before 100 BCE",
+     "explanation": "The baby Noah is described with a body white as snow and hair white as wool, and his father is frightened. In 1958 the eye doctor Arnold Sorsby suggested that this is an early description of a child with albinism. The text itself reads the whiteness as a sign from heaven."
+    },
+    {
+     "who": "The Guna people of Panama",
+     "explanation": "Albinism is unusually common among the Guna. By tradition, children with albinism are called children of the Moon and are given the task of defending the Moon during an eclipse. Here the difference brought a special place, though Guna people with albinism have also spoken of being teased."
+    }
+   ],
+   "art": "A night scene with four small panels around a pale-haired baby: a palace from the Mahabharata, a palm-leaf manuscript, an old scroll, and a Guna village under a full Moon.",
+   "context": "This card shows how different cultures explained albinism before genes were known, and what the evidence now says."
+  },
+  {
+   "concept": "Vitiligo is different: white patches that appear later in life",
+   "status": "defined",
+   "definition": "Vitiligo is a condition in which melanocytes in some patches of skin are lost during a person's life, so those patches turn white. The person was born with typical colouring.",
+   "description": "In albinism the melanocytes are present from birth and cannot make melanin. In vitiligo the melanocytes were working well and then disappear from some patches. Most researchers think the body's own defence cells attack the melanocytes by mistake. Why they do so is not fully known. About 1 person in 100 has vitiligo, so you have probably met someone who does. The eyes are not affected. In India the white patches are often wrongly confused with leprosy, which is a quite different illness caused by bacteria. Vitiligo cannot spread by touch, by sharing food or by sitting together. It does not hurt. The hardest part is usually how others behave.",
+   "examples": [
+    "Vitiligo patches often appear first on the hands, the face and around the mouth.",
+    "On dark skin the patches show more, so the stigma in India and Africa has been heavier than in pale-skinned countries.",
+    "A patch of white hair can grow where the skin under it has vitiligo."
+   ],
+   "perspectives": [
+    {
+     "who": "The Atharva Veda, book 1, hymns 23 and 24",
+     "explanation": "These hymns address a dark-coloured plant and ask it to bring even colour back to white patches of skin, called kilasa. They show that people in India noticed and tried to treat this condition about 3,000 years ago. The hymns treat it as something to heal with plants, which is close to how a doctor thinks."
+    },
+    {
+     "who": "Skin doctors today",
+     "explanation": "Most hold that vitiligo is the body's defence cells attacking melanocytes. Some treatments, including light therapy, bring colour back in part. Many doctors also say that a person who is comfortable with their patches needs no treatment at all."
+    }
+   ],
+   "art": "Two hands side by side: one evenly brown, one brown with clear white patches over the knuckles, with a small zoom-in showing skin with melanocytes and skin without.",
+   "context": "This card separates vitiligo from albinism, because the two are often confused and both carry false beliefs in India."
+  },
+  {
+   "concept": "A leucistic animal can make melanin, but their pigment cells never reached parts of the skin",
+   "status": "defined",
+   "definition": "Leucism is whiteness caused by melanocytes being absent from all or part of the skin, fur or feathers. The eyes usually keep their dark colour.",
+   "description": "Before an animal is born, melanocytes begin life in a strip along the back. Then they travel, as the body grows, to the skin, hair roots and feather roots. In a leucistic animal, some or all of these travellers never arrive. Where no melanocyte lives, the fur or feather grows white. The dark lining at the back of the eye is made by different cells, who grow from the brain's own tissue. So the eyes stay dark, and eyesight is not harmed. This is the quick test. Pink or very pale eyes point to albinism. Dark eyes in a white animal point to leucism, or to a kind that is white by nature.",
+   "examples": [
+    "A white patch on a calf's forehead, or white 'socks' on a dog, are places the travelling melanocytes did not reach.",
+    "The white peafowl kept in many parks is a leucistic form of the Indian blue peafowl.",
+    "Melanocytes also work in the inner ear. Charles Darwin noted in 1859 that white cats with blue eyes are often deaf. Their inner ears lack these cells."
+   ],
+   "perspectives": [
+    {
+     "who": "Hein van Grouw, a bird curator at the Natural History Museum in Britain",
+     "explanation": "He has shown that birdwatchers often use the wrong word. A bird with some white feathers is commonly called 'partly albino'. That cannot be, because a changed melanin gene is in every cell of the body. He asks people to name the cause only when they can tell which cells or steps are affected."
+    },
+    {
+     "who": "Many field guides and news reports",
+     "explanation": "They call any white animal 'albino', because the word is well known. This is quick, but it hides the fact that several different causes look alike from far away."
+    }
+   ],
+   "art": "A side view of an unborn animal with dots travelling from a strip on the back down towards the belly and legs, most arriving, some stopping halfway. Beside it, the grown dog with white feet and belly.",
+   "context": "This card explains leucism, a second cause of white animals, and gives the eye test that tells it from albinism."
+  },
+  {
+   "concept": "White tigers are not albino: they make the black pigment and not the orange",
+   "status": "defined",
+   "definition": "A white tiger is a Bengal tiger with a change in one gene, so that the yellow-red melanin of the coat is not made. The black melanin of the stripes and the pigment of the eyes are still made.",
+   "description": "Look at a photograph of a white tiger. The stripes are dark, and the eyes are blue. A tiger with albinism would have no dark stripes. In 2013 a team led by Shu-Jin Luo at Peking University found the cause. It is one changed letter in one gene, which stops the orange pigment and leaves the black. White tigers were seen in the forests of central India for centuries. In 1951 a white cub was caught in Rewa, in today's Madhya Pradesh, and named Mohan. Nearly every white tiger in zoos today descends from him. To get more white cubs, zoos mated close relatives again and again. Many of those tigers were born with crossed eyes and weak bones.",
+   "examples": [
+    "A white tiger and an orange tiger can be born in the same litter, as sister and brother.",
+    "No white tiger is known to live wild in India today.",
+    "The health problems come from mating close relatives. Luo's team found that the colour gene alone causes none of them."
+   ],
+   "perspectives": [
+    {
+     "who": "Shu-Jin Luo and her team, in 2013",
+     "explanation": "The white coat is a natural form of the Bengal tiger, like hair colours in people. Wild white tigers grew up and hunted well. The form is worth keeping, they said, if tigers are bred carefully without mating close relatives."
+    },
+    {
+     "who": "The Association of Zoos and Aquariums in the United States, in 2011",
+     "explanation": "They asked member zoos to stop breeding white tigers. Their reason was that breeding for a rare colour had harmed many animals and did nothing to protect wild tigers."
+    },
+    {
+     "who": "People of Rewa, Madhya Pradesh",
+     "explanation": "The white tiger is part of the region's history and pride. A white tiger safari opened near Rewa in 2016, bringing the animals back to the place where Mohan was found."
+    }
+   ],
+   "art": "A white tiger with clear dark stripes and blue eyes lying beside an orange sister, with a small label pointing to the stripes: 'black melanin still made'.",
+   "context": "This card uses India's most famous white animal to show a third cause: one kind of melanin switched off and the other kept."
+  },
+  {
+   "concept": "In some animals, temperature decides where the colour appears",
+   "status": "defined",
+   "definition": "Some animals carry a form of tyrosinase that works only when cool. Melanin is then made only in the cooler parts of the body.",
+   "description": "A Siamese cat has a cream body with dark ears, face, paws and tail. Every cell in the cat carries the same genes. So why are only the tips dark? The cat's tyrosinase has a small change. At the warmth of the body's core, this enzyme loses shape and stops working. In the ears, paws and tail, which are a few degrees cooler, the enzyme holds shape and makes melanin. Siamese kittens are born white all over, because the mother's womb is evenly warm. The dark tips appear over the first weeks. This shows something important. A gene does not work alone. The same instruction gives colour in one place and none in another, depending on the surroundings.",
+   "examples": [
+    "A Himalayan rabbit has the same pattern: white body, dark nose, ears and feet.",
+    "If a patch of a Himalayan rabbit's back is shaved and kept cool, the fur that grows back there is dark.",
+    "Arctic foxes and some hares grow a white coat for winter and a brown coat for summer. Here the length of the day sets off the change."
+   ],
+   "perspectives": [],
+   "one_view": "The heat-sensitive enzyme of Siamese cats and Himalayan rabbits has been tested directly and is agreed.",
+   "art": "A Siamese kitten drawn three times, growing: all white at birth, faint dark ears at three weeks, full dark ears, mask, paws and tail as a young cat, with a small thermometer beside ear and belly.",
+   "context": "This card shows that a colour gene works together with temperature, so colour is not decided by genes alone."
+  },
+  {
+   "concept": "Some kinds of animal are white by nature, with all their pigment working",
+   "status": "defined",
+   "definition": "In a naturally white kind of animal, white fur or feathers are the usual form for the whole kind. The animal makes melanin wherever melanin is needed.",
+   "description": "A cattle egret walking behind a buffalo is white from head to tail. Every cattle egret is. Their eyes, beak and legs are coloured, and their melanin genes all work. The feathers are simply built without pigment. A polar bear is more surprising. Each hair is clear and hollow, and scatters light like snow. The skin under the hair is black. So the polar bear is a dark-skinned animal in a coat of clear hairs. For these animals, white is useful. A polar bear is hard to see on ice. But melanin has a second use in feathers: melanin makes them tougher. That is why many white birds have black wing tips, where feathers rub hardest against the air.",
+   "examples": [
+    "A painted stork and a white ibis, seen at many Indian lakes, both have black on the wings.",
+    "A swan, a white goat and a white Pomeranian dog all have dark eyes and often a dark nose.",
+    "A bird with albinism has feathers that wear out sooner than those of dark relatives."
+   ],
+   "perspectives": [],
+   "one_view": "How polar bear hair and egret feathers are built has been seen under microscopes and is agreed.",
+   "art": "A polar bear with a zoom-in circle showing clear hollow hairs over black skin, beside a cattle egret with dark eyes and a yellow beak standing on a buffalo's back.",
+   "context": "This card adds a fourth cause of white: a kind of animal built white, with nothing missing."
+  },
+  {
+   "concept": "An albino plant has no chlorophyll, cannot make food, and dies when the seed's store is used up",
+   "status": "defined",
+   "definition": "Chlorophyll is the green pigment with which a plant catches sunlight to make sugar from air and water. An albino plant has a changed gene and cannot make chlorophyll.",
+   "description": "For a plant, the green pigment is not a coat of paint. Chlorophyll is how the plant feeds. Every seed carries a packed lunch for the young plant. In a maize seed this store lasts about one to two weeks. A typical seedling uses the store to raise green leaves, and then feeds on sunlight. An albino seedling comes up white or cream. They grow well at first, because the store is feeding them. Then the store runs out. With no chlorophyll, they cannot make sugar, and they die. Compare this with an animal with albinism, who eats food made by others. Losing melanin makes life harder. Losing chlorophyll, for a plant living alone, ends it.",
+   "examples": [
+    "Farmers who sow thousands of maize or rice seeds sometimes see a few white seedlings in the nursery bed. Those seedlings are gone within two weeks or so.",
+    "Two green parent plants can both carry one changed copy, and about 1 in 4 of their seeds then grows into a white seedling. The pattern is the same as in people.",
+    "A white seedling is alive and growing. They sense light and bend towards it like their green sisters and brothers."
+   ],
+   "perspectives": [],
+   "one_view": "That a seedling without chlorophyll cannot feed on light and dies has been seen in every crop studied and is agreed.",
+   "art": "A row of five maize seedlings in a tray, four green and one white, with a small calendar showing day 5 (all standing) and day 14 (the white one fallen).",
+   "context": "This card shows why losing chlorophyll is far more serious for a plant than losing melanin is for an animal."
+  },
+  {
+   "concept": "Pale plants who live: sprouts in the dark, leaves with white patches, and plants fed by others",
+   "status": "defined",
+   "definition": "A plant or part of a plant can live without chlorophyll when something else supplies the food: the seed's store for a time, the green parts of the same plant, a parent tree, or a fungus.",
+   "description": "Moong sprouts grown in a dark cupboard are pale yellow, not green. They are not albino. A flowering plant needs light to finish making chlorophyll. Give the pale sprouts two days by a window, and they turn green. Now look at a money plant. The cream patches on the leaves have no chlorophyll. The green patches make sugar and share it. Some coast redwood trees in California grow white shoots from the roots of a green parent. A few hundred are known. They live for years, fed through the roots. And the ghost pipe, a small white plant of shady forests, has no chlorophyll at all. They take sugar from fungi in the soil, who get it from nearby trees.",
+   "examples": [
+    "Bean sprouts sold in shops are grown in the dark, which is why they are white and long.",
+    "A cutting taken only from the all-white part of a money plant will not survive alone.",
+    "Cauliflower stays white because the plant's own leaves fold over the head and keep the light off."
+   ],
+   "perspectives": [],
+   "one_view": "Each of these ways of living without chlorophyll has been observed directly. What the white redwoods do for their parent tree is debated, and is given under the challenging views.",
+   "art": "Four panels: pale moong sprouts in an open cupboard, a money plant leaf half cream and half green with sugar arrows, a white shoot joined by a root to a tall redwood, and a ghost pipe joined by threads of fungus to a tree root.",
+   "context": "This card answers the puzzle of how some plants with no chlorophyll stay alive: someone else feeds them."
+  },
+  {
+   "concept": "A white pomegranate, white strawberry or white jamun is healthy: only the red pigment is low",
+   "status": "defined",
+   "definition": "Anthocyanin is a red, purple or blue pigment in the juice of many fruits and flowers. A white variety of a fruit makes little or no anthocyanin, and still has all the chlorophyll in the leaves.",
+   "description": "Cut open a white pomegranate. The seeds are pale pink or clear, and sweet. Now look at the tree the fruit came from. The leaves are as green as any pomegranate tree's. So this plant feeds perfectly well. What is absent is anthocyanin, the red pigment of the juice. A plant does not need anthocyanin to make food. So a variety without anthocyanin grows, flowers and fruits like any other. This is why the word 'albino' is wrong for a white fruit. In 2015 researchers in Israel found that one white pomegranate variety has a change in a single gene for one step of making anthocyanin. The lesson on the colours of fruit and flowers tells more about this pigment.",
+   "examples": [
+    "White strawberries, grown in Chile for centuries and now in Japan, are ripe when white. Their seeds turn red when they are ready.",
+    "Fruit sold as 'white jamun' in India is sometimes a pale variety of jamun, and sometimes a related tree called the wax jambu. In both, the fruit is ripe and healthy while pale.",
+    "Gregor Mendel's pea plants with white flowers, which he studied in the 1860s, lacked anthocyanin. In 2010 scientists found the changed gene."
+   ],
+   "perspectives": [
+    {
+     "who": "Many shoppers at fruit markets",
+     "explanation": "A pale pomegranate looks unripe or weak, so people pick the reddest. For most fruit, deep colour does go with ripeness, so the habit is reasonable. For white varieties it gives the wrong answer."
+    },
+    {
+     "who": "Scientists who study food",
+     "explanation": "A white variety has less anthocyanin, which some studies link with good health. The sugars, the fibre and most vitamins are much the same. So pale is different, and not poorer in most ways."
+    },
+    {
+     "who": "Fruit growers in Japan and in parts of India",
+     "explanation": "They choose white varieties on purpose. Some white pomegranates are sweeter and softer-seeded, and white strawberries sell for high prices as gifts."
+    }
+   ],
+   "art": "A red pomegranate and a white pomegranate cut open side by side, each on a twig with the same dark green leaves.",
+   "context": "This card answers the question that started this lesson: is a white pomegranate albino? No, and here is why."
+  },
+  {
+   "concept": "How people use white and see-through animals and plants in science and farming",
+   "status": "defined",
+   "definition": "Scientists and farmers choose beings without a pigment when the missing colour makes something easier to see, test or grow.",
+   "description": "When pigment is absent, you can see what it used to hide. In 2008 Richard White and his colleagues bred a zebrafish with almost no pigment, called casper. The fish's body is nearly clear all through life. Researchers can watch single cells move inside a living fish without cutting. Plant scientists use whiteness as a signal. To test a new tool for changing genes, they aim it at a gene needed for green colour. If the leaf comes up white, the tool worked, and no machine is needed to check. Chemists have copied melanin too. They make melanin-like coatings that soak up ultraviolet light, for use in sunscreens. And farmers have chosen pale varieties for thousands of years.",
+   "examples": [
+    "White rice varieties, white maize, white brinjal and white onion were all chosen by farmers from plants that made less pigment.",
+    "The white mice and rats used in laboratories have albinism. They descend from pet mice chosen for their colour more than a hundred years ago.",
+    "A hat, an umbrella and a full-sleeved cotton shirt do the job of melanin from outside."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who use casper fish and white mice",
+     "explanation": "Clear and white animals have made it possible to watch cancers grow and medicines work inside a living body. Many treatments used in hospitals were first tested this way."
+    },
+    {
+     "who": "People who work for the welfare of animals",
+     "explanation": "A mouse or a fish is a someone who feels pain and fear. Millions are bred each year for tests. They ask that each test be truly needed, that fewer animals be used, and that other methods replace animals wherever they can."
+    }
+   ],
+   "art": "A nearly clear zebrafish in a dish with internal organs visible, beside a tray of seedlings where three white ones stand out among green ones under a label 'the test worked'.",
+   "context": "This card shows where missing pigment is put to use in laboratories, fields and sun protection."
+  },
+  {
+   "concept": "Why do cave animals lose their colour? Scientists disagree",
+   "status": "debated",
+   "definition": "Many animals that live in total darkness have lost their pigment over many generations. Whether this loss helped them or simply did them no harm is not settled.",
+   "description": "In deep caves and underground water there is no light at all. Fish, shrimps and insects who live there are often pale, and many have no working eyes. In wells around Kottayam in Kerala lives a small blind catfish, pale pink because the blood shows through the skin. In Mexico, one kind of small river fish has cousins in caves who are white. In 2006 Meredith Protas and her colleagues found that these cave fish carry a changed gene, the same gene that causes one kind of albinism in people. In the dark, nobody sees colour and no sun burns. So losing melanin does no harm there. But is 'no harm' the whole reason?",
+   "examples": [
+    "Different caves in Mexico hold fish who lost their pigment separately, through different changes in the same gene.",
+    "Earthworms and many deep-soil animals are also pale."
+   ],
+   "perspectives": [
+    {
+     "who": "Horst Wilkens, a German zoologist who studied cave fish for decades",
+     "explanation": "In the dark, a broken colour gene does no damage. So such changes are not weeded out, and over a very long time they pile up by chance. Nothing gained, nothing lost."
+    },
+    {
+     "who": "Helena Bilandžija and William Jeffery, in 2013",
+     "explanation": "They found that when the first step of melanin-making stops, the unused starting material goes into making more of certain brain chemicals. These may help a cave fish stay awake and search for scarce food. So the pale fish may have gained something."
+    },
+    {
+     "who": "Other biologists",
+     "explanation": "Making pigment costs food and energy. In a cave with very little to eat, a being who spends nothing on colour has slightly more left for growing. This saving has been hard to measure."
+    }
+   ],
+   "art": "A cross-section of a hillside: a sunlit river with dark-backed fish above, and a black cave pool with white, eyeless fish of the same shape below.",
+   "context": "This card takes up the lesson's open question, why some living beings lose a colour and keep living, with the views scientists hold."
+  },
+  {
+   "concept": "There is no sharp line between 'pale' and 'albinism'",
+   "status": "idea",
+   "definition": "Scientists use the word albinism for very low melanin with the eye changes that go with it. They have no exact amount of melanin at which a being stops being pale and starts being albino.",
+   "description": "The word sounds exact, and at the edges it is not. Here is how the word is used: an eye doctor finds the eye changes, and a gene test may find the changed gene. Here is what science cannot say: where the line falls. One of the albinism genes has a milder, very common form. In 2008 Hans Eiberg's team showed that this milder form is the reason most blue-eyed people have blue eyes. So the same gene gives brown eyes, blue eyes or albinism, depending on how strongly the gene is switched on. Melanin comes in amounts, like water in a tumbler. Our words come in boxes. What do you think: where would you draw the line, and what would you measure?",
+   "examples": [
+    "Some people with albinism have brown hair and are told for years that they 'cannot' have albinism, until an eye test shows it.",
+    "The white tiger's changed gene is one that, in people, causes a kind of albinism. Yet the tiger keeps black stripes."
+   ],
+   "perspectives": [
+    {
+     "who": "Eye doctors",
+     "explanation": "They draw the line at the eyes. If the centre of the retina and the nerve paths show the typical changes, they call it albinism, whatever the hair colour."
+    },
+    {
+     "who": "Geneticists, who study genes",
+     "explanation": "They draw the line at the gene. But every person carries small differences in melanin genes, so this line, too, is a choice about how big a change must be."
+    },
+    {
+     "who": "Scholars who study disability",
+     "explanation": "They point out that the line matters because of what follows from it: who is stared at, who gets help at school. They say the line is partly drawn by society, and can be drawn more kindly."
+    }
+   ],
+   "art": "A row of ten tumblers filled from empty to full with dark liquid, and a child's hand holding a marker over the row, unsure where to draw a line.",
+   "context": "This card shows where the science runs out: 'albinism' is a useful word with no sharp edge."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Melanin lasts for millions of years, so fossils can keep traces of an animal's colour.",
+   "evidence": "In 2008 Jakob Vinther and his colleagues showed that tiny shapes in fossil feathers are melanin parcels. From the shape of the parcels, scientists worked out in 2010 that a small feathered dinosaur had a reddish-brown tail with pale bands. Melanin has also been found in fossil ink sacs about 160 million years old."
+  },
+  {
+   "text": "In beings with albinism, more of the eye's nerve fibres cross to the opposite side of the brain than usual.",
+   "evidence": "R. W. Guillery found this in Siamese cats in 1969, and it was later found in people with albinism by recording the brain's response to light. It is seen in every mammal with albinism that has been studied, and doctors now use it as a test."
+  },
+  {
+   "text": "Most flowering plants cannot finish making chlorophyll without light.",
+   "evidence": "Seedlings raised in darkness build up a pale yellow substance that is one step short of chlorophyll. The enzyme for the last step needs light to work. Within hours of meeting light, the seedlings begin to turn green."
+  },
+  {
+   "text": "Two parents who both have albinism can have children with typical colouring, when the parents' albinism comes from two different genes.",
+   "evidence": "The eye doctor Patrick Trevor-Roper described such a family in 1952. Each parent gives the child a working copy of the gene that is changed in the other parent. This was the first clear sign that albinism is more than one condition."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "White tigers should go on being bred in zoos.",
+   "who": "Some zoos and the 2013 research team of Shu-Jin Luo on one side, and the Association of Zoos and Aquariums on the other",
+   "for": "The white coat is a natural form that once lived wild in India. The gene causes no illness. With careful breeding between unrelated tigers, healthy white tigers can be born.",
+   "against": "All white tigers in zoos come from very few ancestors, so careful breeding is hard. Many cubs have been born with crossed eyes and weak bones. The effort and money do not help wild tigers.",
+   "status": "debated",
+   "context": "This debate is about whether a rare colour is worth breeding for, and who pays the cost."
+  },
+  {
+   "claim": "Animals with albinism rarely survive in the wild.",
+   "who": "Many wildlife books state this. Some field biologists question it.",
+   "for": "A white animal is easy for a hunter to see. Weak eyesight makes finding food and escaping harder. Sunburn is a risk for animals with thin fur.",
+   "against": "Very few studies have followed wild animals with albinism through their lives. Adults with albinism have been recorded in many kinds of animal. For night-active and underground animals, colour and sharp sight matter much less.",
+   "status": "debated",
+   "context": "A statement repeated in many books turns out to rest on little measured evidence."
+  },
+  {
+   "claim": "White redwood shoots help their parent tree by storing harmful metals.",
+   "who": "Zane Moore, a plant scientist, in 2016",
+   "for": "He found that the white needles held about twice as much of metals such as nickel and copper as green needles. White shoots are more common where soil is poor.",
+   "against": "The white shoots may simply lose water faster and so pull in more of everything from the soil. No test has yet shown that the parent tree does better with white shoots than without.",
+   "status": "minority",
+   "context": "This idea suggests that a being who seems to live off others may be giving something back."
+  },
+  {
+   "claim": "Cave animals lost their colour because losing it helped them.",
+   "who": "William Jeffery and Helena Bilandžija, against the older view of Horst Wilkens",
+   "for": "The same gene was changed separately in different caves, which hints at an advantage. Stopping melanin frees material for brain chemicals that may help in finding food.",
+   "against": "A large gene is an easy target for chance changes, so repeated loss is expected anyway. Nobody has yet shown that the paler fish leave more young.",
+   "status": "debated",
+   "context": "This is the main scientific debate about why colour is lost in the dark."
+  },
+  {
+   "claim": "Human skin shades are explained by a balance between protecting folate and making vitamin D.",
+   "who": "Nina Jablonski and George Chaplin, in 2000",
+   "for": "Skin shade around the world closely follows the strength of ultraviolet light. Folate is destroyed by strong light, and vitamin D needs light to be made.",
+   "against": "Mel Greaves argues that skin cancer mattered more. Peter Elias argues that dark skin first spread because it keeps water in and germs out better in dry heat. The evidence does not yet separate these.",
+   "status": "debated",
+   "context": "Even the best-known explanation of skin colour has serious challengers."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A white rabbit, a white egret and a white pomegranate look alike in one way and are quite different inside. When is it fair to put beings in one group because of how they look?",
+   "kind": "big",
+   "hint": "Think of a time someone guessed something about you from one look. Then think of a time a look gave you useful information."
+  },
+  {
+   "q": "An albino seedling dies alone, and a white redwood shoot lives for years on a parent's roots. Is the redwood shoot a separate plant, or a part of the parent?",
+   "kind": "deep",
+   "hint": "Ask what makes one living being 'one'. Then ask who feeds you."
+  },
+  {
+   "q": "The melanocytes of a person with albinism are alive and trying to make melanin. Is anything 'wrong' with these cells, or are they doing a different thing?",
+   "kind": "deep",
+   "hint": "Notice who decides what a cell is 'supposed' to do. Think of the cave fish."
+  },
+  {
+   "q": "If everyone in a country had albinism, would albinism still be called a condition? What would people there call a child born with brown skin?",
+   "kind": "big",
+   "hint": "Think about how the buildings, the school timings and the clothes would be different in that country."
+  },
+  {
+   "q": "A Siamese kitten's ears turn dark only because they are cool. So is the cat's colour written in the genes, or in the weather?",
+   "kind": "deep",
+   "hint": "Try to say what would happen to the same kitten in a very cold house, and in a very warm one."
+  },
+  {
+   "q": "Old texts blamed a parent's deeds for a pale child. They were wrong about the cause. Were the people who wrote them being unscientific?",
+   "kind": "big",
+   "hint": "Ask what they could and could not see. Ask what we might be explaining wrongly today for the same reason."
+  },
+  {
+   "q": "A cave fish loses colour and eyes, and thrives. Is that a loss, a gain, or neither?",
+   "kind": "deep",
+   "hint": "Decide first what you are comparing the cave fish with, and whether that comparison is fair to the fish."
+  },
+  {
+   "q": "Zoos bred white tigers because visitors loved to see them. Who should decide what colour an animal's children will be?",
+   "kind": "big",
+   "hint": "List everyone affected: the cubs, the wild tigers, the visitors, the zoo. Whose voice is missing?"
+  },
+  {
+   "q": "Melanin, chlorophyll and anthocyanin are each made by a chain of steps. Why might it be that so many different beings lose a colour by losing just one step?",
+   "kind": "deep",
+   "hint": "Think of a chain, and of how many links must hold for the chain to work."
+  }
+ ],
+ "story": {
+  "title": "The Tray of Twelve",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a plant nursery near Thrissur, Kerala. The people and the nursery are imagined. What is real: white maize seedlings die when the seed's store runs out, the cream part of a money plant leaf is fed by the green part, and a person with albinism sees less sharply and burns easily in the sun.",
+  "text": [
+   "The nursery near Thrissur smelt of wet coir and cow dung. Class 4 had come to see how seeds are raised. Ammini chechi, who ran the nursery, led them between the tables in her rubber chappals.",
+   "Nila walked at the front, as she always did. She wore a cap with a wide brim, and full sleeves in April. Nila had albinism. From the front she could see what the others saw from the back. That was all the front meant to her.",
+   "Ammini chechi stopped at a tray of maize. Twelve seedlings stood in it, each as long as a finger. Eleven were green. One was white as a candle.",
+   "'This one is the prettiest,' said Joseph.",
+   "'This one will be gone by next Friday,' said Ammini chechi.",
+   "Nobody spoke. Joseph looked at the white seedling, and then, before he could stop himself, at Nila.",
+   "Nila saw him look. She had been looked at like that since she was three. She bent over the tray until her nose was almost in the soil, because that was how she saw small things well.",
+   "'They are not like me,' she said. 'I know what you were thinking. Ask it properly.'",
+   "Joseph's ears went hot. 'Why will they die? You are white, and you are not dying.'",
+   "'Because of what each of us lost,' said Nila. 'I lost my shade. The seedling lost their kitchen.' She touched a green leaf beside the white one. 'The green is where a plant cooks. Sunlight goes in, sugar comes out. This white one has no green, so no kitchen. Right now they are eating what the seed packed for them. When the packing finishes, there is no one to cook.'",
+   "'And you?'",
+   "'I never had to cook from sunlight. My amma makes puttu. What I lost only kept the sun off me.' She tapped her cap. 'So I carry my shade outside my body. And I sit in front.'",
+   "Ammini chechi had been listening with her head on one side. 'Come,' she said. 'If that is the rule, explain this one to me.'",
+   "She took them to a money plant climbing a coir pole. The leaves were splashed with cream. One whole leaf was half cream and half green, split down the middle.",
+   "'No kitchen in the cream half,' said Joseph. 'So why is that half not dead?'",
+   "Nila looked for a long time, close up. 'Because the cream half is joined to the green half,' she said slowly. 'The green half cooks for both.'",
+   "'Every day,' said Ammini chechi. 'I have grown these for thirty years. If I cut off an all-cream piece and plant it alone, the piece dies like your maize. Joined, the cream part lives as long as the plant does.'",
+   "Joseph frowned at the maize tray across the path. 'So the white maize is not dying because they are white. They are dying because they are alone in their own pot of soil. Nobody is joined to them.'",
+   "'Hm,' said Ammini chechi. She did not say yes or no.",
+   "'Then it is the same for me,' said Nila. She said it as if she were working out a sum. 'A cap is somebody's sewing. Sunscreen is somebody's factory. The front bench is our teacher saying, sit here. My lost shade is covered by other people. If nobody covered it, I would burn.'",
+   "'It is the same for me also,' said Joseph, surprised. 'I cannot make food from sunlight either. I have never cooked one meal. If nobody covered that, I would be the maize.'",
+   "Ammini chechi laughed out loud. 'Now you have understood my whole nursery,' she said. 'Nothing here makes everything they need. The green leaf has no roots of their own. The root sees no sun. I cannot make sugar, and the maize cannot carry water in a can.'",
+   "Before the bus came, Nila went back to the tray. She could not join the white seedling to anything. She moved the tray a little, so the white one stood in the morning light with the others.",
+   "'They cannot use it,' said Joseph.",
+   "'I know,' said Nila. 'They still turn towards it. Look.'",
+   "The white seedling was leaning, very slightly, to the east."
+  ],
+  "epiphany": "Losing a pigment is one thing, and whether a being can live without it is another. That second part depends on who is joined to them and covers what they cannot do.",
+  "ask": [
+   "Joseph said the white maize dies because nobody is joined to them. Ammini chechi did not say yes or no. What would you say?",
+   "What can you not make for yourself, and who covers it for you?",
+   "Why do you think Nila moved the tray, when she knew the light could not feed the white seedling?"
+  ],
+  "art": [
+   "A nursery tray of twelve maize seedlings, eleven green and one white, with a girl in a brimmed cap bending very close to look.",
+   "A money plant leaf split exactly into a cream half and a green half, held up by a woman's soil-stained hand.",
+   "The tray in early light, with the white seedling leaning slightly towards the Sun."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, a pale child born to parents of typical colouring had no visible cause. So people blamed what they could think of: a mother's fright, a past deed, the Moon. This fitted what they saw, because nothing in the family's past showed any sign. In 1866 Gregor Mendel, a monk working with pea plants, showed that a feature can pass hidden through parents and appear again in their young. His paper was ignored until 1900. Meanwhile, in 1896, the French chemist Gabriel Bertrand named tyrosinase, the enzyme that makes dark pigment. In 1908 the London doctor Archibald Garrod joined the two ideas. He proposed that albinism is one missing step in the body's chemistry, inherited in Mendel's hidden way. Between 1911 and 1913 Karl Pearson, Edward Nettleship and Charles Usher gathered hundreds of family trees that matched. In 1952 Patrick Trevor-Roper described two parents with albinism whose children had typical colouring, which showed that more than one gene is involved. In the late 1980s the tyrosinase gene itself was read, and the first changed copies were found in people with albinism. The old idea was shown wrong by one fact: the cause sits equally in both parents, unseen, and is passed on by chance.",
+  "who": "Gregor Mendel, Gabriel Bertrand, Archibald Garrod, Karl Pearson, Edward Nettleship, Charles Usher, Patrick Trevor-Roper",
+  "when": "1866 to about 1989",
+  "wrong_idea": "A pale child is caused by something the mother felt or did, or by a deed in a past life. It was believable because the hidden gene copies in both parents gave no outward sign."
+ },
+ "roots": {
+  "context": "We have been learning that white has many causes. Now we ask what that tells us about how we judge beings by their colour, ourselves included.",
+  "deep_truth": {
+   "truth": "Your moong sprouts from the dark cupboard came out pale, almost white. After two days by the window, the same sprouts were green. An albino seedling looks just as pale and never turns green. Two beings can look the same and differ inside, and one being can change colour and stay the same being. So a colour, seen alone, does not tell you what a being is.",
+   "habit": "We sort living beings by colour and then treat the colour as the being: 'white ones', 'dark ones', 'albino'. The label is quick, so we stop looking. The sprouts show that the same look can come from different causes, and that the look can change while the being stays.",
+   "evidence": "In Pale Sprouts, Green Sprouts, moong grown in the dark were pale yellow with long white stems. Moved into light, the same sprouts turned green within about two days. The seeds, the water and the cup had not changed."
+  },
+  "three": {
+   "who_am_i": "Your skin shade is an amount of melanin, set by gene copies that came to you by chance. A person with albinism has the same kind of cells you have, doing the same work with one step changed. So your colour is something your body does. You are the one who has the colour, and you are more than the colour.",
+   "what_is_life": "A white seedling dies alone, and the cream half of a leaf lives because the green half feeds it. No living being makes everything they need. Life goes on through beings covering for each other: the leaf for the root, the fungus for the ghost pipe, a family for a child.",
+   "what_is_this_world": "A rabbit, a fish, a gorilla and a child can all have albinism through the same broken step. That is because all of them carry the same old recipe for melanin, handed down from shared ancestors. Under the many colours of the world's animals there is one recipe, used in many amounts."
+  },
+  "thread": "Every animal in this lesson makes colour with the same few steps, and every plant makes green with the same pigment. The differences we notice first, white or dark, are differences in amount and place. They are small changes laid over a very large sameness. When you look at a being of another colour, you are looking at your own recipe in another amount. Consciousness is the ground that all these forms arise from, and each colour is one of the ways it shows itself. Many scientists would stop before that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Shvetashvatara Upanishad 4.1",
+    "teaching": "The One, who has no colour, gives out many colours by many powers, for a purpose that is hidden. In that One the whole world comes together at the end and comes apart at the beginning.",
+    "link": "The sage speaks of the source of everything. The lesson's science gives a small, checkable picture with the same shape: clear salt, clear polar bear hair and clear petal cells, which carry no colour of their own, give us white, and one recipe for melanin gives every shade of skin and fur."
+   },
+   {
+    "source": "Chandogya Upanishad 6.1.4",
+    "teaching": "By knowing one lump of clay, everything made of clay is known. The different shapes are names, given in speech. The clay is what is real in all of them.",
+    "link": "'Albino', 'leucistic', 'fair' and 'dark' are names we give to amounts and places of one pigment. The names are useful. The lesson showed that the thing named, melanin and the cells who make it, is shared by all."
+   },
+   {
+    "source": "The Jain teaching of anekantavada, told through the story of the blind men and the elephant",
+    "teaching": "Each man touches one part of the elephant and says what the whole animal is: a rope, a pillar, a fan. Each is partly right. Jain teachers used the story to show that any one view of a thing is incomplete.",
+    "link": "Calling every white animal 'albino' is touching one part. The lesson needed five views, of melanin, pigment cells, chlorophyll, anthocyanin and trapped air, before white made sense."
+   },
+   {
+    "source": "Tirukkural 972, by Tiruvalluvar",
+    "teaching": "All living beings are alike in their birth. They become different only through what they do.",
+    "link": "Genetics agrees with the first part in a plain way: gene copies are handed out by chance, with no ranking. A child with albinism and a sister without were made by the same toss of the same coins."
+   }
+  ],
+  "science": [
+   {
+    "text": "The genes for making melanin are shared by fish, frogs, reptiles, birds and mammals, which shows that these animals descend from common ancestors who already made melanin.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the loss of a pigment is ever a pure accident, or usually brings some hidden gain as in cave fish, is not known.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many biologists and doctors, following a physicalist view",
+   "view": "They agree that all animals share the melanin recipe, and they stop there. Shared chemistry is explained by shared ancestors, and nothing more is needed. They add a caution: the differences are also real. A person with albinism truly needs shade and eye care, and saying 'we are all one' must never become a reason to ignore that."
+  },
+  "practice": {
+   "title": "Looking past the first colour",
+   "mins": 3,
+   "say": "Sit near a window with your child. Say: 'Hold your hand next to mine. Look at the colour of each hand for five slow breaths.' Wait. Then say: 'Now look for what is the same in both hands. The lines. The nails. The small hairs. The warmth.' Wait for five more breaths. Then say: 'The colour is how much sunshade each hand makes. Everything else we just found is the same.' Sit quietly for a moment before you get up.",
+   "kid": "Put your hand beside someone else's hand, or beside a leaf. Look at the two colours for five slow breaths. Then look for five things that are the same. Take one more breath and notice which you saw first, the difference or the sameness."
+  },
+  "ask": [
+   "When you meet someone new, what do you notice first? What does that first thing leave out?",
+   "The pale sprouts turned green and were still the same sprouts. What about you could change completely while you stayed you?",
+   "If every animal's colour comes from one shared recipe, where does one kind of being end and the next begin?"
+  ],
+  "art": "Two hands of different shades held side by side in window light, with a row of pale and green moong sprouts on the sill behind them."
+ },
+ "open_questions": [
+  {
+   "q": "Why do some living beings lose a colour and go on living well?",
+   "why_open": "For cave fish there are three explanations: chance, a saving of energy, and a gain in brain chemicals. Each has some evidence. Nobody has yet measured which pale fish leave more young, which is the test that would decide."
+  },
+  {
+   "q": "How exactly does melanin guide the building of the eye before birth?",
+   "why_open": "Without melanin the central pit of the retina forms poorly and nerve fibres cross to the other side. Which signal from the pigment cells does the guiding is not yet known. Finding it might allow treatment early in life."
+  },
+  {
+   "q": "Why do the body's defence cells attack melanocytes in vitiligo?",
+   "why_open": "Several genes raise the chance, and stress or skin injury can set it off. But two people with the same genes can differ, and no one can yet predict who will develop patches or where."
+  },
+  {
+   "q": "Do white redwood shoots give anything back to the tree that feeds them?",
+   "why_open": "One study found more metals in the white needles. Whether this protects the parent has not been tested by comparing trees with and without white shoots over many years."
+  },
+  {
+   "q": "How many people in India have albinism?",
+   "why_open": "No national count has been made. Estimates are drawn from small studies and from world averages. Without a count, it is hard to plan eye care, sunscreen supply and help in schools."
+  }
+ ],
+ "sources": {
+  "founder": "A white pomegranate, and the question of whether it is albino. Notes on the several causes of white in animals, plants and fruit.",
+  "science": [
+   "Garrod, A. E. (1908). Inborn Errors of Metabolism, the Croonian Lectures. The Lancet.",
+   "Jablonski, N. G. and Chaplin, G. (2000). The evolution of human skin coloration. Journal of Human Evolution.",
+   "Greaves, M. (2014). Was skin cancer a selective force for black pigmentation in early hominin evolution? Proceedings of the Royal Society B.",
+   "Xu, X., Luo, S.-J. and others (2013). The genetic basis of white tigers. Current Biology.",
+   "Protas, M. E. and others (2006). Genetic analysis of cavefish reveals molecular convergence in the evolution of albinism. Nature Genetics.",
+   "Bilandžija, H., Ma, L., Parkhurst, A. and Jeffery, W. R. (2013). A potential benefit of albinism in Astyanax cavefish. PLoS ONE.",
+   "Eiberg, H. and others (2008). Blue eye color in humans may be caused by a perfectly associated founder mutation in a regulatory element located within the HERC2 gene inhibiting OCA2 expression. Human Genetics.",
+   "White, R. M. and others (2008). Transparent adult zebrafish as a tool for in vivo transplantation analysis. Cell Stem Cell.",
+   "Ben-Simhon, Z. and others (2015). A 'white' anthocyanin-less pomegranate caused by an insertion in the coding region of the LDOX gene. PLoS ONE.",
+   "Hellens, R. P. and others (2010). Identification of Mendel's white flower character. PLoS ONE.",
+   "van Grouw, H. (2013). What colour is that bird? The causes and recognition of common colour aberrations in birds. British Birds.",
+   "Prado-Martinez, J. and others (2013). The genome sequencing of an albino Western lowland gorilla reveals inbreeding in the wild. BMC Genomics.",
+   "Guillery, R. W. (1969). An abnormal retinogeniculate projection in Siamese cats. Brain Research.",
+   "Trevor-Roper, P. D. (1952). Marriage of two complete albinos with normally pigmented offspring. British Journal of Ophthalmology.",
+   "Sorsby, A. (1958). Noah: an albino. British Medical Journal.",
+   "Vinther, J. and others (2008). The colour of fossil feathers. Biology Letters.",
+   "United Nations General Assembly resolution 69/170 (2014), International Albinism Awareness Day, and the reports of the Independent Expert on the enjoyment of human rights by persons with albinism."
+  ]
+ },
+ "playtest": {
+  "note": "Checked that the main investigation works in a city flat in any season with moong, water, a cup and a cupboard. Dark-grown moong are reliably pale yellow with long white stems in 3 to 4 days, and green up in 1 to 2 days by a bright window. In cold weather sprouting takes a day or two longer, so allow 5 days. The petal-pressing test on the first card works with any thick white petal, such as jasmine, nandiyavattai or a white rose.",
+  "main_investigation": "Pale Sprouts, Green Sprouts",
+  "investigation_outline": "Soak a handful of moong overnight. Put half on wet cotton in a cup inside a closed dark cupboard, and half on wet cotton by a bright window. Keep the water the same. The child guesses what colour each will be and why. After 3 to 4 days compare colour and stem length. Then move the cupboard cup to the window and look twice a day until the sprouts are green. Ask: were the pale sprouts albino? How could you tell a dark-grown sprout from an albino one?",
+  "verify": [
+   "Charaka Samhita, Chikitsasthana chapter 7: that the verse on causes of shvitra or kilasa lists untruthful speech, ingratitude and past deeds. Check the verse number and wording.",
+   "Atharva Veda, book 1, hymns 23 and 24 (Shaunaka recension): that both address kilasa, white patches of skin, and a dark plant.",
+   "Mahabharata, Adi Parva: Pandu born pale because Ambalika turned pale. Check the section.",
+   "Book of Enoch chapter 106 and Sorsby 1958.",
+   "Guna people of Panama: high rate of albinism and the eclipse tradition. Check the wording against a reliable source.",
+   "Numbers: albinism about 1 in 17,000 to 20,000 worldwide, carriers about 1 in 70, Tanzania about 1 in 1,400, vitiligo about 1 in 100, one melanocyte to about ten cells of the bottom skin layer, one melanocyte supplying about 30 to 40 skin cells.",
+   "At least seven genes known for albinism of skin and eyes in people.",
+   "White peafowl described as leucistic.",
+   "White tiger: Mohan caught in Rewa in 1951, the 2013 gene finding by Shu-Jin Luo's team, the 2011 Association of Zoos and Aquariums position, the 2016 opening of the white tiger safari near Rewa (at Mukundpur).",
+   "White pomegranate gene finding, Israel, 2015. White jamun: confirm what is sold under this name (pale Syzygium cumini variety, or wax jambu, Syzygium samarangense).",
+   "White strawberry: grown in Chile for centuries, seeds turn red when ripe.",
+   "Albino coast redwoods: 'a few hundred known', and Zane Moore's 2016 metals finding (about twice the metals).",
+   "Kerala blind catfish in wells around Kottayam (Horaglanis krishnai): pale pink, no working eyes.",
+   "Ikponwosa Ero's term 2015 to 2021, Salif Keita's foundation, Thando Hopa's words (given as a paraphrase, not a quotation).",
+   "The skin cream that dropped 'fair' from its name in 2020.",
+   "Peter Elias's skin-barrier view of dark skin, as given in the challenging views.",
+   "Maize seed store lasting about one to two weeks for an albino seedling.",
+   "No verified Indian leader or teacher with albinism is named. One should be added if the reviewer can verify a name."
+  ],
+  "flashcard_words": [
+   "scatter",
+   "pigment",
+   "melanin",
+   "melanocyte",
+   "ultraviolet light",
+   "DNA",
+   "gene",
+   "protein",
+   "enzyme",
+   "tyrosine",
+   "tyrosinase",
+   "albinism",
+   "carrier",
+   "inherit",
+   "retina",
+   "low vision",
+   "stigma",
+   "contagious",
+   "vitiligo",
+   "leucism",
+   "white tiger",
+   "naturally white",
+   "chlorophyll",
+   "seed store",
+   "albino seedling",
+   "variegated leaf",
+   "ghost pipe",
+   "anthocyanin",
+   "variety",
+   "cave fish",
+   "typical"
+  ],
+  "parent_note": "If your child or someone you know has albinism or vitiligo, read the two cards about people first and decide how to introduce them. The lesson never uses 'an albino' for a person. If your child uses a hurtful word they have heard, give them the fact that answers it, without scolding."
+ }
+}
