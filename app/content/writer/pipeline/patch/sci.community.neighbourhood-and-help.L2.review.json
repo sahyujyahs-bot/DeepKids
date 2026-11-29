@@ -1,0 +1,425 @@
+{
+ "unit": "sci.community.neighbourhood-and-help.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Someone asks you, 'Where do you live?' Can you answer without naming any other place? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You meet the places around your home and the people who work in them, from the clinic to the fire station. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "I can say India's emergency number, 112, and the older numbers 100, 101, 108 and 1098, and what to tell the person who answers."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.3",
+   "value": "If I am lost, I can stop, stay where I am, choose a safe helper, and give my name and a grown-up's phone number."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "A neighbourhood is the area around a home that people can reach on foot. It holds houses, shops, a school, open places and the ones who live and work there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree. People use landmarks to find their way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "These scientists found cells in the brains of rats that become active only when the rat is at one certain spot. They found other cells that mark out distances like the squares on graph paper. The brain builds a map of its own. The three shared a Nobel Prize in 2014."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A weekly market brings sellers from many villages to one place on one day. It is called a sandhai in Tamil Nadu and a haat in the north and east."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Police officers guide traffic, look for lost children, stop fights and find out who broke a law. A lost child can go to a police officer. You may also walk into a police station with a grown-up and ask for help. Some people feel afraid of the police, and that fear is real. Some stations now have desks for children and for women."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "A firefighter is a person trained to put out fires and to rescue people and other animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "In some Indian states, women ride government buses free."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In India, 112 is the one number for any emergency. Learn this one first. The older numbers still work in many places: 100 for the police, 101 for the fire service, 108 for an ambulance and 1098 for a child in trouble, or for anyone worried about a child. These numbers can differ from state to state. The emergency numbers for your own area are often painted on a wall at school or at the clinic. Ask a grown-up to check them with you. When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Most phones can call 112 even when locked. Ask a grown-up to show you how on your phone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper. This can be a police officer, a person behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not go away with anyone who chooses you."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Search and rescue teams in San Diego, America, who began the Hug-a-Tree programme"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the hills near San Diego. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and most strangers are kind. So many teachers of child safety now give a different rule. You choose the helper. Be careful of any grown-up who chooses you. A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up. Count your trusted grown-ups on one hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "They say a simple rule is easier for a young child to remember than a careful one. They add that it is safer to be too careful."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A neighbour keeps a spare key, lends a cup of sugar and watches a child for an hour. A neighbour shares sweets at a festival, and calls for help when an old person falls. No office arranges this. In a flood or a power cut, the first help often comes from next door, well before an engine or an ambulance can arrive. Humans are animals who survive by cooperating. So are ants, bees, elephants and wolves."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1968 John Darley and Bibb Latané in America found that a person alone helped quickly. A person in a group often waited, thinking someone else would do it. Later, Richard Philpot and his team studied street-camera films of real quarrels in three countries. In nine cases out of ten, at least one passer-by stepped in. So help usually comes. Safety teachers also advise pointing at one person and saying, 'You in the green shirt, please help me.'"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Rats were allowed simply to wander in a maze, with no food as a reward. Later they found the shortest way to food faster than rats who had never seen the maze. Edward Tolman showed this in the 1940s and called it a 'cognitive map', a map in the mind. The place cells found later by John O'Keefe point to where in the brain such a map may be kept."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, city neighbours and strangers fed and sheltered one another on a huge scale."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "City governments such as those of London and Delhi, which have put up thousands of cameras"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations. She learnt that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to tell other children about it. The line spread to city after city, and the government now supports it across India, alongside the number 112."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Try to say who you are, and you will name others. You are someone's child, someone's friend, a pupil of a school, a neighbour in a lane. As with the spoon, you cannot be pointed out without them. They are part of how you are known."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Each person is first of all a separate self who looks after their own safety and gain. A neighbourhood is a bargain among such selves. I will not harm you if you do not harm me, and rules will punish whoever cheats. On this view the web is real, but it is made of agreements, and each knot could exist without it."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "In the Kerala floods of 2018, fishing workers took their boats to rescue people they did not know. What could make a person do that?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Animals find their way very well, and place cells have been found in many of the animals that scientists have studied. Whether their map is like a picture, a list of smells or something we cannot imagine is not known."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.meaning",
+   "value": "A person trained to put out fires and to rescue people and other animals from danger."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Choose three hiding places about the same distance from the doorway. Good places are under a cushion, behind a chair leg and on a shelf. Write them on a paper so that you do not repeat them. The grown-up waits outside the room while the child hides the spoon in the first place."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.5.do",
+   "value": "Round B. Do 20 star jumps and count at once. Then do one minute of slow breathing. Breathe in slowly for a count of four, and out even more slowly for a count of six. Count again."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Ask your child to find the place that is hardest to describe without naming another place. Then ask how they would tell a visitor."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Ask your child to name two landmarks near home, such as a temple, a tank or a tree. Ask where they are from your door. Write the two landmarks on the card."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Choose a number that is likely to be answered, such as a grown-up who cares for you or a neighbour or teacher you trust. Say that the number is for a lost or scared child to give to a helper. Do not make the child anxious."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.parent",
+   "value": "In India, 112 works for any emergency, and most phones can call it even when locked. If a grown-up is there, the grown-up dials and the child says where you are. If no grown-up is near, a child can dial 112 in a real emergency. Never practise on a real phone connected to the number."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.0.do",
+   "value": "Show your child how to breathe in slowly through the nose for a count of four. Then breathe out through the mouth for a count of six. Do five breaths together."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.mins",
+   "value": 90
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.mins",
+   "value": 60
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.4",
+   "value": {
+    "day": 5,
+    "mins": 30,
+    "what": "Meet the fourth helper. Then add all four helpers to your map and draw one thank-you picture."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.problem",
+   "value": "Design a pocket card that a helper can read in 20 seconds. It must tell the helper how to reach a grown-up and where to meet. Test the card with a friend or a family member."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.5",
+   "value": {
+    "f": "You are lost at a fair. A person stands behind a stall counter. A grown-up you do not know says 'Come with me, I know the way.' Whom do you choose?",
+    "b": "Best answer: The person behind the counter. You choose the helper. A grown-up who chooses you is not safe."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18",
+   "value": {
+    "f": "Your lane is flooded after heavy rain and the road is cut. Who is often the first to help?",
+    "b": "Best answer: The neighbours, often well before an engine or an ambulance can arrive."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.why",
+   "value": "112 is a free number for any emergency. Never call it for fun."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5",
+   "value": {
+    "t": "truefalse",
+    "p": "A thumping heart when you are scared means something is wrong with your body.",
+    "a": false,
+    "why": "False. A thumping heart is the body's alarm doing its job. It sends blood to your legs, and it settles when the danger passes or when you breathe slowly.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": "The address in order from small to big, or two big landmarks that stay in one place, such as a temple or a large tree."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "A drawing with five places, such as a shop, a school, a clinic, a park and a bus stop. Each place has a person who works there."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "Which is the best meeting point at a crowded fair?",
+    "opts": [
+     "The big gate, with staff in uniform nearby",
+     "A food stall that may shut soon",
+     "A ride that moves round"
+    ],
+    "a": 0,
+    "why": "A meeting point must stay in one place and be easy to find. A gate with staff nearby is both. A stall may close and a ride moves, so a lost family could not find each other.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "truefalse",
+    "p": "A PIN code tells the post office which house a letter is for.",
+    "a": false,
+    "why": "False. A PIN code names one delivery area. The door number, street and name on the address find the house.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "A grown-up who says, 'Come with me, your family sent me'",
+    "Anyone who offers sweets",
+    "The person behind the bangle stall counter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "You choose the helper. A person working behind a counter is easy to find again and has people around. A grown-up who chooses you is not safe."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "A flood cuts the road to your lane. Who is often the first to help?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.why",
+   "value": "The people next door are often there within minutes. Engines and ambulances take time to arrive."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the hidden spoon win the game?",
+    "a": "Every clue said 'there', and nobody could find it!"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why was the letter so happy at the post office?",
+    "a": "It finally had a PIN code to call home!"
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Emergency call-takers often ask the caller for a nearby landmark as well as the address, because a landmark can be easier to find than a street name."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "Find a red letter box. Look at the collection times on it. Notice who comes to empty it."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 29,
+   "item": {
+    "term": "meeting point",
+    "meaning": "A fixed place, easy to find, where a family agrees to meet if they lose one another.",
+    "example": "The ticket counter at a station can be a meeting point.",
+    "art": "A family pointing at a ticket counter on a station map."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 17,
+   "item": {
+    "term": "ASHA",
+    "meaning": "A health worker from the neighbourhood who visits homes, checks on babies and pregnant women, and brings families to the health centre.",
+    "example": "An ASHA walks from house to house in a village to tell families when a vaccine camp is on.",
+    "art": "A woman with a bag walking down a lane and waving to a family at a door."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "CCTV camera",
+    "meaning": "A camera fixed in one place that records what happens near it, so that people can watch the film later.",
+    "example": "A CCTV camera above a shop door records who comes and goes.",
+    "art": "A small camera fixed to a pole above a busy crossing."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "112 is India's single emergency number in every state. The older numbers 100, 101, 108 and 1098 can differ by state (some states use 102 for an ambulance); the text says so and sends families to the number on the school or clinic wall."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Most phones can call 112 from the lock screen (text says 'most phones')."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Jeroo Billimoria's story: the earlier detail that she gave out her home number was removed because it could not be checked. Check that young people from the streets helped to spread Childline, and that the government now supports it."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Philpot study: year (2019 or 2020) is not stated in the text. Filmed in cities in three countries."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "City governments such as London and Delhi have put up thousands of cameras."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Emergency call-takers often ask for a nearby landmark."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Hug-a-Tree, 1981, San Diego: the boy was lost in hills near San Diego."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Mumbai floods of 2005: neighbours and strangers fed and sheltered one another."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Some Indian states give women free government bus travel."
+  }
+ ]
+}

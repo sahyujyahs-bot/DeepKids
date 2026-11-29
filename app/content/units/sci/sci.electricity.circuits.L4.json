@@ -944,6 +944,18 @@
    "art": "Arrows of three cells with one pointing the other way and one arrow left over."
   },
   {
+   "term": "Mass",
+   "meaning": "How much matter something holds. A heavy stone has more mass than a feather.",
+   "example": "The mass of a stone is the same on the Earth and on the Moon, though its weight is not.",
+   "art": "A stone and a feather on two sides of a balance."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. Science describes how it behaves and has no final account of what it is.",
+   "example": "Gravity pulls a dropped cell to the floor.",
+   "art": "A cell falling from a hand to the floor with an arrow pointing down."
+  },
+  {
    "term": "Convention",
    "meaning": "An agreed way of doing something, so that everyone can read the same drawings.",
    "example": "Everyone draws current going from plus to minus, though electrons go the other way.",
@@ -1028,10 +1040,10 @@
      "id": "s1",
      "mins": 6,
      "do": "Check that both bulbs are the same kind and marked 2.5 V on the metal base. Tear 8 strips of kitchen foil, each about 1 centimetre wide and 12 centimetres long. Practise one loop with 1 cell. Lay the cell on the table. Press the bulb's tip on one end of the cell. Press a foil strip on the other end and wrap its far end round the bulb's metal side.",
-     "say": "A circuit is a loop. Charge must be able to go all the way round. Here the loop goes from the cell to the bulb's tip, through the filament, out of the metal side, along the foil, and back to the cell. Keep every loop joined for only about 30 seconds at a time.",
+     "say": "A circuit is a loop. Charge must be able to go all the way round. Here the loop goes from the cell to the bulb's tip and through the filament. Then it leaves by the metal side, runs along the foil and returns to the cell. Keep every loop joined for only about 30 seconds at a time.",
      "kid": "Check the bulbs. Tear 8 foil strips. Make a loop with one cell, one bulb and a foil strip. Does it light?",
      "adult": false,
-     "parent": "Use cells only. Never use a wall socket. Never join the two ends of a cell with only foil, because the foil gets hot. Keep each loop joined for 30 seconds or less, so the cells and bulbs last. If a bulb will not light on one cell, press the contacts harder and check the foil touches the metal side of the bulb. A bulb holder, if you have one, makes this easier."
+     "parent": "If a bulb will not light on one cell, press the contacts harder and check the foil touches the metal side of the bulb. A bulb holder, if you have one, makes this easier."
     },
     {
      "id": "s2",
@@ -1065,7 +1077,7 @@
        ]
       }
      ],
-     "parent": "For each loop, one end of the row of cells touches the bulb's tip, and a foil strip joins the other end of the row to the bulb's metal side. To turn a cell round, lift it out and put it back the other way. Expected: loop 1 glows dull orange, loop 2 shines bright and white, loop 3 stays dark. Your sheet counts will differ with your bulbs and your paper. The order matters more than the numbers. Both bulbs will feel a little warm. That is normal."
+     "parent": "In each loop, one end of the row of cells touches the bulb's tip. A foil strip joins the other end of the row to the bulb's metal side. To turn a cell round, lift it out and put it back the other way. Expected: loop 1 glows dull orange, loop 2 shines bright and white, loop 3 stays dark. Your sheet counts will differ with your bulbs and your paper. The order matters more than the numbers. Both bulbs will feel a little warm. That is normal."
     },
     {
      "id": "s4",
@@ -1133,14 +1145,14 @@
     "Sheets, build 3",
     "Net cells for each bulb"
    ],
-   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep any button cells away from children under 5."
+   "safety": "Use cells only and never a wall socket. Never let a foil strip touch both ends of one cell, because it gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep button cells away from children under 5."
   },
   {
    "id": "e2",
    "title": "Does the first bulb use up the current, and is a dark bulb a dead loop?",
    "mins": 20,
    "days": 1,
-   "context": "In this experiment you swap two bulbs in a row to see if the one next to the cell is brighter, and you join two bulbs to one cell to see if a dark bulb means no current. You test two ideas that many people hold.",
+   "context": "In this experiment you swap two bulbs in a row to see if the one next to the cell is brighter. Then you join two bulbs to one cell to see if a dark bulb means no current. You test two ideas that many people hold.",
    "materials": [
     {
      "item": "fresh AA cells",
@@ -1223,7 +1235,7 @@
        ]
       }
      ],
-     "parent": "A loop is like a bicycle chain. Every link moves at the same rate, and nothing is used up as it goes round. What each bulb takes from the current is energy, which it gives out as light and heat."
+     "parent": "A single loop is like a bicycle chain. Every link moves at the same rate, and no link is used up as it goes round."
     },
     {
      "id": "t3",
@@ -1240,7 +1252,7 @@
        ]
       }
      ],
-     "parent": "Never put the foil strip across the two cells with no bulb in the loop. If you lift a bulb out, leave the loop open."
+     "parent": "If you lift a bulb out, leave the loop open."
     },
     {
      "id": "t4",
@@ -1257,7 +1269,7 @@
        ]
       }
      ],
-     "parent": "On one cell, each bulb has only half a cell's push, and the filament stays too cool to glow. The loop is complete and a small current flows. Scientists use meters that respond to currents thousands of times too small to light a bulb.",
+     "parent": "On one cell, each bulb has only half a cell's push, and the filament stays too cool to glow. The loop is complete and a small current flows. A meter could show it.",
      "think": "A bulb is a rough detector. What would you need to see a very small current?"
     }
    ],
@@ -1271,7 +1283,7 @@
     "Sheets for bulb B",
     "What I noticed"
    ],
-   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil. Keep each loop joined for 30 seconds or less."
+   "safety": "Work with cells only. Keep the loop joined for only a short time, and open it when you are not testing."
   }
  ],
  "activities": [
@@ -1333,7 +1345,7 @@
        ]
       }
      ],
-     "parent": "Use a fresh cell. If the bulb does not light, press all the contacts harder and make sure that the foil touches the metal side of the bulb. Never join the two ends of the cell with only foil."
+     "parent": "Use a fresh cell. If the bulb does not light, press all the contacts harder and make sure that the foil touches the metal side of the bulb."
     },
     {
      "id": "a1s2",
@@ -1354,7 +1366,7 @@
     {
      "id": "a1s3",
      "mins": 5,
-     "do": "Draw the circuit as a loop on paper. Draw the cell with a plus sign at the bump end and a minus sign at the flat end, the bulb as a circle, the switch as a gap, and the wires as straight lines. Write the name of each component beside it.",
+     "do": "Draw the circuit as a loop on paper. Draw the cell with a plus sign at the bump end and a minus sign at the flat end. Draw the bulb as a circle, the switch as a gap, and the wires as straight lines. Write the name of each component beside it.",
      "say": "Point to each part of your drawing. Which way does the push go round? Draw an arrow.",
      "kid": "Draw the loop. Draw each part and write its name. Draw an arrow for the push.",
      "adult": false,
@@ -1370,7 +1382,7 @@
     }
    ],
    "record": "Keep your drawing of the circuit with the names of the components.",
-   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less."
+   "safety": "Use cells only. Keep the loop joined for only a short time, and take a strip off the cell when you are not testing."
   },
   {
    "id": "a2",
@@ -1430,7 +1442,7 @@
        ]
       }
      ],
-     "parent": "Use a soft cotton rope or a cloth strip. A rough rope can burn the palms if it slides fast. Pull steadily and not hard, with no sudden jerks. If you are not two people, a third person can be the timekeeper."
+     "parent": "Use a soft cotton rope or a cloth strip. Pull steadily and not hard, with no sudden jerks. If you are not two people, a third person can be the timekeeper."
     },
     {
      "id": "a2s2",
@@ -1527,7 +1539,7 @@
     {
      "id": "a3s1",
      "mins": 5,
-     "do": "Find 5 things at home that use cells, such as a remote, a torch, a wall clock, a toy and a weighing scale. Open each battery compartment that opens without a tool. Count the cells and look at the plus and minus pictures. Do all the cells face the same way?",
+     "do": "Find 5 things at home that use cells, such as a remote, a torch, a wall clock and a toy. Open each battery compartment that opens without a tool. Count the cells and look at the plus and minus pictures. Do all the cells face the same way?",
      "say": "Look at the small pictures in the compartment. They show which way each cell must go. Why do you think the makers print them?",
      "kid": "Find 5 things that use cells. Open the battery compartment. Count the cells. Do they face the same way?",
      "adult": false,
@@ -1568,7 +1580,7 @@
       {
        "q": "Why do the cells in a torch run down sooner than the cells in a wall clock?",
        "good": [
-        "A torch bulb draws a much larger current than a clock does. A larger current spends the cell's store faster."
+        "A torch bulb draws a much larger current than a clock does, so its cells are spent sooner."
        ]
       }
      ],
@@ -1821,7 +1833,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Draw a plan for a lamp that has 2 cells in a row, one bulb marked 2.5 V, a foil switch and a shade. Draw the loop with arrows, and write which way each cell faces. List what you need: a small box for a base, thin card for a shade and tape.",
+     "do": "Draw a plan for a lamp with 2 cells in a row, one 2.5 V bulb, a foil switch and a shade. Draw the loop with arrows. Write which way each cell faces. List what you need, such as a small box, thin card and tape.",
      "say": "A lamp is a circuit in a nice box. Which parts of your plan make up the loop? How will you know that the cells face the same way? Why have a switch?",
      "kid": "Plan a lamp. Draw the loop with arrows. List what you need.",
      "adult": false,
@@ -1833,7 +1845,7 @@
        ]
       }
      ],
-     "parent": "Two cells and one 2.5 V bulb is the bright setting. Do not use three cells for one bulb. If the bulb is dim, check the cells face the same way. Make sure the lamp is only switched on when needed, because every minute of light runs the cells down."
+     "parent": "Two cells and one 2.5 V bulb is the bright setting. Do not use three cells for one bulb. If the bulb is dim, check the cells face the same way. Switch the lamp on only when it is needed, because every minute of light runs the cells down."
     },
     {
      "id": "p1s2",
@@ -1867,7 +1879,7 @@
        ]
       }
      ],
-     "parent": "Keep any spare cells and button cells away from children under 5. Take the cells out if the lamp will not be used for a long time.",
+     "parent": "Ask a grown-up to check the finished lamp before you carry it to your table.",
      "think": "Who in your area might need a lamp that runs on cells? What would it need to do?"
     }
    ],
@@ -1889,7 +1901,7 @@
     }
    ],
    "record": "Keep your plan and your final drawing. Write the number of sheets for the lamp, and one thing that you changed.",
-   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less."
+   "safety": "Use cells only. Take the cells out of the lamp when it will not be used for a long time."
   }
  ],
  "challenges": [
@@ -1898,9 +1910,9 @@
    "title": "A lamp with a bright setting and a dim night setting",
    "mins": 30,
    "context": "This is a design problem. A lamp that is always bright wastes cells, and a lamp that is always dim cannot light a page. You design a lamp with two settings, using only the rules for cells and bulbs.",
-   "problem": "Build a lamp with two cells and two bulbs that has a bright setting and a dim night setting, and that you can change with one flick of your finger. The dim setting should need fewer sheets to hide than the bright setting by at least two sheets.",
+   "problem": "Build a lamp with two cells and two bulbs that has a bright setting and a dim night setting. You must be able to change it with one flick of your finger. The dim setting should need at least two sheets fewer than the bright one to hide its glow.",
    "constraints": [
-    "Use only 2 cells and 2 bulbs, all marked 2.5 V and the same kind. Use cells only and never a wall socket.",
+    "Use only 2 cells and 2 bulbs, all marked 2.5 V and the same kind.",
     "Never put foil across the ends of a cell. Foil may only go across a bulb.",
     "Never leave 2 cells joined to one bulb for longer than 30 seconds at a time.",
     "Test each setting with sheets of paper in a dim room, and write the counts.",
@@ -1945,12 +1957,12 @@
        ]
       }
      ],
-     "parent": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less. Foil strips may only touch the metal parts of the bulbs, and never go across a cell."
+     "parent": "Foil strips may touch only the metal parts of the bulbs, and never go across a cell. Use 2 cells at most."
     },
     {
      "id": "ch1s2",
      "mins": 8,
-     "do": "Try the usual way. Lay a short foil flap across the second bulb, from its tip to its metal side, so that the current goes through the foil and skips the bulb. Count the sheets over the first bulb. Lift the flap to go back to dim.",
+     "do": "Try the usual way. Lay a short foil flap across the second bulb, from its tip to its metal side. The current then goes through the foil and skips the bulb. Count the sheets over the first bulb. Lift the flap to go back to dim.",
      "say": "What happens to bulb one when the flap is down? Why? Is it a short circuit? Bulb one is still in the loop, so the loop is not shorted.",
      "kid": "Lay a foil flap across the second bulb. Count the sheets over the first bulb. Lift the flap.",
      "adult": false,
@@ -1985,7 +1997,7 @@
     {
      "id": "ch1s4",
      "mins": 6,
-     "do": "Compare all your ways. For each, write the number of sheets for each setting, how many moves it takes to change, and how easy it is for a small child to use.",
+     "do": "Compare all your ways. For each, write the sheets for each setting. Write how many moves it takes to change, and how easy it is for a small child to use.",
      "say": "Which way would you choose for a bedside lamp? Which would you choose for a reading light? Does the best answer change with the use?",
      "kid": "Compare your ways. Which would you choose for a bedside lamp? Which for a reading light?",
      "adult": false,
@@ -2046,7 +2058,7 @@
       },
       {
        "f": "Loop card: 3 cells with 1 turned round and 1 bulb.",
-       "b": "Dull. Two pushes one way and one the other leave a net of 1 cell. One cell for each bulb."
+       "b": "Dull. After the turned-round cell cancels one, a net of 1 cell is left. One cell for each bulb."
       },
       {
        "f": "Loop card: 2 cells the same way and 2 bulbs in a row.",
@@ -2094,7 +2106,7 @@
       },
       {
        "f": "Loop card: 4 cells with 2 turned round and 1 bulb.",
-       "b": "Dark. Two push one way and two the other way, so the net is 0."
+       "b": "Dark. Equal pushes in opposite directions cancel, so the net is 0."
       },
       {
        "f": "Loop card: 5 cells with 1 turned round and 1 bulb.",
@@ -2126,7 +2138,7 @@
       },
       {
        "f": "Think card: Why do the cells in a bright torch run down sooner than in a dim one?",
-       "b": "A larger current spends the chemicals in the cell faster. A brighter circuit costs more from the cells."
+       "b": "The bigger current spends the chemicals in the cells sooner, so brightness costs more from the cells."
       }
      ]
     },
@@ -2231,7 +2243,7 @@
    "title": "Cells, bulbs and the rules of a loop (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can name the parts of a circuit, predict what cells facing the same or opposite ways do, and use the words voltage, current and resistance.",
+   "context": "This sheet checks that you can name the parts of a circuit and predict what cells facing the same or opposite ways do. It also checks the words voltage, current and resistance.",
    "items": [
     {
      "t": "mcq",
@@ -2390,14 +2402,14 @@
       }
      ],
      "ask": "Which would you choose, and when would you choose the other?",
-     "a": "Answers vary. A strong answer says the best brightness depends on the need, that a brighter circuit uses its cells faster, and may suggest a switch or two settings.",
+     "a": "Answers vary. A strong answer says the best brightness depends on the need, and that a brighter circuit uses its cells faster. It may suggest a switch or two settings.",
      "why": "Both are fair. Brightness has a cost, and the right amount depends on what the light is for.",
      "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a circuit with one cell, a switch and a bulb. Draw an arrow for the push, and label each part.",
-     "a": "A closed loop with a cell showing plus and minus ends, a switch drawn as a gap or a lever, a bulb drawn as a circle, and wires as straight lines. An arrow round the loop from the plus end.",
+     "a": "A closed loop with a cell showing plus and minus ends. A switch drawn as a gap or a lever, a bulb drawn as a circle, and wires as straight lines. An arrow round the loop from the plus end.",
      "why": "A circuit must be a complete loop. The drawing should show every component and label it.",
      "outcome": 0
     },
@@ -2434,7 +2446,7 @@
    "title": "Net push, bulbs in a row and why cells run down (stretch)",
    "tier": "stretch",
    "mins": 30,
-   "context": "This sheet goes further: net push with turned-round cells, brightness for bulbs in a row, why a fuse helps, why a filament glows, and cells in living beings and machines.",
+   "context": "This sheet goes further. It covers net push with turned-round cells, bulbs in a row, fuses, filaments, and cells in living beings and machines.",
    "items": [
     {
      "t": "mcq",
@@ -2497,7 +2509,7 @@
     },
     {
      "t": "write",
-     "p": "A friend says the bulb next to the cell is brightest, because it gets the electricity first. How could you test this, and what would you find?",
+     "p": "A friend says the bulb next to the cell is brightest, as it gets the electricity first. How could you test this?",
      "lines": 3,
      "a": "Put two equal bulbs in a row and swap their places. Compare them by counting the sheets of paper that hide the glow. You would find them equally bright, because the current is the same everywhere round a single loop.",
      "why": "A strong answer proposes a swap or a comparison with a fair count, and says what the result would be.",
@@ -2508,7 +2520,7 @@
      "p": "Why does a fuse protect a circuit?",
      "opts": [
       "It adds more cells when the bulb is dim",
-      "It melts first if the current grows too large, and breaks the loop",
+      "It melts first if the current is too large",
       "It makes the current flow faster"
      ],
      "a": 1,
@@ -2578,13 +2590,13 @@
       }
      ],
      "ask": "Which would you use to teach a younger child, and why?",
-     "a": "Answers vary. A strong answer notes that the usual drawing is a convention that works for all the sums, that electrons really go the other way in metals, and that in liquids and in the body plus charges move too.",
+     "a": "Answers vary. A strong answer notes that the usual drawing is a convention that works for all the sums. It adds that electrons really go the other way in metals, and that in liquids and in the body plus charges move too.",
      "why": "Both are reasonable. A convention chosen before the facts were known can stay in use, as long as everyone knows it is a choice.",
      "outcome": 3
     },
     {
      "t": "draw",
-     "p": "Draw a loop with three cells, one turned round, and one bulb. Put an arrow on each cell and write the net push.",
+     "p": "Draw a loop with three cells, one turned round, and one bulb. Put an arrow on each cell. Write the net push.",
      "a": "A loop with three cells in a row. Two arrows point the same way round the loop and one points the other way. The net push is written as one cell.",
      "why": "Two pushes one way and one the other leave a net of one cell, and the bulb glows as it does on one cell.",
      "outcome": 1
@@ -2647,7 +2659,7 @@
      "p": "Why is a short circuit more dangerous with a big battery than with one small cell?",
      "opts": [
       "A bigger battery has less push",
-      "A bigger battery can drive a much larger current, which heats the wire more",
+      "A bigger battery can drive a much larger current",
       "A bigger battery makes the wire thicker"
      ],
      "a": 1,
@@ -2723,7 +2735,7 @@
       }
      ],
      "ask": "What would you want to find out before choosing?",
-     "a": "Answers vary. A strong answer asks for the price of the lamp, the number of hours it will be used, and the cost of cells over a year, and notes that both views are fair.",
+     "a": "Answers vary. A strong answer asks for the price of the lamp, the hours it will be used and the cost of cells over a year. It notes that both views are fair.",
      "why": "This is a real trade-off. The cheaper lamp costs more to run, and the dearer lamp may be out of reach for a school with little money.",
      "outcome": 6
     },
@@ -2748,7 +2760,7 @@
     },
     {
      "t": "write",
-     "p": "Three cells are in a row, with one turned round, and one bulb. Explain why the bulb is dull, using the idea of net push.",
+     "p": "Three cells are in a row, one turned round, with one bulb. Why is the bulb dull? Use net push.",
      "lines": 3,
      "a": "Two cells push one way and one pushes the other. The pushes that point opposite ways cancel, so the net push is one cell, the same as one cell and one bulb. So the bulb glows dull orange.",
      "why": "A strong answer counts the pushes, cancels one pair, and ties the result to one cell for one bulb.",
@@ -2756,7 +2768,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw two equal bulbs in a row on two cells. Mark points A and B on the wire, and draw arrows to show that the current is the same at A and B.",
+     "p": "Draw two equal bulbs in a row on two cells. Mark points A and B, with arrows showing the same current.",
      "a": "A loop with two cells and two bulbs in a row. Points A and B marked on different parts of the wire, with arrows of equal size, and the words 'same current'.",
      "why": "In a single loop the current is the same everywhere, like the links of a chain.",
      "outcome": 4
@@ -2794,7 +2806,7 @@
       }
      ],
      "ask": "Which picture helps you more, and where does each one fail?",
-     "a": "Answers vary. A strong answer says that the water picture fails when a wire is cut, since water would spill, and the rope picture does not show cells running down.",
+     "a": "Answers vary. A strong answer says that the water picture fails when a wire is cut, since water would spill. The rope picture does not show cells running down.",
      "why": "Each picture is a tool with limits. It helps to know where each one stops working.",
      "outcome": 4
     }
@@ -2804,7 +2816,7 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A student joins one end of a cell to a bulb and leaves the bulb's other side loose. Why does it stay dark?",
+   "p": "A student joins a cell to one side of a bulb and leaves the other side loose. Why is it dark?",
    "opts": [
     "The cell is too weak",
     "The loop is not complete, so no current goes round",
@@ -2852,7 +2864,7 @@
   },
   {
    "t": "mcq",
-   "p": "Eight cells in a row, all facing the same way, light four equal bulbs in a row. How bright is each bulb compared with two cells and one bulb?",
+   "p": "Eight cells in a row light four equal bulbs in a row. Compared with two cells and one bulb, how bright is each?",
    "opts": [
     "About the same, since each bulb gets two cells' push",
     "Four times as bright",
@@ -2888,7 +2900,7 @@
   },
   {
    "t": "mcq",
-   "p": "A child says the first bulb in a row uses up the current, so less is left for the second. What is true?",
+   "p": "A child says the first bulb in a row uses up the current. What is true?",
    "opts": [
     "The same current goes through both bulbs",
     "The first bulb takes most of the charge",
@@ -2914,7 +2926,7 @@
    "t": "mcq",
    "p": "Why is it unsafe to join the two ends of a cell with only a wire?",
    "opts": [
-    "With no bulb to hold the current back, it is large and heats the wire",
+    "Nothing holds the current back, so the wire heats up",
     "The cell would charge itself up",
     "Nothing would happen, since the loop is short"
    ],
@@ -2987,7 +2999,7 @@
   "A torch has two full cells and stays dark. What would you check first, and why?",
   "Two people pull a rope with equal strength and nothing moves. Is that the same as nobody pulling?",
   "Why do you think a remote's cells last so much longer than a torch's cells?",
-  "An electric eel stacks cells in a row, as a battery does. Who do you think thought of it first?",
+  "A battery joins cells in a row, and so does an eel. Who do you think thought of it first?",
   "If a bulb is dark, how could you tell if any current is flowing?"
  ],
  "jokes": [

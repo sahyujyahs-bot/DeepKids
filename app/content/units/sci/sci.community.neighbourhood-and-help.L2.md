@@ -1,15 +1,15 @@
 # Places in my neighbourhood, who works there and where to get help
 `sci.community.neighbourhood-and-help.L2`
 
-**Summary.** Someone asks you, 'Where do you live?' Can you answer without naming any other place? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You get to know the places around your home, from the shop and the clinic to the post office, the police station and the fire station, and the people who work in each. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another.
+**Summary.** Someone asks you, 'Where do you live?' Can you answer without naming any other place? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You meet the places around your home and the people who work in them, from the clinic to the fire station. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another.
 
 **Intro.** *Shut your eyes and walk, in your mind, from your front door to the nearest shop. What do you pass on the way? Say each thing aloud. Now ask: how do you know the way, when nobody ever taught it to you as a lesson?* Around your home there are places you already know: where food is bought, where children learn, where sick people are treated, where letters go. In each place, people work who can help you. Today you will draw these places together into one picture, called a neighbourhood. You will also learn how to say where you are, which is the first thing a helper needs to know.
 
 ## Learning outcomes
 0. I can name eight places in a neighbourhood and say who works in each and how they help.
 1. I can say where my home is by using an address and landmarks.
-2. I can say the numbers to call for help in India, 112, 101, 108 and 1098, and what to tell the person who answers.
-3. I can say what to do if I am lost: stop, stay where I am, choose a safe helper, and give my name and a grown-up's phone number.
+2. I can say India's emergency number, 112, and the older numbers 100, 101, 108 and 1098, and what to tell the person who answers.
+3. If I am lost, I can stop, stay where I am, choose a safe helper, and give my name and a grown-up's phone number.
 4. I can tell a safe request from an unsafe one, and name my trusted grown-ups.
 5. I can explain what fear does in my body and use slow breathing to calm down.
 6. I can give two examples of neighbours helping one another.
@@ -33,18 +33,20 @@
 - **pharmacist**: A person who gives out medicines the doctor has written down. *e.g.* A pharmacist reads the doctor's note and gives you the right tablets.
 - **medical shop**: A shop that sells medicines. *e.g.* You take the doctor's note to the medical shop.
 - **vaccine**: A medicine given by injection that teaches the body to fight a germ before the germ makes the body ill. *e.g.* A vaccine card at home records the vaccines a child has had.
+- **ASHA**: A health worker from the neighbourhood who visits homes, checks on babies and pregnant women, and brings families to the health centre. *e.g.* An ASHA walks from house to house in a village to tell families when a vaccine camp is on.
 - **post office**: A place that collects, sorts and delivers letters and parcels. *e.g.* You drop a letter in the red box, and the post office sends it on.
 - **PIN code**: A six-digit number that stands for one delivery area in India. *e.g.* The PIN code on a letter tells the post office which area to send the letter to.
 - **police**: People employed by the government to keep others safe and help in trouble. *e.g.* A police officer helps a lost child find a grown-up.
 - **law**: A rule made by the government that everyone must follow. *e.g.* A law says that cars must stop when the traffic light is red.
 - **fire station**: A place where firefighters and their fire engines wait, ready to leave within moments. *e.g.* A fire station has a loud bell and a big red engine.
-- **firefighter**: A person trained to put out fires and to rescue people and animals from danger. *e.g.* A firefighter climbs a ladder to rescue a trapped cat.
+- **firefighter**: A person trained to put out fires and to rescue people and other animals from danger. *e.g.* A firefighter climbs a ladder to rescue a trapped cat.
 - **bus stop**: A marked place where buses halt to let people on and off. *e.g.* You wait at the bus stop for bus number 12.
 - **public transport**: Travel that anyone may use for a small fare, such as buses, trains and metro rail. *e.g.* A city bus is public transport, and a family car is not.
 - **conductor**: The person on a bus who gives out tickets and knows every stop. *e.g.* A bus conductor calls out the next stop and helps a child find a seat.
 - **emergency**: A sudden danger to someone's life or safety. *e.g.* A fire, a bad fall or a flood is an emergency.
 - **ambulance**: A van that carries ill or hurt people to hospital. *e.g.* An ambulance arrives with a loud siren when someone is badly hurt.
 - **lost**: Not knowing where you are, or being away from the grown-up you came with. *e.g.* A child who lets go of a hand in a market and cannot see the grown-up is lost.
+- **meeting point**: A fixed place, easy to find, where a family agrees to meet if they lose one another. *e.g.* The ticket counter at a station can be a meeting point.
 - **stranger**: A person you do not know. *e.g.* A person at the bus stand whose name you do not know is a stranger.
 - **trusted grown-up**: A grown-up you know well, who listens to you and keeps you safe. *e.g.* A teacher or a neighbour you know well can be a trusted grown-up.
 - **fear**: The body's alarm that gets you ready to run, fight or keep very still when you sense danger. *e.g.* Your heart thumps when a big dog barks suddenly, and that is fear.
@@ -53,10 +55,11 @@
 - **cooperate**: To work together so that everyone is better off. *e.g.* Neighbours cooperate when they sweep the shared lane in turns.
 - **brain**: The part of the body inside the head that thinks, remembers and tells the body what to do. *e.g.* Your brain remembers the way from your door to the shop.
 - **cell**: A tiny living part that every body is made of, too small to see without a microscope. *e.g.* Your brain is made of billions of cells.
+- **CCTV camera**: A camera fixed in one place that records what happens near it, so that people can watch the film later. *e.g.* A CCTV camera above a shop door records who comes and goes.
 
 ## Explanations
 ### A neighbourhood is the places, people and other beings around your home · *defined*
-**Definition:** A neighbourhood is the area around a home that people can reach on foot, with its houses, shops, school, open places and the ones who live and work there.
+**Definition:** A neighbourhood is the area around a home that people can reach on foot. It holds houses, shops, a school, open places and the ones who live and work there.
 
 Stand at your door. Everything you can walk to in about ten minutes is your neighbourhood. It has places: houses, a shop, perhaps a school, a park, a clinic. It has people: neighbours, shopkeepers, the person who delivers the post. It has other beings too: the trees, the crows, the street dogs. A village neighbourhood, a city neighbourhood and a hill neighbourhood look different. Each one meets the same needs.
 - e.g. In a village, the neighbourhood may hold a well, a ration shop, a school and fields.
@@ -65,20 +68,20 @@ Stand at your door. Everything you can walk to in about ten minutes is your neig
 - **Tolkappiyam, the oldest Tamil grammar, about 2,000 years ago:** It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live.
 - **Scientists who study animals in cities:** A street dog keeps to a few lanes and knows every dog and person in them. A pair of crows may hold the same trees for years. Each animal has a neighbourhood of their own, laid over ours.
 ### To say where a place is, you must name other places · *defined*
-**Definition:** An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree, that people use to find their way.
+**Definition:** An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree. People use landmarks to find their way.
 
 Try to say where your home is. You will say a door number, a street, an area and a town. Or you will say 'behind the school' or 'two doors from the tea shop'. Each of these names something else. A map is a drawing of an area as a bird would see it from above, with places marked. Every helper who comes to find you will ask first: where are you? So learn your full address, and two landmarks near your home.
 - e.g. 'Near the big neem tree, opposite the ration shop' is how many addresses in India are given.
 - e.g. 'Left' and 'right' change when you turn round. 'Towards the temple' stays the same.
 - e.g. An address goes from small to big: door, street, area, town, state, PIN code.
-- **John O'Keefe in 1971, and May-Britt Moser and Edvard Moser in 2005:** These scientists found cells in the brains of rats that become active only when the rat is at one certain spot, and other cells that mark out distances like the squares on graph paper. The brain builds a map of its own. The three shared a Nobel Prize in 2014.
+- **John O'Keefe in 1971, and May-Britt Moser and Edvard Moser in 2005:** These scientists found cells in the brains of rats that become active only when the rat is at one certain spot. They found other cells that mark out distances like the squares on graph paper. The brain builds a map of its own. The three shared a Nobel Prize in 2014.
 - **Postal workers in India:** A postal worker often finds a house from a landmark and a name even when the door number is missing. They carry a map of the neighbourhood in their heads, built from years of walking it.
 ### Places for daily needs: shops, the market and the ration shop · *defined*
 **Definition:** A shop is a place where things are sold. A market is a place where many sellers gather. A ration shop is a shop run under the government's rules that sells rice, wheat, sugar and other basic foods at low prices.
 
 Nobody grows and makes everything they need. So neighbourhoods have places where goods are gathered and sold. The small grocery shop sells dal, oil, soap and matchboxes. The vegetable seller brings what farmers grew. The ration shop makes sure that families with little money can still buy grain. The shopkeeper knows what the neighbourhood needs and often knows every family by name.
 - e.g. Many shopkeepers let a known family pay at the end of the month.
-- e.g. A weekly market, called a sandhai in Tamil Nadu and a haat in the north and east, brings sellers from many villages to one place on one day.
+- e.g. A weekly market brings sellers from many villages to one place on one day. It is called a sandhai in Tamil Nadu and a haat in the north and east.
 - e.g. The tea shop is where many people hear the day's news.
 ### Places to learn and to play: school, anganwadi, library and park · *defined*
 **Definition:** A school is a place where children learn together with teachers. An anganwadi is a centre for children under six, where they play, learn and get a meal and health checks. A library is a place that lends books. A park is an open place with trees, kept for everyone.
@@ -103,15 +106,15 @@ You drop a letter in the red box. Postal workers collect it and sort it by the P
 ### The police station: people whose work is to keep others safe · *defined*
 **Definition:** The police are people employed by the government to keep others safe, to help in trouble and to see that laws are followed. A police station is where they work.
 
-Police officers guide traffic, look for lost children, stop fights and find out who broke a law. You may walk into a police station and ask for help. A child who is lost can always go to a police officer. Some people feel afraid of the police. That fear is real, and it is a problem the police themselves work on. Many stations now have desks for children and for women.
+Police officers guide traffic, look for lost children, stop fights and find out who broke a law. A lost child can go to a police officer. You may also walk into a police station with a grown-up and ask for help. Some people feel afraid of the police, and that fear is real. Some stations now have desks for children and for women.
 - e.g. India's first police station staffed entirely by women opened at Kozhikode in Kerala in 1973.
 - e.g. A traffic officer at a crossing can stop the vehicles so that you can cross.
 - **Police officers:** They say most of their day is spent helping: finding lost people, settling quarrels, guiding traffic and guarding festivals.
 - **People who have been treated badly by the police:** Some people, often poor people, have been shouted at or turned away at a station. They say the police must earn trust by treating every person with equal respect.
 ### The fire station: people who put out fires and rescue the trapped · *defined*
-**Definition:** A firefighter is a person trained to put out fires and to rescue people and animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.
+**Definition:** A firefighter is a person trained to put out fires and to rescue people and other animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.
 
-A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they must be on the road in about a minute.
+A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes.
 - e.g. Harshini Kanhekar joined India's national fire service college at Nagpur in 2002, the first woman to do so, and became a fire officer.
 - e.g. If your clothes catch fire, do not run. Stop, drop to the ground and roll.
 ### The bus stop and the station join one neighbourhood to the next · *defined*
@@ -119,28 +122,28 @@ A fire needs three things: something to burn, air and heat. Take away any one, a
 
 Most people work, study or shop outside their own neighbourhood on some days. The bus stop, the auto stand and the railway station are the doors between neighbourhoods. A driver drives the bus, and a conductor gives tickets and knows every stop on the route. A bus or railway station is also a place where staff in uniform can help a lost child.
 - e.g. A bus route number is a short name for a whole path through a town.
-- e.g. In several Indian states, women and children ride government buses free.
+- e.g. In some Indian states, women ride government buses free.
 ### The numbers to call for help, and what to say · *defined*
 **Definition:** An emergency is a sudden danger to someone's life or safety. An emergency number is a short phone number, free to call, that brings help quickly.
 
-In India, 112 is the one number for any emergency. You can also call 100 for the police, 101 for the fire service and 108 for an ambulance, a van that carries ill or hurt people to hospital. Children in trouble, or anyone worried about a child, can call 1098. When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun.
+In India, 112 is the one number for any emergency. Learn this one first. Older numbers still work in many places. These are 100 for the police, 101 for the fire service, 108 for an ambulance and 1098 for a child in trouble, or for anyone worried about a child. They can differ from state to state. The emergency numbers for your own area are often painted on a wall at school or at the clinic. Ask a grown-up to check them with you. When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun.
 - e.g. 'My name is Meena. I am at the bus stand near the big temple. Someone has fallen and cannot get up.'
-- e.g. A locked phone can still call 112.
+- e.g. Most phones can call 112 even when locked. Ask a grown-up to show you how on your phone.
 ### If you are lost: stop, stay, choose a helper, tell · *defined*
 **Definition:** To be lost is to not know where you are, or to be separated from the grown-up you came with.
 
-Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper: a police officer, a person working behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not leave the place with anyone.
+Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper. This can be a police officer, a person behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not go away with anyone who chooses you.
 - e.g. Learn one grown-up's phone number by heart. Say it in three chunks, like a song.
 - e.g. Before entering a crowded place, agree on a meeting point, such as 'the ticket counter'.
-- **Search and rescue teams:** They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981, after a nine-year-old boy was lost in the hills near San Diego in America, rescuers began a programme for children called Hug-a-Tree, which teaches exactly this.
+- **Search and rescue teams in San Diego, America, who began the Hug-a-Tree programme:** They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the hills near San Diego. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this.
 ### Strangers: most will help you, so how do you choose? · *debated*
 **Definition:** A stranger is a person you do not know. A trusted grown-up is a grown-up you know well, who listens to you and keeps you safe.
 
-Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and nearly all strangers are kind. So many teachers of child safety now give a different rule. You choose the helper. Be careful of any grown-up who chooses you. A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up. Count your trusted grown-ups on one hand.
+Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and most strangers are kind. So many teachers of child safety now give a different rule. You choose the helper. Be careful of any grown-up who chooses you. A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up. Count your trusted grown-ups on one hand.
 - e.g. Asking the woman at the bangle stall for help when you are lost is a safe choice, because you picked her.
 - e.g. A person who says 'Your family sent me, come quickly' is choosing you. Stay where you are, and check first with a grown-up you trust.
 - e.g. An uneasy feeling in your stomach is information. Move away first and work out why later.
-- **Parents and teachers who keep the old rule:** They say a simple rule is easier for a young child to remember than a careful one, and that it is safer to be too careful.
+- **Parents and teachers who keep the old rule:** They say a simple rule is easier for a young child to remember than a careful one. They add that it is safer to be too careful.
 - **People who study harm to children:** They point out that most harm to children comes from people the child already knows, and little from strangers. So a rule only about strangers guards the wrong door. They teach children to judge what a person asks for, and not only who the person is.
 ### What fear does in your body, and how slow breathing calms it · *defined*
 **Definition:** Fear is the body's alarm. When you sense danger, your body gets ready to run, fight or keep very still.
@@ -153,7 +156,7 @@ When you are scared, two small organs above your kidneys send a chemical called 
 ### Neighbours help one another, and that help holds a neighbourhood together · *defined*
 **Definition:** A neighbour is someone who lives near you. To cooperate is to work together so that everyone is better off.
 
-A neighbour keeps a spare key, lends a cup of sugar, watches a child for an hour, shares sweets at a festival, and calls for help when an old person falls. No office arranges this. In a flood or a power cut, the first help nearly always comes from next door, well before an engine or an ambulance can arrive. People are an animal who survives by cooperating. So are ants, bees, elephants and wolves.
+A neighbour keeps a spare key, lends a cup of sugar and watches a child for an hour. A neighbour shares sweets at a festival, and calls for help when an old person falls. No office arranges this. In a flood or a power cut, the first help often comes from next door, well before an engine or an ambulance can arrive. Humans are animals who survive by cooperating. So are ants, bees, elephants and wolves.
 - e.g. In the Kerala floods of August 2018, fishing workers brought their own boats inland and rescued many thousands of trapped people.
 - e.g. In Kerala, more than 40 lakh women belong to Kudumbashree, begun in 1998. Small groups of women from one neighbourhood save money together and run canteens, farms and shops.
 - e.g. In many lanes, neighbours take turns to sweep the common path or to water a shared tree.
@@ -161,20 +164,20 @@ A neighbour keeps a spare key, lends a cup of sugar, watches a child for an hour
 - **Thomas Hobbes, an English thinker, in his book 'Leviathan', 1651:** He held that people are selfish by nature and would fight one another all the time without strong rulers and laws. On his view, we help because rules and fear of punishment make us.
 
 ## Mostly agreed
-- When many people see someone in trouble, each may wait for another to act. So ask one person directly. *How we know:* In 1968 John Darley and Bibb Latané in America found that a person alone helped quickly, while a person in a group often waited, thinking someone else would do it. In 2019 Richard Philpot and his team studied street-camera films of real quarrels in three countries. In nine cases out of ten, at least one passer-by stepped in. So help usually comes. It comes fastest when you point and say, 'You in the green shirt, please help me.'
-- Brains build maps of places without being taught. *How we know:* Rats allowed simply to wander in a maze, with no food as a reward, later found the shortest way to food faster than rats who had never seen the maze. Edward Tolman showed this in the 1940s and called it a 'cognitive map', a map in the mind. The place cells found later by John O'Keefe showed where in the brain such a map is kept.
+- When many people see someone in trouble, each may wait for another to act. So ask one person directly. *How we know:* In 1968 John Darley and Bibb Latané in America found that a person alone helped quickly. A person in a group often waited, thinking someone else would do it. Later, Richard Philpot and his team studied street-camera films of real quarrels in three countries. In nine cases out of ten, at least one passer-by stepped in. So help usually comes. Safety teachers also advise pointing at one person and saying, 'You in the green shirt, please help me.'
+- Brains build maps of places without being taught. *How we know:* Rats were allowed simply to wander in a maze, with no food as a reward. Later they found the shortest way to food faster than rats who had never seen the maze. Edward Tolman showed this in the 1940s and called it a 'cognitive map', a map in the mind. The place cells found later by John O'Keefe point to where in the brain such a map may be kept.
 
 ## How we found out
-**Jeroo Billimoria, and the street children of Mumbai who worked with her, Early 1990s to 1996, and after.** For a long time, grown-ups who wanted to help children living on the streets believed that the way was to open offices and homes and wait for children to be brought in. It seemed sensible, because that is how help for adults worked. But the offices closed in the evening, and the children's worst troubles came at night. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations, and she gave them her home phone number. The phone rang night after night: a child was ill, a child had been beaten, a child was frightened. She saw that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to answer the calls and to tell other children about it. The line spread to city after city. The government now runs it across India, together with the number 112.  
+**Jeroo Billimoria, and the street children of Mumbai who worked with her, Early 1990s to 1996, and after.** For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations. She learnt that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to tell other children about it. The line spread to city after city, and the government now supports it across India, alongside the number 112.  
 *What people believed before:* Children in trouble cannot ask for help themselves, so help should wait in an office for grown-ups to bring them in.
 
 ## Challenging perspectives
 - **People in cities help one another less than people in villages.** (Stanley Milgram in 1970, and Robert Levine, who compared many cities in the 1990s; *debated*)  
   For: A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, found less help in the most crowded cities.  
-  Against: The 2019 study of street-camera films found that city passers-by stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in many years, city neighbours and strangers fed and sheltered one another on a huge scale.
-- **Cameras on every street make a neighbourhood safe.** (Many city governments; *debated*)  
+  Against: The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, city neighbours and strangers fed and sheltered one another on a huge scale.
+- **Cameras on every street make a neighbourhood safe.** (City governments such as those of London and Delhi, which have put up thousands of cameras; *debated*)  
   For: Cameras help police find out what happened after a crime, and studies find that they cut theft in car parks.  
-  Against: Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street': shopkeepers, neighbours at windows and people walking, who notice and step in.
+  Against: Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in.
 - **People are selfish by nature and help only when they gain from it.** (Thomas Hobbes in 1651, and some thinkers since; *minority*)  
   For: People do often help those who can help them back, and laws and punishments clearly change how people behave.  
   Against: Very young children help strangers with no reward. People risk their lives for others they will never meet again, as the fishing workers of Kerala did in 2018.
@@ -186,7 +189,7 @@ We have been learning the places around home and where to find help. Now we ask 
 *Habit it breaks:* We say 'my address' and 'here', as if a place had a 'where' of its own, apart from everything round it. Those words make each home look like a separate dot.  
 *Evidence:* Clues such as 'it is there' and 'keep going' failed. The grown-up reached the spoon only with clues such as 'under the chair next to the fridge' and 'on your left'.
 
-- *who am i:* Try to say who you are, and you will name others: someone's child, someone's friend, a pupil of a school, a neighbour in a lane. As with the spoon, you cannot be pointed out without them. They are part of how you are known.
+- *who am i:* Try to say who you are, and you will name others. You are someone's child, someone's friend, a pupil of a school, a neighbour in a lane. As with the spoon, you cannot be pointed out without them. They are part of how you are known.
 - *what is life:* No one in the neighbourhood meets all their own needs. The shopkeeper needs the farmer, the nurse needs the bus driver, and the lost child needs a stranger at a bangle stall. Living beings stay alive by helping and being helped.
 - *what is this world:* Every place is found by the places round it, and those by the places round them. Even the Earth is 'the third planet from the Sun'. Nobody has found a spot that can be described all alone.
 
@@ -197,7 +200,7 @@ A neighbourhood is drawn on a map as dots: a house, a shop, a clinic. The test s
 - **Thich Nhat Hanh, 'The Heart of Understanding', 1988:** This Buddhist teacher from Vietnam asks us to look at a sheet of paper. Without a cloud there is no rain, without rain no tree, and without a tree no paper. So the cloud is in the paper. He calls this 'interbeing'. (A loaf in the shop holds the farmer, the miller, the lorry driver and the shopkeeper. A neighbourhood is interbeing that you can walk through in ten minutes.)
 - Science (settled): Position can only be measured relative to something else. Physics has found no fixed point in the universe from which all places could be marked.
 - Science (settled): Human babies help others from about 18 months of age, without being taught or rewarded.
-- Other view, Thomas Hobbes, in 'Leviathan', 1651, and thinkers who follow him: Each person is first of all a separate self who looks after their own safety and gain. A neighbourhood is a bargain among such selves: I will not harm you if you do not harm me, and rules will punish whoever cheats. On this view the web is real, but it is made of agreements, and each knot could exist without it.
+- Other view, Thomas Hobbes, in 'Leviathan', 1651, and thinkers who follow him: Each person is first of all a separate self who looks after their own safety and gain. A neighbourhood is a bargain among such selves. I will not harm you if you do not harm me, and rules will punish whoever cheats. On this view the web is real, but it is made of agreements, and each knot could exist without it.
 - Practice, Who is near me? (3 min): Sit still and shut your eyes. Listen for the nearest sound made by a living being: a voice, a footstep, a bird. Now listen for one farther away. And one farther still. Each sound is a neighbour, doing their work. Breathe in for four counts and out for six. In your mind, say thank you to one person whose work helped you today, though you never saw them.
 - Ask: Can you describe yourself without naming any other person, place or thing?
 - Ask: Who has helped you today without knowing your name?
@@ -209,7 +212,7 @@ A neighbourhood is drawn on a map as dots: a house, a shop, a clinic. The test s
 - *deep:* Suppose every building in your neighbourhood stayed the same, but all the people were swapped for strangers. Would it still be your neighbourhood? (hint: Ask what you would miss on the first morning.)
 - *deep:* Fear gets your body ready to run. But when you are lost, the best plan is to stand still. Why would your body and the best plan disagree? (hint: Think about the kinds of danger that people faced long ago, before there were markets and stations.)
 - *big:* A crow, a street dog and you live in the same lane. Do you live in the same neighbourhood? (hint: Think about which places matter to each of you, and how each of you finds the way.)
-- *big:* Why do people help someone they will never meet again? (hint: Think of a time you helped, or were helped, by someone you did not know. What did each of you get?)
+- *big:* In the Kerala floods of 2018, fishing workers took their boats to rescue people they did not know. What could make a person do that? (hint: Think of a time you helped, or were helped, by someone you did not know. What did each of you get?)
 
 ## Story: The Map That Nobody Had
 *A made-up story set at the weekly market of Pollachi, Tamil Nadu. Bhuvan, his aunt Selvi, Noorjahan, Raju and Kamala are imagined, and so are the road and the neem tree. What is real: Pollachi has a large weekly market, and big markets do use a loudspeaker for announcements.*
@@ -265,7 +268,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 ## Games
 ### g1 · Who Helps? A card game with 24 problem cards (25 min)
 - **rules:** Shuffle the 24 cards and put them face down in a pile. Put the helper strip where everyone can see it.; On your turn, the player on your left takes the top card and reads the front out loud. Do not show the back. With 2 players, the other player reads.; You say who or what helps, in your own words. You may look at the helper strip.; The reader turns the card over and reads the best answer. If your answer is the same idea, you score 1 point.; Bonus: if the problem needs a call for help, also say what you would tell the helper. Say who you are, where you are and what has happened. Then you score 2 points.; If your answer is different but also true, say why in one sentence. If the others agree, you still score.; Play goes round the table until all the cards are used. Each player gets the same number of turns: 12 for 2 players, 8 for 3 and 6 for 4.; Add up your points. The player with the most points wins. Or play together and try for a team total of 30 or more.
-- **Printable cards: 24 problem cards (front: the problem, back: the best answer):** A tooth hurts badly and your cheek is swollen. Where does a grown-up take you? (back: Best answer: The clinic or the hospital, where a doctor or a dentist can help.); You want to send a birthday card to a cousin in another city. (back: Best answer: The post office, with the full address and the PIN code on the card.); Your bus turns left where you did not expect it, and you are not sure of your stop. Who can you ask? (back: Best answer: The conductor, who knows every stop on the route.); Smoke is spreading from a neighbour's kitchen. Which number do grown-ups call? (back: Best answer: 101 for the fire service, or 112, which works for any emergency.); A boy falls from a cycle and his arm looks bent. A grown-up must call for an ambulance. Which numbers work? (back: Best answer: 108 for an ambulance, or 112 for any emergency.); You are lost at a fair. A woman stands behind a stall counter. A man says 'Come with me, I know the way.' Whom do you choose? (back: Best answer: The woman behind the counter. You choose the helper. A grown-up who chooses you is not safe.); The traffic light at a busy crossing is broken. Who helps cars and walkers? (back: Best answer: A traffic police officer, who can stop the cars so that you can cross.); A family has little money this month. Which shop sells rice and sugar at low prices? (back: Best answer: The ration shop, which sells basic foods at low prices.); A baby in your lane needs her vaccines. Which worker visits homes and helps families get to the health centre? (back: Best answer: The health worker, called an ASHA, who visits homes.); A three-year-old needs a place near home to play, learn and have a hot meal. Where? (back: Best answer: The anganwadi, a centre for children under six.); You want a story book but you cannot buy one. Where can you get one? (back: Best answer: The library, which lends books to everyone.); An old man falls in the lane and does not get up. Many people stand and look. What is the best thing to do? (back: Best answer: Point at one person and ask directly: 'You in the red shirt, please call for an ambulance.' In a crowd, each person may wait for another to act.); Your chest is thumping, and your hands are cold in a crowd. What can you do? (back: Best answer: Breathe in slowly for four, then out even more slowly for six, five times. This turns down the body's alarm.); A stranger says, 'Your family sent me. Come quickly.' What do you do? (back: Best answer: Stay where you are and move towards other people. Check with a trusted grown-up. A person who chooses you is not safe.); The sleeve of your kurta catches fire. What do you do? (back: Best answer: Do not run. Stop, drop to the ground and roll, and then tell a grown-up at once.); A letter must go from Kochi to Madurai. Which six-digit number on the envelope helps the post office sort it? (back: Best answer: The PIN code, a number for one delivery area.); Someone asks where you live and you say, 'Near the big tree.' What would make the answer better? (back: Best answer: Add the door number, street, area, town and PIN code, and a second landmark.); A neighbour is away for a week and her plants need water. Who helps? (back: Best answer: A neighbour. People who live near one another help in small ways, and that is cooperation.); Your lane is flooded after heavy rain and the road is cut. Who is usually the first to help? (back: Best answer: The neighbours, nearly always, well before an engine or an ambulance can arrive.); You are hurt and bleeding in the street. Name two things you can do. (back: Best answer: Go to a safe helper, such as a shopkeeper or a police officer. Or ask a grown-up to call 108 or 112. Then tell a trusted grown-up.); A friend wants to call 112 for fun. What do you say? (back: Best answer: Do not. A free line must stay open for real emergencies.); The doctor wrote a note for a medicine. Where do you take it? (back: Best answer: The medical shop, where the pharmacist gives out the medicine.); Your grown-up walks on ahead on a metro platform and you lose sight of them. What do you do? (back: Best answer: Stop and stay. Choose a helper in uniform, such as a station guard, and tell your name and a grown-up's phone number.); A grown-up you do not know well asks you to keep a secret from your family. What do you do? (back: Best answer: Say no, move towards other people, and tell a trusted grown-up. A safe grown-up does not ask a child to keep secrets.)
+- **Printable cards: 24 problem cards (front: the problem, back: the best answer):** A tooth hurts badly and your cheek is swollen. Where does a grown-up take you? (back: Best answer: The clinic or the hospital, where a doctor or a dentist can help.); You want to send a birthday card to a cousin in another city. (back: Best answer: The post office, with the full address and the PIN code on the card.); Your bus turns left where you did not expect it, and you are not sure of your stop. Who can you ask? (back: Best answer: The conductor, who knows every stop on the route.); Smoke is spreading from a neighbour's kitchen. Which number do grown-ups call? (back: Best answer: 101 for the fire service, or 112, which works for any emergency.); A boy falls from a cycle and his arm looks bent. A grown-up must call for an ambulance. Which numbers work? (back: Best answer: 108 for an ambulance, or 112 for any emergency.); You are lost at a fair. A person stands behind a stall counter. A grown-up you do not know says 'Come with me, I know the way.' Whom do you choose? (back: Best answer: The person behind the counter. You choose the helper. A grown-up who chooses you is not safe.); The traffic light at a busy crossing is broken. Who helps cars and walkers? (back: Best answer: A traffic police officer, who can stop the cars so that you can cross.); A family has little money this month. Which shop sells rice and sugar at low prices? (back: Best answer: The ration shop, which sells basic foods at low prices.); A baby in your lane needs her vaccines. Which worker visits homes and helps families get to the health centre? (back: Best answer: The health worker, called an ASHA, who visits homes.); A three-year-old needs a place near home to play, learn and have a hot meal. Where? (back: Best answer: The anganwadi, a centre for children under six.); You want a story book but you cannot buy one. Where can you get one? (back: Best answer: The library, which lends books to everyone.); An old man falls in the lane and does not get up. Many people stand and look. What is the best thing to do? (back: Best answer: Point at one person and ask directly, 'You in the red shirt, please call for an ambulance.' In a crowd, each person may wait for another to act.); Your chest is thumping, and your hands are cold in a crowd. What can you do? (back: Best answer: Breathe in slowly for four, then out even more slowly for six, five times. This turns down the body's alarm.); A stranger says, 'Your family sent me. Come quickly.' What do you do? (back: Best answer: Stay where you are and move towards other people. Check with a trusted grown-up. A person who chooses you is not safe.); The sleeve of your kurta catches fire. What do you do? (back: Best answer: Do not run. Stop, drop to the ground and roll, and then tell a grown-up at once.); A letter must go from Kochi to Madurai. Which six-digit number on the envelope helps the post office sort it? (back: Best answer: The PIN code, a number for one delivery area.); Someone asks where you live and you say, 'Near the big tree.' What would make the answer better? (back: Best answer: Add the door number, street, area, town and PIN code, and a second landmark.); A neighbour is away for a week and her plants need water. Who helps? (back: Best answer: A neighbour. People who live near one another help in small ways, and that is cooperation.); Your lane is flooded after heavy rain and the road is cut. Who is often the first to help? (back: Best answer: The neighbours, often well before an engine or an ambulance can arrive.); You are hurt and bleeding in the street. Name two things you can do. (back: Best answer: Go to a safe helper, such as a shopkeeper or a police officer. Or ask a grown-up to call 108 or 112. Then tell a trusted grown-up.); A friend wants to call 112 for fun. What do you say? (back: Best answer: Do not. A free line must stay open for real emergencies.); The doctor wrote a note for a medicine. Where do you take it? (back: Best answer: The medical shop, where the pharmacist gives out the medicine.); Your grown-up walks on ahead on a metro platform and you lose sight of them. What do you do? (back: Best answer: Stop and stay. Choose a helper in uniform, such as a station guard, and tell your name and a grown-up's phone number.); A grown-up you do not know well asks you to keep a secret from your family. What do you do? (back: Best answer: Say no, move towards other people, and tell a trusted grown-up. A safe grown-up does not ask a child to keep secrets.)
 - **Printable strip: The helper strip:** Clinic or hospital: doctors and nurses; Medical shop: the pharmacist; Post office: letters and parcels; Police station: police officers; Fire station: firefighters; Bus stop and station: drivers and conductors; School, library and anganwadi: teachers, librarians and anganwadi workers; Shops and ration shop: shopkeepers; Neighbours: the people near you
 - **Printable sheet: Score sheet (12 turns, enough for 2 players):** Name: ____ Turn 1: ____ Turn 2: ____ Turn 3: ____ Turn 4: ____ Turn 5: ____ Turn 6: ____; Turn 7: ____ Turn 8: ____ Turn 9: ____ Turn 10: ____ Turn 11: ____ Turn 12: ____ Total: ____
 - **g1s1 (4 min) · grown-up needed**  
@@ -296,7 +299,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 - **record:** Fill in the table. Draw a quick plan of the room with the three hiding places marked. Then write three short lines: what I think, what I saw, why.
 - **results table:** Round | Words allowed | How many instructions I gave | Did the grown-up find the spoon? (yes or no)
 - **e1s1 (5 min)**  
-  *Parent does:* Choose three hiding places that are about the same distance from the doorway, such as under a cushion, behind a chair leg and on a shelf. Write them on a paper so that you do not repeat them. The grown-up waits outside the room while the child hides the spoon in the first place.  
+  *Parent does:* Choose three hiding places about the same distance from the doorway. Good places are under a cushion, behind a chair leg and on a shelf. Write them on a paper so that you do not repeat them. The grown-up waits outside the room while the child hides the spoon in the first place.  
   *Parent says:* We are going to hide a spoon three times, in three different places. I wait outside. You hide the spoon in the first place. Then you guide me with words only.  
   *Child mode:* Pick three hiding places. Hide the spoon in the first one. Then call the grown-up to the doorway.
   - Note: Clear the floor so nobody trips. Keep your eyes open and walk slowly. Do not look at the hiding place, and do not guess. The three places should be a similar number of steps from the door.
@@ -332,6 +335,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 - **question:** After star jumps, does one minute of slow breathing bring your heartbeat down more than one minute of sitting still?
 - **predict:** Before you start, guess what will happen to your heartbeat after star jumps. Then guess which will bring it down more, sitting still or slow breathing. Say why you think so.
 - **fair test:** The same child does both rounds. Each round starts with the same 20 star jumps. Each calming time is exactly one minute. The child waits until the heartbeat is back to resting before the second round. Only the way of calming changes: sitting still or slow breathing.
+- **safety:** Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat.
 - **record:** Fill in the table for five moments: resting, after jumps (round A), after sitting still, after jumps (round B), after slow breathing. Then write three lines: what I think, what I saw, why.
 - **results table:** Moment | Beats counted in 15 seconds | Beats in one minute (times 4)
 - **e2s1 (4 min)**  
@@ -360,7 +364,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   - Note: If it is not back to resting after five minutes, wait a little longer. The two rounds are only fair if both start from the same resting beat.
   - Wait: About five minutes
 - **e2s6 (5 min)**  
-  *Parent does:* Round B. Do 20 star jumps and count at once. Then do one minute of slow breathing: breathe in slowly for a count of four, and out even more slowly for a count of six. Count again.  
+  *Parent does:* Round B. Do 20 star jumps and count at once. Then do one minute of slow breathing. Breathe in slowly for a count of four, and out even more slowly for a count of six. Count again.  
   *Parent says:* Do the same 20 jumps. Count. Now breathe in for four, and out for six, for one whole minute. Count again.  
   *Child mode:* Do 20 star jumps and count. Then breathe in for four and out for six, for one minute. Count again.
   - Note: Count out loud with your child to keep the pace: in two three four, out two three four five six.
@@ -387,7 +391,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   - Ask: Who works in the place, and how does the worker help? (good: The shopkeeper sells food and knows the families.; The nurse looks after ill people.; A librarian helps you find a book.)
   - Note: If your child does not know a place, say what it is and let them draw a guess. A guess is fine. Check it by walking there another day.
 - **a1s3 (4 min)**  
-  *Parent does:* Ask your child to find the place that is hardest to describe without naming another place, and to say how they would tell a visitor.  
+  *Parent does:* Ask your child to find the place that is hardest to describe without naming another place. Then ask how they would tell a visitor.  
   *Parent says:* Which place is hardest to tell a visitor about? What other place do you name?  
   *Child mode:* Choose a place. Tell a visitor where it is by naming another place.
   - Think: Can you say where any place is without naming another place?
@@ -403,7 +407,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   *Child mode:* Say your address, from the door number up to the PIN code.
   - Note: A PIN code is on any letter or bill that came to your home.
 - **a2s2 (4 min)**  
-  *Parent does:* Ask your child to name two landmarks near home, such as a temple, a tank or a tree, and to say where they are from your door. Write the two landmarks on the card.  
+  *Parent does:* Ask your child to name two landmarks near home, such as a temple, a tank or a tree. Ask where they are from your door. Write the two landmarks on the card.  
   *Parent says:* What are two big things near our home that anyone can see? Where are they from our door?  
   *Child mode:* Name two landmarks near your home. Write them on the card.
   - Ask: What makes a good landmark? (good: It is big, easy to see and stays in the same place.; It is not a shop that may move or change.)
@@ -411,7 +415,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   *Parent does:* Teach one phone number of a trusted grown-up, in three chunks, like a song. Say it together five times. Then close the card and ask your child to say the number alone.  
   *Parent says:* Here is the number, in three chunks. Say it after me. Now say it without the card.  
   *Child mode:* Say the number in three chunks like a song. Say it without the card.
-  - Note: Choose a number that is likely to be answered, such as a parent, a grandparent or a neighbour you trust. Say that the number is for a lost or scared child to give to a helper. Do not make the child anxious.
+  - Note: Choose a number that is likely to be answered, such as a grown-up who cares for you or a neighbour or teacher you trust. Say that the number is for a lost or scared child to give to a helper. Do not make the child anxious.
 - **a2s4 (1 min)**  
   *Parent does:* Put the card where the child can find it.  
   *Parent says:* Where will we keep the card?  
@@ -443,7 +447,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   *Parent does:* Teach the three parts of a call: who you are, where you are and what has happened. Say them slowly. Say that you stay on the phone until the helper says to put it down, and that you never call these numbers for fun.  
   *Parent says:* When you call for help, say three things slowly. Who you are. Where you are. What has happened.  
   *Child mode:* Learn the three parts: who, where and what.
-  - Note: In India, 112 works for any emergency, and a locked phone can call it. A grown-up should dial. Never practise with a real phone connected to the number.
+  - Note: In India, 112 works for any emergency, and most phones can call it even when locked. If a grown-up is there, the grown-up dials and the child says where you are. If no grown-up is near, a child can dial 112 in a real emergency. Never practise on a real phone connected to the number.
 - **a4s2 (9 min)**  
   *Parent does:* Play three scenes with a paper phone. Scene 1: a man has fallen at the bus stand. Scene 2: smoke is coming from a shop. Scene 3: you are lost in a market. Your child is the caller and you are the helper. Swap after each scene.  
   *Parent says:* I am the helper. Tell me three things. Who are you? Where are you? What has happened?  
@@ -492,7 +496,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 ### a7 · Calm the alarm: a slow-breathing game with a tissue (10 min)
 - **record:** A tick for each time you kept the tissue floating, and one line about how you felt.
 - **a7s1 (3 min)**  
-  *Parent does:* Show your child how to breathe in slowly through the nose for a count of four, then out through the mouth for a count of six. Do five breaths together.  
+  *Parent does:* Show your child how to breathe in slowly through the nose for a count of four. Then breathe out through the mouth for a count of six. Do five breaths together.  
   *Parent says:* We breathe in for four and out for six. Let us do five breaths. Slowly.  
   *Child mode:* Breathe in for four. Breathe out for six. Do five breaths.
   - Note: A chest thumping and cold hands are the body's alarm. Slow breathing tells the alarm to turn down.
@@ -543,15 +547,15 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   - Think: How many people touch a card on the way?
 
 ## Projects
-### p1 · Meet our helpers: five days of asking three questions (75 min, 5 days)
+### p1 · Meet our helpers: five days of asking three questions (90 min, 5 days)
 - **record:** A page for each helper: where, who, what they do, and what they said when you asked how they help.
-- **schedule:** day 1: Choose four helpers to meet and write three questions: What do you do? Who do you help? What is the hardest part? (15 min); day 2: Meet the first helper with a grown-up. Ask the three questions and write down what you hear. (15 min); day 3: Meet the second helper in the same way. (15 min); day 4: Meet the third helper in the same way. (15 min); day 5: Meet the fourth helper, then add all four helpers to your map and draw one thank-you picture. (15 min)
+- **schedule:** day 1: Choose four helpers to meet and write three questions: What do you do? Who do you help? What is the hardest part? (15 min); day 2: Meet the first helper with a grown-up. Ask the three questions and write down what you hear. (15 min); day 3: Meet the second helper in the same way. (15 min); day 4: Meet the third helper in the same way. (15 min); day 5: Meet the fourth helper. Then add all four helpers to your map and draw one thank-you picture. (30 min)
 - **p1s1 (15 min)**  
   *Parent does:* Look at the map. Choose four helpers close to home, such as a shopkeeper, a postal worker, a nurse or a librarian. Write three questions in the notebook.  
   *Parent says:* Who are four helpers we could meet? What would you like to ask each one?  
   *Child mode:* Choose four helpers. Write three questions.
   - Note: A grown-up goes with the child to every visit. If a visit is not possible, ask a family member who knows the helper, or watch from outside and write what you see. A worker may be busy: ask politely and thank them either way.
-- **p1s2 (45 min) · grown-up needed**  
+- **p1s2 (60 min) · grown-up needed**  
   *Parent does:* On four days, meet one helper with a grown-up. Ask your three questions. Write the answers in your own words. Thank the helper.  
   *Parent says:* Hello. Please may I ask you three questions about your work? Thank you for your help.  
   *Child mode:* Ask your three questions. Write what you hear. Say thank you.
@@ -608,7 +612,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
   *Child mode:* Change one thing. Say why it works better.
   - Think: What would a map need if there were no landmarks?
 ### ch2 · A pocket card for a lost child: what must it say? (30 min)
-- **problem:** Design a pocket card that a helper can read in 20 seconds, and that tells them how to reach a grown-up and where to meet. Test the card with a friend or a family member.
+- **problem:** Design a pocket card that a helper can read in 20 seconds. It must tell the helper how to reach a grown-up and where to meet. Test the card with a friend or a family member.
 - **your turn:** Design your own card or bracelet for a real crowded place you will visit, and test it with a grown-up.
 - **constraints:** The card must fit in a pocket.; It may carry only a name and a phone number of a trusted grown-up, and a meeting point. It must not carry a home address on the outside.; The writing must be big enough to read at arm's length.; A helper must be able to read all of it in 20 seconds.
 - **general:** Write the number in three chunks and use large digits.; Put the name at the top and the meeting point at the bottom.; Keep only what a helper needs and nothing more.
@@ -641,17 +645,17 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
    Options: 12, near the temple / Behind the big shop / 12, Gandhi Street, Anna Nagar, Madurai, 625020  
    **Answer:** 12, Gandhi Street, Anna Nagar, Madurai, 625020. *Why:* A full address goes from small to big and has a PIN code. A part of an address needs another place to be understood.
 3. (fill) In India, the number 112 can be called for any ____.  
-   **Answer:** ['emergency']. *Why:* 112 is a free number for any emergency. A grown-up should dial, and you should never call it for fun.
+   **Answer:** ['emergency']. *Why:* 112 is a free number for any emergency. Never call it for fun.
 4. (sort) Sort each thing a grown-up might do.  
    **Answer:** a police officer helps you find your family → A safe helper; asks you to keep a secret → Say no and move away; offers you a ride → Say no and move away; a bus conductor shows you the stop → A safe helper; asks you to come and look for a puppy → Say no and move away. *Why:* Safe helpers do their own work and you choose them. A grown-up who asks a child for help, or offers a ride, a secret or sweets, is choosing you.
 5. (order) Put these four steps in order for a lost child.  
    **Answer:** ['Stop', 'Stay where you are', 'Choose a safe helper', "Tell your name and a grown-up's phone number"]. *Why:* Stopping and staying come first so that you can be found. Then you choose the helper and tell them what they need.
-6. (truefalse) The body's alarm of fear can be turned down by slow breathing.  
-   **Answer:** True. *Why:* True. A slow breath in and a slower breath out tell the body that there is no need to run.
+6. (truefalse) A thumping heart when you are scared means something is wrong with your body.  
+   **Answer:** False. *Why:* False. A thumping heart is the body's alarm doing its job. It sends blood to your legs, and it settles when the danger passes or when you breathe slowly.
 7. (write) Write your address from the door number up to the PIN code, or write two landmarks near your home.  
-   **Answer:** The address in order from small to big, or two big, easy-to-see landmarks that stay in one place, such as a temple or a large tree.. *Why:* A good answer names a door number and an area, or landmarks that anyone can see.
+   **Answer:** The address in order from small to big, or two big landmarks that stay in one place, such as a temple or a large tree.. *Why:* A good answer names a door number and an area, or landmarks that anyone can see.
 8. (draw) Draw your neighbourhood with five places, and one worker in each.  
-   **Answer:** A drawing with five places such as a shop, a school, a clinic, a park and a bus stop, each with a person who works there.. *Why:* A neighbourhood is places and the people who work in them. Naming a worker shows who helps.
+   **Answer:** A drawing with five places, such as a shop, a school, a clinic, a park and a bus stop. Each place has a person who works there.. *Why:* A neighbourhood is places and the people who work in them. Naming a worker shows who helps.
 9. (mcq) Which is an example of neighbours helping one another?  
    Options: A neighbour watches a child for an hour / A shop sells sugar / A bus has a route number  
    **Answer:** A neighbour watches a child for an hour. *Why:* Neighbours help for no pay, and this is cooperation. A shop sells for money. A route number is a name.
@@ -674,8 +678,9 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
    **Answer:** 5. *Why:* The five parts are the door number, the street, the area, the town and the PIN code.
 7. (sort) Sort each into a sign of the body's alarm or a way to calm down.  
    **Answer:** a thumping chest → A sign of the alarm; breathing in for four counts → A way to calm down; a dry mouth → A sign of the alarm; telling a trusted grown-up 'I am scared' → A way to calm down; cold hands → A sign of the alarm. *Why:* A thumping chest, a dry mouth and cold hands are the alarm getting you ready. Slow breaths and telling someone calm it.
-8. (truefalse) In a big crowd, a person in trouble gets help fastest if everyone waits for somebody else.  
-   **Answer:** False. *Why:* False. Each person may think someone else will act. Pointing at one person and asking them directly works fastest.
+8. (mcq) Which is the best meeting point at a crowded fair?  
+   Options: The big gate, with staff in uniform nearby / A food stall that may shut soon / A ride that moves round  
+   **Answer:** The big gate, with staff in uniform nearby. *Why:* A meeting point must stay in one place and be easy to find. A gate with staff nearby is both. A stall may close and a ride moves, so a lost family could not find each other.
 9. (draw) Draw a map from your door to the nearest shop with three landmarks.  
    **Answer:** A map from above that shows the door and the shop, with a path joining them. It has three landmarks, such as a tree, a temple and a water tank.. *Why:* A map works when each part is named by something a stranger could see.
 10. (perspective) After a flood, who matters more: the neighbours or the rescue teams?  
@@ -688,8 +693,8 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
    **Answer:** The word 'here' only means something to a person standing in the same place. A helper needs another place, such as a street or a landmark, to compare it with.. *Why:* A strong answer says that a place is found by naming other places.
 3. (count) The clinic is 500 steps away. You walk 50 steps each minute. How many minutes does the walk take?  
    **Answer:** 10. *Why:* 500 ÷ 50 = 10. So the clinic is inside a ten-minute walk, which is how far a neighbourhood reaches.
-4. (truefalse) A safe grown-up often asks a child to help carry heavy bags to a car.  
-   **Answer:** False. *Why:* False. A safe grown-up does not ask a child for help with a ride or a secret. A person who does is choosing you, so say no and move towards other people.
+4. (truefalse) A PIN code tells the post office which house a letter is for.  
+   **Answer:** False. *Why:* False. A PIN code names one delivery area. The door number, street and name on the address find the house.
 5. (mcq) A scared child who is lost feels a dry mouth and a thumping chest. What should she do before choosing a helper?  
    Options: Run to the nearest exit / Breathe in for four and out for six, a few times / Shout at the crowd  
    **Answer:** Breathe in for four and out for six, a few times. *Why:* Slow breaths turn down the body's alarm, so she can think clearly. Running and shouting keep the alarm on and make her harder to find.
@@ -735,8 +740,8 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
    Options: The grown-up looking for you will come back to the place they last saw you / Helpers only see people who stand still / Moving makes you tired quickly  
    **Answer:** The grown-up looking for you will come back to the place they last saw you. *Why:* Searching grown-ups go back to the last place they saw you. If you stay near, you are found sooner.
 9. (mcq) In a crowded market you need help. Whom do you choose?  
-   Options: A man who says, 'Come with me, your family sent me' / Anyone who offers sweets / The woman behind the bangle stall counter  
-   **Answer:** The woman behind the bangle stall counter. *Why:* You choose the helper. A person working behind a counter is easy to find again and has people around. A grown-up who chooses you is not safe.
+   Options: A grown-up who says, 'Come with me, your family sent me' / Anyone who offers sweets / The person behind the bangle stall counter  
+   **Answer:** The person behind the bangle stall counter. *Why:* You choose the helper. A person working behind a counter is easy to find again and has people around. A grown-up who chooses you is not safe.
 10. (mcq) A grown-up you have just met asks you to keep a secret from your family. What do you do?  
    Options: Keep it, because secrets are fun / Say no, move towards other people and tell a trusted grown-up / Wait and see what happens  
    **Answer:** Say no, move towards other people and tell a trusted grown-up. *Why:* A safe grown-up does not ask a child to keep secrets. Saying no, going towards other people and telling someone you trust keeps you safe.
@@ -746,9 +751,9 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 12. (mcq) Which helps to turn the body's alarm down?  
    Options: Hold your breath as long as you can / Breathe as fast as you can / Breathe in slowly for four and out even more slowly for six  
    **Answer:** Breathe in slowly for four and out even more slowly for six. *Why:* Slow breathing tells the alarm to turn down. Holding your breath or breathing fast keeps the alarm on.
-13. (mcq) A flood cuts the road to your lane. Who is nearly always the first to help?  
+13. (mcq) A flood cuts the road to your lane. Who is often the first to help?  
    Options: Nobody, until an engine arrives / The neighbours next door / Strangers from another town  
-   **Answer:** The neighbours next door. *Why:* The people next door are there within minutes. Engines and ambulances take time to arrive.
+   **Answer:** The neighbours next door. *Why:* The people next door are often there within minutes. Engines and ambulances take time to arrive.
 14. (mcq) A woman falls in a busy lane and each person waits for another to help. What works best?  
    Options: Point at one person and ask them directly / Wait quietly / Take a photo  
    **Answer:** Point at one person and ask them directly. *Why:* When many people see trouble, each may think someone else will act. Asking one person directly gives that person the job.
@@ -756,7 +761,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 ## Applications
 - Mumbai's dabbawalas carry thousands of tiffin boxes each day using painted codes on the lids, so no address is written. A box finds its way by marks that say which neighbourhoods it passes through.
 - A PIN code helps the post office sort letters by area, so that a card posted in Kochi can reach Madurai within days.
-- An ambulance control room asks the caller for a landmark. 'Near the big temple' is often faster than a street name.
+- Emergency call-takers often ask the caller for a nearby landmark as well as the address, because a landmark can be easier to find than a street name.
 - A school fire drill uses a meeting point, so that every class can be counted. A family plan for a crowded fair uses the same idea.
 - Kudumbashree groups in Kerala are neighbours who save money together and run canteens and farms. They are one way that neighbours help each other as a group.
 - A phone map says 'turn left at the temple'. It uses landmarks, just as people have done for a long time.
@@ -764,7 +769,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 
 ## Spotted around us
 - On your next walk, look for the biggest landmark near your door, such as a temple, a tree or a water tank. Notice if you can see it from far away.
-- Find a red letter box. Look at the opening times on it. Notice who comes to empty it.
+- Find a red letter box. Look at the collection times on it. Notice who comes to empty it.
 - Look at a bus stop sign and a bus route number. Notice what the number tells you.
 - Look at the board outside a clinic or a school. Notice what it says about timing, the name and the PIN code.
 - On a street, look for a shop that is open early and one that is open late. Notice who shops there.
@@ -775,7 +780,7 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 - **Why do people help strangers they will never meet again?** Some scientists think helping spread because helpers were helped in return. Others think groups of helpers did better than groups without them. Others think helping is simply felt as good. The evidence does not yet choose among these.
 - **How does the map in a person's mind work in a real town?** Place cells and their partner cells were found mostly in rats in small boxes. How people hold a whole town, with its names, smells and stories, is only beginning to be studied.
 - **What truly makes a neighbourhood safe for a child to walk in?** Cameras, police patrols, street lights, busy shops and neighbours who know one another have each been tested. Results differ from city to city, and nobody has a formula.
-- **Does a street dog or a crow hold a map of the neighbourhood as we do?** Animals find their way very well, and many have place cells. Whether their map is like a picture, a list of smells or something we cannot imagine is not known.
+- **Does a street dog or a crow hold a map of the neighbourhood as we do?** Animals find their way very well, and place cells have been found in many of the animals that scientists have studied. Whether their map is like a picture, a list of smells or something we cannot imagine is not known.
 
 ## Questions to ask kids
 - Who is the first person you would ask if you were lost in the market near us? Why that person?
@@ -788,9 +793,9 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
 ## Jokes
 - What did the letter say to the stamp? *'Stick with me and we will go places!'*
 - What do firefighters do at a birthday party? *Put out the candles, very fast.*
-- Why was the bus stop so calm? *It never had to run for the bus.*
+- Why did the hidden spoon win the game? *Every clue said 'there', and nobody could find it!*
 - Why did the dog join the neighbourhood watch? *He had a great nose for trouble.*
-- What did the neighbour say when the ladder was too short? *'Let's give it a hand.'*
+- Why was the letter so happy at the post office? *It finally had a PIN code to call home!*
 - Why did the tea shop owner love the rain? *Business was really brewing.*
 - What did the ration shop say to the empty bag? *'Don't worry, I'll fill you in.'*
 - Why did the map go to school? *To get a few degrees.*

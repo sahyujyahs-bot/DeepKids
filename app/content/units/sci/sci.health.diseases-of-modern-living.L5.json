@@ -888,7 +888,7 @@
   },
   {
    "term": "Body mass index",
-   "meaning": "A sum, weight in kilograms divided by height in metres and divided by height again, that gives a rough guide to a grown-up's weight for their height.",
+   "meaning": "A sum that gives a rough guide to a grown-up's weight for their height. You divide weight in kilograms by height in metres, and then by height again.",
    "example": "A grown-up of 72 kilograms and 1.8 metres has a body mass index of 22.",
    "art": "A simple labelled drawing of this scene: A grown-up of 72 kilograms and 1.8 metres has a body mass index of 22."
   },
@@ -1041,6 +1041,18 @@
    "meaning": "A way of doing things that a family or community has followed for a long time.",
    "example": "In some homes the custom is for women and girls to eat last.",
    "art": "A simple labelled drawing of this scene: In some homes the custom is for women and girls to eat last."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building piece of which everything is made, too small to see.",
+   "example": "Each haemoglobin molecule holds four iron atoms.",
+   "art": "A zoomed-in drawing of a haemoglobin molecule with four iron atoms drawn as small red dots."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, too small to see.",
+   "example": "Haemoglobin is a large molecule that carries oxygen.",
+   "art": "A zoomed-in drawing of a large molecule made of many small joined balls."
   }
  ],
  "experiments": [
@@ -1051,7 +1063,7 @@
    "days": 1,
    "question": "Tea is simmered for five minutes in an iron pan and in a steel vessel. Does the iron pan change the tea? If it does, what does lemon do to it?",
    "predict": "Before you start, guess how the two teas will look in white cups. Then guess what a squeeze of lemon will do to the dark one. Say why you think so.",
-   "fair_test": "The same weak black tea is used in both vessels. Each gets the same amount of water and the same level spoon of tea leaves, and is simmered gently for the same five minutes on the same flame. The only thing that changes is the vessel, iron or steel. Both teas are strained into identical white cups, and each is held beside a white sheet of paper to compare.",
+   "fair_test": "The same weak black tea is used in both vessels. Each gets the same amount of water and the same level spoon of tea leaves. Each is simmered gently for the same five minutes on the same flame. The only thing that changes is the vessel, iron or steel. Both teas are strained into identical white cups, and each is held beside a white sheet of paper to compare.",
    "results_table": [
     "Tea",
     "Colour before lemon",
@@ -1129,7 +1141,7 @@
      "say": "The grown-up simmers each tea for five minutes. Watch from a safe distance. Count the minutes aloud. Then we pour each into a white cup.",
      "kid": "A grown-up simmers both teas for 5 minutes. Watch from a safe distance and keep time.",
      "adult": true,
-     "parent": "Do not leave a simmering pan alone. If the tea in the iron pan is not clearly darker than the tea in the steel vessel, use this backup: a grown-up pours the same hot black tea into two tumblers. Put two clean iron nails, rubbed with vinegar, rinsed and dried, into one tumbler. Leave both for an hour and compare. The strength of the colour depends on the pan, the tea and the water, so this test is worth trying once yourself before you rely on it."
+     "parent": "Do not leave a simmering pan alone. If the iron-pan tea is not clearly darker than the steel-vessel tea, use this backup. A grown-up pours the same hot black tea into two tumblers. Put two clean iron nails into one tumbler, after rubbing them with vinegar, rinsing and drying them. Leave both for an hour and compare. The colour depends on the pan, the tea and the water. Try this test once yourself before you rely on it."
     },
     {
      "id": "e1s3",
@@ -1314,7 +1326,7 @@
     {
      "id": "a1s1",
      "mins": 5,
-     "do": "Set out four katoris. Put 40 beans in the gut katori. Explain the model: the beans are glucose, the blood katori should hold only about 5 beans, and each paper slip is insulin, which lets beans go from the blood into muscle or liver.",
+     "do": "Set out four katoris. Put 40 beans in the gut katori. Explain the model. The beans are glucose, and the blood katori should hold only about 5 beans. Each paper slip is insulin, which lets beans go from the blood into muscle or liver.",
      "say": "A meal sends sugar into the blood. The body keeps only a little in the blood, about a teaspoon in all. The body must move the rest into the muscles and liver. Insulin tells the cells to let sugar in. In this game, each slip is insulin.",
      "kid": "Set out four katoris. Put 40 beans in the gut. Each slip is insulin.",
      "adult": false,
@@ -1353,7 +1365,7 @@
        ]
       }
      ],
-     "parent": "Fifteen beans stay in the blood, so blood sugar stays high. This is type 2 diabetes. Type 1 diabetes is a different condition, in which the body's own defences destroy the cells that make insulin."
+     "parent": "Fifteen beans stay in the blood, so blood sugar stays high. This is type 2 diabetes. Type 1 diabetes works differently, because the body's own defences destroy the cells that make insulin."
     },
     {
      "id": "a1s5",
@@ -1418,7 +1430,7 @@
     {
      "id": "a2s2",
      "mins": 7,
-     "do": "Work out the other three: 54 kilograms and 1.5 metres; 90 kilograms and 1.75 metres; 60 kilograms and 1.6 metres. Round to the nearest whole number.",
+     "do": "Work out the other three. They are 54 kilograms and 1.5 metres, then 90 kilograms and 1.75 metres, then 60 kilograms and 1.6 metres. Round to the nearest whole number.",
      "say": "Now work out the other three. Divide twice by the height. Write your answers.",
      "kid": "Work out the other three BMIs.",
      "adult": false,
@@ -1427,7 +1439,7 @@
     {
      "id": "a2s3",
      "mins": 7,
-     "do": "Ask your child to draw two imagined grown-ups with the same BMI who look very different, for example a wrestler with strong muscles and a desk worker with less muscle. Ask what BMI cannot tell. Then add the waist idea: a waist measure of more than half of height is a common warning sign for grown-ups.",
+     "do": "Ask your child to draw two imagined grown-ups with the same BMI who look very different. One could be a wrestler with strong muscles, and one a desk worker with less muscle. Ask what BMI cannot tell. Then add the waist idea. A waist of more than half of height is a common warning sign for grown-ups.",
      "say": "Two people can have the same BMI. What might be different about them? What can a number from weight and height not see?",
      "kid": "Draw two people with the same BMI. Say what BMI cannot see.",
      "adult": false,
@@ -1520,7 +1532,7 @@
        ]
       }
      ],
-     "parent": "Small changes shared by a household work best, since habits are shared. Many Marathi families keep a custom called shatapavali, a hundred steps after the evening meal.",
+     "parent": "Small changes shared by a household work best, since habits are shared. In some families a short walk after the evening meal is a custom, and the whole household goes.",
      "think": "What makes it hard or easy for you to move more in the day?"
     }
    ]
@@ -1677,7 +1689,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "On day 1, draw the table. Agree on a break that is easy: stand up, stretch, walk to the water cooler and back, or climb a flight of stairs. Do it every 20 or 30 minutes of homework, and make a tally mark.",
+     "do": "On day 1, draw the table. Agree on a break that is easy: stand up, stretch, walk to the water cooler and back, or walk up and down a flight of stairs. Do it every 20 or 30 minutes of homework, and make a tally mark.",
      "say": "This week you will get up every twenty or thirty minutes for two minutes. A walk, a stretch or the stairs. Make a tally mark each time. How will you remember?",
      "kid": "Draw the table. Take your first breaks and make marks.",
      "adult": false,
@@ -1711,7 +1723,7 @@
    "title": "A movement break that works for forty children in a classroom",
    "mins": 30,
    "context": "This is a design problem. A class of forty children sits for hours. You design a two-minute break that works in a crowded room, with no equipment, and test it.",
-   "problem": "Design a two-minute movement break for a class of 40 children in a room with fixed benches and a narrow aisle. Everyone must be able to take part, including a child who uses a wheelchair or a crutch, and the break must not be noisy, so the next lesson can go on. Test it with at least 6 people.",
+   "problem": "Design a two-minute movement break for a class of 40 children in a room with fixed benches and a narrow aisle. Everyone must be able to take part, including a child who uses a wheelchair or a crutch. The break must not be noisy, so the next lesson can go on. Test it with at least 6 people.",
    "constraints": [
     "It takes two minutes and needs no equipment.",
     "Everyone can take part, whatever their body can do.",
@@ -1751,7 +1763,7 @@
     {
      "id": "ch1s1",
      "mins": 6,
-     "do": "Read the problem. Draw the room and the space. Ask your child to list three movements that fit beside a bench, such as reaching up high, shoulder rolls, standing on tiptoe, marching on the spot or a seated twist.",
+     "do": "Read the problem. Draw the room and the space. Ask your child to list three movements that fit beside a bench. Some ideas are reaching up high, shoulder rolls, standing on tiptoe, marching on the spot or a seated twist.",
      "say": "Our classroom has benches and a narrow aisle. What movements fit beside a bench? Which ones can everybody do?",
      "kid": "Draw the room. List three movements that fit.",
      "adult": false,
@@ -1769,7 +1781,7 @@
     {
      "id": "ch1s3",
      "mins": 8,
-     "do": "Try a creative idea: a break that follows a song hummed very quietly, a 'water walk' where rows take turns to refill a bottle, or a break that doubles as a lesson, such as counting steps. Time it and check the constraints.",
+     "do": "Try a creative idea. You could follow a song hummed very quietly, take a 'water walk' where rows take turns to refill a bottle, or count steps as a lesson. Time it and check the rules.",
      "say": "What if the break had a hummed song, or a water walk, or a way to count in tables? Does it still fit the rules?",
      "kid": "Try a creative idea. Check it against the rules.",
      "adult": false,
@@ -1810,7 +1822,7 @@
    "title": "A kitchen that makes the healthy choice the easy one",
    "mins": 30,
    "context": "This is a design problem. You redesign how things are placed in a kitchen or on a table so that the healthy choice is the easy one. This works better than telling one person to try harder.",
-   "problem": "Draw the shelf, table or counter where your family keeps food, and change how things are placed so that the foods that give iron and potassium are easy to see and reach, and the salt, sugar and tea are easy to use in smaller amounts. You must use only what the family already has, and you must not need a new rule for anyone.",
+   "problem": "Draw the shelf, table or counter where your family keeps food. Change how things are placed, so that foods with iron and potassium are easy to see and reach. Make the salt, sugar and tea easy to use in smaller amounts. Use only what the family already has, and do not make a new rule for anyone.",
    "constraints": [
     "Use only things that the family already has, and do not buy anything.",
     "No rule, no blaming and no separate food for one person.",
@@ -1863,7 +1875,7 @@
     {
      "id": "ch2s3",
      "mins": 10,
-     "do": "Try a creative idea: a family 'snack bowl' that is filled each day with chana, groundnuts and fruit, a salt-spoon that is smaller than a teaspoon, or a basket for the iron-friendly foods. Test one change for three days at home and tally.",
+     "do": "Try a creative idea. You could fill a snack bowl each day with chana, groundnuts and fruit. You could use a salt spoon smaller than a teaspoon. Or keep a basket of iron-friendly foods. Test one change for three days at home and tally.",
      "say": "What if there was a snack bowl that is filled every morning? What if the salt spoon was smaller? Try one change for three days and make a tally.",
      "kid": "Try one change for three days. Tally what happens.",
      "adult": false,
@@ -1955,7 +1967,7 @@
       },
       {
        "f": "Screens late in the evening.",
-       "b": "Type 2 diabetes, through sleep. Late screens push bedtime later, and short sleep raises hunger and blood sugar."
+       "b": "Type 2 diabetes, through sleep. Evening screens delay sleep, and a tired body feels hungrier and carries more sugar in the blood."
       },
       {
        "f": "Women and girls eating last at home.",
@@ -1971,7 +1983,7 @@
       },
       {
        "f": "Deeper fat around the belly and organs.",
-       "b": "Type 2 diabetes. Fat deep in the belly is linked most strongly with type 2 diabetes, and it does not always show from outside."
+       "b": "Type 2 diabetes. Fat held deep in the belly, around the organs, is the kind most tied to diabetes, and it can hide in a slim body."
       },
       {
        "f": "Dirtier air in a city.",
@@ -2195,7 +2207,7 @@
      "t": "write",
      "p": "A friend says a person with diabetes just ate too much and has only themselves to blame. What would you say?",
      "lines": 3,
-     "a": "A good answer says that type 2 diabetes grows over years from many causes. These include genes, food, sleep, movement and the surroundings, and many are shared by homes, workplaces and streets, so blame is not fair and does not help.",
+     "a": "A good answer says that type 2 diabetes grows over years from many causes. These include genes, food, sleep, movement and the surroundings. Many are shared by homes, workplaces and streets, so blame is not fair and does not help.",
      "why": "A strong answer is kind and says that causes are many and shared.",
      "outcome": 6
     },
@@ -2400,7 +2412,7 @@
      "t": "write",
      "p": "Write two things that a household could do together this week that help sugar, salt or iron, and blame no one.",
      "lines": 3,
-     "a": "Answers vary. Good answers include cooking one meal for all with less salt, eating together, a family walk after the meal, swapping a sweet drink for buttermilk, or keeping tea away from meals.",
+     "a": "Answers vary. Good answers include cooking one meal for all with less salt, eating together, and a family walk after the meal. Others are swapping a sweet drink for buttermilk or keeping tea away from meals.",
      "why": "Good answers are shared and kind.",
      "outcome": 6
     },
@@ -2499,7 +2511,7 @@
     },
     {
      "t": "truefalse",
-     "p": "It is fair to say that a bus driver who must sit all day is the only one responsible for any illness from it.",
+     "p": "A bus driver who must sit all day is the only one responsible for any illness from it.",
      "a": false,
      "why": "False. The job, the bus timetable and the city also shape the illness, so it is not only one person's doing.",
      "outcome": 6
@@ -2530,7 +2542,7 @@
      "t": "write",
      "p": "A friend says 'her anaemia'. Explain why 'our plate' might be a better way to think of it.",
      "lines": 3,
-     "a": "A good answer says that iron depends on the whole plate, which a household, a market and a season plan, and on customs such as who eats last. So the cause is shared and not only in one body.",
+     "a": "A good answer says that iron depends on the whole plate, which a household, a market and a season plan. It also depends on customs such as who eats last. So the cause is shared and not only in one body.",
      "why": "A strong answer moves from one body to the shared plate and custom, without blame.",
      "outcome": 6
     },
@@ -2625,7 +2637,7 @@
     },
     {
      "t": "count",
-     "p": "A grown-up is 150 centimetres tall and has a waist of 80 centimetres. Divide the waist by the height to two decimal places.",
+     "p": "A grown-up is 150 centimetres tall with an 80 centimetre waist. Divide waist by height, to two decimal places.",
      "a": "0.53",
      "why": "80 ÷ 150 = 0.53. A waist of more than half of height, which is more than 0.5, is a common warning sign for grown-ups.",
      "outcome": 3
@@ -2899,7 +2911,7 @@
     "It uses only weight and height, so it cannot tell."
    ],
    [
-    "Working muscles take glucose out of the blood.",
+    "When muscles work, they pull sugar from the blood.",
     true,
     "That is one reason movement helps blood sugar."
    ],
@@ -3033,7 +3045,7 @@
    "math_unit": "math.fractions.decimal-operations.L5",
    "how": "a2",
    "context": "This problem uses the BMI sum from the imagined grown-ups activity.",
-   "why_maths": "The sum divides twice by the height because body size grows in both width and height, and it shows how one number can be made from two."
+   "why_maths": "The sum divides twice by the height. It shows how one number can be made from two measurements."
   },
   {
    "problem": "A person eats 10 grams of salt a day. The World Health Organization advises under 5 grams. If the person cuts 1 gram each week, how many weeks does it take to reach 5 grams? What percent of the 10 grams is the total cut?",
@@ -3055,9 +3067,9 @@
  ],
  "applications": [
   "At health camps and clinics, a cuff on the arm and a finger-prick test check blood pressure and blood sugar. Ask a health worker what the two numbers of blood pressure mean.",
-  "Government schools give children a weekly tablet of iron and folate, pink for younger children and blue for older ones. Ask your school whether this happens.",
+  "Weekly pink and blue tablets of iron and folate are given in government schools. Ask your school if this happens.",
   "Cooking sour, wet food, such as rasam or tomato curry, in an iron kadai adds a little iron to the food. Look at what your kitchen cooks in.",
-  "Many Marathi families keep a custom called shatapavali, a hundred steps after the evening meal. Ask a neighbour what short walks they take.",
+  "A short walk after the evening meal is a custom in some families. Ask a neighbour what short walks they take.",
   "Doctors measure the waist as well as weight, because fat deep in the belly is linked with type 2 diabetes. Ask at a clinic how they measure it.",
   "Iodine has long been added to salt to prevent goitre, and iron is added to some rice and salt. Look at the label on your salt packet."
  ],
