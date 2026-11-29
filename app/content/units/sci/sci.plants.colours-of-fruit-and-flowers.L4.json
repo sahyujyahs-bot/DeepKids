@@ -730,7 +730,7 @@
   ]
  },
  "playtest": {
-  "note": "Checked that the main investigation works in any kitchen and any season with a quarter of a purple cabbage, a spoon of turmeric, a small piece of beetroot, a lemon and baking soda. If purple cabbage is not sold nearby, the same result comes from red hibiscus petals, blue shankhpushpi flowers, the skins of two red onions, or black grape skins, soaked in warm water. Hard tap water can make the plain cabbage water slightly bluer than purple, so the 'plain' tumbler is the comparison, not a fixed colour. Use plastic or steel tumblers and a white plate behind them. Pour the liquids down the sink afterwards and do not drink them.",
+  "note": "Checked that the main investigation works in any kitchen and any season with a quarter of a purple cabbage, a spoon of turmeric, a small piece of beetroot, a lemon and baking soda. If purple cabbage is not sold nearby, the same result comes from red hibiscus petals, blue shankhpushpi flowers, the skins of two red onions, or black grape skins, soaked in warm water. Hard tap water can make the plain cabbage water slightly bluer than purple, so the 'plain' tumbler is the comparison, not a fixed colour. Use plastic or steel tumblers and a white plate behind them. Pour the liquids down the sink afterwards and do not drink them. The cabbage test uses baking soda, which is a gentle base. Turmeric changes only slightly with baking soda alone, so the steps add a tiny soap shaving as a backup that always works. The banana-and-tomato test and the leaf strip test were written from the usual method and have not been tried at home. The leaf strip test is an optional extra and needs surgical spirit. Try the ripening test with greener tomatoes if the first lot is already pink. Of the doubtful facts in the verify list, no quiz answer rests on the beetroot shade, the cornflower count, the eight steps, the survey figures, the colour-blindness figures or the history dates.",
   "main_investigation": "Three Pigments, Three Cups",
   "investigation_outline": "Make three coloured waters: chopped purple cabbage soaked 10 minutes in warm water, half a teaspoon of turmeric stirred into water, and grated beetroot soaked in water. Pour each into three tumblers. To the first of each add a teaspoon of lemon juice, leave the second plain, and add half a teaspoon of baking soda to the third. The child guesses each result first, with a reason. Expected: cabbage gives pink, purple, blue-green. Turmeric gives yellow, yellow, orange-red to red-brown. Beetroot stays red in all three, perhaps a little darker with soda. Ask: which of these is an anthocyanin, and how could you test an unknown flower? Then test one flower or fruit skin from home.",
   "verify": [
@@ -790,7 +790,8 @@
    "coevolution",
    "mutualism"
   ],
-  "parent_note": "The turmeric-and-soap stain in the opening is safe for a child to do alone. Slaked lime, called chuna, is mentioned only as history and must not be used in any step. If your child cannot tell red from green, the investigation still works: ask them to describe each tumbler as lighter, darker, bluer or yellower, and read the story with them."
+  "parent_note": "The turmeric-and-soap stain in the opening is safe for a child to do alone. Slaked lime, called chuna, is mentioned only as history and must not be used in any step. If your child cannot tell red from green, the investigation still works: ask them to describe each tumbler as lighter, darker, bluer or yellower, and read the story with them.",
+  "optional": "e3 (leaf strips), a6 (lantana) and the iodine starch test in p1 are extras and are not in the spine."
  },
  "terms": [
   {
@@ -1138,7 +1139,7 @@
     {
      "id": "s4",
      "mins": 3,
-     "do": "Before adding anything, ask your child to guess the colour of each of the 6 cups that will get lemon or baking soda. Write the guesses on paper. Do not correct them.",
+     "do": "Before adding anything, ask your child to guess the colour of each cup that will get lemon or baking soda. Write the guesses on paper. Do not correct them.",
      "say": "What do you think will happen when we add lemon? And when we add baking soda? Why do you think so?",
      "kid": "Guess what colour each cup will turn. Write down your guess and your reason.",
      "adult": false,
@@ -1169,14 +1170,14 @@
      "say": "Now the right cups. Which one changed? What colour did it become?",
      "kid": "Add baking soda to the right cups. Stir each one. Compare each with the plain middle cup.",
      "adult": false,
-     "parent": "Expect the cabbage cup to go blue or blue-green. The turmeric cup goes a deeper orange. The beetroot hardly changes. In hard tap water the plain cabbage cup may already look blue-purple, so always compare with the middle cup, not with a colour you expected."
+     "parent": "Expect the cabbage cup to go blue or blue-green. The turmeric cup goes a deeper orange. The beetroot hardly changes. In hard tap water the plain cabbage cup may already look blue-purple. So always compare with the middle cup."
     },
     {
      "id": "s7",
      "mins": 3,
-     "do": "Check the turmeric cup on the right. If it is not clearly more orange or red than the plain cup, drop in one thin shaving of soap the size of a grain of rice. Stir for 30 seconds. Soap water is a stronger base than baking soda, so turmeric then turns red-brown. If the cabbage cup on the right is still purple, add the same soap shaving there too, and it turns green.",
+     "do": "Check the turmeric cup on the right. If it is not clearly more orange or red than the plain cup, drop in one thin shaving of soap. Make it the size of a grain of rice. Stir for 30 seconds. Soap water is a stronger base than baking soda, so turmeric then turns red-brown. If the cabbage cup on the right is still purple, add the same soap shaving there too, and it turns green.",
      "say": "Baking soda is a gentle base. If a colour change is weak, would a stronger base change it more?",
-     "kid": "If the turmeric cup did not change clearly, add a tiny soap shaving and stir. Look again.",
+     "kid": "If the turmeric cup did not change clearly, add a tiny soap shaving. Stir and look again.",
      "adult": false,
      "parent": "Baking soda water has a pH of about 8, which is only just enough to turn turmeric. Soap water is stronger, so this backup works every time."
     },
@@ -1245,7 +1246,7 @@
     }
    ],
    "record": "Use a scale from 1 to 5, where 1 is fully green and 5 is fully red. Colour a small box each day for each group. At the end write what you think, what you saw and why.",
-   "context": "In this test you find out whether ripe fruit really gives off something that hurries other fruit, which is the idea behind the gas ethylene.",
+   "context": "In this test you find out whether ripe fruit gives off something that hurries other fruit. The gas ethylene is the idea behind it.",
    "schedule": [
     {
      "day": 1,
@@ -1327,7 +1328,7 @@
      "say": "What did you see? What would you test next: a ripe apple instead of the banana, or two bananas?",
      "kid": "Compare the three groups. Write what you thought, what you saw and why. Think of what to test next.",
      "adult": false,
-     "parent": "A typical result is that the banana bag is reddest, the empty bag is slightly ahead of the open plate or equal, and the open plate is last. Be honest if yours is different. A closed bag also holds warmth, which is why the empty bag is there. The test shows that something from the ripe banana hurried the tomatoes. It does not show which substance did it. Scientists measured the gas ethylene to show that, with machines. Tomatoes that were already pink at the start will mislead you, so start again with greener ones if so.",
+     "parent": "A typical result is that the banana bag is reddest. The empty bag is slightly ahead of the open plate or equal to it. The open plate is last. Be honest if yours is different. A closed bag also holds warmth, which is why the empty bag is there. The test shows that something from the ripe banana hurried the tomatoes. It does not show which substance did it. Scientists measured the gas ethylene to show that, with machines. Tomatoes that were already pink at the start will mislead you, so start again with greener ones if so.",
      "check": {
       "t": "mcq",
       "q": "Why does the test include a bag with tomatoes and no banana?",
@@ -1404,7 +1405,7 @@
     {
      "id": "s1",
      "mins": 8,
-     "do": "Tear a spinach leaf into small pieces. Put one pencil line 2 centimetres from the bottom of a strip. Place a leaf piece on the line and rub it hard with a coin or a steel spoon, so the leaf leaves a strong green stripe. Do this 6 to 8 times on the same line, letting the stripe dry between goes, until the line is deep green. Do the same on a second strip with another leaf.",
+     "do": "Tear a spinach leaf into small pieces. Put one pencil line 2 centimetres from the bottom of a strip. Place a leaf piece on the line. Rub it hard with a coin or a steel spoon, so the leaf leaves a strong green stripe. Do this 6 to 8 times on the same line, letting the stripe dry between goes, until the line is deep green. Do the same on a second strip with another leaf.",
      "say": "We want a very dark green line. Why would a pale line be hard to read?",
      "kid": "Rub a leaf hard on the pencil line. Repeat it many times. Make the green line dark.",
      "adult": false,
@@ -1413,7 +1414,7 @@
     {
      "id": "s2",
      "mins": 5,
-     "do": "A grown-up pours 2 tablespoons of surgical spirit into the cup, about 1 centimetre deep. Tape the top of each strip to a pencil, and lay the pencil across the rim so that only the bottom tip of the strip touches the liquid. The green line must stay above the liquid.",
+     "do": "A grown-up pours 2 tablespoons of surgical spirit into the cup, about 1 centimetre deep. Tape the top of each strip to a pencil. Lay the pencil across the rim, so that only the bottom tip of the strip touches the liquid. The green line must stay above the liquid.",
      "say": "The liquid will climb up the paper. What do you think will happen to the green line when it reaches it?",
      "kid": "Ask a grown-up to pour the alcohol. Hang the strip so only its tip touches the liquid.",
      "adult": true,
@@ -1426,7 +1427,7 @@
      "say": "Look at the strip. How many different bands can you see? What colour is each?",
      "kid": "Wait while the liquid rises. Lift the strip out near the top. Count the colour bands.",
      "adult": false,
-     "parent": "A typical strip shows a blue-green or dark green band near the bottom, a paler yellow-green band above it, and a yellow to orange band at the top. The bands may be faint. A poor result usually means a pale starting line, so try again with a darker line. The pigments travel different distances because they cling to the paper with different strength.",
+     "parent": "A typical strip shows a dark green band near the bottom. Above it is a paler yellow-green band, and at the top is a yellow to orange band. The bands may be faint. A poor result usually means a pale starting line, so try again with a darker line. The pigments travel different distances because they cling to the paper with different strength.",
      "wait": "Leave it for 25 minutes"
     },
     {
@@ -1448,7 +1449,7 @@
    "title": "Kitchen colour sort: which family is it?",
    "mins": 25,
    "days": 1,
-   "context": "You sort vegetables and fruit by pigment family, using a rub-and-drop test on a white tissue, and find out which colours travel in water and which in oil.",
+   "context": "You sort vegetables and fruit by pigment family, using a rub-and-drop test on a white tissue. You find out which colours travel in water and which in oil.",
    "materials": [
     {
      "item": "8 to 10 coloured things from the kitchen: palak, carrot, tomato, jamun or brinjal skin, beetroot, red amaranth, marigold petals, red chilli, purple cabbage, kokum or hibiscus",
@@ -1529,7 +1530,7 @@
    "title": "Cabbage-paper messages: writing with lemon and baking soda",
    "mins": 25,
    "days": 1,
-   "context": "You use purple cabbage water as an indicator paper and write in colours that appear only when you touch a base or an acid to it.",
+   "context": "You use purple cabbage water as an indicator paper. You write in colours that appear only when you touch a base or an acid to it.",
    "materials": [
     {
      "item": "a quarter of a purple cabbage steeped in warm water, or hibiscus petals steeped the same way",
@@ -1591,7 +1592,7 @@
     {
      "id": "a2s2",
      "mins": 10,
-     "do": "Dip a cotton bud in lemon juice and write a word on the damp purple sheet. Dip a second bud in baking soda water, made with half a teaspoon of baking soda in a quarter cup of water, and write another word. Look at both. Try mixing: draw a flower, with lemon petals and baking soda leaves.",
+     "do": "Dip a cotton bud in lemon juice and write a word on the damp purple sheet. Make baking soda water with half a teaspoon of baking soda in a quarter cup of water. Dip a second bud in it and write another word. Look at both. Try mixing: draw a flower, with lemon petals and baking soda leaves.",
      "say": "What colour does each word turn? Why do you think the colours are different?",
      "kid": "Write one word with lemon. Write another with baking soda water. Draw a picture using both.",
      "adult": false,
@@ -1614,7 +1615,7 @@
    "title": "The fruit bowl in grey: what a two-sensor animal misses",
    "mins": 20,
    "days": 1,
-   "context": "You photograph a bowl of fruit in colour and in grey, and see which ripe fruits stand out from leaves by colour alone and which do not.",
+   "context": "You photograph a bowl of fruit in colour and in grey. You see which ripe fruits stand out from leaves by colour alone.",
    "materials": [
     {
      "item": "a bowl with 4 to 6 fruits of different colours, such as a ripe tomato, a green guava, a yellow banana, a red apple and some green leaves",
@@ -1651,7 +1652,7 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Put the fruit and leaves together in the bowl so the red tomato sits among the green leaves. Take a clear photo in daylight. Then use the phone's black-and-white or noir filter and take the same photo again. If you have no phone, look at the bowl in a very dim room, where your own colour sensors stop working and everything looks grey.",
+     "do": "Put the fruit and leaves together in the bowl so the red tomato sits among the green leaves. Take a clear photo in daylight. Then use the phone's black-and-white or noir filter and take the same photo again. If you have no phone, look at the bowl in a very dim room. There your own colour sensors stop working and everything looks grey.",
      "say": "Which fruit do you spot first in the colour photo? Which in the grey one?",
      "kid": "Make a bowl of fruit and leaves. Take a colour photo and a grey photo.",
      "adult": false,
@@ -1683,7 +1684,7 @@
    "title": "Read the flower: guess the visitor",
    "mins": 20,
    "days": 1,
-   "context": "You look closely at three flowers, from a vase, a puja basket or the market, and guess who visits each, using its colour, scent and shape as clues.",
+   "context": "You look closely at three flowers, from a vase, a puja basket or the market. You guess who visits each, using its colour, scent and shape as clues.",
    "materials": [
     {
      "item": "3 different flowers, for example marigold, jasmine and hibiscus, or any three from the market or a garden",
@@ -1724,7 +1725,7 @@
     {
      "id": "a4s1",
      "mins": 10,
-     "do": "Look at the first flower closely. Note its colour, how strong its scent is, the shape of its petals and whether there is a place for an animal to land. Do the same for the other two. Ask your child to write each clue in a table.",
+     "do": "Look at the first flower closely. Note its colour and how strong its scent is. Note the shape of its petals and whether there is a place for an animal to land. Do the same for the other two. Ask your child to write each clue in a table.",
      "say": "What do you notice about each flower? Is it bright or pale? Does it have a strong scent? Is there a platform to land on?",
      "kid": "Look at each flower. Smell it. Write down colour, scent and shape.",
      "adult": false,
@@ -1733,7 +1734,7 @@
     {
      "id": "a4s2",
      "mins": 6,
-     "do": "Ask your child to guess the visitor for each flower and say why. Write the guess. Then tell your child that scientists tested this pattern on nearly 500 plant kinds, and it picked out the commonest visitor only about one time in three. Most flowers have many kinds of visitor.",
+     "do": "Ask your child to guess the visitor for each flower and say why. Write the guess. Then tell your child what scientists found when they tested this pattern on nearly 500 plant kinds. It picked out the commonest visitor only about one time in three. Most flowers have many kinds of visitor.",
      "say": "Which visitor would you guess for each flower? How sure are you?",
      "kid": "Guess the visitor for each flower and say why. Then think about how sure you are.",
      "adult": false,
@@ -1751,7 +1752,7 @@
     {
      "id": "a4s3",
      "mins": 4,
-     "do": "If you have a garden, a park or a balcony with flowers, spend a few minutes watching one flower patch and note who visits. If not, skip this step. It is an extra and does not change the result.",
+     "do": "If you have a garden, a park or a balcony with flowers, spend a few minutes watching one flower patch. Note who visits. If not, skip this step. It is an extra and does not change the result.",
      "say": "If you watched for ten minutes, who do you think would come, and who might not?",
      "kid": "If you can, watch a flower patch for a few minutes. Write who comes.",
      "adult": false,
@@ -1765,7 +1766,7 @@
    "title": "Design a flower for one visitor",
    "mins": 20,
    "days": 1,
-   "context": "You invent a flower that a chosen visitor, such as a sunbird, a moth or a bee, could find easily, using what you know about what each can see and smell.",
+   "context": "You invent a flower for a chosen visitor, such as a sunbird, a moth or a bee. You use what you know about what each can see and smell.",
    "materials": [
     {
      "item": "paper",
@@ -1806,7 +1807,7 @@
     {
      "id": "a5s1",
      "mins": 5,
-     "do": "Choose a visitor: a honeybee who sees ultraviolet, blue and green but not red, a sunbird who sees red well and smells little, or a moth who flies at night. Write what each can see and when each is awake.",
+     "do": "Choose a visitor. A honeybee sees ultraviolet, blue and green but not red. A sunbird sees red well and smells little. A moth flies at night. Write what each can see and when each is awake.",
      "say": "Which visitor will you design for? What can they see? When are they awake?",
      "kid": "Pick a visitor. Write what they can see and when they are awake.",
      "adult": false,
@@ -1838,7 +1839,7 @@
    "title": "Lantana and madhumalti: the flowers that change colour",
    "mins": 15,
    "days": 1,
-   "context": "If you have a lantana bush or a Rangoon creeper nearby, you look at a bunch of flowers and sort them by colour to see which are fresh and which are old.",
+   "context": "If you have a lantana bush or a Rangoon creeper nearby, you look at a bunch of flowers. You sort them by colour to see which are fresh and which are old.",
    "materials": [
     {
      "item": "a lantana bush, a Rangoon creeper (madhumalti) or photos of one from a book or phone",
@@ -1996,7 +1997,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Put the three fruits on one plate on a shelf, away from the sun and the stove. Draw the table. For each fruit, colour the box for today's colour, press gently with a fingertip and score softness 1 to 5, and sniff and score smell 0 to 3. If you have tincture of iodine, a grown-up cuts a thin slice of the banana and puts a drop on it. A blue-black stain shows starch. Do not eat the slice.",
+     "do": "Put the three fruits on one plate on a shelf, away from the sun and the stove. Draw the table. For each fruit, colour the box for today's colour. Press gently with a fingertip and score softness from 1 to 5. Then sniff and score smell from 0 to 3. If you have tincture of iodine, a grown-up cuts a thin slice of the banana and puts a drop on it. A blue-black stain shows starch. Do not eat the slice.",
      "say": "Which fruit do you think will change first? Which clue will change first, colour, softness or smell?",
      "kid": "Put the fruits on a plate. Look, press and sniff. Write today's scores.",
      "adult": true,
@@ -2069,7 +2070,7 @@
    "title": "Which plant colours fade in sunlight? A week on the window sill",
    "days": 6,
    "mins": 60,
-   "context": "You paint strips of paper with five plant colours, cover half of each strip, put them in sunlight and see which pigments fade, using the covered half as the comparison.",
+   "context": "You paint strips of paper with five plant colours and cover half of each strip. You put them in sunlight and see which pigments fade, using the covered half as the comparison.",
    "materials": [
     {
      "item": "5 plant colours: turmeric water, beetroot juice, purple cabbage water, spinach or palak juice and hibiscus tea",
@@ -2212,7 +2213,7 @@
    "title": "Which kitchen liquid is the most sour? Build a colour chart with cabbage water",
    "mins": 30,
    "context": "This is an engineering problem. You use cabbage water to find the acid and base strength of six kitchen liquids without tasting any of them.",
-   "problem": "Build a colour chart from cabbage water, then use it to put six kitchen liquids in order from most acid to most base, without tasting any. There is more than one good answer.",
+   "problem": "Build a colour chart from cabbage water. Then use it to put six kitchen liquids in order from most acid to most base, without tasting any. There is more than one good answer.",
    "constraints": [
     "Use only things you can find at home. Nothing is tasted.",
     "Use the same amount of cabbage water in every cup.",
@@ -2295,7 +2296,7 @@
    "title": "A ripeness check for a fruit seller who cannot tell red from green",
    "mins": 35,
    "context": "This is a design problem. A fruit seller who cannot tell red from green needs a way to choose ripe fruit that does not depend on colour alone.",
-   "problem": "Design a quick check that anyone can use, whether or not they see red and green apart, to decide if a tomato, guava or banana is ripe. There is more than one good answer.",
+   "problem": "Design a quick check that anyone can use, whether or not they see red and green apart. It must decide if a tomato, guava or banana is ripe. There is more than one good answer.",
    "constraints": [
     "The check must not use colour alone.",
     "It must take less than 10 seconds for one fruit.",
@@ -2806,10 +2807,10 @@
      "p": "A yellow curry leaf lies on the ground. Where did its yellow come from?",
      "opts": [
       "The leaf made new yellow dye as it fell",
-      "Yellow pigment was there all along and showed when the green went",
-      "The soil painted the leaf yellow"
+      "The soil painted the leaf yellow",
+      "Yellow pigment was there all along and showed when the green went"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A green leaf also holds yellow and orange carotenoids. They show when the plant takes apart the chlorophyll.",
      "outcome": 2
     },
@@ -2825,11 +2826,11 @@
      "t": "mcq",
      "p": "One ripe banana is shut in a bag with green mangoes. Why do the mangoes ripen sooner?",
      "opts": [
-      "The banana makes the bag warmer",
       "The banana gives off ethylene gas, which tells fruit to ripen",
+      "The banana makes the bag warmer",
       "The banana pours sugar into the mangoes"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Ripe fruit gives off a gas called ethylene. In a closed bag the gas stays close and starts the neighbouring fruit ripening.",
      "outcome": 2
     },
@@ -2864,10 +2865,10 @@
      "p": "Which shows that colour can mislead?",
      "opts": [
       "A raw mango is green and hard",
-      "A ripe orange in warm India can have a green peel",
-      "A tomato turns red as it ripens"
+      "A tomato turns red as it ripens",
+      "A ripe orange in warm India can have a green peel"
      ],
-     "a": 1,
+     "a": 2,
      "why": "In warm places the orange peel keeps its chlorophyll even when the fruit is ripe. Smell and softness say more than colour.",
      "outcome": 5
     },
@@ -2909,11 +2910,11 @@
      "t": "mcq",
      "p": "Cabbage water turns blue-green with baking soda. What best explains it?",
      "opts": [
-      "The baking soda carries green dye",
       "A base changes the pigment's shape, so it sends back other light",
+      "The baking soda carries green dye",
       "The baking soda kills the pigment"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The pigment changes shape in a base, so it soaks up and sends back different light. Baking soda has no green in it.",
      "outcome": 1
     },
@@ -2928,11 +2929,11 @@
      "t": "mcq",
      "p": "Soap turned a yellow turmeric stain red. A friend says the soap had red in it. Which test shows she is wrong?",
      "opts": [
-      "Rub soap on a clean cloth and see if it turns red",
       "Taste the soap",
+      "Rub soap on a clean cloth and see if it turns red",
       "Wash the cloth in the sun"
      ],
-     "a": 0,
+     "a": 1,
      "why": "A clean cloth with the soap shows no red. So the red appeared only when the turmeric met the base.",
      "outcome": 1
     },
@@ -2982,11 +2983,11 @@
      "t": "mcq",
      "p": "A red rose and a blue cornflower hold nearly the same anthocyanin. What helps make the cornflower blue?",
      "opts": [
-      "Metal atoms and helper molecules joined to the pigment",
       "Blue light from the Sun",
-      "A different kind of chlorophyll"
+      "A different kind of chlorophyll",
+      "Metal atoms and helper molecules joined to the pigment"
      ],
-     "a": 0,
+     "a": 2,
      "why": "The cornflower's blue is a stack of pigment, helper molecules and metal atoms. Sap acidity also matters, so one pigment gives many colours.",
      "outcome": 3
     },
@@ -2994,11 +2995,11 @@
      "t": "mcq",
      "p": "In 2004 a blue pansy gene was put in a rose, and the rose was mauve, not blue. What does this show?",
      "opts": [
-      "Gene transfer never works",
       "A pigment's colour also depends on its surroundings",
+      "Gene transfer never works",
       "Roses cannot make pigment"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The pigment was made, but rose sap is too acid for it to look sky blue. The colour depends on the pigment and where it sits.",
      "outcome": 3
     },
@@ -3039,11 +3040,11 @@
      "t": "mcq",
      "p": "A lantana flower turns from yellow to pink. What does a butterfly gain?",
      "opts": [
-      "She can skip flowers that have no nectar",
       "She can taste the colour",
+      "She can skip flowers that have no nectar",
       "Nothing, because the colour is only decoration"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The pink flowers are older and have no nectar. A visitor who learns the colour code wastes no time.",
      "outcome": 4
     },
@@ -3095,11 +3096,11 @@
      "t": "mcq",
      "p": "Which has been done in India for over 2,000 years?",
      "opts": [
-      "Blue dye from the leaves of the indigo plant",
       "Red dye from a mineral called cinnabar only",
-      "Colouring butter with paint"
+      "Colouring butter with paint",
+      "Blue dye from the leaves of the indigo plant"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Dyers in India drew deep blue from indigo leaves, and the word indigo comes from a Greek word for India.",
      "outcome": 7
     }
@@ -3135,11 +3136,11 @@
      "t": "mcq",
      "p": "A friend says 'the Sun paints the mango yellow'. Which test would show that the fruit's own cells do it?",
      "opts": [
-      "Ripen a mango wrapped in dark paper indoors",
       "Hold the mango up to the Sun",
+      "Ripen a mango wrapped in dark paper indoors",
       "Wash the mango"
      ],
-     "a": 0,
+     "a": 1,
      "why": "A mango that ripens in the dark still turns yellow, so the sun is not the painter. The cells do the work.",
      "outcome": 2
     },
@@ -3155,11 +3156,11 @@
      "t": "mcq",
      "p": "A pink hydrangea turns blue in acid soil. What best explains it?",
      "opts": [
-      "Acid soil lets the roots take up aluminium, which joins the pigment",
       "The plant paints itself blue",
-      "The pigment changes into chlorophyll"
+      "The pigment changes into chlorophyll",
+      "Acid soil lets the roots take up aluminium, which joins the pigment"
      ],
-     "a": 0,
+     "a": 2,
      "why": "A metal atom joined to the pigment changes its colour. The pigment is the same, but its surroundings are not.",
      "outcome": 3
     },
@@ -3250,11 +3251,11 @@
      "t": "mcq",
      "p": "A farmer saves seed from the deepest purple carrots each year for many years. What happens?",
      "opts": [
-      "The carrots get more purple over time",
       "Nothing, seed has no effect",
-      "The carrots turn orange"
+      "The carrots turn orange",
+      "The carrots get more purple over time"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Saving seed from plants with the colour you want makes the colour more common. This is how people changed carrot colour over centuries.",
      "outcome": 7
     },
@@ -3274,11 +3275,11 @@
    "t": "mcq",
    "p": "A tomato cooked in oil turns the oil orange. Soaked in water, the water stays almost clear. Which family?",
    "opts": [
+    "Carotenoid",
     "Anthocyanin",
-    "Betalain",
-    "Carotenoid"
+    "Betalain"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A pigment that dissolves in oil and not in water is a carotenoid. Anthocyanins and betalains do the opposite and dissolve in water.",
    "outcome": 0
   },
@@ -3286,11 +3287,11 @@
    "t": "mcq",
    "p": "Beetroot and purple cabbage look alike. What is true?",
    "opts": [
-    "Beetroot has a betalain and cabbage has an anthocyanin",
     "Both have the same pigment",
+    "Beetroot has a betalain and cabbage has an anthocyanin",
     "Beetroot has chlorophyll"
    ],
-   "a": 0,
+   "a": 1,
    "why": "They look alike but are built in different ways, and nobody has found a plant that makes both families. If you chose the same pigment, you judged by colour alone.",
    "outcome": 0
   },
@@ -3299,10 +3300,10 @@
    "p": "You squeeze lemon into a purple flower tea and it turns pink. What does this suggest?",
    "opts": [
     "The lemon is pink",
-    "The tea probably holds an anthocyanin that reacts to acid",
-    "The tea has gone bad"
+    "The tea has gone bad",
+    "The tea probably holds an anthocyanin that reacts to acid"
    ],
-   "a": 1,
+   "a": 2,
    "why": "An anthocyanin turns pink or red in acid. Lemon has no pink colour in it, so the colour came from the pigment's change.",
    "outcome": 1
   },
@@ -3327,18 +3328,18 @@
     "The Sun bleaches the green"
    ],
    "a": 1,
-   "why": "The yellow was there but hidden. Living cells break the chlorophyll down, and more carotenoids are built.",
+   "why": "The yellow was there but hidden. Living cells break the chlorophyll down and build extra carotenoids.",
    "outcome": 2
   },
   {
    "t": "mcq",
    "p": "Hard green mangoes ripen sooner in a bag with a ripe banana. Why?",
    "opts": [
-    "The banana gives off ethylene gas that tells fruit to ripen",
     "The banana warms the mangoes",
-    "The banana feeds sugar to the mangoes"
+    "The banana feeds sugar to the mangoes",
+    "The banana gives off ethylene gas that tells fruit to ripen"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Ethylene is made by ripe fruit and starts ripening in fruit near it. A bag without the banana is the control that checks warmth.",
    "outcome": 2
   },
@@ -3346,11 +3347,11 @@
    "t": "mcq",
    "p": "A white jamun and a purple jamun are the same kind of tree. What is the best explanation?",
    "opts": [
-    "The white one is a different tree altogether",
     "One step of making the pigment fails in the white one",
+    "The white one is a different tree altogether",
     "The white one grew in shade"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A pigment is built in a chain of steps, each done by a protein made from one gene. If a step is missing, no pigment forms and the fruit is pale.",
    "outcome": 3
   },
@@ -3371,10 +3372,10 @@
    "p": "Mustard looks plain yellow to us. What does a bee see?",
    "opts": [
     "Plain yellow, the same as us",
-    "A dark centre with a lighter outer ring, in ultraviolet",
-    "Nothing at all"
+    "Nothing at all",
+    "A dark centre with a lighter outer ring, in ultraviolet"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A bee sees ultraviolet. The centre soaks it up and the tips send it back, which shows the bee where the nectar is.",
    "outcome": 4
   },
@@ -3407,10 +3408,10 @@
    "p": "A gardener sees a yellow leaf. What is the best thing to do?",
    "opts": [
     "Water the plant at once",
-    "Look at which leaves changed, where and when",
-    "Pull off every leaf"
+    "Pull off every leaf",
+    "Look at which leaves changed, where and when"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A yellow leaf may be old, thirsty, short of a nutrient or shaded. The pattern tells the cause, and one colour has many causes.",
    "outcome": 5
   },
@@ -3418,11 +3419,11 @@
    "t": "mcq",
    "p": "Which question about plant colour is still debated?",
    "opts": [
-    "Does lemon turn cabbage water pink?",
     "Why do trees make red young leaves?",
+    "Does lemon turn cabbage water pink?",
     "Does chlorophyll absorb red light?"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The first and third can be tested and have clear answers. Why trees spend sugar to make red anthocyanin in young leaves is still argued.",
    "outcome": 6
   },
@@ -3442,11 +3443,11 @@
    "t": "mcq",
    "p": "A farmer saves seed each year from the deepest purple brinjals. After many years, what happens?",
    "opts": [
-    "The brinjals get more purple",
     "They turn green",
-    "Nothing changes"
+    "Nothing changes",
+    "The brinjals get more purple"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Saving seed from plants with the colour you want makes it more common. People in India have shaped crop colours this way for generations.",
    "outcome": 7
   },
@@ -3514,7 +3515,7 @@
   "If you could not tell red from green, how would you choose a ripe tomato?",
   "Which colour in the kitchen changes when you add lemon or soap? Try one and guess first.",
   "A tree makes a fruit sweet and coloured, and an animal carries away the seed. Who is helping whom?",
-  "If no animal were looking, would a ripe mango still turn yellow?"
+  "Imagine a mango tree on a planet with no animals at all. Would the fruit still turn yellow and sweet? Why, or why not?"
  ],
  "jokes": [
   {
@@ -3685,7 +3686,7 @@
   ],
   "quiz": [
    [
-    "A pigment soaks up some colours of light and sends back the rest.",
+    "Pigments take in some light and send back the rest.",
     true,
     "The colour you see is the part that is sent back."
    ],
