@@ -127,7 +127,8 @@
     1
    ],
    "subtopic_levels": [
-    "sci.family.family.L1"
+    "sci.family.family.L1",
+    "sci.family.my-family.L1"
    ],
    "chapters": []
   },
@@ -2347,7 +2348,8 @@
    ],
    "subtopic_levels": [
     "sci.genetics.dna-and-rna.L4",
-    "sci.genetics.reading-genomes.L4"
+    "sci.genetics.reading-genomes.L4",
+    "sci.genetics.albinism.L4"
    ],
    "chapters": []
   },
@@ -2647,7 +2649,8 @@
     "sci.plants.plant-senses.L4",
     "sci.plants.plant-variety.L4",
     "sci.plants.inside-plants.L4",
-    "sci.plants.what-plants-need.L4"
+    "sci.plants.what-plants-need.L4",
+    "sci.plants.colours-of-fruit-and-flowers.L4"
    ],
    "chapters": [
     "N4-4"
@@ -34195,6 +34198,69 @@
     5
    ],
    "covers": "Food adulteration at awareness level; simple home tests; labels; why adulteration harms; what families and the law can do.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.genetics.albinism.L4",
+   "subject": "sci",
+   "topic": "genetics",
+   "topic_name": "Genes and DNA",
+   "strand": "Life",
+   "topic_level": "sci.genetics.L4",
+   "subtopic": "albinism",
+   "name": "Albinism: living without a colour",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "What albinism is: a gene that cannot make a pigment (melanin in animals). Albino animals (pink or red eyes) versus leucistic (less pigment, dark eyes) versus naturally white. Albino people in India: sun care, eyesight, dignity, no stigma. Albino plants: no chlorophyll, cannot make food, how long the seed's store lasts. How a gene change can switch a colour off. Why a white pomegranate, white jamun or white peacock is not necessarily albino.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.plants.colours-of-fruit-and-flowers.L4",
+   "subject": "sci",
+   "topic": "plants",
+   "topic_name": "Plants",
+   "strand": "Life",
+   "topic_level": "sci.plants.L4",
+   "subtopic": "colours-of-fruit-and-flowers",
+   "name": "Why fruits and flowers have the colours they do",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "Pigments: chlorophyll, carotenoids, anthocyanins, betalains, and what each makes (green, orange, red-purple, magenta). Why fruit changes colour as it ripens. Why one species can be white or deep red (white pomegranate, white jamun). What colour tells bees, birds, bats and people (seeing ultraviolet, red fruit seen by birds). pH changes anthocyanin colour (turmeric and red cabbage test). Colour is not always a sign of ripeness or of sickness.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.family.my-family.L1",
+   "subject": "sci",
+   "topic": "family",
+   "topic_name": "Family and friends",
+   "strand": "People and society",
+   "topic_level": "sci.family.L1",
+   "subtopic": "my-family",
+   "name": "My family",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Who is in my family (many shapes: two parents, one parent, grandparents, aunts and uncles, adoptive, neighbours who feel like family); what family members do for each other; family names and what we call each person in different Indian languages; things that are the same and different in each family; a family is not only blood.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
