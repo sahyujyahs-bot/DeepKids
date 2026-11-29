@@ -1,0 +1,15 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1.why",
+   "value": "Explains that a white tiger keeps the black stripes and blue eyes, so she is not albino."
+  },
+  {
+   "op": "set",
+   "path": "videos.2.why",
+   "value": "Shows a young plant living on the seed's store before the first leaves make food, like the pale seedling card."
+  }
+ ]
+}

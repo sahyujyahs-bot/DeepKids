@@ -1,0 +1,41 @@
+{
+ "unit": "sci.family.my-family.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Grandma Knows Best",
+    "channel": "Nat Geo Animals",
+    "mins": 2,
+    "youtube": "uV4e3n4PqUk",
+    "status": "ok",
+    "why": "Shows an older female elephant leading and protecting her herd, with the young ones kept close."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Devoted Hornbill Delivers Food To Mate",
+    "channel": "BBC Earth",
+    "mins": 3,
+    "youtube": "VxgLmDWeMOM",
+    "status": "ok",
+    "why": "Shows a hornbill father bringing food to the mother who is sealed inside the tree nest, so the family cares for each other."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Learn About the Different Types of Families",
+    "channel": "The Kids Village",
+    "mins": 4,
+    "youtube": "-TMY7KIybqs",
+    "status": "ok",
+    "why": "Shows that families come in many types and that each one is a real family, for a six-year-old."
+   }
+  }
+ ]
+}

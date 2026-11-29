@@ -872,9 +872,9 @@ Above them the flying fox bit into a guava, and a small hard seed fell through t
    **Answer:** It would fail a person who cannot tell red from green, about 1 boy in 12. It would also fail a guava or a green orange, which are ripe while green.. *Why:* A strong answer names a person or a fruit for whom colour is not a sure sign.
 
 ## Videos
-- **How do plants get their colours? A video about plant pigments** (to find, 5 min) id `to find`: To see the four families of plant pigment and where each sits in the cell. *Check:* Not chosen yet. Look for a short, accurate video on plant pigments. A parent should preview it.
-- **Red cabbage as a pH indicator, a kitchen demonstration** (to find, 4 min) id `to find`: To see the cabbage colours from pink to green and compare them with your own cups. *Check:* Not chosen yet. A parent should preview it.
-- **How bees see flowers: ultraviolet nectar guides** (to find, 5 min) id `to find`: To see a flower through a bee's eyes, with a dark target in the middle. *Check:* Not chosen yet. A parent should preview it.
+- **Plant Pigments** (Professor Dave Explains, 5 min) id `3VxeqgXa02c`: Names the four families of plant pigment and shows where each colour comes from in a plant. *Check:* 
+- **Red Cabbage pH Indicator - Acid Base Science at Home** (The Sci Guys, 6 min) id `I18K2upEHLc`: Shows red cabbage juice changing colour with acid and base, like the lemon and baking soda test. *Check:* 
+- **How Bees Can See the Invisible** (Be Smart, 3 min) id `N1TUDFCOwjY`: Shows that bees see ultraviolet patterns on flowers that we cannot see, so a flower is not the same to a bee. *Check:* 
 
 ## Quiz
 1. (mcq) A tomato cooked in oil turns the oil orange. Soaked in water, the water stays almost clear. Which family?  
@@ -986,6 +986,7 @@ Above them the flying fox bit into a guava, and a small hard seed fell through t
 Plants of India (sci.plants.L4): Topic-level song
 
 ## Links
+- [pH Scale (PhET simulation)](https://phet.colorado.edu/en/simulations/ph-scale) · simulation: A free interactive for trying acids and bases and seeing how they differ, to support the lemon and baking soda test.
 
 ## Things to buy
 - [A purple (red) cabbage, a quarter or a small one](https://www.amazon.in/s?k=red+cabbage) (material): The indicator in Three Pigments, Three Cups and the paper messages. About ₹30 to ₹80 at a vegetable shop or a supermarket. Used in e1, a1, a2, ch1, p2. If it is not sold nearby, soak red hibiscus petals, the skins of two red onions, or black grape skins in warm water instead.

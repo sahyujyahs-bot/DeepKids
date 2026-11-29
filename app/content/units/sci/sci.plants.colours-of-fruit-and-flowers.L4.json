@@ -3632,34 +3632,38 @@
   "title": "Plants of India",
   "note": "Topic-level song"
  },
- "links": [],
+ "links": [
+  {
+   "title": "pH Scale (PhET simulation)",
+   "url": "https://phet.colorado.edu/en/simulations/ph-scale",
+   "kind": "simulation",
+   "why": "A free interactive for trying acids and bases and seeing how they differ, to support the lemon and baking soda test."
+  }
+ ],
  "videos": [
   {
-   "title": "How do plants get their colours? A video about plant pigments",
-   "channel": "to find",
+   "title": "Plant Pigments",
+   "channel": "Professor Dave Explains",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the four families of plant pigment and where each sits in the cell.",
-   "check": "Not chosen yet. Look for a short, accurate video on plant pigments. A parent should preview it."
+   "youtube": "3VxeqgXa02c",
+   "status": "ok",
+   "why": "Names the four families of plant pigment and shows where each colour comes from in a plant."
   },
   {
-   "title": "Red cabbage as a pH indicator, a kitchen demonstration",
-   "channel": "to find",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the cabbage colours from pink to green and compare them with your own cups.",
-   "check": "Not chosen yet. A parent should preview it."
+   "title": "Red Cabbage pH Indicator - Acid Base Science at Home",
+   "channel": "The Sci Guys",
+   "mins": 6,
+   "youtube": "I18K2upEHLc",
+   "status": "ok",
+   "why": "Shows red cabbage juice changing colour with acid and base, like the lemon and baking soda test."
   },
   {
-   "title": "How bees see flowers: ultraviolet nectar guides",
-   "channel": "to find",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a flower through a bee's eyes, with a dark target in the middle.",
-   "check": "Not chosen yet. A parent should preview it."
+   "title": "How Bees Can See the Invisible",
+   "channel": "Be Smart",
+   "mins": 3,
+   "youtube": "N1TUDFCOwjY",
+   "status": "ok",
+   "why": "Shows that bees see ultraviolet patterns on flowers that we cannot see, so a flower is not the same to a bee."
   }
  ],
  "warmup": [

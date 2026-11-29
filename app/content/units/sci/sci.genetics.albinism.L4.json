@@ -3463,34 +3463,38 @@
   "title": "Two Copies, One Colour",
   "note": "Topic-level song"
  },
- "links": [],
+ "links": [
+  {
+   "title": "Gene Expression Essentials (PhET simulation)",
+   "url": "https://phet.colorado.edu/en/simulations/gene-expression-essentials",
+   "kind": "simulation",
+   "why": "A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea."
+  }
+ ],
  "videos": [
   {
-   "title": "Albinism in people and other animals: what the gene does",
-   "channel": "To be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a changed gene stops melanin, with plain pictures of melanocytes and of the eye.",
-   "check": "A short video, kind towards people with albinism, with accurate gene facts. Preview before showing."
+   "title": "Why Are Some People Albino?",
+   "channel": "Seeker",
+   "mins": 3,
+   "youtube": "cHRM2S_fBOk",
+   "status": "ok",
+   "why": "Shows how a changed gene stops the body making melanin, the card on what the gene does."
   },
   {
-   "title": "Why white tigers are white",
-   "channel": "To be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see that a white tiger keeps black stripes and blue eyes, and how the 2013 gene finding explains the colour.",
-   "check": "Should say clearly that the health problems come from inbreeding. Preview before showing."
-  },
-  {
-   "title": "How a seedling lives on her seed store",
-   "channel": "To be found",
+   "title": "Are White Tigers Albino?",
+   "channel": "Turpentine Creek Wildlife Refuge",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a young plant uses her seed store before the leaves make food, and why a seedling without chlorophyll cannot go on.",
-   "check": "A clear time-lapse of germination, with a word on chlorophyll. Preview before showing."
+   "youtube": "vPobgOmMF9w",
+   "status": "ok",
+   "why": "Explains that a white tiger keeps the black stripes and blue eyes, so she is not albino."
+  },
+  {
+   "title": "How Does A Seed Become A Plant?",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "tkFPyue5X3Q",
+   "status": "ok",
+   "why": "Shows a young plant living on the seed's store before the first leaves make food, like the pale seedling card."
   }
  ],
  "buy": [

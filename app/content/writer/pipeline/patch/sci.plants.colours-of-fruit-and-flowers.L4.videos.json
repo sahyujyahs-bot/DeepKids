@@ -1,0 +1,52 @@
+{
+ "unit": "sci.plants.colours-of-fruit-and-flowers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Plant Pigments",
+    "channel": "Professor Dave Explains",
+    "mins": 5,
+    "youtube": "3VxeqgXa02c",
+    "status": "ok",
+    "why": "Names the four families of plant pigment and shows where each colour comes from in a plant."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Red Cabbage pH Indicator - Acid Base Science at Home",
+    "channel": "The Sci Guys",
+    "mins": 6,
+    "youtube": "I18K2upEHLc",
+    "status": "ok",
+    "why": "Shows red cabbage juice changing colour with acid and base, like the lemon and baking soda test."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Bees Can See the Invisible",
+    "channel": "Be Smart",
+    "mins": 3,
+    "youtube": "N1TUDFCOwjY",
+    "status": "ok",
+    "why": "Shows that bees see ultraviolet patterns on flowers that we cannot see, so a flower is not the same to a bee."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "links",
+   "after": "end",
+   "item": {
+    "title": "pH Scale (PhET simulation)",
+    "url": "https://phet.colorado.edu/en/simulations/ph-scale",
+    "kind": "simulation",
+    "why": "A free interactive for trying acids and bases and seeing how they differ, to support the lemon and baking soda test."
+   }
+  }
+ ]
+}

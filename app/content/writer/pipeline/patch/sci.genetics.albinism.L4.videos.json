@@ -1,0 +1,52 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Are Some People Albino?",
+    "channel": "Seeker",
+    "mins": 3,
+    "youtube": "cHRM2S_fBOk",
+    "status": "ok",
+    "why": "Shows how a changed gene stops the body making melanin, the card on what the gene does."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Are White Tigers Albino?",
+    "channel": "Turpentine Creek Wildlife Refuge",
+    "mins": 4,
+    "youtube": "vPobgOmMF9w",
+    "status": "ok",
+    "why": "Explains that a white tiger keeps its black stripes and blue eyes, so it is not albino."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Does A Seed Become A Plant?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "tkFPyue5X3Q",
+    "status": "ok",
+    "why": "Shows a young plant living on its seed store before its first leaves make food, like the pale seedling card."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "links",
+   "after": "end",
+   "item": {
+    "title": "Gene Expression Essentials (PhET simulation)",
+    "url": "https://phet.colorado.edu/en/simulations/gene-expression-essentials",
+    "kind": "simulation",
+    "why": "A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea."
+   }
+  }
+ ]
+}

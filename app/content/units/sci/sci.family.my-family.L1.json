@@ -1588,31 +1588,28 @@
  "links": [],
  "videos": [
   {
-   "title": "Elephant families and their grandmother leaders",
-   "channel": "to be found",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see an elephant herd walk with calves in the middle, led by an older female.",
-   "check": "Find a short, accurate film about elephant herds led by an older female. Watch it before showing it."
+   "title": "Grandma Knows Best",
+   "channel": "Nat Geo Animals",
+   "mins": 2,
+   "youtube": "uV4e3n4PqUk",
+   "status": "ok",
+   "why": "Shows an older female elephant leading and protecting her herd, with the young ones kept close."
   },
   {
-   "title": "The great hornbill and her nest in a tree hollow",
-   "channel": "to be found",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see how a hornbill father feeds the mother and chicks sealed in a tree hollow.",
-   "check": "Find a short film showing the hornbill nest with the slit. Watch it before showing it."
+   "title": "Devoted Hornbill Delivers Food To Mate",
+   "channel": "BBC Earth",
+   "mins": 3,
+   "youtube": "VxgLmDWeMOM",
+   "status": "ok",
+   "why": "Shows a hornbill father bringing food to the mother who is sealed inside the tree nest, so the family cares for each other."
   },
   {
-   "title": "Many kinds of family, for children",
-   "channel": "to be found",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see families in many shapes and places, and what members do for each other.",
-   "check": "Find a short film or read-aloud that shows many shapes of family without singling out one as the right one. Watch it first."
+   "title": "Learn About the Different Types of Families",
+   "channel": "The Kids Village",
+   "mins": 4,
+   "youtube": "-TMY7KIybqs",
+   "status": "ok",
+   "why": "Shows that families come in many types and that each one is a real family, for a six-year-old."
   }
  ],
  "buy": [

@@ -576,9 +576,9 @@ In the neem tree, the crow was already feeding.
    **Answer:** Any honest answer with a reason. A strong answer names who is just outside the edge, and says whether the edge could move.. *Why:* There is no right place. People draw it in different places, and the line can move.
 
 ## Videos
-- **Elephant families and their grandmother leaders** (to be found, 5 min) id `to find`: To see an elephant herd walk with calves in the middle, led by an older female. *Check:* Find a short, accurate film about elephant herds led by an older female. Watch it before showing it.
-- **The great hornbill and her nest in a tree hollow** (to be found, 5 min) id `to find`: To see how a hornbill father feeds the mother and chicks sealed in a tree hollow. *Check:* Find a short film showing the hornbill nest with the slit. Watch it before showing it.
-- **Many kinds of family, for children** (to be found, 5 min) id `to find`: To see families in many shapes and places, and what members do for each other. *Check:* Find a short film or read-aloud that shows many shapes of family without singling out one as the right one. Watch it first.
+- **Grandma Knows Best** (Nat Geo Animals, 2 min) id `uV4e3n4PqUk`: Shows an older female elephant leading and protecting her herd, with the young ones kept close. *Check:* 
+- **Devoted Hornbill Delivers Food To Mate** (BBC Earth, 3 min) id `VxgLmDWeMOM`: Shows a hornbill father bringing food to the mother who is sealed inside the tree nest, so the family cares for each other. *Check:* 
+- **Learn About the Different Types of Families** (The Kids Village, 4 min) id `-TMY7KIybqs`: Shows that families come in many types and that each one is a real family, for a six-year-old. *Check:* 
 
 ## Quiz
 1. (mcq) What is a family?  
