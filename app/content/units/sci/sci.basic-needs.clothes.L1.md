@@ -12,6 +12,7 @@
 3. I can name clothes that girls, boys and grown-ups wear at home. I can say why no kind of clothing belongs to girls only or to boys only.
 4. I can name clothes worn in three different parts of India and say how they suit the place.
 5. I can say how to wash, dry and store cotton clothes and silk clothes.
+6. I can say that a rule that forces a person to wear or not wear something is not the same as a choice.
 
 ## Terms
 - **Clothes**: Coverings that people put on their bodies and can take off again. *e.g.* You put on a shirt in the morning and take it off at night.
@@ -28,6 +29,10 @@
 - **Germs**: Living beings too small to see, some of whom make us ill. *e.g.* Washing hands washes off many germs.
 - **Uniform**: Clothes that everyone in a school or a team wears. *e.g.* Children at one school wear the same uniform.
 - **Custom**: A way of doing things that a group has followed for a long time. *e.g.* Wearing new clothes at Pongal is a custom.
+- **Drape**: To wrap and fold a long cloth round the body, with no cutting or sewing. *e.g.* A sari is draped round the body, and the cloth is folded at the waist.
+- **Modest**: Showing little of the body. Different places and different people have different ideas of what is modest. *e.g.* Some families choose long sleeves for modest clothes, and other families choose a plain shirt and shorts.
+- **Veil**: A piece of cloth that a person wears over the head or face. *e.g.* Some women wear a veil over the head at a family wedding.
+- **Decree**: An order from a ruler that everyone must obey, like a law. *e.g.* A ruler's decree can say that nobody may cut down the old banyan tree.
 - **Khadi**: Cloth woven by hand from hand-spun thread. *e.g.* A khadi kurta feels a little rough and very light.
 - **Dhoti**: A long cotton cloth that is wrapped round the waist and between the legs. *e.g.* Gandhi wore a short dhoti made of khadi.
 - **Fibre**: A very thin strand, like a hair. *e.g.* A cotton ball is made of thousands of fibres.
@@ -110,6 +115,33 @@ People wear new clothes for Pongal, Onam, Eid, Christmas and Bihu. A bride and a
 - e.g. A football team's shirt lets players find one another at a glance.
 - **Mohandas Gandhi, in Madurai, in September 1921:** He saw that many poor people in India could not afford more than one piece of cloth. From that day he wore only a short dhoti and a shawl, of cloth spun and woven by hand, called khadi. He used his clothes to say whose side he was on.
 - **Henry David Thoreau, in his book 'Walden', 1854:** He warned against judging a person by their clothes. He wrote that we should be wary of any work that needs new clothes, and not a new wearer of clothes.
+### Long ago in India, women wore long wrapped cloths, and clothes differed from place to place · *defined*
+**Definition:** A drape is a long piece of cloth that is wrapped and folded round the body, with no cutting or sewing.
+
+Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Paintings at Ajanta, about 1,500 years old, show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work.
+- e.g. In Kerala, a mundu is a cloth tucked at the waist, and a neriyathu is a second cloth worn over it. Women there have worn the pair for a very long time.
+- e.g. Women who plant rice in wet fields tuck their saris up above the knee, so that they can move easily in the water and mud.
+- **Historians who study old carvings and paintings:** They say the carvings show some women, often rich ones, and the artist chose what to show. So nobody can know what every woman wore. They also say women's dress was never one thing. It changed with the place, the time, the work and the community.
+- **Historians who study old Sanskrit plays and poems:** They find that some old writings mention women covering the head or face, so covering is also very old in some places. They disagree about how many women did it, and about when and why it spread.
+### A rule about covering a woman's body is a choice when she makes it, and control when others force it on her · *debated*
+**Definition:** Modest clothes are clothes that show little of the body. Every country and every religion has its own ideas about what is modest, and the ideas change over time.
+
+Many families like girls and boys to dress modestly. Many women choose to cover their heads, shoulders or faces because of their faith, their family's custom or their own wish. That is a choice. It becomes control when other people decide, and a woman is punished if she says no. Down the centuries, many rules about what women must wear were made by men who held power. Often the rules had nothing to do with the weather or the work. They decided where a woman could go, and who could see her. So who should decide what a person wears?
+- e.g. About 200 years ago, in Travancore (now part of Kerala), women of some lower-caste communities were not allowed to cover their upper bodies in public. Nadar women were among them. Women who did cover were punished or attacked. They struggled for decades, and in about 1859 the king allowed them to cover. Here the rule forced women to uncover. It was control too, because someone else decided.
+- e.g. In 1936 the ruler of Iran banned veils, and police pulled them off women in the street. Since the 1980s the law in Iran says women must cover their heads. In both times, women lost the right to choose.
+- e.g. In some countries, such as France, a law since 2011 bans covering the face in public places.
+- **Women who cover by choice, among them many Muslim, Hindu, Sikh and Christian women:** Many women in India and in other countries cover their heads or faces because they want to. They do it for their faith, their family's custom or their own sense of dignity. They say that being forced to uncover also takes away their choice.
+- **Begum Rokeya Sakhawat Hossain, who lived in Bengal from 1880 to 1932:** She started a school for girls and wrote against strict seclusion, which kept women away from school and work. Her story 'Sultana's Dream' (1905) pictures a world where women lead and men stay at home.
+- **Campaigners for women's rights:** They say that many rules about women's clothes were made to control where women go, what work they do and what they learn. They say the test is simple: can a woman say no without being punished?
+### In Afghanistan today, women must cover their faces in public, whatever the weather · *defined*
+**Definition:** A decree is an order from a ruler that everyone must obey, like a law.
+
+Earlier in this lesson, we saw that people choose clothes to suit the weather. In Afghanistan the rule works the other way. In May 2022, the Taliban leader ordered women to cover their faces in public. A law announced in August 2024 says women must cover their whole body and face outside the home. Women who break the rule can be punished, and so can their male relatives. The rule is the same in snowy mountain towns and in hot cities, where the heat can pass 40 degrees Celsius. Since 2021, girls there have also been stopped from going to school after Class 6. The people in power decide these rules, and the weather and the girls do not.
+- e.g. Think of a woman in a hot city in summer. She must cover her face at the market. The cloth makes it hard to breathe.
+- e.g. Some Afghan women have protested in the streets, and some teach girls in secret at home, even though it is dangerous.
+- **The Taliban government of Afghanistan:** Its leaders say these rules follow their reading of Islam, and that they keep women safe and respected.
+- **Many Muslim scholars and leaders in other countries:** They disagree. They say Islam does not ask a government to force these rules on women, and that a woman's faith is hers to practise. Many of them also ask that girls be allowed to go to school.
+- **Human rights experts of the United Nations:** They say the Taliban's rules on women's clothes, schooling and work are a very serious attack on women's rights. Some of them call for the world to name it 'gender apartheid'.
 ### Cloth is made of threads, and threads are made of fibres · *defined*
 **Definition:** A fibre is a very thin strand, like a hair. Many fibres twisted together make a thread. Threads crossed over and under one another make woven cloth.
 
@@ -230,6 +262,7 @@ The test showed that the cloth is only a go-between. The heat belongs to the bod
 - *big:* Who decided that a skirt is for girls in one place and for men in another? (hint: Think of the veshti, the lungi and the kilt. Then ask how a custom begins.)
 - *deep:* Your shirt was once a cotton plant in a field. At what point did the plant stop being a plant and become a shirt? (hint: Follow the steps: boll, fibre, thread, cloth, shirt. Is there one step where the change happens?)
 - *deep:* Other animals grow their own coats. Are people weaker because we must borrow ours, or stronger because we can change ours? (hint: Think of a person moving from Chennai to Ladakh, and of a polar bear making the same journey the other way.)
+- *big:* Who should decide what a person wears: the person, their family, or the people in charge? (hint: Think of a time someone else chose your clothes. What did that feel like, and was there a time when it felt right?)
 
 ## Story: The Blanket and the Ice
 *A made-up story set in a fish market in Madurai, Tamil Nadu. Nila, Iniyan and Mariyam akka are imagined. What is real: fish sellers and ice sellers wrap ice in sacks and old blankets to slow its melting, and a flask keeps hot things hot and cold things cold in the same way.*
@@ -626,6 +659,12 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 12. (mcq) A raincoat keeps rain out because water cannot pass through it. What is this called?  
    Options: Absorbent / Insulator / Waterproof  
    **Answer:** Waterproof. *Why:* Waterproof means that water cannot pass through. An insulator slows heat, and absorbent cloth soaks water up.
+13. (mcq) One woman covers her head because she wants to. Another is punished if she does not. Which one has no choice?  
+   Options: The first woman / The second woman / Both have a choice  
+   **Answer:** The second woman. *Why:* The first woman chose, so it is her own decision. The second cannot say no without being punished, so someone else decides for her. If you chose that both have a choice, ask: can each woman say no?
+14. (mcq) In a very hot city, a ruler orders every woman to cover her whole face outside. Which reason for clothes does the order ignore?  
+   Options: Custom / Weather / Belonging  
+   **Answer:** Weather. *Why:* On a hot day, light clothes that let air reach the skin suit the weather. The order ignores the weather. If you chose custom, remember that a custom is followed by choice, but an order is not a choice.
 
 ## Applications
 - A tiffin box wrapped in a thick cloth keeps curd or buttermilk cool till lunch. The cloth slows the heat of the air from reaching the food. Wrap a bottle of cold water in a towel and see how long it stays cool.
@@ -716,3 +755,9 @@ Air and Water, Food and Home (sci.basic-needs.L1): Topic-level song for Our basi
 - science: M. Pagel and W. Bodmer (2003), on hairlessness and parasites.
 - science: Radiocarbon dating of the Tarkhan Dress, University College London, 2015.
 - text: Bhagavad Gita 2.22. Kabir, 'Jhini jhini bini chadariya'. H. D. Thoreau, 'Walden' (1854), chapter 1. Herodotus, Histories, book 3.
+- Indus terracotta figurines, and the stone carvings at Sanchi and Bharhut and the paintings at Ajanta, as evidence of dress in old India (Archaeological Survey of India and museum records).
+- The Channar struggle in Travancore, about 1813 to 1859, and the 1859 royal order allowing women of all communities to cover the upper body.
+- Reza Shah's 1936 order against veils in Iran, and the law since the 1980s that women must cover their heads.
+- France's 2011 law on covering the face in public places.
+- Taliban decree on women's faces, May 2022; the Law on the Promotion of Virtue and the Prevention of Vice, August 2024; UN reports on women and girls in Afghanistan.
+- Rokeya Sakhawat Hossain, 'Sultana's Dream' (1905).
