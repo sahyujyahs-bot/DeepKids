@@ -3,7 +3,7 @@
  "title": "Colours of fruit and flowers: four pigments, and who the colours are for",
  "level": 4,
  "summary": {
-  "text": "A mango hangs green for weeks and turns yellow in a few days. Who is the yellow for? In this lesson you test purple cabbage, turmeric and beetroot with lemon juice and baking soda, and find that three pigments behave in three different ways. You meet the four families of plant pigments, and you see how a plant builds, hides and takes apart colour as fruit ripens. You learn that a bee, a bulbul, a fruit bat and a child each see a different flower, and you ask what colour a flower really is.",
+  "text": "A mango hangs green for weeks and turns yellow in a few days, so who is the yellow for? In this lesson you test purple cabbage, turmeric and beetroot with lemon juice and baking soda, and find that three pigments behave in three different ways. You meet the four families of plant pigments, and you see how a plant builds, hides and takes apart colour as fruit ripens. You learn that a bee, a bulbul, a fruit bat and a child each meet a flower differently. Then you ask what colour a flower really is.",
   "art": "A mango branch with one green and one yellow mango, a bulbul on the branch, a bee at a flower and a child looking up from below."
  },
  "intro": {
@@ -41,7 +41,7 @@
    "concept": "Chlorophyll is green, catches light for making food, and hides the other pigments",
    "status": "defined",
    "definition": "Chlorophyll is the green pigment in leaves and unripe fruit. It soaks up red and blue light, and the plant uses that light to make sugar.",
-   "description": "Chlorophyll soaks up red light and blue light, and sends back green. That is why leaves are green. The light chlorophyll catches is used to make sugar from air and water. Chlorophyll sits in tiny green parcels inside the cell, called chloroplasts. A leaf holds so much chlorophyll that the green covers every other pigment. But the other pigments are there. A green leaf also holds yellow and orange carotenoids. You see them only when the chlorophyll goes. Chlorophyll does not last. The plant must keep making it, and needs light to do so. When a leaf grows old or a fruit ripens, the plant takes the chlorophyll apart, and the hidden colours come out.",
+   "description": "Chlorophyll soaks up red light and blue light, and sends back green. That is why leaves are green. The light chlorophyll catches is used to make sugar from air and water. Chlorophyll sits in tiny green parcels inside the cell, called chloroplasts. A leaf holds so much chlorophyll that the green covers every other pigment. But the other pigments are there. A green leaf also holds yellow and orange carotenoids. You see them only when the chlorophyll goes. Chlorophyll does not last. The plant must keep making new chlorophyll, and needs light to do so. When a leaf grows old or a fruit ripens, the plant takes the chlorophyll apart, and the hidden colours come out.",
    "examples": [
     "A curry leaf that falls and yellows on the ground shows the carotenoids that were in the leaf all along.",
     "A potato left in light turns green on the skin, because the potato has begun to make chlorophyll.",
@@ -56,7 +56,7 @@
    "concept": "Carotenoids are yellow, orange and red, and they dissolve in oil",
    "status": "defined",
    "definition": "Carotenoids are yellow, orange and red pigments that dissolve in oil and not in water. They colour mango, carrot, tomato, papaya, marigold and red chilli.",
-   "description": "Cook a tomato in oil, and the oil turns orange. Soak a chopped tomato in water, and the water stays almost clear. That is the mark of a carotenoid. Carotenoids sit in small oily parcels inside the cell. Different carotenoids give different colours. The orange of carrot and mango is one called beta-carotene. The red of tomato, watermelon and pink guava is one called lycopene. In a leaf, carotenoids help chlorophyll to catch light and protect the leaf from too much sun. Animals, including us, cannot make carotenoids. We must eat them. Your body cuts beta-carotene in two to make vitamin A, which your eyes need for seeing in dim light.",
+   "description": "Cook a tomato in oil, and the oil turns orange. Soak a chopped tomato in water, and the water stays almost clear. That is the mark of a carotenoid. Carotenoids sit in small oily parcels inside the cell. Different carotenoids give different colours. The orange of carrot and mango is one called beta-carotene. The red of tomato, watermelon and pink guava is one called lycopene. In a leaf, carotenoids help chlorophyll to catch light and protect the leaf from too much sun. Nearly all animals, including us, cannot make carotenoids, so we must eat them. Your body cuts beta-carotene in two to make vitamin A, which your eyes need for seeing in dim light.",
    "examples": [
     "The red oil floating on a fish curry or a rasam is carotenoid from red chilli, dissolved in the oil.",
     "A hen who eats marigold petals or yellow maize lays eggs with deeper yellow yolks.",
@@ -101,7 +101,7 @@
     },
     {
      "who": "Other botanists",
-     "explanation": "They note that a few relatives in this same group went back to anthocyanins and dropped betalains. So the switch can run both ways, and a simple story of one loss does not fit. They treat the question as open."
+     "explanation": "They note that carnations and some other relatives in the same larger plant order make anthocyanins, not betalains. So the switch may have happened more than once, and a simple story of one early loss does not fit. They treat the question as open."
     }
    ],
    "art": "A family tree of plants with one branch coloured magenta holding beetroot, amaranth, bougainvillea and a cactus fruit, and all other branches coloured purple.",
@@ -132,9 +132,9 @@
    "context": "This card explains the colour change at the centre of the main investigation."
   },
   {
-   "concept": "A plant sets a petal's colour by changing the pigment's surroundings, and for a century scientists argued about how",
+   "concept": "A plant sets a petal's colour by changing the pigment's surroundings, and for about ninety years scientists argued about how",
    "status": "defined",
-   "definition": "The colour an anthocyanin shows in a living cell depends on how acid the cell's sap is, on metals joined to the pigment, and on helper substances stacked around it.",
+   "definition": "A petal's colour comes from three things working together. They are how acid its sap is, metals joined to the pigment, and helper molecules stacked around the pigment.",
    "description": "A red rose and a blue cornflower hold nearly the same anthocyanin. How can one pigment be red in one flower and blue in another? In 1913 the German chemist Richard Willstätter gave an answer: the sap of the cornflower must be a base. In 1919 the Japanese botanist Keita Shibata disagreed. He said the sap of living cells is never a strong base. He proposed that the pigment in blue flowers is joined to a metal. The argument lasted many years. In 2005 a Japanese team worked out the full shape of the cornflower's blue. It is six pigment molecules and six helper molecules held around four metal atoms, including iron. Shibata was right about the cornflower. Willstätter was right about some other flowers.",
    "examples": [
     "A morning glory bud is reddish-purple. As the flower opens, the petal cells make their sap less acid, and the petals turn sky blue within hours.",
@@ -148,10 +148,10 @@
     },
     {
      "who": "Keita Shibata and his brother Yuji Shibata, in 1919",
-     "explanation": "They measured plant sap and found it mildly acid in blue flowers too. They argued that metals joined to the pigment make the blue. Few chemists in Europe accepted this at the time."
+     "explanation": "They measured plant sap and found it mildly acid in blue flowers too. They argued that metals joined to the pigment make the blue. The argument was not settled for many years."
     },
     {
-     "who": "Kumi Yoshida, Kosaku Takeda and their colleagues, from 1995 to 2005",
+     "who": "Kosaku Takeda, Kumi Yoshida, Masaaki Shiono and their colleagues, from 1995 to 2005",
      "explanation": "They measured the sap of single petal cells and worked out the shape of the cornflower's blue. Their results show that plants use both methods, sometimes in the same flower."
     }
    ],
@@ -162,7 +162,7 @@
    "concept": "One kind of plant can be white, pink or deep red, because a pigment is made in steps",
    "status": "defined",
    "definition": "A pigment is made in a chain of steps, each done by a protein built from one gene. Varieties of one plant differ in colour when a step runs fast, slowly or not at all.",
-   "description": "Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes about eight steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white pomegranate or a white jamun is a healthy variety. The lesson on white animals and plants tells more.",
+   "description": "Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes a chain of several steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white pomegranate or a white jamun is a healthy variety.",
    "examples": [
     "Guava comes with white flesh or pink flesh. The pink variety makes the red carotenoid lycopene in the flesh, and the white one does not.",
     "A red-skinned apple with white flesh has the switch on in the skin and off inside.",
@@ -178,7 +178,7 @@
    "concept": "A flower's colour is an advertisement to the animals who carry pollen",
    "status": "defined",
    "definition": "Pollen is the powder a flower makes that must reach another flower of the same kind for seeds to form. Many plants use colour to draw animals, called pollinators, who carry the pollen.",
-   "description": "A plant cannot walk to another plant. For seeds to form, pollen must travel from one flower to another. Many plants send it with an animal. The flower offers sweet nectar and spare pollen as food. The colour says where the food is. A bee who visits picks up pollen on their hairy body and leaves some at the next flower. So the flower is not coloured for decoration. The plant is communicating, and the message has changed the lives of both sides. In 1793 a German schoolteacher, Christian Konrad Sprengel, first set this out in a book. He was mocked, and the book was ignored for about seventy years.",
+   "description": "A plant cannot walk to another plant. For seeds to form, pollen must travel from one flower to another. Many plants send it with an animal. The flower offers sweet nectar and spare pollen as food. The colour says where the food is. A bee who visits picks up pollen on their hairy body and leaves some at the next flower. So the flower is not coloured for decoration. The plant is communicating, and the message has changed the lives of both sides. In 1793 a German schoolteacher, Christian Konrad Sprengel, first set this out in a book. Most botanists ignored the book for about seventy years.",
    "examples": [
     "Grasses, rice and coconut send pollen on the wind. Their flowers are small and dull, with no colour to pay for.",
     "A pumpkin vine's big yellow flowers open in the morning, when bees are flying.",
@@ -195,7 +195,7 @@
     },
     {
      "who": "Scientists who study plant behaviour, such as Monica Gagliano",
-     "explanation": "Plants sense, remember and adjust what they do. Some flowers change their nectar within minutes of sensing a bee's buzz. On this view the plant is an active partner who communicates, and 'signal' is the right word in its full sense."
+     "explanation": "Plants sense, remember and adjust what they do. Some flowers change their nectar within minutes of sensing a bee's buzz. An evening primrose did so within three minutes. On this view the plant is an active partner who communicates, and 'signal' is the right word in its full sense."
     }
    ],
    "art": "A bee dusted with yellow pollen flying from one pumpkin flower to another, with a dotted line showing the path of the pollen.",
@@ -205,9 +205,9 @@
    "concept": "A bee sees ultraviolet and does not see red, so a bee's flower is not our flower",
    "status": "defined",
    "definition": "Ultraviolet light is light with waves too short for human eyes to detect. A honeybee's eyes detect ultraviolet, blue and green light, and are almost blind to red.",
-   "description": "Your eyes have three kinds of colour sensor: for red, green and blue light. A honeybee also has three: for green, blue and ultraviolet. So a bee misses the red end that you see, and sees an end that you miss. Many flowers that look plain yellow to you carry marks that show only in ultraviolet. Often the centre soaks up ultraviolet and the petal tips send it back. To a bee, the flower has a dark target in the middle, pointing to the nectar. These marks are called nectar guides. They are made by pale pigments that are close relatives of the anthocyanins. The flower has been showing a sign that people could not read until cameras for ultraviolet light were made.",
+   "description": "Your eyes have three kinds of colour sensor, tuned to red, green and blue light. A honeybee also has three: for green, blue and ultraviolet. So a bee misses the red end that you see, and sees an end that you miss. Many flowers that look plain yellow to you carry marks that show only in ultraviolet. Often the centre soaks up ultraviolet and the petal tips send it back. To a bee, the flower has a dark target in the middle, pointing to the nectar. These marks are called nectar guides. They are made by pale pigments that are close relatives of the anthocyanins. The flower has been showing a sign that people could not read until cameras for ultraviolet light were made.",
    "examples": [
-    "Mustard and sunflower blooms look evenly yellow to us and two-toned to a bee.",
+    "Sunflowers, and many kinds of mustard, look evenly yellow to us and two-toned to a bee.",
     "A pure red flower looks dark to a bee. Bees do visit some red flowers, which also send back ultraviolet.",
     "Bees can see a flower's colour only from close by. From farther away they find flowers by shape and scent."
    ],
@@ -222,7 +222,7 @@
     },
     {
      "who": "Carl von Hess, an eye doctor in Munich, around 1912",
-     "explanation": "He argued that bees are colour-blind, because in his tests they always moved towards the brightest light. His tests were sound, but they looked at bees escaping, not bees feeding. A being can use colour for one task and ignore it for another."
+     "explanation": "He argued that bees are colour-blind, because in his tests they always moved towards the brightest light. His tests were careful, but they measured which light bees flew towards, not which colour led them to food. A being can use colour for one task and ignore it for another."
     }
    ],
    "art": "The same yellow flower drawn twice: plain yellow under a child's eye, and with a dark bull's-eye centre under a bee's eye.",
@@ -245,7 +245,7 @@
     },
     {
      "who": "Jeff Ollerton and his colleagues, in 2009",
-     "explanation": "They checked nearly 500 kinds of plant on three continents. The textbook sets predicted the most common visitor for only about one plant in three. Most flowers are visited by many kinds of animal."
+     "explanation": "They checked nearly 500 kinds of plant in many places around the world. The textbook sets predicted the most common visitor for only about one plant in three. Most flowers are visited by many kinds of animal."
     },
     {
      "who": "Other pollination scientists, in reply",
@@ -263,7 +263,7 @@
    "examples": [
     "The Rangoon creeper, called madhumalti, opens white at dusk, turns pink the next day and red after that.",
     "Lantana came to India from tropical America about two hundred years ago and now grows wild in many forests.",
-    "Weiss found colour change of this kind in more than 70 plant families."
+    "Later surveys found colour change of this kind in many plant families, more than 70 by one count."
    ],
    "perspectives": [],
    "one_view": "Weiss's butterfly tests have been repeated with other plants and pollinators, and the finding is agreed.",
@@ -273,11 +273,11 @@
   {
    "concept": "What happens inside a fruit as it ripens",
    "status": "defined",
-   "definition": "Ripening is the set of changes a fruit goes through when the seeds inside are ready: the colour changes, starch becomes sugar, the flesh softens, sourness falls and a scent appears.",
-   "description": "An unripe mango is green, hard, sour and almost without smell. Green hides the fruit among the leaves. Hardness and sourness guard the seed, who is not ready yet. Then, when the seed is ready, the fruit changes within days. The cells take the chlorophyll apart, so the green fades. Carotenoids that were hidden now show, and more are built. In some fruits anthocyanins are made in the skin. Starch is cut into sugar, so the fruit turns sweet. The walls between cells loosen, so the flesh softens. Scent chemicals are released. Every one of these is work done by living cells. The ripe fruit is a message with a gift attached: eat this, and carry my seeds away.",
+   "definition": "Ripening is what a fruit does when its seeds are ready. The colour changes, starch becomes sugar, the flesh softens, sourness falls and a scent appears.",
+   "description": "An unripe mango is green, hard, sour and almost without smell. Green hides the fruit among the leaves. Hardness and sourness guard the seed, who is not ready yet. Then, when the seed is ready, the fruit changes within days. The cells take the chlorophyll apart, so the green fades. Carotenoids that were hidden now show, and the cells build new ones. In some fruits anthocyanins are made in the skin. Starch is cut into sugar, so the fruit turns sweet. The walls between cells loosen, so the flesh softens. Scent chemicals are released. Every one of these is work done by living cells. The ripe fruit is a message with a gift attached: eat this, and carry my seeds away.",
    "examples": [
     "A tomato turns red because the cells change their green parcels into red, lycopene-filled parcels.",
-    "A raw banana is about one-fifth starch. A ripe one has turned nearly all of that into sugar.",
+    "A raw banana is roughly one-fifth starch. A ripe one has turned nearly all of that into sugar.",
     "A jamun goes from green to pink to deep purple as anthocyanin builds up in the skin."
    ],
    "perspectives": [],
@@ -303,10 +303,10 @@
   {
    "concept": "A ripe fruit's colour is aimed at the animals who will carry the seeds",
    "status": "defined",
-   "definition": "Seed dispersal means seeds being carried away from the parent plant. Fruits that are eaten by different animals tend to differ in colour, scent and size in ways that suit those animals' senses.",
+   "definition": "Seed dispersal is seeds travelling away from the parent plant. For example, a bulbul eats a guava and drops the seeds in another garden. Fruits eaten by different animals suit those animals' senses.",
    "description": "A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours stood out best to the eyes of the animals who ate each fruit.",
    "examples": [
-    "Chilli fruits are red, and the seeds are spread by birds. In 2001 Joshua Tewksbury and Gary Nabhan showed that birds do not feel the burn, while mice do. Mice chew the seeds, and birds pass them whole.",
+    "Chilli fruits are red, and the seeds are spread by birds. In 2001 Joshua Tewksbury and Gary Nabhan showed that birds do not sense the burn, while mice do. Mice chew the seeds, and birds pass them whole.",
     "Banyan and peepal figs are eaten by barbets, mynas, bulbuls, bats and monkeys, and their seeds sprout on walls and other trees.",
     "A jackfruit advertises with smell and size more than with colour."
    ],
@@ -317,7 +317,7 @@
     },
     {
      "who": "Scientists who stress other causes",
-     "explanation": "Pigments also protect a fruit from strong sunlight and from fungi. Related plants tend to keep the same fruit colour whoever eats the fruit. So colour is only partly a message, and partly family history and protection."
+     "explanation": "Pigments also protect a fruit from strong sunlight and from fungi. The red blush on the sunny side of a mango or an apple is one example, since the shaded side stays green or yellow. Related plants tend to keep the same fruit colour whoever eats the fruit. So colour is only partly a message, and partly family history and protection."
     }
    ],
    "art": "A split scene: by day a bulbul taking a small red berry from a green bush, by night a fruit bat hanging at a dull green, strongly scented fruit drawn with wavy scent lines.",
@@ -355,7 +355,7 @@
     },
     {
      "who": "William Hamilton and Sam Brown, in 2001",
-     "explanation": "Autumn colour is a warning to insects such as aphids, who choose trees in autumn to lay eggs on. A strongly coloured tree is saying 'I am healthy and well defended'. They found that trees with brighter autumn colours tend to be the kinds with more aphid enemies."
+     "explanation": "Autumn colour is a warning to insects such as aphids, who choose trees in autumn to lay eggs on. A tree turning deep red would be saying 'lay your eggs somewhere else' to an aphid. A strongly coloured tree is saying 'I am healthy and well defended'. They found that trees with brighter autumn colours tend to be the kinds with more aphid enemies."
     },
     {
      "who": "Scientists who study leaf-eating animals in the tropics",
@@ -368,11 +368,11 @@
   {
    "concept": "Why do people see red and green as different? Perhaps because of fruit, perhaps because of leaves",
    "status": "debated",
-   "definition": "Most mammals have two kinds of colour sensor and cannot tell red from green. People, apes and many monkeys have three. Why our ancestors gained the third is debated.",
+   "definition": "Most other mammals have two kinds of colour sensor and cannot tell red from green. People, apes and many monkeys have three. Why our ancestors gained the third is debated.",
    "description": "A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque and the langur. Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda. And not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all.",
    "examples": [
     "A person who cannot tell red from green often sorts ripe fruit by smell, softness and shade, and does it well.",
-    "Honeybees have three kinds of sensor, most birds have four, and most mammals two."
+    "Honeybees have three kinds of sensor, most birds have four, and most other mammals two."
    ],
    "perspectives": [
     {
@@ -381,24 +381,24 @@
     },
     {
      "who": "Nathaniel Dominy and Peter Lucas, in 2001",
-     "explanation": "They watched monkeys and apes in Kibale forest in Uganda. The third sensor helped most in finding young red leaves, which are tender and rich in protein. Fruit can also be found by smell, but young leaves cannot."
+     "explanation": "They watched monkeys and apes in Kibale forest in Uganda. The third sensor helped most in finding young red leaves, which are tender and rich in protein. Fruit can also be found by smell, but a tender young leaf gives little scent to follow."
     },
     {
      "who": "Amanda Melin and her colleagues, from 2007",
      "explanation": "In some American monkeys, part of the group has two sensors and part has three. She found that the monkeys with two sensors were better at catching insects who hide by blending in. So seeing fewer colours is an advantage for some tasks."
     }
    ],
-   "art": "A forest branch drawn twice: with red fruit and red young leaves standing out from green, and the same scene in dull yellows and blues as a two-sensor animal would see it.",
+   "art": "A forest branch drawn twice: with red fruit and red young leaves standing out from green, and the same scene in dull yellows and blues as a two-sensor animal sees the scene.",
    "context": "This card asks why human eyes see fruit colours at all, and gives three views from scientists."
   },
   {
    "concept": "What colour is a flower: the colour a bee sees, or the one a child sees?",
    "status": "idea",
    "definition": "Science uses the word colour in three ways: for a kind of light, for a pigment that soaks up light, and for what a being sees. It has no single final definition that joins the three.",
-   "description": "A mustard flower sends out a certain mix of light. That can be measured, and everyone agrees on the measurement. But a child sees plain yellow, a bee sees two tones, and a cow sees something duller. Which is the flower's colour? Here is how scientists use the word: they say which meaning they intend. Here is what science cannot yet say: what a colour is like for a bee, or why seeing feels like anything at all. In 1996 Lars Chittka showed that bees' colour sensors are older than flowers. Flowers came later and fitted their colours to eyes that already existed. So the colour of a flower was shaped by the being who looks. What do you think, and how would you test it?",
+   "description": "A sunflower sends out a certain mix of light. That can be measured, and everyone agrees on the measurement. But a child sees plain yellow, a bee sees two tones, and a cow sees something duller. Which is the flower's colour? Here is how scientists use the word: they say which meaning they intend. Here is what science cannot yet say: what a colour is like for a bee, or why seeing feels like anything at all. In 1996 Lars Chittka showed that bees' colour sensors are older than flowers. Flowers came later and fitted their colours to eyes that already existed. So the colour of a flower was shaped by the being who looks. What do you think, and how would you test it?",
    "examples": [
-    "The fossil record shows insects with bee-like eyes before it shows the first flowers.",
-    "A red hibiscus under a sodium street lamp looks brown, though the petal has not changed."
+    "Fossils of the first flowers are more than 100 million years old. The three kinds of colour sensor that bees use are older than that, and insects who split from bees before flowers existed have them too.",
+    "A red hibiscus under an orange sodium street lamp looks dull brown, though the petal has not changed."
    ],
    "perspectives": [
     {
@@ -414,14 +414,14 @@
      "explanation": "They listed colour as a real quality that belongs to things made of earth, water and fire, and held that the eye detects it. They also taught that heat can destroy one colour in a thing and produce another, as when a clay pot is baked from dark to red."
     }
    ],
-   "art": "A mustard flower in the centre with three bubbles around it: a child's plain yellow flower, a bee's two-toned flower, and a graph line of light labelled 'what the meter reads'.",
+   "art": "A sunflower in the centre with three bubbles around it: a child's plain yellow flower, a bee's two-toned flower, and a graph line of light labelled 'what the meter reads'.",
    "context": "This card asks the lesson's big question and says plainly where the science runs out."
   },
   {
    "concept": "People in India have bred, cooked and dyed with plant colours for thousands of years",
    "status": "defined",
    "definition": "A dye is a pigment taken from one thing and fixed onto another, such as cloth. Farmers change crop colours over generations by saving seed from the plants whose colour they want.",
-   "description": "The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots grown, in the region of Afghanistan about 1,000 years ago, were purple and yellow. Orange carrots became common only about 400 years ago. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, many of them women, over hundreds of harvests.",
+   "description": "The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots grown, in the region of Afghanistan about 1,000 years ago, were purple and yellow. Orange carrots became common only about 400 years ago. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests.",
    "examples": [
     "Chak-hao black rice from Manipur and red rice varieties from Kerala and Tamil Nadu were kept going by farming families.",
     "Kolam and rangoli powders were traditionally coloured with turmeric, kumkum and powdered leaves.",
@@ -436,7 +436,7 @@
   {
    "concept": "Engineers and plant scientists now build with plant pigments",
    "status": "defined",
-   "definition": "Because the steps for making each pigment are known, scientists can move a step from one plant into another, or use a pigment's behaviour as a tool.",
+   "definition": "Because the steps for making each pigment are known, scientists can move one step from a plant into another. They can also use a pigment's colour change as a tool.",
    "description": "Once you know the steps, you can add a step. Roses have no gene for the bluest anthocyanin. In 2004 a Japanese company moved that gene from a pansy into a rose. The rose that grew was mauve, not sky blue, because rose sap is too acid. In 2017 Naonobu Noda's team in Japan made a truly blue chrysanthemum, using two genes from other flowers. In 2008 Cathie Martin's team in Britain made a purple tomato, with anthocyanin through the flesh. In 2000 Ingo Potrykus and Peter Beyer made a rice with beta-carotene in the grain, called golden rice, for people short of vitamin A. Other engineers use the colour change itself. They are testing food labels dyed with anthocyanin, which change colour as fish or milk begins to spoil.",
    "examples": [
     "Beetroot red and turmeric yellow are used as natural colours in sweets, ice cream and drinks.",
@@ -472,7 +472,7 @@
   },
   {
    "text": "A single flower can change a signal within minutes of sensing a pollinator.",
-   "evidence": "In 2019 Lilach Hadany's team in Israel played the recorded sound of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar became sweeter. Sounds of other pitches had no effect."
+   "evidence": "In 2019 Lilach Hadany's team in Israel played the recorded sound of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar became sweeter. Much higher sounds, and silence, had no effect."
   }
  ],
  "challenging": [
@@ -480,7 +480,7 @@
    "claim": "You can tell a flower's pollinator from the flower's colour and shape.",
    "who": "The textbook view of Knut Faegri and Leendert van der Pijl (1966), challenged by Jeff Ollerton and colleagues (2009)",
    "for": "Red tube flowers do draw birds, and pale night flowers do draw moths. When only the best pollen carriers are counted, the pattern holds well.",
-   "against": "Across nearly 500 plants on three continents, the pattern picked out the most common visitor only about one time in three. Most flowers have many kinds of visitor.",
+   "against": "Across nearly 500 plants in many places around the world, the pattern picked out the most common visitor only about one time in three. Most flowers have many kinds of visitor.",
    "status": "debated",
    "context": "A rule taught in most schoolbooks turns out to be much less reliable than it sounds."
   },
@@ -504,8 +504,8 @@
    "claim": "A grower can change the colour of a plant's flowers or fruit by treating the roots and seeds.",
    "who": "Surapala's Vrikshayurveda, a Sanskrit book on the care of trees written about 1000 CE, in its chapter on wonders",
    "for": "Some real effects exist. A hydrangea turns blue when the soil is made acid. A white flower stood in coloured water takes up the dye. Old growers were careful observers.",
-   "against": "Most of the recipes have never been tested, and the ones that have been tried have not worked as written. A plant's flower colour is set mainly by genes, which a soil treatment does not change.",
-   "status": "rejected",
+   "against": "Very few of the recipes have been tested in fair trials. A plant's flower colour is set mainly by genes, which a soil treatment does not change.",
+   "status": "minority",
    "context": "An old Indian text made a testable claim about plant colour. It deserves testing, not just belief or dismissal."
   },
   {
@@ -519,7 +519,7 @@
  ],
  "big_questions": [
   {
-   "q": "What colour is a mustard flower: the plain yellow a child sees, or the two tones a bee sees?",
+   "q": "What colour is a sunflower: the plain yellow a child sees, or the two tones a bee sees?",
    "kind": "deep",
    "hint": "Ask whom the flower's colour was shaped by. Then ask if that makes one view more correct."
   },
@@ -554,7 +554,7 @@
    "hint": "Remember the monkeys with two sensors who caught more hidden insects."
   },
   {
-   "q": "Sprengel was right in 1793 and was mocked for seventy years. Turner was right in 1910 and was left out of the story. What makes people slow to accept a true idea?",
+   "q": "Sprengel was right in 1793 and was ignored for seventy years. Turner was right in 1910 and was left out of the story. What makes people slow to accept a true idea?",
    "kind": "big",
    "hint": "Ask who was speaking, and what people expected of someone like them."
   },
@@ -581,7 +581,7 @@
    "'I am looking,' said Imran. 'They are the same colour. Some are darker.'",
    "Thenmozhi held up a red one and a green one. 'These are the same?'",
    "'Nearly.'",
-   "She stared at him. Selvi akka wiped her hands on her sari. 'His eyes have two kinds of colour sensor that do the work,' she said. 'Yours have three. My brother is the same as Imran. So is about one boy in every twelve. Stop staring and come. I need guavas for the market.'",
+   "She stared at him. Selvi akka wiped her hands on her sari. 'Most eyes have three kinds of colour sensor,' she said. 'His have two that do the work. My brother is the same as Imran. So is about one boy in every twelve. Stop staring and come. I need guavas for the market.'",
    "The guava tree stood by the well. The fruits were green, every one of them, the same green as the leaves. Thenmozhi walked round it twice. 'None are ripe,' she said.",
    "Imran had already put a hand up into the branches. He did not look at the fruit at all. He pressed one gently with his thumb, bent close, and breathed in. 'This one.' He moved along. 'Not this. Not this. This one, by tomorrow.' In a few minutes he had nine guavas in the basket.",
    "Selvi akka cut one open. The inside was pink and the smell filled the air.",
@@ -589,10 +589,10 @@
    "'They go a little soft,' said Imran. 'And they smell like guava. The hard ones smell like leaf.' He shrugged. 'I never wait for colour. Colour does not tell me much.'",
    "A red-vented bulbul landed on the chilli fence, looked at them with one eye, and pulled a red chilli straight off the plant. The bird swallowed a piece and took another.",
    "'She will burn her mouth!' said Thenmozhi.",
-   "'She will not,' said Selvi akka. 'Birds do not feel the burn. And did you see? No pressing, no sniffing. She saw red from the top of the neem tree and came straight down. She reads the colour and nothing else.'",
+   "'She will not,' said Selvi akka. 'Birds do not sense the burn. And did you see? No pressing, no sniffing. She saw red from the top of the neem tree and came straight down. She went by colour alone.'",
    "They worked until the light went orange. As they washed at the well, large dark shapes began crossing the sky from the temple tank. Flying foxes. One circled the guava tree and landed heavily, upside down, in the top branches.",
    "'It is nearly dark,' whispered Thenmozhi. 'What can a bat see of a green fruit on a green tree?'",
-   "'Very little,' said Selvi akka. 'She is doing what Imran did. Smell first.'",
+   "'Not much colour,' said Selvi akka. 'She is doing what Imran did. Smell first.'",
    "Thenmozhi sat down on the edge of the well. She counted on her fingers. 'The bulbul reads the colour. The bat reads the smell. Imran reads the softness and the smell. I read the colour, and I got the guavas wrong.' She looked up into the tree. 'It is like a letter written four times. Once in colour, once in smell, once in softness, once in sweetness. Everybody reads the part they can read.'",
    "'And the chilli?' said Selvi akka.",
    "'Written in red. For birds. And a burning part that says: not you, mouse.'",
@@ -614,7 +614,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time most people in Europe held that flowers were coloured to please human eyes. It fitted what they felt: flowers do delight us, and nobody had watched closely what insects do. In 1793 Christian Konrad Sprengel, a schoolteacher in Germany, published years of watching. He said that the colours and marks guide insects to nectar, and that insects carry the pollen. His book was mocked and forgotten. In the 1860s Charles Darwin tested Sprengel's ideas on orchids and found them sound. But can insects even see colour? Around 1912 the eye doctor Carl von Hess said bees could not. In 1910 Charles Henry Turner, an African American scientist who taught in a high school in St Louis, had already trained bees to coloured targets. In 1914 Karl von Frisch did the same with blue cards among grey ones. Meanwhile the pigments themselves were being worked out. From 1907 Muriel Wheldale at Cambridge crossed snapdragons and showed that flower colour is passed on by genes, each tied to a chemical step. In the 1930s Rose Scott-Moncrieff identified the steps one by one. Their work founded a whole field, and both are often left out of the usual account.",
+  "story": "For a long time most people in Europe held that flowers were coloured to please human eyes. It fitted what they felt: flowers do delight us, and nobody had watched closely what insects do. In 1793 Christian Konrad Sprengel, a schoolteacher in Germany, published years of watching. He said that the colours and marks guide insects to nectar, and that insects carry the pollen. His book was ignored for decades. In the 1860s Charles Darwin tested Sprengel's ideas on orchids and found them sound. But can insects even see colour? Around 1912 the eye doctor Carl von Hess said bees could not. In 1910 Charles Henry Turner, an African American scientist who taught in a high school in St Louis, had already trained bees to coloured targets. In 1914 Karl von Frisch did the same with blue cards among grey ones. Meanwhile the pigments themselves were being worked out. From 1907 Muriel Wheldale at Cambridge crossed snapdragons and showed that flower colour is passed on by genes, each tied to a chemical step. In the 1930s Rose Scott-Moncrieff identified the steps one by one. Their work founded a whole field, and both are often left out of the usual account.",
   "who": "Christian Konrad Sprengel, Charles Darwin, Charles Henry Turner, Karl von Frisch, Carl von Hess, Muriel Wheldale, Rose Scott-Moncrieff",
   "when": "1793 to the 1930s",
   "wrong_idea": "Flowers are coloured for people to enjoy. It was believable because flowers do please us, and because the ultraviolet marks meant for bees are invisible to human eyes."
@@ -624,7 +624,7 @@
   "deep_truth": {
    "truth": "Your cabbage water was purple. Lemon juice turned it pink, and baking soda turned it green. Lemon juice and baking soda have no pink or green in them. So the pink and the green did not sit inside the pigment, and they did not sit inside what you added. Each colour appeared when the pigment and its surroundings met.",
    "habit": "We say 'cabbage is purple' and 'a rose is red', as if a colour were stuck onto a thing like a sticker. That makes each thing look complete alone. The test shows a colour appearing only when a pigment and its surroundings come together, and changing when the surroundings change.",
-   "evidence": "In Three Pigments, Three Cups, one tumbler of purple cabbage water gave pink with lemon juice, stayed purple in plain water, and gave blue-green with baking soda. Turmeric stayed yellow with lemon and turned red-brown with a base. Beetroot hardly changed."
+   "evidence": "In Three Pigments, Three Cups, purple cabbage water gave pink with lemon juice, stayed purple in plain water and gave blue-green with baking soda. Turmeric stayed yellow with lemon and turned red-brown with a base. Beetroot hardly changed."
   },
   "three": {
    "who_am_i": "The red of a ripe tomato needs the tomato's pigment, the sunlight and your three kinds of colour sensor. Take one away, and that red is not there. So you are not standing outside the garden looking in. Your eyes are one of the things the colours are made with.",
@@ -635,17 +635,17 @@
   "teachings": [
    {
     "source": "Brihadaranyaka Upanishad 2.5.1",
-    "teaching": "This earth is honey for all beings, and all beings are honey for this earth. The sage Yajnavalkya goes on to say the same of water, fire, wind and the Sun: each is honey for all, and all are honey for each.",
-    "link": "The teaching is about how everything nourishes everything else. The lesson's science shows one real case in exact detail: the flower feeds the bee, the bee carries the flower's pollen, and the colour between them was shaped by both."
+    "teaching": "This earth is honey for all beings, and all beings are honey for this earth. The sage Yajnavalkya goes on to say the same of water, fire, wind and the Sun. Each is honey for all, and all are honey for each.",
+    "link": "The teaching is about how everything nourishes everything else. The lesson's science shows one real case in exact detail. The flower feeds the bee, the bee carries the flower's pollen, and the colour between them was shaped by both."
    },
    {
-    "source": "Tattvartha Sutra 5.21, by the Jain teacher Umasvati, about the 2nd century CE",
+    "source": "Tattvartha Sutra 5.21, by the Jain teacher Umasvati, about the 2nd to 5th century CE",
     "teaching": "Living beings exist to support one another.",
     "link": "A fruit tree and a bulbul are a small picture of this. The tree feeds the bird, and the bird plants the tree's children. Biologists call this mutualism and measure it."
    },
    {
     "source": "Dhammapada, verse 49",
-    "teaching": "As a bee takes nectar from a flower and flies away without harming the flower's colour or scent, so should a wise person move through a village.",
+    "teaching": "A bee takes nectar from a flower and flies away without harming the flower's colour or scent. So should a wise person move through a village.",
     "link": "The Buddha uses the bee as a model of taking without damage. The science adds something the verse does not say: the bee's visit is also what the flower needs."
    }
   ],
@@ -655,19 +655,19 @@
     "status": "settled"
    },
    {
-    "text": "What it is like for a bee to see a flower, and whether a colour exists apart from any being who sees, are questions science has no method to answer yet. In 1995 the philosopher David Chalmers named this the hard problem: science can follow what an eye and a brain do, and cannot yet say why there is an inner experience of seeing.",
+    "text": "What it is like for a bee to see a flower is something science has no method to measure yet. Whether a colour exists apart from any being who sees is also open. In 1995 the philosopher David Chalmers named this the hard problem. Science can follow what an eye and a brain do. It cannot yet say why seeing comes with an inner experience.",
     "status": "open"
    }
   ],
   "other_view": {
    "who": "Most evolutionary biologists, following Charles Darwin",
-   "view": "They agree that flower and bee shaped each other, and they explain it without any shared ground or purpose. Plants whose colours drew more visitors left more seeds, and that is all. On this view a plant does not offer and a bee does not thank. Each does what helped their ancestors to leave young, and the fit between them is a result, not a plan."
+   "view": "They agree that flower and bee shaped each other. They explain how, without any shared ground or purpose. Plants whose colours drew more visitors left more seeds, and that is all. On this view a plant does not offer and a bee does not thank. Each does what helped their ancestors to leave young, and the fit between them is a result, not a plan."
   },
   "practice": {
    "title": "One flower, three lookers",
    "mins": 3,
    "say": "Find any flower or coloured fruit, at home or at a stall. Sit with your child and say: 'Look at the colour for three slow breaths. Just look.' Wait. Then say: 'Now close your eyes and smell it for three breaths.' Wait. Then say: 'Now imagine you are a bee, and you cannot see red, but you see a colour no person has seen. Look once more.' After a quiet moment, ask: 'Was it one flower each time, or three?' Do not answer for your child.",
-   "kid": "Hold a flower or a fruit. Look at the colour for three slow breaths. Close your eyes and smell it for three breaths. Open your eyes and pretend you are a bee who sees a colour you have no name for. Ask yourself: is this the same flower each time?"
+   "kid": "Hold a flower or a fruit. Look at the colour for three slow breaths. Close your eyes and smell it for three breaths. Open your eyes. Pretend you are a bee who sees a colour you have no name for. Ask yourself: is this the same flower each time?"
   },
   "ask": [
    "If the pink was not in the cabbage and not in the lemon, where was it?",
@@ -703,7 +703,9 @@
   }
  ],
  "sources": {
-  "founder": "Notes asking for the four pigment families, ripening as a plant's message, white and red varieties of one fruit, what colour tells different beings, and a safe kitchen test of colour change.",
+  "founder": [
+   "Notes asking for the four pigment families, ripening as a plant's message, white and red varieties of one fruit, what colour tells different beings, and a safe kitchen test of colour change."
+  ],
   "science": [
    "Sprengel, C. K. (1793). Das entdeckte Geheimniss der Natur im Bau und in der Befruchtung der Blumen.",
    "Turner, C. H. (1910). Experiments on color-vision of the honey bee. Biological Bulletin.",
@@ -754,7 +756,13 @@
    "Charles Henry Turner's biography: refused a university post, taught at a high school in St Louis.",
    "Monica Gagliano and Lincoln Taiz as fair representatives of the two sides on plant communication.",
    "Aedín Cassidy's studies on anthocyanin-rich foods and heart disease.",
-   "That bonnet macaques and langurs have three kinds of colour sensor like other monkeys of Asia and Africa."
+   "That bonnet macaques and langurs have three kinds of colour sensor like other monkeys of Asia and Africa.",
+   "Sunflower (and many mustard kinds) show a dark ultraviolet centre to bees: confirm for the mustard varieties grown in India before mustard is used as an ultraviolet example again.",
+   "Shiono, Matsugaki and Takeda (2005) as the team that worked out the cornflower blue, and Kumi Yoshida's sap measurements.",
+   "Chittka 1996: that bees' three kinds of colour sensor are older than flowers, and the wording about insects who split from bees before flowers existed.",
+   "Fossils of the first flowers 'more than 100 million years old'.",
+   "Sweet potato: orange flesh is carotenoid and purple flesh is anthocyanin (used in a worksheet).",
+   "Fruit bats find fruit largely by smell at night (used in a worksheet and the story)."
   ],
   "flashcard_words": [
    "pigment",
@@ -897,6 +905,12 @@
    "art": "A strip of coiled thread inside a cell with one section lit up."
   },
   {
+   "term": "Protein",
+   "meaning": "A tiny worker that a cell builds from a gene's instructions. Each protein does one job, such as one step in making a pigment.",
+   "example": "One protein in a hibiscus petal does one step of making red pigment. If it is missing, the petal stays white.",
+   "art": "A tiny worker figure at a bench inside a cell, holding one piece of a pigment chain."
+  },
+  {
    "term": "Variety",
    "meaning": "One of the different forms of the same kind of plant.",
    "example": "Purple, green and white brinjal are three varieties of one plant.",
@@ -923,13 +937,13 @@
   {
    "term": "Ultraviolet light",
    "meaning": "Light with waves too short for human eyes to see. Bees and many other animals can see it.",
-   "example": "A mustard flower has a dark centre in ultraviolet light, and you cannot see it.",
+   "example": "A sunflower has a dark centre in ultraviolet light, and you cannot see it.",
    "art": "A yellow flower shown twice, once plain and once with a dark target in the middle."
   },
   {
    "term": "Nectar guide",
    "meaning": "A mark on a petal, often seen only in ultraviolet light, that points a visitor to the nectar.",
-   "example": "The dark centre of a mustard flower is a nectar guide for a bee.",
+   "example": "The dark centre of a sunflower is a nectar guide for a bee.",
    "art": "A flower with a dark target in the middle and an arrow pointing in."
   },
   {
@@ -955,6 +969,12 @@
    "meaning": "A gas with no colour that plants make. A little of it tells fruit to start ripening.",
    "example": "A ripe banana gives off ethylene and hurries the fruit next to her.",
    "art": "A ripe banana in a bag with small dots drifting to green mangoes."
+  },
+  {
+   "term": "Control",
+   "meaning": "A set-up where you change nothing, so you can see what the other set-ups did to the result.",
+   "example": "The bag of tomatoes with no banana is the control. It shows what the bag alone does.",
+   "art": "Three paper bags side by side, one with a banana, one empty and one open on a plate."
   },
   {
    "term": "Seed dispersal",
@@ -983,7 +1003,7 @@
   {
    "term": "Mutualism",
    "meaning": "A way of living in which both sides gain.",
-   "example": "The tree gets its seeds carried and the bird gets a meal, so both gain.",
+   "example": "The tree gets seeds carried away and the bird gets a meal, so both gain.",
    "art": "A bird eating a fruit while a seed drops far from the tree."
   },
   {
@@ -1013,7 +1033,7 @@
   {
    "term": "Fossil",
    "meaning": "The remains or print of a living being from long ago, kept in rock.",
-   "example": "Fossils show insects with bee-like eyes before the first flowers appeared.",
+   "example": "A leaf print pressed into old rock is a fossil of a leaf that lived millions of years ago.",
    "art": "A leaf print in a grey rock."
   }
  ],
@@ -1200,7 +1220,7 @@
       "a": 1,
       "why": "Purple cabbage is an anthocyanin and changes from pink to blue-green. Turmeric changes only with a strong base, and beetroot hardly changes."
      },
-     "think": "If a pigment's colour depends on what it is mixed with, is the colour in the pigment or in the meeting of the pigment and its surroundings?"
+     "think": "A pigment's colour depends on what it is mixed with. So is the colour in the pigment, or in the meeting of the pigment and its surroundings?"
     }
    ]
   },
@@ -1211,7 +1231,7 @@
    "days": 4,
    "question": "Does a ripe banana in a closed paper bag make hard tomatoes ripen sooner than tomatoes in a bag alone or left open?",
    "predict": "Guess which tomatoes will turn red first. Say why you think so.",
-   "fair_test": "All six tomatoes come from the same lot and are as green as each other. Each pair goes in the same kind of place, on a shelf away from direct sun, and is looked at once a day for the same short time. The only difference is what shares the bag: a ripe banana, nothing, or no bag at all. The bag alone is the control, because a bag also changes warmth and wetness.",
+   "fair_test": "All six tomatoes come from the same lot and are as green as each other. Each pair goes on the same shelf, away from direct sun. Each pair is looked at once a day, for the same short time. The only difference is what shares the bag: a ripe banana, nothing, or no bag at all. The bag alone is the control, because a bag also changes warmth and wetness.",
    "results_table": [
     "Day",
     "Banana bag: colour 1 to 5",
@@ -1452,7 +1472,7 @@
    "context": "You sort vegetables and fruit by pigment family, using a rub-and-drop test on a white tissue. You find out which colours travel in water and which in oil.",
    "materials": [
     {
-     "item": "8 to 10 coloured things from the kitchen: palak, carrot, tomato, jamun or brinjal skin, beetroot, red amaranth, marigold petals, red chilli, purple cabbage, kokum or hibiscus",
+     "item": "8 to 10 coloured things from the kitchen. Choose from palak, carrot, tomato, brinjal skin, jamun, beetroot, red amaranth, marigold petals, red chilli, purple cabbage, kokum or hibiscus",
      "qty": 8
     },
     {
@@ -1498,7 +1518,7 @@
     {
      "id": "a1s1",
      "mins": 8,
-     "do": "Line up your items. For each one, guess the family from what you know: green is chlorophyll, orange or yellow is carotenoid, purple or blue is anthocyanin and magenta is betalain. Write each guess on a paper strip and put it beside the item.",
+     "do": "Line up your items. For each one, guess the family from what you know. Green is chlorophyll. Orange or yellow is carotenoid. Purple or blue is anthocyanin. Magenta is betalain. Write each guess on a paper strip and put it beside the item.",
      "say": "Which family do you think each of these belongs to? Which one are you unsure about?",
      "kid": "Look at each item. Guess its family and write the guess.",
      "adult": false,
@@ -1601,7 +1621,7 @@
     {
      "id": "a2s3",
      "mins": 7,
-     "do": "Let your child test one more liquid from the kitchen with a fresh cotton bud: a little vinegar, tamarind water, soapy water, curd water or plain water. Before testing, ask for a guess: pink, purple or green? Record each result on the sheet.",
+     "do": "Let your child test one more liquid from the kitchen with a fresh cotton bud. Choose vinegar, tamarind water, soapy water, curd water or plain water. Before testing, ask for a guess: pink, purple or green? Record each result on the sheet.",
      "say": "Is this liquid more like lemon or more like baking soda? How can you tell from the colour?",
      "kid": "Guess first. Then test one more liquid and write its colour next to it.",
      "adult": false,
@@ -1618,7 +1638,7 @@
    "context": "You photograph a bowl of fruit in colour and in grey. You see which ripe fruits stand out from leaves by colour alone.",
    "materials": [
     {
-     "item": "a bowl with 4 to 6 fruits of different colours, such as a ripe tomato, a green guava, a yellow banana, a red apple and some green leaves",
+     "item": "a bowl with 4 to 6 fruits of different colours. For example, a ripe tomato, a green guava, a yellow banana, a red apple and some green leaves",
      "qty": 5
     },
     {
@@ -1665,7 +1685,7 @@
      "say": "Which fruits are as easy to spot in grey? Which disappear? Why?",
      "kid": "Compare the photos. Find which fruit is hard to see in grey.",
      "adult": false,
-     "parent": "A red fruit among green leaves is the case where grey fails most. Yellow against green or against a dark background is still easy to see. This is why scientists ask whether our red-green vision helped our ancestors find ripe fruit."
+     "parent": "A red fruit among green leaves is the case where grey fails most. A yellow banana is lighter than the leaves, so it still shows in grey. This is why scientists ask whether our red-green vision helped our ancestors find ripe fruit."
     },
     {
      "id": "a3s3",
@@ -1894,7 +1914,7 @@
     {
      "id": "a6s3",
      "mins": 4,
-     "do": "Ask your child to think of why a plant would tell the truth about its nectar. Let them argue both sides.",
+     "do": "Ask your child to think of why a plant would tell the truth about the nectar. Let them argue both sides.",
      "say": "A plant could lie by keeping pink flowers that have no nectar. Why might that be a bad idea for the plant?",
      "kid": "Think of why a plant might tell the truth with colour.",
      "adult": false,
@@ -2056,7 +2076,7 @@
     {
      "id": "p1s7",
      "mins": 20,
-     "do": "Draw the line graph of softness for each fruit, with days across and the score up. Write a sentence for each fruit about which clue changed first, and one sentence about whether colour alone would have told you when to eat it.",
+     "do": "Draw the line graph of softness for each fruit, with days across and the score up. Write a sentence for each fruit about which clue changed first. Then write one sentence on whether colour alone would have told you when to eat it.",
      "say": "Which clue is the most reliable for each fruit? Would you trust colour alone?",
      "kid": "Draw the softness graph. Write which clue changed first for each fruit.",
      "adult": false,
@@ -2148,7 +2168,7 @@
     {
      "id": "p2s1",
      "mins": 20,
-     "do": "Make the five colours. Turmeric: stir 1 teaspoon in a little warm water. Beetroot: grate and squeeze. Cabbage: steep as in the main test. Spinach: crush the leaves in a little warm water. Hibiscus: steep red petals in warm water. Paint a thick stripe across each strip. Let the strips dry for 20 minutes. Cover the left half of each strip with dark card or foil and tape it down.",
+     "do": "Make the five colours. Turmeric: stir 1 teaspoon in a little warm water. Beetroot: grate and squeeze. Cabbage: steep as in the main test. Spinach: crush the leaves in a little warm water. Hibiscus: steep red petals in warm water. Cut five strips of thick white paper, each about 15 centimetres long and 4 wide. With a cotton bud or a thin brush, paint a thick stripe of one colour across each strip. Let the strips dry for 20 minutes. Cover the left half of each strip with dark card or foil and tape it down.",
      "say": "Which colour do you think will fade fastest in sunlight? Which do you think will last?",
      "kid": "Make five plant colours. Paint a stripe on each strip. Cover half of each with dark card.",
      "adult": false,
@@ -2218,7 +2238,7 @@
     "Use only things you can find at home. Nothing is tasted.",
     "Use the same amount of cabbage water in every cup.",
     "Test each liquid at least twice.",
-    "The chart must let someone else read the pH of a new liquid."
+    "The chart must let someone else place a new liquid on the acid to base order."
    ],
    "materials": [
     "cabbage water from a quarter of a cabbage",
@@ -2271,7 +2291,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Test a mystery liquid from home that your child has not seen: curd water, tea or rinsed rice water. Ask your child to say where it fits on the chart.",
+     "do": "Test a mystery liquid from home that your child has not seen: curd water, coconut water or rinsed rice water. Ask your child to say where it fits on the chart.",
      "say": "Where does the mystery liquid fit? How sure are you?",
      "kid": "Test one mystery liquid. Place it on your chart.",
      "adult": false,
@@ -2522,7 +2542,7 @@
    "rules": [
     "Shuffle the 26 cards into one pile, front side up. Put the four family signs where everyone can see them.",
     "On your turn, take the top card and read the front aloud. Point to the family you think it belongs to, and say one reason.",
-    "Flip the card. If you were right, keep it and score 1 point. If you were wrong, put it at the bottom of the pile.",
+    "Flip the card. If you were right, keep it and score 1 point. If you were wrong, put it in a tricky pile. When the main pile is done, read the tricky cards together. They score no points.",
     "A surprise card is read aloud and everyone writes yes or no. Flip it. Everyone who was right scores 1 point. Then everyone explains in one sentence why colour misled.",
     "When the pile is finished, the player with the most points wins. If there is a tie, both win.",
     "If you play alone, go through the whole pile once. Aim for 22 out of 26, and play again to beat your score.",
@@ -2608,7 +2628,7 @@
        "b": "Birds such as mynas and sunbirds, though insects visit too. Many flowers have more than one visitor."
       },
       {
-       "f": "Mustard flower, plain yellow to a child",
+       "f": "Sunflower, plain yellow to a child",
        "b": "Bees. A bee sees two tones, with a dark middle."
       },
       {
@@ -2660,7 +2680,7 @@
     "Put the 14 cards face up in one pile and the four visitor signs where everyone can see them.",
     "On your turn, take the top card, read the front aloud and put a counter on one visitor sign. Say one reason.",
     "Flip the card and read the back. If your guess matches, score 1 point.",
-    "If the back says more than one visitor may come, you may also score a point if you can defend your guess in one sentence and the others agree.",
+    "If the back names more than one visitor, you also score a point if you defend your guess in one sentence and the others agree.",
     "When the pile is done, the player with the most points wins. If there is a tie, both win.",
     "If you play alone, score a point for each match, and aim for 9 or more of 14. Then try again.",
     "Remember: this pattern is right about one time in three when scientists tested it on nearly 500 plants. Matching the pattern is a good clue, not a rule."
@@ -2718,7 +2738,7 @@
     },
     {
      "t": "match",
-     "p": "Match each pigment family to a plant colour it makes.",
+     "p": "Match each pigment family to a colour in a plant.",
      "pairs": [
       [
        "Chlorophyll",
@@ -2776,9 +2796,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Beetroot and purple cabbage are coloured by the same family of pigment.",
+     "p": "A colour that washes out of a cloth in plain water is more likely a carotenoid than an anthocyanin.",
      "a": false,
-     "why": "False. Beetroot has a betalain and purple cabbage has an anthocyanin. They look alike, but they are built in different ways.",
+     "why": "False. A carotenoid dissolves in oil and sticks to cloth, so water does not wash it out. An anthocyanin dissolves in water, so it washes out.",
      "outcome": 0
     },
     {
@@ -2816,23 +2836,23 @@
     },
     {
      "t": "write",
-     "p": "In two sentences, explain why a raw mango is green and a ripe one is yellow.",
-     "a": "A raw mango is green because the peel is full of chlorophyll, which hides the other pigments. When the fruit ripens, the cells take the chlorophyll apart, and the yellow carotenoids show.",
-     "why": "A strong answer names chlorophyll as the green, says it is taken apart, and says the yellow was hidden or is now built.",
+     "p": "In two sentences, say why a ripe mango is soft and sweet, not only yellow.",
+     "a": "Starch in the flesh is cut into sugar, so the mango turns sweet. The walls between the cells loosen, so the flesh turns soft.",
+     "why": "A strong answer names both changes: starch becoming sugar, and the cell walls loosening.",
      "outcome": 2,
      "lines": 3
     },
     {
      "t": "mcq",
-     "p": "One ripe banana is shut in a bag with green mangoes. Why do the mangoes ripen sooner?",
+     "p": "Rice and grasses have tiny, dull flowers. What is the best reason?",
      "opts": [
-      "The banana gives off ethylene gas, which tells fruit to ripen",
-      "The banana makes the bag warmer",
-      "The banana pours sugar into the mangoes"
+      "Wind carries their pollen, so they need no colour",
+      "They have no pigments at all",
+      "Their flowers are hidden underground"
      ],
      "a": 0,
-     "why": "Ripe fruit gives off a gas called ethylene. In a closed bag the gas stays close and starts the neighbouring fruit ripening.",
-     "outcome": 2
+     "why": "Flowers that send pollen on the wind do not need to pay for colour to attract animals. Grasses and rice work this way.",
+     "outcome": 4
     },
     {
      "t": "truefalse",
@@ -2850,31 +2870,31 @@
     },
     {
      "t": "mcq",
-     "p": "A hibiscus bush has red, pink and white flowers. What is the best reason?",
+     "p": "At night a fruit bat looks for a ripe guava. Which clue does she mostly use?",
      "opts": [
-      "Each colour is a different kind of plant",
-      "One pigment step runs fast, slowly or not at all",
-      "The soil paints the flowers"
+      "The red colour",
+      "The strong scent",
+      "The sound it makes"
      ],
      "a": 1,
-     "why": "A pigment is made in steps, and each step needs a protein built from one gene. If a step runs slowly or is absent, the flower is paler or white.",
-     "outcome": 3
+     "why": "Fruit bats feed in the dark and find fruit largely by smell. Colour is hard to see at night.",
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which shows that colour can mislead?",
+     "p": "The berries of a forest plant called Pollia are a shining blue with no blue pigment. How?",
      "opts": [
-      "A raw mango is green and hard",
-      "A tomato turns red as it ripens",
-      "A ripe orange in warm India can have a green peel"
+      "Soil paints the berries blue",
+      "They are full of chlorophyll",
+      "Layers of twisted fibres reflect blue light"
      ],
      "a": 2,
-     "why": "In warm places the orange peel keeps its chlorophyll even when the fruit is ripe. Smell and softness say more than colour.",
-     "outcome": 5
+     "why": "Some colours come from the shape of thin layers, not from a pigment. The Pollia berries stay blue even after many years in a museum.",
+     "outcome": 0
     },
     {
      "t": "perspective",
-     "p": "What is the colour of a mustard flower?",
+     "p": "What is the colour of a sunflower?",
      "views": [
       {
        "who": "A scientist who measures light (an imagined view)",
@@ -2886,7 +2906,7 @@
       }
      ],
      "ask": "Which would you say, and what could change your mind?",
-     "a": "Answers vary. A strong answer accepts that the light is the same for all and the seeing is different, and says which meaning the word colour is being used for.",
+     "a": "Answers vary. A strong answer accepts that the light is the same for all while the seeing is different. It also says which meaning of the word colour is being used.",
      "why": "Both views are used by scientists, and which is right depends on what the word colour means. Science has no single final meaning for it.",
      "outcome": 4
     },
@@ -2920,10 +2940,10 @@
     },
     {
      "t": "truefalse",
-     "p": "A red juice that stays almost the same with lemon and with baking soda is probably not an anthocyanin.",
+     "p": "A seed carried far away by a bird has a better chance than a seed that falls under the parent tree.",
      "a": true,
-     "why": "True. An anthocyanin changes strongly between acid and base. A juice that stays red is more likely a betalain or a carotenoid.",
-     "outcome": 1
+     "why": "True. A seed under the parent competes with her for light and water. A fruit's colour pays an animal to carry the seed away.",
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2993,15 +3013,15 @@
     },
     {
      "t": "mcq",
-     "p": "In 2004 a blue pansy gene was put in a rose, and the rose was mauve, not blue. What does this show?",
+     "p": "You want to know if bees go by colour or by brightness. What is the best test?",
      "opts": [
-      "A pigment's colour also depends on its surroundings",
-      "Gene transfer never works",
-      "Roses cannot make pigment"
+      "Food on a blue card among cards of many greys",
+      "One blue card in a dark room",
+      "Count the bees on one red card"
      ],
      "a": 0,
-     "why": "The pigment was made, but rose sap is too acid for it to look sky blue. The colour depends on the pigment and where it sits.",
-     "outcome": 3
+     "why": "Cards of many greys include one as bright as the blue card. If bees still go to the blue one, they are going by colour and not by brightness.",
+     "outcome": 4
     },
     {
      "t": "match",
@@ -3050,17 +3070,17 @@
     },
     {
      "t": "truefalse",
-     "p": "A green orange peel always means the orange is not ripe.",
-     "a": false,
-     "why": "False. In the warm south of India, oranges can be ripe and sweet while the peel stays green.",
-     "outcome": 5
+     "p": "Beetroot, red amaranth and bougainvillea all belong to one large group of related plants.",
+     "a": true,
+     "why": "True. Betalains are found only in one large group of related plants, which is why these three share the pigment.",
+     "outcome": 0
     },
     {
      "t": "write",
-     "p": "A gardener sees a yellow leaf and says 'The plant needs water.' What is missing from her reasoning?",
-     "a": "A yellow leaf can have many causes: it may be old, short of a nutrient, shaded or thirsty. She should look at which leaves changed, where and when.",
-     "why": "A strong answer says one colour has many causes and a gardener should look at the pattern.",
-     "outcome": 5,
+     "p": "Young mango leaves are red for a few days. Name one gain and one cost of this for the tree.",
+     "a": "It might help as a sunshade or a warning to insects. It might not help because making the red costs the tree sugar, and scientists have not agreed on a reason.",
+     "why": "A strong answer gives one proposed gain and one cost, and says the question is still open.",
+     "outcome": 6,
      "lines": 3
     },
     {
@@ -3094,15 +3114,15 @@
     },
     {
      "t": "mcq",
-     "p": "Which has been done in India for over 2,000 years?",
+     "p": "A friend says a fruit's red is only there to look pretty. Which evidence would test this?",
      "opts": [
-      "Red dye from a mineral called cinnabar only",
-      "Colouring butter with paint",
-      "Blue dye from the leaves of the indigo plant"
+      "Whether the fruit is heavy",
+      "Whether the fruit tastes sweet to the friend",
+      "Whether animals choose red fruit over the same fruit made green"
      ],
      "a": 2,
-     "why": "Dyers in India drew deep blue from indigo leaves, and the word indigo comes from a Greek word for India.",
-     "outcome": 7
+     "why": "A fair test changes only the colour and keeps the fruit the same, then counts the animals' choices.",
+     "outcome": 6
     }
    ]
   },
@@ -3156,7 +3176,7 @@
      "t": "mcq",
      "p": "A pink hydrangea turns blue in acid soil. What best explains it?",
      "opts": [
-      "The plant paints itself blue",
+      "The flower paints itself blue",
       "The pigment changes into chlorophyll",
       "Acid soil lets the roots take up aluminium, which joins the pigment"
      ],
@@ -3194,7 +3214,7 @@
     {
      "t": "write",
      "p": "How could you test whether bulbuls prefer red fruit to yellow fruit? Say what you keep the same.",
-     "a": "Put the same kind and amount of fruit in two groups, one dyed red and one yellow, in the same place and at the same time, and count visits. Keep the fruit, place and time the same.",
+     "a": "Put out the same fruit in two groups, one dyed red and one dyed yellow. Use the same amount, place and time, and count the visits.",
      "why": "A strong answer changes only the colour and keeps everything else the same.",
      "outcome": 6,
      "lines": 4
@@ -3239,31 +3259,31 @@
     },
     {
      "t": "fill",
-     "p": "Lemon juice is pH 2 and pure water is pH 7. Lemon juice is ____ steps down the scale from water.",
+     "p": "Vinegar is pH 3 and lemon juice is pH 2. Lemon juice is ____ times more acid than vinegar.",
      "a": [
-      "5",
-      "five"
+      "10",
+      "ten"
      ],
-     "why": "7 minus 2 is 5. Each step on the scale is a tenfold change in acidity.",
+     "why": "Lemon juice is one step down the scale. Each step down is ten times more acid.",
      "outcome": 1
     },
     {
      "t": "mcq",
-     "p": "A farmer saves seed from the deepest purple carrots each year for many years. What happens?",
+     "p": "One sweet potato has orange flesh and another has purple flesh. Which pigments?",
      "opts": [
-      "Nothing, seed has no effect",
-      "The carrots turn orange",
-      "The carrots get more purple over time"
+      "Both are carotenoids",
+      "The orange is anthocyanin and the purple is chlorophyll",
+      "The orange is carotenoid and the purple is anthocyanin"
      ],
      "a": 2,
-     "why": "Saving seed from plants with the colour you want makes the colour more common. This is how people changed carrot colour over centuries.",
-     "outcome": 7
+     "why": "Orange flesh holds carotenoids such as beta-carotene. Purple flesh holds anthocyanins, which dissolve in water.",
+     "outcome": 0
     },
     {
      "t": "write",
-     "p": "A fruit seller says 'red means ripe.' Give one fruit that makes her wrong.",
-     "a": "A guava is ripe when green. An orange in the warm south of India can be ripe while the peel is green.",
-     "why": "A strong answer names a fruit whose colour does not match its ripeness.",
+     "p": "A shop puts red 'ripe' and green 'not ripe' stickers on fruit. Name one person or one fruit it would fail.",
+     "a": "It would fail a person who cannot tell red from green, about 1 boy in 12. It would also fail a guava or a green orange, which are ripe while green.",
+     "why": "A strong answer names a person or a fruit for whom colour is not a sure sign.",
      "outcome": 5,
      "lines": 2
     }
@@ -3369,7 +3389,7 @@
   },
   {
    "t": "mcq",
-   "p": "Mustard looks plain yellow to us. What does a bee see?",
+   "p": "A sunflower looks plain yellow to us. What does a bee see?",
    "opts": [
     "Plain yellow, the same as us",
     "Nothing at all",
@@ -3465,8 +3485,8 @@
   }
  ],
  "applications": [
-  "A paediatrician or a school nutrition worker explains that orange and yellow fruit hold carotenoids, which the body cuts into vitamin A. Look at the fruit in a lunch box and count how many are orange or yellow.",
-  "Dyers in Bengal, Gujarat and Tamil Nadu still use indigo, madder and pomegranate rind for block-printed cloth. Look at a block-printed bedsheet and find where the dye is blue and where it is red.",
+  "Orange and yellow fruit hold carotenoids, which the body cuts into vitamin A. Open a lunch box or a fruit bowl and count how many fruits are orange or yellow.",
+  "Block printers in Gujarat and Rajasthan, and kalamkari painters in Andhra Pradesh, still use indigo and madder for cloth. Look at a block-printed bedsheet and find where the dye is blue and where it is red.",
   "Natural food colours from beetroot, turmeric and spinach are used in sweets and drinks instead of artificial ones. Read the label of a packet of ice cream or sweets and find a colour made from a plant.",
   "A fruit seller who ripens mangoes in a closed room with ethylene is using the gas that ripe fruit makes. Ask a fruit seller how she ripens her mangoes, and look for rice straw or paper bags.",
   "A farmer who saves seed from the reddest chillies each year is shaping colour. Ask a farmer or a seed seller which colour of brinjal or chilli people like in your area.",
@@ -3475,7 +3495,7 @@
  ],
  "spotted": [
   {
-   "text": "Put a ripe banana next to a green mango in a fruit bowl for two days. Notice that the mango softens sooner than a mango kept alone.",
+   "text": "Next time a mango or banana in your fruit bowl turns soft, look at the fruit beside it. Notice whether it ripens soon after, because a ripe fruit gives off a gas that hurries its neighbours.",
    "art": "A ripe banana beside a green mango on a plate in a kitchen."
   },
   {
@@ -3509,13 +3529,13 @@
  ],
  "ask_kids": [
   "You tasted a ripe mango and a raw one. How did they differ in colour, softness, smell and taste? What did the tree do in between?",
-  "If a bee sees ultraviolet and you do not, who sees the real flower?",
+  "After a jamun your tongue is purple. Where did the colour come from, and where does it go when you rinse your mouth?",
   "A white flower and a red flower on one bush: what is different inside them, and what is the same?",
   "Why do you think a flower would change colour after a visit?",
   "If you could not tell red from green, how would you choose a ripe tomato?",
   "Which colour in the kitchen changes when you add lemon or soap? Try one and guess first.",
-  "A tree makes a fruit sweet and coloured, and an animal carries away the seed. Who is helping whom?",
-  "Imagine a mango tree on a planet with no animals at all. Would the fruit still turn yellow and sweet? Why, or why not?"
+  "Pick any fruit at home. Name four clues, besides colour, that tell you it is ready to eat.",
+  "Which would a bee find easier from far away, a red hibiscus or a yellow one? What makes you think so?"
  ],
  "jokes": [
   {
@@ -3539,20 +3559,20 @@
    "a": "It had been calm and purple, and then it blushed."
   },
   {
-   "j": "Why did the carotenoid refuse to go in the pool?",
-   "a": "It preferred oil to water, and the pool had no olive oil."
+   "j": "What did the carotenoid say to the dal?",
+   "a": "'Please put me in the tadka. I do not mix with water.'"
   },
   {
    "j": "Why did the leaf say 'I am not turning yellow, I am just showing my true colours'?",
    "a": "Because the yellow carotenoids were there all along. The green just stopped hiding them."
   },
   {
-   "j": "Why could the bulbul always find the red fruit?",
-   "a": "She has four kinds of colour sensor, so she always had one extra reason to look."
+   "j": "Why did the bulbul eat the whole red chilli without a sip of water?",
+   "a": "The burn was written for mice, and she never got the letter."
   },
   {
-   "j": "What did the white pomegranate say to the red one?",
-   "a": "'One step in my recipe went missing, and I still look fine.'"
+   "j": "Why did the white jamun never stain anyone's tongue?",
+   "a": "The worker who makes the purple took the day off, and nobody covered for her."
   }
  ],
  "maths": [
@@ -3571,7 +3591,7 @@
    "explain": "Pink crossed with pink gives red, pink, pink and white in equal chances, a ratio of 1 : 2 : 1. 48 divided by 4 is 12, so 12 red, 2 x 12 = 24 pink and 12 white.",
    "math_unit": "math.probability.outcomes.L4",
    "context": "This problem uses the idea that colour is passed on by genes in steps, as Muriel Wheldale showed with snapdragons.",
-   "why_maths": "Counting the ways genes can pair up shows why a 1 : 2 : 1 pattern appears, and why real counts are close to this but not exact."
+   "why_maths": "Counting the ways genes can pair up shows why a 1 : 2 : 1 pattern appears. It also shows why real counts are close to this but not exact."
   },
   {
    "problem": "About 1 in every 12 men and 1 in every 200 women cannot tell red from green. In a hall with 120 men and 400 women, about how many of each do you expect? How many times more common is it in men than in women?",
@@ -3638,7 +3658,7 @@
    "mins": 5,
    "youtube": "",
    "status": "find-id",
-   "why": "To see a flower as a bee sees it, with its dark target in the middle.",
+   "why": "To see a flower through a bee's eyes, with a dark target in the middle.",
    "check": "Not chosen yet. A parent should preview it."
   }
  ],
@@ -3793,7 +3813,7 @@
     "a2",
     "ch1"
    ],
-   "plan": "A pinch of washing soda, handled by a grown-up, or a shaving of soap water is a stronger base that also works."
+   "plan": "Soap shaved into the water is a stronger base that also works. Use washing soda only with a grown-up."
   },
   {
    "id": "b-soap",

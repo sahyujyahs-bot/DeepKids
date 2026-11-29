@@ -1,0 +1,27 @@
+{
+ "unit": "sci.plants.colours-of-fruit-and-flowers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A mango hangs green for weeks and turns yellow in a few days, so who is the yellow for? In this lesson you test purple cabbage, turmeric and beetroot with lemon juice and baking soda, and find that three pigments behave in three different ways. You meet the four families of plant pigments, and you see how a plant builds, hides and takes apart colour as fruit ripens. You learn that a bee, a bulbul, a fruit bat and a child each meet a flower in a different way, and then you ask what colour a flower really is."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.p",
+   "value": "Match each pigment family to a colour in a plant."
+  },
+  {
+   "op": "set",
+   "path": "activities.5.flow.2.do",
+   "value": "Ask your child to think of why a plant would tell the truth about the nectar. Let them argue both sides."
+  },
+  {
+   "op": "set",
+   "path": "terms.33.example",
+   "value": "The tree gets seeds carried away and the bird gets a meal, so both gain."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
