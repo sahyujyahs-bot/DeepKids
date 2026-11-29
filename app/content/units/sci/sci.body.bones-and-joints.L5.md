@@ -729,9 +729,9 @@ She looked at the kolam, bright and whole on the wet ground. By evening it would
    **Answer:** People stay indoors, cover skin, and dirty air blocks rays. *Why:* Many studies find low vitamin D, and reasons include time indoors, clothing and air pollution. All skin makes vitamin D in the right sun.
 
 ## Videos
-- **How bones are built, broken and rebuilt** (To be chosen, 5 min) id `to find`: To see bone cells building and dissolving bone, and a break mending. *Check:* Choose a short video that shows osteoblasts, osteoclasts and the stages of healing, and says that bone is living tissue.
-- **The joints of the human body** (To be chosen, 5 min) id `to find`: To see hinge, ball and socket and pivot joints moving. *Check:* Choose a video that names the three kinds of joint and shows each moving.
-- **Standing and sitting well, with simple exercises** (To be chosen, 5 min) id `to find`: To see simple posture exercises for children. *Check:* Choose a video from a physiotherapist or yoga teacher for children, with the wall stand, mountain pose and cat and cow.
+- **How Bone Fractures Heal? | How Does a Broken Bone Heal? | Process of Bone Healing** (Dr. Binocs Show (Peekaboo Kidz), 5 min) id `yovH2-Uw7i8`: To see how a broken bone is mended, step by step. *Check:* 
+- **Joints | Physiology | Biology** (FuseSchool, 5 min) id `NF51ioK6U14`: To see the joints of the body and how each one moves. *Check:* 
+- **Mountain Pose** (Yogify Kids, 1 min) id `vgP1xRq8hCM`: To see the standing-tall posture that children can practise to sit and stand well. *Check:* 
 
 ## Quiz
 1. (mcq) Why does bone resist both snapping and bending?  

@@ -24,6 +24,23 @@
   "sci.water.rainwater-harvesting.L3",
   "sci.genetics.albinism.L4",
   "sci.plants.colours-of-fruit-and-flowers.L4",
-  "sci.family.my-family.L1"
+  "sci.family.my-family.L1",
+  "sci.basic-needs.my-house.L1",
+  "sci.basic-needs.clothes.L1",
+  "sci.water.water-at-home.L1",
+  "sci.plants.plants-near-me.L1",
+  "sci.animals.pets-and-birds.L2",
+  "sci.community.neighbourhood-and-help.L2",
+  "sci.body.how-we-breathe.L3",
+  "sci.body.inside-a-tooth.L4",
+  "sci.body.gut-and-bladder-health.L4",
+  "sci.electricity.circuits.L4",
+  "sci.evolution.inheritance.L4",
+  "sci.body.bones-and-joints.L5",
+  "sci.food.junk-food.L5",
+  "sci.health.diseases-of-modern-living.L5",
+  "sci.plants.flower-parts-and-sexes.L5",
+  "sci.plants.new-plants-without-seeds.L5",
+  "sci.air.fresh-air-in-the-house.L5"
  ]
 }

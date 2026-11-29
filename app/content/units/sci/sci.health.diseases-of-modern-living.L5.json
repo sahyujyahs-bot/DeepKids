@@ -3180,31 +3180,25 @@
  ],
  "videos": [
   {
-   "title": "How the body controls blood sugar, with insulin",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see glucose, insulin and cells in a simple animation.",
-   "check": "Choose a short animation that shows cells taking glucose in with insulin, and that does not blame people."
+   "title": "Insulin and Glucagon",
+   "channel": "FuseSchool",
+   "mins": 2,
+   "youtube": "y9Bdi4dnSlg",
+   "why": "To see how insulin and glucagon keep blood sugar steady, in a simple animation."
   },
   {
-   "title": "How blood pressure is measured and what the numbers mean",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a cuff used and to hear what the two numbers mean.",
-   "check": "Choose a clear video from a doctor or a health group, ideally in India."
+   "title": "Blood Pressure, Explained",
+   "channel": "Cleveland Clinic",
+   "mins": 2,
+   "youtube": "pr29CWlkg8Y",
+   "why": "To hear what the two numbers in a blood pressure reading mean."
   },
   {
-   "title": "Iron, anaemia and how to help the body take in iron",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why iron matters and what helps it in.",
-   "check": "Choose a short video that names foods, vitamin C and tea, and that does not blame families."
+   "title": "Iron Absorption & Vitamin C",
+   "channel": "Dr Matt & Dr Mike",
+   "mins": 4,
+   "youtube": "KY3hFx_J2oY",
+   "why": "To see how vitamin C helps the body take in iron from food."
   }
  ],
  "links": [],

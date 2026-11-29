@@ -700,9 +700,9 @@ She fetched one from her bag, turned it to the back and read the list out loud, 
    **Answer:** Scientists still argue about whether they are harmless. *Why:* Evidence is still being gathered, so the fair answer is that the question is open.
 
 ## Videos
-- **How a packet snack is made, from corn to crisp** (To be chosen, 5 min) id `to find`: To see extrusion, frying and flavouring in a factory. *Check:* Choose a short video that shows a puffed snack being made, and check that it does not name or advertise a brand.
-- **How to read a food label in India** (To be chosen, 5 min) id `to find`: To see how to read the ingredient list and nutrition table on an Indian packet. *Check:* Choose a clear video from a health or consumer group in India, and check it says ingredients are listed from most to least.
-- **What sugar does to teeth** (To be chosen, 5 min) id `to find`: To see acid attacks on enamel and how saliva helps. *Check:* Choose a short video from a dental group that explains acid attacks and says that how often matters.
+- **How It's Made - Potato Chips** (How It's Made Archive, 4 min) id `eXI-hQ9UMGU`: To see how a packet of potato chips is made in a factory, from frying to seasoning. *Check:* 
+- **How to Read Food Labels | Food Safety and Standards Authority of India** (Food Safety and Standards Authority of India (FSSAI), 5 min) id `0vypxpdmwEs`: To see how to read an Indian food label, from the ingredient list to the nutrition table. *Check:* 
+- **What causes cavities? - Mel Rosenberg** (TED-Ed, 5 min) id `zGoBFU1q4g0`: To see how sugar feeds mouth bacteria, which make acid that attacks teeth, and how saliva helps. *Check:* 
 
 ## Quiz
 1. (mcq) Which description best fits what people mean by junk food?  

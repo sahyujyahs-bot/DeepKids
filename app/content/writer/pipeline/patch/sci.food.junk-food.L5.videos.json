@@ -1,0 +1,38 @@
+{
+ "unit": "sci.food.junk-food.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How It's Made - Potato Chips",
+    "channel": "How It's Made Archive",
+    "mins": 4,
+    "youtube": "eXI-hQ9UMGU",
+    "why": "To see how a packet of potato chips is made in a factory, from frying to seasoning."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to Read Food Labels | Food Safety and Standards Authority of India",
+    "channel": "Food Safety and Standards Authority of India (FSSAI)",
+    "mins": 5,
+    "youtube": "0vypxpdmwEs",
+    "why": "To see how to read an Indian food label, from the ingredient list to the nutrition table."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What causes cavities? - Mel Rosenberg",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "zGoBFU1q4g0",
+    "why": "To see how sugar feeds mouth bacteria, which make acid that attacks teeth, and how saliva helps."
+   }
+  }
+ ]
+}

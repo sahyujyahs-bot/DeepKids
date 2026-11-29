@@ -719,9 +719,9 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
    **Answer:** Longer lives and changed daily life both play a part. *Why:* More people now live long enough for slow illnesses to show, and food, work and movement have changed. Both parts matter.
 
 ## Videos
-- **How the body controls blood sugar, with insulin** (To be chosen, 5 min) id `to find`: To see glucose, insulin and cells in a simple animation. *Check:* Choose a short animation that shows cells taking glucose in with insulin, and that does not blame people.
-- **How blood pressure is measured and what the numbers mean** (To be chosen, 5 min) id `to find`: To see a cuff used and to hear what the two numbers mean. *Check:* Choose a clear video from a doctor or a health group, ideally in India.
-- **Iron, anaemia and how to help the body take in iron** (To be chosen, 5 min) id `to find`: To see why iron matters and what helps it in. *Check:* Choose a short video that names foods, vitamin C and tea, and that does not blame families.
+- **Insulin and Glucagon** (FuseSchool, 2 min) id `y9Bdi4dnSlg`: To see how insulin and glucagon keep blood sugar steady, in a simple animation. *Check:* 
+- **Blood Pressure, Explained** (Cleveland Clinic, 2 min) id `pr29CWlkg8Y`: To hear what the two numbers in a blood pressure reading mean. *Check:* 
+- **Iron Absorption & Vitamin C** (Dr Matt & Dr Mike, 4 min) id `KY3hFx_J2oY`: To see how vitamin C helps the body take in iron from food. *Check:* 
 
 ## Quiz
 1. (mcq) Which illness is non-communicable?  

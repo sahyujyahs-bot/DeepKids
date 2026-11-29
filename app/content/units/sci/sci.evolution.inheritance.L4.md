@@ -681,9 +681,9 @@ She looked across at Iniyan, who was counting the pots a third time. He hated co
    **Answer:** One stretch of DNA can be read in several ways. *Why:* Reading one stretch in several ways can give several proteins, so the neat rule has exceptions. The other two facts are true but do not break the rule.
 
 ## Videos
-- **Gregor Mendel and his pea plants** (To be chosen, 5 min) id `to find`: To see peas crossed and counted, and why a hidden feature comes back. *Check:* Choose a short video that shows Mendel's crosses and the 3 to 1 count, and check that it says features do not blend.
-- **From DNA to protein, explained simply** (To be chosen, 5 min) id `to find`: To see a cell reading a gene and building a protein. *Check:* Choose a short video that shows DNA letters read in threes and a chain folding into a protein.
-- **Why variety in crops keeps a harvest safe** (To be chosen, 5 min) id `to find`: To see how one disease can harm a field of identical plants and how mixed varieties protect harvests. *Check:* Choose a video about banana or rice varieties, ideally from India, that explains the risk of one kind.
+- **How Mendel's pea plants helped us understand genetics** (TED-Ed, 3 min) id `Mehz7tCxjSE`: To see Mendel's pea crosses, and why a hidden feature can come back in the next generation. *Check:* 
+- **From DNA to protein - 3D** (yourgenome, 3 min) id `gG7uCskUOrA`: To see the letters of a gene read and a protein built, in 3D. *Check:* 
+- **The banana is under threat** (Vox, 9 min) id `zOiWxHmkxCo`: To see how one disease can wipe out a field of one kind of banana, and why mixed kinds are safer. *Check:* 
 
 ## Quiz
 1. (mcq) Fifty marigold seedlings grow from one seed packet. What will a careful measurer find?  

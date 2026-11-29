@@ -1,0 +1,38 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Mendel's pea plants helped us understand genetics",
+    "channel": "TED-Ed",
+    "mins": 3,
+    "youtube": "Mehz7tCxjSE",
+    "why": "To see Mendel's pea crosses, and why a hidden feature can come back in the next generation."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "From DNA to protein - 3D",
+    "channel": "yourgenome",
+    "mins": 3,
+    "youtube": "gG7uCskUOrA",
+    "why": "To see the letters of a gene read and a protein built, in 3D."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The banana is under threat",
+    "channel": "Vox",
+    "mins": 9,
+    "youtube": "zOiWxHmkxCo",
+    "why": "To see how one disease can wipe out a field of one kind of banana, and why mixed kinds are safer."
+   }
+  }
+ ]
+}

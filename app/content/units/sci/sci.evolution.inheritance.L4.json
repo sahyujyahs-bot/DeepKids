@@ -3025,31 +3025,25 @@
  ],
  "videos": [
   {
-   "title": "Gregor Mendel and his pea plants",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see peas crossed and counted, and why a hidden feature comes back.",
-   "check": "Choose a short video that shows Mendel's crosses and the 3 to 1 count, and check that it says features do not blend."
+   "title": "How Mendel's pea plants helped us understand genetics",
+   "channel": "TED-Ed",
+   "mins": 3,
+   "youtube": "Mehz7tCxjSE",
+   "why": "To see Mendel's pea crosses, and why a hidden feature can come back in the next generation."
   },
   {
-   "title": "From DNA to protein, explained simply",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a cell reading a gene and building a protein.",
-   "check": "Choose a short video that shows DNA letters read in threes and a chain folding into a protein."
+   "title": "From DNA to protein - 3D",
+   "channel": "yourgenome",
+   "mins": 3,
+   "youtube": "gG7uCskUOrA",
+   "why": "To see the letters of a gene read and a protein built, in 3D."
   },
   {
-   "title": "Why variety in crops keeps a harvest safe",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how one disease can harm a field of identical plants and how mixed varieties protect harvests.",
-   "check": "Choose a video about banana or rice varieties, ideally from India, that explains the risk of one kind."
+   "title": "The banana is under threat",
+   "channel": "Vox",
+   "mins": 9,
+   "youtube": "zOiWxHmkxCo",
+   "why": "To see how one disease can wipe out a field of one kind of banana, and why mixed kinds are safer."
   }
  ],
  "links": [],

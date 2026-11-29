@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.diseases-of-modern-living.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Insulin and Glucagon",
+    "channel": "FuseSchool",
+    "mins": 2,
+    "youtube": "y9Bdi4dnSlg",
+    "why": "To see how insulin and glucagon keep blood sugar steady, in a simple animation."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Blood Pressure, Explained",
+    "channel": "Cleveland Clinic",
+    "mins": 2,
+    "youtube": "pr29CWlkg8Y",
+    "why": "To hear what the two numbers in a blood pressure reading mean."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Iron Absorption & Vitamin C",
+    "channel": "Dr Matt & Dr Mike",
+    "mins": 4,
+    "youtube": "KY3hFx_J2oY",
+    "why": "To see how vitamin C helps the body take in iron from food."
+   }
+  }
+ ]
+}
