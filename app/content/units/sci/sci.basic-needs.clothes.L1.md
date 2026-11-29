@@ -9,7 +9,7 @@
 0. I can give five reasons why people wear clothes: weather, safety, work, custom and comfort.
 1. I can explain that warm clothes hold the body's own warmth and do not make warmth.
 2. I can say where cotton, silk, wool and synthetic cloth come from.
-3. I can name clothes that girls, boys and grown-ups wear at home, and say why no kind of clothing belongs to girls only or to boys only.
+3. I can name clothes that girls, boys and grown-ups wear at home. I can say why no kind of clothing belongs to girls only or to boys only.
 4. I can name clothes worn in three different parts of India and say how they suit the place.
 5. I can say how to wash, dry and store cotton clothes and silk clothes.
 
@@ -28,11 +28,12 @@
 - **Uniform**: Clothes that everyone in a school or a team wears. *e.g.* Children at one school wear the same uniform.
 - **Custom**: A way of doing things that a group has followed for a long time. *e.g.* Wearing new clothes at Pongal is a custom.
 - **Khadi**: Cloth woven by hand from hand-spun thread. *e.g.* A khadi kurta feels a little rough and very light.
+- **Dhoti**: A long cotton cloth that is wrapped round the waist and between the legs. *e.g.* Gandhi wore a short dhoti made of khadi.
 - **Fibre**: A very thin strand, like a hair. *e.g.* A cotton ball is made of thousands of fibres.
 - **Thread**: Many fibres twisted together into one long string. *e.g.* A tailor sews a button on with a thread.
 - **Spinning**: Twisting fibres into thread. *e.g.* A spinner twists cotton fibres into thread on a wheel.
 - **Weaving**: Crossing threads over and under one another to make cloth. *e.g.* A weaver makes a saree by weaving.
-- **Knitting**: Making cloth from one long thread by making loops. *e.g.* A grandparent knits a woollen cap with two needles.
+- **Knitting**: Making cloth from one long thread by making loops. *e.g.* Someone you know knits a woollen cap with two needles.
 - **Handloom**: A weaving frame that is worked by hand and foot. *e.g.* Kanchipuram sarees are woven on handlooms.
 - **Cotton**: A soft white fibre that grows around the seeds of the cotton plant. *e.g.* A white cotton shirt is made from the fibres of the cotton plant.
 - **Boll**: The fruit of the cotton plant. It splits open when ripe. *e.g.* A ripe boll shows a ball of white fluff.
@@ -63,6 +64,9 @@
 - **Mundu**: A cotton cloth wrapped round the waist, worn in Kerala. *e.g.* A mundu is white with a gold border for Onam.
 - **Ice**: Water that has frozen hard. *e.g.* Ice melts in your hand.
 - **Molecule**: A tiny bit of a thing, too small to see, made of atoms joined together. *e.g.* Water is made of molecules, and so is the plastic in a raincoat.
+- **Kasavu**: Cream-coloured cotton cloth with a gold border, worn in Kerala. *e.g.* Many people in Kerala wear kasavu on Onam.
+- **Lungi**: A cloth wrapped round the waist and tucked in, often checked or coloured. *e.g.* Many men in South India wear a lungi at home.
+- **Mekhela chador**: The two-piece dress of Assam: a wrapped skirt called a mekhela and a long cloth over it called a chador. *e.g.* Many women in Assam wear a mekhela chador of Assam silk on Bihu.
 
 ## Explanations
 ### Clothes are a covering that we put on and take off · *defined*
@@ -128,7 +132,7 @@ A silkworm eats mulberry leaves for about a month. Then they spin a case round t
 - e.g. Karnataka makes more mulberry silk than any other Indian state.
 - **Weavers of eri silk in Assam and Meghalaya:** The eri silk moth leaves the cocoon alive through an open end. The empty cocoons are then spun into thread, as cotton is. Eri silk is less shiny, and no silkworm is killed for the thread.
 - **Kusuma Rajaiah, a handloom officer in Hyderabad, from about 1990:** He worked out a way to let mulberry silk moths come out of their cocoons before the silk is taken. He called the cloth ahimsa silk. Ahimsa means not harming. The thread is broken into pieces, so the cloth costs more and is less smooth.
-- **Silk farmers and weavers of Karnataka and Tamil Nadu:** Lakhs of families earn their living from mulberry silk, and many of the workers are women. They point out that the unbroken thread gives the strongest, smoothest cloth, and that the boiled silkworms are used as food for fish and hens.
+- **Silk farmers and weavers of Karnataka and Tamil Nadu:** Lakhs of families earn their living from mulberry silk, and many of the workers are women. They point out that the unbroken thread gives the strongest, smoothest cloth, and that some of the silkworms are used as food for fish and hens.
 ### Wool comes from the coat of a sheep · *defined*
 **Definition:** Wool is the thick, curly hair of sheep. The hair of some goats, yaks, camels and rabbits is also spun into warm thread.
 
@@ -161,7 +165,7 @@ At home, children wear T-shirts, shorts, frocks, skirts, pavadais, pyjamas and b
 - e.g. About a hundred years ago, some shops in America advised pink for boys and blue for girls. Later the custom there turned the other way round.
 - e.g. A kurta is worn by people of every age, girls and boys, women and men.
 - **Families and schools that keep separate clothes for girls and boys:** Many people feel that such customs give order and a sense of belonging, and they enjoy the difference.
-- **Schools that have chosen one uniform for all, such as some government schools in Kerala since 2021:** These schools let every child wear a shirt and trousers. They say children should run, climb and cycle with equal ease, and that clothes should not sort children into two kinds.
+- **Schools that have chosen one uniform for all, such as some government schools in Kerala in recent years:** These schools let every child wear a shirt and trousers. They say children should run, climb and cycle with equal ease, and that clothes should not sort children into two kinds.
 ### Caring for cotton clothes and silk clothes · *defined*
 **Definition:** Caring for clothes means washing, drying and storing them in a way that keeps the cloth strong and clean for a long time.
 
@@ -169,7 +173,7 @@ Cotton is tough. Wash cotton clothes in water with soap, rinse them and dry them
 - e.g. Many families keep dried neem leaves among stored silk and wool. Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
 - e.g. A torn seam or a lost button can be mended with a needle and thread, and the shirt lasts another year.
 - e.g. Clothes put away damp grow mould, a fungus who lives in damp, dark places. So clothes must be fully dry before they are folded.
-### Every animal has a covering, and people are the animal who borrows one · *idea*
+### Every animal has a covering, and people borrow theirs from other living beings · *idea*
 A bird has feathers, a bear has fur and a fish has scales. A person has skin with only thin hair. So people borrow coverings from others: fibre from the cotton plant, a coat from the sheep, a cocoon from the silkworm. A few other animals also put on a covering. A hermit crab moves into an empty shell and changes it for a bigger one as they grow. When did people first wear clothes, and why did our own fur become so thin? Scientists have ideas, and no sure answer.
 - e.g. A caddisfly's young live in streams. Each one builds a tube of sand grains and bits of leaf round their soft body, and carries it about.
 - e.g. A dog sheds their thick winter coat when summer comes. That is a change of clothes that the body does without help.
@@ -177,11 +181,11 @@ A bird has feathers, a bear has fur and a fish has scales. A person has skin wit
 - **Scientists who think thin fur helped against insects living on the skin:** Thick fur shelters lice, fleas and ticks, who carry illness. Mark Pagel and Walter Bodmer suggested in 2003 that people with less fur stayed healthier. The two ideas may both be partly right.
 
 ## Mostly agreed
-- Washing synthetic clothes sends tiny plastic fibres into rivers and the sea. *How we know:* In 2016 Imogen Napper and Richard Thompson at the University of Plymouth in England washed different cloths in a machine and counted what came out. One full load of acrylic clothes shed several lakh tiny fibres. Such fibres have since been found in sea water, in fish and in rain.
+- One wash of acrylic clothes can send about seven lakh tiny fibres down the drain. *How we know:* In 2016 Imogen Napper and Richard Thompson at the University of Plymouth in England washed different cloths in a machine and counted what came out. A full load of acrylic clothes shed the most. Such fibres have since been found in sea water and in fish.
 - People have worn woven, stitched clothes for at least 5,000 years. *How we know:* A linen shirt found at Tarkhan in Egypt, with sleeves and pleats, was tested in 2015 and found to be more than 5,000 years old. Linen is cloth made from the flax plant. Older clothes surely existed, but cloth rots, so very few have lasted.
 
 ## How we found out
-**Mark Stoneking, Ralf Kittler, Manfred Kayser, Melissa Toups, David Reed, 2003 to 2011.** When did people first wear clothes? For a long time this seemed impossible to find out. Cloth, fur and leather rot away, so the oldest clothes are gone. Needles made of bone do last, and some are about 50,000 years old, but people may have wrapped themselves in skins long before they sewed. In 2003 Mark Stoneking, Ralf Kittler and Manfred Kayser in Germany tried a different way in. People carry two kinds of lice. Head lice live in hair. Body lice live in clothing and cannot live without clothes. So body lice could only have begun after people started wearing clothes regularly. The team compared the DNA of the two kinds. DNA is the long molecule in every living cell that carries the instructions for building a body, and DNA changes slowly, at a steady rate, over time. The small differences showed that body lice split from head lice roughly 70,000 years ago. In 2011 Melissa Toups and David Reed in America used more DNA and got an older answer, up to about 1,70,000 years. The exact date is still argued over. What is agreed is that a tiny insect kept a record that cloth could not.  
+**Mark Stoneking, Ralf Kittler, Manfred Kayser, Melissa Toups, David Reed, 2003 to 2011.** When did people first wear clothes? For a long time this seemed impossible to find out. Cloth, fur and leather rot away, so the oldest clothes are gone. Needles made of bone do last, and some are about 50,000 years old, but people may have wrapped themselves in skins long before they sewed. In 2003 Mark Stoneking, Ralf Kittler and Manfred Kayser in Germany tried a different way in. People carry two kinds of lice. Head lice live in hair. Body lice live in clothing and cannot live without clothes. So body lice could only have begun after people started wearing clothes regularly. The team compared the DNA of the two kinds. DNA is the long molecule in every living cell that carries the instructions for building a body. DNA changes slowly, at a steady rate, over time. The small differences showed that body lice split from head lice roughly 70,000 years ago. In 2011 Melissa Toups and David Reed in America used more DNA and got an older answer, up to about 1,70,000 years. The exact date is still argued over. What is agreed is that a tiny insect kept a record that cloth could not.  
 *What people believed before:* Since cloth and skins rot away, nobody could ever find out when people began to wear clothes.
 
 ## Challenging perspectives
@@ -202,15 +206,15 @@ We have been learning what clothes do and where cloth comes from. Now we ask wha
 *Habit it breaks:* We say 'a warm sweater' and 'a hot blanket'. Those words put the warmth inside the cloth. They hide the real source, which is the living body under the cloth.  
 *Evidence:* Two ice cubes of the same size sat in the same room. The bare one melted first. The one wrapped in woollen cloth was still mostly ice.
 
-- *who am i:* The warmth under your sweater is yours. Your body makes it from the food you ate. You are a small fire that keeps itself going, and clothes only help you hold on to what you make.
-- *what is life:* Your shirt was a cotton plant, your sweater was a sheep's coat and your silk was a caterpillar's house. Each of them made that covering to protect their own life. When you dress, you are wrapped in the work of other living beings.
+- *who am i:* The warmth under your sweater is yours. Your body makes it from the food you ate, all day and all night. Clothes only help you hold on to what you make.
+- *what is life:* Your shirt was a cotton plant, your sweater was a sheep's coat and your silk was a caterpillar's house. Each of them first made that covering for their own life. The plant made the fibres to carry her seeds, the sheep made her coat to keep warm, and the caterpillar made the cocoon to change inside. When you dress, you are wrapped in the work of other living beings.
 - *what is this world:* Warmth always moves from a warmer thing to a cooler thing, through everything in between. Your body, your shirt, the air and the ice cube are all part of one flow of warmth. A cloth cannot stop the flow. It can only slow it.
 
 The test showed that the cloth is only a go-between. The warmth belongs to the body, and the body got it from food, and the food got it from sunlight on leaves. So the warmth under your sweater began in the Sun and passed through a plant on the way to you. The cloth itself was also once alive, as a plant, a sheep's coat or a cocoon. Old Indian poets used cloth to think about the body and the self, and their words are given below. Not everyone accepts what they taught, and that view is given too.
 
 - **Bhagavad Gita, chapter 2, verse 22:** As a person takes off worn-out clothes and puts on new ones, the Gita says, the self leaves a worn-out body and takes a new one. (The lesson found that clothes are a covering we can change, while the warmth comes from the wearer. The Gita uses that same everyday fact as a picture: the body is the covering, and the self is the wearer. Science has not found a self that changes bodies, so this is a teaching and not a finding.)
 - **Kabir, the song 'Jhini jhini bini chadariya', 15th century CE:** Kabir was a weaver of Varanasi. He sang that the body is a very fine cloth, woven with great care. Everyone wears this cloth and soils it. He tried to wear it with care and give it back clean. (You learnt that cloth must be cared for to last, cotton in one way and silk in another. Kabir asks for the same care for the body we are given.)
-- **Henry David Thoreau, 'Walden', chapter 1, 'Economy', 1854:** Thoreau wrote that we often know a person's coat better than the person, and that clothes should never be mistaken for the one inside them. (The lesson showed that no cloth belongs by nature to girls or to boys, and that a uniform or a festival dress is a custom. The covering tells us about customs. It does not tell us who someone is.)
+- **Henry David Thoreau, 'Walden', chapter 1, 'Economy', 1854:** Thoreau warned against judging a person by their clothes. He wrote that we should look for a new wearer of clothes, and not only for new clothes. (The lesson showed that no cloth belongs by nature to girls or to boys, and that a uniform or a festival dress is a custom. The covering tells us about customs. It does not tell us who someone is.)
 - Science (settled): A resting child gives off warmth at about the rate of a small light bulb, all day and all night. All of it comes from food.
 - Other view, The Charvaka thinkers of old India, and many scientists today: There is a body, and nobody inside wearing it. When the body stops, the person ends. On this view the Gita's picture of changing clothes is a comforting story, and the warmth of a body is chemistry and nothing more.
 - Practice, Feel your own warmth (3 min): Hold your two palms close together without letting them touch. Wait and breathe slowly. Can you feel warmth between them? That warmth is being made inside you right now. Now cup your hands round your cheeks. Now slide one hand under your sleeve. Is it warmer there? Your clothes have been holding your warmth all day.
@@ -231,11 +235,13 @@ The test showed that the cloth is only a go-between. The warmth belongs to the b
 
 By ten in the morning the fish market in Madurai was already hot. Nila, who was six, held the cloth bag. Her friend Iniyan, who was also six, held his nose.
 
-Mariyam akka sold fish at the corner stall. Her seer fish and sardines lay shining on a bed of crushed ice. Behind her sat something big and lumpy, wrapped in an old grey blanket and a sack.
+Flies buzzed over the sardines, and a radio somewhere played an old Tamil film song. Mariyam akka sold fish at the corner stall. Her seer fish and sardines lay shining on a bed of crushed ice. Behind her sat something big and lumpy, wrapped in an old grey blanket and a sack.
 
 'What is under there?' asked Iniyan.
 
 'My ice block,' said Mariyam akka. 'For the afternoon.'
+
+'The ice costs me more than the fish,' she added. 'So I wrap it up the way people wrap a new baby.'
 
 Iniyan's mouth fell open. 'Akka! You put a blanket on ice? A blanket is hot! My blanket makes me so hot at night that I kick it off. Your ice will be water by lunch.'
 
@@ -253,7 +259,7 @@ Iniyan thought. 'No. The bench has no warmth to...' He stopped.
 
 'To what?' asked Nila.
 
-'To keep,' said Iniyan slowly. 'I am warm. The blanket keeps my warm in. The bench is not warm, so there is nothing for the blanket to keep.'
+'To keep,' said Iniyan slowly. 'I am warm. The blanket keeps my warmth in. The bench is not warm, so there is nothing for the blanket to keep.'
 
 'And my ice?' asked Mariyam akka.
 
@@ -325,7 +331,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
   - Wait: Leave the plates for 10 minutes
 - **e1s4 (10 min)**  
   *Parent does:* At 20 minutes, look again and fill in the table. At 30 minutes, look once more, and then unwrap the cube fully. Feel the wool. Is it warm or cold? Is it wet?  
-  *Parent says:* At the start, the sweater was in the room's warmth. Where is the ice's cold going?  
+  *Parent says:* The room is warm and the ice is cold. Which way is the warmth trying to go? What did the wool do to it?  
   *Child mode:* Look at 20 and 30 minutes. Fill in the table. Feel the wool.
   - Ask: What do you notice about the wool? (good: It is cold or damp where the ice was.; It is not hot.)
   - Note: In a warm room the bare cube is mostly water in 15 to 25 minutes, and the wrapped cube is still mostly ice. If both are gone in under 20 minutes, the room is very hot, so repeat with larger cubes. If neither has changed much by 30 minutes, give it another 10 minutes.
@@ -424,7 +430,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 ### a4 · Label detectives: where did my clothes begin? (15 min)
 - **record:** A list of the five clothes and the sheet each one went on.
 - **a4s1 (5 min)**  
-  *Parent does:* Lay out the three sheets. Show how to find the label inside the neck or the side seam of a piece of clothing. Read it aloud. The words cotton, linen and viscose are plant cloth. Wool, silk and pashmina are animal cloth. Polyester, nylon, acrylic and elastane are factory cloth.  
+  *Parent does:* Lay out four sheets, marked Plant, Animal, Factory and Not sure. Show how to find the label inside the neck or the side seam of a piece of clothing. Read it aloud. The words cotton, linen and jute are plant cloth. Wool, silk and pashmina are animal cloth. Polyester, nylon, acrylic and elastane are factory cloth.  
   *Parent says:* Where do you think a cotton shirt began? What about a polyester one?  
   *Child mode:* Find the label in a shirt. Say the word on it.
   - Note: Many clothes mix cloths, such as 60 per cent cotton and 40 per cent polyester. Put those on the sheet of the biggest part, or on the Not sure sheet. Hand-made clothes may have no label.
@@ -541,8 +547,8 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    **Answer:** cotton → the fluff of the cotton boll; silk → the cocoon of a silkworm; wool → the coat of a sheep; pashmina → the fine hair of Ladakh's goats. *Why:* Each cloth begins in a living being. Cotton grows on a plant, and silk, wool and pashmina come from animals.
 5. (fill) Crossing threads over and under one another to make cloth is called ____.  
    **Answer:** ['weaving']. *Why:* Weaving crosses threads over and under, like a mat. In knitting, one thread is made into loops.
-6. (write) A silk dupatta and a cotton towel are both dirty. Say how you would wash each one.  
-   **Answer:** Cotton: wash with soap and water, rinse, dry in the Sun. Silk: wash gently in cold water with mild soap, do not wring it, dry in shade.. *Why:* Cotton is tough, and silk is delicate. Each needs the care that suits its fibre.
+6. (write) In a very hot, wet forest, wet cloth stays wet on the skin. Why might people there wear very little?  
+   **Answer:** Cloth that cannot dry stays wet against the skin and can harm it. The air is already warm, so the body needs no extra warmth. Many forest peoples use paint, leaves and ornaments instead.. *Why:* Clothes suit the place. Where the air is always warm and damp, cloth that cannot dry does more harm than good.
 7. (odd) Which one is NOT made in a factory?  
    Options: Nylon / Polyester / Wool / A plastic raincoat  
    **Answer:** 2. *Why:* Wool comes from sheep. Nylon, polyester and plastic are made in factories.
@@ -572,7 +578,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 8. (fill) Dried neem leaves are kept near stored silk and wool to keep ____ away.  
    **Answer:** ['moths', 'moth']. *Why:* Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
 9. (draw) Draw a person dressed for a very cold, windy day. Label each layer.  
-   **Answer:** A person with a vest, a shirt, a sweater and a jacket, a cap and socks, each layer labelled, and a note that air between layers holds warmth.. *Why:* Layers hold still air, and still air passes warmth slowly.
+   **Answer:** A person with a vest, a shirt, a sweater, a jacket, a cap and socks, each layer labelled. A good answer adds that air between layers holds warmth.. *Why:* Layers hold still air, and still air passes warmth slowly.
 10. (mcq) Washing polyester clothes sends tiny plastic threads down the drain. What is this?  
    Options: A gain for the rivers / Something only wool does / A cost of a cheap cloth that people weigh up  
    **Answer:** A cost of a cheap cloth that people weigh up. *Why:* Synthetic cloth is strong and cheap, and it has a cost for rivers. People still disagree about which cloth is kindest to the Earth.
@@ -593,7 +599,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    Options: On a sheep's back / In a cotton field / In a factory, from oil  
    **Answer:** In a factory, from oil. *Why:* Polyester is a synthetic fibre made in a factory from oil. Wool comes from a sheep and cotton from a plant. Look at the label on your own clothes.
 4. (mcq) Men in Tamil Nadu often wear a veshti, which is a wrapped skirt. What does this show?  
-   Options: Customs about who wears what differ from place to place / Men are wearing the wrong clothes / Veshtis are only for girls  
+   Options: Customs about who wears what differ from place to place / Men there wear it only for weddings / A wrapped cloth is not real clothing  
    **Answer:** Customs about who wears what differ from place to place. *Why:* Who wears what is a custom, and customs differ and change. Cloth does not know who is wearing it.
 5. (mcq) Which dress best suits the cold of Ladakh?  
    Options: A thin cotton veshti / A thick woollen goncha / A silk saree with no layers  
@@ -623,7 +629,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 ## Applications
 - A tiffin box wrapped in a thick cloth keeps curd or buttermilk cool till lunch. The cloth slows the warmth of the air from reaching the food. Wrap a bottle of cold water in a towel and see how long it stays cool.
 - Ice sellers in markets pack big blocks of ice in thick sacks, so that the ice lasts through the afternoon. They use the same idea as a sweater.
-- In Meghalaya, the Khasi people wear a rain shield called a knup, made of bamboo and leaves, so that both hands are free to work in the rain. It is a clothing that solves one problem.
+- In Meghalaya, the Khasi people wear a rain shield called a knup, made of bamboo and leaves. It keeps the rain off and leaves both hands free to work. It is a clothing that solves one problem.
 - A steel flask keeps hot tea hot, and cold buttermilk cold, because it slows warmth from passing in or out.
 - Kanchipuram in Tamil Nadu and Pochampally in Telangana are famous for cloth woven on handlooms. A weaver crosses threads over and under, just as you did with strips of paper.
 - Many families keep dried neem leaves among stored silk and wool, because moth caterpillars stay away from the smell. A good store keeps cloth safe for years.
@@ -639,7 +645,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 - Look at a shop that sells ice or at a fish stall. Notice how the ice is wrapped in a sack or a cloth, and what that does for the ice.
 
 ## Open questions
-- **When did people first begin to wear clothes?** Cloth and skins rot away. The lice studies give answers between about 70,000 and 1,70,000 years ago, and the range is wide because the rate at which DNA changes is itself an estimate.
+- **When did people first begin to wear clothes?** Cloth and skins rot away. The lice studies give answers between about 70,000 and 1,70,000 years ago. The range is wide because the rate at which DNA changes is itself an estimate.
 - **Why did human beings lose most of their fur?** Cooling by sweat, fewer insects on the skin and other ideas each fit some of the facts. Skin and hair do not turn into fossils easily, so there is little direct evidence.
 - **What do the tiny plastic fibres from clothes do to fish, to soil and to us?** The fibres have been found in water, air, food and human blood. Scientists are still measuring whether, and how much, they harm living bodies.
 - **Does a silkworm feel pain when the cocoon is boiled?** Insects sense harm and move away from it. Whether they have an inner feeling of pain is something scientists disagree about, because nobody can measure a feeling from outside.
@@ -658,7 +664,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 - Why was the cotton shirt so calm in summer? *It knew how to let off steam.*
 - What do you call a sheep who has just been sheared? *A baaald sheep.*
 - Why was the silkworm invited to every party? *She always spun a great story.*
-- Why did the ice cube love the blanket? *It never let the heat get to him.*
+- What did the ice cube say to the woollen sock? *'Thanks for keeping me cool!'*
 - Why did the thread go to the doctor? *She felt a bit frayed.*
 - How does a shirt keep a secret? *It buttons up.*
 - What did the cotton boll say to the seed? *'Hold on tight, the wind is coming!'*

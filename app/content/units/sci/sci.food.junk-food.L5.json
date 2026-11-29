@@ -1135,7 +1135,7 @@
     {
      "id": "e1s2",
      "mins": 10,
-     "do": "For each packet, find the line that says 'sugars' in the nutrition table, per 100 grams or 100 millilitres. Find the size of the whole packet. Work out the sugar in the whole packet, which is the number per 100 multiplied by the size and divided by 100. Divide the grams by 4 to get teaspoons. Then find the sodium in milligrams, multiply it by 2.5 to get milligrams of salt, and divide by 1,000 for grams.",
+     "do": "For each packet, find the line that says 'sugars' in the nutrition table, per 100 grams or 100 millilitres. Find the size of the whole packet. Work out the sugar in the whole packet, which is the number per 100 multiplied by the size and divided by 100. Divide the grams by 4 to get teaspoons. Then find the sodium in milligrams. Multiply it by 2.5 to get milligrams of salt, and divide by 1,000 for grams.",
      "say": "Find the sugar line. Find how big the packet is. Work out how many grams of sugar in the whole packet. Divide by 4 for teaspoons. Now the sodium. Multiply by 2.5 for the salt.",
      "kid": "Read the label. Work out the grams of sugar and salt in the whole packet.",
      "adult": false,
@@ -1187,7 +1187,7 @@
    "days": 1,
    "question": "If five drinks have different amounts of sugar and nobody knows which is which, which amount do people like best?",
    "predict": "Guess which of the five cups most people will like best, the least sweet or the sweetest or one in the middle. Say why you think so.",
-   "fair_test": "Every cup has the same amount of water and the same lemon juice. Only the sugar changes, from 1 to 5 teaspoons in a 200 millilitre cup. Cups are labelled with letters in a secret order made by a helper. Each taster rinses their mouth with water between cups, scores each cup from 1 to 5 before the order is revealed, and uses a clean spoon for each cup.",
+   "fair_test": "Every cup has the same amount of water and the same lemon juice. Only the sugar changes, from 1 to 5 teaspoons in a 200 millilitre cup. Cups are labelled with letters in a secret order made by a helper. Each taster rinses their mouth with water between cups and uses a clean spoon for each cup. Each taster scores every cup from 1 to 5 before the order is revealed.",
    "results_table": [
     "Cup letter",
     "Score from taster 1",
@@ -1246,7 +1246,7 @@
     {
      "id": "e2s1",
      "mins": 8,
-     "do": "A helper (not the taster) squeezes the lemon into a large jug of 1 litre of water, stirs it, and pours 200 millilitres into each of five cups. The helper adds 1, 2, 3, 4 and 5 level teaspoons of sugar, one amount to each cup, and stirs each well with a clean spoon. The helper labels the cups with the letters A to E in a secret order and writes down the secret.",
+     "do": "A helper, who is not a taster, squeezes the lemon into a jug of 1 litre of water and stirs it. The helper pours 200 millilitres into each of five cups. Then the helper adds 1, 2, 3, 4 and 5 level teaspoons of sugar, one amount to each cup. The helper stirs each cup with a clean spoon. The helper labels the cups with the letters A to E in a secret order and writes down the secret.",
      "say": "I will make five lemon drinks. Each has a different amount of sugar. You will not know which is which. Guess first. Which one do you think will be liked best?",
      "kid": "A helper makes five cups. Guess which will be liked best.",
      "adult": false,
@@ -1338,7 +1338,7 @@
      "say": "Look at the back. The first thing on the list is what there is most of. What is first on this packet? What is first on the other?",
      "kid": "Read the first three ingredients. The first is what there is most of.",
      "adult": false,
-     "parent": "If sugar or maida is first or second, the food is mostly that. A short list of foods you know is a sign of simple processing, and a long list of strange names is a sign of heavy processing."
+     "parent": "When sugar or maida comes first or second, most of the food is that. A short list of foods you know is a sign of simple processing, and a long list of strange names is a sign of heavy processing."
     },
     {
      "id": "a1s2",
@@ -1374,7 +1374,7 @@
    "title": "Snack face-off: a home snack and a packet snack, compared fairly",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you compare one traditional snack and one packet snack on the same questions, and say what is the same and what is different, without choosing a winner.",
+   "context": "In this activity you compare a traditional snack and a packet snack on the same questions. You say what is the same and what is different, and you do not choose a winner.",
    "materials": [
     {
      "item": "a packet snack with a label",
@@ -1415,7 +1415,7 @@
     {
      "id": "a2s1",
      "mins": 8,
-     "do": "Put the two snacks side by side. Draw a table with two columns and six rows. The rows are: what it is made of, how it is made, how long it keeps, how much sugar, salt and fat it seems to hold, when and with whom it is usually eaten, and what it costs for a handful. Fill in what you can by looking, asking and reading.",
+     "do": "Put the two snacks side by side. Draw a table with two columns and six rows. The first rows are what it is made of, how it is made and how long it keeps. The others are how much sugar, salt and fat it seems to hold, when it is usually eaten, and what a handful costs. Fill in what you can by looking, asking and reading.",
      "say": "Let us compare two snacks fairly. What is each made of? How is each one made? How long does each keep? Fill in your table.",
      "kid": "Draw the table. Fill in what each snack is made of and how it is made.",
      "adult": false,
@@ -1473,7 +1473,7 @@
      "what": "Watch or look at five or more food adverts, tally the tricks and rewrite one honestly."
     }
    ],
-   "record": "A tally chart with one row for each trick: a cartoon or character, a sports star or film star, bright colours, a free toy, a claim, a low price. Then your honest rewrite.",
+   "record": "A tally chart with one row for each trick. The tricks are a cartoon, a famous person, bright colours, a free toy, a claim and a low price. Then your honest rewrite.",
    "setup": [
     {
      "art": "A child watching an advert on a screen with a notebook and a pencil.",
@@ -1492,7 +1492,7 @@
     {
      "id": "a3s1",
      "mins": 5,
-     "do": "Draw a tally chart with six rows: a cartoon or character, a famous person, bright colours, a free toy or card, a claim such as 'real fruit' or 'baked', and a low price. Ask your child to guess which trick will come up most.",
+     "do": "Draw a tally chart with six rows. The rows are a cartoon, a famous person, bright colours, a free toy or card, a claim such as 'real fruit', and a low price. Ask your child to guess which trick will come up most.",
      "say": "Adverts want you to notice and want. What tricks do you think they use? Which will we see most?",
      "kid": "Draw the tally chart. Guess which trick is most common.",
      "adult": false,
@@ -1505,7 +1505,7 @@
      "say": "Make a mark each time you see a trick. How many adverts? Which trick is most common? Who do you think each advert is made for?",
      "kid": "Watch the adverts. Make a mark for each trick.",
      "adult": false,
-     "parent": "If there is no screen, five packet fronts from the kitchen are enough. Most people say that adverts work on others and not on themselves. Researchers call this the third-person effect."
+     "parent": "If there is no screen, five packet fronts from the kitchen are enough. Notice also whether an advert changes what you want."
     },
     {
      "id": "a3s3",
@@ -1663,7 +1663,7 @@
      "what": "Look at the whole week. Find your pattern and write three sentences."
     }
    ],
-   "record": "A table with one row for each snack or drink and columns for day, what, where, with whom, how hungry before from 1 to 5, and how it tasted. At the end, three sentences: what I noticed, what surprised me and one thing I might do the same or differently.",
+   "record": "A table with one row for each snack or drink. The columns are day, what, where, with whom, how hungry before from 1 to 5, and how it tasted. At the end, three sentences: what I noticed, what surprised me and one thing I might do the same or differently.",
    "setup": [
     {
      "art": "A diary table with columns for what, when, where, with whom, hungry and taste.",
@@ -1700,7 +1700,7 @@
     {
      "id": "p1s3",
      "mins": 10,
-     "do": "On day 7, look at the whole week. Ask your child to find which snack came up most often, which time of day had the most, and whether hunger or something else seemed to start the eating. Write three sentences.",
+     "do": "On day 7, look at the whole week. Ask your child to find which snack came up most often, and which time of day had the most. Ask whether hunger or something else started the eating. Then write three sentences.",
      "say": "Look at the week. What did you have most? At what time of day? Were you hungry, or bored, or with friends? What did you notice? What surprised you?",
      "kid": "Look at your week. Write three sentences about what you noticed.",
      "adult": false,
@@ -1716,7 +1716,7 @@
    "title": "A label a child can read in three seconds",
    "mins": 35,
    "context": "This is a design problem. A packet needs a sign on the front that shows at a glance whether the food is high in sugar, salt or fat. You design one and test it on three people.",
-   "problem": "Design a front-of-pack sign, in a square of 5 centimetres by 5 centimetres, for packets of biscuits. It must show the amount of sugar, salt and fat so that a person who cannot read yet can say which of two packets has more sugar after seeing it for three seconds. Test it on three people.",
+   "problem": "Design a front-of-pack sign, in a square of 5 centimetres by 5 centimetres, for packets of biscuits. It must show the amount of sugar, salt and fat. A person who cannot read yet should be able to say which of two packets has more sugar after three seconds. Test it on three people.",
    "constraints": [
     "The sign fits in a 5 centimetre square.",
     "It shows sugar, salt and fat, each in its own way.",
@@ -1812,13 +1812,13 @@
     "Use bars of three different heights side by side for sugar, salt and fat, with a line across at the 'high' level.",
     "Use a face with a mouth that grows wider for more sugar. Test whether children and grown-ups read it the same way."
    ],
-   "your_turn": "Design a sign of your own for a drink instead of biscuits, test it on three people and write one thing it does well and one thing it hides."
+   "your_turn": "Design a sign for a drink instead of biscuits. Test it on three people. Write one thing it does well and one thing it hides."
   },
   {
    "id": "ch2",
    "title": "A snack mix that is tasty, cheap and needs no stove",
    "mins": 30,
-   "context": "This is a design problem. You make a snack mix from things in the kitchen that three people like, that costs less than ten rupees for a handful, and that keeps for a day without a fridge.",
+   "context": "This is a design problem. You make a snack mix from kitchen things that three people like. The mix must be cheap, and it must keep for a day without a fridge.",
    "problem": "Make a snack mix of at least four ingredients from your kitchen, with no stove or flame. At least three tasters must score it 4 or more out of 5. A portion must cost less than ten rupees, and it must keep for a day without a fridge.",
    "constraints": [
     "No flame or stove. Use ready-to-eat ingredients such as roasted chana, groundnuts, puffed rice, coconut pieces, cut fruit or cucumber, spices and lemon.",
@@ -1876,7 +1876,7 @@
      "say": "Mix the ingredients. Taste. Is it too dry? Too salty? What would you add? Now let three people taste and give a score from one to five.",
      "kid": "Mix and taste. Ask three people to score it.",
      "adult": false,
-     "parent": "A common mix is roasted chana, groundnuts and puffed rice with a pinch of salt, chaat masala and lemon. Taste often changes with a squeeze of lemon."
+     "parent": "Many families start with chana, groundnuts and puffed rice, then adjust. A squeeze of lemon often changes the taste."
     },
     {
      "id": "ch2s3",
@@ -2055,15 +2055,15 @@
     "The group decides if your reason is a good one. If so, you score 1 point.",
     "Another player may add a second reason that is different. If the group accepts it, that player scores 1 point.",
     "Now turn the card over and read the back aloud. If your reason is on the back, you score 1 bonus point.",
-    "No answer is wrong, since the same food can be an often food or a sometimes food depending on the amount, how often it is eaten, what comes with it and how it is made. If a card shows a food your family does not eat, skip it and draw again.",
+    "No answer is wrong. The same food can be an often food or a sometimes food. It depends on the amount, how often it is eaten, what comes with it and how it is made. If a card shows a food your family does not eat, skip it and draw again.",
     "The game ends when all the cards have been used. The player with the most points wins. If there is a tie, both win. With 2, 3 or 4 players, 24 cards share out evenly.",
-    "If you play alone, score a point for every good reason you give, and try to beat your last total."
+    "If you play alone, score a point for every good reason you give. Try to beat your last total."
    ],
    "flow": [
     {
      "id": "g1s1",
      "mins": 5,
-     "do": "Cut out the cards. Lay out the four reason cards. Read them aloud together. Explain that often foods are those a body can be built from day after day, and sometimes foods are enjoyed for taste and company.",
+     "do": "Cut out the cards. Lay out the four reason cards. Read them aloud together. Explain two kinds of food. Often foods are those a body can be built from day after day. Sometimes foods are enjoyed for taste and company.",
      "say": "In this game no food is forbidden. We talk about patterns. A card shows a food or a drink. You say if it is an often food, a sometimes food or it depends, and why.",
      "kid": "Cut out the cards. Read the four reason cards.",
      "adult": false,
@@ -2072,7 +2072,7 @@
     {
      "id": "g1s2",
      "mins": 15,
-     "do": "Play through the deck. On each turn, draw a card, say your answer and one reason, let others add a reason, then read the back and score points.",
+     "do": "Play through the deck. On each turn, draw a card and say your answer and one reason. Let others add a reason. Then read the back and score points.",
      "say": "Read your card. What do you say? Often, sometimes or it depends? Which reason word fits? Now read the back. Did you have the same reason?",
      "kid": "Draw a card. Say your answer and a reason. Check the back.",
      "adult": false,
@@ -2090,5 +2090,1181 @@
     }
    ]
   }
- ]
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Heaps, labels and the plain facts (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read a label, turn grams into teaspoons and say plainly what junk food is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which food is closest to what people mean by junk food?",
+     "opts": [
+      "A bowl of sundal",
+      "A plain boiled potato",
+      "A fizzy drink with sugar and nothing else the body needs"
+     ],
+     "a": 2,
+     "why": "Junk food packs sugar, salt or fat with little else. Sundal and a boiled potato bring fibre, protein or vitamins as well.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A label says 12 grams of sugar. At 4 grams to a teaspoon, that is ____ teaspoons.",
+     "a": [
+      "3",
+      "three"
+     ],
+     "why": "12 ÷ 4 = 3 teaspoons. A teaspoon of sugar weighs about 4 grams.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Ingredients on a packet are listed from least to most by weight.",
+     "a": false,
+     "why": "False. They are listed from most to least, so the first ingredient is what there is most of.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each word by whether it can be another name for sugar on a label.",
+     "cats": [
+      "Another name for sugar",
+      "Not a name for sugar"
+     ],
+     "items": [
+      [
+       "glucose syrup",
+       "Another name for sugar"
+      ],
+      [
+       "dextrose",
+       "Another name for sugar"
+      ],
+      [
+       "maltodextrin",
+       "Another name for sugar"
+      ],
+      [
+       "sodium",
+       "Not a name for sugar"
+      ],
+      [
+       "palm oil",
+       "Not a name for sugar"
+      ],
+      [
+       "invert syrup",
+       "Another name for sugar"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sugar goes by many names, and many of them end in 'ose' or contain 'syrup'. Sodium is part of salt, and palm oil is a fat.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "extrusion",
+       "pushing a paste through a hot narrow hole so it puffs"
+      ],
+      [
+       "fermenting",
+       "letting microbes change a food, as in idli batter"
+      ],
+      [
+       "pasteurising",
+       "heating milk briefly to kill harmful microbes"
+      ],
+      [
+       "flavourist",
+       "a chemist who mixes flavours"
+      ]
+     ],
+     "a": "as given",
+     "why": "These words describe things people do to food. Some are old and useful, such as fermenting, and some are factory methods, such as extrusion.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the least sugar to the most.",
+     "a": [
+      "a tablespoon of ketchup",
+      "two cream biscuits",
+      "a 600 millilitre bottle of cola"
+     ],
+     "why": "A tablespoon of ketchup holds about 1 teaspoon of sugar and two biscuits about 2. A bottle of cola holds about 15, so it is the most.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which habit gives teeth more acid attacks?",
+     "opts": [
+      "Sipping a sweet drink slowly for an hour",
+      "Drinking plain water between meals",
+      "Brushing your teeth at night"
+     ],
+     "a": 0,
+     "why": "Each time sugar arrives, bacteria make acid again. So how often matters more than how much. Water and brushing do not feed bacteria.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says murukku is healthy because it is traditional. What would you say to your friend?",
+     "lines": 3,
+     "a": "A good answer says that murukku is fried and salty, so by the numbers it can be like a packet snack. Tradition alone does not make a snack light. A shared festival snack is eaten differently from a daily packet.",
+     "why": "A strong answer is kind and fair, and looks at fat, salt and how the snack is eaten, without calling any food bad.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A good way to choose snacks is to ban every food that has sugar in it.",
+     "a": false,
+     "why": "False. No food needs to be forbidden. Amount, how often, what comes with it and how it is made matter more than any single bite.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a packet of crisps keep for months?",
+     "opts": [
+      "The crisps are alive and rest in the packet",
+      "Almost no water is left, so microbes cannot grow",
+      "Salt freezes the crisps"
+     ],
+     "a": 1,
+     "why": "Microbes need water to grow. Frying takes the water out and a sealed packet keeps new water out.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the back of a packet. Circle the place you would look first to find what the food is mostly made of.",
+     "a": "A packet back with an ingredient list drawn at the top, a nutrition table below, and a circle round the first ingredient on the list.",
+     "why": "The first item on the ingredient list is what there is most of, so it tells you what the food is mostly made of.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should adverts for snacks be shown during children's programmes?",
+     "views": [
+      {
+       "who": "A child health group (an imagined view)",
+       "says": "Children believe adverts easily. Adverts for foods high in sugar, salt or fat should not be shown in children's programmes."
+      },
+      {
+       "who": "A food maker (an imagined view)",
+       "says": "Adverts tell people what is for sale. Families decide what to buy, and parents can switch the channel."
+      }
+     ],
+     "ask": "Which view do you find stronger? What would you want to know before deciding?",
+     "a": "Answers vary. A strong answer looks for evidence on how adverts affect children, and notices that both views make real points. There is no single right answer.",
+     "why": "Real people disagree about how far to limit adverts, and a good answer weighs both sides.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A packet weighs 90 grams. One 30 gram serving holds 5 grams of sugar. How much sugar is in the whole packet?",
+     "a": "15",
+     "why": "90 grams is three servings of 30 grams, so 3 × 5 = 15 grams of sugar in the whole packet.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What is the hard outer layer of a tooth, which acid slowly wears away?",
+     "opts": [
+      "Enamel",
+      "Saliva",
+      "Marrow"
+     ],
+     "a": 0,
+     "why": "Enamel is the hard outer layer of a tooth. Saliva is the liquid that washes acid away, and marrow is inside bones.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Food high in fat, sugar or salt is called ____ for short, in India's food rules.",
+     "a": [
+      "HFSS"
+     ],
+     "why": "HFSS stands for 'high in fat, sugar or salt'. It is a measured term and not an opinion about a food.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Numbers, claims and teeth (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work with sodium and sugar numbers, to read claims on packets, and to think about teeth and addiction.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A snack's label shows 400 milligrams of sodium. How much salt is that?",
+     "opts": [
+      "0.16 grams",
+      "1 gram",
+      "10 grams"
+     ],
+     "a": 1,
+     "why": "Salt = sodium × 2.5, so 400 × 2.5 = 1,000 milligrams, which is 1 gram. 0.16 divides by 2.5 and 10 is far too large.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A drink has 8 grams of sugar in every 100 millilitres. A 250 millilitre bottle holds ____ grams of sugar.",
+     "a": [
+      "20"
+     ],
+     "why": "250 millilitres is 2.5 hundreds, and 2.5 × 8 = 20 grams.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "'No added sugar' on a juice means the juice has no sugar in it.",
+     "a": false,
+     "why": "False. Juice can be naturally full of sugar from fruit. 'No added sugar' only says that none was added by the maker.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A packet says 'made with real fruit'. What should you check?",
+     "opts": [
+      "The colour of the packet",
+      "The price of the packet",
+      "The ingredient list, to see how much fruit there is"
+     ],
+     "a": 2,
+     "why": "'Real fruit' can mean two or three parts in a hundred. The ingredient list shows where fruit comes and what comes first.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the acid attack on a tooth in order.",
+     "a": [
+      "Bacteria feed on the sugar",
+      "The bacteria give off acid",
+      "Enamel begins to lose mineral",
+      "Saliva washes the acid away and mineral returns"
+     ],
+     "why": "Bacteria feed, acid forms, enamel loses mineral, and over about half an hour saliva puts things right. A new snack starts the attack again.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each claim to what it may leave out.",
+     "pairs": [
+      [
+       "No added sugar",
+       "the juice may be naturally full of sugar"
+      ],
+      [
+       "Baked, not fried",
+       "the snack may still have plenty of oil"
+      ],
+      [
+       "Made with real fruit",
+       "it may be a few parts fruit in a hundred"
+      ],
+      [
+       "A green dot",
+       "it says only that the food is vegetarian"
+      ]
+     ],
+     "a": "as given",
+     "why": "A claim can be true and still leave out what matters. The back of the packet tells the rest.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each item by where you would find it.",
+     "cats": [
+      "Marketing on the front",
+      "Facts on the back"
+     ],
+     "items": [
+      [
+       "a cartoon animal",
+       "Marketing on the front"
+      ],
+      [
+       "grams of sugar per 100 grams",
+       "Facts on the back"
+      ],
+      [
+       "a free toy inside",
+       "Marketing on the front"
+      ],
+      [
+       "the ingredient list",
+       "Facts on the back"
+      ],
+      [
+       "a cricketer's picture",
+       "Marketing on the front"
+      ],
+      [
+       "the serving size",
+       "Facts on the back"
+      ]
+     ],
+     "a": "as given",
+     "why": "Marketing is made to be noticed. The back of the packet is made to be accurate, and the law requires it.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend feels bad after eating a big packet of crisps and says 'I am bad'. What would you say?",
+     "lines": 3,
+     "a": "A good answer says that no food and no person is bad. One packet decides nothing, and the pattern over weeks matters more. The friend can notice how it felt and what happened before eating.",
+     "why": "A strong answer is kind, avoids shame, and says what a pattern is.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a heap of sugar for a drink with 20 grams of sugar. Mark each teaspoon.",
+     "a": "Five small equal mounds in a row, each labelled 1 teaspoon or 4 grams.",
+     "why": "20 ÷ 4 = 5 teaspoons. Seeing the heap makes the number real.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is junk food addictive?",
+     "views": [
+      {
+       "who": "A researcher who made a food addiction scale (an imagined view)",
+       "says": "Some people show the signs of addiction with some foods, such as strong cravings and eating more than they meant to."
+      },
+      {
+       "who": "A researcher who doubts it (an imagined view)",
+       "says": "No one has found a single substance in food that works like nicotine. Food cannot be given up as tobacco can."
+      }
+     ],
+     "ask": "What would you want to test? Why can both researchers be partly right?",
+     "a": "Answers vary. A strong answer asks for studies that compare people and foods carefully. Scientists still disagree, so neither view is marked right.",
+     "why": "The question is open, because nobody has settled what 'addiction' should mean for food.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A traditional sweet and a packet sweet both have sugar and fat. What is a fair comparison?",
+     "opts": [
+      "Compare ingredients, amount, how often and when each is eaten",
+      "Say that the traditional one cannot be junk",
+      "Say that the packet one is always worse"
+     ],
+     "a": 0,
+     "why": "A fair comparison looks at the same questions for both, and does not decide the answer before it starts.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Three snacks through an afternoon each start a half-hour acid attack. How many hours of attack is that?",
+     "a": "1.5",
+     "why": "3 × 0.5 hours = 1.5 hours. If the three snacks were eaten together at one meal, there would be one attack of about half an hour.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A food is processed only if it comes from a factory.",
+     "a": false,
+     "why": "False. Grinding idli batter, fermenting it, making curd and pickling are all processing, and many are old and useful.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Idli batter rises because ____ ferment it.",
+     "a": [
+      "microbes",
+      "bacteria",
+      "yeast"
+     ],
+     "why": "Microbes feed on the batter and give off gas, so it rises. Fermenting also makes some nutrients easier to absorb.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why are children's snacks often placed low on shop shelves?",
+     "opts": [
+      "So that they stay cold",
+      "So that children can see and reach them",
+      "So that they are hidden from view"
+     ],
+     "a": 1,
+     "why": "Shops put snacks at a child's eye level because children notice and ask for what they can see.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Who pays, who decides and what is not known (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to test claims about food, to weigh views on taxes and adverts, and to name what is still not known.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A study paid for by a sugar company says that fat is the main danger. What is a fair response?",
+     "opts": [
+      "Ignore the study because it was paid for",
+      "Ask who paid, and look for studies paid for by others",
+      "Accept it because it was published"
+     ],
+     "a": 1,
+     "why": "Who pays can shape which results are shown. A fair reader notes it and looks for other evidence, and does not simply accept or reject.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A long ingredient list with many names you would not find in a kitchen is a sign of heavy processing.",
+     "a": true,
+     "why": "True. Home kitchens use few ingredients, so many unfamiliar names suggest that the food was built from parts.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A label shows 1,200 milligrams of sodium. That is ____ grams of salt.",
+     "a": [
+      "3"
+     ],
+     "why": "1,200 × 2.5 = 3,000 milligrams, which is 3 grams of salt.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why might a maker sell a five-rupee pack?",
+     "opts": [
+      "It is always better for the child",
+      "Small packs have no sugar",
+      "A low price lets a child buy it alone"
+     ],
+     "a": 2,
+     "why": "A low price and a small size make a snack easy to buy often, so how often matters. It says nothing about being better or worse.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about food that nobody can answer yet. Say how you could begin to find out.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks something open, such as whether a certain additive affects the gut, and suggests a careful test with groups of people over time.",
+     "why": "A good question has no agreed answer and can be tested.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for what a sweet drink does after it is swallowed.",
+     "a": [
+      "The sugar reaches the blood quickly",
+      "The body moves sugar from the blood into cells",
+      "The blood sugar level can dip an hour or two later"
+     ],
+     "why": "Sugar enters the blood fast, the body then moves it into cells, and after a large rise the level can dip.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person to their view.",
+     "pairs": [
+      [
+       "Carlos Monteiro",
+       "sort foods by how they are made"
+      ],
+      [
+       "Michael Gibney",
+       "the ultra-processed group is too wide a net"
+      ],
+      [
+       "Ancel Keys",
+       "blamed saturated fat for heart disease"
+      ],
+      [
+       "John Yudkin",
+       "blamed sugar for heart disease"
+      ]
+     ],
+     "a": "as given",
+     "why": "These scientists took different sides in debates that still go on.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why is saying 'I have no self-control' only half the story?",
+     "opts": [
+      "People design foods and shelves so that stopping is hard",
+      "Self-control does not exist",
+      "Foods have no effect on choices"
+     ],
+     "a": 0,
+     "why": "A choice about food is shared between the eater and the makers, who test foods until people like them best. The eater still chooses, within a world that was designed.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Glucose syrup, dextrose, maltodextrin, soya protein.",
+     "a": "Soya protein, because it is a protein. The other three are names for sugar.",
+     "why": "A label can list sugar under several names so that no one name comes first.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A murukku and a packet of crisps are alike by the numbers. Write one thing that can still differ between them.",
+     "lines": 3,
+     "a": "A good answer says that how they are made, who makes them, when they are eaten and how much is eaten can differ. A murukku may be made at home and shared at a festival, and crisps may be eaten daily from a packet.",
+     "why": "The numbers can match while the place of a food in life differs.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "A government is thinking of a tax on sugary drinks.",
+     "views": [
+      {
+       "who": "A public health researcher (an imagined view)",
+       "says": "Taxes in some countries lowered the purchases of sugary drinks, so they help families to choose better."
+      },
+      {
+       "who": "A parent on a low income (an imagined view)",
+       "says": "A cold drink may be the only treat that my child can afford. A tax makes the treat cost more."
+      }
+     ],
+     "ask": "Which view makes more sense to you? What else would you want to know?",
+     "a": "Answers vary. A strong answer asks how a tax affects different families, and whether the money could help them. Both views raise real points.",
+     "why": "Taxes help some goals and cost some families, so people disagree.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw four boxes that show the steps from corn to a puffed corn snack.",
+     "a": "Four boxes. Corn is milled to meal. The meal is mixed with water. The paste is pushed through a hot narrow hole and puffs. Then it is dried and sprayed with oil and flavour.",
+     "why": "Each step changes the food a little, and the puffing happens as water flashes to steam.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A bottle holds 60 grams of sugar. At 4 grams to a teaspoon, how many teaspoons are in 2 such bottles?",
+     "a": "30",
+     "why": "60 ÷ 4 = 15 teaspoons for one bottle, so 2 bottles hold 30 teaspoons.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A sugar-free fizzy drink cannot harm teeth.",
+     "a": false,
+     "why": "False. Fizzy drinks carry acid of their own, so even a sugar-free cola can wear enamel.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about sweeteners is the fairest?",
+     "opts": [
+      "They are always safe, because they have no energy",
+      "Scientists still argue about whether they are harmless",
+      "They are always harmful, because they are artificial"
+     ],
+     "a": 1,
+     "why": "Evidence is still being gathered, so the fair answer is that the question is open.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which description best fits what people mean by junk food?",
+   "opts": [
+    "Any food made in a factory",
+    "Food with a lot of sugar, salt or fat and little else the body needs",
+    "Any food that tastes sweet"
+   ],
+   "a": 1,
+   "why": "Junk food is about what is in the food. A factory food can be plain, and a sweet food such as ripe mango has fibre and vitamins.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why are crisps called junk food while a boiled potato usually is not?",
+   "opts": [
+    "Frying takes water out and puts oil in, so a lot of energy and little else is packed in",
+    "Crisps contain no potato",
+    "A boiled potato is fried too"
+   ],
+   "a": 0,
+   "why": "Frying removes water and adds oil, which makes the food dense in energy and low in fibre and vitamins.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A packet lists sugar first and maida second. What does that tell you?",
+   "opts": [
+    "The food has very little sugar",
+    "The packet is made in India",
+    "The food is mostly sugar and maida, by weight"
+   ],
+   "a": 2,
+   "why": "Ingredients are listed from most to least, so the first two are what there is most of.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why compare two packets using the per 100 grams column?",
+   "opts": [
+    "Per 100 grams is always smaller",
+    "Servings can be different sizes, and per 100 grams measures both the same way",
+    "Serving numbers are never printed"
+   ],
+   "a": 1,
+   "why": "A maker can choose a small serving, which makes the numbers look small. Per 100 grams is the fair way to compare.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A drink bottle holds 24 grams of sugar. At 4 grams to a teaspoon, how many teaspoons is that?",
+   "opts": [
+    "6 teaspoons",
+    "4 teaspoons",
+    "96 teaspoons"
+   ],
+   "a": 0,
+   "why": "24 ÷ 4 = 6. Multiplying, as in 24 × 4, would give 96, which is far too many.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A label shows 600 milligrams of sodium. How much salt is that?",
+   "opts": [
+    "0.24 grams",
+    "6 grams",
+    "1.5 grams"
+   ],
+   "a": 2,
+   "why": "Salt is sodium multiplied by 2.5, so 600 × 2.5 = 1,500 milligrams, which is 1.5 grams.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "How does a puffed corn snack get its puffs?",
+   "opts": [
+    "The corn is blown up with a pump",
+    "A paste is pushed through a hot narrow hole and the water flashes to steam",
+    "Whole corn pops in oil"
+   ],
+   "a": 1,
+   "why": "This is extrusion. The sudden change from water to steam puffs the paste.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is an example of marketing?",
+   "opts": [
+    "A label that lists the sodium",
+    "A kitchen recipe for idli batter",
+    "A paid cricket star shown drinking a cola in an advert"
+   ],
+   "a": 2,
+   "why": "Marketing is what a company does to make people want its product, apart from making it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do more acid attacks come from sipping a sweet drink for an hour than from drinking it at once?",
+   "opts": [
+    "Each time sugar arrives, bacteria make acid again, so how often matters",
+    "The sugar is stronger when it is sipped",
+    "Slow drinking makes more saliva than acid"
+   ],
+   "a": 0,
+   "why": "Each sip starts another attack on the enamel. How often matters more than how much.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What does saliva do after a sugary snack?",
+   "opts": [
+    "It makes more acid",
+    "It washes the acid away and puts some mineral back on the teeth",
+    "It stops bacteria from living in the mouth"
+   ],
+   "a": 1,
+   "why": "Over about half an hour, saliva puts things right. A new sip starts the attack again.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Murukku and crisps are both fried and salty. What is a fair thing to say?",
+   "opts": [
+    "Murukku is always lighter because it is traditional",
+    "Crisps are always worse because they come in a packet",
+    "By the numbers they can be alike, and how they are made and eaten differs"
+   ],
+   "a": 2,
+   "why": "Tradition does not make a snack light, and a packet does not make it bad. A fair comparison names both.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says 'I never eat sweets, because sweets are evil.' Which reply fits this lesson?",
+   "opts": [
+    "No food needs to be forbidden, and amount and how often matter",
+    "Right, any sweet harms every time",
+    "Sweets matter only in school"
+   ],
+   "a": 0,
+   "why": "A food's effect depends on how much, how often, what else is eaten and how it is made. Calling a food evil is not accurate or kind.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about food do scientists still argue about?",
+   "opts": [
+    "Whether crisps hold more energy than boiled potatoes",
+    "Whether any food can be addictive in the way tobacco is",
+    "Whether sugar contains glucose"
+   ],
+   "a": 1,
+   "why": "Energy in crisps and the glucose in sugar are measured facts. Whether food can be addictive is argued.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why do many journals ask authors to say who paid for a study?",
+   "opts": [
+    "Paid studies are always wrong",
+    "Unpaid studies are never published",
+    "Money can shape which results are shown or noticed"
+   ],
+   "a": 2,
+   "why": "Knowing who paid lets readers weigh the results. It does not make a study wrong.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "What is a fair way to help a child choose between two snacks?",
+   "opts": [
+    "Ask about amount, how often, what comes with it and how it is made",
+    "Tell the child which food is bad",
+    "Choose the one with the longest ingredient list"
+   ],
+   "a": 0,
+   "why": "Questions help a child think about a pattern. Labels of 'bad' bring shame, and a long list tells only about processing.",
+   "outcome": 6
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name a snack that you like. What do you think it is mostly made of?",
+   "a": "Any real answer, such as potato, maida, besan, rice or groundnut."
+  },
+  {
+   "q": "Where on a packet could you find out how much sugar is inside?",
+   "a": "On the nutrition table on the back."
+  },
+  {
+   "q": "Is a teaspoon of sugar heavier or lighter than a teaspoon of salt? Guess.",
+   "a": "Lighter. A level teaspoon of sugar is about 4 grams and of salt about 5 grams."
+  },
+  {
+   "q": "Why do you think packets have bright colours and pictures on the front?",
+   "a": "To be noticed and to make people want to buy them."
+  },
+  {
+   "q": "Name one food that is made by fermenting.",
+   "a": "Idli or dosa batter, curd, some pickles, bread."
+  },
+  {
+   "q": "What do you think happens to your teeth when you eat something sweet?",
+   "a": "Bacteria make acid and the enamel loses a little mineral, which saliva puts back later."
+  },
+  {
+   "q": "What could a food maker do to find out which recipe people like best?",
+   "a": "Make several recipes and let many people taste and score them."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SUGAR",
+   "SALTY",
+   "LABEL",
+   "FRIED",
+   "SNACK"
+  ],
+  "quiz": [
+   [
+    "The first item on an ingredient list is what there is most of.",
+    true,
+    "Ingredients are listed from most to least by weight."
+   ],
+   [
+    "A level teaspoon of sugar weighs about 4 grams.",
+    true,
+    "This is the rule used to turn grams on a label into teaspoons."
+   ],
+   [
+    "A food with a long list of strange names is always rotten.",
+    false,
+    "A long list shows heavy processing, and not that the food has gone bad."
+   ],
+   [
+    "Sugar can hide in foods that do not taste very sweet.",
+    true,
+    "Ketchup, for example, tastes sour and salty and still holds sugar."
+   ],
+   [
+    "Frying a potato slice takes out water and puts in oil.",
+    true,
+    "That is why crisps hold far more energy in each gram than a boiled potato."
+   ],
+   [
+    "Idli batter is a processed food.",
+    true,
+    "Grinding and fermenting are processing, and many old kinds of processing are useful."
+   ],
+   [
+    "Tooth decay is caused only by eating a lot of sugar at one time.",
+    false,
+    "How often sugar arrives matters more than how much, since each time starts an acid attack."
+   ],
+   [
+    "Honey and jaggery count as free sugars.",
+    true,
+    "The body treats them much like white sugar."
+   ],
+   [
+    "A sign on the front of a packet is the same as the facts on the back.",
+    false,
+    "The front is the maker's advertisement, and the back is required by law."
+   ],
+   [
+    "A taste that you like is chosen by you alone.",
+    false,
+    "Liking is shaped by your body, your habits and by the tests that makers run."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Glucose syrup",
+     "Dextrose",
+     "Maltodextrin",
+     "Palm oil"
+    ],
+    "Palm oil",
+    "The first three are names for sugar. Palm oil is a fat."
+   ],
+   [
+    [
+     "Murukku",
+     "Chakli",
+     "Crisps",
+     "Boiled potato"
+    ],
+    "Boiled potato",
+    "The first three are fried snacks. A boiled potato has not been fried."
+   ],
+   [
+    [
+     "Enamel",
+     "Saliva",
+     "Bacteria",
+     "Marrow"
+    ],
+    "Marrow",
+    "The first three have to do with teeth and the mouth. Marrow is inside bones."
+   ],
+   [
+    [
+     "Cartoon",
+     "Cricket star",
+     "Free toy",
+     "Nutrition table"
+    ],
+    "Nutrition table",
+    "The first three are marketing. The nutrition table is a required list of facts."
+   ],
+   [
+    [
+     "Often food",
+     "Sometimes food",
+     "Forbidden food",
+     "It depends"
+    ],
+    "Forbidden food",
+    "The lesson sorts foods by pattern, and no food is forbidden."
+   ]
+  ]
+ },
+ "ask_kids": [
+  "At the shop today, can you find the sugar line on the back of one packet?",
+  "How many teaspoons of sugar do you think a bottle of cola holds? How could you check?",
+  "Which advert for a snack or a drink have you seen this week? What did it show on the front?",
+  "What is your favourite 'often food' and your favourite 'sometimes food'? What makes each one that kind?",
+  "Why do you think a snack stall sells sundal and fruit in some places and packets in others?",
+  "If a snack was designed so that people could not stop eating it, whose job is it to change that?",
+  "How is eating a festival sweet different from eating the same sweet every day?",
+  "What would you ask a food maker, if you could?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the potato say when it became crisps?",
+   "a": "I lost all my water, but I gained a lot of oil."
+  },
+  {
+   "j": "Why did the idli batter get up so early?",
+   "a": "It could not stop rising."
+  },
+  {
+   "j": "What do you call a detective who reads food labels?",
+   "a": "Sugar-lock Holmes."
+  },
+  {
+   "j": "Why was the teaspoon so sure of itself?",
+   "a": "It always got to the level of the problem."
+  },
+  {
+   "j": "What did the murukku say to the crisp packet?",
+   "a": "We are both crunchy, but I know who made me."
+  },
+  {
+   "j": "What did the tooth say after the sugary snack?",
+   "a": "Not again! Send the saliva, quick!"
+  },
+  {
+   "j": "Why did the sundal win the snack contest?",
+   "a": "It was full of beans and good reasons."
+  },
+  {
+   "j": "Why was the ketchup so shy?",
+   "a": "It was always a little red in the face, and sweeter than it let on."
+  },
+  {
+   "j": "Why was the cola bottle embarrassed?",
+   "a": "The katori showed everyone its secret fifteen spoons."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A cola has 10 grams of sugar in every 100 millilitres. How many grams are in a 600 millilitre bottle? At 4 grams to a teaspoon, how many teaspoons is that?",
+   "answer": "60 grams, which is 15 teaspoons.",
+   "explain": "600 millilitres is 6 hundreds, so 6 × 10 = 60 grams. Then 60 ÷ 4 = 15 teaspoons.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem uses the label numbers from the Sugar Heap Test.",
+   "why_maths": "Label numbers are per 100, so you scale them up to the whole packet, which is a ratio sum."
+  },
+  {
+   "problem": "A packet of noodles shows 800 milligrams of sodium. Work out the grams of salt. What fraction of a 5 gram daily limit is that?",
+   "answer": "2 grams of salt, which is 2/5 or 40 percent of 5 grams.",
+   "explain": "800 × 2.5 = 2,000 milligrams, which is 2 grams. Then 2 ÷ 5 = 0.4, which is 40 percent.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem turns sodium into salt, and salt into a fraction of a daily limit.",
+   "why_maths": "Fractions and percentages show how big one food's share is of a whole day's limit."
+  },
+  {
+   "problem": "Three tasters scored three lemon cups from 1 to 5. Cup B got 4, 5 and 3. Cup C got 5, 4 and 4. Cup D got 2, 3 and 3. Which cup has the highest average, and what is it?",
+   "answer": "Cup C, with an average of about 4.3. Cup B averages 4, and cup D about 2.7.",
+   "explain": "Cup B: 12 ÷ 3 = 4. Cup C: 13 ÷ 3 ≈ 4.3. Cup D: 8 ÷ 3 ≈ 2.7.",
+   "math_unit": "math.data.averages.L5",
+   "how": "e2",
+   "context": "This problem uses scores like those of the Bliss Point Test.",
+   "why_maths": "An average combines many people's scores into one number, and that is how a company finds the amount that most people like best."
+  }
+ ],
+ "applications": [
+  "School canteens in India follow FSSAI rules about foods high in fat, sugar or salt. Ask your school what the canteen sells and what it does not.",
+  "At a shop, compare two packets by looking at the per 100 grams column on the back. You did this in the label detective activity.",
+  "Chile prints black warning signs on packets that are high in sugar, salt or fat. Look at a packet from your kitchen and imagine where a sign would go.",
+  "Idli and dosa batter, curd and pickle are all processed foods that people have made at home for centuries. Look at how your own family uses them.",
+  "Dentists advise sweets at mealtimes and water after a snack, so that fewer acid attacks start. Look at how often during a day you have a sweet drink or snack.",
+  "A shop shelf at a child's eye level holds the snacks that children are meant to notice. Look at the shelves in your nearest shop and see what is low and what is high."
+ ],
+ "spotted": [
+  {
+   "text": "At a corner shop, look at where the snacks and drinks for children are placed. Notice the height, the colours and the five-rupee packs near the counter.",
+   "art": "A corner shop counter with colourful five-rupee packets hanging at a child's eye level."
+  },
+  {
+   "text": "On a cricket match on TV, count the adverts for food and drinks. Notice which stars appear in them.",
+   "art": "A TV screen showing a cricket match with a cola advert and a tally chart beside it."
+  },
+  {
+   "text": "On the back of any packet in your kitchen, find the nutrition table. Notice the numbers per 100 grams and per serving.",
+   "art": "The back of a biscuit packet with an arrow to the nutrition table."
+  },
+  {
+   "text": "At a festival, look at the sweets and snacks that families make at home. Notice who makes them, who shares them and when.",
+   "art": "A family making murukku together in a kitchen before a festival."
+  },
+  {
+   "text": "At a street stall, look at how a snack is made in front of you. Notice what is added, such as oil, salt, chutney and lemon.",
+   "art": "A street stall cook frying a snack with small bowls of toppings beside."
+  },
+  {
+   "text": "In a school canteen or lunchbox, look at what is sold or packed. Notice what is fresh, what comes in a packet and what is homemade.",
+   "art": "A lunchbox with idli, fruit and a small packet snack side by side."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-spoons",
+   "item": "A set of measuring spoons",
+   "kind": "tool",
+   "why": "To level a teaspoon of sugar and salt exactly. About ₹40 to ₹150 at a kitchen shop.",
+   "url": "https://www.amazon.in/s?k=measuring+spoons+set",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Instead, use an ordinary teaspoon and level it with the back of a knife."
+  },
+  {
+   "id": "b-scale",
+   "item": "A small kitchen scale",
+   "kind": "tool",
+   "why": "To weigh grams of sugar and snacks, instead of using spoons. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+scale",
+   "used_in": [
+    "e1",
+    "ch2"
+   ],
+   "plan": "Instead, use spoons and the 4 grams to a teaspoon rule."
+  },
+  {
+   "id": "b-glasses",
+   "item": "Small clear plastic glasses",
+   "kind": "material",
+   "why": "For the five drinks in the Bliss Point Test. About ₹30 to ₹80 for a pack of 10.",
+   "url": "https://www.amazon.in/s?k=small+plastic+glasses+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, use steel katoris or small steel glasses."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A set of coloured pencils",
+   "kind": "material",
+   "why": "For the label design and the diary tables. About ₹40 to ₹120.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+set",
+   "used_in": [
+    "ch1",
+    "p1"
+   ],
+   "plan": "Instead, use pens or crayons already at home."
+  },
+  {
+   "id": "b-chana",
+   "item": "Roasted chana and puffed rice",
+   "kind": "food",
+   "why": "For the snack mix design. About ₹40 to ₹100 for 250 grams at a provision shop.",
+   "url": "https://www.amazon.in/s?k=roasted+chana",
+   "used_in": [
+    "ch2"
+   ],
+   "plan": "Instead, use any ready-to-eat things your family already has."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "print",
+   "why": "The game needs about 3 pages, and the worksheets about 9 pages. About ₹2 to ₹5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards and sheets by hand onto paper."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How a packet snack is made, from corn to crisp",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see extrusion, frying and flavouring in a factory.",
+   "check": "Choose a short video that shows a puffed snack being made, and check that it does not name or advertise a brand."
+  },
+  {
+   "title": "How to read a food label in India",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how to read the ingredient list and nutrition table on an Indian packet.",
+   "check": "Choose a clear video from a health or consumer group in India, and check it says ingredients are listed from most to least."
+  },
+  {
+   "title": "What sugar does to teeth",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see acid attacks on enamel and how saliva helps.",
+   "check": "Choose a short video from a dental group that explains acid attacks and says that how often matters."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.food.L5",
+  "title": "Sunlight on My Plate",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "a4",
+   "ch2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "cards_mins": 20
 }

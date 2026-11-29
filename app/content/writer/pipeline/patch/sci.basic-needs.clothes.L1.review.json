@@ -1,0 +1,12 @@
+{
+ "unit": "sci.basic-needs.clothes.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Your shirt was a cotton plant, your sweater was a sheep's coat and your silk was a caterpillar's house. Each of them first made that covering for their own life. The plant made the fibres to carry her seeds, the sheep made her coat to keep warm, and the caterpillar made the cocoon to change inside. When you dress, you are wrapped in the work of other living beings."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

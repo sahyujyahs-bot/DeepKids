@@ -1,0 +1,32 @@
+{
+ "unit": "sci.plants.plants-near-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why was the moss always among friends?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "Draw a drop on a cabbage leaf and a drop on a leaf that spreads it. Show how they differ."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "A family long ago found that a leaf cures a fever. Now a company sells it as a pill. Who should be thanked, and who should be paid?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same drop of water, from the same spoon, made a rolling bead on the waxy leaf. On the leaf that spread it most, the drop made a flatter wet patch."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "4 + 6 + 5 = 15. 6 is more than 4. It is also more than 5, so the pot plants are the biggest group."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

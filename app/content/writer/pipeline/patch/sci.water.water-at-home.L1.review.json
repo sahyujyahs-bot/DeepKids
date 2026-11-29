@@ -1,0 +1,40 @@
+{
+ "unit": "sci.water.water-at-home.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "You wash your hands with the tap running, and then with one mug of water, and both times your hands come out clean. So where did all the extra tap water go, and what was it for? In this lesson you catch and measure that water. You follow the water in your home back to where it comes from, and see how families store it and keep it clean. You also find out who carries water, and how far, when there is no tap."
+  },
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "'The crow is glad of the water,' said Meena akka. 'So is the tulsi.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A tap makes water look like a thing that belongs to the house. The test and the story show a chain of carriers instead: rain, river, pump, pipe, lorry, a shoulder, a tumbler. You are one link in that chain, and the water passes through you as it passes through a pipe. The same water has passed through plants, through people and through other animals before you. Poets and teachers saw water as the clearest picture of how all lives are joined, and their words are below. Others treat water simply as a useful thing with a price, and that view is given too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "The Kallanai is a stone wall across the Kaveri river in Tamil Nadu. It is said to have been first built about 2,000 years ago under the Chola king Karikala. It still sends water to fields."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In 1897 Ronald Ross showed in Secunderabad that mosquitoes carry malaria. Others after him showed that these mosquitoes breed in still water. Draining and covering water stopped the fevers. Covering the nose did not."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1",
+   "value": {
+    "text": "Bringing water to a rolling boil kills the germs that make people ill.",
+    "evidence": "The World Health Organization advises a rolling boil for at least one minute, and longer on high ground. Laboratory tests count the living germs in a water sample before and after boiling. Almost none survive."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

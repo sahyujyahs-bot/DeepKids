@@ -1,0 +1,22 @@
+{
+ "unit": "sci.basic-needs.my-house.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Read these four clues one at a time. Wait while your child draws a house for each. There are four clues. They are heavy rain every day, a river that floods every year, very cold winters, and a dry place with a fierce Sun. Let the child decide what to draw."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "Answers vary. A good answer notices that the gecko needs the house for food and shelter. The same building can be your home and the gecko's habitat."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A male baya weaver finishes his nest only after a female has looked it over and accepted it."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

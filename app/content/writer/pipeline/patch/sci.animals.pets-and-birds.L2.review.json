@@ -1,0 +1,502 @@
+{
+ "unit": "sci.animals.pets-and-birds.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you test how a wet cloth cools a tumbler of warm water, and find out what panting is for. You learn the five things every pet needs. You also learn how to be kind and safe with street animals, why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can explain that water cools animals as well as quenching thirst, and say how a dog, a bird and a person each use it."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.3",
+   "value": "If an animal bites or scratches me, I can say what to do: wash with soap and running water for 15 minutes, then tell a grown-up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep. An animal also needs to use their body. A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze. A dog tied on a short chain all day has shelter but no space. So does a hen in a cage where she cannot spread her wings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear. A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset. To meet a dog you do not know, first ask the person with the dog. If nobody is with the dog, do not go near. If the person says yes, stand still and side-on. Do not stare, and let the dog come and sniff your closed hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A street animal is a dog, a cat or a cow who lives in streets and markets and belongs to no single family."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones. In summer, help a grown-up put out a bowl of water, and then step away. Care is needed as well. Do not pet an animal you do not know. A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap and running water for 15 minutes, and tell a grown-up at once. A doctor will give injections that stop rabies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A street dog with a notched ear has had a rabies injection and an operation that stops puppies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They point out that dogs in groups sometimes chase and bite people, most of all children and older people. They add that India has more deaths from rabies than any other country. They want fewer dogs on the streets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "On Mattu Pongal in Tamil Nadu, families wash their cattle, paint their horns and feed them sweet pongal. It is a thank-you for the year's work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects almost all wild Indian birds, so no one may catch, sell or keep them. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "A caged parrot who pulls out their own feathers may be showing great distress."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon. She comes to your window, balcony or yard."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "They say heavy feeding helps a few bold kinds, such as pigeons and crows. These crowd out shyer birds. They add that heavy feeding brings illness to birds and people. They advise water, plants and nest boxes instead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "If you find a hurt wild bird, do not pick them up. Tell a grown-up, who can gently put the bird in a cardboard box with air holes, in a dark, quiet place, and then wash their hands. Do not force water into the beak. The grown-up phones a vet or a rescue group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "The Blue Cross of India, begun in Chennai in 1959, helps hurt street animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Thousands of Indian birdwatchers counted birds, and their report of 2020 found sparrow numbers steady across India as a whole. Numbers were lower in the largest cities."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin. The body makes oxytocin when a mother and her baby bond. Wolves raised by people did not show this."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Dogs who are fed, vaccinated and operated on so that they cannot have puppies are often calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated most of its dogs and has reported almost no rabies in people since 2018."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Many residents and some scientists say that feeding lets more dogs live in a small area. They say few cities operate on enough dogs for the plan to work, and that bites remain common. They want dogs moved to shelters."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "A pet's whole life, from food to company to having young, is decided by an owner. Even a loved pet is owned, and has little say in how they live."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, a bite from a dog with rabies meant death. Once the signs showed, no doctor could help. Many people believed that dogs went mad from summer heat or from thirst. The idea was believable, because a dog with rabies struggles to swallow and seems to fear water. In the 1880s in Paris, the scientist Louis Pasteur and his fellow worker Émile Roux worked out a way to weaken the rabies germ and use it as a vaccine. Many rabbits and dogs suffered and died in this work. On 6 July 1885, a nine-year-old boy named Joseph Meister was brought to Pasteur, badly bitten two days before. Pasteur was not a medical doctor, and he was very worried. He had the boy injected with the vaccine over the next ten days. Joseph lived. People soon came from many countries to be treated. In 1907 the Pasteur Institute of India opened at Coonoor in the Nilgiri hills. Today the surest way to end rabies is to vaccinate the dogs."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We call water 'a drink', as if its only job were to end thirst. That word hides the second job, cooling. A dog, a hen and a child all do this with water, in different parts of the body."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A hen, a cow, a parakeet and a child each need food, water, shelter, space and company, met in their own ways. No living being meets all of these alone."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The test showed one need working in the same way in a tumbler, a dog and you, a small sign that other animals are built on the same plan as we are. To care well for a pet, use your own body as a guide, then check. Their way of meeting a need may differ from yours. Old teachers in India and elsewhere said that the life in an animal and the life in us is one life. Some scientists warn that we read too much of ourselves into animals, and that warning is given too."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Thiruvalluvar says that sharing your food and protecting all kinds of living beings is the first of all the good conduct that the wise have taught."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Dogs, cats, hens, cows and people share many genes and the same basic body systems for hunger, thirst, fear and bonding."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Morgan's rule says to explain what an animal does by a simple cause, such as habit or hunger, before reaching for a higher feeling such as love or loyalty. On this view, a dog who waits at the door may simply have learnt that food follows. We should care for animals well, and be slow to claim that we know what they feel."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "A dog cannot tell you in words where they hurt. How sure can you ever be about what an animal needs?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "Does the water in a tumbler wrapped in a wet cloth cool faster than in a tumbler wrapped in a dry cloth?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.predict",
+   "value": "Before you start, guess which tumbler will be cooler after 15 minutes, the wet-cloth one or the dry-cloth one. Say why you think so. There is no wrong guess."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.item",
+   "value": "two steel tumblers of the same size (thin plastic ones also work, but the difference is smaller)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.say",
+   "value": "Tell me three things: what you thought, what you saw, and why you think it happened. Then we ask what this test could not tell us. [After your child has answered, say: Water leaving the cloth carried warmth away. A dog cools in a similar way, with water drying from the tongue.]"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.question",
+   "value": "In two days, how much water does a shallow dish lose in a shady spot, and how much in a sunny spot?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.predict",
+   "value": "Guess which dish will lose more water in two days, the dish in the shade or the dish in the sun. Guess how many millimetres of water will go. Say why you think so."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.results_table.2",
+   "value": "Water depth after two days (millimetres)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Put 20 millimetres of water into each tub. Measure it with the ruler held upright against the inside. Draw a line on the outside at the top of the water with the marker. Write the start depth in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.say",
+   "value": "Both dishes start with the same depth of water, 20 millimetres. We mark the line so that we can see how far it falls."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "Now measure again. Take the new depth away from 20. That is the water that went into the air in two days."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "A usual loss over two days is 2 to 12 millimetres, more in the sun, less in shade or in damp monsoon weather. If the sunny tub is nearly empty, write that down. It is a real result. If you see no difference, leave the tubs for two more days and measure again. If both tubs lost the same, say so. The test then shows that even shaded water goes."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.title",
+   "value": "My animal and the five needs: draw it, label it"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.kid",
+   "value": "Draw your animal in the middle. Draw the five needs round the animal. Write one word for each."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "A child must never touch an animal who is eating, sleeping, feeding young, or on their own with nobody to ask. If a dog runs at you, do not run and do not scream. Stand still like a tree with your arms folded, and look away."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Five piles of slips, and one sentence that tells why one slip is in the 'not good for these animals' pile."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Ask your child to put each slip on a pile. The piles are 'harms a dog', 'right for a cat', 'right for a cow', 'right for a hen' and 'not good for these animals'. Ask for reasons out loud. Do not correct the first try."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Chocolate, grapes and onion harm a dog. Fish and chicken are right for a cat. Hay and green grass are right for a cow. Grain and chopped greens are right for a hen. Milk is the right food for a calf, but it upsets the stomach of many grown cats. So it goes in the last pile, unless your vet says it is fine. A plastic bag and a paracetamol tablet are not food for anyone, and a paracetamol tablet can kill a cat. Say the answers after your child has tried."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.say",
+   "value": "If any animal bites or scratches you, wash the place with soap and running water for fifteen minutes, and tell a grown-up. A doctor then gives injections that stop rabies. Say that back to me."
+  },
+  {
+   "op": "set",
+   "path": "activities.5.flow.1.do",
+   "value": "Put the flat stone in the dish and fill it about two fingers deep. Small birds can then stand on the stone and drink. If the dish is clay, wash it with plain water and no soap."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.0.do",
+   "value": "Read the signs together. An animal may stop eating for a whole day, limp, or have a wound. An animal may also vomit again and again, breathe hard while resting, scratch all the time, or be very quiet and dull. Let your child pick four to draw."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.2.ask.0.good",
+   "value": [
+    "Do not pick the bird up. Tell a grown-up at once.",
+    "A grown-up puts the bird gently in a cardboard box with air holes, in a dark, quiet place.",
+    "Do not force water into the beak. The grown-up phones a vet or a rescue group."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.2.parent",
+   "value": "A child never picks up a hurt bird. Tell a grown-up, who gently puts the bird in a box and washes their hands afterwards."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.3.think",
+   "value": "How is an animal telling us they are ill without speaking?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule",
+   "value": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the dish, mark the water line and draw the tally table."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish."
+    },
+    {
+     "day": 7,
+     "mins": 20,
+     "what": "Watch for ten minutes and measure the water. Then count the table and draw your most common visitor."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "On each of days 2 to 7, sit still near the dish for ten minutes at the same time of day. Write down every animal who visits and how many. Measure the water depth, then wash and refill the dish. If no birds come, write 'none'. Write who else came, such as squirrels or ants."
+  },
+  {
+   "op": "set",
+   "path": "projects.1.flow.3.do",
+   "value": "Ask your child what would happen if the family went away for two days. Write a plan for who will look after the animal."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.parent",
+   "value": "Do not test the bowl with a real street animal. A grown-up decides where the finished bowl goes outside. Set it down and step away."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.problem",
+   "value": "Make a cat bed from a cardboard box. It must keep the wind out, and keep the inside dry when it is sprayed with water from the side."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.flow.1.parent",
+   "value": "Switch the fan off at the wall before you spray, and keep the spray and the water away from the fan and its plug. Spray on a tiled floor or over a tray. Wipe up any spills at once."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": [
+    "Start washing the bite with soap and running water",
+    "Tell a grown-up at once, while you keep washing",
+    "Keep washing until the 15 minutes are up",
+    "Go with a grown-up to the doctor",
+    "Have the injections the doctor gives"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "Which is NOT a sign of illness? Limping, hard breathing at rest in a cool room, panting in hot shade, repeated vomiting."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.why",
+   "value": "Panting on a hot day is normal cooling. Hard breathing at rest in a cool room, limping and repeated vomiting are signs of illness."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Dogs only like water when it is hot",
+    "Panting uses up water as it dries from the mouth",
+    "Hot days make a dog's bowl bigger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.why",
+   "value": "Birds do not sweat, so a hot bird holds her beak open and pants. If you chose calling, remember that a bird on a hot wall in the afternoon is cooling down. Put out a shaded water dish."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Keep away and ask the dog's person for help",
+    "Pat his head to calm him",
+    "Stare at him until he looks away"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Hold out your hand and call him",
+    "Ask the person with the dog",
+    "Offer him your snack"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "Rabies is a deadly illness that spreads in the spit of a sick animal, and the injections stop rabies before it takes hold. They do not close the wound, and they do not affect the dog. Always see a doctor after a bite."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Nothing, the cage keeps the bird safe",
+    "The sky and the flock",
+    "The need for water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "True or false: A hen who hides, sits fluffed up and has not eaten for a day probably needs a vet.",
+    "a": true,
+    "why": "True. An animal cannot say she is ill, so a change in what she usually does is her message. A whole day without food, with hiding, is a reason to phone a vet.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "What do you call a hen who counts her eggs?",
+    "a": "A cluck-ulator!"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "Why did the crow sit on the wall with her beak wide open?",
+    "a": "She was not singing. She was air-conditioning!"
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "A clay pot of water stays cooler than a steel pot of water in the sun. Why might that be?",
+    "a": "Water slowly seeps through the clay and dries on the outside. Drying takes warmth away."
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Animal welfare groups round the world use the Five Freedoms, which grew from the same questions as the five needs: hunger and thirst, comfort, pain, fear, and freedom to behave naturally."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Vets in India advise a rabies vaccine every year for dogs and cats (text says 'vets in India advise')."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "India's Wild Life (Protection) Act, 1972, protects almost all, not every, native wild bird (text says 'almost all'; some species such as the house crow are listed differently)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Pasteur and Roux: text now says only that they made the vaccine, not that they showed the spit route; the Pasteur Institute of India at Coonoor opened 1907."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Blue Cross of India 'helps hurt street animals' (the earlier 'without charge' was dropped)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Mattu Pongal customs in Tamil Nadu (washing cattle, painting horns, sweet pongal)."
+  }
+ ]
+}

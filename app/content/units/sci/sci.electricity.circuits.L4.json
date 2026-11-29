@@ -4,12 +4,12 @@
  "level": 4,
  "summary": {
   "text": "Put two fresh cells in a torch with one of them the wrong way round, and the torch stays dark. Both cells are full, so where has their push gone? In this lesson you build circuits with one, two and three cells and with one and two bulbs, and you find the rule that decides how bright a bulb is. You learn what volts, amps and ohms measure, why a bulb can burn out, and why a brighter circuit runs its cells down sooner. Then you follow the same rule into LED lamps, solar panels, electric cars and the body of an electric eel, and on to what nobody yet knows about electric charge.",
-  "art": "Three small circuits side by side on a table: one cell and one bulb glowing dimly, two cells and one bulb glowing brightly, and two cells nose to nose with a dark bulb."
+  "art": "A torch with two cells, one turned the wrong way, beside a bright bulb and a dark bulb."
  },
  "intro": {
   "hook": "A torch that takes two cells has a small picture inside showing which way each cell must face. Why should it matter? A cell is full of electricity whichever way you hold it. What do you think happens if one goes in backwards?",
   "text": "Most people guess that a backwards cell gives a weaker light. In fact the torch gives no light at all, though neither cell has lost anything. So the brightness of a bulb cannot depend only on how much electricity is in the cells. It depends on how the parts are put together. Today you will change the number of cells and the number of bulbs, one at a time, and work out the rule.",
-  "art": "An open torch with two cells beside it, one facing each way, and a child looking at the small plus and minus picture inside the torch."
+  "art": "A child holding a torch open, looking at the two cells and the small picture in the compartment."
  },
  "outcomes": [
   "I can build a working circuit and name its components.",
@@ -688,6 +688,2664 @@
    "model",
    "field",
    "proton"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Circuit",
+   "meaning": "A complete loop that electricity can go round.",
+   "example": "A cell, two wires and a bulb joined in a loop make a circuit.",
+   "art": "A cell, a bulb and two wires drawn as a closed loop."
+  },
+  {
+   "term": "Component",
+   "meaning": "Any working part in a circuit, such as a cell, a bulb, a switch, a buzzer or a motor.",
+   "example": "In a torch, the cell, the bulb and the switch are components.",
+   "art": "A torch opened up with each part labelled."
+  },
+  {
+   "term": "Cell",
+   "meaning": "A small metal cylinder with chemicals inside that pushes electric charge round a circuit. Many people call it a battery.",
+   "example": "A torch takes two cells.",
+   "art": "An AA cell with the bump end and the flat end marked."
+  },
+  {
+   "term": "Battery",
+   "meaning": "Two or more cells joined together to work as one.",
+   "example": "A rectangular block battery and a car battery are made of several cells.",
+   "art": "A block battery cut open to show several small cells in a row."
+  },
+  {
+   "term": "Bulb",
+   "meaning": "A small glass bulb with a thin wire inside that glows when current goes through it.",
+   "example": "A torch bulb is smaller than a thumb.",
+   "art": "A small torch bulb with its metal tip and metal base."
+  },
+  {
+   "term": "Filament",
+   "meaning": "The very thin coiled wire inside a bulb that glows when it gets hot.",
+   "example": "The glowing wire that you see inside a torch bulb is the filament.",
+   "art": "A close-up of a bulb with the coiled filament glowing orange."
+  },
+  {
+   "term": "Wire",
+   "meaning": "A thin strand of metal, often copper, that carries charge from one part of a circuit to the next.",
+   "example": "The copper wire inside a phone charger lead is a wire.",
+   "art": "A coil of copper wire with a plastic covering."
+  },
+  {
+   "term": "Switch",
+   "meaning": "A part that opens or closes the loop, so that current stops or goes.",
+   "example": "The button on a torch is a switch.",
+   "art": "A torch with its switch in the on and off positions."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle, far too small to see, that carries electric charge. Every wire is full of them.",
+   "example": "Electrons are in the metal of a wire all the time, even with no cell.",
+   "art": "A tiny dot with a minus sign inside a thin wire."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A basic property of particles such as the electron. It comes in two kinds, called plus and minus. Science describes how it behaves, and has no deeper account of what it is.",
+   "example": "Two charges of the same kind push each other away, and two of different kinds pull together.",
+   "art": "Two dots with plus and minus signs and arrows of push and pull."
+  },
+  {
+   "term": "Plus end and minus end",
+   "meaning": "The two ends of a cell. The bump end is marked plus and the flat end is marked minus.",
+   "example": "Look at the end of an AA cell. The little bump is the plus end.",
+   "art": "A cell with a plus sign at the bump and a minus sign at the flat end."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "The strength of the push that a cell gives to electric charge. It is measured in volts.",
+   "example": "A cell with a higher voltage pushes the charge harder.",
+   "art": "A cell with an arrow showing the push round a loop."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit of voltage. Its short sign is V.",
+   "example": "A small torch cell is marked 1.5 V.",
+   "art": "A cell with its label showing 1.5 V."
+  },
+  {
+   "term": "Current",
+   "meaning": "The flow of electric charge round a circuit, or how much charge passes a point each second.",
+   "example": "When you close the switch, a current starts round the loop.",
+   "art": "A loop with many small dots moving along the wire."
+  },
+  {
+   "term": "Ampere",
+   "meaning": "The unit of current, also called the amp. Its short sign is A.",
+   "example": "A torch bulb carries a small fraction of one ampere.",
+   "art": "A meter dial marked in amperes."
+  },
+  {
+   "term": "Resistance",
+   "meaning": "How strongly a component holds back the current. More resistance means less current for the same push.",
+   "example": "A thin filament has much more resistance than a thick copper wire.",
+   "art": "A wide pipe and a narrow pipe with water flowing through them."
+  },
+  {
+   "term": "Ohm",
+   "meaning": "The unit of resistance.",
+   "example": "A lit torch bulb has a resistance of a few ohms.",
+   "art": "A resistor shown with its value in ohms."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny particle that all materials are built of, far too small to see.",
+   "example": "A copper wire is built of copper atoms with electrons moving between them.",
+   "art": "A row of atoms as small dots with tiny electrons between them."
+  },
+  {
+   "term": "In a row (series)",
+   "meaning": "Joined one after another in a single loop, so that the current goes through each part in turn.",
+   "example": "Two cells placed end to end in a torch are in a row.",
+   "art": "Three cells lined up end to end with a bulb at the end."
+  },
+  {
+   "term": "Side by side (parallel)",
+   "meaning": "Joined on separate paths, so that current can go through one path or the other.",
+   "example": "The lights of a room are joined side by side, so that one can be off while another is on.",
+   "art": "A cell with two bulbs on separate branches."
+  },
+  {
+   "term": "Short circuit",
+   "meaning": "A path from one end of a cell to the other with almost nothing in it to hold the current back. The current becomes very large and heats the wire.",
+   "example": "A bare wire across a cell is a short circuit. It can burn a finger.",
+   "art": "A cell with a single wire joined across its two ends and heat waves above it."
+  },
+  {
+   "term": "Fuse",
+   "meaning": "A short thin wire in a circuit, made to melt first if the current grows too large, which breaks the loop.",
+   "example": "A fuse in a car protects the lights by melting before the wires get hot.",
+   "art": "A small glass tube with a thin wire inside, snapped in the middle."
+  },
+  {
+   "term": "Circuit breaker",
+   "meaning": "A switch that clicks off by itself when the current is too large. It can be switched on again.",
+   "example": "The small switches in a house's fuse box are circuit breakers.",
+   "art": "A row of small switches with one flipped down."
+  },
+  {
+   "term": "Tungsten",
+   "meaning": "A metal that melts at a very high temperature. Bulb filaments are made of it.",
+   "example": "The filament of a torch bulb is made of tungsten.",
+   "art": "A thin coil of grey metal wire."
+  },
+  {
+   "term": "Graphite",
+   "meaning": "The dark, soft material in a pencil's lead. It lets electricity pass, though not as easily as copper does.",
+   "example": "You can see graphite as the dark mark that a pencil leaves on paper.",
+   "art": "A pencil cut open to show the dark lead."
+  },
+  {
+   "term": "Dimmer",
+   "meaning": "A part that changes the brightness of a lamp by changing the resistance in the loop.",
+   "example": "An old ceiling fan's regulator works like a dimmer.",
+   "art": "A knob next to a lamp with a dial from dim to bright."
+  },
+  {
+   "term": "Variable resistor",
+   "meaning": "A resistor whose resistance can be changed by hand, such as a turning knob.",
+   "example": "The volume knob of an old radio is a variable resistor.",
+   "art": "A round knob with a thin track inside it."
+  },
+  {
+   "term": "Power",
+   "meaning": "The energy a component uses each second. It is measured in watts.",
+   "example": "A bulb with more power uses energy faster.",
+   "art": "Two bulbs with different numbers of watts written on them."
+  },
+  {
+   "term": "Watt",
+   "meaning": "The unit of power. Its short sign is W.",
+   "example": "An LED lamp marked 9 W uses energy more slowly than a filament bulb marked 60 W.",
+   "art": "A lamp with its watt number printed on it."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word that scientists count very carefully and that never goes missing. Science has no final account of what energy is.",
+   "example": "A bulb gives out the energy of the current as light and heat.",
+   "art": "Arrows showing energy going from a cell to a bulb as light and heat."
+  },
+  {
+   "term": "LED",
+   "meaning": "A light-emitting diode: a tiny chip that gives light without a hot filament. It lets current through in one direction only.",
+   "example": "Most bright lamps in homes today use LEDs.",
+   "art": "A small LED lamp with a coloured dome and two legs."
+  },
+  {
+   "term": "Buzzer",
+   "meaning": "A part that makes a sound when current goes through it.",
+   "example": "A door bell with a buzz is a buzzer.",
+   "art": "A small round buzzer with two wires."
+  },
+  {
+   "term": "Motor",
+   "meaning": "A part that spins when current goes through it.",
+   "example": "A toy car has a small motor that turns its wheels.",
+   "art": "A small toy motor with two wires and a spinning shaft."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat board made of many small cells joined in a row. Each cell makes a push when sunlight falls on it.",
+   "example": "Panels on a roof charge lamps and pumps in villages.",
+   "art": "A roof with a flat panel and a bulb inside the house."
+  },
+  {
+   "term": "Electric eel",
+   "meaning": "A fish of the rivers of South America whose body holds thousands of flat cells in rows. Together they give an electric shock.",
+   "example": "An electric eel can stun a fish by sending an electric pulse through the water.",
+   "art": "A long dark fish with a row of flat cells drawn along her body."
+  },
+  {
+   "term": "Nerve cell",
+   "meaning": "A cell that carries signals, using a small voltage across its skin.",
+   "example": "Every message from your fingertip to your brain travels along nerve cells.",
+   "art": "A nerve cell with branches and a signal marked along it."
+  },
+  {
+   "term": "Meter",
+   "meaning": "A tool that measures an amount, such as a voltmeter for volts or an ammeter for amperes.",
+   "example": "A meter held on a cell reads the push of that cell.",
+   "art": "A small meter with a dial and two probes on a cell."
+  },
+  {
+   "term": "Model",
+   "meaning": "A picture or comparison that helps us think about something we cannot see.",
+   "example": "Water flowing in pipes is a model of current in a circuit.",
+   "art": "A circuit drawn next to a pump and pipes."
+  },
+  {
+   "term": "Field",
+   "meaning": "The region round a charge or a magnet where its push or pull acts.",
+   "example": "A magnet's field can move a pin without touching it.",
+   "art": "A magnet with curved lines around it."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle in the centre of every atom. It carries plus charge, exactly equal and opposite to an electron's.",
+   "example": "Every atom has as many electrons going round as protons in the centre.",
+   "art": "An atom with plus protons at the centre and minus electrons around it."
+  },
+  {
+   "term": "Contact",
+   "meaning": "The place where two parts touch, so that charge can pass.",
+   "example": "A dirty cell end can make a poor contact, and the torch flickers.",
+   "art": "A cell end touching a bulb tip with a small spark of light."
+  },
+  {
+   "term": "Net push",
+   "meaning": "The push that is left over after pushes that point opposite ways have cancelled.",
+   "example": "Three cells with one turned round have a net push of one cell.",
+   "art": "Arrows of three cells with one pointing the other way and one arrow left over."
+  },
+  {
+   "term": "Convention",
+   "meaning": "An agreed way of doing something, so that everyone can read the same drawings.",
+   "example": "Everyone draws current going from plus to minus, though electrons go the other way.",
+   "art": "A circuit drawing with an arrow from the plus end round to the minus end."
+  },
+  {
+   "term": "Chemical",
+   "meaning": "A substance that can change into another substance. A cell pushes charge by changing the chemicals inside it.",
+   "example": "The zinc inside a cell is slowly changed into another compound as the cell works.",
+   "art": "A cell cut open to show a metal case and a paste inside."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets electric charge pass through it easily, such as copper or aluminium foil.",
+   "example": "A copper wire and a foil strip are both conductors.",
+   "art": "A strip of foil joining two parts of a circuit."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that does not let charge pass easily, such as plastic, rubber or dry wood.",
+   "example": "Plastic covers a wire so that no charge leaks out of the sides.",
+   "art": "A wire with a plastic coating peeled back at the tip."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Cell Stack Test: what decides how bright a bulb is?",
+   "mins": 40,
+   "days": 1,
+   "context": "In this experiment you build six loops with different numbers of cells and bulbs, and judge each bulb's brightness by counting sheets of paper. You find the rule that decides how bright a bulb is, and test that no cell was spent.",
+   "materials": [
+    {
+     "item": "fresh AA cells",
+     "qty": 3
+    },
+    {
+     "item": "torch bulbs marked 2.5 V, both of the same kind",
+     "qty": 2
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "sheets of thin white paper",
+     "qty": 20
+    },
+    {
+     "item": "a dim room",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A single AA cell on a table with a torch bulb touching its end and a foil strip joining the other end to the bulb's metal side.",
+     "caption": "1. Loop 1: one cell and one bulb joined with a foil strip."
+    },
+    {
+     "art": "Two cells end to end, bump to flat, with a bulb at one end and a foil strip from the other end to the bulb's side, glowing white.",
+     "caption": "2. Loop 2: two cells the same way, one bulb. Count the sheets that hide the glow."
+    },
+    {
+     "art": "Two cells with their bumps touching, with a dark bulb and a foil strip, beside a stack of paper sheets.",
+     "caption": "3. Loop 3: one cell turned round. The bulb stays dark."
+    },
+    {
+     "art": "Three cells end to end with two bulbs in a row joined by foil strips.",
+     "caption": "4. Loop 6: three cells and two bulbs in a row."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Check that both bulbs are the same kind and marked 2.5 V on the metal base. Tear 8 strips of kitchen foil, each about 1 centimetre wide and 12 centimetres long. Practise one loop with 1 cell. Lay the cell on the table. Press the bulb's tip on one end of the cell. Press a foil strip on the other end and wrap its far end round the bulb's metal side.",
+     "say": "A circuit is a loop. Charge must be able to go all the way round. Here the loop goes from the cell to the bulb's tip, through the filament, out of the metal side, along the foil, and back to the cell. Keep every loop joined for only about 30 seconds at a time.",
+     "kid": "Check the bulbs. Tear 8 foil strips. Make a loop with one cell, one bulb and a foil strip. Does it light?",
+     "adult": false,
+     "parent": "Use cells only. Never use a wall socket. Never join the two ends of a cell with only foil, because the foil gets hot. Keep each loop joined for 30 seconds or less, so the cells and bulbs last. If a bulb will not light on one cell, press the contacts harder and check the foil touches the metal side of the bulb. A bulb holder, if you have one, makes this easier."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Copy the results table. For each of the six loops listed in the table, write what you think the bulb will do: dark, dull, medium or bright. Write one reason for each guess.",
+     "say": "Before we build, guess. Will two cells make a bulb brighter, dimmer, or the same? What if one cell is turned the wrong way? What if there are two bulbs? Say why you think so. Do not correct a guess.",
+     "kid": "Write a guess for each of the six loops: dark, dull, medium or bright. Give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will happen when one cell is turned round? Why do you think so?",
+       "good": [
+        "Any guess with a reason, such as 'it will be weaker' or 'it will go dark because the cells push against each other'."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Dim the room, with curtains drawn or in the evening. Build loops 1, 2 and 3, three times each, taking each loop apart and building it again. Loop 1: one cell, one bulb. Loop 2: two cells end to end, bump to flat, one bulb. Loop 3: two cells with the bumps touching, one bulb. For each build, lay thin white sheets over the bulb one at a time until you cannot see the glow. Count the sheets.",
+     "say": "Count the sheets for each build. A bright bulb needs many sheets to hide it, a dull bulb needs few, and a dark bulb needs none. Why do we count sheets instead of just looking?",
+     "kid": "Build loops 1, 2 and 3, three times each. Count the sheets that hide the glow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why count sheets instead of just looking?",
+       "good": [
+        "Our eyes change with the light in the room, so a count gives a fairer way to compare.",
+        "A number can be written down and compared later."
+       ]
+      }
+     ],
+     "parent": "For each loop, one end of the row of cells touches the bulb's tip, and a foil strip joins the other end of the row to the bulb's metal side. To turn a cell round, lift it out and put it back the other way. Expected: loop 1 glows dull orange, loop 2 shines bright and white, loop 3 stays dark. Your sheet counts will differ with your bulbs and your paper. The order matters more than the numbers. Both bulbs will feel a little warm. That is normal."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Build loops 4, 5 and 6, three times each. Loop 4: three cells end to end, with the middle cell turned round, and one bulb. Loop 5: two cells end to end, same way, and two bulbs in a row. Loop 6: three cells end to end, same way, and two bulbs in a row. For two bulbs, join the metal side of the first bulb to the tip of the second bulb with a foil strip. Join the metal side of the second bulb back to the end of the cells with another strip. Count the sheets for each build.",
+     "say": "Loop 4 has three cells but one is turned round. Loops 5 and 6 have two bulbs. Which loop do you think is like loop 1, one cell with one bulb?",
+     "kid": "Build loops 4, 5 and 6, three times each. Count the sheets that hide the glow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which loops look like loop 1? What do they have in common?",
+       "good": [
+        "Loops 4 and 5. Each has one cell's worth of push for each bulb."
+       ]
+      }
+     ],
+     "parent": "Expected: loop 4 dull, like loop 1. Loop 5 dull, like loop 1. Loop 6 medium, between loop 1 and loop 2. If you take a bulb out of loop 6, never leave the three cells joined to one bulb. Take the loop apart. In loop 5 and loop 6, both bulbs should glow the same amount."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Test each of the three cells alone, one at a time, with one bulb, as in loop 1. Write down whether each one lights the bulb as before.",
+     "say": "Two cells nose to nose lit nothing. Were they empty? What do you think we will find when each one is tested alone?",
+     "kid": "Test each cell alone with one bulb. Does each one still light it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the cells that gave no light empty?",
+       "good": [
+        "No. Each cell lights the bulb alone, so each is as full as before.",
+        "The cells were pushing against each other, so their pushes cancelled."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Look at the table. For each loop, write the number of cells in the push (counting a turned round cell as minus one) and the number of bulbs. Divide the cells by the bulbs. Compare with the brightness. Say what you think, what you saw and why.",
+     "say": "Do you see a rule that matches all six loops? What does the test not tell you? What would you test next?",
+     "kid": "For each loop, work out cells divided by bulbs. Does the brightness match the number?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What rule matches all six loops?",
+       "good": [
+        "Brightness follows the net number of cells for each bulb. About one cell for each bulb is dull, and two cells for each bulb is bright.",
+        "Cells that point opposite ways cancel."
+       ]
+      }
+     ],
+     "parent": "This test shows the rule for equal bulbs in a row. It does not show side by side bulbs, bulbs of different kinds, or what happens as cells run down. A bulb is also a rough detector. A dark bulb in a loop can still carry a small current, which e2 shows. Cells that are used up give a dimmer light, so use fresh cells.",
+     "think": "The sheets measure the light, and not the current. What else could tell you how much current flows?"
+    }
+   ],
+   "record": "Fill in the table for the six loops. Write the cells in the net push and the number of bulbs, and divide. Then write one sentence each for what you think, what you saw and why.",
+   "question": "What decides how bright a bulb is: the number of cells, the number of bulbs, or something else? What happens when one cell is turned round?",
+   "predict": "Guess for each loop whether the bulb will be dark, dull, medium or bright, and give a reason for each guess.",
+   "fair_test": "The bulbs are of the same kind and the cells are fresh. Each loop is joined for the same short time in the same dim room. Only the number of cells, the direction of a cell or the number of bulbs changes. Every loop is built three times, because a poor contact can give a false result. Brightness is judged by counting sheets and not by the eye alone.",
+   "results_table": [
+    "Loop",
+    "My guess (dark, dull, medium or bright)",
+    "Sheets, build 1",
+    "Sheets, build 2",
+    "Sheets, build 3",
+    "Net cells for each bulb"
+   ],
+   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep any button cells away from children under 5."
+  },
+  {
+   "id": "e2",
+   "title": "Does the first bulb use up the current, and is a dark bulb a dead loop?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this experiment you swap two bulbs in a row to see if the one next to the cell is brighter, and you join two bulbs to one cell to see if a dark bulb means no current. You test two ideas that many people hold.",
+   "materials": [
+    {
+     "item": "fresh AA cells",
+     "qty": 2
+    },
+    {
+     "item": "torch bulbs marked 2.5 V, both of the same kind",
+     "qty": 2
+    },
+    {
+     "item": "kitchen foil strips",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "sheets of thin white paper",
+     "qty": 15
+    },
+    {
+     "item": "a dim room",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Two cells and two bulbs in a row, with bulb A next to a cell and bulb B beyond it, both glowing dull orange.",
+     "caption": "1. Build two cells and two bulbs in a row. Call the bulbs A and B."
+    },
+    {
+     "art": "The same two bulbs with their places swapped, beside a stack of paper.",
+     "caption": "2. Count the sheets over each bulb, then swap the bulbs and count again."
+    },
+    {
+     "art": "The same loop with bulb B lifted out and bulb A dark.",
+     "caption": "3. Lift out bulb B. Bulb A goes dark."
+    },
+    {
+     "art": "One cell and two dark bulbs in a row, then a second cell added and both bulbs glowing dull.",
+     "caption": "4. One cell makes both bulbs dark. Adding a cell lights them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "t1",
+     "mins": 5,
+     "do": "Build loop 5 from the Cell Stack Test: two cells the same way and two bulbs in a row, joined by foil strips. Call the bulb next to the first cell bulb A, and the other bulb B. Before you join the loop, write which you think will be brighter. Then join it for a few seconds.",
+     "say": "Some people think the bulb next to the cell gets the electricity first, and leaves less for the next bulb. Others think both are the same. What do you think, and why?",
+     "kid": "Build two cells and two bulbs in a row. Guess: is bulb A brighter than bulb B? Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bulb will be brighter, A or B? Why do you think so?",
+       "good": [
+        "Any guess with a reason. Some say A, since it gets the electricity first. Others say they are the same. Do not correct it."
+       ]
+      }
+     ],
+     "parent": "The two bulbs must be the same kind. Both should glow dull orange, about the same as one cell and one bulb. Keep the loop joined for only a short time."
+    },
+    {
+     "id": "t2",
+     "mins": 5,
+     "do": "In the dim room, count the sheets needed to hide bulb A and then bulb B. Swap the two bulbs, so that B is now next to the cell, and count again.",
+     "say": "Count again after the swap. Which bulb is brighter, the one next to the cell or the other one?",
+     "kid": "Count the sheets over each bulb. Swap them and count again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the bulb next to the cell brighter?",
+       "good": [
+        "No. Both bulbs need about the same number of sheets, and swapping them changes nothing.",
+        "The current is the same everywhere round a single loop."
+       ]
+      }
+     ],
+     "parent": "A loop is like a bicycle chain. Every link moves at the same rate, and nothing is used up as it goes round. What each bulb takes from the current is energy, which it gives out as light and heat."
+    },
+    {
+     "id": "t3",
+     "mins": 4,
+     "do": "Lift bulb B out of its place so that the loop is open. What does bulb A do? Put bulb B back.",
+     "say": "What happens to bulb A when bulb B is taken away? What does that tell you about the loop?",
+     "kid": "Take bulb B out of its place. What does bulb A do? Put it back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does bulb A go dark when bulb B is lifted out?",
+       "good": [
+        "The loop is broken, so no current can go round. Both bulbs are in the same loop."
+       ]
+      }
+     ],
+     "parent": "Never put the foil strip across the two cells with no bulb in the loop. If you lift a bulb out, leave the loop open."
+    },
+    {
+     "id": "t4",
+     "mins": 6,
+     "do": "Now take one of the two cells away, so that the loop has one cell and two bulbs in a row. Look at the bulbs. Then put the second cell back, the same way. Look again.",
+     "say": "With one cell and two bulbs, both bulbs are dark. Does that mean that no current is flowing? How could you find out?",
+     "kid": "Use one cell and two bulbs. Are they dark? Add the second cell. What happens?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A bulb is dark. Does that prove that there is no current?",
+       "good": [
+        "No. A small current can pass without making the filament hot enough to glow. Adding a cell makes the bulbs light, so the loop was complete all along."
+       ]
+      }
+     ],
+     "parent": "On one cell, each bulb has only half a cell's push, and the filament stays too cool to glow. The loop is complete and a small current flows. Scientists use meters that respond to currents thousands of times too small to light a bulb.",
+     "think": "A bulb is a rough detector. What would you need to see a very small current?"
+    }
+   ],
+   "record": "Write the sheets for bulb A and bulb B before and after the swap. Write what happened when bulb B was lifted out, and when the second cell was added. Then write one sentence each for what you think, what you saw and why.",
+   "question": "In a single loop with two equal bulbs, is the bulb next to the cell brighter? When a bulb is dark, is the loop dead?",
+   "predict": "Guess whether bulb A or bulb B will be brighter, and say why you think so.",
+   "fair_test": "The two bulbs are of the same kind and the cells are fresh. We swap the bulbs so that any small difference in the bulbs does not mislead us. The loop is joined for the same short time each time, and brightness is judged by counting sheets.",
+   "results_table": [
+    "Bulb next to the cell",
+    "Sheets for bulb A",
+    "Sheets for bulb B",
+    "What I noticed"
+   ],
+   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil. Keep each loop joined for 30 seconds or less."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Build it, name it, draw it: a one-cell circuit with a switch",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you build the simplest circuit with a switch, name each component, and draw it as a loop. You find that the bulb lights only when the loop is closed.",
+   "materials": [
+    {
+     "item": "fresh AA cell",
+     "qty": 1
+    },
+    {
+     "item": "torch bulb marked 2.5 V",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil strips",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A cell on a table with a bulb touching its tip and a foil strip returning to the bulb's side, glowing.",
+     "caption": "1. One cell, one bulb and one foil strip make a loop."
+    },
+    {
+     "art": "A foil strip with a small gap in the middle, the ends being pressed together by a finger.",
+     "caption": "2. Make a switch from a gap in the foil strip."
+    },
+    {
+     "art": "A paper drawing of a loop with a cell, a switch, a bulb and an arrow going round.",
+     "caption": "3. Draw the loop and name each part."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Make a loop with one cell, one bulb and two foil strips. Press the bulb's tip on one end of the cell. Join the other end of the cell to the bulb's metal side with a foil strip. Does the bulb light?",
+     "say": "A circuit is a complete loop. Name every part that you used. Which part pushes? Which part glows? Which part joins them together?",
+     "kid": "Build a loop with one cell and one bulb. Does it light? Name each part.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part pushes the charge and which part glows?",
+       "good": [
+        "The cell pushes, and the bulb's filament glows."
+       ]
+      }
+     ],
+     "parent": "Use a fresh cell. If the bulb does not light, press all the contacts harder and make sure that the foil touches the metal side of the bulb. Never join the two ends of the cell with only foil."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Make a switch. Tear the foil strip in the middle, or use two strips with a gap. Lay the two ends a finger-width apart, one end on the cell's far end and the other leading to the bulb. Press the ends together to close the switch. Lift them apart to open it.",
+     "say": "What happens to the bulb when the switch is open? What happens when you close it? Why does one small gap stop the whole loop?",
+     "kid": "Make a gap in the foil strip. Press it closed, and lift it open. What happens to the bulb?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does one gap in the loop turn the bulb off?",
+       "good": [
+        "The loop is broken, so the charge cannot go round. All the parts are in one loop."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Draw the circuit as a loop on paper. Draw the cell with a plus sign at the bump end and a minus sign at the flat end, the bulb as a circle, the switch as a gap, and the wires as straight lines. Write the name of each component beside it.",
+     "say": "Point to each part of your drawing. Which way does the push go round? Draw an arrow.",
+     "kid": "Draw the loop. Draw each part and write its name. Draw an arrow for the push.",
+     "adult": false,
+     "parent": "Everyone draws the arrow from the plus end of the cell, round the loop, to the minus end. This is the agreed way, and the electrons in a metal wire in fact go the other way. Both ways give the same sums.",
+     "think": "If you cut the loop anywhere, the bulb goes dark. Is there a part of the loop that matters more than the rest?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Build the loop, make the switch and draw the circuit."
+    }
+   ],
+   "record": "Keep your drawing of the circuit with the names of the components.",
+   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less."
+  },
+  {
+   "id": "a2",
+   "title": "The rope loop: people as cells, and a grip as a bulb",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity two people use a loop of rope as a model of a circuit. One pulls like a cell and the other grips like a bulb. You see why equal pushes in opposite directions make nothing move.",
+   "materials": [
+    {
+     "item": "a soft rope or a cloth strip of about 3 metres",
+     "qty": 1
+    },
+    {
+     "item": "a bright cloth or ribbon for a marker",
+     "qty": 1
+    },
+    {
+     "item": "a clock with a second hand or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Two people standing inside a loop of rope with a bright marker on it, one pulling hand over hand.",
+     "caption": "1. Make a loop of rope with a marker. One person pulls it round."
+    },
+    {
+     "art": "The second person gripping the rope as it passes through her hand.",
+     "caption": "2. The second person grips lightly. Count the lap time."
+    },
+    {
+     "art": "Both people pulling the same way with the marker moving quickly.",
+     "caption": "3. Both pull the same way. Count the lap time."
+    },
+    {
+     "art": "Both people pulling opposite ways, with their arms taut and the marker still.",
+     "caption": "4. Pull opposite ways with equal strength."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Tie a soft rope or a long cloth strip, about 3 metres, into a loop. Tie a bright cloth to it as a marker. Two people stand inside the loop, about a metre apart, each with both hands on the rope. Person A pulls the rope round, hand over hand, while person B holds it loosely. Count the seconds that the marker takes to go once round. Do it 3 times.",
+     "say": "The rope is the charge in the wire. Person A is a cell. Person B is just resting. How many seconds does one lap take? What do you think will happen if B grips the rope?",
+     "kid": "A pulls the rope round while B holds it loosely. Count how many seconds one lap takes. Do it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen if B grips the rope lightly?",
+       "good": [
+        "The rope will go round more slowly, because the grip holds it back, like a bulb holding back the current."
+       ]
+      }
+     ],
+     "parent": "Use a soft cotton rope or a cloth strip. A rough rope can burn the palms if it slides fast. Pull steadily and not hard, with no sudden jerks. If you are not two people, a third person can be the timekeeper."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Now B grips the rope lightly, as if B were a bulb, while A pulls as before. Count the seconds for one lap, 3 times. Then B grips a little harder and you count again.",
+     "say": "Which lap is slower? What does the grip do to the rope? What would it be in the circuit?",
+     "kid": "A pulls and B grips lightly. Count one lap. Then B grips harder and you count again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a harder grip do, and what is it in a circuit?",
+       "good": [
+        "It slows the rope more. The grip is like a bulb's resistance holding back the current."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Both A and B pull the rope the same way, hand over hand, with no grip. Count the seconds for one lap, 3 times.",
+     "say": "Is a lap faster than when A pulled alone? Why? What would two pullers be in a circuit?",
+     "kid": "Both of you pull the same way. Count one lap, 3 times. Is it faster?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the rope faster with two pullers?",
+       "good": [
+        "Two pushes in the same direction add together, like two cells in a row."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 5,
+     "do": "A pulls one way and B pulls the other way, with equal strength. Hold for a count of 5. Notice what your arms feel like and what the marker does. Then let A pull a little harder.",
+     "say": "Is anything moving? Is anything happening? What happens when one of you pulls harder?",
+     "kid": "Pull in opposite directions with equal strength. Count to 5. Then let one of you pull a little harder.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the marker not move when you both pull equally?",
+       "good": [
+        "The pushes are equal and opposite, so they cancel, like two cells turned against each other. It moves only when there is a difference."
+       ]
+      }
+     ],
+     "parent": "This model shows why equal pushes cancel and why the whole loop moves together. It does not show a cell running down, or heat. Each model of a circuit has its limits.",
+     "think": "The rope is still, yet you are both working hard. Is that like the two cells that light nothing?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Time the rope loop with one puller, a grip, two pullers and opposite pullers."
+    }
+   ],
+   "record": "Write the lap times for each of the four tries. Write which way gave the fastest lap, and what happened with equal pulls.",
+   "safety": "A rope can burn the palms if it slides fast. Use a soft rope, pull steadily and do not jerk."
+  },
+  {
+   "id": "a3",
+   "title": "Cells in a row at home: how many pushes does each machine use?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you find machines at home that use cells, count the cells and which way they face, and work out the total push. You see the rule of the lesson in everyday things.",
+   "materials": [
+    {
+     "item": "5 things at home that use cells",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A torch opened up to show two cells and the small plus and minus pictures in the compartment.",
+     "caption": "1. Open the battery compartment and count the cells."
+    },
+    {
+     "art": "A table of machines with the number of cells and the volts written in.",
+     "caption": "2. Write the cells and work out the volts for each machine."
+    },
+    {
+     "art": "A remote beside a wall clock, a torch and a toy with arrows to the length of time their cells last.",
+     "caption": "3. Compare how often each machine gets new cells."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Find 5 things at home that use cells, such as a remote, a torch, a wall clock, a toy and a weighing scale. Open each battery compartment that opens without a tool. Count the cells and look at the plus and minus pictures. Do all the cells face the same way?",
+     "say": "Look at the small pictures in the compartment. They show which way each cell must go. Why do you think the makers print them?",
+     "kid": "Find 5 things that use cells. Open the battery compartment. Count the cells. Do they face the same way?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do the cells in each machine face the same way, or do some face opposite ways?",
+       "good": [
+        "In some, they all face the same way in a line. In many remotes, they sit side by side, facing opposite ways, with a metal strip joining them, and the pushes still add."
+       ]
+      }
+     ],
+     "parent": "Open only compartments that open without tools, and only on things that use cells. Never open anything that is plugged into a wall socket. Do not take out button cells, the small flat round ones, and keep them away from children under 5. Rechargeable cells give a little less than 1.5 volts each, so leave them out of the sums."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "For each thing, write the number of cells and multiply by 1.5 to find the push in volts. Then write how many bulbs, motors or buzzers it has, if you know.",
+     "say": "How many volts does each thing use? Which machine uses the most push? Which uses the least?",
+     "kid": "Multiply the number of cells by 1.5 for each machine. Which uses the most volts?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which machine uses the most push? How could it have been made with a different number of cells?",
+       "good": [
+        "Any honest answer from the list. A machine with a motor often uses more cells."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Pick the machine that gets new cells most often, and the one that gets them least often. Ask a grown-up, if you can, which is which. Say why you think they are different.",
+     "say": "Which thing runs its cells down fastest, the torch or the wall clock? What do you think makes the difference?",
+     "kid": "Which thing gets new cells most often, and which least often? Why?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the cells in a torch run down sooner than the cells in a wall clock?",
+       "good": [
+        "A torch bulb draws a much larger current than a clock does. A larger current spends the cell's store faster."
+       ]
+      }
+     ],
+     "think": "Two machines have the same cells, but one runs them down in a day and the other in a year. What is different about them?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Find, count, calculate and compare."
+    }
+   ],
+   "record": "Make a table of the machine, the number of cells, the push in volts and how often it gets new cells.",
+   "safety": "Keep button cells away from children under 5, and never open anything that is plugged into a wall socket."
+  },
+  {
+   "id": "a4",
+   "title": "Is your eye a fair meter of brightness?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you compare how many sheets of paper hide a torch's glow in a dim room and in a bright room. You find that your eyes change with the light around them, and why we need a fairer way to compare brightness.",
+   "materials": [
+    {
+     "item": "a phone torch or a small torch",
+     "qty": 1
+    },
+    {
+     "item": "sheets of thin white paper",
+     "qty": 15
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a light meter app on a phone, if you have one",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A torch lying on a table in a dim room with a stack of paper sheets over it.",
+     "caption": "1. In a dim room, stack sheets over the torch until the glow is hidden."
+    },
+    {
+     "art": "The same torch on a table in a bright room with a smaller stack of sheets.",
+     "caption": "2. Do it again in a bright room and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "In a dim room, lay a phone torch or a small torch face up on a table. Lay thin white sheets over it one at a time. Count the sheets needed to hide the glow completely. Do it 3 times.",
+     "say": "How many sheets hide the torch in a dim room? Is it the same each time?",
+     "kid": "Put the torch under paper sheets in a dim room. Count the sheets that hide the glow. Do it 3 times.",
+     "adult": false,
+     "parent": "A torch or phone torch with fresh cells or a charged phone is best. Keep the torch in the same place each time."
+    },
+    {
+     "id": "a4s2",
+     "mins": 5,
+     "do": "Switch on the room light or open the curtains, and count the sheets again, 3 times. Use the same torch in the same place.",
+     "say": "Is it the same number of sheets in the bright room? Why do you think it is different?",
+     "kid": "Switch on the room light. Count the sheets again, 3 times. Is the number the same?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a different number of sheets hide the same torch in a bright room?",
+       "good": [
+        "Our eyes and the room light change what we can see. In bright light the glow is hidden sooner, though the torch is the same."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Compare your numbers. Say which room gave the bigger count and why. Say how you would compare two bulbs fairly. Try a free light meter app on a phone, held at the same distance each time, if you have one.",
+     "say": "How would you compare two bulbs fairly? Which things must stay the same?",
+     "kid": "Compare the numbers from the two rooms. How would you compare two bulbs fairly?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What must stay the same when we compare two bulbs?",
+       "good": [
+        "The room and its light, the distance, and the way we count. Only the bulbs change."
+       ]
+      }
+     ],
+     "parent": "Scientists disagree about how the eye adds up brightness. Gustav Fechner in 1860 and S. S. Stevens in 1957 proposed different rules, and neither is complete. For this lesson, a count of sheets in one room is a fair way to say which loop is brighter.",
+     "think": "Does 'twice as many sheets' mean 'twice as bright'? What would you test to find out?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Count the sheets in a dim room and a bright room, and compare."
+    }
+   ],
+   "record": "Write the counts for both rooms. Write one sentence on how to compare brightness fairly."
+  },
+  {
+   "id": "a5",
+   "title": "The torch detective: why will it not light?",
+   "mins": 12,
+   "days": 1,
+   "context": "In this activity you put a cell in the wrong way on purpose, find out why a torch stays dark, and write a list of checks. You use the rule about pushes that cancel.",
+   "materials": [
+    {
+     "item": "a torch that uses 2 cells and fresh cells",
+     "qty": 1
+    },
+    {
+     "item": "a dry cloth",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A torch opened up with two cells and a small drawing of their direction in the compartment.",
+     "caption": "1. Open the torch and look at the picture of the cells."
+    },
+    {
+     "art": "The torch with one cell turned the wrong way and a dark bulb.",
+     "caption": "2. Turn one cell round. The torch stays dark."
+    },
+    {
+     "art": "A checklist with ticks next to cells, contacts, bulb and switch.",
+     "caption": "3. Write a checklist in order."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 4,
+     "do": "Take a torch that uses 2 cells, and a grown-up's permission. Switch it off and open it. Look at the picture showing which way the cells face. Put one cell in the wrong way and switch on. What happens?",
+     "say": "Both cells are full, and yet the torch is dark. Where has the push gone? What does the picture in the torch tell you?",
+     "kid": "Open a two-cell torch. Put one cell in backwards. Switch on. Does it light?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the torch stay dark with one cell the wrong way?",
+       "good": [
+        "The two pushes point against each other and cancel. Neither cell is empty."
+       ]
+      }
+     ],
+     "parent": "Use a torch that runs on cells only. Do the test with a switch that clicks. If the torch has a dirty or loose contact, it may flicker, which is a different fault."
+    },
+    {
+     "id": "a5s2",
+     "mins": 4,
+     "do": "Put the cell back the right way. Does the torch light? Now think of other faults. Wipe the cell ends and the contacts with a dry cloth, and switch on. Check that the bulb is screwed in and that the switch clicks.",
+     "say": "What are the different reasons a torch might not light? How can you check each one?",
+     "kid": "Put the cell back correctly. Wipe the ends and contacts with a dry cloth. Check the bulb and the switch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Name three things that could stop a torch lighting.",
+       "good": [
+        "A cell turned the wrong way, a dirty or loose contact, a loose or burnt-out bulb, a broken switch, or flat cells."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a5s3",
+     "mins": 4,
+     "do": "Write a checklist for 'my torch will not light', in the order you would check. Put the quickest check first.",
+     "say": "Which check do you do first? Why? What do you do if the new cells and the bulb are fine and it is still dark?",
+     "kid": "Write a checklist for 'my torch will not light'. Put the quickest check first.",
+     "adult": false,
+     "parent": "A good order is: cells facing the right way, then the contacts, then the bulb, then the switch, then fresh cells. A cell that is flat still has its electrons. What has run down is its store of chemicals that push.",
+     "think": "A flat cell and a full cell look just the same from outside. How could you tell which is which?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Find the fault, mend it and write the checklist."
+    }
+   ],
+   "record": "Keep your checklist. Write which fault you tried first and what happened."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A cell lamp with a switch and a shade",
+   "mins": 55,
+   "days": 3,
+   "context": "In this project you design, build and improve a small lamp that runs on two cells, with a foil switch and a paper shade. You use what you found about cells and bulbs, and keep a record of what changed.",
+   "materials": [
+    {
+     "item": "fresh AA cells",
+     "qty": 2
+    },
+    {
+     "item": "torch bulb marked 2.5 V",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil strips",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a small cardboard box",
+     "qty": 1
+    },
+    {
+     "item": "thin card or paper for the shade",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a pair of scissors, for the grown-up",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper plan showing a loop with two cells, a switch gap and a bulb, with arrows.",
+     "caption": "1. Day 1: plan the lamp and draw the loop."
+    },
+    {
+     "art": "The loop built on a table with two cells, a foil strip, a switch gap and a glowing bulb.",
+     "caption": "2. Day 2: build the loop on the table and test it."
+    },
+    {
+     "art": "A cardboard box with the bulb poking through the lid and a paper shade on top.",
+     "caption": "3. Day 3: add a shade and test it in a dim room."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Draw a plan for a lamp that has 2 cells in a row, one bulb marked 2.5 V, a foil switch and a shade. Draw the loop with arrows, and write which way each cell faces. List what you need: a small box for a base, thin card for a shade and tape.",
+     "say": "A lamp is a circuit in a nice box. Which parts of your plan make up the loop? How will you know that the cells face the same way? Why have a switch?",
+     "kid": "Plan a lamp. Draw the loop with arrows. List what you need.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How will you check that the two cells face the same way?",
+       "good": [
+        "Look at the plus and minus signs, and test the bulb before you put the lamp together."
+       ]
+      }
+     ],
+     "parent": "Two cells and one 2.5 V bulb is the bright setting. Do not use three cells for one bulb. If the bulb is dim, check the cells face the same way. Make sure the lamp is only switched on when needed, because every minute of light runs the cells down."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Build the loop first on the table, with two cells in a row, one bulb, a foil strip and a switch gap. Test that the bulb lights. Then fix the cells with tape inside the box. A grown-up cuts a small hole in the box lid for the bulb. Make the switch from foil that you press with a finger.",
+     "say": "Does your lamp light? If it does not, which checks from the torch detective will you try? Where should the switch go so that it is easy to press?",
+     "kid": "Build the loop on the table. Test it. Then put it into the box with a grown-up's help.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "The lamp does not light. What do you check first?",
+       "good": [
+        "That both cells face the same way, then the contacts, then the bulb, then the switch."
+       ]
+      }
+     ],
+     "parent": "The hole is cut with scissors or a craft knife, so a grown-up does it. Keep the loop open with the switch until it is time to use it. Foil strips can slide, so tape them down."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Put on a paper shade. Test the lamp in a dim room and write how many sheets hide its glow. Switch it off. Draw the final circuit with its arrows. Write one thing that you changed after your first try.",
+     "say": "What did you change after the first try? What would you change if you made a second lamp? How would you make the cells last longer?",
+     "kid": "Add a shade. Test it in a dim room. Draw the final circuit. Write one thing you changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could you make the cells in a lamp last longer?",
+       "good": [
+        "Switch it off when it is not needed. Use a dimmer setting, with one more bulb in the row, when a dim light is enough."
+       ]
+      }
+     ],
+     "parent": "Keep any spare cells and button cells away from children under 5. Take the cells out if the lamp will not be used for a long time.",
+     "think": "Who in your area might need a lamp that runs on cells? What would it need to do?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Plan the lamp and draw the loop."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Build the loop, test it and put it into the box."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Add the shade, test it and write what you changed."
+    }
+   ],
+   "record": "Keep your plan and your final drawing. Write the number of sheets for the lamp, and one thing that you changed.",
+   "safety": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A lamp with a bright setting and a dim night setting",
+   "mins": 30,
+   "context": "This is a design problem. A lamp that is always bright wastes cells, and a lamp that is always dim cannot light a page. You design a lamp with two settings, using only the rules for cells and bulbs.",
+   "problem": "Build a lamp with two cells and two bulbs that has a bright setting and a dim night setting, and that you can change with one flick of your finger. The dim setting should need fewer sheets to hide than the bright setting by at least two sheets.",
+   "constraints": [
+    "Use only 2 cells and 2 bulbs, all marked 2.5 V and the same kind. Use cells only and never a wall socket.",
+    "Never put foil across the ends of a cell. Foil may only go across a bulb.",
+    "Never leave 2 cells joined to one bulb for longer than 30 seconds at a time.",
+    "Test each setting with sheets of paper in a dim room, and write the counts.",
+    "Find at least two different ways to make the two settings."
+   ],
+   "materials": [
+    "2 fresh AA cells",
+    "2 torch bulbs marked 2.5 V, of the same kind",
+    "kitchen foil strips and tape",
+    "about 15 sheets of thin white paper",
+    "a dim room",
+    "a pencil and paper"
+   ],
+   "setup": [
+    {
+     "art": "Two cells and two bulbs in a row joined by foil strips, both glowing dull orange.",
+     "caption": "1. First build the dim setting: two cells and two bulbs in a row."
+    },
+    {
+     "art": "The same loop with a foil flap laid across the second bulb so that only the first bulb glows, and brightly.",
+     "caption": "2. Lay a foil flap across bulb two. All the current now goes through bulb one."
+    },
+    {
+     "art": "A paper plan with two drawings of the loop, one dim and one bright.",
+     "caption": "3. Draw both settings and write the sheets for each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Build the dim setting first: 2 cells the same way and 2 bulbs in a row, joined by foil strips. Count the sheets that hide the glow in a dim room. Write the number.",
+     "say": "This is your dim setting. Both bulbs glow dull orange. How could you make a bright setting from the same parts without taking anything away?",
+     "kid": "Build 2 cells and 2 bulbs in a row. Count the sheets. This is the dim setting.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could you make the lamp brighter without adding a cell or a bulb?",
+       "good": [
+        "Take a bulb out of the loop, or lay foil across one bulb so that the current skips it.",
+        "Any idea with a reason."
+       ]
+      }
+     ],
+     "parent": "Use cells only and never a wall socket. Never join the two ends of a cell with only foil, since the foil gets hot. Keep each loop joined for 30 seconds or less. Foil strips may only touch the metal parts of the bulbs, and never go across a cell."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual way. Lay a short foil flap across the second bulb, from its tip to its metal side, so that the current goes through the foil and skips the bulb. Count the sheets over the first bulb. Lift the flap to go back to dim.",
+     "say": "What happens to bulb one when the flap is down? Why? Is it a short circuit? Bulb one is still in the loop, so the loop is not shorted.",
+     "kid": "Lay a foil flap across the second bulb. Count the sheets over the first bulb. Lift the flap.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is bulb one brighter when the flap is down?",
+       "good": [
+        "The current has less resistance to go through, so it is larger. Bulb one now has both cells' push across it."
+       ]
+      }
+     ],
+     "parent": "The flap goes only across a bulb. A flap across the cells themselves would be a short circuit. Bulb one will be bright and white and will feel warm, so keep this setting on for only a short time."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Now find a second way to make two settings. You may turn one cell round, take one cell out, or invent something else. Test it and count the sheets for each setting. Write the counts.",
+     "say": "There is more than one good answer. What other ways can you find to make a bright and a dim setting from the same parts?",
+     "kid": "Find a second way to make a bright and a dim setting. Count the sheets for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What other ways make two settings from the same parts?",
+       "good": [
+        "Turn one cell round to put the lamp off, or take one cell out for a dull light.",
+        "Use a third bulb as a spare to put in the row."
+       ]
+      }
+     ],
+     "parent": "With 2 cells and 1 bulb, the bulb is bright. With one cell turned round, the lamp is dark. Never use more than 2 cells on one bulb."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Compare all your ways. For each, write the number of sheets for each setting, how many moves it takes to change, and how easy it is for a small child to use.",
+     "say": "Which way would you choose for a bedside lamp? Which would you choose for a reading light? Does the best answer change with the use?",
+     "kid": "Compare your ways. Which would you choose for a bedside lamp? Which for a reading light?",
+     "adult": false,
+     "think": "A lamp that is dim at night saves the cells. What else in your home could have a bright and a dim setting?"
+    }
+   ],
+   "general": [
+    "Lay a foil flap across the second bulb to skip it. The loop is then 2 cells and 1 bulb, which is bright. Lift the flap for the dim setting.",
+    "Put the second bulb in the row for the dim setting and take it out for the bright setting.",
+    "Use a switch that adds or removes one cell: one cell for dim and two for bright."
+   ],
+   "creative": [
+    "Turn one cell round to cancel the other, so the lamp is off. A flick of that one cell is a switch.",
+    "Make a slider from foil that lies across one bulb and slides to cover it more or less.",
+    "Use three bulbs in the row for a night-light that glows very dimly, and skip one bulb at a time to brighten it.",
+    "Make a flap that can be pressed with a foot, so that a person with full hands can brighten the lamp."
+   ],
+   "your_turn": "Design your own two-setting lamp for someone you know. Test it with the sheet count in a dim room. What did you change after your first try, and who would use it?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Predict the Bulb: a card game about cells and bulbs",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a prediction game. Each card describes a loop of cells and bulbs, and you guess how bright the bulb will be. You practise the rule that the net push for each bulb decides the brightness.",
+   "setup": [
+    {
+     "art": "A table with 24 cards in a face-down pile and a set of five tokens in front of each player.",
+     "caption": "1. Cut out the cards and tokens. Shuffle the cards face down. Give each player 5 tokens."
+    },
+    {
+     "art": "One player reading a card aloud while another lays a token face down.",
+     "caption": "2. The player on your left reads the front of a card. You lay down a token as your guess."
+    },
+    {
+     "art": "A card turned over to show the answer with a point written on a score sheet.",
+     "caption": "3. Turn the token and read the back. A correct guess scores a point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 loop and think cards",
+     "items": [
+      {
+       "f": "Loop card: 1 cell and 1 bulb.",
+       "b": "Dull. Net cells: 1. Bulbs: 1. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 2 cells the same way and 1 bulb.",
+       "b": "Bright. Net cells: 2. Bulbs: 1. Two cells for each bulb."
+      },
+      {
+       "f": "Loop card: 2 cells nose to nose, one turned round, and 1 bulb.",
+       "b": "Dark. The two pushes cancel. Net cells: 0."
+      },
+      {
+       "f": "Loop card: 3 cells with 1 turned round and 1 bulb.",
+       "b": "Dull. Two pushes one way and one the other leave a net of 1 cell. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 2 cells the same way and 2 bulbs in a row.",
+       "b": "Dull. Net cells: 2. Bulbs: 2. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 3 cells the same way and 2 bulbs in a row.",
+       "b": "Medium. Net cells: 3. Bulbs: 2. One and a half cells for each bulb."
+      },
+      {
+       "f": "Loop card: 1 cell and 2 bulbs in a row.",
+       "b": "Dark. Half a cell for each bulb is too little to make a filament glow, though a small current flows."
+      },
+      {
+       "f": "Loop card: 4 cells the same way and 2 bulbs in a row.",
+       "b": "Bright. Net cells: 4. Bulbs: 2. Two cells for each bulb."
+      },
+      {
+       "f": "Loop card: 3 cells the same way and 3 bulbs in a row.",
+       "b": "Dull. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 4 cells the same way and 4 bulbs in a row.",
+       "b": "Dull. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 6 cells the same way and 3 bulbs in a row.",
+       "b": "Bright. Two cells for each bulb."
+      },
+      {
+       "f": "Loop card: 3 cells the same way and 1 bulb.",
+       "b": "Burns out. Three cells for one bulb is more push than a 2.5 volt bulb is made for. The filament gets too hot and melts."
+      },
+      {
+       "f": "Loop card: 4 cells with 1 turned round and 2 bulbs in a row.",
+       "b": "Dull. Three one way and one the other leave a net of 2 cells. Two cells for two bulbs is one for each."
+      },
+      {
+       "f": "Loop card: 5 cells with 1 turned round and 2 bulbs in a row.",
+       "b": "Medium. Four one way and one the other leave a net of 3 cells. One and a half cells for each bulb."
+      },
+      {
+       "f": "Loop card: 2 cells nose to nose and 2 bulbs in a row.",
+       "b": "Dark. The pushes cancel, so the net is 0."
+      },
+      {
+       "f": "Loop card: 4 cells with 2 turned round and 1 bulb.",
+       "b": "Dark. Two push one way and two the other way, so the net is 0."
+      },
+      {
+       "f": "Loop card: 5 cells with 1 turned round and 1 bulb.",
+       "b": "Burns out. The net is 3 cells for one bulb, which is too much for a 2.5 volt bulb."
+      },
+      {
+       "f": "Loop card: 6 cells with 1 turned round and 2 bulbs in a row.",
+       "b": "Bright. Five one way and one the other leave a net of 4 cells. Two cells for each bulb."
+      },
+      {
+       "f": "Loop card: 6 cells with 2 turned round and 2 bulbs in a row.",
+       "b": "Dull. Four one way and two the other leave a net of 2 cells. One cell for each bulb."
+      },
+      {
+       "f": "Loop card: 6 cells the same way and 4 bulbs in a row.",
+       "b": "Medium. One and a half cells for each bulb."
+      },
+      {
+       "f": "Think card: 1 cell and 3 bulbs in a row. All three bulbs are dark. Is any current flowing?",
+       "b": "Yes, a small current. It is too small to make the filaments hot enough to glow. Adding cells in the row makes the bulbs light, which shows the loop was complete."
+      },
+      {
+       "f": "Think card: 2 equal bulbs in a row on 2 cells. Is the bulb nearest the plus end brighter than the other one?",
+       "b": "No. Both are the same. The current is the same at every point round a single loop, like links in a bicycle chain."
+      },
+      {
+       "f": "Think card: A torch with two full cells stays dark. Name two things to check.",
+       "b": "That both cells face the same way, and that the loop is complete: clean contacts, a bulb that is screwed in and a switch that works."
+      },
+      {
+       "f": "Think card: Why do the cells in a bright torch run down sooner than in a dim one?",
+       "b": "A larger current spends the chemicals in the cell faster. A brighter circuit costs more from the cells."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "20 brightness tokens: 4 sets of 5",
+     "items": [
+      "Token: Dark",
+      "Token: Dull",
+      "Token: Medium",
+      "Token: Bright",
+      "Token: Burns out",
+      "Token: Dark",
+      "Token: Dull",
+      "Token: Medium",
+      "Token: Bright",
+      "Token: Burns out",
+      "Token: Dark",
+      "Token: Dull",
+      "Token: Medium",
+      "Token: Bright",
+      "Token: Burns out",
+      "Token: Dark",
+      "Token: Dull",
+      "Token: Medium",
+      "Token: Bright",
+      "Token: Burns out"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "1 helper card",
+     "items": [
+      "Helper card: Net cells is the number of cells that face the right way minus the number turned round. Divide the net cells by the number of bulbs in a row. 0 or less than 1: Dark. 1: Dull. 1 and a half: Medium. 2: Bright. More than 2: Burns out. These are rough guides, because real bulbs vary."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a column for each player and a row for each of the 12 turns",
+     "items": [
+      "Names of the players across the top.",
+      "Turns 1 to 12 down the side.",
+      "Write 1 or 2 points in each box.",
+      "Total points at the bottom."
+     ]
+    }
+   ],
+   "rules": [
+    "The game is for 2, 3 or 4 players. A parent and a child are enough. There are 24 cards. Each player has a set of 5 tokens: Dark, Dull, Medium, Bright and Burns out.",
+    "Shuffle the cards and put them face down. Lay the helper card where everyone can see it.",
+    "On your turn, the player on your left takes the top card and reads the front aloud, keeping the back hidden. If you play with 2 players, the other player reads.",
+    "Choose one token and lay it face down. Say in one sentence why you chose it.",
+    "Turn your token over. The reader reads the back aloud. If your token matches the answer, you score 1 point. If it does not, say what you will remember. No one loses points.",
+    "Think cards ask a question and do not have a token. Answer in your own words. If your answer has the main idea on the back, you score 2 points. Anyone else may add an idea.",
+    "Put the card in a pile at the side. The next player takes a turn.",
+    "A cell turned round pushes against the others and cancels one. A bulb marked 2.5 volts burns out if more than about two cells' push is put across it.",
+    "The game ends when all 24 cards are used. With 2 players each has 12 turns, with 3 players each has 8, and with 4 players each has 6.",
+    "The player with the most points wins. If it is a tie, share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards, the tokens and the helper card. Shuffle the cards face down. Give each player 5 tokens. Read the rules aloud.",
+     "say": "Each card is a loop with some cells and some bulbs. You guess how bright the bulb will be. Which numbers on a card matter most for brightness?",
+     "kid": "Cut out the cards. Shuffle them. Take 5 tokens. Read the rules.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope. The helper card is a rough guide. If players disagree about a card, look at the back and talk."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Take turns. Read a card, choose a token, say why, and turn it over. Keep the score sheet.",
+     "say": "Work out the net cells, then divide by the bulbs. Which loops look the same on the table but are different?",
+     "kid": "Take turns. Read a card. Lay a token. Say why. Then turn it over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card has 4 cells with 1 turned round and 2 bulbs. How do you work out the answer?",
+       "good": [
+        "The cells facing one way minus the cell turned round gives 2 net cells. Two cells for two bulbs is one for each, so it is dull."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Say who won, or that the win is shared. Talk about the card that surprised you most.",
+     "say": "Which card surprised you most? What would you test with real cells?",
+     "kid": "Add up the points. Say who won. Which card surprised you most?",
+     "adult": false,
+     "parent": "The cards are paper puzzles. In real life, never put more than two cells across one 2.5 volt bulb.",
+     "think": "Two full cells can make a loop dark. Is a dark bulb the same as a loop with no push in it?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Cells, bulbs and the rules of a loop (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can name the parts of a circuit, predict what cells facing the same or opposite ways do, and use the words voltage, current and resistance.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A bulb does not light. Which fix is most likely to help?",
+     "opts": [
+      "Close the loop so that it is complete",
+      "Paint the wire red",
+      "Use a longer wire"
+     ],
+     "a": 0,
+     "why": "Current goes only round a complete loop. A gap anywhere, such as a loose contact or an open switch, stops it. Colour and length are not the cause.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each component to its job.",
+     "pairs": [
+      [
+       "Cell",
+       "pushes the charge round the loop"
+      ],
+      [
+       "Switch",
+       "opens or closes the loop"
+      ],
+      [
+       "Bulb",
+       "turns the current into light and heat"
+      ],
+      [
+       "Wire",
+       "carries the charge from part to part"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has one job. The loop works only when all of them are there and joined.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two full cells facing the same way push twice as hard as one cell.",
+     "a": true,
+     "why": "True. Cells in a row, facing the same way, add their pushes, so two cells give twice the push of one.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two full cells are joined with their bumps touching. What does the bulb do?",
+     "opts": [
+      "Glows twice as bright",
+      "Stays dark",
+      "Glows as with one cell"
+     ],
+     "a": 1,
+     "why": "The two pushes point against each other and cancel, so the net push is zero. Neither cell is empty.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these loops in order, from the dimmest to the brightest bulb. Each has one bulb.",
+     "a": [
+      "Two cells joined bump to bump",
+      "One cell alone",
+      "Two cells facing the same way"
+     ],
+     "why": "The bump-to-bump pair has no net push and stays dark. One cell gives a dull glow, and two cells in the same direction give a bright one.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Voltage is measured in ____.",
+     "a": [
+      "volts",
+      "volt",
+      "V"
+     ],
+     "why": "Voltage is the strength of the push, and its unit is the volt. A torch cell is marked 1.5 V.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each measure by the unit that goes with it.",
+     "cats": [
+      "volt",
+      "ampere",
+      "ohm"
+     ],
+     "items": [
+      [
+       "the push of a cell",
+       "volt"
+      ],
+      [
+       "how much charge passes a point each second",
+       "ampere"
+      ],
+      [
+       "how strongly a component holds back the current",
+       "ohm"
+      ],
+      [
+       "the push of two cells in a row",
+       "volt"
+      ],
+      [
+       "the current in a torch bulb",
+       "ampere"
+      ],
+      [
+       "the resistance of a filament",
+       "ohm"
+      ]
+     ],
+     "a": "as given",
+     "why": "Voltage is measured in volts, current in amperes and resistance in ohms. They are three different things.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which unit goes with resistance?",
+     "opts": [
+      "Volt",
+      "Ampere",
+      "Ohm"
+     ],
+     "a": 2,
+     "why": "Resistance is how hard a component holds back the current, and it is measured in ohms. Volts measure the push and amperes measure the current.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A bulb marked 2.5 V is safe on any number of cells.",
+     "a": false,
+     "why": "False. Too much push drives too much current. The filament gets hotter than it was built for, melts, and the bulb goes dark for good.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Say what happens to a 2.5 volt bulb on three cells in a row, and why.",
+     "lines": 3,
+     "a": "It flashes very bright and then goes dark for good. The push is more than the bulb was made for, so the current is too large, and the thin filament melts and breaks the loop.",
+     "why": "A strong answer says that the bulb is built for a certain push, that more push gives more current, and that the filament melts.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a brighter torch always better?",
+     "views": [
+      {
+       "who": "A child walking home at night (an imagined view)",
+       "says": "I want a bright light to see the road and any holes in it, and to be seen by others."
+      },
+      {
+       "who": "A family that must buy cells (an imagined view)",
+       "says": "A brighter light runs the cells down sooner, and cells cost money. A dimmer light is enough for a short walk."
+      }
+     ],
+     "ask": "Which would you choose, and when would you choose the other?",
+     "a": "Answers vary. A strong answer says the best brightness depends on the need, that a brighter circuit uses its cells faster, and may suggest a switch or two settings.",
+     "why": "Both are fair. Brightness has a cost, and the right amount depends on what the light is for.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a circuit with one cell, a switch and a bulb. Draw an arrow for the push, and label each part.",
+     "a": "A closed loop with a cell showing plus and minus ends, a switch drawn as a gap or a lever, a bulb drawn as a circle, and wires as straight lines. An arrow round the loop from the plus end.",
+     "why": "A circuit must be a complete loop. The drawing should show every component and label it.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Each cell gives 1.5 volts. Four cells face the same way. What is the total push, in volts?",
+     "a": "6",
+     "why": "The pushes add, so 4 × 1.5 = 6 volts.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An electric eel gives a strong shock. What does her body use to make it?",
+     "opts": [
+      "Thousands of flat living cells in rows, adding their voltages",
+      "One huge cell in her tail",
+      "A hidden battery of metal cells"
+     ],
+     "a": 0,
+     "why": "Each flat cell gives a small voltage. The rows fire together, facing the same way, and the voltages add. This is the same rule as cells in a row.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A fuse, a circuit breaker, a bare wire across a cell, a switch.",
+     "a": "A bare wire across a cell, because it makes a short circuit and a hazard. The other three control or protect the loop.",
+     "why": "A short circuit lets the current become very large. A fuse and a circuit breaker stop that, and a switch lets you open the loop.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Net push, bulbs in a row and why cells run down (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet goes further: net push with turned-round cells, brightness for bulbs in a row, why a fuse helps, why a filament glows, and cells in living beings and machines.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Five full cells are in a row, with two of them turned round. What is the net push, in cells?",
+     "opts": [
+      "Five cells",
+      "Three cells",
+      "One cell"
+     ],
+     "a": 2,
+     "why": "Three cells push one way and two push the other. 3 take away 2 leaves 1 cell. Choosing three counts the cells that are turned round as if they helped.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Each cell gives 1.5 volts. Six cells are in a row, with one turned round. What is the push, in volts?",
+     "a": "6",
+     "why": "Five push one way and one pushes the other. 5 take away 1 leaves 4 cells, and 4 × 1.5 = 6 volts.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Three equal bulbs in a row sit on three cells. How does each bulb compare with one cell and one bulb?",
+     "opts": [
+      "About as bright",
+      "Three times as bright",
+      "One third as bright"
+     ],
+     "a": 0,
+     "why": "Each bulb has one cell's push across it, which is what one bulb has on one cell. So each glows about the same.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "For equal bulbs in a row, brightness follows the net number of cells divided by the number of ____.",
+     "a": [
+      "bulbs"
+     ],
+     "why": "The cells' push is shared among the bulbs. More bulbs means a smaller share for each.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "In a single loop, the bulb nearest the plus end of the cell gets more current than the last bulb.",
+     "a": false,
+     "why": "False. The current is the same at every point round a single loop. The first bulb does not use it up.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the dimmest to the brightest bulbs. All the cells face the same way.",
+     "a": [
+      "1 cell and 2 bulbs",
+      "2 cells and 2 bulbs",
+      "3 cells and 2 bulbs",
+      "4 cells and 2 bulbs"
+     ],
+     "why": "The cells for each bulb are half, one, one and a half and two. The brightness follows that number.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says the bulb next to the cell is brightest, because it gets the electricity first. How could you test this, and what would you find?",
+     "lines": 3,
+     "a": "Put two equal bulbs in a row and swap their places. Compare them by counting the sheets of paper that hide the glow. You would find them equally bright, because the current is the same everywhere round a single loop.",
+     "why": "A strong answer proposes a swap or a comparison with a fair count, and says what the result would be.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a fuse protect a circuit?",
+     "opts": [
+      "It adds more cells when the bulb is dim",
+      "It melts first if the current grows too large, and breaks the loop",
+      "It makes the current flow faster"
+     ],
+     "a": 1,
+     "why": "A fuse is a thin wire made to melt before anything else. When the current is too large, the fuse breaks the loop and stops it.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by what it does to the life of the cells.",
+     "cats": [
+      "Cells last longer",
+      "Cells run down sooner"
+     ],
+     "items": [
+      [
+       "adding a second bulb in the row",
+       "Cells last longer"
+      ],
+      [
+       "adding a second cell to the same bulb",
+       "Cells run down sooner"
+      ],
+      [
+       "switching a lamp off when it is not needed",
+       "Cells last longer"
+      ],
+      [
+       "a torch left on all evening",
+       "Cells run down sooner"
+      ],
+      [
+       "a wall clock instead of a bulb",
+       "Cells last longer"
+      ],
+      [
+       "making a bulb brighter by raising the push",
+       "Cells run down sooner"
+      ]
+     ],
+     "a": "as given",
+     "why": "A larger current spends the cells' chemicals sooner. A smaller current, or no current, makes them last longer.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A thin filament and a thick copper wire carry the same current. Why does only the filament glow?",
+     "opts": [
+      "The filament has far more resistance, so it gets hot",
+      "The wire carries less current",
+      "The filament has more cells"
+     ],
+     "a": 0,
+     "why": "In one loop the current is the same in both. The thin filament has far more resistance, so it heats up and glows. The thick wire stays cool.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Which way should we draw the current in a circuit?",
+     "views": [
+      {
+       "who": "A teacher who keeps the usual drawing (an imagined view)",
+       "says": "Draw the current from plus to minus, as everyone does, so that all drawings and sums agree."
+      },
+      {
+       "who": "A teacher who shows the electrons' way (an imagined view)",
+       "says": "In a metal wire the electrons go from minus to plus. I would draw that, so that the picture matches what moves."
+      }
+     ],
+     "ask": "Which would you use to teach a younger child, and why?",
+     "a": "Answers vary. A strong answer notes that the usual drawing is a convention that works for all the sums, that electrons really go the other way in metals, and that in liquids and in the body plus charges move too.",
+     "why": "Both are reasonable. A convention chosen before the facts were known can stay in use, as long as everyone knows it is a choice.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a loop with three cells, one turned round, and one bulb. Put an arrow on each cell and write the net push.",
+     "a": "A loop with three cells in a row. Two arrows point the same way round the loop and one points the other way. The net push is written as one cell.",
+     "why": "Two pushes one way and one the other leave a net of one cell, and the bulb glows as it does on one cell.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each machine or living being to how it uses cells in a row.",
+     "pairs": [
+      [
+       "A rooftop solar panel",
+       "many small solar cells in a row, to raise the push"
+      ],
+      [
+       "An electric eel",
+       "thousands of flat living cells stacked in rows"
+      ],
+      [
+       "A car battery",
+       "several cells joined in a row inside one case"
+      ],
+      [
+       "A torch with two cells",
+       "two cells in a row, facing the same way"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each one joins cells in a row so that their pushes add up to what is needed. Each cell must face the right way.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A used-up cell holds fewer electrons than a new one.",
+     "a": false,
+     "why": "False. A flat cell holds as many electrons as a new one. What is spent is its store of chemicals that can push.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A child wants the cells of her night-light to last. Which change helps most?",
+     "opts": [
+      "Add another cell to it",
+      "Switch it off when it is not needed",
+      "Use a brighter bulb"
+     ],
+     "a": 1,
+     "why": "A light that is off draws no current, so the cells keep their store. More cells or a brighter bulb draws more current and runs the cells down sooner.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Short circuits, models and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet works on harder ideas: danger and size of current, tests of a claim, models of a circuit, and what nobody yet knows about charge.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why is a short circuit more dangerous with a big battery than with one small cell?",
+     "opts": [
+      "A bigger battery has less push",
+      "A bigger battery can drive a much larger current, which heats the wire more",
+      "A bigger battery makes the wire thicker"
+     ],
+     "a": 1,
+     "why": "A larger source can push a far larger current through a wire with nothing to hold it back. That heat can burn and start fires.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says a dark bulb means no current is flowing. Which test could show she is wrong?",
+     "opts": [
+      "Tap the bulb and listen",
+      "Weigh the bulb",
+      "Add more cells in the row and see if it lights"
+     ],
+     "a": 2,
+     "why": "A small current can pass without making the filament hot enough to glow. If adding cells makes it light, the loop was complete all along.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A bulb takes some current from the loop, so less current returns to the cell than left it.",
+     "a": false,
+     "why": "False. The same current returns as left. What the bulb takes is energy, which it gives out as light and heat.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Each cell gives 1.5 volts. How many cells in a row make a 9 volt push?",
+     "a": "6",
+     "why": "9 ÷ 1.5 = 6 cells, all facing the same way.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the one whose cells run down soonest to the one whose cells last longest.",
+     "a": [
+      "A bulb on two cells",
+      "A bulb on one cell",
+      "A small wall clock on one cell"
+     ],
+     "why": "A larger current spends the cells sooner. The bulb on two cells draws the most, and a clock draws very little.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "The unit for how strongly a component holds back the current is the ____.",
+     "a": [
+      "ohm",
+      "ohms"
+     ],
+     "why": "Resistance is measured in ohms. A filament has far more resistance than a copper wire.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why is a single loop like a bicycle chain? Say what stays the same and what is handed on.",
+     "lines": 3,
+     "a": "Every link moves at the same rate, and no link is used up as it goes round. In a loop the current is the same everywhere. What is handed on is energy, which the bulb gives out as light and heat.",
+     "why": "A strong answer says that the current is the same at every point and that energy, not charge, is what a bulb takes.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should a village school buy filament torches or LED lamps?",
+     "views": [
+      {
+       "who": "A teacher who counts the cost of cells (an imagined view)",
+       "says": "LED lamps give as much light for far less power, so the cells last much longer. The cost saved on cells soon pays for the lamp."
+      },
+      {
+       "who": "A shopkeeper who sells cheap bulbs (an imagined view)",
+       "says": "Filament torches cost less to buy, and everyone knows how to mend them. A school with little money may need them first."
+      }
+     ],
+     "ask": "What would you want to find out before choosing?",
+     "a": "Answers vary. A strong answer asks for the price of the lamp, the number of hours it will be used, and the cost of cells over a year, and notes that both views are fair.",
+     "why": "This is a real trade-off. The cheaper lamp costs more to run, and the dearer lamp may be out of reach for a school with little money.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do electric cars join hundreds of cells in a row?",
+     "opts": [
+      "Each cell gives a small push, and a row adds them up",
+      "One cell would be too heavy",
+      "A row makes the cells last for ever"
+     ],
+     "a": 0,
+     "why": "No single cell gives a large push. Joining cells in a row adds their pushes to what the motor needs.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Cells turned round are used up faster than cells placed the right way.",
+     "a": false,
+     "why": "False. Two cells pushing against each other give no current, so neither is spent. They are not used up at all while they cancel.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Three cells are in a row, with one turned round, and one bulb. Explain why the bulb is dull, using the idea of net push.",
+     "lines": 3,
+     "a": "Two cells push one way and one pushes the other. The pushes that point opposite ways cancel, so the net push is one cell, the same as one cell and one bulb. So the bulb glows dull orange.",
+     "why": "A strong answer counts the pushes, cancels one pair, and ties the result to one cell for one bulb.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw two equal bulbs in a row on two cells. Mark points A and B on the wire, and draw arrows to show that the current is the same at A and B.",
+     "a": "A loop with two cells and two bulbs in a row. Points A and B marked on different parts of the wire, with arrows of equal size, and the words 'same current'.",
+     "why": "In a single loop the current is the same everywhere, like the links of a chain.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Doubling the push across a filament bulb does not double its current. Why?",
+     "opts": [
+      "The wire gets longer",
+      "The cells share the push",
+      "A hot filament has more resistance than a cold one"
+     ],
+     "a": 2,
+     "why": "As the current heats the filament, its resistance rises, so the current rises less than the push does. A bulb is not a simple wire.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A torch, a solar panel, an electric eel, a kettle on a wall socket.",
+     "a": "A kettle on a wall socket, because it uses mains electricity from the wall and not cells joined in a row. The other three use cells in a row.",
+     "why": "A torch uses cells, a solar panel uses solar cells and an eel uses living cells. In this lesson we use cells only, and never a wall socket.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Which picture of a circuit helps you most: water in pipes or a loop of rope?",
+     "views": [
+      {
+       "who": "A teacher who uses the water picture (an imagined view)",
+       "says": "A cell is a pump, wires are pipes and a bulb is a narrow place. Push, flow and a narrow place match voltage, current and resistance."
+      },
+      {
+       "who": "A teacher who uses the rope loop (an imagined view)",
+       "says": "The whole rope moves together and nothing is used up. It shows why every bulb responds at once and why the current is the same everywhere."
+      }
+     ],
+     "ask": "Which picture helps you more, and where does each one fail?",
+     "a": "Answers vary. A strong answer says that the water picture fails when a wire is cut, since water would spill, and the rope picture does not show cells running down.",
+     "why": "Each picture is a tool with limits. It helps to know where each one stops working.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A student joins one end of a cell to a bulb and leaves the bulb's other side loose. Why does it stay dark?",
+   "opts": [
+    "The cell is too weak",
+    "The loop is not complete, so no current goes round",
+    "The wire is too long"
+   ],
+   "a": 1,
+   "why": "Charge goes only round a complete loop. A gap stops it, however full the cell.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two full cells in a torch touch bump to bump, and the torch is dark. What is the best explanation?",
+   "opts": [
+    "Both cells are flat",
+    "The bulb has burned out",
+    "Their pushes point against each other and cancel"
+   ],
+   "a": 2,
+   "why": "Each cell alone lights the bulb, so neither is flat. The pushes are equal and opposite, so the net push is zero.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A lamp has four cells and two equal bulbs in a row. Which way of placing the cells gives the brightest bulbs?",
+   "opts": [
+    "All four facing the same way",
+    "Two facing each way",
+    "One turned round"
+   ],
+   "a": 0,
+   "why": "Cells facing the same way add their pushes. Turning any cell round cancels one of them and lowers the net push.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A loop has two cells and one bright bulb. A second equal bulb is added in the row. What happens?",
+   "opts": [
+    "Both bulbs are as bright as the first was",
+    "Both bulbs are dimmer than the first was",
+    "The first stays bright and the second is dark"
+   ],
+   "a": 1,
+   "why": "The push is now shared between two bulbs. Each gets less, so both are dimmer, and they are equal.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Eight cells in a row, all facing the same way, light four equal bulbs in a row. How bright is each bulb compared with two cells and one bulb?",
+   "opts": [
+    "About the same, since each bulb gets two cells' push",
+    "Four times as bright",
+    "A quarter as bright"
+   ],
+   "a": 0,
+   "why": "Each bulb gets 8 ÷ 4 = 2 cells' push, which is what the bulb gets on two cells alone.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A thin filament and a thick copper wire sit in one loop. Which idea explains why only the filament glows?",
+   "opts": [
+    "The filament carries less current",
+    "The wire has more resistance than the filament",
+    "The filament has more resistance, so it heats up"
+   ],
+   "a": 2,
+   "why": "The current is the same in both. The filament holds back the current far more, so it gets hot. The thick wire does not.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cell is marked 1.5 V. What does this number measure?",
+   "opts": [
+    "How much charge passes each second",
+    "The strength of the push the cell gives",
+    "How hard the bulb holds back the current"
+   ],
+   "a": 1,
+   "why": "Volts measure the push. Amperes measure the current, and ohms measure the resistance.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A child says the first bulb in a row uses up the current, so less is left for the second. What is true?",
+   "opts": [
+    "The same current goes through both bulbs",
+    "The first bulb takes most of the charge",
+    "The second bulb gets none"
+   ],
+   "a": 0,
+   "why": "The current is the same everywhere round a single loop. The first bulb takes energy and gives out light and heat. It does not use up the charge.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A torch bulb flashes and its thin wire breaks. What most likely happened?",
+   "opts": [
+    "Too little push was put across it",
+    "The cells were facing opposite ways",
+    "Too much push was put across it, so too much current"
+   ],
+   "a": 2,
+   "why": "More push gives more current, which heats the filament past what it was built for, and it melts. Opposite cells would have left it dark.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why is it unsafe to join the two ends of a cell with only a wire?",
+   "opts": [
+    "With no bulb to hold the current back, it is large and heats the wire",
+    "The cell would charge itself up",
+    "Nothing would happen, since the loop is short"
+   ],
+   "a": 0,
+   "why": "A bulb holds back the current. A bare wire does not, so the current becomes very large and the wire and the cell heat up.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Nila adds a cell to make her torch brighter. What happens to how long the cells last?",
+   "opts": [
+    "They last longer, since there are more cells",
+    "They run down sooner, since the current is larger",
+    "They last the same, since the cells are the same"
+   ],
+   "a": 1,
+   "why": "A larger current spends the chemicals in the cells sooner. Brightness costs more from the cells.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A solar panel has many small cells in a row. Why not one big cell?",
+   "opts": [
+    "One cell is too hard to make",
+    "Cells in a row are dimmer",
+    "Each cell gives a small push, and a row adds them up"
+   ],
+   "a": 2,
+   "why": "A single cell gives only a small push. Joining many in a row adds their pushes to what a lamp or a pump needs.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Torches and head-lamps run on cells joined in a row. Open a family torch, look at the small pictures that show how the cells face, and notice that every cell must face as the picture says.",
+  "Solar lamps and garden lights in villages and towns have a flat panel made of many small cells in a row. Look at the panel, and count the small squares.",
+  "A fuse or circuit breaker in a house or a car protects the wires. Ask a grown-up to show you the fuse box without opening it, and look at the row of small switches.",
+  "The knob of an old radio and the regulator of an old ceiling fan work as a dimmer. Ask a grown-up if there is one at home, and turn it to notice how the speed or the sound changes.",
+  "LED lamps give as much light as old filament bulbs for far less power. Find the watt number on an LED lamp and on an old filament bulb, and compare them.",
+  "E-rickshaws and electric buses run on batteries made of very many cells joined in a row. If you see one, notice the battery box and ask how far it can go on a charge.",
+  "A doctor's ECG machine measures the tiny voltages that your heart makes with each beat. It is the same idea as measuring a cell, for a living body.",
+  "When the cells of a torch grow old, the light gets yellower and dimmer. Check an old torch at home, and say what has run down in the cells."
+ ],
+ "spotted": [
+  {
+   "text": "Open the battery compartment of a TV remote. Notice that the cells may face opposite ways, with a metal strip joining them, and that the little pictures show which way each one must go.",
+   "art": "An open TV remote with two cells in the compartment and small plus and minus pictures."
+  },
+  {
+   "text": "Look at a small solar panel on a calculator, a garden light or a street lamp. Notice the row of small squares that make it up. Each one is a cell.",
+   "art": "A solar garden light with a small panel made of a row of tiny squares."
+  },
+  {
+   "text": "Read the numbers stamped on a torch bulb or on a cell. Notice the voltage marked on it, such as 1.5 V or 2.5 V, and what it says about its push.",
+   "art": "A torch bulb with the stamp 2.5 V on its metal base and an AA cell marked 1.5 V."
+  },
+  {
+   "text": "Turn the regulator of an old ceiling fan, if your home has one. Notice that the speed changes in steps. The regulator changes the resistance in the loop.",
+   "art": "A wall regulator with a round knob and a ceiling fan turning above."
+  },
+  {
+   "text": "Look at a row of small switches in a fuse box at home, without opening it. Notice that one switch can fall off by itself if too much current flows.",
+   "art": "A closed fuse box with a row of small switches, one pointing down."
+  },
+  {
+   "text": "Switch on an old torch in the dark and notice the colour of the glow. A dull orange glow means the cells have little push left.",
+   "art": "An old torch giving a dim orange beam on a wall."
+  }
+ ],
+ "ask_kids": [
+  "A torch has two full cells and stays dark. What would you check first, and why?",
+  "Two people pull a rope with equal strength and nothing moves. Is that the same as nobody pulling?",
+  "Why do you think a remote's cells last so much longer than a torch's cells?",
+  "An electric eel stacks cells in a row, as a battery does. Who do you think thought of it first?",
+  "If a bulb is dark, how could you tell if any current is flowing?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the cell go to the party?",
+   "a": "It heard there would be a lot of current events."
+  },
+  {
+   "j": "What did one cell say to the other when they were turned the wrong way round?",
+   "a": "'We are not getting anywhere.'"
+  },
+  {
+   "j": "Why do cells in a row never argue?",
+   "a": "They all push the same way."
+  },
+  {
+   "j": "Why did the circuit break up with the switch?",
+   "a": "It always left her open."
+  },
+  {
+   "j": "What do you call an electric eel who tells jokes?",
+   "a": "A shockingly good comedian."
+  },
+  {
+   "j": "Why did the fuse go to the front of the queue?",
+   "a": "It always melts first when things get heated."
+  },
+  {
+   "j": "What did the two bulbs in a row say to each other?",
+   "a": "'Let us share the load. We will both be a little dim, but we will go the distance.'"
+  },
+  {
+   "j": "Why did the torch never get lost in the dark?",
+   "a": "It always knew which way its cells were facing."
+  },
+  {
+   "j": "What did the AA cell say to the D cell?",
+   "a": "'You may be bigger, but we both push just as hard.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A torch has 5 cells in a row. Three face one way and two are turned round. Each cell gives 1.5 volts. What is the net push? If two equal bulbs sit in the row, what is the push across each bulb?",
+   "answer": "The net push is 1.5 volts. Each bulb gets 0.75 volts.",
+   "explain": "Three push one way and two push the other, so the net is 3 - 2 = 1 cell, and 1 × 1.5 = 1.5 volts. The two equal bulbs share it, so each has 1.5 ÷ 2 = 0.75 volts.",
+   "math_unit": "math.number-sense.negative-numbers.L4",
+   "how": "e1",
+   "context": "This problem counts the cells turned round as minus one, and then shares the net push between bulbs in a row.",
+   "why_maths": "Pushes that point opposite ways are added with a sign, and a total that crosses zero is the natural place to use negative numbers."
+  },
+  {
+   "problem": "To keep one cell for each bulb, make a table of 1 to 6 bulbs and the cells that are needed. What is the pattern? How many cells, and how many volts, would 9 bulbs need?",
+   "answer": "The number of cells equals the number of bulbs. 9 bulbs need 9 cells, which is 13.5 volts.",
+   "explain": "One bulb needs 1 cell, two need 2, and so on up to six bulbs and six cells. The rule is that cells equal bulbs. For 9 bulbs, 9 cells give 9 × 1.5 = 13.5 volts.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "how": "e1",
+   "context": "This problem finds the pattern in the cells needed to keep bulbs at the same brightness.",
+   "why_maths": "A pattern in a table lets you predict a case you have not built, which is what the rule about cells for each bulb is for."
+  },
+  {
+   "problem": "A bulb has 3 volts across it and carries 0.2 amps. Another has 2 volts across it and carries 0.5 amps. Power in watts is volts multiplied by amps. Which bulb uses more power, and by how much?",
+   "answer": "The first uses 0.6 watts and the second uses 1.0 watts. The second uses more, by 0.4 watts.",
+   "explain": "First bulb: 3 × 0.2 = 0.6 watts. Second bulb: 2 × 0.5 = 1.0 watts. The second has fewer volts but a larger current, so it uses more energy each second.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem multiplies volts by amps to compare the power of two bulbs.",
+   "why_maths": "Power depends on both the push and the current, so you cannot judge it from the volts alone. Multiplying decimals is the actual sum that engineers use."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L4",
+  "title": "One Path or Many Paths",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A simple circuit: a cell, a bulb and a switch",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a loop built and a switch opened and closed, before the cell stack test.",
+   "check": "Search for a short video that uses cells only and shows the loop clearly. Check that it does not use a wall socket."
+  },
+  {
+   "title": "Cells in a row and the brightness of a bulb",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see more cells and more bulbs change the glow, as in the test.",
+   "check": "Search for a video that shows cells added in a row and bulbs added in a row. Check the facts against the lesson."
+  },
+  {
+   "title": "How a fuse works",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a thin wire melt first and break a loop when the current is too large.",
+   "check": "Search for a short video on fuses and circuit breakers. Check that it does not show people touching mains wires."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bulbs",
+   "item": "Torch bulbs marked 2.5 V, a pack of 5",
+   "kind": "material",
+   "why": "The Cell Stack Test, the lamp project and the challenge all need two of the same kind. About ₹10 to ₹20 each at an electrical or torch shop.",
+   "url": "https://www.amazon.in/s?k=2.5v+torch+bulb",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Take two matching bulbs from old torches, and check the stamp on the base."
+  },
+  {
+   "id": "b-cells",
+   "item": "AA cells, a pack of 4 or 6",
+   "kind": "material",
+   "why": "Three fresh cells are needed for the test, and two for the lamp. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=AA+cells+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a5",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use cells from a torch or remote that still gives a bright light."
+  },
+  {
+   "id": "b-holders",
+   "item": "Screw-in bulb holders",
+   "kind": "tool",
+   "why": "A holder makes the loops in the test easier to build. About ₹10 to ₹25 each.",
+   "url": "https://www.amazon.in/s?k=miniature+bulb+holder",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Use foil strips and tape, as the steps say."
+  },
+  {
+   "id": "b-leads",
+   "item": "Wire leads with crocodile clips, a pack",
+   "kind": "tool",
+   "why": "An easier way to join parts than foil strips. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=crocodile+clip+leads",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use foil strips, which the steps are written for."
+  },
+  {
+   "id": "b-rope",
+   "item": "A soft cotton rope of about 3 metres",
+   "kind": "material",
+   "why": "For the rope loop model. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=cotton+rope+3+metre",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Tie a long cloth strip, such as an old dupatta or a cotton sheet cut into a strip."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch that takes 2 AA cells",
+   "kind": "tool",
+   "why": "For the torch detective and the cell count. About ₹100 to ₹200.",
+   "url": "https://www.amazon.in/s?k=torch+2+AA+cells",
+   "used_in": [
+    "a3",
+    "a4",
+    "a5"
+   ],
+   "plan": "Use any torch or remote at home that takes cells."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: 3 pages of game cards and 3 worksheets of about 2 pages each",
+   "kind": "print",
+   "why": "The card game needs its cards printed, and the worksheets are easier on paper. About ₹2 to ₹5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 24 cards and the tokens by hand onto small pieces of paper, and answer the worksheets on plain paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Have you seen a torch with two cells? Which way do the cells go in, and how can you tell?",
+   "a": "The small pictures in the compartment show which way each cell goes. The bump end is the plus end."
+  },
+  {
+   "q": "What do you think happens to a torch's light when the cells are old?",
+   "a": "It gets dimmer and yellower. The store of chemicals that push the charge has been used up."
+  },
+  {
+   "q": "Name three parts of a simple circuit.",
+   "a": "A cell, a wire, a bulb and a switch are all good answers."
+  },
+  {
+   "q": "Why does a torch have a switch?",
+   "a": "To open or close the loop, so that the current can be stopped or started."
+  },
+  {
+   "q": "What do you think happens if you put two cells in a torch and one faces the wrong way? Guess, and say why.",
+   "a": "Any guess with a reason. The lesson finds out that it stays dark, though neither cell is empty."
+  },
+  {
+   "q": "What is a battery in science?",
+   "a": "Two or more cells joined together to work as one."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CELLS",
+   "WIRES",
+   "VOLTS",
+   "BULBS",
+   "LOOPS"
+  ],
+  "quiz": [
+   [
+    "A circuit must be a complete loop for current to flow.",
+    true,
+    "A gap anywhere in the loop stops the current."
+   ],
+   [
+    "Plastic is a good conductor of electricity.",
+    false,
+    "Plastic is an insulator. It is used to cover wires."
+   ],
+   [
+    "A cell has a plus end and a minus end.",
+    true,
+    "The bump end is plus and the flat end is minus."
+   ],
+   [
+    "A fuse is made to melt before the wires do.",
+    true,
+    "It breaks the loop when the current is too large."
+   ],
+   [
+    "A bulb's filament glows when it is cold.",
+    false,
+    "A filament glows only when it is very hot."
+   ],
+   [
+    "Copper and aluminium foil are conductors.",
+    true,
+    "Both let charge pass through them easily."
+   ],
+   [
+    "Electrons are bigger than atoms.",
+    false,
+    "Atoms are built of electrons and other particles, so an electron is far smaller."
+   ],
+   [
+    "A switch can open the loop and stop the current.",
+    true,
+    "A gap in the loop stops the charge going round."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Copper",
+     "Aluminium foil",
+     "Iron nail",
+     "Rubber"
+    ],
+    "Rubber",
+    "Rubber is an insulator. The other three are conductors."
+   ],
+   [
+    [
+     "Volt",
+     "Ampere",
+     "Ohm",
+     "Wire"
+    ],
+    "Wire",
+    "The first three are units. A wire is a component."
+   ],
+   [
+    [
+     "Torch",
+     "Remote",
+     "Wall clock",
+     "Plug point"
+    ],
+    "Plug point",
+    "The first three run on cells. A plug point is a wall socket, never to be used for these tests."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "e2",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

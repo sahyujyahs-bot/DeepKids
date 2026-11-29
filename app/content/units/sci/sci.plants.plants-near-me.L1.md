@@ -9,7 +9,7 @@
 0. I can name five plants that grow on land near me and two that grow in water.
 1. I can say how a water plant such as the lotus is built for living in water.
 2. I can test leaves with drops of water and tell which leaves push water away.
-3. I can name four plants that families use for healing, and say the safety rule: never taste or use a plant unless a grown-up who knows the plant says yes.
+3. I can name four plants that families use for healing. I can say the safety rule: never taste or use a plant unless a grown-up who knows the plant says yes.
 4. I can look after a plant by checking light, soil and water.
 5. I can speak of a plant as a living being who senses and responds.
 
@@ -61,6 +61,8 @@
 - **Dust**: Tiny bits of dry earth that float in the air and settle on things. *e.g.* Dust settles on a leaf in the dry season.
 - **Creeper**: A plant that grows long thin stems that wind round things. *e.g.* A creeper winds round a fence.
 - **Pot**: A container with soil in which a plant grows. *e.g.* A tulsi grows in a pot on a ledge.
+- **Ayurveda**: India's old system of health care, which uses many plants and has been practised for thousands of years. *e.g.* An Ayurvedic healer may suggest tulsi leaves in hot water for a cough.
+- **Siddha**: The old system of healing of the Tamil country, which also uses many plants. *e.g.* Siddha healers describe hundreds of plants, such as turmeric and neem.
 
 ## Explanations
 ### Plants live almost everywhere near us · *defined*
@@ -135,16 +137,16 @@ Some home cures have been tested and seem to help. Aloe gel helps small burns he
 - e.g. Arali, or oleander, has pretty pink flowers, and every part of the plant is poisonous.
 - e.g. The seeds of the castor plant and of datura are poisonous.
 - e.g. The flame lily, Tamil Nadu's state flower, has a poisonous root.
-- **Practitioners of Ayurveda and Siddha:** They say these plants have been used on millions of people for two thousand years and more, and that is a test of its own kind. They add that their medicines are mixtures, and work on the whole person.
+- **Practitioners of Ayurveda and Siddha:** They say these plants have been used on millions of people for more than two thousand years, and that is a test of its own kind. They add that their medicines are mixtures, and work on the whole person.
 - **Doctors and scientists of modern medicine:** They say long use is a good clue, not proof. People get better from many illnesses with or without a cure, so only a fair comparison shows what the plant did. They also want the amount to be measured, because too much of a medicine can harm.
-- **Tu Youyou, a scientist in China, who won a Nobel Prize in 2015:** She did both. She read a remedy for fever in a Chinese book about 1,600 years old, tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives.
+- **Tu Youyou, a scientist in China, who won a Nobel Prize in 2015:** She did both. She read a remedy for fever in a Chinese book about 1,600 years old. She tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives.
 ### Who owns what people know about plants? · *debated*
 **Definition:** A patent is a paper from a government that says: this person invented this, and for some years only they may sell it.
 
 In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A patent on a use of neem was also fought, by Vandana Shiva and others, and it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue.
 - e.g. India has now written down many thousands of old remedies in a large digital library, so that patent offices can check them.
-- **Companies that make medicines:** They say turning a plant into a safe, measured medicine takes many years and a great deal of money. Without a patent, nobody would pay for that work.
-- **Communities who kept the knowledge:** They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was one of the first such agreements in the world.
+- **Scientists at medicine companies, such as the makers of plant-based tonics:** They say turning a plant into a safe, measured medicine takes many years and a great deal of money. Without a patent, nobody would pay for that work.
+- **The Kani people of Kerala, who kept the knowledge:** They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was one of the first such agreements in the world.
 ### Looking after a plant means checking light, soil and water · *defined*
 **Definition:** To care for a plant is to give them what they need to live: light, water, air round the roots, and room to grow.
 
@@ -157,16 +159,16 @@ Put a pot where light reaches it. Before you water, push a finger into the soil 
 Plants sense light, touch, water, warmth and the pull of the Earth. They respond by growing, turning, folding or sending out chemicals. A touch-me-not folds their leaves at a touch. A tamarind tree folds their leaflets at dusk and opens them at dawn. Plants feel, remember and decide. Some scientists prefer to call these automatic responses, and say that we cannot know what a plant feels. Either way a plant is a living someone, and we say 'they', never 'it'.
 - e.g. Jagadish Chandra Bose of Kolkata built a machine in the early 1900s, the crescograph, that could show a plant's tiny movements of growth. He argued that plants respond much as animals do.
 - e.g. A creeper's tip circles slowly until it touches a support, and then winds round it.
-- **Tolkappiyam, the oldest Tamil grammar, in its section called Marabiyal, about 2,000 years ago:** It sorts living beings by how many senses they have. Grass and trees are living beings with one sense, the sense of touch. So plants were counted among sensing beings in one of the oldest Tamil books.
+- **Tolkappiyam, an ancient Tamil grammar, in its section called Marabiyal:** It sorts living beings by how many senses they have. Grass and trees are living beings with one sense, the sense of touch. So plants were counted among sensing beings in one of the oldest Tamil books.
 - **Robin Wall Kimmerer, a plant scientist of the Potawatomi people of North America, in 'Braiding Sweetgrass', 2013:** In her people's language, a plant is spoken of as a someone, never as a thing. She asks what would change in how we treat plants if English did the same.
-- **Lincoln Taiz and other plant scientists, in 2019:** They agree that plants sense and respond in clever ways. But they argue that feeling needs a brain, and plants have none, so a plant responds without any inner feeling.
+- **Lincoln Taiz and other plant scientists, in 2019:** They agree that plants sense and respond in clever ways. But they argue that an inner feeling needs a brain, so in their view a plant responds without any inner feeling.
 
 ## Mostly agreed
 - A lotus seed can stay alive for more than a thousand years and still sprout. *How we know:* Jane Shen-Miller, a plant scientist in America, collected old lotus seeds from the bed of a dried-up lake in north-east China. In the 1990s she sprouted one that tests showed to be about 1,300 years old. The seed's hard, waterproof coat had kept the tiny plant inside safe.
-- A wounded leaf sends a signal to the plant's other leaves within minutes. *How we know:* In 2018 Masatsugu Toyota, Simon Gilroy and their team made a small plant whose signals glow under a special light. When a caterpillar bit one leaf, a wave of light spread to far leaves in about two minutes, and those leaves began to make defence chemicals.
+- A wounded leaf sends a signal to the plant's other leaves within minutes. *How we know:* In 2018 Masatsugu Toyota, Simon Gilroy and their team made a small plant whose signals glow under a special light. When a caterpillar bit one leaf, a wave of light spread to far leaves in about two minutes. Those leaves began to make defence chemicals.
 
 ## How we found out
-**Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Hendrik van Rheede, K. S. Manilal, 1678 CE to 2008 CE.** For a long time, books written in Europe told the story of plant science as if it began there. One of the greatest early plant books says otherwise. Between 1678 and 1693, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had kept palm-leaf books on plants for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. Each of the four signed a statement, printed in the first volume, saying the knowledge was theirs. European scientists used the books for more than a hundred years, and few remembered the four men. From the 1950s, K. S. Manilal, a plant scientist in Kozhikode, spent about fifty years on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again.  
+**Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Hendrik van Rheede, K. S. Manilal, 1678 CE to 2008 CE.** For a long time, books written in Europe told the story as if all plant science began there. One of the greatest early plant books says otherwise. Between 1678 and 1693, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had kept palm-leaf books on plants for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. Each of the four signed a statement, printed in the first volume, saying the knowledge was theirs. European scientists used the books for more than a hundred years, and few remembered the four men. K. S. Manilal, a plant scientist in Kozhikode, spent most of his working life on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again.  
 *What people believed before:* Careful knowledge of plants began with European scientists, and local healers had only superstition.
 
 ## Challenging perspectives
@@ -175,7 +177,7 @@ Plants sense light, touch, water, warmth and the pull of the Earth. They respond
   Against: No plant makes oxygen without light. Measurements show that tulsi, like other plants, makes oxygen by day and takes in a little at night.
 - **Plants feel something like pain when they are cut.** (Jagadish Chandra Bose in the early 1900s, and plant scientists such as Monica Gagliano today; *debated*)  
   For: A cut leaf sends fast signals through the whole plant, and the plant changes what they do. Some plants respond differently after repeated harmless touches, as if remembering.  
-  Against: Lincoln Taiz and others say these are signals without feeling, because a plant has no brain to make an inner experience. Nobody has a way to measure feeling from outside, in a plant or in anyone else.
+  Against: Lincoln Taiz and others say these are signals without feeling, because in their view an inner experience needs a brain. Nobody has a way to measure feeling from outside, in a plant or in anyone else.
 - **Water hyacinth should be removed from every pond in India.** (Many fishing communities and water officials; *debated*)  
   For: Thick mats take the light and air from a pond, harm fish and block boats.  
   Against: The plants return within months unless the dirty water that feeds them is cleaned. Some people would rather harvest them for crafts, compost and cleaning waste water.
@@ -183,9 +185,9 @@ Plants sense light, touch, water, warmth and the pull of the Earth. They respond
 ## Roots
 We have been learning about the plants that live near us on land and in water. Now we ask what these quiet neighbours tell us about ourselves and the world.
 
-**Deep truth.** In the Rolling Drop Test, the drop on the cabbage leaf stayed round and rolled off, taking dust away. On the palak leaf, the drop spread flat and stayed. Both plants need water, and they take it in through their roots. Water lying on top of a leaf blocks light and air, and lets mould grow. So a plant can need water and still be built to push water away.  
+**Deep truth.** In the Rolling Drop Test, the drop on the cabbage leaf stayed round and rolled off, taking dust away. On the leaf that wetted most easily, the drop spread flat and stayed. Both plants need water, and they take it in through their roots. A leaf that stays wet for a long time can be shaded and can grow mould. So a plant can need water and still be built to push water away.  
 *Habit it breaks:* We say 'plants love water', as if water were good for a plant anywhere and in any amount. That one word hides where the plant takes water in, and what else the leaf must do.  
-*Evidence:* The same drop of water, from the same spoon, made a rolling bead on the waxy leaf and a flat wet patch on the palak leaf.
+*Evidence:* The same drop of water, from the same spoon, made a rolling bead on the waxy leaf. On the leaf that spread it most, the drop made a flatter wet patch.
 
 - *who am i:* You also need water, and you also keep water out. You drink through your mouth, and your skin keeps the bath water from soaking in. Like the leaf, your body chooses where the world may enter.
 - *what is life:* The lotus sends air down to roots in airless mud. The grass grows from the bottom so that grazing cannot stop them. Each plant near you has worked out how to live in their own place. Being alive means answering the place you are in.
@@ -196,9 +198,9 @@ A leaf that pushes water off is not refusing water. The whole plant is sorting w
 - **Chandogya Upanishad, chapter 6, section 12:** A teacher asks his son to bring a fig from a banyan, break it open, and then break one tiny seed. 'What do you see inside?' 'Nothing,' says the son. The teacher says that from this fine essence, which he cannot see, the whole great banyan grows. That same essence is the self of everything, and 'you are that'. (In this lesson a banyan spread over two hectares, and a peepal grew from a seed in a bird's dropping. Science can now name much of what is inside a seed. The teaching asks what it is that makes a seed alive at all, and science does not yet have a full answer.)
 - **Acharanga Sutra, book 1, lecture 1, lesson 5:** This old Jain text compares a plant with a person. Both are born and grow. Both need food. Both wither when hurt and die when cut. So, the text says, a careful person does not harm plants without need. (The lesson showed plants sensing, responding and sending signals when a leaf is wounded. The Jain teachers reached the same care for plants by watching closely, long before there were instruments.)
 - **Robin Wall Kimmerer, 'Braiding Sweetgrass', 2013, the chapter 'Learning the Grammar of Animacy':** Kimmerer, a scientist and a member of the Potawatomi nation, writes that her people's language speaks of plants as persons. To call a living being 'it', she says, makes that being easier to use up. (In this lesson we said 'they' for every plant. That small word keeps in mind what the science shows: a plant is a living being who senses and responds.)
-- Science (settled): Plants and animals share a common ancestor from more than a billion years ago, and still share many of the same genes for the basic work of a living cell.
+- Science (settled): Plants and animals share a common ancestor from more than a billion years ago. They still share many of the same genes for the basic work of a living cell.
 - Science (open): Whether plants have any inner experience is not known.
-- Other view, Lincoln Taiz and other plant scientists, and many people who study the brain: A plant is a living thing that reacts to light, touch and chemicals in fixed ways. Feeling and choosing need a brain. To speak of a plant as a person is kind, but it mixes up a reaction with an experience.
+- Other view, Lincoln Taiz and other plant scientists, and many people who study the brain: A plant is a living thing that reacts to light, touch and chemicals in fixed ways. They hold that feeling and choosing need a brain. To speak of a plant as a person is kind, but this mixes up a reaction with an experience.
 - Practice, Sit with a plant (3 min): Choose one plant, in a pot or outside. Sit close and be quiet. Look at one leaf for as long as five slow breaths. See the lines on it, the edge, the colour. Now breathe out gently towards the leaf. The plant will use some of the air you breathed out. Breathe in. Some of the air you take in was made by plants. Do this three times.
 - Ask: You keep some things out and let some things in. What are they?
 - Ask: If the plant near you could ask you for one thing, what do you think they would ask for?
@@ -209,7 +211,7 @@ A leaf that pushes water off is not refusing water. The whole plant is sorting w
 - *big:* Nobody planted the peepal growing from the wall. Does that plant have a right to be there? (hint: Think about the wall's owner, the bird who dropped the seed, and the plant.)
 - *deep:* A banyan has a hundred trunks joined by branches. Is that one tree or many? (hint: Ask what would happen if you cut the branch joining two trunks.)
 - *deep:* A plant cannot run away or cry out. How can you tell what a plant needs? (hint: Think about what you can see changing over a day or a week.)
-- *big:* If your great-grandmother's people found that a leaf cures a fever, and a company now sells it as a pill, who should be thanked and who should be paid? (hint: Think about who did which part of the work.)
+- *big:* A family long ago found that a leaf cures a fever. Now a company sells it as a pill. Who should be thanked, and who should be paid? (hint: Think about who did which part of the work.)
 - *big:* Is a plant growing in the 'wrong' place a problem with the plant, or with the word 'wrong'? (hint: Think of water hyacinth in the Amazon river and in a Kerala backwater.)
 
 ## Story: The Plant Nobody Planted
@@ -229,7 +231,7 @@ Sulekha chechi was sitting on the step, stringing jasmine for her flower stall. 
 
 'A koel. In March. She ate figs from the big peepal by the temple pond. Then she sat on that window ledge and did what birds do.' Sulekha chechi flicked a jasmine bud off her thumb. 'The seed was in her droppings. The rain did the rest.'
 
-Devika stared at the little plant. A bird had carried the seed across the whole town, without knowing.
+Devika stared at the little plant. A bird had carried the seed across the whole town, without knowing. She thought of the koel flying off over the roofs, with no idea of what she had left behind. The little plant had no one to ask for water, so they had waited for the rain.
 
 'So the plant belongs to the koel?' she asked.
 
@@ -301,7 +303,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   *Parent says:* Look at the drops from the side. Are they round like beads, or flat like a puddle? Which leaf wet most easily?  
   *Child mode:* Put 3 drops on each leaf. Look from the side. Write round or flat.
   - Ask: Which leaves kept round drops? (good: The cabbage and maybe the colocasia.; The ones that looked shiny and smooth.)
-  - Note: On cabbage and colocasia, the drops stay round. On palak, the drops spread and wet the leaf. Other leaves differ. Whatever you see is the result. Write it down, and do not change it to match.
+  - Note: On cabbage and colocasia, the drops stay round. On palak, the drops often spread more, but leaves differ. If every leaf keeps round drops, put a drop on a dry paper napkin to see what a drop does on something that wets easily. Whatever you see is the result. Write it down, and do not change it to match.
 - **e1s3 (6 min)**  
   *Parent does:* Tilt each leaf slowly by lifting one end of the plate. Watch which drops roll off, and which stay stuck. Write 'rolls' or 'stays' in the table.  
   *Parent says:* Which drops rolled off the leaf? Which did not move?  
@@ -315,11 +317,11 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   - Ask: What did the drops do to the dust? (good: They took it with them.; The leaf was cleaner afterwards.)
   - Note: The drop sits on tiny bumps and a wax coat, and it picks up dust as it rolls. A leaf that sheds water can stay clean, and light and air can reach it.
 - **e1s5 (3 min)**  
-  *Parent does:* Ask the child to draw a drop on the cabbage leaf and a drop on the palak leaf. Ask what they think, what they saw and why. Then ask what this test cannot tell us.  
+  *Parent does:* Ask the child to draw a drop on the cabbage leaf and a drop on the leaf that spread it most. Ask what they think, what they saw and why. Then ask what this test cannot tell us.  
   *Parent says:* A plant needs water, yet some leaves push water off. Why do you think that is?  
   *Child mode:* Draw the two drops. Say what you saw and why.
   - Note: The plant takes water in through the roots, so the leaf does not need it. The test used only a few kinds of leaf and a spoon of water. It does not tell us what a long rain does. Ask the child what other leaves they could test.
-  - Think: If water lying on a leaf can block light and air, why might a leaf shed water?
+  - Think: If a leaf that stays wet can be shaded and grow mould, why might a leaf shed water?
 
 ## Activities
 ### a1 · My plant count: land plants, water plants and plants nobody planted (15 min)
@@ -329,7 +331,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   *Parent says:* How many plants can you see? Which did people plant, and which planted themselves?  
   *Child mode:* Look out. Make a mark for every plant you see.
   - Ask: Which plants did nobody plant? (good: The ones in cracks, or on walls, or by the drain.; Grass, or a small plant at the foot of a wall.)
-  - Note: If you can see no plants, take the child to a park, a market that sells plants or vegetables, or look at a pot plant. A vegetable is a plant too. If you see a plant you cannot name, do not touch it. Say 'I do not know this one yet'.
+  - Note: If you can see no plants, take the child to a park, a market that sells plants or vegetables, or look at a pot plant. A vegetable is a plant too. If you see a plant you cannot name, do not touch the plant. Say 'I do not know this one yet'.
 - **a1s2 (7 min)**  
   *Parent does:* Count the marks in each column. Ask which column has the most. Ask the child to draw one plant that nobody planted, and to say how they think it came there.  
   *Parent says:* How could a seed reach that crack? Who carried it?  
@@ -363,7 +365,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   *Parent says:* Is the soil dry or damp? What do the leaves tell you? What does this plant need?  
   *Child mode:* Do the finger test. Say if the soil is dry or damp.
   - Ask: What does the plant need today? (good: Water, if the soil is dry.; Nothing, if the soil is damp.)
-  - Note: If you have no pot plant, put a money plant stem in a bottle of water, on a window sill, and change the water twice a week. Ask a neighbour for a cutting. Water that cannot drain is a common reason that potted plants die.
+  - Note: If you have no pot plant, put a money plant stem in a bottle of water on a window sill. Change the water twice a week. Ask a neighbour for a cutting. If you use a pot, check that it has a hole in the bottom.
 - **a3s2 (8 min)**  
   *Parent does:* Fold a paper into three boxes. In the first box, draw the plant where the light reaches. In the second, draw a finger in the soil. In the third, draw a cup of water and a drain hole. Write one rule under each.  
   *Parent says:* What does a plant need? What would you say to look after them every day?  
@@ -377,7 +379,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   *Parent says:* Who taught you about this plant? Which plants should we never touch or taste?  
   *Child mode:* Ask a grown-up about a plant they use. Listen. Draw it.
   - Ask: Which plants do families use for healing? (good: Tulsi, turmeric, aloe, neem.; Any plant the grown-up names.)
-  - Note: This is about listening. Do not let the child taste, chew or rub on any plant during the activity. If you do any tasting at home, only a food that you cook, with a grown-up who knows it. Many home remedies have been passed on by women at home.
+  - Note: This is about listening. Do not let the child taste, chew or rub on any plant during the activity. If you do any tasting at home, only a food that you cook, with a grown-up who knows the food. Many home remedies have been passed on by women at home.
 - **a4s2 (12 min)**  
   *Parent does:* On the big sheet, draw four healing plants and write one use under each. Then write the safety rule in big letters. Draw a hand with a stop sign. The rule is: 'Never taste, chew or rub on any plant unless a grown-up who knows the plant says yes.'  
   *Parent says:* Why must the rule be so firm? What would you say to a friend who wants to taste a berry?  
@@ -388,7 +390,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
 ## Projects
 ### p1 · Which way do the shoots lean? A seven-day sprout box (63 min, 7 days)
 - **record:** A table with the day, the length of the longest shoot in millimetres, and a drawing of the lean. At the end, write what you think, what you saw and why.
-- **schedule:** day 1: In the evening, soak the moong seeds in water for 8 to 10 hours. (10 min); day 2: Drain the seeds, set them on damp tissue in a cup, and put the cup in a shoe box with a hole on the side that faces the window. (15 min); day 3: Check the tissue is damp. Add a spoonful of water if it is dry. Look for tiny white roots. (5 min); day 4: Open the lid and look for pale shoots. Measure the longest. Draw which way they lean. (10 min); day 5: Measure and draw again. Turn the box half round, so that the hole faces the other way. (8 min); day 6: Look for a change in the lean. Measure and draw. (5 min); day 7: Last look. Measure, draw, and say what you think the shoots sensed. (10 min)
+- **schedule:** day 1: In the evening, soak the moong seeds in water for 8 to 10 hours. (10 min); day 2: Drain the seeds and set them on damp tissue in a cup. Put the cup in a shoe box with a hole on the side that faces the window. (15 min); day 3: Check the tissue is damp. Add a spoonful of water if it is dry. Look for tiny white roots. (5 min); day 4: Open the lid and look for pale shoots. Measure the longest. Draw which way they lean. (10 min); day 5: Measure and draw again. Turn the box half round, so that the hole faces the other way. (8 min); day 6: Look for a change in the lean. Measure and draw. (5 min); day 7: Last look. Measure, draw, and say what you think the shoots sensed. (10 min)
 - **p1s1 (10 min)**  
   *Parent does:* On day 1, in the evening, put 2 tablespoons of whole moong seeds in a steel bowl. Cover them with water by about two finger-widths. Leave them for 8 to 10 hours. Put the date in your notebook.  
   *Parent says:* Seeds are alive. They drink and wake up. What do you think the seeds will do when they wake up?  
@@ -407,7 +409,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
   *Parent does:* On day 3, open the lid and check the tissue. If it feels dry, add a spoonful of water. Look for tiny white roots and the start of shoots. Put the lid back.  
   *Parent says:* Are the seeds changing? What can you see?  
   *Child mode:* Check the tissue. Look at the seeds.
-  - Note: Do not move the cup, or the lean may be lost. If no seed has sprouted by now, start again with fresh seeds. That is a good result too, and the project then starts again.
+  - Note: Do not move the cup, or the lean may be lost. If you see white fuzz, that is mould. Rinse the seeds and start again on fresh tissue. If no seed has sprouted by now, start again with fresh seeds. That is a good result too, and the project then starts again.
   - Wait: Leave the box for a day
 - **p1s4 (10 min)**  
   *Parent does:* On day 4, open the lid. Look for pale shoots. Measure the longest shoot in millimetres. Draw the cup from above and mark which way the shoots lean. Keep the cup in the same place.  
@@ -482,8 +484,8 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
    **Answer:** ['soil']. *Why:* Dry soil on your finger tells you that the roots need water.
 5. (match) Match each plant to what is special about them.  
    **Answer:** banyan → hanging roots become new trunks; coconut palm → the seed floats on the sea; grass → the leaf grows from the bottom; lotus → hollow tubes carry air to the roots. *Why:* Each plant has a way of living that suits where they grow. A banyan grows roots from the branches, and a lotus has air tubes for mud.
-6. (draw) Draw a drop of water on a cabbage leaf and a drop on a palak leaf. Show how they look different.  
-   **Answer:** A round bead on the cabbage leaf, and a flat wet patch on the palak leaf.. *Why:* A waxy leaf keeps the drop round. A leaf with no waxy coat lets the drop spread flat.
+6. (draw) Draw a drop on a cabbage leaf and a drop on a leaf that spreads it. Show how they differ.  
+   **Answer:** A round bead on the cabbage leaf, and a flat wet patch on the leaf that spreads the drop.. *Why:* A waxy leaf keeps the drop round. A leaf with no waxy coat lets the drop spread flat.
 7. (order) Put these steps for looking after a potted plant in order.  
    **Answer:** ['Put the pot where light reaches it', 'Push a finger into the soil', 'Water the plant if the soil is dry', 'Watch the leaves for signs of trouble']. *Why:* A plant needs light first. Then you check the soil before you water, and you keep watching the leaves.
 8. (write) Name four plants that families use for healing. Say the safety rule.  
@@ -503,8 +505,8 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
    **Answer:** smelling a tulsi leaf, with a grown-up who knows the plant → Safe to do; tasting a berry from a bush you do not know → Never do; asking a grown-up what a plant is → Safe to do; chewing a leaf because a friend says it is fine → Never do; rubbing a strange leaf on your skin → Never do. *Why:* Never taste or rub a plant that you do not know. Looking, smelling with a grown-up, and asking are safe.
 4. (fill) A flower pot needs a hole in the bottom so that extra ____ can drain out.  
    **Answer:** ['water']. *Why:* Roots need air. If extra water cannot drain out, the soil stays soaked and the roots have no air.
-5. (write) Why can a drop of water lying on a leaf for hours harm the leaf?  
-   **Answer:** It blocks light and air from the leaf, and it lets mould grow.. *Why:* A strong answer names the harm to the leaf, even though the plant needs water at the roots.
+5. (write) Why can a leaf that stays wet for hours have trouble?  
+   **Answer:** A film of water can shade the leaf and slow air reaching it, and damp leaves let mould grow.. *Why:* A strong answer names the harm to the leaf, even though the plant needs water at the roots.
 6. (odd) Which one is NOT a grass?  
    Options: Rice / Ragi / Bamboo / Banyan  
    **Answer:** 3. *Why:* Rice, ragi and bamboo are grasses. A banyan is a fig tree.
@@ -535,7 +537,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
 7. (fill) Many plants start from a ____ that wind, water, birds or ants carry.  
    **Answer:** ['seed']. *Why:* A seed is a plant in waiting. It grows where it lands, if there is a little soil, water and light.
 8. (draw) Draw a care card for a pot plant. Show light, soil and water.  
-   **Answer:** A pot with a hole in the bottom, a Sun or a window for light, a finger testing the soil, and water being poured only if dry.. *Why:* A good care card checks light, soil and water, and does not overwater.
+   **Answer:** A pot with a hole in the bottom, a window or a Sun for light, and a finger testing the soil. Water is poured only if the soil is dry.. *Why:* A good care card checks light, soil and water, and does not overwater.
 9. (mcq) Why can grass feed many animals and still cover the ground?  
    Options: The leaf keeps growing from the bottom / Grass is never eaten / Grass leaves are poisonous  
    **Answer:** The leaf keeps growing from the bottom. *Why:* Most plants grow at their tips, and a bite stops them. A grass leaf grows from the bottom, so it keeps coming up from below.
@@ -565,13 +567,13 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
    **Answer:** Water the plant. *Why:* Dry soil means the roots need water. If the soil is damp, you wait, because roots need air as well as water.
 6. (mcq) A tamarind tree folds their leaflets at dusk and opens them at dawn. What does this show?  
    Options: The tree is broken / Plants sense light and respond / Plants cannot do anything  
-   **Answer:** Plants sense light and respond. *Why:* The tree senses the dimming light and responds by folding. Plants sense and respond to light, touch, water and warmth.
+   **Answer:** Plants sense light and respond. *Why:* The tree senses the fading light and responds by folding, and an inner clock helps too. Plants sense and respond to light, touch, water and warmth.
 7. (mcq) A pond is covered by a thick mat of water hyacinth. What happens to the fish below?  
    Options: Less light and air reach them / They get more food / Nothing changes  
    **Answer:** Less light and air reach them. *Why:* A thick mat shuts out light and air from the water. The fish and other water plants below suffer.
 8. (mcq) A plant needs water, yet a leaf can push water off. How can both be true?  
    Options: Plants do not need water / The leaf is not part of the plant / The plant takes water in through the roots  
-   **Answer:** The plant takes water in through the roots. *Why:* A plant takes in water through the roots. Water lying on the leaf blocks light and air and lets mould grow, so a leaf can be built to push water off.
+   **Answer:** The plant takes water in through the roots. *Why:* A plant takes in water through the roots. A leaf that stays wet for long can be shaded and can grow mould, so a leaf can be built to push water off.
 9. (mcq) Aloe gel helps small burns. What is true about a plant that is used for healing?  
    Options: It is always safe / It is not always safe, because some plants are poisonous / It always cures everything  
    **Answer:** It is not always safe, because some plants are poisonous. *Why:* A plant being used for healing does not make every plant safe. Some are strong poisons. Always ask a grown-up who knows the plant.
@@ -586,8 +588,8 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
    **Answer:** It floats on the sea, with air in its coat. *Why:* A coconut has a thick coat of dry fibre with air trapped in it, so it floats. It can drift for weeks and sprout on another shore.
 
 ## Applications
-- In Kerala, coir, the rope and matting made of coconut fibre, is an old craft. Families make mats, ropes and brushes from the husks of coconuts.
-- In Assam, people build houses and make baskets from bamboo, the tallest grass. In Assam and Manipur, craftspeople also dry water hyacinth stalks and weave them into baskets, bags and mats.
+- In India and elsewhere, mats of coir, the fibre of the coconut husk, are pegged on bare slopes. They hold the soil in heavy rain while new plants take root. The mats rot away slowly, and the plants take their place.
+- In Assam, people build houses and make baskets from bamboo, the tallest grass. A cut bamboo clump keeps sending up new stems, so the same clump can supply a family for many years.
 - Many families chew a neem twig to clean the teeth, and use tulsi leaves boiled in water for a cough. Always ask a grown-up who knows the plant before you use any plant.
 - Paints and cloths that clean themselves in the rain copy the lotus leaf, with a coat that water does not stick to. Dust is carried off by the rolling drops.
 - Farmers across India grow rice, wheat, ragi, jowar, maize and sugarcane. All of these are grasses, and they feed most of the world.
@@ -627,12 +629,12 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
 - What is a tulsi plant's favourite game? *Hide and seed.*
 - What did the neem tree say when a child made a face? *'Bitter, but better for you.'*
 - What did the plant say to the pot? *'I think we have a lot of roots in common.'*
-- Why did the coconut cross the sea? *To get to the other beach.*
-- Why did the moss never feel lonely? *It had thousands of friends in the same patch.*
+- What did the coconut say when it landed on a new beach? *'Finally, a place to settle down and sprout!'*
+- Why was the moss always among friends? *It had thousands of friends in the same patch.*
 
 ## Connected maths
 - In the Rolling Drop Test, 3 of 5 leaves kept round drops. How many leaves let the drop spread flat? **2 leaves. 5 take away 3 is 2.**. 5 leaves in all, and 3 kept round drops. 5 - 3 = 2 leaves let the drop spread. (queues `math.addition-subtraction.word-problems.L1`)
-- From a window you count 4 trees, 6 pot plants and 5 plants growing in cracks. How many plants is that? Which group has the most? **15 plants in all. The pot plants are the biggest group, with 6.**. 4 + 6 + 5 = 15. 6 is more than 4 and more than 5, so the pot plants are the biggest group. (queues `math.number-sense.comparing-ordering.L1`)
+- From a window you count 4 trees, 6 pot plants and 5 plants growing in cracks. How many plants is that? Which group has the most? **15 plants in all. The pot plants are the biggest group, with 6.**. 4 + 6 + 5 = 15. 6 is more than 4. It is also more than 5, so the pot plants are the biggest group. (queues `math.number-sense.comparing-ordering.L1`)
 - In the sprout box, the longest shoot was 10 millimetres long on day 4 and 25 millimetres long on day 6. How many millimetres did it grow in two days? **15 millimetres. 25 take away 10 is 15.**. The shoot went from 10 to 25. 25 - 10 = 15 millimetres in two days. You can also count on: 10 to 20 is 10, and 20 to 25 is 5, so 15. (queues `math.addition-subtraction.meaning.L1`)
 
 ## Song

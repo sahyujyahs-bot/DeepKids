@@ -1,7 +1,7 @@
 # My house: rooms, light, air, and why houses differ
 `sci.basic-needs.my-house.L1`
 
-**Summary.** A window lets in light and air. But does air come in if a house has only one opening? In this lesson you test a box house with one hole, and then with two. You look at the jobs of the rooms in a home, and at how light and air get inside. Then you meet many houses, from a mud house, a stilt house and a houseboat to an igloo, a nest and a hive, each built from what is near, for the weather there.
+**Summary.** A window lets in light and air. But does air come in if a house has only one opening? In this lesson you test a box house with one hole, and then with two. You look at the jobs of the rooms in a home, and at how light and air get inside. Then you meet houses of mud, bamboo and snow, houseboats, nests and hives, each built from what is near, for the weather there.
 
 **Intro.** *Shut your eyes. Point to the place where morning light comes into your home. Now point to the place where a breeze comes in. Did you point to the same place twice?* Every house has a roof and walls to keep things out: the hot Sun, the rain, the wind. But every house also has holes, made on purpose, to let things in. We call them doors and windows. Today you will find out what comes in through them, and what must go out. Then you will look at houses all over India, and at the houses that birds, bees and termites build.
 
@@ -26,6 +26,7 @@
 - **Fresh air**: Outdoor air that has not been breathed many times inside a closed room. *e.g.* The air on the terrace at dawn is fresh.
 - **Carbon dioxide**: A gas that we breathe out. It has no colour or smell. *e.g.* A sleeping room with the windows shut slowly fills with the carbon dioxide that people breathe out.
 - **Smoke**: Tiny bits of burnt stuff in the air that look like a grey cloud. *e.g.* Smoke rises from a wood stove in a village kitchen.
+- **Chimney**: A tube above a stove that carries smoke up and out of the house. *e.g.* A village kitchen with a wood stove has a chimney, so the smoke does not fill the room.
 - **Damp**: A little bit wet, but not dripping. *e.g.* Wet clothes make the air in a closed room damp.
 - **Mould**: A fungus that grows as fuzzy spots in damp places. *e.g.* Green mould grows on a damp wall behind a cupboard.
 - **Fungus**: A living being, such as mould or a mushroom, who is not a plant or an animal. *e.g.* A mushroom is the fruit of a fungus.
@@ -122,7 +123,7 @@ Herders follow the grass with their animals, so they need a home they can carry.
 - e.g. A circus carries its homes from town to town.
 - **Changpa herders of Ladakh, and governments that prefer fixed villages:** Governments in many countries have asked herders to settle in fixed houses, where schools and clinics are easier to reach. Many herders answer that their animals must move with the grass, so their home must move too.
 ### An igloo is a house of snow, and snow keeps warmth in · *defined*
-**Definition:** An igloo is a round shelter built from blocks of hard snow by the Inuit, the people of the Arctic, the frozen land around the North Pole.
+**Definition:** An igloo is a round shelter built from blocks of hard snow by the Inuit. The Inuit are the people of the Arctic, the frozen land around the North Pole.
 
 Snow sounds like the worst thing for a warm house. But snow is full of trapped air, and warmth passes through trapped air very slowly. Inside an igloo, the warmth of people's bodies and a small lamp stays in. The wind outside may be far below freezing, while inside a person can take off a coat. Most Inuit today live in houses of wood and other materials. Igloos were mostly shelters for winter journeys and hunting.
 - e.g. A woollen blanket also works by trapping air.
@@ -130,7 +131,7 @@ Snow sounds like the worst thing for a warm house. But snow is full of trapped a
 ### Other beings build houses too: the nest, the burrow and the hive · *defined*
 **Definition:** A nest is a home that a bird or other animal builds for eggs and young. A burrow is a home dug into the ground. A hive is the home of a colony of honeybees.
 
-A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees, by fanning their wings or by crowding together.
+A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.
 - e.g. A sparrow tucks dry grass into a hole in a wall.
 - e.g. Potter wasps build tiny mud pots on walls and window frames.
 - e.g. A spider's web is a home and a food trap in one.
@@ -142,7 +143,7 @@ A male baya weaver bird tears thin strips from grass and knots them into a hangi
 Look near the tube light at night. A house gecko waits there, because moths fly to the light. A spider keeps a web in a quiet corner and catches mosquitoes. Ants walk a line to the sugar tin. Sparrows may nest in a hole under the roof. You call the building your house. The gecko uses the same building as their own.
 - e.g. A money plant in a bottle on the window sill lives in your house too.
 - e.g. In many towns of Gujarat, people build a chabutro, a tall bird house in the square, where birds are fed.
-- **Many households in India, by old custom:** Many families put out the first handful of cooked rice for the crows, leave a bowl of water on the wall, or let the sparrows keep their hole in the roof. The house is shared on purpose.
+- **Many households in India, by old custom:** Many families put out the first handful of cooked rice for the crows. Some leave a bowl of water on the wall, or let the sparrows keep their hole in the roof. The house is shared on purpose.
 - **Doctors and health workers:** Some beings who share a house can carry illness to people, such as mosquitoes and rats. It is sensible to keep those out with nets and covered food. Geckos and house spiders do people no harm, and they eat insects.
 ### Mud house or cement house: which is better? · *debated*
 **Definition:** A kutcha house is built of mud, bamboo, thatch and other things taken straight from nature. A pucca house is built of baked brick, cement and steel.
@@ -152,7 +153,7 @@ A thick mud wall warms up slowly, so the room stays cool by day. Mud costs littl
 - e.g. A coat of white lime on a roof throws back sunlight and cools the rooms below.
 - **Families who have moved from a mud house to a cement house:** Many say the cement house is safer in storms, keeps out snakes and rain, and frees them from repairing walls each year. For them it is a real gain.
 - **Architects such as Laurie Baker in Kerala and Chitra Vishwanath in Bengaluru:** They build with local brick and with pressed blocks of mud. They say such houses are cooler, cheaper and kinder to the Earth, and can be made strong with good design.
-- **The Government of India's housing schemes:** These schemes aim to give every family a pucca house, because a kutcha house is counted as unsafe and as a sign of being poor.
+- **The Government of India's housing schemes:** These schemes aim to give every family a pucca house, because a kutcha house is counted as less safe in storms and floods.
 ### A house and a home are not the same thing · *idea*
 A house is a building. You can measure a house and count the rooms. A home is harder to pin down. For some people, home is one house. For a herder, home is wherever the tent stands. For a family who moved to a city for work, home may also be a village far away. Nobody has a test that shows what makes a place a home. What makes your place feel like home?
 - e.g. A child may feel at home in two houses.
@@ -162,17 +163,17 @@ A house is a building. You can measure a house and count the rooms. A home is ha
 - **Birds who migrate, such as the bar-headed goose:** These geese nest by high lakes in Ladakh and Central Asia in summer, and spend the winter on lakes in India. They return to both. We cannot ask them which place is home.
 
 ## Mostly agreed
-- A white or light-coloured roof keeps the rooms below cooler than a dark roof. *How we know:* Light colours throw back more sunlight, and dark colours soak it up as heat. Cities such as Ahmedabad have painted the roofs of many small homes white as part of their plans for very hot summers, and measured cooler rooms inside.
-- Among baya weaver birds, the male builds the nest and the female chooses. *How we know:* Sálim Ali, the Indian bird scientist, watched baya weaver colonies near Mumbai and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it.
+- A crowded room with the windows shut holds more carbon dioxide than the air outside, and opening the windows brings the amount down. *How we know:* Researchers put carbon dioxide meters in classrooms and homes in many countries. The numbers climb while people sit in a shut room, and fall when the windows are opened. Some school studies have also linked fresher air to better attention in class.
+- A male baya weaver finishes his nest only after a female has looked it over and accepted it. *How we know:* Sálim Ali, the Indian bird scientist, watched baya weaver colonies near Mumbai and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it.
 
 ## How we found out
-**Florence Nightingale, Arthur Downes, Thomas Blunt, Lidia Morawska, 1859 to 2021.** For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote in her book 'Notes on Nursing' that the first rule of nursing is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. Hospitals that opened their windows lost fewer patients. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and 238 other scientists wrote to the World Health Organization that the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.  
+**Florence Nightingale, Arthur Downes, Thomas Blunt, Lidia Morawska, 1859 to 2021.** For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote a book called 'Notes on Nursing'. Its first rule is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and 238 other scientists wrote to the World Health Organization. They said the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.  
 *What people believed before:* Fresh outdoor air, most of all night air, makes people ill, so a sick room should be shut tight.
 
 ## Challenging perspectives
 - **A cement house is always better than a mud house.** (Many families and housing officials across India; *debated*)  
   For: Cement and brick stand up to storms and floods, last for many years and need little repair. A pucca house is also seen as a sign of doing well.  
-  Against: Cement rooms get hot, cost much more, and making cement adds to the warming of the Earth. Well-built mud and brick houses have stood for a hundred years and more in many parts of India.
+  Against: Cement rooms get hot, cost much more, and making cement adds to the warming of the Earth. Well-built mud and brick houses have stood for more than a hundred years in many parts of India.
 - **Birds build nests without thinking, by instinct alone.** (Many scientists of the early 1900s, and some today; *debated*)  
   For: A bird who has never seen a nest still begins to build one of the right kind for their species.  
   Against: Nicholas and Elsie Collias found that young weaver birds build poorly at first and improve with practice. Birds also change their building to fit the branch, the wind and the materials they find.
@@ -194,7 +195,7 @@ We have been learning how a house keeps out the weather and lets in light and ai
 A wall looks like a line between inside and outside. The Two Windows Test shows that a house works only when that line has openings, and air passes both ways. Your body is built the same way, with skin, a nose and a mouth. Teachers in India used a clay pot to say something like this about ourselves, and their teaching is given below. Many scientists would say only that air mixes, and their view is given below too.
 
 - **Tao Te Ching, chapter 11:** Laozi, a teacher in old China, says that we cut doors and windows to make a room. But it is the empty space inside that makes the room useful. (In this lesson the useful parts of the house were the gaps: the window for light and the two holes for air. The walls only hold the gaps in place.)
-- **Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 7th century CE:** Gaudapada compares the self to space. The space inside a clay pot seems separate from the space outside. When the pot breaks, there is one space, as there always was. (Gaudapada was speaking of the self and not of fresh air. The lesson gives a small picture of the same shape: the air inside the box and the air outside were one air, parted by cardboard, and they joined the moment there was a way through.)
+- **Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 7th century CE:** Gaudapada compares the self to space. The space inside a clay pot seems separate from the space outside. When the pot breaks, there is one space, as there always was. (Gaudapada was speaking of the self and not of fresh air. The lesson gives a small picture of the same shape: the air inside the box and the air outside were one air, parted by cardboard. They joined the moment there was a way through.)
 - Science (settled): The air in an ordinary room is replaced many times a day through windows, doors and small cracks. Each breath you take holds some air that other people, animals and plants have used before.
 - Other view, Many scientists and engineers: A house is a tool for keeping a body dry and at a safe warmth. Air mixing through a window is plain physics. It tells us how to build well, and it says nothing about whether you and the world are one.
 - Practice, The window breath (3 min): Let us sit near an open window or door. Breathe in slowly and feel the cool air come in at your nose. Breathe out and feel the warm air leave. Do it five times. Now look at the window. Air is coming in there, and somewhere else air is going out. Can you guess where?
@@ -235,7 +236,7 @@ Ammu sat up. Now she could not stop seeing. A spider had a web behind the cupboa
 
 'They did not ask us,' said Ammu. 'And we did not build it for them.'
 
-'No,' said Thankam chechi. She came down one step. 'You built rooms. A room for cooking, a room for sleeping. But ask the gecko what this house is. For the gecko it is a warm cliff with a lamp that calls moths. For the sparrows it is a rock with one dry hole. For the fern it is a wet wall with a little light. Same walls. Not the same house.'
+'No,' said Thankam chechi. She came down one step. 'You built rooms. A room for cooking, a room for sleeping. But ask the gecko what this house is. For the gecko, this house is a warm cliff with a lamp that calls moths. For the sparrows it is a rock with one dry hole. For the fern it is a wet wall with a little light. Same walls. Not the same house.'
 
 Ammu thought about that. Outside, the rain came down on the road, on the coconut trees and on the roof. Inside, nobody was wet. Not the gecko, not the sparrows, not the spider, not Biju mama, not her.
 
@@ -358,7 +359,7 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
 ### a2 · Draw a house for the weather (15 min)
 - **record:** Four drawings with a few words under each, saying what the house does against the weather.
 - **a2s1 (8 min)**  
-  *Parent does:* Read these four clues one at a time. Wait while your child draws a house for each. The clues are very heavy rain every day, a river that floods every year, very cold winters, and a dry place with a fierce noon Sun. Let the child decide what to draw.  
+  *Parent does:* Read these four clues one at a time. Wait while your child draws a house for each. There are four clues. They are heavy rain every day, a river that floods every year, very cold winters, and a dry place with a fierce Sun. Let the child decide what to draw.  
   *Parent says:* This place has very heavy rain. What would you give your house so that the rain does not come in?  
   *Child mode:* Listen to each clue. Draw a house in each box.
   - Ask: What did you draw to keep the rain out? (good: A sloping roof.; A roof that sticks out over the walls.)
@@ -394,7 +395,7 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
   *Parent says:* Where is the patch now? Is it near the window or far from it? Why did it move?  
   *Child mode:* Mark the patch. Write the time on the tape. Do it again later.
   - Ask: Did the sun patch stay in one place? (good: No. It moved across the floor.; It moved as the day went on.)
-  - Note: If the day is cloudy or no sun enters, use a torch held at the window ledge, moved by hand, and mark where its spot lands on the floor each time. The idea is that light travels in a straight line from the opening. Keep the tape marks for day 2.
+  - Note: If the day is cloudy or no sun enters, hold a torch at the window ledge. Move it by hand, and mark where its spot lands on the floor each time. The idea is that light travels in a straight line from the opening. Keep the tape marks for day 2.
   - Wait: Come back later in the day, at noon and in the afternoon
 - **p1s2 (10 min)**  
   *Parent does:* On day 2, look at your marks from yesterday. Mark the patch again at the same three times. Check if the new marks are in the same places as the old ones, or near them.  
@@ -463,9 +464,9 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
    **Answer:** Any real job and place, such as cooking in the kitchen, sleeping on a mat in the middle room, or washing at the tap.. *Why:* A strong answer names the job, the place, and why the place suits the job.
 9. (perspective) Mud house or cement house?  
    **Answer:** Answers vary. A good answer gives one gain and one cost for the house chosen, such as cool rooms against yearly plastering, or strength against heat.. *Why:* Each house has gains and costs. Nobody can say which is best until we know the place, the money and the weather.
-10. (mcq) A tailorbird makes her nest. What does she stitch the leaves with?  
-   Options: Wire / Thin cloth / Spider silk  
-   **Answer:** Spider silk. *Why:* A tailorbird stitches leaves together with spider silk or plant fibre. Other beings build homes too, each from what is near.
+10. (mcq) A sparrow builds her nest from dry grass she finds close by. Why does she use grass from nearby?  
+   Options: Birds cannot use anything else / Near things are easy to find and carry / Far away grass is always bad  
+   **Answer:** Near things are easy to find and carry. *Why:* Every being that builds a home uses what the place gives. Grass close by costs little effort to find and carry. People did the same with mud, bamboo and stone.
 ### Fresh air, kinds of houses and other beings (stretch) (stretch, 10 questions)
 1. (mcq) A tiny room has one small window and a shut door. The air feels stuffy. Why?  
    Options: Windows cannot let air in / Breathed air stays and fresh air cannot get in / Stuffy air is made by the light  
@@ -476,8 +477,8 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
    **Answer:** mud wall → Kutcha house; baked brick → Pucca house; bamboo mat → Kutcha house; cement floor → Pucca house; thatch roof → Kutcha house. *Why:* A kutcha house uses things taken straight from nature, such as mud, bamboo and thatch. A pucca house uses baked brick, cement and steel.
 4. (match) Match each being to the home they make.  
    **Answer:** a honeybee → a hive of wax rooms; a tailorbird → a nest of stitched leaves; a rat → a burrow in the ground; a baya weaver bird → a hanging nest with a tube door. *Why:* Each being builds from what the body and the place give. Bees make wax, a tailorbird uses leaves and silk, a rat digs, and a weaver knots grass.
-5. (fill) Warm air rises, so a small hole high on a wall lets ____ air out.  
-   **Answer:** ['hot', 'warm']. *Why:* Hot air floats up and gathers near the ceiling, so a ventilator high on the wall lets it leave.
+5. (fill) After a hot bath the mirror goes misty, because the air now holds a lot of ____.  
+   **Answer:** ['water', 'steam', 'damp']. *Why:* A hot bath puts water into the air as steam. In a closed room that damp air stays. An open window lets it out, and the mirror clears.
 6. (write) A gecko lives in your home. Name two things the gecko gets from your house.  
    **Answer:** Shelter, a wall to sit on, warmth, and moths and other small insects that come to the light.. *Why:* A strong answer says what the gecko finds here, which shows that a house can be a habitat for other beings.
 7. (odd) Which one is NOT a home that a living being makes?  
@@ -486,7 +487,7 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
 8. (draw) Draw a house for a place that floods every year. Show how the house stays dry.  
    **Answer:** A house raised on legs or stilts, with water drawn flowing underneath.. *Why:* A house on stilts keeps the floor above the water, so people stay dry.
 9. (perspective) Whose home is the building?  
-   **Answer:** Answers vary. A good answer notices that the gecko needs the house for food and shelter, and that you can call the same building a home and a habitat.. *Why:* People and geckos use the same walls in different ways. Nobody has a test that shows who a home belongs to.
+   **Answer:** Answers vary. A good answer notices that the gecko needs the house for food and shelter. The same building can be your home and the gecko's habitat.. *Why:* People and geckos use the same walls in different ways. Nobody has a test that shows who a home belongs to.
 10. (mcq) Why do the walls of an igloo keep people warm?  
    Options: Snow makes heat / Ice melts and warms the room / Snow holds air that keeps warmth in  
    **Answer:** Snow holds air that keeps warmth in. *Why:* Snow is full of trapped air, and warmth passes through trapped air very slowly. A woollen blanket works the same way.
@@ -503,7 +504,7 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
 5. (perspective) Should all houses in India look the same?  
    **Answer:** Answers vary. A good answer names a gain and a cost on both sides, such as speed against comfort.. *Why:* Neither view is wrong. Houses that are the same are quick to build, and houses shaped for a place suit the weather and the land.
 6. (write) A honeybee fans her wings at the hive. What might the fanning do for the home?  
-   **Answer:** It moves air through the hive, which can cool it or keep the middle at the right warmth.. *Why:* Honeybees keep the middle of the hive at about 35 degrees by fanning their wings or by crowding together.
+   **Answer:** It moves air through the hive, which can cool it or keep the middle at the right warmth.. *Why:* Honeybees keep the middle of the hive at about 35 degrees Celsius by fanning their wings or by crowding together.
 7. (fill) A home that can be folded and carried is a ____.  
    **Answer:** ['tent']. *Why:* A tent is a house of cloth or skin held up by poles. Herders carry theirs when they follow the grass.
 8. (draw) Draw your room. Show with arrows where light falls, where air comes in and where it goes out.  
@@ -541,9 +542,9 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
 7. (mcq) A rat digs a burrow. Why might the burrow stay cool at noon?  
    Options: The ground above shades the inside from the Sun / Rats run a tiny fan / Rats keep the floor wet  
    **Answer:** The ground above shades the inside from the Sun. *Why:* Soil blocks the Sun and heats up slowly, so a burrow stays cooler by day. Try putting a thermometer or your hand on soil in the shade and on soil in the Sun.
-8. (mcq) A house gecko lives on your wall and eats moths. Whose home is the building?  
-   Options: Only yours, since you built it / Yours and the gecko's, each in their own way / Only the gecko's  
-   **Answer:** Yours and the gecko's, each in their own way. *Why:* A habitat is where a being finds food, shelter and safety. The gecko finds all three in your house. The house is your home and their habitat at the same time.
+8. (mcq) A gecko waits by your tube light because moths gather there. Why is your house a habitat for the gecko?  
+   Options: Only people can have a habitat / It gives the gecko food, shelter and safety / Geckos cannot live outside  
+   **Answer:** It gives the gecko food, shelter and safety. *Why:* A habitat is where a being finds food, shelter and safety. The gecko finds moths, a warm wall and a safe corner in your house. If you chose 'only people', look around for who else shares your home.
 9. (mcq) A thick mud wall keeps a room cool at noon. Why?  
    Options: Mud makes cold air / Mud is always wet / The wall warms up very slowly  
    **Answer:** The wall warms up very slowly. *Why:* A thick wall takes a long time to heat through, so the inside stays cooler for hours. The wall is not wet and does not make cold. Try touching a thick wall and a thin tin sheet in the Sun.
@@ -600,7 +601,7 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
 - Why did the spider get a job in the house? *She was a great web designer.*
 - What did the gecko say when the tube light came on? *'Dinner is served!'*
 - What do bees use to style their hair? *Honeycombs.*
-- Why did the tissue strip dance in the box? *Because the second window finally opened, and the air could join the party.*
+- Why did the air refuse to go into the box with only one hole? *'I do not do dead ends!'*
 
 ## Connected maths
 - In the Two Windows Test, the box first has 1 hole. Then you cut another. How many holes does the box have now? On which sides must the holes be so that air can go through? **2 holes, on opposite sides of the box. 1 and 1 make 2.**. Start with 1 hole. Add 1 more hole. 1 + 1 = 2. For the air to go in and out, the holes face each other on opposite sides. (queues `math.addition-subtraction.meaning.L1`)

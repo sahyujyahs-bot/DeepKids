@@ -1,7 +1,7 @@
 # Water at home: how it reaches us, how we store it and how not to waste it
 `sci.water.water-at-home.L1`
 
-**Summary.** You wash your hands with the tap running, and then with one mug of water. Both times your hands come out clean. So where did all the extra tap water go, and what was it for? In this lesson you catch and measure that water. You follow the water in your home back to where it comes from, see how families store it and keep it clean, and find out who carries water, and how far, when there is no tap.
+**Summary.** You wash your hands with the tap running, and then with one mug of water, and both times your hands come out clean. So where did all the extra tap water go, and what was it for? In this lesson you catch and measure that water. You follow the water in your home back to where it comes from, and see how families store it and keep it clean. You also find out who carries water, and how far, when there is no tap.
 
 **Intro.** *Fill a tumbler with water and hold it in both hands. Before this water was in your tumbler, where was it? And before that? How far back can you go?* Water does not begin at the tap. The tap is only the last step of a long journey, and many people and machines worked to bring the water this far. In some homes the last step is a tap. In others it is a pot carried on someone's hip. Today you will follow that journey, and then measure how much water one hand wash really needs.
 
@@ -16,6 +16,7 @@
 ## Terms
 - **Water supply**: The whole chain that brings water to homes: a source, cleaning, pumps, pipes and tanks. *e.g.* The water supply of a town starts at a lake in the hills.
 - **Source**: The place a family gets its water from. *e.g.* A well is the source for many village homes.
+- **Cleaning works**: A place where water is made safe to drink by filtering it and treating it. *e.g.* The cleaning works of a town takes dirt and germs out of the river water.
 - **Tap**: A small door on a pipe that you open to let water out. *e.g.* You turn the tap, and water runs out.
 - **Pipe**: A long hollow tube that carries water from one place to another. *e.g.* A pipe under the road brings water to your street.
 - **Pump**: A machine that pushes water along or up. *e.g.* A pump pushes water up to the tank on the roof.
@@ -27,7 +28,7 @@
 - **Sump**: A tank for water under the ground, in a building. *e.g.* A pump lifts water from the sump to the roof tank.
 - **Store**: To keep something safe until you need it. *e.g.* Families store water in buckets and pots.
 - **Matka**: A clay pot for keeping water cool. *e.g.* A matka keeps drinking water cool on a hot day.
-- **Kudam**: A round pot, often of metal or plastic, for carrying water on the hip. *e.g.* A girl carries water home in a kudam.
+- **Kudam**: A round pot, often of metal or plastic, for carrying water on the hip. *e.g.* A person carries water home in a kudam.
 - **Evaporate**: To change from a liquid into a gas that goes into the air. *e.g.* Wet clothes dry because the water evaporates.
 - **Germs**: Living beings too small to see, some of whom make us ill. *e.g.* Clear water can have germs in it that you cannot see.
 - **Ladle**: A big spoon with a long handle, for lifting water or food. *e.g.* A ladle with a long handle takes water from the pot.
@@ -54,17 +55,18 @@
 - **Bucket**: A round open pot with a handle, for carrying water. *e.g.* A full bucket weighs a lot.
 - **Mug**: A small cup with a handle, used to pour water. *e.g.* You can wash your hands with one mug of water.
 - **Soap**: A bar or liquid that washes away dirt and germs with water. *e.g.* You rub soap on your hands and rinse.
+- **Filter**: Something that holds back dirt as water passes through it. *e.g.* A cloth filter catches the mud from pond water, but it cannot catch germs.
 
 ## Explanations
 ### The tap is the end of a long journey · *defined*
-**Definition:** A water supply is the whole chain that brings water to homes: a source such as a river, a lake or water under the ground, then a cleaning works, pumps, pipes and tanks.
+**Definition:** A water supply is the whole chain that brings water to homes. It starts with a source, such as a river, a lake or water under the ground. Then come a cleaning works, pumps, pipes and tanks.
 
 Rain falls on hills and fields. Some of it runs into rivers and lakes, and some soaks down into the ground. A town takes water from one of these. The water is cleaned at a cleaning works. Pumps push it through big pipes under the roads, and smaller pipes carry it into buildings. When you open a tap, you open the last small door of that chain.
-- e.g. Much of Bengaluru's tap water comes from the Kaveri river, about 100 kilometres away, and it is pumped uphill all the way.
+- e.g. Much of Bengaluru's tap water comes from the Kaveri river, about 100 kilometres away, and pumps lift it uphill.
 - e.g. The water in a Mumbai tap comes from lakes in the hills outside the city.
 - e.g. Under most roads there are water pipes that you never see.
 ### Water reaches homes in many ways, and not every home has a tap · *defined*
-**Definition:** A water source for a home is the place the family gets its water from: a tap, a tanker lorry, a well, a handpump, a borewell, a pond or the rain.
+**Definition:** A water source for a home is the place the family gets its water from. It can be a tap, a tanker lorry, a well, a handpump, a borewell, a pond or the rain.
 
 Some homes have a tap inside. Some share a tap in the street. In many parts of Chennai and Bengaluru, a tanker lorry brings water, and people fill their pots from it. In villages, many families draw water from a well with a rope and a bucket, or work a handpump. Some catch rain from the roof. In 2019, about one village home in six in India had a tap. By 2024 the government counted about three in four.
 - e.g. A handpump lifts water from under the ground each time the handle is pushed down.
@@ -106,11 +108,11 @@ A mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a 
 ### Water that looks used can still do another job · *defined*
 **Definition:** Greywater is water that has been used once for washing, such as water from rinsing rice, vegetables, hands or clothes.
 
-Water is 'dirty' only for the next job you have in mind. The water that washed rice is no good for drinking. But a plant will take it gladly. The last rinse water from washing clothes can mop a floor or flush a toilet. So before you tip water down the drain, ask: is there one more job for this water?
+Water is 'dirty' only for the next job you have in mind. The water that washed rice is no good for drinking. But a plant will take the water gladly. The last rinse water from washing clothes can mop a floor or flush a toilet. So before you tip water down the drain, ask: is there one more job for this water?
 - e.g. Water used to wash vegetables can go straight into a flower pot.
 - e.g. Water from a bucket bath can be caught in a tub and used to flush.
 - **Families in dry places such as Rajasthan and Kutch:** Where every pot is carried a long way, using water twice or three times is an old habit. Some families bathe on a cot or in a tub, catch the water and give it to a tree.
-- **Health workers:** They agree that greywater suits plants and floors. They warn that soapy or greasy water should not be stored for long, because germs multiply in it, and that toilet water must never be reused at home.
+- **Health workers:** They agree that greywater suits plants and floors. They warn that soapy or greasy water should not be stored for long, because germs multiply in it. They also say that toilet water must never be reused at home.
 ### Wasted water is clean water that did no job · *defined*
 **Definition:** To waste water is to let clean water run away without using it.
 
@@ -146,7 +148,7 @@ A father sandgrouse, a bird of dry lands such as the Thar, flies many kilometres
 
 Rain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months. At Dholavira in Kutch, a city about 4,500 years old, people cut huge reservoirs into the rock. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next. In Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water.
 - e.g. Rani ki Vav, a stepwell at Patan in Gujarat, was built in the 11th century CE under Queen Udayamati, and its walls are covered in carvings.
-- e.g. The Kallanai, a stone wall across the Kaveri river in Tamil Nadu, is said to have been first built about 2,000 years ago under the Chola king Karikala. It still sends water to fields.
+- e.g. The Kallanai is a stone wall across the Kaveri river in Tamil Nadu. It is said to have been first built about 2,000 years ago under the Chola king Karikala. It still sends water to fields.
 - e.g. A village oorani in Tamil Nadu is a pond kept only for drinking water.
 ### Should water at home be free, or paid for? · *debated*
 **Definition:** A water charge is the money a family pays for the water that comes to its home.
@@ -159,23 +161,23 @@ Rain is free. But cleaning water, pumping it and laying pipes costs money. Some 
 - **People who speak for rivers and other beings:** They ask why only humans are counted. A river also needs water left in it for the fish, the birds and the trees on the banks.
 
 ## Mostly agreed
-- Washing hands with soap prevents a great deal of illness, so saving water never means skipping a wash. *How we know:* In 2002 and 2003 Stephen Luby and his team gave soap and handwashing lessons to several hundred households in poor neighbourhoods of Karachi, Pakistan, and compared them with households nearby. Children in the soap homes had about half as much diarrhoea and pneumonia. The study was published in 2005.
-- One litre of water weighs one kilogram, and that is no accident. *How we know:* When the kilogram was first fixed in France in 1795, it was set as the weight of one litre of water. The kilogram is now defined in another way, but the match with water remains almost exact.
+- Washing hands with soap prevents a great deal of illness, so saving water never means skipping a wash. *How we know:* In 2002 and 2003 Stephen Luby and his team gave soap and handwashing lessons to several hundred households in poor neighbourhoods of Karachi, Pakistan. They compared them with households nearby. Children in the soap homes had about half as much diarrhoea and pneumonia. The study was published in 2005.
+- Bringing water to a rolling boil kills the germs that make people ill. *How we know:* The World Health Organization advises a rolling boil for at least one minute, and longer on high ground. Laboratory tests count the living germs in a water sample before and after boiling. Almost none survive.
 
 ## How we found out
-**Carlos Finlay, Ronald Ross, Mahomed Bux, Husein Khan, 1881 to 1900.** For centuries, people in many countries believed that fevers rose from the bad air of swamps. The word malaria means 'bad air' in Italian. The idea fitted what people saw, because the fevers were worst near still water. In 1881 Carlos Finlay, a doctor in Havana, Cuba, said that a mosquito carries yellow fever from person to person. For nearly twenty years most doctors did not believe him. In India, Ronald Ross, an army doctor born in Almora, spent two years cutting open mosquitoes under a microscope. He was helped by Indian assistants, among them Mahomed Bux, who caught and raised the mosquitoes. A patient named Husein Khan agreed to be bitten. On 20 August 1897, in Secunderabad, Ross found the tiny living beings who cause malaria inside the stomach of a mosquito who had bitten Husein Khan. In 1900 a team in Cuba tested Finlay's idea and found that he had been right all along. Now people knew what to do: cover stored water and drain puddles, so that mosquitoes cannot breed.  
+**Carlos Finlay, Ronald Ross, Mahomed Bux, Husein Khan, 1881 to 1900.** For centuries, people in many countries believed that fevers rose from the bad air of swamps. The word malaria means 'bad air' in Italian. The idea fitted what people saw, because the fevers were worst near still water. In 1881 Carlos Finlay, a doctor in Havana, Cuba, said that a mosquito carries yellow fever from person to person. For nearly twenty years most doctors did not believe him. In India, Ronald Ross, an army doctor born in Almora, spent two years cutting open mosquitoes under a microscope. He was helped by Indian assistants, among them Mahomed Bux, who caught and raised the mosquitoes. A patient named Husein Khan agreed to be bitten. On 20 August 1897, in Secunderabad, Ross found the tiny living beings who cause malaria. They were inside the stomach of a mosquito who had bitten Husein Khan. In 1900 a team in Cuba tested Finlay's idea and found that he had been right all along. Now people knew what to do: cover stored water and drain puddles, so that mosquitoes cannot breed.  
 *What people believed before:* Fevers such as malaria and yellow fever come from the bad-smelling air of swamps.
 
 ## Challenging perspectives
 - **Water kept overnight in a copper pot becomes safer to drink.** (Ayurveda, India's old system of health care, and a study by V. B. Preethi Sudha and colleagues in Bengaluru in 2012; *debated*)  
-  For: The Bengaluru team added harmful bacteria to water and stored it in copper pots for 16 hours. They could no longer find live bacteria afterwards. Tiny amounts of copper pass into the water and damage the bacteria.  
+  For: The Bengaluru team added harmful bacteria to water. They stored the water in copper pots for 16 hours. They could no longer find live bacteria afterwards. Tiny amounts of copper pass into the water and damage the bacteria.  
   Against: Copper does nothing to chemicals or mud in water. It has not been well tested against every kind of germ. Too much copper is itself harmful, and sour drinks should never be kept in copper. Health workers still advise boiling or filtering.
 - **Saving water at home hardly matters, because farms use most of India's water.** (Some people who study India's water, using government figures; *debated*)  
   For: Most of the fresh water taken from India's rivers and ground goes to farm fields. Homes use a small share.  
   Against: The water in city pipes is the costliest water of all, because it has been cleaned and pumped a long way. In a city short of water, what homes save decides whether the taps run. Both farms and homes need to change.
 - **Fevers such as malaria come from the bad air of swamps.** (Doctors in Europe, India and elsewhere until the late 1800s; *rejected*)  
   For: The fevers really were worst near swamps and still water, so the smell seemed to be the cause.  
-  Against: Ronald Ross in Secunderabad in 1897, and others after him, showed that mosquitoes who breed in still water carry the fevers. Draining and covering water stopped the fevers, and covering the nose did not.
+  Against: In 1897 Ronald Ross showed in Secunderabad that mosquitoes carry malaria. Others after him showed that these mosquitoes breed in still water. Draining and covering water stopped the fevers. Covering the nose did not.
 
 ## Roots
 We have been learning how water reaches a home and how to waste less of it. Now we ask what a tumbler of water tells us about ourselves and the world.
@@ -185,10 +187,10 @@ We have been learning how water reaches a home and how to waste less of it. Now 
 *Evidence:* The bucket caught several tumblers of clear water from one hand wash under the running tap. The mug wash used less than one mug.
 
 - *who am i:* More than half of your body is water. The water you drank this morning is in your blood now. So you are the last carrier in the chain: after the train, the lorry and the pot, you carry the water inside you.
-- *what is life:* Every being we met finds water, carries it and keeps it close: the sandgrouse in his feathers, the bee in her body, the cactus in a stem, the family in a kudam. To be alive is to hold some water for a while and then pass it on.
+- *what is life:* Every being we met finds water, carries it and keeps it close. The sandgrouse holds it in his feathers, the bee in her body, the cactus in a stem and the family in a kudam. To be alive is to hold some water for a while and then pass it on.
 - *what is this world:* Water is never used up. It goes from cloud to hill, to lake, to pipe, to you, to drain, to sea and to cloud again. The world keeps handing the same water from one holder to the next.
 
-A tap makes water look like a thing that belongs to the house. The test and the story show a chain of carriers instead: rain, river, pump, pipe, lorry, a shoulder, a tumbler. You are one link in that chain, and the water passes through you as it passes through a pipe. The same water has passed through plants, animals and people before you. Poets and teachers saw water as the clearest picture of how all lives are joined, and their words are below. Others treat water simply as a useful thing with a price, and that view is given too.
+A tap makes water look like a thing that belongs to the house. The test and the story show a chain of carriers instead: rain, river, pump, pipe, lorry, a shoulder, a tumbler. You are one link in that chain, and the water passes through you as it passes through a pipe. The same water has passed through plants, through people and through other animals before you. Poets and teachers saw water as the clearest picture of how all lives are joined, and their words are below. Others treat water simply as a useful thing with a price, and that view is given too.
 
 - **Thirukkural, chapter 2, 'The Glory of Rain', kural 20:** Thiruvalluvar says that the world cannot go on without water, whoever a person may be. And without rain, there is no flow of water. (The lesson traced every tumbler back to rain on a hill. Valluvar makes the same journey in one line: no person, however powerful, stands outside that chain.)
 - **Tao Te Ching, chapter 8:** Laozi says the highest good is like water. Water helps all beings and does not compete with them. It flows down to the low places that people look down on. (You saw that water runs down by itself, from the roof tank to the tap. You also saw the spilt tumbler serve a crow and a plant without choosing between them.)
@@ -210,7 +212,7 @@ A tap makes water look like a thing that belongs to the house. The test and the 
 ## Story: The Tumbler That Came by Train
 *A made-up story set in Chennai in July 2019. Kani, her uncle and Meena akka are imagined. What is real: in the summer of 2019 Chennai's big lakes ran almost dry, and from July 2019 trains of 50 wagons brought water from Jolarpettai, more than 200 kilometres away, about 25 lakh litres on each trip. Tanker lorries then carried water to the streets.*
 
-The tanker came to Kani's street at five in the morning, when the sky was still grey. Kani, who was six, stood in the queue with her uncle. In front of them and behind them stood a long line of plastic kudams: green, pink, orange and blue.
+The tanker came to Kani's street at five in the morning, when the sky was still grey. Kani, who was six, stood in the queue with her uncle. The air smelled of wet plastic and the first tea of the day. In front of them and behind them stood a long line of plastic kudams: green, pink, orange and blue.
 
 Meena akka drove the tanker. She jumped down from the cab, fixed the fat pipe and called, 'Four pots each! No more today!'
 
@@ -228,13 +230,13 @@ Down in the street, Meena akka was rolling up her pipe. She looked up. 'Wasted w
 
 Kani looked over the balcony wall. A crow had landed by the small puddle on the floor and was drinking in quick dips. The rest of the water had dripped into the tulsi pot on the ledge below, and the dry soil had gone dark.
 
-'The crow does not think you wasted it,' said Meena akka. 'Nor does the tulsi.'
+'The crow is glad of the water,' said Meena akka. 'So is the tulsi.'
 
 Kani sniffed. 'So it is all right to spill?'
 
-'I did not say that.' Meena akka leaned on her lorry. 'Shall I tell you where your tumbler came from? It rained on some hills, far from here. The water ran into a lake near a town called Jolarpettai. People pumped it into a train of fifty wagons. The train ran all night to Chennai. The water was cleaned and pumped into my lorry. I drove it here in the dark. Your uncle carried it up three floors on his shoulder. Then you carried it four steps.'
+'I did not say that.' Meena akka leaned on her lorry. 'Shall I tell you where your tumbler came from? It rained on some hills, far from here. The water ran into a river, and people pumped it to a town called Jolarpettai. There it was filled into a train of fifty wagons. The train ran all night to Chennai. The water was cleaned and pumped into my lorry. I drove it here in the dark. Your uncle carried it up three floors on his shoulder. Then you carried it four steps.'
 
-Kani counted on her fingers. The hills. The lake. The pump. The train. The lorry. Her uncle. Her.
+Kani counted on her fingers. The hills. The river. The pump. The train. The lorry. Her uncle. Her. Seven carriers, and she had not thought of even one of them until today.
 
 'The crow got a drink,' said Meena akka. 'That is true. But the crow would have been happy with ditch water. You gave them water that came two hundred kilometres by train.'
 
@@ -252,7 +254,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
 
 ## Games
 ### g1 · Water Journey: a team card game with 21 cards (20 min)
-- **rules:** Lay the 3 journey cards side by side. Each journey gets a row under it.; Shuffle the 18 step cards. Deal 4 to each player. Keep your cards face up so that everyone can see them. Put the rest face down as the draw pile.; A journey starts with its first step. Each step goes in the row only when the step before it is already there.; On your turn, lay one card from your hand in its row, if it is the next step. Say aloud what happens at that step.; If you cannot lay a card, draw one card from the pile. If you can lay it, do so. If not, keep it.; Players may help each other by saying which card goes next.; The player who lays the last card of a journey takes its journey card and scores 1 point.; The game ends when all 18 step cards are laid. The team wins together. The player with the most journey cards is the Water Keeper for the day. If there is a tie, share the title.; If you play alone, deal yourself 6 cards and draw one card at the end of each turn. Count how many turns it takes to lay all 18 cards, and try to beat your count.
+- **rules:** Lay the 3 journey cards side by side. Each journey gets a row under it.; Shuffle the 18 step cards. Deal 4 to each player. Keep your cards face up so that everyone can see them. Put the rest face down as the draw pile.; A journey starts with its first step. Each step goes in the row only when the step before it is already there.; On your turn, lay one card from your hand in its row, if it is the next step. Say aloud what happens at that step.; If you cannot lay a card, draw one card from the pile. If you can lay it, do so. If not, keep it. If the pile is empty, pass.; Players may help each other by saying which card goes next.; The player who lays the last card of a journey takes its journey card and scores 1 point.; The game ends when all 18 step cards are laid. The team wins together. The player with the most journey cards is the Water Keeper for the day. If there is a tie, share the title.; If you play alone, deal yourself 6 cards and draw one card at the end of each turn. Count how many turns it takes to lay all 18 cards, and try to beat your count.
 - **Printable cards: 3 journey cards:** The tap journey: water from a river to a town tap; The well journey: water from the ground to a village pot; The tanker journey: water from a lake to a street
 - **Printable cards: 18 step cards:** Tap journey: Rain falls on the hills.; Tap journey: The river fills.; Tap journey: The water is cleaned at a cleaning works.; Tap journey: Pumps push the water through big pipes.; Tap journey: Smaller pipes carry the water into a building.; Tap journey: You open the tap and the water fills your tumbler.; Well journey: Rain falls on the village.; Well journey: The water soaks down into the ground.; Well journey: The well fills from below.; Well journey: A bucket on a rope lifts the water up.; Well journey: The water is carried home in a pot.; Well journey: The pot is covered and stored.; Tanker journey: Rain falls on the hills.; Tanker journey: A lake fills.; Tanker journey: The water is cleaned at a cleaning works.; Tanker journey: The tanker lorry is filled.; Tanker journey: The tanker drives to the street, and families fill their pots.; Tanker journey: The water is stored in a vessel at home.
 - **g1s1 (5 min)**  
@@ -327,11 +329,11 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
   *Child mode:* Put the tumblers in the breeze. Note the time.
   - Note: A breeze helps the water in the cloth dry faster. In a very humid, rainy week the cooling may be small, so use the fan and be ready to wait 25 minutes.
 - **e2s3 (12 min)**  
-  *Parent does:* While you wait, ask the child to feel the wet cloth on a hand and then blow on it. Talk about what happens when your skin is wet after a bath. After 15 minutes, close the child's eyes. Touch one tumbler to the inside of the wrist, then the other. Ask which one feels cooler. Do this twice, in a different order the second time.  
-  *Parent says:* Which tumbler feels cooler on your wrist? How can you be sure?  
-  *Child mode:* Close your eyes. Feel each tumbler on your wrist. Say which is cooler.
+  *Parent does:* While you wait, ask the child to feel the wet cloth on a hand and then blow on it. Talk about what happens when your skin is wet after a bath. After 15 minutes, lift off the cloth. Close the child's eyes. Dip one clean fingertip into the water of the first tumbler, then into the water of the second. Ask which water feels cooler. Do this twice, in a different order the second time.  
+  *Parent says:* Which water feels cooler on your fingertip? How can you be sure?  
+  *Child mode:* Close your eyes. Dip a fingertip in each tumbler. Say which water is cooler.
   - Ask: Which tumbler felt cooler? (good: The one with the wet cloth.; The wrapped one felt cooler.)
-  - Note: The wrapped tumbler should feel a little cooler, about 2 to 4 degrees on a dry day, and less on a damp day. If you cannot tell, wait 10 more minutes, or try again in the afternoon. Water that dries takes warmth away. This is the idea behind a matka.
+  - Note: Feel the water and not the wet cloth, because a wet cloth always feels cool on the skin. The water in the wrapped tumbler should feel a little cooler, about 2 to 4 degrees on a dry day, and less on a damp day. If you cannot tell, wait 10 more minutes, or try again in the afternoon. Water that dries takes warmth away. This is the idea behind a matka.
   - Wait: Leave the tumblers for 15 minutes
 - **e2s4 (6 min)**  
   *Parent does:* Ask the child to draw the two tumblers, and to say what they think, what they saw and why. Then ask what this test cannot tell us.  
@@ -465,7 +467,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
   *Parent says:* Are your hands clean? How much water did you use?  
   *Child mode:* Wash your yellow hands with the bottle. Check for yellow.
   - Ask: Are your hands clean? How do you know? (good: No yellow is left.; Yes, with less water than the tap.)
-  - Note: Measure what is left in the bottle by pouring it into a mug, and subtract from one litre.
+  - Note: Pour what is left in the bottle into the steel tumbler and count. Four tumblers make about one litre, so the water you used is what is missing.
 - **ch1s3 (9 min)**  
   *Parent does:* Make the station better. Change the number of holes. Or tie the bottle on a string, so that it tips when you pull it. Or make a place for the soap. Test it again and write how much water you used.  
   *Parent says:* What could you change to use even less water? Which idea will you try?  
@@ -538,7 +540,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
    **Answer:** an eri in Tamil Nadu → a shallow lake held by a mud wall; a stepwell in Gujarat → stairs going down to the water; a roof tank → water runs down to the taps; a matka → a clay pot that cools the water. *Why:* People have kept and used water in many clever ways, from lakes of rain to clay pots.
 5. (perspective) Should water at home be free, or paid for?  
    **Answer:** Answers vary. A good answer notices that many towns give a first amount cheaply and charge more after that.. *Why:* People still argue about what is fair. Both views want water used well.
-6. (write) A girl carries water for two hours every day. Name two things that could change that.  
+6. (write) A person carries water for two hours every day. Name two things that could change that.  
    **Answer:** A tap or a well nearer to the home, a pipe into the village, or sharing the carrying among more people.. *Why:* A strong answer finds a way to bring water nearer, or to share the work fairly.
 7. (fill) The water wasted by a running tap is clean water that did no ____.  
    **Answer:** ['work', 'job']. *Why:* Water that touches your hands and does the washing is working. The rest runs away clean.
@@ -547,8 +549,8 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
 9. (mcq) Two homes get the same clean hands. One uses 5 litres, and one uses 1 litre. What does this show?  
    Options: The first home washed better / Water beyond what is needed does no work / The second home's hands are dirty  
    **Answer:** Water beyond what is needed does no work. *Why:* Both hands were clean, so the extra water did not make the washing better. The extra water ran away.
-10. (order) Put these steps of well water in order.  
-   **Answer:** ['Rain soaks into the ground', 'The well fills from below', 'A bucket on a rope lifts the water', 'The pot is carried home']. *Why:* The rain must soak down before the well can fill. Then the water is lifted and carried.
+10. (order) Put these in order, from the least water to the most water.  
+   **Answer:** ['One mug of water for washing hands', 'One bucket bath', 'A shower left running for five minutes']. *Why:* A mug holds less than a litre. A bucket bath uses about 15 to 20 litres. A five-minute shower can use two or three buckets.
 
 ## Videos
 - **Where does tap water come from?** (, 5 min) id `to find`: To follow water from rain and rivers through a cleaning works and pipes to a tap. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
@@ -594,7 +596,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
    **Answer:** Water runs down from it to every tap. *Why:* Water flows downhill without help. A pump fills the roof tank once, and then the water runs down to the taps whenever one is opened.
 
 ## Applications
-- In Bengaluru, much of the tap water comes from the Kaveri river, far from the city, and is pumped uphill. A running tap in a Bengaluru home uses water that has been carried and pumped for many kilometres.
+- In Bengaluru, much of the tap water comes from the Kaveri river, far from the city. Pumps lift it uphill. A running tap in a Bengaluru home uses water that has been carried and pumped for many kilometres.
 - In Chennai and many other cities, a tanker lorry brings water to streets with no pipes. People wait with pots and carry them up the stairs. Saving a bucket in your own home leaves a bucket for the next pot in the queue.
 - A matka keeps drinking water cool without a fridge, in homes and by the roadside in many towns. The water seeps through the clay and dries, taking warmth away.
 - In Tamil Nadu, people built eris, shallow lakes held by mud walls, in chains across the land. When one overflows, it fills the next. They are an old way of keeping rain.
@@ -612,7 +614,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
 - Look at a water meter or a bill in a home or a shop, if you can. Notice the numbers, and ask what they count.
 
 ## Open questions
-- **How much water does a person really need in a day?** The body's need for drinking is known. The rest depends on toilets, weather, work and habits. Planners use numbers from 55 to 135 litres and more, and people who study water disagree about which is right.
+- **How much water does a person really need in a day?** The body's need for drinking is known. The rest depends on toilets, weather, work and habits. Planners use numbers from 55 litres to 135 litres a day, and people who study water disagree about which is right.
 - **Can a city of a crore people live only on the rain that falls on it?** Some people who study Chennai and Bengaluru have calculated that enough rain falls on each city in a year. Catching and storing it across every roof and lake has never been done fully, so nobody knows if it would work.
 - **What is the best way to get every family to waste less: a price, a rule, or a habit taught at home?** Each has worked in some towns and failed in others. People who study this have not found one answer that works everywhere.
 - **How much water must be left in a river for the river's other beings?** Fish, birds, trees and people downstream all need the river's flow. Scientists can measure what some species need, but how to share fairly among all of them is still argued.
@@ -635,7 +637,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
 - What kind of music do taps like best? *Drip-hop.*
 - What did the bucket say to the well? *'I am down in the dumps without you!'*
 - Why was the father sandgrouse such a good delivery bird? *He brought the drinks in his feathers.*
-- What did the litre say to the kilogram? *'We weigh the same when we are water, and nobody noticed.'*
+- Why did the water tank sit on the roof? *'It wanted to look down on the taps.'*
 - Why did the crow like the spilled tumbler? *It was a free drink, with no cup needed.*
 
 ## Connected maths

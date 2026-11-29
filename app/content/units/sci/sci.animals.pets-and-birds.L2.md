@@ -1,15 +1,15 @@
 # Looking after pets, street animals and visiting birds
 `sci.animals.pets-and-birds.L2`
 
-**Summary.** On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you test how a wet cloth cools a tumbler of warm water, and find out what panting is for. You learn the five things every pet needs, how to be kind and safe with street animals, why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet.
+**Summary.** On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you test how a wet cloth cools a tumbler of warm water, and find out what panting is for. You also learn the five things every pet needs, and how to be kind and safe with street animals. Last, you learn why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet.
 
 **Intro.** *Lick the back of your hand once. Now blow on the wet patch, and then blow on the dry skin beside it. Which spot feels cooler? Why would a wet spot feel cooler than a dry one?* You have just done, in a small way, what a dog does on a hot day. Animals who live with people cannot open a tap, cook a meal or walk to a doctor. They depend on us to notice what they need. Today you will find out what those needs are, for a dog, a cat, a hen, a cow and a bird at your window. You will find that the list is very like your own.
 
 ## Learning outcomes
 0. I can name the five things a pet needs: the right food, clean water, shelter, space to move and company.
-1. I can explain that animals use water to cool down as well as to drink, and say how a dog, a bird and a person each do it.
+1. I can explain that water cools animals as well as quenching thirst, and say how a dog, a bird and a person each use it.
 2. I can read three signs in an animal's body, and say how to meet a dog safely.
-3. I can say what to do at once if an animal bites or scratches me: wash with soap and running water for 15 minutes and tell a grown-up.
+3. If an animal bites or scratches me, I can say what to do: wash with soap and running water for 15 minutes, then tell a grown-up.
 4. I can explain why wild birds such as parakeets should not be kept in cages, and how to help visiting birds instead.
 5. I can name four signs that an animal needs a vet.
 6. I can give two sides of the question of feeding street dogs or pigeons.
@@ -59,7 +59,7 @@
 A wild animal finds their own food, water and resting place. A pet cannot. A dog cannot open the tap, and a caged bird cannot fly off to look for seeds. So when a family takes in an animal, the animal's needs become the family's job, every day, for the animal's whole life. A dog may live 12 years or more, and a cat even longer. Count the five needs on your fingers: food, water, shelter, space and company.
 - e.g. A dog left alone in a flat all day has food and water but may be missing company and space.
 - e.g. A fish in a bowl needs clean water, the right food and room to swim, like any other pet.
-- **Ruth Harrison, in her book 'Animal Machines', England, 1964:** She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms, which include freedom from hunger and thirst, from pain, and freedom to behave in the animal's natural ways.
+- **Ruth Harrison, in her book 'Animal Machines', England, 1964:** She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways.
 - **Rukmini Devi Arundale, a dancer and member of Parliament from Chennai:** She spoke in Parliament in the 1950s about the suffering of animals, and pressed for a law. India's law against cruelty to animals was passed in 1960, and she led the board that was set up to carry it out.
 ### Each animal needs their own kind of food · *defined*
 **Definition:** A diet is the food an animal usually eats. Each kind of animal has a body built for a certain diet.
@@ -78,7 +78,7 @@ On a hot day your skin makes sweat. As the sweat evaporates, it cools you. A dog
 ### Shelter and space: a dry place to rest and room to move · *defined*
 **Definition:** Shelter is a place that protects an animal from Sun, rain, cold and danger. Space is the room an animal needs to move as their body is built to move.
 
-Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep. An animal also needs to use their body. A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze. A dog tied on a short chain all day, or a hen in a cage where she cannot spread her wings, has shelter but no space.
+Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep. An animal also needs to use their body. A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze. A dog tied on a short chain all day has shelter but no space. So does a hen in a cage where she cannot spread her wings.
 - e.g. A cardboard box with an old cloth, out of the wind, is a good bed for a cat.
 - e.g. A dog needs a walk every day, even if the home has a balcony.
 - e.g. Cows tied in one spot for days get sore legs.
@@ -93,49 +93,49 @@ Dogs come from wolves, who live in family groups. A dog treats the people of the
 ### Animals speak with their bodies, and we can learn to read them · *defined*
 **Definition:** Body language is what an animal shows with the tail, ears, eyes, fur and the way they stand.
 
-A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear. A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset. To meet a dog you do not know, first ask the person with the dog. Stand still and side-on. Do not stare, and let the dog come and sniff your closed hand.
+A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear. A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset. To meet a dog you do not know, first ask the person with the dog. If nobody is with the dog, do not go near. If the person says yes, stand still and side-on. Do not stare, and let the dog come and sniff your closed hand.
 - e.g. Never touch an animal who is eating, sleeping or feeding their young.
 - e.g. If a dog runs at you, do not run and do not scream. Stand still like a tree, with your arms folded, and look away.
 - e.g. A wagging tail means the dog is stirred up. It does not always mean the dog is happy.
 ### Street animals: be kind, and be careful · *defined*
-**Definition:** A street animal is an animal such as a dog, a cat or a cow who lives in streets and markets and belongs to no single family.
+**Definition:** A street animal is a dog, a cat or a cow who lives in streets and markets and belongs to no single family.
 
-India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones, and put out a bowl of water in summer. Care is needed as well. Do not pet an animal you do not know. A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap under running water for 15 minutes, and tell a grown-up at once. A doctor will give injections that stop rabies.
-- e.g. A street dog with a notch cut in one ear has been given an injection against rabies and an operation so that the dog cannot have puppies.
+India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones. In summer, help a grown-up put out a bowl of water, and then step away. Care is needed as well. Do not pet an animal you do not know. A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap and running water for 15 minutes, and tell a grown-up at once. A doctor will give injections that stop rabies.
+- e.g. A street dog with a notched ear has had a rabies injection and an operation that stops puppies.
 - e.g. A cow on the road is often owned by someone, and is let out to find food.
 - **People who feed and care for street dogs:** They say the dogs are neighbours. Fed, vaccinated dogs are calmer and healthier, and they keep new, unknown dogs out of the lane.
-- **Residents who are afraid of street dogs:** They point out that dogs in groups sometimes chase and bite people, most of all children and older people, and that India has more deaths from rabies than any other country. They want fewer dogs on the streets.
+- **Residents who are afraid of street dogs:** They point out that dogs in groups sometimes chase and bite people, most of all children and older people. They add that India has more deaths from rabies than any other country. They want fewer dogs on the streets.
 ### Hens and cows: pet, farm animal or worker is a line that people draw · *defined*
 **Definition:** A farm animal is an animal kept by people for eggs, milk, meat, wool or work.
 
 A hen in a backyard has a name, follows the family about and also lays eggs. Is she a pet or a farm animal? A cow gives milk, pulls no cart and is loved like a family member in many homes. The hen and the cow do not know which box we put them in. Their needs are the same either way: food, water, shelter, space and company. A cow makes milk for her calf, so a fair keeper leaves the calf a share.
-- e.g. On Mattu Pongal in Tamil Nadu, families wash their cattle, paint their horns and feed them sweet pongal, to thank them for the year's work.
+- e.g. On Mattu Pongal in Tamil Nadu, families wash their cattle, paint their horns and feed them sweet pongal. It is a thank-you for the year's work.
 - e.g. A hen lays an egg about once a day at her best, and fewer as she grows older.
 - **Farmers and herding families:** They say they know and care for each animal, and that the animal and the family feed each other. For them, using an animal's milk or eggs and loving the animal go together.
 - **Vegans, who use nothing taken from animals:** They say that keeping any animal for what we can take from them is unfair to the animal, however kindly it is done.
 ### Wild birds do not belong in cages · *defined*
 **Definition:** A wild bird is a bird who was born free and finds their own food, mate and nesting place.
 
-A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds die on the way to market. In India the law says that no wild Indian bird may be caught, sold or kept. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
+A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects almost all wild Indian birds, so no one may catch, sell or keep them. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
 - e.g. If you see wild birds for sale, a grown-up can tell the forest department.
-- e.g. A caged parrot who pulls out their own feathers is showing great distress.
+- e.g. A caged parrot who pulls out their own feathers may be showing great distress.
 - **Kili josiyam fortune-tellers of Tamil Nadu:** For generations they have earned their living with a parakeet who picks a card for the customer. They say the bird is well fed and part of the family, and that the law takes away their only work.
 - **Forest officers and bird scientists:** They answer that a bird built to fly with a flock cannot live fully in a small box, however kindly fed. Each bird bought also means more birds taken from nests.
 ### Helping visiting birds: water first, and think before feeding · *debated*
-**Definition:** A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon, who comes to your window, balcony or yard.
+**Definition:** A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon. She comes to your window, balcony or yard.
 
 In summer, water is the best help. Use a shallow clay dish, about two fingers deep, with a flat stone in it for small birds to stand on. Keep it in the shade, high up and away from cats. Wash it and fill it every day, so that mosquitoes cannot breed. Food is less simple. A handful of millets or rice helps in a hard season. But daily feeding can make huge flocks, most of all of pigeons. Their dried droppings can harm people's lungs, and some cities now limit pigeon feeding.
 - e.g. A hibiscus, a curry leaf plant or any tree that flowers and fruits feeds birds without any feeding by hand.
 - e.g. A small wooden box with a hole, fixed high on a wall, gives sparrows a place to nest.
 - **People who feed birds every day, often as an old family or religious custom:** They feel that sharing food with birds is a duty and a joy, and that city birds have lost much of their natural food.
-- **Doctors and many bird scientists:** They say heavy feeding helps a few bold kinds, such as pigeons and crows, to crowd out shyer birds, and that it brings illness to birds and people. They advise water, plants and nest boxes instead.
+- **Doctors and many bird scientists:** They say heavy feeding helps a few bold kinds, such as pigeons and crows. These crowd out shyer birds. They add that heavy feeding brings illness to birds and people. They advise water, plants and nest boxes instead.
 - **The villagers of Kokkare Bellur in Karnataka:** For generations they have let pelicans and painted storks nest in the trees of their village. They do not feed the birds. They protect the trees, and use the droppings to enrich their fields.
 ### When an animal needs a vet · *defined*
 **Definition:** A vet, short for veterinarian, is a doctor for animals.
 
-An animal cannot say 'I feel ill', so you watch for signs. An animal needs a vet if they stop eating for a whole day, limp, have a wound, vomit again and again, breathe hard while resting, scratch all the time, or become very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Dogs and cats need a rabies vaccine every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
-- e.g. If you find a hurt wild bird, put them gently in a cardboard box with air holes, in a dark, quiet place. Do not force water into the beak. A grown-up phones a vet or a rescue group.
-- e.g. The Blue Cross of India, begun in Chennai in 1959, treats hurt street animals without charge.
+An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
+- e.g. If you find a hurt wild bird, do not pick them up. Tell a grown-up, who can gently put the bird in a cardboard box with air holes, in a dark, quiet place, and then wash their hands. Do not force water into the beak. The grown-up phones a vet or a rescue group.
+- e.g. The Blue Cross of India, begun in Chennai in 1959, helps hurt street animals.
 - **Emperor Ashoka, in his Rock Edict 2, about 2,250 years ago:** He had it cut into rock that he had arranged medical care of two kinds across his lands, for people and for animals. He also had healing plants brought and grown, and wells dug along the roads, for both.
 ### How dogs and cats came to live with people · *debated*
 **Definition:** To domesticate an animal is to change a kind of wild animal, over many generations, into a kind that lives with people.
@@ -148,25 +148,25 @@ Dogs came from wolves, at least 15,000 years ago, before people farmed. Nobody k
 ### Why there are fewer sparrows in some big cities · *idea*
 Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. In the middle of many big cities there are far fewer now. In small towns and villages sparrows are still common. Scientists have several ideas about why. Each idea fits some of the facts, and none has been proved to be the main cause. What would you measure to find out?
 - e.g. Mohammed Dilawar of Nashik began World Sparrow Day on 20 March 2010, and gave out thousands of nest boxes.
-- e.g. Counts by thousands of Indian birdwatchers, gathered in a report of 2020, found sparrow numbers steady across India as a whole and lower in the largest cities.
+- e.g. Thousands of Indian birdwatchers counted birds, and their report of 2020 found sparrow numbers steady across India as a whole. Numbers were lower in the largest cities.
 - **Scientists who point to buildings:** Old houses had tiled roofs, ventilators and gaps where sparrows nested. Glass and smooth cement leave them no holes.
 - **Scientists who point to food:** Sparrow chicks must be fed insects. Paved ground, fewer gardens and insect sprays mean fewer insects. Grain is also sold in sealed packets now, so less is spilt.
 - **People who blame mobile phone towers:** This idea is widely repeated. Careful studies have not found good evidence for it so far, and sparrows are doing well in many places that have towers.
 
 ## Mostly agreed
-- When a dog and their person look into each other's eyes, both feel calmer and closer, and this can be measured in the body. *How we know:* In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin, which the body makes when a mother and her baby bond. Wolves raised by people did not show this.
+- When a dog and their person look into each other's eyes, both feel calmer and closer, and this can be measured in the body. *How we know:* In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin. The body makes oxytocin when a mother and her baby bond. Wolves raised by people did not show this.
 - The side to which a dog's tail wags carries meaning. *How we know:* In 2007 Angelo Quaranta, Marcello Siniscalchi and Giorgio Vallortigara in Italy filmed 30 pet dogs. On seeing the person they lived with, the dogs wagged more towards their own right side. On seeing a large, unknown dog, they wagged more towards the left.
 
 ## How we found out
-**Louis Pasteur, Émile Roux, Joseph Meister, 1885 to 1907.** For most of history, a bite from a dog with rabies meant death. Once the signs of the illness showed, no doctor could do anything. Many people believed that dogs went mad from summer heat or from thirst. The idea was believable, because a dog with rabies cannot swallow and seems to fear water. In the 1880s, in Paris, the scientist Louis Pasteur and his fellow worker Émile Roux showed that rabies is passed on in the spit of a sick animal, through a bite. They worked out a way to weaken the rabies germ and use it as a vaccine. Many rabbits and dogs suffered and died in this work. On 6 July 1885, a nine-year-old boy named Joseph Meister was brought to Pasteur, badly bitten two days before. Pasteur was not a medical doctor, and he was very worried. He had the boy injected with the vaccine over the next ten days. Joseph lived. People soon came from many countries to be treated. In 1907 the Pasteur Institute of India opened at Coonoor in the Nilgiri hills, and it still makes vaccines. Today the surest way to end rabies is to vaccinate the dogs.  
+**Louis Pasteur, Émile Roux, Joseph Meister, 1885 to 1907.** For most of history, a bite from a dog with rabies meant death. Once the signs showed, no doctor could help. Many people believed that dogs went mad from summer heat or from thirst. The idea was believable, because a dog with rabies struggles to swallow and seems to fear water. In the 1880s in Paris, the scientist Louis Pasteur and his fellow worker Émile Roux made a vaccine. They weakened the rabies germ so that it could teach the body to fight the illness. Many rabbits and dogs suffered and died in this work. On 6 July 1885, a nine-year-old boy named Joseph Meister was brought to Pasteur, badly bitten two days before. Pasteur was not a medical doctor, and he was very worried. He had the boy injected with the vaccine over the next ten days. Joseph lived. People soon came from many countries to be treated. In 1907 the Pasteur Institute of India opened at Coonoor in the Nilgiri hills. Today the surest way to end rabies is to vaccinate the dogs.  
 *What people believed before:* Dogs go mad from heat or thirst, and nothing can save a person who has been bitten.
 
 ## Challenging perspectives
 - **Feeding street dogs makes a neighbourhood safer.** (Animal welfare groups, and India's Animal Birth Control Rules; *debated*)  
-  For: Dogs who are fed, vaccinated and operated on so that they cannot breed are calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated most of its dogs and has reported almost no rabies in people since 2018.  
-  Against: Many residents and some scientists say that feeding lets more dogs live in a small area, that few cities operate on enough dogs for the plan to work, and that bites remain common. They want dogs moved to shelters.
+  For: Dogs who are fed, vaccinated and operated on so that they cannot have puppies are often calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated most of its dogs and has reported almost no rabies in people since 2018.  
+  Against: Many residents and some scientists say that feeding lets more dogs live in a small area. They say few cities operate on enough dogs for the plan to work, and that bites remain common. They want dogs moved to shelters.
 - **Keeping any animal as a pet is unfair to the animal.** (Some philosophers, such as Gary Francione; *minority*)  
-  For: A pet's whole life, from food to company to having young, is decided by an owner. Even a loved pet is owned, and cannot choose.  
+  For: A pet's whole life, from food to company to having young, is decided by an owner. Even a loved pet is owned, and has little say in how they live.  
   Against: Most people who study animals say that dogs and cats have lived with people for thousands of years and are built for it. A well-kept pet shows every sign of a good life, and people and pets do each other good.
 - **Mobile phone towers have wiped out the sparrows.** (Many newspaper reports in India since about 2010; *minority*)  
   For: Sparrows fell in number in big cities during the same years that towers went up.  
@@ -176,21 +176,21 @@ Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. 
 We have been learning what pets, street animals and birds need from us. Now we ask what their needs tell us about ourselves and the world.
 
 **Deep truth.** In the Wet Cloth Test, the tumbler in the wet cloth cooled faster than the tumbler in the dry cloth. Water leaving the cloth carried warmth away. A dog cools in the same way by panting, with water drying from the tongue. You cool by sweating. So on a hot day an animal uses up water just to stay cool, and an empty bowl becomes a danger.  
-*Habit it breaks:* We call water 'a drink', as if its only job were to end thirst. That word hides the second job, cooling, which a dog, a hen and a child all do with water in different parts of the body.  
+*Habit it breaks:* We call water 'a drink', as if its only job were to end thirst. That word hides the second job, cooling. A dog, a hen and a child all do this with water, in different parts of the body.  
 *Evidence:* Two tumblers held the same warm water and stood in front of the same fan. After fifteen minutes, the water in the tumbler wrapped in wet cloth was clearly cooler to the finger.
 
 - *who am i:* You sweat, and a dog pants. They are two ways of doing one thing with water. Your list of needs, food, water, shelter, space and company, is the same as a pet's list. You are an animal among animals, and you can understand another animal by starting from yourself.
-- *what is life:* A hen, a cow, a parakeet and a child each need the same five things, met in their own way. Life seems to ask the same questions of every being and to accept many answers.
+- *what is life:* A hen, a cow, a parakeet and a child each need food, water, shelter, space and company, met in their own ways. No living being meets all of these alone.
 - *what is this world:* The dog depends on you for water. You depend on the farmer and the rain for yours. The young myna depends on two parents and a tree full of insects. Every being is held up by others' care, and holds others up in turn.
 
-The test showed one need working in the same way in a tumbler, a dog and you. That is a small sign of a large fact: other animals are built on the same plan as we are, with the same needs. To care well for a pet, you use your own body as a guide and then check, because their way of meeting a need may differ from yours. Old teachers in India and elsewhere said that the life in an animal and the life in us is one life, and their words are below. Some scientists warn that we read too much of ourselves into animals, and that warning is given too.
+The test showed one need working in the same way in a tumbler, a dog and you. This is a small sign that other animals are built on the same plan as we are. To care well for a pet, use your own body as a guide, then check, because their way of meeting a need may differ. Old teachers in India and elsewhere said that the life in an animal and the life in us is one life. Some scientists warn that we read too much of ourselves into animals, and that warning is given too.
 
-- **Thirukkural, chapter 33, 'Not Killing', kural 322:** Thiruvalluvar says that to share your food and to protect the many kinds of living beings is the chief of all the good conduct that the wise have taught. (The lesson's five needs begin with food and water that someone must share. Valluvar puts that sharing, with every kind of life, at the top of his list.)
+- **Thirukkural, chapter 33, 'Not Killing', kural 322:** Thiruvalluvar says that sharing your food and protecting all kinds of living beings is the first of all the good conduct that the wise have taught. (The lesson's five needs begin with food and water that someone must share. Valluvar puts that sharing, with every kind of life, at the top of his list.)
 - **Mahabharata, book 17, the Mahaprasthanika Parva:** King Yudhishthira climbs towards heaven, and a dog follows him the whole way. At the gate he is told to leave the dog behind. He refuses to enter without the one who has depended on him. (A pet depends on a person for their whole life. The story holds that this is a bond a person may not drop when it becomes a burden.)
 - **A saying of the Prophet Muhammad, recorded in Sahih al-Bukhari:** A thirsty traveller climbed down a well and drank. Coming up, he saw a dog panting and licking mud from thirst. He went down again, filled his shoe with water, and held it for the dog to drink. The Prophet said that there is a reward for kindness to every living being. (The traveller knew the dog's thirst from his own. The lesson's test shows why the dog was panting, and why water was what the dog needed most.)
-- Science (settled): Dogs, cats, hens, cows and people share most of their genes and the same basic body systems for hunger, thirst, fear and bonding.
+- Science (settled): Dogs, cats, hens, cows and people share many genes and the same basic body systems for hunger, thirst, fear and bonding.
 - Science (open): What it is like, from the inside, to be a dog or a hen is not known.
-- Other view, Scientists who follow the rule set out by C. Lloyd Morgan in 1894: Morgan's rule says: do not explain what an animal does by a higher feeling, such as love or loyalty, if a simpler cause such as habit or hunger will do. On this view, a dog who waits at the door may simply have learnt that food follows. We should care for animals well, and be slow to claim that we know what they feel.
+- Other view, Scientists who follow the rule set out by C. Lloyd Morgan in 1894: Morgan's rule says to explain what an animal does by a simple cause, such as habit or hunger, before reaching for a higher feeling such as love or loyalty. On this view, a dog who waits at the door may simply have learnt that food follows. We should care for animals well, and be slow to claim that we know what they feel.
 - Practice, Three breaths with an animal (3 min): Find any animal you can watch without disturbing them: a pet, a crow on a wire, an ant, a street dog asleep. Sit still at a distance. Watch their breathing or their movement while you take three slow breaths of your own. Ask yourself quietly: are they hot or cool? Hungry or full? Alone or with others? You do not need to do anything. Only notice.
 - Ask: When you are thirsty, you know it from the inside. How do you know that another being is thirsty?
 - Ask: Who looks after your five needs? Whose needs do you look after?
@@ -199,7 +199,7 @@ The test showed one need working in the same way in a tumbler, a dog and you. Th
 ## Deep and big questions
 - *deep:* If you love an animal, does that mean you should keep them close to you? (hint: Think of a dog, and then of a wild parakeet. Is the answer the same for both?)
 - *big:* A parrot in a cage is safe from cats and never hungry. A parrot in a tree is free and may be caught tomorrow. Which life is better, and who should decide? (hint: Go through the five needs for each parrot.)
-- *deep:* A dog cannot tell you in words where it hurts. How sure can you ever be about what an animal needs? (hint: Think about what you can see and count, and what you can only guess.)
+- *deep:* A dog cannot tell you in words where they hurt. How sure can you ever be about what an animal needs? (hint: Think about what you can see and count, and what you can only guess.)
 - *big:* A hen lives with a family, has a name and lays eggs that the family eats. Is she a pet, a worker, or something else? (hint: Ask if the hen's needs change with the word we choose.)
 - *big:* Street dogs belong to no one. So whose job is it to look after them? (hint: Think of other things in your lane that belong to no one and everyone, such as a tree or a tap.)
 - *deep:* Did people choose dogs, or did dogs choose people? What would you look for to find out? (hint: Think about old bones, old camps and how wolves behave near people today.)
@@ -277,8 +277,8 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 
 ## Experiments
 ### e1 · The Wet Cloth Test: what does a wet tongue do for a dog? (40 min)
-- **question:** If a wet cloth is wrapped round a tumbler of warm water, does the water cool faster than in a tumbler wrapped in a dry cloth?
-- **predict:** Before you start, guess which tumbler will be cooler after 15 minutes, the one in the wet cloth or the one in the dry cloth. Say why you think so. There is no wrong guess.
+- **question:** Does the water in a tumbler wrapped in a wet cloth cool faster than in a tumbler wrapped in a dry cloth?
+- **predict:** Before you start, guess which tumbler will be cooler after 15 minutes, the wet-cloth one or the dry-cloth one. Say why you think so. There is no wrong guess.
 - **fair test:** Both tumblers are the same size and hold the same amount of water from the same jug. Both wear the same kind of cloth, and both stand the same distance from the same fan. Only one thing changes: one cloth is wet and one is dry. You use your own finger twice, once in each tumbler, so the feel is compared fairly.
 - **safety:** Use warm water that feels comfortable to the finger, never hot water. If the tap water is only cool, a grown-up adds a little hot water from a flask or kettle. The grown-up tests it with a finger before the child touches it.
 - **record:** Write 'wet' and 'dry' on two labels and fill in the table. Draw the two tumblers. Then write three short lines: what I think, what I saw, why.
@@ -317,21 +317,21 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   - Note: Change the order the second time, so that the child is not just choosing the second tumbler. The wet-wrapped tumbler is clearly cooler in nearly every home. If there is no clear difference, wait five minutes more. Then say what you saw anyway: that is a real result.
 - **e1s7 (4 min)**  
   *Parent does:* Ask your child to say or write three lines: what I think, what I saw, why. Then ask what the test cannot tell us.  
-  *Parent says:* The wet one was cooler. Water left the cloth and carried warmth away. A dog cools in the same way, with water drying from the tongue.  
+  *Parent says:* Tell me three things: what you thought, what you saw, and why you think it happened. Then we ask what this test could not tell us. [After your child has answered, say: Water leaving the cloth carried warmth away. A dog cools in a similar way, with water drying from the tongue.]  
   *Child mode:* Tell what you thought, what you saw and why. Then think about a dog panting on a hot day.
   - Ask: What did the test not show? (good: It did not test a real dog.; We do not know how much of a dog's cooling comes from the tongue and how much from the air moving.; We did not test a hot, humid day, when drying is slower.)
   - Note: Say honestly that this test shows wet cloth cools warm water. It is a model for a dog's tongue and does not prove how much a dog cools. Panting also moves air. Do not claim more than the test shows.
   - Think: A dog cannot tell us that panting works. How could you find out whether dogs cool down better when they pant?
 ### e2 · The Vanishing Water: how quickly does a bird's dish dry out? (25 min, 3 days)
-- **question:** In one day, how much water does a shallow dish lose in a shady spot, and how much in a sunny spot?
-- **predict:** Guess which dish will lose more water in one day, the dish in the shade or the dish in the sun. Guess how many millimetres of water will go. Say why you think so.
+- **question:** In two days, how much water does a shallow dish lose in a shady spot, and how much in a sunny spot?
+- **predict:** Guess which dish will lose more water in two days, the dish in the shade or the dish in the sun. Guess how many millimetres of water will go. Say why you think so.
 - **fair test:** Both dishes are the same size, start with water at the same depth and stand indoors on the same day. Only the place changes: one is in the shade and one is in a bright patch of sunlight. You measure each with the same ruler.
 - **record:** Fill in the table on day 1 and day 3. Write the difference between the two dishes. Draw both dishes with a line for the water at the start and at the end.
-- **results table:** Dish | Water depth at the start (millimetres) | Water depth after one day (millimetres) | Water lost (millimetres)
+- **results table:** Dish | Water depth at the start (millimetres) | Water depth after two days (millimetres) | Water lost (millimetres)
 - **schedule:** day 1: Fill both tubs, measure, mark the water level and make the guess. Put one tub in the shade and one in a bright spot. (12 min); day 2: Look at both tubs and see whether the water line has moved. Leave them where they are. (3 min); day 3: Measure again, fill in the table and compare the two dishes. (10 min)
 - **e2s1 (8 min)**  
-  *Parent does:* Put 15 millimetres of water into each tub. Measure it with the ruler held upright against the inside. Draw a line on the outside at the top of the water with the marker. Write the start depth in the table.  
-  *Parent says:* Both dishes start with the same depth of water, 15 millimetres. We mark the line so that we can see how far it falls.  
+  *Parent does:* Put 20 millimetres of water into each tub. Measure it with the ruler held upright against the inside. Draw a line on the outside at the top of the water with the marker. Write the start depth in the table.  
+  *Parent says:* Both dishes start with the same depth of water, 20 millimetres. We mark the line so that we can see how far it falls.  
   *Child mode:* Pour water into both tubs. Measure it. Draw a line at the top of the water.
   - Note: The tubs must be clear and flat-bottomed, with straight sides, so that the depth reads properly. If you have no ruler, use a line of tape on the outside and measure the gap later with a strip of paper.
 - **e2s2 (4 min)**  
@@ -347,9 +347,9 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   - Wait: One day
 - **e2s4 (6 min)**  
   *Parent does:* On the third day, put the ruler in each tub and read the depth. Subtract to find the water lost. Fill in the table.  
-  *Parent says:* Now measure again. Take the new depth away from 15. That is the water that went into the air.  
+  *Parent says:* Now measure again. Take the new depth away from 20. That is the water that went into the air in two days.  
   *Child mode:* Measure the water again. Work out how much went. Fill in the table.
-  - Note: A usual result is a loss of 1 to 6 millimetres a day, more in the sun, less in shade or in damp monsoon weather. If you see no difference, leave the tubs for two more days and measure again. Each day lost is a real result. If both tubs lost the same, say so. The test then shows that even shaded water goes.
+  - Note: A usual loss over two days is 2 to 12 millimetres, more in the sun, less in shade or in damp monsoon weather. If the sunny tub is nearly empty, write that down. It is a real result. If you see no difference, leave the tubs for two more days and measure again. If both tubs lost the same, say so. The test then shows that even shaded water goes.
 - **e2s5 (4 min)**  
   *Parent does:* Ask your child what the result means for a bird dish and for a dog bowl.  
   *Parent says:* Even the shady dish lost water. So when a bird comes in the afternoon, will there still be water? What would you do?  
@@ -358,7 +358,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   - Think: Where did the water go?
 
 ## Activities
-### a1 · My animal and its five needs: draw it, label it (15 min)
+### a1 · My animal and the five needs: draw it, label it (15 min)
 - **record:** A drawing of one animal with five labels: food, water, shelter, space, company.
 - **a1s1 (3 min)**  
   *Parent does:* Ask your child to choose one animal they know well. It can be a dog, a cat, a hen, a cow or a crow. Ask where that animal lives.  
@@ -367,7 +367,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 - **a1s2 (7 min)**  
   *Parent does:* Ask your child to draw the animal in the middle of a page. Then draw five small pictures round the animal, one for each need, and join them with arrows. Write one word on each.  
   *Parent says:* Draw the animal. Then draw what the animal needs. Food, water, shelter, space and company. What does your animal eat? Where does your animal rest?  
-  *Child mode:* Draw your animal in the middle. Draw its five needs round it. Write one word for each.
+  *Child mode:* Draw your animal in the middle. Draw the five needs round the animal. Write one word for each.
   - Ask: What does your animal eat and drink, and where does the animal rest? (good: Any real answer that fits the animal, such as a crow eating scraps, drinking from puddles and resting on a tree.)
 - **a1s3 (3 min)**  
   *Parent does:* Ask your child to write their own five needs beside the picture and tick the ones that match the animal's.  
@@ -396,23 +396,23 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Parent does:* Practise meeting a dog you do not know, using a cushion as the dog. Step 1: ask the person with the dog. Step 2: stand still and side-on. Step 3: do not stare. Step 4: hold out a closed hand low and let the dog come and sniff. Step 5: if the dog stiffens or walks off, you stay still and leave the dog alone.  
   *Parent says:* We meet a dog you do not know. First we ask the grown-up with the dog. Say what we do next.  
   *Child mode:* Practise the five steps with a cushion dog. Say them out loud.
-  - Note: A child must never touch an animal who is eating, sleeping, feeding young, or on their own with nobody to ask. If a dog runs at you, do not run and do not scream: stand still like a tree with your arms folded and look away.
+  - Note: A child must never touch an animal who is eating, sleeping, feeding young, or on their own with nobody to ask. If a dog runs at you, do not run and do not scream. Stand still like a tree with your arms folded, and look away.
 - **a2s4 (2 min)**  
   *Parent does:* Ask your child to draw two dogs and write one clue under each.  
   *Parent says:* Draw a friendly dog and a keep-away dog. What is one clue for each?  
   *Child mode:* Draw two dogs. Write one clue under each.
   - Think: Why is a wagging tail not always a happy dog?
 ### a3 · Right food, wrong food: sort 12 food cards for five animals (15 min)
-- **record:** Five piles of slips, and one sentence that tells why one slip is in the 'not food' pile.
+- **record:** Five piles of slips, and one sentence that tells why one slip is in the 'not good for these animals' pile.
 - **a3s1 (4 min)**  
   *Parent does:* Write one food on each slip. Use chocolate, grapes, onion, plain cooked fish and plain cooked chicken. Add hay, green grass, grain, chopped greens, milk, a plastic bag and a paracetamol tablet. Write the five labels on the sheets.  
   *Parent says:* Let us write twelve foods on slips. Then we decide who each one is good for.  
   *Child mode:* Write the twelve foods on slips. Put the five labels on the table.
 - **a3s2 (7 min)**  
-  *Parent does:* Ask your child to put each slip on a pile. The piles are 'harms a dog', 'right for a cat', 'right for a cow', 'right for a hen' and 'not food for anyone'. Ask for the reasons out loud. Do not correct the first try.  
+  *Parent does:* Ask your child to put each slip on a pile. The piles are 'harms a dog', 'right for a cat', 'right for a cow', 'right for a hen' and 'not good for these animals'. Ask for reasons out loud. Do not correct the first try.  
   *Parent says:* Where does this one go? Why do you think so? Which are good for a cow?  
   *Child mode:* Sort the slips into piles. Say why each one goes there.
-  - Note: The answers: chocolate, grapes and onion harm a dog. Fish and chicken are right for a cat. Hay and green grass are right for a cow. Grain and chopped greens are right for a hen. Milk upsets the stomach of many grown cats, so it goes in no pile except 'not food for anyone' unless your vet says it is fine. A plastic bag and a paracetamol tablet are not food for anyone. A paracetamol tablet can kill a cat. Say the answers after your child has tried.
+  - Note: Chocolate, grapes and onion harm a dog. Fish and chicken are right for a cat. Hay and green grass are right for a cow. Grain and chopped greens are right for a hen. Milk is the right food for a calf, but it upsets the stomach of many grown cats. So it goes in the last pile, unless your vet says it is fine. A plastic bag and a paracetamol tablet are not food for anyone, and a paracetamol tablet can kill a cat. Say the answers after your child has tried.
 - **a3s3 (4 min)**  
   *Parent does:* Check the piles together and talk about each surprise. Ask the question below.  
   *Parent says:* Which one surprised you? Why do you think a person can eat grapes but a dog cannot?  
@@ -422,7 +422,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 - **record:** Draw four pictures in order: wash, tell, doctor, shot. Write 15 minutes under the washing picture.
 - **a4s1 (4 min)**  
   *Parent does:* Tell your child calmly what to do if an animal bites or scratches. Wash the place with soap under running water for 15 minutes. Tell a grown-up at once. Then see a doctor, who gives injections that stop rabies. Say that most dogs never bite.  
-  *Parent says:* If any animal bites or scratches you, you wash the place with soap and running water for fifteen minutes and tell a grown-up. A doctor then gives injections that stop rabies. Say that back to me.  
+  *Parent says:* If any animal bites or scratches you, wash the place with soap and running water for fifteen minutes, and tell a grown-up. A doctor then gives injections that stop rabies. Say that back to me.  
   *Child mode:* Wash the bite with soap and running water for 15 minutes. Tell a grown-up at once. See a doctor.
   - Note: Keep a calm voice. Make sure the child knows that telling is always right, even if they were told to stay away from the animal. A scratch from a cat is treated the same way. Even a lick on a cut must be washed.
 - **a4s2 (2 min)**  
@@ -469,7 +469,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Child mode:* Look for a shady, high place a cat cannot reach.
   - Note: A grown-up places the dish on any ledge higher than the child can safely reach. Never lean out of a window.
 - **a6s2 (5 min)**  
-  *Parent does:* Put the flat stone in the dish and fill it about two fingers deep, so that small birds can stand on the stone and drink. Wash the dish with plain water and no soap, if the dish is clay.  
+  *Parent does:* Put the flat stone in the dish and fill it about two fingers deep. Small birds can then stand on the stone and drink. If the dish is clay, wash it with plain water and no soap.  
   *Parent says:* Put in the stone. Fill the dish two fingers deep. The small birds can stand on the stone.  
   *Child mode:* Put the stone in the dish. Pour in water, two fingers deep.
 - **a6s3 (5 min)**  
@@ -485,7 +485,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 ### a7 · A fridge card: four signs that an animal needs a vet (15 min)
 - **record:** A fridge card with the four signs and the name of a vet or an animal rescue group.
 - **a7s1 (5 min)**  
-  *Parent does:* Read the signs together. An animal may stop eating for a whole day, limp, have a wound, vomit again and again, breathe hard while resting, scratch all the time, or be very quiet and dull. Let your child pick four to draw.  
+  *Parent does:* Read the signs together. An animal may stop eating for a whole day, limp, or have a wound. An animal may also vomit again and again, breathe hard while resting, scratch all the time, or be very quiet and dull. Let your child pick four to draw.  
   *Parent says:* An animal cannot say 'I feel ill'. So we watch the body. Which four signs will you put on the card?  
   *Child mode:* Pick four signs of illness and draw them.
   - Note: Make sure the child knows that a vet is the right person to ask, and that a grown-up should never guess.
@@ -498,17 +498,18 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Parent does:* Ask your child to say what to do if a bird is found hurt on the ground.  
   *Parent says:* If you find a hurt bird, what do you do first?  
   *Child mode:* Say what to do if you find a hurt bird.
-  - Ask: What do you do? (good: Put the bird gently in a cardboard box with air holes, in a dark, quiet place.; Do not force water into the beak.; A grown-up phones a vet or a rescue group.)
+  - Ask: What do you do? (good: Do not pick the bird up. Tell a grown-up at once.; A grown-up puts the bird gently in a cardboard box with air holes, in a dark, quiet place.; Do not force water into the beak. The grown-up phones a vet or a rescue group.)
+  - Note: A child never picks up a hurt bird. Tell a grown-up, who gently puts the bird in a box and washes their hands afterwards.
 - **a7s4 (2 min)**  
   *Parent does:* Stick the card on the fridge or a wall.  
   *Parent says:* Where will we put it so that everybody can see it?  
   *Child mode:* Stick the card up where everyone can see it.
-  - Think: How is an animal telling us it is ill without speaking?
+  - Think: How is an animal telling us they are ill without speaking?
 
 ## Projects
 ### p1 · The dish and its visitors: a week of watching (90 min, 7 days)
 - **record:** A table with the day, the time, the birds you saw, how many, and the water depth in millimetres. At the end, one drawing of your most common visitor.
-- **schedule:** day 1: Set up the dish, mark the water line and draw the tally table. (20 min); day 2: Watch for ten minutes and fill in the table. (10 min); day 3: Watch for ten minutes, wash and refill the dish. (10 min); day 4: Watch for ten minutes and fill in the table. (10 min); day 5: Watch for ten minutes, wash and refill the dish. (10 min); day 6: Watch for ten minutes and fill in the table. (10 min); day 7: Watch for ten minutes. Then count the table and draw your most common visitor. (20 min)
+- **schedule:** day 1: Set up the dish, mark the water line and draw the tally table. (20 min); day 2: Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish. (10 min); day 3: Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish. (10 min); day 4: Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish. (10 min); day 5: Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish. (10 min); day 6: Watch for ten minutes and fill in the table. Measure the water depth, then wash and refill the dish. (10 min); day 7: Watch for ten minutes and measure the water. Then count the table and draw your most common visitor. (20 min)
 - **p1s1 (15 min) · grown-up needed**  
   *Parent does:* Set up the dish on a shady, high ledge, away from cats. Put the flat stone in and pour in water two fingers deep. Mark the water line on the outside with a marker. Write down the starting depth.  
   *Parent says:* Set up the dish and mark the water line. Every day we will see how far the water has gone.  
@@ -519,7 +520,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Parent says:* Draw a table. What do we want to find out each day?  
   *Child mode:* Draw your watching table.
 - **p1s3 (60 min)**  
-  *Parent does:* On each of days 2 to 7, sit still near the dish for ten minutes at the same time of day. Write down every animal who visits and how many. Measure the water depth. If no birds come, write 'none'. Write who else came, such as squirrels or ants.  
+  *Parent does:* On each of days 2 to 7, sit still near the dish for ten minutes at the same time of day. Write down every animal who visits and how many. Measure the water depth, then wash and refill the dish. If no birds come, write 'none'. Write who else came, such as squirrels or ants.  
   *Parent says:* Sit still for ten minutes. Who comes to the dish? Count them. Is the water going down?  
   *Child mode:* Watch for ten minutes each day. Count the visitors. Measure the water.
   - Ask: Who came, and when? (good: Crows, sparrows, mynas or pigeons, often in the early morning or late afternoon.; Even if no bird came, squirrels, insects or a cat may have.)
@@ -551,7 +552,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Child mode:* Draw the chart. Add up the time for one day.
   - Ask: What was the total? (good: Any total that adds up the jobs listed. For example, 30 minutes for a walk, 20 for meals and 10 for water make 60 minutes, which is one hour.)
 - **p2s4 (10 min)**  
-  *Parent does:* Ask your child what would happen if the family went away for two days, and write a plan with who will look after the animal.  
+  *Parent does:* Ask your child what would happen if the family went away for two days. Write a plan for who will look after the animal.  
   *Parent says:* Who looks after the animal if we are away? What do they need to know?  
   *Child mode:* Plan who looks after the animal when you are away.
   - Ask: What is the plan? (good: A friend or neighbour comes twice a day.; A written list of the jobs, with the vet's number.)
@@ -587,9 +588,10 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Parent does:* Show the family your best design and say why it works.  
   *Parent says:* Why does your bowl stay upright? What would a cow do to it?  
   *Child mode:* Show your best bowl. Say why it stays up.
+  - Note: Do not test the bowl with a real street animal. A grown-up decides where the finished bowl goes outside. Set it down and step away.
   - Think: What will a cow do to it? Could you test that safely?
 ### ch2 · A weatherproof bed for a street cat (30 min)
-- **problem:** Make a cat bed from a cardboard box that keeps the wind out and the inside dry when it is sprayed with water from the side.
+- **problem:** Make a cat bed from a cardboard box. It must keep the wind out, and keep the inside dry when it is sprayed with water from the side.
 - **your turn:** Design your own cat bed from the things at home. Test it with the fan and the spray bottle, and say what you would change next.
 - **constraints:** The box must have an opening a cat can walk through, no bigger than a hand-width and a half.; Use only the box, cloth, tape, plastic sheets and newspaper you have at home.; The inside must stay dry in the spray test and the wind must not blow a strip of paper inside.; The bed must be easy to clean.
 - **general:** Turn the doorway away from the wind and put a short tunnel or a flap at the door.; Cover the roof with a sheet of plastic, taped on the outside.; Line the walls with newspaper and put an old cloth on the floor.
@@ -603,6 +605,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
   *Parent does:* Spray the box with 20 squirts of water from a hand-width away, from the side. Open the box and check the paper towel. Is it dry?  
   *Parent says:* Spray the box like rain. Is the paper towel inside dry?  
   *Child mode:* Spray the box. Is the paper towel still dry?
+  - Note: Switch the fan off at the wall before you spray, and keep the spray and the water away from the fan and its plug. Spray on a tiled floor or over a tray. Wipe up any spills at once.
 - **ch2s3 (15 min)**  
   *Parent does:* Make the box better: a flap over the doorway, a turned-away doorway, a plastic sheet taped over the roof, a double wall of newspaper. Test again with the fan and the spray.  
   *Parent says:* What could stop the wind? What could keep the rain out? Try one change at a time.  
@@ -631,7 +634,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 6. (sort) Sort each clue by what the dog is saying.  
    **Answer:** a loose, wiggly body → Friendly; a stiff body with a high, still tail → Keep away; a wide, sweeping wag → Friendly; lips pulled back → Keep away; a soft face and relaxed ears → Friendly. *Why:* A loose body is relaxed. A stiff body, a still tail or pulled-back lips are warnings.
 7. (order) Put these in order after any animal bite.  
-   **Answer:** ['Start washing the bite with soap and running water', 'Keep washing until the 15 minutes are up', 'Go with a grown-up to the doctor', 'Have the injections the doctor gives']. *Why:* Washing comes first, because it takes germs out of the wound. Then the doctor gives the injections that stop rabies.
+   **Answer:** ['Start washing the bite with soap and running water', 'Tell a grown-up at once, while you keep washing', 'Keep washing until the 15 minutes are up', 'Go with a grown-up to the doctor', 'Have the injections the doctor gives']. *Why:* Washing comes first, because it takes germs out of the wound. Then the doctor gives the injections that stop rabies.
 8. (write) A friend wants a parakeet from a market to keep in a cage. What would you say to your friend?  
    **Answer:** A good answer says that a wild parakeet is built to fly with a flock. A cage takes away the sky and the other birds. In India the law says no one may catch or keep wild birds. It also offers a kinder choice, such as a water dish for visiting birds.. *Why:* A strong answer gives the bird's needs, not only a rule, and suggests something the friend can do instead.
 9. (draw) Draw a safe dish for visiting birds. Show where it stands and what is in it.  
@@ -646,8 +649,8 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
    **Answer:** False. *Why:* False. The law forbids catching or keeping wild Indian birds. A bred budgerigar may be kept, but still needs a big cage, time to fly in a closed room and other birds for company.
 3. (count) A bird's dish is 20 millimetres deep. It loses 4 millimetres of water a day. After how many days is it empty?  
    **Answer:** 5. *Why:* 4 + 4 + 4 + 4 + 4 = 20, so 5 days. On a hotter day the water goes faster, so fill the dish each day.
-4. (odd) Which is NOT a sign of illness? Limping, hard breathing at rest, panting in hot shade, repeated vomiting.  
-   **Answer:** Panting in the shade on a hot afternoon, because that is how a dog cools down.. *Why:* Panting on a hot day is normal cooling. Breathing hard while resting, limping and repeated vomiting are signs of illness.
+4. (odd) Which is NOT a sign of illness? Limping, hard breathing at rest in a cool room, panting in hot shade, repeated vomiting.  
+   **Answer:** Panting in the shade on a hot afternoon, because that is how a dog cools down.. *Why:* Panting on a hot day is normal cooling. Hard breathing at rest in a cool room, limping and repeated vomiting are signs of illness.
 5. (mcq) A dog runs at you in the lane. What is the safest thing to do?  
    Options: Run as fast as you can / Scream so people come / Stand still like a tree, arms folded, and look away  
    **Answer:** Stand still like a tree, arms folded, and look away. *Why:* Running and screaming can make a dog chase you. Standing still and looking away is calm and gives the dog nothing to chase.
@@ -680,7 +683,7 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
    **Answer:** A bowl of sweets, because it does not help birds. The others give safe water.. *Why:* Birds need clean water and shade. Sweets can harm them.
 8. (perspective) A family's hen has a name, follows them about and lays eggs. Is she a pet or a farm animal?  
    **Answer:** Answers vary. A strong answer says that the five needs stay the same whichever name people choose. The hen does not know which box we put her in.. *Why:* Both views agree on the five needs. They differ only in the word.
-9. (write) A neighbour's cat is dull for two days. A friend says to give a tablet from the medicine box. What would you say?  
+9. (write) A friend says to give a dull cat a tablet from the medicine box. What would you say?  
    **Answer:** Never give a pet medicine made for people, because it can harm or kill a cat. A cat who is dull for two days needs a vet. A grown-up can phone one.. *Why:* A good answer says both what not to do and what to do instead.
 10. (draw) Draw a small poster for a school corridor: what to do if an animal bites or scratches you.  
    **Answer:** A poster that shows washing with soap and running water for 15 minutes, telling a grown-up, going to a doctor and having the injections.. *Why:* A good poster puts the steps in order and is calm, not frightening.
@@ -701,25 +704,25 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
    Options: The wet cloth is colder from the start / The wet cloth is heavier and holds the cold / Water drying from the cloth takes warmth away  
    **Answer:** Water drying from the cloth takes warmth away. *Why:* Water that evaporates takes warmth with it. If you chose the first option, remember that both started with the same warm water, so the cloth's own temperature is not the reason. Try the test with a dry cloth to see.
 4. (mcq) Why does a dog need more water on a hot day, even in the shade?  
-   Options: Panting uses up water as it dries from the mouth / Dogs only like water when it is hot / Hot days make a dog's bowl bigger  
+   Options: Dogs only like water when it is hot / Panting uses up water as it dries from the mouth / Hot days make a dog's bowl bigger  
    **Answer:** Panting uses up water as it dries from the mouth. *Why:* A dog cools by panting, and the water that dries from the tongue is water the dog must replace. Liking water does not explain the need. Fill the bowl more often when it is hot.
 5. (mcq) A crow sits on a hot wall with her beak open. What is she most likely doing?  
    Options: Calling her flock / Looking for seeds / Cooling down, as water dries from her mouth  
-   **Answer:** Cooling down, as water dries from her mouth. *Why:* Birds do not sweat, so a hot bird holds the beak open and pants. If you chose calling, notice that she is silent and still. Put out a shaded water dish.
+   **Answer:** Cooling down, as water dries from her mouth. *Why:* Birds do not sweat, so a hot bird holds her beak open and pants. If you chose calling, remember that a bird on a hot wall in the afternoon is cooling down. Put out a shaded water dish.
 6. (mcq) A dog stands stiff, with a high still tail and lips pulled back. What should you do?  
-   Options: Pat his head to calm him / Keep away and ask the dog's person for help / Stare at him until he looks away  
+   Options: Keep away and ask the dog's person for help / Pat his head to calm him / Stare at him until he looks away  
    **Answer:** Keep away and ask the dog's person for help. *Why:* A stiff body and pulled-back lips say 'keep away'. Patting him comes too close, and staring can make a stiff dog worse. Move away calmly and ask the grown-up with him.
 7. (mcq) You meet a dog you do not know. What is the first safe thing to do?  
-   Options: Ask the person with the dog / Hold out your hand and call him / Offer him your snack  
+   Options: Hold out your hand and call him / Ask the person with the dog / Offer him your snack  
    **Answer:** Ask the person with the dog. *Why:* The person with the dog knows whether the dog likes meeting new people. If you chose to hold out a hand, remember that asking comes first. Then stand still, side-on, and let the dog sniff a closed hand.
 8. (mcq) A kitten scratches your arm in play and it stings. What should you do?  
    Options: Wait to see if it stings less / Put on a bandage and say nothing / Wash it well with soap and running water, and tell a grown-up  
    **Answer:** Wash it well with soap and running water, and tell a grown-up. *Why:* Any bite or scratch can pass on germs, even from a small animal. Waiting or hiding it loses time. Wash and tell, so that a grown-up can decide if a doctor is needed.
 9. (mcq) A doctor gives injections after a dog bite. What are they for?  
    Options: To stop rabies before it can start / To close the wound / To make the dog calm  
-   **Answer:** To stop rabies before it can start. *Why:* Rabies is a deadly illness that spreads in the spit of a sick animal, and the injections stop it before it takes hold. They do not close the wound, and they do not affect the dog. Always see a doctor after a bite.
+   **Answer:** To stop rabies before it can start. *Why:* Rabies is a deadly illness that spreads in the spit of a sick animal, and the injections stop rabies before it takes hold. They do not close the wound, and they do not affect the dog. Always see a doctor after a bite.
 10. (mcq) A wild parakeet who flies many kilometres with a noisy flock is shut in a cage. What is lost?  
-   Options: The sky and the flock / Nothing, the cage keeps the bird safe / The need for water  
+   Options: Nothing, the cage keeps the bird safe / The sky and the flock / The need for water  
    **Answer:** The sky and the flock. *Why:* A parakeet is built to fly and to live with other parakeets. A cage gives food and no flock. Safety is not enough if the other needs are missing.
 11. (mcq) It is a hot summer. What is the best way to help birds who visit your window?  
    Options: A deep bucket of water in the sun / A plate of sweets / A shallow dish of water in the shade, filled fresh every day  
@@ -730,14 +733,14 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 13. (mcq) One neighbour says feeding street dogs is kind. Another says feeding every day in one place causes problems. Who is right?  
    Options: Both care about animals and weigh different results / Only the first neighbour is right / Only the second neighbour is right  
    **Answer:** Both care about animals and weigh different results. *Why:* Kind people disagree here. One looks at the hunger now, and the other at the crowds, fights and dirt that can come later. Both agree that water and vaccines help.
-14. (truefalse) True or false: it is safe to give a pet any medicine that a person takes.  
-   **Answer:** False. *Why:* False. Some medicines that are safe for people can poison animals. Always ask a vet.
+14. (truefalse) True or false: A hen who hides, sits fluffed up and has not eaten for a day probably needs a vet.  
+   **Answer:** True. *Why:* True. An animal cannot say she is ill, so a change in what she usually does is her message. A whole day without food, with hiding, is a reason to phone a vet.
 
 ## Applications
 - A matka, the clay pot used for cold water in Indian summers, cools water because water slowly seeps through the clay and evaporates from the outside. It is the same idea as the wet cloth in the test.
 - A desert cooler in a home uses a wet pad and a fan to cool the air as water evaporates. It is the Wet Cloth Test, made big.
 - A wet cloth wrapped round a bottle on a hot day keeps the drink cooler for longer. Travellers have done this for a long time.
-- Vet clinics use the five needs as a checklist when they ask how a pet is kept. Animal rescue groups use the same list to judge whether an animal is well cared for.
+- Animal welfare groups round the world use the Five Freedoms. They ask about hunger and thirst, comfort, pain, fear, and freedom to behave naturally.
 - Clay water dishes in the shade on a terrace or a balcony help visiting birds through the hottest weeks of summer.
 - Vaccine camps for street dogs help to stop rabies. The ear notch on a dog is one way that people mark a dog who has been vaccinated.
 - Nest boxes fixed high on a wall give sparrows a place to nest where building styles no longer leave holes for them.
@@ -768,13 +771,13 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
 ## Jokes
 - Why did the dog sit in the shade? *Because he did not want to become a hot dog!*
 - How does a dog stop a video? *He presses the paws button.*
-- What do you call a hen who loves sums? *A math-hen-atician.*
+- What do you call a hen who counts her eggs? *A cluck-ulator!*
 - What is a cat's favourite colour? *Purr-ple.*
 - Why did the cat sit next to the computer? *To keep an eye on the mouse.*
 - What did the dog say when he sat on sandpaper? *Ruff!*
 - Why did the pigeon get a gold star? *She always delivers.*
 - Why did the buffalo love the mud puddle? *It was the coolest spa in town, and the only one open at noon.*
-- Why did the sparrow carry a tiny umbrella? *The weather report said 'tweet-ing' rain.*
+- Why did the crow sit on the wall with her beak wide open? *She was not singing. She was air-conditioning!*
 
 ## Connected maths
 - A bird's dish has water 20 millimetres deep. In a sunny spot it loses 5 millimetres each day. In a shady spot it loses 2 millimetres each day. How much water is left in each dish after 2 days? After how many days does the sunny dish run out? **Sunny: 10 millimetres left. Shady: 16 millimetres left. The sunny dish runs out after 4 days.**. Sunny: 2 days × 5 = 10 millimetres gone, and 20 − 10 = 10 left. Shady: 2 × 2 = 4 gone, and 20 − 4 = 16 left. The sunny dish: 5 + 5 + 5 + 5 = 20, so 4 days. (queues `math.multiplication.equal-groups.L2`)
@@ -798,7 +801,7 @@ Feathers, Fur and Fins (sci.animals.L2): Topic-level song
 
 ## Warm-up
 - Name two things that a pet needs every day. → Any two of food, water, shelter, space and company.
-- Lick the back of your hand and blow on it. Does the wet patch feel warmer or cooler? → Cooler. Water drying takes warmth away.
+- A clay pot of water stays cooler than a steel pot of water in the sun. Why might that be? → Water slowly seeps through the clay and dries on the outside. Drying takes warmth away.
 - What does a dog do with the tongue on a hot day? → Pants, so that water dries from the tongue and cools the dog.
 - What is a vet? → A doctor for animals.
 - Which is a wild bird in India: a myna or a hen who lives in a yard? → A myna. She was born free and finds her own food.
