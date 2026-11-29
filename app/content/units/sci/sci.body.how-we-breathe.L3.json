@@ -3,7 +3,7 @@
  "title": "How we breathe: the path air takes into your lungs and out again",
  "level": 3,
  "summary": {
-  "text": "Your lungs have no muscle that can make them bigger. So how do they fill with air about twenty times every minute? In this lesson you build a chest from a plastic bottle and a balloon, and you find out what really fills the balloon. You follow one breath through the nose, down the windpipe and into millions of tiny air sacs, and you find out what is different about the air that comes back out. Then you meet smoke and dust, thin mountain air, fish, insects and mangrove trees, and some questions about breath that nobody has settled.",
+  "text": "Your lungs have no muscle that can make them bigger, so how do they fill with air about twenty times every minute? In this lesson you build a chest from a plastic bottle and a balloon, and you find out what really fills the balloon. You follow one breath through the nose and down the windpipe into millions of tiny air sacs. You also find out what is different about the air that comes back out. Then you meet smoke and dust, thin mountain air, fish, insects and mangrove trees, and some questions about breath that nobody has settled.",
   "art": "A child with one hand on her chest and one on her tummy, with a see-through drawing of the nose, windpipe and two lungs over her body."
  },
  "intro": {
@@ -84,7 +84,7 @@
     }
    ],
    "art": "A steel plate held under a nose with two fog patches, one large and one small, and a small clock arrow showing them swapping.",
-   "context": "This card shows something about the nose that a child can test with a steel plate: the two nostrils take turns."
+   "context": "This card shows that the two nostrils take turns, which a child can test with a steel plate."
   },
   {
    "concept": "The windpipe is a tube held open by rings, with a flap that keeps food out",
@@ -107,7 +107,7 @@
    "description": "Put two fingers on the front of your throat and hum. You feel a buzz. That is your voice box. Inside are two small folds called vocal cords. When you only breathe, the folds stay apart and air passes silently. When you speak or sing, muscles bring the folds close together. Air from the lungs pushes through and makes them shake, more than a hundred times each second. Your tongue, lips and teeth then shape that sound into words. So every word you say is made of air you are breathing out. That is why you cannot say a long sentence without stopping for a breath.",
    "examples": [
     "Try to speak while you breathe in. It sounds strange and is hard to keep up.",
-    "A flute player in Chennai and a shehnai player in Varanasi both learn to spend their breath slowly, so that a long note does not break.",
+    "A flute player in Chennai and a shehnai player in Varanasi both learn to spend their breath slowly. That way a long note does not break.",
     "Whisper, and the buzz under your fingers stops. In a whisper the folds do not shake."
    ],
    "perspectives": [],
@@ -157,7 +157,7 @@
    "perspectives": [],
    "one_view": "The soapy film has been collected and measured, and treating babies with it works, so doctors agree about what it does.",
    "art": "Two tiny air sacs side by side: one collapsed and stuck like a wet bag, one round and open with a thin shiny film lining its inside.",
-   "context": "This card explains why millions of wet, tiny air sacs do not collapse, and names the woman who found out why early babies struggled to breathe."
+   "context": "This card explains why millions of wet, tiny air sacs do not collapse. It also names the woman who found out why early babies struggled to breathe."
   },
   {
    "concept": "The lungs cannot move themselves: the diaphragm and the rib muscles change the size of the chest",
@@ -177,7 +177,7 @@
   {
    "concept": "When the chest makes more room, the air outside pushes in",
    "status": "defined",
-   "definition": "Air is all around us and presses on everything all the time. When the chest gets bigger, the air inside the lungs is spread thinner and presses less, so outside air is pushed in through the nose.",
+   "definition": "Air is all around us and presses on everything all the time. When the chest gets bigger, the air inside the lungs is spread thinner and presses less. So outside air is pushed in through the nose.",
    "description": "Air has weight. We live at the bottom of a layer of air many kilometres deep, and all that air presses on us. On each patch of skin the size of a fingernail, it presses about as hard as a 1 kilogram packet of rice would. We do not feel it, because it presses equally from every side and from inside us too. When your diaphragm moves down, the air in your lungs has more room and presses a little less. The air outside is now pressing harder than the air inside. So outside air is pushed in through your nose until the two are equal again. Breathing out is the reverse. The chest gets smaller, the air inside presses harder, and some is pushed out.",
    "examples": [
     "In a bottle chest, pull the bottom sheet down and the balloon inside fills, though nobody blows into it.",
@@ -224,7 +224,7 @@
    "perspectives": [
     {
      "who": "Galen, a Greek doctor in Rome about 170 CE, whose books were followed for more than a thousand years",
-     "explanation": "He taught that breathing cools the heat of the heart, the way fanning cools a fire, and feeds a fine breath-like spirit to the blood. It fitted what people saw: hard work makes you hot, and you breathe faster."
+     "explanation": "He taught that breathing cools the heat of the heart, the way fanning cools a fire. He also taught that breath feeds a fine breath-like spirit to the blood. It fitted what people saw: hard work makes you hot, and you breathe faster."
     },
     {
      "who": "Antoine Lavoisier and Marie-Anne Paulze Lavoisier, in Paris in the 1780s",
@@ -256,12 +256,12 @@
    "examples": [
     "Breathe in for a count of 4 and out for a count of 6, five times. Many children feel calmer afterwards.",
     "Divers who collected chank shells off the coast of Thoothukudi in Tamil Nadu worked on one held breath at a time.",
-    "Nobody can hold their breath until they come to harm. The build-up of carbon dioxide forces a breath, or the person faints and breathing starts again."
+    "Holding your breath is safe for a short time, because the build-up of carbon dioxide soon forces you to breathe. Never hold your breath for a dare, or under water, without a grown-up beside you."
    ],
    "perspectives": [
     {
      "who": "Patanjali, in the Yoga Sutras, chapter 2, sutras 49 to 51",
-     "explanation": "Patanjali describes pranayama as regulating the breath in and the breath out: watching its place, its length and its count, until it becomes long and fine. He presents it as a step towards a steady mind."
+     "explanation": "Patanjali describes pranayama as regulating the breath in and the breath out. The practice is to watch its place, its length and its count, until the breath becomes long and fine. He presents it as a step towards a steady mind."
     },
     {
      "who": "The Buddha, in the Anapanasati Sutta, Majjhima Nikaya 118",
@@ -295,7 +295,7 @@
    "definition": "Smoke is a mix of gases and very small specks made when something burns. The smallest specks reach the air sacs, and smoke slows down the cilia that clean the tubes.",
    "description": "The nose and the mucus catch large dust well. The finest specks are a different matter. Specks about 30 times thinner than a hair float past every guard and settle deep in the lungs. Scientists call them PM2.5. They come from vehicle exhaust, burning rubbish, firecrackers, factory chimneys and cooking fires. Smoke also slows the cilia, so mucus and germs stay in the tubes longer. The tubes swell and narrow, and breathing takes more work. Children are affected more than grown-ups, because their lungs are still growing and they breathe faster. Tobacco smoke does all of this, and it harms the people nearby as well as the smoker.",
    "examples": [
-    "Kalpana Balakrishnan and her team in Chennai measured the smoke in village kitchens across India where food is cooked on wood and dung fires. The cooks, mostly women, and the small children beside them breathed heavily smoky air every day.",
+    "Kalpana Balakrishnan and her team in Chennai measured smoke in village kitchens across India. In these kitchens, food is cooked on wood and dung fires. The cooks, mostly women, and the small children beside them breathed heavy smoke every day.",
     "A chimney, a window near the stove, or a gas or electric stove cuts kitchen smoke greatly.",
     "On high-smoke days, such as the days after Deepavali in many cities, a well-fitted N95 mask filters most fine specks. A loose cloth mask filters far fewer.",
     "People with asthma have air tubes that narrow easily. Smoke and dust can set off wheezing, and an inhaler opens the tubes again."
@@ -327,7 +327,7 @@
    "description": "Lungs are one way among several. A fish has gills, which are feathery red folds behind the head. Water flows over the gills, and oxygen dissolved in the water passes into the blood. An earthworm has neither lungs nor gills. Oxygen passes straight through the worm's thin, damp skin. That is why an earthworm on a hot dry road is in danger. A frog uses lungs and wet skin both. An insect such as a cockroach has small holes along the sides of the body. Each hole opens into fine air tubes that branch to every part. Look at all of them, and at your own air sacs, and one thing is shared: a thin, wet surface.",
    "examples": [
     "Water holds about 30 times less oxygen than the same amount of air. So a fish must pass a great deal of water over the gills.",
-    "A dolphin in the Ganga or off the Goa coast has lungs and must come to the surface to breathe through a blowhole on top of the head.",
+    "A dolphin in the Ganga or off the Goa coast has lungs. The dolphin must come to the surface to breathe through a blowhole on top of the head.",
     "A bird's lungs are stiff, and air flows through them in one direction, pushed by thin bags called air sacs. This is part of how geese can fly in thin air."
    ],
    "perspectives": [],
@@ -414,7 +414,7 @@
    "concept": "Engineers copy the chest to help people breathe",
    "status": "defined",
    "definition": "Machines and tools for breathing work by the same rule as the chest: change the push of the air, and air moves.",
-   "description": "Once people understood that air moves from where it presses harder to where it presses less, they could build helpers. A ventilator is a machine that pushes air gently into the lungs of a person who cannot breathe well alone, and then lets it out. For babies born early, a simple set-up bubbles air through water to keep a gentle push in the tiny lungs, so that the air sacs stay open. A stethoscope lets a doctor hear air moving in the tubes. A peak flow meter measures how fast a person can blow, which shows if the tubes have narrowed. An N95 mask is a filter made of tangled fibres that trap fine specks.",
+   "description": "Once people understood that air moves from where it presses harder to where it presses less, they could build helpers. A ventilator is a machine that gently pushes air into the lungs of a person who cannot breathe well alone, and then lets it out. For babies born early, a simple set-up bubbles air through water. This keeps a gentle push in the tiny lungs, so that the air sacs stay open. A stethoscope lets a doctor hear air moving in the tubes. A peak flow meter measures how fast a person can blow, which shows if the tubes have narrowed. An N95 mask is a filter made of tangled fibres that trap fine specks.",
    "examples": [
     "An oxygen concentrator takes in ordinary air and holds back much of the nitrogen, so the air a patient breathes is richer in oxygen.",
     "A diver carries squeezed air in a tank. A valve lets the diver's own breath in draw out just enough.",
@@ -433,7 +433,7 @@
   },
   {
    "text": "Almost all the oxygen in the air was put there by living beings.",
-   "evidence": "Rocks older than about 240 crore years show that the early air had almost no free oxygen. Rocks formed after that carry rust-like bands. Tiny water-living beings called cyanobacteria had begun making food with sunlight and giving out oxygen. Plants and their relatives in the sea still keep the oxygen level up today."
+   "evidence": "Rocks more than 240 crore years old, which is 2.4 billion years, show that the early air had almost no free oxygen. Rocks formed after that carry rust-like bands. Tiny water-living beings called cyanobacteria had begun making food with sunlight and giving out oxygen. Plants and their relatives in the sea still keep the oxygen level up today."
   },
   {
    "text": "The right lung and the left lung are not the same size or shape.",
@@ -445,7 +445,7 @@
    "claim": "A few potted plants clean the air of a room well enough to matter for our lungs.",
    "who": "Many articles and shops, drawing on a 1989 study by Bill Wolverton for the American space agency NASA",
    "for": "In small sealed test chambers, plants and the soil microbes around their roots removed some harmful gases from the air over a day.",
-   "against": "A home is not a sealed chamber. In 2019 Bryan Cummings and Michael Waring went through the studies and worked out that a room would need a very large number of plants, far more than would fit, to match what an open window does.",
+   "against": "In 2019 Bryan Cummings and Michael Waring went through the studies. They worked out that a room would need a very large number of plants, far more than would fit, to match what an open window does.",
    "status": "minority",
    "context": "Plants do exchange gases, so this claim sounds right. It is here to show how a true finding in a small test can be stretched too far."
   },
@@ -556,7 +556,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For more than a thousand years, doctors from Rome to Baghdad followed Galen, who wrote about 170 CE. He taught that breathing cools the heart, as a fan cools a fire. It was easy to believe, because work makes us hot and makes us breathe hard. About 1242 CE in Cairo, Ibn al-Nafis wrote that blood from the heart must pass through the lungs and mix with air there. Few people read his book for centuries. In 1661 Marcello Malpighi saw the air sacs in a frog's lung through a microscope. In the 1770s Carl Scheele in Sweden and Joseph Priestley in England each made the gas we now call oxygen. In Paris, Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, measured what an animal breathed in and out and how much heat the animal made. In 1783 they showed that breathing feeds a slow burning in the body. Breath does not cool the body's fire. It keeps it going.",
+  "story": "For more than a thousand years, doctors from Rome to Baghdad followed Galen, who wrote about 170 CE. He taught that breathing cools the heart, as a fan cools a fire. It was easy to believe, because work makes us hot and makes us breathe hard. About 1242 CE in Cairo, Ibn al-Nafis wrote that blood from the heart must pass through the lungs and mix with air there. Few people read his book for centuries. In 1661 Marcello Malpighi saw the air sacs in a frog's lung through a microscope. In the 1770s Carl Scheele in Sweden and Joseph Priestley in England each made the gas we now call oxygen. In Paris, Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, measured what an animal breathed in and out and how much heat the animal made. By the 1780s they showed that breathing feeds a slow burning in the body. Breath does not cool the body's fire. It keeps it going.",
   "who": "Galen, Ibn al-Nafis, Marcello Malpighi, Carl Scheele, Joseph Priestley, Antoine Lavoisier, Marie-Anne Paulze Lavoisier",
   "when": "About 170 CE to 1783",
   "wrong_idea": "Breathing exists to cool the heat of the heart. It was believable because hard work makes a body hot and makes it breathe faster, just as a hot person fans themselves."
@@ -608,8 +608,8 @@
   "practice": {
    "title": "Let the air come in",
    "mins": 3,
-   "say": "Sit comfortably and put one hand on your tummy. Breathe out gently, all the way. Now do not pull any air in. Just let your tummy go soft and wait. Feel the air arrive by itself. Do this five times. Each time, notice the moment the air starts to come in. Then sit quietly for a few breaths and do nothing at all.",
-   "kid": "Sit still. Put a hand on your tummy. Breathe out all the way. Now just let your tummy go soft, and wait. Feel the air come in by itself. Do it five times."
+   "say": "Sit comfortably and put one hand on your tummy. Breathe out gently, all the way. Now do not pull any air in. Just let your tummy go soft and wait. Feel the air arrive by itself. Do this five times. Each time, notice the moment the air starts to come in. Then sit quietly for a few breaths and do nothing at all. If it feels uncomfortable at any time, breathe in as you normally do.",
+   "kid": "Sit still. Put a hand on your tummy. Breathe out all the way. Now just let your tummy go soft, and wait. Feel the air come in by itself. Do it five times. If it feels uncomfortable, breathe in as you normally do."
   },
   "ask": [
    "When the air came in by itself, who or what brought it in?",
@@ -636,7 +636,7 @@
    "why_open": "Studies keep finding some harm at lower and lower levels, and no clear safe line has been found. Following children for many years in many places is slow and difficult work."
   },
   {
-   "q": "What does breath have to do with being alive?",
+   "q": "Is breathing a test of whether something is alive?",
    "why_open": "Science has only working definitions of life. Seeds and some tiny animals can stop almost all respiration for years and then start again. So breathing is neither a full test of life nor fully separate from it."
   }
  ],
@@ -677,7 +677,12 @@
    "Bill Wolverton 1989 and Cummings and Waring 2019 on indoor plants.",
    "Darwin's view on swim bladders and lungs, and the present view that lungs came first.",
    "Rocks showing little free oxygen before about 240 crore years ago.",
-   "Mudskippers live at Pichavaram and take in air through wet skin, and mangrove air roots store air in spongy tissue."
+   "Mudskippers live at Pichavaram and take in air through wet skin, and mangrove air roots store air in spongy tissue.",
+   "Four quiet breaths push about 1 litre for a child (text says 'a little less or more'). Check by trying it.",
+   "Fish gill folds clump and dry in air, which is why a fish out of water struggles (quiz and worksheet).",
+   "A whistling sound in a stethoscope can show narrowed tubes (wheeze).",
+   "Lavoisier's work 'by the 1780s' and Marie-Anne's part in drawing the equipment and keeping the records.",
+   "Kitchen-smoke studies by Kalpana Balakrishnan: that her team is based in Chennai and measured village kitchens across India."
   ],
   "flashcard_words": [
    "breathing",
@@ -865,6 +870,12 @@
    "art": "A person with small arrows pressing on all sides."
   },
   {
+   "term": "bellows",
+   "meaning": "A bag or box with folding sides that sucks air in when pulled open and pushes it out when squeezed shut.",
+   "example": "A blacksmith's bellows blows air onto the fire, and a harmonium has bellows too.",
+   "art": "A pair of bellows opening and closing beside a fire."
+  },
+  {
    "term": "cell",
    "meaning": "A tiny living part that every body is made of.",
    "example": "Your body is made of many lakh crore cells.",
@@ -944,7 +955,7 @@
   },
   {
    "term": "mangrove",
-   "meaning": "A kind of tree that grows in salty mud on the coast, with roots that stand up out of the mud to take in air.",
+   "meaning": "A kind of tree that grows in salty mud on the coast. Its roots stand up out of the mud to take in air.",
    "example": "Mangroves grow at Pichavaram in Tamil Nadu and in the Sundarbans.",
    "art": "Mangrove trees at low tide with their roots standing up out of the mud."
   },
@@ -1001,6 +1012,30 @@
    "meaning": "A space with no air in it, or almost none.",
    "example": "Space between the stars is almost a vacuum.",
    "art": "A glass jar with the air drawn out and an empty look."
+  },
+  {
+   "term": "peak flow meter",
+   "meaning": "A tube you blow into as hard as you can, which shows how fast your breath leaves your lungs.",
+   "example": "A child with asthma blows into a peak flow meter to check if the air tubes have narrowed.",
+   "art": "A child blowing into a small plastic tube with a sliding marker."
+  },
+  {
+   "term": "swim bladder",
+   "meaning": "A gas-filled bag inside many fish that helps the fish float.",
+   "example": "A rohu rises or sinks in the water by changing the gas in her swim bladder.",
+   "art": "A fish drawn from the side with a pale bag inside her body."
+  },
+  {
+   "term": "cyanobacteria",
+   "meaning": "Tiny water-living beings that make food with sunlight and give out oxygen.",
+   "example": "The green slime on a pond can hold millions of cyanobacteria.",
+   "art": "A pond with green threads and tiny bubbles rising."
+  },
+  {
+   "term": "ultrasound",
+   "meaning": "A scan that uses sound too high to hear to make a picture of the inside of the body.",
+   "example": "An ultrasound scan lets a doctor see a baby moving inside the womb.",
+   "art": "A doctor holding a small scanner over a screen."
   }
  ],
  "experiments": [
@@ -1069,7 +1104,7 @@
     {
      "id": "e1s1",
      "mins": 10,
-     "do": "A grown-up cuts the bottom off the bottle and tapes the cut edge. Push the small balloon through the neck so that it hangs inside, and fold its mouth over the bottle's mouth. Cut a piece from the big balloon, stretch it over the cut bottom, and fix it with a rubber band. Then a grown-up makes a pencil-wide hole in the side of the bottle, a hand's width above the sheet, with the tip of the scissors.",
+     "do": "A grown-up cuts the bottom off the bottle and tapes the cut edge. Push the small balloon through the neck so that it hangs inside, and fold its mouth over the bottle's mouth. Cut a piece from the big balloon, stretch it over the cut bottom, and fix it with a rubber band. Then a grown-up makes a hole as wide as a pencil in the side of the bottle, with the tip of the scissors. The hole is a hand's width above the sheet.",
      "say": "We are going to build a model of the chest. The bottle is the chest, the small balloon is a lung and the stretched sheet is the diaphragm.",
      "kid": "A grown-up cuts the bottle. Then you put the small balloon in the neck. Stretch the sheet over the bottom and fix it with a rubber band.",
      "adult": true,
@@ -1263,7 +1298,8 @@
      ],
      "think": "What is your body sensing when it makes you breathe faster?"
     }
-   ]
+   ],
+   "safety": "Stop if your child feels dizzy or unwell. If your child has asthma or a heart condition, use a gentle march on the spot instead of jogging, and keep the inhaler close."
   },
   {
    "id": "e3",
@@ -1272,7 +1308,7 @@
    "days": 1,
    "question": "How much air does one quiet breath move, and how much does your biggest breath move?",
    "predict": "Before you start, guess how many cups of air your biggest breath will push into the bottle. Then guess the same for one quiet breath. Say why you think so.",
-   "fair_test": "The same child breathes out into the same bottle each time. Each measure uses the same cup and the same bucket of water. For a quiet breath, you blow out four quiet breaths and divide by 4, because one quiet breath is too little to measure by itself.",
+   "fair_test": "The same child breathes out into the same bottle each time. Each measure uses the same cup and the same bucket of water. Blow out four quiet breaths and divide by 4. One quiet breath is too little to measure by itself.",
    "results_table": [
     "Breath",
     "Cups of water pushed out",
@@ -1348,11 +1384,11 @@
     {
      "id": "e3s3",
      "mins": 7,
-     "do": "Breathe in through your nose and out through the straw, four quiet breaths in a row, with a pause between. Then put the cap on under the water, lift the bottle out and top it up to the brim by pouring measured cups. Count the cups.",
+     "do": "Breathe in through your nose, and breathe out through the straw, four quiet breaths in a row, with a pause between. Then put the cap on under the water. Lift the bottle out and top it up to the brim by pouring measured cups. Count the cups.",
      "say": "Breathe in through your nose. Breathe out gently through the straw. Do it four times.",
      "kid": "Do four quiet breaths into the bottle. Then measure the water you pushed out.",
      "adult": false,
-     "parent": "Four quiet breaths usually fill about 1 to 2 litres, depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
+     "parent": "Four quiet breaths usually fill about 1 litre, a little less or more depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
     },
     {
      "id": "e3s4",
@@ -2197,7 +2233,7 @@
     "a sheet of black paper or a dark tray",
     "a grown-up to cut the cloth"
    ],
-   "safety": "Do not breathe in the flour dust. Work gently over the paper and never blow on it.",
+   "safety": "Do not breathe in the flour dust. Work gently over the paper and never blow on it. If your child has asthma, a grown-up does the tapping, away from the child's face.",
    "setup": [
     {
      "caption": "A cup with a teaspoon of flour inside and cloth stretched over its mouth with a rubber band.",
@@ -2638,14 +2674,14 @@
   },
   {
    "t": "mcq",
-   "p": "Two friends count breaths for 15 seconds and get 5 and 6. What is the best way to find breaths in one minute?",
+   "p": "Meera counts her own breaths: 12 a minute. Her cousin counts them while she draws: 18. Which is closer to her usual rate?",
    "opts": [
-    "Add the two counts",
-    "Multiply each count by 4",
-    "Divide each count by 4"
+    "12, because she counted carefully",
+    "18, because counting your own breaths can change them",
+    "Both are exactly the same"
    ],
    "a": 1,
-   "why": "There are four 15-second parts in a minute, so 5 × 4 = 20 and 6 × 4 = 24. Adding or dividing does not give a count for a whole minute.",
+   "why": "Thinking about your breathing changes it, so a count made while you are busy with something else is nearer your usual rate. That is why the counter does not say when counting starts.",
    "outcome": 5
   },
   {
@@ -2769,9 +2805,9 @@
     },
     {
      "t": "truefalse",
-     "p": "The lungs have muscles that pull them open.",
+     "p": "A quiet breath out needs the diaphragm to push hard on the lungs.",
      "a": false,
-     "why": "False. A lung is soft and stretchy. The diaphragm and the rib muscles around it make the chest bigger.",
+     "why": "False. To breathe out quietly the muscles simply relax, and the chest springs back and gets smaller. Pushing hard is only for a cough, a shout or a big blow.",
      "outcome": 1
     },
     {
@@ -2840,7 +2876,7 @@
     },
     {
      "t": "write",
-     "p": "A friend says that running makes you tired, which is why you pant. Explain in two sentences why you breathe faster after running.",
+     "p": "A friend says you pant because running makes you tired. In two sentences, say why you really breathe faster.",
      "lines": 3,
      "a": "Your muscles use more oxygen and make more carbon dioxide when you run. A part at the base of the brain senses the carbon dioxide in the blood. It makes the diaphragm and the rib muscles work faster, so you breathe faster and deeper.",
      "why": "A strong answer names carbon dioxide and the brain, and does not stop at 'tired'.",
@@ -2927,7 +2963,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Pull the plunger of a syringe whose tip is under water, and water rises into the syringe. Which idea from breathing explains it?",
+     "p": "Water rises into a syringe when you pull the plunger, with the tip under water. Which idea from breathing explains it?",
      "opts": [
       "The syringe sucks the water up",
       "Air outside pushes on the water when there is more room",
@@ -3101,9 +3137,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Smoke makes the cilia move faster, so the air path is cleaned quicker.",
+     "p": "One thin layer of cloth over the nose and mouth catches as much fine dust as an N95 mask.",
      "a": false,
-     "why": "False. Smoke slows the cilia, so the mucus and germs stay in the tubes for longer.",
+     "why": "False. An N95 mask is a filter of tangled fibres made to trap most fine specks, and it fits closely. One thin layer of cloth catches far fewer, and air leaks round its edges.",
      "outcome": 6
     }
    ]
@@ -3117,7 +3153,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A balloon in a sealed bottle fills when you pull its bottom sheet. A friend says the sheet sucks the balloon open. Which is closest to the truth?",
+     "p": "The balloon in a sealed bottle chest fills when you pull the sheet. A friend says the sheet sucks the balloon open. What is closest to the truth?",
      "opts": [
       "Nothing pulls, and the balloon grows alone",
       "The sheet blows air in",
@@ -3136,7 +3172,7 @@
     },
     {
      "t": "count",
-     "p": "Air breathed in has 21 parts oxygen in every 100. Your body takes 5 parts of oxygen out of every 100 parts. How many parts does it take out of 400 parts of air?",
+     "p": "Air breathed in has 21 parts oxygen in every 100. Your body takes 5 parts of oxygen out of every 100 parts of air. How many parts does it take out of 400 parts of air?",
      "a": "20",
      "why": "400 is four times 100, so the body takes 4 × 5 = 20 parts.",
      "outcome": 3
@@ -3245,14 +3281,14 @@
     },
     {
      "t": "mcq",
-     "p": "Why is an earthworm on a hot dry road in danger?",
+     "p": "Air holds far more oxygen than water. Why does a fish out of water still struggle to breathe?",
      "opts": [
-      "Her lungs fill with dust",
-      "Her skin dries, and oxygen can no longer pass through it",
-      "Her gills get hot"
+      "Air has less oxygen than water",
+      "Her thin gill folds clump together and dry out in air",
+      "A fish has no blood in air"
      ],
      "a": 1,
-     "why": "An earthworm breathes through damp skin. When the skin dries, it cannot pass oxygen. She has no lungs and no gills.",
+     "why": "Water holds the gill folds apart. In air they clump and dry, so the surface where oxygen passes into the blood becomes far too small.",
      "outcome": 7
     },
     {
@@ -3310,7 +3346,7 @@
   "An inhaler gives a child with asthma a puff of medicine straight into the air tubes, so that it reaches the swollen walls.",
   "A mask or a filter in an air purifier works like the nose hairs and the mucus. Its layers catch specks before they reach the lungs.",
   "A visitor to Leh in Ladakh is told to rest for a day or two before walking far. Each breath holds less air, and the body needs time to adjust.",
-  "A stethoscope lets a doctor listen to the tubes. A whistling or crackling sound shows where a tube has narrowed."
+  "A stethoscope lets a doctor listen to the tubes. A whistling sound can show where a tube has narrowed."
  ],
  "ask_kids": [
   "When did you last notice your own breathing today? What were you doing?",
@@ -3342,20 +3378,20 @@
    "a": "It always knew when to go up and down in time."
   },
   {
-   "j": "What do you call a yawn at a school assembly?",
-   "a": "A wide-mouthed announcement."
+   "j": "Why did the teacher stop yawning in class?",
+   "a": "A yawn is catching, and she did not want the whole class to catch it!"
   },
   {
-   "j": "Why do plants never run out of breath?",
-   "a": "They take their time and breathe through every leaf."
+   "j": "What did the leaf say to the child who breathed on it?",
+   "a": "Thanks for the air mail!"
   },
   {
    "j": "What did the oxygen say to the blood?",
    "a": "'Hop on, I need a lift to the toes!'"
   },
   {
-   "j": "Why did the balloon not breathe?",
-   "a": "It had no chest to make room."
+   "j": "Why was the balloon in the bottle chest so calm?",
+   "a": "Nobody blew it up. The air came in by itself!"
   }
  ],
  "maths": [

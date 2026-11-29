@@ -1,0 +1,60 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The gene for your main blood group comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, or B with B. A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies. A and B do not hide each other, so a person with both has group AB. This explains a puzzle. Two birth parents who both have group A can have a child with group O. Each parent carried a hidden O and passed that copy on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels. This causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels, This causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "Quetelet thought the average showed nature's true plan for a kind, which he called the 'average man'. He saw every difference from the average as a small error. It was as if nature aimed at one target and missed a little each time."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the 1960s Har Gobind Khorana worked out the code with Marshall Nirenberg and others. Khorana was born in a village in Punjab. A simple proof is used every day. A bacterium given a human gene builds the right human protein."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "They hold that editing can do in a few years what breeding does in decades, such as rice that survives floods. They see editing body cells as a hopeful treatment for conditions like sickle cell disease. The first such treatments were approved in 2023."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Any two humans differ in only about one DNA letter out of every thousand."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Any two people differ in only about one DNA letter out of every thousand. Why do people pay so much attention to the one letter that differs?"
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Variation can look like untidiness in nature's work. This lesson shows the reverse. The differences are how a kind stays alive. Each member carries a part of the kind's store that no other member carries in quite the same way. Follow the gene versions back and they join. Your line meets the line of every other human, then of every ape, then of rice and of bacteria. Life is one process that has been trying many forms. Each being, you included, is that one life meeting the world in a particular way. Many scientists accept the shared ancestry but would stop before that last sentence. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sage is speaking of the unseen ground of all things, and not of DNA. The lesson gives a small picture with the same shape. The whole plan of a banyan passes through a seed, in a form too fine for the eye."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put your hand flat next to someone's hand, or next to your other hand. Look for one minute at what is the same. Look for one more minute at what is different. Then close your eyes. Take three slow breaths and think of all the hands before yours."
+  }
+ ]
+}

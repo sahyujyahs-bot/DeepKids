@@ -1,0 +1,210 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Pour out a handful of rajma. Every bean is a rajma bean, yet no two are the same length. Why are members of one kind of living being so alike, and never exactly alike? In this lesson you measure thirty beans and find the pattern that their differences make. Then you follow that pattern down to genes, the instructions that pass from birth parents to their young. After that you go out to rice fields and banana farms, and to questions that scientists still argue about."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "Measure one feature in many members of a species and count how many fall at each size. The counts usually pile up near the middle value and thin out on both sides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "Karl Landsteiner, a doctor in Vienna, found the first three blood groups in 1901. He mixed drops of blood from the people in his laboratory and saw which mixtures clumped."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A rajma seed grows into a rajma plant and never into a mango tree. A kitten grows up with a cat's body. So something must pass from parents to young that carries the plan for the whole body. Every animal and plant that has two birth parents begins as one cell. That cell forms when an egg cell from the birth mother joins a sperm cell from the birth father (in plants, a pollen cell). Whatever is passed on must fit inside that one cell. For most of history nobody could see inside the cell, so people reasoned from what they could see: children resemble both sides of their family."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "They taught that every part of each parent's body sends a little of itself into the seed. The child's hand comes from the parents' hands, the child's eyes from their eyes, each part from its twin in the parents. This explained why children look like both parents."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Mendel's 'factors' are now called genes. A cell is the tiny living unit that every body is made of. Nearly every cell of your body carries a full set of your genes. A human set holds about 20,000 genes that carry instructions for building proteins. Proteins are explained two cards from now. You have two copies of most genes. One copy came in the egg cell of your birth mother, and one came in the sperm cell of your birth father. When a person grows up and makes egg cells or sperm cells, each of those cells gets only one copy of each gene. Chance decides which of the two copies goes in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The gene for your main blood group comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, or B with B. A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies. A and B do not hide each other, so a person with both has group AB. This explains a puzzle. Two birth parents who both have group A can have a child with group O, if each parent carried a hidden O and passed that copy on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The gene for your main blood group comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, and so on. A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies. A and B do not hide each other, so a person with both has group AB. This explains a puzzle. Two birth parents who both have group A can have a child with group O. Each parent carried a hidden O and passed that copy on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "One gene tells cells in the gut how to build lactase, the protein that cuts milk sugar. In most mammals this gene is switched off after babyhood. In many people a small change in DNA keeps the gene switched on for life. More people in north-western India have it than in the south and east."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Cut two pieces from one money plant and root both in water. They have the same genes, because both came from one plant. Keep one near a bright window and one in a dim corner. After some weeks their leaves differ in size and colour. The genes did not change. The surroundings did. The same holds for people. Genes barely change in a hundred years. Yet people in many countries are taller than their great-grandparents were. The reasons are better food and less illness in childhood. So for most features, asking 'genes or surroundings?' is the wrong question. Both act, always."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "They hold that the two cannot be pulled apart for one person. A saying often credited to the psychologist Donald Hebb puts it this way. Asking which matters more is like asking whether a field's area comes more from its length or from its width. The area needs both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In several parts of the world, a single changed letter keeps the lactase gene switched on in adults. Scientists think these changes arose within the last ten thousand years or so, in different groups of people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels, This causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In India this gene version is found most often in central India and in parts of the Nilgiri hills. Malaria was once very common in these places."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "They grow and store hundreds of old varieties of millets and rice. They hold that each variety suits some soil, flood, drought or illness. Farmers who lose their own seed, they say, lose their safety and their freedom to choose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Doctors ask patients to finish a course of antibiotic medicine and never to take one without need. Then fewer bacteria survive to share their resistance genes."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty showed that pure DNA taken from one kind of bacterium could pass a feature to another kind. In 1952 Alfred Hershey and Martha Chase followed a virus entering a bacterium. They found that the virus's DNA went in while the protein coat stayed outside."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Every dog, from a street dog to a Mudhol hound, descends from wolves of long ago."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Any two humans share about 999 out of every 1,000 DNA letters."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Scientists compared full sets of DNA from thousands of people across the world. The Human Genome Project, finished in 2003, began this work. The comparisons give this figure for single-letter differences."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Any two people share about 999 out of every 1,000 DNA letters. Why do people pay so much attention to the one letter that differs?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "If you measured every rajma bean in the world, would one of them be the 'real' rajma bean? Would the rest be copies that came out slightly wrong?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time most people who studied living beings held that the features of two parents blend in the child, like two colours of paint. It fitted what they saw, because children are often in between their parents. From 1856 to 1863 Gregor Mendel, a monk in Brno, crossed pea plants and counted the results. A feature such as wrinkled seeds vanished for a generation and came back whole in the next, in about one seed out of four. He concluded that features are carried by separate factors that do not blend. He published in 1866 and was hardly read. In 1900 three botanists, Hugo de Vries, Carl Correns and Erich von Tschermak, each found similar results and then found Mendel's paper. Around 1902 Walter Sutton and Theodor Boveri noticed that tiny threads in cells, called chromosomes, come in pairs and separate just as Mendel's factors do. In 1905 Nettie Stevens showed that one particular chromosome decides whether a beetle grows as a male or a female. This was the first feature tied to a chromosome. In 1944 Oswald Avery's team showed that the factors are made of DNA. In 1952 Rosalind Franklin and Raymond Gosling took the X-ray picture that revealed DNA's twisted-ladder shape, which James Watson and Francis Crick described in 1953."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Variation can look like untidiness in nature's work. This lesson shows the reverse. The differences are how a kind stays alive. Each member carries a part of the kind's store that no other member carries in quite the same way. Follow the gene versions back and they join: your line meets the line of every other human, then of every ape, then of rice and of bacteria. Life is one process that has been trying many forms, and each being, you included, is that one life meeting the world in a particular way. Many scientists accept the shared ancestry and would stop before the last sentence, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Variation can look like untidiness in nature's work. This lesson shows the reverse. The differences are how a kind stays alive, and each member carries a part of the kind's store that no other member carries in quite the same way. Follow the gene versions back and they join. Your line meets the line of every other human, then of every ape, then of rice and of bacteria. Life is one process that has been trying many forms, and each being, you included, is that one life meeting the world in a particular way. Many scientists accept the shared ancestry and would stop before the last sentence, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The monk is speaking of rebirth, which science does not test. A child and a birth parent fit his words in a plain way. The child's genes are copies, not the parent's own molecules. Yet they are not something separate from the parent."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "All known living beings use DNA or RNA and read their genes with nearly the same code. This is strong evidence that all life on Earth shares one ancestry."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Does a cell that reads and acts on its genes know something? Is this knowing shared by all life, or is it only chemistry that looks like knowing? Science has not settled this."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.2",
+   "value": "Rice, tigers and people all read genes with one code. What does that make the rice plant to you?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put your hand flat next to another person's hand, or next to your own other hand. Look for one minute at what is the same. Look for one more minute at what is different. Then close your eyes. Take three slow breaths and think of all the hands before yours."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "A police lab can match DNA from a hair or a drop of blood to one person. The pattern of DNA letters differs between people, and close relatives share much of it."
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "She looked across at Iniyan, who was counting the pots a third time. He hated coriander. He had not caught a cold in two years, when everyone else in the family had. She wondered which of his differences were answers, and to what."
+  },
+  {
+   "op": "set",
+   "path": "story.ask.2",
+   "value": "Nobody had 'read' the instructions in the pots. How would you find out what a kind of rice can survive, without reading its DNA?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the pea plant keep a secret for a whole generation?",
+    "a": "A hidden gene version is good at keeping quiet. It spoke up in the grandchildren."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "What did the hidden gene version say to its partner on stage?",
+    "a": "You take the bow today. My turn comes in the grandchildren."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "Why did the rice grain bring a ruler to the party?",
+    "a": "To check that nobody was exactly the same size as anybody else."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Two rice seedlings differ in height. How can you test if the cause is surroundings?",
+    "opts": [
+     "Count their DNA letters at home",
+     "Grow both in the same soil, light and water",
+     "Pick the taller one and call it the true kind"
+    ],
+    "a": 1,
+    "why": "If both grow with the same soil, light and water and still differ, genes may play a part. If they become alike, surroundings were the cause. Counting letters at home is not possible, and calling one the true kind ignores variation.",
+    "outcome": 4
+   }
+  }
+ ]
+}

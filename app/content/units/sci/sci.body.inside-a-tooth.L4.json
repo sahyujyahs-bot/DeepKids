@@ -3,7 +3,7 @@
  "title": "Inside a tooth: enamel, cavities and keeping teeth strong",
  "level": 4,
  "summary": {
-  "text": "The outside of a tooth is the hardest thing in your body, harder than bone. So how can a soft sweet make a hole in it? In this lesson you put pieces of eggshell in water, sugar water and vinegar, and find out which one really does the damage. You look inside a tooth at its three layers, and you learn why a broken bone heals and a hole in a tooth does not. Then you meet fluoride, neem sticks, sharks who never run out of teeth, the mouse who takes milk teeth, and the questions about teeth that scientists still argue over.",
+  "text": "The outside of a tooth is the hardest thing in your body, harder than bone. So how can a soft sweet make a hole in it? You test pieces of eggshell in water, sugar water and vinegar to see which one really does the damage. You look inside a tooth, and learn why a broken bone heals and a hole in a tooth does not. Then you meet fluoride, neem sticks, sharks who never run out of teeth, and questions that scientists still argue over.",
   "art": "A cross-section of a tooth with its three layers, a small sweet and a toothbrush beside it."
  },
  "intro": {
@@ -142,7 +142,7 @@
   {
    "concept": "Teeth are not bones",
    "status": "defined",
-   "definition": "Teeth and bones are both hard and both rich in calcium, but bone is living tissue all the way through and can heal, and enamel is not and cannot.",
+   "definition": "Teeth and bones are both hard and both rich in calcium, but bone is living tissue all the way through and can heal. Enamel is not living tissue and cannot heal.",
    "description": "People often count teeth as part of the skeleton. They are different in an important way. A bone has living cells and blood tubes all through it. Some of the cells keep dissolving old bone, and others build new bone. So a broken arm, held still in a cast, joins itself in a few weeks. Enamel has no cells and no blood at all. Nothing inside it can build or mend. Dentine and pulp are alive, and dentine can thicken a little from the inside. But the outer coat, once lost, is not replaced by the body. This single difference explains why teeth need care that bones do not.",
    "examples": [
     "A cracked bone heals without leaving a gap. A chipped tooth stays chipped until a dentist builds it up.",
@@ -157,7 +157,7 @@
    "concept": "Plaque is a living layer of bacteria that grows on every tooth",
    "status": "defined",
    "definition": "Plaque is a soft, sticky, pale film on the teeth. It is made of bacteria living together in a slime that they make themselves.",
-   "description": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. About 700 kinds have been found in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on it. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
+   "description": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. About 700 kinds have been found in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
    "examples": [
     "Scrape a fingernail gently along a back tooth near the gum before brushing. The white paste on the nail is plaque.",
     "In 1683 Antonie van Leeuwenhoek, a cloth merchant in the Netherlands, looked at scrapings from his own teeth through a lens he had made. He wrote of many tiny living creatures moving about. It was among the first times anyone saw bacteria.",
@@ -174,8 +174,8 @@
    "definition": "Some plaque bacteria feed on sugar and give out acid as their waste. Acid takes mineral out of enamel. This is how a cavity begins.",
    "description": "An acid is a sour substance that can dissolve some solids. Lemon juice and vinegar are acids. Sugar is not an acid, and sugar alone does not harm enamel. The harm comes in two steps. First, bacteria in plaque take in sugar from your food as their own food. As they use it, they give out acid. Second, the acid, held against the tooth by the sticky plaque, pulls mineral out of the enamel. Scientists measure how acid something is on a scale called pH. Plain water is 7, and lower numbers are more acid. Enamel starts to lose mineral when the plaque drops below about 5.5.",
    "examples": [
-    "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar needs bacteria before it can do damage.",
-    "Jaggery, honey, glucose biscuits, sweet tea, fruit juice and white sugar all feed the bacteria. Bacteria do not care which kind of sugar it is.",
+    "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar harms enamel only when plaque bacteria are there to make acid from it.",
+    "Jaggery, honey, glucose biscuits, sweet tea, fruit juice and white sugar all feed the bacteria. Bacteria feed on every kind of sugar.",
     "Sour drinks such as cola and packaged lemon drinks are acid already. They can take mineral from enamel directly, with no help from bacteria."
    ],
    "perspectives": [],
@@ -217,7 +217,7 @@
    "concept": "A real hole in enamel does not grow back, because the cells who built it are gone",
    "status": "defined",
    "definition": "A cavity is a hole in a tooth made by lost mineral. Once the enamel surface has broken into a hole, the body cannot rebuild it.",
-   "description": "Saliva can refill tiny gaps while the surface of the enamel still stands. It cannot build a missing wall. Building enamel needs the special cells who lay crystals in rods, and those cells were lost when the tooth came through the gum. So a hole stays a hole, and bacteria settle inside it where no brush reaches. A dentist can clean out the hole and fill it with a hard material. The filling is a patch. It is not new enamel. This is why keeping the first coat matters so much: you get one coat for each tooth, to last perhaps eighty years.",
+   "description": "Saliva can refill tiny gaps while the surface of the enamel still stands. It cannot build a missing wall. Building enamel needs the special cells who lay crystals in rods, and those cells were lost when the tooth came through the gum. So a hole stays a hole, and bacteria settle inside the hole, where no brush reaches. A dentist can clean out the hole and fill it with a hard material. The filling is a patch. It is not new enamel. This is why keeping the first coat matters so much: you get one coat for each tooth, to last perhaps eighty years.",
    "examples": [
     "A cut in your skin closes in a week, because living skin cells divide and fill the gap. Enamel has no cells to do this.",
     "A filling can last many years, and it may need replacing later."
@@ -285,14 +285,14 @@
    "perspectives": [
     {
      "who": "The Charaka Samhita, an early Indian medical text, in the chapter on daily routine in its first section",
-     "explanation": "It advises cleaning the teeth each morning with a fresh twig from trees with bitter, sharp or drying tastes, crushed at one end, without hurting the gums. It treats mouth care as a daily duty for staying well."
+     "explanation": "It advises cleaning the teeth each morning with a fresh twig from a tree with a bitter, sharp or drying taste. The twig is crushed at one end and used without hurting the gums. It treats mouth care as a daily duty for staying well."
     },
     {
      "who": "Researchers who have compared chewing sticks with toothbrushes",
-     "explanation": "Small trials have found that a chewing stick used carefully can remove about as much plaque as a brush, and that neem and miswak slow some mouth bacteria. The trials are few and short, and a stick gives no fluoride."
+     "explanation": "Small trials have found that a chewing stick used carefully can remove about as much plaque as a brush. They also found that neem and miswak slow some mouth bacteria. The trials are few and short, and a stick gives no fluoride."
     },
     {
-     "who": "Most dental associations",
+     "who": "The World Health Organization and national dental associations",
      "explanation": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. Many accept a properly used chewing stick where it is the custom or where brushes are hard to get."
     }
    ],
@@ -350,6 +350,10 @@
     {
      "who": "Scientists who study the teeth of mammals, the group of animals that feed their young on milk",
      "explanation": "Most mammals have only two sets. One idea is that mammals chew, and chewing needs upper and lower teeth that fit each other exactly. Teeth that kept being replaced would never fit well. Nobody has proved that this is the reason."
+    },
+    {
+     "who": "Biologists who compare how teeth are fixed to the jaw",
+     "explanation": "A shark's teeth sit in soft gum on a jaw of cartilage and are not set in bony sockets, so they come loose easily and are replaced. A mammal's tooth is locked in a bony socket by fibres, which suits chewing hard food but makes replacing it hard. Whether this is a cause or only a result of two sets is not settled."
     }
    ],
    "art": "Five jaws in a row: a shark with rows of teeth, a squirrel with long curved front teeth, an elephant with one huge ridged molar and a tusk, a cow with a pad instead of upper front teeth, and a bird's beak with none.",
@@ -366,7 +370,7 @@
    ],
    "perspectives": [
     {
-     "who": "Scientists who hold the skin-first idea, the older and more widely held view",
+     "who": "Scientists who hold the skin-first idea, the older view, still held by many",
      "explanation": "Shark skin scales and teeth are built the same way and by similar instructions in the body. Early armoured fish were covered in such scales. So teeth are scales that came to be used at the mouth."
     },
     {
@@ -388,7 +392,7 @@
    ],
    "perspectives": [
     {
-     "who": "Families who keep the custom",
+     "who": "Families in India, Korea, Greece, Spain and the United States who keep a tooth custom",
      "explanation": "The custom turns a wobbly, sometimes painful moment into a small celebration of growing up. It ties a child to grandparents and to other children who did the same."
     },
     {
@@ -417,7 +421,7 @@
  "agreed": [
   {
    "text": "Tooth decay is among the most common diseases in the world.",
-   "evidence": "The World Health Organization's 2022 report on mouth health estimated that about 200 crore people have decay in their adult teeth, and about 51 crore children have decay in their milk teeth."
+   "evidence": "The World Health Organization's 2022 report on mouth health gave these estimates. Roughly 200 crore people have decay in their adult teeth. Roughly 51 crore children have decay in their milk teeth."
   },
   {
    "text": "Cavities were rare before farming, and rose sharply twice.",
@@ -433,7 +437,7 @@
    "claim": "Adding a small amount of fluoride to a whole town's drinking water is the best way to protect teeth.",
    "who": "Public health bodies in several countries since 1945, when the city of Grand Rapids in the United States first did it",
    "for": "Early studies found many fewer cavities in children where water was fluoridated. It reaches every family, rich or poor, with no effort on their part.",
-   "against": "Recent reviews find the benefit is smaller now that most people use fluoride toothpaste. In 2024 a United States government review judged that fluoride in water above 1.5 milligrams in a litre is linked with lower scores on thinking tests in children. The effect at the lower levels used in town water is not known. In India, where many wells already hold too much, adding fluoride to water is not done.",
+   "against": "Recent reviews find the benefit is smaller now that most people use fluoride toothpaste. In 2024 a United States government review looked at the studies. It found that water with more than 1.5 milligrams of fluoride in a litre is linked with lower scores on thinking tests in children. The effect at the lower levels used in town water is not known. In India, where many wells already hold too much, adding fluoride to water is not done.",
    "status": "debated",
    "context": "Fluoride on the teeth is well supported. Fluoride in everyone's drinking water is argued over, and it is here to show that the right amount is a real scientific question."
   },
@@ -476,7 +480,7 @@
    "hint": "Compare it with a river, or with a candle flame."
   },
   {
-   "q": "A shark gets thousands of teeth and you get two sets. Is your body badly designed, or is there a gain hidden in the limit?",
+   "q": "A shark grows thousands of teeth in her life. You get 20 milk teeth, then up to 32 adult teeth, and no more. Is your body badly designed, or is there a gain hidden in that limit?",
    "kind": "deep",
    "hint": "Think about what you do with food that a shark does not do."
   },
@@ -535,7 +539,7 @@
    "Meenu closed her fingers round it. It was the oldest thing she owned. It had been with her before her name had. And she could feel, with her tongue, the hard new edge already rising in the gap.",
    "'I have not decided yet,' she said."
   ],
-  "epiphany": "A milk tooth was built by the child's own cells before the child could remember, and taken apart by them too, so the hardest part of a body is also a record of its growing.",
+  "epiphany": "A milk tooth was built by the child's own cells before the child could remember, and taken apart by them too. So the hardest part of a body is also a record of its growing.",
   "ask": [
    "Zoya said the tooth is not rubbish and not treasure. What would you say it is?",
    "Paati said the throw, the coin and the microscope are all ways of marking the same thing. Do you agree?",
@@ -556,9 +560,9 @@
  "roots": {
   "context": "You have looked inside a tooth and found out how a cavity starts. Now we ask what a tooth, and the community living on it, tell us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Eggshell Test, the shell in sugar water stayed hard, and the shell in vinegar went soft. So sugar alone does not harm a tooth. It becomes acid only after mouth bacteria feed on it, and the acid needs time against the enamel. A cavity is made by a tooth, bacteria, sugar and time together. Take away any one, and no cavity forms.",
-   "habit": "We say 'sugar causes cavities' or 'germs cause cavities', as if one thing did the damage alone. Picking one cause makes the others disappear from view. The test shows a result that belongs to several things meeting, and to none of them singly.",
-   "evidence": "Pieces of the same eggshell sat for a day in plain water, sugar water and vinegar. Only the piece in acid softened. The sugar water had sugar and a shell but no bacteria to turn the sugar into acid."
+   "truth": "A tooth sounds like a stone when you tap it, yet its outer surface is never still. Each time you eat, acid pulls a little mineral out. Between meals, saliva carries the same kinds of mineral back in. A tooth stays whole only while the gains keep up with the losses.",
+   "habit": "We think of a tooth as a hard, finished thing, like a stone. The word 'hard' hides that the outer layer gives up mineral and takes it back every day.",
+   "evidence": "On the acid-day strips, the same five sweets gave 30 minutes of acid when eaten together and 150 minutes when spread out. Saliva repairs the tooth between attacks, so what matters is whether it gets enough time."
   },
   "three": {
    "who_am_i": "The hardest part of you was built by cells who are no longer there, before you could remember. On it lives a community of hundreds of kinds of other beings, and your mouth is their whole world. When you ask 'who am I?', your teeth suggest that the answer includes a past you never saw and companions you never chose.",
@@ -570,7 +574,7 @@
    {
     "source": "Udana 1.1, in the Pali Canon of early Buddhism",
     "teaching": "The Buddha, newly awakened, reflects: when this is, that is. From the arising of this, that arises. Things come to be in dependence on other things.",
-    "link": "The lesson's science found exactly this shape in a cavity: when tooth, bacteria, sugar and time are present, decay arises, and when one is absent it does not. The teaching applies the pattern to everything, which is far wider than what the Eggshell Test can show."
+    "link": "The lesson's science found this shape in a cavity. When tooth, bacteria, sugar and time are present, decay arises. When one is missing, it does not. The teaching applies the pattern to everything, which is far wider than what the Eggshell Test can show."
    },
    {
     "source": "Thirukkural, kural 948, by Thiruvalluvar",
@@ -674,7 +678,10 @@
    "WHO 2022 figures: about 200 crore people with decay in adult teeth, about 51 crore children with decay in milk teeth.",
    "Pierre Fauchard 1728, Willoughby Miller 1890, Paul Keyes 1960, and the Vipeholm study of 1945 to 1954.",
    "Udana 1.1, Thirukkural 948, Tattvartha Sutra 5.21.",
-   "About as many bacterial cells as human cells in a body."
+   "About as many bacterial cells as human cells in a body.",
+   "The World Health Organization's view that chewing sticks are acceptable where brushes are hard to get (explanations.15, third view).",
+   "Shark teeth are fixed in soft gum on a cartilage jaw, and mammal teeth are set in bony sockets (explanations.18, second view).",
+   "The 2024 United States National Toxicology Program wording on fluoride above 1.5 milligrams in a litre (challenging.0)."
   ],
   "flashcard_words": [
    "crown",
@@ -851,7 +858,7 @@
   },
   {
    "term": "Sugar",
-   "meaning": "A sweet substance found in jaggery, honey, fruit, white sugar and sweets. Bacteria feed on it.",
+   "meaning": "A sweet substance found in jaggery, honey, fruit, white sugar and sweets. Plaque bacteria feed on sugar.",
    "example": "Jaggery, honey and a ripe mango all hold sugar.",
    "art": "A bowl of jaggery, a spoon of honey and a mango."
   },
@@ -1080,7 +1087,7 @@
      "id": "s1",
      "mins": 5,
      "do": "Take the shell of an egg that has been cooked and eaten. Rinse it under the tap and pat it dry. Break it into 12 pieces, each about the size of a thumbnail. Put the pieces in 4 groups of 3. Label four cups: water, sugar water, lemon water and vinegar.",
-     "say": "We will test four liquids on pieces of the same shell. A tooth is hard mineral, and so is an eggshell. If a liquid can soften the shell, it can probably soften a tooth too.",
+     "say": "We will test four liquids on pieces of the same shell. A tooth is hard mineral, and so is an eggshell. If a liquid can soften the shell, it may be able to soften a tooth too.",
      "kid": "Break the shell into 12 small pieces. Make four groups of 3. Label the four cups.",
      "adult": false,
      "parent": "The shell of a boiled egg is easiest to handle. If you have only raw-egg shells, wash them well and wash your hands after. If you have no eggshell at all, use 4 small pieces of white blackboard chalk, which is also a calcium mineral. Use clear plastic cups if you can, because bubbles are easy to see in them. Wash hands after touching the shell."
@@ -1201,7 +1208,7 @@
    "title": "Front teeth or back teeth: which ones grind better?",
    "mins": 20,
    "days": 1,
-   "context": "In this experiment you chew the same food with your front teeth and with your back teeth, and count how many chews it takes to make it soft. You find out that the shapes of teeth really do different jobs.",
+   "context": "In this experiment you chew the same food with your front teeth and then with your back teeth. You count how many chews it takes to make it soft. You find out that the shapes of teeth really do different jobs.",
    "materials": [
     {
      "item": "a carrot",
@@ -2051,7 +2058,7 @@
    "title": "A coat for a tooth: protect a shell from vinegar",
    "mins": 30,
    "context": "This is a design problem. A dentist paints a thin sealant into the grooves of a molar to keep plaque and acid away. You test home coatings on pieces of eggshell, which stand in for enamel.",
-   "problem": "Find a thin coat that keeps a piece of eggshell safe when it is dipped in vinegar for 10 minutes, using only things you find at home.",
+   "problem": "Find a thin coat that keeps a piece of eggshell safe when it sits in vinegar for 10 minutes. Use only things you find at home.",
    "constraints": [
     "Use only things you can find at home. The coat must be thin, like a coat of paint, and cover the whole piece.",
     "The test is the same for every piece: the same amount of vinegar, the same size of piece, and the same time.",
@@ -2337,7 +2344,7 @@
       "Acid pulls mineral out of the enamel",
       "After many days, a hole forms in the enamel"
      ],
-     "why": "Sugar alone does nothing. Bacteria turn it into acid, and the acid, held on the tooth by plaque, dissolves mineral.",
+     "why": "Sugar alone does nothing. Bacteria turn the sugar into acid, and the acid, held on the tooth by plaque, dissolves mineral.",
      "outcome": 1
     },
     {
@@ -2397,9 +2404,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A small chalky white spot can sometimes be repaired by saliva and fluoride.",
-     "a": true,
-     "why": "True. While the surface is still whole, mineral can be put back. Once the surface has broken into a hole, it cannot.",
+     "p": "A third set of teeth grows in old age to replace worn adult teeth.",
+     "a": false,
+     "why": "False. Humans get two sets, milk teeth and adult teeth. A worn adult tooth is never replaced by the body, so it needs care for a lifetime.",
      "outcome": 3
     },
     {
@@ -2583,11 +2590,11 @@
     },
     {
      "t": "write",
-     "p": "A child says, 'My tooth does not hurt, so it is healthy.' Give two reasons this may be wrong.",
+     "p": "Kavya brushes her front teeth very well and rushes the back ones. Where will cavities most likely start, and why?",
      "lines": 3,
-     "a": "Enamel has no nerves, so a hole in it does not hurt. Pain comes only when decay reaches the dentine or the pulp, which is late. A dentist can find trouble at the painless stage.",
-     "why": "A strong answer says that pain comes late, and that early decay can be found and treated before it hurts.",
-     "outcome": 7
+     "a": "On the back teeth, the molars. Their deep, narrow grooves hold food and plaque, and a rushed brush does not reach into them. Brushing the front teeth well does not clean the grooves.",
+     "why": "A strong answer names the molar grooves and says that plaque must be rubbed off from every surface.",
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2628,15 +2635,15 @@
     },
     {
      "t": "mcq",
-     "p": "One village has children with brown-patched teeth and the next village does not. What could explain it?",
+     "p": "Why does a dentist paint a sealant on new back molars?",
      "opts": [
-      "One village brushes with a datun",
-      "Their wells draw water from rocks with different fluoride",
-      "The children in one village eat more fruit"
+      "Front teeth never get cavities",
+      "The deep grooves can hide plaque and food",
+      "Molars have no enamel to protect them"
      ],
      "a": 1,
-     "why": "Fluoride is in rocks, and wells take it up. Different rocks give different fluoride, so the water in two villages can differ.",
-     "outcome": 4
+     "why": "Molars have deep, narrow grooves where a brush may not reach. A sealant fills them in. Molars do have enamel, and front teeth can get cavities too.",
+     "outcome": 7
     },
     {
      "t": "draw",
@@ -2817,15 +2824,14 @@
     },
     {
      "t": "fill",
-     "p": "Rinsing with water does not shift plaque because the slime is ____ to the tooth.",
+     "p": "A child needs only a ____-sized blob of fluoride toothpaste, and should spit it out.",
      "a": [
-      "stuck",
-      "glued",
-      "stuck on",
-      "sticky"
+      "pea",
+      "a pea",
+      "pea-sized"
      ],
-     "why": "Plaque is a slime that bacteria make to glue themselves down, so plaque has to be rubbed off.",
-     "outcome": 5
+     "why": "A pea-sized blob gives enough fluoride to protect enamel. Swallowing a lot of fluoride while the teeth form can cause fluorosis.",
+     "outcome": 4
     },
     {
      "t": "odd",
@@ -2871,7 +2877,7 @@
     "Sugar soaks in and softens the tooth from inside"
    ],
    "a": 0,
-   "why": "Sugar alone does not harm enamel. Bacteria make acid from it, and the acid takes out mineral. Scratching and soaking are not what happens.",
+   "why": "Sugar alone does not harm enamel. Bacteria make acid from the sugar, and the acid takes out mineral. Scratching and soaking are not what happens.",
    "outcome": 1
   },
   {
@@ -3024,7 +3030,7 @@
   "A friend says that a tooth that does not hurt cannot have a hole. What would you ask her to find out?",
   "Bacteria in your mouth only make acid when they are fed sugar. When do you think your teeth get the longest rest in a day?",
   "Your enamel was built before you were born and can never be rebuilt. How would you look after something that you cannot replace?",
-  "If you could choose a second set of teeth like a shark's, that comes again and again, what would you want to be different about your life?"
+  "If you could have shark teeth that come again and again, what would you want to be different about your life?"
  ],
  "jokes": [
   {
@@ -3056,8 +3062,8 @@
    "a": "They come at 17 and nobody sends them a reminder."
   },
   {
-   "j": "Why did the toothbrush get a job at the post office?",
-   "a": "She was great at delivering clean smiles."
+   "j": "Why did the shark's dentist bill take so long to write?",
+   "a": "Counting the teeth took all day, and then he lost one and had to start again."
   },
   {
    "j": "What did the tooth say to the bacteria who wanted to throw a party?",
@@ -3079,7 +3085,7 @@
    "explain": "Each of the 20 milk teeth is replaced by one adult tooth, so 20 of the adult teeth have a milk tooth before them. The rest are 32 - 20 = 12. These are the 12 back molars, which come up behind the milk teeth with nothing falling out to make room.",
    "math_unit": "math.addition-subtraction.word-problems.L4",
    "context": "This problem counts the teeth that come with no milk tooth to replace.",
-   "why_maths": "A subtraction finds the teeth that are new, and it shows why the first molars at about six are adult teeth that need care for a lifetime."
+   "why_maths": "A subtraction finds the teeth that are new. It shows why the first molars at about six are adult teeth that need care for a lifetime."
   }
  ],
  "song": {
