@@ -679,9 +679,9 @@ Nobody answered, because Alamelu and Pechi had gone home, and Meenal did not kno
    **Answer:** Answers vary. A good answer asks something like how much fresh air a room needs for children to think well, and suggests a test with different air changes.. *Why:* A strong answer is a real open question with a first step to test it.
 
 ## Videos
-- **How a room is ventilated: air in and air out** (A school-science channel to be chosen, 5 min) id `to find`: To see how warm air rises and leaves through a high opening while cooler air enters low down. *Check:* No video id has been confirmed. Choose a clip that shows airflow arrows or smoke in a model room, and preview it first.
-- **Courtyard houses and jaali screens of India** (An architecture or heritage channel to be chosen, 6 min) id `to find`: To see how courtyards, jaalis and thick walls keep Indian houses fresh without electricity. *Check:* No video id has been confirmed. Choose a clip from an Indian architecture source and preview it first.
-- **How termite mounds breathe** (A nature-documentary or university channel to be chosen, 4 min) id `to find`: To see how a termite mound lets air flow through its walls and tunnels. *Check:* No video id has been confirmed. Choose a clip that shows the mound's tunnels and preview it first.
+- **The Science of Ventilation** (MAGIC, TAPAS & CO-TRACE Projects, 4 min) id `Nn9pRUv8o_8`: To see how air moves in and out of a room, and why warm used air leaves from high up. *Check:* 
+- **Courtyard Ventilation System | Sustainable Design Explained** (Archi notes, 5 min) id `DmAzTIz9cyQ`: To see how a courtyard and its openings draw air through a building and keep it cool. *Check:* 
+- **See How Termites Inspired a Building That Can Cool Itself** (Decoder (National Geographic), 4 min) id `620omdSZzBs`: To see how a building copies the way termite mounds move air to stay fresh and cool. *Check:* 
 
 ## Quiz
 1. (mcq) A family sleeps in a shut bedroom and the air feels heavy by morning. What has mostly changed?  

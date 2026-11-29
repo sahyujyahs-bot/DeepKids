@@ -1,0 +1,38 @@
+{
+ "unit": "sci.plants.new-plants-without-seeds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Propagating Rose Cuttings (2 Minute Guide)",
+    "channel": "Horticulture Co",
+    "mins": 2,
+    "youtube": "e1yAJQ_NTZQ",
+    "why": "To see a rose stem cut at a node and set in soil, where it grows into a new plant."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Miracle Leaf: Bryophyllum - Vegetative Reproduction Explained!",
+    "channel": "Toppscholars",
+    "mins": 2,
+    "youtube": "tC5s79zUzr4",
+    "why": "To see how new plants grow from the notches of a Bryophyllum leaf, with no seed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Banana Plant Tissue Culture: Complete Procedure",
+    "channel": "Discover Agriculture",
+    "mins": 5,
+    "youtube": "Y9Ot_2YK8-A",
+    "why": "To see how a small piece of banana shoot is grown into many new plants, with no seed."
+   }
+  }
+ ]
+}

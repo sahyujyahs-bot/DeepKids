@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.circuits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Simple Electric Circuit Explained | Battery, Bulb, Switch",
+    "channel": "Basic Science for Kids",
+    "mins": 2,
+    "youtube": "xurAVQ9sFtw",
+    "why": "To see a loop of cell, bulb and switch built, and the switch opened and closed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Investigating the effect of number of cells in series on bulb brightness",
+    "channel": "Learn Science",
+    "mins": 7,
+    "youtube": "4CDbPO73T68",
+    "why": "To see how adding cells in a row makes a bulb brighter, as in the cell test."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How does an Electric Fuse Work?",
+    "channel": "It's AumSum Time",
+    "mins": 11,
+    "youtube": "HqPHoXRwX5E",
+    "why": "To see a thin fuse wire melt and break the loop when the current is too large."
+   }
+  }
+ ]
+}

@@ -3051,31 +3051,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How the large intestine takes back water",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see where water is taken back from the food tube, which the Soak Test models.",
-   "check": "Search for a short, accurate video on the large intestine. Check that it does not call fibre useless or stool poison."
+   "title": "How the Large Intestine Absorbs Water & Forms Waste",
+   "channel": "Health WHYS",
+   "mins": 2,
+   "youtube": "M2-ZBvLc4Lo",
+   "why": "To see where water is taken back from the food tube, and how the stool is formed."
   },
   {
-   "title": "Why handwashing with soap works",
-   "channel": "",
+   "title": "How does soap work? - Science of Safety",
+   "channel": "SAIF Corporation",
    "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see soap lifting the oil that holds germs, to go with Brown Hands.",
-   "check": "Search for a clear video that shows soap, oil and water. Check that it names 20 seconds of rubbing."
+   "youtube": "q9I1JS57nfs",
+   "why": "To see how soap breaks up the oil that holds germs, so that water can wash them away."
   },
   {
-   "title": "ORS and the doctor who used it in 1971",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how a drink of sugar, salt and water saved lives in refugee camps and in homes since.",
-   "check": "Search for a video about Dilip Mahalanabis or ORS. Check that the facts match the lesson."
+   "title": "Oral Rehydration Therapy",
+   "channel": "Cincinnati Children's",
+   "mins": 4,
+   "youtube": "tES2gvWUC0w",
+   "why": "To see how a drink of sugar, salt and water helps a child keep water in the body when they have diarrhoea."
   }
  ],
  "buy": [

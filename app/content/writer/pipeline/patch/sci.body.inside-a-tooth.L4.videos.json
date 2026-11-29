@@ -1,0 +1,38 @@
+{
+ "unit": "sci.body.inside-a-tooth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Tooth Structure",
+    "channel": "It's AumSum Time",
+    "mins": 3,
+    "youtube": "rHo_kbOgFcw",
+    "why": "To see the layers of a tooth named, to go with the dough tooth."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What causes cavities?",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "zGoBFU1q4g0",
+    "why": "To see how bacteria, sugar and acid wear down enamel to make a cavity."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Mega Wow | Why Are Shark Teeth Different?",
+    "channel": "PBS KIDS",
+    "mins": 9,
+    "youtube": "YXxjvR5wL9U",
+    "why": "To see how the teeth of different sharks differ in shape, and what each shape is for."
+   }
+  }
+ ]
+}

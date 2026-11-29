@@ -545,9 +545,9 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
    **Answer:** ['Air enters the leaf', 'It travels down the hollow tube in the stalk', 'It reaches the roots in the mud']. *Why:* Air goes in at the top, travels down the tubes in the stalk, and reaches the roots that are in the mud.
 
 ## Videos
-- **The lotus effect: why water rolls off a lotus leaf** (, 5 min) id `to find`: To see drops of water roll off a lotus leaf and carry dust away, and how this has been copied. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How a banyan tree grows hanging roots** (, 5 min) id `to find`: To see the hanging roots of a banyan reach the ground and become new trunks. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How a plant senses light and bends towards the light** (, 5 min) id `to find`: To see a plant bend towards light, as the shoots do in the sprout box. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
+- **Science behind Hydrophobic technologies | The lotus effect** (Untangle Club, 6 min) id `MU_tPRIrclE`: To see why water drops roll off a lotus leaf, and how people have copied this. *Check:* 
+- **Why Does the Banyan Tree Have Hanging Roots?** (Why Why Lab, 4 min) id `1j-38KMHL_U`: To see how a banyan sends roots down from its branches, and they become new trunks. *Check:* 
+- **Phototropism Explained** (Science Sauce, 4 min) id `HmHvWDeTt7Y`: To see how a plant bends towards light, as the shoots do in the sprout box. *Check:* 
 
 ## Quiz
 1. (mcq) A seed lands in a crack in a wall in the rain. What does the seed need to start growing?  

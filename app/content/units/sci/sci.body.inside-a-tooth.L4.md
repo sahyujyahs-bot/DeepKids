@@ -742,9 +742,9 @@ Meenu closed her fingers round it. It was the oldest thing she owned. It had bee
    **Answer:** An X-ray picture, because it only shows what is there. The other three change the tooth or its place: a coat, a patch and a push.. *Why:* A sealant coats, a filling patches and braces move teeth. An X-ray changes nothing.
 
 ## Videos
-- **Inside a tooth: enamel, dentine and pulp** (, 4 min) id `to find`: To see a tooth cut in half and each layer named, to go with the dough tooth. *Check:* Search for a short video that shows the three layers and does not claim that enamel can regrow. Check the id and the length before use.
-- **How a cavity forms: bacteria, sugar and acid** (, 5 min) id `to find`: To see plaque bacteria and acid acting on enamel, which the eggshell test cannot show. *Check:* Search for a video that explains the steps and the loss and return of mineral. Check that it does not blame sugar alone.
-- **Teeth of different animals: sharks, elephants and squirrels** (, 5 min) id `to find`: To see shark tooth rows, elephant teeth and a gnawing rodent's front teeth, for the matching game. *Check:* Search for a short, accurate video on animal teeth. Check that it matches the facts on the cards before use.
+- **Tooth Structure** (It's AumSum Time, 3 min) id `rHo_kbOgFcw`: To see the layers of a tooth named, to go with the dough tooth. *Check:* 
+- **What causes cavities?** (TED-Ed, 5 min) id `zGoBFU1q4g0`: To see how bacteria, sugar and acid wear down enamel to make a cavity. *Check:* 
+- **Mega Wow | Why Are Shark Teeth Different?** (PBS KIDS, 9 min) id `YXxjvR5wL9U`: To see how the teeth of different sharks differ in shape, and what each shape is for. *Check:* 
 
 ## Quiz
 1. (mcq) Why does a dentist's scraper not hurt on healthy enamel?  

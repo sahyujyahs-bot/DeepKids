@@ -2527,31 +2527,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Where does tap water come from?",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow water from rain and rivers through a cleaning works and pipes to a tap.",
-   "check": "A parent should search for a short video with this title or subject and watch it before the child does."
+   "title": "How Does Water Get to Your House?",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "cGi4PugN4qY",
+   "why": "To follow water from its source, through the pipes, to the tap in your home."
   },
   {
-   "title": "How to wash your hands well",
-   "channel": "",
+   "title": "Germ Smart Kids: How-To Handwashing",
+   "channel": "Saskatchewan Health Authority",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see hand washing with soap and a small amount of water, and why it matters.",
-   "check": "A parent should search for a short video with this title or subject and watch it before the child does."
+   "youtube": "eNmte6Xe3R4",
+   "why": "To see the steps of washing hands well with soap and a little water."
   },
   {
-   "title": "The life of a mosquito: from water to wings",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how young mosquitoes grow in still water, and why a lid and weekly scrubbing help.",
-   "check": "A parent should search for a short video with this title or subject and watch it before the child does."
+   "title": "Life Cycle of a Mosquito - MeitY OLabs",
+   "channel": "amritacreate",
+   "mins": 3,
+   "youtube": "mroLfTPhL90",
+   "why": "To see how a mosquito grows from egg to larva to adult, which needs still water."
   }
  ],
  "buy": [

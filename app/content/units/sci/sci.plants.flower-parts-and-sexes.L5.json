@@ -1323,31 +1323,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Parts of a flower and how pollination works",
-   "channel": "A school-science channel to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the sepals, petals, stamens and carpel drawn and named, and to see pollen carried from an anther to a stigma.",
-   "check": "No video id has been confirmed. Choose one that names the four rings and shows pollen landing on a stigma, and preview it first."
+   "title": "Look Inside a Flower!",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "R9sn7HZM7uY",
+   "why": "To see a flower opened up, with its sepals, petals, stamens and carpel named."
   },
   {
-   "title": "A pollen tube growing under a microscope",
-   "channel": "A university or science-museum channel to be chosen",
+   "title": "Why do POLLEN TUBES grow out of pollen?",
+   "channel": "Microbehunter",
    "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a pollen grain put out a tube and grow towards an ovule, which is too small to see at home.",
-   "check": "No video id has been confirmed. Choose a short real microscope clip and preview it first."
+   "youtube": "pIgAUvyYfcc",
+   "why": "To watch a pollen grain under a microscope put out a tube that grows towards the ovules."
   },
   {
-   "title": "The fig and the fig wasp",
-   "channel": "A nature-documentary channel to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a tiny female wasp enters a fig to pollinate the flowers and lay her eggs.",
-   "check": "No video id has been confirmed. Choose a clip that shows the wasp entering the fig and preview it first."
+   "title": "Are there really dead wasps in figs?",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "WRfZf43dnj8",
+   "why": "To see how a fig wasp carries pollen into a fig, so that its seed-making parts can be fertilised."
   }
  ],
  "buy": [

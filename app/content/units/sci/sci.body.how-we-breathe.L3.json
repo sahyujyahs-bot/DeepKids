@@ -3447,31 +3447,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How the lungs work: from the nose to the air sacs (find a clear animated explainer)",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the path of air and the branching tubes moving in a picture.",
-   "check": "Find a short animated video that shows the air path and the air sacs. Open it and check that it is accurate before using it."
-  },
-  {
-   "title": "Why we breathe faster when we exercise (find a clear explainer)",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how carbon dioxide in the blood tells the brain to speed up breathing.",
-   "check": "Find a short video that explains the carbon dioxide signal, not just 'we need more oxygen'. Open it and check that it is accurate before using it."
-  },
-  {
-   "title": "How a fish breathes: gills at work (find a clear video with real fish)",
-   "channel": "to be found",
+   "title": "How do lungs work?",
+   "channel": "TED-Ed",
    "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the gill covers open and close and the red folds inside.",
-   "check": "Find a short video of a fish's gills. Open it and check that it is accurate before using it."
+   "youtube": "8NUxvJS-_0k",
+   "why": "To see the path air takes into the lungs, and the tiny air sacs at the end of it."
+  },
+  {
+   "title": "Why Do We Breathe Faster When We Run?",
+   "channel": "Super Simple Science Stories",
+   "mins": 8,
+   "youtube": "gJUwh5-Yjmo",
+   "why": "To see why breathing speeds up during exercise, which the card explains with carbon dioxide."
+  },
+  {
+   "title": "How Do Fish Breathe? | Animal Science for Kids",
+   "channel": "SciShow Kids",
+   "mins": 3,
+   "youtube": "zj5v3n6Nlm8",
+   "why": "To see how a fish takes oxygen from water through its gills."
   }
  ],
  "warmup": [

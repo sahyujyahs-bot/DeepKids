@@ -710,9 +710,9 @@ Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will lea
    **Answer:** A card with the child's name, a grown-up's phone number in three chunks and a meeting point, in large letters, and nothing else.. *Why:* A helper must read the card in seconds, so only what is needed is on it.
 
 ## Videos
-- **How the Indian post office sorts and delivers a letter (find a clear explainer)** (to be found, 4 min) id `to find`: To see how a letter is sorted by PIN code and carried to a door. *Check:* Find a short video from India Post or a science channel. Open it and check that it is accurate before using it.
-- **What to do if you are lost: stop, stay, choose, tell (find a child-safety video from India)** (to be found, 4 min) id `to find`: To see the four steps shown with real children and helpers. *Check:* Find a short child-safety video made in India. Open it and check that it is accurate and calm before using it.
-- **How slow breathing calms the body (find a clear explainer for children)** (to be found, 4 min) id `to find`: To see how a slow breath turns down the body's alarm. *Check:* Find a short video for children on slow breathing. Open it and check that it is accurate before using it.
+- **Indian Postal System | How is pin code assigned in India** (Learn with Veena Iyer, 8 min) id `W_dmf7EKeEU`: To see how each PIN code is given to an area, so that letters can be sorted by place. *Check:* 
+- **Know What to Do if You Get Lost (Signing Savvy) S2 E3** (WonderGrove Kids, 3 min) id `fFU7c7D8X6A`: To see what a child should do if they get lost, shown in sign language. *Check:* 
+- **Breathing Exercises for Kids - Calming SeaStar Breathing** (Moshi Kids, 9 min) id `SmLnUdUea5k`: To try a slow, calm breath with a child, and see how slow breathing settles the body. *Check:* 
 
 ## Quiz
 1. (mcq) Meena needs to post a letter, buy medicine and borrow a book. Which three places does she go to?  

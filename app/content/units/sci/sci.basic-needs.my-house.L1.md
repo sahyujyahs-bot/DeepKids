@@ -516,8 +516,8 @@ At the top she wrote MY HOUSE. She looked at the words for a while. Then she put
    **Answer:** a stilt house → People make it; a baya weaver's nest → Other beings make it; a houseboat → People make it; a honeybee hive → Other beings make it; a tent of yak hair → People make it. *Why:* People and other beings both build homes. We build from what the place gives, just as a weaver bird does.
 
 ## Videos
-- **Different kinds of houses around the world** (, 5 min) id `to find`: To see houses of many kinds, such as stilt houses, tents and houseboats, and the weather each one suits. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How birds build nests** (, 5 min) id `to find`: To watch a weaver bird, a tailorbird or a sparrow build a home from what is near. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
+- **DIFFERENT HOMES AROUND THE WORLD for kids** (Love2Learn with Miss Ellis, 4 min) id `44U0UEvR2-Q`: To see houses of many kinds from around the world, and what each one is made of. *Check:* 
+- **Inside the world of weaverbirds' stunning nest creation** (BBC Global, 4 min) id `xVdqD0ELtqk`: To see a weaver bird build a home from what is near, as people build houses from what is near. *Check:* 
 - **How a house keeps cool without a fan** (, 5 min) id `to find`: To see how thick walls, jaalis, ventilators and white roofs help a house stay cool. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
 
 ## Quiz

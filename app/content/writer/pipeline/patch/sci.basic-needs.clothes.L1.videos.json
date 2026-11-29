@@ -1,0 +1,38 @@
+{
+ "unit": "sci.basic-needs.clothes.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Cotton Is Made into Clothes | Explained for Kids",
+    "channel": "Whimsy Wonders",
+    "mins": 6,
+    "youtube": "-oi2uOK11jE",
+    "why": "To follow cotton from the plant to the cloth, and then to a shirt."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How silkworms make silk",
+    "channel": "Vox",
+    "mins": 2,
+    "youtube": "77ktNSPFbwQ",
+    "why": "To see a silkworm spin a cocoon, which is the thread that silk cloth is made from."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Silk Sarees manufacturing in Kanchipuram | Handloom Process",
+    "channel": "Kanchipuram Silks",
+    "mins": 11,
+    "youtube": "6MaLg4PaI0c",
+    "why": "To see threads woven on a handloom in Kanchipuram, in southern India."
+   }
+  }
+ ]
+}

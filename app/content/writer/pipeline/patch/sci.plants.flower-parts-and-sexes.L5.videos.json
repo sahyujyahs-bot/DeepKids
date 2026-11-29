@@ -1,0 +1,38 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Look Inside a Flower!",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "R9sn7HZM7uY",
+    "why": "To see a flower opened up, with its sepals, petals, stamens and carpel named."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why do POLLEN TUBES grow out of pollen?",
+    "channel": "Microbehunter",
+    "mins": 3,
+    "youtube": "pIgAUvyYfcc",
+    "why": "To watch a pollen grain under a microscope put out a tube that grows towards the ovules."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Are there really dead wasps in figs?",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "WRfZf43dnj8",
+    "why": "To see how a fig wasp carries pollen into a fig, so that its seed-making parts can be fertilised."
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.community.neighbourhood-and-help.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Indian Postal System | How is pin code assigned in India",
+    "channel": "Learn with Veena Iyer",
+    "mins": 8,
+    "youtube": "W_dmf7EKeEU",
+    "why": "To see how each PIN code is given to an area, so that letters can be sorted by place."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Know What to Do if You Get Lost (Signing Savvy) S2 E3",
+    "channel": "WonderGrove Kids",
+    "mins": 3,
+    "youtube": "fFU7c7D8X6A",
+    "why": "To see what a child should do if they get lost, shown in sign language."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Breathing Exercises for Kids - Calming SeaStar Breathing",
+    "channel": "Moshi Kids",
+    "mins": 9,
+    "youtube": "SmLnUdUea5k",
+    "why": "To try a slow, calm breath with a child, and see how slow breathing settles the body."
+   }
+  }
+ ]
+}

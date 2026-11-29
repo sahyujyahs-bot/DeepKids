@@ -689,8 +689,8 @@ Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry 
    **Answer:** A poster that shows washing with soap and running water for 15 minutes, telling a grown-up, going to a doctor and having the injections.. *Why:* A good poster puts the steps in order and is calm, not frightening.
 
 ## Videos
-- **How dogs cool down: panting and the wet tongue (find a clear vet or science explainer)** (to be found, 4 min) id `to find`: To see a real dog pant and hear how water drying from the tongue cools the body. *Check:* Find a short video from a vet or a science channel that shows panting in a dog. Open it and check that it is accurate before using it.
-- **How to meet a dog safely and read a dog's body (find a clear animal-welfare video)** (to be found, 5 min) id `to find`: To see friendly and keep-away body language in real dogs. *Check:* Find a short video from a vet or an animal welfare group that shows safe meeting and body language. Open it and check that it is accurate before using it.
+- **Why Do Dogs Pant?** (SciShow, 3 min) id `R8sxpxXjSBs`: To see why a dog pants, and how the water in its mouth helps cool the body. *Check:* 
+- **How to Approach a Dog Safely** (Union Lake Veterinary Hospital, 6 min) id `mJOth6Qk92o`: To see how to meet a dog safely and how a friendly or worried dog shows it with the body. *Check:* 
 - **Helping birds in summer: a shallow dish of water (find a bird-watching explainer from India)** (to be found, 4 min) id `to find`: To see how birds use a water dish and how families keep it clean. *Check:* Find a short video from an Indian bird-watching group. Open it and check that it is accurate before using it.
 
 ## Quiz

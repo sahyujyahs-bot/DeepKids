@@ -553,9 +553,9 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
    **Answer:** ['One mug of water for washing hands', 'One bucket bath', 'A shower left running for five minutes']. *Why:* A mug holds less than a litre. A bucket bath uses about 15 to 20 litres. A five-minute shower can use two or three buckets.
 
 ## Videos
-- **Where does tap water come from?** (, 5 min) id `to find`: To follow water from rain and rivers through a cleaning works and pipes to a tap. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How to wash your hands well** (, 5 min) id `to find`: To see hand washing with soap and a small amount of water, and why it matters. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **The life of a mosquito: from water to wings** (, 5 min) id `to find`: To see how young mosquitoes grow in still water, and why a lid and weekly scrubbing help. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
+- **How Does Water Get to Your House?** (SciShow Kids, 4 min) id `cGi4PugN4qY`: To follow water from its source, through the pipes, to the tap in your home. *Check:* 
+- **Germ Smart Kids: How-To Handwashing** (Saskatchewan Health Authority, 5 min) id `eNmte6Xe3R4`: To see the steps of washing hands well with soap and a little water. *Check:* 
+- **Life Cycle of a Mosquito - MeitY OLabs** (amritacreate, 3 min) id `mroLfTPhL90`: To see how a mosquito grows from egg to larva to adult, which needs still water. *Check:* 
 
 ## Quiz
 1. (mcq) A street has no taps inside the homes. Where might a family get water?  

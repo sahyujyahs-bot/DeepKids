@@ -1,0 +1,38 @@
+{
+ "unit": "sci.plants.plants-near-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Science behind Hydrophobic technologies | The lotus effect",
+    "channel": "Untangle Club",
+    "mins": 6,
+    "youtube": "MU_tPRIrclE",
+    "why": "To see why water drops roll off a lotus leaf, and how people have copied this."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Does the Banyan Tree Have Hanging Roots?",
+    "channel": "Why Why Lab",
+    "mins": 4,
+    "youtube": "1j-38KMHL_U",
+    "why": "To see how a banyan sends roots down from its branches, and they become new trunks."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Phototropism Explained",
+    "channel": "Science Sauce",
+    "mins": 4,
+    "youtube": "HmHvWDeTt7Y",
+    "why": "To see how a plant bends towards light, as the shoots do in the sprout box."
+   }
+  }
+ ]
+}

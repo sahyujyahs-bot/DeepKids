@@ -3096,31 +3096,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Inside a tooth: enamel, dentine and pulp",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a tooth cut in half and each layer named, to go with the dough tooth.",
-   "check": "Search for a short video that shows the three layers and does not claim that enamel can regrow. Check the id and the length before use."
+   "title": "Tooth Structure",
+   "channel": "It's AumSum Time",
+   "mins": 3,
+   "youtube": "rHo_kbOgFcw",
+   "why": "To see the layers of a tooth named, to go with the dough tooth."
   },
   {
-   "title": "How a cavity forms: bacteria, sugar and acid",
-   "channel": "",
+   "title": "What causes cavities?",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see plaque bacteria and acid acting on enamel, which the eggshell test cannot show.",
-   "check": "Search for a video that explains the steps and the loss and return of mineral. Check that it does not blame sugar alone."
+   "youtube": "zGoBFU1q4g0",
+   "why": "To see how bacteria, sugar and acid wear down enamel to make a cavity."
   },
   {
-   "title": "Teeth of different animals: sharks, elephants and squirrels",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see shark tooth rows, elephant teeth and a gnawing rodent's front teeth, for the matching game.",
-   "check": "Search for a short, accurate video on animal teeth. Check that it matches the facts on the cards before use."
+   "title": "Mega Wow | Why Are Shark Teeth Different?",
+   "channel": "PBS KIDS",
+   "mins": 9,
+   "youtube": "YXxjvR5wL9U",
+   "why": "To see how the teeth of different sharks differ in shape, and what each shape is for."
   }
  ],
  "buy": [

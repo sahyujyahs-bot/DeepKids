@@ -717,9 +717,9 @@ Lakshmamma did not answer straight away. She looked at the drawing for a while. 
    **Answer:** Answers vary. A strong answer asks how long the waste rested, whether germs were checked, and who is trained to empty the pit.. *Why:* Both views are real. The hazard and the value are both true. The skill is to keep the germs away from mouths while giving the rest back to the soil.
 
 ## Videos
-- **How the large intestine takes back water** (, 4 min) id `to find`: To see where water is taken back from the food tube, which the Soak Test models. *Check:* Search for a short, accurate video on the large intestine. Check that it does not call fibre useless or stool poison.
-- **Why handwashing with soap works** (, 3 min) id `to find`: To see soap lifting the oil that holds germs, to go with Brown Hands. *Check:* Search for a clear video that shows soap, oil and water. Check that it names 20 seconds of rubbing.
-- **ORS and the doctor who used it in 1971** (, 5 min) id `to find`: To hear how a drink of sugar, salt and water saved lives in refugee camps and in homes since. *Check:* Search for a video about Dilip Mahalanabis or ORS. Check that the facts match the lesson.
+- **How the Large Intestine Absorbs Water & Forms Waste** (Health WHYS, 2 min) id `M2-ZBvLc4Lo`: To see where water is taken back from the food tube, and how the stool is formed. *Check:* 
+- **How does soap work? - Science of Safety** (SAIF Corporation, 3 min) id `q9I1JS57nfs`: To see how soap breaks up the oil that holds germs, so that water can wash them away. *Check:* 
+- **Oral Rehydration Therapy** (Cincinnati Children's, 4 min) id `tES2gvWUC0w`: To see how a drink of sugar, salt and water helps a child keep water in the body when they have diarrhoea. *Check:* 
 
 ## Quiz
 1. (mcq) Zoya says a glass of milk is full of fibre. What is true?  

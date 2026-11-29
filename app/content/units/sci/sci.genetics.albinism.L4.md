@@ -821,8 +821,8 @@ The white seedling was leaning, very slightly, to the east.
 
 ## Videos
 - **Why Are Some People Albino?** (Seeker, 3 min) id `cHRM2S_fBOk`: Shows how a changed gene stops the body making melanin, the card on what the gene does. *Check:* 
-- **Are White Tigers Albino?** (Turpentine Creek Wildlife Refuge, 4 min) id `vPobgOmMF9w`: Explains that a white tiger keeps the black stripes and blue eyes, so she is not albino. *Check:* 
-- **How Does A Seed Become A Plant?** (SciShow Kids, 4 min) id `tkFPyue5X3Q`: Shows a young plant living on the seed's store before the first leaves make food, like the pale seedling card. *Check:* 
+- **Are White Tigers Albino?** (Turpentine Creek Wildlife Refuge, 4 min) id `vPobgOmMF9w`: Explains that a white tiger keeps its black stripes and blue eyes, so it is not albino. *Check:* 
+- **How Does A Seed Become A Plant?** (SciShow Kids, 4 min) id `tkFPyue5X3Q`: Shows a young plant living on its seed store before its first leaves make food, like the pale seedling card. *Check:* 
 
 ## Quiz
 1. (mcq) Which is true about white things in general?  
@@ -930,6 +930,7 @@ The white seedling was leaning, very slightly, to the east.
 Two Copies, One Colour (sci.genetics.L4): Topic-level song
 
 ## Links
+- [Gene Expression Essentials (PhET simulation)](https://phet.colorado.edu/en/simulations/gene-expression-essentials) · simulation: A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea.
 - [Gene Expression Essentials (PhET simulation)](https://phet.colorado.edu/en/simulations/gene-expression-essentials) · simulation: A free interactive that shows how a gene's instruction becomes a protein, for older children who want to test the idea.
 
 ## Things to buy

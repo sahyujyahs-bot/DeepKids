@@ -806,9 +806,9 @@ Mariyam akka lifted her oars and let the boat drift. 'I have asked myself that a
    **Answer:** A long breath out slows the heartbeat a little, and many people find that it calms them. Science has measured that, but has not fully explained how breathing and feelings are linked.. *Why:* A strong answer says what has been measured and where the explanation ends.
 
 ## Videos
-- **How the lungs work: from the nose to the air sacs (find a clear animated explainer)** (to be found, 5 min) id `to find`: To see the path of air and the branching tubes moving in a picture. *Check:* Find a short animated video that shows the air path and the air sacs. Open it and check that it is accurate before using it.
-- **Why we breathe faster when we exercise (find a clear explainer)** (to be found, 4 min) id `to find`: To see how carbon dioxide in the blood tells the brain to speed up breathing. *Check:* Find a short video that explains the carbon dioxide signal, not just 'we need more oxygen'. Open it and check that it is accurate before using it.
-- **How a fish breathes: gills at work (find a clear video with real fish)** (to be found, 3 min) id `to find`: To see the gill covers open and close and the red folds inside. *Check:* Find a short video of a fish's gills. Open it and check that it is accurate before using it.
+- **How do lungs work?** (TED-Ed, 3 min) id `8NUxvJS-_0k`: To see the path air takes into the lungs, and the tiny air sacs at the end of it. *Check:* 
+- **Why Do We Breathe Faster When We Run?** (Super Simple Science Stories, 8 min) id `gJUwh5-Yjmo`: To see why breathing speeds up during exercise, which the card explains with carbon dioxide. *Check:* 
+- **How Do Fish Breathe? | Animal Science for Kids** (SciShow Kids, 3 min) id `zj5v3n6Nlm8`: To see how a fish takes oxygen from water through its gills. *Check:* 
 
 ## Quiz
 1. (mcq) A speck of dust gets past the nose hairs. What catches it next?  

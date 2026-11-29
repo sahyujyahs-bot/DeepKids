@@ -1,0 +1,38 @@
+{
+ "unit": "sci.water.water-at-home.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Does Water Get to Your House?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "cGi4PugN4qY",
+    "why": "To follow water from its source, through the pipes, to the tap in your home."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Germ Smart Kids: How-To Handwashing",
+    "channel": "Saskatchewan Health Authority",
+    "mins": 5,
+    "youtube": "eNmte6Xe3R4",
+    "why": "To see the steps of washing hands well with soap and a little water."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Life Cycle of a Mosquito - MeitY OLabs",
+    "channel": "amritacreate",
+    "mins": 3,
+    "youtube": "mroLfTPhL90",
+    "why": "To see how a mosquito grows from egg to larva to adult, which needs still water."
+   }
+  }
+ ]
+}

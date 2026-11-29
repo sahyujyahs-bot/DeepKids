@@ -1,9 +1,9 @@
 # Diseases of modern living: sugar, salt, weight and iron
 `sci.health.diseases-of-modern-living.L5`
 
-**Summary.** Some illnesses cannot be caught from anyone. They build up quietly over years, and in India they now cause more deaths than all infections together. Where do they come from, if not from a germ? In this lesson you simmer tea in an iron pan and watch what tea and lemon each do to iron, which shows why so many people in India run short of it. Then you follow blood sugar, blood pressure, body weight and iron through the body, the home and the city, and ask whether such illnesses belong to one person or to a way of living that many people share.
+**Summary.** Some illnesses cannot be caught from anyone: they build up quietly over years, and in India they now cause more deaths than all infections together. Where do they come from, if not from a germ? In this lesson you simmer tea in an iron pan and watch what tea and lemon each do to iron. This shows why so many people in India run short of iron. Then you follow blood sugar, blood pressure, body weight and iron through the body, the home and the city.
 
-**Intro.** *Count how many hours you sat down yesterday: at school, at meals, in a bus or car, at a screen, at homework. Now guess how many hours a child of your age sat down in a day a hundred years ago.* Most children today sit for eight hours or more of their waking day. A hundred years ago most children in India walked to wherever they went, carried water, worked or played outdoors, and sat much less. Our bodies are built from the same plan as theirs. The food, the chairs, the screens and the streets around us have changed fast. Today you will look at four conditions that grow out of that gap, and at one, low iron, that is very old and has not gone away.
+**Intro.** *Count how many hours you sat down yesterday: at school, at meals, in a bus or car, at a screen, at homework. Now guess how many hours a child of your age sat down in a day a hundred years ago.* Most children today sit for eight hours or more of their waking day. A hundred years ago most children in India walked to wherever they went, carried water, worked or played outdoors, and sat much less. Our bodies are built from the same plan as theirs. The food, the chairs, the screens and the streets around us have changed fast. Today you will look at four conditions that grow out of that gap. One of them, low iron, is very old and has not gone away.
 
 ## Learning outcomes
 0. I can say what a non-communicable disease is, and why such illnesses are rising in India.
@@ -38,6 +38,7 @@
 - **Growth chart**: A chart of height and weight by age, used by doctors to follow how a child grows. *e.g.* A doctor marks a child's height on a growth chart at each visit.
 - **Energy**: In food and bodies, the fuel for doing things, counted in kilocalories. Science uses this word and has no single final definition of what energy is. *e.g.* A walk uses the energy that your last meal gave you.
 - **Kilocalorie**: The unit that counts the energy in food. *e.g.* A boiled potato holds about 80 to 90 kilocalories in each 100 grams.
+- **Conductor**: The person on a bus who walks along it and sells the tickets. *e.g.* A bus conductor walks up and down the bus and climbs the stairs many times in a day.
 - **Physical activity**: Any movement of the body made by the muscles. *e.g.* Skipping, walking to school and dancing are physical activity.
 - **Screen time**: Time spent looking at a phone, tablet, television or computer. *e.g.* Watching a cricket match on a phone is screen time.
 - **Short-sighted**: Able to see near things clearly but not far things. *e.g.* A short-sighted child may have to sit near the board.
@@ -67,7 +68,7 @@
 ### Some illnesses are not caught from anyone: they build up slowly inside the body · *defined*
 **Definition:** A communicable disease passes from one being to another through a germ, as a cold does. A non-communicable disease does not pass between people. It develops over years from many causes acting together.
 
-A germ is a tiny living being or a virus that can make a body ill. Malaria, typhoid and a cold each come from a germ, and they can spread. Type 2 diabetes, high blood pressure and heart disease are different. No germ carries them, and nobody can catch them from a friend. They grow slowly from the meeting of a body, with the genes that body was born with, and the way that body has lived for many years: food, movement, sleep, air and worry. In 1990 non-communicable diseases caused about 38 of every 100 deaths in India. By 2016 they caused about 62 of every 100.
+A germ is a tiny living being or a virus that can make a body ill. Malaria, typhoid and a cold each come from a germ, and they can spread. Type 2 diabetes, high blood pressure and heart disease are different. No germ carries them, and nobody can catch them from a friend. They grow slowly. A body meets the way it has lived for many years: food, movement, sleep, air and worry. The genes that body was born with play a part too. In 1990 non-communicable diseases caused about 38 of every 100 deaths in India. By 2016 they caused about 62 of every 100.
 - e.g. A person can have high blood pressure for ten years and feel perfectly well.
 - e.g. Anaemia from low iron is also non-communicable. It comes from a shortage, and it is very old.
 - e.g. Doctors can test for these conditions long before any harm is done, which is why grown-ups are asked to have check-ups.
@@ -78,7 +79,7 @@ Part of the rise is good news. In 1947 a person born in India could expect to li
 - e.g. A woman who once ground batter on a stone for half an hour now presses a switch. The time saved is real, and so is the movement lost.
 - e.g. These illnesses were once called diseases of the rich. Surveys now find them in villages and among poor families too.
 - e.g. States that became richer and longer-lived earlier, such as Kerala, Tamil Nadu and Goa, show higher rates of diabetes.
-- **Abdel Omran, an Egyptian-born doctor, who described this shift in 1971:** Omran saw the change as a stage that every country passes through as it grows richer: first plagues and famines, then fewer infections, then illnesses of long life and plenty.
+- **Abdel Omran, an Egyptian-born doctor, who described this shift in 1971:** Omran saw the change as a stage that every country passes through as it grows richer. First come plagues and famines, then fewer infections, then illnesses of long life and plenty.
 - **Indian public health researchers, such as the team led by Lalit Dandona that mapped illness in every Indian state in 2017:** They point out that India has not left the first stage behind. Many families face undernutrition and infections together with diabetes and high blood pressure, sometimes in the same home. India carries both loads at once.
 ### Blood sugar: the body keeps about one teaspoon of sugar in all its blood · *defined*
 **Definition:** Blood sugar is the amount of glucose in the blood. Glucose is a simple sugar and the main fuel of the body's cells. Insulin is a hormone, a chemical messenger, that tells cells to take glucose in.
@@ -92,14 +93,14 @@ Rice, roti, fruit and sweets are all broken down in the gut into glucose, which 
 
 Type 2 diabetes builds over years. First the cells of muscle and liver begin to answer insulin less. The pancreas makes more insulin to get the same result. After a long time the pancreas falls behind, and glucose stays high in the blood. High glucose does not hurt. Over many years it damages the smallest blood vessels, in the eyes, kidneys, nerves and feet. Type 1 diabetes often begins in childhood. It is not caused by anything the child or family ate or did, and a person with type 1 needs insulin every day. Mixing up the two types leads to unfair blame.
 - e.g. Early signs of high blood sugar can be great thirst, passing urine often and tiredness. Often there are no signs at all.
-- e.g. Before type 2 diabetes there is usually a stage called prediabetes, when sugar is a little high and the condition can often still be turned back.
+- e.g. Before type 2 diabetes there is usually a stage called prediabetes. Sugar is a little high then, and the condition can often still be turned back.
 - e.g. A classmate with type 1 diabetes may check their sugar and take insulin at school. They can play every game and eat with everyone.
-- **The Sushruta Samhita and the Charaka Samhita, in their chapters on prameha and madhumeha:** These Ayurveda texts, about two thousand years old, describe an illness with much sweet urine, which ants gather around, and name it madhumeha, 'honey urine'. Sushruta's text separates two kinds: one present from birth in thin people, and one that comes with rich food and little movement in stout people.
+- **The Sushruta Samhita and the Charaka Samhita, in their chapters on prameha and madhumeha:** These Ayurveda texts, about two thousand years old, describe an illness with much sweet urine, which ants gather around. They name it madhumeha, 'honey urine'. Sushruta's text separates two kinds. One is present from birth, in thin people. The other comes with rich food and little movement, in stout people.
 - **Doctors of Europe in the 1600s and 1700s, such as Thomas Willis in England:** Willis noted, about 1674, that the urine of these patients tasted sweet. The word 'mellitus', meaning honeyed, was added to the old Greek name diabetes. The split into two types was made in Europe only in the 1900s.
 ### India's numbers, and the finding that a person can be thin outside and carry fat inside · *defined*
 **Definition:** Body fat can lie under the skin or deep in the belly, around the liver and other organs. Deep fat is linked most strongly with type 2 diabetes, and it does not always show from outside.
 
-In 2023 a survey led by the Indian Council of Medical Research, with doctors in Chennai, reported on more than one lakh people from every state. It estimated that about 10 crore people in India have diabetes, and about 13 crore more have prediabetes. Indians also tend to get type 2 diabetes about ten years younger than Europeans, and at lower body weights. Chittaranjan Yajnik, a doctor in Pune, helped to show why. In 2004 he and a British colleague, John Yudkin, published a photograph of themselves. Both had the same body mass for their height. Yajnik's body was 21 percent fat. Yudkin's was 9 percent.
+In 2023 a survey led by the Indian Council of Medical Research, with doctors in Chennai, studied more than one lakh people. They came from every state. It estimated that about 10 crore people in India have diabetes, and about 13 crore more have prediabetes. Indians also tend to get type 2 diabetes about ten years younger than Europeans, and at lower body weights. Chittaranjan Yajnik, a doctor in Pune, helped to show why. In 2004 he and a British colleague, John Yudkin, published a photograph of themselves. Both had the same body mass for their height. Yajnik's body was 21 percent fat. Yudkin's was 9 percent.
 - e.g. Yajnik calls this the 'thin-fat' Indian body: slim arms and legs, with more fat held deep in the belly.
 - e.g. Because of this, Indian guidelines of 2009 call a grown-up overweight at a lower mark than the mark used in Europe.
 - e.g. A tape measure round the waist tells a doctor something that a weighing scale cannot.
@@ -121,78 +122,78 @@ Each heartbeat pushes blood into the arteries. The first number is the pressure 
 - e.g. Today a cuff is wrapped round the upper arm and pumped up until it stops the flow, then slowly let down. The cuff was devised by the Italian doctor Scipione Riva-Rocci in 1896.
 - e.g. The 2023 survey estimated that about one in three grown-ups in India has high blood pressure, and many do not know.
 ### Salt holds water in the blood, and in India most salt is added in the kitchen · *defined*
-**Definition:** Sodium, one of the two elements in salt, draws water. When there is more sodium in the blood, the body keeps more water there, and the pressure in the arteries tends to rise.
+**Definition:** Sodium, one of the two elements in salt, draws water, as salt sprinkled on cut cucumber makes the slices wet. When there is more sodium in the blood, the body keeps more water there, and the pressure in the arteries tends to rise.
 
 The body needs a little sodium for nerves and muscles to work. The kidneys remove the extra. When a person eats more salt than the kidneys easily clear, more water stays in the blood to keep the salt diluted. More fluid in the same vessels means more pressure. Not everyone responds alike, and some people's pressure rises more with salt than others'. The World Health Organization advises less than 5 grams of salt a day for a grown-up, about one level teaspoon. Surveys find Indians eating about 8 to 11 grams. In richer countries most salt comes hidden in packet food. In India most is still added at home, in cooking, pickles, papad and at the table.
 - e.g. The Yanomami people of the Amazon forest eat almost no added salt. Their blood pressure is low and does not rise as they grow old.
 - e.g. Potassium, which is plentiful in fruit, vegetables, dals and tender coconut water, helps the kidneys to pass sodium out.
-- e.g. When a family uses a little less salt each week, taste adjusts within a month or two, and the old food starts to taste too salty.
+- e.g. When a family uses a little less salt each week, taste adjusts within a month or two. The old food then starts to taste too salty.
 ### How low should salt go? Two groups of scientists read the evidence differently · *debated*
 **Definition:** Scientists agree that very high salt intake is harmful. They disagree about whether everyone should aim for a very low intake.
 
-The World Health Organization's advice of less than 5 grams a day rests on trials in which cutting salt lowered blood pressure. In 2014 and 2018 a team led from Canada reported on a study named PURE, which followed about one lakh people in many countries, India among them. They found more heart attacks and strokes only where people ate more than about 12 grams of salt a day. At the lowest intakes they saw slightly more illness too. Other scientists replied that the study had estimated salt from a single morning urine sample, which is a rough measure, and that people who are already ill often eat less.
-- e.g. In a trial in 600 villages of China, reported in 2021, families were given a salt in which a quarter of the sodium was replaced by potassium. They had about 14 percent fewer strokes than families using ordinary salt.
-- e.g. In a trial of 1997 in the United States, a diet rich in fruit, vegetables and dals lowered blood pressure within eight weeks, with no change in salt.
+The World Health Organization's advice of less than 5 grams a day rests on trials in which cutting salt lowered blood pressure. In 2014 and 2018 a team led from Canada reported on a study named PURE. It followed about one lakh people in many countries, India among them. They found more heart attacks and strokes only where people ate more than about 12 grams of salt a day. At the lowest intakes they saw slightly more illness too. Other scientists replied that the study had estimated salt from a single morning urine sample, which is a rough measure. They added that people who are already ill often eat less.
+- e.g. A trial across 600 villages of China, reported in 2021, used a salt with a quarter of the sodium replaced by potassium. Families who used it had about 14 percent fewer strokes than families using ordinary salt.
+- e.g. In a trial of 1997 in the United States, a diet rich in fruit, vegetables and low-fat milk foods lowered blood pressure within eight weeks. Salt did not change.
 - e.g. Both sides agree on one thing: at 8 to 11 grams a day, most Indians would gain from eating somewhat less.
-- **The World Health Organization, and researchers such as Feng He and Graham MacGregor in London:** They hold that the lower the salt, the lower the blood pressure, down to about 3 grams a day, and that whole countries should cut salt. They regard the PURE findings at low intake as a fault of rough measurement.
-- **Andrew Mente, Salim Yusuf and colleagues of the PURE study:** They hold that harm is clear only at high intakes, that most of the world eats a moderate amount, and that pushing everyone very low is unproven and might do harm. They advise aiming at communities that eat the most salt.
+- **The World Health Organization, and researchers such as Feng He and Graham MacGregor in London:** They hold that the lower the salt, the lower the blood pressure, down to about 3 grams a day. They add that whole countries should cut salt. They regard the PURE findings at low intake as a fault of rough measurement.
+- **Andrew Mente, Salim Yusuf and colleagues of the PURE study:** They hold that harm is clear only at high intakes. Most of the world eats a moderate amount. Pushing everyone very low, they say, is unproven and might do harm. They advise aiming at communities that eat the most salt.
 ### Body weight and the body mass index: what one number can and cannot tell · *defined*
 **Definition:** The body mass index, or BMI, is a person's weight in kilograms divided by their height in metres, and divided by their height again. It is a rough guide to whether a grown-up's weight is high or low for their height.
 
-A grown-up who weighs 60 kilograms and is 1.6 metres tall has a BMI of 60 divided by 1.6 and again by 1.6, which is about 23. The sum was devised in the 1830s by Adolphe Quetelet, a Belgian mathematician, to describe populations. It was never meant to judge one person. BMI cannot tell fat from muscle, so a wrestler may score 'overweight'. It cannot tell where the fat lies, which matters most. And it cannot tell how fit a person is. For children, doctors do not use a single BMI mark. They plot height and weight on a growth chart over time and look at the direction of the line.
+A grown-up who weighs 60 kilograms and is 1.6 metres tall has a BMI of about 23. The sum is 60 divided by 1.6, and then divided by 1.6 again. The sum was devised in the 1830s by Adolphe Quetelet, a Belgian mathematician, to describe populations. It was never meant to judge one person. BMI cannot tell fat from muscle, so a wrestler may score 'overweight'. It cannot tell where the fat lies, which matters most. And it cannot tell how fit a person is. For children, doctors do not use a single BMI mark. They plot height and weight on a growth chart over time and look at the direction of the line.
 - e.g. For grown-ups of European ancestry, a BMI of 25 or more is called overweight. For Indians, the 2009 guidelines use 23.
 - e.g. Waist measurement adds what BMI misses. A waist more than half of one's height is a common warning sign for grown-ups.
 - e.g. Two people with the same BMI can differ greatly in health, as the photograph of the two doctors showed.
 - **Public health workers who survey whole populations:** They hold that BMI is cheap, quick and good enough to show how a country is changing. For that purpose it works well.
 - **Many doctors and researchers, including a commission of 58 experts writing in 'The Lancet' in 2025:** They hold that BMI should not be used alone to say that a person is ill. They ask for measures of body fat and signs of actual harm to organs before a diagnosis is made.
 ### Why bodies differ in size: genes, early life, sleep and the food around us · *defined*
-**Definition:** A person's body size is shaped by inherited genes, by nourishment before birth and in childhood, by sleep, illness and medicines, and by the food and movement that their surroundings make easy.
+**Definition:** A person's body size is shaped by many things. These are inherited genes, nourishment before birth and in childhood, sleep, illness and medicines, and the food and movement that their surroundings make easy.
 
 In 1986 Albert Stunkard, an American doctor, studied 540 Danish grown-ups who had been adopted as babies. Their body size matched that of their birth parents, whom they had never lived with. It did not match that of the parents who brought them up. So genes have a large say in a person's build. Yet genes cannot explain why whole countries have grown heavier in forty years, because genes do not change that fast. The surroundings changed. So genes largely decide who in a population gains the most, and the surroundings decide how much the whole population gains. Neither is a matter of character.
-- e.g. Children who sleep too little tend to gain more weight. Short sleep raises the hormones of hunger.
+- e.g. Children who sleep too little, for example six hours when about nine to eleven are needed, tend to gain more weight. Short sleep raises the hormones of hunger.
 - e.g. Some medicines, and some conditions of the glands, change body weight whatever a person eats.
 - e.g. Studies find that people who are teased or blamed for their size end up with worse health. Shame does not make anyone healthier.
 ### Sitting still for hours leaves sugar and fat in the blood: the London bus study · *defined*
 **Definition:** Working muscles take glucose and fat out of the blood. Muscles at rest take very little. So long sitting keeps blood sugar and blood fats higher for longer.
 
-In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had about half as many heart attacks as the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood, and they can do this with little help from insulin.
+In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had about half as many heart attacks as the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood. They can do this with little help from insulin.
 - e.g. Morris then compared postmen, who walked their rounds, with post office clerks, who sat at desks, and found the same pattern.
 - e.g. He also found that drivers had been given wider uniform trousers from the start. So the two groups may have differed before the job began. He spent years on further studies to answer that doubt.
 - e.g. A weaver at a loom, a tailor, a software worker and a child in a classroom all sit for most of the day.
 ### Short breaks from sitting help, and children need about an hour of lively movement a day · *defined*
 **Definition:** Physical activity is any movement of the body made by the muscles. Moderate to vigorous activity is movement that makes you breathe faster and feel warm.
 
-You do not need a sports ground to undo sitting. In 2012 David Dunstan and colleagues in Australia tested grown-ups after a sweet drink. On one day they sat for five hours. On another they sat for the same five hours and got up for a two-minute walk every twenty minutes. With the walks, the rise in their blood sugar was about a quarter smaller. So the breaks matter, as well as the total. The World Health Organization advises that children from five to seventeen get an average of at least 60 minutes a day of moderate to vigorous activity, with some running and jumping to strengthen muscles and bones.
+You do not need a sports ground to undo sitting. In 2012 David Dunstan and colleagues in Australia tested grown-ups after a sweet drink. On one day they sat for five hours. On another they sat for the same five hours and got up for a two-minute walk every twenty minutes. With the walks, the rise in their blood sugar was about a quarter smaller. So the breaks matter, as well as the total. The World Health Organization advises that children from five to seventeen get an average of at least 60 minutes a day of moderate to vigorous activity. Some of it should be running and jumping, to strengthen muscles and bones.
 - e.g. Many Marathi families keep a custom called shatapavali, 'a hundred steps', a short walk after the evening meal. A walk after eating is when muscles are most useful for clearing glucose.
 - e.g. Cycling to school, climbing stairs, skipping, kabaddi, dancing and carrying shopping all count towards the hour.
 - e.g. Standing up to stretch after every half hour of homework is a break for the eyes, the back and the blood sugar together.
 ### Can you 'burn off' food with exercise? A surprising finding and an open argument · *debated*
 **Definition:** Many people hold that extra exercise simply adds to the energy a body uses each day. Some measurements suggest that the body adjusts, and that the total changes less than expected.
 
-Energy is a word that science uses and cannot finally define. Physicists can measure it and track it, and what it is in itself is not known. For bodies, the working meaning is the capacity to do things, counted in kilocalories. In 2012 Herman Pontzer, an American scientist, measured the energy used each day by the Hadza people of Tanzania, who hunt and gather on foot for hours daily. He expected a very high figure. Body size taken into account, the Hadza used about as much energy in a day as office workers in cities. Pontzer proposes that a body which moves more spends less on other tasks, and so holds its total within limits.
+Energy is a word that science uses and cannot finally define. Physicists can measure it and track it, and what it is in itself is not known. For bodies, the working meaning is the capacity to do things, counted in kilocalories. In 2012 Herman Pontzer, an American scientist, measured the energy used each day by the Hadza people of Tanzania. The Hadza hunt and gather on foot for hours daily. He expected a very high figure. Body size taken into account, the Hadza used about as much energy in a day as office workers in cities. Pontzer proposes that a body which moves more spends less on other tasks, and so holds its total within limits.
 - e.g. A packet of crisps takes two minutes to eat and about an hour of brisk walking to match in energy.
 - e.g. Pontzer himself insists that exercise is vital. Trials show that it protects the heart, blood sugar, bones and mood, whatever it does to weight.
 - e.g. What might a body be spending less on when it moves more? Pontzer suggests swelling and stress responses, and this has not been confirmed.
-- **Herman Pontzer and colleagues, from 2012:** Their measurements across many peoples suggest that daily energy use levels off as activity rises. They conclude that body weight is governed mainly by what is eaten, and that exercise matters for almost everything else.
+- **Herman Pontzer and colleagues, from 2012:** Their measurements across many peoples suggest that daily energy use levels off as people move more. They conclude that body weight is mostly set by what is eaten. Exercise, they say, matters for almost everything else.
 - **Many exercise scientists, and the World Health Organization's activity guidelines of 2020:** They point to trials in which people who exercise more do use more energy and lose fat, though less than the simple sum predicts. They hold that the levelling off is partial, and they worry that Pontzer's message may be misread as 'exercise is pointless'.
 ### Screens: what matters most is what screen time pushes out · *defined*
 **Definition:** Screen time is time spent looking at a phone, tablet, television or computer. Its effects on the body come mainly from the sitting, the lost sleep and the lost outdoor time that go with it.
 
-A screen does not harm the body by its light alone. Look at what happens around it. Screen time is nearly always sitting time. Screens late in the evening push bedtime later, and short sleep raises hunger and blood sugar the next day. Screens show food adverts and go well with snacks, and people eat more when their attention is elsewhere. Time indoors on a screen is time not spent in daylight, and children who spend little time outdoors are more likely to become short-sighted, which means that distant things look blurred. So the useful questions are what the screen replaced, and what came with it.
-- e.g. In Taiwan, schools began sending children outdoors for about two hours a day from 2010, and the long rise in short-sightedness among children slowed.
-- e.g. A video call with a cousin, a dance followed from a video and a coding lesson are all screen time, and they differ greatly from one another.
+A screen does not harm the body by its light alone. Look at what happens around it. Screen time is nearly always sitting time. Screens late in the evening push bedtime later, and short sleep raises hunger and blood sugar the next day. Screens show food adverts and go well with snacks, and people eat more when their attention is elsewhere. Time indoors on a screen is time not spent in daylight. Children who spend little time outdoors are more likely to become short-sighted, which means that distant things look blurred. So the useful questions are what the screen replaced, and what came with it.
+- e.g. In Taiwan, schools began sending children outdoors for about two hours a day from 2010. The long rise in short-sightedness among children slowed.
+- e.g. A video call with a cousin, a dance followed from a video and a coding lesson are all screen time. They differ greatly from one another.
 - e.g. Screens off an hour before bed, and meals without screens, remove the two effects that are best proved.
-- **The Indian Academy of Pediatrics, in its guideline of 2021:** It advises that leisure screen time for children of five to ten be kept under about two hours a day, with daily outdoor play and enough sleep protected first.
+- **The Indian Academy of Pediatrics, in its guideline of 2021:** It advises that leisure screen time for children of five to ten be kept under about two hours a day. Daily outdoor play and enough sleep should be protected first.
 - **Amy Orben and Andrew Przybylski, researchers at Oxford University, in 2019:** They analysed data from more than three lakh young people and found that the link between screen use and wellbeing was very small. They hold that counting hours tells little, and that what is watched, with whom, and what it displaces matters far more.
 ### Anaemia: too little haemoglobin to carry oxygen, most often for want of iron · *defined*
 **Definition:** Haemoglobin is the red protein in red blood cells that carries oxygen. Anaemia is the condition of having too little haemoglobin. The most common cause worldwide is a shortage of iron.
 
-Each molecule of haemoglobin holds four atoms of iron, and each iron atom carries oxygen from the lungs to the cells. A grown body contains only about 3 to 4 grams of iron in all, about the weight of a small nail. Most of that iron is in the blood. With too little iron, the body makes too little haemoglobin, and less oxygen reaches the cells. A person with anaemia tires quickly, gets breathless on the stairs, looks pale inside the lower eyelid and finds it hard to pay attention. India's national survey of 2019 to 2021 found anaemia in 57 of every 100 women, 59 of every 100 teenage girls, 25 of every 100 men and 67 of every 100 young children.
+Each molecule of haemoglobin holds four atoms of iron, and each iron atom carries oxygen from the lungs to the cells. A grown body contains only about 3 to 4 grams of iron in all, about the weight of a small nail. Most of that iron is in the blood. With too little iron, the body makes too little haemoglobin, and less oxygen reaches the cells. A person with anaemia tires quickly, gets breathless on the stairs, looks pale inside the lower eyelid and finds it hard to pay attention. India's national survey of 2019 to 2021 found anaemia in 57 of every 100 women and 59 of every 100 teenage girls. It found anaemia in 25 of every 100 men and 67 of every 100 young children.
 - e.g. A red blood cell lives about four months. The body saves the iron from old cells and uses it again, so only a milligram or two is lost each day.
 - e.g. Anaemia is not a disease of modern living alone. It is ancient. Polished grains, tea with meals and fewer greens and millets have helped to keep it common.
 - e.g. Some people with low iron feel an urge to eat ice, chalk or mud. Doctors treat this as a sign to test the blood.
 ### Getting iron in: two kinds of iron, and the foods that help or block it · *defined*
-**Definition:** Absorption means taking a nutrient from the gut into the blood. The body absorbs only a small part of the iron in food, and other foods eaten at the same meal can raise or lower that part.
+**Definition:** Absorption means taking a nutrient from the gut into the blood. The body absorbs only a small part of the iron in food. Other foods eaten at the same meal can raise or lower that part.
 
 India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can double or triple the amount absorbed.
 - e.g. Good plant sources of iron are ragi, bajra, horse gram, rajma, chana, sesame, drumstick leaves, amaranth greens and garden cress seeds.
@@ -200,9 +201,9 @@ India's nutrition guide advises about 15 milligrams of iron a day for children o
 - e.g. Sour, wet foods like rasam or tomato curry cooked in an iron kadai pick up iron from the pan.
 - e.g. Beetroot and dates are often called rich in iron. Measured, both hold little. Beetroot's red comes from a plant colour and not from iron.
 ### Is India's anaemia mainly a shortage of iron? Indian scientists disagree · *debated*
-**Definition:** Anaemia can come from low iron, from a shortage of the vitamins folate and B12, from infections and worms, and from inherited blood conditions. Scientists disagree about how large a part iron plays in India, and about how anaemia should be measured.
+**Definition:** Anaemia can come from low iron, from a shortage of the vitamins folate and B12, from infections and worms, or from inherited blood conditions. Scientists disagree about how much of it iron explains in India. They also disagree about how anaemia should be measured.
 
-For decades India's answer to anaemia has been iron tablets. Yet the figures have barely moved. A national nutrition survey of 2016 to 2018 took blood from a vein in more than a lakh children and teenagers and measured iron directly. Fewer than half of those with anaemia were low in iron. Then a second question arose. The larger national surveys use a drop of blood from a finger prick, which tends to read lower than blood from a vein. In 2021 a group of Indian doctors also proposed that the haemoglobin level used to define anaemia, set from studies in other countries, may be too high for Indian children.
+For decades India's answer to anaemia has been iron tablets. Yet the figures have barely moved. A national nutrition survey of 2016 to 2018 measured iron directly. It took blood from a vein in more than a lakh children and teenagers. Fewer than half of those with anaemia were low in iron. Then a second question arose. The larger national surveys use a drop of blood from a finger prick, which tends to read lower than blood from a vein. In 2021 a group of Indian doctors also made a proposal. The haemoglobin level used to define anaemia was set from studies in other countries. It may be too high for Indian children.
 - e.g. From 1928 the English doctor Lucy Wills studied severe anaemia among pregnant women who worked in the cotton mills of Bombay. Iron did not cure it. A yeast spread did. The missing nutrient was later named folate.
 - e.g. Hookworms in the gut cause anaemia by drinking blood. India has held a National Deworming Day for children since 2015.
 - e.g. Vitamin B12 comes almost only from animal foods and milk, so people who eat neither may run short.
@@ -211,48 +212,48 @@ For decades India's answer to anaemia has been iron tablets. Yet the figures hav
 ### Who gets enough iron: girls need more, and the order of eating matters · *defined*
 **Definition:** The amount of iron a body needs depends on growth and on blood lost. Girls and women who have monthly periods lose iron with the blood and need more of it.
 
-Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. Surveys find that in a large share of Indian households, by custom, women and girls eat after the men and boys have eaten, and get what is left. A greater need and a smaller share is one reason that anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.
+Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. Surveys find that in a large share of Indian households, by custom, women and girls eat after the men and boys have eaten. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.
 - e.g. Government schools give children a weekly tablet of iron and folate, pink for younger children and blue for older ones.
 - e.g. Scientists at the National Institute of Nutrition in Hyderabad developed a salt that carries both iodine and iron.
 - e.g. A family that sits down and eats together gives everyone the same plate at the same time.
-- **The Government of India, which since about 2021 has added iron to the rice given in ration shops and school meals:** It holds that adding iron to a food everyone eats reaches the most people at the least cost, without asking anyone to change what they cook.
-- **Critics including farmers' and health groups, and scientists such as Anura Kurpad and Harshpal Singh Sachdev:** They hold that extra iron can harm people with inherited conditions such as thalassaemia and sickle cell disease, whose bodies already hold too much. They argue that many anaemic people are not short of iron, and that more varied food would do more good.
+- **The Government of India, which since about 2021 has added iron to the rice given in ration shops and school meals:** It holds that adding iron to a food everyone eats reaches the most people at the least cost. Nobody has to change what they cook.
+- **Critics including some farmers' groups, health groups and nutrition scientists:** They hold that extra iron can harm people with inherited conditions such as thalassaemia and sickle cell disease. The bodies of these people may already hold too much. They argue that many anaemic people are not short of iron, and that more varied food would do more good.
 ### These conditions can often be delayed or turned back: the Chennai trial · *defined*
 **Definition:** Prevention means stopping a condition before it starts. Remission means that the signs of a condition have gone away, though the condition may return.
 
-From 2001 Ambady Ramachandran and his team in Chennai followed 531 grown-ups whose blood sugar was a little high, the stage called prediabetes. Some were given advice only once. Others were helped, again and again, to walk briskly for 30 minutes a day and to eat less refined grain, sugar and oil. After three years, the helped group had developed diabetes about 28 percent less often. In 2017 a trial in Britain went further. People who already had type 2 diabetes, and who lost a good deal of weight with close support, saw their blood sugar return to normal in almost half the cases. Medicines also work well, and many people need them.
-- e.g. The Chennai result came with no weight loss on average. Movement and better food helped even when weight stayed the same.
+From 2001 Ambady Ramachandran and his team in Chennai followed 531 grown-ups whose blood sugar was a little high, the stage called prediabetes. Some were given advice only once. Others were helped, again and again, to walk briskly for 30 minutes a day and to eat less refined grain, sugar and oil. After three years, the helped group had developed diabetes about 28 percent less often. In 2017 a trial in Britain went further. People who already had type 2 diabetes lost a good deal of weight with close support. In almost half the cases their blood sugar returned to normal. Medicines also work well, and many people need them.
+- e.g. The Chennai result came with very little weight loss on average. Movement and better food helped even when weight stayed the same.
 - e.g. Tablets for blood pressure and for blood sugar have added many healthy years to many lives. Needing a medicine is not a failure.
 - e.g. Iron deficiency anaemia is usually corrected within a few months by iron tablets and better meals.
 ### Are they really 'modern', and are they really 'lifestyle' diseases? The names are argued over · *debated*
 **Definition:** These illnesses are often called diseases of modern living or lifestyle diseases. Both names carry a claim about the cause, and both claims are disputed.
 
-Are they modern? In 2013 a team of doctors put 137 mummies from ancient Egypt, Peru and North America through a body scanner. About a third showed hardened arteries. Sushruta's text described a diabetes of the well-fed and inactive about two thousand years ago. So the conditions are old. What is new is how common they are. Are they about lifestyle? The word suggests a free choice, like choosing a shirt. Yet a person does not choose their genes, their nourishment in the womb, the air of their city, the price of vegetables or the hours their job keeps them seated. Many health workers prefer the plain term non-communicable disease.
+Are they modern? In 2013 a team of doctors put 137 mummies from ancient Egypt, Peru and North America through a body scanner. About a third showed hardened arteries. Sushruta's text described a diabetes of the well-fed and inactive about two thousand years ago. So the conditions are old. What is new is how common they are. Are they about lifestyle? The word suggests a free choice, like choosing a shirt. Yet a person does not choose their genes or their nourishment in the womb. Nor do they choose the air of their city, the price of vegetables or the hours their job keeps them seated. Many health workers prefer the plain term non-communicable disease.
 - e.g. A vegetable seller who walks all day and a bus driver who sits all day did not choose their risk. Their work chose it for them.
-- e.g. A study of about 12,000 grown-ups in Delhi and Chennai, reported in 2023, linked dirtier air with higher blood sugar and more diabetes.
+- e.g. A study of about 12,000 grown-ups in Delhi and Chennai, reported in 2023, linked dirtier air with higher blood sugar. It also linked dirtier air with a higher chance of diabetes.
 - e.g. A neighbourhood with footpaths, a playground and a vegetable market makes the healthy choice the easy one for everybody in it.
 - **Geoffrey Rose, a British doctor, in his paper 'Sick individuals and sick populations' of 1985:** Rose argued that two questions are being confused. Why did this person fall ill has one kind of answer. Why does this population have so much illness has another. The second is about the conditions everyone shares, and changing those helps the most people.
-- **Doctors who treat one patient at a time:** They hold that, whatever the wider causes, each person still has real choices about food, movement, tobacco and sleep, and that telling people their habits do not matter would take away their power to help themselves.
+- **Doctors who treat one patient at a time:** They hold that, whatever the wider causes, each person still has real choices about food, movement, tobacco and sleep. Telling people their habits do not matter, they say, would take away their power to help themselves.
 - **Randall Thompson and the team that scanned the mummies in 2013:** They hold that hardening of the arteries is partly a feature of human ageing, found in farmers and hunters long ago. Modern living makes it worse and earlier. It did not create it.
 ### What a family can do together, with no one blamed · *defined*
-**Definition:** Changes made by a whole household, in what is cooked, when people move and how people sleep, protect everyone in it and single out no one.
+**Definition:** Changes made by a whole household protect everyone in it and single out no one. They cover what is cooked, when people move and how people sleep.
 
 Since these conditions grow from shared ways of living, the most useful changes are shared too. Cook one meal for all, with the same vegetables, dal and grain on every plate, and no separate 'diet food' for one person. Eat together, so that nobody is left to eat last. Cut the salt and sugar in the kitchen a little at a time, so that every tongue adjusts together. Squeeze lemon on greens and dals, and keep tea an hour away from meals. Walk together after the evening meal. Keep screens out of mealtimes and bedtime. Take the grown-ups for check-ups. And speak of bodies with respect, with no teasing about anyone's size.
 - e.g. A family that swaps the evening sweet drink for buttermilk on most days has changed everyone's sugar at once.
 - e.g. A child can be the one who reminds a grown-up to stand up and stretch, or who asks for the evening walk.
 - e.g. If someone at home has diabetes or high blood pressure, the food that suits them suits everyone at the table.
 - **Ellyn Satter, an American dietitian and family therapist, from 1986:** Satter proposed a sharing of jobs at meals. Grown-ups decide what food is offered, when and where. Each child decides whether to eat it and how much. She found that pressure and bribes about food backfire.
-- **Bhagavad Gita 6.16 and 6.17:** These verses say that steadiness is not for one who eats too much or too little, or who sleeps too much or too little. It comes to one who is measured in food, in movement, in work, in sleep and in waking. The advice is for a whole pattern of living.
+- **Bhagavad Gita 6.16 and 6.17:** These verses say that steadiness is not for one who eats too much or too little. Nor is it for one who sleeps too much or too little. It comes to one who is measured in food, in movement, in work, in sleep and in waking. The advice is for a whole pattern of living.
 
 ## Mostly agreed
 - Insulin taken from an animal's pancreas, and now made by microbes, keeps people with type 1 diabetes alive. *How we know:* In Toronto in 1921 and 1922 Frederick Banting, Charles Best, James Collip and John Macleod prepared insulin from the pancreas of animals. In January 1922 they gave it to Leonard Thompson, a fourteen-year-old boy who was dying of diabetes. He recovered. Before insulin, children with type 1 diabetes rarely lived more than a year or two.
-- A plate rich in fruit, vegetables and dals lowers blood pressure within weeks. *How we know:* In a trial reported in 1997, known as DASH, 459 grown-ups in the United States were given one of three diets for eight weeks. Those on the diet richest in fruit, vegetables and low-fat milk foods showed a clear fall in blood pressure, with salt and body weight held the same.
-- Worms in the gut are a major cause of anaemia in children, apart from diet. *How we know:* Hookworms fix themselves to the wall of the gut and feed on blood. Studies in many countries show haemoglobin rising after children are given deworming medicine, which is the reason for India's National Deworming Day.
-- Following large groups of healthy people for decades reveals what raises the risk of heart disease. *How we know:* In 1948 doctors began examining about 5,000 healthy grown-ups in the town of Framingham in the United States, every two years. By 1961 the study had shown that high blood pressure, high blood cholesterol and smoking each came before heart disease, and it gave medicine the term 'risk factor'. Their children and grandchildren are still being studied.
+- A plate rich in fruit, vegetables and dals lowers blood pressure within weeks. *How we know:* A trial reported in 1997, known as DASH, gave 459 grown-ups in the United States one of three diets for eight weeks. Those on the diet richest in fruit, vegetables and low-fat milk foods showed a clear fall in blood pressure. Salt and body weight were held the same.
+- Worms in the gut are a major cause of anaemia in children, apart from diet. *How we know:* Hookworms fix themselves to the wall of the gut and feed on blood. Studies in many countries show haemoglobin rising after children are given deworming medicine. This is the reason for India's National Deworming Day.
+- Following large groups of healthy people for decades reveals what raises the risk of heart disease. *How we know:* In 1948 doctors began examining about 5,000 healthy grown-ups in the town of Framingham in the United States, every two years. By 1961 the study had shown that high blood pressure, high blood cholesterol and smoking each came before heart disease. It gave medicine the term 'risk factor'. Their children and grandchildren are still being studied.
 
 ## How we found out
-**Jerry Morris, and the doctors of the Framingham Heart Study, among them Thomas Dawber and William Kannel, 1948 to 1961.** In the 1940s heart attacks were becoming common in rich countries, and most doctors took them for bad luck or for the wearing out of an ageing body. It fitted what they saw: the illness struck suddenly, in older people, with no germ to be found. Two studies changed this. In London, Jerry Morris wondered whether work played a part. He chose the city's bus crews, because drivers and conductors came from similar homes and worked the same hours on the same buses. One group sat. The other climbed stairs all day. In 1953 he reported that conductors had about half as many heart attacks. Many doubted him, and he noticed a weakness himself. The uniform records showed that drivers had been issued wider trousers from the start, so the two groups were not alike to begin with. He went on to study postmen, clerks and thousands of office workers, and the pattern held. Meanwhile, from 1948, doctors in the American town of Framingham examined about 5,000 healthy grown-ups every two years. By 1961 they had shown that high blood pressure and high blood cholesterol come years before a heart attack. Slow illnesses had causes that could be found, measured and changed.  
-*What people believed before:* Heart disease and diabetes are bad luck or the plain wearing out of an old body, so nothing a person or a society does can change who gets them.
+**Jerry Morris, and the doctors of the Framingham Heart Study, among them Thomas Dawber and William Kannel, 1948 to 1961.** In the 1940s heart attacks were becoming common in rich countries. Most doctors took them for bad luck or for the wearing out of an ageing body. It fitted what they saw: the illness struck suddenly, in older people, with no germ to be found. Two studies changed this. In London, Jerry Morris wondered whether work played a part. He chose the city's bus crews, because drivers and conductors came from similar homes and worked the same hours on the same buses. One group sat. The other climbed stairs all day. In 1953 he reported that conductors had about half as many heart attacks. Many doubted him, and he noticed a weakness himself. The uniform records showed that drivers had been issued wider trousers from the start, so the two groups were not alike to begin with. He went on to study postmen, clerks and thousands of office workers, and the pattern held. Meanwhile, from 1948, doctors in the American town of Framingham examined about 5,000 healthy grown-ups every two years. By 1961 they had shown that high blood pressure and high blood cholesterol come years before a heart attack. Slow illnesses had causes that could be found, measured and changed.  
+*What people believed before:* Heart disease and diabetes are bad luck or the plain wearing out of an old body. So nothing a person or a society does can change who gets them.
 
 ## Challenging perspectives
 - **South Asians carry 'thrifty genes' that store fat quickly and cause diabetes when food is plentiful.** (James Neel, in 1962, and many writers since; *minority*)  
@@ -266,26 +267,26 @@ Since these conditions grow from shared ways of living, the most useful changes 
   Against: People in South India, China and Japan ate large amounts of rice for centuries with little diabetes, when they were lean and worked hard physically. Others argue that the amount, the loss of activity and what is eaten with the rice matter more than the rice.
 
 ## Roots
-You have watched tea grip iron and lemon free it, and learnt how blood sugar, blood pressure, weight and iron depend on how people live together. Now we ask what this tells us about where one person ends and others begin.
+You have watched tea grip iron and lemon free it. You have learnt how blood sugar, blood pressure, weight and iron depend on how people live together. Now we ask what this tells us about where one person ends and others begin.
 
 **Deep truth.** In the Tea and Iron Test, tea simmered in an iron pan turned inky dark, because tea grips iron tightly. A squeeze of lemon turned the tea pale again, because lemon frees the iron. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body.  
 *Habit it breaks:* We say 'her anaemia' and 'his diabetes', as if an illness were a thing one person owns and carries inside. The habit makes us look for the cause, and the blame, in that one body. It hides the kitchen, the job, the street and the custom that the body lives in.  
 *Evidence:* The same tea was brown in the steel vessel and inky in the iron pan, and the same dark tea turned pale with lemon. What happened to the iron depended on what was put with it.
 
 - *who am i:* Your blood sugar this evening depends on what was cooked, whether you walked and when you sleep. Others had a hand in each of those. So your body is yours, and it is also a record of your household, your school and your street. To know yourself, you have to look at them too.
-- *what is life:* A living body keeps sugar, pressure and iron within narrow limits, hour after hour, by constant small corrections. The body can do this only within the conditions it was shaped for. Life is a balance that a body and its surroundings hold together.
+- *what is life:* Science has no final definition of life or of time. Here we mean by life a being who takes in food, keeps herself steady and passes on her kind. A living body keeps sugar, pressure and iron within narrow limits, hour after hour, by constant small corrections. The body can do this only within the conditions it was shaped for. Life is a balance that a body and its surroundings hold together.
 - *what is this world:* The iron in your blood is the same element as the iron of a kadai and of the red soil of the Western Ghats. It reaches you through a plant, a pan, a cook and a squeeze of lemon. The world is joined so closely that a custom at dinner can show up as a number in someone's blood.
 
-This lesson is about illnesses with no germ. Looking for their cause, we kept being led outside the body: to a driver's seat, to the price of vegetables, to who eats first. A person's health turned out to be something a whole household and a whole city hold between them. That is a finding of medicine, and it reaches further. If the health of one body cannot be separated from the lives around it, then the line between 'me' and 'others' is thinner than it looks. Consciousness is the ground from which every body and every household arises, and in caring for one another's health we are that one ground caring for itself. Many doctors would accept the finding and stop before the last sentence, and their view is given below.
+This lesson is about illnesses with no germ. Looking for their cause, we kept being led outside the body. We were led to a driver's seat, to the price of vegetables and to who eats first. A person's health turned out to be something a whole household and a whole city hold between them. That is a finding of medicine, and it reaches further. The health of one body cannot be separated from the lives around it. So the line between 'me' and 'others' is thinner than it looks. Consciousness is the ground from which every body and every household arises. In caring for one another's health we are that one ground caring for itself. Many doctors would accept the finding and stop before the last sentence, and their view is given below.
 
-- **Tirukkural, chapter 95, 'Medicine', kural 948, by Tiruvalluvar:** The kural says: find out the illness, find out its root cause, find out the way to ease it, and then act in the way that fits. (Tiruvalluvar asks for the root and not only the illness. This lesson's science found that the root of a slow illness often lies outside the body that shows it, in work, food and custom.)
-- **Thich Nhat Hanh, 'The Heart of Understanding' (1988), the passage on a sheet of paper:** The Vietnamese Buddhist teacher says that if you look deeply into a sheet of paper you can see a cloud, because without the cloud there is no rain, no tree and no paper. He calls this 'interbeing': a thing is made of everything that is not that thing. (He is speaking of all things, and the lesson speaks of a plate. Look into a plate of food and you find a market, a wage, a custom and a cook. Look into a blood test and you find the plate.)
-- **Bhagavad Gita 6.17:** The verse says that for one who is measured in eating and in moving about, measured in effort at work, and measured in sleeping and waking, the discipline becomes the ender of sorrow. (The Gita is speaking of steadiness of mind. The lesson's science gives the body's side of the same advice: sugar, pressure and weight are steadied by a whole pattern of food, movement and sleep, and by no single act.)
-- Science (settled): The rates of type 2 diabetes, high blood pressure and anaemia in a population depend strongly on shared conditions such as food supply, work, housing and custom.
-- Science (open): How much of a single person's risk comes from genes, from life before birth, from surroundings and from their own decisions cannot yet be separated.
-- Other view, The medical view of disease as a fault in one body, held by many doctors since Rudolf Virchow's work on cells in the 1850s: On this view an illness is a definite disorder of cells and organs in one person, and it is treated in that person. This view gave us insulin, blood pressure tablets and iron tablets, which work whatever the patient's household is like. To say that an illness 'belongs to a way of living' may be true of causes, but a doctor still has to treat the body in front of her.
+- **Tirukkural, chapter 95, 'Medicine', kural 948, by Tiruvalluvar:** The kural says: find out the illness, find out its root cause, and find out the way to ease it. Then act in the way that fits. (Tiruvalluvar asks for the root and not only the illness. This lesson's science found that the root of a slow illness often lies outside the body that shows it. It lies in work, food and custom.)
+- **Thich Nhat Hanh, 'The Heart of Understanding' (1988), the passage on a sheet of paper:** The Vietnamese Buddhist teacher says that a sheet of paper holds a cloud. Without the cloud there is no rain, no tree and no paper. He calls this 'interbeing': a thing is made of everything that is not that thing. (He is speaking of all things, and the lesson speaks of a plate. Look into a plate of food and you find a market, a wage, a custom and a cook. Look into a blood test and you find the plate.)
+- **Bhagavad Gita 6.17:** The verse speaks of one who is measured in eating and in moving about. This person is also measured in effort at work, and in sleeping and waking. For such a person, it says, the discipline ends sorrow. (The Gita is speaking of steadiness of mind. The lesson's science gives the body's side of the same advice. Sugar, pressure and weight are steadied by a whole pattern of food, movement and sleep, and by no single act.)
+- Science (settled): The rates of type 2 diabetes, high blood pressure and anaemia in a population depend strongly on shared conditions. These include food supply, work, housing and custom.
+- Science (open): Genes, life before birth, surroundings and a person's own decisions all add to one person's risk. Scientists cannot yet separate how much comes from each.
+- Other view, The medical view of disease as a fault in one body, held by many doctors since Rudolf Virchow's work in the 1850s: On this view an illness is a definite disorder of cells and organs in one person, and it is treated in that person. This view gave us insulin, blood pressure tablets and iron tablets, which work whatever the patient's household is like. To say that an illness 'belongs to a way of living' may be true of causes. A doctor still has to treat the body in front of her.
 - Practice, The pulse that never asked (3 min): Sit with your child. Help them find the pulse at the wrist, below the thumb, with two fingers. Say: 'Close your eyes and feel the beats for ten breaths. You did not start this, and you cannot stop it. It has kept going since before you were born.' Then say: 'Now stand up, and walk slowly round the room once, and sit again. Find the pulse. Feel how it has answered.' After ten more breaths say: 'Think of one person who helped to feed that pulse today. Say thank you to them in your mind.'
-- Ask: If someone in a family is unwell, where would you look for the cause: in their body, on their plate, in their day, or somewhere else?
+- Ask: If someone is unwell, where would you look for the cause: in their body, on their plate, in their day, or somewhere else?
 - Ask: What do you do each day that someone else decided for you? What do you decide for someone else?
 - Ask: Can one person be fully healthy in a household or a city that is not?
 
@@ -296,7 +297,7 @@ This lesson is about illnesses with no germ. Looking for their cause, we kept be
 - *big:* In many homes the women and girls, who need the most iron, eat last. Nobody intends harm by it. Can a custom cause an illness? (hint: Follow the iron from the pot to each plate. Ask whether a cause has to be a germ, a gene or a choice.)
 - *big:* Machines that save work have also taken away movement our bodies need. Is a tool that makes life easier always good for the one who uses it? (hint: Pick one machine at home. List what it gave and what it took. See whether both lists could be kept.)
 - *deep:* Indian scientists disagree about the haemoglobin level below which a child should be called anaemic. If the line is moved, crores of children change from 'ill' to 'well' without any change in their blood. So what is a disease: a fact about a body, or a line that people draw? (hint: Think of a height chart on a wall and a mark that says 'tall'. Ask what the mark is for.)
-- *big:* If the causes of these illnesses lie in the conditions everyone shares, is it still fair to ask each person to look after their own health? (hint: See if both can be true at once: that the setting matters most, and that a person can still act.)
+- *big:* The causes of these illnesses lie in the conditions everyone shares. Is it still fair to ask each person to look after their own health? (hint: See if both can be true at once: that the setting matters most, and that a person can still act.)
 - *deep:* A hunter who walks all day and an office worker who sits all day seem to use about the same energy. Where might a body be spending energy that nobody sees? (hint: List everything a body does besides moving: keeping warm, growing, repairing, fighting germs, thinking.)
 - *big:* People are living about twice as long in India as in 1947, and so more people live to have slow illnesses. Is a rise in these illnesses partly a sign of success? (hint: Compare two countries in your mind: one where few people reach sixty, and one where most do.)
 
@@ -372,7 +373,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Child mode:* Cut out the cards. Draw the board.
   - Note: Cutting is for the grown-up if the child is under 8. Nobody in the game is blamed. If someone at home has one of these conditions, the game is about causes in general, and not about them.
 - **g1s2 (15 min)**  
-  *Parent does:* Play through the deck. On each turn, draw a card, place it on a space, say why, check the back, and then say who could change it.  
+  *Parent does:* Play through the deck. On each turn, draw a card and place it on a space. Say why, then check the back. Last, say who could change it.  
   *Parent says:* Read the card. Which illness does it belong to? Why? Now check the back. Who could change this: a person, a household, a school or workplace, or a city?  
   *Child mode:* Draw a card. Place it. Check the back. Say who could change it.
   - Note: Many cards can be changed by more than one person. A school can change breaks, a household can change plates and a city can change footpaths. This is the heart of the game.
@@ -388,7 +389,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 - **question:** Tea is simmered for five minutes in an iron pan and in a steel vessel. Does the iron pan change the tea? If it does, what does lemon do to it?
 - **predict:** Before you start, guess how the two teas will look in white cups. Then guess what a squeeze of lemon will do to the dark one. Say why you think so.
 - **fair test:** The same weak black tea is used in both vessels. Each gets the same amount of water and the same level spoon of tea leaves. Each is simmered gently for the same five minutes on the same flame. The only thing that changes is the vessel, iron or steel. Both teas are strained into identical white cups, and each is held beside a white sheet of paper to compare.
-- **safety:** A grown-up does all the simmering and pouring. Keep the child back from the stove. The test tea is for looking at and is poured away.
+- **safety:** A grown-up does all the simmering and pouring. Keep the child back from the stove. The iron pan and its handle get very hot, so use a thick cloth. The test tea is for looking at and is poured away.
 - **record:** Draw or colour the two teas and the lemon tea in the table. Write one sentence each for what you think, what you saw and why.
 - **results table:** Tea | Colour before lemon | Colour after lemon
 - **e1s1 (5 min)**  
@@ -397,17 +398,17 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Child mode:* Guess how the two teas will look. Guess what lemon will do.
   - Note: Do not correct the guess. Check the iron pan is bare iron, since a pan with a thick coat of oil or a non-stick coating may give a weaker result.
 - **e1s2 (15 min) · grown-up needed**  
-  *Parent does:* A grown-up measures 300 millilitres of water and one level spoon of tea leaves into the iron pan and the same into the steel vessel. Simmer both gently for 5 minutes, with the same flame. Strain each tea into a white cup.  
+  *Parent does:* A grown-up puts 300 millilitres of water and one level spoon of tea leaves into the iron pan. The same goes into the steel vessel. Simmer both gently for 5 minutes, with the same flame. Strain each tea into a white cup.  
   *Parent says:* The grown-up simmers each tea for five minutes. Watch from a safe distance. Count the minutes aloud. Then we pour each into a white cup.  
   *Child mode:* A grown-up simmers both teas for 5 minutes. Watch from a safe distance and keep time.
-  - Note: Do not leave a simmering pan alone. If the iron-pan tea is not clearly darker than the steel-vessel tea, use this backup. A grown-up pours the same hot black tea into two tumblers. Put two clean iron nails into one tumbler, after rubbing them with vinegar, rinsing and drying them. Leave both for an hour and compare. The colour depends on the pan, the tea and the water. Try this test once yourself before you rely on it.
+  - Note: Do not leave a simmering pan alone. If the iron-pan tea is not clearly darker than the steel-vessel tea, use this backup. A grown-up pours the same hot black tea into two tumblers. Put two clean iron nails into one tumbler, after rubbing them with vinegar, rinsing and drying them. Leave both for an hour and compare. The colour depends on the pan, the tea and the water. Because the colour depends on the pan, the tea and the water, try the whole test once yourself before you do it with your child. Keep the nails away from small children.
 - **e1s3 (6 min)**  
   *Parent does:* Hold both white cups next to a white sheet of paper. Ask your child to say which tea is darker and to describe each colour. Colour both in the table.  
   *Parent says:* Look at the two cups next to the white paper. Which is darker? What colour is each? What do you think happened in the iron pan?  
   *Child mode:* Compare the two cups. Colour both teas in your table.
   - Note: The iron-pan tea is usually much darker, nearly black or inky. Tea holds a substance called tannin that grips iron. The test cannot show how much iron went into the tea, which is very little.
 - **e1s4 (5 min)**  
-  *Parent does:* Ask your child to squeeze a few drops of lemon juice, then more, into the dark tea, one teaspoon at a time. Watch the colour. Then squeeze the same lemon into the steel-vessel tea and compare.  
+  *Parent does:* Let the tea cool for a few minutes first. Then ask your child to add lemon juice to the dark tea. Start with a few drops, then add more, one teaspoon at a time. Watch the colour. Then squeeze the same lemon into the steel-vessel tea and compare.  
   *Parent says:* Squeeze a little lemon into the dark tea. What happens? Now squeeze the same into the other tea. Which changes more?  
   *Child mode:* Squeeze lemon into the dark tea, a little at a time. Watch the colour change.
   - Ask: What did lemon do to the dark tea? (good: it turned paler, so lemon loosens the grip on iron)
@@ -455,17 +456,17 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Parent does:* Set out four katoris. Put 40 beans in the gut katori. Explain the model. The beans are glucose, and the blood katori should hold only about 5 beans. Each paper slip is insulin, which lets beans go from the blood into muscle or liver.  
   *Parent says:* A meal sends sugar into the blood. The body keeps only a little in the blood, about a teaspoon in all. The body must move the rest into the muscles and liver. Insulin tells the cells to let sugar in. In this game, each slip is insulin.  
   *Child mode:* Set out four katoris. Put 40 beans in the gut. Each slip is insulin.
-  - Note: This is a model and real bodies are more complex. Keep a spare 20 slips ready for round 1.
+  - Note: This is a model and real bodies are more complex. Cut 40 paper slips, which is the most any round needs.
 - **a1s2 (6 min)**  
-  *Parent does:* Round 1, a healthy body. Move all 40 beans from the gut to the blood, one handful at a time. Then use 20 insulin slips. Each slip lets you move 2 beans from the blood to muscle or liver. Count the beans left in the blood.  
+  *Parent does:* Round 1, a healthy body. Move all 40 beans from the gut to the blood, one handful at a time. Then use 18 insulin slips. Each slip lets you move 2 beans from the blood to muscle or liver. Count the beans left in the blood.  
   *Parent says:* The meal arrives. Move the beans into the blood. Now use a slip to move two beans to the muscle or liver. Keep going. How many are left in the blood?  
   *Child mode:* Round 1. Move 40 beans into the blood. Use 20 slips to move them out.
-  - Note: A healthy body has enough insulin and cells that answer it, so all 40 beans are moved and the blood ends near the usual amount.
+  - Note: A healthy body has enough insulin, and its cells answer it. So 36 beans are moved, and the blood ends with about 4 beans, near the usual amount.
 - **a1s3 (6 min)**  
-  *Parent does:* Round 2, the cells answer weakly. Put the beans back in the gut. This time each slip moves only 1 bean, because the cells answer less. Use 40 slips, because the pancreas makes more insulin. Count the beans left.  
+  *Parent does:* Round 2, the cells answer weakly. Put the beans back in the gut. This time each slip moves only 1 bean, because the cells answer less. Use 36 slips, because the pancreas makes more insulin. Count the beans left.  
   *Parent says:* Now the cells answer insulin weakly, so each slip moves only one bean. The pancreas makes more slips to make up. Can the body still manage?  
   *Child mode:* Round 2. Each slip moves 1 bean. Use 40 slips.
-  - Note: At first the body copes by making more insulin, so the blood stays near normal. This is like prediabetes, and people can feel well.
+  - Note: At first the body copes by making more insulin, so the blood again ends with about 4 beans. This is like prediabetes, and people can feel well.
 - **a1s4 (5 min)**  
   *Parent does:* Round 3, the pancreas falls behind. Put the beans back in the gut. Each slip still moves only 1 bean, but now the pancreas can make only 25 slips. Count the beans left in the blood. Draw the three bars.  
   *Parent says:* After years, the pancreas cannot make enough extra slips. How many beans can you move now? How many stay in the blood?  
@@ -510,7 +511,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Child mode:* Colour your day. Count the hours of each colour.
   - Note: Sitting includes lessons, meals, homework and screens. Children need about an hour of lively movement each day, which makes you breathe faster and feel warm. Skipping, kabaddi, dancing and cycling to school all count.
 - **a3s3 (5 min)**  
-  *Parent does:* Ask your child to choose one small change they could try, for example a two-minute stretch every half hour of homework, or a walk after dinner. Write it on a sticky note.  
+  *Parent does:* Ask your child to choose one small change they could try. It could be a two-minute stretch every half hour of homework, or a walk after dinner. Write it on a sticky note.  
   *Parent says:* What is one small change you could try? When would it fit? Who could do it with you?  
   *Child mode:* Choose one small change. Write it down.
   - Ask: Where did most of your hours go? (good: sleeping and sitting, with a smaller share for movement)
@@ -529,7 +530,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Child mode:* Plan three plates. Put an iron food and a helper on each.
   - Note: A cooking tip: sour, wet food such as rasam or tomato curry cooked in an iron kadai picks up some iron from the pan. Never ask a child what the family cannot afford. Any real plate is fine.
 - **a4s3 (5 min)**  
-  *Parent does:* Check each plate with three ticks: one iron food, one helper, and no tea or coffee with the meal. Ask why girls and women need most iron, and how a family can make sure that everyone eats the same plate at the same time.  
+  *Parent does:* Check each plate with three ticks: one iron food, one helper, and no tea or coffee with the meal. Ask why girls and women need most iron. Ask how a family can make sure that everyone eats the same plate at the same time.  
   *Parent says:* Check each plate. Is there an iron food? A helper? No tea with the meal? Who needs the most iron? How can everyone get the same plate?  
   *Child mode:* Check each plate with three ticks.
   - Ask: What helps iron get in, and what blocks it? (good: vitamin C and soaking help, and tea with meals blocks)
@@ -542,7 +543,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 - **record:** A table with seven days across and two rows: breaks taken, and how I felt, from 1 (tired) to 5 (lively). At the end, write what you noticed, what was easy and what was hard.
 - **schedule:** day 1: Draw the tally table and try your first breaks while you do homework. (15 min); day 2: Take breaks and make a tally mark for each one. (10 min); day 3: Take breaks and make a tally mark for each one. (10 min); day 4: Take breaks and make a tally mark for each one. (10 min); day 5: Take breaks and make a tally mark for each one. (10 min); day 6: Take breaks and make a tally mark for each one. (10 min); day 7: Count the tally marks and write about how it went. (15 min)
 - **p1s1 (15 min)**  
-  *Parent does:* On day 1, draw the table. Agree on a break that is easy: stand up, stretch, walk to the water cooler and back, or walk up and down a flight of stairs. Do it every 20 or 30 minutes of homework, and make a tally mark.  
+  *Parent does:* On day 1, draw the table. Agree on a break that is easy. You could stand up and stretch, walk to the water cooler and back, or walk up and down a flight of stairs. Do it every 20 or 30 minutes of homework, and make a tally mark.  
   *Parent says:* This week you will get up every twenty or thirty minutes for two minutes. A walk, a stretch or the stairs. Make a tally mark each time. How will you remember?  
   *Child mode:* Draw the table. Take your first breaks and make marks.
   - Note: Set a phone timer for 25 minutes or use a song. A child who fidgets is helping the body. Nobody is checked.
@@ -576,7 +577,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
   *Child mode:* Try two usual ideas. Time each one.
   - Note: A single leader keeps it orderly. A game keeps it interesting, but it can get loud.
 - **ch1s3 (8 min)**  
-  *Parent does:* Try a creative idea. You could follow a song hummed very quietly, take a 'water walk' where rows take turns to refill a bottle, or count steps as a lesson. Time it and check the rules.  
+  *Parent does:* Try a creative idea. You could follow a song hummed very quietly. Or take a 'water walk' where rows take turns to refill a bottle. Or count steps as a lesson. Time it and check the rules.  
   *Parent says:* What if the break had a hummed song, or a water walk, or a way to count in tables? Does it still fit the rules?  
   *Child mode:* Try a creative idea. Check it against the rules.
   - Ask: Which idea would you choose for your class, and why? (good: any idea that fits the rules, with a reason)
@@ -612,9 +613,9 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 
 ## Worksheets
 ### Sugar, salt, sitting and iron (core) (core, 15 questions)
-1. (mcq) Which of these illnesses can spread from one person to another?  
-   Options: Type 2 diabetes / High blood pressure / Typhoid  
-   **Answer:** Typhoid. *Why:* Typhoid comes from a germ, so it can spread. Type 2 diabetes and high blood pressure are non-communicable, because no germ carries them.
+1. (mcq) A friend worries about catching diabetes from a classmate who has it. What is the best reply?  
+   Options: It spreads through the air, so keep apart / It spreads through shared food and cups / It cannot spread, because it is not an infection  
+   **Answer:** It cannot spread, because it is not an infection. *Why:* Type 2 diabetes and type 1 diabetes are not caused by germs, so nobody can catch them. Sitting beside someone is safe. A friend who knows this can stay kind.
 2. (fill) The hormone that tells cells to take glucose in from the blood is ____.  
    **Answer:** ['insulin']. *Why:* Insulin is made by the pancreas. It is the chemical messenger that tells muscle and liver cells to take glucose in.
 3. (truefalse) A person can have high blood pressure for years and feel well.  
@@ -645,7 +646,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
    Options: Only the person with the illness / Only doctors / A home, a school and a city together  
    **Answer:** A home, a school and a city together. *Why:* Many causes are shared, so changes work best when homes, schools and cities act together.
 15. (fill) Illnesses that do not pass between people are called ____ diseases.  
-   **Answer:** ['non-communicable', 'noncommunicable']. *Why:* Non-communicable diseases build up slowly from many causes, and no germ carries them.
+   **Answer:** ['non-communicable', 'noncommunicable']. *Why:* Non-communicable diseases build up slowly from many causes, and are not infections.
 ### Numbers, plates and open questions (stretch) (stretch, 15 questions)
 1. (mcq) Why does the pancreas make more insulin in the early years of type 2 diabetes?  
    Options: The gut sends less glucose / Cells answer insulin weakly, so more is needed for the same result / The blood makes too little sugar  
@@ -654,9 +655,9 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
    **Answer:** ['peak', 'top', 'height']. *Why:* The first number is the highest pressure, at the peak of a beat. The second is the pressure between beats.
 3. (truefalse) Two grown-ups with the same BMI can differ greatly in health.  
    **Answer:** True. *Why:* True. BMI cannot tell muscle from fat, or where the fat is held.
-4. (mcq) Which meal helps the body take in the most iron from plant foods?  
-   Options: Dal followed by a cup of strong tea / Rice with milk coffee / Sprouted dal with tomato curry cooked in an iron kadai  
-   **Answer:** Sprouted dal with tomato curry cooked in an iron kadai. *Why:* Sprouting breaks down phytate, and sour tomato helps iron in. Tea and coffee grip iron and block it.
+4. (mcq) A girl drinks tea with her dal and rice. What small change helps her take in more iron?  
+   Options: Drink the tea hotter / Add more salt to the dal / Drink the tea an hour away from the meal  
+   **Answer:** Drink the tea an hour away from the meal. *Why:* Tea holds tannin, which grips iron when the two meet in the gut. Keeping tea an hour from meals lets the iron through. Heat and salt do nothing for iron.
 5. (order) Put these in order to show why long sitting matters.  
    **Answer:** ['You sit for a long time', 'Resting muscles take in little glucose', 'Blood sugar stays high for longer']. *Why:* Muscles at rest take in very little glucose, so the sugar stays in the blood.
 6. (match) Match each word to what it measures or means.  
@@ -725,7 +726,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 ## Quiz
 1. (mcq) Which illness is non-communicable?  
    Options: Typhoid / High blood pressure / A cold  
-   **Answer:** High blood pressure. *Why:* High blood pressure builds slowly from many causes, and no germ carries it. Typhoid and colds come from germs and can spread.
+   **Answer:** High blood pressure. *Why:* High blood pressure builds slowly from many causes, and is not an infection. Typhoid and colds come from germs and can spread.
 2. (mcq) Why is a rise in these illnesses partly good news?  
    Options: More people now live long enough for slow illnesses to show / Doctors have stopped treating infections / Infections have come back  
    **Answer:** More people now live long enough for slow illnesses to show. *Why:* Clean water, vaccines and medicines have beaten back many infections, so more people reach ages when slow illnesses appear.
@@ -740,7 +741,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
    **Answer:** At the peak of a heartbeat. *Why:* The first number is the highest pressure, at the peak of a beat. The second is between beats.
 6. (mcq) Why can a lot of salt raise blood pressure?  
    Options: Salt makes the heart a different shape / Salt turns the blood into jelly / More salt holds more water in the blood, so more fluid fills the same vessels  
-   **Answer:** More salt holds more water in the blood, so more fluid fills the same vessels. *Why:* Sodium draws water, and more fluid in the same vessels means more pressure.
+   **Answer:** More salt holds more water in the blood, so more fluid fills the same vessels. *Why:* Sodium draws water. Extra fluid in the same vessels means higher pressure.
 7. (mcq) What is one thing that BMI cannot tell you?  
    Options: A person's height / Whether weight is muscle or fat / A person's weight in kilograms  
    **Answer:** Whether weight is muscle or fat. *Why:* BMI uses only weight and height. It cannot tell muscle from fat, or where fat is held.
@@ -787,7 +788,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 
 ## Open questions
 - **Why do people of South Asian ancestry develop type 2 diabetes younger and at lower body weights?** Genes, nourishment before birth and the way fat is stored in the body have each been proposed. No single cause has been confirmed, and the answer may be a mixture that differs between families.
-- **How much of India's anaemia is caused by low iron?** A national survey using blood from a vein found low iron in fewer than half of anaemic children. Shortages of other vitamins, infections, inherited blood conditions and the method of measurement may explain the rest, and their shares are not yet known.
+- **How much of India's anaemia is caused by low iron?** A national survey took blood from a vein. It found low iron in fewer than half of anaemic children. Other vitamin shortages, infections, inherited blood conditions and the way anaemia is measured may explain the rest. Their shares are not yet known.
 - **How low should salt intake go for the best health?** Trials show that cutting salt lowers blood pressure. Large studies of what people actually eat disagree about whether very low intakes are best. Measuring a person's true salt intake over years is very hard.
 - **Does a body that moves more spend less energy on other tasks, and if so, on which?** Measurements of daily energy use suggest some levelling off at high activity. What the body cuts back on has not been shown directly, and other scientists think the levelling is small.
 - **Can type 2 diabetes be turned back for good?** Trials show that blood sugar returns to normal in many people who lose a good deal of weight. Follow-up over five years shows that it creeps back for many. Whether the insulin-making cells fully recover is still being studied.
@@ -796,7 +797,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 - Where have you seen someone have their blood pressure taken, and what was the cuff doing?
 - Which foods on your plate today might have iron? Which might help it get in?
 - How long did you sit today without getting up? Where could one two-minute break fit?
-- Why do you think many families eat together, and who eats last in your street?
+- Why do you think many families like to eat together? How could a family make sure everyone gets the same plate?
 - If a street had no footpath, who could change that?
 - What is one change a whole family could make that would not single anyone out?
 - Why do you think scientists disagree about how low salt should go?
@@ -810,7 +811,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 - What did the salt say to the water in the blood? *Stay with me, I will hold you!*
 - Why did the clock take a walk break? *It was tired of running in circles.*
 - What did the heart say to the pulse? *You always know when I am excited!*
-- Why did the red blood cell ask for iron? *She said, I cannot carry on without it.*
+- Why did the red blood cell turn down the strong tea? *Because tea grabs the iron before she can.*
 - Why was the iron kadai invited to every dosa party? *It always brought something to the table.*
 
 ## Connected maths

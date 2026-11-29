@@ -720,9 +720,9 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
    **Answer:** Answers vary. A good answer asks a real open question, such as how a plant counts years to flower, and suggests something to measure, move or count.. *Why:* A strong answer is a real question and a first step to test it.
 
 ## Videos
-- **Parts of a flower and how pollination works** (A school-science channel to be chosen, 5 min) id `to find`: To see the sepals, petals, stamens and carpel drawn and named, and to see pollen carried from an anther to a stigma. *Check:* No video id has been confirmed. Choose one that names the four rings and shows pollen landing on a stigma, and preview it first.
-- **A pollen tube growing under a microscope** (A university or science-museum channel to be chosen, 3 min) id `to find`: To watch a pollen grain put out a tube and grow towards an ovule, which is too small to see at home. *Check:* No video id has been confirmed. Choose a short real microscope clip and preview it first.
-- **The fig and the fig wasp** (A nature-documentary channel to be chosen, 6 min) id `to find`: To see how a tiny female wasp enters a fig to pollinate the flowers and lay her eggs. *Check:* No video id has been confirmed. Choose a clip that shows the wasp entering the fig and preview it first.
+- **Look Inside a Flower!** (SciShow Kids, 4 min) id `R9sn7HZM7uY`: To see a flower opened up, with its sepals, petals, stamens and carpel named. *Check:* 
+- **Why do POLLEN TUBES grow out of pollen?** (Microbehunter, 3 min) id `pIgAUvyYfcc`: To watch a pollen grain under a microscope put out a tube that grows towards the ovules. *Check:* 
+- **Are there really dead wasps in figs?** (TED-Ed, 5 min) id `WRfZf43dnj8`: To see how a fig wasp carries pollen into a fig, so that its seed-making parts can be fertilised. *Check:* 
 
 ## Quiz
 1. (mcq) Petals fall off a young chilli but a green cap stays at the stalk end. What is the cap?  

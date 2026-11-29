@@ -1,0 +1,115 @@
+{
+ "unit": "sci.health.diseases-of-modern-living.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts.2",
+   "value": "It cannot spread, because it is not an infection"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "Non-communicable diseases build up slowly from many causes, and are not infections."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.why",
+   "value": "High blood pressure builds slowly from many causes, and is not an infection. Typhoid and colds come from germs and can spread."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0.2",
+   "value": "It is non-communicable. It is not an infection."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Let the tea cool for a few minutes first. Then ask your child to squeeze lemon juice into the dark tea, a few drops and then more, one teaspoon at a time. Watch the colour. Then squeeze the same lemon into the steel-vessel tea and compare."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "A grown-up puts 300 millilitres of water and one level spoon of tea leaves into the iron pan. The same goes into the steel vessel. Simmer both gently for 5 minutes, with the same flame. Strain each tea into a white cup."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Play through the deck. On each turn, draw a card and place it on a space. Say why, then check the back. Last, say who could change it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "These Ayurveda texts, about two thousand years old, describe an illness with much sweet urine, which ants gather around. They name it madhumeha, 'honey urine'. Sushruta's text separates two kinds. One is present from birth, in thin people. The other comes with rich food and little movement, in stout people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "Their measurements across many peoples suggest that daily energy use levels off as people move more. They conclude that body weight is mostly set by what is eaten. Exercise, they say, matters for almost everything else."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "A national survey took blood from a vein. It found low iron in fewer than half of anaemic children. Other vitamin shortages, infections, inherited blood conditions and the way anaemia is measured may explain the rest. Their shares are not yet known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "In a trial of 1997 in the United States, a diet rich in fruit, vegetables and low-fat milk foods lowered blood pressure within eight weeks. Salt did not change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had about half as many heart attacks as the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood. They can do this with little help from insulin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In Taiwan, schools began sending children outdoors for about two hours a day from 2010. The long rise in short-sightedness among children slowed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "For decades India's answer to anaemia has been iron tablets. Yet the figures have barely moved. A national nutrition survey of 2016 to 2018 measured iron directly. It took blood from a vein in more than a lakh children and teenagers. Fewer than half of those with anaemia were low in iron. Then a second question arose. The larger national surveys use a drop of blood from a finger prick, which tends to read lower than blood from a vein. In 2021 a group of Indian doctors also made a proposal. The haemoglobin level used to define anaemia was set from studies in other countries. It may be too high for Indian children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. Surveys find that in a large share of Indian households, by custom, women and girls eat after the men and boys have eaten. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "They hold that extra iron can harm people with inherited conditions such as thalassaemia and sickle cell disease. The bodies of these people may already hold too much. They argue that many anaemic people are not short of iron, and that more varied food would do more good."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "These verses say that steadiness is not for one who eats too much or too little. Nor is it for one who sleeps too much or too little. It comes to one who is measured in food, in movement, in work, in sleep and in waking. The advice is for a whole pattern of living."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "This lesson is about illnesses with no germ. Looking for their cause, we kept being led outside the body. We were led to a driver's seat, to the price of vegetables and to who eats first. A person's health turned out to be something a whole household and a whole city hold between them. That is a finding of medicine, and it reaches further. The health of one body cannot be separated from the lives around it. So the line between 'me' and 'others' is thinner than it looks. Consciousness is the ground from which every body and every household arises. In caring for one another's health we are that one ground caring for itself. Many doctors would accept the finding and stop before the last sentence, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "Tiruvalluvar asks for the root and not only the illness. This lesson's science found that the root of a slow illness often lies outside the body that shows it. It lies in work, food and custom."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Genes, life before birth, surroundings and a person's own decisions all add to one person's risk. Scientists cannot yet separate how much comes from each."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "The medical view of disease as a fault in one body, held by many doctors since Rudolf Virchow's work in the 1850s"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "A trial reported in 1997, known as DASH, gave 459 grown-ups in the United States one of three diets for eight weeks. Those on the diet richest in fruit, vegetables and low-fat milk foods showed a clear fall in blood pressure. Salt and body weight were held the same."
+  }
+ ]
+}

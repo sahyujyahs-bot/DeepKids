@@ -1,0 +1,27 @@
+{
+ "unit": "sci.animals.pets-and-birds.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Do Dogs Pant?",
+    "channel": "SciShow",
+    "mins": 3,
+    "youtube": "R8sxpxXjSBs",
+    "why": "To see why a dog pants, and how the water in its mouth helps cool the body."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to Approach a Dog Safely",
+    "channel": "Union Lake Veterinary Hospital",
+    "mins": 6,
+    "youtube": "mJOth6Qk92o",
+    "why": "To see how to meet a dog safely and how a friendly or worried dog shows it with the body."
+   }
+  }
+ ]
+}

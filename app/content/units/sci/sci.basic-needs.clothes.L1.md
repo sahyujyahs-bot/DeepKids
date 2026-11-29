@@ -584,9 +584,9 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    **Answer:** A cost of a cheap cloth that people weigh up. *Why:* Synthetic cloth is strong and cheap, and it has a cost for rivers. People still disagree about which cloth is kindest to the Earth.
 
 ## Videos
-- **How cotton cloth is made, from plant to shirt** (, 5 min) id `to find`: To see cotton picked, spun and woven, so that you can follow your shirt back to a field. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How a silkworm makes silk** (, 5 min) id `to find`: To see a silkworm spin a cocoon, and how the thread is unwound and woven. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
-- **How a handloom weaves a saree** (, 5 min) id `to find`: To see a weaver cross threads over and under on a handloom in India. *Check:* A parent should search for a short video with this title or subject and watch it before the child does.
+- **How Cotton Is Made into Clothes | Explained for Kids** (Whimsy Wonders, 6 min) id `-oi2uOK11jE`: To follow cotton from the plant to the cloth, and then to a shirt. *Check:* 
+- **How silkworms make silk** (Vox, 2 min) id `77ktNSPFbwQ`: To see a silkworm spin a cocoon, which is the thread that silk cloth is made from. *Check:* 
+- **Silk Sarees manufacturing in Kanchipuram | Handloom Process** (Kanchipuram Silks, 11 min) id `6MaLg4PaI0c`: To see threads woven on a handloom in Kanchipuram, in southern India. *Check:* 
 
 ## Quiz
 1. (mcq) A road worker wears a bright vest at night. Which reason for clothes is this?  

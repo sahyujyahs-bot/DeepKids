@@ -1307,31 +1307,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a room is ventilated: air in and air out",
-   "channel": "A school-science channel to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how warm air rises and leaves through a high opening while cooler air enters low down.",
-   "check": "No video id has been confirmed. Choose a clip that shows airflow arrows or smoke in a model room, and preview it first."
-  },
-  {
-   "title": "Courtyard houses and jaali screens of India",
-   "channel": "An architecture or heritage channel to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how courtyards, jaalis and thick walls keep Indian houses fresh without electricity.",
-   "check": "No video id has been confirmed. Choose a clip from an Indian architecture source and preview it first."
-  },
-  {
-   "title": "How termite mounds breathe",
-   "channel": "A nature-documentary or university channel to be chosen",
+   "title": "The Science of Ventilation",
+   "channel": "MAGIC, TAPAS & CO-TRACE Projects",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a termite mound lets air flow through its walls and tunnels.",
-   "check": "No video id has been confirmed. Choose a clip that shows the mound's tunnels and preview it first."
+   "youtube": "Nn9pRUv8o_8",
+   "why": "To see how air moves in and out of a room, and why warm used air leaves from high up."
+  },
+  {
+   "title": "Courtyard Ventilation System | Sustainable Design Explained",
+   "channel": "Archi notes",
+   "mins": 5,
+   "youtube": "DmAzTIz9cyQ",
+   "why": "To see how a courtyard and its openings draw air through a building and keep it cool."
+  },
+  {
+   "title": "See How Termites Inspired a Building That Can Cool Itself",
+   "channel": "Decoder (National Geographic)",
+   "mins": 4,
+   "youtube": "620omdSZzBs",
+   "why": "To see how a building copies the way termite mounds move air to stay fresh and cool."
   }
  ],
  "buy": [

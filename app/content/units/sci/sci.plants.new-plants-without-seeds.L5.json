@@ -1272,31 +1272,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How to grow plants from stem cuttings",
-   "channel": "A gardening channel to be chosen",
+   "title": "Propagating Rose Cuttings (2 Minute Guide)",
+   "channel": "Horticulture Co",
+   "mins": 2,
+   "youtube": "e1yAJQ_NTZQ",
+   "why": "To see a rose stem cut at a node and set in soil, where it grows into a new plant."
+  },
+  {
+   "title": "The Miracle Leaf: Bryophyllum - Vegetative Reproduction Explained!",
+   "channel": "Toppscholars",
+   "mins": 2,
+   "youtube": "tC5s79zUzr4",
+   "why": "To see how new plants grow from the notches of a Bryophyllum leaf, with no seed."
+  },
+  {
+   "title": "Banana Plant Tissue Culture: Complete Procedure",
+   "channel": "Discover Agriculture",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a stem with a node is cut and placed in water or soil and grows roots.",
-   "check": "No video id has been confirmed. Choose a clear clip that shows nodes and roots, and preview it first."
-  },
-  {
-   "title": "Plantlets growing on a Bryophyllum leaf",
-   "channel": "A school-science channel to be chosen",
-   "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see tiny whole plants grow from the notches of a single leaf.",
-   "check": "No video id has been confirmed. Choose a clip of a real Bryophyllum leaf and preview it first."
-  },
-  {
-   "title": "Banana tissue culture in a laboratory",
-   "channel": "A farm-science channel to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a shoot tip grow into many small banana plants in jars of jelly.",
-   "check": "No video id has been confirmed. Choose a clip from an Indian agricultural university or a farm channel and preview it first."
+   "youtube": "Y9Ot_2YK8-A",
+   "why": "To see how a small piece of banana shoot is grown into many new plants, with no seed."
   }
  ],
  "buy": [

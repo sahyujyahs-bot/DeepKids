@@ -1,0 +1,38 @@
+{
+ "unit": "sci.body.how-we-breathe.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How do lungs work?",
+    "channel": "TED-Ed",
+    "mins": 3,
+    "youtube": "8NUxvJS-_0k",
+    "why": "To see the path air takes into the lungs, and the tiny air sacs at the end of it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Do We Breathe Faster When We Run?",
+    "channel": "Super Simple Science Stories",
+    "mins": 8,
+    "youtube": "gJUwh5-Yjmo",
+    "why": "To see why breathing speeds up during exercise, which the card explains with carbon dioxide."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Do Fish Breathe? | Animal Science for Kids",
+    "channel": "SciShow Kids",
+    "mins": 3,
+    "youtube": "zj5v3n6Nlm8",
+    "why": "To see how a fish takes oxygen from water through its gills."
+   }
+  }
+ ]
+}

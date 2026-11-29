@@ -1,0 +1,27 @@
+{
+ "unit": "sci.basic-needs.my-house.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "DIFFERENT HOMES AROUND THE WORLD for kids",
+    "channel": "Love2Learn with Miss Ellis",
+    "mins": 4,
+    "youtube": "44U0UEvR2-Q",
+    "why": "To see houses of many kinds from around the world, and what each one is made of."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Inside the world of weaverbirds' stunning nest creation",
+    "channel": "BBC Global",
+    "mins": 4,
+    "youtube": "xVdqD0ELtqk",
+    "why": "To see a weaver bird build a home from what is near, as people build houses from what is near."
+   }
+  }
+ ]
+}

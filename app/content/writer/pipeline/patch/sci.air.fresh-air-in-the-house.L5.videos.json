@@ -1,0 +1,38 @@
+{
+ "unit": "sci.air.fresh-air-in-the-house.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Science of Ventilation",
+    "channel": "MAGIC, TAPAS & CO-TRACE Projects",
+    "mins": 4,
+    "youtube": "Nn9pRUv8o_8",
+    "why": "To see how air moves in and out of a room, and why warm used air leaves from high up."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Courtyard Ventilation System | Sustainable Design Explained",
+    "channel": "Archi notes",
+    "mins": 5,
+    "youtube": "DmAzTIz9cyQ",
+    "why": "To see how a courtyard and its openings draw air through a building and keep it cool."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "See How Termites Inspired a Building That Can Cool Itself",
+    "channel": "Decoder (National Geographic)",
+    "mins": 4,
+    "youtube": "620omdSZzBs",
+    "why": "To see how a building copies the way termite mounds move air to stay fresh and cool."
+   }
+  }
+ ]
+}

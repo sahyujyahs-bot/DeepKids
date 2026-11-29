@@ -703,9 +703,9 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
    **Answer:** Answers vary. A good answer asks something like how long one clone can live or how a cell chooses to make roots. It suggests something to measure or compare.. *Why:* A strong answer is a real open question with a first step to test it.
 
 ## Videos
-- **How to grow plants from stem cuttings** (A gardening channel to be chosen, 5 min) id `to find`: To see how a stem with a node is cut and placed in water or soil and grows roots. *Check:* No video id has been confirmed. Choose a clear clip that shows nodes and roots, and preview it first.
-- **Plantlets growing on a Bryophyllum leaf** (A school-science channel to be chosen, 3 min) id `to find`: To see tiny whole plants grow from the notches of a single leaf. *Check:* No video id has been confirmed. Choose a clip of a real Bryophyllum leaf and preview it first.
-- **Banana tissue culture in a laboratory** (A farm-science channel to be chosen, 6 min) id `to find`: To see a shoot tip grow into many small banana plants in jars of jelly. *Check:* No video id has been confirmed. Choose a clip from an Indian agricultural university or a farm channel and preview it first.
+- **Propagating Rose Cuttings (2 Minute Guide)** (Horticulture Co, 2 min) id `e1yAJQ_NTZQ`: To see a rose stem cut at a node and set in soil, where it grows into a new plant. *Check:* 
+- **The Miracle Leaf: Bryophyllum - Vegetative Reproduction Explained!** (Toppscholars, 2 min) id `tC5s79zUzr4`: To see how new plants grow from the notches of a Bryophyllum leaf, with no seed. *Check:* 
+- **Banana Plant Tissue Culture: Complete Procedure** (Discover Agriculture, 5 min) id `Y9Ot_2YK8-A`: To see how a small piece of banana shoot is grown into many new plants, with no seed. *Check:* 
 
 ## Quiz
 1. (mcq) Which new plant has two parents?  

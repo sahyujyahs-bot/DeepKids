@@ -705,9 +705,9 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
    **Answer:** Answers vary. A strong answer says that the water picture fails when a wire is cut, since water would spill. The rope picture does not show cells running down.. *Why:* Each picture is a tool with limits. It helps to know where each one stops working.
 
 ## Videos
-- **A simple circuit: a cell, a bulb and a switch** (, 4 min) id `to find`: To see a loop built and a switch opened and closed, before the cell stack test. *Check:* Search for a short video that uses cells only and shows the loop clearly. Check that it does not use a wall socket.
-- **Cells in a row and the brightness of a bulb** (, 5 min) id `to find`: To see how adding cells and adding bulbs change the glow, as in the test. *Check:* Search for a video that shows cells added in a row and bulbs added in a row. Check the facts against the lesson.
-- **How a fuse works** (, 4 min) id `to find`: To see a thin wire melt first and break a loop when the current is too large. *Check:* Search for a short video on fuses and circuit breakers. Check that it does not show people touching mains wires.
+- **Simple Electric Circuit Explained | Battery, Bulb, Switch** (Basic Science for Kids, 2 min) id `xurAVQ9sFtw`: To see a loop of cell, bulb and switch built, and the switch opened and closed. *Check:* 
+- **Investigating the effect of number of cells in series on bulb brightness** (Learn Science, 7 min) id `4CDbPO73T68`: To see how adding cells in a row makes a bulb brighter, as in the cell test. *Check:* 
+- **How does an Electric Fuse Work?** (It's AumSum Time, 11 min) id `HqPHoXRwX5E`: To see a thin fuse wire melt and break the loop when the current is too large. *Check:* 
 
 ## Quiz
 1. (mcq) A student joins a cell to one side of a bulb and leaves the other side loose. Why is it dark?  

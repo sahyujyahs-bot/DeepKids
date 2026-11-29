@@ -3083,31 +3083,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A simple circuit: a cell, a bulb and a switch",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a loop built and a switch opened and closed, before the cell stack test.",
-   "check": "Search for a short video that uses cells only and shows the loop clearly. Check that it does not use a wall socket."
+   "title": "Simple Electric Circuit Explained | Battery, Bulb, Switch",
+   "channel": "Basic Science for Kids",
+   "mins": 2,
+   "youtube": "xurAVQ9sFtw",
+   "why": "To see a loop of cell, bulb and switch built, and the switch opened and closed."
   },
   {
-   "title": "Cells in a row and the brightness of a bulb",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how adding cells and adding bulbs change the glow, as in the test.",
-   "check": "Search for a video that shows cells added in a row and bulbs added in a row. Check the facts against the lesson."
+   "title": "Investigating the effect of number of cells in series on bulb brightness",
+   "channel": "Learn Science",
+   "mins": 7,
+   "youtube": "4CDbPO73T68",
+   "why": "To see how adding cells in a row makes a bulb brighter, as in the cell test."
   },
   {
-   "title": "How a fuse works",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a thin wire melt first and break a loop when the current is too large.",
-   "check": "Search for a short video on fuses and circuit breakers. Check that it does not show people touching mains wires."
+   "title": "How does an Electric Fuse Work?",
+   "channel": "It's AumSum Time",
+   "mins": 11,
+   "youtube": "HqPHoXRwX5E",
+   "why": "To see a thin fuse wire melt and break the loop when the current is too large."
   }
  ],
  "buy": [
