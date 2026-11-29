@@ -1,0 +1,560 @@
+{
+ "id": "sci.animals.pets-and-birds.L2",
+ "title": "Looking after pets, street animals and visiting birds",
+ "level": 2,
+ "summary": {
+  "text": "On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you test how a wet cloth cools a tumbler of warm water, and find out what panting is for. You learn the five things every pet needs, how to be kind and safe with street animals, why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet.",
+  "art": "A dog panting in the shade beside a full steel water bowl, with a sparrow drinking from a shallow clay dish on a wall behind."
+ },
+ "intro": {
+  "hook": "Lick the back of your hand once. Now blow on the wet patch, and then blow on the dry skin beside it. Which spot feels cooler? Why would a wet spot feel cooler than a dry one?",
+  "text": "You have just done, in a small way, what a dog does on a hot day. Animals who live with people cannot open a tap, cook a meal or walk to a doctor. They depend on us to notice what they need. Today you will find out what those needs are, for a dog, a cat, a hen, a cow and a bird at your window. You will find that the list is very like your own.",
+  "art": "A child blowing on the back of their hand, with a panting dog sitting beside them."
+ },
+ "outcomes": [
+  "I can name the five things a pet needs: the right food, clean water, shelter, space to move and company.",
+  "I can explain that animals use water to cool down as well as to drink, and say how a dog, a bird and a person each do it.",
+  "I can read three signs in an animal's body, and say how to meet a dog safely.",
+  "I can say what to do at once if an animal bites or scratches me: wash with soap and running water for 15 minutes and tell a grown-up.",
+  "I can explain why wild birds such as parakeets should not be kept in cages, and how to help visiting birds instead.",
+  "I can name four signs that an animal needs a vet.",
+  "I can give two sides of the question of feeding street dogs or pigeons."
+ ],
+ "explanations": [
+  {
+   "concept": "A pet depends on people for five needs",
+   "status": "defined",
+   "definition": "A pet is an animal who lives with people and depends on them for care. Every pet needs the right food, clean water, shelter, space to move and company.",
+   "description": "A wild animal finds their own food, water and resting place. A pet cannot. A dog cannot open the tap, and a caged bird cannot fly off to look for seeds. So when a family takes in an animal, the animal's needs become the family's job, every day, for the animal's whole life. A dog may live 12 years or more, and a cat even longer. Count the five needs on your fingers: food, water, shelter, space and company.",
+   "examples": [
+    "A dog left alone in a flat all day has food and water but may be missing company and space.",
+    "A fish in a bowl needs clean water, the right food and room to swim, like any other pet."
+   ],
+   "perspectives": [
+    {
+     "who": "Ruth Harrison, in her book 'Animal Machines', England, 1964",
+     "explanation": "She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms, which include freedom from hunger and thirst, from pain, and freedom to behave in the animal's natural ways."
+    },
+    {
+     "who": "Rukmini Devi Arundale, a dancer and member of Parliament from Chennai",
+     "explanation": "She spoke in Parliament in the 1950s about the suffering of animals, and pressed for a law. India's law against cruelty to animals was passed in 1960, and she led the board that was set up to carry it out."
+    }
+   ],
+   "art": "An open hand with a small picture on each finger: a food bowl, a water bowl, a roof, a running dog and two animals side by side.",
+   "context": "This card says what a pet is and names the five needs that the other cards explain one by one."
+  },
+  {
+   "concept": "Each animal needs their own kind of food",
+   "status": "defined",
+   "definition": "A diet is the food an animal usually eats. Each kind of animal has a body built for a certain diet.",
+   "description": "What is good for you may be bad for a pet. Chocolate, grapes, raisins and onions can poison a dog. A cat must have meat or fish, because a cat's body cannot make some things that only meat contains. Many grown cats get a stomach ache from milk. A cow needs grass, hay and other plants, and a cow who eats from rubbish heaps may swallow plastic bags. Hens need grain, greens and some grit, small stones that grind the food inside them.",
+   "examples": [
+    "Salty, fried and sweet snacks harm birds and dogs.",
+    "A parrot needs fruit, seeds and green things, and not only chillies and rice.",
+    "Before giving a pet any new food, ask a vet or look it up with a grown-up."
+   ],
+   "perspectives": [],
+   "one_view": "Which foods harm which animals has been found by vets through many cases, and is agreed.",
+   "art": "A dog looking at a bar of chocolate with a red cross over it, beside a bowl of proper dog food with a green tick.",
+   "context": "This card looks at the first need, food, and warns that human food can harm a pet."
+  },
+  {
+   "concept": "Water is for drinking and also for cooling",
+   "status": "defined",
+   "definition": "To evaporate is to change from a liquid into a gas that goes into the air. When water evaporates from a surface, it takes warmth away from that surface.",
+   "description": "On a hot day your skin makes sweat. As the sweat evaporates, it cools you. A dog has thick fur and sweats only a little, through the pads of the paws. So a dog pants: quick, short breaths with the tongue out. Water evaporates from the wet tongue and mouth, and the dog cools down. Birds do not sweat at all. A hot crow or hen holds the beak open and pants. All of this uses up water. So on hot days animals need much more water than usual.",
+   "examples": [
+    "A dog's bowl should be filled with fresh water at least twice a day, and more often in summer.",
+    "Never leave an animal in a parked car. Inside a closed car the air becomes dangerously hot within minutes.",
+    "A buffalo lies in muddy water to cool down, and the wet mud keeps cooling them as it dries."
+   ],
+   "perspectives": [],
+   "one_view": "Cooling by evaporation, and how dogs and birds use it, has been measured and is agreed.",
+   "art": "A child with drops of sweat, a dog panting with tongue out and a crow with an open beak, each with small wavy lines of warmth leaving.",
+   "context": "This card explains the Wet Cloth Test: water cools as it evaporates, and that is what panting is for."
+  },
+  {
+   "concept": "Shelter and space: a dry place to rest and room to move",
+   "status": "defined",
+   "definition": "Shelter is a place that protects an animal from Sun, rain, cold and danger. Space is the room an animal needs to move as their body is built to move.",
+   "description": "Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep. An animal also needs to use their body. A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze. A dog tied on a short chain all day, or a hen in a cage where she cannot spread her wings, has shelter but no space.",
+   "examples": [
+    "A cardboard box with an old cloth, out of the wind, is a good bed for a cat.",
+    "A dog needs a walk every day, even if the home has a balcony.",
+    "Cows tied in one spot for days get sore legs."
+   ],
+   "perspectives": [],
+   "one_view": "That animals need both protection and room to move in their natural ways is agreed by vets and by people who study animals.",
+   "art": "A hen taking a dust bath in loose soil with wings fluffed, and a dog running in an open yard with a shaded bed in the corner.",
+   "context": "This card looks at the needs for shelter and space, and shows that one without the other is not enough."
+  },
+  {
+   "concept": "Company: most pets need others around them",
+   "status": "defined",
+   "definition": "A social animal is an animal who lives in a group and needs the company of others.",
+   "description": "Dogs come from wolves, who live in family groups. A dog treats the people of the home as their group. Left alone for long hours, a dog may howl, chew things or grow dull. Parrots live in noisy flocks, so a single parrot alone in a cage is a lonely bird. Hens live in a flock where every hen knows her place. Cows have friends, and choose to stand near them. Cats are often said to like being alone, yet cats who live near one another form groups too.",
+   "examples": [
+    "In 1921 Thorleif Schjelderup-Ebbe of Norway described how each hen in a flock knows whom she may peck and who may peck her. He called it the pecking order.",
+    "A dog greets you at the door after school because you are part of their group, and you have been away."
+   ],
+   "perspectives": [
+    {
+     "who": "Krista McLennan, who studied dairy cows in England in about 2011",
+     "explanation": "She measured the heartbeats of cows penned for a while with their chosen friend, and then with a cow they did not know. With the friend, their hearts beat more slowly, a sign of being calm."
+    },
+    {
+     "who": "Scientists who are careful with words such as 'friend'",
+     "explanation": "They agree the cows were calmer. They say we cannot be sure that a cow's 'friend' means what the word means for people, and prefer to say 'preferred partner'."
+    }
+   ],
+   "art": "Two cows standing close with their heads together in a field, and a single parrot in a cage looking out at a flock flying past.",
+   "context": "This card looks at the fifth need, company, which is the one most often forgotten."
+  },
+  {
+   "concept": "Animals speak with their bodies, and we can learn to read them",
+   "status": "defined",
+   "definition": "Body language is what an animal shows with the tail, ears, eyes, fur and the way they stand.",
+   "description": "A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear. A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset. To meet a dog you do not know, first ask the person with the dog. Stand still and side-on. Do not stare, and let the dog come and sniff your closed hand.",
+   "examples": [
+    "Never touch an animal who is eating, sleeping or feeding their young.",
+    "If a dog runs at you, do not run and do not scream. Stand still like a tree, with your arms folded, and look away.",
+    "A wagging tail means the dog is stirred up. It does not always mean the dog is happy."
+   ],
+   "perspectives": [],
+   "one_view": "These signs have been described by vets and animal trainers from watching very many animals. Single animals can differ, so always watch the whole body.",
+   "art": "Three dogs in a row: one loose and wagging, one stiff with tail high and teeth showing, one crouched with tail tucked, each with a one-word label.",
+   "context": "This card teaches how to read a dog and a cat, and how to meet an unknown dog safely."
+  },
+  {
+   "concept": "Street animals: be kind, and be careful",
+   "status": "defined",
+   "definition": "A street animal is an animal such as a dog, a cat or a cow who lives in streets and markets and belongs to no single family.",
+   "description": "India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones, and put out a bowl of water in summer. Care is needed as well. Do not pet an animal you do not know. A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap under running water for 15 minutes, and tell a grown-up at once. A doctor will give injections that stop rabies.",
+   "examples": [
+    "A street dog with a notch cut in one ear has been given an injection against rabies and an operation so that the dog cannot have puppies.",
+    "A cow on the road is often owned by someone, and is let out to find food."
+   ],
+   "perspectives": [
+    {
+     "who": "People who feed and care for street dogs",
+     "explanation": "They say the dogs are neighbours. Fed, vaccinated dogs are calmer and healthier, and they keep new, unknown dogs out of the lane."
+    },
+    {
+     "who": "Residents who are afraid of street dogs",
+     "explanation": "They point out that dogs in groups sometimes chase and bite people, most of all children and older people, and that India has more deaths from rabies than any other country. They want fewer dogs on the streets."
+    }
+   ],
+   "art": "A street dog with a notched ear drinking from a bowl outside a gate, and a child watching from a few steps away without touching.",
+   "context": "This card says how to be kind and safe with street animals, and what to do after a bite or scratch."
+  },
+  {
+   "concept": "Hens and cows: pet, farm animal or worker is a line that people draw",
+   "status": "defined",
+   "definition": "A farm animal is an animal kept by people for eggs, milk, meat, wool or work.",
+   "description": "A hen in a backyard has a name, follows the family about and also lays eggs. Is she a pet or a farm animal? A cow gives milk, pulls no cart and is loved like a family member in many homes. The hen and the cow do not know which box we put them in. Their needs are the same either way: food, water, shelter, space and company. A cow makes milk for her calf, so a fair keeper leaves the calf a share.",
+   "examples": [
+    "On Mattu Pongal in Tamil Nadu, families wash their cattle, paint their horns and feed them sweet pongal, to thank them for the year's work.",
+    "A hen lays an egg about once a day at her best, and fewer as she grows older."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers and herding families",
+     "explanation": "They say they know and care for each animal, and that the animal and the family feed each other. For them, using an animal's milk or eggs and loving the animal go together."
+    },
+    {
+     "who": "Vegans, who use nothing taken from animals",
+     "explanation": "They say that keeping any animal for what we can take from them is unfair to the animal, however kindly it is done."
+    }
+   ],
+   "art": "A backyard with a hen following a child, and a cow being fed by hand while her calf drinks milk beside her.",
+   "context": "This card looks at animals who live with families for eggs and milk, and asks what makes an animal a pet."
+  },
+  {
+   "concept": "Wild birds do not belong in cages",
+   "status": "defined",
+   "definition": "A wild bird is a bird who was born free and finds their own food, mate and nesting place.",
+   "description": "A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds die on the way to market. In India the law says that no wild Indian bird may be caught, sold or kept. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.",
+   "examples": [
+    "If you see wild birds for sale, a grown-up can tell the forest department.",
+    "A caged parrot who pulls out their own feathers is showing great distress."
+   ],
+   "perspectives": [
+    {
+     "who": "Kili josiyam fortune-tellers of Tamil Nadu",
+     "explanation": "For generations they have earned their living with a parakeet who picks a card for the customer. They say the bird is well fed and part of the family, and that the law takes away their only work."
+    },
+    {
+     "who": "Forest officers and bird scientists",
+     "explanation": "They answer that a bird built to fly with a flock cannot live fully in a small box, however kindly fed. Each bird bought also means more birds taken from nests."
+    }
+   ],
+   "art": "A flock of green parakeets flying over a town at sunset, and below them an empty cage with its door open.",
+   "context": "This card explains why keeping wild birds is against the law, and gives the view of people whose work depends on it."
+  },
+  {
+   "concept": "Helping visiting birds: water first, and think before feeding",
+   "status": "debated",
+   "definition": "A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon, who comes to your window, balcony or yard.",
+   "description": "In summer, water is the best help. Use a shallow clay dish, about two fingers deep, with a flat stone in it for small birds to stand on. Keep it in the shade, high up and away from cats. Wash it and fill it every day, so that mosquitoes cannot breed. Food is less simple. A handful of millets or rice helps in a hard season. But daily feeding can make huge flocks, most of all of pigeons. Their dried droppings can harm people's lungs, and some cities now limit pigeon feeding.",
+   "examples": [
+    "A hibiscus, a curry leaf plant or any tree that flowers and fruits feeds birds without any feeding by hand.",
+    "A small wooden box with a hole, fixed high on a wall, gives sparrows a place to nest."
+   ],
+   "perspectives": [
+    {
+     "who": "People who feed birds every day, often as an old family or religious custom",
+     "explanation": "They feel that sharing food with birds is a duty and a joy, and that city birds have lost much of their natural food."
+    },
+    {
+     "who": "Doctors and many bird scientists",
+     "explanation": "They say heavy feeding helps a few bold kinds, such as pigeons and crows, to crowd out shyer birds, and that it brings illness to birds and people. They advise water, plants and nest boxes instead."
+    },
+    {
+     "who": "The villagers of Kokkare Bellur in Karnataka",
+     "explanation": "For generations they have let pelicans and painted storks nest in the trees of their village. They do not feed the birds. They protect the trees, and use the droppings to enrich their fields."
+    }
+   ],
+   "art": "A shallow clay dish with a flat stone and a sparrow standing on it, on a shaded wall, with a hibiscus plant beside it.",
+   "context": "This card says how to help free birds, and gives both sides of the argument about feeding them."
+  },
+  {
+   "concept": "When an animal needs a vet",
+   "status": "defined",
+   "definition": "A vet, short for veterinarian, is a doctor for animals.",
+   "description": "An animal cannot say 'I feel ill', so you watch for signs. An animal needs a vet if they stop eating for a whole day, limp, have a wound, vomit again and again, breathe hard while resting, scratch all the time, or become very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Dogs and cats need a rabies vaccine every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.",
+   "examples": [
+    "If you find a hurt wild bird, put them gently in a cardboard box with air holes, in a dark, quiet place. Do not force water into the beak. Ask a grown-up to call a vet or an animal rescue group.",
+    "The Blue Cross of India, begun in Chennai in 1959, treats hurt street animals without charge."
+   ],
+   "perspectives": [
+    {
+     "who": "Emperor Ashoka, in his Rock Edict 2, about 2,250 years ago",
+     "explanation": "He had it cut into rock that he had arranged medical care of two kinds across his lands, for people and for animals. He also had healing plants brought and grown, and wells dug along the roads, for both."
+    }
+   ],
+   "art": "A vet in a white coat gently examining a dog's paw on a table while a child holds the dog's lead.",
+   "context": "This card lists the signs that an animal needs a doctor, and what to do for a hurt bird."
+  },
+  {
+   "concept": "How dogs and cats came to live with people",
+   "status": "debated",
+   "definition": "To domesticate an animal is to change a kind of wild animal, over many generations, into a kind that lives with people.",
+   "description": "Dogs came from wolves, at least 15,000 years ago, before people farmed. Nobody knows exactly how. Cats came later. About 10,000 years ago people began to store grain. Mice came for the grain, and wild cats came for the mice. On the island of Cyprus, a person was buried about 9,500 years ago with a cat beside them. So did people tame these animals, or did the animals move in by their own choice?",
+   "examples": [
+    "A dog can follow a person's pointing finger to find hidden food. Wolves raised by people mostly cannot.",
+    "A house cat's body is still very like a wild cat's. A dog's body has changed far more from a wolf's."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who think people adopted wolf pups",
+     "explanation": "Hunters may have raised orphaned pups, kept the friendliest ones and bred them. On this view, people chose the dog."
+    },
+    {
+     "who": "Raymond and Lorna Coppinger, who studied village dogs around the world",
+     "explanation": "They argued that the boldest, calmest wolves began to feed on leftovers at human camps. Those wolves had more pups, and over a long time they became dogs. On this view, the dog chose people."
+    }
+   ],
+   "art": "A camp fire at night with people sitting round it, and at the edge of the firelight a wolf watching, half in shadow.",
+   "context": "This card tells what is known, and what is still argued, about how dogs and cats joined human homes."
+  },
+  {
+   "concept": "Why there are fewer sparrows in some big cities",
+   "status": "idea",
+   "description": "Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. In the middle of many big cities there are far fewer now. In small towns and villages sparrows are still common. Scientists have several ideas about why. Each idea fits some of the facts, and none has been proved to be the main cause. What would you measure to find out?",
+   "examples": [
+    "Mohammed Dilawar of Nashik began World Sparrow Day on 20 March 2010, and gave out thousands of nest boxes.",
+    "Counts by thousands of Indian birdwatchers, gathered in a report of 2020, found sparrow numbers steady across India as a whole and lower in the largest cities."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who point to buildings",
+     "explanation": "Old houses had tiled roofs, ventilators and gaps where sparrows nested. Glass and smooth cement leave them no holes."
+    },
+    {
+     "who": "Scientists who point to food",
+     "explanation": "Sparrow chicks must be fed insects. Paved ground, fewer gardens and insect sprays mean fewer insects. Grain is also sold in sealed packets now, so less is spilt."
+    },
+    {
+     "who": "People who blame mobile phone towers",
+     "explanation": "This idea is widely repeated. Careful studies have not found good evidence for it so far, and sparrows are doing well in many places that have towers."
+    }
+   ],
+   "art": "An old tiled-roof house with sparrows going in and out of gaps, beside a smooth glass building with one sparrow looking for a place to land.",
+   "context": "This card shows a puzzle about a bird everyone knows, where scientists have ideas and no final answer."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "When a dog and their person look into each other's eyes, both feel calmer and closer, and this can be measured in the body.",
+   "evidence": "In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin, which the body makes when a mother and her baby bond. Wolves raised by people did not show this."
+  },
+  {
+   "text": "The side to which a dog's tail wags carries meaning.",
+   "evidence": "In 2007 Angelo Quaranta, Marcello Siniscalchi and Giorgio Vallortigara in Italy filmed 30 pet dogs. On seeing the person they lived with, the dogs wagged more towards their own right side. On seeing a large, unknown dog, they wagged more towards the left."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Feeding street dogs makes a neighbourhood safer.",
+   "who": "Animal welfare groups, and India's Animal Birth Control Rules",
+   "for": "Dogs who are fed, vaccinated and operated on so that they cannot breed are calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated most of its dogs and has reported almost no rabies in people since 2018.",
+   "against": "Many residents and some scientists say that feeding lets more dogs live in a small area, that few cities operate on enough dogs for the plan to work, and that bites remain common. They want dogs moved to shelters.",
+   "status": "debated",
+   "context": "This is one of the sharpest arguments in Indian neighbourhoods today. Both sides care about safety, and they disagree on how to reach it."
+  },
+  {
+   "claim": "Keeping any animal as a pet is unfair to the animal.",
+   "who": "Some philosophers, such as Gary Francione",
+   "for": "A pet's whole life, from food to company to having young, is decided by an owner. Even a loved pet is owned, and cannot choose.",
+   "against": "Most people who study animals say that dogs and cats have lived with people for thousands of years and are built for it. A well-kept pet shows every sign of a good life, and people and pets do each other good.",
+   "status": "minority",
+   "context": "Few people hold this view. It is here because it asks a fair question: who is a pet for?"
+  },
+  {
+   "claim": "Mobile phone towers have wiped out the sparrows.",
+   "who": "Many newspaper reports in India since about 2010",
+   "for": "Sparrows fell in number in big cities during the same years that towers went up.",
+   "against": "Two things happening together does not show that one caused the other. Careful studies have found no good evidence so far, and sparrows remain common in towns with many towers. Loss of nest holes and insects explains more of the facts.",
+   "status": "minority",
+   "context": "This is here to show how to check a claim that sounds right and is repeated everywhere."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If you love an animal, does that mean you should keep them close to you?",
+   "kind": "deep",
+   "hint": "Think of a dog, and then of a wild parakeet. Is the answer the same for both?"
+  },
+  {
+   "q": "A parrot in a cage is safe from cats and never hungry. A parrot in a tree is free and may be caught tomorrow. Which life is better, and who should decide?",
+   "kind": "big",
+   "hint": "Go through the five needs for each parrot."
+  },
+  {
+   "q": "A dog cannot tell you in words where it hurts. How sure can you ever be about what an animal needs?",
+   "kind": "deep",
+   "hint": "Think about what you can see and count, and what you can only guess."
+  },
+  {
+   "q": "A hen lives with a family, has a name and lays eggs that the family eats. Is she a pet, a worker, or something else?",
+   "kind": "big",
+   "hint": "Ask if the hen's needs change with the word we choose."
+  },
+  {
+   "q": "Street dogs belong to no one. So whose job is it to look after them?",
+   "kind": "big",
+   "hint": "Think of other things in your lane that belong to no one and everyone, such as a tree or a tap."
+  },
+  {
+   "q": "Did people choose dogs, or did dogs choose people? What would you look for to find out?",
+   "kind": "deep",
+   "hint": "Think about old bones, old camps and how wolves behave near people today."
+  }
+ ],
+ "story": {
+  "title": "The Bird on the Ground",
+  "mins": 7,
+  "read_aloud": true,
+  "note": "A made-up story set in Mysuru, Karnataka. Aadhi, Dr Revathi and the cat Karupu are imagined. What is real: many young birds, mynas among them, leave the nest before they can fly well, and their parents go on feeding them on the ground for some days. People often pick such birds up, thinking they are lost.",
+  "text": [
+   "Aadhi, who was seven, found the bird under the mango tree on a Sunday morning. The bird was brown, with a yellow patch by each eye and a tail so short that it hardly counted. The bird hopped, flapped and did not fly.",
+   "'A baby myna! And lost!' Aadhi's heart thumped. He had wanted a pet for two whole years. He ran for a shoe box, a cloth and a saucer of rice.",
+   "When he came back, Dr Revathi from the next house was standing at the gate. She was a vet, and she had her bag over her shoulder. 'Wait,' she said. 'Before you pick that bird up. Tell me what a pet needs.'",
+   "Aadhi knew this. 'Food. Water. A house. Space. And company.' He held up the box. 'Food, here. Water, I will bring. House, here. And I will be the company.'",
+   "'Good,' said Dr Revathi. 'Now stand by me, keep quiet and count to one hundred.'",
+   "It was hard to keep quiet. At forty-one, something screeched in the mango tree. A grown myna dropped to the ground with a fat green caterpillar in her beak. The young one opened a huge yellow mouth and shook both wings. In went the caterpillar. The grown myna flew off. At eighty-six, a second myna came, with a grasshopper.",
+   "'They are not lost,' Aadhi whispered.",
+   "'They left the nest three or four days ago,' said Dr Revathi. 'Their feathers are not ready yet. So their parents feed them on the ground, and shout at danger. Can you feed a bird forty insects a day? Can you teach them which hawk to fear, and what a myna says to a myna?'",
+   "Aadhi looked at his saucer of rice. He shook his head.",
+   "'You have food and a house,' she said. 'Their own people have the right food, the lessons and the company. A box has no room for those.'",
+   "Just then the hedge moved. Karupu, the black cat from the corner house, came out low and slow, eyes fixed on the young myna.",
+   "'Now you can help,' said Dr Revathi quickly.",
+   "Aadhi did not chase the bird. He walked, slowly, between the cat and the bird, and stood there. Karupu sat down and began to wash a paw, as if she had never wanted anything. Above them the two mynas screamed.",
+   "'Karupu is not bad,' said Dr Revathi. 'She is a hunter, and she is hungry in her own way. Each of them is doing what their life needs.'",
+   "Aadhi stood guard till the young myna had hopped under the thick hibiscus, where a cat could not follow. Then he filled the shoe box lid with water and set it on the wall, in the shade.",
+   "'I still want a pet,' he said.",
+   "'I know,' said Dr Revathi. 'There are two puppies at my clinic who lost their mother. They are not wild, and they do need someone.' She opened the gate. 'But think first. It is five needs, every day, for twelve years.'",
+   "Aadhi looked back at the hibiscus. From deep inside came one loud, rude, hungry squawk."
+  ],
+  "epiphany": "Caring for an animal starts with asking who can best meet their needs. Sometimes the answer is to keep watch from a distance.",
+  "ask": [
+   "Aadhi wanted to help the young myna. What was the most helpful thing he did?",
+   "Karupu the cat wanted to eat the bird, and Aadhi stopped her. Was that fair to Karupu?",
+   "How would you decide if an animal you find needs your help or needs to be left alone?"
+  ],
+  "art": [
+   "A young myna with a very short tail on the ground under a mango tree, mouth wide open, as a grown myna lands with a caterpillar.",
+   "A boy standing still between a crouching black cat and a small bird, with two mynas calling from a branch above.",
+   "A shoe box lid filled with water on a shaded wall, and a hibiscus bush with a small bird's tail showing among the leaves."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, a bite from a dog with rabies meant death. Once the signs of the illness showed, no doctor could do anything. Many people believed that dogs went mad from summer heat or from thirst. The idea was believable, because a dog with rabies cannot swallow and seems to fear water. In the 1880s, in Paris, the scientist Louis Pasteur and his fellow worker Émile Roux showed that rabies is passed on in the spit of a sick animal, through a bite. They worked out a way to weaken the rabies germ and use it as a vaccine. Many rabbits and dogs suffered and died in this work. On 6 July 1885, a nine-year-old boy named Joseph Meister was brought to Pasteur, badly bitten two days before. Pasteur was not a medical doctor, and he was very worried. He had the boy injected with the vaccine over the next ten days. Joseph lived. People soon came from many countries to be treated. In 1907 the Pasteur Institute of India opened at Coonoor in the Nilgiri hills, and it still makes vaccines. Today the surest way to end rabies is to vaccinate the dogs.",
+  "who": "Louis Pasteur, Émile Roux, Joseph Meister",
+  "when": "1885 to 1907",
+  "wrong_idea": "Dogs go mad from heat or thirst, and nothing can save a person who has been bitten."
+ },
+ "roots": {
+  "context": "We have been learning what pets, street animals and birds need from us. Now we ask what their needs tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Wet Cloth Test, the tumbler in the wet cloth cooled faster than the tumbler in the dry cloth. Water leaving the cloth carried warmth away. A dog cools in the same way by panting, with water drying from the tongue. You cool by sweating. So on a hot day an animal uses up water just to stay cool, and an empty bowl becomes a danger.",
+   "habit": "We call water 'a drink', as if its only job were to end thirst. That word hides the second job, cooling, which a dog, a hen and a child all do with water in different parts of the body.",
+   "evidence": "Two tumblers held the same warm water and stood in front of the same fan. After fifteen minutes, the water in the tumbler wrapped in wet cloth was clearly cooler to the finger."
+  },
+  "three": {
+   "who_am_i": "You sweat, and a dog pants. They are two ways of doing one thing with water. Your list of needs, food, water, shelter, space and company, is the same as a pet's list. You are an animal among animals, and you can understand another animal by starting from yourself.",
+   "what_is_life": "A hen, a cow, a parakeet and a child each need the same five things, met in their own way. Life seems to ask the same questions of every being and to accept many answers.",
+   "what_is_this_world": "The dog depends on you for water. You depend on the farmer and the rain for yours. The young myna depends on two parents and a tree full of insects. Every being is held up by others' care, and holds others up in turn."
+  },
+  "thread": "The test showed one need working in the same way in a tumbler, a dog and you. That is a small sign of a large fact: other animals are built on the same plan as we are, with the same needs. To care well for a pet, you use your own body as a guide and then check, because their way of meeting a need may differ from yours. Old teachers in India and elsewhere said that the life in an animal and the life in us is one life, and their words are below. Some scientists warn that we read too much of ourselves into animals, and that warning is given too.",
+  "teachings": [
+   {
+    "source": "Thirukkural, chapter 33, 'Not Killing', kural 322",
+    "teaching": "Thiruvalluvar says that to share your food and to protect the many kinds of living beings is the chief of all the good conduct that the wise have taught.",
+    "link": "The lesson's five needs begin with food and water that someone must share. Valluvar puts that sharing, with every kind of life, at the top of his list."
+   },
+   {
+    "source": "Mahabharata, book 17, the Mahaprasthanika Parva",
+    "teaching": "King Yudhishthira climbs towards heaven, and a dog follows him the whole way. At the gate he is told to leave the dog behind. He refuses to enter without the one who has depended on him.",
+    "link": "A pet depends on a person for their whole life. The story holds that this is a bond a person may not drop when it becomes a burden."
+   },
+   {
+    "source": "A saying of the Prophet Muhammad, recorded in Sahih al-Bukhari",
+    "teaching": "A thirsty traveller climbed down a well and drank. Coming up, he saw a dog panting and licking mud from thirst. He went down again, filled his shoe with water, and held it for the dog to drink. The Prophet said that there is a reward for kindness to every living being.",
+    "link": "The traveller knew the dog's thirst from his own. The lesson's test shows why the dog was panting, and why water was what the dog needed most."
+   }
+  ],
+  "science": [
+   {
+    "text": "Dogs, cats, hens, cows and people share most of their genes and the same basic body systems for hunger, thirst, fear and bonding.",
+    "status": "settled"
+   },
+   {
+    "text": "What it is like, from the inside, to be a dog or a hen is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Scientists who follow the rule set out by C. Lloyd Morgan in 1894",
+   "view": "Morgan's rule says: do not explain what an animal does by a higher feeling, such as love or loyalty, if a simpler cause such as habit or hunger will do. On this view, a dog who waits at the door may simply have learnt that food follows. We should care for animals well, and be slow to claim that we know what they feel."
+  },
+  "practice": {
+   "title": "Three breaths with an animal",
+   "mins": 3,
+   "say": "Find any animal you can watch without disturbing them: a pet, a crow on a wire, an ant, a street dog asleep. Sit still at a distance. Watch their breathing or their movement while you take three slow breaths of your own. Ask yourself quietly: are they hot or cool? Hungry or full? Alone or with others? You do not need to do anything. Only notice.",
+   "kid": "Find an animal to watch from a distance. Sit still. Take three slow breaths. Ask yourself: are they hot or cool? Hungry or full? Alone or with others? Do nothing. Only notice."
+  },
+  "ask": [
+   "When you are thirsty, you know it from the inside. How do you know that another being is thirsty?",
+   "Who looks after your five needs? Whose needs do you look after?",
+   "If the same needs run through a dog, a hen and you, what is really different between you?"
+  ],
+  "art": "A child sitting quietly on a step, watching a crow on a wall and a dog asleep in the shade, with the same small water-drop symbol drawn above all three."
+ },
+ "open_questions": [
+  {
+   "q": "When and where did wolves first become dogs?",
+   "why_open": "Old bones and DNA point to different places, in Europe, Central Asia and East Asia, and to times from 15,000 to more than 30,000 years ago. It may have happened more than once."
+  },
+  {
+   "q": "Does a pet grieve when a companion dies?",
+   "why_open": "Many dogs, cats and cows eat less, search and call after losing a companion. Scientists agree on these changes and disagree on whether they amount to grief as people know it."
+  },
+  {
+   "q": "Why have sparrows become fewer in the largest cities?",
+   "why_open": "Loss of nest holes, fewer insects and less spilt grain all fit some of the facts. No study has yet shown which matters most."
+  },
+  {
+   "q": "Does feeding wild birds do them more good or more harm?",
+   "why_open": "Feeding helps some birds through hard seasons. It also crowds birds together, which spreads illness, and favours a few bold kinds. Results differ from place to place."
+  }
+ ],
+ "sources": [
+  "science: M. Nagasawa, T. Kikusui and colleagues (2015), 'Oxytocin-gaze positive loop and the coevolution of human-dog bonds', Science.",
+  "science: A. Quaranta, M. Siniscalchi and G. Vallortigara (2007), 'Asymmetric tail-wagging responses by dogs to different emotive stimuli', Current Biology.",
+  "science: J.-D. Vigne and colleagues (2004), 'Early taming of the cat in Cyprus', Science.",
+  "science: R. Coppinger and L. Coppinger (2001), 'Dogs: A New Understanding of Canine Origin, Behavior and Evolution'.",
+  "science: K. McLennan (2013), doctoral thesis on social bonds in dairy cattle, University of Northampton.",
+  "science: State of India's Birds report (2020), on house sparrow numbers.",
+  "science: World Health Organization guidance on rabies: washing a bite wound with soap and water for 15 minutes.",
+  "science: Ruth Harrison, 'Animal Machines' (1964), and the Brambell Report (1965).",
+  "law: The Prevention of Cruelty to Animals Act, 1960. The Wild Life (Protection) Act, 1972. The Animal Birth Control Rules, 2023.",
+  "text: Thirukkural, kural 322. Mahabharata, Mahaprasthanika Parva. Ashoka's Major Rock Edict 2. Sahih al-Bukhari, the account of the thirsty dog. C. Lloyd Morgan, 'An Introduction to Comparative Psychology' (1894).",
+  "founder: DeepKids stance that animals think and feel, that humans are animals, and that no being is 'it'."
+ ],
+ "playtest": {
+  "note": "The main investigation was thought through for a city flat in any season. Two steel tumblers of the same size are filled to the same level with warm water that is comfortable to touch, mixed in one jug so that both start the same. Each is wrapped in a cotton handkerchief or a strip of old cotton cloth held by a rubber band. One cloth is soaked in water and squeezed lightly. The other is dry. Both stand side by side, the same distance from a fan, for 15 minutes. The child guesses first, then dips a clean finger in each, or uses a thermometer if the home has one. The wet-wrapped tumbler is clearly cooler. On a very damp monsoon day the difference is smaller, so run the fan on high and wait 20 minutes. Warm water only, never hot, so no adult-only step is needed. Nothing in the lesson needs a pet at home. The bite card gives the 15-minute wash and the doctor's injections plainly and without fear. The later helper must not write any step that sends a child to touch an unknown animal.",
+  "main_investigation": "The Wet Cloth Test: two tumblers of equally warm water, one wrapped in a wet cloth and one in a dry cloth, in front of a fan, to find out what a panting tongue does for a dog.",
+  "verify": [
+   "Dogs sweat only through the paw pads, and birds have no sweat glands.",
+   "Chocolate, grapes, raisins and onions are poisonous to dogs. Many adult cats cannot digest milk. Paracetamol can kill a cat.",
+   "Cats must have meat (they cannot make taurine and some other nutrients).",
+   "Ruth Harrison's 'Animal Machines' (1964) led to the Brambell inquiry and the Five Freedoms.",
+   "Rukmini Devi Arundale pressed for the Prevention of Cruelty to Animals Act, 1960, and chaired the Animal Welfare Board of India.",
+   "Schjelderup-Ebbe described the pecking order in about 1921.",
+   "Krista McLennan's finding that cows' heart rates are lower with a preferred partner, about 2011.",
+   "Ear-notching marks street dogs who have been sterilised and vaccinated.",
+   "India has more human rabies deaths than any other country.",
+   "WHO advice: wash a bite with soap and running water for 15 minutes.",
+   "The Wild Life (Protection) Act, 1972, forbids catching, selling or keeping native wild birds, parakeets, mynas and munias included.",
+   "Kili josiyam and how the law affects the fortune-tellers.",
+   "Dried pigeon droppings can cause lung illness, and some Indian cities limit pigeon feeding.",
+   "Kokkare Bellur: villagers protect nesting pelicans and painted storks and use the droppings as manure.",
+   "The Blue Cross of India began in Chennai in 1959.",
+   "Ashoka's Major Rock Edict 2: medical care for people and animals, healing plants, wells. The age 'about 2,250 years'.",
+   "Dogs from wolves at least 15,000 years ago. The Cyprus burial of a person with a cat, about 9,500 years ago.",
+   "Dogs follow human pointing, and hand-raised wolves mostly do not.",
+   "The Coppingers' view that wolves domesticated themselves at human camps.",
+   "Mohammed Dilawar of Nashik, World Sparrow Day, 20 March 2010.",
+   "State of India's Birds 2020: house sparrows steady overall, lower in the largest cities.",
+   "No good evidence that mobile towers caused sparrow declines.",
+   "Nagasawa and Kikusui, 2015: oxytocin rises in dogs and their people after gazing, and not in hand-raised wolves.",
+   "Quaranta, Siniscalchi and Vallortigara, 2007: 30 dogs, right-side wag for the owner, left-side for an unknown dominant dog.",
+   "Goa has reported almost no human rabies since 2018 after mass dog vaccination.",
+   "Gary Francione's position on pet keeping.",
+   "Pasteur and Roux. Joseph Meister, aged nine, 6 July 1885, bitten two days earlier, injections over about ten days. Pasteur was not a medical doctor.",
+   "The belief that dogs went mad from heat or thirst.",
+   "Pasteur Institute of India, Coonoor, opened 1907.",
+   "Thirukkural kural 322 (chapter 33). Mahabharata book 17, Yudhishthira and the dog. The hadith of the thirsty dog in Sahih al-Bukhari.",
+   "C. Lloyd Morgan's rule, 1894.",
+   "Young mynas leave the nest before they fly well and are fed on the ground by their parents."
+  ],
+  "flashcard_words": [
+   "pet",
+   "need",
+   "diet",
+   "poison",
+   "grit",
+   "evaporate",
+   "sweat",
+   "panting",
+   "shelter",
+   "space",
+   "dust bath",
+   "social animal",
+   "flock",
+   "pecking order",
+   "body language",
+   "street animal",
+   "rabies",
+   "vaccine",
+   "injection",
+   "farm animal",
+   "calf",
+   "wild bird",
+   "parakeet",
+   "cage",
+   "visiting bird",
+   "nest box",
+   "droppings",
+   "vet",
+   "wound",
+   "domesticate",
+   "wolf",
+   "germ",
+   "oxytocin",
+   "vegan",
+   "law"
+  ]
+ }
+}
