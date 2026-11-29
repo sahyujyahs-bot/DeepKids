@@ -7,6 +7,8 @@
  <filter id="edge" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence id="te" type="fractalNoise" baseFrequency="0.006 0.008" numOctaves="3" seed="1"/><feDisplacementMap in="SourceGraphic" scale="300"/></filter>
  <filter id="blurx" x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur id="blur" stdDeviation="0 0"/></filter>
  <filter id="edge2" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.008" numOctaves="3" seed="1"/><feDisplacementMap in="SourceGraphic" scale="300"/></filter>
+ <filter id="psyA" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence id="pa" type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="2" seed="3"/><feDisplacementMap id="pad" in="SourceGraphic" scale="0" result="d"/><feColorMatrix id="pah" in="d" type="hueRotate" values="0" result="h"/><feColorMatrix id="pas" in="h" type="saturate" values="1"/></filter>
+ <filter id="psyB" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence id="pb" type="fractalNoise" baseFrequency="0.005 0.007" numOctaves="2" seed="9"/><feDisplacementMap id="pbd" in="SourceGraphic" scale="0" result="d"/><feColorMatrix id="pbh" in="d" type="hueRotate" values="0" result="h"/><feColorMatrix id="pbs" in="h" type="saturate" values="1"/></filter>
  <filter id="soft"><feGaussianBlur stdDeviation="40"/></filter>
  <radialGradient id="sunGlow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFB84A" stop-opacity="0"/></radialGradient>
  <mask id="m1" maskUnits="userSpaceOnUse" x="-800" y="-800" width="2700" height="3500"><g filter="url(#edge)"><circle id="c1" cx="0" cy="0" r="0" fill="#fff"/></g></mask>
@@ -21,13 +23,14 @@ const IMG = (n) => `art/${n}.jpg`;
 // shots: id, image, start, end, entry melt focus (screen px) or null, camera keys, filter
 const SHOTS = [
   { id: 'sleep', vid: 1, vp: 'c', vscale: 0.62, img: '01', t0: 0, t1: 6.4, f: 'none', cam: [[0, 1.0, .5, .5], [3.4, 1.1, .45, .5], [5.0, 1.3, .3, .46], [6.4, 2.4, .12, .42]] },
-  { id: 'dna', vid: 1, vp: 'dna', img: '04', t0: 6.0, t1: 16.2, f: 'none', focus: [100, 790], dur: 1.6, cam: [[6.0, 1.0, .5, .5], [16.2, 1.05, .5, .5]] },
-  { id: 'rna', vid: 1, vp: 'rna', img: '05', t0: 16.0, t1: 26.2, f: 'none', focus: [540, 900], dur: 1.2, cam: [[16.0, 1.0, .5, .5], [26.2, 1.05, .5, .5]] },
-  { id: 'boat', vid: 1, vp: 'boat', img: '08', t0: 26.0, t1: 36.2, f: 'none', focus: [540, 900], dur: 1.2, cam: [[26.0, 1.0, .5, .5], [36.2, 1.05, .5, .5]] },
-  { id: 'num', vid: 1, vp: 'num', img: '09', t0: 36.0, t1: 46.2, f: 'none', focus: [540, 900], dur: 1.2, cam: [[36.0, 1.0, .5, .5], [46.2, 1.05, .5, .5]] },
-  { id: 'wake', vid: 1, vp: 'c', vstart: 4.4, img: '02', t0: 46.0, t1: 51.6, f: 'none', flash: 1, cam: [[46.0, 1.0, .5, .5], [51.6, 1.06, .5, .5]] },
-  { id: 'type', img: '03', t0: 51.4, t1: 59.6, f: 'calm', swish: 1, cam: [[51.4, 1.0, .5, .55], [54.3, 1.1, .6, .52], [56.2, 1.5, .73, .45], [59.6, 2.4, .72, .449]] },
+  { id: 'dna', vid: 1, vp: 'dna', img: '04', t0: 6.0, t1: 16.2, f: 'none', focus: [100, 790], dur: 2.4, psy: 1.6, cam: [[6.0, 1.0, .5, .5], [16.2, 1.05, .5, .5]] },
+  { id: 'rna', vid: 1, vp: 'rna', img: '05', t0: 16.0, t1: 26.2, f: 'none', focus: [540, 900], dur: 1.8, psy: 1.1, cam: [[16.0, 1.0, .5, .5], [26.2, 1.05, .5, .5]] },
+  { id: 'boat', vid: 1, vp: 'boat', img: '08', t0: 26.0, t1: 36.2, f: 'none', focus: [420, 1100], dur: 1.8, psy: 1.1, cam: [[26.0, 1.0, .5, .5], [36.2, 1.05, .5, .5]] },
+  { id: 'num', vid: 1, vp: 'num', vmax: 8.95, img: '09', t0: 36.0, t1: 49.6, f: 'none', focus: [640, 800], dur: 1.8, psy: 1.2, cam: [[36.0, 1.0, .5, .5], [45.0, 1.0, .5, .5], [49.4, 1.18, .49, .36]] },
+  { id: 'wake', vid: 1, vp: 'c', vstart: 4.4, img: '02', t0: 49.4, t1: 55.0, f: 'none', flash: 1, cam: [[49.4, 1.0, .5, .5], [55.0, 1.06, .5, .5]] },
+  { id: 'type', img: '03', t0: 54.8, t1: 63.0, f: 'calm', swish: 1, cam: [[54.8, 1.0, .5, .55], [57.7, 1.1, .6, .52], [59.6, 1.5, .73, .45], [63.0, 2.4, .72, .449]] },
 ];
+const IAM_AMP = [0.0, 0.0, 0.33, 0.74, 0.74, 0.76, 0.48, 0.39, 1.0, 0.94, 0.9, 0.71, 0.84, 0.83, 0.65, 0.22, 0.03, 0.34, 0.83, 0.58, 0.2, 0.1, 0.0, 0.0, 0.2, 0.5, 0.44, 0.05, 0.13, 0.31, 0.69, 0.6, 0.21, 0.02, 0.2, 0.56, 0.75, 0.38, 0.01, 0.42, 0.72, 0.5, 0.15, 0.2, 0.1, 0.43, 0.54, 0.36, 0.03, 0.02, 0.24, 0.31, 0.1, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0];
 const cam = (keys, t) => { if (t <= keys[0][0]) return keys[0].slice(1); for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) { const a = keys[i - 1], b = keys[i], k = sm(a[0], b[0], t); return [mix(a[1], b[1], k), mix(a[2], b[2], k), mix(a[3], b[3], k)]; } return keys[keys.length - 1].slice(1); };
 const view = (z, cx, cy) => { z = Math.max(z, 1.06); cx = Math.min(Math.max(cx, 0.5 / z + 0.01), 1 - 0.5 / z - 0.01); cy = Math.min(Math.max(cy, 0.497 / z + 0.01), 1 - 0.497 / z - 0.01); return view2(z, cx, cy); };
 const view2 = (z, cx, cy) => `translate(540 960) scale(${S0 * z}) translate(${-cx * IW} ${-cy * IH})`;
@@ -103,7 +106,7 @@ function shotSvg(s, t) {
   if (s.id === 'nums') { for (const th of [36.5, 40.2]) { const u = t - th; if (u > 0 && u < 0.6) shake = `translate(${Math.sin(u * 60) * 10 * (1 - u / 0.6)} ${Math.cos(u * 52) * 7 * (1 - u / 0.6)})`; } }
   const v = view(z, cx, cy);
   let body = `<image href="${IMG(s.img)}" width="${IW}" height="${IH}"/>`;
-  if (s.vid) { const vt = (s.vstart || 0) + (t - s.t0) * (s.vscale || 1), fi = Math.min(150, Math.max(1, Math.floor(vt * 15) + 1)); body = `<image href="art/v/${s.vp}${String(fi).padStart(3, '0')}.jpg" width="${IW}" height="${IH}" preserveAspectRatio="xMidYMid slice"/>`; }
+  if (s.vid) { const vt = (s.vstart || 0) + (t - s.t0) * (s.vscale || 1), fi = Math.min(150, Math.max(1, Math.floor(Math.min(vt, s.vmax || 99) * 15) + 1)); body = `<image href="art/v/${s.vp}${String(fi).padStart(3, '0')}.jpg" width="${IW}" height="${IH}" preserveAspectRatio="xMidYMid slice"/>`; }
   let over = '';
   if (false) {
     const b = Math.sin((2 * Math.PI * t) / 2.4), bx = 0.36 * IW, by = 0.34 * IH;
@@ -121,6 +124,7 @@ function shotSvg(s, t) {
   if (s.id === 'volc') {
     over += [...Array(26)].map((_, i) => { const u = ((t * 0.55) + i / 26) % 1, a = (i * 2.399) % 6.283, r = u * 520; return `<circle cx="${0.62 * IW + Math.cos(a) * r * 0.6}" cy="${0.46 * IH - Math.abs(Math.sin(a)) * r * 1.1 + u * u * 260}" r="${14 + (i % 4) * 7}" fill="${['#FF5C7A', '#FFC24A', '#7FE3D6', '#B9A6FF'][i % 4]}" opacity="${(1 - u) * Math.min(1, (t - 45.2) * 1.2 > 0 ? 1 : 0)}" stroke="#fff" stroke-width="2"/>`; }).join('');
   }
+  if (s.id === 'num' && t >= 45.2 && t < 49.9) { const ai = Math.floor((t - 45.35) * 15), amp = ai >= 0 && ai < IAM_AMP.length ? IAM_AMP[ai] : 0, dy = 16 * amp; over += `<g><ellipse cx="770" cy="790" rx="40" ry="${6 + 28 * amp}" fill="#3B1410" opacity="${0.85 * Math.min(1, amp * 2)}"/><g clip-path="url(#jaw)" transform="translate(0 ${dy})"><image href="art/v/num${String(Math.min(150, Math.floor(8.95 * 15) + 1)).padStart(3, '0')}.jpg" width="${IW}" height="${IH}" preserveAspectRatio="xMidYMid slice"/></g></g>`; }
   if (s.id === 'iam') {
     const tl = t - s.t0, k = sm(0.3, 1.8, tl), bob = Math.sin(t * 1.8) * 5, W2 = 940, H2 = W2 * 404 / 343;
     const ix = IW * 0.5 - W2 / 2, base = IH * 0.522, iy = base - H2 + bob;
@@ -135,15 +139,15 @@ function shotSvg(s, t) {
     if (tl > 3.0 && tl < 6.6) over += `<g opacity="${sm(3.0, 3.4, tl) * (1 - sm(6.0, 6.6, tl))}"><path d="M${IW * 0.1} ${IH * 0.015} H${IW * 0.9} Q${IW * 0.94} ${IH * 0.015} ${IW * 0.94} ${IH * 0.03} V${IH * 0.075} Q${IW * 0.94} ${IH * 0.09} ${IW * 0.9} ${IH * 0.09} H${IW * 0.6} L${IW * 0.52} ${IH * 0.115} L${IW * 0.5} ${IH * 0.09} H${IW * 0.1} Q${IW * 0.06} ${IH * 0.09} ${IW * 0.06} ${IH * 0.075} V${IH * 0.03} Q${IW * 0.06} ${IH * 0.015} ${IW * 0.1} ${IH * 0.015} Z" fill="#fff" stroke="#1F2440" stroke-width="8"/><text x="${IW / 2}" y="${IH * 0.063}" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="92" fill="#1F2440" text-anchor="middle">Try app.deepkids.in</text></g>`;
   }
   if (s.id === 'type') {
-    const type = 'app.deepkids.in', n = Math.floor(cl((t - 53.8) / 3.2) * type.length), cur = n < type.length && Math.floor(t * 3) % 2 === 0;
+    const type = 'app.deepkids.in', n = Math.floor(cl((t - 57.2) / 3.2) * type.length), cur = n < type.length && Math.floor(t * 3) % 2 === 0;
     const [ax, ay] = norm(0.617, 0.4485);
-    over += `<g font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="40" fill="#1F2440"><rect x="${ax - 6}" y="${ay - 36}" width="${0.26 * IW}" height="62" rx="12" fill="#FFFDF4" opacity="${n > 0 ? 1 : 0}"/><text x="${ax}" y="${ay + 10}">${type.slice(0, n)}${cur && t > 53.6 ? '|' : ''}</text></g>`;
+    over += `<g font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="40" fill="#1F2440"><rect x="${ax - 6}" y="${ay - 36}" width="${0.26 * IW}" height="62" rx="12" fill="#FFFDF4" opacity="${n > 0 ? 1 : 0}"/><text x="${ax}" y="${ay + 10}">${type.slice(0, n)}${cur && t > 57.0 ? '|' : ''}</text></g>`;
   }
   const flt = s.f === 'trip' ? 'url(#trip)' : s.f === 'none' ? 'none' : 'url(#calm)';
   const pulse = s.f === 'trip' ? 1 + 0.018 * Math.sin(t * 1.7) : 1, rr = s.f === 'trip' ? Math.sin(t * 0.8) * 0.9 : 0;
   return `<g transform="translate(540 960) scale(${pulse}) rotate(${rr}) translate(-540 -960)"><g transform="${v}"><g transform="${shake}"><g filter="${flt}">${body}</g>${over}</g></g>${chaos(s, t)}</g>`;
 }
-const defsExtra = `<clipPath id="sky"><rect width="${IW}" height="${IH * 0.3}"/></clipPath><clipPath id="lower"><rect y="${IH * 0.3}" width="${IW}" height="${IH}"/></clipPath><clipPath id="hb"><ellipse cx="${0.4 * IW}" cy="${0.31 * IH}" rx="${0.26 * IW}" ry="${0.16 * IH}"/></clipPath><clipPath id="wt"><rect x="0" y="${0.745 * IH}" width="${IW}" height="${0.26 * IH}"/></clipPath>`;
+const defsExtra = `<clipPath id="jaw"><ellipse cx="770" cy="812" rx="62" ry="36"/></clipPath><clipPath id="sky"><rect width="${IW}" height="${IH * 0.3}"/></clipPath><clipPath id="lower"><rect y="${IH * 0.3}" width="${IW}" height="${IH}"/></clipPath><clipPath id="hb"><ellipse cx="${0.4 * IW}" cy="${0.31 * IH}" rx="${0.26 * IW}" ry="${0.16 * IH}"/></clipPath><clipPath id="wt"><rect x="0" y="${0.745 * IH}" width="${IW}" height="${0.26 * IH}"/></clipPath>`;
 document.querySelector('defs').insertAdjacentHTML('beforeend', defsExtra);
 function frame(t) {
   const k = Math.floor((t * 15) / 2) + 1;
@@ -156,17 +160,27 @@ function frame(t) {
   const L0 = document.getElementById('L0'), L1 = document.getElementById('L1'), c1 = document.getElementById('c1');
   const dur = cur.swish ? 1.0 : (cur.dur || 1.8), k2 = prev ? cl((t - cur.t0) / dur) : 1;
   if (prev && k2 < 1) {
-    L0.innerHTML = shotSvg(prev, Math.min(t, prev.t1));
-    L1.innerHTML = shotSvg(cur, t);
-    const [fx, fy] = cur.focus || [540, 960];
+    const [fx, fy] = cur.focus || [540, 960], e = ez(k2), bell = Math.sin(Math.PI * k2), mu = cur.psy || 1, kk = k2;
+    const trippy = !cur.swish && !cur.flash;
+    if (trippy) {
+      L0.innerHTML = `<g transform="translate(${fx} ${fy}) scale(${1 + 0.8 * e * mu}) rotate(${16 * e * mu}) translate(${-fx} ${-fy})" filter="url(#psyA)">${shotSvg(prev, Math.min(t, prev.t1))}</g>`;
+      L1.innerHTML = `<g transform="translate(${fx} ${fy}) scale(${1.7 - 0.7 * e}) rotate(${-20 * (1 - e) * mu}) translate(${-fx} ${-fy})" filter="url(#psyB)">${shotSvg(cur, t)}</g>`;
+      const q = (id, v) => document.getElementById(id).setAttribute('values', v), sc = (id, v) => document.getElementById(id).setAttribute('scale', v);
+      sc('pad', 180 * bell * mu); q('pah', 340 * e * mu); q('pas', 1 + 1.8 * bell);
+      sc('pbd', 150 * Math.sin(Math.PI * Math.min(1, kk * 1.3)) * mu); q('pbh', -260 * (1 - e) * mu); q('pbs', 1 + 1.4 * (1 - e));
+      ['pa', 'pb'].forEach((id) => { const el = document.getElementById(id); el.setAttribute('seed', k + (id === 'pb' ? 7 : 0)); el.setAttribute('baseFrequency', `${0.004 + 0.005 * bell} ${0.006 + 0.008 * bell}`); });
+    } else { L0.innerHTML = shotSvg(prev, Math.min(t, prev.t1)); L1.innerHTML = shotSvg(cur, t); }
     c1.setAttribute('cx', fx); c1.setAttribute('cy', fy); c1.setAttribute('r', Math.pow(ez(k2), 1.1) * 2300);
-    if (cur.swish) { const e = ez(k2); L0.setAttribute('transform', `translate(${-1080 * e} 0)`); L0.setAttribute('filter', 'url(#blurx)'); L1.setAttribute('transform', `translate(${1080 * (1 - e)} 0)`); L1.setAttribute('filter', 'url(#blurx)'); L1.removeAttribute('mask'); document.getElementById('blur').setAttribute('stdDeviation', `${Math.sin(Math.PI * k2) * 50} 0`); } else if (cur.flash) { L1.removeAttribute('mask'); L1.setAttribute('opacity', ez(k2)); } else { L1.setAttribute('mask', 'url(#m1)'); L1.removeAttribute('opacity'); }
+    if (cur.swish) { L0.setAttribute('transform', `translate(${-1080 * e} 0)`); L0.setAttribute('filter', 'url(#blurx)'); L1.setAttribute('transform', `translate(${1080 * (1 - e)} 0)`); L1.setAttribute('filter', 'url(#blurx)'); L1.removeAttribute('mask'); document.getElementById('blur').setAttribute('stdDeviation', `${Math.sin(Math.PI * k2) * 50} 0`); }
+    else if (cur.flash) { L1.removeAttribute('mask'); L1.setAttribute('opacity', e); L0.removeAttribute('transform'); L0.removeAttribute('filter'); L1.removeAttribute('transform'); L1.removeAttribute('filter'); }
+    else { L1.setAttribute('mask', 'url(#m1)'); L1.removeAttribute('opacity'); L0.removeAttribute('transform'); L0.removeAttribute('filter'); L1.removeAttribute('transform'); L1.removeAttribute('filter'); }
   } else { L0.innerHTML = shotSvg(cur, t); L1.innerHTML = ''; L0.removeAttribute('transform'); L0.removeAttribute('filter'); L1.removeAttribute('transform'); L1.removeAttribute('filter'); }
   // soft light bloom pulse at every melt, and a film grain
   const bl = prev && cur.t0 <= t ? Math.sin(Math.PI * cl((t - cur.t0) / dur)) * 0.35 : 0;
-  let ring = ''; if (prev && k2 < 1 && !cur.flash && !cur.swish) { const r = Math.pow(ez(k2), 1.1) * 2300, [fx, fy] = cur.focus || [540, 960]; ring = `<g filter="url(#edge2)"><circle cx="${fx}" cy="${fy}" r="${r}" fill="none" stroke="#FFF3C8" stroke-width="26" opacity="${Math.sin(Math.PI * k2) * 0.9}"/><circle cx="${fx}" cy="${fy}" r="${r + 30}" fill="none" stroke="#FF8FA3" stroke-width="10" opacity="${Math.sin(Math.PI * k2) * 0.7}"/></g>`; }
+  let ring = ''; if (prev && k2 < 1 && !cur.flash && !cur.swish) { const mu = cur.psy || 1, r = Math.pow(ez(k2), 1.1) * 2300, [fx, fy] = cur.focus || [540, 960], b = Math.sin(Math.PI * k2); ring = `<g filter="url(#edge2)">` + [[0, '#FFF3C8', 30, 0.95], [150, '#FF5CC8', 16, 0.8], [300, '#5CF0FF', 12, 0.7], [450, '#FFE35C', 10, 0.6]].map(([d, c, w, o]) => `<circle cx="${fx}" cy="${fy}" r="${Math.max(0, r - d)}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${b * o}"/>`).join('') + `</g><rect width="1080" height="1920" fill="hsl(${(t * 420) % 360} 95% 55%)" opacity="${0.32 * b * mu}" style="mix-blend-mode:overlay"/>`; }
   const dream = cur.f === 'trip', wash = dream ? `<rect width="1080" height="1920" fill="hsl(${(t * 22) % 360} 80% 60%)" opacity="0.12" style="mix-blend-mode:soft-light"/>` : '';
-  document.getElementById('FX').innerHTML = ring + wash + `<rect width="1080" height="1920" fill="#FFF3C8" opacity="${bl}"/><rect width="1080" height="1920" fill="#000" opacity="${0.5 * (sm(58.6, 59.6, t))}"/>`;
+  const sub = t > 45.3 && t < 49.6 ? `<g opacity="${sm(45.3, 45.7, t) * (1 - sm(49.1, 49.6, t))}"><rect x="50" y="1300" width="980" height="150" rx="34" fill="#FFFDF4" stroke="#1F2440" stroke-width="7"/><text x="540" y="1396" font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="60" fill="#1F2440" text-anchor="middle">All you need is app.deepkids.in</text></g>` : '';
+  document.getElementById('FX').innerHTML = ring + wash + sub + `<rect width="1080" height="1920" fill="#FFF3C8" opacity="${bl}"/><rect width="1080" height="1920" fill="#000" opacity="${0.5 * (sm(62.0, 63.0, t))}"/>`;
 }
 window.frame = frame;
 </script></body></html>
