@@ -1,0 +1,560 @@
+{
+ "id": "sci.community.neighbourhood-and-help.L2",
+ "title": "Places in my neighbourhood, who works there and where to get help",
+ "level": 2,
+ "summary": {
+  "text": "Someone asks you, 'Where do you live?' Can you answer without naming any other place? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You get to know the places around your home, from the shop and the clinic to the post office, the police station and the fire station, and the people who work in each. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another.",
+  "art": "A child's hand-drawn map of a few lanes with a home, a shop, a school, a clinic and a big tree, each joined by dotted footpaths."
+ },
+ "intro": {
+  "hook": "Shut your eyes and walk, in your mind, from your front door to the nearest shop. What do you pass on the way? Say each thing aloud. Now ask: how do you know the way, when nobody ever taught it to you as a lesson?",
+  "text": "Around your home there are places you already know: where food is bought, where children learn, where sick people are treated, where letters go. In each place, people work who can help you. Today you will draw these places together into one picture, called a neighbourhood. You will also learn how to say where you are, which is the first thing a helper needs to know.",
+  "art": "A child with eyes shut, and above their head a thought-picture of a lane with a gate, a tea shop, a temple bell and a vegetable cart."
+ },
+ "outcomes": [
+  "I can name eight places in a neighbourhood and say who works in each and how they help.",
+  "I can say where my home is by using an address and landmarks.",
+  "I can say the numbers to call for help in India, 112, 101, 108 and 1098, and what to tell the person who answers.",
+  "I can say what to do if I am lost: stop, stay where I am, choose a safe helper, and give my name and a grown-up's phone number.",
+  "I can tell a safe request from an unsafe one, and name my trusted grown-ups.",
+  "I can explain what fear does in my body and use slow breathing to calm down.",
+  "I can give two examples of neighbours helping one another."
+ ],
+ "explanations": [
+  {
+   "concept": "A neighbourhood is the places, people and other beings around your home",
+   "status": "defined",
+   "definition": "A neighbourhood is the area around a home that people can reach on foot, with its houses, shops, school, open places and the ones who live and work there.",
+   "description": "Stand at your door. Everything you can walk to in about ten minutes is your neighbourhood. It has places: houses, a shop, perhaps a school, a park, a clinic. It has people: neighbours, shopkeepers, the person who delivers the post. It has other beings too: the trees, the crows, the street dogs. A village neighbourhood, a city neighbourhood and a hill neighbourhood look different. Each one meets the same needs.",
+   "examples": [
+    "In a village, the neighbourhood may hold a well, a ration shop, a school and fields.",
+    "In a city, a single tall building can hold more people than a whole village.",
+    "A street dog knows the same lanes by smell, and a crow knows them from the rooftops."
+   ],
+   "perspectives": [
+    {
+     "who": "Tolkappiyam, the oldest Tamil grammar, about 2,000 years ago",
+     "explanation": "It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live."
+    },
+    {
+     "who": "Scientists who study animals in cities",
+     "explanation": "A street dog keeps to a few lanes and knows every dog and person in them. A pair of crows may hold the same trees for years. Each animal has a neighbourhood of their own, laid over ours."
+    }
+   ],
+   "art": "A circle drawn round a home, with a shop, a school, a park, neighbours at their doors, a tree full of crows and a street dog all inside the circle.",
+   "context": "This card says what a neighbourhood is, before we visit its places one by one."
+  },
+  {
+   "concept": "To say where a place is, you must name other places",
+   "status": "defined",
+   "definition": "An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree, that people use to find their way.",
+   "description": "Try to say where your home is. You will say a door number, a street, an area and a town. Or you will say 'behind the school' or 'two doors from the tea shop'. Each of these names something else. A map is a drawing of an area as a bird would see it from above, with places marked. Every helper who comes to find you will ask first: where are you? So learn your full address, and two landmarks near your home.",
+   "examples": [
+    "'Near the big neem tree, opposite the ration shop' is how many addresses in India are given.",
+    "'Left' and 'right' change when you turn round. 'Towards the temple' stays the same.",
+    "An address goes from small to big: door, street, area, town, state, PIN code."
+   ],
+   "perspectives": [
+    {
+     "who": "John O'Keefe in 1971, and May-Britt Moser and Edvard Moser in 2005",
+     "explanation": "These scientists found cells in the brains of rats that become active only when the rat is at one certain spot, and other cells that mark out distances like the squares on graph paper. The brain builds a map of its own. The three shared a Nobel Prize in 2014."
+    },
+    {
+     "who": "Postal workers in India",
+     "explanation": "A postal worker often finds a house from a landmark and a name even when the door number is missing. They carry a map of the neighbourhood in their heads, built from years of walking it."
+    }
+   ],
+   "art": "A simple map seen from above with a home marked by a star, and arrows from the star to a neem tree, a ration shop and a school.",
+   "context": "This card explains the Find-the-Spoon Test: a good direction always names something else nearby."
+  },
+  {
+   "concept": "Places for daily needs: shops, the market and the ration shop",
+   "status": "defined",
+   "definition": "A shop is a place where things are sold. A market is a place where many sellers gather. A ration shop is a shop run under the government's rules that sells rice, wheat, sugar and other basic foods at low prices.",
+   "description": "Nobody grows and makes everything they need. So neighbourhoods have places where goods are gathered and sold. The small grocery shop sells dal, oil, soap and matchboxes. The vegetable seller brings what farmers grew. The ration shop makes sure that families with little money can still buy grain. The shopkeeper knows what the neighbourhood needs and often knows every family by name.",
+   "examples": [
+    "Many shopkeepers let a known family pay at the end of the month.",
+    "A weekly market, called a sandhai in Tamil Nadu and a haat in the north and east, brings sellers from many villages to one place on one day.",
+    "The tea shop is where many people hear the day's news."
+   ],
+   "perspectives": [],
+   "one_view": "What these places do is plain to see in any neighbourhood, and no second view is needed.",
+   "art": "A small grocery shop with sacks of rice and jars on the counter, a shopkeeper weighing dal, and a vegetable cart outside.",
+   "context": "This card looks at the places where a neighbourhood gets its food and daily goods."
+  },
+  {
+   "concept": "Places to learn and to play: school, anganwadi, library and park",
+   "status": "defined",
+   "definition": "A school is a place where children learn together with teachers. An anganwadi is a centre for children under six, where they play, learn and get a meal and health checks. A library is a place that lends books. A park is an open place with trees, kept for everyone.",
+   "description": "A neighbourhood needs places for growing minds and moving bodies. Teachers work at the school. An anganwadi worker, nearly always a woman from the same area, looks after the youngest children and visits mothers and babies. A librarian helps you find a book. A gardener tends the park. The park's trees are also home to birds, squirrels and insects, so the park belongs to them as well.",
+   "examples": [
+    "India's anganwadis began in 1975, and there are now more than ten lakh of them.",
+    "A library book is shared: the same copy may be read by a hundred children."
+   ],
+   "perspectives": [
+    {
+     "who": "S. R. Ranganathan, born at Sirkazhi in Tamil Nadu, in his 'Five Laws of Library Science', 1931",
+     "explanation": "His first law was 'Books are for use'. In his time many libraries locked books away to keep them safe. He argued that a book nobody reads is wasted, and that a library should serve every reader, rich or poor."
+    },
+    {
+     "who": "Families who teach their children at home",
+     "explanation": "They point out that learning happens in many places besides school: at home, in the market, in the library and in the park."
+    }
+   ],
+   "art": "A school gate with children going in, an anganwadi with small children sitting in a circle, a library shelf, and a park with a swing and a tree.",
+   "context": "This card looks at the places for learning and play, and the people who work in them."
+  },
+  {
+   "concept": "Places for health: the clinic, the health centre and the medical shop",
+   "status": "defined",
+   "definition": "A clinic is a place where a doctor or a nurse sees people who are ill or hurt. A hospital is a large place where very ill people can stay and be treated. A medical shop sells medicines.",
+   "description": "For a fever or a cut, you go to a clinic or to the government's primary health centre. Doctors find out what is wrong. Nurses give injections, dress wounds and look after patients. At the medical shop, a pharmacist gives out the medicines the doctor wrote down. In villages and many towns, a health worker called an ASHA visits homes. She checks on babies and pregnant women and brings families to the health centre.",
+   "examples": [
+    "About ten lakh women work as ASHAs across India. In 2022 the World Health Organization gave them an award for their work.",
+    "A vaccine card, kept at home, records the injections that protect a child from illnesses."
+   ],
+   "perspectives": [],
+   "one_view": "Who works in these places and what they do is described as it is. No second view is needed.",
+   "art": "A small clinic with a doctor listening to a child's chest, a nurse preparing a bandage, and a health worker in a sari walking to a house with a bag.",
+   "context": "This card looks at where to go when someone is ill or hurt, and who helps there."
+  },
+  {
+   "concept": "The post office carries letters and parcels, and the PIN code tells it where",
+   "status": "defined",
+   "definition": "A post office is a place that collects, sorts and delivers letters and parcels. A PIN code is a six-digit number that stands for one delivery area in India.",
+   "description": "You drop a letter in the red box. Postal workers collect it and sort it by the PIN code. Lorries, trains and planes carry it, and a postal worker brings it to the door. India has more than one and a half lakh post offices, more than any other country. The PIN code began on 15 August 1972. It was worked out by Shriram Bhikaji Velankar. The first digit shows the part of India. Tamil Nadu and Kerala start with 6, and Karnataka, Andhra Pradesh and Telangana with 5.",
+   "examples": [
+    "Many people also keep their savings at the post office.",
+    "Find your own PIN code on a letter or a bill that came to your home. What is its first digit?"
+   ],
+   "perspectives": [],
+   "one_view": "How the post and the PIN code work is a system set by rules, and is agreed.",
+   "art": "A red post box, a postal worker on a bicycle with a bag of letters, and an envelope with a six-digit PIN code circled.",
+   "context": "This card shows how a letter finds one home among crores, using a number."
+  },
+  {
+   "concept": "The police station: people whose work is to keep others safe",
+   "status": "defined",
+   "definition": "The police are people employed by the government to keep others safe, to help in trouble and to see that laws are followed. A police station is where they work.",
+   "description": "Police officers guide traffic, look for lost children, stop fights and find out who broke a law. You may walk into a police station and ask for help. A child who is lost can always go to a police officer. Some people feel afraid of the police. That fear is real, and it is a problem the police themselves work on. Many stations now have desks for children and for women.",
+   "examples": [
+    "India's first police station staffed entirely by women opened at Kozhikode in Kerala in 1973.",
+    "A traffic officer at a crossing can stop the vehicles so that you can cross."
+   ],
+   "perspectives": [
+    {
+     "who": "Police officers",
+     "explanation": "They say most of their day is spent helping: finding lost people, settling quarrels, guiding traffic and guarding festivals."
+    },
+    {
+     "who": "People who have been treated badly by the police",
+     "explanation": "Some people, often poor people, have been shouted at or turned away at a station. They say the police must earn trust by treating every person with equal respect."
+    }
+   ],
+   "art": "A police officer bending down to listen to a small child at the gate of a police station, with a second officer on the phone inside.",
+   "context": "This card looks at the police, how they help, and why trust between people and police matters."
+  },
+  {
+   "concept": "The fire station: people who put out fires and rescue the trapped",
+   "status": "defined",
+   "definition": "A firefighter is a person trained to put out fires and to rescue people and animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.",
+   "description": "A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they must be on the road in about a minute.",
+   "examples": [
+    "Harshini Kanhekar joined India's national fire service college at Nagpur in 2002, the first woman to do so, and became a fire officer.",
+    "If your clothes catch fire, do not run. Stop, drop to the ground and roll."
+   ],
+   "perspectives": [],
+   "one_view": "What firefighters do, and what a fire needs, is known and agreed.",
+   "art": "A red fire engine leaving a fire station with firefighters in helmets, one of them a woman holding a hose.",
+   "context": "This card looks at the fire station and the science of how a fire is put out."
+  },
+  {
+   "concept": "The bus stop and the station join one neighbourhood to the next",
+   "status": "defined",
+   "definition": "A bus stop is a marked place where buses halt to let people on and off. Public transport is travel that anyone may use for a small fare, such as buses, trains and metro rail.",
+   "description": "Most people work, study or shop outside their own neighbourhood on some days. The bus stop, the auto stand and the railway station are the doors between neighbourhoods. A driver drives the bus, and a conductor gives tickets and knows every stop on the route. A bus or railway station is also a place where staff in uniform can help a lost child.",
+   "examples": [
+    "A bus route number is a short name for a whole path through a town.",
+    "In several Indian states, women and children ride government buses free."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes transport places as they are. Other lessons look at transport more fully.",
+   "art": "A bus stop shelter with people waiting, a bus arriving with its route number showing, and a conductor at the door.",
+   "context": "This card shows how a neighbourhood connects to the rest of the town."
+  },
+  {
+   "concept": "The numbers to call for help, and what to say",
+   "status": "defined",
+   "definition": "An emergency is a sudden danger to someone's life or safety. An emergency number is a short phone number, free to call, that brings help quickly.",
+   "description": "In India, 112 is the one number for any emergency. You can also call 100 for the police, 101 for the fire service and 108 for an ambulance, a van that carries ill or hurt people to hospital. Children in trouble, or anyone worried about a child, can call 1098. When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun.",
+   "examples": [
+    "'My name is Meena. I am at the bus stand near the big temple. An old man has fallen and is not getting up.'",
+    "A locked phone can still call 112."
+   ],
+   "perspectives": [],
+   "one_view": "These numbers are fixed by the government, and the advice on what to say is the same from every emergency service.",
+   "art": "A phone screen showing 112, with four small pictures round it: a police cap, a fire engine, an ambulance and a child.",
+   "context": "This card gives the numbers to remember and the three things to say when you call."
+  },
+  {
+   "concept": "If you are lost: stop, stay, choose a helper, tell",
+   "status": "defined",
+   "definition": "To be lost is to not know where you are, or to be separated from the grown-up you came with.",
+   "description": "Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper: a police officer, a person working behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not leave the place with anyone.",
+   "examples": [
+    "Learn one grown-up's phone number by heart. Say it in three chunks, like a song.",
+    "Before entering a crowded place, agree on a meeting point, such as 'the ticket counter'."
+   ],
+   "perspectives": [
+    {
+     "who": "Search and rescue teams",
+     "explanation": "They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981, after a nine-year-old boy was lost in the hills near San Diego in America, rescuers began a programme for children called Hug-a-Tree, which teaches exactly this."
+    }
+   ],
+   "art": "A child standing still beside a shop counter in a crowded market, speaking to the shopkeeper, with four small numbered pictures: a stop hand, feet planted, a helper, a speech bubble.",
+   "context": "This card gives the four steps to follow if you are lost, and the reason for each."
+  },
+  {
+   "concept": "Strangers: most will help you, so how do you choose?",
+   "status": "debated",
+   "definition": "A stranger is a person you do not know. A trusted grown-up is a grown-up you know well, who listens to you and keeps you safe.",
+   "description": "Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and nearly all strangers are kind. So many teachers of child safety now give a different rule. You choose the helper. Be careful of any grown-up who chooses you. A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up. Count your trusted grown-ups on one hand.",
+   "examples": [
+    "Asking the woman at the bangle stall for help when you are lost is a safe choice, because you picked her.",
+    "A person who says 'Your mother sent me, come quickly' is choosing you. Stay where you are, and check first with a grown-up you trust.",
+    "An uneasy feeling in your stomach is information. Move away first and work out why later."
+   ],
+   "perspectives": [
+    {
+     "who": "Parents and teachers who keep the old rule",
+     "explanation": "They say a simple rule is easier for a young child to remember than a careful one, and that it is safer to be too careful."
+    },
+    {
+     "who": "People who study harm to children",
+     "explanation": "They point out that most harm to children comes from people the child already knows, and little from strangers. So a rule only about strangers guards the wrong door. They teach children to judge what a person asks for, and not only who the person is."
+    }
+   ],
+   "art": "A child in a crowd walking towards a woman at a shop counter, while behind the child a man holding out a sweet is left ignored.",
+   "context": "This card gives the old rule about strangers, the newer rule, and the reasons people give for each."
+  },
+  {
+   "concept": "What fear does in your body, and how slow breathing calms it",
+   "status": "defined",
+   "definition": "Fear is the body's alarm. When you sense danger, your body gets ready to run, fight or keep very still.",
+   "description": "When you are scared, two small organs above your kidneys send a chemical called adrenaline into your blood. In seconds your heart beats faster, you breathe quickly, and your legs get extra blood. Your body is ready to run. That is useful if a dog is chasing you. It is less useful when you are lost and need to stand still and think. You can turn the alarm down. Breathe in slowly while you count to four. Breathe out even more slowly while you count to six. Do it five times.",
+   "examples": [
+    "A dry mouth, cold hands and a thumping chest are signs of the alarm, and they pass.",
+    "Telling a trusted grown-up 'I am scared' makes the fear smaller."
+   ],
+   "perspectives": [
+    {
+     "who": "Walter Cannon, a scientist in America, in 1915",
+     "explanation": "He studied what a frightened animal's body does and named it the 'fight or flight' response. Flight means running away."
+    },
+    {
+     "who": "Shelley Taylor and her team, in 2000",
+     "explanation": "She pointed out that Cannon's studies were mostly of males. Under threat, many animals and people, most of all females, do something else. They gather their young and move closer to others. She called this 'tend and befriend'. So fear can also send us to seek help."
+    }
+   ],
+   "art": "An outline of a child's body with a fast-beating heart, quick breath lines and strong legs marked, and beside it the same child breathing slowly with a calm heart.",
+   "context": "This card explains the feeling of fear as something your body does to protect you, and gives a way to calm it."
+  },
+  {
+   "concept": "Neighbours help one another, and that help holds a neighbourhood together",
+   "status": "defined",
+   "definition": "A neighbour is someone who lives near you. To cooperate is to work together so that everyone is better off.",
+   "description": "A neighbour keeps a spare key, lends a cup of sugar, watches a child for an hour, shares sweets at a festival, and calls for help when an old person falls. No office arranges this. In a flood or a power cut, the first help nearly always comes from next door, well before an engine or an ambulance can arrive. People are an animal who survives by cooperating. So are ants, bees, elephants and wolves.",
+   "examples": [
+    "In the Kerala floods of August 2018, fishing workers brought their own boats inland and rescued many thousands of trapped people.",
+    "In Kerala, more than 40 lakh women belong to Kudumbashree, begun in 1998. Small groups of women from one neighbourhood save money together and run canteens, farms and shops.",
+    "In many lanes, neighbours take turns to sweep the common path or to water a shared tree."
+   ],
+   "perspectives": [
+    {
+     "who": "Felix Warneken and Michael Tomasello, in 2006",
+     "explanation": "They let children only 18 months old watch a grown-up drop a clothes peg or struggle to open a cupboard. Most of the children came and helped at once, with no reward and no asking. Helping seems to start very early in people."
+    },
+    {
+     "who": "Thomas Hobbes, an English thinker, in his book 'Leviathan', 1651",
+     "explanation": "He held that people are selfish by nature and would fight one another all the time without strong rulers and laws. On his view, we help because rules and fear of punishment make us."
+    }
+   ],
+   "art": "A flooded street with a fishing boat full of rescued people, and a neighbour on a doorstep handing a steel tiffin box to another.",
+   "context": "This card looks at the help that comes from neighbours, and asks why people help at all."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "When many people see someone in trouble, each may wait for another to act. So ask one person directly.",
+   "evidence": "In 1968 John Darley and Bibb Latané in America found that a person alone helped quickly, while a person in a group often waited, thinking someone else would do it. In 2019 Richard Philpot and his team studied street-camera films of real quarrels in three countries. In nine cases out of ten, at least one passer-by stepped in. So help usually comes. It comes fastest when you point and say, 'You in the green shirt, please help me.'"
+  },
+  {
+   "text": "Brains build maps of places without being taught.",
+   "evidence": "Rats allowed simply to wander in a maze, with no food as a reward, later found the shortest way to food faster than rats who had never seen the maze. Edward Tolman showed this in the 1940s and called it a 'cognitive map', a map in the mind. The place cells found later by John O'Keefe showed where in the brain such a map is kept."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "People in cities help one another less than people in villages.",
+   "who": "Stanley Milgram in 1970, and Robert Levine, who compared many cities in the 1990s",
+   "for": "A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, found less help in the most crowded cities.",
+   "against": "The 2019 study of street-camera films found that city passers-by stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in many years, city neighbours and strangers fed and sheltered one another on a huge scale.",
+   "status": "debated",
+   "context": "Scientists have evidence both ways. How helpful people are may depend more on the moment than on the place."
+  },
+  {
+   "claim": "Cameras on every street make a neighbourhood safe.",
+   "who": "Many city governments",
+   "for": "Cameras help police find out what happened after a crime, and studies find that they cut theft in car parks.",
+   "against": "Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street': shopkeepers, neighbours at windows and people walking, who notice and step in.",
+   "status": "debated",
+   "context": "This is a live argument about what truly keeps a lane safe: machines that watch, or neighbours who know one another."
+  },
+  {
+   "claim": "People are selfish by nature and help only when they gain from it.",
+   "who": "Thomas Hobbes in 1651, and some thinkers since",
+   "for": "People do often help those who can help them back, and laws and punishments clearly change how people behave.",
+   "against": "Very young children help strangers with no reward. People risk their lives for others they will never meet again, as the fishing workers of Kerala did in 2018.",
+   "status": "minority",
+   "context": "Most scientists who study helping now think people are born with both selfish and helpful urges. The pure 'selfish' view is held by fewer."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You can say where your home is only by naming other places. Could you say where a place is if nothing else were around it?",
+   "kind": "deep",
+   "hint": "Imagine one house on an endless flat plain. What words would you use?"
+  },
+  {
+   "q": "Most strangers are kind and a few are not, and you cannot tell by looking. How should a person decide whom to trust?",
+   "kind": "big",
+   "hint": "Think about what a person asks you to do, and who chose whom."
+  },
+  {
+   "q": "Suppose every building in your neighbourhood stayed the same, but all the people were swapped for strangers. Would it still be your neighbourhood?",
+   "kind": "deep",
+   "hint": "Ask what you would miss on the first morning."
+  },
+  {
+   "q": "Fear gets your body ready to run. But when you are lost, the best plan is to stand still. Why would your body and the best plan disagree?",
+   "kind": "deep",
+   "hint": "Think about the kinds of danger that people faced long ago, before there were markets and stations."
+  },
+  {
+   "q": "A crow, a street dog and you live in the same lane. Do you live in the same neighbourhood?",
+   "kind": "big",
+   "hint": "Think about which places matter to each of you, and how each of you finds the way."
+  },
+  {
+   "q": "Why do people help someone they will never meet again?",
+   "kind": "big",
+   "hint": "Think of a time you helped, or were helped, by someone you did not know. What did each of you get?"
+  }
+ ],
+ "story": {
+  "title": "The Map That Nobody Had",
+  "mins": 7,
+  "read_aloud": true,
+  "note": "A made-up story set at the weekly market of Pollachi, Tamil Nadu. Bhuvan, his aunt Selvi, Noorjahan, Raju and Kamala are imagined, and so are the road and the neem tree. What is real: Pollachi has a large weekly market, and big markets do use a loudspeaker for announcements.",
+  "text": [
+   "The Thursday market at Pollachi was the biggest crowd Bhuvan had ever seen. He was seven, and he was holding the end of his aunt Selvi's sari. A man pushed past with a sack of coconuts. Bhuvan let go for one second to rub his elbow.",
+   "When he looked up, there were a hundred saris, and none of them was hers.",
+   "His heart began to bang. His legs wanted to run, anywhere, fast. Then he remembered what Selvi athai had made him say at the gate, twice. Stop. Stay. Choose. Tell.",
+   "He stopped. He stayed. He looked round. On his left a woman sat behind a stall of glass bangles, with a baby asleep on her lap. He chose her.",
+   "'Akka, I am lost,' he said. His voice shook, so he breathed out slowly and said it again. 'My name is Bhuvan. My aunt is Selvi.'",
+   "The woman was called Noorjahan. 'Good boy, to stand still,' she said. 'Her phone number?'",
+   "Bhuvan's mind went white. 'Nine... eight... I do not know.'",
+   "'Your address, then.'",
+   "He did not know the door number either. 'We live behind the ration shop,' he said. 'Near the big neem tree with the handpump under it. On Kottur road.'",
+   "Noorjahan frowned. 'I come from Udumalpet. I do not know Kottur road.' She called across to the sugarcane juice stall. 'Raju! Is there a ration shop on Kottur road?'",
+   "'There is,' said Raju, the juice seller, turning his wheel. 'I get my rice there. But a neem tree? I never looked.'",
+   "An auto driver was drinking juice. Her name was Kamala. 'Big neem, handpump underneath? I park in its shade every afternoon. That is the lane behind the ration shop, third house or fourth.'",
+   "'Then go to the market office,' said Noorjahan to Raju. 'He stays here with me. Tell them just that.'",
+   "Two minutes later the loudspeaker crackled over the whole market. 'A boy named Bhuvan, from the lane behind the Kottur road ration shop, near the big neem tree, is waiting at the bangle stall by the east gate. Selvi, please come.'",
+   "Selvi athai came through the crowd like a boat through reeds. She did not scold. She held his face in both hands and breathed.",
+   "On the bus home, Bhuvan was quiet. Then he said, 'Athai, Noorjahan akka did not know our road. Raju anna knew the ration shop and not the tree. Kamala akka knew the tree and not our house. I knew our house and not the number.'",
+   "'So?'",
+   "'So nobody had the map. But all together, they found me.' He frowned. 'Where was the map, then?'",
+   "Selvi athai looked out at the lanes going by. 'Tonight,' she said, 'you will learn my number. In three chunks, like a song.'",
+   "'And the map?'",
+   "'You tell me,' she said."
+  ],
+  "epiphany": "No one person holds the whole map of a neighbourhood. Each person knows a piece, and when they talk to one another the pieces join.",
+  "ask": [
+   "Where was the map that found Bhuvan?",
+   "Bhuvan's legs wanted to run. What might have happened if he had run?",
+   "Which pieces of your neighbourhood's map do you hold? Which pieces do other people hold?"
+  ],
+  "art": [
+   "A very crowded market seen from a child's height, full of saris and sacks, with one small boy standing still in the middle.",
+   "A bangle stall with a woman holding a sleeping baby, a boy beside her, a sugarcane juice seller at his wheel and an auto driver with a tumbler of juice.",
+   "A woman and a boy on a bus seat, the boy looking out at lanes going by, with a faint map drawn in the window's reflection."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, grown-ups who wanted to help children living on the streets believed that the way was to open offices and homes and wait for children to be brought in. It seemed sensible, because that is how help for adults worked. But the offices closed in the evening, and the children's worst troubles came at night. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations, and she gave them her home phone number. The phone rang night after night: a child was ill, a child had been beaten, a child was frightened. She saw that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to answer the calls and to tell other children about it. The line spread to city after city. The government now runs it across India, together with the number 112.",
+  "who": "Jeroo Billimoria, and the street children of Mumbai who worked with her",
+  "when": "Early 1990s to 1996, and after",
+  "wrong_idea": "Children in trouble cannot ask for help themselves, so help should wait in an office for grown-ups to bring them in."
+ },
+ "roots": {
+  "context": "We have been learning the places around home and where to find help. Now we ask what a neighbourhood tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Find-the-Spoon Test, you could not say where the spoon was by talking about the spoon. Every clue that worked named something else: the chair, the fridge, the grown-up's left hand. Your home is found in the same way, behind the school or two doors from the tea shop. So a place is known by its neighbours.",
+   "habit": "We say 'my address' and 'here', as if a place had a 'where' of its own, apart from everything round it. Those words make each home look like a separate dot.",
+   "evidence": "Clues such as 'it is there' and 'keep going' failed. The grown-up reached the spoon only with clues such as 'under the chair next to the fridge' and 'on your left'."
+  },
+  "three": {
+   "who_am_i": "Try to say who you are, and you will name others: someone's child, someone's friend, a pupil of a school, a neighbour in a lane. As with the spoon, you cannot be pointed out without them. They are part of how you are known.",
+   "what_is_life": "No one in the neighbourhood meets all their own needs. The shopkeeper needs the farmer, the nurse needs the bus driver, and the lost child needs a stranger at a bangle stall. Living beings stay alive by helping and being helped.",
+   "what_is_this_world": "Every place is found by the places round it, and those by the places round them. Even the Earth is 'the third planet from the Sun'. Nobody has found a spot that can be described all alone."
+  },
+  "thread": "A neighbourhood is drawn on a map as dots: a house, a shop, a clinic. The test shows that each dot can be found only through the others. The story shows the same of people: each held one piece of the way home. So the neighbourhood is less a set of separate things than one web, and you are a knot in it. Teachers in South India, southern Africa and Vietnam have said that a person exists only through others, and their words are below. Other thinkers hold that each person stands alone first, and that view is given too.",
+  "teachings": [
+   {
+    "source": "Thirukkural, chapter 22, 'Duty to Society', kural 215",
+    "teaching": "Thiruvalluvar says that the wealth of a wise person who loves the world is like the village tank filled with water. Everyone may draw from it.",
+    "link": "The lesson's places, the ration shop, the clinic, the library, are tanks of this kind: stores that the whole neighbourhood draws on. Valluvar asks each person to be such a place for others."
+   },
+   {
+    "source": "The Nguni saying 'Umuntu ngumuntu ngabantu' from southern Africa, as explained by Desmond Tutu in 'No Future Without Forgiveness', 1999",
+    "teaching": "The saying means 'A person is a person through other persons.' Tutu calls this ubuntu. My being human, he writes, is bound up in yours.",
+    "link": "In the test, the spoon could be found only through the things round it. Ubuntu says the same of a person, and the lost boy in the story was found in just that way."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988",
+    "teaching": "This Buddhist teacher from Vietnam asks us to look at a sheet of paper. Without a cloud there is no rain, without rain no tree, and without a tree no paper. So the cloud is in the paper. He calls this 'interbeing'.",
+    "link": "A loaf in the shop holds the farmer, the miller, the lorry driver and the shopkeeper. A neighbourhood is interbeing that you can walk through in ten minutes."
+   }
+  ],
+  "science": [
+   {
+    "text": "Position can only be measured relative to something else. Physics has found no fixed point in the universe from which all places could be marked.",
+    "status": "settled"
+   },
+   {
+    "text": "Human babies help others from about 18 months of age, without being taught or rewarded.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Thomas Hobbes, in 'Leviathan', 1651, and thinkers who follow him",
+   "view": "Each person is first of all a separate self who looks after their own safety and gain. A neighbourhood is a bargain among such selves: I will not harm you if you do not harm me, and rules will punish whoever cheats. On this view the web is real, but it is made of agreements, and each knot could exist without it."
+  },
+  "practice": {
+   "title": "Who is near me?",
+   "mins": 3,
+   "say": "Sit still and shut your eyes. Listen for the nearest sound made by a living being: a voice, a footstep, a bird. Now listen for one farther away. And one farther still. Each sound is a neighbour, doing their work. Breathe in for four counts and out for six. In your mind, say thank you to one person whose work helped you today, though you never saw them.",
+   "kid": "Sit still. Shut your eyes. Listen for the nearest living sound. Then one farther away. Then one farther still. Breathe in for four, out for six. Say thank you, in your mind, to someone whose work helped you today."
+  },
+  "ask": [
+   "Can you describe yourself without naming any other person, place or thing?",
+   "Who has helped you today without knowing your name?",
+   "If every place is found through other places, is there any place that is truly alone?"
+  ],
+  "art": "A child sitting with eyes shut in the middle of a web of thin lines that join small pictures of a shop, a school, a tree, a dog, a neighbour and a bus."
+ },
+ "open_questions": [
+  {
+   "q": "Why do people help strangers they will never meet again?",
+   "why_open": "Some scientists think helping spread because helpers were helped in return. Others think groups of helpers did better than groups without them. Others think helping is simply felt as good. The evidence does not yet choose among these."
+  },
+  {
+   "q": "How does the map in a person's mind work in a real town?",
+   "why_open": "Place cells and their partner cells were found mostly in rats in small boxes. How people hold a whole town, with its names, smells and stories, is only beginning to be studied."
+  },
+  {
+   "q": "What truly makes a neighbourhood safe for a child to walk in?",
+   "why_open": "Cameras, police patrols, street lights, busy shops and neighbours who know one another have each been tested. Results differ from city to city, and nobody has a formula."
+  },
+  {
+   "q": "Does a street dog or a crow hold a map of the neighbourhood as we do?",
+   "why_open": "Animals find their way very well, and many have place cells. Whether their map is like a picture, a list of smells or something we cannot imagine is not known."
+  }
+ ],
+ "sources": [
+  "science: J. O'Keefe and J. Dostrovsky (1971) on place cells. T. Hafting, M.-B. Moser, E. Moser and colleagues (2005) on grid cells. Nobel Prize in Physiology or Medicine 2014.",
+  "science: E. C. Tolman (1948), 'Cognitive maps in rats and men', Psychological Review.",
+  "science: J. M. Darley and B. Latané (1968), 'Bystander intervention in emergencies', Journal of Personality and Social Psychology.",
+  "science: R. Philpot and colleagues (2020), 'Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts', American Psychologist.",
+  "science: F. Warneken and M. Tomasello (2006), 'Altruistic helping in human infants and young chimpanzees', Science.",
+  "science: W. B. Cannon (1915), 'Bodily Changes in Pain, Hunger, Fear and Rage'. S. E. Taylor and colleagues (2000), 'Biobehavioral responses to stress in females: tend-and-befriend, not fight-or-flight', Psychological Review.",
+  "science: S. Milgram (1970), 'The experience of living in cities', Science. R. V. Levine and colleagues on helping in cities. B. C. Welsh and D. P. Farrington, reviews of the effects of CCTV on crime.",
+  "text: Jane Jacobs, 'The Death and Life of Great American Cities' (1961). S. R. Ranganathan, 'The Five Laws of Library Science' (1931). Thomas Hobbes, 'Leviathan' (1651).",
+  "text: Thirukkural, kural 215. Tolkappiyam, Porulatikaram. Desmond Tutu, 'No Future Without Forgiveness' (1999). Thich Nhat Hanh, 'The Heart of Understanding' (1988).",
+  "founder: DeepKids stance on many views, on women credited, and on neighbourhoods as shared by people and other beings."
+ ],
+ "playtest": {
+  "note": "The main investigation was thought through for a city flat in any season, with two people. The child hides a spoon while the grown-up waits in another room. The grown-up then stands at the door, and the child guides them to the spoon with words only, no pointing. In round one the child may use only 'go', 'stop', 'there' and 'keep going'. In round two the child may use 'left', 'right' and a number of steps. In round three the child may name things in the room: 'under the chair next to the fridge'. A new hiding place is used for each round. The child counts how many instructions each round took, and guesses beforehand which will take fewest. Round one usually fails or takes very long. Rounds two and three both work, and round three usually needs the fewest words. Whichever wins, every clue that works names something else, which is the point the deep truth rests on. The grown-up keeps eyes open, so there is no walking blind. The safety cards were written to inform without frightening. The card on strangers avoids describing harm. No family shape is assumed: the lesson says 'your grown-up' and 'trusted grown-up' throughout, except one example line where a stranger says 'Your mother sent me', which a reviewer may wish to change to 'Your family sent me'.",
+  "main_investigation": "The Find-the-Spoon Test: guide a grown-up to a hidden spoon by words alone, using three kinds of clue in turn, to find out what a direction must contain to work.",
+  "verify": [
+   "Tolkappiyam's five landscapes (tinai) and the age 'about 2,000 years', which is approximate and debated.",
+   "O'Keefe 1971 (place cells), the Mosers 2005 (grid cells), Nobel Prize 2014.",
+   "Anganwadis began in 1975 and number more than ten lakh.",
+   "S. R. Ranganathan was born at Sirkazhi. 'Books are for use' is the first of his Five Laws (1931).",
+   "About ten lakh ASHA workers, and the WHO award of 2022.",
+   "India has more than 1.5 lakh post offices, the most of any country.",
+   "PIN code introduced 15 August 1972, devised by Shriram Bhikaji Velankar. First digit 6 for Tamil Nadu and Kerala, 5 for Karnataka, Andhra Pradesh and Telangana.",
+   "First all-women police station in India: Kozhikode, 1973.",
+   "Harshini Kanhekar joined the National Fire Service College, Nagpur, in 2002, as its first woman student.",
+   "Firefighters aim to leave the station in about a minute.",
+   "Free bus travel for women in several states, and whether children are covered in each.",
+   "112 as India's single emergency number. 100, 101, 108 and 1098 still work. A locked phone can call 112.",
+   "Hug-a-Tree began in 1981 near San Diego after a nine-year-old boy was lost.",
+   "Most harm to children comes from people known to them.",
+   "Adrenaline comes from the adrenal glands above the kidneys. Walter Cannon, 1915, 'fight or flight'.",
+   "Shelley Taylor and colleagues, 2000, 'tend and befriend'.",
+   "Kerala floods, August 2018: fishing workers rescued many thousands of people.",
+   "Kudumbashree began in 1998 and has more than 40 lakh women members.",
+   "Warneken and Tomasello, 2006: 18-month-olds help without reward.",
+   "Hobbes, 'Leviathan', 1651.",
+   "Darley and Latané, 1968. Philpot and colleagues: nine cases in ten, three countries, published 2019 or 2020.",
+   "Tolman's maze studies of the 1940s and the term 'cognitive map'.",
+   "Milgram 1970 and Levine's helping studies in the 1990s.",
+   "Welsh and Farrington's reviews of CCTV. Jane Jacobs, 1961, 'eyes on the street'.",
+   "Jeroo Billimoria, Childline, Mumbai, June 1996, the number 1098, the part played by street youth, and how the service is now run with 112.",
+   "Thirukkural kural 215 (chapter 22). Tutu's wording on ubuntu (1999). Thich Nhat Hanh's sheet of paper in 'The Heart of Understanding' (1988).",
+   "Pollachi's weekly market day."
+  ],
+  "flashcard_words": [
+   "neighbourhood",
+   "neighbour",
+   "address",
+   "landmark",
+   "map",
+   "shop",
+   "market",
+   "ration shop",
+   "school",
+   "anganwadi",
+   "library",
+   "park",
+   "clinic",
+   "hospital",
+   "nurse",
+   "pharmacist",
+   "medical shop",
+   "vaccine",
+   "post office",
+   "PIN code",
+   "police",
+   "law",
+   "fire station",
+   "firefighter",
+   "bus stop",
+   "public transport",
+   "conductor",
+   "emergency",
+   "ambulance",
+   "lost",
+   "stranger",
+   "trusted grown-up",
+   "fear",
+   "adrenaline",
+   "kidney",
+   "cooperate",
+   "brain",
+   "cell"
+  ]
+ }
+}
