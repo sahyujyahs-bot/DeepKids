@@ -341,7 +341,7 @@
   "read_aloud": true,
   "note": "A made-up story set in Thrissur, Kerala. Devika, Sulekha chechi and Basheer are imagined. What is real: birds eat the figs of peepal and banyan trees and drop the seeds in their droppings, the seeds sprout in cracks in walls, and the roots can widen the cracks as they grow.",
   "text": [
-   "Devika, who was six, saw it first. High on the wall of the flats, just under the second-floor window, a small plant was growing out of a crack. The plant had four leaves. Each leaf was shaped like a heart with a long, thin tail.",
+   "Devika, who was six, saw the little plant first. High on the wall of the flats, just under the second-floor window, a small plant was growing out of a crack. The plant had four leaves. Each leaf was shaped like a heart with a long, thin tail.",
    "'Who planted that up there?' she asked.",
    "'Nobody,' said Basheer, the watchman. He was looking up too, and he was not pleased. 'That is a peepal. Their roots go into the crack and push. In five years, the wall splits. I will pull the plant out today.'",
    "'No!' said Devika.",
@@ -362,7 +362,7 @@
    "'Then we will find them some ground,' said Devika. 'Near the pond. Then a koel can eat their figs.'",
    "Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Basheer's wall,' she said."
   ],
-  "epiphany": "A plant near you is there because of a chain of others: a parent tree, a bird, the rain, a crack. No single one of them planted it, and all of them did.",
+  "epiphany": "A plant near you is there because of a chain of others: a parent tree, a bird, the rain, a crack. No single one of them planted that plant, and all of them did.",
   "ask": [
    "Who planted the peepal: the koel, the rain, the temple tree, or the plant?",
    "Basheer wanted to save the wall, and Devika wanted to save the plant. Was either of them wrong?",
@@ -448,7 +448,7 @@
   },
   {
    "q": "How can a lotus seed stay alive for a thousand years?",
-   "why_open": "The hard coat keeps water and air out, and the seed has ways to repair itself. Scientists do not yet fully know how the tiny plant inside avoids wearing out over so long a time."
+   "why_open": "The hard coat keeps water and air out, and the seed has ways to make repairs. Scientists do not yet fully know how the tiny plant inside avoids wearing out over so long a time."
   },
   {
    "q": "What is the best way to live with water hyacinth in India's ponds?",
