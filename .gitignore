@@ -5,3 +5,6 @@ app/tests/snapshots/
 app/build/app.lint.js
 *.jpg.dl
 app/content/units/sci/*.art.json.lock
+*.zip
+*.rar
+*.7z
