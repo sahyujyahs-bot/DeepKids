@@ -1,0 +1,767 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A white rabbit, a white tiger, a white egret, a white maize seedling and a white pomegranate all look white, so do they share one cause? In this lesson you grow moong sprouts in a dark cupboard and by a window, and you watch pale sprouts turn green. You find that white can mean no melanin, no pigment cells in the skin, no chlorophyll, little red pigment, or only trapped air. You meet albinism in people and other animals, with the real facts about eyesight, sunlight and unkind beliefs. Then you ask why some living beings lose a colour and go on living."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Light bounces off the many small faces of the grains and comes back to your eye mixed together. Nothing white was added to the salt. So a white thing does not always hold a white substance. Living beings can be white for many different reasons. Two white animals side by side may have nothing in common inside. Today you become a detective of white. For each white being you ask two questions. What is missing or built here? And does this being still have what they need to live?"
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can use two coins to show why two carrier parents have a 1 in 4 chance, for each child, of a child with albinism."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A koel's black feathers, a buffalo's dark hide and the black spots of a leopard are all melanin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Roughly one in every ten cells in the bottom layer of the outer skin is a melanocyte, in people of every shade."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.2.explanation",
+   "value": "They treated lighter skin as more beautiful or more successful. The science gives this no support. Shade only records how much sunshade a person's ancestors needed. In 2020 one of India's best-known skin creams announced that it would drop the word 'fair' from its name, after years of protest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A cut apple or brinjal turns brown in air. A plant enzyme from the same family as tyrosinase is making brown pigment there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "Albinism is a condition that a being is born with. A changed gene means the body makes little or no melanin, so the skin, hair and eyes are pale."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In albinism the melanocytes are all present and alive. They have a changed instruction, so they cannot finish making melanin. The skin and hair are then white or very pale, and the eyes are pale too. Changes in at least seven different genes are known to do this in people. One of those genes carries the instruction for tyrosinase. Albinism is found in every country and in people of every community. Across the world it happens in about 1 of every 17,000 to 20,000 people. It is also found in other animals with backbones: rabbits, mice, snakes, fish, frogs, birds and gorillas. A broken step in the same recipe gives a similar result in all of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.2.explanation",
+   "value": "They see one old recipe shared by fish, frogs, birds and mammals. The recipe has a few steps that can stop. Albinism in a child and in a rabbit are the same kind of event in the same recipe, which shows how closely we are related."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "You have two copies of the tyrosinase gene, one from your mother and one from your father. One working copy is enough to make melanin. So a person can carry one changed copy all their life and never know. About 1 person in 70 is such a carrier. Now suppose two carriers have a child. Each parent passes on one copy, chosen by chance. Picture each parent tossing a coin. Say that heads means the changed copy. The child gets two changed copies only if both coins land heads. That is 1 chance in 4, for each child, every time. Nobody chooses which copy is passed on. Nothing either parent ate, said, did or thought plays any part."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Many people with albinism have blue, grey or light brown eyes, and some have darker brown eyes. In some light the eyes can look pinkish."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.3",
+   "value": "A cap with a brim, dark glasses, large print and a seat near the board help with many everyday problems."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "A person with albinism has the same mind, feelings and abilities as anyone else. The condition is not an illness that spreads. With care for the skin and eyes, people with albinism live as long as anyone else."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "13 June each year is International Albinism Awareness Day. The United Nations set it up in 2014, and it was first marked in 2015."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.2.explanation",
+   "value": "Thando Hopa has spoken about how rarely the pictures people see every day show anyone who looks like her. She works to change which faces are shown."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.3.explanation",
+   "value": "Albinism is unusually common among the Guna. By tradition, children with albinism are called children of the Moon and are given the task of defending the Moon during an eclipse. Here the difference brought a special place, and not fear."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.who",
+   "value": "The Book of Enoch, chapter 106, a Jewish text from the last centuries BCE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Patches show more against dark skin, and in India the stigma can be heavy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In albinism the melanocytes are present from birth and cannot make melanin. In vitiligo the melanocytes were working well and then disappear from some patches. Most researchers think the body's own defence cells attack the melanocytes by mistake. Why they do so is not fully known. About 1 person out of every 100 has vitiligo, so you have probably met someone who does. The eyesight is not affected the way it is in albinism. In India the white patches are often wrongly confused with leprosy, which is a quite different illness caused by bacteria. Vitiligo cannot spread by touch, by sharing food or by sitting together. It does not hurt. The hardest part is usually how others behave."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In albinism the melanocytes are present from birth and cannot make melanin. In vitiligo the melanocytes were working well and then disappear from some patches. Most researchers think the body's own defence cells attack the melanocytes by mistake. Why they do so is not fully known. About 1 person out of every 100 has vitiligo, so you have probably met someone who does. The eyesight is not affected the way it is in albinism. In India the white patches are often wrongly confused with leprosy, which is a quite different illness caused by bacteria. Vitiligo cannot spread by touch, by sharing food or by sitting together. It usually does not hurt. The hardest part is usually how others behave."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "He points out that birdwatchers often use the wrong word. A bird with some white feathers is commonly called 'partly albino'. That cannot be, because a changed melanin gene is in every cell of the body. He asks people to name the cause only when they can tell which cells or steps are affected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "Many news reports and websites"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Look at a photograph of a white tiger. The stripes are dark, and the eyes are blue. A tiger with albinism would have no dark stripes. In 2013 a team led by Shu-Jin Luo at Peking University found the cause. It is one changed letter in one gene, which stops the orange pigment and leaves the black. White tigers were seen in the forests of central India for centuries. In 1951 a white cub was caught in Rewa, in today's Madhya Pradesh, and named Mohan. Nearly every white tiger in zoos today descends from him. To get more white cubs, zoos mated close relatives again and again. Many of those tigers were born with crossed eyes and weak bones. Most of that harm is blamed on the mating of relatives. Whether the colour gene itself plays any part is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "Most of the health problems are blamed on mating close relatives. Whether the colour gene plays any part is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Some zoos and white-tiger breeders"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "The white coat is a natural form of the Bengal tiger, like hair colours in people. The 2013 gene study showed that it comes from one small change. They say that careful breeding between unrelated tigers can give healthy white tigers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A cattle egret walking behind a buffalo is white from head to tail. Every cattle egret is. Their eyes, beak and legs are coloured, and their melanin genes all work. The feathers are simply built without pigment. A polar bear is more surprising. Each hair has no pigment, and the hairs scatter light like snow. The skin under the hair is black. So the polar bear is a dark-skinned animal in a coat of clear hairs. For these animals, white is useful. A polar bear is hard to see on ice. But melanin has a second use in feathers: melanin makes them tougher. That is why many white birds have black wing tips, where feathers rub hardest against the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A cattle egret walking behind a buffalo is white from head to tail. Every cattle egret is. Their eyes, beak and legs are coloured, and their melanin genes all work. The feathers are simply built without pigment. A polar bear is more surprising. Each hair has no pigment, and the hairs scatter light like snow. The skin under the hair is black. So the polar bear is a dark-skinned animal in a coat of clear hairs. For these animals, white is useful. A polar bear is hard to see on ice. Melanin also seems to make feathers tougher. This may be why many white birds have black wing tips, where feathers rub hardest against the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "A painted stork and a black-headed ibis, seen at many Indian lakes, both have black on the wings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A bird with albinism often has feathers that wear out sooner than those of dark relatives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Cut open a white pomegranate. The seeds are pale pink or clear, and sweet. Now look at the tree the fruit came from. The leaves are as green as any pomegranate tree's. So this plant feeds perfectly well. What is absent is anthocyanin, the red pigment of the juice. A plant does not need anthocyanin to make food. So a variety without anthocyanin grows, flowers and fruits like any other. This is why the word 'albino' is wrong for a white fruit. In 2015 researchers in Israel found that one white pomegranate variety has a change in a single gene for one step of making anthocyanin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.who",
+   "value": "Fruit growers in several countries"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.who",
+   "value": "Biologists who study the cost of making pigment"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "The word sounds exact, and at the edges it is not. Here is how the word is used: an eye doctor finds the eye changes, and a gene test may find the changed gene. Here is what science cannot say: where the line falls. A switch next to one of the albinism genes turns that gene down a little. In 2008 Hans Eiberg's team showed that this switch is the reason most blue-eyed people have blue eyes. So the same gene, turned up, turned down or changed, can give brown eyes, blue eyes or albinism. Melanin comes in amounts, like water in a tumbler. Our words come in boxes. What do you think: where would you draw the line, and what would you measure?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Some zoos and white-tiger breeders on one side, and the Association of Zoos and Aquariums on the other"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "The white coat is a natural form that once lived wild in India. The colour gene itself is one small change. With careful breeding between unrelated tigers, supporters say healthy white tigers can be born."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2008 Jakob Vinther and his colleagues showed that tiny shapes in fossil feathers are melanin parcels. From the shape of the parcels, scientists worked out in 2010 that a small feathered dinosaur had a reddish-brown tail with pale bands. Melanin has also been found in fossil ink sacs more than 100 million years old."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "The wiring from the eye to the brain is different in mammals with albinism. This is how scientists first learned that melanin guides the growing eye."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "R. W. Guillery found the different wiring in Siamese cats in 1969. Later, recordings of the brain's response to light showed it in people with albinism too. Doctors now use this response as a test."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "In flowering plants, light itself is the switch for the last step of making chlorophyll."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Seedlings raised in darkness pile up a pale yellow substance that is one step short of chlorophyll. The enzyme for the last step works only when light reaches it. Within hours of meeting light, the seedlings begin to turn green."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, a pale child born to parents of typical colouring had no visible cause. So people blamed what they could think of: a mother's fright, a past deed, the Moon. This fitted what they saw, because nothing in the family's past showed any sign. In 1866 Gregor Mendel, a monk working with pea plants, showed that a feature can pass hidden through parents and appear again in their young. His paper was ignored until 1900. Meanwhile, in 1896, the French chemist Gabriel Bertrand described tyrosinase, the enzyme that makes dark pigment. In 1908 the London doctor Archibald Garrod joined the two ideas. He proposed that albinism is one missing step in the body's chemistry, inherited in Mendel's hidden way. Between 1911 and 1913 Karl Pearson, Edward Nettleship and Charles Usher gathered hundreds of family trees that matched. In 1952 Patrick Trevor-Roper described two parents with albinism whose children had typical colouring, which showed that more than one gene is involved. In the late 1980s the tyrosinase gene itself was read, and the first changed copies were found in people with albinism. The old idea was shown wrong by one fact: the cause sits equally in both parents, unseen, and is passed on by chance."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, a pale child born to parents of typical colouring had no visible cause. So people blamed what they could think of: a mother's fright, a past deed, the Moon. This fitted what they saw, because nothing in the family's past showed any sign. In 1866 Gregor Mendel, a monk working with pea plants, showed that a feature can pass hidden through parents and appear again in their young. His paper was ignored until 1900. Meanwhile, in 1896, the French chemist Gabriel Bertrand described tyrosinase, the enzyme that makes dark pigment. In 1908 the London doctor Archibald Garrod joined the two ideas. He proposed that albinism is one missing step in the body's chemistry, inherited in Mendel's hidden way. Between 1911 and 1913 Karl Pearson, Edward Nettleship and Charles Usher gathered hundreds of family trees that matched. In 1952 Patrick Trevor-Roper described two parents with albinism whose children had typical colouring, which showed that more than one gene is involved. By the early 1990s the tyrosinase gene itself had been read, and changed copies had been found in people with albinism. The old idea was shown wrong by one fact: the cause sits equally in both parents, unseen, and is passed on by chance."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1866 to the early 1990s"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sage speaks of the source of everything. Here is a small picture from this lesson with a similar shape. Clear salt grains, clear petal cells and hairs with no pigment carry no colour, and together they look white. One recipe for melanin gives every shade of skin and fur."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Genetics agrees with the first part in a plain way: gene copies are handed out by chance, with no ranking. A child with albinism and a sister without were each handed their gene copies by the same kind of toss."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "Joseph's ears went hot. 'Why will they die? You are pale like them, and you are not dying.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.21",
+   "value": "Ammini chechi laughed out loud. 'Now you have understood my whole nursery,' she said. 'Nothing here makes everything they need. The green leaf has no roots of its own. The root sees no sun. I cannot make sugar, and the maize cannot carry water in a can.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "Play 8 rounds with 2 or 4 players, or 6 rounds with 3 players, so that everyone reads the same number of times. The most points wins. Playing alone, the aim is a score above your last score."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items",
+   "value": [
+    "Round 1. Card number, then each player's points.",
+    "Round 2. Card number, then each player's points.",
+    "Round 3. Card number, then each player's points.",
+    "Round 4. Card number, then each player's points.",
+    "Round 5. Card number, then each player's points.",
+    "Round 6. Card number, then each player's points.",
+    "Round 7. Card number, then each player's points.",
+    "Round 8. Card number, then each player's points."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.predict",
+   "value": "Before you start, guess what colour the stems and the tiny leaves will be in each cup after 3 days. Say why you think so. Then guess what will happen if the pale ones are moved to the window."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Cook the sprouts well before you eat them, and wash your hands after handling the damp pads."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule",
+   "value": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Soak the moong in the morning. In the evening, set up the two cups, write your guesses and close the cupboard."
+    },
+    {
+     "day": 2,
+     "mins": 3,
+     "what": "Add a spoon of water to each cup. Look at the white root tips."
+    },
+    {
+     "day": 3,
+     "mins": 2,
+     "what": "Add a spoon of water to each cup. Keep the cupboard closed except for a quick look."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Compare the two cups and measure. Then move the dark cup to the window."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Look at the moved sprouts in the morning and in the evening."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Compare again, draw, and write what you think, what you saw and why."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "In the morning, rinse about 3 tablespoons of whole green moong. Put them in a steel bowl with plenty of water and leave them for 8 to 10 hours, until the evening."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "We soak the moong so that the seeds wake up. This evening we will put them in two places."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Rinse the moong. Soak the moong in water for the day."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.wait",
+   "value": "Leave the seeds soaking until the evening"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "In the evening, drain the seeds. Fold kitchen tissue into two pads or use cotton wool, and wet them until damp but not dripping. Put one pad in each cup. Count 10 seeds onto each pad. Write D on one cup and W on the other. Put cup D in a lidded box inside a cupboard and close the door. Put cup W by a bright window, but out of strong midday sun."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Make sure the cupboard is really dark. Close the door and check for a thin line of light. If there is a line, put a towel along the gap. A cupboard that you open often will not do. Keep both cups in the same room so they have the same warmth. In a cold room, both will grow slowly and the result will still appear, a day or two later. If your moong is old, only a few seeds will sprout. Step 4 says how to check this on day 2."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "On day 2, and again on day 3, add one tablespoon of water to each pad, so each stays damp. Do this in dim light and be quick with cup D. Close the cupboard again."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Add one spoon of water to each cup on day 2 and again on day 3. Close the cupboard."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "On day 2, look at the seeds. In each cup, at least 5 of the 10 should show a white root tip. If fewer do, the moong is old. Start again with fresh whole moong (whole chana or methi seeds also work), and every day moves two days later. If a pad smells sour or looks fuzzy, rinse the seeds and use a fresh damp pad."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.wait",
+   "value": "Wait until the evening of day 4"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Typical result after 3 days in a warm room: the dark sprouts are pale yellow with long white stems, often 3 to 6 centimetres. The window sprouts are a little greener and a little shorter, often 2 to 4 centimetres. The big colour change comes after the move, in step 7. In cold weather it may take 5 days. If the stems are under 1 centimetre, put the cups back and look the next day."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.ask.0.good.1",
+   "value": "The window ones are shorter and a little greener."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Day 1, evening: put 10 seeds on a damp pad in each cup. Write D on one cup and W on the other."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.question",
+   "value": "A sheet of white paper is made mostly of clear fibres with air between them. Why does it look white, and why does a spot of oil make it see-through?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same sheet of paper, the same size of spot and the same light are used for all three spots. Only the liquid on each spot changes, and one spot has nothing. Each spot is looked at on the table and held to the window, and then looked at again after the water has dried, because one look can miss a change."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Oil fills the gaps between the fibres, so light passes through instead of bouncing back. As the water dries, air returns and the spot goes white again. If the water spot dried very fast, try a bigger drop and look at once. Paper also holds a little white mineral powder, so it never turns fully clear. The oil spot still shows the main effect."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.flow.4.ask.0.good.0",
+   "value": "Lemon juice is sour and also holds vitamin C, and both slow the browning."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.flow.5.parent",
+   "value": "A cut apple's brown colour is made by an enzyme of the same family as tyrosinase, working with air. The enzyme needs a little copper. It works best in air and slows in sour juice. The wrapped slice stays pale for a while because little air reaches it. Lemon juice also holds vitamin C, which stops the brown from forming."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Keep the coins away from children under 5, who may put them in their mouths."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.3.ask.0.good.0",
+   "value": "About 10, or 1 in 4. A count from 5 to 15 is usual."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Lower the butter paper while you walk, and keep the floor clear."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Stand about 10 steps from the wall, facing the three sheets. Hold the butter paper in front of your eyes with both hands, and walk towards the wall one step at a time. At each step, stop and see which sheets you can read. Write the number of steps from the wall at which each size first became readable. Lower the paper while you walk, and take care on the floor."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.say",
+   "value": "At how many steps from the wall can you first read each size? Which size is easiest?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.kid",
+   "value": "Stand 10 steps from the wall. Look through the butter paper. Step closer, one step at a time, and count the steps from the wall where each sheet first becomes readable."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "You need a clear floor of about 10 steps in front of the wall, such as a hallway. Butter paper makes the print blurry, a little like sight that is not sharp. This is a hint, and not the same as low vision. A person with albinism has eyes that grew in a different way, and has skills a short test cannot show."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Write a table with three lines of print (big, middle, small) and the number of steps from the wall at which you could first read each one through the butter paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.ask.1.good.1",
+   "value": "Each child of two carrier parents has a 1 in 4 chance, and chance is nobody's fault."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Fold six sheets in half to make a notebook. On the first page, write six headings to use for every white being: where I saw it, what I see, which pigment might be missing, my guess for the cause, one test that could check it, and is the being alive and well. Then look for a white thing in the kitchen, such as salt, milk, curd, an egg shell or a white onion. Fill in the next page for it. Use the magnifier."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Fill two more pages for white things at home. Choose from a jasmine or a white flower, a white hen's egg, a cauliflower, a piece of paper or rice. Use the six headings each time."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.constraints.2",
+   "value": "Test it with a friend, a parent or a sibling, who starts across the room and walks towards the notice one step at a time, and stops when they can read it. Count the steps from the wall."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.setup.1.caption",
+   "value": "Test it: your friend walks towards the notice and stops when she can read it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.flow.0.do",
+   "value": "Write your first notice with the three things: what, when and where. Use whatever size and colour you like. Tape it to a wall at eye level. Ask a friend to start across the room and walk towards it, and to stop when she can read it. Count the steps from the wall."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.p",
+   "value": "Which words should we use for a person who has albinism? Two views."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.views.1.who",
+   "value": "A person who names their own condition in their own way (an imagined view)"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "Light bounces off the many tiny faces and comes back mixed",
+    "Each grain has a thin white paint on it",
+    "Salt holds a white pigment that soaks up light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.opts",
+   "value": [
+    "They are missing from the skin",
+    "They are alive, but cannot finish making melanin",
+    "They make too much melanin"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.opts",
+   "value": [
+    "One changed copy, one working copy, melanin as usual",
+    "A carrier has albinism but hides it",
+    "A carrier catches albinism from a child"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.why",
+   "value": "True. Each hair has no pigment and scatters light like snow. Under the hair, the skin is black and soaks up light."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.pairs.3",
+   "value": [
+    "has the same mind as anyone",
+    "albinism changes the eyes and skin, not how a person thinks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.pairs.0",
+   "value": [
+    "a polar bear",
+    "hairs with no pigment that scatter light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Most of the harm is blamed on the close mating used to make white cubs. Whether the colour gene plays any part is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "In albinism, the melanocytes are present and cannot make melanin. In vitiligo, melanocytes in some patches are lost during life, and the eyesight is not affected the way it is in albinism. Neither spreads by touch."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.p",
+   "value": "A child grows sprouts in a cupboard and on a windowsill, and gives the windowsill cup twice as much water. Why is this a poor test of light?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Sprouts do not need water",
+    "Water would be a second difference, so we could not tell what made the colour",
+    "Windowsill sprouts always grow faster"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.why",
+   "value": "A fair test changes one thing. If water also differed, we could not say whether light or water made the colour. If you chose the first option, sprouts do need water, and that is why both cups get the same amount."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Albinism is born in the genes and cannot spread by touch",
+    "Keep a little distance, to be safe",
+    "Wash hands after touching her, to be safe"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "In the sprout test, the five longest dark-grown stems had a middle length of 45 millimetres after 3 days. The window stems had a middle length of 18 millimetres. Find the growth in millimetres per day for each, and how many times longer the dark stems are."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "45 ÷ 3 = 15 and 18 ÷ 3 = 6. 45 ÷ 18 = 2.5. The dark stems grew 2.5 times as far in the same time."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why is a polar bear's hair so honest?",
+    "a": "It is always perfectly clear."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why did the heap of salt win the 'brightest in class' prize?",
+    "a": "Every grain bounced the light right back."
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "At a fruit and vegetable stall, find a white brinjal or a white onion beside a purple brinjal or a red onion. Look at the green cap of the white brinjal. Notice that the plant has chlorophyll and makes food, and only the pigment of the fruit is low."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Look at the eyes of any white animal or bird that you see, such as a cattle egret behind a buffalo or a white dog. Notice that the eyes are dark, and think what that tells you about why the animal is white."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Notice how your own classroom is set up: who sits near the board and why, where the light falls on the board, and whether the writing on the wall can be read from the back row. Ask a teacher how the room could be made easier for everyone to see."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Eye doctors in India look for the signs that low melanin leaves in the eye, such as a see-through coloured ring and quick eye movements, to tell albinism from other pale conditions. Children who are found early get spectacles, a place near the board and large print, so they can learn well."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Zoos can choose never to breed white tigers by mating close relatives. Most of the health problems of white tigers are blamed on that close mating, which a zoo can stop."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Without melanin the central pit of the retina forms poorly and nerve fibres cross to the other side. Which signal from the pigment cells does the guiding is still being worked out. Finding it might allow treatment early in life."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Estimates come mostly from small studies and from world averages, so the real number is uncertain. Without a good count, it is hard to plan eye care, sunscreen supply and help in schools."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.1",
+   "value": "Your moong sprouts turned pale in the dark and green in light. What does that tell you about a being's colour, and about what a being is?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Checked that the main investigation works in a city flat in any season with moong, water, a cup and a cupboard. Dark-grown moong are reliably pale yellow with long white stems in 3 to 4 days, and green up in 1 to 2 days by a bright window. In cold weather sprouting takes a day or two longer, so allow 5 days. The petal-pressing test on the first card works with any thick white petal, such as jasmine, nandiyavattai or a white rose. The sprout test runs over 6 days and about 60 minutes in all. The cups are set up on the evening of day 1 and compared on day 4, after 3 days. A seed check on day 2 says what to do if the moong is old. The oil spot test, the cut apple test (slow apple varieties may need an hour) and the coin game work in any season. The maths and worksheet counts use the rates listed under verify as given numbers, and no quiz answer rests on them. The white tiger, white peafowl and white jamun facts are used only in the explanations, and the game uses no jamun or peafowl card."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Charaka Samhita, Chikitsasthana chapter 7: that the verse on causes of shvitra or kilasa lists untruthful speech, ingratitude and past deeds. Check the verse number and wording.",
+    "Atharva Veda, book 1, hymns 23 and 24 (Shaunaka recension): that both address kilasa, white patches of skin, and a dark plant.",
+    "Mahabharata, Adi Parva: Pandu born pale because Ambalika turned pale. Check the section.",
+    "Book of Enoch chapter 106 and Sorsby 1958.",
+    "Guna people of Panama: high rate of albinism and the eclipse tradition. Check the wording against a reliable source.",
+    "Numbers: albinism about 1 in 17,000 to 20,000 worldwide, carriers about 1 in 70, Tanzania about 1 in 1,400, vitiligo about 1 in 100, one melanocyte to about ten cells of the bottom skin layer, one melanocyte supplying about 30 to 40 skin cells.",
+    "At least seven genes known for albinism of skin and eyes in people.",
+    "White peafowl described as leucistic.",
+    "White tiger: Mohan caught in Rewa in 1951, the 2013 gene finding by Shu-Jin Luo's team, the 2011 Association of Zoos and Aquariums position, the 2016 opening of the white tiger safari near Rewa (at Mukundpur).",
+    "White pomegranate gene finding, Israel, 2015. White jamun: confirm what is sold under this name (pale Syzygium cumini variety, or wax jambu, Syzygium samarangense).",
+    "White strawberry: grown in Chile for centuries, seeds turn red when ripe.",
+    "Albino coast redwoods: 'a few hundred known', and Zane Moore's 2016 metals finding (about twice the metals).",
+    "Kerala blind catfish in wells around Kottayam (Horaglanis krishnai): pale pink, no working eyes.",
+    "Ikponwosa Ero's term 2015 to 2021, Salif Keita's foundation, Thando Hopa's words (given as a paraphrase, not a quotation).",
+    "The skin cream that dropped 'fair' from its name in 2020.",
+    "Peter Elias's skin-barrier view of dark skin, as given in the challenging views.",
+    "Maize seed store lasting about one to two weeks for an albino seedling.",
+    "No verified Indian leader or teacher with albinism is named. One should be added if the reviewer can verify a name.",
+    "Cave ink sacs: melanin found in fossil ink sacs more than 100 million years old (Glass and colleagues, 2012).",
+    "Whether the white tiger's colour gene plays any part in crossed eyes and bone problems, or whether close breeding explains all of it.",
+    "The 2020 announcement by the skin cream maker, and who led the protests.",
+    "Whether India has any national count of people with albinism.",
+    "That a white redwood shoot or albino seedling bends towards light (phototropism), as the story says."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "Moong sprouts grown in the dark and cream leaf patches are pale but alive, because something else feeds them"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "A plant can be pale and alive when something else feeds her: the seed's store for a while, or the green parts of the same plant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Moong sprouts grown in a dark cupboard are pale yellow, not green. They are not albino. A flowering plant needs light to finish making chlorophyll, so in the dark the sprouts stay pale and live on the food packed in the seed. Give the pale sprouts two days by a window, and they turn green. Now look at a money plant. The cream patches on the leaves have no chlorophyll. The green patches make sugar and share it with the cream patches, so the whole leaf lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples",
+   "value": [
+    "Bean sprouts sold in shops are grown in the dark, which is why they are white and long.",
+    "A cutting taken only from the all-white part of a money plant will not survive alone.",
+    "Many cauliflowers stay white because their own leaves fold over the head and keep the light off."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.one_view",
+   "value": "Each of these has been observed directly: sprouts turning green in light, and sugar moving from green patches to cream patches."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.art",
+   "value": "Two panels: pale moong sprouts coming out of an open cupboard and turning green on a windowsill, and a money plant leaf half cream and half green with sugar arrows from the green half to the cream half."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.context",
+   "value": "This card shows two ways a pale plant stays alive: on the seed's store, and on sugar from green patches next to her."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 16,
+   "item": {
+    "concept": "A plant with no chlorophyll at all can live white for years when a green plant feeds her: the redwood shoot and the ghost pipe",
+    "status": "defined",
+    "definition": "Some plants live white for years because a green tree feeds them, either through the roots or through a fungus joined to the roots.",
+    "description": "Some coast redwood trees in California grow white shoots from the roots of a green parent tree. A few hundred are known. The white shoots live for years, fed through the roots. The ghost pipe is a small white plant of shady forests. She has no chlorophyll at all. She takes sugar from a fungus in the soil, and the fungus gets that sugar from nearby trees. So a green tree feeds the fungus, and the fungus feeds the ghost pipe. Compare this with the albino maize seedling, who has nobody to feed her.",
+    "examples": [
+     "A ghost pipe stands white in the leaf litter of shady forests in North America and Asia, where little sunlight reaches the ground.",
+     "A white redwood shoot is joined to the same roots as her green parent, so sugar can flow to her."
+    ],
+    "perspectives": [],
+    "one_view": "That the ghost pipe is fed through a fungus has been shown directly. What the white redwood shoots give back to their parent tree is debated, and is given under the challenging views.",
+    "art": "Two panels: a white shoot joined by a root to a tall green redwood, and a ghost pipe joined by threads of fungus to a tree root.",
+    "context": "This card shows how a plant with no chlorophyll at all can still live: a green tree feeds her."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 4,
+   "item": {
+    "term": "folate",
+    "meaning": "A vitamin that the body needs to build new cells. Strong sunlight can break it down in the blood.",
+    "example": "Spinach and dal both carry folate.",
+    "art": "A bowl of spinach and dal beside a small sun with an arrow pointing at a drop of blood."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

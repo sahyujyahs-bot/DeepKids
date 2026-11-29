@@ -1,0 +1,12 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put your hand beside someone else's hand, or beside a leaf. Look at the two colours for five slow breaths. Then look for five things that are the same. Take one more breath. Notice which you saw first, the difference or the sameness."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

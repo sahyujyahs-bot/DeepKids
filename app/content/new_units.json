@@ -1,5 +1,5 @@
 {
- "added": "27 Nov 2026",
+ "added": "29 Nov 2026",
  "ids": [
   "sci.animals.insects.L3",
   "sci.community.caring-for-others.L2",
@@ -21,6 +21,9 @@
   "sci.me-and-others.playing-fair.L1",
   "sci.motion.speed.L4",
   "sci.sound.noise-and-ears.L5",
-  "sci.water.rainwater-harvesting.L3"
+  "sci.water.rainwater-harvesting.L3",
+  "sci.genetics.albinism.L4",
+  "sci.plants.colours-of-fruit-and-flowers.L4",
+  "sci.family.my-family.L1"
  ]
 }

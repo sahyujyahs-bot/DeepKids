@@ -1,0 +1,117 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In deep caves and underground water there is no light at all. Fish, shrimps and insects who live there are often pale, and many have no working eyes. In wells around Kottayam in Kerala lives a small blind catfish, pale pink because the blood shows through the skin. In Mexico, one kind of small river fish has cousins in caves who are white. In 2006 Meredith Protas and her colleagues found that these cave fish carry a changed gene. It is the same gene that causes one kind of albinism in people. In the dark, nobody sees colour and no sun burns. So losing melanin does no harm there. But is 'no harm' the whole reason?"
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "The genes for making melanin are shared by fish, frogs, reptiles, birds and mammals. This shows that these animals descend from common ancestors who already made melanin."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The seeds, the number of seeds (10 in each cup) and the soaking time are the same. So are the cups, the amount of water, the tissue and the room temperature. Only the light changes: one cup is in a closed dark cupboard and one cup is by a bright window. Each cup has 10 seeds because one seed may fail to sprout, and we compare the middle length of the five longest stems."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same sheet of paper, the same size of spot and the same light are used for all three spots. Only the liquid on each spot changes, and one spot has nothing. Each spot is looked at on the table and held to the window. Then it is looked at again after the water has dried, because one look can miss a change."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Oil fills the gaps between the fibres, so light passes through instead of bouncing back. As the water dries, air returns and the spot goes white again. If the water spot dried very fast, try a bigger drop and look at once. Paper also holds a little white powder, like chalk, so it never turns fully clear. The oil spot still shows the main effect."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Write a table with three lines of print (big, middle, small). Write the number of steps from the wall at which you could first read each one through the butter paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.kid",
+   "value": "Stand 10 steps from the wall. Look through the butter paper. Step closer, one step at a time. Count the steps where each sheet first becomes readable."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Add one spoon of water to each cup on day 2. Do the same on day 3. Close the cupboard."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Write three false beliefs, one on each card. Card 1 says: You can catch albinism by touching a person. Card 2 says: A child with albinism is a punishment for something the family did. Card 3 says: A person with albinism cannot study or work. Tell the child that all three are false."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Fold six sheets in half to make a notebook. On the first page, write six headings to use for every white being. The headings are: Where I saw it. What I see. Which pigment might be missing. My guess for the cause. One test that could check it. Is the being alive and well? Then look for a white thing in the kitchen, such as salt, milk, curd, an egg shell or a white onion. Fill in the next page for it. Use the magnifier."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "The seven causes are on the cause tokens of the game, if you played it. The seven are albinism, leucism, naturally white, cold or season, no chlorophyll, one pigment missing, and no pigment with tiny pieces scattering light. Say them once and let the child choose."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "A child whose skin has little melanin burns quickly in strong sunlight. So you design a hat and clothes that keep the sun off a toy figure through a whole sports day."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Design a hat and clothing for a toy figure. Shine a torch from three heights. Keep her face, neck and arms in shadow as far as you can. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.context",
+   "value": "A child with low vision sees sharply only at close range. So you design a notice for a classroom wall that is easy to read from as far away as possible."
+  },
+  {
+   "op": "set",
+   "path": "challenges.1.constraints.2",
+   "value": "Test it with a friend, a parent or a sibling. They start across the room and walk towards the notice one step at a time. They stop when they can read it. Count the steps from the wall."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": "Answers vary. A strong answer might compare how well pale and dark fish do in the dark. It might count the energy used, or look at whether many caves have the same change."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Eye doctors in India look for the signs that low melanin leaves in the eye. One sign is a see-through coloured ring. Another is quick eye movements. These signs help tell albinism from other pale conditions. Children who are found early get spectacles, a place near the board and large print, so they can learn well."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A school can plan for a child with albinism. It can give a seat near the board, a shaded place for sports day, and permission for a hat and long sleeves. Schools in India can ask the child and the family what helps, and write it down so every teacher knows."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Notice how your own classroom is set up. Who sits near the board, and why? Where does the light fall on the board? Can the writing on the wall be read from the back row? Ask a teacher how the room could be made easier for everyone to see."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "Journalists who write news reports about wildlife"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Look at a photograph of a white tiger. The stripes are dark, and the eyes are blue. A tiger with albinism would have no dark stripes. In 2013 a team led by Shu-Jin Luo at Peking University found the cause. It is one changed letter in one gene, which stops the orange pigment and leaves the black. White tigers were seen in the forests of central India for centuries. In 1951 a white cub was caught in Rewa, in today's Madhya Pradesh, and named Mohan. Nearly every white tiger in zoos today descends from him. To get more white cubs, zoos mated close relatives. Many of those tigers were born with crossed eyes and weak bones. Whether the colour gene itself plays any part in this harm is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "Mating close relatives is blamed for most of the health problems of white tigers."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
