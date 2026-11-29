@@ -13,3 +13,12 @@ Mark any video to remove. Every id was found by a helper from title, channel and
 | 7 | sci.family.my-family.L1 | unit | Grandma Knows Best | Nat Geo Animals | 2 | https://www.youtube.com/watch?v=uV4e3n4PqUk | An older female elephant leads and protects her herd. |
 | 8 | sci.family.my-family.L1 | unit | Devoted Hornbill Delivers Food To Mate | BBC Earth | 3 | https://www.youtube.com/watch?v=VxgLmDWeMOM | Hornbill father feeds the mother sealed in the tree nest. |
 | 9 | sci.family.my-family.L1 | unit | Learn About the Different Types of Families | The Kids Village | 4 | https://www.youtube.com/watch?v=-TMY7KIybqs | Families come in many types, and each is a real family. |
+
+## Khan Academy videos added to the app (same review)
+
+| # | Unit | Kind | Title | Channel | Mins | Link | Why it is there |
+|---|---|---|---|---|---|---|---|
+| 10 | sci.plants.colours-of-fruit-and-flowers.L4 | Khan | Photosynthesis in organisms | Khan Academy | 4 | https://www.youtube.com/watch?v=_BLShUdXbN4 | Shows that chlorophyll in green parts catches light to make food, the idea behind card 1 on leaf pigments. |
+| 11 | sci.plants.colours-of-fruit-and-flowers.L4 | Khan | Properties of acids and bases | Khan Academy | 7 | https://www.youtube.com/watch?v=028VyNbK2bY | Explains what makes a substance an acid or a base, the idea behind card 5 and the lemon and baking soda test. |
+
+PhET links added: sci.genetics.albinism.L4 (Gene Expression Essentials), sci.plants.colours-of-fruit-and-flowers.L4 (pH Scale).

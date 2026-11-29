@@ -117,6 +117,23 @@ A founder reading a finished unit on her phone found each of these. The checker 
 **The test, for every explanation, perspective, definition and heading:** read it aloud as a parent who never studied this and has no patience. Wherever you would stop, or the child would ask "what does that mean?", rewrite it before you go on.
 
 
+### E3. Mistakes the reviewers caught in the first three new units. Never repeat them.
+
+Reviewers made 65 to 150 fixes per unit. Most fell into these kinds. Write them right the first time.
+1. **A fact you cannot verify.** Overclaims ("everywhere", "most laws", "showed that", "mocked", "every mammal"), invented details about a real animal or person, exact dates, counts, centuries, verse numbers and credits written from memory. If you are not certain, write "about", soften it, or leave it out. Never build a quiz answer on a fact listed in `playtest.verify`.
+2. **Experiment days that do not add up.** A seed set up on day 2 cannot show a 3-day result on day 4. Write a day-by-day table and check it: setup day, check day, result day. Every investigation has a backup if it fails (old seeds, cold weather, a different material).
+3. **A game that cannot end or cannot be played.** A pile where wrong cards go to the bottom never ends (use a "tricky pile"). A score sheet has as many rounds as the rules play. The round rule divides for 2, 3 and 4 players. Every printed piece is written out. Under-5 safety (coins, small parts) and no walking backwards or running blind.
+4. **Questions that test the lesson's wording, or repeat.** Never reuse a quiz question in a worksheet, a warmup or an ask-kids line (one unit had 10 of 15 worksheet items repeating the quiz). Test the idea with a fresh scenario. Wrong options never state a falsehood as if it were a choice ("albinism spreads").
+5. **Answer positions bunched.** Spread the correct option evenly across positions in the quiz and in each worksheet. Never put two mcq answers in a row in the same position. Do not run `spread_answers.py` (it changes every unit): spread by hand.
+6. **A family shape assumed.** No "your mother cooks", "your grandfather", "your sister". Say "the grown-up who cares for you", "if you have one". Never ask a child for their own family details in a quiz.
+7. **Living beings called "it", or a mind denied.** A bee, a plant, a seed's roots are someone. Write "sense", not "do not feel". "It" is only for things and body parts.
+8. **A heading or view name that names nothing.** "Many news reports and websites", "and so on", "and more". Name a person, a place, a book or a clear group.
+9. **A new word with no flashcard.** The checker finds them late: nutrient, mineral, atom, molecule, fossil, eclipse, energy, life. Write a card for every word the first time it is met.
+10. **People and conditions.** Say "people with albinism" (or the condition), never "an albino". No joke, quiz item or "spot" activity aims at a person's looks, body or condition. State real difficulties kindly and factually, with no mocking and no fear.
+11. **Shape and size slips.** The summary is 5 sentences or fewer. `sources` is a list. `level` is a number and `playtest` an object. A Class 1 story is still 450 words or more. Split sentences that are over the limit or above reading grade 8. Remove pointers to other lessons that may not exist.
+12. **Scripture and scholar lines from memory.** Name the text and place only when you are sure of both; otherwise paraphrase the idea without a verse number, or leave it out, and list it in `playtest.verify`.
+13. **Shared scratch files.** Never use a shared script name (`build1.py`). Use a folder named for your unit, so no other helper overwrites your work.
+
 ## F. Questions test ideas, never the book
 
 Every question anywhere (quiz, refresher, worksheet, check, game, fill-in, match) asks about the idea: what it is, why it happens, what would change if, how you could test it. A child who understood but never read the story or the lesson must be able to answer it.

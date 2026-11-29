@@ -1,0 +1,29 @@
+{
+ "sci.basic-needs.my-house.L1": [],
+ "sci.basic-needs.clothes.L1": [
+  "ICSE 1: Names clothes worn by boys and girls at home.",
+  "ICSE 2: Suggests ways to care for cotton and silk clothes at home."
+ ],
+ "sci.water.water-at-home.L1": [],
+ "sci.plants.plants-near-me.L1": [],
+ "sci.animals.pets-and-birds.L2": [],
+ "sci.community.neighbourhood-and-help.L2": [],
+ "sci.body.how-we-breathe.L3": [],
+ "sci.body.inside-a-tooth.L4": [],
+ "sci.body.gut-and-bladder-health.L4": [
+  "ICSE 4: Explains why regular bowel movements matter.",
+  "ICSE 4: Lists habits that keep the digestive and excretory organs healthy."
+ ],
+ "sci.body.bones-and-joints.L5": [
+  "ICSE 5: Does simple exercises and practises good posture when sitting and standing."
+ ],
+ "sci.food.junk-food.L5": [],
+ "sci.health.diseases-of-modern-living.L5": [],
+ "sci.plants.flower-parts-and-sexes.L5": [],
+ "sci.plants.new-plants-without-seeds.L5": [
+  "ICSE 5: Explains sexual and vegetative reproduction, with examples such as potato, ginger, carrot and Bryophyllum."
+ ],
+ "sci.air.fresh-air-in-the-house.L5": [
+  "ICSE 5: Explains why ventilators, windows and fans are useful in houses."
+ ]
+}

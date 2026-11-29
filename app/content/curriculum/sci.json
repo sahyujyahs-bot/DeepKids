@@ -47,7 +47,9 @@
     1
    ],
    "subtopic_levels": [
-    "sci.basic-needs.basic-needs.L1"
+    "sci.basic-needs.basic-needs.L1",
+    "sci.basic-needs.my-house.L1",
+    "sci.basic-needs.clothes.L1"
    ],
    "chapters": []
   },
@@ -338,7 +340,8 @@
    ],
    "subtopic_levels": [
     "sci.plants.plant-parts.L1",
-    "sci.plants.what-plants-need.L1"
+    "sci.plants.what-plants-need.L1",
+    "sci.plants.plants-near-me.L1"
    ],
    "chapters": [
     "C1-2.1",
@@ -427,7 +430,8 @@
     1
    ],
    "subtopic_levels": [
-    "sci.water.water-sources-and-uses.L1"
+    "sci.water.water-sources-and-uses.L1",
+    "sci.water.water-at-home.L1"
    ],
    "chapters": []
   },
@@ -494,7 +498,8 @@
     "sci.animals.animal-babies.L2",
     "sci.animals.animal-bodies.L2",
     "sci.animals.insects.L2",
-    "sci.animals.vertebrate-groups.L2"
+    "sci.animals.vertebrate-groups.L2",
+    "sci.animals.pets-and-birds.L2"
    ],
    "chapters": [
     "C2-4.1",
@@ -1113,7 +1118,8 @@
     "sci.body.heart-blood-breath.L3",
     "sci.body.immune-system.L3",
     "sci.body.how-babies-grow.L3",
-    "sci.body.growing-old.L3"
+    "sci.body.growing-old.L3",
+    "sci.body.how-we-breathe.L3"
    ],
    "chapters": [
     "O3-9"
@@ -2045,7 +2051,9 @@
     "sci.body.messages-in-the-body.L4",
     "sci.body.immune-system.L4",
     "sci.body.keeping-balance.L4",
-    "sci.body.how-babies-grow.L4"
+    "sci.body.how-babies-grow.L4",
+    "sci.body.inside-a-tooth.L4",
+    "sci.body.gut-and-bladder-health.L4"
    ],
    "chapters": [
     "C4-1.1",
@@ -2881,7 +2889,8 @@
     5
    ],
    "subtopic_levels": [
-    "sci.air.air-around-us.L5"
+    "sci.air.air-around-us.L5",
+    "sci.air.fresh-air-in-the-house.L5"
    ],
    "chapters": []
   },
@@ -2947,7 +2956,8 @@
     "sci.body.how-babies-grow.L5",
     "sci.body.how-bodies-build-themselves.L5",
     "sci.body.energy-from-food.L5",
-    "sci.body.growing-old.L5"
+    "sci.body.growing-old.L5",
+    "sci.body.bones-and-joints.L5"
    ],
    "chapters": [
     "O5-13",
@@ -3199,7 +3209,8 @@
    "subtopic_levels": [
     "sci.food.balanced-diet.L5",
     "sci.food.food-safety.L5",
-    "sci.food.is-my-food-pure.L5"
+    "sci.food.is-my-food-pure.L5",
+    "sci.food.junk-food.L5"
    ],
    "chapters": [
     "C5-4.2",
@@ -3332,7 +3343,8 @@
     "sci.health.diseases-and-medicines.L5",
     "sci.health.sleep.L5",
     "sci.health.how-diseases-spread.L5",
-    "sci.health.medicines-and-poisons.L5"
+    "sci.health.medicines-and-poisons.L5",
+    "sci.health.diseases-of-modern-living.L5"
    ],
    "chapters": [
     "N5-4",
@@ -3617,7 +3629,9 @@
     "sci.plants.photosynthesis.L5",
     "sci.plants.plant-senses.L5",
     "sci.plants.plant-variety.L5",
-    "sci.plants.inside-plants.L5"
+    "sci.plants.inside-plants.L5",
+    "sci.plants.flower-parts-and-sexes.L5",
+    "sci.plants.new-plants-without-seeds.L5"
    ],
    "chapters": [
     "C5-1.1"
@@ -3881,7 +3895,8 @@
    ],
    "subtopic_levels": [
     "sci.community.caring-for-others.L2",
-    "sci.community.phones-and-internet.L2"
+    "sci.community.phones-and-internet.L2",
+    "sci.community.neighbourhood-and-help.L2"
    ],
    "chapters": [
     "O3-2",
@@ -34261,6 +34276,321 @@
     1
    ],
    "covers": "Who is in my family (many shapes: two parents, one parent, grandparents, aunts and uncles, adoptive, neighbours who feel like family); what family members do for each other; family names and what we call each person in different Indian languages; things that are the same and different in each family; a family is not only blood.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.basic-needs.my-house.L1",
+   "subject": "sci",
+   "topic": "basic-needs",
+   "topic_name": "Our basic needs",
+   "strand": "Earth and space",
+   "topic_level": "sci.basic-needs.L1",
+   "subtopic": "my-house",
+   "name": "My house: rooms, light, air, kinds of houses",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Rooms of a house and what each is for; light and air coming in; kinds of houses in India (flat, hut, tent, houseboat, mud house, stilt house, igloo elsewhere) and why they differ with weather and materials; houses of other beings (nest, burrow, hive).",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.basic-needs.clothes.L1",
+   "subject": "sci",
+   "topic": "basic-needs",
+   "topic_name": "Our basic needs",
+   "strand": "Earth and space",
+   "topic_level": "sci.basic-needs.L1",
+   "subtopic": "clothes",
+   "name": "Clothes: what we wear and why",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Why we wear clothes (weather, safety, work, custom, comfort); what clothes are made of (cotton, silk, wool, synthetic) and where they come from; clothes of different places in India; clothes worn by girls, boys and everyone (no clothing belongs to one sex); caring for cotton and silk clothes.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.water.water-at-home.L1",
+   "subject": "sci",
+   "topic": "water",
+   "topic_name": "Water",
+   "strand": "Earth and space",
+   "topic_level": "sci.water.L1",
+   "subtopic": "water-at-home",
+   "name": "Water at home: storing it and not wasting it",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Where the water at home comes from (tap, tanker, well, handpump, rain); how families store it (matka, bucket, tank); clean and dirty water; small ways not to waste it; who carries water and how far.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.plants.plants-near-me.L1",
+   "subject": "sci",
+   "topic": "plants",
+   "topic_name": "Plants",
+   "strand": "Life",
+   "topic_level": "sci.plants.L1",
+   "subtopic": "plants-near-me",
+   "name": "Plants near me: land, water and healing plants",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Plants that grow on land and in water near home (tulsi, neem, coconut, banyan, lotus, water hyacinth, grass); herbs and healing plants families use (tulsi, turmeric, aloe, neem) and what is safe; looking after a plant; plants are beings.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.animals.pets-and-birds.L2",
+   "subject": "sci",
+   "topic": "animals",
+   "topic_name": "Animals",
+   "strand": "Life",
+   "topic_level": "sci.animals.L2",
+   "subtopic": "pets-and-birds",
+   "name": "Looking after pets and birds",
+   "level": 2,
+   "classes": [
+    2
+   ],
+   "covers": "What a pet or a visiting bird needs (food, water, shelter, space, company); caring for dogs, cats, hens, cows, parrots and street animals kindly; not keeping wild birds caged; feeding birds and water for birds; when an animal needs a vet.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.community.neighbourhood-and-help.L2",
+   "subject": "sci",
+   "topic": "community",
+   "topic_name": "Community and neighbourhood",
+   "strand": "People and society",
+   "topic_level": "sci.community.L2",
+   "subtopic": "neighbourhood-and-help",
+   "name": "Places in my neighbourhood and where to get help",
+   "level": 2,
+   "classes": [
+    2
+   ],
+   "covers": "Places around home (shop, school, clinic, post office, park, police station, fire station, bus stop); who works in each and how they help; whom to go to if lost, hurt or scared; how neighbours help each other.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.body.how-we-breathe.L3",
+   "subject": "sci",
+   "topic": "body",
+   "topic_name": "Our bodies",
+   "strand": "Body and health",
+   "topic_level": "sci.body.L3",
+   "subtopic": "how-we-breathe",
+   "name": "How we breathe: the air path",
+   "level": 3,
+   "classes": [
+    3
+   ],
+   "covers": "The air path: nose, windpipe, lungs, tiny air sacs; what the diaphragm and ribs do; why we breathe faster when we run; what air we breathe out; feeling and measuring breaths; what smoke and dust do; how other animals and plants breathe.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.body.inside-a-tooth.L4",
+   "subject": "sci",
+   "topic": "body",
+   "topic_name": "Our bodies",
+   "strand": "Body and health",
+   "topic_level": "sci.body.L4",
+   "subtopic": "inside-a-tooth",
+   "name": "Inside a tooth: enamel, cavities and keeping teeth strong",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "Layers of a tooth (enamel, dentine, pulp); how cavities start (bacteria, sugar, acid); why enamel does not grow back; fluoride; brushing and neem datun; how teeth differ across animals; tooth fairy beliefs and what dentists do.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.body.gut-and-bladder-health.L4",
+   "subject": "sci",
+   "topic": "body",
+   "topic_name": "Our bodies",
+   "strand": "Body and health",
+   "topic_level": "sci.body.L4",
+   "subtopic": "gut-and-bladder-health",
+   "name": "A healthy gut and bladder: fibre, water and good habits",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "What fibre and water do in the gut; why regular bowel movements matter; habits that keep the gut and bladder healthy (water, fibre, not holding on, washing hands, toilet use); what a body does with waste; why toilet access matters.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.body.bones-and-joints.L5",
+   "subject": "sci",
+   "topic": "body",
+   "topic_name": "Our bodies",
+   "strand": "Body and health",
+   "topic_level": "sci.body.L5",
+   "subtopic": "bones-and-joints",
+   "name": "Bones, joints and strong bones",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "What bones are made of (calcium, protein, living tissue); kinds of joints (hinge, ball and socket, pivot) and how they move; how bones grow and heal; foods, sunshine and exercise for strong bones; good posture when sitting and standing; bone problems like osteoporosis.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.food.junk-food.L5",
+   "subject": "sci",
+   "topic": "food",
+   "topic_name": "Food and nutrition",
+   "strand": "Body and health",
+   "topic_level": "sci.food.L5",
+   "subtopic": "junk-food",
+   "name": "Junk food: what it is and what it does to the body",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "What counts as junk food (high sugar, salt, fat, little else); how it is made and sold (adverts, packets, labels); what it does to teeth, weight and energy; reading a label; traditional snacks versus packet snacks without judgement; how to choose.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.health.diseases-of-modern-living.L5",
+   "subject": "sci",
+   "topic": "health",
+   "topic_name": "Health and well-being",
+   "strand": "Body and health",
+   "topic_level": "sci.health.L5",
+   "subtopic": "diseases-of-modern-living",
+   "name": "Diseases of modern living: sugar, salt, weight and iron",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Illnesses linked to how we live now (type 2 diabetes, high blood pressure, overweight, anaemia from low iron); why they are rising in India; sugar and salt in food; sitting and screens; iron in food and how to get enough; what families can do together without blame.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.plants.flower-parts-and-sexes.L5",
+   "subject": "sci",
+   "topic": "plants",
+   "topic_name": "Plants",
+   "strand": "Life",
+   "topic_level": "sci.plants.L5",
+   "subtopic": "flower-parts-and-sexes",
+   "name": "Flowers with both parts and flowers with one",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Flower parts (petals, sepals, stamens, carpel); flowers with both male and female parts (hibiscus, mustard) and with only one (papaya, pumpkin, coconut); pollination by bees, birds, bats, wind; why separate flowers exist; fertilisation and how the seed and fruit form.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.plants.new-plants-without-seeds.L5",
+   "subject": "sci",
+   "topic": "plants",
+   "topic_name": "Plants",
+   "strand": "Life",
+   "topic_level": "sci.plants.L5",
+   "subtopic": "new-plants-without-seeds",
+   "name": "Plants without seeds: new plants from leaves, stems and roots",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Vegetative reproduction: new plants from stems (rose, sugarcane), roots (sweet potato, carrot top), leaves (Bryophyllum, begonia), tubers (potato, ginger); how it compares with seeds (sexual reproduction); why gardeners and farmers use it; what the new plant inherits.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.air.fresh-air-in-the-house.L5",
+   "subject": "sci",
+   "topic": "air",
+   "topic_name": "Air",
+   "strand": "Earth and space",
+   "topic_level": "sci.air.L5",
+   "subtopic": "fresh-air-in-the-house",
+   "name": "Fresh air in the house: windows, ventilators and fans",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Why a room needs fresh air; how windows, ventilators and fans move air; warm air rises (why ventilators sit high); smoke, dust and cooking fumes indoors and chulhas; how traditional houses in India (courtyards, jaalis, wind catchers) keep air moving.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
