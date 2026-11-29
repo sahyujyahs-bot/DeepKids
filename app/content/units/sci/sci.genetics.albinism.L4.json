@@ -785,5 +785,2991 @@
    "typical"
   ],
   "parent_note": "If your child or someone you know has albinism or vitiligo, read the two cards about people first and decide how to introduce them. The lesson never uses 'an albino' for a person. If your child uses a hurtful word they have heard, give them the fact that answers it, without scolding."
+ },
+ "terms": [
+  {
+   "term": "scatter",
+   "meaning": "To bounce light off many tiny surfaces in every direction, so that it comes back mixed.",
+   "example": "A heap of salt looks white because light scatters off thousands of tiny faces. One clear grain does not look white.",
+   "art": "A salt grain on a dark plate beside a heap of salt, with light arrows bouncing off the heap in all directions."
+  },
+  {
+   "term": "pigment",
+   "meaning": "A substance that soaks up some colours of light and sends back the rest.",
+   "example": "The green of a curry leaf comes from a pigment called chlorophyll.",
+   "art": "A curry leaf, a red chilli and a black crow feather in a row, each with a small arrow to its colour."
+  },
+  {
+   "term": "melanin",
+   "meaning": "The brown and black pigment that animals make. It colours skin, hair, fur, feathers and eyes.",
+   "example": "The black of a crow's feather is melanin. So is the dark colour of your hair.",
+   "art": "A crow's black feather and a child's dark hair strand, each labelled melanin."
+  },
+  {
+   "term": "melanocyte",
+   "meaning": "A cell that makes melanin and hands it to the cells around.",
+   "example": "A mole on your skin is a small crowd of melanocytes.",
+   "art": "A star-shaped cell with long arms handing small brown parcels to neighbouring skin cells."
+  },
+  {
+   "term": "ultraviolet light",
+   "meaning": "A kind of light from the Sun that our eyes cannot see. It can harm skin cells and DNA.",
+   "example": "You can still get sunburn on a cloudy day, because ultraviolet light comes through thin cloud.",
+   "art": "Sunbeams reaching a child's bare arm, with a few arrows drawn in a colour that a human eye cannot see."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside each cell that holds the instructions for building a body.",
+   "example": "Every cell in a cat carries the same DNA, whether the cell is in her ear or in her paw.",
+   "art": "A long twisted ladder of DNA coming out of a cell drawn as a small round room."
+  },
+  {
+   "term": "gene",
+   "meaning": "A stretch of DNA that holds the instruction for one protein.",
+   "example": "One gene holds the instruction for tyrosinase, a worker that starts the making of melanin.",
+   "art": "A long DNA thread with one short stretch coloured in and labelled gene."
+  },
+  {
+   "term": "protein",
+   "meaning": "A molecule that a cell builds to do a job or to make a part of the body.",
+   "example": "Hair is mostly protein. So are the workers called enzymes that make melanin.",
+   "art": "A cell building a small folded chain, shown as a necklace of beads being folded."
+  },
+  {
+   "term": "enzyme",
+   "meaning": "A protein that carries out one step of a chemical job.",
+   "example": "An enzyme in a cut apple turns the juice brown when air reaches it.",
+   "art": "A small folded worker shape picking up one block and changing its shape on a conveyor belt."
+  },
+  {
+   "term": "tyrosine",
+   "meaning": "A building block from the protein in food. The body starts melanin from it.",
+   "example": "Dal, milk and egg give your body tyrosine.",
+   "art": "A plate of dal, a glass of milk and an egg with an arrow to a small block labelled tyrosine."
+  },
+  {
+   "term": "tyrosinase",
+   "meaning": "The enzyme that does the first steps of changing tyrosine into melanin.",
+   "example": "Tyrosinase needs a tiny amount of copper to work. A changed tyrosinase gene is one cause of albinism.",
+   "art": "The enzyme worker shape changing a block of tyrosine into a dark melanin parcel."
+  },
+  {
+   "term": "albinism",
+   "meaning": "A condition a being is born with, in which a changed gene means little or no melanin is made.",
+   "example": "A white rabbit with pink eyes has albinism.",
+   "art": "A white rabbit with pink eyes sitting beside a brown rabbit with dark eyes."
+  },
+  {
+   "term": "carrier",
+   "meaning": "A being with one changed copy of a gene and one working copy, who shows no sign of the change.",
+   "example": "A carrier of an albinism gene has typical colouring and eyesight and may never know.",
+   "art": "A father and mother with ordinary colouring, each with one changed gene copy shown as a small grey card in a pocket."
+  },
+  {
+   "term": "inherit",
+   "meaning": "To receive a gene copy from a parent.",
+   "example": "You inherit one copy of each gene from your mother and one copy from your father.",
+   "art": "A mother and a father each handing one card to a child, so that the child holds two cards."
+  },
+  {
+   "term": "retina",
+   "meaning": "The layer at the back of the eye that catches light and sends signals to the brain.",
+   "example": "Melanin helps the centre of the retina to form while a baby is growing before birth.",
+   "art": "A cutaway of an eye with the retina shown as a curved layer at the back."
+  },
+  {
+   "term": "low vision",
+   "meaning": "Sight that is not sharp, even with spectacles.",
+   "example": "A child with low vision may read a page held close but cannot read the board from the back row.",
+   "art": "A child holding a book close to her face at a desk."
+  },
+  {
+   "term": "stigma",
+   "meaning": "Unkind treatment of people because of a belief about them that is not true.",
+   "example": "A child is kept out of a game because others wrongly think her white patches can spread.",
+   "art": "A group of children standing in a circle with one child standing alone outside it."
+  },
+  {
+   "term": "contagious",
+   "meaning": "Able to spread from one person to another by touch, air or sharing things.",
+   "example": "A cold is contagious. Albinism and vitiligo are not.",
+   "art": "Two children sharing a cloth, with a sneeze cloud, and a second picture of two children holding hands with no cloud."
+  },
+  {
+   "term": "vitiligo",
+   "meaning": "A condition in which melanocytes in some patches of skin are lost during life, so those patches turn white.",
+   "example": "A man develops white patches on his hands at the age of thirty. He was born with typical colouring.",
+   "art": "A hand with a few pale patches, drawn kindly and plainly."
+  },
+  {
+   "term": "leucism",
+   "meaning": "Whiteness caused by pigment cells that never reached all or part of the skin, fur or feathers. The eyes stay dark.",
+   "example": "A calf with a white patch on her forehead and dark eyes shows leucism.",
+   "art": "A calf with a white forehead patch and dark eyes standing in a shed."
+  },
+  {
+   "term": "white tiger",
+   "meaning": "A Bengal tiger with a changed gene that stops the orange pigment. The black stripes and blue eyes remain.",
+   "example": "A white tiger in a zoo has black stripes and blue eyes. A tiger with albinism would have no dark stripes.",
+   "art": "A white tiger with black stripes beside an orange tiger."
+  },
+  {
+   "term": "naturally white",
+   "meaning": "White as the usual form of a whole kind of being, with all the pigment genes working.",
+   "example": "Every cattle egret is white. Their eyes, beak and legs have colour.",
+   "art": "A cattle egret standing behind a buffalo in a green field."
+  },
+  {
+   "term": "chlorophyll",
+   "meaning": "The green pigment that a plant uses to catch sunlight and make food.",
+   "example": "A curry leaf is green because it is full of chlorophyll.",
+   "art": "A green leaf with sunlight arrows going in and a sugar drop coming out."
+  },
+  {
+   "term": "seed store",
+   "meaning": "The food packed inside a seed to feed the young plant until her leaves can make food.",
+   "example": "A maize seed's store lasts about one to two weeks.",
+   "art": "A cut-open bean seed showing the two fat halves that hold the store, with a tiny root and shoot."
+  },
+  {
+   "term": "albino seedling",
+   "meaning": "A young plant with a changed gene who cannot make chlorophyll, and so lives only as long as the seed store lasts.",
+   "example": "In a nursery tray of green maize seedlings, a few white ones come up and are gone within two weeks.",
+   "art": "A tray of green seedlings with two white seedlings among them."
+  },
+  {
+   "term": "variegated leaf",
+   "meaning": "A leaf with some patches that have no chlorophyll beside green patches that have.",
+   "example": "The cream and green patches of a money plant leaf show a variegated leaf.",
+   "art": "A money plant leaf with cream patches and green patches."
+  },
+  {
+   "term": "ghost pipe",
+   "meaning": "A small white plant of shady forests that has no chlorophyll. She is fed through a fungus joined to the roots of trees.",
+   "example": "A ghost pipe stands white in the leaf litter of a forest in North America and Asia.",
+   "art": "A small white nodding plant growing from dark leaf litter, with thin threads running down to tree roots."
+  },
+  {
+   "term": "anthocyanin",
+   "meaning": "A red, purple or blue pigment in the juice of many fruits and flowers.",
+   "example": "Red onion skin, purple brinjal and pomegranate seeds hold anthocyanin.",
+   "art": "A red onion, a purple brinjal and a pomegranate, each with a drop of colour beside it."
+  },
+  {
+   "term": "variety",
+   "meaning": "A kind of a plant that differs from others of her kind in a few features, such as colour. Growers choose and keep it.",
+   "example": "A white brinjal and a purple brinjal are two varieties of brinjal.",
+   "art": "A white brinjal and a purple brinjal side by side on a market tray."
+  },
+  {
+   "term": "cave fish",
+   "meaning": "A fish who lives in dark caves or underground water. Many are pale and have no working eyes.",
+   "example": "A small pale catfish lives in wells around Kottayam in Kerala.",
+   "art": "A small pale pink fish in a dark well, with no eyes drawn."
+  },
+  {
+   "term": "typical",
+   "meaning": "The usual form for a kind of being. It does not mean the best or the only right form.",
+   "example": "We say a person with typical colouring, and not a normal colouring, because no one colour is the right one.",
+   "art": "Five children of many skin and hair shades standing together."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "White Detectives: a card game with 30 beings and 7 causes",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough, and one child can play alone against the pile.",
+   "context": "In this card game, each card shows a white being and you decide which of 7 causes made them white. A clue is read after your first guess, so you can change your mind.",
+   "setup": [
+    {
+     "art": "A table with 30 cards in a face-down pile and seven small cause tokens laid in a row, numbered 1 to 7.",
+     "caption": "1. Cut out the 30 cards and the 7 cause tokens. Lay the tokens in a row."
+    },
+    {
+     "art": "Three players, each with a hand of seven tokens, and one reader holding a card with its back hidden.",
+     "caption": "2. Each detective takes their own set of 7 tokens. Copy the list by hand if you play with more than one set."
+    },
+    {
+     "art": "A reader holding the clue side of a card while two detectives place a token face down and then swap it.",
+     "caption": "3. Guess with a token face down. After the clue is read, you may swap once."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "30 white-being cards, with the front and the back of each card",
+     "items": [
+      {
+       "f": "A white rabbit with pink eyes in a pet shop.",
+       "b": "Clue: The coloured ring of the eye has no melanin, so the red of the blood inside shows through. Answer: Cause 1, A melanin gene is changed (albinism)."
+      },
+      {
+       "f": "A white laboratory mouse with red eyes.",
+       "b": "Clue: Laboratory mice like this come from pet mice that were chosen for their colour over a hundred years ago. Answer: Cause 1, A melanin gene is changed (albinism)."
+      },
+      {
+       "f": "Snowflake, a white gorilla who lived at Barcelona Zoo.",
+       "b": "Clue: In 2013 scientists found a changed gene in his DNA, a gene that causes one kind of albinism in people. Answer: Cause 1, A melanin gene is changed (albinism)."
+      },
+      {
+       "f": "A fish in an aquarium, white all over, with pink eyes.",
+       "b": "Clue: Fish, like other animals with backbones, can have albinism. Look at the eyes. Answer: Cause 1, A melanin gene is changed (albinism)."
+      },
+      {
+       "f": "A bird with white feathers and pink eyes.",
+       "b": "Clue: Her feathers wear out sooner than a dark bird's feathers, because melanin makes feathers tougher. Answer: Cause 1, A melanin gene is changed (albinism)."
+      },
+      {
+       "f": "A calf with one white patch on her forehead and dark eyes.",
+       "b": "Clue: The travelling pigment cells did not reach that patch. The dark eyes are made by other cells. Answer: Cause 2, Pigment cells never reached some places (leucism)."
+      },
+      {
+       "f": "A dog with white 'socks' on all four feet and dark eyes.",
+       "b": "Clue: The pigment cells begin along the back and travel outwards. The feet are the last places they reach. Answer: Cause 2, Pigment cells never reached some places (leucism)."
+      },
+      {
+       "f": "A house sparrow with a few white feathers and dark eyes.",
+       "b": "Clue: Where no pigment cell lives, the feather grows white. The eyes stay dark. Answer: Cause 2, Pigment cells never reached some places (leucism)."
+      },
+      {
+       "f": "A crow with white patches on the wings and dark eyes.",
+       "b": "Clue: The patches are places the pigment cells never reached. The rest of the crow makes melanin as usual. Answer: Cause 2, Pigment cells never reached some places (leucism)."
+      },
+      {
+       "f": "A cattle egret walking behind a buffalo.",
+       "b": "Clue: Every cattle egret is white, and their eyes, beak and legs have colour. Answer: Cause 3, White is the usual form of the whole kind."
+      },
+      {
+       "f": "A polar bear on ice, with a black nose.",
+       "b": "Clue: Each hair is clear and hollow, and scatters light like snow. The skin under the hair is black. Answer: Cause 3, White is the usual form of the whole kind."
+      },
+      {
+       "f": "A swan on a lake, with dark eyes.",
+       "b": "Clue: All the swans of this kind are white, and their eyes are dark. Answer: Cause 3, White is the usual form of the whole kind."
+      },
+      {
+       "f": "A black-headed ibis at an Indian lake, white with a black head and neck.",
+       "b": "Clue: White wings are the usual look of the whole kind, and the dark head shows that their melanin works. Answer: Cause 3, White is the usual form of the whole kind."
+      },
+      {
+       "f": "A kitten born white all over, whose ears, face, paws and tail darken in the first weeks.",
+       "b": "Clue: The kitten's tyrosinase works only where the body is cool, such as the ears, paws and tail. Answer: Cause 4, Cold or season switches the colour."
+      },
+      {
+       "f": "A white rabbit with a dark nose, dark ears and dark feet.",
+       "b": "Clue: She has the same pattern as a Siamese cat. Her colour is made only in the cooler parts. Answer: Cause 4, Cold or season switches the colour."
+      },
+      {
+       "f": "An Arctic fox in a thick white coat in winter, and a brown coat in summer.",
+       "b": "Clue: The length of the day sets off the change of coat. Answer: Cause 4, Cold or season switches the colour."
+      },
+      {
+       "f": "A maize seedling, white among green seedlings in a nursery tray.",
+       "b": "Clue: She grows well for one to two weeks on the seed store, and then the store runs out. Answer: Cause 5, No chlorophyll in a plant or in part of a plant."
+      },
+      {
+       "f": "A small white plant called a ghost pipe, in the dark leaf litter of a forest.",
+       "b": "Clue: She is fed through a fungus that is joined to the roots of trees. This is the usual way for her kind. Answer: Cause 5, No chlorophyll in a plant or in part of a plant."
+      },
+      {
+       "f": "A cream patch on a money plant leaf, beside green patches.",
+       "b": "Clue: The green patches make sugar and share it with the cream patch. Answer: Cause 5, No chlorophyll in a plant or in part of a plant."
+      },
+      {
+       "f": "A moong sprout grown in a dark cupboard, pale yellow with a long white stem.",
+       "b": "Clue: Put her by a window for a day or two and she turns green. Answer: Cause 5, No chlorophyll in a plant or in part of a plant."
+      },
+      {
+       "f": "A white shoot of a coast redwood tree standing beside a green tree.",
+       "b": "Clue: A few hundred are known. They live for years, fed through the roots of the green parent. Answer: Cause 5, No chlorophyll in a plant or in part of a plant."
+      },
+      {
+       "f": "A white tiger with black stripes and blue eyes.",
+       "b": "Clue: The orange pigment is not made, and the black pigment is. A tiger with albinism would have no dark stripes. Answer: Cause 6, One pigment is missing and the being is otherwise healthy."
+      },
+      {
+       "f": "A white pomegranate cut open, with pale seeds, on a tree with green leaves.",
+       "b": "Clue: The leaves have chlorophyll and make food. The red pigment in the seeds is missing. Answer: Cause 6, One pigment is missing and the being is otherwise healthy."
+      },
+      {
+       "f": "A white strawberry whose seeds turn red when she is ripe.",
+       "b": "Clue: A strawberry plant of this variety makes little red pigment, and is healthy. Answer: Cause 6, One pigment is missing and the being is otherwise healthy."
+      },
+      {
+       "f": "A white brinjal on a plant with green leaves.",
+       "b": "Clue: The purple pigment is low in this variety. The plant feeds as well as the purple one. Answer: Cause 6, One pigment is missing and the being is otherwise healthy."
+      },
+      {
+       "f": "A white onion beside a red onion.",
+       "b": "Clue: The red onion has a red pigment called anthocyanin. The white onion makes little of it. Answer: Cause 6, One pigment is missing and the being is otherwise healthy."
+      },
+      {
+       "f": "A heap of salt on a dark plate.",
+       "b": "Clue: One grain of salt is clear. A heap is white because light bounces off thousands of tiny faces. Answer: Cause 7, No pigment: tiny pieces scatter light."
+      },
+      {
+       "f": "A heap of fresh snow.",
+       "b": "Clue: Each tiny ice crystal is clear. Light bounces off many crystals and comes back mixed. Answer: Cause 7, No pigment: tiny pieces scatter light."
+      },
+      {
+       "f": "A glass of milk.",
+       "b": "Clue: Tiny drops of fat and protein float in water and scatter light in every direction. Answer: Cause 7, No pigment: tiny pieces scatter light."
+      },
+      {
+       "f": "A white jasmine petal.",
+       "b": "Clue: Press it hard between two clear sheets and it turns see-through, because the air between its cells is pushed out. Answer: Cause 7, No pigment: tiny pieces scatter light."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "7 cause tokens, one set for each detective",
+     "items": [
+      "Cause 1: A melanin gene is changed (albinism)",
+      "Cause 2: Pigment cells never reached some places (leucism)",
+      "Cause 3: White is the usual form of the whole kind",
+      "Cause 4: Cold or season switches the colour",
+      "Cause 5: No chlorophyll in a plant or in part of a plant",
+      "Cause 6: One pigment is missing and the being is otherwise healthy",
+      "Cause 7: No pigment: tiny pieces scatter light"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each round, with a column for each player's points",
+     "items": [
+      "Round 1. Card number, then each player's points.",
+      "Round 2. Card number, then each player's points.",
+      "Round 3. Card number, then each player's points.",
+      "Round 4. Card number, then each player's points."
+     ]
+    }
+   ],
+   "rules": [
+    "Each round has one reader. Everyone else is a detective. The reader takes the top card and reads only the front, which tells what you see.",
+    "Each detective picks one cause token and puts it face down. Nobody speaks until all tokens are down.",
+    "The reader then reads the clue from the back, which is the part after the word 'Clue'. Each detective may swap their token once. Put the new token on top of the old one.",
+    "The reader reads the answer. A detective scores 2 points if the first token was right, and 1 point if the swapped token is right. A wrong token scores 0.",
+    "Bonus: a detective who says another cause might also fit, and gives a reason, scores 1 point if the group agrees the reason is good. Some beings are hard, and arguing is part of the game.",
+    "Play 8 rounds with 3 or 4 players, or 6 rounds with 2 players, so that everyone reads the same number of times. The most points wins. Playing alone, the aim is a score above your last score.",
+    "If the pile runs out, shuffle the used cards and go on. After the last round, put the used cards into 7 piles by their cause. Say what each pile has in common."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the 30 cards and the 7 cause tokens. Read the seven causes aloud together and say one being you know for each.",
+     "say": "Here are seven reasons why a being can look white. Which one have you met before?",
+     "kid": "Cut out the cards and tokens. Read the 7 causes.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the pieces in an envelope for next time. If you play with more than one detective, each needs a set of 7 tokens, or a pencil and paper to write the number."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play round 1 together slowly. The reader reads the front, you pick a token, the reader reads the clue, you swap or stay, and then the answer. Then play on until the rounds are done.",
+     "say": "Look at the picture in your mind. What do you notice about the eyes, the leaves or the place?",
+     "kid": "Play the rounds. Guess first. Swap once if the clue changes your mind.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which clue made you change your mind, and why?",
+       "good": [
+        "A clue about the eyes pointed to albinism or leucism.",
+        "A clue about food or light pointed to chlorophyll.",
+        "A clue about all of the kind pointed to naturally white."
+       ]
+      }
+     ],
+     "parent": "Say 'both answers are worth defending' for the ghost pipe and the white jasmine petal, and let the child argue. The card gives one answer, so score by the card."
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Sort the used cards into 7 piles by their cause. Say aloud what the beings in each pile share.",
+     "say": "Look at your pile of 5. What is the same inside all of them, even if they look different outside?",
+     "kid": "Sort the cards into 7 piles. Say what each pile shares.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pile surprised you most?",
+       "good": [
+        "The pile where plants and animals are white for the same reason, or for different reasons.",
+        "The pile with a salt heap, because it has no living being.",
+        "Any answer with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 3,
+     "do": "Add up the points. Then ask the question below and listen without correcting.",
+     "say": "Two beings look just the same. Can they still be different inside?",
+     "kid": "Add up your points. Then answer the question.",
+     "adult": false,
+     "think": "If two beings look the same, what else would you check before you give them one name?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Pale Sprouts, Green Sprouts: does a sprout need light to be green?",
+   "mins": 60,
+   "days": 6,
+   "question": "Moong sprouts grown in a dark cupboard look pale. Moong sprouts grown by a window look green. Does the light make the difference, and are the pale sprouts albino?",
+   "predict": "Before you start, guess what colour the stems and the tiny leaves will be in each cup after 3 to 4 days. Say why you think so. Then guess what will happen if the pale ones are moved to the window.",
+   "fair_test": "The seeds, the number of seeds (10 in each cup), the soaking time, the cups, the amount of water, the tissue and the room temperature are all the same. Only the light changes: one cup is in a closed dark cupboard and one cup is by a bright window. Each cup has 10 seeds because one seed may fail to sprout, and we compare the middle length of the five longest stems.",
+   "results_table": [
+    "Day",
+    "Dark cup: stem colour and tiny leaf colour",
+    "Dark cup: length of the stem in millimetres",
+    "Window cup: stem colour and tiny leaf colour",
+    "Window cup: length of the stem in millimetres"
+   ],
+   "materials": [
+    {
+     "item": "whole green moong, 3 tablespoons (about 25 grams)",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl for soaking, and water",
+     "qty": 1
+    },
+    {
+     "item": "2 small cups or katoris of the same size",
+     "qty": 2
+    },
+    {
+     "item": "kitchen tissue or cotton wool, to make two damp pads",
+     "qty": 1
+    },
+    {
+     "item": "a cupboard that closes fully, or a cardboard box with a lid placed inside a cupboard",
+     "qty": 1
+    },
+    {
+     "item": "a bright windowsill that is out of strong midday sun",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, paper tape for labels, and paper for the results table",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table on day 4 and again on day 6. Draw one sprout from each cup with coloured pencils. Then write three sentences: what I think, what I saw, and why.",
+   "context": "In this experiment you grow moong sprouts in the dark and by a window, and then move the pale ones into the light. You find out what light does for the green pigment, and how a pale sprout differs from a plant that can never turn green.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 8,
+     "what": "Soak the moong in the evening."
+    },
+    {
+     "day": 2,
+     "mins": 17,
+     "what": "Set up the two cups, one in the dark and one by the window, and write your guesses."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Add a spoon of water to each cup. Do not look for long."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Compare the two cups and measure. Then move the dark cup to the window."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Look at the moved sprouts in the morning and in the evening."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Compare again, draw, and write what you think, what you saw and why."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel bowl on a kitchen counter holding moong seeds covered with water, with a clock showing evening.",
+     "caption": "1. Day 1: soak 3 tablespoons of moong in water for 8 to 10 hours."
+    },
+    {
+     "art": "Two matching cups with damp tissue pads and 10 swollen moong seeds in each, one cup labelled Dark and one labelled Window.",
+     "caption": "2. Day 2: put 10 seeds on a damp pad in each cup. Write D on one cup and W on the other."
+    },
+    {
+     "art": "A closed cupboard with a lidded box inside it and the Dark cup in the box, and a second cup on a bright windowsill.",
+     "caption": "3. Put cup D in a box in a closed cupboard and cup W by a bright window."
+    },
+    {
+     "art": "Two cups side by side on a windowsill, one with pale yellow sprouts with long white stems and one with short green sprouts.",
+     "caption": "4. Day 4: compare the two cups, then move cup D to the window."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "In the evening, rinse about 3 tablespoons of whole green moong. Put them in a steel bowl with plenty of water and leave them for 8 to 10 hours.",
+     "say": "We will soak the moong so that the seeds wake up. Tomorrow we grow them in two places.",
+     "kid": "Rinse the moong. Soak it in water overnight.",
+     "adult": false,
+     "parent": "Whole green moong with the skin on is best. Split moong dal will not sprout. If the seeds float, throw those away.",
+     "wait": "Leave the seeds soaking overnight"
+    },
+    {
+     "id": "e1s2",
+     "mins": 12,
+     "do": "Drain the seeds. Fold kitchen tissue into two pads or use cotton wool, and wet them until damp but not dripping. Put one pad in each cup. Count 10 seeds onto each pad. Write D on one cup and W on the other. Put cup D in a lidded box inside a cupboard and close the door. Put cup W by a bright window, out of the strong midday sun.",
+     "say": "The only thing that is different between the two cups is the light. Everything else is the same.",
+     "kid": "Put 10 seeds on a damp pad in each cup. Label one D and one W. Put D in a dark cupboard. Put W by the window.",
+     "adult": false,
+     "parent": "Make sure the cupboard is really dark. Close the door and check for a thin line of light. If there is a line, put a towel along the gap. A cupboard that you open often will not do. Keep both cups in the same room so they have the same warmth. In a cold room, both will grow slowly and the result will still appear, a day or two later."
+    },
+    {
+     "id": "e1s3",
+     "mins": 5,
+     "do": "Ask for a guess and a reason before you leave the cups. Write the guess and the reason at the top of the results page. Do not say who is right.",
+     "say": "What colour do you think the sprouts will be in each cup after three or four days? Why do you think so?",
+     "kid": "Guess the colour in each cup. Write your reason too.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the light does for a sprout?",
+       "good": [
+        "It helps the green colour to come.",
+        "The plant needs light to grow, so the dark ones will be sick.",
+        "Any guess with a reason is worth testing."
+       ]
+      }
+     ],
+     "parent": "Accept every guess. Many children expect the dark sprouts to be dead or tiny. The cups will answer."
+    },
+    {
+     "id": "e1s4",
+     "mins": 5,
+     "do": "Add one tablespoon of water to each pad, so each stays damp. Do this in dim light and be quick with cup D. Close the cupboard again.",
+     "say": "Why do we add the same amount of water to both?",
+     "kid": "Add one spoon of water to each cup. Close the cupboard.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do both cups get the same amount of water?",
+       "good": [
+        "So that water is not a second thing that is different.",
+        "So the only thing that changes is the light."
+       ]
+      }
+     ],
+     "wait": "Wait one more day"
+    },
+    {
+     "id": "e1s5",
+     "mins": 10,
+     "do": "Bring cup D out and set it beside cup W. Look at the colour of the stems and of the tiny leaves. Choose the five longest stems in each cup. Measure each from the seed to the tip in millimetres. Write the middle value of the five. Fill in the table. Draw one sprout from each cup.",
+     "say": "Look at the two cups. What do you notice about the colour? What do you notice about the length?",
+     "kid": "Compare the cups. Measure the five longest stems in each. Write the middle one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sprouts are longer, and which are greener?",
+       "good": [
+        "The dark ones are usually longer and pale yellow.",
+        "The window ones are shorter and green."
+       ]
+      },
+      {
+       "q": "The pale sprouts are alive. What do you think they are missing?",
+       "good": [
+        "Light, or the green pigment called chlorophyll.",
+        "Something that only the light gives them."
+       ]
+      }
+     ],
+     "parent": "Typical result after 3 to 4 days: the dark sprouts are pale yellow with long white stems, often 4 to 8 centimetres. The window sprouts are green and shorter, 2 to 4 centimetres. In cold weather it may take 5 days. If the stems are under 1 centimetre, put the cups back and look the next day."
+    },
+    {
+     "id": "e1s6",
+     "mins": 5,
+     "do": "Move cup D from the cupboard to the window, next to cup W. Add a spoon of water. Ask for a guess about what will happen to the pale sprouts.",
+     "say": "Now the pale sprouts have light. What will happen to their colour? Why do you think so?",
+     "kid": "Move the pale sprouts to the window. Guess what will happen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the pale sprouts stay pale for ever?",
+       "good": [
+        "They will turn green, because the light lets them make chlorophyll.",
+        "I do not know. Let us look tomorrow."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s7",
+     "mins": 5,
+     "do": "Look at the moved sprouts in the morning and again in the evening. Write down the colour each time.",
+     "say": "How many hours did it take before you saw green?",
+     "kid": "Look at the moved sprouts twice. Write the colour.",
+     "adult": false,
+     "parent": "Greening usually begins in a few hours and is clear in 1 to 2 days. If the window is dim, put the cup about 20 centimetres under a tube light or a bright lamp for 12 hours in the day."
+    },
+    {
+     "id": "e1s8",
+     "mins": 10,
+     "do": "Compare the cups and the table. Write three sentences: what I think, what I saw, and why. Then ask the albino question below. Throw the sprouts away or cook them in a dosa batter or a stir-fry.",
+     "say": "Are the pale sprouts albino? What could you do to find out?",
+     "kid": "Write what you think, what you saw and why. Then answer the question.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Were the pale sprouts albino? How could you tell?",
+       "good": [
+        "No, because they turned green when they got light.",
+        "A plant with albinism has a changed gene and never turns green. These sprouts could turn green, so the gene was working."
+       ]
+      },
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "Whether one of the seeds had a changed gene.",
+        "Why the stems stretch longer in the dark. The usual idea is that a seedling stretches to find light before her store runs out, but we did not test that.",
+        "How the sprouts make chlorophyll inside the cells."
+       ]
+      }
+     ],
+     "parent": "Moong sprouts need light to finish making chlorophyll. The pale ones are not albino because their gene for chlorophyll works. In the dark, they cannot finish it. A real albino seedling would stay pale even in light, and would die when the seed store ends. Whether a plant stretches in the dark to find light is a good idea that this test cannot show.",
+     "think": "Two beings can both look pale. What would you check before you give them the same name?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Oil Spot: why white paper turns see-through",
+   "mins": 20,
+   "days": 1,
+   "question": "A sheet of white paper is made of clear fibres. Why does it look white, and why does a spot of oil make it see-through?",
+   "predict": "Look at the paper. Guess which spot will let the most light through: a spot of water, a spot of oil, or a spot with nothing. Say why you think so.",
+   "fair_test": "The same sheet of paper, the same size of spot and the same light are used for all three spots. Only the liquid on each spot changes, and one spot has nothing. Each spot is looked at three times, once at the start, once after 5 minutes and once after the water has dried, because one look can miss a change.",
+   "results_table": [
+    "Spot",
+    "What it looks like on the table",
+    "What it looks like held to the window",
+    "After the water has dried"
+   ],
+   "materials": [
+    {
+     "item": "a sheet of plain white paper",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon of cooking oil in a small bowl",
+     "qty": 1
+    },
+    {
+     "item": "a small cup of water",
+     "qty": 1
+    },
+    {
+     "item": "2 cotton buds or a clean finger",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a window with daylight, or a torch",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of salt, a dark plate and a magnifier or a phone camera zoomed in",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the paper with three circles and colour in how each spot looks when held to the window. Then write one sentence each for what I think, what I saw and why.",
+   "context": "In this experiment you make a see-through spot in white paper with oil. It shows that white often comes from light bouncing off many tiny surfaces, and not from a white substance.",
+   "setup": [
+    {
+     "art": "A sheet of paper with three circles drawn 4 centimetres apart and the words water, oil and nothing beside them.",
+     "caption": "1. Draw three circles 4 centimetres apart. Write water, oil and nothing beside them."
+    },
+    {
+     "art": "A cotton bud putting one small drop of oil in a circle and a second bud putting a drop of water in another.",
+     "caption": "2. Put a drop of oil in one circle and a drop of water in another. Leave the third circle dry."
+    },
+    {
+     "art": "A child holding the paper up to a bright window, with one spot glowing bright and one spot dim.",
+     "caption": "3. Hold the paper up to the window and look at the three spots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 3,
+     "do": "Ask for a guess and a reason before you start. Write both at the top of the page.",
+     "say": "Which spot will let the most light through? Why do you think so?",
+     "kid": "Guess which spot will be the clearest. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does paper look white when its fibres are clear?",
+       "good": [
+        "Light bounces off the many tiny fibres.",
+        "I do not know. We can test it."
+       ]
+      }
+     ],
+     "parent": "Do not explain before the test. The paper is made of tiny clear fibres with air between them."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Draw three circles 4 centimetres apart on the paper. Dip a cotton bud in oil and touch it to the first circle to make a spot the size of a pea. Dip a clean bud in water and touch it to the second circle. Leave the third circle dry.",
+     "say": "Three spots: oil, water and nothing. The only difference is what is on the paper.",
+     "kid": "Make an oil spot, a water spot and a dry spot.",
+     "adult": false,
+     "parent": "A drop the size of a pea is enough. A bigger drop only spreads."
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "Look at the three spots with the paper lying on the table. Then hold the paper up to a bright window or a torch and look again. Fill in the first two columns of the table.",
+     "say": "What do you notice about each spot when light shines through from behind?",
+     "kid": "Look at the spots on the table. Then hold the paper to the window. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which spot is clearest when you hold it up?",
+       "good": [
+        "The oil spot lets the most light through.",
+        "The water spot lets some light through.",
+        "The dry spot stays white and dim."
+       ]
+      }
+     ],
+     "parent": "The oil spot looks darker on the table and glows when held to the light. The water spot shows a little of this. Expect the same result in any season."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Pour a pinch of salt onto a dark plate. Look at one grain with the magnifier or the phone camera, and then at the whole heap. Say which looks clear and which looks white.",
+     "say": "One grain is clear. The heap is white. What could be different about a heap?",
+     "kid": "Look at one salt grain and at the whole heap. Say which is white.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Nobody added a white colour to the salt. So why is the heap white?",
+       "good": [
+        "Light bounces off the many small faces of the grains and comes back mixed.",
+        "It scatters. A heap is a lot of tiny clear pieces with air between them."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Look at the paper again after the water has dried, which can take 10 to 30 minutes. Fill in the last column. Write what I think, what I saw and why.",
+     "say": "Which spot went back to white, and which spot stayed clear? Why could that be?",
+     "kid": "Look again when the water has dried. Write what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did the oil spot stay clear when the water spot did not?",
+       "good": [
+        "Oil stays in the paper. Water dries away, and air fills the gaps again.",
+        "When air fills the gaps between fibres, the paper scatters light and looks white."
+       ]
+      },
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It does not tell us about white things that have a real white substance, if there are any.",
+        "It does not tell us why a fibre scatters light more or less than oil does."
+       ]
+      }
+     ],
+     "parent": "Oil fills the gaps between the fibres, so light passes through instead of bouncing back. As the water dries, air returns and the spot goes white again. If the water spot dried very fast, try a bigger drop and look at once.",
+     "think": "If white can mean 'many tiny pieces with air between them', what other white things could be white in the same way?"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "title": "Brown Apple: an enzyme that makes brown pigment, and what slows it",
+   "mins": 25,
+   "days": 1,
+   "question": "A cut apple turns brown in the air. What makes the brown colour, and which treatment slows it?",
+   "predict": "Guess which slice will stay pale longest: one in the open air, one with lemon juice, one under cold water, or one wrapped tightly. Say why you think so.",
+   "fair_test": "All four slices come from the same apple, and are the same size and thickness. They are cut at the same time and left in the same room. Only the treatment changes. We look at the same time (10, 20 and 30 minutes) for each slice, because one look can miss a slow change.",
+   "results_table": [
+    "Slice",
+    "Treatment",
+    "Colour after 10 minutes (0 white, 3 brown)",
+    "Colour after 20 minutes",
+    "Colour after 30 minutes"
+   ],
+   "materials": [
+    {
+     "item": "1 apple (or a banana, a potato or a brinjal)",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen knife and a board (a grown-up cuts)",
+     "qty": 1
+    },
+    {
+     "item": "4 saucers or katoris",
+     "qty": 4
+    },
+    {
+     "item": "juice of half a lemon",
+     "qty": 1
+    },
+    {
+     "item": "a small bowl of cold water",
+     "qty": 1
+    },
+    {
+     "item": "cling film or a tight plastic bag",
+     "qty": 1
+    },
+    {
+     "item": "a clock and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the apple with the knife.",
+   "record": "Fill in the table. Draw the four slices at 30 minutes and colour each one from white to brown. Then write one sentence each for what I think, what I saw and why.",
+   "context": "In this experiment you watch a plant enzyme make a brown pigment in a cut apple. It shows in a kitchen how a changed enzyme can switch a colour on or off.",
+   "setup": [
+    {
+     "art": "A cut apple on a board with four equal slices lying beside it on four saucers.",
+     "caption": "1. A grown-up cuts four slices of the same thickness from one apple."
+    },
+    {
+     "art": "Four saucers labelled air, lemon, water and wrapped, with a slice on each, one brushed with lemon, one under water and one in cling film.",
+     "caption": "2. Treat the slices: leave one in the air, brush one with lemon juice, put one in water and wrap one tightly."
+    },
+    {
+     "art": "A row of four slices after thirty minutes, with the air slice brown and the others pale.",
+     "caption": "3. After 10, 20 and 30 minutes, look at the slices and mark the colour."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e3s1",
+     "mins": 3,
+     "do": "Ask for a guess and a reason. Write both on the page.",
+     "say": "Which slice will stay pale the longest? Why do you think so?",
+     "kid": "Guess which slice will stay pale. Say why.",
+     "adult": false,
+     "parent": "Some children say the water slice will brown most, since it is wet. Do not correct it."
+    },
+    {
+     "id": "e3s2",
+     "mins": 7,
+     "do": "A grown-up cuts four slices of the same thickness from one apple. Put each on a saucer. Leave the first slice in the open air. Brush lemon juice on both sides of the second slice. Put the third in a bowl of cold water. Wrap the fourth tightly in cling film. Write the time.",
+     "say": "Why do all four slices come from the same apple?",
+     "kid": "A grown-up cuts four equal slices. Treat each in a different way. Write the time.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why do all four slices come from the same apple?",
+       "good": [
+        "So that the apple is not a second thing that is different.",
+        "So the only change is the treatment."
+       ]
+      }
+     ],
+     "parent": "Cut just before the test. Apples vary. If the air slice has not turned brown in 30 minutes, wait an hour. Some varieties brown slowly. A banana slice or a brinjal slice browns faster."
+    },
+    {
+     "id": "e3s3",
+     "mins": 4,
+     "do": "At 10 minutes, look at each slice and write a number from 0 (white) to 3 (brown) in the table.",
+     "say": "What do you see? Which slice has changed first?",
+     "kid": "Look at all four slices. Give each a colour number from 0 to 3.",
+     "adult": false,
+     "wait": "Wait until 10 minutes have passed"
+    },
+    {
+     "id": "e3s4",
+     "mins": 4,
+     "do": "At 20 minutes, look again and write the colour numbers.",
+     "say": "Has the order changed? Which has stayed pale?",
+     "kid": "Look again. Write the colour numbers.",
+     "adult": false,
+     "wait": "Wait until 20 minutes have passed"
+    },
+    {
+     "id": "e3s5",
+     "mins": 4,
+     "do": "At 30 minutes, look a third time. Unwrap the fourth slice and look at it.",
+     "say": "Which slice browned most? Which treatment kept the colour away?",
+     "kid": "Look the third time. Unwrap the wrapped slice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do lemon juice, water and cling film each keep away from the apple's cells?",
+       "good": [
+        "Lemon juice makes the juice sour, and the enzyme works poorly in sour juice.",
+        "Water and cling film keep air away.",
+        "Any answer that links the treatment to the browning."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e3s6",
+     "mins": 3,
+     "do": "Write what I think, what I saw and why. Then eat the slices if they are clean, or put them in the compost.",
+     "say": "A plant enzyme made the brown pigment here. What does that tell us about how a body could make a pigment?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It does not show which enzyme or which molecule made the brown. The apple's enzyme is in the same family as tyrosinase, and not the very same one.",
+        "It does not show what happens to the melanin of animals."
+       ]
+      }
+     ],
+     "parent": "A cut apple's brown colour is made by an enzyme of the same family as tyrosinase, working with air. The enzyme needs a little copper. It works best in air and slows in sour juice. The wrapped slice stays pale for a while because little air reaches it.",
+     "think": "If a changed instruction broke one worker in a pigment-making line, what would you expect to see?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two coins, two parents: how often does a child get two changed copies?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity two coins stand for two carrier parents, and you toss them 40 times. You see how often two changed copies meet by chance, and that chance has no memory.",
+   "materials": [
+    {
+     "item": "2 coins of different sizes",
+     "qty": 2
+    },
+    {
+     "item": "a plate or tray with a rim to toss onto",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Learn the coin game, guess, toss 40 times, count and compare."
+    }
+   ],
+   "record": "Draw a table with four boxes: head and head, head and tail, tail and head, tail and tail. Make one mark in a box for each toss. Write the total for each box.",
+   "setup": [
+    {
+     "art": "Two coins on a plate labelled mother and father, with heads marked 'changed copy' and tails marked 'working copy'.",
+     "caption": "1. The big coin is the mother and the small coin is the father. Heads means a changed copy. Tails means a working copy."
+    },
+    {
+     "art": "A paper with four boxes headed head-head, head-tail, tail-head and tail-tail and tally marks in each.",
+     "caption": "2. Draw four boxes. Toss both coins and make a mark in the box that matches."
+    },
+    {
+     "art": "A child counting the tally marks in each box with a finger, and a number written below each box.",
+     "caption": "3. After 40 tosses, count the marks in each box."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Explain the game. Each parent is a carrier with one changed copy and one working copy of a melanin gene. Each parent hands on one copy, by chance. Heads is the changed copy. Tails is the working copy. A child with two heads has two changed copies, and so albinism.",
+     "say": "Each parent has one changed copy and one working copy. Each parent hands one of them on, by chance. A coin does the same.",
+     "kid": "Each coin is one parent. Heads is a changed copy. Tails is a working copy.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a coin a fair way to show which copy a parent hands on?",
+       "good": [
+        "Each copy has an equal chance of being handed on.",
+        "Nobody chooses. It is chance."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 3,
+     "do": "Ask for a guess and a reason before the first toss. Write it on the page.",
+     "say": "Out of 40 tosses, about how many times do both coins land heads? Why do you think so?",
+     "kid": "Guess how many times both coins land heads out of 40.",
+     "adult": false,
+     "parent": "The expected number is about 10, which is 1 in 4. Many children guess 20, which is half. Do not correct the guess."
+    },
+    {
+     "id": "a1s3",
+     "mins": 9,
+     "do": "Toss both coins together onto the plate. Make a mark in the matching box. Do this 40 times. If a coin rolls away, toss again.",
+     "say": "Mark each toss in its box. Do not stop to look at the totals until the end.",
+     "kid": "Toss both coins 40 times. Mark each toss in its box.",
+     "adult": false,
+     "parent": "A rimmed tray stops the coins rolling away. A parent can take turns tossing. With a younger child, do 20 tosses and double the totals."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Count the marks in each box. Look at head-head. Then ask the questions below.",
+     "say": "How close was your count of head-head to your guess? What do you think would happen if you tossed 400 times?",
+     "kid": "Count each box. Compare head-head with your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About how many of 40 tosses give two changed copies?",
+       "good": [
+        "About 10, or 1 in 4. A count from 6 to 14 is usual.",
+        "Head-head is one of four ways, and the four ways are about equally likely."
+       ]
+      },
+      {
+       "q": "If the first child has albinism, is the second child safer?",
+       "good": [
+        "No. Chance has no memory, so each child has the same 1 in 4.",
+        "Each toss starts again."
+       ]
+      }
+     ],
+     "parent": "Head-tail and tail-head both make a child who is a carrier, so about half of all tosses (20 of 40) do. Tail-tail makes a child with two working copies, about 10 of 40. A run of 3 heads in a row is common and does not mean a coin is unfair.",
+     "think": "If you had a count of 16 head-head, would you decide the coins are unfair, or toss more?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Find your own sunshade: where does your skin keep melanin?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you look closely at your own skin, hair and eyes for the signs of melanin. You see that melanin is in every body, and that its amount is different in each place.",
+   "materials": [
+    {
+     "item": "a magnifier or a phone camera zoomed in",
+     "qty": 1
+    },
+    {
+     "item": "a bright window or a lamp",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Look at skin, hair and eyes with a magnifier, and draw a body map of more melanin and less melanin."
+    }
+   ],
+   "record": "Draw a simple outline of a body. Colour places with a lot of melanin darker and places with less melanin lighter. Write one sentence for what you noticed.",
+   "setup": [
+    {
+     "art": "A child holding a magnifier over the back of a hand and then over the palm, beside a bright window.",
+     "caption": "1. Compare the back of your hand and your palm with a magnifier in good light."
+    },
+    {
+     "art": "A child looking at the inside of her upper arm, and the skin under a strap, beside a drawn body outline.",
+     "caption": "2. Compare skin that is usually covered with skin that is usually in the sun."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Look at the back of your hand and then at your palm with a magnifier. Notice freckles or moles on the back of the hand. Notice how your palm looks.",
+     "say": "Which looks darker, the back of your hand or your palm? What do you notice about the dots?",
+     "kid": "Look at the back of your hand and your palm. Which is darker?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might your palm be paler than the back of your hand?",
+       "good": [
+        "The palm makes less melanin, and it is not out in the sun as much.",
+        "Different parts of the skin make different amounts of melanin."
+       ]
+      }
+     ],
+     "parent": "In most people, palms and soles are paler than the rest of the skin. A freckle or a mole is a small crowd of melanocytes."
+    },
+    {
+     "id": "a2s2",
+     "mins": 4,
+     "do": "Compare the skin on your face or forearm, which is often in the sun, with the skin on the inside of your upper arm. If you have a line from a watch strap, a chappal strap or a sleeve, look at it.",
+     "say": "Where did the sun reach most? What changed in the skin there?",
+     "kid": "Compare skin that is often in the sun with skin that is usually covered.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is skin darker where the sun reaches?",
+       "good": [
+        "Melanocytes make more melanin when ultraviolet light reaches them, to protect the DNA.",
+        "Melanin is the body's own sunshade."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Look at a few of your own hairs, and the coloured ring of your eye in a mirror with a lamp beside it. If a grown-up has a grey hair, ask to look at it with the magnifier. Do not pull a hair out.",
+     "say": "A grey hair has stopped getting melanin. What do you think its colour is made of now?",
+     "kid": "Look at a dark hair and a grey hair. Look at your own eye in the mirror.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a grey hair look pale?",
+       "good": [
+        "No melanin is put into that hair, so the hair scatters light and looks white or grey.",
+        "The pigment is missing, not covered."
+       ]
+      }
+     ],
+     "parent": "Skip the grey hair if nobody has one. The point is that hair colour is melanin and melanin can stop. Do not shine a torch into the eye."
+    },
+    {
+     "id": "a2s4",
+     "mins": 3,
+     "do": "Draw a body outline. Colour the places with more melanin darker and places with less lighter. Write one sentence about what you noticed.",
+     "say": "Draw a body map. Where did you find the most melanin, and where the least?",
+     "kid": "Draw a body map. Colour the dark and pale places.",
+     "adult": false,
+     "think": "Everyone has melanocytes, and every person's skin is different. What could the word 'typical' mean for skin?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Read it from the back row: what helps when sight is not sharp?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you test which changes make a page easier to read when sight is blurry and glare is strong. You learn what helps a person with low vision, and you see how little you can know from a short test.",
+   "materials": [
+    {
+     "item": "3 sheets of plain paper and a thick black marker",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of butter paper or baking paper",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a bright window",
+     "qty": 1
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make three lines of print, read them through blurry paper, and test four helps."
+    }
+   ],
+   "record": "Write a table with three lines of print (big, middle, small) and the farthest distance in steps at which you could read each one through the butter paper.",
+   "setup": [
+    {
+     "art": "Three sheets taped to a wall at eye level, one with big letters, one with middle letters and one with small letters, each showing the same sentence.",
+     "caption": "1. Write the same sentence three times, in big, middle and small letters. Tape the sheets to the wall."
+    },
+    {
+     "art": "A child holding a sheet of butter paper in front of her eyes and reading the big sheet from a few steps away.",
+     "caption": "2. Hold the butter paper in front of your eyes. Step back until you can no longer read each sheet."
+    },
+    {
+     "art": "A child sitting with her back to a bright window reading from a page held close to her face.",
+     "caption": "3. Try four helps: step closer, use a black marker on white paper, bigger letters, and keep your back to the window."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write one short sentence, such as 'The sun is out today', three times: with letters 5 centimetres tall, 2 centimetres tall and 5 millimetres tall. Use the thick black marker on white paper. Tape the sheets to a wall at the child's eye level.",
+     "say": "We will write the same sentence three times in different sizes. Which size do you think can be read from farthest away?",
+     "kid": "Write the sentence big, middle and small. Tape the sheets on the wall.",
+     "adult": false,
+     "parent": "Black on white is the easiest to read. Keep the same sentence on all three so that only the size changes."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Hold the butter paper in front of your eyes with both hands. Walk back from the wall one step at a time. Count the steps at which you can no longer read each sheet. Write the number for each size. Take care on the floor.",
+     "say": "At how many steps can you still read each size? Which size is easiest?",
+     "kid": "Look through the butter paper. Step back. Count the steps where you can no longer read each sheet.",
+     "adult": false,
+     "parent": "Butter paper makes the print blurry, a little like sight that is not sharp. This is a hint, and not the same as low vision. A person with albinism has eyes that grew in a different way, and has skills a short test cannot show."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Try four helps and see what changes. Step closer. Use the thick black marker for a page with much bigger letters. Stand with your back to the window, and then with your face to the window, so that the page is in bright glare. Write which help made the most difference.",
+     "say": "Which help made the biggest difference? Why do you think so?",
+     "kid": "Try four helps. Which helps most? Which makes it worse?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change made reading easiest?",
+       "good": [
+        "Coming closer or bigger letters.",
+        "A black marker on white paper, and no glare from the window."
+       ]
+      },
+      {
+       "q": "Why is sitting near the front a better choice than a seat at the back for someone with low vision?",
+       "good": [
+        "Sharpness at a distance is weaker, so being close is the biggest help.",
+        "Closer print looks bigger to the eye."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s4",
+     "mins": 3,
+     "do": "Ask the question below and listen to the answers.",
+     "say": "What would you do in your class to make sure everyone can read the board?",
+     "kid": "Think of two things a class can do so everyone can read.",
+     "adult": false,
+     "parent": "The best way to find out what helps is to ask the person. Families can ask a school for the seat near the board, large print and a shaded seat.",
+     "think": "Who should decide what helps a person with low vision, the person or somebody else?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Fact for a false belief: answering kindly with what we know",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you practise answering three false beliefs about albinism with facts and a kind voice. It helps you speak up for a classmate or a neighbour, and it makes facts easy to remember.",
+   "materials": [
+    {
+     "item": "3 small paper cards and a pencil",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the three false beliefs, take turns to say and answer them, and keep your best answers."
+    }
+   ],
+   "record": "Write each false belief on one card, and the best fact answer on the back. Keep the three cards.",
+   "setup": [
+    {
+     "art": "Three paper cards with a false belief written on the front of each and a blank back.",
+     "caption": "1. Write one false belief on the front of each card."
+    },
+    {
+     "art": "Two people sitting face to face, one holding a card and the other with open hands ready to answer.",
+     "caption": "2. One person says the belief. The other answers with a fact and a kind voice."
+    },
+    {
+     "art": "Three cards turned over, with a fact answer written on each back.",
+     "caption": "3. Write your best answer on the back of each card."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 3,
+     "do": "Write three false beliefs on three cards, one on each. They are: 'You can catch albinism by touching a person who has it.' 'A child with albinism is a punishment for something the family did.' 'A person with albinism cannot study or work like others.' Tell the child that all three are false, and that this game is about answering them.",
+     "say": "These three beliefs are false. They hurt people. Your job is to answer each with a fact.",
+     "kid": "Write each false belief on a card. All three are false.",
+     "adult": false,
+     "parent": "Read the card for belief 1 as 'someone says'. If a person who has albinism, or a family member of one, is with you, ask first if they want to join. The facts are about the belief, not about them."
+    },
+    {
+     "id": "a4s2",
+     "mins": 6,
+     "do": "Take turns. One person reads a card aloud in the voice of a person who believes it. The other person answers with a fact and one kind sentence. Then swap roles and do all three cards twice.",
+     "say": "Answer with a fact, not with an insult. What fact would you use for each belief?",
+     "kid": "Take turns. One says a belief. One answers with a fact and a kind sentence.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What fact answers 'You can catch it by touching'?",
+       "good": [
+        "Albinism is born in the genes and cannot spread by touch, sharing or air.",
+        "Nobody has ever caught albinism."
+       ]
+      },
+      {
+       "q": "What fact answers 'It is a punishment'?",
+       "good": [
+        "Two hidden gene copies, one from each parent, are passed on by chance. Nobody did anything wrong.",
+        "It is chance, with a 1 in 4 chance for two carrier parents."
+       ]
+      },
+      {
+       "q": "What fact answers 'They cannot study or work'?",
+       "good": [
+        "People with albinism have the same minds and abilities. Eyesight is weaker, and glasses, large print and a seat near the board help.",
+        "People with albinism are teachers, lawyers, musicians and many more."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Write your best fact answer on the back of each card. Keep the cards in a pocket or a school bag.",
+     "say": "Which answer do you think will be the easiest to remember? Why?",
+     "kid": "Write your best answer on the back of each card.",
+     "adult": false
+    },
+    {
+     "id": "a4s4",
+     "mins": 2,
+     "do": "Ask the question below and listen.",
+     "say": "Why do you think a false belief is often easier to say than a fact is?",
+     "kid": "Think why a false belief spreads so fast.",
+     "adult": false,
+     "think": "How could you be sure about a fact before you tell it to someone?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A detective's notebook of white: five white beings and their causes",
+   "days": 5,
+   "mins": 65,
+   "context": "In this project you spend five days looking for white things, and for each you decide what is missing or built. You use the seven causes of white to sort what you find.",
+   "materials": [
+    {
+     "item": "a notebook or 6 folded sheets of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a magnifier or a phone camera zoomed in",
+     "qty": 1
+    },
+    {
+     "item": "a field guide, a phone or a book with photos of birds and animals",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw a page for the detective's notebook. Find your first white thing in the kitchen."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Investigate a second and a third white thing at home."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Investigate a white animal or bird, in a window view, a park or a photo."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Investigate a white plant, flower or fruit."
+    },
+    {
+     "day": 5,
+     "mins": 20,
+     "what": "Sort your pages into causes and write what you still do not know."
+    }
+   ],
+   "record": "For each white being, fill one page with: where I saw it, what I see (eyes, leaves, patches), which colour pigment could be missing, my best guess for the cause, one test that could check it, and whether the being is healthy and alive.",
+   "setup": [
+    {
+     "art": "A notebook page with six headings: where I saw it, what I see, which pigment might be missing, my guess for the cause, a test, and is the being alive and well.",
+     "caption": "1. Day 1: draw the six headings on a page. Use the same page for every white being."
+    },
+    {
+     "art": "A kitchen counter with a heap of salt, a glass of milk, a white onion and a jasmine flower, and a child with a magnifier.",
+     "caption": "2. Days 1 and 2: look at white things at home, such as salt, milk, an egg shell and a flower."
+    },
+    {
+     "art": "A child at a window with a notebook looking at a white bird on a power line, and a second photo of a white animal in a book.",
+     "caption": "3. Day 3: look at a white bird or animal, or at a photo of one."
+    },
+    {
+     "art": "Seven small piles of notebook pages on a table, each with a cause written on a slip of paper.",
+     "caption": "4. Day 5: put your pages in piles by cause."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Fold six sheets in half to make a notebook. Draw the six headings on the first page. Then look for a white thing in the kitchen, such as salt, milk, curd, an egg shell or a white onion. Fill the page for it. Use the magnifier.",
+     "say": "Today you are a detective of white. For each white thing, ask what is missing or built.",
+     "kid": "Make the notebook. Fill in the first page for a white thing in the kitchen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "For salt or milk, is anything missing, or is something built from tiny pieces?",
+       "good": [
+        "Nothing is missing. Tiny pieces scatter the light, so it looks white.",
+        "Salt is made of tiny clear grains, and milk holds tiny drops of fat."
+       ]
+      }
+     ],
+     "parent": "The seven causes are on the cause tokens of the game, if you played it: albinism, leucism, naturally white, cold or season, no chlorophyll, one pigment missing, and no pigment with tiny pieces scattering light. Say them once and let the child choose."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Fill two more pages for white things at home. Choose from a jasmine or a white flower, a white hen's egg, a cauliflower, a piece of paper or rice. Ask the six questions each time.",
+     "say": "Which white thing did you pick, and what did you notice?",
+     "kid": "Fill two more pages for white things at home.",
+     "adult": false,
+     "parent": "If you have no flower, use rice or the white of an egg. The aim is to ask the questions, so any white thing will do."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Look for a white bird, an animal or a white patch on one. A cattle egret, a pigeon or a cow with white patches may be near. If none is near, use a photo in a book or on a phone. Fill a page. Look at the eyes first.",
+     "say": "Look at the eyes. Are they dark or pale? What does that point to?",
+     "kid": "Look for a white animal or bird, or a photo of one. Check the eyes first.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do pink or very pale eyes in a white animal point to?",
+       "good": [
+        "Albinism, because melanin is low in the eye.",
+        "Dark eyes in a white animal point to leucism or to being naturally white."
+       ]
+      }
+     ],
+     "parent": "A photo is as good as a real animal. A white tiger, a polar bear, a white rabbit and an egret are all easy to find in photos."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Look for a white plant, flower or fruit. A white flower, a white brinjal, a white onion or a patch on a money plant leaf are good. Fill a page. Look at the leaves first. Are they green?",
+     "say": "Are the leaves green? What does that tell you about whether the plant can make food?",
+     "kid": "Look for a white plant or fruit. Check if the leaves are green.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A white fruit grows on a plant with green leaves. What is missing?",
+       "good": [
+        "Only a red or purple pigment of the fruit. The plant can make food.",
+        "Chlorophyll is not missing."
+       ]
+      }
+     ],
+     "parent": "Garden or park only if you have one nearby. A photo or a vegetable from the market works as well."
+    },
+    {
+     "id": "p1s5",
+     "mins": 20,
+     "do": "Look at all your pages. Sort them into piles by cause. Write one white being that you are still not sure about, and one test that could help you decide. Show your notebook to someone at home.",
+     "say": "Which of your white beings has the same cause as another one, though they look different? Which one are you still not sure about?",
+     "kid": "Sort your pages by cause. Write one being you are unsure about, and a test.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which white being are you still not sure about, and what would help you decide?",
+       "good": [
+        "Any honest answer with a test, such as looking at the eyes, looking for green leaves, or putting a sprout in light.",
+        "I would look at the eyes, ask an expert, or test the being."
+       ]
+      }
+     ],
+     "think": "Did you find more beings that are white because something is missing, or because something is built? What do you think that means?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Shade for a sunny school day: design a hat and sleeves that keep the sun off",
+   "mins": 35,
+   "context": "This is a design problem. A child whose skin has no melanin burns quickly in strong sunlight, so you design clothes and a hat that keep the sun off a toy figure through a whole sports day.",
+   "problem": "Design a hat and clothing for a toy figure so that, with a torch held at three heights, her face, neck and arms stay in shadow as far as you can. There is more than one good answer.",
+   "constraints": [
+    "Use only things from home: paper, card, cloth, tape and a toy figure or an orange with a face drawn on it.",
+    "The figure must still be able to see the board and the playground, so the design cannot cover the eyes completely.",
+    "Test with a torch held at 3 heights: straight above, halfway and low to the side. Note how much of the face and arms stays in shadow.",
+    "Try at least two designs and compare them."
+   ],
+   "materials": [
+    "a toy figure or an orange with a face drawn on it",
+    "paper, card, a scrap of thin cloth and tape",
+    "a torch or a phone torch",
+    "scissors (a grown-up cuts the card)",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A toy figure standing on a table with a torch shining from above and a shadow on the table.",
+     "caption": "1. Stand the figure on the table. Shine a torch from three heights and look at the shadow."
+    },
+    {
+     "art": "A paper hat with a wide brim sitting on the toy figure while a torch shines from a low side angle, with a lit patch on her cheek.",
+     "caption": "2. Make a hat and test it. Look for lit patches on the face and arms."
+    },
+    {
+     "art": "A second design with a neck flap and long sleeves, tested under the torch, with fewer lit patches.",
+     "caption": "3. Change the design and test it again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Stand the figure on the table. Hold the torch about 30 centimetres away and shine it from straight above, then from halfway up, then from low to the side. Look at the places on the face, neck and arms that are lit each time. Write them down.",
+     "say": "Where does the light reach her at each height? Which height is hardest to shade?",
+     "kid": "Shine the torch from three heights. Write which parts are lit.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which torch height lights the most skin?",
+       "good": [
+        "The low side one lights the face and neck, because a brim does not shade the side.",
+        "Straight above lights the top of the head and shoulders."
+       ]
+      }
+     ],
+     "parent": "Strong midday sun is from above. In the morning and late afternoon the sun is low, so the light comes from the side. Shade is needed for all of them."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Make a first design. A grown-up cuts a hat from card, with a brim that goes all around. Add sleeves or a scarf from cloth if you like. Put it on the figure. Test it at the three heights. Write what is still lit.",
+     "say": "What happened to the lit places? Which did the hat fix, and which did it not?",
+     "kid": "Make a first hat. Test it at three heights. Write what is still lit.",
+     "adult": true,
+     "parent": "A grown-up cuts the card with scissors. Children under 8 can fold and tape."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Make a second design that fixes what is still lit. Try one of the ideas below if you are stuck. Test it at the three heights. Compare the two designs in a table.",
+     "say": "What did you change? Did it work?",
+     "kid": "Change your design to fix what is lit. Test it again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change gave the biggest gain?",
+       "good": [
+        "A wider brim, a neck flap or long sleeves.",
+        "Any answer that matches what the child saw."
+       ]
+      }
+     ],
+     "parent": "Say that there is more than one good answer. The test only shows where a shadow falls, and not how much ultraviolet light gets through. Ultraviolet light also bounces off the ground and the sky, and so shade is only part of staying safe. Clothes with a tight weave and a UPF label are made for this."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Write which design was best, and what you would try next. Say one thing that the torch test cannot tell you.",
+     "say": "What would a real family need to add to your design before using it at school?",
+     "kid": "Write which design was best and what you would try next.",
+     "adult": false,
+     "think": "Who should help to design clothes for a child who burns easily, and what should that person decide?"
+    }
+   ],
+   "general": [
+    "A hat with a wide brim all the way around, and a long-sleeved shirt with a collar.",
+    "A cap with a flap that covers the neck and the sides of the face.",
+    "A big umbrella held for the child at a sports day, or a shaded seat under a tree.",
+    "Playing in the shade in the middle of the day, and in the open early and late."
+   ],
+   "creative": [
+    "A hat with a brim that tilts to follow the sun, like a sunflower.",
+    "A scarf that can be a neck flap or a face cover, and washes in a minute.",
+    "A shade tent at a sports day made from cloth and poles, so that the child can watch and cheer.",
+    "A cooling sleeve that is thin and light, to stay comfortable in Chennai's heat."
+   ],
+   "your_turn": "Design your own sun kit. Which part would you add first, and who would you ask? Do you think any design is ever perfectly safe?"
+  },
+  {
+   "id": "ch2",
+   "title": "A notice for the back row: design a page that is easy to read with low vision",
+   "mins": 30,
+   "context": "This is a design problem. A child with low vision sees sharply only at close range, so you design a notice for a classroom wall that is easy to read from as far away as possible.",
+   "problem": "Design a notice on one sheet of paper with a short message, so that a friend can read it clearly from as far away as possible. There is more than one good answer.",
+   "constraints": [
+    "Use one sheet of paper (an A4 sheet or a similar size) and a black marker, or a few colours.",
+    "The message must say three things: what is happening, when, and where.",
+    "Test it with a friend, a parent or a sibling, who reads it while they walk backwards from the wall. Count the steps at which they cannot read it.",
+    "Try at least two designs and compare the distance for each."
+   ],
+   "materials": [
+    "2 sheets of paper",
+    "a thick black marker and a few coloured pens",
+    "tape",
+    "a measuring tape or a ruler",
+    "a friend or a family member as a reader"
+   ],
+   "setup": [
+    {
+     "art": "A sheet of paper on a wall with a lot of small writing in pencil.",
+     "caption": "1. Make a first notice with the first idea that comes to your mind."
+    },
+    {
+     "art": "A friend walking backwards from the wall while a child counts steps and the friend squints.",
+     "caption": "2. Test it: your friend walks backwards until she cannot read it."
+    },
+    {
+     "art": "A second sheet with three big words in black marker and a thick line under each.",
+     "caption": "3. Make a second notice with bigger and fewer words, and test it again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch2s1",
+     "mins": 8,
+     "do": "Write your first notice with the three things: what, when and where. Use whatever size and colour you like. Tape it to a wall at eye level. Ask a friend to walk backwards and stop when she cannot read it. Count the steps.",
+     "say": "What do you think will be easy to read from far away?",
+     "kid": "Make a notice with what, when and where. Test it with a friend.",
+     "adult": false,
+     "parent": "Pick a real thing for the message, such as 'Reading hour, Friday 4 o'clock, the terrace'."
+    },
+    {
+     "id": "ch2s2",
+     "mins": 12,
+     "do": "Make a second notice that you can read from farther away. Change one thing at a time, and test each time. You can try bigger letters, fewer words, black on white, thick lines, or a gap between the lines.",
+     "say": "Which change helped the most? What did you change last?",
+     "kid": "Make a second notice. Change one thing at a time. Count the steps each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change made the biggest difference?",
+       "good": [
+        "Bigger letters or fewer words.",
+        "Black on white, or thicker letters."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch2s3",
+     "mins": 10,
+     "do": "Compare the number of steps for each design in a small table. Write which design was best and why. Then answer the question below.",
+     "say": "What would you add if a person could not see the notice at all?",
+     "kid": "Write which design was best and why.",
+     "adult": false,
+     "parent": "Note that a short test cannot tell what low vision is like. Some people with low vision prefer a screen or large print. Ask the person.",
+     "think": "If a notice is made for one person and helps many people, who else gains from it?"
+    }
+   ],
+   "general": [
+    "Few words, very large black letters on white paper, with space between the lines.",
+    "A notice hung low at eye level, and a copy that a person can take to the desk.",
+    "A thick border and a clear heading.",
+    "A seat near the board and a read-aloud for the main points."
+   ],
+   "creative": [
+    "A notice with a sound: a voice recording that says the message when you scan a code.",
+    "A raised line under each word that a finger can follow, made with glue.",
+    "A big notice painted on the floor or a wall, with letters as tall as a child.",
+    "A poster in which the message is also a picture that tells the story without any words."
+   ],
+   "your_turn": "Design a notice that you would like to read yourself, from the farthest corner of a hall. What did you change first? How would you know if it works for someone you have not met?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "White has many causes (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet checks the main ideas: pigments, albinism, leucism, naturally white beings and how two typical parents can have a child with albinism.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One salt grain is clear, yet a heap of salt looks white. Why?",
+     "opts": [
+      "Light bounces off the many tiny faces and comes back mixed",
+      "Each grain has a thin white paint on it",
+      "Salt holds a white pigment that soaks up light"
+     ],
+     "a": 0,
+     "why": "Scattering makes the heap white. If you chose a white paint or pigment, remember that nothing white was added. Look at one grain beside the heap to check.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each pigment to a being whose colour it makes.",
+     "pairs": [
+      [
+       "melanin",
+       "the black of a crow's feather"
+      ],
+      [
+       "chlorophyll",
+       "the green of a curry leaf"
+      ],
+      [
+       "anthocyanin",
+       "the red of a pomegranate seed"
+      ]
+     ],
+     "a": "as given",
+     "why": "Animals make melanin, plants make chlorophyll for food, and many fruits and flowers make anthocyanin for red and purple. Each pigment soaks up some light and sends back the rest.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A white feather is white because it holds a white pigment.",
+     "a": false,
+     "why": "False. A white feather has no pigment, and it scatters light, so it looks white. A pigment soaks up some colours, and a white feather soaks up almost none.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "In albinism, what are the melanocytes doing?",
+     "opts": [
+      "They are missing from the skin",
+      "They are alive, but cannot finish making melanin",
+      "They make too much melanin"
+     ],
+     "a": 1,
+     "why": "The melanocytes are present and alive, but a changed gene means the worker for one step is not made properly. If you chose missing, that is vitiligo or leucism, which are different.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The usual kinds of albinism appear when ____ copies of the gene are changed.",
+     "a": [
+      "both",
+      "two",
+      "2"
+     ],
+     "why": "A person has two copies, one from each parent. One working copy makes enough melanin, so both must be changed.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each white animal by its cause.",
+     "cats": [
+      "Albinism",
+      "Leucism",
+      "Naturally white"
+     ],
+     "items": [
+      [
+       "a rabbit with white fur and pink eyes",
+       "Albinism"
+      ],
+      [
+       "a calf with a white patch on her forehead and dark eyes",
+       "Leucism"
+      ],
+      [
+       "a cattle egret with white feathers, a yellow beak and dark eyes",
+       "Naturally white"
+      ],
+      [
+       "a white mouse with red eyes",
+       "Albinism"
+      ],
+      [
+       "a crow with white wing patches and dark eyes",
+       "Leucism"
+      ],
+      [
+       "a swan with white feathers and dark eyes",
+       "Naturally white"
+      ]
+     ],
+     "a": "as given",
+     "why": "Pink or red eyes point to albinism. Dark eyes with white patches point to leucism. Dark eyes with white all over, in a whole kind of animal, point to being naturally white.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A white tiger has black stripes and blue eyes. Why is she not albino?",
+     "opts": [
+      "Her stripes are painted on",
+      "The black pigment is made. Only the orange is not",
+      "Her eyes are too dark"
+     ],
+     "a": 1,
+     "why": "A tiger with albinism would make no melanin at all, and would have no dark stripes. The white tiger lacks only the orange pigment. If you chose dark eyes, note that her eyes are blue.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "An albino maize seedling grows into a healthy plant if you give her more sunlight.",
+     "a": false,
+     "why": "False. Sunlight does not help without chlorophyll. She uses up her seed store in about one to two weeks, and then she dies.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says a white pomegranate must be albino. What would you ask to find out?",
+     "lines": 3,
+     "a": "What colour are the leaves of the tree? If the leaves are green, the tree makes chlorophyll and food. Only the red pigment of the fruit is low, so she is not albino.",
+     "why": "A strong answer looks for chlorophyll in the leaves, and says what is missing in the fruit.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of making melanin in order, from first to last.",
+     "a": [
+      "The body gets tyrosine from the protein in food",
+      "Tyrosinase starts to change the tyrosine",
+      "Melanocytes pack melanin into small parcels",
+      "The parcels pass to the skin cells around",
+      "Skin cells use the melanin as a sunshade over their DNA"
+     ],
+     "why": "Making melanin is like making a dosa from batter. There are steps, and each step needs a worker. Remove a worker and the steps after it cannot happen.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a melanocyte with long arms handing parcels of melanin to the skin cells around. Label the parcels.",
+     "a": "A cell with long arms. Small parcels of melanin travelling along the arms to skin cells around it. A label on a parcel saying melanin.",
+     "why": "One melanocyte feeds many neighbouring cells with parcels, which sit like small umbrellas over their DNA.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "What word do we use for a person? Two views.",
+     "views": [
+      {
+       "who": "A person who prefers 'a person with albinism' (an imagined view)",
+       "says": "I am a person first. Albinism is one part of me, and not the whole of me."
+      },
+      {
+       "who": "A person who is proud to say 'I am albino' (an imagined view)",
+       "says": "It is my body and my story. I choose how to name it, and I do not want others to be shy of it."
+      }
+     ],
+     "ask": "What would you say if you did not know what someone prefers?",
+     "a": "Answers vary. A strong answer says to ask the person, and to use 'a person with albinism' until you know. Both views want respect and the right to choose.",
+     "why": "The United Nations and many groups use people-first language, and some people choose another way for themselves. The kind thing is to ask.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Two carrier parents have 8 children. About how many would you expect to have albinism?",
+     "a": "2",
+     "why": "Each child has a 1 in 4 chance. 8 ÷ 4 = 2. The real number can be 0 or 3 or 4 too, because chance does not follow the average exactly.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about a carrier is true?",
+     "opts": [
+      "A carrier has albinism but hides it",
+      "A carrier has one changed and one working copy, and makes melanin as usual",
+      "A carrier catches albinism from a child"
+     ],
+     "a": 1,
+     "why": "A carrier has typical colouring. One working copy makes enough melanin. A carrier can pass the changed copy on, by chance. If you chose hiding, a carrier has no albinism to hide.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which one is not a pigment: melanin, chlorophyll, tyrosinase, anthocyanin?",
+     "a": "Tyrosinase, because it is an enzyme that helps to make melanin. The other three soak up some light and send back the rest.",
+     "why": "A pigment is a coloured substance. An enzyme is a worker that does a chemical step.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Enzymes, plants and people with albinism (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet takes the ideas further: enzymes and temperature, plants that cannot make food, and what people with albinism need.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Lemon juice keeps a cut apple pale for longer. What does that suggest?",
+     "opts": [
+      "Lemon juice paints the apple pale",
+      "An enzyme makes the brown, and sour juice slows it",
+      "Apples are brown inside and only look pale"
+     ],
+     "a": 1,
+     "why": "An enzyme in the apple, in the same family as tyrosinase, makes a brown pigment with air. Sour juice slows it. If you chose painting, the browning came back when no lemon was added.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A Siamese kitten is born white and gets dark ears, paws and tail. Why?",
+     "opts": [
+      "Cold ears, paws and tail make the enzyme work there",
+      "Dark patches grow where she was licked",
+      "Only cold parts have melanocytes"
+     ],
+     "a": 0,
+     "why": "Her tyrosinase works only when it is cool. It stops working at the body's warm core. Every cell has the same genes, but the enzyme is switched by the temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A polar bear's skin under her hair is black.",
+     "a": true,
+     "why": "True. Each hair is clear and hollow and scatters light like snow. Under the hair, the skin is black and soaks up light.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a person with albinism need a hat and long sleeves outdoors?",
+     "opts": [
+      "Skin with little melanin burns quickly in ultraviolet light",
+      "Their skin is sick and cannot cool down",
+      "Sunlight turns their hair white"
+     ],
+     "a": 0,
+     "why": "Melanin is the body's own sunshade. With little of it, ultraviolet light reaches the DNA of skin cells. Years of sunburn can lead to skin cancer, so hats, sleeves and shade matter.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Each child of two carrier parents has a ____ in 4 chance of albinism.",
+     "a": [
+      "1",
+      "one"
+     ],
+     "why": "Each parent hands on a changed copy by chance, like a coin landing heads. Both coins must land heads, which is 1 in 4.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Two carrier parents have four children. Exactly one will have albinism.",
+     "a": false,
+     "why": "False. Each child has a 1 in 4 chance. Four children may have none, one, or more. Chance has no memory and no plan.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each fact about people with albinism to the reason it is true.",
+     "pairs": [
+      [
+       "needs a hat and long sleeves",
+       "skin with little melanin burns quickly"
+      ],
+      [
+       "may hold a book close",
+       "eyes see less sharply"
+      ],
+      [
+       "cannot be caught by touching",
+       "it is born in the genes"
+      ],
+      [
+       "has the same mind as anyone",
+       "melanin does not change how the brain works"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each need comes from a body fact. None of them is a sign of weak thinking or of a punishment.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it can make its own food.",
+     "cats": [
+      "Can make her own food",
+      "Cannot make her own food"
+     ],
+     "items": [
+      [
+       "a white strawberry plant with green leaves",
+       "Can make her own food"
+      ],
+      [
+       "the cream patch of a money plant leaf",
+       "Cannot make her own food"
+      ],
+      [
+       "a moong sprout after two days at a window",
+       "Can make her own food"
+      ],
+      [
+       "a white maize seedling with a changed gene",
+       "Cannot make her own food"
+      ],
+      [
+       "a ghost pipe in a forest",
+       "Cannot make her own food"
+      ],
+      [
+       "the green patch of a money plant leaf",
+       "Can make her own food"
+      ]
+     ],
+     "a": "as given",
+     "why": "Chlorophyll is how a plant feeds. Where it is missing, the plant is fed by something else or runs out of food.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Your moong sprouts came out pale. Give two things you would check to tell them from albino seedlings.",
+     "lines": 3,
+     "a": "Put them by a window to see if they turn green. A plant with albinism never turns green. Also see if the same seeds grow green in light. If they do, their chlorophyll gene works.",
+     "why": "A strong answer uses light as the test and says that an albino seedling stays pale.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A classmate holds her book very close to read. What is the best thing to do?",
+     "opts": [
+      "Tell her to hold it further away",
+      "Ask her what helps, and let her sit near the board",
+      "Say that her eyes are lazy"
+     ],
+     "a": 1,
+     "why": "Holding a book close is how some eyes see best. The best way to help is to ask. Telling her to hold it further makes it harder to read.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a money plant leaf. Show where chlorophyll is and use an arrow to show how sugar reaches the cream patch.",
+     "a": "A leaf with green and cream patches. Arrows from the green patches to the cream patch labelled sugar.",
+     "why": "The green patches make food and share it. The cream patch has no chlorophyll and depends on the green parts.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Why do cave animals lose their colour? Two views.",
+     "views": [
+      {
+       "who": "Some cave biologists",
+       "says": "Making pigment costs energy. In a cave nobody sees colour, so animals that make less pigment may save energy and do better."
+      },
+      {
+       "who": "Other cave biologists",
+       "says": "Losing pigment may do no harm. Changes in pigment genes may spread by chance, and nobody needs the colour."
+      }
+     ],
+     "ask": "What test could tell the two views apart?",
+     "a": "Answers vary. A strong answer might compare how well pale and dark fish do in the dark, count energy used, or look at whether many caves have the same change.",
+     "why": "Scientists still disagree. Both views fit the evidence so far, and a test of cost or of chance is needed.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A tree has white fruit and bright green leaves. Is the tree albino?",
+     "opts": [
+      "Yes, because the fruit is white",
+      "No, the green leaves show that she makes chlorophyll",
+      "Yes, because white fruit is a sign of albinism in plants"
+     ],
+     "a": 1,
+     "why": "Albinism in a plant means no chlorophyll. Green leaves mean chlorophyll is working. The fruit lacks only its red or purple pigment.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "If 1 person in 20,000 has albinism, about how many live in a town of 1,40,000 people?",
+     "a": "7",
+     "why": "1,40,000 ÷ 20,000 = 7. The real number may differ a little, since this is an average over many places.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: Siamese cat, Himalayan rabbit, Arctic fox, white rabbit with pink eyes?",
+     "a": "The white rabbit with pink eyes, because her whiteness does not change with temperature or season. The other three change colour with cold or the season.",
+     "why": "The first three have their colour switched on or off by cold or by day length. Albinism is present everywhere in the body.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Chance, evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to use chance, to test a claim with evidence, and to say where the evidence runs out.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One parent has albinism and the other is not a carrier. What is the chance for each child?",
+     "opts": [
+      "No child has albinism, and all are carriers",
+      "1 in 4 of the children have albinism",
+      "Half of the children have albinism"
+     ],
+     "a": 0,
+     "why": "Each child gets one changed copy from the parent with albinism and one working copy from the other parent. One working copy makes melanin as usual, so no child has albinism. All are carriers.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why can albinism appear when 'nobody in our family had this'?",
+     "opts": [
+      "A hidden copy can pass through many generations without showing",
+      "The child must have been sick as a baby",
+      "A mother's fright caused it"
+     ],
+     "a": 0,
+     "why": "A carrier has one working copy, so nothing shows. Two carriers can meet by chance. The old belief that a fright caused it has no evidence.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Giving extra fertiliser to a white maize seedling will make her green.",
+     "a": false,
+     "why": "False. Fertiliser feeds a plant that can make food. A seedling with a changed gene has no working step for chlorophyll.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A plant with albinism dies, and an animal with albinism often lives. What explains this difference?",
+     "lines": 3,
+     "a": "A plant makes her own food with chlorophyll, and without it she runs out of food. An animal eats food made by others, so she can live without melanin. She still needs care for sun and for eyesight, and in the wild she meets other risks.",
+     "why": "A strong answer says how each being gets food, and adds that animals with albinism also face sun, eyesight and wild-life risks.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Someone says, 'A white tiger has albinism, because she is white.' What do you say? Give two clues.",
+     "lines": 3,
+     "a": "A white tiger has black stripes and blue eyes. The black pigment is made. Only the orange pigment is not made. So she is not albino.",
+     "why": "A strong answer names the stripes and the eyes as clues and says which pigment is missing.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement is true about albinism and vitiligo?",
+     "opts": [
+      "Albinism is present from birth, and vitiligo patches appear later",
+      "Both spread by touch",
+      "Vitiligo is the same as albinism"
+     ],
+     "a": 0,
+     "why": "In albinism, the melanocytes are present and cannot make melanin. In vitiligo, melanocytes in some patches are lost during life, and the eyes are not affected. Neither spreads by touch.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists have an exact amount of melanin where 'pale' stops and 'albinism' begins.",
+     "a": false,
+     "why": "False. Melanin comes in amounts, and our words come in boxes. An eye doctor and a gene test are used, and the edge is blurry.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a white maize seedling with a changed gene, from first to last.",
+     "a": [
+      "The seed sprouts and the seedling comes up white",
+      "She grows for a time on the seed store",
+      "The seed store runs out",
+      "She cannot make sugar without chlorophyll",
+      "She dies"
+     ],
+     "why": "An albino seedling is fed by her seed store, and not by sunlight. When the store is used up, there is no other source.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each pale being to the reason she is pale.",
+     "pairs": [
+      [
+       "a polar bear",
+       "hollow clear hairs that scatter light"
+      ],
+      [
+       "a white strawberry",
+       "little red pigment in a healthy plant"
+      ],
+      [
+       "a cream patch on a money plant",
+       "no chlorophyll in that patch"
+      ],
+      [
+       "a blind well fish",
+       "pigment lost in the dark over many generations"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each pale being is pale for a different reason. The look is the same and the cause is not.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "White tigers in zoos. Two views.",
+     "views": [
+      {
+       "who": "A zoo that breeds white tigers (an imagined view)",
+       "says": "Visitors love white tigers, and their cubs bring people to learn about tigers."
+      },
+      {
+       "who": "Researchers such as Shu-Jin Luo's team",
+       "says": "The health problems come from mating close relatives, to get white cubs. Breeding for a colour harms the animals."
+      }
+     ],
+     "ask": "What matters more to you: a rare look, or the health of the animals?",
+     "a": "Answers vary. A strong answer weighs the animals' health against the wish to see them, and asks if another way to teach exists.",
+     "why": "Luo's team found that the colour gene itself causes none of the health problems. The harm comes from the close mating used to make white cubs.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a family tree of three generations in which a child has albinism and no grandparent does.",
+     "a": "Two grandparent pairs, all carriers or non-carriers, with a line to two parents who are both carriers, and a line to a child with albinism. Carrier shown with one changed copy.",
+     "why": "The changed copy travels through the family unseen, and the child gets two copies by chance.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "The moong sprouts turned green after two days at a window, so they were ____ albino.",
+     "a": [
+      "not"
+     ],
+     "why": "A plant with albinism cannot make chlorophyll, even in light. The sprouts turned green, so their gene worked and light was all they needed.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "About 1 person in 70 is a carrier. About how many carriers are in a crowd of 700?",
+     "a": "10",
+     "why": "700 ÷ 70 = 10. Nearly every large crowd has some carriers, and nobody can tell by looking.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "The same gene is changed in a Mexican cave fish and in people with one kind of albinism. What does this show?",
+     "opts": [
+      "Different beings can lose colour through changes in the same gene",
+      "Cave fish are related to humans",
+      "The cave made the fish pale"
+     ],
+     "a": 0,
+     "why": "The same worker can be broken in many kinds of beings. It does not show that they are close relatives, and it does not show that the cave caused the change.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Name one question about lost colour that scientists have not settled. How would you start testing it?",
+     "lines": 3,
+     "a": "Answers vary. For example: Why do cave animals lose colour, and did it help them? Test: compare pale and dark fish in the dark for food use. Or: Where is the line between pale and albinism? Test: measure melanin and eyesight in many people.",
+     "why": "A strong answer names a real open question and a test that could give evidence for it.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which is true about white things?",
+   "opts": [
+    "All of them hold a white pigment",
+    "Some have no pigment, and some scatter light off tiny pieces",
+    "All of them are albino"
+   ],
+   "a": 1,
+   "why": "White can mean that a pigment is missing, or that tiny clear pieces scatter light. If you chose a white pigment, remember a heap of clear salt grains is white too.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A grandparent's hair has turned white. What most likely happened?",
+   "opts": [
+    "White colour was added to the hair",
+    "The hair roots stopped putting melanin into the hair",
+    "The Sun bleached the hair from outside"
+   ],
+   "a": 1,
+   "why": "Hair colour is melanin. When the roots stop putting it in, new hair has no pigment and scatters light, so it looks white.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a changed gene stop melanin from being made?",
+   "opts": [
+    "The gene holds the instruction for one worker, and that step cannot happen",
+    "The gene removes the melanocytes",
+    "The gene paints the skin white"
+   ],
+   "a": 0,
+   "why": "Melanin is made in steps, and each step needs a worker built from one gene. If the instruction for a worker changes, the steps after it cannot happen.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a rabbit with albinism have pink eyes?",
+   "opts": [
+    "The coloured ring has no melanin, so blood shows red",
+    "Her eyes are sore",
+    "Pink is her melanin colour"
+   ],
+   "a": 0,
+   "why": "Without melanin in the coloured ring of the eye, the red of the blood inside shows through. Melanin also helps the eye to form, so eyesight is weaker.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A white sparrow has dark eyes. What does that point to?",
+   "opts": [
+    "Albinism",
+    "Leucism, because pigment cells did not reach her feathers",
+    "A cold coat"
+   ],
+   "a": 1,
+   "why": "Pink or pale eyes point to albinism. Dark eyes in a white animal point to leucism or to being naturally white, because the eyes are made by other cells.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A white tiger has black stripes. What is missing?",
+   "opts": [
+    "Only the orange pigment",
+    "All of her melanin",
+    "Her melanocytes"
+   ],
+   "a": 0,
+   "why": "The black melanin is made, and the orange is not. A tiger with albinism would have no dark stripes.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an albino seedling die when a white pomegranate tree lives?",
+   "opts": [
+    "The seedling cannot make chlorophyll, and the tree's leaves can",
+    "Fruit does not need food",
+    "The seedling is too young to eat"
+   ],
+   "a": 0,
+   "why": "A plant feeds with chlorophyll. The seedling has none and dies when the seed store runs out. The pomegranate tree has green leaves, and only the red pigment of the fruit is low.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "White maize seedlings appear in a nursery tray. What happens in two weeks?",
+   "opts": [
+    "They turn green with more water",
+    "They die when their seed store is used up",
+    "They keep growing as white plants"
+   ],
+   "a": 1,
+   "why": "Without chlorophyll they cannot make sugar. The seed store feeds them for about one to two weeks. If you chose more water, water does not give them chlorophyll.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Sprouts grown in a cupboard are pale. Which test tells if they are albino?",
+   "opts": [
+    "Move them to a window and see if they turn green",
+    "Count how many seeds there are",
+    "Smell them"
+   ],
+   "a": 0,
+   "why": "A plant with albinism never turns green. If the pale sprouts turn green in light, their chlorophyll gene works, and they only needed light.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The two cups of sprouts got the same water. Why does that matter?",
+   "opts": [
+    "Water would be a second difference, and so only light should differ",
+    "Sprouts like the same amount of water",
+    "It saves water"
+   ],
+   "a": 0,
+   "why": "A fair test changes one thing. If water also differed, we could not say that light made the colour.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A classmate says, 'Do not touch her. Albinism spreads.' Which fact answers this?",
+   "opts": [
+    "Albinism is born in the genes and cannot spread by touch",
+    "Albinism spreads only by air",
+    "It spreads only in the monsoon"
+   ],
+   "a": 0,
+   "why": "A person is born with two changed gene copies. Nobody can catch it from another person, by touch, by sharing or by air.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A person says a child with albinism is a punishment. Which reply uses evidence?",
+   "opts": [
+    "Two hidden gene copies were passed on by chance, and nobody did anything wrong",
+    "Maybe, but we cannot be sure",
+    "It is the mother's fault"
+   ],
+   "a": 0,
+   "why": "Each parent hands on one gene copy by chance, and the mother and father have equal parts. Nothing either parent did or thought caused it.",
+   "outcome": 5
+  },
+  {
+   "t": "truefalse",
+   "p": "Vitiligo can spread by touch or by sharing a towel.",
+   "a": false,
+   "why": "False. In vitiligo, the body's own defence cells lose the melanocytes in some patches. It cannot spread from person to person. It is also not leprosy.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "The first child of two carriers has albinism. What is the chance for the second child?",
+   "opts": [
+    "1 in 4, the same as the first",
+    "0, because it already happened",
+    "1 in 2, because one of each is left"
+   ],
+   "a": 0,
+   "why": "Chance has no memory. Each child starts again with the same 1 in 4. If you chose 0, remember that coins do not remember the last toss.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about lost colour has no agreed answer yet?",
+   "opts": [
+    "Why cave animals lose their pigment",
+    "What melanin is made of",
+    "Which pigment makes a leaf green"
+   ],
+   "a": 0,
+   "why": "Scientists disagree about whether losing pigment helped cave animals or simply did them no harm. The other two questions have clear answers.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist says, 'Below this amount of melanin, you are albino.' What is wrong with that?",
+   "opts": [
+    "No exact amount is agreed, because melanin comes in amounts and words in boxes",
+    "Melanin cannot be measured",
+    "Albino means too much melanin"
+   ],
+   "a": 0,
+   "why": "Doctors use the eye changes and sometimes a gene test. The edge between very pale and albinism is blurry, and science has no final line.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Two carrier parents have 4 children. Each child has a 3 in 4 chance of not having albinism, and each child is independent. Find the chance that none of the 4 has albinism, and the chance that at least one has.",
+   "answer": "None: about 32 in 100. At least one: about 68 in 100.",
+   "explain": "For one child, 3 ÷ 4 = 0.75. For four children, multiply 0.75 four times: 0.75 × 0.75 × 0.75 × 0.75 = 0.316, which is about 32 in 100. At least one is the rest: 1 − 0.316 = 0.684, which is about 68 in 100.",
+   "math_unit": "math.probability.outcomes.L4",
+   "context": "This problem uses the 1 in 4 chance from the coin activity to find the chance across a whole family.",
+   "why_maths": "Chance across many children is found by multiplying the chance for each, and this shows why a family with no child with albinism is not unusual.",
+   "how": "a1"
+  },
+  {
+   "problem": "About 1 person in 70 is a carrier of a changed copy of the main albinism gene. Two people chosen at random have a child. Find the chance that both are carriers, and then the chance that the child has albinism. Compare with the measured rate of about 1 in 17,000 to 20,000.",
+   "answer": "Both carriers: 1 in 4,900. The child has albinism: 1 in 19,600, which matches the measured rate.",
+   "explain": "Chance both are carriers: 1 ÷ 70 × 1 ÷ 70 = 1 ÷ 4,900. A child of two carriers has a 1 in 4 chance. 4,900 × 4 = 19,600, so the chance is 1 in 19,600. This is close to the measured 1 in 17,000 to 20,000.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the carrier rate and the 1 in 4 chance together to predict how common albinism is.",
+   "why_maths": "Multiplying two small chances predicts a real rate, and the match with the measured rate is evidence that the explanation is right."
+  },
+  {
+   "problem": "In Tanzania, about 1 person in 1,400 has albinism. The world rate is about 1 in 20,000. How many times more common is it in Tanzania? In a town of 1,40,000 people, how many have albinism in each case?",
+   "answer": "About 14 times more common. In Tanzania, about 100 people. At the world rate, about 7 people.",
+   "explain": "20,000 ÷ 1,400 is about 14. For 1,40,000 people: 1,40,000 ÷ 1,400 = 100. 1,40,000 ÷ 20,000 = 7. Compare 100 with 7: 100 ÷ 7 is about 14.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares two rates for the same condition in two places.",
+   "why_maths": "Comparing rates with a ratio shows how a gene change can be much more common in one population than in another."
+  },
+  {
+   "problem": "In the sprout test, the five longest dark-grown stems had a middle length of 60 millimetres after 4 days. The window stems had a middle length of 24 millimetres. Find the growth in millimetres per day for each, and how many times longer the dark stems are.",
+   "answer": "Dark: 15 millimetres a day. Window: 6 millimetres a day. The dark stems are 2.5 times as long.",
+   "explain": "60 ÷ 4 = 15 and 24 ÷ 4 = 6. 60 ÷ 24 = 2.5. The dark stems grew 2.5 times as far in the same time.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from the sprout test to compare how fast stems grew in the dark and in light.",
+   "why_maths": "A rate and a ratio let you compare two results that have different sizes, and say how much more one is than the other."
+  },
+  {
+   "problem": "Two carrier parents each hand on one copy, a changed copy (c) or a working copy (w). List all the four ways their child could receive the copies, and say what each gives.",
+   "answer": "cc: albinism. cw: carrier. wc: carrier. ww: two working copies. So 1 in 4 albinism, 2 in 4 (half) carriers, 1 in 4 neither.",
+   "explain": "The mother gives c or w and the father gives c or w. That makes 2 × 2 = 4 equal ways. Only cc has no working copy. Two ways (cw and wc) give a carrier. One way (ww) gives no changed copy.",
+   "math_unit": "math.probability.outcomes.L4",
+   "context": "This problem lists every way two parents' copies can combine, which is how the 1 in 4 chance is found.",
+   "why_maths": "Listing all equal outcomes in a table is the real method behind the 1 in 4, and it shows why carriers are the most common child."
+  }
+ ],
+ "applications": [
+  "Eye doctors in India use the signs of low melanin in the eye, such as a pale retina and quick eye movements, to tell albinism from other pale conditions. Children who are found early get spectacles, a place near the board and large print, so they can learn well.",
+  "A school can plan for a child with albinism by giving a seat near the board, a shaded place for sports day, and permission for a hat and long sleeves. Schools in India can ask the child and the family what helps, and write it down so every teacher knows.",
+  "Families that carry a changed gene can ask a doctor or a genetic counsellor about the 1 in 4 chance. Knowing the chance is a fact about a family and not a judgement, and it lets people make their own choices.",
+  "Plant breeders look for seedlings that cannot make chlorophyll. In a nursery of maize or rice, white seedlings show that a plant is carrying a changed gene. The farmer can then know which parents carried the hidden copy.",
+  "Scientists use white plants as a signal. To test a tool that changes genes, they aim it at a gene needed for green colour. If the leaf comes up white, the tool worked, and no machine is needed to check.",
+  "Researchers use the casper zebrafish, which has almost no pigment, to watch cells move inside a living fish. The fish stays clear all her life, so a microscope can look straight through her.",
+  "Zoos and sanctuaries can choose not to breed white tigers by mating close relatives, since Shu-Jin Luo's team found that the health problems come from the close mating, and not from the colour gene."
+ ],
+ "spotted": [
+  {
+   "text": "Pour a spoon of salt on a dark plate and look at it with a phone camera zoomed in. Notice that each grain is clear and that the heap is white.",
+   "art": "A heap of salt on a dark plate with one grain moved aside, with a phone camera above."
+  },
+  {
+   "text": "At a fruit and vegetable stall, find a white brinjal, a white onion or green grapes. Notice that the plant makes food as well as the purple or red kinds, and only the pigment of the fruit is low.",
+   "art": "A market tray with a white brinjal, a purple brinjal, a white onion and a red onion side by side."
+  },
+  {
+   "text": "Look at the eyes of any white animal or bird that you see, such as a cattle egret behind a buffalo or a white dog. Notice that the eyes are dark, and think what that tells you about its cause.",
+   "art": "A cattle egret standing behind a buffalo in a field, with the egret's dark eye and yellow beak drawn clearly."
+  },
+  {
+   "text": "Cut an apple, a banana or a brinjal at the dinner table. Notice how the cut surface turns brown in a few minutes, and what slows it, such as a squeeze of lemon.",
+   "art": "Two apple halves on a plate, one brown and one with lemon juice still pale."
+  },
+  {
+   "text": "Look at a money plant leaf or a croton with cream patches. Notice the borders between the green and the cream, and which part looks healthier.",
+   "art": "A money plant leaf with cream patches beside green patches on a windowsill."
+  },
+  {
+   "text": "Look for children in your class or street who sit near the board, hold a book close, or wear a hat in the sun. Notice what helps each one, and ask a teacher or a parent how you could make a place easier for everyone.",
+   "art": "A classroom with a child at the front desk, a child in a hat outdoors and a teacher with large print."
+  },
+  {
+   "text": "Watch a pigeon, a crow and a mynah on a balcony or a wire. Notice the colour of the eyes of each bird, the feet and the beak, and where the pigment is.",
+   "art": "A pigeon, a crow and a mynah on a wire, each with the eye and beak clearly drawn."
+  }
+ ],
+ "ask_kids": [
+  "Think of a white thing at home, such as salt, milk or a white flower. What is missing in it, and what is built in it?",
+  "Your moong sprouts turned pale in the dark and green in light. What does that tell you about a being's colour, and about what it is?",
+  "A friend says a white pomegranate must be albino. What is the first question you would ask?",
+  "Why does a person with albinism need a hat and a seat near the board? Who should decide what helps?",
+  "If two parents with dark hair have a child with white hair, what is one way to explain it that blames nobody?",
+  "When you look at a white being, how do you check if she is healthy? Does being pale mean being weak?",
+  "A being can look the same as another and be different inside. Where else in your life have two things looked the same but been different?",
+  "Which question about colour would you most like to test, and how would you start?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the moong sprouts in the cupboard grow so tall?",
+   "a": "They were looking for a window."
+  },
+  {
+   "j": "Why is the polar bear a terrible spy?",
+   "a": "Her hair is clear, but her skin is black. Her disguise is easy to see through."
+  },
+  {
+   "j": "Why did the white pomegranate go to the doctor?",
+   "a": "Everyone said she looked pale. The doctor said, 'You are perfectly fine. You are only a different variety.'"
+  },
+  {
+   "j": "Why do ghost pipes make poor friends for a gardener?",
+   "a": "They never turn green with envy."
+  },
+  {
+   "j": "Why does a Siamese cat have dark paws, ears and tail?",
+   "a": "Those are the parts that get cold feet."
+  },
+  {
+   "j": "What did the green patch say to the cream patch of the money plant leaf?",
+   "a": "'Do not worry. I will share my lunch.'"
+  },
+  {
+   "j": "Why was the salt heap so proud?",
+   "a": "'One grain is clear, but together we are white.'"
+  },
+  {
+   "j": "Why was the carrier so calm about the changed gene?",
+   "a": "He had a good copy as a backup."
+  },
+  {
+   "j": "What did the apple say to the lemon?",
+   "a": "'Thank you for stopping me from going brown. I owe you a squeeze.'"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.genetics.L4",
+  "title": "Two Copies, One Colour",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Albinism in people and animals: what the gene does",
+   "channel": "To be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a changed gene stops melanin, with plain pictures of melanocytes and of the eye.",
+   "check": "A short video, kind towards people with albinism, with accurate gene facts. Preview before showing."
+  },
+  {
+   "title": "Why white tigers are white",
+   "channel": "To be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that a white tiger keeps black stripes and blue eyes, and how the 2013 gene finding explains the colour.",
+   "check": "Should say clearly that the health problems come from inbreeding. Preview before showing."
+  },
+  {
+   "title": "How a seedling lives on her seed store",
+   "channel": "To be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a young plant uses her seed store before the leaves make food, and why a seedling without chlorophyll cannot go on.",
+   "check": "A clear time-lapse of germination, with a word on chlorophyll. Preview before showing."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-moong",
+   "item": "Whole green moong (green gram), 250 grams",
+   "kind": "material",
+   "why": "For the sprout investigation and the sprout maths. About 30 to 60 rupees at any grocery shop.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong+250g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Any whole pulse that sprouts, such as chana or fenugreek seeds, also works. Split dal will not sprout."
+  },
+  {
+   "id": "b-cotton",
+   "item": "Cotton wool, 100 grams, or a roll of kitchen tissue",
+   "kind": "material",
+   "why": "To make the damp pads for two cups of sprouts. About 20 to 60 rupees at any chemist's or grocery shop.",
+   "url": "https://www.amazon.in/s?k=cotton+wool+100g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A folded clean cloth or newspaper pad also works."
+  },
+  {
+   "id": "b-magnifier",
+   "item": "A magnifying glass, 5 times or more",
+   "kind": "tool",
+   "why": "To look closely at salt grains, skin, hair and white petals. About 50 to 150 rupees at a stationery or toy shop.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "e2",
+    "a2",
+    "p1"
+   ],
+   "plan": "A phone camera zoomed in works as well."
+  },
+  {
+   "id": "b-butter",
+   "item": "Butter paper or baking paper, one roll or a few sheets",
+   "kind": "material",
+   "why": "To make print blurry in the reading activity. About 30 to 100 rupees at a stationery or kitchen shop.",
+   "url": "https://www.amazon.in/s?k=butter+paper+roll",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "A sheet of tracing paper or a thin plastic bag, held flat, also works."
+  },
+  {
+   "id": "b-markers",
+   "item": "Thick black marker pens, 2",
+   "kind": "tool",
+   "why": "For big print in the reading activity and the notice challenge. About 20 to 60 rupees at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=black+marker+pen+thick",
+   "used_in": [
+    "a3",
+    "ch2"
+   ],
+   "plan": "A thick black crayon or a brush with ink also works."
+  },
+  {
+   "id": "b-paper",
+   "item": "Plain white A4 paper, 20 sheets, and paper tape",
+   "kind": "material",
+   "why": "For the oil spot, the notices, the notebook and the printed game. About 50 to 100 rupees at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+100+sheets",
+   "used_in": [
+    "e2",
+    "a1",
+    "a3",
+    "p1",
+    "ch1",
+    "ch2"
+   ],
+   "plan": "Old notebooks and the back of used paper work too."
+  },
+  {
+   "id": "b-apple",
+   "item": "One apple, banana or brinjal, and a lemon",
+   "kind": "material",
+   "why": "To watch an enzyme make a brown pigment. About 20 to 40 rupees at a fruit stall.",
+   "url": "https://www.amazon.in/s?k=apple",
+   "used_in": [
+    "e3"
+   ],
+   "plan": "A potato slice also browns. Bottled lemon juice works instead of a lemon."
+  },
+  {
+   "id": "b-film",
+   "item": "Cling film, a small roll, or zip bags",
+   "kind": "material",
+   "why": "To wrap one apple slice tight so no air reaches it. About 60 to 150 rupees at a grocery shop.",
+   "url": "https://www.amazon.in/s?k=cling+film+small",
+   "used_in": [
+    "e3"
+   ],
+   "plan": "A tight plastic bag with the air pressed out also works."
+  },
+  {
+   "id": "b-figure",
+   "item": "A small toy figure or doll, about 15 centimetres tall",
+   "kind": "material",
+   "why": "To test shade for a face, neck and arms. About 50 to 150 rupees at a toy shop.",
+   "url": "https://www.amazon.in/s?k=small+toy+doll+figure",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "An orange or a ball with a face drawn on it and a pencil for a stand also works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the game sheets, about 4 pages",
+   "kind": "print",
+   "why": "The 30 cards, the 7 cause tokens and the score sheet. About 5 to 10 rupees a page at any print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+100+sheets",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto 30 paper slips. Write the 7 causes on 7 slips."
+  },
+  {
+   "id": "b-book",
+   "item": "A field guide to Indian birds, such as The Book of Indian Birds by Salim Ali",
+   "kind": "book",
+   "why": "To look at birds that are white, such as the cattle egret and the ibis. About 600 to 1,200 rupees. A library copy is fine.",
+   "url": "https://www.amazon.in/s?k=book+of+indian+birds+salim+ali",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Photos on a phone, or a library book with bird pictures, work equally well."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which colours of light does a white thing send back?",
+   "a": "Nearly all of them, mixed together."
+  },
+  {
+   "q": "What is a pigment?",
+   "a": "A substance that soaks up some colours of light and sends back the rest."
+  },
+  {
+   "q": "Which pigment makes a curry leaf green?",
+   "a": "Chlorophyll."
+  },
+  {
+   "q": "What is a gene?",
+   "a": "A stretch of DNA that holds the instruction for one protein."
+  },
+  {
+   "q": "A person gets one copy of each gene from each parent. How many copies of a gene does a person have?",
+   "a": "Two."
+  },
+  {
+   "q": "Why do some seeds, such as moong, turn pale if they grow in the dark?",
+   "a": "Plants need light to finish making chlorophyll."
+  },
+  {
+   "q": "A coin is tossed once. What are the chances of a head?",
+   "a": "1 in 2."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LIGHT",
+   "GREEN",
+   "WHITE",
+   "CELLS",
+   "GENES"
+  ],
+  "quiz": [
+   [
+    "A white thing always has a white pigment inside.",
+    false,
+    "Many white things have no pigment. Tiny pieces scatter light, and the light comes back mixed."
+   ],
+   [
+    "Melanin is the brown and black pigment that animals make.",
+    true,
+    "Melanocytes make it and pass it to the skin cells around."
+   ],
+   [
+    "A plant needs chlorophyll to make her own food.",
+    true,
+    "Chlorophyll catches sunlight, which the plant turns into sugar."
+   ],
+   [
+    "A child gets all of her genes from her mother.",
+    false,
+    "A child gets one copy of each gene from each parent."
+   ],
+   [
+    "Albinism can spread from one person to another by touch.",
+    false,
+    "Albinism is born in the genes and cannot be caught."
+   ],
+   [
+    "A white tiger has no melanin at all.",
+    false,
+    "She makes black melanin for the stripes and lacks only the orange."
+   ],
+   [
+    "Cut apples turn brown because an enzyme makes a brown pigment.",
+    true,
+    "An enzyme works with air, and lemon juice slows it."
+   ],
+   [
+    "Dark eyes in a white animal point to albinism.",
+    false,
+    "Pink or pale eyes point to albinism. Dark eyes point to leucism or to being naturally white."
+   ],
+   [
+    "Two parents with ordinary colouring can have a child with albinism.",
+    true,
+    "Both can carry one hidden changed copy, which is passed on by chance."
+   ],
+   [
+    "A pale sprout grown in the dark is always albino.",
+    false,
+    "It lacks chlorophyll only for now, and turns green in light."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Melanin",
+     "Chlorophyll",
+     "Anthocyanin",
+     "Tyrosinase"
+    ],
+    "Tyrosinase",
+    "The first three are pigments. Tyrosinase is an enzyme that helps to make melanin."
+   ],
+   [
+    [
+     "Cattle egret",
+     "Swan",
+     "Polar bear",
+     "White rabbit with pink eyes"
+    ],
+    "White rabbit with pink eyes",
+    "The first three are white as the usual form of their kind. The rabbit has albinism."
+   ],
+   [
+    [
+     "Salt heap",
+     "Snow",
+     "Milk",
+     "Red onion"
+    ],
+    "Red onion",
+    "The first three are white because tiny pieces scatter light. The red onion has a red pigment."
+   ],
+   [
+    [
+     "Money plant cream patch",
+     "Ghost pipe",
+     "White maize seedling",
+     "White pomegranate seeds"
+    ],
+    "White pomegranate seeds",
+    "The first three lack chlorophyll. The pomegranate tree has green leaves and lacks only red pigment in the fruit."
+   ],
+   [
+    [
+     "Siamese cat",
+     "Himalayan rabbit",
+     "Arctic fox in winter",
+     "Tigress with orange coat"
+    ],
+    "Tigress with orange coat",
+    "The first three change colour with cold or season. The tigress does not."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "e2",
+   "story",
+   "how_we_found_out",
+   "a1",
+   "e3",
+   "agreed",
+   "challenging",
+   "a2",
+   "g1",
+   "a3",
+   "a4",
+   "ch1",
+   "ch2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }
