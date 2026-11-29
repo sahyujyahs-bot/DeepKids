@@ -461,16 +461,20 @@
    "why_open": "People answer with a building, a family, a language, a smell or a tree. No test or measurement has been found that settles it."
   }
  ],
- "sources": [
-  "science: Florence Nightingale, 'Notes on Nursing' (1859), on fresh air for the sick.",
-  "science: A. Downes and T. P. Blunt (1877), on sunlight killing bacteria, Proceedings of the Royal Society.",
-  "science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by 239 scientists.",
-  "science: N. E. Collias and E. C. Collias (1964), on the development of nest building in a weaver bird.",
-  "science: Sálim Ali (1931), on the nesting habits of the baya weaver, Journal of the Bombay Natural History Society.",
-  "science: J. Scott Turner, studies of air movement in termite mounds.",
-  "text: Thirukkural, kural 81. Purananuru, poem 192. Tao Te Ching, chapter 11. Gaudapada, Mandukya Karika 3.3 to 3.4.",
-  "founder: DeepKids stance on oneness, on living beings as someone, and on many views."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance on oneness, on living beings as someone, and on many views."
+  ],
+  "science": [
+   "science: Florence Nightingale, 'Notes on Nursing' (1859), on fresh air for the sick.",
+   "science: A. Downes and T. P. Blunt (1877), on sunlight killing bacteria, Proceedings of the Royal Society.",
+   "science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by 239 scientists.",
+   "science: N. E. Collias and E. C. Collias (1964), on the development of nest building in a weaver bird.",
+   "science: Sálim Ali (1931), on the nesting habits of the baya weaver, Journal of the Bombay Natural History Society.",
+   "science: J. Scott Turner, studies of air movement in termite mounds.",
+   "text: Thirukkural, kural 81. Purananuru, poem 192. Tao Te Ching, chapter 11. Gaudapada, Mandukya Karika 3.3 to 3.4."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat. A shoe box or any small carton is closed on all sides. The top is covered with clear plastic taped down, so the child can see in. A strip of tissue paper hangs inside from the middle of the top. One hole about 5 cm wide is cut in a short side. A table fan, or a folded newspaper used as a hand fan, blows at the hole from about 30 cm. The strip trembles a little. Then a second hole of the same size is cut in the opposite side, and the strip swings clearly. It works in any season. The later helper should say honestly that the strip may tremble slightly with one hole, because a little air swirls at the opening. Scissors or a blade need a grown-up. No family shape is assumed anywhere, and the story's family is an uncle and a niece.",
   "main_investigation": "The Two Windows Test: a closed box with a tissue strip inside is fanned through one hole, and then through two holes on opposite sides, to find out when air really passes through.",

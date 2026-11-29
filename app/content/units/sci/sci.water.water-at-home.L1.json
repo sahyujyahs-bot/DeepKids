@@ -443,16 +443,20 @@
    "why_open": "Fish, birds, trees and people downstream all need the river's flow. Scientists can measure what some species need, but how to share fairly among all of them is still argued."
   }
  ],
- "sources": [
-  "science: S. P. Luby and colleagues (2005), 'Effect of handwashing on child health: a randomised controlled trial', The Lancet.",
-  "science: V. B. P. Sudha and colleagues (2012), on storing drinking water in copper pots, Journal of Health, Population and Nutrition.",
-  "science: WHO and UNICEF Joint Monitoring Programme (2023), report on water, sanitation and hygiene with a focus on gender.",
-  "science: Ronald Ross, Nobel Prize in Physiology or Medicine 1902, and his account of 20 August 1897.",
-  "science: Government of India, Jal Jeevan Mission figures for rural tap connections, 2019 to 2024, and the Central Public Health and Environmental Engineering Organisation norm of 135 litres per person per day.",
-  "science: Anupam Mishra, 'Rajasthan ki Rajat Boondein' (The Radiant Raindrops of Rajasthan), 1995.",
-  "text: Thirukkural, kural 20. Tao Te Ching, chapter 8. Rig Veda 10.9. The Dublin Statement on Water and Sustainable Development (1992). UN General Assembly resolution 64/292 (2010).",
-  "founder: DeepKids stance on fairness in household work, on living beings as someone, and on many views."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance on fairness in household work, on living beings as someone, and on many views."
+  ],
+  "science": [
+   "science: S. P. Luby and colleagues (2005), 'Effect of handwashing on child health: a randomised controlled trial', The Lancet.",
+   "science: V. B. P. Sudha and colleagues (2012), on storing drinking water in copper pots, Journal of Health, Population and Nutrition.",
+   "science: WHO and UNICEF Joint Monitoring Programme (2023), report on water, sanitation and hygiene with a focus on gender.",
+   "science: Ronald Ross, Nobel Prize in Physiology or Medicine 1902, and his account of 20 August 1897.",
+   "science: Government of India, Jal Jeevan Mission figures for rural tap connections, 2019 to 2024, and the Central Public Health and Environmental Engineering Organisation norm of 135 litres per person per day.",
+   "science: Anupam Mishra, 'Rajasthan ki Rajat Boondein' (The Radiant Raindrops of Rajasthan), 1995.",
+   "text: Thirukkural, kural 20. Tao Te Ching, chapter 8. Rig Veda 10.9. The Dublin Statement on Water and Sustainable Development (1992). UN General Assembly resolution 64/292 (2010)."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat in any season. A bucket or a wide basin stands under the tap. The child wets, soaps and rinses their hands with the tap running the whole time, while a grown-up counts slowly to 30. The caught water is measured by pouring it out in tumblers. Then the child washes again using one mug of water poured by a grown-up over the same bucket, and measures again. Expect about 2 to 5 litres for the running tap and under 1 litre for the mug, depending on the tap. In a home without a tap, pour steadily from a full bucket with a second mug to stand in for the running tap. The caught water is used afterwards for plants or mopping, so the test wastes nothing. The carrying card states the unfairness to girls plainly. No family shape is assumed, and the story's family is a girl and her uncle.",
   "main_investigation": "The Running Tap Test: wash hands once under a running tap and once with a single mug, catch the water each time in a bucket, and measure both in tumblers.",

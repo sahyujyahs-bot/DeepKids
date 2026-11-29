@@ -687,22 +687,25 @@
    "why_open": "Tests on mice suggest that some emulsifiers thin the protective lining of the gut. Human studies are few and small, and the amounts people actually eat are hard to measure."
   }
  ],
- "sources": [
-  "Food Safety and Standards Authority of India, 'Food Safety and Standards (Safe food and balanced diets for children in school) Regulations' (2020) and 'Labelling and Display Regulations' (2020)",
-  "ICMR-National Institute of Nutrition, 'Dietary Guidelines for Indians' (2024) and 'Indian Food Composition Tables' (2017)",
-  "World Health Organization, 'Guideline: Sugars intake for adults and children' (2015), 'Guideline: Sodium intake for adults and children' (2012) and 'Use of non-sugar sweeteners' (2023)",
-  "Carlos Monteiro, 'Nutrition and health. The issue is not food, nor nutrients, so much as processing', Public Health Nutrition (2009)",
-  "Kevin Hall and others, 'Ultra-processed diets cause excess calorie intake and weight gain', Cell Metabolism (2019)",
-  "Cristin Kearns, Laura Schmidt and Stanton Glantz, 'Sugar industry and coronary heart disease research', JAMA Internal Medicine (2016)",
-  "Mark Wolraich and others, 'The effect of sugar on behavior or cognition in children: a meta-analysis', JAMA (1995)",
-  "Ashley Gearhardt and others, 'Preliminary validation of the Yale Food Addiction Scale', Appetite (2009)",
-  "Lindsey Smith Taillie and others, 'An evaluation of Chile's Law of Food Labeling and Advertising on sugar-sweetened beverage purchases', PLOS Medicine (2020)",
-  "M. Arantxa Colchero and others, 'Beverage purchases from stores in Mexico under the excise tax on sugar sweetened beverages', BMJ (2016)",
-  "Michael Moss, 'Salt Sugar Fat' (2013)",
-  "K. T. Achaya, 'Indian Food: A Historical Companion' (1994)",
-  "John Yudkin, 'Pure, White and Deadly' (1972)",
-  "Bhagavad Gita 17.8 to 17.10; Taittiriya Upanishad 3.7; Tirukkural 942 and 943"
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Food Safety and Standards Authority of India, 'Food Safety and Standards (Safe food and balanced diets for children in school) Regulations' (2020) and 'Labelling and Display Regulations' (2020)",
+   "ICMR-National Institute of Nutrition, 'Dietary Guidelines for Indians' (2024) and 'Indian Food Composition Tables' (2017)",
+   "World Health Organization, 'Guideline: Sugars intake for adults and children' (2015), 'Guideline: Sodium intake for adults and children' (2012) and 'Use of non-sugar sweeteners' (2023)",
+   "Carlos Monteiro, 'Nutrition and health. The issue is not food, nor nutrients, so much as processing', Public Health Nutrition (2009)",
+   "Kevin Hall and others, 'Ultra-processed diets cause excess calorie intake and weight gain', Cell Metabolism (2019)",
+   "Cristin Kearns, Laura Schmidt and Stanton Glantz, 'Sugar industry and coronary heart disease research', JAMA Internal Medicine (2016)",
+   "Mark Wolraich and others, 'The effect of sugar on behavior or cognition in children: a meta-analysis', JAMA (1995)",
+   "Ashley Gearhardt and others, 'Preliminary validation of the Yale Food Addiction Scale', Appetite (2009)",
+   "Lindsey Smith Taillie and others, 'An evaluation of Chile's Law of Food Labeling and Advertising on sugar-sweetened beverage purchases', PLOS Medicine (2020)",
+   "M. Arantxa Colchero and others, 'Beverage purchases from stores in Mexico under the excise tax on sugar sweetened beverages', BMJ (2016)",
+   "Michael Moss, 'Salt Sugar Fat' (2013)",
+   "K. T. Achaya, 'Indian Food: A Historical Companion' (1994)",
+   "John Yudkin, 'Pure, White and Deadly' (1972)",
+   "Bhagavad Gita 17.8 to 17.10; Taittiriya Upanishad 3.7; Tirukkural 942 and 943"
+  ]
+ },
  "playtest": {
   "note": "The deep part only. The main investigation needs five or six packets or bottles already at home, a teaspoon, sugar, salt and small katoris. If a home has few packets, the child copies the label numbers at a shop and measures at home. Label numbers differ by brand and year, so every number in the cards says 'about', and the child's own labels are the real data. No brand is named. Body weight is discussed without any reference to looks, and no later question should ask a child about their own weight or a relative's. The slow-eating practice uses one piece of any snack the family already has.",
   "main_investigation": "The Sugar Heap Test: guess the teaspoons of sugar and salt in five packets or bottles from home, then read each label, work out the amount in the whole packet, measure the real heaps into katoris and compare them with the guesses.",

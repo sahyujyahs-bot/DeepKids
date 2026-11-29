@@ -488,16 +488,20 @@
    "why_open": "Insects sense harm and move away from it. Whether they have an inner feeling of pain is something scientists disagree about, because nobody can measure a feeling from outside."
   }
  ],
- "sources": [
-  "science: A. Shkolnik, C. R. Taylor, V. Finch and A. Borut (1980), 'Why do Bedouins wear black robes in hot deserts?', Nature.",
-  "science: R. Kittler, M. Kayser and M. Stoneking (2003), on body lice and the origin of clothing, Current Biology.",
-  "science: M. A. Toups, A. Kitchen, J. E. Light and D. L. Reed (2011), on the origin of clothing lice, Molecular Biology and Evolution.",
-  "science: I. E. Napper and R. C. Thompson (2016), on fibres released from washing machines, Marine Pollution Bulletin.",
-  "science: M. Pagel and W. Bodmer (2003), on hairlessness and parasites.",
-  "science: Radiocarbon dating of the Tarkhan Dress, University College London, 2015.",
-  "text: Bhagavad Gita 2.22. Kabir, 'Jhini jhini bini chadariya'. H. D. Thoreau, 'Walden' (1854), chapter 1. Herodotus, Histories, book 3.",
-  "founder: DeepKids stance that no clothing belongs to one sex, that living beings are someone, and that hard facts are told honestly."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance that no clothing belongs to one sex, that living beings are someone, and that hard facts are told honestly."
+  ],
+  "science": [
+   "science: A. Shkolnik, C. R. Taylor, V. Finch and A. Borut (1980), 'Why do Bedouins wear black robes in hot deserts?', Nature.",
+   "science: R. Kittler, M. Kayser and M. Stoneking (2003), on body lice and the origin of clothing, Current Biology.",
+   "science: M. A. Toups, A. Kitchen, J. E. Light and D. L. Reed (2011), on the origin of clothing lice, Molecular Biology and Evolution.",
+   "science: I. E. Napper and R. C. Thompson (2016), on fibres released from washing machines, Marine Pollution Bulletin.",
+   "science: M. Pagel and W. Bodmer (2003), on hairlessness and parasites.",
+   "science: Radiocarbon dating of the Tarkhan Dress, University College London, 2015.",
+   "text: Bhagavad Gita 2.22. Kabir, 'Jhini jhini bini chadariya'. H. D. Thoreau, 'Walden' (1854), chapter 1. Herodotus, Histories, book 3."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat in any season. Two ice cubes of the same size come from the same tray. One sits bare on a steel plate. The other is wrapped in two layers of a woollen sock, a woollen cap or, if the home has no wool, a thick dry towel, and sits on a second plate. Both stay in the same spot, away from the Sun and the fan. The child guesses first, with a reason. In a warm room the bare cube is mostly water in 15 to 25 minutes, and the wrapped one is still mostly ice. In a cold winter room, allow 40 minutes or use smaller cubes. Most children guess that the wrapped ice will melt first, and that surprise is the point. The silk card tells the death of the silkworm plainly and gives three views. A reviewer should check its tone for a six-year-old. Board points: 'names clothes worn by boys and girls at home' is taught in the card on home clothes, and 'ways to care for cotton and silk clothes' in the card on caring for clothes.",
   "main_investigation": "The Sweater and Ice Test: two equal ice cubes, one bare and one wrapped in woollen cloth, to find out which melts first and what a warm cloth really does.",

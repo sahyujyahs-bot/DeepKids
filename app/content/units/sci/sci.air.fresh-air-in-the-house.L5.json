@@ -632,28 +632,31 @@
    "why_open": "Courtyards, shade, thick walls and night airing work well in many climates. Whether they will be enough in crowded cities as heat waves grow longer, and how to build them into small, low-cost flats, is an open problem for architects and engineers."
   }
  ],
- "sources": [
-  "Nightingale, F. (1859). Notes on Nursing: What It Is, and What It Is Not. London: Harrison. Chapter 1, 'Ventilation and warming'.",
-  "Pettenkofer, M. von (1858). Über den Luftwechsel in Wohngebäuden. Munich.",
-  "Hill, L. and others (1913). The influence of the atmosphere on our health and comfort in confined and crowded places. Smithsonian Miscellaneous Collections 60.",
-  "Wells, W. F. (1934). On air-borne infection: Study II. Droplets and droplet nuclei. American Journal of Hygiene 20.",
-  "Riley, R. L. and others (1959). Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. American Journal of Hygiene 70.",
-  "Morawska, L. and Milton, D. K. (2020). It is time to address airborne transmission of COVID-19. Clinical Infectious Diseases 71.",
-  "Escombe, A. R. and others (2007). Natural ventilation for the prevention of airborne contagion. PLoS Medicine 4.",
-  "Balakrishnan, K. and others (2002). Daily average exposures to respirable particulate matter from combustion of biomass fuels in rural households of southern India. Environmental Health Perspectives 110.",
-  "Clasen, T. F. and others (2022). Liquefied petroleum gas or biomass for cooking and effects on birth weight. New England Journal of Medicine 387.",
-  "Chafe, Z. A. and others (2014). Household cooking with solid fuels contributes to ambient PM2.5 air pollution and the burden of disease. Environmental Health Perspectives 122.",
-  "Liu, W. and others (2003). Mosquito coil emissions and health implications. Environmental Health Perspectives 111.",
-  "Satish, U. and others (2012). Is CO2 an indoor pollutant? Direct effects of low-to-moderate CO2 concentrations on human decision-making performance. Environmental Health Perspectives 120.",
-  "Zhang, X., Wargocki, P. and others (2017). Effects of exposure to carbon dioxide and bioeffluents on perceived air quality, self-assessed acute health symptoms, and cognitive performance. Indoor Air 27.",
-  "King, H., Ocko, S. and Mahadevan, L. (2015). Termite mounds harness diurnal temperature oscillations for ventilation. Proceedings of the National Academy of Sciences 112.",
-  "Cummings, B. E. and Waring, M. S. (2020). Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies. Journal of Exposure Science and Environmental Epidemiology 30.",
-  "de Dear, R. J. and Brager, G. S. (1998). Developing an adaptive model of thermal comfort and preference. ASHRAE Transactions 104.",
-  "Jay, O. and others (2015). Electric fan use at high temperatures and humidity. Journal of the American Medical Association 313.",
-  "World Health Organization (2021). WHO global air quality guidelines.",
-  "Chandogya Upanishad 4.3 and 5.1. Taittiriya Upanishad 1.1. Tao Te Ching 11.",
-  "Council for the Indian School Certificate Examinations, Science curriculum for Class 5, theme on air and houses."
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Nightingale, F. (1859). Notes on Nursing: What It Is, and What It Is Not. London: Harrison. Chapter 1, 'Ventilation and warming'.",
+   "Pettenkofer, M. von (1858). Über den Luftwechsel in Wohngebäuden. Munich.",
+   "Hill, L. and others (1913). The influence of the atmosphere on our health and comfort in confined and crowded places. Smithsonian Miscellaneous Collections 60.",
+   "Wells, W. F. (1934). On air-borne infection: Study II. Droplets and droplet nuclei. American Journal of Hygiene 20.",
+   "Riley, R. L. and others (1959). Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. American Journal of Hygiene 70.",
+   "Morawska, L. and Milton, D. K. (2020). It is time to address airborne transmission of COVID-19. Clinical Infectious Diseases 71.",
+   "Escombe, A. R. and others (2007). Natural ventilation for the prevention of airborne contagion. PLoS Medicine 4.",
+   "Balakrishnan, K. and others (2002). Daily average exposures to respirable particulate matter from combustion of biomass fuels in rural households of southern India. Environmental Health Perspectives 110.",
+   "Clasen, T. F. and others (2022). Liquefied petroleum gas or biomass for cooking and effects on birth weight. New England Journal of Medicine 387.",
+   "Chafe, Z. A. and others (2014). Household cooking with solid fuels contributes to ambient PM2.5 air pollution and the burden of disease. Environmental Health Perspectives 122.",
+   "Liu, W. and others (2003). Mosquito coil emissions and health implications. Environmental Health Perspectives 111.",
+   "Satish, U. and others (2012). Is CO2 an indoor pollutant? Direct effects of low-to-moderate CO2 concentrations on human decision-making performance. Environmental Health Perspectives 120.",
+   "Zhang, X., Wargocki, P. and others (2017). Effects of exposure to carbon dioxide and bioeffluents on perceived air quality, self-assessed acute health symptoms, and cognitive performance. Indoor Air 27.",
+   "King, H., Ocko, S. and Mahadevan, L. (2015). Termite mounds harness diurnal temperature oscillations for ventilation. Proceedings of the National Academy of Sciences 112.",
+   "Cummings, B. E. and Waring, M. S. (2020). Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies. Journal of Exposure Science and Environmental Epidemiology 30.",
+   "de Dear, R. J. and Brager, G. S. (1998). Developing an adaptive model of thermal comfort and preference. ASHRAE Transactions 104.",
+   "Jay, O. and others (2015). Electric fan use at high temperatures and humidity. Journal of the American Medical Association 313.",
+   "World Health Organization (2021). WHO global air quality guidelines.",
+   "Chandogya Upanishad 4.3 and 5.1. Taittiriya Upanishad 1.1. Tao Te Ching 11.",
+   "Council for the Indian School Certificate Examinations, Science curriculum for Class 5, theme on air and houses."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. The cards assume the child has done the door-gap test first. The test needs the inside of a room to be warmer than the space outside it, so a bathroom just after a warm bath, or a kitchen just after cooking, is used. That works in any season. Carbon monoxide, chulha smoke and illness are stated plainly and without fear. Any incense stick is lit and held by an adult. No step asks a child to light anything.",
   "main_investigation": "Top of the Door, Bottom of the Door: which way does the air go? Right after a warm bath or after cooking, open that room's door about a hand-width. The child predicts which way air moves, then holds a thin strip of tissue paper at the top, the middle and the bottom of the gap, three times each, and records which way the strip leans. Expected: outward at the top, inward at the bottom, almost still in the middle. Works in a city flat in any season. Backup if the strip does not move: an adult holds a lit incense stick at the same three heights, or the child lowers a small bottle of warm coloured water into a large tumbler of cold water and watches the colour rise.",
@@ -705,7 +708,2470 @@
    "Karaikudi house kitchens with gaps in the roof tiles for smoke. Story temperatures are illustrative."
   ],
   "flashcard_words": [
-   "air", "gas", "nitrogen", "oxygen", "carbon dioxide", "water vapour", "stuffy", "parts per million", "ventilation", "air change", "cubic metre", "pressure", "cross-ventilation", "particle", "ventilator", "stack effect", "ceiling fan", "sweat", "evaporation", "exhaust fan", "chimney", "smoke", "PM2.5", "lungs", "chulha", "fuel", "carbon monoxide", "haemoglobin", "nitrogen dioxide", "mould", "fungus", "spore", "dust mite", "germ", "airborne", "courtyard", "jaali", "wind catcher", "termite mound", "filter", "pollution", "energy", "watt"
+   "air",
+   "gas",
+   "nitrogen",
+   "oxygen",
+   "carbon dioxide",
+   "water vapour",
+   "stuffy",
+   "parts per million",
+   "ventilation",
+   "air change",
+   "cubic metre",
+   "pressure",
+   "cross-ventilation",
+   "particle",
+   "ventilator",
+   "stack effect",
+   "ceiling fan",
+   "sweat",
+   "evaporation",
+   "exhaust fan",
+   "chimney",
+   "smoke",
+   "PM2.5",
+   "lungs",
+   "chulha",
+   "fuel",
+   "carbon monoxide",
+   "haemoglobin",
+   "nitrogen dioxide",
+   "mould",
+   "fungus",
+   "spore",
+   "dust mite",
+   "germ",
+   "airborne",
+   "courtyard",
+   "jaali",
+   "wind catcher",
+   "termite mound",
+   "filter",
+   "pollution",
+   "energy",
+   "watt"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Air",
+   "meaning": "The mixture of gases all around us that we breathe. We cannot see it, but we can feel it move.",
+   "example": "You feel air move when a fan runs or when you wave a card.",
+   "art": "A child waving a card with small lines showing moving air."
+  },
+  {
+   "term": "Gas",
+   "meaning": "A kind of matter that spreads out to fill any space and has no fixed shape. Air is a mixture of gases.",
+   "example": "The steam above a pot is water as a gas.",
+   "art": "A closed jar with small dots spread evenly inside."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "The gas that makes up about 78 parts of every 100 parts of air. It does not change when we breathe.",
+   "example": "Most of the air in your room is nitrogen.",
+   "art": "A pie chart of air with the largest slice labelled nitrogen."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas in air that our bodies use to get energy from food. About 21 parts of every 100 parts of air are oxygen.",
+   "example": "Breathing in brings oxygen into your body.",
+   "art": "A child breathing in with a small arrow going into the nose."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "The gas our bodies give out when they use oxygen. Outdoor air holds only a tiny share. The air we breathe out holds a hundred times more.",
+   "example": "The air in a shut bedroom in the morning has more carbon dioxide than the air outside.",
+   "art": "A child breathing out with a small arrow leaving the mouth."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as a gas, spread through the air. It cannot be seen until it turns back into drops.",
+   "example": "The mist on a cold steel tumbler when you breathe on it.",
+   "art": "Mist forming on a steel tumbler near a mouth."
+  },
+  {
+   "term": "Stuffy",
+   "meaning": "A word for air that feels heavy, warm, damp or smelly, as in a closed room full of people.",
+   "example": "A classroom after an hour with the windows shut.",
+   "art": "A crowded classroom with closed windows and a warm haze."
+  },
+  {
+   "term": "Parts per million",
+   "meaning": "A way to write a very small share. One part per million means 1 part in every million parts.",
+   "example": "Outdoor air has about 420 parts per million of carbon dioxide.",
+   "art": "One red dot among a million tiny dots shown as a small box."
+  },
+  {
+   "term": "Ventilation",
+   "meaning": "Swapping the air inside a room or building for air from outside.",
+   "example": "Opening a window on each side of a room is a way of ventilating it.",
+   "art": "A room with arrows going in through one window and out through another."
+  },
+  {
+   "term": "Air change",
+   "meaning": "One air change means that outside air equal to the whole room's air has come in. Builders count air changes per hour.",
+   "example": "A room with a window open on a breezy day may have ten air changes in an hour.",
+   "art": "A room drawn as a box with a clock beside it and arrows through the walls."
+  },
+  {
+   "term": "Cubic metre",
+   "meaning": "A box one metre long, one metre wide and one metre high. We use it to measure the space in a room.",
+   "example": "A small bedroom holds about 27 cubic metres.",
+   "art": "A cube drawn beside a child to show one metre on each side."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard air pushes on a surface. Air moves from a place where it is pressed harder to a place where it is pressed less.",
+   "example": "Wind pushes harder on the wall it hits.",
+   "art": "Wind arrows pressing on one wall of a house and sliding past the other."
+  },
+  {
+   "term": "Cross-ventilation",
+   "meaning": "Air flowing through a room from an opening on one side to an opening on another side.",
+   "example": "Air moves through a flat that has windows on two sides.",
+   "art": "A room with a window on each side and an arrow through it."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something is made of. We measure it in grams and kilograms. A heap of smoke particles has a tiny mass.",
+   "example": "A mosquito coil gives off a small mass of fine particles each hour.",
+   "art": "A kitchen scale holding a small pinch of powder."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very tiny piece of solid or liquid, too small to see one by one.",
+   "example": "A speck of dust or a bit of soot in smoke.",
+   "art": "A torch beam through a dark room with small specks floating in it."
+  },
+  {
+   "term": "Ventilator",
+   "meaning": "A small opening high on a wall that lets warm, used air out of a room.",
+   "example": "The grill high on a kitchen or bathroom wall.",
+   "art": "A kitchen wall with a high grill and a small arrow going out of it."
+  },
+  {
+   "term": "Stack effect",
+   "meaning": "The upward flow of warm air through a tall opening, which draws cooler air in below, like air going up a chimney.",
+   "example": "A tall stairwell with an opening at the top draws air upward through the building.",
+   "art": "A tall stairwell with warm air rising and cool air entering at the bottom."
+  },
+  {
+   "term": "Ceiling fan",
+   "meaning": "A fan that hangs from the ceiling and stirs the air in a room. It does not bring in air from outside.",
+   "example": "The fan above your bed.",
+   "art": "A ceiling fan with arrows circling around a room."
+  },
+  {
+   "term": "Sweat",
+   "meaning": "The salty water that our skin makes to cool us down.",
+   "example": "Your back feels damp after running in the playground.",
+   "art": "A child with drops of sweat on the forehead."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "When liquid water turns into water vapour and takes heat with it.",
+   "example": "Wet clothes drying on a line, or sweat drying on skin.",
+   "art": "A wet cloth on a line with arrows going up from it."
+  },
+  {
+   "term": "Exhaust fan",
+   "meaning": "A fan fixed in a wall or window that pushes air from a room to the outside.",
+   "example": "The fan in the wall of a kitchen or bathroom.",
+   "art": "A kitchen wall fan with arrows going out."
+  },
+  {
+   "term": "Chimney",
+   "meaning": "A tall tube that carries smoke and hot air up and out of a house.",
+   "example": "The tall chimney on top of a smokeless chulha.",
+   "art": "A kitchen stove with a tube leading through the roof."
+  },
+  {
+   "term": "Smoke",
+   "meaning": "A mixture of gases and tiny particles made when something burns.",
+   "example": "The grey haze above a wood fire.",
+   "art": "A wood fire with grey smoke rising."
+  },
+  {
+   "term": "PM2.5",
+   "meaning": "Tiny particles less than 2.5 thousandths of a millimetre across. They float for hours and can go deep into the lungs.",
+   "example": "Fine particles from smoke, coils and fires.",
+   "art": "A hair beside a very tiny particle, drawn many times larger."
+  },
+  {
+   "term": "Lungs",
+   "meaning": "The two soft parts in the chest that take oxygen from the air into the blood.",
+   "example": "Your lungs fill up when you breathe in.",
+   "art": "A child's chest with two lungs drawn inside."
+  },
+  {
+   "term": "Chulha",
+   "meaning": "A stove of clay or brick that burns wood, crop stalks or dried dung.",
+   "example": "A chulha in a village kitchen.",
+   "art": "A clay chulha with a pot on top and smoke rising."
+  },
+  {
+   "term": "Fuel",
+   "meaning": "Anything that is burned to give heat, such as wood, gas or kerosene.",
+   "example": "Wood on a chulha is fuel.",
+   "art": "A pile of wood, a gas cylinder and a kerosene can."
+  },
+  {
+   "term": "Carbon monoxide",
+   "meaning": "A gas made when fuel burns with too little air. It has no colour or smell, and it stops the blood from carrying oxygen well.",
+   "example": "A coal sigri burning in a shut room can make carbon monoxide.",
+   "art": "A closed room with a glowing sigri and an arrow showing an invisible gas."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The red substance in blood that carries oxygen around the body.",
+   "example": "Red blood cells are full of haemoglobin.",
+   "art": "A red blood cell with small oxygen balls attached."
+  },
+  {
+   "term": "Nitrogen dioxide",
+   "meaning": "A gas that a gas flame makes. It can irritate the airways.",
+   "example": "A gas stove makes a little nitrogen dioxide.",
+   "art": "A gas flame with a faint arrow going into the air."
+  },
+  {
+   "term": "Mould",
+   "meaning": "A fungus that grows on damp walls, cloth and food. It looks like a grey, black or green patch.",
+   "example": "The black patch in a damp bathroom corner.",
+   "art": "A bathroom ceiling corner with a grey-black patch."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being of the group that includes mushrooms, moulds and yeast.",
+   "example": "A mushroom and the mould on old bread are fungi.",
+   "art": "A mushroom and a patch of mould side by side."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny speck that a mould or mushroom lets go into the air to start new growth.",
+   "example": "A mould patch sends spores into the air.",
+   "art": "A mould patch with tiny dots floating away."
+  },
+  {
+   "term": "Dust mite",
+   "meaning": "A tiny relative of spiders, too small to see, that lives in bedding and eats the flakes of skin that people shed.",
+   "example": "Dust mites live in a mattress that stays damp.",
+   "art": "A magnified dust mite on a pillow."
+  },
+  {
+   "term": "Germ",
+   "meaning": "A tiny living being or virus that can cause illness.",
+   "example": "The germs of a cold are in the drops that people cough out.",
+   "art": "A cough with tiny drops carrying small germs."
+  },
+  {
+   "term": "Airborne",
+   "meaning": "Carried through the air and breathed in. The smallest drops from a cough can float and be airborne for hours.",
+   "example": "Tiny drops from a cough floating in a closed room.",
+   "art": "A room with tiny drops floating near the ceiling."
+  },
+  {
+   "term": "Courtyard",
+   "meaning": "An open space with no roof in the middle of a house, with rooms around it.",
+   "example": "The nadumuttam of a Kerala house or the central courtyard of a Karaikudi house.",
+   "art": "A house seen from above with an open square in the middle."
+  },
+  {
+   "term": "Jaali",
+   "meaning": "A screen of stone, brick, wood or clay with many small openings. It lets air pass and breaks up sunlight.",
+   "example": "The stone screens of the Hawa Mahal in Jaipur.",
+   "art": "A stone screen with a pattern of holes and light patches on the floor."
+  },
+  {
+   "term": "Wind catcher",
+   "meaning": "A tall tower on a roof that turns wind down into the rooms below.",
+   "example": "The badgirs of Yazd in Iran.",
+   "art": "A tower on a roof with an arrow of wind going down the shaft."
+  },
+  {
+   "term": "Termite mound",
+   "meaning": "The tall hill that termites build above their underground home, with tunnels through the walls that let air pass.",
+   "example": "A red termite mound in a field near Bengaluru.",
+   "art": "A tall termite mound with arrows of air through its ridges."
+  },
+  {
+   "term": "Filter",
+   "meaning": "A fine screen that traps particles but lets air pass through.",
+   "example": "The filter in a machine that cleans the air of a room.",
+   "art": "A fine mesh with dust stuck on one side."
+  },
+  {
+   "term": "Pollution",
+   "meaning": "Harmful things added to air, water or soil, such as smoke, fumes and rubbish.",
+   "example": "Smoke from burning waste fills the lane.",
+   "art": "A city lane with grey haze over it."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, get warm or light up. We pay for the energy that our machines use. Scientists have no final definition of it, only working ones.",
+   "example": "A ceiling fan uses a little energy and an air conditioner uses a lot more.",
+   "art": "A fan and an air conditioner side by side with a small and a big bar beside them."
+  },
+  {
+   "term": "Watt",
+   "meaning": "A measure of how fast a machine uses energy. A bigger number of watts means more energy used each second.",
+   "example": "A ceiling fan uses about 75 watts.",
+   "art": "A fan marked 75 watts beside an air conditioner marked 1,500 watts."
+  },
+  {
+   "term": "Thermometer",
+   "meaning": "A tool for measuring how warm or cool something is, in degrees Celsius.",
+   "example": "A thermometer in a room reads 32 degrees on a hot afternoon.",
+   "art": "A thermometer standing in a cup beside a ruler."
+  },
+  {
+   "term": "Draught",
+   "meaning": "A stream of air moving through a gap, such as under a door.",
+   "example": "You feel a draught on your feet near a door gap.",
+   "art": "An arrow of air passing under a door."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which gas in air do our bodies use to get energy from food?",
+   "a": "Oxygen. We breathe out carbon dioxide in its place."
+  },
+  {
+   "q": "What does a ventilator do?",
+   "a": "It lets warm, used air leave a room near the ceiling."
+  },
+  {
+   "q": "Where does warm air gather in a room, near the floor or near the ceiling?",
+   "a": "Near the ceiling. Cooler, heavier air lies lower."
+  },
+  {
+   "q": "Name one thing a closed kitchen collects that you would not want to breathe all day.",
+   "a": "Smoke, fumes, steam or oil droplets."
+  },
+  {
+   "q": "Does a ceiling fan bring in outside air?",
+   "a": "No. It stirs the air that is already in the room."
+  },
+  {
+   "q": "What do we call a house's open space in the middle with no roof?",
+   "a": "A courtyard."
+  },
+  {
+   "q": "A window and a ventilator are both openings. Which one is placed high on the wall?",
+   "a": "The ventilator."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SMOKE",
+   "FUMES",
+   "VENTS",
+   "STACK",
+   "STEAM"
+  ],
+  "quiz": [
+   [
+    "Warm air rises above cooler air.",
+    true,
+    "Warm air is lighter, so cooler, heavier air pushes it up."
+   ],
+   [
+    "A ceiling fan cools the air of a room.",
+    false,
+    "A fan helps sweat dry, which cools you. The air keeps the same temperature."
+   ],
+   [
+    "A stuffy bedroom has mostly run out of oxygen.",
+    false,
+    "The oxygen falls only a little. Warmth, damp and carbon dioxide build up."
+   ],
+   [
+    "Mosquito coils make smoke particles that stay in a closed room.",
+    true,
+    "A coil smoulders for hours and its particles float in a shut room."
+   ],
+   [
+    "Carbon monoxide has a strong smell that warns you.",
+    false,
+    "It has no colour or smell, so it gives no warning."
+   ],
+   [
+    "A courtyard can draw air through a house without a fan.",
+    true,
+    "Air warmed over the courtyard rises out and draws air in from the rooms."
+   ],
+   [
+    "Opening only one small window gives a room plenty of fresh air.",
+    false,
+    "Air needs a way in and a way out. One opening on one wall moves little."
+   ],
+   [
+    "A jaali lets air through and breaks up the sun's glare.",
+    true,
+    "Its many small openings let air pass and divide the light."
+   ],
+   [
+    "Damp air that cannot leave helps mould to grow.",
+    true,
+    "Mould grows where water vapour settles on cool surfaces."
+   ],
+   [
+    "Outdoor air is always cleaner than indoor air.",
+    false,
+    "On a smoggy morning the street can hold more fine particles than a closed room."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Ventilator",
+     "Exhaust fan",
+     "Chimney hood",
+     "Ceiling fan"
+    ],
+    "Ceiling fan",
+    "The ventilator, exhaust fan and chimney hood send air out of the room. A ceiling fan only stirs it."
+   ],
+   [
+    [
+     "Courtyard",
+     "Jaali",
+     "Wind catcher",
+     "Mosquito coil"
+    ],
+    "Mosquito coil",
+    "The first three keep air moving in a house. A coil adds smoke to the air."
+   ],
+   [
+    [
+     "Oxygen",
+     "Nitrogen",
+     "Carbon dioxide",
+     "Soot"
+    ],
+    "Soot",
+    "The first three are gases in air. Soot is a solid particle made by burning."
+   ],
+   [
+    [
+     "Stove with chimney",
+     "Cooking in the veranda",
+     "Gas stove with an open window",
+     "Frying in a shut room"
+    ],
+    "Frying in a shut room",
+    "The first three let smoke and fumes leave. The last one keeps them in."
+   ],
+   [
+    [
+     "Mould",
+     "Mushroom",
+     "Yeast",
+     "Dust mite"
+    ],
+    "Dust mite",
+    "Mould, mushroom and yeast are fungi. A dust mite is a tiny relative of spiders."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "spotted": [
+  {
+   "text": "Look high on a bathroom or kitchen wall for a ventilator, a grill or an exhaust fan. Notice that it sits near the ceiling and not near the floor.",
+   "art": "A kitchen wall with a high grill and a stove below it."
+  },
+  {
+   "text": "Next time you pass an old house, a school or a government office with a very high ceiling, look above the doors and windows. Notice the small openings, which are ventilators placed where warm air gathers.",
+   "art": "An old high-ceilinged room with small ventilators above the doors."
+  },
+  {
+   "text": "After cooking, look at the sunbeam coming through the kitchen window. Notice the tiny specks floating in it. These are the particles that cooking sends into the air.",
+   "art": "A sunbeam through a kitchen window with specks floating in it."
+  },
+  {
+   "text": "On a bus or a train, notice how the air feels with windows open on both sides, and then with windows open on one side only. Notice which feels fresher.",
+   "art": "A bus with windows open on both sides and arrows of air passing through."
+  },
+  {
+   "text": "Look at a jaali in a mosque, a fort, a temple or a modern building, or at clay jaali blocks in a stairwell. Notice the patches of light on the floor and the air you feel passing through the holes.",
+   "art": "A stone jaali with patches of light on the floor beneath it."
+  },
+  {
+   "text": "If you pass an old courtyard house or a home with an open shaft in its middle, look up from the courtyard. Notice that the roof is open to the sky and the rooms open on to it.",
+   "art": "A view up from a courtyard to an open square of sky with rooms around it."
+  },
+  {
+   "text": "In summer, if a shop or a house puts a wet mat of khus grass in a window, stand beside it. Notice that the air passing through feels cooler than the air outside.",
+   "art": "A wet khus mat hung in a window with a breeze passing through."
+  }
+ ],
+ "applications": [
+  "Schools and hospitals in India are built with tall windows on opposite walls and ventilators above the doors, so that air moves through without a machine.",
+  "A kitchen chimney hood or an exhaust fan above the stove pulls cooking steam and oil smoke out before it spreads through a flat.",
+  "A chimney on a chulha, or a gas stove, lowers the smoke that the person who cooks breathes. A kitchen that opens to a veranda lets smoke blow away.",
+  "A mosquito net keeps mosquitoes off a sleeper with no smoke at all. A coil burning in a closed room fills the air with fine particles.",
+  "Old courtyard houses draw air through every room. The nalukettu houses of Kerala and the houses of Karaikudi in Tamil Nadu are examples.",
+  "Laurie Baker built cheap homes in Thiruvananthapuram with brick jaali walls, made by leaving out every other brick. They let air pass and cost less than a solid wall with windows.",
+  "Hospitals count air changes per hour for each kind of room, and operating theatres have the highest number.",
+  "People who dry mattresses and pillows in strong sun take away the damp that dust mites and moulds need."
+ ],
+ "ask_kids": [
+  "Which room in your home feels the stuffiest, and which feels the freshest? What is different about their windows?",
+  "If you could add one opening to your home, where would you put it, and why there?",
+  "Why does the person who cooks need fresh air more than anyone else in the kitchen?",
+  "If your home had a courtyard, what would you do in it?",
+  "What did you notice in your room when you walked in after being away for an hour?",
+  "What would you want to measure about the air in your room, if you could measure anything?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the ventilator feel so important?",
+   "a": "It was always looking down on everybody from a great height."
+  },
+  {
+   "j": "Why was the ceiling fan so popular?",
+   "a": "It had thousands of fans."
+  },
+  {
+   "j": "Why did the warm air get the top bunk?",
+   "a": "It rose to the occasion."
+  },
+  {
+   "j": "Why is a jaali so good at hide and seek?",
+   "a": "You can see everybody through it, and nobody can see you."
+  },
+  {
+   "j": "Why did the courtyard house keep its cool?",
+   "a": "It was never closed to new ideas and had a lot of room at the top."
+  },
+  {
+   "j": "What did the breath say to the room?",
+   "a": "'Do not worry, I will be out of here in an air change.'"
+  },
+  {
+   "j": "Why did the chulha want a chimney?",
+   "a": "It wanted all that smoke to go over its head."
+  },
+  {
+   "j": "Why did the mosquito net win a prize?",
+   "a": "It kept the pests out with no smokescreen."
+  },
+  {
+   "j": "What did the mould say to the damp wall?",
+   "a": "'You make me feel at home.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A bedroom is 3 metres long, 3 metres wide and 3 metres high. A breeze through two windows brings in 243 cubic metres of outside air in an hour. How many air changes is that in one hour? How many minutes does one air change take, to the nearest minute?",
+   "answer": "9 air changes an hour. About 7 minutes for one.",
+   "explain": "The room holds 3 × 3 × 3 = 27 cubic metres. 243 ÷ 27 = 9 air changes. One hour is 60 minutes, and 60 ÷ 9 is about 6.7, which is 7 minutes to the nearest minute.",
+   "math_unit": "math.area-perimeter.volume.L5",
+   "how": "a1",
+   "context": "This problem uses a room's size to find how fast its air is swapped.",
+   "why_maths": "Volume tells you how much air a room holds, and dividing the air that comes in by the volume gives the number of air changes."
+  },
+  {
+   "problem": "Imagine a classroom where the carbon dioxide reads 1,800 parts per million, and the air outside reads 450 parts per million. How many times as much is it in the classroom? If good ventilation brings it down to 900, how many times the outdoor level is that?",
+   "answer": "4 times as much. After airing, 2 times.",
+   "explain": "1,800 ÷ 450 = 4. After ventilation, 900 ÷ 450 = 2. The classroom still holds more than outside, and much less than before.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "p1",
+   "context": "This problem compares a measured level in a room with the level outside, using a ratio.",
+   "why_maths": "A ratio shows how much more a room holds than the air outside, without needing to understand the unit."
+  },
+  {
+   "problem": "A fan uses 75 watts. An air conditioner uses 1,500 watts. How many fans use as much energy as one air conditioner? If both run for 8 hours and 1 kilowatt-hour of energy costs Rs 8, what does each cost? (1 kilowatt-hour is 1,000 watts for one hour.)",
+   "answer": "20 fans. The fan costs Rs 4.80. The air conditioner costs Rs 96.",
+   "explain": "1,500 ÷ 75 = 20 fans. A fan: 75 watts × 8 hours = 600 watt-hours, which is 0.6 kilowatt-hours, and 0.6 × 8 = Rs 4.80. An air conditioner: 1,500 × 8 = 12,000 watt-hours, which is 12 kilowatt-hours, and 12 × 8 = Rs 96.",
+   "math_unit": "math.measurement-basics.standard-units.L5",
+   "how": "e2",
+   "context": "This problem uses the power of a fan and an air conditioner to compare what each costs to run.",
+   "why_maths": "Multiplying power by hours gives the energy used. Multiplying that by the price gives the cost, so a family can compare ways to stay cool."
+  },
+  {
+   "problem": "A human hair is about 0.075 millimetres wide. A PM2.5 particle is at most 0.0025 millimetres across. At most, how many of these particles would fit side by side across one hair?",
+   "answer": "30 particles.",
+   "explain": "0.075 ÷ 0.0025 = 30. Multiply both numbers by 10,000 to get 750 ÷ 25 = 30.",
+   "math_unit": "math.fractions.decimal-operations.L5",
+   "how": "a3",
+   "context": "This problem uses very small lengths to see how tiny a fine smoke particle is.",
+   "why_maths": "Dividing one small length by another shows how many of the smaller thing fit across the larger, which is how scientists picture sizes we cannot see."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.air.L5",
+  "title": "Nothing Is Empty",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a room is ventilated: air in and air out",
+   "channel": "A school-science channel to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how warm air rises and leaves through a high opening while cooler air enters low down.",
+   "check": "No video id has been confirmed. Choose a clip that shows airflow arrows or smoke in a model room, and preview it first."
+  },
+  {
+   "title": "Courtyard houses and jaali screens of India",
+   "channel": "An architecture or heritage channel to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how courtyards, jaalis and thick walls keep Indian houses fresh without electricity.",
+   "check": "No video id has been confirmed. Choose a clip from an Indian architecture source and preview it first."
+  },
+  {
+   "title": "How termite mounds breathe",
+   "channel": "A nature-documentary or university channel to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a termite mound lets air flow through its walls and tunnels.",
+   "check": "No video id has been confirmed. Choose a clip that shows the mound's tunnels and preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tissue",
+   "item": "A roll of thin tissue paper or toilet paper",
+   "kind": "material",
+   "why": "For the tissue strips used to see which way air moves. A roll costs about Rs 10 to 40.",
+   "url": "",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1",
+    "ch1",
+    "ch2"
+   ],
+   "plan": "Instead, use thin strips of newspaper or a strip of thin plastic bag, 2 centimetres wide."
+  },
+  {
+   "id": "b-thermo",
+   "item": "A room thermometer, in degrees Celsius",
+   "kind": "tool",
+   "why": "To check how much warmer one room is than another and to test the fan. It costs about Rs 60 to 200.",
+   "url": "https://www.amazon.in/s?k=room+thermometer+celsius",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Instead, use the back of your hand. A room feels warmer if it is warmer by about 2 degrees."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch",
+   "kind": "tool",
+   "why": "To show floating particles in a beam and to test the model jaali. About Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "a3",
+    "ch2"
+   ],
+   "plan": "Instead, use the torch of a phone, or a beam of sun coming through a window."
+  },
+  {
+   "id": "b-box",
+   "item": "A shoebox or a small cardboard box",
+   "kind": "material",
+   "why": "To make the model house for the wind catcher and the jaali. Usually free from a shoe shop or a stationery shop.",
+   "url": "",
+   "used_in": [
+    "ch1",
+    "ch2"
+   ],
+   "plan": "Instead, use any empty cereal box or biscuit carton with the lid taped on."
+  },
+  {
+   "id": "b-card",
+   "item": "Stiff card or an old cardboard box, and tape",
+   "kind": "material",
+   "why": "To make the towers, screens and tubes. About Rs 20 to 40 for card and tape.",
+   "url": "https://www.amazon.in/s?k=clear+sticky+tape+roll",
+   "used_in": [
+    "ch1",
+    "ch2"
+   ],
+   "plan": "Instead, use the cardboard from an old box and strips of paper glued with flour paste."
+  },
+  {
+   "id": "b-fan",
+   "item": "A table fan, or a hand fan",
+   "kind": "tool",
+   "why": "For the fan test and as a steady breeze for the wind catcher and jaali challenges. Most homes have one.",
+   "url": "",
+   "used_in": [
+    "e2",
+    "ch1",
+    "ch2"
+   ],
+   "plan": "Instead, a grown-up can fan a folded newspaper in the same way, ten times each, from the same distance."
+  },
+  {
+   "id": "b-bowl",
+   "item": "A steel bowl and a jug",
+   "kind": "tool",
+   "why": "For the warm-room test and the fan test with wet hands and a wet cloth. Found in any kitchen.",
+   "url": "",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Instead, use any plastic bowl and a mug."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A notebook and a pencil",
+   "kind": "material",
+   "why": "For the tallies, the tables and the Fresh Air Week diary. About Rs 20 to 50.",
+   "url": "",
+   "used_in": [
+    "p1",
+    "a1",
+    "a2"
+   ],
+   "plan": "Instead, staple folded sheets of paper together."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards",
+   "kind": "print",
+   "why": "The game needs 2 sheets of A4 cut into 36 cards. Printing costs about Rs 10 to 20.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Instead, copy each card by hand onto squares of paper. It takes about 30 minutes."
+  },
+  {
+   "id": "b-book",
+   "item": "A book on traditional Indian houses and how they stay cool",
+   "kind": "book",
+   "why": "A parent can read from it aloud. Prices vary from about Rs 200 to 600.",
+   "url": "https://www.amazon.in/s?k=traditional+houses+of+india+book",
+   "used_in": [
+    "a1",
+    "ch2"
+   ],
+   "plan": "Instead, borrow a book from a school or city library, or look at photographs of courtyard houses online."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Top of the Door, Bottom of the Door: which way does the air go?",
+   "mins": 35,
+   "days": 1,
+   "question": "A warm room has its door open a hand-width. Does the air move the same way at the top, the middle and the bottom of the gap?",
+   "predict": "Before you test, guess. Will a tissue strip lean the same way at the top, the middle and the bottom of the gap, or different ways? Say why you think so.",
+   "fair_test": "The same kind of tissue strip is used at every height. The door is held open the same hand-width every time. The strip is held in the gap itself, and each height is tried three times, because one try could be spoiled by a draught. The fans in both rooms are switched off and the windows nearby are shut, so that only the warm air moves the strips.",
+   "results_table": [
+    "Height of the strip",
+    "Try 1: leans out, leans in or still",
+    "Try 2",
+    "Try 3",
+    "What most tries showed"
+   ],
+   "materials": [
+    {
+     "item": "a room warmer than the space outside its door, such as a bathroom after a warm bath",
+     "qty": 1
+    },
+    {
+     "item": "3 strips of thin tissue or toilet paper, each 2 centimetres wide and 15 centimetres long",
+     "qty": 3
+    },
+    {
+     "item": "a book or a wedge to hold the door open a hand-width",
+     "qty": 1
+    },
+    {
+     "item": "a room thermometer, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up fetches any hot water and does any cooking. The strip is held away from any stove, flame or hot pan.",
+   "record": "Fill in the table. Draw the doorway with arrows to show which way the air went at the top, the middle and the bottom. Then write what I think, what I saw and why. Last, write one thing this test cannot tell you.",
+   "context": "In this experiment you hold a tissue strip at three heights in a door gap. You find which way the air moves at each height, between a warm room and a cooler room.",
+   "setup": [
+    {
+     "art": "A bathroom door open a hand-width with a thin tissue strip held at the bottom of the gap and leaning in towards the bathroom.",
+     "caption": "1. Open the door a hand-width and hold a tissue strip near the floor."
+    },
+    {
+     "art": "The same doorway with a grown-up holding a strip at the top of the gap leaning out into the hall.",
+     "caption": "2. Hold a strip at the top of the gap, as high as a grown-up can reach."
+    },
+    {
+     "art": "The same doorway with a strip at waist height hanging straight down.",
+     "caption": "3. Hold a strip at waist height in the middle of the gap."
+    },
+    {
+     "art": "A drawing of a doorway with arrows going in at the bottom and out at the top.",
+     "caption": "4. Draw the doorway and the arrows you saw."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Choose the warm room. A grown-up makes it warm: use the bathroom right after a warm bath, or the kitchen 10 minutes after cooking, with the stove off. If neither is warm today, a grown-up puts a bucket of hot water in the shut bathroom for 10 minutes. Switch off all fans and shut the windows near the door. Check with your hand or a thermometer that the room is warmer than the hall by at least 2 degrees.",
+     "say": "We need a room that is warmer than the space outside it. Hold your hand in the room and then in the hall. Which one is warmer?",
+     "kid": "Find the warm room. Switch off the fans. Check that it is warmer than the hall.",
+     "adult": true,
+     "parent": "The test works when the room is at least 2 or 3 degrees warmer than the space outside its door. On a very hot day, when the hall is as warm as the bathroom, the strips may hardly move. Then use the bucket of hot water, or cook first. Keep the child clear of the hot water and the stove."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Tear three tissue strips, each 2 centimetres wide and 15 centimetres long. Open the door a hand-width and hold it there with a book. Ask for the prediction and the reason. Write both at the top of the paper.",
+     "say": "If we hold a strip in the gap, which way will it lean at the top, the middle and the bottom? Why do you think so?",
+     "kid": "Tear three strips. Guess which way each will lean. Write your guess and your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which do you think is heavier, warm air or cool air?",
+       "good": [
+        "Cool air is heavier, because the particles in warm air spread further apart.",
+        "Warm air is lighter."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The strips will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Hold one strip by its end in the middle of the gap, at waist height, so that the rest hangs down. Watch which way the free end leans, and write out, in or still. Then hold a strip a hand above the floor. Last, a grown-up holds a strip at the top of the gap, as high as they can reach. Try each height three times and write the results.",
+     "say": "Which way does the strip lean at the bottom? In the middle? At the top?",
+     "kid": "Hold the strip at three heights. Write which way it leans each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Air is leaving the room at one height and entering at another. Why does it not just go one way?",
+       "good": [
+        "Air that goes out at the top has to be replaced by air that comes in at the bottom.",
+        "Air cannot keep leaving unless other air comes in."
+       ]
+      }
+     ],
+     "parent": "Expect the top strip to lean out of the warm room. Expect the bottom strip to lean in. Expect the middle strip to hang almost still. If every strip hangs still, the room is not warm enough, or a fan or a window is stirring the air. Make the room warmer or shut the windows and try again."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Draw the doorway and draw an arrow for the top, the middle and the bottom. Ask your child to write what I think, what I saw and why. Then ask what this test cannot tell us.",
+     "say": "Where did the air go out? Where did it come in? What do you think made it move?",
+     "kid": "Draw the doorway with arrows. Write what I think, what I saw and why. Then write one thing this test cannot tell you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "This test used one door and one warm room. What can it not tell you?",
+       "good": [
+        "What the air does in a room with no warm source.",
+        "How fast the air moves.",
+        "Whether the air is fresh or stale."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "At a door gap the top strip leans out of the warm room and the bottom strip leans in. Why?",
+      "options": [
+       "Warm air is lighter, so it leaves at the top while cooler air comes in below",
+       "The wind always blows out of a doorway",
+       "Air is heavier at the top of a room"
+      ],
+      "a": 0,
+      "why": "Warm air is lighter than cool air, so it gathers high and flows out at the top. Cooler air comes in low to take its place. Choosing 'the wind blows out' ignores that the fans and windows were off."
+     },
+     "parent": "This was a rough test with a strip of paper. It cannot say how much air moved. If your strips did not follow the pattern, that is a real result. Ask what could have stirred the air, and try a warmer room."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The fan test: does a fan cool the air, or cool you?",
+   "mins": 25,
+   "days": 1,
+   "question": "When a fan runs, does the air in the room get cooler, or does the fan only make your skin feel cooler?",
+   "predict": "Before you test, guess. Will a thermometer in the fan's breeze read cooler than one out of the breeze? Will a wet hand feel cooler than a dry hand? Say why you think so.",
+   "fair_test": "The two thermometer readings are taken at the same height, in the same room, after the same waiting time of three minutes. The only difference is whether the fan's breeze reaches the thermometer. Wet hand and dry hand are the same hand size on the same arm, held the same distance from the fan. Each reading is taken twice, because one reading could be a slip.",
+   "results_table": [
+    "Test",
+    "Reading or feeling",
+    "Second try",
+    "What I think it means"
+   ],
+   "materials": [
+    {
+     "item": "a table fan or a ceiling fan that works",
+     "qty": 1
+    },
+    {
+     "item": "a room thermometer in degrees Celsius, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a small cloth or a piece of tissue",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep fingers and the thermometer well away from the moving blades. With a ceiling fan, stand on the floor below it and do not stand on a stool.",
+   "record": "Fill in the table. Then write what I think, what I saw and why. Last, write what this test cannot tell you.",
+   "context": "In this experiment you use a thermometer and your hands to test whether a fan cools the air or only cools you.",
+   "setup": [
+    {
+     "art": "A thermometer standing on a shelf in the breeze of a table fan, and another standing on a shelf out of the breeze.",
+     "caption": "1. Put one thermometer in the breeze and one out of it, at the same height."
+    },
+    {
+     "art": "A child holding one wet hand and one dry hand in the breeze of a fan.",
+     "caption": "2. Wet the back of one hand. Hold both hands in the breeze."
+    },
+    {
+     "art": "A thermometer with a wet cloth wrapped around its bulb, standing in the breeze beside a dry thermometer.",
+     "caption": "3. Wrap a wet cloth around the bulb of one thermometer."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 10,
+     "do": "Switch the fan off and wait 3 minutes. Put one thermometer on a shelf where the fan's breeze will reach it. Put the other at the same height, out of the breeze. Switch the fan on. After 3 minutes, read both and write the numbers. Do it twice.",
+     "say": "Do you think the thermometer in the breeze will read cooler? Why do you think so?",
+     "kid": "Put the thermometers at the same height. Switch on the fan. Read both after 3 minutes.",
+     "adult": false,
+     "parent": "Expect both thermometers to read within about half a degree of each other, because a fan does not cool the air. A fan can even warm the room very slightly, since its motor makes some heat. If you have only one thermometer, read it in the breeze, then out of the breeze after waiting 3 minutes each way. If you have no thermometer at all, skip to the next step."
+    },
+    {
+     "id": "e2s2",
+     "mins": 7,
+     "do": "Wet the back of one hand with water from the bowl. Keep the other hand dry. Hold both hands in the fan's breeze, side by side, for one minute. Say which hand feels cooler. Then switch off the fan and notice what happens.",
+     "say": "Which hand feels cooler? Why do you think so? What is the water doing?",
+     "kid": "Wet one hand. Hold both in the breeze for a minute. Which feels cooler?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the wet hand feel so much cooler?",
+       "good": [
+        "The water dries into the air, which is called evaporation, and takes heat from the skin.",
+        "The fan makes the water dry faster."
+       ]
+      }
+     ],
+     "parent": "The wet hand feels much cooler, even on a humid day, though the difference is smaller. Evaporation takes heat from the skin. This is the same thing sweat does."
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Wrap a small damp cloth around the bulb of the thermometer, and put it in the breeze. Put the dry thermometer beside it. After 3 minutes, read both. If you have no thermometer, hold the damp cloth against your wrist in the breeze. Then hold a dry cloth there. Say which feels cooler.",
+     "say": "Which reads cooler, the wet one or the dry one? What is making the difference?",
+     "kid": "Wrap a damp cloth around one thermometer. Read both after 3 minutes.",
+     "adult": false,
+     "parent": "Expect the wet-bulb thermometer to read cooler by about 1 to 4 degrees, more on a dry day and less on a very humid one."
+    },
+    {
+     "id": "e2s4",
+     "mins": 3,
+     "do": "Look at the table. Ask your child to write what I think, what I saw and why. Ask what this test cannot tell us.",
+     "say": "Did the fan cool the air? What did it do?",
+     "kid": "Write what I think, what I saw and why. Then write one thing this test cannot tell you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A fan is switched on in an empty room all day. Is that a good use of electricity?",
+       "good": [
+        "No, because a fan cools people and not empty rooms.",
+        "A fan only helps people who are in its breeze."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "The air in a room reads 32 degrees with the fan off and 32 degrees with the fan on. Why does the fan still feel cooling?",
+      "options": [
+       "Moving air helps sweat dry, which takes heat from the skin",
+       "The fan cools the air only near your face",
+       "The thermometer is broken"
+      ],
+      "a": 0,
+      "why": "A fan does not change the air temperature. It helps sweat dry faster, and drying takes heat from your skin. Choosing 'cools the air near your face' ignores the thermometer."
+     },
+     "parent": "This test was in one room on one day. It cannot say how a fan behaves at 40 degrees in dry heat, where scientists still disagree. It also cannot show how much electricity each way costs."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Air through our home: find the ways in and the ways out",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you walk through your home with a tissue strip. You find every way air can enter or leave each room. Then you test whether two openings move more air than one.",
+   "materials": [
+    {
+     "item": "a tissue strip, 2 centimetres wide and 15 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a table fan, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw a plan of your home, test the openings with a tissue strip and mark the best and worst rooms."
+    }
+   ],
+   "record": "A sketch of your home with an arrow for every way in and every way out. Note which room has two openings on different walls.",
+   "setup": [
+    {
+     "art": "A simple sketch plan of a flat with rooms, windows, doors and a ventilator, drawn in pencil.",
+     "caption": "1. Draw a plan of your home with every window, door and ventilator marked."
+    },
+    {
+     "art": "A child holding a tissue strip at an open window with the strip leaning inward.",
+     "caption": "2. Hold a tissue strip in each opening and see which way it leans."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 7,
+     "do": "Draw a simple plan of your home. Mark each room, and each window, door and ventilator. Count the openings of each room and write the number in the room.",
+     "say": "Which room do you think has the best air? Which has the worst? Why?",
+     "kid": "Draw a plan of your home. Mark every window, door and ventilator. Count them.",
+     "adult": false,
+     "parent": "A plan does not have to be accurate. A box for each room is enough."
+    },
+    {
+     "id": "a1s2",
+     "mins": 12,
+     "do": "Go to one room and close all its windows. Open one window and hold a tissue strip in it. Then open another window on a different wall as well, and hold the strip in both. Write which way the strip leans at each. If the day is still and nothing moves, put a table fan in one window facing out. Try the other window with the strip.",
+     "say": "Does the strip move more with one window open or with two? What do you think is happening?",
+     "kid": "Test one window, then two windows on different walls. Write what the strip does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a room with windows on two walls feel fresher than a room with one window?",
+       "good": [
+        "Air can enter at one window and leave at the other.",
+        "Air needs a way in and a way out."
+       ]
+      }
+     ],
+     "parent": "On a still day with no breeze, cross-ventilation moves little. The fan acts as a model breeze, and a fan facing out pulls air in through the other opening."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Look at your plan. Colour in the rooms that have openings on two different walls. Ask your child which rooms need another opening, and where it should go.",
+     "say": "Which room needs another opening? Where would you put it? Why there?",
+     "kid": "Colour the rooms with openings on two walls. Mark where a new opening would help.",
+     "adult": false,
+     "parent": "A kitchen and a bathroom add the most to the air, so they matter most. Never block an opening that a gas heater or a stove depends on.",
+     "think": "Which room in your home would you change first, and what would you change?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Is my room stuffy? A feel, smell and mist check before and after airing",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you rate the air of a closed room by warmth, smell and damp. Then you open the windows for ten minutes and rate it again.",
+   "materials": [
+    {
+     "item": "a room that has been shut for several hours, such as a bedroom first thing in the morning",
+     "qty": 1
+    },
+    {
+     "item": "a steel tumbler of fridge-cold water",
+     "qty": 1
+    },
+    {
+     "item": "a thermometer, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Rate a shut room, air it for ten minutes and rate it again."
+    }
+   ],
+   "record": "A table with warmth, smell and mist, each rated from 1 to 5, before and after airing, and a sentence saying what changed.",
+   "setup": [
+    {
+     "art": "A child standing at a bedroom door, rating the smell and warmth on a card with numbers one to five.",
+     "caption": "1. Rate the air from 1 to 5 when you first walk in."
+    },
+    {
+     "art": "A steel tumbler of cold water on a table with small drops of water on its outside surface.",
+     "caption": "2. Set a cold steel tumbler on a table and look at it after five minutes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "First thing in the morning, before anyone airs the room, walk in. Rate warmth, smell and how heavy the air feels from 1 to 5 each. Put the cold tumbler on a table in the room and look at it after 5 minutes. Rate the drops on the outside from 0 to 3.",
+     "say": "How does the room feel? What do you notice about the smell? Are there drops on the tumbler?",
+     "kid": "Walk into the room. Rate warmth, smell and heaviness from 1 to 5. Look at the tumbler.",
+     "adult": false,
+     "parent": "Dew on the tumbler shows how much water vapour is in the air. On a dry day little forms, and that is fine. Use the warmth and smell ratings instead. Your sense of smell tires after a minute, so rate it as soon as you step in."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Open every window and door that leads outside for 10 minutes. Then go out and come in again. Rate warmth, smell and heaviness again. Put a dry cold tumbler on the table and look at it again after 5 minutes.",
+     "say": "What has changed? Was it the smell, the warmth or the damp?",
+     "kid": "Air the room for 10 minutes. Come back in and rate it again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think you smelled and felt in the first minute?",
+       "good": [
+        "Warmth, damp and smells from people and clothes.",
+        "Things that had been added to the air during the night."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 3,
+     "do": "Compare the two sets of ratings. Ask which changed most and why.",
+     "say": "Which rating changed most? Did you notice the difference at once?",
+     "kid": "Which changed most? Write one sentence.",
+     "adult": false,
+     "parent": "The same room you rated is the one that your child sleeps in. Sleeping with a window or a ventilator open, if it is safe, changes the numbers.",
+     "think": "People who stay in a room for a long time stop noticing the smell. Why might that matter?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Dust in the torch beam: where do the particles go?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you use a torch beam in a dim room to see tiny floating particles. You watch which way they drift when a window or a door is opened.",
+   "materials": [
+    {
+     "item": "a torch or the torch of a phone",
+     "qty": 1
+    },
+    {
+     "item": "a dim room with a window and a door",
+     "qty": 1
+    },
+    {
+     "item": "a clean dry cloth",
+     "qty": 1
+    },
+    {
+     "item": "a tissue strip",
+     "qty": 1
+    }
+   ],
+   "safety": "Anyone whose nose or chest reacts to dust should stand back. Shake the cloth gently.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Look at particles in a torch beam and watch where they drift when an opening is made."
+    }
+   ],
+   "record": "Draw the room with the beam, the window and the door, and arrows for the way the specks drifted.",
+   "setup": [
+    {
+     "art": "A dim room with a torch beam crossing it, and many small specks of dust shown in the beam.",
+     "caption": "1. Dim the room and shine the torch across it."
+    },
+    {
+     "art": "The same beam with the window opened and the specks drifting towards the open window.",
+     "caption": "2. Open the window and watch the specks in the beam."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Shut the curtains of a room so that it is dim. Switch on the torch and shine it across the room. The beam should cross the air about 2 metres in front of you. Look at the beam from the side. Write down what you see in it.",
+     "say": "What do you see in the beam? Where do you think the specks came from?",
+     "kid": "Shine the torch across the dim room. Look at the beam from the side.",
+     "adult": false,
+     "parent": "Even a clean room has specks floating in a torch beam. They are bits of dust, fibre and skin flakes. Each is tiny, but PM2.5 particles are far smaller still, and cannot be seen at all."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Shake the clean cloth gently in the beam, and look at the cloud of specks. Wait a minute and see how they settle. Then open the window and the door a hand-width, and watch which way the specks drift. Hold a tissue strip in the beam to check.",
+     "say": "Where do the specks go when the window opens? Which way does the strip lean?",
+     "kid": "Shake the cloth. Open the window and door. Watch which way the specks drift.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the specks drift in the way they do?",
+       "good": [
+        "The air is moving through the room, and the specks go with it.",
+        "Warm air leaves at the top and takes the specks with it."
+       ]
+      }
+     ],
+     "parent": "On a still day the specks may drift very slowly. They float for many minutes, which shows how light small particles are."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Draw the room with the beam and the open window, and draw arrows for the direction the specks drifted. Ask your child where else in the home particles like these could come from.",
+     "say": "What adds particles to the air of your home? What takes them away?",
+     "kid": "Draw the room and the arrows. Write one thing that adds particles to the air.",
+     "adult": false,
+     "parent": "This links to why smoke from cooking, coils and fires stays in the air. The finest particles float for hours and travel deep into the lungs.",
+     "think": "Smoke particles are thousands of times smaller than the specks you could see. What would that mean for how long they float?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Fresh Air Week: a diary of three rooms",
+   "days": 7,
+   "mins": 105,
+   "context": "In this project you check the air of three rooms every day for a week. You air them and find what a few small changes do to how fresh the rooms feel.",
+   "materials": [
+    {
+     "item": "a notebook",
+     "qty": 1
+    },
+    {
+     "item": "a steel tumbler for the cold-water test",
+     "qty": 1
+    },
+    {
+     "item": "a tissue strip",
+     "qty": 1
+    },
+    {
+     "item": "a thermometer, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Choose three rooms, draw a plan and rate the air of each."
+    },
+    {
+     "day": 2,
+     "mins": 12,
+     "what": "Rate the three rooms in the morning and again after airing."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Rate the three rooms in the morning and again after airing."
+    },
+    {
+     "day": 4,
+     "mins": 12,
+     "what": "Rate the three rooms in the morning and again after airing."
+    },
+    {
+     "day": 5,
+     "mins": 12,
+     "what": "Rate the three rooms in the morning and again after airing."
+    },
+    {
+     "day": 6,
+     "mins": 12,
+     "what": "Rate the three rooms in the morning and again after airing."
+    },
+    {
+     "day": 7,
+     "mins": 20,
+     "what": "Sum up the week and write a Fresh Air Plan for your family."
+    }
+   ],
+   "record": "A table with the three rooms across and the seven days down. For each, write warmth, smell and heaviness from 1 to 5, and note which windows were open. On day 7 write your Fresh Air Plan and what I think, what I saw and why.",
+   "setup": [
+    {
+     "art": "A notebook with a plan of a home and three rooms circled: a bedroom, a kitchen and a bathroom.",
+     "caption": "1. Choose three rooms and mark them on a plan."
+    },
+    {
+     "art": "A table in a notebook with rooms across the top and the days down the side, filled in with numbers.",
+     "caption": "2. Rule a table for the week."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "On day 1, choose three rooms, such as a bedroom, the kitchen and the bathroom. Draw a plan and mark the openings of each. First thing in the morning, rate the air of each room for warmth, smell and heaviness from 1 to 5. Guess which room will be the stuffiest and say why.",
+     "say": "Which of the three rooms do you think will have the worst air? What will make it so?",
+     "kid": "Choose three rooms. Draw a plan. Rate the air of each. Guess which is the stuffiest.",
+     "adult": false,
+     "parent": "Rate the air as soon as you step in, before your nose gets used to the smell. Never ask a child to sniff any fumes."
+    },
+    {
+     "id": "p1s2",
+     "mins": 60,
+     "do": "On days 2 to 6, rate each room first thing in the morning. Then open the windows and any ventilator for 10 minutes, and rate again. Write which windows were open and whether the day was windy. On two of the days, try one change in one room, such as a different window, and see if the rating changes.",
+     "say": "Which room changed the most after airing? What made the difference?",
+     "kid": "Rate each room before and after airing. Write what you changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which room needs the most help, and why?",
+       "good": [
+        "The one with the fewest openings or the most added to its air.",
+        "A kitchen or a bathroom, where cooking and bathing add to the air."
+       ]
+      }
+     ],
+     "parent": "Expect the rooms with openings on two walls to feel fresher. Ratings are opinions, so do the same person's rating each day. If the weather changes, write that down."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 7, look at all the numbers. Which room was always the stuffiest? Write a Fresh Air Plan for your home with three changes, such as where to open windows and when. Ask your child to write what I think, what I saw and why for the whole week.",
+     "say": "What do the numbers say? What three changes would you make to your home?",
+     "kid": "Write a Fresh Air Plan with three changes. Write what I think, what I saw and why.",
+     "adult": false,
+     "check": {
+      "t": "mcq",
+      "q": "A bedroom is the stuffiest room all week and has one small window on one wall. Which change would help the most?",
+      "options": [
+       "A second opening on a different wall, or a ventilator high up",
+       "A bigger bed",
+       "A ceiling fan, with the window shut"
+      ],
+      "a": 0,
+      "why": "Air needs a way in and a way out. A second opening, or a high ventilator, lets used air leave. A fan alone stirs the room's own air."
+     },
+     "think": "Whose air does your home use, and whose air does it send out?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A wind catcher for a shoebox house",
+   "mins": 35,
+   "context": "This is an engineering problem. Builders in Yazd in Iran and Hyderabad in Sindh raised towers to catch the wind. You design and test a model wind catcher on a shoebox house.",
+   "problem": "Design a wind catcher for a shoebox house that sends the most air through the house when a fan blows on it. There is more than one good answer.",
+   "constraints": [
+    "Use a shoebox with its lid on, one small outlet hole in a side wall near the top, and one tower on the lid.",
+    "The tower may be made of card and tape and no taller than 15 centimetres.",
+    "Set a table fan on its lowest speed 50 centimetres from the tower for every test.",
+    "Test each design three times and score the tissue strip at the outlet from 0 to 3."
+   ],
+   "materials": [
+    "a shoebox with a lid",
+    "stiff card, scissors or a craft knife for a grown-up, and tape",
+    "tissue strips, 2 centimetres wide",
+    "a table fan on low speed",
+    "a pencil and paper to write scores"
+   ],
+   "setup": [
+    {
+     "art": "A shoebox with a card tower on its lid and a small hole near the top of one side with a tissue strip taped above it.",
+     "caption": "1. Cut a small outlet hole near the top of a side wall and tape a tissue strip above it."
+    },
+    {
+     "art": "A table fan set 50 centimetres from a tower with arrows of wind going into the tower and out of the hole.",
+     "caption": "2. Set the fan 50 centimetres from the tower."
+    },
+    {
+     "art": "Four tower designs side by side: no tower, an open-sided tower, a tower with a scoop and a tower with a cross inside.",
+     "caption": "3. Build and test each design."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Read the problem together. Ask your child to guess which tower will move the most air through the box. Ask them to draw the tower they expect to do best.",
+     "say": "A wind catcher turns wind down into a house. Which tower shape do you think will send the most air out of the outlet? Why?",
+     "kid": "Guess which tower will work best. Draw it.",
+     "adult": false,
+     "parent": "The score is how far the tissue strip at the outlet leans out. Give 0 for none, 1 for a small flutter, 2 for a clear lean and 3 for a strong lean."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "A grown-up cuts the outlet hole and the tower hole in the lid. Build design A, with just a hole in the lid. Build design B, a tower with one open side facing the fan. Tape a tissue strip above the outlet hole.",
+     "say": "How is design B different from design A? What will the open side do to the wind?",
+     "kid": "Build design A and design B. Tape the strip above the outlet.",
+     "adult": true,
+     "parent": "Cutting card needs a grown-up with scissors or a craft knife."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 15,
+     "do": "Set the fan 50 centimetres away and switch it on at its lowest speed. Test design A three times and score the strip each time. Do the same for design B. Then build and test a third design of your own. Write all the scores.",
+     "say": "Which design moved the most air? What did the wind do inside your tower?",
+     "kid": "Test each design three times. Write the scores.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a tower with an opening facing the wind work better than a plain hole?",
+       "good": [
+        "The opening faces the wind, so wind is pushed into the shaft.",
+        "A tower reaches wind that is stronger higher up."
+       ]
+      }
+     ],
+     "parent": "Expect the tower with an opening facing the wind to score higher than the plain hole. If a plain hole scores as high, that is a real result. A shoebox is only a model, and a real house also needs an outlet."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Look at the scores together. Ask which design was best, and what your child would change next time.",
+     "say": "Which design worked best? What did it have that the others did not?",
+     "kid": "Which design worked best? Write why.",
+     "adult": false,
+     "parent": "Closing the outlet stops the air, because air needs a way in and a way out.",
+     "think": "A real wind catcher stands on a house with openings at the bottom. What would happen to your model if the outlet hole were closed?"
+    }
+   ],
+   "general": [
+    "Make a tower with one open side facing the wind, so the wind is pushed in.",
+    "Make a tower open on all four sides with a cross of card inside.",
+    "Make a plain hole in the lid, as a reference."
+   ],
+   "creative": [
+    "Add a slanted card scoop at the top of the tower that turns the wind down the shaft.",
+    "Make a tower with two shafts, one for air going down and one for air going up.",
+    "Make a tower that can turn to face the wind, on a pin through the lid.",
+    "Add a wet cloth inside the shaft, so that the air is cooled as the water dries."
+   ],
+   "your_turn": "Design your own tower and test it three times. Draw it and write its scores."
+  },
+  {
+   "id": "ch2",
+   "title": "A jaali for a window: let the air in and keep the sun out",
+   "mins": 35,
+   "context": "This is a design problem. A jaali lets air through and shades a room from direct sun, so you design and test model jaalis for a shoebox window.",
+   "problem": "Design a screen for a shoebox window that lets the most air through and blocks the most slanting torch light. There is more than one good answer.",
+   "constraints": [
+    "The window opening is about 8 centimetres by 8 centimetres at one end of a shoebox.",
+    "Use only things from home, such as card, plastic straws and tape.",
+    "The fan stands 50 centimetres in front, on its lowest speed. The torch shines from the side at about a 45 degree slant, 30 centimetres away.",
+    "Test each design three times. Score air from 0 to 3, and light from 0 to 3, and use air plus 3 minus light as the total."
+   ],
+   "materials": [
+    "a shoebox with a window cut in one end",
+    "stiff card and plastic straws",
+    "scissors or a craft knife for a grown-up, and tape",
+    "a small torch and a table fan",
+    "tissue strips and a sheet of white card"
+   ],
+   "setup": [
+    {
+     "art": "A shoebox with a square window cut in one end, with a thin card screen full of small holes taped over it.",
+     "caption": "1. Cut an 8 centimetre window in a shoebox and tape a screen over it."
+    },
+    {
+     "art": "A fan blowing at a screen with a tissue strip behind it leaning back.",
+     "caption": "2. Hold a tissue strip behind the screen and watch it lean in the fan's breeze."
+    },
+    {
+     "art": "A torch shining at an angle at a screen, with a white card behind it showing a patch of light.",
+     "caption": "3. Shine the torch from the side and look at the patch on the white card."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch2s1",
+     "mins": 5,
+     "do": "Read the problem together. Ask your child to guess which screen will keep out more slanting light and let through more air. One is thin card with holes. The other is a bundle of short straws.",
+     "say": "A jaali has many small holes and is thick. Which do you think will do better, a thin screen or a thick one? Why?",
+     "kid": "Guess which screen will work best. Draw it.",
+     "adult": false,
+     "parent": "The air score is how far a tissue strip behind the screen leans away from the fan: 0 for none and 3 for a strong lean. The light score is how bright a patch is on a white card behind the screen, from 0 for dark to 3 for bright."
+    },
+    {
+     "id": "ch2s2",
+     "mins": 10,
+     "do": "A grown-up cuts the window in the shoebox. Build design A, an open window with no screen. Build design B, a screen of thin card with many small holes. Build design C, a bundle of plastic straws cut to 4 centimetres and packed side by side to fill the window.",
+     "say": "How are the three screens different? Which has holes that are long and thin?",
+     "kid": "Build designs A, B and C. Tape each over the window.",
+     "adult": true,
+     "parent": "Cutting card and straws needs a grown-up with scissors or a craft knife."
+    },
+    {
+     "id": "ch2s3",
+     "mins": 15,
+     "do": "Test each design three times. First, switch on the fan and hold a tissue strip behind the screen, and score the air from 0 to 3. Then switch off the fan. Shine the torch from the side at about a 45 degree slant. Hold white card behind the screen and score the light from 0 to 3. Write all the scores and work out each total.",
+     "say": "Which design let through the most air? Which blocked the most light? Is it the same one?",
+     "kid": "Test air and light for each design. Write the scores.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a thick screen block slanting light and still let air through from the front?",
+       "good": [
+        "Air goes straight through the tubes, and slanting light is stopped by the sides of the tubes.",
+        "Light travels in straight lines and is blocked by the sides of the holes."
+       ]
+      }
+     ],
+     "parent": "Expect the open window to let most air and most light. Expect the thin screen to let less of both. Expect the straw bundle to block much of the slanting light and still let air through from the front. If your results differ, say so and ask why. This is a model on one day and cannot tell how a real stone jaali stays cool."
+    },
+    {
+     "id": "ch2s4",
+     "mins": 5,
+     "do": "Look at the totals. Ask which design scored highest and what your child would change to score higher.",
+     "say": "Which design had the highest total? What did it give up to get it?",
+     "kid": "Which design scored highest? Write why.",
+     "adult": false,
+     "parent": "No design is best for every house. A window that must give a view will be different from one that must keep out strong sun.",
+     "think": "A real jaali also hides the people inside from view. How could you test that?"
+    }
+   ],
+   "general": [
+    "Use a thin card with many small holes, as a simple jaali.",
+    "Use a bundle of straws packed side by side, so that the screen is thick.",
+    "Use an open window with no screen as a reference."
+   ],
+   "creative": [
+    "Use thin card slats set at a slant, like the slats of a blind, so that air passes and slanting light does not.",
+    "Make a screen with a pattern of holes that you like, and see how it throws light on the floor.",
+    "Make a screen thick at the top and thin at the bottom, so it shades from high sun and gives a view at eye level.",
+    "Add a second screen behind the first, with its holes in different places."
+   ],
+   "your_turn": "Design your own screen and test it three times for air and for light. Draw it and write its total."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Fresh Air Plan: a card game of houses and events",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game. Each player builds a house plan from four kinds of card. Then you face events like a crowd, a monsoon week or a smoky kitchen. A house plan scores when it has the right kind of card and you can say why it helps.",
+   "setup": [
+    {
+     "art": "A table with 24 plan cards and 12 event cards cut out from a printed sheet and shuffled in two piles.",
+     "caption": "1. Cut out the 36 cards. Shuffle the plan cards and the event cards in two piles."
+    },
+    {
+     "art": "Each player with four plan cards laid face up in a row, which is their house plan.",
+     "caption": "2. Deal four plan cards to each player. Lay them face up as your house plan."
+    },
+    {
+     "art": "An event card read aloud, and players pointing at the matching cards in their plans.",
+     "caption": "3. Read an event aloud. Everyone checks their plan."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 plan cards",
+     "items": [
+      "WAY IN. A window on the side the wind comes from.",
+      "WAY IN. A door opened a hand-width.",
+      "WAY IN. A courtyard open to the sky in the middle of the house.",
+      "WAY IN. A tower on the roof that sends the wind down into the rooms.",
+      "WAY IN. A low window on the shaded side of the house.",
+      "WAY IN. A jaali screen on a veranda wall that lets air through.",
+      "WAY OUT. A ventilator high on the wall.",
+      "WAY OUT. An exhaust fan set in an outside wall.",
+      "WAY OUT. An opening at the top of a tall stairwell.",
+      "WAY OUT. A clay jaali block high on the wall.",
+      "WAY OUT. A small window at the top of the room that opens.",
+      "WAY OUT. A shaft or chimney through the roof.",
+      "SMOKE FIX. A chimney that leads chulha smoke out through the roof.",
+      "SMOKE FIX. A chimney hood above the stove.",
+      "SMOKE FIX. Cooking in the veranda or the open air.",
+      "SMOKE FIX. A gas stove with a window open.",
+      "SMOKE FIX. Incense lit beside an open window.",
+      "SMOKE FIX. A mosquito net in place of a burning coil.",
+      "DAMP FIX. Clothes dried in the sun and breeze.",
+      "DAMP FIX. A ventilator in the bathroom.",
+      "DAMP FIX. Mattresses and pillows dried in strong sun.",
+      "DAMP FIX. The bathroom floor wiped dry and the door opened.",
+      "DAMP FIX. A cupboard opened to the air on a dry day.",
+      "DAMP FIX. A lid on the pot while cooking, so less steam leaves it."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 event cards",
+     "items": [
+      "EVENT. Evening cooking on a wood fire begins. Needs a SMOKE FIX.",
+      "EVENT. The monsoon starts and the clothes will not dry. Needs a DAMP FIX.",
+      "EVENT. A hot afternoon and no breeze. Needs a WAY OUT, so warm air can leave from the top.",
+      "EVENT. A crowd arrives for a festival. Needs a WAY IN and a WAY OUT.",
+      "EVENT. A hot bath has filled the bathroom with steam. Needs a DAMP FIX.",
+      "EVENT. Someone lights incense in the evening. Needs a SMOKE FIX.",
+      "EVENT. A strong breeze starts from the west. Needs a WAY IN.",
+      "EVENT. The power goes off at night and the fans stop. Needs a WAY IN and a WAY OUT.",
+      "EVENT. Frying fills the kitchen with oil smoke. Needs a SMOKE FIX.",
+      "EVENT. Mosquito season begins and a family wants a safe way to sleep. Needs a SMOKE FIX.",
+      "EVENT. A cold night with a gas heater in a room. Needs a WAY IN and a WAY OUT.",
+      "EVENT. A mattress smells damp and musty. Needs a DAMP FIX."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player and a column for each of the 12 events",
+     "items": [
+      "Player name.",
+      "Events 1 to 12, with a mark for each point.",
+      "Total points."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the plan cards and the event cards in two separate piles. Deal four plan cards to each player and lay them face up in a row. This is your house plan. Put the rest of the plan cards face down as the draw pile. Put the event cards face down in a pile.",
+    "On each round, one player turns over the top event card and reads it aloud. The reader changes each round.",
+    "Every player checks their house plan for the kind of card that the event needs. A player who has one says in a sentence why it helps, and scores one point for each kind they have. If you cannot say why, you do not score.",
+    "A player who has no matching card scores nothing and must swap. Take the top plan card from the draw pile and put it in place of any card in your plan. Put the old card under the draw pile.",
+    "At the end of each round, every player may swap one card in their plan with the top card of the draw pile. Keep the better one. The other goes under the pile.",
+    "Two cards of a kind may both be good answers. If two players disagree, a parent decides, and a good reason counts more than a fixed answer.",
+    "A round is one event for every player. The game ends after all 12 events.",
+    "The player with the most points wins. If points are equal, the winners share."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 36 cards. Shuffle the plan cards and the event cards in two piles. Deal four plan cards to each player and lay them face up. Put the rest as the draw pile.",
+     "say": "Each of you is building a house plan with four cards. What kinds of card do you want in your plan, and why?",
+     "kid": "Cut out the cards. Deal four plan cards. Lay them face up.",
+     "adult": false,
+     "parent": "Cut the cards before the game, or let the older child do it. Small cards are not for children under five."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Turn over an event card and read it aloud. Everyone checks their plan, scores their points and says why. Swap as the rules say. Play all 12 events.",
+     "say": "What does this event need? Which card in your plan helps, and why does it help?",
+     "kid": "Read an event. Check your plan. Say why a card helps.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A cold night with a gas heater: why does the room need both a way in and a way out?",
+       "good": [
+        "Fresh air must come in and used air must leave.",
+        "A flame needs air, and fumes must have a way out."
+       ]
+      }
+     ],
+     "parent": "The reasons are the learning. A ceiling fan is not a card, because a fan alone brings no air in. A cold night with a gas heater is a real danger, so ask the child why a way in and a way out matter.",
+     "think": "Which kind of card did you keep needing? Which kind did you never need?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Talk about which events were easy and which were hard, and which cards you swapped most.",
+     "say": "Which event was hardest to plan for? Which card was most useful?",
+     "kid": "Count your points. Which event was hardest?",
+     "adult": false,
+     "parent": "No plan covers every event. That is true of real houses, too."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Fresh air, warm air and smoke (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what builds up in a shut room, why warm air goes up, and what windows, ventilators and fans do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A class sits in a shut room for an hour. Which two things build up in the air?",
+     "opts": [
+      "Nitrogen and neon",
+      "Warmth and water vapour",
+      "Oxygen and hydrogen"
+     ],
+     "a": 1,
+     "why": "People give out warmth, water vapour and carbon dioxide, and smells. The nitrogen stays the same and the oxygen falls only a little.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The air we breathe out holds more ____ dioxide than the air we breathe in.",
+     "a": [
+      "carbon"
+     ],
+     "why": "Our bodies use oxygen and give out carbon dioxide. A shut room collects it.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A stuffy room is a room that has run out of oxygen.",
+     "a": false,
+     "why": "False. The oxygen falls only a little. Warmth, damp, smells and carbon dioxide are what build up.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a house to what it does.",
+     "pairs": [
+      [
+       "Window",
+       "lets air in and out, along with light"
+      ],
+      [
+       "Ventilator",
+       "lets warm used air out near the ceiling"
+      ],
+      [
+       "Exhaust fan",
+       "pushes kitchen or bathroom air outside"
+      ],
+      [
+       "Ceiling fan",
+       "stirs the air and helps sweat dry"
+      ]
+     ],
+     "a": "as given",
+     "why": "Windows and ventilators are openings. An exhaust fan moves air out. A ceiling fan only stirs the air already in the room.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what it does to the air of a room.",
+     "cats": [
+      "Moves air out of the room",
+      "Only stirs the air in the room"
+     ],
+     "items": [
+      [
+       "a ventilator high on the wall",
+       "Moves air out of the room"
+      ],
+      [
+       "a table fan pointed at you",
+       "Only stirs the air in the room"
+      ],
+      [
+       "an exhaust fan in the wall",
+       "Moves air out of the room"
+      ],
+      [
+       "a ceiling fan in a shut room",
+       "Only stirs the air in the room"
+      ],
+      [
+       "a chimney hood over the stove",
+       "Moves air out of the room"
+      ]
+     ],
+     "a": "as given",
+     "why": "A ventilator, an exhaust fan and a chimney hood send air outside. A ceiling fan and a table fan move the air that is already there.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the freshest, coolest air near the floor of a hot room?",
+     "opts": [
+      "Cooler air is heavier and sinks",
+      "The floor makes cold air",
+      "Warm air is heavier than cool air"
+     ],
+     "a": 0,
+     "why": "Cool air is heavier, so it lies under the warm air. Warm air is lighter and gathers near the ceiling.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for the door-gap test.",
+     "a": [
+      "Warm the room and switch off the fans",
+      "Open the door a hand-width",
+      "Hold a tissue strip at the bottom, middle and top of the gap",
+      "Write which way each strip leans",
+      "Draw arrows for the air that you saw"
+     ],
+     "why": "You make a fair test first, then do it, then record what you saw, and then draw your conclusion.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A ventilator placed near the floor would let warm used air out best.",
+     "a": false,
+     "why": "False. Warm air rises, so used air collects near the ceiling. A ventilator is placed high to catch it.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which change gives a cook the least smoke on a wood chulha?",
+     "opts": [
+      "A small fan pointed at the cook",
+      "Shutting the kitchen door",
+      "A chimney that carries the smoke through the roof"
+     ],
+     "a": 2,
+     "why": "A chimney takes the smoke out of the room. A small fan moves the smoke around the cook, and a shut door keeps it in.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says a ceiling fan 'makes the air fresh'. What would you tell your friend?",
+     "lines": 2,
+     "a": "A ceiling fan only stirs the air that is already in the room. It helps you feel cooler by drying your sweat, but it brings in no new air. A window or a ventilator brings in fresh air.",
+     "why": "A strong answer says what a fan does and what it does not do.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A courtyard in the middle of a house lets warm air rise out and cooler air flow in below.",
+     "a": true,
+     "why": "True. Air warmed over the courtyard rises out of the house and draws cooler air in from the shaded rooms.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a doorway between a warm room and a cool hall. Add arrows for the air at the top and bottom.",
+     "a": "A doorway. A short arrow at the top points out of the warm room into the hall. A short arrow at the bottom points from the hall into the warm room.",
+     "why": "Warm, light air leaves at the top and cooler, heavier air comes in at the bottom.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Smoggy morning outside, crowded room inside.",
+     "views": [
+      {
+       "who": "A parent who worries about smog (an imagined view)",
+       "says": "On a smoky morning, keep the windows shut, because the street air has more fine particles than the room."
+      },
+      {
+       "who": "A teacher who worries about a crowded classroom (an imagined view)",
+       "says": "With 40 children, the room fills with germs and stale air quickly. We must open the windows."
+      }
+     ],
+     "ask": "Which would you choose, and what would you check before deciding?",
+     "a": "Answers vary. A strong answer weighs outdoor smoke against indoor germs and heat, and may suggest airing at a cleaner hour.",
+     "why": "Each view looks at a different harm. Scientists give different advice depending on which harm matters more.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A bedroom holds 27 cubic metres. Two windows let in 270 cubic metres an hour. How many air changes is that?",
+     "a": "10",
+     "why": "270 ÷ 27 = 10. The room's air is swapped 10 times in an hour.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which one makes the finest particles that reach deep into the lungs?",
+     "opts": [
+      "Water vapour from a bath",
+      "Wood burning on a chulha",
+      "A cool breeze"
+     ],
+     "a": 1,
+     "why": "Burning wood throws out tiny particles called PM2.5. Water vapour and a breeze are not particles of this kind.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Air changes, fans and smoke (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know about air in new situations, such as a stairwell, a bathroom with no gap and a mosquito coil.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A tall stairwell has an opening at the top. Why does it pull air up through the building?",
+     "opts": [
+      "The stairs make wind",
+      "Cool air is lighter than warm air",
+      "Warm air leaves at the top and draws cool air in"
+     ],
+     "a": 2,
+     "why": "Warm air rises and leaves through the top opening, and cooler air enters at the bottom to replace it. This is called the stack effect.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A room holds 40 cubic metres. 200 cubic metres of outside air pass through each hour. That is ____ air changes an hour.",
+     "a": [
+      "5"
+     ],
+     "why": "200 ÷ 40 = 5.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "An exhaust fan runs in a bathroom with the door shut tight and no gap. What happens?",
+     "opts": [
+      "It moves very little air, because no air can come in",
+      "It sucks in air through the walls",
+      "It moves twice as much air"
+     ],
+     "a": 0,
+     "why": "Air cannot leave unless other air can come in. With no inlet, the fan works against a closed space.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A fan cools the air in an empty room.",
+     "a": false,
+     "why": "False. A fan helps sweat dry, which cools a person. The air stays at the same temperature.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each source by what it mainly adds to a closed room.",
+     "cats": [
+      "Fine smoke particles",
+      "Water vapour",
+      "Carbon monoxide"
+     ],
+     "items": [
+      [
+       "a mosquito coil",
+       "Fine smoke particles"
+      ],
+      [
+       "wet clothes drying indoors",
+       "Water vapour"
+      ],
+      [
+       "a coal sigri burning in a shut room",
+       "Carbon monoxide"
+      ],
+      [
+       "an incense stick",
+       "Fine smoke particles"
+      ],
+      [
+       "steam from a hot bath",
+       "Water vapour"
+      ],
+      [
+       "a gas water heater in a tiny closed bathroom",
+       "Carbon monoxide"
+      ]
+     ],
+     "a": "as given",
+     "why": "Smouldering coils and incense release particles. Wet things and bath steam release water vapour. Burning fuel with too little air makes carbon monoxide.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a room with a window low down and a high ventilator.",
+     "a": [
+      "The room's air is warmed by people and cooking",
+      "Warm used air gathers under the ceiling",
+      "The warm air leaves through the ventilator",
+      "Outside air is drawn in through the window",
+      "The room airs itself"
+     ],
+     "why": "The warmth comes first, then the air rises and leaves, and cooler air enters to replace it.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each old idea to what it does.",
+     "pairs": [
+      [
+       "Courtyard",
+       "warm air rises out and cool air sinks in"
+      ],
+      [
+       "Jaali",
+       "shades from the sun and lets air pass"
+      ],
+      [
+       "Wind catcher",
+       "turns wind down into the rooms"
+      ],
+      [
+       "Wet khus mat in a window",
+       "cools hot dry air as the water dries"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each idea uses a simple fact about air, sun or water to keep a house fresh without a machine.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says: 'Opening the window is always the right thing to do.' Give one time when it may not be.",
+     "lines": 2,
+     "a": "On a very smoky or smoggy morning, the street air may have more fine particles than the room. In hot, dry wind, airing at midday may bring in heat.",
+     "why": "A strong answer names a real case where outdoor air is worse than indoor air.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "At the door gap the strip in the middle hardly moves. What does this tell you?",
+     "opts": [
+      "The strip is too heavy",
+      "Air changes direction there, so it is almost still",
+      "The room is cooler than the hall"
+     ],
+     "a": 1,
+     "why": "Air goes out at the top and in at the bottom, so somewhere between them it is almost still.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "A courtyard in a city flat building.",
+     "views": [
+      {
+       "who": "A flat builder (an imagined view)",
+       "says": "Land is costly. A courtyard wastes space, lets in rain and noise, and is hard to keep secure."
+      },
+      {
+       "who": "An architect who loves traditional houses (an imagined view)",
+       "says": "A small open shaft or stairwell can do the courtyard's work in a small space, and save electricity."
+      }
+     ],
+     "ask": "Would you add a small shaft to a new flat building, and what would you give up?",
+     "a": "Answers vary. A strong answer weighs space and cost against fresh air and lower electricity use.",
+     "why": "Both views are real trade-offs. A courtyard costs land and gives air, and a machine costs money to run and gives cooling.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a fan feel cooler on a dry day than on a sticky day?",
+     "opts": [
+      "A fan is stronger on dry days",
+      "Dry air is always colder",
+      "Sweat dries quickly in dry air, taking heat from the skin"
+     ],
+     "a": 2,
+     "why": "Drying sweat takes heat from the skin. Damp air takes up sweat slowly, so a fan helps less.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "An incense stick burns for 40 minutes. A mosquito coil burns for 8 hours. How many times longer does the coil burn?",
+     "a": "12",
+     "why": "8 hours is 480 minutes. 480 ÷ 40 = 12 times.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "All scientists agree that houseplants clean a room's air as well as an open window.",
+     "a": false,
+     "why": "False. Plants take up some vapours in sealed tests, but a room with any ventilation swaps its air far faster than plants can clean the air.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a kitchen with a window, a ventilator and an exhaust fan. Add arrows for used air leaving and fresh air entering.",
+     "a": "A kitchen with a ventilator or exhaust fan high on an outside wall near the stove. A window sits lower down on another wall. Arrows go in at the window and out at the ventilator or fan.",
+     "why": "Air needs a way in and a way out, and warm used air leaves best through a high opening.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why is a house with one big window on one wall stuffier than one with two small windows on different walls?",
+     "lines": 2,
+     "a": "Air needs a way in and a way out. Two windows on different walls let air flow through the room. One big window on one wall gives air nowhere to go.",
+     "why": "A strong answer says that air needs an inlet and an outlet on different walls.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Tests, trade-offs and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to weigh evidence about air, to design tests and to think about questions that scientists have not yet settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One study finds lower scores at 1,000 parts per million of carbon dioxide. Another finds none at 3,000. What is fair to say?",
+     "opts": [
+      "Carbon dioxide is always harmless",
+      "Not settled, and other things from people may matter",
+      "Carbon dioxide always lowers scores"
+     ],
+     "a": 1,
+     "why": "The results disagree, so nobody can yet say why. Other things that rise with carbon dioxide may be the cause.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A gas stove adds nothing at all to the air of a kitchen.",
+     "a": false,
+     "why": "False. A gas flame makes water vapour and a gas called nitrogen dioxide, which can irritate the airways.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A kitchen has a high ventilator and a low window. On which day is the flow weakest?",
+     "opts": [
+      "A day when it is cool outside",
+      "A day when it is very hot inside",
+      "A day when it is as warm outside as it is inside"
+     ],
+     "a": 2,
+     "why": "The stack effect depends on warm air being lighter than the air outside. If the outside is as warm as the room, the push nearly vanishes.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "One cubic metre is a box one metre long, one metre wide and one metre ____.",
+     "a": [
+      "high",
+      "tall"
+     ],
+     "why": "A cubic metre is the volume of a cube with sides one metre long.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A builder must cool a house in a hot dry city with no machine. Name two old ideas and what each does.",
+     "lines": 2,
+     "a": "A courtyard lets warm air rise out and cool night air sink in. A wind catcher turns wind down into the rooms. A jaali shades from the sun and lets air pass. A wet khus mat cools dry air as water dries.",
+     "why": "A strong answer names two ideas and says in a sentence what each does.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each problem to a low-cost fix.",
+     "pairs": [
+      [
+       "mosquitoes at night",
+       "a mosquito net, which makes no smoke"
+      ],
+      [
+       "a musty cupboard",
+       "drying in sun and fresh air"
+      ],
+      [
+       "steam in a bathroom",
+       "a ventilator and a dry floor"
+      ],
+      [
+       "chulha smoke in a kitchen",
+       "a chimney or cooking in the open"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each fix takes away the source or gives the air somewhere to go.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A new office is sealed tight with machines that bring in filtered air. The power fails. What is the main problem?",
+     "opts": [
+      "No fresh air comes in",
+      "Too much fresh air comes in",
+      "The air becomes cleaner"
+     ],
+     "a": 0,
+     "why": "A sealed building depends on its machines for every breath of fresh air. Open windows have no such weakness.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Gas stove or chulha.",
+     "views": [
+      {
+       "who": "A health planner (an imagined view)",
+       "says": "Give every family a gas stove. Smoke falls by about two-thirds, so health should improve."
+      },
+      {
+       "who": "A researcher who ran a large trial (an imagined view)",
+       "says": "Gas cut the smoke by about two-thirds, yet babies did not clearly do better. The smoke that remained or came from outside may matter."
+      }
+     ],
+     "ask": "What would you do next, and what would you measure?",
+     "a": "Answers vary. A strong answer says gas helps, that more may be needed, and suggests measuring smoke from other sources.",
+     "why": "Both views are fair, and the trial left the question partly open.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A room holds 30 cubic metres. One window brings in 90 cubic metres an hour. A second window doubles it. How many air changes an hour?",
+     "a": "6",
+     "why": "90 × 2 = 180 cubic metres an hour. 180 ÷ 30 = 6 air changes an hour.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "You want to know if your bedroom is stuffy at night. How could you test it with things at home?",
+     "lines": 2,
+     "a": "Walk in first thing in the morning and rate warmth and smell. Look for dew on a cold steel tumbler. Use a thermometer in the morning and after airing. Hold a tissue strip at the door gap.",
+     "why": "A strong answer names two or three things to measure before and after airing.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A clay jaali block in a stairwell works like what?",
+     "opts": [
+      "A fan that runs on sunlight",
+      "A ventilator that never needs opening or closing",
+      "A window with glass"
+     ],
+     "a": 1,
+     "why": "A jaali block has many small holes that let air pass all the time and break up the sun.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Ceiling fan, exhaust fan, ventilator, open window.",
+     "a": "The ceiling fan, because it only stirs the air in the room. The other three let air leave or enter.",
+     "why": "To freshen a room, air must be swapped with air outside. A ceiling fan does not swap air.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If the room and the hall are at the same temperature, the door-gap test shows the same strong pattern.",
+     "a": false,
+     "why": "False. The pattern needs a warmer room. With no difference in temperature, the strips hang almost still.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a model wind catcher on a house. Use arrows for wind coming in, going down the shaft, and used air leaving.",
+     "a": "A tower on the roof with an opening facing the wind, an arrow going down the shaft into the room, and an arrow leaving through an opening on another side or a high window.",
+     "why": "A wind catcher turns wind down into the house, and the air needs a way out too.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about air in houses that nobody can answer yet. Say how someone might start to test it.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks something like how much fresh air a room needs for children to think well, and suggests a test with different air changes.",
+     "why": "A strong answer is a real open question with a first step to test it.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A family sleeps in a shut bedroom and the air feels heavy by morning. What has mostly changed?",
+   "opts": [
+    "Almost all the oxygen has been used up",
+    "The nitrogen has turned into carbon dioxide",
+    "Carbon dioxide, water vapour, warmth and smells have built up"
+   ],
+   "a": 2,
+   "why": "Oxygen falls only a little. What builds up is carbon dioxide, damp, warmth and smells from bodies.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which action swaps the air in a room for air from outside?",
+   "opts": [
+    "Opening a window on each of two opposite walls",
+    "Switching on a ceiling fan in a shut room",
+    "Spraying a room freshener"
+   ],
+   "a": 0,
+   "why": "Ventilation needs a way in and a way out. A fan stirs the same air and a spray adds a scent.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Smoke from an incense stick rises straight up. Why?",
+   "opts": [
+    "Smoke is lighter than all air",
+    "Air warmed by the tip is lighter, and cooler air pushes it up",
+    "Smoke is a kind of air that has no weight"
+   ],
+   "a": 1,
+   "why": "Warm air is lighter. Cooler, heavier air slides under it and pushes it up, carrying the smoke.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A builder fits a ventilator near the floor of a tall room. What goes wrong?",
+   "opts": [
+    "The room gets too much light",
+    "The ventilator makes noise",
+    "Warm used air under the ceiling has no way out"
+   ],
+   "a": 2,
+   "why": "Warm used air gathers under the ceiling. A ventilator low down cannot let it out.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a small kitchen, which fixture best removes steam and cooking fumes before they spread?",
+   "opts": [
+    "A ceiling fan in the middle of the room",
+    "A chimney hood or an exhaust fan above the stove",
+    "A closed window"
+   ],
+   "a": 1,
+   "why": "A hood or an exhaust fan catches fumes at the source and sends them outside. A ceiling fan only stirs them around.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A ceiling fan runs in an empty room all afternoon. Compared with the fan off, what will a thermometer show?",
+   "opts": [
+    "About the same temperature",
+    "Much lower",
+    "Much higher"
+   ],
+   "a": 0,
+   "why": "A fan moves air and does not cool it. It cools a person by drying sweat. An empty room has no one to cool.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "You hold tissue strips at the top and bottom of a door gap between a warm kitchen and a cooler hall. What is likely?",
+   "opts": [
+    "Both lean into the kitchen",
+    "Both stay still",
+    "The top leans out of the kitchen and the bottom leans in"
+   ],
+   "a": 2,
+   "why": "Warm air is lighter and leaves at the top. Cooler air enters at the bottom.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A family burns a mosquito coil all night in a closed bedroom. What is the main worry?",
+   "opts": [
+    "Fine smoke particles build up and are breathed all night",
+    "The room will become too cold",
+    "The coil uses up the nitrogen"
+   ],
+   "a": 0,
+   "why": "A coil smoulders for hours and gives off fine particles that float in a shut room.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A cook uses a chulha with no chimney in a closed kitchen. Which change lowers the smoke she breathes the most?",
+   "opts": [
+    "A thicker pot",
+    "A chimney that carries the smoke out through the roof",
+    "A different colour of wood"
+   ],
+   "a": 1,
+   "why": "Smoke has to leave the room. A chimney or cooking in the open takes it away from the cook.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a courtyard house stay cooler at midday than a street in the same sun?",
+   "opts": [
+    "The courtyard makes shade for the street",
+    "Courtyards have no air",
+    "Warmed air rises out and draws air in from shaded rooms"
+   ],
+   "a": 2,
+   "why": "The courtyard acts like a chimney, and the rising air draws cooler air from the shaded rooms through the house.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A wind catcher turns wind down into the rooms. What must the house also have for it to work?",
+   "opts": [
+    "An opening where used air can leave",
+    "A tower that is closed on all sides",
+    "A fan inside"
+   ],
+   "a": 0,
+   "why": "Air cannot keep coming in unless the same amount goes out, so the house needs an outlet.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "On a very smoggy morning the street air holds more fine particles than a closed room. What do the experts say?",
+   "opts": [
+    "Always open every window",
+    "Advice differs, because smoke outside and crowded air inside are different harms",
+    "Always keep every window shut"
+   ],
+   "a": 1,
+   "why": "Air pollution scientists and infection scientists weigh different harms, and so give different advice.",
+   "outcome": 6
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "intro",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "ch2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

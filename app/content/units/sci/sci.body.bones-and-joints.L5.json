@@ -688,22 +688,25 @@
    "why_open": "Human bone heals without a scar, which is rare among our tissues, so some of the ability is there. Which signals are missing for regrowing a whole limb is being studied and is not known."
   }
  ],
- "sources": [
-  "Clopton Havers, 'Osteologia Nova' (1691)",
-  "John Belchier, 'An account of the bones of animals being changed to a red colour by aliment only', Philosophical Transactions (1736)",
-  "Julius Wolff, 'The Law of Bone Remodelling' (1892)",
-  "Harriette Chick and others, 'Studies of Rickets in Vienna 1919 to 1922', Medical Research Council (1923)",
-  "ICMR-National Institute of Nutrition, 'Nutrient Requirements for Indians' (2020) and 'Indian Food Composition Tables' (2017)",
-  "Gregory Kawchuk and others, 'Real-time visualization of joint cavitation', PLOS ONE (2015)",
-  "V. Chandran Suja and Abdul Barakat, 'A mathematical model for the sounds produced by knuckle cracking', Scientific Reports (2018)",
-  "Na Kyung Lee, Gerard Karsenty and others, 'Endocrine regulation of energy metabolism by the skeleton', Cell (2007)",
-  "Cassandra Diegel, Bart Williams and others, and Takeshi Moriishi, Toshihisa Komori and others, PLOS Genetics (2020)",
-  "Diane Slater, Peter O'Sullivan and others, 'Sit up straight: time to re-evaluate', Journal of Orthopaedic and Sports Physical Therapy (2019)",
-  "Mark Bolland and others, 'Calcium intake and risk of fracture: systematic review', BMJ (2015)",
-  "Ministry of Education, Government of India, 'School Bag Policy' (2020)",
-  "Council for the Indian School Certificate Examinations, Science syllabus for Class 5",
-  "Sushruta Samhita and Charaka Samhita, Sharira Sthana; Patanjali, Yoga Sutra 2.46; Brihadaranyaka Upanishad 3.9.28; Tao Te Ching 76"
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Clopton Havers, 'Osteologia Nova' (1691)",
+   "John Belchier, 'An account of the bones of animals being changed to a red colour by aliment only', Philosophical Transactions (1736)",
+   "Julius Wolff, 'The Law of Bone Remodelling' (1892)",
+   "Harriette Chick and others, 'Studies of Rickets in Vienna 1919 to 1922', Medical Research Council (1923)",
+   "ICMR-National Institute of Nutrition, 'Nutrient Requirements for Indians' (2020) and 'Indian Food Composition Tables' (2017)",
+   "Gregory Kawchuk and others, 'Real-time visualization of joint cavitation', PLOS ONE (2015)",
+   "V. Chandran Suja and Abdul Barakat, 'A mathematical model for the sounds produced by knuckle cracking', Scientific Reports (2018)",
+   "Na Kyung Lee, Gerard Karsenty and others, 'Endocrine regulation of energy metabolism by the skeleton', Cell (2007)",
+   "Cassandra Diegel, Bart Williams and others, and Takeshi Moriishi, Toshihisa Komori and others, PLOS Genetics (2020)",
+   "Diane Slater, Peter O'Sullivan and others, 'Sit up straight: time to re-evaluate', Journal of Orthopaedic and Sports Physical Therapy (2019)",
+   "Mark Bolland and others, 'Calcium intake and risk of fracture: systematic review', BMJ (2015)",
+   "Ministry of Education, Government of India, 'School Bag Policy' (2020)",
+   "Council for the Indian School Certificate Examinations, Science syllabus for Class 5",
+   "Sushruta Samhita and Charaka Samhita, Sharira Sthana; Patanjali, Yoga Sutra 2.46; Brihadaranyaka Upanishad 3.9.28; Tao Te Ching 76"
+  ]
+ },
  "playtest": {
   "note": "The deep part only. The main investigation needs only A4 or notebook paper, sticky tape and a stack of notebooks of equal size, and gives a clear result in any season. The vinegar bone on the second card is an optional extra for homes that use chicken, and takes about five days. Sun advice says never to let skin burn. The four posture exercises are safe on a dry floor with bare feet. Osteoporosis and rickets are described without fear. A later helper should make sure no question asks a child about an older relative's health.",
   "main_investigation": "The Hollow Tube Test: roll one sheet of paper into a wide tube, a second into a narrow tight roll and fold a third into a flat strip, stand or bridge each in the same way, and count how many notebooks each carries before it buckles, three tries each.",

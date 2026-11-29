@@ -671,26 +671,29 @@
    "why_open": "Trials show that blood sugar returns to normal in many people who lose a good deal of weight. Follow-up over five years shows that it creeps back for many. Whether the insulin-making cells fully recover is still being studied."
   }
  ],
- "sources": [
-  "India State-Level Disease Burden Initiative Collaborators, 'Nations within a nation: variations in epidemiological transition across the states of India, 1990 to 2016', The Lancet (2017)",
-  "Ranjit Mohan Anjana, Viswanathan Mohan and others, ICMR-INDIAB study, The Lancet Diabetes and Endocrinology (2023)",
-  "Chittaranjan Yajnik and John Yudkin, 'The Y-Y paradox', The Lancet (2004)",
-  "James Neel (1962), Nicholas Hales and David Barker (1992) and John Speakman (2008) on the origins of diabetes risk",
-  "Jerry Morris and others, 'Coronary heart-disease and physical activity of work', The Lancet (1953)",
-  "David Dunstan and others, 'Breaking up prolonged sitting reduces postprandial glucose and insulin responses', Diabetes Care (2012)",
-  "Herman Pontzer and others, 'Hunter-gatherer energetics and human obesity', PLOS ONE (2012)",
-  "Andrew Mente and others, PURE study, The Lancet (2018); Bruce Neal and others, Salt Substitute and Stroke Study, New England Journal of Medicine (2021)",
-  "International Institute for Population Sciences, National Family Health Survey 5 (2019 to 2021)",
-  "Ministry of Health and Family Welfare, Comprehensive National Nutrition Survey (2016 to 2018)",
-  "Harshpal Singh Sachdev and others, 'Haemoglobin thresholds to define anaemia in a national sample of healthy children and adolescents', The Lancet Global Health (2021)",
-  "ICMR-National Institute of Nutrition, 'Nutrient Requirements for Indians' (2020)",
-  "Ambady Ramachandran and others, Indian Diabetes Prevention Programme, Diabetologia (2006); Michael Lean, Roy Taylor and others, DiRECT trial, The Lancet (2018)",
-  "Randall Thompson and others, 'Atherosclerosis across 4000 years of human history: the Horus study', The Lancet (2013)",
-  "Geoffrey Rose, 'Sick individuals and sick populations', International Journal of Epidemiology (1985)",
-  "Albert Stunkard and others, 'An adoption study of human obesity', New England Journal of Medicine (1986)",
-  "World Health Organization, 'Guidelines on physical activity and sedentary behaviour' (2020)",
-  "Tirukkural 948; Bhagavad Gita 6.16 and 6.17; Sushruta Samhita and Charaka Samhita on madhumeha"
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "India State-Level Disease Burden Initiative Collaborators, 'Nations within a nation: variations in epidemiological transition across the states of India, 1990 to 2016', The Lancet (2017)",
+   "Ranjit Mohan Anjana, Viswanathan Mohan and others, ICMR-INDIAB study, The Lancet Diabetes and Endocrinology (2023)",
+   "Chittaranjan Yajnik and John Yudkin, 'The Y-Y paradox', The Lancet (2004)",
+   "James Neel (1962), Nicholas Hales and David Barker (1992) and John Speakman (2008) on the origins of diabetes risk",
+   "Jerry Morris and others, 'Coronary heart-disease and physical activity of work', The Lancet (1953)",
+   "David Dunstan and others, 'Breaking up prolonged sitting reduces postprandial glucose and insulin responses', Diabetes Care (2012)",
+   "Herman Pontzer and others, 'Hunter-gatherer energetics and human obesity', PLOS ONE (2012)",
+   "Andrew Mente and others, PURE study, The Lancet (2018); Bruce Neal and others, Salt Substitute and Stroke Study, New England Journal of Medicine (2021)",
+   "International Institute for Population Sciences, National Family Health Survey 5 (2019 to 2021)",
+   "Ministry of Health and Family Welfare, Comprehensive National Nutrition Survey (2016 to 2018)",
+   "Harshpal Singh Sachdev and others, 'Haemoglobin thresholds to define anaemia in a national sample of healthy children and adolescents', The Lancet Global Health (2021)",
+   "ICMR-National Institute of Nutrition, 'Nutrient Requirements for Indians' (2020)",
+   "Ambady Ramachandran and others, Indian Diabetes Prevention Programme, Diabetologia (2006); Michael Lean, Roy Taylor and others, DiRECT trial, The Lancet (2018)",
+   "Randall Thompson and others, 'Atherosclerosis across 4000 years of human history: the Horus study', The Lancet (2013)",
+   "Geoffrey Rose, 'Sick individuals and sick populations', International Journal of Epidemiology (1985)",
+   "Albert Stunkard and others, 'An adoption study of human obesity', New England Journal of Medicine (1986)",
+   "World Health Organization, 'Guidelines on physical activity and sedentary behaviour' (2020)",
+   "Tirukkural 948; Bhagavad Gita 6.16 and 6.17; Sushruta Samhita and Charaka Samhita on madhumeha"
+  ]
+ },
  "playtest": {
   "note": "The deep part only. The main investigation needs an iron kadai or iron dosa tawa, a steel vessel, tea leaves, water and a lemon, with a grown-up at the stove. The test tea is for looking at and is poured away. Backup for homes with no iron pan: put two clean iron nails, or a pinch of plain steel wool with no soap, into a tumbler of warm black tea for an hour. The darkening and the paling with lemon should be tried once at home before the unit is released, because the strength of the colour depends on the pan and the tea. Diabetes, body weight and anaemia are described without blame. No later question should ask a child about their own weight or about a relative's illness.",
   "main_investigation": "The Tea and Iron Test: simmer the same weak black tea for five minutes in an iron pan and in a steel vessel, compare the two colours in white cups, then squeeze lemon into the dark tea and watch it turn pale.",

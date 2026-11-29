@@ -632,17 +632,21 @@
    "why_open": "Harm has been linked to high levels in drinking water. Studies at low levels disagree with one another, and it is hard to measure how much fluoride each child really takes in."
   }
  ],
- "sources": [
-  "science: Standard dental anatomy and the science of tooth decay as given in dental textbooks (enamel, dentine, pulp, the fibres of the socket, plaque, loss and return of mineral).",
-  "science: Willoughby D. Miller, 1890, on mouth bacteria and acid. Robert Stephan, 1940s, on acid in plaque after sugar. Paul Keyes, 1960, on the conditions needed for decay.",
-  "science: Walter Loesche, 1976, and Philip Marsh, 1994, on the two accounts of plaque and decay.",
-  "science: Frederick McKay and H. Trendley Dean on fluoride and teeth. World Health Organization guideline for fluoride in drinking water. National Environmental Engineering Research Institute, Nagpur, on the Nalgonda technique.",
-  "science: World Health Organization, Global Oral Health Status Report, 2022.",
-  "science: Alfredo Coppa and colleagues, 2006, on drilled teeth from Mehrgarh. Moya Smith and Michael Coates on the origin of teeth. Tanya Smith on growth lines in teeth.",
-  "science: United States National Toxicology Program, 2024, review of fluoride and children's thinking scores.",
-  "texts: Charaka Samhita, Sutrasthana, chapter 5. Udana 1.1. Thirukkural 948. Tattvartha Sutra 5.21.",
-  "founder: DeepKids philosophy, writing rules and the combined rules file."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy, writing rules and the combined rules file."
+  ],
+  "science": [
+   "science: Standard dental anatomy and the science of tooth decay as given in dental textbooks (enamel, dentine, pulp, the fibres of the socket, plaque, loss and return of mineral).",
+   "science: Willoughby D. Miller, 1890, on mouth bacteria and acid. Robert Stephan, 1940s, on acid in plaque after sugar. Paul Keyes, 1960, on the conditions needed for decay.",
+   "science: Walter Loesche, 1976, and Philip Marsh, 1994, on the two accounts of plaque and decay.",
+   "science: Frederick McKay and H. Trendley Dean on fluoride and teeth. World Health Organization guideline for fluoride in drinking water. National Environmental Engineering Research Institute, Nagpur, on the Nalgonda technique.",
+   "science: World Health Organization, Global Oral Health Status Report, 2022.",
+   "science: Alfredo Coppa and colleagues, 2006, on drilled teeth from Mehrgarh. Moya Smith and Michael Coates on the origin of teeth. Tanya Smith on growth lines in teeth.",
+   "science: United States National Toxicology Program, 2024, review of fluoride and children's thinking scores.",
+   "texts: Charaka Samhita, Sutrasthana, chapter 5. Udana 1.1. Thirukkural 948. Tattvartha Sutra 5.21."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. The deep truth rests on the Eggshell Test, so the later helper must include plain water, sugar water and vinegar in it. Eggshell is a model: it is calcium carbonate and bubbles in acid, while enamel is calcium phosphate and dissolves far more slowly without bubbles. The experiment must say so. A real tooth must never be tested in the mouth with acid, and children should not be asked to hold sour drinks in the mouth.",
   "main_investigation": "The Eggshell Test: which liquid softens a shell? Break the clean, dry shell of one boiled egg into pieces of about the same size. Put one piece each into four small steel bowls or plastic cups: plain water, sugar water (2 teaspoons of sugar in half a cup of water), white vinegar, and a sour drink the family has, such as lemon juice in water or cola. The child predicts and gives a reason. Check at 10 minutes (bubbles), at 1 hour and at 24 hours, pressing each piece with a spoon. Use three pieces in each liquid if there is enough shell, because one piece can be a fluke. Day 1: set up and first two checks. Day 2: final check and record. Backup: if the vinegar shell is still hard after 24 hours, the vinegar is weak, so change it for fresh vinegar and wait one more day. Optional extra: coat half of one piece with fluoride toothpaste for a day before the vinegar, and say plainly that this result is often unclear.",
@@ -673,7 +677,49 @@
    "About as many bacterial cells as human cells in a body."
   ],
   "flashcard_words": [
-   "crown", "root", "socket", "gum", "incisor", "canine", "premolar", "molar", "milk teeth", "adult teeth", "wisdom teeth", "enamel", "mineral", "crystal", "calcium", "dentine", "pulp", "nerve", "bacteria", "plaque", "saliva", "sugar", "acid", "pH", "dissolve", "cavity", "decay", "remineralisation", "fluoride", "fluorosis", "toothpaste", "datun", "miswak", "dentist", "filling", "sealant", "X-ray", "braces", "root canal", "tusk", "fossil", "mammal", "cell"
+   "crown",
+   "root",
+   "socket",
+   "gum",
+   "incisor",
+   "canine",
+   "premolar",
+   "molar",
+   "milk teeth",
+   "adult teeth",
+   "wisdom teeth",
+   "enamel",
+   "mineral",
+   "crystal",
+   "calcium",
+   "dentine",
+   "pulp",
+   "nerve",
+   "bacteria",
+   "plaque",
+   "saliva",
+   "sugar",
+   "acid",
+   "pH",
+   "dissolve",
+   "cavity",
+   "decay",
+   "remineralisation",
+   "fluoride",
+   "fluorosis",
+   "toothpaste",
+   "datun",
+   "miswak",
+   "dentist",
+   "filling",
+   "sealant",
+   "X-ray",
+   "braces",
+   "root canal",
+   "tusk",
+   "fossil",
+   "mammal",
+   "cell"
   ]
  }
 }

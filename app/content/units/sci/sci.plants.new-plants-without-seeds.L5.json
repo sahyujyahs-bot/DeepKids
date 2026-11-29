@@ -342,7 +342,8 @@
     }
    ],
    "art": "A row of glass jars on a shelf, each with small green banana shoots on clear jelly, and an inset showing a tiny shoot tip on a fingertip.",
-   "context": "This card describes the laboratory form of vegetative reproduction and credits the Delhi scientists who grew plants from pollen."
+   "context": "This card describes the laboratory form of vegetative reproduction and credits the Delhi scientists who grew plants from pollen.",
+   "one_view": "Tissue culture itself is well tested and agreed. The one view given is a caution about how widely one clone is planted."
   },
   {
    "concept": "Other living beings copy themselves too: hydra, aphids, twins and Dolly the sheep",
@@ -630,23 +631,26 @@
    "why_open": "The fungus stays alive in soil for decades and no spray removes it. Plants with added resistance genes exist, and so do other varieties, but nobody knows yet which answer farmers and buyers around the world will take up, or how fast."
   }
  ],
- "sources": [
-  "Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. American Journal of Botany 45.",
-  "Haberlandt, G. (1902). Kulturversuche mit isolierten Pflanzenzellen. Sitzungsberichte der Akademie der Wissenschaften, Wien.",
-  "Guha, S. and Maheshwari, S. C. (1964). In vitro production of embryos from anthers of Datura. Nature 204.",
-  "Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. Science 150.",
-  "Went, F. W. and Thimann, K. V. (1937). Phytohormones. New York: Macmillan.",
-  "Stegemann, S. and Bock, R. (2009). Exchange of genetic material between cells in plant tissue grafts. Science 324.",
-  "Harper, J. L. (1977). Population Biology of Plants. London: Academic Press.",
-  "Muller, H. J. (1964). The relation of recombination to mutational advance. Mutation Research 1.",
-  "Lynch, A. J. J., Barnes, R. W., Cambecèdes, J. and Vaillancourt, R. E. (1998). Genetic evidence that Lomatia tasmanica is an ancient clone. Australian Journal of Botany 46.",
-  "Schmid-Siegert, E. and others (2017). Low number of fixed somatic mutations in a long-lived oak tree. Nature Plants 3.",
-  "Dale, J. and others (2017). Transgenic Cavendish bananas with resistance to Fusarium wilt tropical race 4. Nature Communications 8.",
-  "Clarke, E. (2012). Plant individuality: a solution to the demographer's dilemma. Biology and Philosophy 27.",
-  "Varahamihira, Brihat Samhita, chapter on Vrikshayurveda (the care of trees).",
-  "Isha Upanishad, opening peace verse. Milinda Panha. Plutarch, Life of Theseus 23.",
-  "Council for the Indian School Certificate Examinations, Science curriculum for Class 5, theme on plant reproduction. NCERT Science, Class 7, chapter on reproduction in plants."
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. American Journal of Botany 45.",
+   "Haberlandt, G. (1902). Kulturversuche mit isolierten Pflanzenzellen. Sitzungsberichte der Akademie der Wissenschaften, Wien.",
+   "Guha, S. and Maheshwari, S. C. (1964). In vitro production of embryos from anthers of Datura. Nature 204.",
+   "Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. Science 150.",
+   "Went, F. W. and Thimann, K. V. (1937). Phytohormones. New York: Macmillan.",
+   "Stegemann, S. and Bock, R. (2009). Exchange of genetic material between cells in plant tissue grafts. Science 324.",
+   "Harper, J. L. (1977). Population Biology of Plants. London: Academic Press.",
+   "Muller, H. J. (1964). The relation of recombination to mutational advance. Mutation Research 1.",
+   "Lynch, A. J. J., Barnes, R. W., Cambecèdes, J. and Vaillancourt, R. E. (1998). Genetic evidence that Lomatia tasmanica is an ancient clone. Australian Journal of Botany 46.",
+   "Schmid-Siegert, E. and others (2017). Low number of fixed somatic mutations in a long-lived oak tree. Nature Plants 3.",
+   "Dale, J. and others (2017). Transgenic Cavendish bananas with resistance to Fusarium wilt tropical race 4. Nature Communications 8.",
+   "Clarke, E. (2012). Plant individuality: a solution to the demographer's dilemma. Biology and Philosophy 27.",
+   "Varahamihira, Brihat Samhita, chapter on Vrikshayurveda (the care of trees).",
+   "Isha Upanishad, opening peace verse. Milinda Panha. Plutarch, Life of Theseus 23.",
+   "Council for the Indian School Certificate Examinations, Science curriculum for Class 5, theme on plant reproduction. NCERT Science, Class 7, chapter on reproduction in plants."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. The cards assume the child has already set up pieces of a plant in water and watched them for a week or more, so the lesson needs a lead time of about two weeks. Mint from a vegetable seller is the most reliable plant in any season. Shop potatoes are sometimes treated so that they do not sprout, so potato is a backup and not the main test. Potato berries and sprouted green potato skin are poisonous and are named as such. A blade is used to cut pieces, so an adult does the cutting.",
   "main_investigation": "With a Bud, Without a Bud: which piece can become a plant? The child cuts mint stems into pieces with a node and pieces with no node, stands at least five of each in separate tumblers of water on a bright windowsill, predicts which will grow, and checks for roots and shoots every two days for two weeks. Works in a city flat in any season. Backup if no mint: money plant pieces with and without a node, or potato pieces with and without an eye on damp cloth in a dark box.",
@@ -686,7 +690,2589 @@
    "Karthigai Deepam customs in Coimbatore, and pori urundai as a festival food."
   ],
   "flashcard_words": [
-   "reproduction", "vegetative reproduction", "sexual reproduction", "asexual reproduction", "seed", "pollen", "egg cell", "bud", "node", "cutting", "layering", "runner", "sucker", "tuber", "eye of a potato", "rhizome", "bulb", "clove", "slip", "crown", "plantlet", "cell", "gene", "totipotent", "auxin", "inherit", "clone", "variety", "seedling", "grafting", "sport", "virus", "fungus", "disease", "resistant", "plant breeder", "tissue culture", "identical twins", "individual", "genet", "ramet"
+   "reproduction",
+   "vegetative reproduction",
+   "sexual reproduction",
+   "asexual reproduction",
+   "seed",
+   "pollen",
+   "egg cell",
+   "bud",
+   "node",
+   "cutting",
+   "layering",
+   "runner",
+   "sucker",
+   "tuber",
+   "eye of a potato",
+   "rhizome",
+   "bulb",
+   "clove",
+   "slip",
+   "crown",
+   "plantlet",
+   "cell",
+   "gene",
+   "totipotent",
+   "auxin",
+   "inherit",
+   "clone",
+   "variety",
+   "seedling",
+   "grafting",
+   "sport",
+   "virus",
+   "fungus",
+   "disease",
+   "resistant",
+   "plant breeder",
+   "tissue culture",
+   "identical twins",
+   "individual",
+   "genet",
+   "ramet"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Reproduction",
+   "meaning": "Making new living beings of the same kind. A plant can do it by seeds or by pieces of itself.",
+   "example": "A banana plant makes new banana plants, and so does a mango tree.",
+   "art": "A plant with a small new plant growing beside it."
+  },
+  {
+   "term": "Vegetative reproduction",
+   "meaning": "Making a new plant from a piece of the parent, such as a stem, a root or a leaf, with no flower or seed.",
+   "example": "A mint stem in a tumbler of water grows roots and becomes a new mint plant.",
+   "art": "A mint stem in a clear cup with white roots at the bottom."
+  },
+  {
+   "term": "Sexual reproduction",
+   "meaning": "Making a new plant from a seed, which began when a male cell joined an egg cell. The seed carries instructions from two parents.",
+   "example": "A mustard plant grown from a mustard seed.",
+   "art": "A pollen grain reaching a flower and a seed forming."
+  },
+  {
+   "term": "Asexual reproduction",
+   "meaning": "Making young from one parent only, with no joining of cells from two parents. Plants, animals, fungi and bacteria can all do it.",
+   "example": "A bacterium dividing in two, and a hydra growing a bud.",
+   "art": "A single cell pinching in two."
+  },
+  {
+   "term": "Seed",
+   "meaning": "A small, tough package that holds a baby plant and some food. It began as an ovule in a flower.",
+   "example": "A moong seed, a mustard seed and a mango stone.",
+   "art": "Three seeds on a steel plate."
+  },
+  {
+   "term": "Pollen",
+   "meaning": "The yellow dust made by the stamens of a flower. It carries the male cells.",
+   "example": "The yellow powder on your finger after you touch a hibiscus.",
+   "art": "A fingertip with yellow dust on it."
+  },
+  {
+   "term": "Egg cell",
+   "meaning": "The cell inside a flower's ovule that joins with a male cell to make the first cell of a seed.",
+   "example": "Each mango flower has one ovule with one egg cell.",
+   "art": "An ovule with a round egg cell inside."
+  },
+  {
+   "term": "Bud",
+   "meaning": "A small growing point where cells keep dividing, which can make new stems and leaves.",
+   "example": "A potato eye is a bud, and so is the tip of a ginger finger.",
+   "art": "A potato with several eyes and a short shoot."
+  },
+  {
+   "term": "Node",
+   "meaning": "The place on a stem where a leaf joins. A node holds a bud.",
+   "example": "On a mint stem a pair of leaves joins at each node, and on a sugarcane each ring is a node.",
+   "art": "A mint stem with a node marked where two leaves join."
+  },
+  {
+   "term": "Cutting",
+   "meaning": "A piece of stem, with at least one node, cut from a plant and put in water or soil so that it grows roots.",
+   "example": "A rose stem as long as a pencil pushed into damp soil.",
+   "art": "A rose stem with three nodes, the lower half buried in a pot."
+  },
+  {
+   "term": "Layering",
+   "meaning": "Bending a branch down and burying the middle in soil so it grows roots while still joined to the plant.",
+   "example": "Jasmine growers near Madurai make new plants this way.",
+   "art": "A jasmine branch bent into the soil with roots at the buried part."
+  },
+  {
+   "term": "Runner",
+   "meaning": "A thin stem that grows along the ground and roots at its nodes, making a new plant at each one.",
+   "example": "Doob grass sends runners across a playground.",
+   "art": "A grass runner on the soil with tufts of leaves and roots at the nodes."
+  },
+  {
+   "term": "Sucker",
+   "meaning": "A new shoot that comes up from the base or the underground parts of the parent plant.",
+   "example": "Small banana plants around the foot of a big banana plant.",
+   "art": "A banana plant with two small shoots at its foot."
+  },
+  {
+   "term": "Tuber",
+   "meaning": "A swollen underground stem that holds food and has buds called eyes.",
+   "example": "A potato.",
+   "art": "A potato with three eyes marked."
+  },
+  {
+   "term": "Eye of a potato",
+   "meaning": "A small dent in the skin of a potato that holds a bud.",
+   "example": "A potato left in a basket grows pale shoots from its eyes.",
+   "art": "A potato with a pale shoot growing from one eye."
+  },
+  {
+   "term": "Rhizome",
+   "meaning": "A stem that grows sideways under the soil. It holds food and has buds.",
+   "example": "Ginger and turmeric.",
+   "art": "A ginger root with fingers and small buds at the tips."
+  },
+  {
+   "term": "Bulb",
+   "meaning": "A very short stem wrapped in thick leaf bases full of food.",
+   "example": "An onion cut from top to bottom shows the flat stem at the base and a small bud in the middle.",
+   "art": "An onion cut in half with the flat base and the small bud inside."
+  },
+  {
+   "term": "Clove",
+   "meaning": "One small bud, wrapped in food, that makes up part of a garlic bulb.",
+   "example": "One garlic clove pushed into soil grows a new garlic plant.",
+   "art": "A garlic bulb with one clove pulled out."
+  },
+  {
+   "term": "Slip",
+   "meaning": "A shoot twisted off a sweet potato that is planted as a new plant.",
+   "example": "Farmers plant slips from a sprouting sweet potato.",
+   "art": "A sweet potato with two leafy shoots rising from the top."
+  },
+  {
+   "term": "Crown",
+   "meaning": "The short piece of stem at the very top of a root vegetable, where its leaves grow.",
+   "example": "The part of a carrot where the green leaves come out.",
+   "art": "A carrot with the crown marked at the top."
+  },
+  {
+   "term": "Plantlet",
+   "meaning": "A tiny whole plant, with its own roots and leaves, that grows on a leaf or a stem of another plant.",
+   "example": "The small plants along the edge of a Bryophyllum leaf.",
+   "art": "A Bryophyllum leaf with small plants at the notches."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit that every plant and animal is built from. Most cells are too small to see without a microscope.",
+   "example": "A thin slice of onion skin under a microscope shows many separate cells.",
+   "art": "A slice of onion skin drawn as rows of boxes."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A set of instructions kept inside a cell. Genes help decide what a plant looks like and how it grows.",
+   "example": "A gene helps decide if a hibiscus is red or pink.",
+   "art": "A cell with a thread inside and one short part marked."
+  },
+  {
+   "term": "Totipotent",
+   "meaning": "A word for a cell that holds the full set of instructions and can grow into a whole new plant.",
+   "example": "A cell from a carrot root, fed in coconut water, grew into a whole carrot plant.",
+   "art": "A single cell with arrows growing into a small whole plant."
+  },
+  {
+   "term": "Auxin",
+   "meaning": "A plant signal that gathers at the cut end of a stem and tells cells there to make roots.",
+   "example": "Gardeners' rooting powder holds a chemical like auxin.",
+   "art": "A cut stem with a dotted arrow showing a signal going down to the cut end."
+  },
+  {
+   "term": "Inherit",
+   "meaning": "To receive from a parent. A new plant inherits its genes from its parent or parents.",
+   "example": "A cutting of a red hibiscus inherits the red flower.",
+   "art": "Two hibiscus plants with a dotted arrow from the old one to the new one."
+  },
+  {
+   "term": "Clone",
+   "meaning": "A plant with exactly the same genes as the plant it was grown from. Cuttings, suckers and tubers give clones.",
+   "example": "All the mint grown from one mint stem.",
+   "art": "Three identical plants grown from one parent."
+  },
+  {
+   "term": "Variety",
+   "meaning": "A kind of crop plant that people have chosen and named, with its own look and taste.",
+   "example": "Alphonso and Banganapalli are two varieties of mango.",
+   "art": "Two differently coloured mangoes with name labels."
+  },
+  {
+   "term": "Seedling",
+   "meaning": "A young plant that has just grown from a seed.",
+   "example": "A tiny mango plant that comes up from a mango stone.",
+   "art": "A small plant with two leaves growing out of a seed."
+  },
+  {
+   "term": "Grafting",
+   "meaning": "Joining a cut shoot of one plant onto the cut stem of a rooted plant so that the two grow together as one.",
+   "example": "An Alphonso shoot joined to the roots of a mango seedling.",
+   "art": "A cut shoot bound to a cut rooted stem with a strip of tape."
+  },
+  {
+   "term": "Sport",
+   "meaning": "A branch that grows differently from the rest of a plant because one bud's genes changed a little.",
+   "example": "A hibiscus branch with pink flowers on a red bush.",
+   "art": "A red hibiscus bush with one branch of pink flowers."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny germ, much smaller than a cell, that can live inside a plant and make it ill.",
+   "example": "A virus can build up in potatoes planted year after year.",
+   "art": "A tiny spiky ball drawn inside a potato cell."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being of the group that includes mushrooms and moulds. Some fungi make plants ill.",
+   "example": "The fungus of Panama disease lives in the soil and kills banana plants.",
+   "art": "A banana plant with a yellowing leaf and fungus threads in the soil."
+  },
+  {
+   "term": "Disease",
+   "meaning": "An illness caused by a germ, such as a fungus or a virus.",
+   "example": "Panama disease of banana.",
+   "art": "A banana plant with brown leaves."
+  },
+  {
+   "term": "Resistant",
+   "meaning": "Able to stay healthy even when a germ is present.",
+   "example": "A resistant banana variety does not die when the fungus is in the soil.",
+   "art": "Two banana plants, one dying and one healthy beside it."
+  },
+  {
+   "term": "Plant breeder",
+   "meaning": "A person who crosses plants on purpose to make new varieties, and chooses the best seedlings.",
+   "example": "E. K. Janaki Ammal crossed sugarcanes at Coimbatore.",
+   "art": "A scientist carrying pollen from one cane flower to another."
+  },
+  {
+   "term": "Tissue culture",
+   "meaning": "Growing plant cells or tiny pieces of a plant in clean jars of food jelly until they become small plants.",
+   "example": "A banana shoot tip in a jar grows into a clump of tiny plants.",
+   "art": "A jar of jelly with small green shoots growing in it."
+  },
+  {
+   "term": "Identical twins",
+   "meaning": "Two people who grew from one fertilised egg that split in two, so they have the same genes.",
+   "example": "Two children who look very alike and were born at the same time.",
+   "art": "Two children standing side by side with the same face."
+  },
+  {
+   "term": "Individual",
+   "meaning": "One living being counted as separate from others. For plants that spread by pieces, scientists cannot agree where one ends.",
+   "example": "A banyan with many trunks may be counted as one tree or as many.",
+   "art": "A banyan tree with many trunks drawn as one canopy."
+  },
+  {
+   "term": "Genet",
+   "meaning": "Everything that grew from one seed, however many pieces it is now in.",
+   "example": "All the aspen trunks of Pando are one genet.",
+   "art": "A cluster of trunks joined by one root system."
+  },
+  {
+   "term": "Ramet",
+   "meaning": "One separate rooted piece of a genet.",
+   "example": "Each tuft of doob grass that lives on its own is a ramet.",
+   "art": "A single grass tuft with its own roots, marked as one piece."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or the print of a living being from long ago, kept in rock.",
+   "example": "A fossil leaf pressed in a stone shows a plant that lived thousands of years ago.",
+   "art": "A grey stone with the print of a leaf."
+  },
+  {
+   "term": "Hydra",
+   "meaning": "A tiny pond animal like a thread with arms. A new hydra grows as a bud on the side of the old one and drops off.",
+   "example": "A hydra budding in a pond.",
+   "art": "A hydra with a small bud growing on its side."
+  },
+  {
+   "term": "Aphid",
+   "meaning": "A tiny insect that sucks sap from plants. In warm months female aphids give birth to daughters without any father.",
+   "example": "Small green insects crowding on a rose stem.",
+   "art": "Small green aphids on a rose stem."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A plain substance from the ground, such as salt or iron, that plants take in with water.",
+   "example": "Plant food jelly in a laboratory contains minerals and sugar.",
+   "art": "A jar of jelly with a label of sugar and minerals."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which part of a potato grows into a new plant?",
+   "a": "The eye, which is a bud. A piece with no eye does not sprout."
+  },
+  {
+   "q": "Name two kitchen things that grow new shoots if they stay in the basket for weeks.",
+   "a": "Potato, onion, garlic and ginger all do."
+  },
+  {
+   "q": "Is a plant that grew from a cutting a clone or a seedling?",
+   "a": "A clone. It has the same genes as the plant it was cut from."
+  },
+  {
+   "q": "Why do mango growers not plant the stone of their best mango?",
+   "a": "A seed mixes genes from two parents, so the fruit will not taste the same."
+  },
+  {
+   "q": "What is a node on a stem?",
+   "a": "The place where a leaf joins the stem. A node holds a bud."
+  },
+  {
+   "q": "A banana plant has no seeds. How does a farmer get new plants?",
+   "a": "From suckers that grow at the base of the plant, or from tissue culture plants."
+  },
+  {
+   "q": "What does a graft join together?",
+   "a": "A cut shoot of a chosen tree and the cut stem of a rooted plant."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CLONE",
+   "GRAFT",
+   "TUBER",
+   "SEEDS",
+   "BULBS"
+  ],
+  "quiz": [
+   [
+    "A mint stem with a node can grow roots in water.",
+    true,
+    "The node holds a bud, and roots can start from it."
+   ],
+   [
+    "A bare piece of stem with no node and no bud grows into a plant.",
+    false,
+    "It has no growing point, so it usually does nothing and may rot."
+   ],
+   [
+    "A cutting has the same genes as its parent.",
+    true,
+    "The cells only divided, and copied the genes each time."
+   ],
+   [
+    "Every plant grown from seed is exactly like its parent.",
+    false,
+    "A seed mixes genes from two parents, so the seedling is a new mix."
+   ],
+   [
+    "A banana plant is often grown from a seed.",
+    false,
+    "Shop bananas have no seeds. They are grown from suckers or tissue culture plants."
+   ],
+   [
+    "Garlic is planted as single cloves.",
+    true,
+    "Each clove is a bud wrapped in food."
+   ],
+   [
+    "A grafted mango tree bears the fruit of the roots.",
+    false,
+    "It bears the fruit of the shoot that was joined on top."
+   ],
+   [
+    "A field of one clone can all be hurt by one germ.",
+    true,
+    "Every plant shares the same weaknesses."
+   ],
+   [
+    "Plants are the only living beings that can make young from a piece.",
+    false,
+    "Hydras, flatworms and some sea stars can too."
+   ],
+   [
+    "A potato eye is a bud.",
+    true,
+    "It is a small growing point that can make a new shoot."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Potato",
+     "Ginger",
+     "Onion",
+     "Mustard"
+    ],
+    "Mustard",
+    "Potato, ginger and onion are underground stems that can sprout. Mustard is grown from seed."
+   ],
+   [
+    [
+     "Cutting",
+     "Sucker",
+     "Runner",
+     "Seed"
+    ],
+    "Seed",
+    "Cuttings, suckers and runners are pieces of the parent. A seed began with two parents."
+   ],
+   [
+    [
+     "Rose",
+     "Hibiscus",
+     "Sugarcane",
+     "Rice"
+    ],
+    "Rice",
+    "Rose, hibiscus and sugarcane are often grown from stem pieces. Rice is grown from seed grains."
+   ],
+   [
+    [
+     "Identical twins",
+     "Cuttings of one mint plant",
+     "A plant from a mango stone",
+     "Plants from one sugarcane variety"
+    ],
+    "A plant from a mango stone",
+    "The others share the same genes. A seedling from a stone has a new mix."
+   ],
+   [
+    [
+     "Tuber",
+     "Rhizome",
+     "Bulb",
+     "Pollen"
+    ],
+    "Pollen",
+    "Tubers, rhizomes and bulbs are underground stems. Pollen comes from a flower."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "spotted": [
+  {
+   "text": "Look in your vegetable basket for a potato, onion, garlic or ginger that has started to sprout. Notice where on the vegetable the shoot grows from. It always starts at a small dent or a tip.",
+   "art": "A potato and an onion on a steel plate with pale shoots coming out of dents and from the middle."
+  },
+  {
+   "text": "If a money plant grows in a bottle of water in a home or a shop, look at the roots. Notice that they grow from the nodes where the leaves join the stem, and not from the bare part between.",
+   "art": "A money plant stem in a clear bottle with white roots at the nodes."
+  },
+  {
+   "text": "On a lawn, a playground or a roadside, find some doob grass and lift a thin stem with your finger. Notice the roots and leaves at each node. This is a runner.",
+   "art": "A hand lifting a grass runner with tufts of roots and leaves at the nodes."
+  },
+  {
+   "text": "Look at a banana plant in a garden or on a roadside. Notice the small banana plants growing around the foot of the big one. Each small plant is a sucker, a new plant waiting to be dug up.",
+   "art": "A banana plant with three small shoots of different heights at the foot."
+  },
+  {
+   "text": "At a sugarcane juice stall, look at the pieces of cane before they go into the machine. Notice the ring at every joint with a small bump. Each bump is a bud that could start a new plant.",
+   "art": "A sugarcane piece with rings and bumps at the joints beside a juice machine."
+  },
+  {
+   "text": "At a plant nursery, look at a mango or rose sapling and find a thick bandage or a bump near the base. This is where a chosen shoot was joined to other roots, called a graft.",
+   "art": "A mango sapling in a pot with a bandaged join near the base."
+  },
+  {
+   "text": "Look at a curry leaf plant in a garden or on a balcony. Notice the small shoots coming up from the soil a hand-width or more from the main stem. These are suckers.",
+   "art": "A curry leaf plant with small shoots coming from the soil near the main stem."
+  }
+ ],
+ "applications": [
+  "Banana farmers dig up the suckers that grow around the base of a plant and plant them as new banana plants. Shop bananas have no seeds, so this is how the plants go on.",
+  "Sugarcane growers plant pieces of cane laid in a furrow, with two or three buds on each piece. Tapioca growers in Kerala and Tamil Nadu push stem pieces upright into the soil.",
+  "Farmers who grow turmeric and ginger keep some of the harvest as planting pieces for the next year. Garlic farmers plant single cloves.",
+  "Many potato farmers buy fresh seed potatoes every few years, because potatoes planted year after year can carry viruses forward.",
+  "Mango nurseries graft shoots of Alphonso, Malgova and other varieties onto seedling roots, because a mango stone gives fruit that does not match the parent.",
+  "Banana growers in Maharashtra, Tamil Nadu and Gujarat buy plants raised from tissue culture, because the plants start clean and free of viruses.",
+  "Plant breeders at the Sugarcane Breeding Institute in Coimbatore cross canes to make seeds with new mixes, then multiply the best seedling from pieces. Potato breeders in Shimla do the same for Kufri potatoes.",
+  "Gardeners all over India pass on plants as cuttings. A neighbour gives a stem of hibiscus or a few curry leaf suckers, and the plant continues."
+ ],
+ "ask_kids": [
+  "Which plant at home, at school or in your lane started as a piece of another plant and not as a seed?",
+  "If you cut a plant in two and both halves live, are there two plants or one? What would you count?",
+  "Which would you rather grow in your garden: ten plants of one kind, or ten different kinds? Why?",
+  "If a farmer plants only the best mango variety, what could go wrong in a hundred years?",
+  "What is the oldest plant you know? How would you find out how old it really is?",
+  "If you could make a clone of any plant, which would it be, and what would you do with all the copies?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the potato join the detective team?",
+   "a": "It had so many eyes."
+  },
+  {
+   "j": "Why was the cutting so calm in the tumbler of water?",
+   "a": "It was rooting for itself."
+  },
+  {
+   "j": "Why did the grafted tree love family reunions?",
+   "a": "The whole family was already on one tree."
+  },
+  {
+   "j": "Knock knock. Who is there? Cutting. Cutting who?",
+   "a": "Cutting it out and planting it again!"
+  },
+  {
+   "j": "Why did the two clone plants never argue?",
+   "a": "They always agreed with themselves."
+  },
+  {
+   "j": "How does doob grass send a message to the next patch?",
+   "a": "By runner."
+  },
+  {
+   "j": "What did the sprouting potato say when it woke up in the dark basket?",
+   "a": "'Is it morning? My eyes feel puffy.'"
+  },
+  {
+   "j": "Why did the banana go to the doctor?",
+   "a": "It was not peeling well."
+  },
+  {
+   "j": "Why did the farmer plant a potato in the jam shop?",
+   "a": "She was hoping for a sweet potato."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One water hyacinth plant doubles into two plants every 2 weeks. Starting with 1 plant on a pond, how many plants are there after 12 weeks? After 24 weeks?",
+   "answer": "64 plants after 12 weeks. 4,096 plants after 24 weeks.",
+   "explain": "12 weeks is 6 doublings, and 2 × 2 × 2 × 2 × 2 × 2 = 64. 24 weeks is 12 doublings, and 64 × 64 = 4,096. Each doubling doubles the last number.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "p1",
+   "context": "This problem uses the idea that plants which spread by pieces make copies again and again.",
+   "why_maths": "A clone line grows by doubling or by repeated multiplying, which is why a plant that spreads by pieces can cover a lake so fast."
+  },
+  {
+   "problem": "A tissue culture lab takes one banana shoot tip. Each shoot clump is divided into 5 pieces every 4 weeks, and every piece grows into a new clump. How many clumps after 4 rounds of dividing?",
+   "answer": "625 clumps.",
+   "explain": "After round 1 there are 5. After round 2 there are 5 × 5 = 25. After round 3 there are 125. After round 4 there are 625.",
+   "math_unit": "math.multiplication.properties.L5",
+   "how": "p1",
+   "context": "This problem uses the idea that one small shoot tip becomes thousands of plants by division again and again.",
+   "why_maths": "Repeated multiplying shows how quickly one starting piece becomes a very large number of copies of itself."
+  },
+  {
+   "problem": "A farmer plants seed potatoes of about 40 grams each. She has 2,000 kilograms of seed potato. How many pieces can she plant if each piece weighs about 40 grams?",
+   "answer": "About 50,000 pieces.",
+   "explain": "2,000 kilograms is 2,000,000 grams. 2,000,000 ÷ 40 = 50,000.",
+   "math_unit": "math.division.division-facts.L5",
+   "how": "e2",
+   "context": "This problem uses the idea that a piece of a plant starts with a big store of food, so it is heavy to carry.",
+   "why_maths": "Changing kilograms to grams and then dividing is how a farmer works out how many pieces to plant in a field."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.plants.L5",
+  "title": "Spore, Cone and Flower",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How to grow plants from stem cuttings",
+   "channel": "A gardening channel to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a stem with a node is cut and placed in water or soil and grows roots.",
+   "check": "No video id has been confirmed. Choose a clear clip that shows nodes and roots, and preview it first."
+  },
+  {
+   "title": "Plantlets growing on a Bryophyllum leaf",
+   "channel": "A school-science channel to be chosen",
+   "mins": 3,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see tiny whole plants grow from the notches of a single leaf.",
+   "check": "No video id has been confirmed. Choose a clip of a real Bryophyllum leaf and preview it first."
+  },
+  {
+   "title": "Banana tissue culture in a laboratory",
+   "channel": "A farm-science channel to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a shoot tip grow into many small banana plants in jars of jelly.",
+   "check": "No video id has been confirmed. Choose a clip from an Indian agricultural university or a farm channel and preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-mint",
+   "item": "A bunch of fresh green mint from a vegetable seller",
+   "kind": "material",
+   "why": "The main experiment uses mint stems cut into pieces. A bunch costs about Rs 5 to 15.",
+   "url": "",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use a money plant vine from a neighbour or a plant shop, which costs about Rs 20 to 50 for a few stems. Ask a neighbour before taking a stem."
+  },
+  {
+   "id": "b-cups",
+   "item": "Clear plastic cups",
+   "kind": "material",
+   "why": "To see the roots grow in water. A pack of 10 costs about Rs 20 to 30.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+cups",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, use steel tumblers and lift the pieces out to look, or the cut-off base of a plastic bottle."
+  },
+  {
+   "id": "b-moneyplant",
+   "item": "Money plant stems, a few pieces",
+   "kind": "material",
+   "why": "For the sun and shade project and the rooting challenge. About Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=money+plant",
+   "used_in": [
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, take a few stems from a neighbour's plant, with permission."
+  },
+  {
+   "id": "b-sprouters",
+   "item": "Potato, ginger, onion, garlic, sweet potato and carrot, one of each",
+   "kind": "material",
+   "why": "For the sprouting test and the sorting activity. About Rs 40 to 100 in all.",
+   "url": "",
+   "used_in": [
+    "e2",
+    "a2"
+   ],
+   "plan": "Instead, use whatever is already in the kitchen. Vegetables that have sat for weeks sprout best."
+  },
+  {
+   "id": "b-leaf",
+   "item": "A Bryophyllum plant or a few leaves",
+   "kind": "material",
+   "why": "For the leaf activity. Many homes and roadsides have one. A small plant costs about Rs 30 to 60 at a nursery.",
+   "url": "https://www.amazon.in/s?k=bryophyllum+plant",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, use a leaf of a jade plant, which roots when laid on damp soil in a few weeks."
+  },
+  {
+   "id": "b-bag",
+   "item": "A clear polythene bag or a food box with a lid",
+   "kind": "material",
+   "why": "To make a small damp greenhouse for the rooting station. Costs about Rs 5 to 20.",
+   "url": "",
+   "used_in": [
+    "ch1",
+    "a1"
+   ],
+   "plan": "Instead, use an upturned clear plastic bottle with the bottom cut off by a grown-up."
+  },
+  {
+   "id": "b-cocopeat",
+   "item": "Cocopeat or fine soil or sand",
+   "kind": "material",
+   "why": "For the rooting station and for the leaf activity. A small block costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=cocopeat+block",
+   "used_in": [
+    "ch1",
+    "a1"
+   ],
+   "plan": "Instead, use garden soil mixed with a little sand, from a pot at home."
+  },
+  {
+   "id": "b-rule",
+   "item": "A ruler and thread or string",
+   "kind": "tool",
+   "why": "To measure shoots and roots. About Rs 10 to 30.",
+   "url": "",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, mark a strip of paper with a pencil every centimetre against a school ruler."
+  },
+  {
+   "id": "b-paper",
+   "item": "Squared paper, coloured pencils and printing for the game cards",
+   "kind": "print",
+   "why": "For the farm-planning challenge and the pairs game. Printing costs about Rs 5 to 10.",
+   "url": "",
+   "used_in": [
+    "ch2",
+    "g1"
+   ],
+   "plan": "Instead, draw the grid and copy the cards by hand."
+  },
+  {
+   "id": "b-book",
+   "item": "A children's book on plants and how they grow",
+   "kind": "book",
+   "why": "A parent can read aloud from it. Prices vary from about Rs 150 to 400.",
+   "url": "https://www.amazon.in/s?k=children+book+how+plants+grow",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Instead, borrow one from a school or a library."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "With a Bud, Without a Bud: which piece can become a plant?",
+   "mins": 68,
+   "days": 14,
+   "question": "Can any piece of a mint stem grow into a new plant, or only a piece that has a node with a bud?",
+   "predict": "Before you cut anything, guess. Will pieces with a node grow roots, will pieces with no node grow roots, or both? Say why you think so.",
+   "fair_test": "All ten pieces come from the same bunch of mint and are cut to the same length. They have the same amount of water, the same bright place and the same water changes. The only difference is the node: five pieces have one and five do not. Five pieces are used for each kind, because one piece could be old or damaged. The leaves are pulled off every piece, so leaves do not help one group more than the other.",
+   "results_table": [
+    "Day",
+    "Node cup: how many of 5 have roots",
+    "Node cup: longest root (millimetres)",
+    "No-node cup: how many of 5 have roots",
+    "No-node cup: longest root (millimetres)",
+    "Notes"
+   ],
+   "materials": [
+    {
+     "item": "a fresh green bunch of mint from a vegetable seller, with at least 12 stems",
+     "qty": 1
+    },
+    {
+     "item": "2 clear plastic cups",
+     "qty": 2
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a clean knife and a board for a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a ruler in millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a hand lens or phone camera with zoom",
+     "qty": 1
+    },
+    {
+     "item": "paper and tape for labels",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up does all the cutting with a clean knife on a board. Wash hands after handling the mint. Do not drink the water from the cups.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Cut and set up ten pieces in two cups, and write your prediction."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Change the water and look for roots."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Change the water and look for roots."
+    },
+    {
+     "day": 7,
+     "mins": 8,
+     "what": "Look closely, measure any roots and draw what you see."
+    },
+    {
+     "day": 10,
+     "mins": 5,
+     "what": "Change the water and look again."
+    },
+    {
+     "day": 14,
+     "mins": 20,
+     "what": "Count the rooted pieces, work out the answer and write what I think, what I saw and why."
+    }
+   ],
+   "record": "Fill in the results table on days 3, 5, 7, 10 and 14. Draw one piece from each cup on day 7. On day 14 write what I think, what I saw and why. Then write one thing this test cannot tell you.",
+   "context": "In this experiment you cut mint stems into pieces with a node and pieces without one. You stand them in water for two weeks and find out which pieces can become new plants.",
+   "setup": [
+    {
+     "art": "A bunch of mint, a board and a clean knife, with ten short pieces cut and laid in two rows labelled Node and No node.",
+     "caption": "1. A grown-up cuts ten pieces of the same length. Five have a node in the middle and five come from bare stem."
+    },
+    {
+     "art": "Two clear plastic cups with 2 centimetres of water, one label saying Node and one saying No node, with five pieces standing in each.",
+     "caption": "2. Pour 2 centimetres of water into each cup. Stand five pieces in each and label the cups."
+    },
+    {
+     "art": "The two cups on a bright windowsill with a notebook and ruler beside them.",
+     "caption": "3. Put both cups side by side on a bright sill, out of hot direct sun."
+    },
+    {
+     "art": "A hand lens over a mint piece with white roots at the node.",
+     "caption": "4. Look at the roots with a lens and measure the longest one in millimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 15,
+     "do": "A grown-up cuts ten pieces from the mint stems, each 3 to 4 centimetres long and all the same length. Five pieces have a node in the middle, where a pair of leaves joins the stem. Five pieces come from the bare stem between two nodes, with no leaf joint at all. Pull the leaves off every piece.",
+     "say": "Look at a mint stem. Where do the leaves join it? That joint is called a node. We will cut some pieces with a node and some without.",
+     "kid": "Find the nodes on the mint stem. Count five pieces with a node and five without.",
+     "adult": true,
+     "parent": "Choose stems that are fresh, green and firm. Tired mint from the back of a stall may not root at all. Keep the pieces the same length so that the test is fair. If the bare stem is short, cut every piece 3 centimetres long."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Ask for the prediction and the reason. Write both at the top of the notebook page.",
+     "say": "Which pieces do you think will grow roots? Why do you think so?",
+     "kid": "Guess which pieces will grow roots. Write your guess and your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a new plant need to start growing from a piece?",
+       "good": [
+        "Something that can make new roots and shoots.",
+        "Water, and a place with some light.",
+        "A bud, which is a growing point."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. Two weeks of looking will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Pour 2 centimetres of water into each cup. Stand the five node pieces in one cup and the five no-node pieces in the other. Label the cups Node and No node. Put both cups on a bright windowsill, out of hot direct sun.",
+     "say": "The cups are side by side, so everything is the same except the node. Why is that important?",
+     "kid": "Fill both cups with 2 centimetres of water. Put the pieces in. Label the cups.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we put the pieces from both cups in the same place?",
+       "good": [
+        "So that light and warmth are the same.",
+        "So that only the node is different."
+       ]
+      }
+     ],
+     "parent": "Away from hot direct sun is important, because a cup in strong sun gets warm and the pieces can rot. If it is cool where you live, below about 15 degrees, a spot near a warm room helps. Rooting in water takes about a week or more."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "On day 3 and day 5, pour out the water and put in fresh water to the same 2 centimetres. Look at each piece and count how many have roots. Write the numbers in the table.",
+     "say": "Do you see any white roots yet? Which cup?",
+     "kid": "Change the water. Count the pieces with roots in each cup.",
+     "adult": false,
+     "parent": "Clean water helps stop rot. Pieces that turn dark and soft should be taken out and written down as rotted. Expect no roots yet on day 3 and perhaps a few small white roots on day 5.",
+     "wait": "Leave the cups alone for two days"
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "On day 7, look at each piece with the lens. Measure the longest root in each cup with the ruler, in millimetres. Draw one piece from each cup in the notebook.",
+     "say": "Which cup has more roots now? Where on the piece do the roots grow from?",
+     "kid": "Look closely with the lens. Measure the longest root. Draw one piece from each cup.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where on the piece do the roots begin?",
+       "good": [
+        "At the node.",
+        "At the cut end near the node."
+       ]
+      }
+     ],
+     "parent": "Expect roots at or near the node of the node pieces. Bare pieces may stay bare or turn soft. If a bare piece does grow a root, that is a real result. Write it down, and ask what it might mean."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "On day 10, change the water, look and count again, and write the numbers.",
+     "say": "Has anything changed since day 7? What do the bare pieces look like?",
+     "kid": "Change the water. Count and measure again.",
+     "adult": false,
+     "parent": "If nothing at all has rooted by day 7, the mint may have been too old or the place too cold. Start a second set today with money plant stems in the same way, and keep both going. Write down what you changed."
+    },
+    {
+     "id": "s7",
+     "mins": 20,
+     "do": "On day 14, count the rooted pieces in each cup and write the totals. Look at the whole table. Ask your child to write what I think, what I saw and why. Plant the rooted pieces in a pot of soil if you like.",
+     "say": "How many pieces in each cup grew roots? Was your guess right? What do you think the node has that the bare stem has not?",
+     "kid": "Count the rooted pieces. Write one line each: what I think, what I saw, why. Then write one thing this test cannot tell you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "This test used mint only. What can it not tell you?",
+       "good": [
+        "Whether every kind of plant needs a node.",
+        "Whether a bare piece would grow roots in soil.",
+        "What happens inside the cells."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "A node piece has roots and a bare piece has none. What is the best explanation?",
+      "options": [
+       "The node holds a bud, a growing point",
+       "The bare piece had less water",
+       "Roots only grow on the lower half of a stem"
+      ],
+      "a": 0,
+      "why": "A node holds a bud, a small group of cells that keep dividing. A bare piece has no growing point. The water and the place were the same for both. Choosing 'less water' means missing that the test was fair."
+     },
+     "parent": "This is one plant and one set of pieces. It cannot say what other plants do. If your bare pieces did root, say so, and ask whether the cut end can sometimes start roots too. Scientists treat a surprise as a new question."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Which kitchen pieces wake up? Potato, ginger, onion, garlic and a carrot top",
+   "mins": 50,
+   "days": 14,
+   "question": "Which pieces from the kitchen can start a new plant, and where on each piece does the new growth come from?",
+   "predict": "Before you start, guess which of the six pieces will sprout and which will not. Say why you think so.",
+   "fair_test": "All the pieces sit in the same bright place away from direct sun, and each has the same shallow water or a damp cloth. Two potato pieces are tested, one with an eye and one without, and the rest change one thing at a time. Each is looked at on the same days. The test is repeated on a second piece where there is one, because shop vegetables are sometimes treated so that they do not sprout.",
+   "results_table": [
+    "Piece",
+    "My guess (sprout or not)",
+    "Day it first changed",
+    "What grew (roots, shoots or leaves)",
+    "Where it grew from"
+   ],
+   "materials": [
+    {
+     "item": "a potato",
+     "qty": 1
+    },
+    {
+     "item": "a finger of ginger with a small bud at the tip",
+     "qty": 1
+    },
+    {
+     "item": "an onion",
+     "qty": 1
+    },
+    {
+     "item": "a garlic clove",
+     "qty": 1
+    },
+    {
+     "item": "a carrot with its green top, or the top 2 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a sweet potato, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "saucers or small plastic cups",
+     "qty": 6
+    },
+    {
+     "item": "water and a clean cloth or kitchen towel",
+     "qty": 1
+    },
+    {
+     "item": "a clean knife for a grown-up",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up does the cutting. Sprouted potatoes and their green skin and green shoots are poisonous and must never be eaten. Wash hands afterwards and keep the pieces away from small children and pets.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Cut and set up the pieces and write your guesses."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Look, add water and write what you see."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Look and write what you see."
+    },
+    {
+     "day": 10,
+     "mins": 5,
+     "what": "Look and write what you see."
+    },
+    {
+     "day": 14,
+     "mins": 15,
+     "what": "Draw each piece, finish the table and work out the answer."
+    }
+   ],
+   "record": "Fill in the table on days 4, 7, 10 and 14. Draw each piece on day 14 and mark where the new growth came from. Then write what I think, what I saw and why.",
+   "context": "In this experiment you set six pieces from the kitchen in water or on damp cloth. You watch for two weeks to see which ones start new plants and where the new growth begins.",
+   "setup": [
+    {
+     "art": "A potato cut into two pieces on a board, one with an eye and one with a flat cut and no eye.",
+     "caption": "1. A grown-up cuts a potato into two pieces. One has an eye and one has none."
+    },
+    {
+     "art": "Six saucers on a tray in a row, each holding a different kitchen piece: potato, ginger, onion, garlic, carrot top and sweet potato.",
+     "caption": "2. Set each piece in its own saucer with a little water or a damp cloth."
+    },
+    {
+     "art": "A child writing in a notebook beside the saucers on a sunny windowsill.",
+     "caption": "3. Look at the pieces on day 4, 7, 10 and 14 and write what you see."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 15,
+     "do": "A grown-up cuts the potato in two. One half has an eye and the other has a flat cut with no eye. Put each potato piece on a damp cloth in a saucer. Put the ginger on a damp cloth in a saucer. Stand the onion with its base in a cup of water. Put the garlic clove base-down in 1 centimetre of water. Cut the top 2 centimetres off the carrot and stand it cut-side down in 1 centimetre of water. If you have a sweet potato, stand it half in a cup of water with its pointed end up.",
+     "say": "Look at each piece. Where do you think a new plant could start? Where are the buds?",
+     "kid": "Set each piece in its saucer. Find the eye on the potato and the bud on the ginger.",
+     "adult": true,
+     "parent": "Shop potatoes, ginger and carrots are sometimes treated so that they do not sprout. If nothing happens, that is a real result and it is worth talking about. Older vegetables from the back of the basket sprout best. Keep the potatoes in a bright place so that the shoots do not grow long and pale, but never eat them."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Ask your child for a guess and a reason for each piece. Write all six guesses in the table.",
+     "say": "Which of the six pieces will sprout? Which will not? Why do you think so?",
+     "kid": "Write a guess for each piece. Write a reason for at least two.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A carrot is a root. A potato is a stem. Which do you think will start a new plant more easily?",
+       "good": [
+        "The stem, because stems carry buds.",
+        "It depends on whether the piece has a bud."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. Some pieces will surprise everyone."
+    },
+    {
+     "id": "e2s3",
+     "mins": 15,
+     "do": "On day 4, day 7 and day 10, look at each piece. Add water to keep the damp cloths damp and the water at the same level. Write when each piece first changes, and what grew and where from.",
+     "say": "What has changed? Which piece woke up first? Where does the new growth start?",
+     "kid": "Look at each piece. Write what has grown and where it started.",
+     "adult": false,
+     "parent": "An onion usually shows a green shoot and roots first, then garlic, then potato eyes and ginger buds. The carrot top should grow green leaves from the crown at the top, and no new carrot will form. Roots may not appear at all in some pieces.",
+     "wait": "Wait three days before each look"
+    },
+    {
+     "id": "e2s4",
+     "mins": 15,
+     "do": "On day 14, draw each piece and mark where the new growth started. Finish the table. Ask your child to write what I think, what I saw and why.",
+     "say": "Which pieces started a new plant? Which did not? What did the ones that grew have in common?",
+     "kid": "Draw each piece. Write one line each: what I think, what I saw, why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The carrot top grew leaves. Did it start a whole new carrot plant?",
+       "good": [
+        "It grew leaves and shoots from the top. No new carrot grew.",
+        "The leaves came from the crown, which is stem."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "The potato piece with an eye sprouted and the piece without an eye did not. What does that tell you?",
+      "options": [
+       "The eye has a bud that can grow",
+       "Pieces without an eye are too dry",
+       "Potatoes only sprout in the dark"
+      ],
+      "a": 0,
+      "why": "An eye holds a bud, a growing point. The piece without an eye has none. Choosing 'too dry' means missing that both pieces were kept the same."
+     },
+     "parent": "Pieces that did not sprout may be treated, too young, or too cold. Write down the reason you think, and ask what you would change to test it. A carrot grown from a root usually shows only leaves."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A leaf that grows plants: Bryophyllum",
+   "mins": 30,
+   "days": 14,
+   "context": "In this activity you lay a Bryophyllum leaf on damp cocopeat and watch tiny whole plants grow from the notches along its edge over two weeks.",
+   "materials": [
+    {
+     "item": "2 thick Bryophyllum leaves, from a neighbour, a roadside plant or a nursery, or 2 jade plant leaves",
+     "qty": 2
+    },
+    {
+     "item": "cocopeat or damp fine soil in a flat plastic box",
+     "qty": 1
+    },
+    {
+     "item": "a clear lid or clear polythene bag",
+     "qty": 1
+    },
+    {
+     "item": "a spray bottle or a spoon for water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a notebook",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pluck two leaves, lay them on damp cocopeat and cover the box."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Look at the notches and keep the cocopeat damp."
+    },
+    {
+     "day": 14,
+     "mins": 10,
+     "what": "Count the plantlets and measure the largest."
+    }
+   ],
+   "record": "Draw one leaf on day 1 and again on day 14 with the plantlets. Write how many plantlets grew and where.",
+   "setup": [
+    {
+     "art": "A thick Bryophyllum leaf lying flat on damp cocopeat in a plastic box, with the wavy edge touching the cocopeat.",
+     "caption": "1. Lay a leaf flat on damp cocopeat with its wavy edge touching it."
+    },
+    {
+     "art": "A box with a clear lid on a bright shelf away from direct sun.",
+     "caption": "2. Cover the box with a clear lid and put it in a bright place."
+    },
+    {
+     "art": "The leaf after two weeks with small plants at each notch and thin roots reaching into the cocopeat.",
+     "caption": "3. After two weeks, count the small plants along the edge."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 15,
+     "do": "Gently pluck two thick leaves from a Bryophyllum plant. Lay each flat on damp cocopeat in a plastic box, with the wavy edge touching the cocopeat. Cover the box with a clear lid and put it in a bright place out of hot direct sun.",
+     "say": "This leaf has a wavy edge. What do you think might grow in the notches? Why?",
+     "kid": "Lay the leaf on the damp cocopeat. Cover the box. Guess what will happen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A mango leaf laid on soil just dries. Why might this leaf be different?",
+       "good": [
+        "It has buds at its notches.",
+        "It is thick and stores water."
+       ]
+      }
+     ],
+     "parent": "If you cannot find Bryophyllum, use a jade plant leaf laid flat on damp soil. It roots in a few weeks, though it grows no plantlets in the notches. If cocopeat is too wet, the leaf rots, so keep it just damp."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "On day 7, look at the notches. Add a few spoons of water if the cocopeat has dried out. Draw what you see.",
+     "say": "Can you see small roots or tiny leaves in the notches? Which notches are first?",
+     "kid": "Look at the notches. Draw what you see.",
+     "adult": false,
+     "parent": "Plantlets often start as hair-thin roots, then two small leaves appear. If the leaf looks soft and brown, take it out and start again with a new leaf and less water.",
+     "wait": "Leave the box for 7 days"
+    },
+    {
+     "id": "a1s3",
+     "mins": 10,
+     "do": "On day 14, count the plantlets on each leaf and measure the largest one. Draw the leaf with the plantlets.",
+     "say": "How many plants grew from one leaf? Is each one a whole plant with roots and leaves?",
+     "kid": "Count the plantlets. Draw the leaf.",
+     "adult": false,
+     "parent": "Each plantlet has the same genes as the leaf, so it is a clone of the parent plant. If nothing has grown by day 14, wait another week, because cool weather slows this down.",
+     "think": "What would happen to all those plantlets if they were planted in separate pots?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Which part of the plant is it? Sort the kitchen pieces",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you look closely at kitchen vegetables and sort them. Some are underground stems with buds, some are roots and one is a bud wrapped in food. Then you decide which could start a new plant.",
+   "materials": [
+    {
+     "item": "a potato",
+     "qty": 1
+    },
+    {
+     "item": "a finger of ginger",
+     "qty": 1
+    },
+    {
+     "item": "an onion",
+     "qty": 1
+    },
+    {
+     "item": "a garlic bulb",
+     "qty": 1
+    },
+    {
+     "item": "a carrot with the top still on, or the top part of a carrot",
+     "qty": 1
+    },
+    {
+     "item": "a clean knife for a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the onion and the ginger.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Look at each kitchen piece, find the buds, sort them and test your sorting."
+    }
+   ],
+   "record": "Make a table with a row for each piece. Write what you found on it and which group it belongs to.",
+   "setup": [
+    {
+     "art": "A table with a potato, ginger, onion, garlic and a carrot laid in a row with paper labels and a pencil.",
+     "caption": "1. Lay out the five pieces and a sheet of paper for your table."
+    },
+    {
+     "art": "An onion cut from top to bottom with the flat base and a small pointed bud in the middle.",
+     "caption": "2. A grown-up cuts the onion from top to bottom. Look for the flat base and the bud."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Lay the potato, ginger, onion, garlic and carrot in a row. For each one, ask your child to guess which part of the plant it is: stem, root or something else. Write each guess.",
+     "say": "Look at each one. Which part of a plant do you think each one is? What would you look for to find out?",
+     "kid": "Look at each piece. Guess which part of the plant it is.",
+     "adult": false,
+     "parent": "The answers are these. A potato is a swollen underground stem. Ginger is an underground stem that grows sideways. An onion is a very short stem wrapped in thick leaf bases. A garlic clove is a bud wrapped in food. A carrot is a root with a short piece of stem at the top."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Look for buds. Find the eyes on the potato. Find the small bumps and rings on the ginger. A grown-up cuts the onion from top to bottom: look for the flat base and the bud in the middle. Peel one garlic clove. Look at the top of the carrot for the point where leaves come out. Write what you find on each piece.",
+     "say": "Where is the bud on each piece? Which pieces have rings or eyes that mark the buds?",
+     "kid": "Find the buds, eyes or rings on each piece. Write what you find.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which of the five pieces has no bud on its main body?",
+       "good": [
+        "The carrot root, whose growth comes from the top.",
+        "The orange part of the carrot has no eyes."
+       ]
+      }
+     ],
+     "parent": "Potato eyes and ginger bumps are easy to see. The carrot has only the crown at the top."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Sort the five pieces into two groups: pieces with buds on the main body, and the carrot. Ask your child which pieces could start a new plant, and which part of the carrot could.",
+     "say": "Which of these could start a new plant? Which part of each piece would you plant?",
+     "kid": "Sort the pieces. Say which parts could start a new plant.",
+     "adult": false,
+     "parent": "Potato, ginger and onion carry buds on their bodies. A carrot grows new leaves only from the top when it is kept in water.",
+     "think": "Which would you plant if you wanted a new potato plant, and which part of the carrot is the only one that could grow?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Count the kinds: how many varieties of one fruit?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you find out how many kinds of one fruit are sold near you. Then you think about what would happen if a disease took one kind.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a fruit stall, a market or a shop near home, or a parent's phone for a search",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "List the kinds of one fruit, find out where they came from and think about a disease."
+    }
+   ],
+   "record": "Write a list of kinds, their price and where each came from. Then write one sentence about what a disease could do.",
+   "setup": [
+    {
+     "art": "A child with a notebook beside a fruit stall with several kinds of banana on display.",
+     "caption": "1. Visit a stall or market and choose one fruit."
+    },
+    {
+     "art": "A page with a list of names, prices and places.",
+     "caption": "2. Write a list: the name, the price and the place it came from."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Choose one fruit that is sold near you, such as banana or mango. Ask a grown-up to take you to a stall. Or use a phone to look at the kinds sold in your state. Write the name of the fruit at the top of your page.",
+     "say": "How many different kinds of this fruit do you think are sold near us? Why do you think so?",
+     "kid": "Pick one fruit. Guess how many kinds are sold.",
+     "adult": false,
+     "parent": "Banana in South India has many kinds, such as Poovan, Nendran, Rasthali and the small Elakki. Mango has even more. Ask the seller politely and not at a busy time. If you cannot visit a stall, use a printed fruit calendar or a phone search."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Write down every kind you can find, with the price and where it came from if the seller knows. Ask which kind sells most.",
+     "say": "How many kinds did you find? Which sells most? Which comes from the farthest away?",
+     "kid": "Write each kind, its price and where it came from.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which kind do most people buy?",
+       "good": [
+        "The one that is cheapest or sweetest.",
+        "The one people are used to."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Look at the list. Ask your child what would happen if one disease killed all plants of the kind that sells most.",
+     "say": "If a disease took the most popular kind, how many kinds would still be left? What would the sellers do?",
+     "kid": "Write one sentence: what would happen if a disease took one kind?",
+     "adult": false,
+     "parent": "This links to the lesson on why fields of plants that are all the same are at risk. Many kinds is safer, but one kind is easier to grow and sell.",
+     "think": "Is it safer to grow many kinds or one? What would you lose by growing many?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Same genes, different lives: money plant cuttings in sun and in shade",
+   "days": 21,
+   "mins": 75,
+   "context": "In this project you grow four cuttings from one money plant. Two stand in a bright window and two in a dim corner. For three weeks you measure how plants with the same genes can still grow differently.",
+   "materials": [
+    {
+     "item": "4 pieces of money plant vine, each with 2 nodes and 1 or 2 leaves, from the same plant",
+     "qty": 4
+    },
+    {
+     "item": "4 clear plastic cups",
+     "qty": 4
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and string",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a bright windowsill and a dim corner of a room",
+     "qty": 2
+    }
+   ],
+   "safety": "Wash hands after handling money plant, as the sap can irritate skin. Do not drink the water.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Cut four pieces, put two in each place and measure."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Change the water and measure."
+    },
+    {
+     "day": 9,
+     "mins": 10,
+     "what": "Change the water and measure."
+    },
+    {
+     "day": 14,
+     "mins": 10,
+     "what": "Change the water and measure."
+    },
+    {
+     "day": 21,
+     "mins": 20,
+     "what": "Measure for the last time, compare and write the answer."
+    }
+   ],
+   "record": "A table for each cutting. Write the day, the longest root, the number of leaves, the length of the shoot and the colour of the leaves. Compare the colour with a leaf from a bright plant. On day 21 write your claim, your evidence and your reasoning for the whole project.",
+   "setup": [
+    {
+     "art": "Four cuttings in four clear cups labelled B1, B2, D1 and D2 on a table.",
+     "caption": "1. Cut four pieces from the same plant and put each in its own cup of water."
+    },
+    {
+     "art": "Two cups on a bright windowsill and two in a dim corner of the room.",
+     "caption": "2. Put the B cups in the bright window and the D cups in the dim corner."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Cut four pieces from the same money plant, each with two nodes and one or two leaves. Put each in its own cup with 3 centimetres of water. Label the cups B1, B2 for bright and D1, D2 for dim. Put the B cups in a bright window and the D cups in a dim corner of the same room. Measure each cutting and write down its length and number of leaves.",
+     "say": "These four cuttings have exactly the same genes. Will they grow the same way? Why do you think so?",
+     "kid": "Cut four pieces. Put two in the bright window and two in the dim corner. Measure each and write the numbers.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What is the same about the four cuttings, and what is different?",
+       "good": [
+        "They have the same genes because they came from one plant.",
+        "They get different amounts of light."
+       ]
+      }
+     ],
+     "parent": "The dim corner should have some daylight, not total darkness. A plant in a cupboard dies and tells us little. Do not move the cups once they are set."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "On day 5, day 9 and day 14, change the water in every cup to the same level. Measure the longest root, count the leaves, measure the length of the shoot and look at the colour of the leaves. Write the numbers for each cutting.",
+     "say": "What has changed since last time? Which cups have more roots? Are the leaves the same colour?",
+     "kid": "Change the water. Measure each cutting. Write the numbers.",
+     "adult": false,
+     "parent": "Roots in water take about 2 to 3 weeks to be long. In three weeks the difference between the places may be small, and a small difference is still a result. Expect the plants in the dim corner to grow slower and have paler or longer-spaced leaves. If there is no clear difference, write that down.",
+     "wait": "Wait four to five days between measurements"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 21, measure each cutting for the last time. Draw one cutting from the bright place and one from the dim place. Ask your child to write what I think, what I saw and why.",
+     "say": "Did the cuttings with the same genes grow the same? What made the difference?",
+     "kid": "Measure the last time. Write one line each: what I think, what I saw, why.",
+     "adult": false,
+     "check": {
+      "t": "mcq",
+      "q": "Two cuttings from one plant grow differently in sun and in shade. What does this show?",
+      "options": [
+       "Genes are instructions, and light and water change how they are used",
+       "Cuttings are not clones",
+       "Shade changes the genes"
+      ],
+      "a": 0,
+      "why": "The cuttings have the same genes. How a plant uses them depends on what it meets, such as light. Choosing 'not clones' means thinking that the same genes must give the same plant."
+     },
+     "think": "If these two cuttings grew up, would you say they are the same plant, or two plants?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The rooting station: get the most cuttings to root in 10 days",
+   "mins": 45,
+   "context": "This is an engineering problem. Nurseries must root as many cuttings as they can, so you design and test four small rooting stations made of things from home.",
+   "problem": "Build a rooting station from things at home that gets the most money plant pieces to grow roots in 10 days. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home. A rooting powder is not allowed.",
+    "Each station gets 3 pieces from the same plant, each with one node.",
+    "All stations stand in the same bright place out of hot direct sun.",
+    "Look at them on day 4, day 7 and day 10 and write down how many pieces have roots."
+   ],
+   "materials": [
+    "12 money plant pieces, each with one node and one leaf",
+    "clear plastic cups, a food box or a plastic bottle",
+    "cocopeat, fine soil or sand",
+    "water, paper and a clear polythene bag",
+    "a ruler and a notebook"
+   ],
+   "setup": [
+    {
+     "art": "Four stations in a row: a clear cup of water, a cup of water wrapped in dark paper, a cup of damp cocopeat and a cup of damp cocopeat covered by a clear bag.",
+     "caption": "1. Set up four stations and label them A to D."
+    },
+    {
+     "art": "Each station has three pieces with one node each standing in it.",
+     "caption": "2. Put three pieces in each station."
+    },
+    {
+     "art": "A table with a count of rooted pieces for each station on day 4, 7 and 10.",
+     "caption": "3. Count how many pieces have roots at each look."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Read the problem together. Ask your child to draw the four stations and to guess which one will root the most pieces. Write the guess and the reason.",
+     "say": "Which of these stations do you think will root the most pieces? Why?",
+     "kid": "Draw the four stations. Guess which will root the most pieces.",
+     "adult": false,
+     "parent": "The four stations are: A, a clear cup of water. B, a cup of water wrapped in dark paper. C, a cup of damp cocopeat. D, a cup of damp cocopeat covered by a clear bag so that the air stays damp. Your child may add a fifth design of their own."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Build the stations. In A and B, put 2 centimetres of water. In C and D, fill the cup with damp cocopeat that is damp but not dripping. Push three pieces into each station with the node below the surface. Cover D with a clear bag. Label each station and put them in a bright place.",
+     "say": "How are the four stations different? What stays the same?",
+     "kid": "Build the four stations. Put three pieces in each.",
+     "adult": false,
+     "parent": "Keep every station the same apart from the design. Change the water in A and B every 2 or 3 days, and keep C and D damp but not wet."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "On day 4, day 7 and day 10, look at every station and count how many pieces have roots. Write the numbers. Keep C and D damp.",
+     "say": "Which station has the most rooted pieces so far? How do you know?",
+     "kid": "Count the rooted pieces at each station. Write the numbers.",
+     "adult": false,
+     "parent": "Pieces in cocopeat are hard to see. On day 10, gently lift one out to check for roots, then put it back. Rotted pieces should be removed and counted as not rooted.",
+     "wait": "Wait three days, then look again"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "Look at the table. Ask which station did best, which did worst and why. Ask what your child would change next time.",
+     "say": "Which design worked best? What would you change to make it even better?",
+     "kid": "Which station worked best? Write why.",
+     "adult": false,
+     "parent": "A strong answer weighs how many rooted against how easy and cheap the station is. The test cannot show which design is best for every plant.",
+     "think": "A nursery may root thousands of cuttings. Which of your designs would be easiest to make a thousand of?"
+    }
+   ],
+   "general": [
+    "Stand the pieces in a clear cup of water by a bright window and change the water every 2 or 3 days.",
+    "Push the pieces into damp cocopeat or soil and keep it damp.",
+    "Cover the cup with a clear bag so that the air inside stays damp."
+   ],
+   "creative": [
+    "Wrap a clear cup in dark paper so that the roots grow in the dark, as they would in soil.",
+    "Make a small greenhouse from the top of a plastic bottle, cut by a grown-up, placed over a cup of damp cocopeat.",
+    "Make a cloth wick from a water bottle to the cocopeat so that the cocopeat stays damp with no daily watering.",
+    "Put some of the pieces in a cup with a small amount of water and some in a deeper cup, and compare."
+   ],
+   "your_turn": "Design your own station and test it with three pieces. Draw it and write how many pieces rooted."
+  },
+  {
+   "id": "ch2",
+   "title": "Plan a farm that one disease cannot empty",
+   "mins": 30,
+   "context": "This is a design problem. A farm of plants that are all the same can be lost to one disease. You plan a small paper farm and test it against a model disease.",
+   "problem": "Plan a farm of 25 squares with three varieties so that you earn the most points after a disease strikes. There is more than one good answer.",
+   "constraints": [
+    "Draw a grid of 5 squares by 5 squares. Colour each square red, blue or green. Red earns 3 points, blue earns 2 and green earns 1, for each square that survives.",
+    "The disease starts in one square chosen by a friend, using a number from 1 to 25 drawn from a bowl.",
+    "Each round, the disease spreads to every touching square of the same colour, up, down, left and right. It spreads for 4 rounds.",
+    "Test each plan with three different starting squares and write the three scores."
+   ],
+   "materials": [
+    "squared paper or a grid drawn by hand, with 25 squares",
+    "three coloured pencils",
+    "25 small paper slips numbered 1 to 25 in a bowl",
+    "a notebook and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A grid of 5 by 5 squares all coloured red, with the disease marked as a cross in the middle square and crosses spreading outward.",
+     "caption": "1. Draw a 5 by 5 grid. Colour all of it red for your first test."
+    },
+    {
+     "art": "A grid with red, blue and green squares in blocks.",
+     "caption": "2. Draw a second plan with three colours in blocks."
+    },
+    {
+     "art": "A grid with red, blue and green squares so that no two touching squares are the same colour.",
+     "caption": "3. Draw a third plan that you think the disease cannot spread through."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch2s1",
+     "mins": 5,
+     "do": "Read the rules together. Ask your child to guess which plan will earn the most points after a disease, and why.",
+     "say": "A farmer would like every square to be red, because red earns the most. What could go wrong?",
+     "kid": "Guess which plan will earn the most after a disease. Write why.",
+     "adult": false,
+     "parent": "No plan is the best for every disease. The model is simple. A real fungus lives in the soil and moves by water, boots and tools, and not only to touching squares."
+    },
+    {
+     "id": "ch2s2",
+     "mins": 10,
+     "do": "Test the all-red farm. Draw a number from the bowl, find that square, and put a cross on it. Then cross out each touching red square, round by round, up to 4 rounds. Count the points of the squares that survive. Test three different starting squares and write each score.",
+     "say": "What score does the all-red farm earn with no disease? What does it earn after the disease?",
+     "kid": "Test the all-red farm with three starting squares. Write the scores.",
+     "adult": false,
+     "parent": "All red earns 75 points with no disease and 0 after any disease, because every square touches a red square. That is the risk of sameness."
+    },
+    {
+     "id": "ch2s3",
+     "mins": 10,
+     "do": "Test the plan in blocks and then your child's own plan, each with three starting squares. Write each score and the average of the three.",
+     "say": "Which plan earned the most after a disease? Which earned the most with no disease?",
+     "kid": "Test your plans. Write the scores and the average of three.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A plan where no two touching squares are the same colour loses almost nothing. Why would a farmer not always plant this way?",
+       "good": [
+        "It is harder and slower to plant and harvest.",
+        "Red earns more, so the farmer would like more red."
+       ]
+      }
+     ],
+     "parent": "A plan with no two touching squares the same colour earns about 50 points with no disease and about 48 after a disease. It gives up some sales to be safe."
+    },
+    {
+     "id": "ch2s4",
+     "mins": 5,
+     "do": "Look at all the scores together. Ask which plan your child would choose for a real farm, and why.",
+     "say": "Which plan would you choose for a real farm? What would you lose and what would you gain?",
+     "kid": "Which plan would you choose? Write why.",
+     "adult": false,
+     "parent": "There is no single right answer. Weigh the points with no disease against the points after one.",
+     "think": "Where else in life do people choose sameness and take on a hidden risk?"
+    }
+   ],
+   "general": [
+    "Plant the three varieties in large blocks so that a disease stays in one block.",
+    "Plant a mix of red, blue and green squares in rows.",
+    "Plant mostly one variety, with a few squares of the others as a spare."
+   ],
+   "creative": [
+    "Plant so that no two touching squares are the same colour, so the disease cannot spread at all.",
+    "Leave a row of empty squares between blocks, to act as a break.",
+    "Plant a fourth variety, a cheap plant that the disease cannot use, in a strip between blocks.",
+    "Plant a different mix each year so that no disease can settle."
+   ],
+   "your_turn": "Design your own plan and test it with three starting squares. Write your score and say what you gave up to be safe."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Piece Pairs: a memory game of plants and the pieces that grow them",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a memory card game. You turn over two cards at a time and look for a plant and the way that plant is started. Some plants have two good ways, so you argue for yours.",
+   "setup": [
+    {
+     "art": "A table with 28 cards laid face down in four rows of seven.",
+     "caption": "1. Cut out the 28 cards, shuffle them and lay them face down in four rows of seven."
+    },
+    {
+     "art": "A player turning over a card that says Potato and a card that says A piece with an eye.",
+     "caption": "2. On your turn turn over two cards."
+    },
+    {
+     "art": "A player with a growing pile of matched pairs beside a score sheet.",
+     "caption": "3. Keep each pair you win in front of you."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "28 pair cards",
+     "items": [
+      "PLANT. Mint.",
+      "WAY. A stem piece with a node.",
+      "PLANT. Rose.",
+      "WAY. A stem cutting with three or four nodes, half buried in damp soil.",
+      "PLANT. Sugarcane.",
+      "WAY. A piece of cane with two or three buds.",
+      "PLANT. Tapioca.",
+      "WAY. A stem piece pushed upright into the soil.",
+      "PLANT. Potato.",
+      "WAY. A piece with an eye, which is a bud.",
+      "PLANT. Ginger.",
+      "WAY. A finger of the underground stem with a bud.",
+      "PLANT. Garlic.",
+      "WAY. A single clove, which is a bud wrapped in food.",
+      "PLANT. Banana.",
+      "WAY. A sucker that comes up beside the old plant.",
+      "PLANT. Sweet potato.",
+      "WAY. A slip twisted from a shoot that grew from the swollen root.",
+      "PLANT. Bryophyllum.",
+      "WAY. Small plants that grow in the notches of a leaf.",
+      "PLANT. Doob grass.",
+      "WAY. A runner that roots at its nodes.",
+      "PLANT. Alphonso mango.",
+      "WAY. A shoot joined onto the roots of a mango seedling.",
+      "PLANT. Orchid.",
+      "WAY. A shoot tip grown in a clean jar of jelly.",
+      "PLANT. Mustard.",
+      "WAY. A seed made in a flower, with two parents."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name.",
+      "Pairs won, written as strokes.",
+      "Total pairs."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 28 cards and lay them face down in four rows of seven.",
+    "On your turn, turn over two cards so that everyone can see them.",
+    "If one is a plant and the other is the way that plant is started, you have a pair. Say in a sentence why that piece can grow, for example because it has a bud. Then keep the pair.",
+    "If the two cards do not fit, turn them back face down in the same places. The next player goes.",
+    "Some plants have more than one good way. A banana can come from a sucker, or from a shoot tip in a jar. If you can say why another way fits, and the other players agree, you may keep the pair. A parent settles any argument.",
+    "The game ends when no cards are left on the table. If one card is left over, the last player to take a pair keeps it. Cards that do not fit anywhere can be matched by agreement, and the player who explains the match keeps them.",
+    "The player with the most pairs wins. If pairs are equal, the players share the win.",
+    "A round is one turn for every player. With two players, a parent can argue for a different way now and then, to help the child test their own reason."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 28 cards. Shuffle them. Lay them face down in four rows of seven.",
+     "say": "In this game you find a plant and the way it is started. What do you already know about how a potato or a rose is grown?",
+     "kid": "Cut out the 28 cards. Shuffle and lay them face down.",
+     "adult": false,
+     "parent": "Cut the cards before the game, or let the older child do it. Small cards are not for children under five."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns turning over two cards. Say aloud why a pair fits. Keep each pair you win.",
+     "say": "Does this piece have a bud? Where is the bud on a piece of ginger or a stem of mint?",
+     "kid": "Turn over two cards. If they fit, say why. Keep the pair.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why can a piece of ginger with a bud start a new plant when a bare piece cannot?",
+       "good": [
+        "The bud is a growing point that can make shoots and roots.",
+        "A bare piece has no growing point."
+       ]
+      }
+     ],
+     "parent": "Do not accept a pair without a reason. The reason is the learning. A seed card is a real answer for mustard, because the crop is grown from seed.",
+     "think": "Which plant card has two good ways? Which way would you choose, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the pairs. Talk about which plants were easy, which were hard and which have two ways.",
+     "say": "Which plants were easy to match? Which could be started in more than one way?",
+     "kid": "Count your pairs. Which plant was hardest to match?",
+     "adult": false,
+     "parent": "The banana, the orchid and the mango all have more than one way in real farming. That is why the game allows a good reason."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Seeds, pieces and what grows from them (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell a plant grown from a piece from one grown from a seed. It also checks that you know which pieces can start a new plant.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is a new plant grown with no seed?",
+     "opts": [
+      "A bean plant grown from a bean",
+      "A rose grown from a stem cutting",
+      "A mustard plant grown from a mustard seed"
+     ],
+     "a": 1,
+     "why": "A cutting is a piece of the parent plant, so no flower, pollen or seed is used. A bean and a mustard seed both began in a flower.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A new plant grown from a piece of one parent, with no seed, comes from ____ reproduction.",
+     "a": [
+      "vegetative",
+      "asexual"
+     ],
+     "why": "Vegetative reproduction means a new plant grows from a piece of the parent's body, such as a stem, a root or a leaf.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A plant grown from a seed has genes from two parents.",
+     "a": true,
+     "why": "True. A seed forms when a male cell from pollen joins an egg cell, so it carries instructions from both parents.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each plant to the piece that starts a new one.",
+     "pairs": [
+      [
+       "Potato",
+       "a piece with an eye"
+      ],
+      [
+       "Ginger",
+       "a finger of underground stem with a bud"
+      ],
+      [
+       "Sugarcane",
+       "a piece of cane with buds"
+      ],
+      [
+       "Banana",
+       "a sucker from the base"
+      ],
+      [
+       "Bryophyllum",
+       "small plants at the notches of a leaf"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each plant is started from a piece that holds a bud or a growing point. The piece does not need a flower or a seed.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each new plant by the part of the old plant that starts it.",
+     "cats": [
+      "A stem piece",
+      "A root",
+      "A leaf"
+     ],
+     "items": [
+      [
+       "a rose cutting",
+       "A stem piece"
+      ],
+      [
+       "a potato piece with an eye",
+       "A stem piece"
+      ],
+      [
+       "a sweet potato slip",
+       "A root"
+      ],
+      [
+       "a Bryophyllum leaf edge",
+       "A leaf"
+      ],
+      [
+       "a sugarcane piece",
+       "A stem piece"
+      ]
+     ],
+     "a": "as given",
+     "why": "A potato is an underground stem and a rose cutting and a sugarcane piece are stems. A sweet potato is a swollen root and a Bryophyllum leaf grows plantlets at its edge.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two pieces of money plant stem stand in water, one with a node and one without. Which will most likely grow roots?",
+     "opts": [
+      "Neither, because water has no food",
+      "The piece without a node",
+      "The piece with a node"
+     ],
+     "a": 2,
+     "why": "A node holds a bud, a growing point. A bare piece has none. Choosing 'neither' forgets that stems with a node can root in plain water.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for rooting a stem cutting in water.",
+     "a": [
+      "Choose a fresh stem with a node",
+      "Pull off the lower leaves",
+      "Stand the stem in clean water in a bright place",
+      "Change the water every few days",
+      "White roots grow at the node"
+     ],
+     "why": "You start with a stem that has a node, prepare it, give it water and light, keep the water fresh, and then roots appear.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Ten cuttings taken from one hibiscus plant all have the same genes.",
+     "a": true,
+     "why": "True. A cutting's cells copy the genes of the parent again and again, so the cuttings are clones of the parent and of each other.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "You plant the seeds of one apple. What will the apples of the new trees be like?",
+     "opts": [
+      "Different from each other and from the first apple",
+      "All the same as the first apple",
+      "Always sour"
+     ],
+     "a": 0,
+     "why": "A seed mixes genes from two parents, so each seedling is a new mix. Choosing 'all the same' mixes up seeds with cuttings.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Give two reasons why a farmer plants pieces of a potato and does not plant true potato seeds.",
+     "lines": 2,
+     "a": "A piece gives a plant just like the parent. A piece starts with a big store of food, so it grows quickly. A true potato seed is tiny and gives a plant unlike the parent.",
+     "why": "A strong answer gives two different reasons, such as sameness and speed.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A farmer plants pieces of one potato plant that carries a virus. What is likely in the next crop?",
+     "opts": [
+      "The virus will vanish in the soil",
+      "The new plants may carry the virus too",
+      "The potatoes will be bigger"
+     ],
+     "a": 1,
+     "why": "A piece carries any germs living inside the parent, and so does every clone. A seed more often starts fresh.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a mint stem with a node. Show where the leaves join and where roots will start.",
+     "a": "A stem with a swelling where a pair of leaves joins, labelled node, and white roots growing from the node into a cup of water.",
+     "why": "The node holds a bud, so the roots begin at the node, and the bare stem between nodes does not root.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways to get a new rose bush.",
+     "views": [
+      {
+       "who": "A neighbour who shares cuttings (an imagined view)",
+       "says": "Take a stem of my red rose. The new bush will have the same red flowers as mine."
+      },
+      {
+       "who": "A seed grower (an imagined view)",
+       "says": "Sow rose seeds. Each seedling is a surprise, and a new colour may appear."
+      }
+     ],
+     "ask": "Which would you choose if you wanted red roses like your neighbour's? Which if you wanted to look for a new colour?",
+     "a": "Answers vary. A strong answer says a cutting gives the same flower and a seed gives a new mix.",
+     "why": "A cutting copies the parent and a seed mixes two parents. Each suits a different aim.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A farm has 5 rows of 8 banana plants. A disease kills 3 whole rows. How many plants survive?",
+     "a": "16",
+     "why": "5 × 8 = 40 plants. 3 rows × 8 = 24 plants are lost. 40 − 24 = 16 plants survive.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A garlic clove is best described as what?",
+     "opts": [
+      "A seed with two parents",
+      "A root swollen with water",
+      "A bud wrapped in food"
+     ],
+     "a": 2,
+     "why": "A garlic clove is one bud wrapped in a store of food, and a clove planted alone grows into a whole plant. It is not a seed.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Grafts, clones and risks (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know about clones, grafts and seeds in new situations. These include a mango nursery, a banana farm and a laboratory.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A grower joins an Alphonso shoot onto the roots of a mango seedling. Which mangoes will the tree bear?",
+     "opts": [
+      "Mixed mangoes from the roots and the shoot",
+      "Mangoes like the seedling's parent",
+      "Alphonso mangoes"
+     ],
+     "a": 2,
+     "why": "A graft keeps its own genes. The shoot bears its own fruit, and the roots only feed it.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A plant grown from a piece of its parent has the same genes, so it is a ____ of the parent.",
+     "a": [
+      "clone"
+     ],
+     "why": "A clone is a plant with the same genes as the plant it came from.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Two cuttings from one plant must always look exactly alike.",
+     "a": false,
+     "why": "False. The genes are the same, but light, water and soil change how the genes are used, so two clones can look different.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A potato piece starts to grow in dry soil with no leaves. Where does the food come from?",
+     "opts": [
+      "From the food stored in the potato",
+      "From the sun, through the soil",
+      "From the air around it"
+     ],
+     "a": 0,
+     "why": "A potato is a stem swollen with stored food. The shoot lives on that food until its leaves reach the light.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each reason by the way that gives it: planting a piece, or planting a seed.",
+     "cats": [
+      "A piece gives it",
+      "A seed gives it"
+     ],
+     "items": [
+      [
+       "a plant just like the parent",
+       "A piece gives it"
+      ],
+      [
+       "a plant that can wait in dry soil for a long time",
+       "A seed gives it"
+      ],
+      [
+       "a plant that bears sooner",
+       "A piece gives it"
+      ],
+      [
+       "a plant that can travel far in a bird's gut",
+       "A seed gives it"
+      ],
+      [
+       "a plant from a variety that makes no seeds",
+       "A piece gives it"
+      ]
+     ],
+     "a": "as given",
+     "why": "A piece is already a growing part, with food and a bud, so it starts fast and copies the parent. A seed is small and dry, so it can wait and travel.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of tissue culture in order.",
+     "a": [
+      "A tiny shoot tip is cut from one healthy plant",
+      "The tip is cleaned of all germs",
+      "The tip is placed in a jar of food jelly",
+      "The tip grows into a clump of shoots",
+      "The clump is divided and put in new jars"
+     ],
+     "why": "A tiny clean tip grows on a jelly of food into a clump. Dividing the clump again and again gives thousands of plants.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each problem to the best way to solve it.",
+     "pairs": [
+      [
+       "You want 500 mango trees that all bear Alphonso mangoes",
+       "graft shoots onto seedling roots"
+      ],
+      [
+       "You want one more hibiscus with the same pink flowers",
+       "take a stem cutting"
+      ],
+      [
+       "You want to try for a brand new rose colour",
+       "sow seeds from a cross"
+      ],
+      [
+       "You want a hundred clean banana plants from one shoot",
+       "use tissue culture"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cutting or a graft copies a plant, a seed makes something new, and tissue culture makes many clean copies fast.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why a whole farm planted with pieces of one banana plant is at risk. Use the word clone.",
+     "lines": 2,
+     "a": "All the plants are clones, so they share every weakness. A germ that can harm one can harm all of them, and nothing is left to resist it.",
+     "why": "A strong answer says every plant has the same weakness.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Identical twins and two cuttings from one plant can both end up different from each other. What is the best explanation?",
+     "opts": [
+      "Their genes changed overnight",
+      "Their different lives shape how the same genes are used",
+      "One of them is not a real twin or clone"
+     ],
+     "a": 1,
+     "why": "Genes are instructions, and food, light, water and what happens each day change how they are used.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "One banana variety or many.",
+     "views": [
+      {
+       "who": "A banana exporter (an imagined view)",
+       "says": "One variety ripens, ships and sells the same way. If a disease comes, we will find a resistant variety."
+      },
+      {
+       "who": "A home gardener in Kerala (an imagined view)",
+       "says": "I grow five kinds. If a disease takes one, the others stay."
+      }
+     ],
+     "ask": "Which would you choose for a farm, and what would you lose by choosing it?",
+     "a": "Answers vary. A strong answer weighs the ease of one variety against the safety of many.",
+     "why": "One variety is easier to grow and sell and has a hidden risk. Many varieties are safer and take more work.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A friend lays a mango leaf on damp soil and says a mango tree will grow. What do you say?",
+     "opts": [
+      "It will grow if watered every day",
+      "It will grow only in the dark",
+      "A mango leaf has no bud, so it dries"
+     ],
+     "a": 2,
+     "why": "Most leaves cannot grow new plants. A Bryophyllum leaf has buds at its notches, and a mango leaf does not.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A farm has blocks of 20, 15 and 10 banana plants. One block dies. What fraction of the 45 is lost at most?",
+     "a": "4/9",
+     "why": "The biggest block is 20 plants. 20 out of 45 is 4/9, after dividing both numbers by 5.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Two grass tufts that grew from one seed and now live apart are counted as one genet.",
+     "a": true,
+     "why": "True. A genet is everything that grew from one seed, however many pieces it is now in. Each separate rooted tuft is a ramet.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a Bryophyllum leaf with its plantlets. Label the notch, a new leaf and a new root.",
+     "a": "A thick leaf with a wavy edge. Small plants grow at the notches, each with two small leaves and thin roots. The labels are in the right places.",
+     "why": "A Bryophyllum plantlet grows from a bud in a notch, and has its own roots and leaves, so it is a whole new plant.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says: 'Every Alphonso mango tree in India is the same tree.' Is that true? Give a reason.",
+     "lines": 2,
+     "a": "It depends on what you count. The trees have the same genes, so they are one clone. But each tree has its own body and roots, so they are many separate trees.",
+     "why": "A strong answer shows two ways of counting.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Tests, risks and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you harder situations about clones, grafts and risks, and asks you to design tests and to think about questions nobody has answered yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A clone line copies its genes for ages, so mistakes can build up. How does a seed line avoid this?",
+     "opts": [
+      "Seeds never have mistakes",
+      "Mixing genes lets some young lose harmful changes",
+      "Seeds copy their genes more carefully"
+     ],
+     "a": 1,
+     "why": "Mixing two sets of genes lets some young end up without a harmful change. A clone line has no mixing, so scientists argue about whether it must weaken in time.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A cutting from an old tree is always weak because it is as old as the tree.",
+     "a": false,
+     "why": "False. Weakness in old varieties was mostly caused by viruses built up over the years. Once the viruses were removed, the plants grew as strongly as new ones.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Mint with a node roots and mint without one does not. Which test best shows the node is the reason?",
+     "opts": [
+      "Cut both from one stem and keep them in the same place",
+      "Cut one from a thick stem and one from a thin stem",
+      "Put one in sun and one in shade"
+     ],
+     "a": 0,
+     "why": "A fair test changes only one thing. Cutting both from one stem and keeping them together leaves the node as the only difference.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A plant that grows from a seed, which came from two parents, comes from ____ reproduction.",
+     "a": [
+      "sexual"
+     ],
+     "why": "Sexual reproduction joins a male cell and an egg cell, so the seed carries genes from two parents.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A banyan has many trunks. Is it one tree or many? Give a reason for each count.",
+     "lines": 2,
+     "a": "One tree, because all the trunks grew from one seed and share genes and roots. Many trees, because each trunk stands on its own and could live alone.",
+     "why": "A strong answer gives a reason for each way of counting and says both are honest.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to how it makes young from one parent.",
+     "pairs": [
+      [
+       "Hydra",
+       "a bud grows on its side and drops off"
+      ],
+      [
+       "Aphid in warm months",
+       "daughters are born with no father"
+      ],
+      [
+       "Yeast",
+       "a bud grows and breaks off"
+      ],
+      [
+       "Bacterium",
+       "divides in two"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these makes young from one parent with no joining of cells. Plants that spread by pieces do the same kind of thing.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two clones grown from one plant are different heights after a year. Which explanation uses the lesson best?",
+     "opts": [
+      "One has different genes from the other",
+      "Clones cannot grow",
+      "One got more light and water than the other"
+     ],
+     "a": 2,
+     "why": "Clones have the same genes. Different light and water change how the genes are used, so the plants differ.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a banyan with many trunks one tree?",
+     "views": [
+      {
+       "who": "A forester (an imagined view)",
+       "says": "I count trunks, because trunks can be measured and cut."
+      },
+      {
+       "who": "A geneticist (an imagined view)",
+       "says": "All the trunks have the same genes and one root system, so it is one plant."
+      },
+      {
+       "who": "A person who grew up under the tree (an imagined view)",
+       "says": "It is one tree with a name, whatever a count says."
+      }
+     ],
+     "ask": "Which count would you use, and what is it good for?",
+     "a": "Answers vary. A strong answer says each count answers a different question and no count is wrong.",
+     "why": "Biologists have no single agreed meaning of one individual, and each count suits a different purpose.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A laboratory divides each clump into 3 pieces every 2 weeks, starting with 1 clump. How many clumps after 8 weeks?",
+     "a": "81",
+     "why": "8 weeks is 4 rounds. 3 × 3 × 3 × 3 = 81 clumps.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says cuttings beat seeds. Give one case where the friend is right and one where wrong.",
+     "lines": 2,
+     "a": "Right: a farmer who wants a field of plants just like the best one, or who wants a banana that has no seeds. Wrong: a breeder who wants a new variety, or a plant that must travel far or wait for rain.",
+     "why": "A strong answer gives a case for each side.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why do mango growers graft shoots onto seedling roots and not just plant mango cuttings?",
+     "opts": [
+      "Grafts need no water",
+      "A mango branch does not root easily as a cutting",
+      "Cuttings always die from germs"
+     ],
+     "a": 1,
+     "why": "Some plants root so poorly from cuttings that growers borrow roots from a seedling and graft the chosen shoot onto them.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Potato, ginger, onion, carrot.",
+     "a": "Carrot. A carrot is a root and its only bud is at the crown at the top. A potato, ginger and an onion are stems that carry buds on their bodies.",
+     "why": "Buds are on stems, so stems with buds can start new plants. A carrot root has no eyes or rings along its body.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree exactly where one plant ends and the next begins when a plant spreads by pieces.",
+     "a": false,
+     "why": "False. Biologists have no single agreed way of counting individuals for plants that spread by pieces, and different counts give different numbers.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw two cuttings of one hibiscus after six months, one in sun and one in shade. What is the same? What differs?",
+     "a": "Two plants with the same flower colour and leaf shape, labelled the same genes. The sun plant is short, dark green and full of flowers. The shade plant is tall, pale and has few or no flowers.",
+     "why": "Clones share their genes and still grow differently because they met different light. Genes are instructions and the life shapes how they are used.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about plants that spread by pieces that nobody can answer yet. Say how someone might begin to test it.",
+     "lines": 3,
+     "a": "Answers vary. A good answer asks something like how long one clone can live or how a cell chooses to make roots. It suggests something to measure or compare.",
+     "why": "A strong answer is a real open question with a first step to test it.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which new plant has two parents?",
+   "opts": [
+    "A hibiscus grown from a cutting",
+    "A potato grown from a piece with an eye",
+    "A mustard plant from a mustard seed"
+   ],
+   "a": 2,
+   "why": "A mustard seed formed when a male cell from pollen joined an egg cell. Cuttings and potato pieces come from one parent.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A money plant stem in a bottle of water grows white roots. What kind of reproduction is this?",
+   "opts": [
+    "Vegetative, because no seed or flower was needed",
+    "Sexual, because roots belong to the plant",
+    "Pollination, because water carried it"
+   ],
+   "a": 0,
+   "why": "A new plant is growing from a piece of one parent. No pollen, flower or seed is involved.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which part of a Bryophyllum leaf grows new plants?",
+   "opts": [
+    "The thick green middle",
+    "The buds in the notches along the edge",
+    "The leaf stalk only"
+   ],
+   "a": 1,
+   "why": "The buds sit in the wavy notches of the edge, and each can grow roots and leaves of its own.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A farmer breaks ginger into pieces to plant. Which piece does she choose?",
+   "opts": [
+    "A smooth piece with no bud",
+    "The driest, oldest piece",
+    "A finger with a bud at the tip"
+   ],
+   "a": 2,
+   "why": "A bud is the growing point that makes the new shoot. A piece with no bud has nothing to grow.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A potato piece with no eye is planted beside a piece with an eye. What do you expect?",
+   "opts": [
+    "Both sprout equally",
+    "The piece with an eye sprouts and the other does not",
+    "Only the piece with no eye sprouts"
+   ],
+   "a": 1,
+   "why": "An eye is a bud, a growing point. Without one, the piece has nothing that can make a shoot.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A mango grower plants the stone of her best mango. Why will the fruits likely differ from it?",
+   "opts": [
+    "Seeds mix genes from two parents",
+    "Stones lose their genes in the soil",
+    "Mango trees grow the same everywhere"
+   ],
+   "a": 0,
+   "why": "A stone is a seed, and a seed carries a new mix of genes from two parents. A cutting or a graft would copy the parent.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Ten cuttings from one hibiscus grow in different places. After a year they look unlike each other. Why?",
+   "opts": [
+    "Cuttings have different genes",
+    "Hibiscus changes by itself",
+    "Light, water and soil change how the same genes are used"
+   ],
+   "a": 2,
+   "why": "Cuttings are clones with the same genes. What each plant meets in its life shapes how the genes are used.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A grower wants 500 mango trees that all bear Alphonso mangoes. What is the best method?",
+   "opts": [
+    "Graft Alphonso shoots onto seedling roots",
+    "Plant 500 stones",
+    "Spray the young trees with water"
+   ],
+   "a": 0,
+   "why": "A graft copies the chosen shoot, so each tree bears Alphonso fruit. Stones would give 500 different mixes.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do many farmers plant sugarcane pieces and not sugarcane seed?",
+   "opts": [
+    "Sugarcane has no stem",
+    "The pieces make plants like the parent and start quickly",
+    "Seeds are too heavy to carry"
+   ],
+   "a": 1,
+   "why": "A piece with buds already holds food and a growing point, and it copies the parent cane. Sugarcane seldom makes good seed.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A district plants only one banana variety, and a fungus that attacks that variety arrives. What is likely?",
+   "opts": [
+    "Only a few plants are hurt",
+    "The fungus helps the plants grow",
+    "The whole crop may be lost, since every plant shares the weakness"
+   ],
+   "a": 2,
+   "why": "Clones share every weakness. A germ that can harm one can harm all of them.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Three children count doob grass on a lawn, by genes, by tufts and by roots. Their numbers differ. Why?",
+   "opts": [
+    "They use different meanings of one plant",
+    "The lawn changed while they counted",
+    "Grass cannot be counted"
+   ],
+   "a": 0,
+   "why": "Biologists have no single agreed meaning of one individual. Counting by genes, bodies or roots gives different answers, and each is honest.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about plants that spread by pieces has no agreed answer?",
+   "opts": [
+    "Whether a stem has a node",
+    "What counts as one plant",
+    "Whether a potato has eyes"
+   ],
+   "a": 1,
+   "why": "Nodes and eyes can be seen and checked. What counts as one individual has no agreed definition.",
+   "outcome": 6
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "intro",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "ch2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

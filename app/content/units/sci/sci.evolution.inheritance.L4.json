@@ -679,23 +679,26 @@
    "why_open": "Scientists can name many of the genes involved. They cannot yet start from a set of DNA and work out the body that will grow. The steps between a protein and a shape are only partly understood."
   }
  ],
- "sources": [
-  "Gregor Mendel, 'Experiments on Plant Hybridization' (1866)",
-  "Ronald Fisher, 'The Correlation between Relatives on the Supposition of Mendelian Inheritance' (1918) and 'Has Mendel's Work Been Rediscovered?' (1936)",
-  "Allan Franklin and others, 'Ending the Mendel-Fisher Controversy' (2008)",
-  "Philip Matlock, 'Identical twins discordant in tongue-rolling', Journal of Heredity (1952)",
-  "Loic Yengo and others, 'A saturated map of common genetic variants associated with human height', Nature (2022)",
-  "Anthony Allison, 'Protection afforded by sickle-cell trait against subtertian malarial infection', British Medical Journal (1954)",
-  "Robert Waterland and Randy Jirtle, 'Transposable elements: targets for early nutritional effects on epigenetic gene regulation', Molecular and Cellular Biology (2003)",
-  "Edith Heard and Robert Martienssen, 'Transgenerational epigenetic inheritance: myths and mechanisms', Cell (2014)",
-  "ENCODE Project Consortium, Nature (2012), and Dan Graur and others, Genome Biology and Evolution (2013)",
-  "Richard Lewontin, 'The Apportionment of Human Diversity' (1972)",
-  "Kenong Xu and others, 'Sub1A is an ethylene-response-factor-like gene that confers submergence tolerance to rice', Nature (2006)",
-  "Evelyn Fox Keller, 'The Century of the Gene' (2000)",
-  "Denis Noble, 'The Music of Life' (2006)",
-  "NCERT, Science textbooks, chapters on heredity",
-  "Chandogya Upanishad 6.12; Milindapanha; Charaka Samhita, Sharira Sthana"
- ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Gregor Mendel, 'Experiments on Plant Hybridization' (1866)",
+   "Ronald Fisher, 'The Correlation between Relatives on the Supposition of Mendelian Inheritance' (1918) and 'Has Mendel's Work Been Rediscovered?' (1936)",
+   "Allan Franklin and others, 'Ending the Mendel-Fisher Controversy' (2008)",
+   "Philip Matlock, 'Identical twins discordant in tongue-rolling', Journal of Heredity (1952)",
+   "Loic Yengo and others, 'A saturated map of common genetic variants associated with human height', Nature (2022)",
+   "Anthony Allison, 'Protection afforded by sickle-cell trait against subtertian malarial infection', British Medical Journal (1954)",
+   "Robert Waterland and Randy Jirtle, 'Transposable elements: targets for early nutritional effects on epigenetic gene regulation', Molecular and Cellular Biology (2003)",
+   "Edith Heard and Robert Martienssen, 'Transgenerational epigenetic inheritance: myths and mechanisms', Cell (2014)",
+   "ENCODE Project Consortium, Nature (2012), and Dan Graur and others, Genome Biology and Evolution (2013)",
+   "Richard Lewontin, 'The Apportionment of Human Diversity' (1972)",
+   "Kenong Xu and others, 'Sub1A is an ethylene-response-factor-like gene that confers submergence tolerance to rice', Nature (2006)",
+   "Evelyn Fox Keller, 'The Century of the Gene' (2000)",
+   "Denis Noble, 'The Music of Life' (2006)",
+   "NCERT, Science textbooks, chapters on heredity",
+   "Chandogya Upanishad 6.12; Milindapanha; Charaka Samhita, Sharira Sthana"
+  ]
+ },
  "playtest": {
   "note": "The deep part only. The main investigation uses thirty dry rajma beans, a ruler with millimetre marks and paper for a tally, followed by thirty rounds of tossing six coins. Rajma varies enough in length to give a clear hill. Chana or groundnut kernels are the backup, measured the same way. The money plant cuttings on the surroundings card take three to four weeks and belong outside the core path. Sickle cell disease and adoption are mentioned plainly and kindly. No question should ask a child about their own family's features or blood groups.",
   "main_investigation": "The Thirty Beans Test: measure the length of thirty rajma beans in millimetres, tally how many fall at each length, then toss six coins thirty times and tally the heads, and compare the two hills.",

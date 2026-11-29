@@ -472,18 +472,22 @@
    "why_open": "Animals find their way very well, and many have place cells. Whether their map is like a picture, a list of smells or something we cannot imagine is not known."
   }
  ],
- "sources": [
-  "science: J. O'Keefe and J. Dostrovsky (1971) on place cells. T. Hafting, M.-B. Moser, E. Moser and colleagues (2005) on grid cells. Nobel Prize in Physiology or Medicine 2014.",
-  "science: E. C. Tolman (1948), 'Cognitive maps in rats and men', Psychological Review.",
-  "science: J. M. Darley and B. Latané (1968), 'Bystander intervention in emergencies', Journal of Personality and Social Psychology.",
-  "science: R. Philpot and colleagues (2020), 'Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts', American Psychologist.",
-  "science: F. Warneken and M. Tomasello (2006), 'Altruistic helping in human infants and young chimpanzees', Science.",
-  "science: W. B. Cannon (1915), 'Bodily Changes in Pain, Hunger, Fear and Rage'. S. E. Taylor and colleagues (2000), 'Biobehavioral responses to stress in females: tend-and-befriend, not fight-or-flight', Psychological Review.",
-  "science: S. Milgram (1970), 'The experience of living in cities', Science. R. V. Levine and colleagues on helping in cities. B. C. Welsh and D. P. Farrington, reviews of the effects of CCTV on crime.",
-  "text: Jane Jacobs, 'The Death and Life of Great American Cities' (1961). S. R. Ranganathan, 'The Five Laws of Library Science' (1931). Thomas Hobbes, 'Leviathan' (1651).",
-  "text: Thirukkural, kural 215. Tolkappiyam, Porulatikaram. Desmond Tutu, 'No Future Without Forgiveness' (1999). Thich Nhat Hanh, 'The Heart of Understanding' (1988).",
-  "founder: DeepKids stance on many views, on women credited, and on neighbourhoods as shared by people and other beings."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance on many views, on women credited, and on neighbourhoods as shared by people and other beings."
+  ],
+  "science": [
+   "science: J. O'Keefe and J. Dostrovsky (1971) on place cells. T. Hafting, M.-B. Moser, E. Moser and colleagues (2005) on grid cells. Nobel Prize in Physiology or Medicine 2014.",
+   "science: E. C. Tolman (1948), 'Cognitive maps in rats and men', Psychological Review.",
+   "science: J. M. Darley and B. Latané (1968), 'Bystander intervention in emergencies', Journal of Personality and Social Psychology.",
+   "science: R. Philpot and colleagues (2020), 'Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts', American Psychologist.",
+   "science: F. Warneken and M. Tomasello (2006), 'Altruistic helping in human infants and young chimpanzees', Science.",
+   "science: W. B. Cannon (1915), 'Bodily Changes in Pain, Hunger, Fear and Rage'. S. E. Taylor and colleagues (2000), 'Biobehavioral responses to stress in females: tend-and-befriend, not fight-or-flight', Psychological Review.",
+   "science: S. Milgram (1970), 'The experience of living in cities', Science. R. V. Levine and colleagues on helping in cities. B. C. Welsh and D. P. Farrington, reviews of the effects of CCTV on crime.",
+   "text: Jane Jacobs, 'The Death and Life of Great American Cities' (1961). S. R. Ranganathan, 'The Five Laws of Library Science' (1931). Thomas Hobbes, 'Leviathan' (1651).",
+   "text: Thirukkural, kural 215. Tolkappiyam, Porulatikaram. Desmond Tutu, 'No Future Without Forgiveness' (1999). Thich Nhat Hanh, 'The Heart of Understanding' (1988)."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat in any season, with two people. The child hides a spoon while the grown-up waits in another room. The grown-up then stands at the door, and the child guides them to the spoon with words only, no pointing. In round one the child may use only 'go', 'stop', 'there' and 'keep going'. In round two the child may use 'left', 'right' and a number of steps. In round three the child may name things in the room: 'under the chair next to the fridge'. A new hiding place is used for each round. The child counts how many instructions each round took, and guesses beforehand which will take fewest. Round one usually fails or takes very long. Rounds two and three both work, and round three usually needs the fewest words. Whichever wins, every clue that works names something else, which is the point the deep truth rests on. The grown-up keeps eyes open, so there is no walking blind. The safety cards were written to inform without frightening. The card on strangers avoids describing harm. No family shape is assumed: the lesson says 'your grown-up' and 'trusted grown-up' throughout.",
   "main_investigation": "The Find-the-Spoon Test: guide a grown-up to a hidden spoon by words alone, using three kinds of clue in turn, to find out what a direction must contain to work.",

@@ -631,18 +631,22 @@
    "why_open": "Sewers use a great deal of water and money. Pits and composting toilets save both and need care and emptying. Engineers, health workers and communities are still testing which designs people will really use and maintain."
   }
  ],
- "sources": [
-  "science: Standard physiology of the large intestine, bladder and water balance as given in medical textbooks.",
-  "science: C. Rose and colleagues, 2015, review of the make-up of human stool and urine.",
-  "science: Ken Heaton and Stephen Lewis, 1997, the Bristol stool chart. William Bayliss and Ernest Starling, 1899, on the movements of the intestine. Michael Gershon, 'The Second Brain', 1998.",
-  "science: Denis Burkitt and Hugh Trowell on fibre, 1970s. Andrew Reynolds and colleagues, The Lancet, 2019, on fibre and health.",
-  "science: Guidelines on constipation in children from the European and North American societies for children's gastroenterology, 2014.",
-  "science: Edmund Wagner and Joseph Lanoix, 1958, on routes of spread. Stephen Luby and colleagues, The Lancet, 2005, on soap in Karachi. Heinz Valtin, 2002, on the eight-glass rule. Dov Sikirov, 2003, on posture.",
-  "science: Sambhu Nath De, 1959, on cholera toxin. Dilip Mahalanabis and colleagues, 1973, on oral rehydration in refugee camps.",
-  "science: World Health Organization and UNICEF figures on sanitation and on child deaths from diarrhoea. Diane Coffey and Dean Spears, 'Where India Goes', 2017.",
-  "texts: Taittiriya Upanishad 3.10.6. Charaka Samhita, Sutrasthana, chapter 7. Thich Nhat Hanh, 'The Heart of Understanding', 1988.",
-  "founder: DeepKids philosophy, writing rules and the combined rules file."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy, writing rules and the combined rules file."
+  ],
+  "science": [
+   "science: Standard physiology of the large intestine, bladder and water balance as given in medical textbooks.",
+   "science: C. Rose and colleagues, 2015, review of the make-up of human stool and urine.",
+   "science: Ken Heaton and Stephen Lewis, 1997, the Bristol stool chart. William Bayliss and Ernest Starling, 1899, on the movements of the intestine. Michael Gershon, 'The Second Brain', 1998.",
+   "science: Denis Burkitt and Hugh Trowell on fibre, 1970s. Andrew Reynolds and colleagues, The Lancet, 2019, on fibre and health.",
+   "science: Guidelines on constipation in children from the European and North American societies for children's gastroenterology, 2014.",
+   "science: Edmund Wagner and Joseph Lanoix, 1958, on routes of spread. Stephen Luby and colleagues, The Lancet, 2005, on soap in Karachi. Heinz Valtin, 2002, on the eight-glass rule. Dov Sikirov, 2003, on posture.",
+   "science: Sambhu Nath De, 1959, on cholera toxin. Dilip Mahalanabis and colleagues, 1973, on oral rehydration in refugee camps.",
+   "science: World Health Organization and UNICEF figures on sanitation and on child deaths from diarrhoea. Diane Coffey and Dean Spears, 'Where India Goes', 2017.",
+   "texts: Taittiriya Upanishad 3.10.6. Charaka Samhita, Sutrasthana, chapter 7. Thich Nhat Hanh, 'The Heart of Understanding', 1988."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. Both board points are taught by named cards: 'Why regular bowel movements matter' and 'Seven habits that keep the digestive and excretory organs healthy'. The words stool, urine, anus and bowel movement are used plainly and explained, with the family words poo and wee given once. Nothing in the lesson asks a child to report on their own toilet habits to anyone but themselves. The card on sanitation names caste-based forced cleaning factually. A later helper should keep that tone and aim no joke or game at any person or body.",
   "main_investigation": "The Soak Test: which food holds on to water? Put half a tumbler of water (100 millilitres, measured with the same cup each time) into each of four steel tumblers. Add 1 teaspoon of sugar to the first, 1 tablespoon of puffed rice to the second, 1 tablespoon of rolled oats or of bran sifted from whole wheat atta to the third, and 1 teaspoon of isabgol husk or sabja seeds to the fourth. The child predicts which will give back the most and the least water, with a reason. Stir each, wait 20 minutes, then pour each through a tea strainer into the measuring cup for one minute and note how much water comes out. Do the whole test twice, because one try can be a fluke. Expected: nearly all the water returns from the sugar, most from the puffed rice, less from the oats, and almost none from the isabgol or sabja, which have become a gel. Backup: if there is no isabgol or sabja, use chia seeds, or soak a tablespoon of methi seeds for an hour instead of 20 minutes. Works in any season. Do not let children swallow dry isabgol.",
@@ -675,7 +679,47 @@
    "Taittiriya Upanishad 3.10.6. Charaka Samhita Sutrasthana chapter 7. Thich Nhat Hanh's 'The Heart of Understanding', the roses and garbage chapter."
   ],
   "flashcard_words": [
-   "gut", "stool", "urine", "anus", "bowel movement", "excretion", "digestive organs", "excretory organs", "large intestine", "rectum", "kidney", "bladder", "bacteria", "cell", "red blood cell", "liver", "fibre", "gel", "isabgol", "whole grain", "maida", "pulses", "muscle", "urge", "nerve cell", "regular", "constipation", "diarrhoea", "infection", "germ", "soap", "ORS", "thirst", "sanitation", "toilet", "sewer", "compost", "nitrogen", "fermented food", "probiotic", "disgust"
+   "gut",
+   "stool",
+   "urine",
+   "anus",
+   "bowel movement",
+   "excretion",
+   "digestive organs",
+   "excretory organs",
+   "large intestine",
+   "rectum",
+   "kidney",
+   "bladder",
+   "bacteria",
+   "cell",
+   "red blood cell",
+   "liver",
+   "fibre",
+   "gel",
+   "isabgol",
+   "whole grain",
+   "maida",
+   "pulses",
+   "muscle",
+   "urge",
+   "nerve cell",
+   "regular",
+   "constipation",
+   "diarrhoea",
+   "infection",
+   "germ",
+   "soap",
+   "ORS",
+   "thirst",
+   "sanitation",
+   "toilet",
+   "sewer",
+   "compost",
+   "nitrogen",
+   "fermented food",
+   "probiotic",
+   "disgust"
   ]
  }
 }

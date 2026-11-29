@@ -469,19 +469,23 @@
    "why_open": "Feeding helps some birds through hard seasons. It also crowds birds together, which spreads illness, and favours a few bold kinds. Results differ from place to place."
   }
  ],
- "sources": [
-  "science: M. Nagasawa, T. Kikusui and colleagues (2015), 'Oxytocin-gaze positive loop and the coevolution of human-dog bonds', Science.",
-  "science: A. Quaranta, M. Siniscalchi and G. Vallortigara (2007), 'Asymmetric tail-wagging responses by dogs to different emotive stimuli', Current Biology.",
-  "science: J.-D. Vigne and colleagues (2004), 'Early taming of the cat in Cyprus', Science.",
-  "science: R. Coppinger and L. Coppinger (2001), 'Dogs: A New Understanding of Canine Origin, Behavior and Evolution'.",
-  "science: K. McLennan (2013), doctoral thesis on social bonds in dairy cattle, University of Northampton.",
-  "science: State of India's Birds report (2020), on house sparrow numbers.",
-  "science: World Health Organization guidance on rabies: washing a bite wound with soap and water for 15 minutes.",
-  "science: Ruth Harrison, 'Animal Machines' (1964), and the Brambell Report (1965).",
-  "law: The Prevention of Cruelty to Animals Act, 1960. The Wild Life (Protection) Act, 1972. The Animal Birth Control Rules, 2023.",
-  "text: Thirukkural, kural 322. Mahabharata, Mahaprasthanika Parva. Ashoka's Major Rock Edict 2. Sahih al-Bukhari, the account of the thirsty dog. C. Lloyd Morgan, 'An Introduction to Comparative Psychology' (1894).",
-  "founder: DeepKids stance that animals think and feel, that humans are animals, and that no being is 'it'."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance that animals think and feel, that humans are animals, and that no being is 'it'."
+  ],
+  "science": [
+   "science: M. Nagasawa, T. Kikusui and colleagues (2015), 'Oxytocin-gaze positive loop and the coevolution of human-dog bonds', Science.",
+   "science: A. Quaranta, M. Siniscalchi and G. Vallortigara (2007), 'Asymmetric tail-wagging responses by dogs to different emotive stimuli', Current Biology.",
+   "science: J.-D. Vigne and colleagues (2004), 'Early taming of the cat in Cyprus', Science.",
+   "science: R. Coppinger and L. Coppinger (2001), 'Dogs: A New Understanding of Canine Origin, Behavior and Evolution'.",
+   "science: K. McLennan (2013), doctoral thesis on social bonds in dairy cattle, University of Northampton.",
+   "science: State of India's Birds report (2020), on house sparrow numbers.",
+   "science: World Health Organization guidance on rabies: washing a bite wound with soap and water for 15 minutes.",
+   "science: Ruth Harrison, 'Animal Machines' (1964), and the Brambell Report (1965).",
+   "law: The Prevention of Cruelty to Animals Act, 1960. The Wild Life (Protection) Act, 1972. The Animal Birth Control Rules, 2023.",
+   "text: Thirukkural, kural 322. Mahabharata, Mahaprasthanika Parva. Ashoka's Major Rock Edict 2. Sahih al-Bukhari, the account of the thirsty dog. C. Lloyd Morgan, 'An Introduction to Comparative Psychology' (1894)."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat in any season. Two steel tumblers of the same size are filled to the same level with warm water that is comfortable to touch, mixed in one jug so that both start the same. Each is wrapped in a cotton handkerchief or a strip of old cotton cloth held by a rubber band. One cloth is soaked in water and squeezed lightly. The other is dry. Both stand side by side, the same distance from a fan, for 15 minutes. The child guesses first, then dips a clean finger in each, or uses a thermometer if the home has one. The wet-wrapped tumbler is clearly cooler. On a very damp monsoon day the difference is smaller, so run the fan on high and wait 20 minutes. Warm water only, never hot, so no adult-only step is needed. Nothing in the lesson needs a pet at home. The bite card gives the 15-minute wash and the doctor's injections plainly and without fear. The later helper must not write any step that sends a child to touch an unknown animal.",
   "main_investigation": "The Wet Cloth Test: two tumblers of equally warm water, one wrapped in a wet cloth and one in a dry cloth, in front of a fan, to find out what a panting tongue does for a dog.",

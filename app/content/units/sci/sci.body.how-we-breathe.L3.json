@@ -640,16 +640,20 @@
    "why_open": "Science has only working definitions of life. Seeds and some tiny animals can stop almost all respiration for years and then start again. So breathing is neither a full test of life nor fully separate from it."
   }
  ],
- "sources": [
-  "science: Standard physiology of breathing as given in medical textbooks (structure of the air path, diaphragm and rib muscles, gas shares of breathed-in and breathed-out air, control of breathing by carbon dioxide).",
-  "science: Mary Ellen Avery and Jere Mead, 1959, on the lack of surfactant in the lungs of babies born early.",
-  "science: Richard Kayser, 1895, on the nasal cycle. Noam Sobel and colleagues, 1999, on airflow and smell.",
-  "science: Robert Provine and colleagues, 1987, on yawning and oxygen. Andrew Gallup and colleagues, from 2007, on yawning and brain cooling.",
-  "science: Kalpana Balakrishnan and colleagues, studies of household air pollution from cooking fires in India. World Health Organization material on household and outdoor air pollution.",
-  "science: Bryan Cummings and Michael Waring, 2019, review of potted plants and indoor air.",
-  "texts: Chandogya Upanishad 5.1. Patanjali, Yoga Sutras 2.49 to 2.51. Anapanasati Sutta, Majjhima Nikaya 118. Hatha Yoga Pradipika 2.2.",
-  "founder: DeepKids philosophy, writing rules and the combined rules file."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy, writing rules and the combined rules file."
+  ],
+  "science": [
+   "science: Standard physiology of breathing as given in medical textbooks (structure of the air path, diaphragm and rib muscles, gas shares of breathed-in and breathed-out air, control of breathing by carbon dioxide).",
+   "science: Mary Ellen Avery and Jere Mead, 1959, on the lack of surfactant in the lungs of babies born early.",
+   "science: Richard Kayser, 1895, on the nasal cycle. Noam Sobel and colleagues, 1999, on airflow and smell.",
+   "science: Robert Provine and colleagues, 1987, on yawning and oxygen. Andrew Gallup and colleagues, from 2007, on yawning and brain cooling.",
+   "science: Kalpana Balakrishnan and colleagues, studies of household air pollution from cooking fires in India. World Health Organization material on household and outdoor air pollution.",
+   "science: Bryan Cummings and Michael Waring, 2019, review of potted plants and indoor air.",
+   "texts: Chandogya Upanishad 5.1. Patanjali, Yoga Sutras 2.49 to 2.51. Anapanasati Sutta, Majjhima Nikaya 118. Hatha Yoga Pradipika 2.2."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. The cards were checked for one idea each and for plain words. The deep truth depends on the Bottle Chest investigation, so the later helper must write that experiment with the hole test in it. The steel plate test for the two nostrils works best with a cold plate, so in hot weather keep the plate in the fridge for ten minutes first. A grown-up must cut the bottle.",
   "main_investigation": "The Bottle Chest: what really fills the balloon? Cut the bottom off a 1 litre plastic bottle (a grown-up cuts and tapes the edge). Push a small balloon through the neck and fold its mouth over the bottle's mouth. Stretch a piece of a big balloon or a rubber glove over the cut bottom and fix it with a rubber band. The child predicts and then tests three things, three times each: pulling the bottom sheet down, pushing it up, and pulling it down with a pencil-wide hole in the side of the bottle open and then covered with a finger. Backup if the balloon does not fill: the bottom sheet is leaking, so re-tape it, or use a smaller bottle. Second investigation for a later helper: the Breath Bottle, blowing through a bendy straw into an upturned water-filled 2 litre bottle in a bucket to measure a quiet breath and a biggest breath (a child of eight moves very roughly 1 to 2 litres in a biggest breath).",
@@ -676,7 +680,49 @@
    "Mudskippers live at Pichavaram and take in air through wet skin, and mangrove air roots store air in spongy tissue."
   ],
   "flashcard_words": [
-   "breathing", "breath", "nostril", "mucus", "germ", "nasal cycle", "windpipe", "cartilage", "food pipe", "voice box", "vocal cords", "lungs", "air tubes", "air sac", "oxygen", "carbon dioxide", "nitrogen", "gas", "surfactant", "diaphragm", "ribs", "rib muscles", "air pressure", "cell", "respiration", "energy", "cilia", "cough", "sneeze", "smoke", "fine dust (PM2.5)", "asthma", "inhaler", "gills", "pores (stomata)", "guard cells", "mangrove", "yawn", "hiccup", "prana", "ventilator", "stethoscope", "mask"
+   "breathing",
+   "breath",
+   "nostril",
+   "mucus",
+   "germ",
+   "nasal cycle",
+   "windpipe",
+   "cartilage",
+   "food pipe",
+   "voice box",
+   "vocal cords",
+   "lungs",
+   "air tubes",
+   "air sac",
+   "oxygen",
+   "carbon dioxide",
+   "nitrogen",
+   "gas",
+   "surfactant",
+   "diaphragm",
+   "ribs",
+   "rib muscles",
+   "air pressure",
+   "cell",
+   "respiration",
+   "energy",
+   "cilia",
+   "cough",
+   "sneeze",
+   "smoke",
+   "fine dust (PM2.5)",
+   "asthma",
+   "inhaler",
+   "gills",
+   "pores (stomata)",
+   "guard cells",
+   "mangrove",
+   "yawn",
+   "hiccup",
+   "prana",
+   "ventilator",
+   "stethoscope",
+   "mask"
   ]
  }
 }

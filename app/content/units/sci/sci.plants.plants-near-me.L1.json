@@ -455,17 +455,21 @@
    "why_open": "Clearing by hand, harvesting for crafts, and bringing in insects who eat the plants have each worked in some places and failed in others."
   }
  ],
- "sources": [
-  "science: W. Barthlott and C. Neinhuis (1997), 'Purity of the sacred lotus, or escape from contamination in biological surfaces', Planta.",
-  "science: J. Shen-Miller and colleagues (1995), on the germination of an ancient lotus seed, American Journal of Botany.",
-  "science: M. Toyota, S. Gilroy and colleagues (2018), 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science.",
-  "science: L. Taiz and colleagues (2019), 'Plants neither possess nor require consciousness', Trends in Plant Science.",
-  "science: Tu Youyou, Nobel Lecture (2015), on artemisinin and the text of Ge Hong.",
-  "science: K. S. Manilal (2003), English edition of Van Rheede's Hortus Malabaricus, University of Kerala.",
-  "science: Council of Scientific and Industrial Research, India, on the turmeric patent case (1995 to 1997) and the Traditional Knowledge Digital Library.",
-  "text: Chandogya Upanishad 6.12. Bhagavad Gita 5.10. Acharanga Sutra 1.1.5. Tolkappiyam, Porulatikaram, Marabiyal. Robin Wall Kimmerer, 'Braiding Sweetgrass' (2013).",
-  "founder: DeepKids stance that plants feel, remember and decide, and are never called 'it'."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids stance that plants feel, remember and decide, and are never called 'it'."
+  ],
+  "science": [
+   "science: W. Barthlott and C. Neinhuis (1997), 'Purity of the sacred lotus, or escape from contamination in biological surfaces', Planta.",
+   "science: J. Shen-Miller and colleagues (1995), on the germination of an ancient lotus seed, American Journal of Botany.",
+   "science: M. Toyota, S. Gilroy and colleagues (2018), 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science.",
+   "science: L. Taiz and colleagues (2019), 'Plants neither possess nor require consciousness', Trends in Plant Science.",
+   "science: Tu Youyou, Nobel Lecture (2015), on artemisinin and the text of Ge Hong.",
+   "science: K. S. Manilal (2003), English edition of Van Rheede's Hortus Malabaricus, University of Kerala.",
+   "science: Council of Scientific and Industrial Research, India, on the turmeric patent case (1995 to 1997) and the Traditional Knowledge Digital Library.",
+   "text: Chandogya Upanishad 6.12. Bhagavad Gita 5.10. Acharanga Sutra 1.1.5. Tolkappiyam, Porulatikaram, Marabiyal. Robin Wall Kimmerer, 'Braiding Sweetgrass' (2013)."
+  ]
+ },
  "playtest": {
   "note": "The main investigation was thought through for a city flat in any season, using leaves from the kitchen and from pots: one cabbage leaf, one palak or other spinach leaf, and two or three others such as curry leaf, coriander, mint, a money plant leaf or a colocasia leaf. Each leaf is laid flat on a plate and patted dry. The child guesses, then puts three drops of water on each with a spoon or a fingertip, looks from the side, and then tilts the leaf. On cabbage and colocasia the drop stays round and rolls off. On palak it spreads and wets the leaf. For the cleaning part, a pinch of turmeric powder or atta is dusted on the cabbage leaf, and a rolling drop picks it up. Use an outer cabbage leaf that has not been scrubbed, because rubbing removes the wax. If the cabbage has been washed hard, use the next leaf in. The healing-plant cards never ask a child to taste or apply anything, and the safety rule is stated as an outcome. The later helper must not write any activity that has a child eat or apply a plant without a knowing grown-up.",
   "main_investigation": "The Rolling Drop Test: put drops of water on a cabbage leaf, a palak leaf and other kitchen leaves, to find out which leaves get wet and which push water off, and why a plant would be built that way.",

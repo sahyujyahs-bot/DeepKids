@@ -145,7 +145,7 @@ Reviewers made 65 to 150 fixes per unit. Most fell into these kinds. Write them 
 8. **A heading or view name that names nothing.** "Many news reports and websites", "and so on", "and more". Name a person, a place, a book or a clear group.
 9. **A new word with no flashcard.** The checker finds them late: nutrient, mineral, atom, molecule, fossil, eclipse, energy, life. Write a card for every word the first time it is met.
 10. **People and conditions.** Say "people with albinism" (or the condition), never "an albino". No joke, quiz item or "spot" activity aims at a person's looks, body or condition. State real difficulties kindly and factually, with no mocking and no fear.
-11. **Shape and size slips.** The summary is 5 sentences or fewer. `sources` is a list. `level` is a number and `playtest` an object. A Class 1 story is still 450 words or more. Split sentences that are over the limit or above reading grade 8. Remove pointers to other lessons that may not exist.
+11. **Shape and size slips.** The summary is 5 sentences or fewer. `sources` is a dict `{"founder": [...], "science": [...]}`. `level` is a number and `playtest` an object. A Class 1 story is still 450 words or more. Split sentences that are over the limit or above reading grade 8. Remove pointers to other lessons that may not exist.
 12. **Scripture and scholar lines from memory.** Name the text and place only when you are sure of both; otherwise paraphrase the idea without a verse number, or leave it out, and list it in `playtest.verify`.
 13. **Shared scratch files.** Never use a shared script name (`build1.py`). Use a folder named for your unit, so no other helper overwrites your work.
 

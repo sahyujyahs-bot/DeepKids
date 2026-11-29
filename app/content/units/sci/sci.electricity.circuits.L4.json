@@ -607,17 +607,21 @@
    "why_open": "Scientists have partial answers: most of the current leaves through the water, the shock is very brief, and the eel's vital organs are packed near the head and wrapped in fat. Nobody has measured exactly what the eel's own nerves and heart receive."
   }
  ],
- "sources": [
-  "science: Standard physics of simple circuits as given in school and university textbooks (voltage, current, resistance, cells in a row, Kirchhoff's two rules, power).",
-  "science: Alessandro Volta, letter to the Royal Society, 1800. Georg Ohm, 1827. Gustav Kirchhoff, 1845. John Henry Poynting, 1884.",
-  "science: Roger Osborne, 1983, and David Shipstone, 1984, on pupils' ideas about electric current.",
-  "science: Carlos David de Santana and colleagues, 2019, on the species of electric eel and the 860 volt measurement.",
-  "science: Gustav Fechner, 1860, and S. S. Stevens, 1957, on how brightness is sensed.",
-  "science: Heike Kamerlingh Onnes, 1911, on superconductivity. Alan Hodgkin and Andrew Huxley, 1939, on the voltage across a nerve cell's skin.",
-  "science: Richard Feynman, Lectures on Physics, volume 1, chapter 4, on energy.",
-  "texts: Rig Veda 10.129. Tao Te Ching, chapter 2. Heraclitus, fragment 51 (Diels-Kranz).",
-  "founder: DeepKids philosophy, writing rules and the combined rules file."
- ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy, writing rules and the combined rules file."
+  ],
+  "science": [
+   "science: Standard physics of simple circuits as given in school and university textbooks (voltage, current, resistance, cells in a row, Kirchhoff's two rules, power).",
+   "science: Alessandro Volta, letter to the Royal Society, 1800. Georg Ohm, 1827. Gustav Kirchhoff, 1845. John Henry Poynting, 1884.",
+   "science: Roger Osborne, 1983, and David Shipstone, 1984, on pupils' ideas about electric current.",
+   "science: Carlos David de Santana and colleagues, 2019, on the species of electric eel and the 860 volt measurement.",
+   "science: Gustav Fechner, 1860, and S. S. Stevens, 1957, on how brightness is sensed.",
+   "science: Heike Kamerlingh Onnes, 1911, on superconductivity. Alan Hodgkin and Andrew Huxley, 1939, on the voltage across a nerve cell's skin.",
+   "science: Richard Feynman, Lectures on Physics, volume 1, chapter 4, on energy.",
+   "texts: Rig Veda 10.129. Tao Te Ching, chapter 2. Heraclitus, fragment 51 (Diels-Kranz)."
+  ]
+ },
  "playtest": {
   "note": "Deep fields only. This lesson covers changing the number of cells and of bulbs in a single loop. Bulbs side by side are left to the lesson on bulbs in a row and bulbs side by side, and the complete loop to the lesson on simple circuits. Safety for the later helper to carry into every hands-on part: cells only, never a wall socket, never a wire alone across a cell, never three cells on one 2.5 volt bulb, and button cells kept away from children under five. Read the voltage stamped on the bulb's metal base before starting.",
   "main_investigation": "The Cell Stack Test: what decides how bright a bulb is? Materials: three fresh AA cells, two torch bulbs of the same kind marked 2.5 V, wires or folded strips of aluminium foil, and tape. The child predicts, with a reason, and then builds each loop three times: (1) one cell, one bulb. (2) two cells facing the same way, one bulb. (3) two cells nose to nose, one bulb. (4) three cells with one turned round, one bulb. (5) two cells, two bulbs in a row. (6) three cells, two bulbs in a row. Record each as dark, dull, medium or bright, and compare by counting the sheets of thin white paper needed to hide the glow in a dim room. Expected: 1 dull, 2 bright, 3 dark, 4 dull like 1, 5 dull like 1, 6 medium. Then test each cell alone again to show none was spent. Backup: if a bulb will not light at all on two cells, check the foil contacts and that the bulb is not marked 6 V. If only 3.8 V bulbs are found, the pattern is the same but dimmer throughout, and loop 1 may show no glow, which is itself worth discussing. Second investigation for a later helper: the pencil lead dimmer with two cells and one bulb.",
@@ -644,7 +648,46 @@
    "The proposal that the total energy of the universe may be zero, and that it is not agreed."
   ],
   "flashcard_words": [
-   "circuit", "component", "cell", "battery", "bulb", "filament", "wire", "switch", "electron", "electric charge", "plus end and minus end", "voltage", "volt", "current", "ampere", "resistance", "ohm", "atom", "in a row (series)", "side by side (parallel)", "short circuit", "fuse", "circuit breaker", "tungsten", "graphite", "dimmer", "variable resistor", "power", "watt", "energy", "LED", "buzzer", "motor", "solar panel", "electric eel", "nerve cell", "meter", "model", "field", "proton"
+   "circuit",
+   "component",
+   "cell",
+   "battery",
+   "bulb",
+   "filament",
+   "wire",
+   "switch",
+   "electron",
+   "electric charge",
+   "plus end and minus end",
+   "voltage",
+   "volt",
+   "current",
+   "ampere",
+   "resistance",
+   "ohm",
+   "atom",
+   "in a row (series)",
+   "side by side (parallel)",
+   "short circuit",
+   "fuse",
+   "circuit breaker",
+   "tungsten",
+   "graphite",
+   "dimmer",
+   "variable resistor",
+   "power",
+   "watt",
+   "energy",
+   "LED",
+   "buzzer",
+   "motor",
+   "solar panel",
+   "electric eel",
+   "nerve cell",
+   "meter",
+   "model",
+   "field",
+   "proton"
   ]
  }
 }
