@@ -983,6 +983,24 @@
    "meaning": "A cover for the nose and mouth made of layers of cloth or special material that catches specks before they reach the lungs.",
    "example": "A mask with several layers of cloth catches more fine dust than one thin layer.",
    "art": "A child wearing a mask with layers cut open."
+  },
+  {
+   "term": "fossil",
+   "meaning": "The remains or the print of a living being from long ago, kept in rock.",
+   "example": "A fossil of a fern in a stone shows a plant that lived crores of years ago.",
+   "art": "A stone with the print of a fern leaf."
+  },
+  {
+   "term": "mineral",
+   "meaning": "A solid, non-living material that is found in the ground, such as salt, iron or quartz.",
+   "example": "The salt in your kitchen is a mineral.",
+   "art": "A hand holding a lump of rock salt."
+  },
+  {
+   "term": "vacuum",
+   "meaning": "A space with no air in it, or almost none.",
+   "example": "Space between the stars is almost a vacuum.",
+   "art": "A glass jar with the air drawn out and an empty look."
   }
  ],
  "experiments": [
@@ -991,8 +1009,8 @@
    "title": "The Bottle Chest: what really fills the balloon?",
    "mins": 30,
    "days": 1,
-   "question": "When you pull the bottom sheet of the bottle chest down, does the balloon fill because you blew into it, or because something else pushed air in? What happens if there is a hole in the bottle?",
-   "predict": "Before you pull, guess what will happen to the balloon when you pull the sheet down, push it up, and pull it down with a hole open in the bottle. Say why you think so.",
+   "question": "When you pull the bottom sheet of the bottle chest down, what fills the balloon? You did not blow into it. What happens if there is a hole in the bottle?",
+   "predict": "Before you pull, guess what the balloon will do in three cases. First you pull the sheet down. Then you push it up. Then you pull it down with a hole open. Say why you think so.",
    "fair_test": "Each arm is tried three times with the same bottle, the same balloon and the same pull. Only one thing changes from arm to arm: the direction of the sheet, or whether the hole is open. You judge the balloon each time in the same way, by measuring its widest part with a ruler.",
    "results_table": [
     "Arm",
@@ -1051,7 +1069,7 @@
     {
      "id": "e1s1",
      "mins": 10,
-     "do": "A grown-up cuts the bottom off the bottle and tapes the cut edge. Push the small balloon through the neck so that it hangs inside, and fold its mouth over the bottle's mouth. Cut a piece from the big balloon, stretch it over the cut bottom, and fix it with a rubber band. A grown-up then makes a pencil-wide hole in the side of the bottle, a hand's width above the sheet, with the tip of the scissors.",
+     "do": "A grown-up cuts the bottom off the bottle and tapes the cut edge. Push the small balloon through the neck so that it hangs inside, and fold its mouth over the bottle's mouth. Cut a piece from the big balloon, stretch it over the cut bottom, and fix it with a rubber band. Then a grown-up makes a pencil-wide hole in the side of the bottle, a hand's width above the sheet, with the tip of the scissors.",
      "say": "We are going to build a model of the chest. The bottle is the chest, the small balloon is a lung and the stretched sheet is the diaphragm.",
      "kid": "A grown-up cuts the bottle. Then you put the small balloon in the neck. Stretch the sheet over the bottom and fix it with a rubber band.",
      "adult": true,
@@ -1161,7 +1179,7 @@
     }
    ],
    "record": "Fill in the table for: resting (two counts), straight after jogging, and each minute after until you are back to resting. Then write three lines: what I think, what I saw, why.",
-   "context": "In this experiment a grown-up counts your breaths when you are resting and after jogging, and you find how fast your breathing changes and settles. It shows what your body does with carbon dioxide. It takes about 25 minutes.",
+   "context": "In this experiment a grown-up counts your breaths when you rest and after you jog. You find how fast your breathing changes and settles. It takes about 25 minutes.",
    "setup": [
     {
      "caption": "A child sits and draws while the grown-up watches the tummy rise and fall and counts with a timer.",
@@ -1253,7 +1271,7 @@
    "mins": 30,
    "days": 1,
    "question": "How much air does one quiet breath move, and how much does your biggest breath move?",
-   "predict": "Before you start, guess how many cups of air your biggest breath will push into the bottle, and how many cups one quiet breath will push. Say why you think so.",
+   "predict": "Before you start, guess how many cups of air your biggest breath will push into the bottle. Then guess the same for one quiet breath. Say why you think so.",
    "fair_test": "The same child breathes out into the same bottle each time. Each measure uses the same cup and the same bucket of water. For a quiet breath, you blow out four quiet breaths and divide by 4, because one quiet breath is too little to measure by itself.",
    "results_table": [
     "Breath",
@@ -1285,7 +1303,7 @@
    ],
    "safety": "Breathe in through your nose, and only breathe out through the straw. Rest between big breaths, and stop if you feel dizzy. Use a new straw for each person.",
    "record": "Fill in the table for four quiet breaths and for your biggest breath. Then work out the air in one quiet breath. Write three lines: what I think, what I saw, why.",
-   "context": "In this experiment you catch your breath in a bottle of water and measure how much air moves in one quiet breath and in your biggest breath. It shows how much of your lungs you use at rest. It takes about 30 minutes.",
+   "context": "In this experiment you catch your breath in a bottle of water. You measure how much air moves in one quiet breath and in your biggest breath. It takes about 30 minutes.",
    "setup": [
     {
      "caption": "A bottle full of water turned upside down in a bucket, with a straw going up into the bottle.",
@@ -1334,7 +1352,7 @@
      "say": "Breathe in through your nose. Breathe out gently through the straw. Do it four times.",
      "kid": "Do four quiet breaths into the bottle. Then measure the water you pushed out.",
      "adult": false,
-     "parent": "A quiet breath moves about as much as a small cup or two, so four quiet breaths usually fill about 1 to 2 litres, depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
+     "parent": "Four quiet breaths usually fill about 1 to 2 litres, depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
     },
     {
      "id": "e3s4",
@@ -1447,11 +1465,11 @@
       },
       {
        "f": "Why does a cold steel plate fog up when you breathe out on it?",
-       "b": "The warm, wet air meets the cold plate, and the water turns into tiny drops."
+       "b": "The warm, wet air meets the cold plate. The water turns into tiny drops."
       },
       {
        "f": "Is the air you breathe out the same as the air you breathe in?",
-       "b": "No. It has less oxygen, about 16 parts in 100 instead of 21, and more carbon dioxide. It is also warmer and wetter."
+       "b": "No. It has less oxygen, about 16 parts in every 100 instead of 21. It also has more carbon dioxide, and it is warmer and wetter."
       },
       {
        "f": "Why do you breathe faster when you run?",
@@ -1463,7 +1481,7 @@
       },
       {
        "f": "What is surfactant for?",
-       "b": "It is a soapy film that stops the wet air sacs from sticking shut."
+       "b": "A soapy film that lets the wet air sacs open at every breath."
       },
       {
        "f": "How does an earthworm take in oxygen?",
@@ -1557,7 +1575,7 @@
      "say": "Take a move card. Move. What does the square say?",
      "kid": "Take turns. Move your marker and follow the square.",
      "adult": false,
-     "parent": "For a child under 9, read the question twice. For a game for one child, play against a second marker that you move for 'the smoke' and see if the child gets to the air sac first."
+     "parent": "For a child under 9, read the question twice. For a game for one child, add a second marker for 'the smoke'. A grown-up moves it, and the child tries to reach the air sac first."
     },
     {
      "id": "g1s4",
@@ -1661,7 +1679,7 @@
    "title": "Follow one breath: the air path laid out in wool and paper",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you lay out the path of air from the nose to the air sacs on a big sheet, using wool for the windpipe and paper for the lungs. You see the whole path in one picture.",
+   "context": "In this activity you lay out the path of air on a big sheet. Wool is the windpipe and paper shapes are the lungs. You see the whole path from the nose to the air sacs in one picture.",
    "materials": [
     {
      "item": "a big sheet of paper, or two taped together",
@@ -1858,7 +1876,7 @@
     {
      "id": "a4s1",
      "mins": 3,
-     "do": "Write each name on a slip: a goat, a person, a rohu fish, an earthworm, a cockroach, a frog, a mudskipper at Pichavaram, a mango leaf, a mangrove tree, and a tadpole.",
+     "do": "Write each name on a slip. Use a goat, a person, a rohu fish, an earthworm and a cockroach. Add a frog, a mudskipper at Pichavaram, a mango leaf, a mangrove tree and a tadpole.",
      "say": "Write the ten names on slips. We will sort them by how they take in air.",
      "kid": "Write the ten names on slips.",
      "adult": false
@@ -1870,7 +1888,7 @@
      "say": "Where does this one go? How does it take in air?",
      "kid": "Sort the slips into piles. Say why each one goes there.",
      "adult": false,
-     "parent": "A goat and a person use lungs. A rohu fish and a tadpole use gills. An earthworm uses damp skin. A cockroach uses small holes and air tubes. A frog uses lungs and wet skin, and a mudskipper uses wet skin. A mango leaf uses pores, and a mangrove tree uses pores and air roots. Say the answers after your child has tried."
+     "parent": "The answers are lungs for a goat and a person, and gills for a rohu fish and a tadpole. An earthworm and a mudskipper use damp skin, and a cockroach uses small holes and air tubes. A mango leaf uses pores, a mangrove uses pores and air roots, and a frog uses both lungs and skin. Say these after your child has tried."
     },
     {
      "id": "a4s3",
@@ -1919,7 +1937,7 @@
     {
      "id": "a5s1",
      "mins": 3,
-     "do": "Write the two questions at the top of a page: 'When do you yawn the most?' and 'Do you yawn when you see or hear someone else yawn?'",
+     "do": "Write two questions at the top of a page. The first is 'When do you yawn the most?' The second is 'Do you yawn when you see or hear someone else yawn?'",
      "say": "Here are two questions. Who will you ask? Pick five people you know.",
      "kid": "Write the two questions. Choose five people.",
      "adult": false
@@ -2019,7 +2037,7 @@
     {
      "id": "p1s1",
      "mins": 20,
-     "do": "Draw a 2 centimetre square in the middle of each card with a marker. Smear a thin, even layer of petroleum jelly over each card with a finger. Put one card at the window nearest the lane, one in the kitchen, one in a bedroom far from the window, and one in a closed box. Tape each card flat at about the height of a table. Write the place on the back.",
+     "do": "Draw a 2 centimetre square in the middle of each card with a marker. Smear a thin, even layer of petroleum jelly over each card with a finger. Put one card at the window nearest the lane and one in the kitchen. Put one in a bedroom far from the window, and one in a closed box. Tape each card flat at about the height of a table. Write the place on the back.",
      "say": "Four cards, four places. The jelly is sticky, so it will catch any dust that falls. Which place do you think will catch the most? Why?",
      "kid": "Draw a square on each card. Smear on a thin layer of jelly. Put the cards in four places.",
      "adult": false,
@@ -2112,7 +2130,7 @@
     {
      "id": "p2s1",
      "mins": 12,
-     "do": "On day 1, count your child's breaths for 30 seconds at four moments: just after waking, after active play, in the afternoon when resting, and before bed. Multiply by 2. Write the numbers. Do not tell your child when you start to count.",
+     "do": "On day 1, count your child's breaths for 30 seconds at four moments. They are just after waking, after active play, in the afternoon when resting, and before bed. Multiply by 2. Write the numbers. Do not tell your child when you start to count.",
      "say": "I will count your breaths quietly at four moments today. One breath is one rise and fall of the tummy.",
      "kid": "Learn what one breath is. A grown-up will count four times today.",
      "adult": false,
@@ -2164,7 +2182,7 @@
    "title": "A cloth filter that stops the most fine dust",
    "mins": 30,
    "context": "This is a design problem. Fine dust slips past the nose and the mucus, so people wear masks. You test layers of cloth to find which stops the most flour, a model of fine dust, and design a better filter.",
-   "problem": "Find a cloth or a layering of cloths that stops the most flour passing through when a cup full of flour is turned over and tapped ten times. A better filter lets less flour through.",
+   "problem": "Find a cloth, or a layering of cloths, that stops the most flour. Turn a cup of flour over and tap it ten times. A better filter lets less flour through.",
    "constraints": [
     "Use only cloth, paper tissue and rubber bands you have at home.",
     "Use the same cup, the same amount of flour and the same ten taps every time.",
@@ -2277,7 +2295,7 @@
    ],
    "setup": [
     {
-     "caption": "A path drawn on paper with a short climb for the breath in and a long slope for the breath out.",
+     "caption": "A path drawn on paper with a short rise for the breath in and a long slope for the breath out.",
      "art": "A page with a line that rises over 4 steps and falls over 6 steps, repeated three times."
     },
     {
@@ -2289,16 +2307,16 @@
     {
      "id": "ch2s1",
      "mins": 8,
-     "do": "Draw the first tool: a line that climbs in 4 steps and drops in 6 steps, repeated five times. Say 'in, two, three, four' and 'out, two, three, four, five, six' as you trace it with a finger.",
-     "say": "Draw a path that climbs for the breath in and slopes down for the breath out. Which should be longer?",
-     "kid": "Draw a path that climbs in 4 steps and drops in 6 steps.",
+     "do": "Draw the first tool: a line that rises in 4 steps and drops in 6 steps, repeated five times. Say 'in, two, three, four' and 'out, two, three, four, five, six' as you trace it with a finger.",
+     "say": "Draw a path that rises for the breath in and slopes down for the breath out. Which should be longer?",
+     "kid": "Draw a path that rises in 4 steps and drops in 6 steps.",
      "adult": false
     },
     {
      "id": "ch2s2",
      "mins": 10,
      "do": "Ask the friend to sit and follow the path with a finger for one minute while you count their breaths. Write the number.",
-     "say": "Follow the path with your finger. Breathe in as it climbs. Breathe out as it falls.",
+     "say": "Follow the path with your finger. Breathe in as it rises. Breathe out as it falls.",
      "kid": "Test the path with a friend for one minute. Count their breaths.",
      "adult": false,
      "ask": [
@@ -2495,7 +2513,7 @@
     "The voice box"
    ],
    "a": 1,
-   "why": "The nose hairs catch big specks, and the mucus catches smaller ones and germs. If you chose the air sacs, remember that the nose is the first guard and the air sacs are at the very end of the path.",
+   "why": "The nose hairs catch big specks, and the mucus catches smaller ones and germs. The nose is the first guard, and the air sacs are at the very end of the path.",
    "outcome": 0
   },
   {
@@ -2579,7 +2597,7 @@
     "It is pure carbon dioxide"
    ],
    "a": 0,
-   "why": "Breathed-out air has about 16 parts of oxygen in 100, compared with 21 in the air you breathed in. Your body only takes some of the oxygen.",
+   "why": "Breathed-out air has about 16 parts of oxygen in every 100, compared with 21 in the air you breathed in. Your body only takes some of the oxygen.",
    "outcome": 3
   },
   {
@@ -2685,7 +2703,7 @@
    "title": "The air path and what moves it (core)",
    "tier": "core",
    "mins": 30,
-   "context": "This sheet checks that you can follow the path of air, say what the diaphragm and ribs do, and explain why the air outside pushes in and why we breathe faster when we run.",
+   "context": "This sheet checks that you can follow the path of air and say what the diaphragm and ribs do. It also checks that you can explain why the air outside pushes in and why we breathe faster when we run.",
    "items": [
     {
      "t": "order",
@@ -2824,14 +2842,14 @@
      "t": "write",
      "p": "A friend says that running makes you tired, which is why you pant. Explain in two sentences why you breathe faster after running.",
      "lines": 3,
-     "a": "Your muscles use more oxygen and make more carbon dioxide when you run. A part at the base of the brain senses the carbon dioxide in the blood and makes the diaphragm and the rib muscles work faster, so you breathe faster and deeper.",
+     "a": "Your muscles use more oxygen and make more carbon dioxide when you run. A part at the base of the brain senses the carbon dioxide in the blood. It makes the diaphragm and the rib muscles work faster, so you breathe faster and deeper.",
      "why": "A strong answer names carbon dioxide and the brain, and does not stop at 'tired'.",
      "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw the air path as an upside-down tree. Label the windpipe, the two lungs and the air sacs.",
-     "a": "A drawing with the windpipe as the trunk, two lungs, branching tubes that get thinner, and bunches of air sacs at the tips, all labelled.",
+     "a": "A drawing with the windpipe as the trunk and two lungs. The branching tubes get thinner, and bunches of air sacs sit at the tips, all labelled.",
      "why": "The air path branches again and again, and air sacs sit at the very tips.",
      "outcome": 0
     },
@@ -2886,7 +2904,7 @@
       }
      ],
      "ask": "What could the festival keep, and what could change? What would you want to know first?",
-     "a": "Answers vary. A strong answer takes both views seriously, and may suggest lamps, flowers, music or fewer crackers, or ask how much fine dust one night adds.",
+     "a": "Answers vary. A strong answer takes both views seriously. It may suggest lamps, flowers, music or fewer crackers, or ask how much fine dust one night adds.",
      "why": "Both views care about people. No view is marked right, because families weigh custom and health differently.",
      "outcome": 6
     },
@@ -2923,7 +2941,7 @@
      "t": "truefalse",
      "p": "At the top of a high mountain, the air has less oxygen in every 100 parts than at the sea.",
      "a": false,
-     "why": "False. The air there is still about 21 parts oxygen in 100. But each breath holds less air, so it holds less oxygen.",
+     "why": "False. The air there is still about 21 parts oxygen in every 100. But each breath holds less air, so it holds less oxygen.",
      "outcome": 2
     },
     {
@@ -3020,7 +3038,7 @@
      "t": "write",
      "p": "Predict how many breaths a minute you would take after a minute of jumping jacks, compared with resting. Explain your guess.",
      "lines": 3,
-     "a": "A good answer predicts roughly double the resting rate, for example 20 at rest and about 40 after jumping, and explains that the muscles make more carbon dioxide, which the brain senses.",
+     "a": "A good answer predicts about double the resting rate, such as 20 at rest and 40 after jumping. It explains that the muscles make more carbon dioxide, which the brain senses.",
      "why": "A strong answer gives a number, compares it with rest, and gives a reason.",
      "outcome": 5
     },
@@ -3069,7 +3087,7 @@
       }
      ],
      "ask": "What would you want to know before you chose one view? Could both be true?",
-     "a": "Answers vary. A strong answer says that science can describe what air does and has no agreed definition of life, and that old traditions point to something science has not settled.",
+     "a": "Answers vary. A strong answer says that science can describe what air does. Science has no agreed definition of life, and old traditions point to something it has not settled.",
      "why": "Neither view is marked right. Science says what is solid and where it ends.",
      "outcome": 0
     },
@@ -3077,7 +3095,7 @@
      "t": "write",
      "p": "A friend says that we breathe in oxygen and breathe out only carbon dioxide. What is missing from this?",
      "lines": 3,
-     "a": "The air we breathe out still holds most of its oxygen, about 16 parts in 100. It also holds nitrogen, which the body does not use, and water and warmth.",
+     "a": "The air we breathe out still holds most of its oxygen, about 16 parts in every 100. It also holds nitrogen, which the body does not use, and water and warmth.",
      "why": "A strong answer says that air is a mixture, and that the body uses only some of the oxygen.",
      "outcome": 3
     },
@@ -3118,7 +3136,7 @@
     },
     {
      "t": "count",
-     "p": "Air breathed in has 21 parts oxygen in 100. Your body takes 5 parts of oxygen from every 100 parts. How many parts does it take from 400 parts of air?",
+     "p": "Air breathed in has 21 parts oxygen in every 100. Your body takes 5 parts of oxygen out of every 100 parts. How many parts does it take out of 400 parts of air?",
      "a": "20",
      "why": "400 is four times 100, so the body takes 4 × 5 = 20 parts.",
      "outcome": 3
@@ -3193,18 +3211,18 @@
       },
       {
        "who": "Scientists who tested whole rooms (an imagined view)",
-       "says": "A room has air coming in and going out all the time, and the effect of a few plants is far too small to notice."
+       "says": "A room has air coming in and going out all the time. The effect of a few plants is far too small to notice."
       }
      ],
      "ask": "What could you test at home to find out?",
-     "a": "Answers vary. A strong answer suggests two similar rooms, one with plants and one without, with a way to measure fine dust, kept the same in every other way.",
+     "a": "Answers vary. A strong answer suggests two similar rooms, one with plants and one without. It keeps everything else the same and has a way to measure fine dust.",
      "why": "Neither view is marked right in a lesson, because the test needs real measurements. Plants have other good effects as well.",
      "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw an air sac with a blood tube wrapped round it. Show oxygen going in and carbon dioxide coming out.",
-     "a": "A small bag at the end of a thin tube, a red blood tube wrapped round it, one arrow labelled oxygen pointing into the blood and one arrow labelled carbon dioxide pointing out.",
+     "a": "A small bag at the end of a thin tube, with a red blood tube wrapped round it. One arrow labelled oxygen points into the blood, and one labelled carbon dioxide points out.",
      "why": "Oxygen and carbon dioxide cross a very thin wall in opposite directions.",
      "outcome": 0
     },
@@ -3212,7 +3230,7 @@
      "t": "write",
      "p": "Why is it useful that the air path splits again and again, rather than staying as one wide tube?",
      "lines": 3,
-     "a": "Splitting many times gives a huge number of tiny ends, so there is a very large thin wall where oxygen can pass into the blood, all packed into a small chest.",
+     "a": "Splitting many times gives a huge number of tiny ends. So there is a very large thin wall where oxygen can pass into the blood, all packed into a small chest.",
      "why": "A strong answer says that branching gives a very large surface in a small space.",
      "outcome": 0
     },
@@ -3270,7 +3288,7 @@
   },
   {
    "text": "At a fish market or an aquarium, watch a fish's gill covers open and close. Notice how often they move.",
-   "art": "A rohu fish with its gill cover lifted at a market stall."
+   "art": "A rohu fish with a gill cover lifted at a market stall."
   },
   {
    "text": "Look at the underside of a curry leaf or a mango leaf with a magnifier. Notice the veins, and remember that the pores are too small to see.",
@@ -3287,12 +3305,12 @@
  ],
  "applications": [
   "Doctors use a ventilator to push air gently into the lungs of a patient who cannot breathe well alone. It follows the rule of the bottle chest: change the push of the air, and air moves.",
-  "Players of the nadaswaram and the shehnai breathe in through the nose while still blowing out through the mouth, so that the note never stops. They have learnt to control a breath that usually runs by itself.",
+  "Players of the nadaswaram and the shehnai breathe in through the nose while still blowing out through the mouth. The note never stops. They have learnt to control a breath that usually runs by itself.",
   "Yoga teachers teach pranayama, slow breathing in which the breath out is long. Many people find that it calms them, and doctors have measured a small slowing of the heartbeat.",
   "An inhaler gives a child with asthma a puff of medicine straight into the air tubes, so that it reaches the swollen walls.",
-  "A mask or a filter in an air purifier works like the nose hairs and the mucus: cloth layers catch specks before they reach the lungs.",
-  "A visitor to Leh in Ladakh is told to rest for a day or two before climbing, because each breath holds less air and the body needs time to adjust.",
-  "A stethoscope lets a doctor hear the air moving in the air tubes. A whistling or a crackling sound tells the doctor where a tube has narrowed."
+  "A mask or a filter in an air purifier works like the nose hairs and the mucus. Its layers catch specks before they reach the lungs.",
+  "A visitor to Leh in Ladakh is told to rest for a day or two before walking far. Each breath holds less air, and the body needs time to adjust.",
+  "A stethoscope lets a doctor listen to the tubes. A whistling or crackling sound shows where a tube has narrowed."
  ],
  "ask_kids": [
   "When did you last notice your own breathing today? What were you doing?",
@@ -3342,9 +3360,9 @@
  ],
  "maths": [
   {
-   "problem": "In your drawing of the air path, the windpipe splits into 2, and each of those splits into 2, and so on. How many tubes are there after 3 splits? After 5 splits? A real lung splits about 23 times. Does the number double each time?",
+   "problem": "In your drawing of the air path, the windpipe splits into 2, and each of those splits into 2 again. How many tubes are there after 3 splits? After 5 splits? A real lung splits about 23 times. Does the number double each time?",
    "answer": "After 3 splits there are 8 tubes. After 5 splits there are 32. Yes, the number doubles each time.",
-   "explain": "1 → 2 → 4 → 8 → 16 → 32. Each split doubles the number, so after 3 splits it is 8 and after 5 it is 32. After 23 splits, there are more than 80 lakh tubes.",
+   "explain": "1 → 2 → 4 → 8 → 16 → 32. Each split doubles the number. After 3 splits it is 8, and after 5 it is 32. After 23 splits, there are more than 80 lakh tubes.",
    "math_unit": "math.patterns.number-patterns.L3",
    "how": "a2",
    "context": "This problem uses the tree of air tubes that you draw in the air path activity.",
@@ -3471,7 +3489,7 @@
    [
     "Your nose warms and wets the air before it reaches the lungs.",
     true,
-    "The walls of the nose are warm and wet, because blood runs close beneath them."
+    "Warm blood near the walls makes the inside of the nose a warm, damp place."
    ],
    [
     "The two nostrils always let the same amount of air through.",
