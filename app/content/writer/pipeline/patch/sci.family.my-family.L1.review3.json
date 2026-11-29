@@ -1,0 +1,20 @@
+{
+ "unit": "sci.family.my-family.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "A calf stands in an hour. A baby needs a year to walk. So a baby needs ____ for years."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Small minds divide people into 'ours' and 'strangers'. For a wide heart, the whole world is one family."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Tamil has two words for sister, and English has one. Some linguists think a language has more words for what its speakers need to tell apart. Other linguists say words alone cannot prove how people feel."
+  }
+ ]
+}

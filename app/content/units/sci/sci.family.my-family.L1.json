@@ -62,10 +62,10 @@
    "concept": "A human child needs care for many years",
    "status": "defined",
    "definition": "Human babies are born needing more help, for longer, than the babies of most other animals.",
-   "description": "A calf stands up within about an hour of being born. A baby chick walks and pecks on the first day. You took about one year to walk. You took about two years to talk. You cannot yet cook your own food or cross a big road alone. A human child grows slowly, because there is so much to learn. So for many years a child needs others. That is why people live in families. Being small and needing help is how every person begins.",
+   "description": "A baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two. You still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn. So for many years a child needs others. That is one reason people live in families. Being small and needing help is how every person begins.",
    "examples": [
-    "A puppy opens their eyes at about two weeks. You could see on your first day, but you could not hold up your own head.",
-    "It takes about six years to learn to tie a shoelace, and many more to learn to earn a living."
+    "A puppy opens her eyes at about two weeks. You could see on your first day, but you could not hold up your own head.",
+    "Many children learn to tie a shoelace at about five to seven years old. It takes many more years to learn to earn a living."
    ],
    "perspectives": [],
    "one_view": "How slowly human children grow compared with other animals has been measured and is agreed.",
@@ -73,10 +73,10 @@
    "context": "This card explains why human children need a family at all: we grow slowly."
   },
   {
-   "concept": "Many hands raise one child",
+   "concept": "A child is raised by many carers, not by one",
    "status": "defined",
    "definition": "In people, a child is cared for by several carers, and not by the mother alone.",
-   "description": "Count the ones who have fed you, carried you or taught you. A mother. A father. A grandparent, if you have one. An older sister or brother. An aunt, an uncle, a neighbour, a teacher. No one person could do it all. A scientist named Sarah Hrdy studied how people and other animals raise their young. She found that human children everywhere are raised by many helpers. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.",
+   "description": "Count the ones who have fed you, carried you or taught you. It might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all. A scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.",
    "examples": [
     "A father who rocks a baby to sleep is doing family work. So is a brother who feeds the baby dal.",
     "A neighbour who keeps you till your mother comes home is one of your helpers."
@@ -84,15 +84,15 @@
    "perspectives": [
     {
      "who": "Sarah Blaffer Hrdy, a scientist who studies people and other apes, in 2009",
-     "explanation": "A human mother has always needed help to raise a child. Children with many carers grow up well and learn to understand many kinds of people."
+     "explanation": "She argues that a human mother has always needed help to raise a child. She also argues that children with many carers learn to understand many kinds of people."
     },
     {
      "who": "Kristen Hawkes, who lived with the Hadza people of Tanzania in the 1980s and 1990s",
      "explanation": "She saw grandmothers digging up roots every day to feed their grandchildren. She thinks grandmothers are one reason people live so long."
     },
     {
-     "who": "Older books about families",
-     "explanation": "They said the usual family is a mother who cares and a father who brings food. Scientists now know this is only one of many ways."
+     "who": "Older textbooks on the human family",
+     "explanation": "They said the usual family is a mother who cares and a father who brings food. Many scientists now think this is only one of many ways."
     }
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
@@ -102,7 +102,7 @@
    "concept": "Care goes both ways: I am cared for, and I care",
    "status": "defined",
    "definition": "In a family, every member gives care and gets care, the youngest too.",
-   "description": "You are small, and you still give. You fetch your grandfather's spectacles. You make the baby laugh. You water the plant. You tell your mother about your day, and she feels happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.",
+   "description": "You are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.",
    "examples": [
     "A child who sits quietly beside a sick parent is caring for them.",
     "A grandmother teaches a boy to make chapati dough. Later he makes it for her."
@@ -113,13 +113,13 @@
    "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for."
   },
   {
-   "concept": "Every family member has a name-word, and each language has its own",
+   "concept": "Each person in a family has a word, and every language has its own words",
    "status": "defined",
    "definition": "A kinship word is the word we use for a family member, such as 'mother' or 'older sister'.",
-   "description": "What do you call your mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, Achan in Malayalam, Nanna in Telugu, Baba in Bengali and Marathi, Papa or Pitaji in Hindi, Bapu in Punjabi, and Deuta in Assamese. The words are different. The person each word points to is the same kind of person: the one who cares for you.",
+   "description": "What do you call the person who looks after you like a mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta. The words are different. Each word points to the same kind of person: the one who cares for you.",
    "examples": [
     "Grandmother is Paatti in Tamil, Ajji in Kannada, Aaji in Marathi and Aita in Assamese.",
-    "Grandfather is Thatha in Tamil, Ajja in Kannada, Ajoba in Marathi and Koka in Assamese.",
+    "Grandfather is Thatha in Tamil, Ajja in Kannada and Ajoba in Marathi.",
     "Families who speak the same language may still use different words. Ask at home."
    ],
    "perspectives": [],
@@ -139,12 +139,12 @@
    ],
    "perspectives": [
     {
-     "who": "Linguists, who study how languages work",
-     "explanation": "A language has more words for what its speakers pay attention to. Many words for relatives show that people noticed and cared who was older and which side someone came from."
+     "who": "Some linguists, who study how languages work",
+     "explanation": "Some linguists think a language has more words for what its speakers need to tell apart. Many words for older and younger relatives, and for each side of the family, may show that these matter in daily life. Other linguists say words alone cannot prove how people feel."
     },
     {
      "who": "Families who use one warm word for everyone",
-     "explanation": "They use one warm word for everyone, or call an aunt by her name. They feel the care matters more than the exact word."
+     "explanation": "They call an aunt by her name, or use one word for all their relatives. They feel the care matters more than the exact word."
     }
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
@@ -154,7 +154,7 @@
    "concept": "What is the same in every family, and what is different",
    "status": "defined",
    "definition": "All families feed, shelter, teach and care. Families differ in size, food, language, customs and rules.",
-   "description": "Every family eats. Every family sleeps under some roof. Every family teaches the children, and has fights and makes up. These are the same everywhere. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother. The youngest daughter keeps the family home. In many other parts of India, the name comes from the father. Different does not mean wrong.",
+   "description": "Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father. Different does not mean wrong.",
    "examples": [
     "In one home shoes stay outside the door. In another they stay on a rack inside.",
     "One family talks all through dinner. Another eats quietly and talks after."
@@ -182,7 +182,7 @@
    "concept": "An animal or a plant at home can be family too",
    "status": "idea",
    "definition": "Many people count the animals and plants they live with and care for as part of the family.",
-   "description": "Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. A dog knows the sound of each person's steps. When a dog and their person look into each other's eyes, both feel calm and close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.",
+   "description": "Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. Many dogs seem to know the sound of each person's steps. When a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.",
    "examples": [
     "A cow who has lived with a family for ten years is called by her own name.",
     "A street dog fed by a whole lane belongs to the lane's family."
@@ -193,7 +193,7 @@
      "explanation": "The dog, the cow or the cat is one of us. They are named, fed first, and wept for when they die."
     },
     {
-     "who": "Some people, and most laws",
+     "who": "Some people, and many official forms",
      "explanation": "Family means people only. Animals are loved, but the word is kept for humans."
     }
    ],
@@ -243,8 +243,8 @@
      "explanation": "He wrote that every town is his town, and everyone is his kin."
     },
     {
-     "who": "Mencius, a teacher in China, about 2,300 years ago",
-     "explanation": "He taught that it is right to love your own family first and most, and to let that love spread outwards step by step."
+     "who": "William Hamilton, a biologist in Britain, in 1964",
+     "explanation": "He suggested why animals help their relatives. The closer the relatives, the more likely they are to help each other. This fits the idea that we care first for those nearest us, and then care can spread outwards."
     }
    ],
    "art": "Rings like a ripple in a pond: a child at the centre, then a home, a street, a school, a map of India, the Earth, and a ring of animals and trees.",
@@ -258,7 +258,7 @@
   },
   {
    "text": "A human baby's brain at birth is less than one-third of its grown-up size, so most of the growing happens after birth, among the family.",
-   "evidence": "Measurements of babies' heads and brain scans show this. A newborn chimpanzee's brain is already closer to half of the grown-up size."
+   "evidence": "Measurements of babies' heads and brain scans show this. A newborn chimpanzee's brain is already already about two-fifths of its grown-up size."
   },
   {
    "text": "Grandmother orcas help their grandchildren to stay alive.",
@@ -348,6 +348,12 @@
    "'And the koel mother?' asked Paatti. 'She found a safe nest for her egg. Is that a doing?'",
    "Ilakkiya frowned. That was harder. She did not answer.",
    "Next morning she took her tiffin from Rahim Thatha. 'Thank you, Thatha,' she said. Then she carried his milk packet up the stairs, and the stone in her tummy was gone.",
+   "At school, Varun was alone at the water tap. 'My Ammamma lives in Madurai,' he said, not looking at her. 'She is not in our house. So by what I said, she is not family.'",
+   "Ilakkiya thought. 'Does she do anything?'",
+   "'She phones every Sunday. She asks what I ate. She keeps the first mango from her tree for me.'",
+   "'Asking. Keeping,' said Ilakkiya. 'Those are doing words too. They can go a long way.'",
+   "Varun almost smiled. 'Then my family is bigger than my house.' He was quiet for a moment. 'Sorry,' he said. 'About the real family thing.'",
+   "'That was a doing word too,' said Ilakkiya, and she shared her tiffin with him.",
    "In the neem tree, the crow was already feeding."
   ],
   "epiphany": "A family can be seen in what its members do for each other every day, more than in a list of who they are.",
@@ -363,7 +369,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "About a hundred years ago, many scientists in America and Europe held that a baby loves the mother only because she gives milk. Some doctors even told parents not to hug their children much. The idea seemed to fit, because a hungry baby does stop crying when fed. In 1954 and 1955 Mary Ainsworth lived in villages in Uganda and watched babies and their families for many months. She saw that babies kept close to the ones who comforted and played with them, and used those carers as a safe place to explore from. Feeding alone did not explain it. In 1958 Harry Harlow tested this on baby monkeys taken from their mothers. The babies clung to a soft cloth figure and not to a wire one that gave milk. The monkeys suffered greatly, and many people now say such tests should never be done. Later, Sarah Hrdy and Kristen Hawkes showed that human children everywhere are raised by many carers, not one.",
+  "story": "About a hundred years ago, many scientists in America and Europe held that a baby loves the mother only because she gives milk. Some doctors even told parents not to hug their children much. The idea seemed to fit, because a hungry baby does stop crying when fed. In 1954 and 1955 Mary Ainsworth lived in villages in Uganda and watched babies and their families for many months. She saw that babies kept close to the ones who comforted and played with them, and used those carers as a safe place to explore from. Feeding alone did not explain it. In 1958 Harry Harlow tested this on baby monkeys taken from their mothers. The babies clung to a soft cloth figure and not to a wire one that gave milk. The monkeys suffered greatly, and many people now say such tests should never be done. Later, Sarah Hrdy and Kristen Hawkes reported that human children everywhere are raised by many carers, not one.",
   "who": "Mary Ainsworth, Harry Harlow, Sarah Blaffer Hrdy, Kristen Hawkes",
   "when": "1954 to 2009",
   "wrong_idea": "A baby loves the carer only for food. It was believable because feeding does calm a crying baby."
@@ -371,16 +377,16 @@
  "roots": {
   "context": "We have been learning who is in a family and what they do for each other. Now we ask what a family tells us about who we are.",
   "deep_truth": {
-   "truth": "On your family map, you drew a line for each thing someone does for you. You also drew lines going out from you. Some lines went to people at home, and some went to a neighbour, a pet or a plant. The lines did not stop at your front door. A family is made of these lines of care, and they can reach as far as caring reaches.",
+   "truth": "On your family map, every line is something one person did for another. Look for a line that crosses your front door, to a teacher, a neighbour, a pet or a plant. A family is made of these lines of care. The lines can reach as far as caring reaches.",
    "habit": "We think of a family as a fixed list of people, set by birth and by who lives in the house. That makes it seem that a family has a wall around it. The map shows care going both ways and passing through the wall.",
-   "evidence": "In Our Family Map, most children draw at least one line to someone outside the home, and at least two lines going out from themselves."
+   "evidence": "Look at your own Our Family Map. Count the lines that go to someone outside your home, and the lines that go out from you."
   },
   "three": {
    "who_am_i": "You are someone who was carried and fed for years before you could do anything back. You are also someone who cares for others now. Both are true of every person who has ever lived.",
    "what_is_life": "No baby elephant, hornbill chick or human child grows up alone. Living beings stay alive by caring for their young and for each other. Care is one of the things life does.",
    "what_is_this_world": "All people are distant relatives, and all living beings are too. So the world is full of your relations, near ones and very far ones. A family is the small part of this that you can see from where you stand."
   },
-  "thread": "A child begins as part of a family before knowing the word 'I'. The care that reaches a child comes from parents, who were cared for by their parents, who were cared for by theirs, back and back. That line of care has never once broken, or you would not be here. And it does not stay inside one home. Follow the lines on your map, and they lead to other families, other animals and the plants that feed you.",
+  "thread": "A child begins as part of a family before knowing the word 'I'. The care that reaches a child comes from carers, who were cared for by their carers, who were cared for by theirs, back and back. That line of care has never once broken, or you would not be here. And it does not stay inside one home. Follow the lines on your map, and they lead to other families, other animals and the plants that feed you.",
   "teachings": [
    {
     "source": "Purananuru, poem 192, by Kaniyan Pungundranar",
@@ -389,7 +395,7 @@
    },
    {
     "source": "Maha Upanishad, chapter 6, verses 71 to 72",
-    "teaching": "Small minds say, 'This one is mine, and that one is a stranger.' For those who live with a wide heart, the whole world is one family.",
+    "teaching": "Small minds divide people into 'ours' and 'strangers'. For a wide heart, the whole world is one family.",
     "link": "The family map shows care lines crossing the front door. The verse asks how far those lines could go."
    },
    {
@@ -456,7 +462,7 @@
   ]
  },
  "playtest": {
-  "note": "Checked that the main investigation needs only paper and crayons and works for every shape of family, including a child in a children's home or with one carer. No step asks for a grandparent, a sibling or two parents. The language step works with any other-language speaker the family can reach: a neighbour, a shopkeeper, a relative on the phone, or the lists on the cards.",
+  "note": "Checked that the main investigation needs only paper and crayons and works for every shape of family, including a child in a children's home or with one carer. No step asks for a grandparent, a sibling or two parents. The language step works with any other-language speaker the family can reach: a neighbour, a shopkeeper, a relative on the phone, or the lists on the cards. Review pass: Punjabi 'Bapu' and Assamese 'Koka' (grandfather) were removed until a speaker confirms them. Still to verify by a person: Assamese Deuta and Aita; the Nair custom of tracing the family through the mother in the past; William Hamilton 1964; Karen McComb's 2001 and 2011 elephant studies; the newborn brain shares (human under one-third, chimpanzee about two-fifths); the date of Purananuru 192; the verse numbers of the Maha Upanishad passage.",
   "main_investigation": "Our Family Map",
   "investigation_outline": "The child draws themselves in the middle of a sheet. Around them they draw everyone who takes care of them, at home and outside, including any animal or plant. For each one they draw a line coming in and say one thing that carer does. Then, in a different colour, they draw lines going out for things they do for each one. The child guesses first: will more lines come in or go out, and will any cross outside the home? Then they count. Last, they write what they call each person, and ask one person who speaks another language what a child calls that relative in their language.",
   "verify": [
@@ -516,14 +522,14 @@
   },
   {
    "t": "mcq",
-   "p": "If a family is people who care for each other, who counts as family?",
+   "p": "A child's father works in another country and phones every Sunday. Is he part of the family?",
    "opts": [
-    "Only people who share your blood",
-    "Anyone who really cares for you, and you for them",
-    "Only people who live in your house"
+    "No, he does not live in the house",
+    "Yes, care can reach across a long distance",
+    "Only on the days when he phones"
    ],
    "a": 1,
-   "why": "Care is the test. Someone joined by adoption, marriage or years of caring is family too. 'Blood only' and 'same house' each leave out people who care.",
+   "why": "Care, and not the same roof, makes a family. If you chose 'no', think of what he still does: he listens, asks about school and thinks of the child. If you chose 'only on the days he phones', a person does not stop being family when the phone is off.",
    "outcome": 0
   },
   {
@@ -602,7 +608,7 @@
    "t": "mcq",
    "p": "Some Indian languages have two words for 'sister', and English has one. Why?",
    "opts": [
-    "Sisters there are different",
+    "Sisters in those places are different people",
     "Those languages have fewer words",
     "In those languages it matters whether she is older or younger"
    ],
@@ -782,12 +788,14 @@
     },
     {
      "t": "fill",
-     "p": "A human baby takes about ____ year to learn to walk.",
+     "p": "A calf stands in an hour. A baby needs a year to walk. So a baby needs ____ for years.",
      "a": [
-      "1",
-      "one"
+      "care",
+      "help",
+      "carers",
+      "helpers"
      ],
-     "why": "About one year. A human child grows slowly and needs help for many years, which is why people live in families.",
+     "why": "A human child grows slowly and has much to learn, so needs help from carers for many years. That is one reason people live in families.",
      "outcome": 0
     },
     {
@@ -819,7 +827,7 @@
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Feeding children. Teaching children. Cooking idli. Caring for the sick.",
-     "a": "All families cook idli, because food differs from home to home. The other three are things every family does.",
+     "a": "Cooking idli. Not every family cooks idli, because food differs from home to home. The other three are things every family does.",
      "why": "Every family feeds, teaches and cares, but not every family eats idli. Some families eat poha, rice or something else.",
      "outcome": 4
     }
@@ -834,13 +842,13 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A boy lives with an older sister and an aunt. His friend says the family is 'missing' someone. Why is that wrong?",
+     "p": "A boy lives with his older sister and an aunt. His friend says the family is 'missing' someone. Is that right?",
      "opts": [
-      "Nothing, a family needs more people",
-      "A family is people who care, not a list with gaps",
-      "Aunts do not count as family"
+      "Yes, every family needs a mother and a father",
+      "Yes, aunts do not count as family",
+      "No, a family is people who care, so no gap needs filling"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A family is the group who care for each other. A family with three people is whole.",
      "outcome": 1
     },
@@ -976,8 +984,8 @@
      "p": "A girl named Ria says, 'We eat idli, so every family eats idli.' What is wrong with this?",
      "opts": [
       "Food differs, but every family feeds its children",
-      "Nothing is wrong",
-      "Idli is not a food"
+      "Nothing is wrong with it",
+      "Only families who eat idli are real families"
      ],
      "a": 0,
      "why": "Ria's family eats idli, and another family eats poha or rice. What is the same is that each feeds its children.",
@@ -992,9 +1000,9 @@
     },
     {
      "t": "write",
-     "p": "Someone says a family is people in one house. Name a relative who may live elsewhere, and a housemate who may not be family.",
+     "p": "A friend says a family is the people in one house. Name one relative who may live elsewhere.",
      "lines": 3,
-     "a": "A grandparent, aunt or older sister living elsewhere may be family. A visiting guest in the house may not be. So living together does not decide it. Care does.",
+     "a": "A grandparent, an aunt or an older sister living elsewhere can be family. So living together does not decide it. Care does.",
      "why": "A strong answer gives two examples and says that living together does not make a family on its own.",
      "outcome": 0
     },
@@ -1189,7 +1197,7 @@
   },
   {
    "term": "Parent",
-   "meaning": "A person who gave birth to a child, or who chose a child and brought them home, and takes care of them.",
+   "meaning": "A person who brought a child into the world, or who chose a child and brought them home, and takes care of them.",
    "example": "A person who tucks you in at night and wakes you up in the morning.",
    "art": "A grown-up tucking a blanket around a child in bed."
   },
@@ -1220,7 +1228,7 @@
   {
    "term": "Step-parent",
    "meaning": "A person who joins a family by marrying a child's parent, and then helps to take care of the child.",
-   "example": "A woman who marries your father and cooks for you is your step-mother.",
+   "example": "A person who marries your mother or your father and helps to bring you up is your step-parent.",
    "art": "A child, a parent and a new grown-up cooking in a kitchen together."
   },
   {
@@ -1318,40 +1326,64 @@
    "meaning": "Care goes in both directions in a family. Each person gives care and gets care.",
    "example": "You fetch a tired person a glass of water. Another day, they carry you when you are tired.",
    "art": "Two arrows between a child and a grown-up, one pointing each way."
+  },
+  {
+   "term": "Census",
+   "meaning": "A count of everyone in a country, done by the government about every ten years.",
+   "example": "In India the census counts every household, and asks how many people live in each one.",
+   "art": "A census worker with a notebook at a door, a family smiling beside the open door."
+  },
+  {
+   "term": "Slit",
+   "meaning": "A long, thin opening, like a very narrow door.",
+   "example": "A hornbill father passes food through a slit in the sealed tree hollow.",
+   "art": "A tall narrow gap in a wall of dried mud, with a beak holding a fruit."
+  },
+  {
+   "term": "Orca",
+   "meaning": "A large black-and-white whale with teeth, which lives in family groups in the sea.",
+   "example": "An orca grandmother swims beside her daughter and her grandchildren.",
+   "art": "Three orcas of different sizes swimming close together."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being such as a mushroom or a mould, which grows in thin threads in soil or on wood.",
+   "example": "White fungus threads in the soil under a tree, like very fine cotton.",
+   "art": "Fine white threads spreading through dark soil between tree roots."
   }
  ],
  "warmup": [
   {
-   "q": "What is a family?",
-   "a": "A group of people who take care of each other, day after day."
+   "q": "Think of today. Name one person who took care of you and one thing they did.",
+   "a": "Any real answer, such as 'my neighbour gave me water'."
   },
   {
    "q": "Does a family need a mother and a father?",
    "a": "No. Families come in many shapes, and each one is a real family."
   },
   {
-   "q": "Name one thing a child can do to take care of someone.",
-   "a": "Any real answer, such as sharing a snack, watering a plant or listening to someone who is sad."
+   "q": "Who might be in a family besides parents and children?",
+   "a": "Grandparents, aunts, uncles, an older sister or brother, a step-parent, a foster family, or a neighbour who cares."
   },
   {
-   "q": "Is a person who was adopted fully part of the family?",
-   "a": "Yes. A family is made by care, and not only by birth."
+   "q": "Can a neighbour become family?",
+   "a": "Yes, if the care goes on again and again, many children call a neighbour Paatti or Aunty."
   },
   {
-   "q": "Which group lives in a herd and is led by the oldest female?",
-   "a": "Elephants."
+   "q": "Name one animal that lives in a family, and one job someone does in it.",
+   "a": "For example, the oldest elephant leads the herd, or a hornbill father brings food."
   },
   {
-   "q": "In some Indian languages, what is different about the word for sister?",
-   "a": "There is one word for an older sister and another for a younger sister."
+   "q": "Say one family word from any Indian language, and who it means.",
+   "a": "For example, Amma means mother in Tamil."
   },
   {
    "q": "Name a group you belong to that is bigger than your home.",
    "a": "Your street, your school, your town, India, or all people and all living beings."
   },
   {
-   "q": "Who in a family gives care, and who gets care?",
-   "a": "Everyone gives care and everyone gets care, the youngest too."
+   "q": "Is a person who lives far away still part of the family?",
+   "a": "Yes. Care and memory can reach across a distance."
   }
  ],
  "warm": {
@@ -1478,16 +1510,16 @@
  ],
  "jokes": [
   {
-   "j": "How does an elephant grandmother call the herd from far away?",
-   "a": "With a trunk call!"
+   "j": "Why do elephant calves walk in the middle of the herd?",
+   "a": "So that every aunt can say 'Careful!' from every side at once."
   },
   {
    "j": "What is the hardest job for a hornbill father?",
    "a": "Home delivery to a house that has no door, only a slit for a letterbox."
   },
   {
-   "j": "Why are dholes so good at delivering food?",
-   "a": "The whole pack handles the package."
+   "j": "How many dholes does it take to feed one pup?",
+   "a": "All of them. And the pup still says, 'More!'"
   },
   {
    "j": "Why did the neem tree call the banyan tree 'cousin'?",
@@ -1498,8 +1530,8 @@
    "a": "'Woof course!'"
   },
   {
-   "j": "What did the curry leaf plant say to the child with the water mug?",
-   "a": "'You are the root of my happiness.'"
+   "j": "What did the curry leaf plant say when the child watered her?",
+   "a": "'Thanks a bunch!'"
   },
   {
    "j": "Why does a baby take a whole year to learn to walk?",
@@ -1799,7 +1831,7 @@
      "mins": 4,
      "do": "Count the lines of the first colour, and then the lines of the second colour. Count each twice and write the numbers in the results table. Then look at the map and ask your child to mark each person who lives outside the home with a small circle. Write yes or no in the last column.",
      "say": "Let us count the lines. First the ones coming in. Now count again. Now the ones going out. Which is more?",
-     "kid": "Count the blue lines twice. Count the red lines twice. Write both numbers.",
+     "kid": "Count the lines of the first colour twice. Count the lines of the second colour twice. Write both numbers.",
      "adult": false,
      "check": {
       "t": "mcq",
@@ -2261,7 +2293,7 @@
     {
      "id": "p1s2",
      "mins": 6,
-     "do": "Fill in day 2 at the same time. Ask for each care, and ask your child to name a care they gave that they would not have counted yesterday.",
+     "do": "Fill in day 2 in the same way, at about the same time of day as yesterday. Ask for each care, and ask your child to name a care they gave that they would not have counted yesterday.",
      "say": "What cares did you get today? What cares did you give today?",
      "kid": "Add stars for today.",
      "adult": false,
@@ -2313,7 +2345,7 @@
    "title": "Care that travels: make someone far away feel cared for",
    "mins": 30,
    "context": "This is a design problem. You find a way to send your care to someone who is not with you, using only things from home.",
-   "problem": "Someone you care about is far away, or in another room. Find a way to send them your care today. They should know it is from you, and feel it. Do not buy anything or use a screen.",
+   "problem": "Someone you care about is far away, or in another room. Find a way to send them your care today. They should know it is from you, and feel it. Do not buy anything, and do not send a screen message.",
    "constraints": [
     "Use only things you find at home.",
     "The message must say 'I am thinking of you' in some way. It must also carry one more thing, such as a drawing, a song or a small job.",
@@ -2407,7 +2439,7 @@
    ],
    "general": [
     "Draw a picture card or write a note, and give it to the person or send it with someone.",
-    "Make a phone call, or ask a grown-up to send a voice message.",
+    "Make a phone call, with a grown-up to dial, and sing or say your care.",
     "Carry a small gift of a flower, a leaf, or a folded paper boat."
    ],
    "creative": [
@@ -2415,7 +2447,8 @@
     "Send a message along a chain of three people, each of whom passes on a hug or a rhyme to the next.",
     "Make a 'care box' of a drawing, a dried flower and a paper seed packet. Leave the box at the door with a note."
    ],
-   "your_turn": "Invent your own way to send care without buying anything. Try it with a real person. What did you change when the first try did not work well? Is there one best way, or does it depend on the person?"
+   "your_turn": "Invent your own way to send care without buying anything. Try it with a real person. What did you change when the first try did not work well? Is there one best way, or does it depend on the person?",
+   "safety": "A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips."
   },
   {
    "id": "ch2",
@@ -2590,7 +2623,7 @@
       },
       {
        "f": "I am lost in a crowd.",
-       "b": "A shopkeeper, a police officer, or any kind grown-up who helps you find your people."
+       "b": "A shopkeeper, a police officer, or a kind grown-up who helps you find your people. Stay where you can be seen, and do not go off with someone you do not know."
       },
       {
        "f": "I am afraid of the dark.",
@@ -2682,7 +2715,8 @@
     "Bonus: if your helper is someone from outside the home, such as a teacher or a neighbour, hook on two loops. This is because care reaches beyond the home.",
     "The game ends when the chain has 12 loops. Everyone wins together.",
     "If the card pile runs out before that, shuffle the cards and play on.",
-    "To play alone, play every turn yourself. Count how many cards it takes to make 12 loops, and try to beat your count next time."
+    "To play alone, play every turn yourself. Count how many cards it takes to make 12 loops, and try to beat your count next time.",
+    "Chain stretch: when the chain is finished, lay it along the floor and see how far it reaches. Is it longer than your arm span? Than the room?"
    ],
    "flow": [
     {
@@ -2725,9 +2759,9 @@
     {
      "id": "g1s3",
      "mins": 4,
-     "do": "Look at the finished chain. Ask your child how many loops came from outside the home.",
-     "say": "Look at the chain. How many loops came from outside the home?",
-     "kid": "Count the loops that came from outside the home.",
+     "do": "Look at the finished chain. Ask your child how many turns earned two loops, because the helper was from outside the home.",
+     "say": "Look at the chain. How many turns earned two loops, because the helper was from outside the home?",
+     "kid": "Count the turns that earned two loops.",
      "adult": false,
      "think": "A chain is as long as the number of helpers. How could you make it longer?"
     }

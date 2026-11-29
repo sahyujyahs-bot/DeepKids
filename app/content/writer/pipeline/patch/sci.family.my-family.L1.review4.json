@@ -1,0 +1,10 @@
+{
+ "unit": "sci.family.my-family.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Some linguists think a language has more words for what its speakers need to tell apart. Many words for older and younger relatives, and for each side of the family, may show that these matter in daily life. Other linguists say words alone cannot prove how people feel."
+  }
+ ]
+}

@@ -18,12 +18,12 @@
 - **Family**: A group of people who take care of each other, day after day. *e.g.* The people who feed you, hold your hand on the road and listen when you are sad.
 - **Care**: Doing something so that another person, animal or plant is safe, fed, calm or happy. *e.g.* Giving water to a thirsty plant, or sitting beside someone who is sad.
 - **Carer**: A person who takes care of someone, such as a child. *e.g.* The person who gives you your breakfast and checks that you have your school bag.
-- **Parent**: A person who gave birth to a child, or who chose a child and brought them home, and takes care of them. *e.g.* A person who tucks you in at night and wakes you up in the morning.
+- **Parent**: A person who brought a child into the world, or who chose a child and brought them home, and takes care of them. *e.g.* A person who tucks you in at night and wakes you up in the morning.
 - **Grandparent**: The parent of a mother or a father. *e.g.* A person who tells stories at night and is the parent of your mother or your father.
 - **Sibling**: A brother or a sister. *e.g.* An older sister who carries a school bag for a smaller sister.
 - **Aunt and uncle**: The sister or brother of a parent, or a person who has married one. *e.g.* A parent's sister who takes you to the fair is your aunt.
 - **Adopted**: A child is adopted when a family chooses them and brings them home to be their own, for life. *e.g.* A girl whose parents chose her and took her home is as much their child as any other child.
-- **Step-parent**: A person who joins a family by marrying a child's parent, and then helps to take care of the child. *e.g.* A woman who marries your father and cooks for you is your step-mother.
+- **Step-parent**: A person who joins a family by marrying a child's parent, and then helps to take care of the child. *e.g.* A person who marries your mother or your father and helps to bring you up is your step-parent.
 - **Foster family**: A family that takes care of a child for a time, while the child cannot live with their first family. *e.g.* A family that gives a child a bed, meals and school help for a few months or years.
 - **Household**: The people who live together and share a kitchen. The census of India counts households. *e.g.* Everyone who sleeps under one roof and eats from one kitchen is one household.
 - **Kinship word**: The word we use for a person in our family, such as the word for mother or older sister. *e.g.* 'Amma' is a kinship word used for mother in several Indian languages.
@@ -40,6 +40,10 @@
 - **Belong**: To be part of a group, so that the group cares about you and you care about the group. *e.g.* You belong to your home, and also to your school and your street.
 - **Custom**: A way that a group of people usually does something, passed down over many years. *e.g.* In some communities, the family name comes from the mother. In others, from the father.
 - **Care both ways**: Care goes in both directions in a family. Each person gives care and gets care. *e.g.* You fetch a tired person a glass of water. Another day, they carry you when you are tired.
+- **Census**: A count of everyone in a country, done by the government about every ten years. *e.g.* In India the census counts every household, and asks how many people live in each one.
+- **Slit**: A long, thin opening, like a very narrow door. *e.g.* A hornbill father passes food through a slit in the sealed tree hollow.
+- **Orca**: A large black-and-white whale with teeth, which lives in family groups in the sea. *e.g.* An orca grandmother swims beside her daughter and her grandchildren.
+- **Fungus**: A living being such as a mushroom or a mould, which grows in thin threads in soil or on wood. *e.g.* White fungus threads in the soil under a tree, like very fine cotton.
 
 ## Explanations
 ### A family is the group who take care of each other every day · *idea*
@@ -60,30 +64,30 @@ Some children live with a mother and a father. Some live with one parent. Some l
 ### A human child needs care for many years · *defined*
 **Definition:** Human babies are born needing more help, for longer, than the babies of most other animals.
 
-A calf stands up within about an hour of being born. A baby chick walks and pecks on the first day. You took about one year to walk. You took about two years to talk. You cannot yet cook your own food or cross a big road alone. A human child grows slowly, because there is so much to learn. So for many years a child needs others. That is why people live in families. Being small and needing help is how every person begins.
-- e.g. A puppy opens their eyes at about two weeks. You could see on your first day, but you could not hold up your own head.
-- e.g. It takes about six years to learn to tie a shoelace, and many more to learn to earn a living.
-### Many hands raise one child · *defined*
+A baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two. You still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn. So for many years a child needs others. That is one reason people live in families. Being small and needing help is how every person begins.
+- e.g. A puppy opens her eyes at about two weeks. You could see on your first day, but you could not hold up your own head.
+- e.g. Many children learn to tie a shoelace at about five to seven years old. It takes many more years to learn to earn a living.
+### A child is raised by many carers, not by one · *defined*
 **Definition:** In people, a child is cared for by several carers, and not by the mother alone.
 
-Count the ones who have fed you, carried you or taught you. A mother. A father. A grandparent, if you have one. An older sister or brother. An aunt, an uncle, a neighbour, a teacher. No one person could do it all. A scientist named Sarah Hrdy studied how people and other animals raise their young. She found that human children everywhere are raised by many helpers. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.
+Count the ones who have fed you, carried you or taught you. It might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all. A scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.
 - e.g. A father who rocks a baby to sleep is doing family work. So is a brother who feeds the baby dal.
 - e.g. A neighbour who keeps you till your mother comes home is one of your helpers.
-- **Sarah Blaffer Hrdy, a scientist who studies people and other apes, in 2009:** A human mother has always needed help to raise a child. Children with many carers grow up well and learn to understand many kinds of people.
+- **Sarah Blaffer Hrdy, a scientist who studies people and other apes, in 2009:** She argues that a human mother has always needed help to raise a child. She also argues that children with many carers learn to understand many kinds of people.
 - **Kristen Hawkes, who lived with the Hadza people of Tanzania in the 1980s and 1990s:** She saw grandmothers digging up roots every day to feed their grandchildren. She thinks grandmothers are one reason people live so long.
-- **Older books about families:** They said the usual family is a mother who cares and a father who brings food. Scientists now know this is only one of many ways.
+- **Older textbooks on the human family:** They said the usual family is a mother who cares and a father who brings food. Many scientists now think this is only one of many ways.
 ### Care goes both ways: I am cared for, and I care · *defined*
 **Definition:** In a family, every member gives care and gets care, the youngest too.
 
-You are small, and you still give. You fetch your grandfather's spectacles. You make the baby laugh. You water the plant. You tell your mother about your day, and she feels happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.
+You are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.
 - e.g. A child who sits quietly beside a sick parent is caring for them.
 - e.g. A grandmother teaches a boy to make chapati dough. Later he makes it for her.
-### Every family member has a name-word, and each language has its own · *defined*
+### Each person in a family has a word, and every language has its own words · *defined*
 **Definition:** A kinship word is the word we use for a family member, such as 'mother' or 'older sister'.
 
-What do you call your mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, Achan in Malayalam, Nanna in Telugu, Baba in Bengali and Marathi, Papa or Pitaji in Hindi, Bapu in Punjabi, and Deuta in Assamese. The words are different. The person each word points to is the same kind of person: the one who cares for you.
+What do you call the person who looks after you like a mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta. The words are different. Each word points to the same kind of person: the one who cares for you.
 - e.g. Grandmother is Paatti in Tamil, Ajji in Kannada, Aaji in Marathi and Aita in Assamese.
-- e.g. Grandfather is Thatha in Tamil, Ajja in Kannada, Ajoba in Marathi and Koka in Assamese.
+- e.g. Grandfather is Thatha in Tamil, Ajja in Kannada and Ajoba in Marathi.
 - e.g. Families who speak the same language may still use different words. Ask at home.
 ### Some languages have separate words for older and younger, and for the mother's side and the father's side · *defined*
 **Definition:** Many Indian languages use different words for an older and a younger sister or brother, and for relatives on the mother's side and the father's side.
@@ -92,12 +96,12 @@ In English, 'sister' is one word. In Tamil and Kannada, an older sister is Akka 
 - e.g. Older brother: Anna in Tamil, Kannada and Telugu, Chettan in Malayalam, Bhaiya in Hindi.
 - e.g. Mother's brother is Mama in Tamil, Hindi, Marathi, Bengali and many more languages.
 - e.g. English uses 'aunt' for four people. Hindi has Mausi, Bua, Chachi and Mami.
-- **Linguists, who study how languages work:** A language has more words for what its speakers pay attention to. Many words for relatives show that people noticed and cared who was older and which side someone came from.
-- **Families who use one warm word for everyone:** They use one warm word for everyone, or call an aunt by her name. They feel the care matters more than the exact word.
+- **Some linguists, who study how languages work:** Some linguists think a language has more words for what its speakers need to tell apart. Many words for older and younger relatives, and for each side of the family, may show that these matter in daily life. Other linguists say words alone cannot prove how people feel.
+- **Families who use one warm word for everyone:** They call an aunt by her name, or use one word for all their relatives. They feel the care matters more than the exact word.
 ### What is the same in every family, and what is different · *defined*
 **Definition:** All families feed, shelter, teach and care. Families differ in size, food, language, customs and rules.
 
-Every family eats. Every family sleeps under some roof. Every family teaches the children, and has fights and makes up. These are the same everywhere. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother. The youngest daughter keeps the family home. In many other parts of India, the name comes from the father. Different does not mean wrong.
+Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father. Different does not mean wrong.
 - e.g. In one home shoes stay outside the door. In another they stay on a rack inside.
 - e.g. One family talks all through dinner. Another eats quietly and talks after.
 ### A family is made by caring, and not only by birth · *defined*
@@ -109,11 +113,11 @@ Some family members are joined to you by birth. Others are joined by choosing. A
 ### An animal or a plant at home can be family too · *idea*
 **Definition:** Many people count the animals and plants they live with and care for as part of the family.
 
-Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. A dog knows the sound of each person's steps. When a dog and their person look into each other's eyes, both feel calm and close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.
+Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. Many dogs seem to know the sound of each person's steps. When a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.
 - e.g. A cow who has lived with a family for ten years is called by her own name.
 - e.g. A street dog fed by a whole lane belongs to the lane's family.
 - **Many families in India and across the world:** The dog, the cow or the cat is one of us. They are named, fed first, and wept for when they die.
-- **Some people, and most laws:** Family means people only. Animals are loved, but the word is kept for humans.
+- **Some people, and many official forms:** Family means people only. Animals are loved, but the word is kept for humans.
 ### Other animals have families too · *defined*
 **Definition:** Many animals live in groups who feed, guard and teach their young together.
 
@@ -133,15 +137,15 @@ Your home family is your first group. Around it are bigger ones. Your street, wh
 - e.g. When the street floods, neighbours share food and help each other, like one family.
 - e.g. You and a mango tree share ancestors who lived a very, very long time ago.
 - **Kaniyan Pungundranar, a Tamil poet, in Purananuru poem 192, about 2,000 years ago:** He wrote that every town is his town, and everyone is his kin.
-- **Mencius, a teacher in China, about 2,300 years ago:** He taught that it is right to love your own family first and most, and to let that love spread outwards step by step.
+- **William Hamilton, a biologist in Britain, in 1964:** He suggested why animals help their relatives. The closer the relatives, the more likely they are to help each other. This fits the idea that we care first for those nearest us, and then care can spread outwards.
 
 ## Mostly agreed
 - Elephant families led by older grandmothers are better at telling danger from safety. *How we know:* Karen McComb and her team played recorded lion roars and the calls of strange elephants to elephant families in Kenya. Families with the oldest leaders gathered together and listened more carefully to real danger. The team reported this in 2001 and 2011.
-- A human baby's brain at birth is less than one-third of its grown-up size, so most of the growing happens after birth, among the family. *How we know:* Measurements of babies' heads and brain scans show this. A newborn chimpanzee's brain is already closer to half of the grown-up size.
+- A human baby's brain at birth is less than one-third of its grown-up size, so most of the growing happens after birth, among the family. *How we know:* Measurements of babies' heads and brain scans show this. A newborn chimpanzee's brain is already already about two-fifths of its grown-up size.
 - Grandmother orcas help their grandchildren to stay alive. *How we know:* Scientists followed orca families in the sea off North America for more than forty years. In 2019 they reported that young orcas with a living grandmother survived better, most of all in years when fish were scarce.
 
 ## How we found out
-**Mary Ainsworth, Harry Harlow, Sarah Blaffer Hrdy, Kristen Hawkes, 1954 to 2009.** About a hundred years ago, many scientists in America and Europe held that a baby loves the mother only because she gives milk. Some doctors even told parents not to hug their children much. The idea seemed to fit, because a hungry baby does stop crying when fed. In 1954 and 1955 Mary Ainsworth lived in villages in Uganda and watched babies and their families for many months. She saw that babies kept close to the ones who comforted and played with them, and used those carers as a safe place to explore from. Feeding alone did not explain it. In 1958 Harry Harlow tested this on baby monkeys taken from their mothers. The babies clung to a soft cloth figure and not to a wire one that gave milk. The monkeys suffered greatly, and many people now say such tests should never be done. Later, Sarah Hrdy and Kristen Hawkes showed that human children everywhere are raised by many carers, not one.  
+**Mary Ainsworth, Harry Harlow, Sarah Blaffer Hrdy, Kristen Hawkes, 1954 to 2009.** About a hundred years ago, many scientists in America and Europe held that a baby loves the mother only because she gives milk. Some doctors even told parents not to hug their children much. The idea seemed to fit, because a hungry baby does stop crying when fed. In 1954 and 1955 Mary Ainsworth lived in villages in Uganda and watched babies and their families for many months. She saw that babies kept close to the ones who comforted and played with them, and used those carers as a safe place to explore from. Feeding alone did not explain it. In 1958 Harry Harlow tested this on baby monkeys taken from their mothers. The babies clung to a soft cloth figure and not to a wire one that gave milk. The monkeys suffered greatly, and many people now say such tests should never be done. Later, Sarah Hrdy and Kristen Hawkes reported that human children everywhere are raised by many carers, not one.  
 *What people believed before:* A baby loves the carer only for food. It was believable because feeding does calm a crying baby.
 
 ## Challenging perspectives
@@ -158,18 +162,18 @@ Your home family is your first group. Around it are bigger ones. Your street, wh
 ## Roots
 We have been learning who is in a family and what they do for each other. Now we ask what a family tells us about who we are.
 
-**Deep truth.** On your family map, you drew a line for each thing someone does for you. You also drew lines going out from you. Some lines went to people at home, and some went to a neighbour, a pet or a plant. The lines did not stop at your front door. A family is made of these lines of care, and they can reach as far as caring reaches.  
+**Deep truth.** On your family map, every line is something one person did for another. Look for a line that crosses your front door, to a teacher, a neighbour, a pet or a plant. A family is made of these lines of care. The lines can reach as far as caring reaches.  
 *Habit it breaks:* We think of a family as a fixed list of people, set by birth and by who lives in the house. That makes it seem that a family has a wall around it. The map shows care going both ways and passing through the wall.  
-*Evidence:* In Our Family Map, most children draw at least one line to someone outside the home, and at least two lines going out from themselves.
+*Evidence:* Look at your own Our Family Map. Count the lines that go to someone outside your home, and the lines that go out from you.
 
 - *who am i:* You are someone who was carried and fed for years before you could do anything back. You are also someone who cares for others now. Both are true of every person who has ever lived.
 - *what is life:* No baby elephant, hornbill chick or human child grows up alone. Living beings stay alive by caring for their young and for each other. Care is one of the things life does.
 - *what is this world:* All people are distant relatives, and all living beings are too. So the world is full of your relations, near ones and very far ones. A family is the small part of this that you can see from where you stand.
 
-A child begins as part of a family before knowing the word 'I'. The care that reaches a child comes from parents, who were cared for by their parents, who were cared for by theirs, back and back. That line of care has never once broken, or you would not be here. And it does not stay inside one home. Follow the lines on your map, and they lead to other families, other animals and the plants that feed you.
+A child begins as part of a family before knowing the word 'I'. The care that reaches a child comes from carers, who were cared for by their carers, who were cared for by theirs, back and back. That line of care has never once broken, or you would not be here. And it does not stay inside one home. Follow the lines on your map, and they lead to other families, other animals and the plants that feed you.
 
 - **Purananuru, poem 192, by Kaniyan Pungundranar:** Every town is my town. Everyone is my kin. (The poet said this from wisdom about life. Scientists who read DNA have found that all people alive are indeed related.)
-- **Maha Upanishad, chapter 6, verses 71 to 72:** Small minds say, 'This one is mine, and that one is a stranger.' For those who live with a wide heart, the whole world is one family. (The family map shows care lines crossing the front door. The verse asks how far those lines could go.)
+- **Maha Upanishad, chapter 6, verses 71 to 72:** Small minds divide people into 'ours' and 'strangers'. For a wide heart, the whole world is one family. (The family map shows care lines crossing the front door. The verse asks how far those lines could go.)
 - **A saying of the Lakota people of North America: Mitakuye Oyasin:** It means 'all my relations'. It counts animals, plants, rivers and stones as relatives. (Science agrees that animals and plants are our relatives by descent. It does not say this about rivers and stones.)
 - Science (settled): All living beings on Earth share ancestors, so every plant, animal and microbe is a distant relative of every other.
 - Other view, Mencius, a teacher in China about 2,300 years ago, arguing against the teacher Mozi: Mozi taught that we should care for everyone equally. Mencius disagreed. He said a person who loves a stranger exactly as much as their own mother has not understood love. Care must be strongest at home and grow outwards from there. Many people today think the same.
@@ -227,6 +231,18 @@ Ilakkiya frowned. That was harder. She did not answer.
 
 Next morning she took her tiffin from Rahim Thatha. 'Thank you, Thatha,' she said. Then she carried his milk packet up the stairs, and the stone in her tummy was gone.
 
+At school, Varun was alone at the water tap. 'My Ammamma lives in Madurai,' he said, not looking at her. 'She is not in our house. So by what I said, she is not family.'
+
+Ilakkiya thought. 'Does she do anything?'
+
+'She phones every Sunday. She asks what I ate. She keeps the first mango from her tree for me.'
+
+'Asking. Keeping,' said Ilakkiya. 'Those are doing words too. They can go a long way.'
+
+Varun almost smiled. 'Then my family is bigger than my house.' He was quiet for a moment. 'Sorry,' he said. 'About the real family thing.'
+
+'That was a doing word too,' said Ilakkiya, and she shared her tiffin with him.
+
 In the neem tree, the crow was already feeding.
 
 **For the parent:** A family can be seen in what its members do for each other every day, more than in a list of who they are.
@@ -237,8 +253,8 @@ In the neem tree, the crow was already feeding.
 
 ## Games
 ### g1 · The Care Chain: a team game with 24 need cards (20 min)
-- **rules:** Put the 24 need cards face down in a pile. Put the 12 paper loops in another pile.; Take turns. On your turn, draw a card and read the need aloud. Do not turn the card over yet.; Say one person, or one being, who could help, and what they would do. It can be someone you know, a kind of person, an animal or even a plant.; Now turn the card over and read the back. If your helper is on the back, or the other players agree that your helper is just as good, hook one loop onto the chain.; If you are stuck, anyone can give you a hint. Nobody loses a turn.; Bonus: if your helper is someone from outside the home, such as a teacher or a neighbour, hook on two loops. This is because care reaches beyond the home.; The game ends when the chain has 12 loops. Everyone wins together.; If the card pile runs out before that, shuffle the cards and play on.; To play alone, play every turn yourself. Count how many cards it takes to make 12 loops, and try to beat your count next time.
-- **Printable cards: 24 need cards. The need is on the front and some ways to help are on the back.:** I am thirsty after school. (back: A glass of water from a neighbour, a friend, a teacher, or anyone near.); I lost my slipper on the road. (back: Anyone who sees it can pick it up. A shopkeeper or a stranger could help.); I fell and scraped my knee. (back: A friend, a teacher, a neighbour or any grown-up can clean it and comfort you.); I cannot read this word. (back: A friend, an older child, a teacher, or any person who can read.); It is raining and I have no umbrella. (back: Anyone who shares an umbrella, or holds a paper over your head.); I am very sad today. (back: Someone who listens, hugs, or sits beside you.); I cannot carry this heavy bag. (back: Anyone who carries one end of the bag with you.); I am hungry and have no lunch. (back: A friend who shares, a neighbour, or a teacher.); I am lost in a crowd. (back: A shopkeeper, a police officer, or any kind grown-up who helps you find your people.); I am afraid of the dark. (back: Someone who stays with you, holds your hand or leaves a light on.); The little one next door is crying. (back: A big child, a neighbour or anyone who sings, plays or hugs.); My plant looks dry. (back: Anyone who waters it, gives shade or moves it to a better place.); I have a fever and cannot go out. (back: Anyone who brings water, sits beside you, or calls a doctor.); I need someone to play with. (back: A friend, a neighbour, a sister or brother, or anyone who says yes.); I am new in school and know nobody. (back: A child who smiles, a teacher, or anyone who asks 'Will you sit with me?'); My friend's pet dog is hungry. (back: Anyone who gives food, even a little.); An old neighbour cannot reach the top shelf. (back: A child, a grown-up, or anyone with long arms.); The road is busy and I must cross. (back: A grown-up, a bigger child, a police officer, or any careful person who holds your hand.); I won a prize and want to tell someone. (back: Anyone who listens and shares your joy.); I broke a cup and feel bad. (back: Someone who says it is all right, and helps to clean up.); I have nobody to eat with. (back: A friend, a neighbour, a teacher who sits down with you.); Someone has to wake me up early. (back: Anyone who knocks on the door or sings you awake.); A stray puppy is shivering in the rain. (back: Anyone who gives a dry cloth, some food and a dry corner.); I do not understand the sum. (back: A friend, a teacher, or an older child.)
+- **rules:** Put the 24 need cards face down in a pile. Put the 12 paper loops in another pile.; Take turns. On your turn, draw a card and read the need aloud. Do not turn the card over yet.; Say one person, or one being, who could help, and what they would do. It can be someone you know, a kind of person, an animal or even a plant.; Now turn the card over and read the back. If your helper is on the back, or the other players agree that your helper is just as good, hook one loop onto the chain.; If you are stuck, anyone can give you a hint. Nobody loses a turn.; Bonus: if your helper is someone from outside the home, such as a teacher or a neighbour, hook on two loops. This is because care reaches beyond the home.; The game ends when the chain has 12 loops. Everyone wins together.; If the card pile runs out before that, shuffle the cards and play on.; To play alone, play every turn yourself. Count how many cards it takes to make 12 loops, and try to beat your count next time.; Chain stretch: when the chain is finished, lay it along the floor and see how far it reaches. Is it longer than your arm span? Than the room?
+- **Printable cards: 24 need cards. The need is on the front and some ways to help are on the back.:** I am thirsty after school. (back: A glass of water from a neighbour, a friend, a teacher, or anyone near.); I lost my slipper on the road. (back: Anyone who sees it can pick it up. A shopkeeper or a stranger could help.); I fell and scraped my knee. (back: A friend, a teacher, a neighbour or any grown-up can clean it and comfort you.); I cannot read this word. (back: A friend, an older child, a teacher, or any person who can read.); It is raining and I have no umbrella. (back: Anyone who shares an umbrella, or holds a paper over your head.); I am very sad today. (back: Someone who listens, hugs, or sits beside you.); I cannot carry this heavy bag. (back: Anyone who carries one end of the bag with you.); I am hungry and have no lunch. (back: A friend who shares, a neighbour, or a teacher.); I am lost in a crowd. (back: A shopkeeper, a police officer, or a kind grown-up who helps you find your people. Stay where you can be seen, and do not go off with someone you do not know.); I am afraid of the dark. (back: Someone who stays with you, holds your hand or leaves a light on.); The little one next door is crying. (back: A big child, a neighbour or anyone who sings, plays or hugs.); My plant looks dry. (back: Anyone who waters it, gives shade or moves it to a better place.); I have a fever and cannot go out. (back: Anyone who brings water, sits beside you, or calls a doctor.); I need someone to play with. (back: A friend, a neighbour, a sister or brother, or anyone who says yes.); I am new in school and know nobody. (back: A child who smiles, a teacher, or anyone who asks 'Will you sit with me?'); My friend's pet dog is hungry. (back: Anyone who gives food, even a little.); An old neighbour cannot reach the top shelf. (back: A child, a grown-up, or anyone with long arms.); The road is busy and I must cross. (back: A grown-up, a bigger child, a police officer, or any careful person who holds your hand.); I won a prize and want to tell someone. (back: Anyone who listens and shares your joy.); I broke a cup and feel bad. (back: Someone who says it is all right, and helps to clean up.); I have nobody to eat with. (back: A friend, a neighbour, a teacher who sits down with you.); Someone has to wake me up early. (back: Anyone who knocks on the door or sings you awake.); A stray puppy is shivering in the rain. (back: Anyone who gives a dry cloth, some food and a dry corner.); I do not understand the sum. (back: A friend, a teacher, or an older child.)
 - **Printable tokens: 12 paper loops to make the chain:** Loop 1. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 2. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 3. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 4. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 5. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 6. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 7. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 8. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 9. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 10. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 11. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.; Loop 12. Tear a strip of paper about 10 centimetres long and 2 centimetres wide. Tape the ends into a ring, hooked through the loop before it.
 - **g1s1 (6 min) · grown-up needed**  
   *Parent does:* Cut out the 24 cards and tear or cut 12 strips of paper. Tape each strip into a ring. Read three cards aloud together.  
@@ -252,9 +268,9 @@ In the neem tree, the crow was already feeding.
   - Ask: Who could help with this need? Could a child help too? (good: A friend, a neighbour, a teacher, a grown-up, or a child.; Many different answers, because anyone can care.)
   - Check: A card says 'I am thirsty'. Who could help? → **Anyone who can bring water**
 - **g1s3 (4 min)**  
-  *Parent does:* Look at the finished chain. Ask your child how many loops came from outside the home.  
-  *Parent says:* Look at the chain. How many loops came from outside the home?  
-  *Child mode:* Count the loops that came from outside the home.
+  *Parent does:* Look at the finished chain. Ask your child how many turns earned two loops, because the helper was from outside the home.  
+  *Parent says:* Look at the chain. How many turns earned two loops, because the helper was from outside the home?  
+  *Child mode:* Count the turns that earned two loops.
   - Think: A chain is as long as the number of helpers. How could you make it longer?
 ### g2 · Same Person, Different Word: a matching game with 16 cards (15 min)
 - **rules:** Lay the 16 cards face down in four rows. Say the words on the front aloud as you turn them.; Take turns. On your turn, turn over two cards.; Look at the back of each card. If the two cards name the same kind of person, even in different languages, you keep the pair.; If they name different people, turn them back over and remember where they are.; Two cards say 'Dada', but one names an older brother and one names a father's father. They are not a pair, and they stay on the table until the end.; The game ends when the 7 pairs have been found. Read the two Dada cards together and say why they are not a pair.; The player with the most pairs wins. Alone, count how many turns you take to find all 7 pairs and try to beat your count next time.; If you can, ask a speaker of one of these languages to say the words aloud. Ask whether they use a different word at home.
@@ -304,7 +320,7 @@ In the neem tree, the crow was already feeding.
 - **s4 (4 min)**  
   *Parent does:* Count the lines of the first colour, and then the lines of the second colour. Count each twice and write the numbers in the results table. Then look at the map and ask your child to mark each person who lives outside the home with a small circle. Write yes or no in the last column.  
   *Parent says:* Let us count the lines. First the ones coming in. Now count again. Now the ones going out. Which is more?  
-  *Child mode:* Count the blue lines twice. Count the red lines twice. Write both numbers.
+  *Child mode:* Count the lines of the first colour twice. Count the lines of the second colour twice. Write both numbers.
   - Note: If the second count differs from the first, count a third time and use the one that comes up twice.
   - Check: A child drew 6 lines coming in and 4 going out. What does that tell us? → **Care went both ways, with more coming in**
 - **s5 (5 min)**  
@@ -409,7 +425,7 @@ In the neem tree, the crow was already feeding.
   - Note: Pick one regular time each day, such as just before bed. Count small cares, such as a drink of water or a smile.
   - Wait: Fill in the diary tomorrow evening
 - **p1s2 (6 min)**  
-  *Parent does:* Fill in day 2 at the same time. Ask for each care, and ask your child to name a care they gave that they would not have counted yesterday.  
+  *Parent does:* Fill in day 2 in the same way, at about the same time of day as yesterday. Ask for each care, and ask your child to name a care they gave that they would not have counted yesterday.  
   *Parent says:* What cares did you get today? What cares did you give today?  
   *Child mode:* Add stars for today.
   - Note: If a day has no stars on one side, write 0. A day with 0 is as true as a day with 5.
@@ -434,10 +450,11 @@ In the neem tree, the crow was already feeding.
 
 ## Challenges
 ### ch1 · Care that travels: make someone far away feel cared for (30 min)
-- **problem:** Someone you care about is far away, or in another room. Find a way to send them your care today. They should know it is from you, and feel it. Do not buy anything or use a screen.
+- **problem:** Someone you care about is far away, or in another room. Find a way to send them your care today. They should know it is from you, and feel it. Do not buy anything, and do not send a screen message.
+- **safety:** A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips.
 - **your turn:** Invent your own way to send care without buying anything. Try it with a real person. What did you change when the first try did not work well? Is there one best way, or does it depend on the person?
 - **constraints:** Use only things you find at home.; The message must say 'I am thinking of you' in some way. It must also carry one more thing, such as a drawing, a song or a small job.; Try it with a real person. Ask them what they felt.; Try at least two ways, and say which worked better.
-- **general:** Draw a picture card or write a note, and give it to the person or send it with someone.; Make a phone call, or ask a grown-up to send a voice message.; Carry a small gift of a flower, a leaf, or a folded paper boat.
+- **general:** Draw a picture card or write a note, and give it to the person or send it with someone.; Make a phone call, with a grown-up to dial, and sing or say your care.; Carry a small gift of a flower, a leaf, or a folded paper boat.
 - **creative:** Make a string telephone from two cups and string, and speak your care along the string.; Send a message along a chain of three people, each of whom passes on a hug or a rhyme to the next.; Make a 'care box' of a drawing, a dried flower and a paper seed packet. Leave the box at the door with a note.
 - **ch1s1 (5 min)**  
   *Parent does:* Ask your child to choose someone to send care to. It can be someone far away, a friend in another room, a neighbour or a teacher. Decide what the message will say.  
@@ -503,18 +520,18 @@ In the neem tree, the crow was already feeding.
    **Answer:** Any honest answer, such as 'a neighbour gives me water' and 'I fetch things for someone tired'. A strong answer names a care in each direction.. *Why:* Care goes both ways. A strong answer shows that you give as well as get.
 6. (draw) Draw yourself doing one care for someone, a pet or a plant. Draw how you both look.  
    **Answer:** A figure doing a care, such as watering a plant or sharing food, with the other looking pleased.. *Why:* A strong drawing shows what the care is and how it feels.
-7. (fill) A human baby takes about ____ year to learn to walk.  
-   **Answer:** ['1', 'one']. *Why:* About one year. A human child grows slowly and needs help for many years, which is why people live in families.
+7. (fill) A calf stands in an hour. A baby needs a year to walk. So a baby needs ____ for years.  
+   **Answer:** ['care', 'help', 'carers', 'helpers']. *Why:* A human child grows slowly and has much to learn, so needs help from carers for many years. That is one reason people live in families.
 8. (perspective) Is a pet dog or a plant at home part of the family?  
    **Answer:** Answers vary. A strong answer picks a view and asks the other a real question, such as 'what does the dog do for you?'.. *Why:* Families answer this differently, and people have thought about it in different ways. There is no single right answer.
 9. (write) Ask someone who speaks another language what a child there calls a carer. Write the word, or say it to a grown-up.  
    **Answer:** Any real word the child heard. A strong answer says which language and which person the word is for.. *Why:* The same person has different names in different languages. Hearing the word from a speaker is the real test.
 10. (odd) Which is the odd one out, and why? Feeding children. Teaching children. Cooking idli. Caring for the sick.  
-   **Answer:** All families cook idli, because food differs from home to home. The other three are things every family does.. *Why:* Every family feeds, teaches and cares, but not every family eats idli. Some families eat poha, rice or something else.
+   **Answer:** Cooking idli. Not every family cooks idli, because food differs from home to home. The other three are things every family does.. *Why:* Every family feeds, teaches and cares, but not every family eats idli. Some families eat poha, rice or something else.
 ### Same, different and many shapes (stretch) (stretch, 10 questions)
-1. (mcq) A boy lives with an older sister and an aunt. His friend says the family is 'missing' someone. Why is that wrong?  
-   Options: Nothing, a family needs more people / A family is people who care, not a list with gaps / Aunts do not count as family  
-   **Answer:** A family is people who care, not a list with gaps. *Why:* A family is the group who care for each other. A family with three people is whole.
+1. (mcq) A boy lives with his older sister and an aunt. His friend says the family is 'missing' someone. Is that right?  
+   Options: Yes, every family needs a mother and a father / Yes, aunts do not count as family / No, a family is people who care, so no gap needs filling  
+   **Answer:** No, a family is people who care, so no gap needs filling. *Why:* A family is the group who care for each other. A family with three people is whole.
 2. (truefalse) In every part of India, the family name comes from the father.  
    **Answer:** False. *Why:* False. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home.
 3. (order) Put these groups in order, from the smallest to the biggest.  
@@ -536,12 +553,12 @@ In the neem tree, the crow was already feeding.
    **Answer:** A family is people who care for each other, so a small family is a real one. A strong answer gives the reason, and does not say that any shape of family is better.. *Why:* Size does not make a family. Care does.
 ### Who counts? Hard questions (challenge) (challenge, 10 questions)
 1. (mcq) A girl named Ria says, 'We eat idli, so every family eats idli.' What is wrong with this?  
-   Options: Food differs, but every family feeds its children / Nothing is wrong / Idli is not a food  
+   Options: Food differs, but every family feeds its children / Nothing is wrong with it / Only families who eat idli are real families  
    **Answer:** Food differs, but every family feeds its children. *Why:* Ria's family eats idli, and another family eats poha or rice. What is the same is that each feeds its children.
 2. (truefalse) A grown-up never needs care from anyone.  
    **Answer:** False. *Why:* False. Grown-ups get tired, sad and sick like children, and need care too. In a family, care goes round and round.
-3. (write) Someone says a family is people in one house. Name a relative who may live elsewhere, and a housemate who may not be family.  
-   **Answer:** A grandparent, aunt or older sister living elsewhere may be family. A visiting guest in the house may not be. So living together does not decide it. Care does.. *Why:* A strong answer gives two examples and says that living together does not make a family on its own.
+3. (write) A friend says a family is the people in one house. Name one relative who may live elsewhere.  
+   **Answer:** A grandparent, an aunt or an older sister living elsewhere can be family. So living together does not decide it. Care does.. *Why:* A strong answer gives two examples and says that living together does not make a family on its own.
 4. (odd) Which is the odd one out, and why? An adopted child, a step-parent, a neighbour called Paatti, a passing stranger.  
    **Answer:** The stranger passing in the street. The others have grown into family through care again and again.. *Why:* A family is made by caring over time. A stranger who has never cared for you or been cared for has not yet become family.
 5. (match) Match each idea about words to an example from the lesson.  
@@ -567,9 +584,9 @@ In the neem tree, the crow was already feeding.
 1. (mcq) What is a family?  
    Options: People who care for each other, day after day / People who live in the same house / People born to the same two parents  
    **Answer:** People who care for each other, day after day. *Why:* Care is what makes a family. If you chose 'the same house', you leave out family members who live far away. If you chose 'the same parents', you leave out adopted children and others joined by choice.
-2. (mcq) If a family is people who care for each other, who counts as family?  
-   Options: Only people who share your blood / Anyone who really cares for you, and you for them / Only people who live in your house  
-   **Answer:** Anyone who really cares for you, and you for them. *Why:* Care is the test. Someone joined by adoption, marriage or years of caring is family too. 'Blood only' and 'same house' each leave out people who care.
+2. (mcq) A child's father works in another country and phones every Sunday. Is he part of the family?  
+   Options: No, he does not live in the house / Yes, care can reach across a long distance / Only on the days when he phones  
+   **Answer:** Yes, care can reach across a long distance. *Why:* Care, and not the same roof, makes a family. If you chose 'no', think of what he still does: he listens, asks about school and thinks of the child. If you chose 'only on the days he phones', a person does not stop being family when the phone is off.
 3. (mcq) Three homes: one has a single carer, one has grandparents, one has two mothers. Which is a real family?  
    Options: Only the home with the most people / Only the home with a mother and a father / All three, because each has people who care  
    **Answer:** All three, because each has people who care. *Why:* In every home people care for each other, so every one is a real family. A home with one carer is not 'missing' anyone.
@@ -589,7 +606,7 @@ In the neem tree, the crow was already feeding.
    Options: The words differ, but both name a person who cares / Only one of the words is correct / They must use the same word to love equally  
    **Answer:** The words differ, but both name a person who cares. *Why:* Each language has its own words. They all point to the person who cares for you. If you chose 'correct word', think: is any language better than another?
 9. (mcq) Some Indian languages have two words for 'sister', and English has one. Why?  
-   Options: Sisters there are different / Those languages have fewer words / In those languages it matters whether she is older or younger  
+   Options: Sisters in those places are different people / Those languages have fewer words / In those languages it matters whether she is older or younger  
    **Answer:** In those languages it matters whether she is older or younger. *Why:* Many Indian languages mark older and younger, and the mother's side and the father's side, in their words. English marks it less. Neither is wrong, they are different habits.
 10. (mcq) What is the same in every family, and not different?  
    Options: The food they eat / Care for the children: feeding, teaching and sheltering / How many people live in the home  
@@ -643,12 +660,12 @@ In the neem tree, the crow was already feeding.
 - How far does your family go? Where would you draw the edge, and why there?
 
 ## Jokes
-- How does an elephant grandmother call the herd from far away? *With a trunk call!*
+- Why do elephant calves walk in the middle of the herd? *So that every aunt can say 'Careful!' from every side at once.*
 - What is the hardest job for a hornbill father? *Home delivery to a house that has no door, only a slit for a letterbox.*
-- Why are dholes so good at delivering food? *The whole pack handles the package.*
+- How many dholes does it take to feed one pup? *All of them. And the pup still says, 'More!'*
 - Why did the neem tree call the banyan tree 'cousin'? *Because if you go back far enough, their family roots meet.*
 - Someone asked the dog, 'Are you part of this family?' What did she say? *'Woof course!'*
-- What did the curry leaf plant say to the child with the water mug? *'You are the root of my happiness.'*
+- What did the curry leaf plant say when the child watered her? *'Thanks a bunch!'*
 - Why does a baby take a whole year to learn to walk? *She is too busy practising a more important skill: dropping spoons so that somebody picks them up.*
 - Why did the clock offer to help raise the baby? *Because it takes many hands, and a clock has two.*
 
@@ -674,14 +691,14 @@ Who Takes Care of Me? (sci.family.L1): Topic-level song
 - [The Family Book by Todd Parr (a picture book)](https://www.amazon.in/s?k=the+family+book+todd+parr) (book): A grown-up can read it aloud. It shows many shapes of family in simple pictures, and it fits the lesson. About ₹300 to ₹500. Used in a4. Ask a school or public library. Or read the free stories in many Indian languages at StoryWeaver, from Pratham Books, at storyweaver.org.in.
 
 ## Warm-up
-- What is a family? → A group of people who take care of each other, day after day.
+- Think of today. Name one person who took care of you and one thing they did. → Any real answer, such as 'my neighbour gave me water'.
 - Does a family need a mother and a father? → No. Families come in many shapes, and each one is a real family.
-- Name one thing a child can do to take care of someone. → Any real answer, such as sharing a snack, watering a plant or listening to someone who is sad.
-- Is a person who was adopted fully part of the family? → Yes. A family is made by care, and not only by birth.
-- Which group lives in a herd and is led by the oldest female? → Elephants.
-- In some Indian languages, what is different about the word for sister? → There is one word for an older sister and another for a younger sister.
+- Who might be in a family besides parents and children? → Grandparents, aunts, uncles, an older sister or brother, a step-parent, a foster family, or a neighbour who cares.
+- Can a neighbour become family? → Yes, if the care goes on again and again, many children call a neighbour Paatti or Aunty.
+- Name one animal that lives in a family, and one job someone does in it. → For example, the oldest elephant leads the herd, or a hornbill father brings food.
+- Say one family word from any Indian language, and who it means. → For example, Amma means mother in Tamil.
 - Name a group you belong to that is bigger than your home. → Your street, your school, your town, India, or all people and all living beings.
-- Who in a family gives care, and who gets care? → Everyone gives care and everyone gets care, the youngest too.
+- Is a person who lives far away still part of the family? → Yes. Care and memory can reach across a distance.
 
 ## Plan
 - Start options: intro, e1, story, g1, a1, cards

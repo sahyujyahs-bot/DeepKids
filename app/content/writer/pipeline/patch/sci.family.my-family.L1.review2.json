@@ -1,0 +1,20 @@
+{
+ "unit": "sci.family.my-family.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "An elephant calf stands within an hour. A human baby needs about a year to walk. So a baby needs ____ for years."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "A small-minded person says, 'This one is ours.' They say, 'That one is a stranger.' A person with a wide heart says, 'The whole world is one family.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "They think a language tends to have more words for what its speakers need to tell apart. For example, Tamil has one word for an older sister and another for a younger sister, and English has one word for both. Other linguists say words alone cannot prove how people feel."
+  }
+ ]
+}
