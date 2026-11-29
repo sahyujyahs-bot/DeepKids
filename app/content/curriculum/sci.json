@@ -2996,8 +2996,10 @@
     "sci.chemistry.elements.L5",
     "sci.chemistry.names-and-formulas.L5",
     "sci.chemistry.metals-and-colours.L5",
+    "sci.chemistry.reactivity-of-metals.L5",
     "sci.chemistry.bonds.L5",
     "sci.chemistry.kinds-of-reactions.L5",
+    "sci.chemistry.impure-products.L5",
     "sci.chemistry.counting-atoms.L5",
     "sci.chemistry.reaction-energy.L5",
     "sci.chemistry.reaction-speed.L5",
@@ -3234,6 +3236,7 @@
     "sci.forces.normal-force.L5",
     "sci.forces.balanced-forces.L5",
     "sci.forces.simple-machines.L5",
+    "sci.forces.pressure.L5",
     "sci.forces.stretching-springs.L5",
     "sci.forces.direction-and-size.L5",
     "sci.forces.four-forces.L5",
@@ -3344,7 +3347,8 @@
     "sci.health.sleep.L5",
     "sci.health.how-diseases-spread.L5",
     "sci.health.medicines-and-poisons.L5",
-    "sci.health.diseases-of-modern-living.L5"
+    "sci.health.diseases-of-modern-living.L5",
+    "sci.health.tobacco-and-smoke.L5"
    ],
    "chapters": [
     "N5-4",
@@ -3427,6 +3431,7 @@
    ],
    "subtopic_levels": [
     "sci.light.shadows.L5",
+    "sci.light.reflection.L5",
     "sci.light.colour.L5",
     "sci.light.what-is-light.L5",
     "sci.light.refraction.L5",
@@ -3747,6 +3752,7 @@
     "sci.states.evaporation-and-condensation.L5",
     "sci.states.properties-of-water.L5",
     "sci.states.dissolving.L5",
+    "sci.states.concentration.L5",
     "sci.states.floating-and-sinking.L5",
     "sci.states.crystals.L5",
     "sci.states.liquids-up-close.L5",
@@ -34596,6 +34602,163 @@
    "prerequisites": [],
    "go_deep": [],
    "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.states.concentration.L5",
+   "subject": "sci",
+   "topic": "states",
+   "topic_name": "Solids, liquids, gases and particles",
+   "strand": "Matter",
+   "topic_level": "sci.states.L5",
+   "subtopic": "concentration",
+   "name": "How strong is a solution? Concentration",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "How much is dissolved in how much: strong and weak solutions as the number of particles in a given volume; making stronger and weaker tea, lemonade and salt water; diluting; saturated solutions; why the same spoon of salt tastes different in a cup and in a bucket; oral rehydration salts and why the amounts matter; concentration in cooking, medicine and pickling.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.states.dissolving.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.states.dissolving.L5",
+    "sci.body.keeping-balance.L5"
+   ],
+   "maths": []
+  },
+  {
+   "id": "sci.chemistry.impure-products.L5",
+   "subject": "sci",
+   "topic": "chemistry",
+   "topic_name": "Chemistry: elements, bonds and reactions",
+   "strand": "Matter",
+   "topic_level": "sci.chemistry.L5",
+   "subtopic": "impure-products",
+   "name": "Reactions that make a mixture, and getting the pure part out",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Most reactions do not give one pure thing: burning, rusting, cooking and a vinegar and baking-soda fizz each leave a mixture; the wanted product and the leftovers; getting the pure part out by filtering, evaporating and crystallising; salt from sea water and sugar from cane juice as Indian examples of purifying; why purity matters in medicines and metals.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.chemistry.kinds-of-reactions.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.states.dissolving.L5",
+    "sci.food.is-my-food-pure.L5"
+   ],
+   "maths": []
+  },
+  {
+   "id": "sci.chemistry.reactivity-of-metals.L5",
+   "subject": "sci",
+   "topic": "chemistry",
+   "topic_name": "Chemistry: elements, bonds and reactions",
+   "strand": "Matter",
+   "topic_level": "sci.chemistry.L5",
+   "subtopic": "reactivity-of-metals",
+   "name": "Which metals react, and how fast? The reactivity series",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Metals differ in how eagerly they react with oxygen, water and dilute acid; putting copper, iron, zinc and magnesium in order by watching safe reactions with a parent; why gold and silver stay shiny in old jewellery while iron rusts; the order called the reactivity series and how it tells people how each metal can be got from its ore; the Indian metal-workers who found the order in practice (wootz steel, zinc made at Zawar). Safety: very reactive metals such as sodium and potassium are shown by video only.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.chemistry.elements.L4",
+    "sci.changes.chemical-reactions.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.chemistry.elements.L5"
+   ],
+   "maths": []
+  },
+  {
+   "id": "sci.health.tobacco-and-smoke.L5",
+   "subject": "sci",
+   "topic": "health",
+   "topic_name": "Health and well-being",
+   "strand": "Body and health",
+   "topic_level": "sci.health.L5",
+   "subtopic": "tobacco-and-smoke",
+   "name": "Tobacco, smoke and a growing body",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "What smoking and chewing tobacco do to the lungs, heart, mouth and a growing body; second-hand smoke and kitchen smoke; why nicotine is hard to give up and how tobacco was sold; how diet and tobacco together shape growth and health; bidi, gutka and cigarettes in India; how people quit and how a family can help without blame.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.body.heart-blood-breath.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.health.diseases-of-modern-living.L5",
+    "sci.food.junk-food.L5",
+    "sci.air.fresh-air-in-the-house.L5"
+   ],
+   "maths": []
+  },
+  {
+   "id": "sci.forces.pressure.L5",
+   "subject": "sci",
+   "topic": "forces",
+   "topic_name": "Forces and movement",
+   "strand": "Physics",
+   "topic_level": "sci.forces.L5",
+   "subtopic": "pressure",
+   "name": "Pressure: spreading a push over an area",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Pressure is how much push falls on each bit of area (force divided by area); why snowshoes and camel feet do not sink while a drawing pin or needle goes in; sharp knives, wide tractor tyres and a bed of nails; pressing the same push on a small and a large area with a block and clay; liquids pressing in every direction and a simple hydraulic jack.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.forces.everyday-forces.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.states.liquids-up-close.L4",
+    "sci.air.air-around-us.L5"
+   ],
+   "maths": []
+  },
+  {
+   "id": "sci.light.reflection.L5",
+   "subject": "sci",
+   "topic": "light",
+   "topic_name": "Light, seeing and shadows",
+   "strand": "Physics",
+   "topic_level": "sci.light.L5",
+   "subtopic": "reflection",
+   "name": "The law of reflection: light bounces off a mirror at a matching angle",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "Light bounces off a flat mirror at the same angle it arrives; measuring the angle in and the angle out with a torch, a mirror and a protractor; where a mirror image appears and why left and right seem swapped; rough surfaces scatter light; kaleidoscopes, signalling with mirrors and solar reflectors; Ibn al-Haytham's careful experiments on reflection.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [
+    "sci.light.reflection.L4"
+   ],
+   "go_deep": [],
+   "go_wide": [
+    "sci.light.refraction.L4",
+    "sci.light.colour.L4"
+   ],
    "maths": []
   }
  ],

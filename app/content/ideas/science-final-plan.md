@@ -863,9 +863,9 @@ Joins the earlier plan (`science-everything-to-do.md`, `science-social-by-level.
 
 ## Class 5
 
-**Units to write: 196** (planned 175, new science 10, new social 11)
+**Units to write: 202** (planned 175, new science 16, new social 11)
 
-### New science units (10)
+### New science units (16)
 - **Noise and our ears**
 - **Bones, joints and strong bones** — 1 board points to cover
   - ICSE 5: Does simple exercises and practises good posture when sitting and standing.
@@ -883,6 +883,13 @@ Joins the earlier plan (`science-everything-to-do.md`, `science-social-by-level.
   - Cambridge 4: People in our area, including professionals, use science, and we can say how.
   - Cambridge 5: Science is used in our local area.
   - Cambridge 5: People in our area, including professionals, use science, and we can describe how.
+- **How strong is a solution? Concentration** (`sci.states.concentration.L5`)
+- **Reactions that make a mixture, and getting the pure part out** (`sci.chemistry.impure-products.L5`)
+- **Which metals react, and how fast? The reactivity series** (`sci.chemistry.reactivity-of-metals.L5`)
+- **Tobacco, smoke and a growing body** (`sci.health.tobacco-and-smoke.L5`)
+- **Pressure: spreading a push over an area** (`sci.forces.pressure.L5`)
+- **The law of reflection: light bounces off a mirror at a matching angle** (`sci.light.reflection.L5`)
+  - Added 29 Nov 2026 after checking our science against another school's Grades 5 to 7 science outcomes: the last six units above had no unit (three were not planned, three were only mentioned in passing). Each has its entry in `curriculum/sci.json`.
 
 ### New social units (11)
 - **Republic Day, national symbols, currency, languages, dress, dance and music** — 6 board points to cover
