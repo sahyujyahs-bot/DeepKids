@@ -1,13 +1,13 @@
 # Clothes: what we wear, why we wear it and what it is made of
 `sci.basic-needs.clothes.L1`
 
-**Summary.** A sweater keeps you warm in winter. So will a sweater wrapped round an ice cube make the ice melt faster? In this lesson you test that with two ice cubes and a woollen cloth. You find out why people wear clothes, and how cloth holds warmth without making any. Then you follow cotton, silk, wool and factory-made cloth back to where each comes from, and learn how to care for them.
+**Summary.** A sweater keeps you warm in winter. So will a sweater wrapped round an ice cube make the ice melt faster? In this lesson you test that with two ice cubes and a woollen cloth. You find out why people wear clothes, and how cloth holds heat without making any. Then you follow cotton, silk, wool and factory-made cloth back to where each comes from, and learn how to care for them.
 
 **Intro.** *Touch the cloth you are wearing right now. Rub it between two fingers. Is it smooth or rough, thick or thin? Now guess: was this cloth once part of a plant, part of an animal, or made in a factory?* Every piece of cloth has a beginning. Some cloth begins in a field, some on a sheep's back, some with a caterpillar and some in a factory. People put cloth on their bodies for many reasons: the weather, safety, work, custom and plain comfort. Today you will find out what clothes really do for a body. One of the answers may surprise you.
 
 ## Learning outcomes
 0. I can give five reasons why people wear clothes: weather, safety, work, custom and comfort.
-1. I can explain that warm clothes hold the body's own warmth and do not make warmth.
+1. I can explain that warm clothes hold the body's own heat and do not make heat.
 2. I can say where cotton, silk, wool and synthetic cloth come from.
 3. I can name clothes that girls, boys and grown-ups wear at home. I can say why no kind of clothing belongs to girls only or to boys only.
 4. I can name clothes worn in three different parts of India and say how they suit the place.
@@ -17,11 +17,12 @@
 - **Clothes**: Coverings that people put on their bodies and can take off again. *e.g.* You put on a shirt in the morning and take it off at night.
 - **Covering**: Something that goes over a body or a thing to protect it. *e.g.* A bird's feathers are the bird's covering.
 - **Skin**: The soft covering on the outside of your body. *e.g.* Your skin feels the wind and the Sun.
-- **Weather**: What the air outside is doing: hot or cold, wet or dry, windy or still. *e.g.* Today the weather is hot, so you wear thin clothes.
+- **Weather**: How the day is outside: how hot or cold, wet or dry, windy, cloudy or sunny it is. *e.g.* Today the weather is hot, so you wear thin clothes.
 - **Sweat**: Salty water that comes out of your skin when you are hot. *e.g.* After a run, sweat shines on your forehead.
 - **Waterproof**: Made so that water cannot pass through. *e.g.* A raincoat is waterproof, so the rain stays outside.
-- **Insulator**: A material that warmth passes through only slowly. *e.g.* Wool is an insulator, so it slows your warmth from leaving.
-- **Warmth**: The heat of a body or a thing, which you can feel. *e.g.* A cup of tea has warmth that you feel in your hands.
+- **Insulator**: A material that heat passes through only slowly. *e.g.* Wool is an insulator, so it slows your heat from leaving.
+- **Heat**: Heat is what moves from a warmer thing to a cooler thing. You feel heat as warm or hot. *e.g.* Heat from a cup of tea moves into your cold hands, and your hands feel warm.
+- **Energy**: What food gives your body so that it can move, grow and make heat. Scientists use this word for many things, and nobody has a final answer to what energy really is. *e.g.* After a meal you have energy to run, and your body also makes heat from that energy.
 - **Safety clothes**: Clothes made to protect the body from one danger. *e.g.* A helmet is safety clothing for the head.
 - **Helmet**: A hard hat that protects the head from a knock. *e.g.* A scooter rider wears a helmet.
 - **Germs**: Living beings too small to see, some of whom make us ill. *e.g.* Washing hands washes off many germs.
@@ -70,30 +71,30 @@
 
 ## Explanations
 ### Clothes are a covering that we put on and take off · *defined*
-**Definition:** Clothes are coverings that people put on their bodies and can take off again. They are made of cloth and other materials.
+**Definition:** Clothes are coverings that people put on their bodies and can take off again. Most are made of cloth, such as cotton, silk or wool. Some are made of leather, fur, grass, leaves or bark.
 
 Your skin is your own covering, and you cannot take it off. Skin burns in strong Sun. It gets cold quickly in the wind, and it is scratched by thorns and rough ground. Clothes are a second covering that you can change. You can put on more when it is cold and less when it is hot. People have five main reasons for wearing clothes: the weather, safety, work, custom and comfort.
 - e.g. Chappals are clothes for the feet. They keep hot roads and sharp stones away from your skin.
 - e.g. A cap is a small patch of shade that you carry on your head.
-- e.g. A baby is wrapped in soft cloth because a small body loses warmth quickly.
+- e.g. A baby is wrapped in soft cloth because a small body loses heat quickly.
 - **Digambara Jain monks:** These monks wear no clothes at all. They have promised to own nothing, and a cloth is a thing to own. So for them, wearing clothes is a choice, and one can choose otherwise.
 - **People of very hot, wet forests, such as some peoples of the Andaman Islands and the Amazon:** Where the air is always warm and damp, cloth stays wet and can harm the skin. Many forest peoples have lived well with very little clothing, and used paint, leaves and ornaments instead.
 ### We change our clothes with the weather · *defined*
-**Definition:** Weather is what the air outside is doing: hot or cold, wet or dry. Different clothes suit different weather.
+**Definition:** Weather is how the day is outside: how hot or cold, wet or dry, windy, cloudy or sunny it is. Different clothes suit different weather.
 
 On a hot day your body makes sweat, which is salty water that comes out of your skin. When sweat dries, it cools you. Thin, loose cotton lets air reach your skin, so the sweat dries. On a cold day you wear thick clothes, or many layers. In the rain you wear something that water cannot pass through, such as a raincoat. We call such a thing waterproof.
 - e.g. In Chennai's hot, sticky summer, people choose thin cotton.
 - e.g. In Shimla's winter, people wear a sweater, a jacket, a cap and socks together.
 - e.g. The Khasi people of Meghalaya, one of the rainiest places on Earth, make a knup. A knup is a rain shield of bamboo and leaves, worn on the head and back, which leaves both hands free for work.
-### Warm clothes do not make warmth. They hold the warmth that your body makes · *defined*
-**Definition:** An insulator is a material that warmth passes through only slowly. Wool, thick cotton and trapped air are insulators.
+### Warm clothes do not make heat. They hold the heat that your body makes · *defined*
+**Definition:** An insulator is a material that heat passes through only slowly. Wool, thick cotton and trapped air are insulators.
 
-Your body makes warmth all the time, from the food you eat. On a cold day that warmth leaks away into the air. A sweater is full of tiny pockets of air, and warmth passes through still air very slowly. So your own warmth stays near your skin. The sweater gives you no warmth of its own. Wrap the same sweater round an ice cube, and it keeps the room's warmth away from the ice. The wrapped ice melts later than the bare ice.
+Your body makes heat all the time, using the energy in the food you eat. On a cold day that heat leaks away into the air. A sweater is full of tiny pockets of air, and heat passes through still air very slowly. So your own heat stays near your skin. The sweater gives you no heat of its own. Wrap the same sweater round an ice cube, and it keeps the room's heat away from the ice. The wrapped ice melts later than the bare ice.
 - e.g. Ice sellers wrap big blocks of ice in thick sacks, so that the ice lasts longer.
-- e.g. A steel flask keeps hot tea hot and cold buttermilk cold. The flask slows warmth from passing in or out.
+- e.g. A steel flask keeps hot tea hot and cold buttermilk cold. The flask slows heat from passing in or out.
 - e.g. Two thin shirts are often warmer than one thick shirt, because a layer of air is held between them.
 - **Herders of the Thar desert in Rajasthan:** In great heat, many desert people wear long, loose clothes and a thick turban of many metres of cloth. The cloth keeps the Sun's heat away from the skin and the head. Covering up can be cooler than uncovering.
-- **Most of us, in the words we use at home:** We say 'a warm sweater' and 'a hot blanket', as if the warmth lived in the wool. It is a handy way to talk, and it is not what happens.
+- **Most of us, in the words we use at home:** We say 'a warm sweater' and 'a hot blanket', as if the heat lived in the wool. It is a handy way to talk, and it is not what happens.
 ### Some clothes keep people safe at work · *defined*
 **Definition:** Safety clothes are clothes made to protect the body from one danger, such as a knock on the head, fire, sharp tools or not being seen.
 
@@ -136,7 +137,7 @@ A silkworm eats mulberry leaves for about a month. Then they spin a case round t
 ### Wool comes from the coat of a sheep · *defined*
 **Definition:** Wool is the thick, curly hair of sheep. The hair of some goats, yaks, camels and rabbits is also spun into warm thread.
 
-A sheep grows a thick coat. Once or twice a year the coat is cut off close to the skin. This is called shearing, and the coat grows back. Wool fibres are curly, and the curls trap a lot of air. That is why wool holds warmth so well. The sheep grew that coat to hold their own warmth in the same way.
+A sheep grows a thick coat. Once or twice a year the coat is cut off close to the skin. This is called shearing, and the coat grows back. Wool fibres are curly, and the curls trap a lot of air. That is why wool holds heat so well. The sheep grew that coat to hold their own heat in the same way.
 - e.g. Pashmina is the very fine under-hair of the Changthangi goats of Ladakh. Herders comb the hair out in spring, when the goats shed their winter coat.
 - e.g. A woollen sweater feels a little rough because each fibre has tiny scales.
 - **Shepherds, such as the Kuruba shepherds of Karnataka:** A sheep bred for wool does not shed their coat. If nobody shears them, the coat grows too heavy and too hot. A careful shearing helps the sheep.
@@ -202,28 +203,28 @@ A bird has feathers, a bear has fur and a fish has scales. A person has skin wit
 ## Roots
 We have been learning what clothes do and where cloth comes from. Now we ask what a covering tells us about ourselves and the world.
 
-**Deep truth.** In the Sweater and Ice Test, the ice wrapped in wool lasted longer than the bare ice. The wool gave the ice no warmth, and it gives you none either. Your body makes the warmth, and the wool only slows it from leaving. The same wool slowed the room's warmth from reaching the ice. So a sweater has no warmth of its own, and works the same way in both directions.  
-*Habit it breaks:* We say 'a warm sweater' and 'a hot blanket'. Those words put the warmth inside the cloth. They hide the real source, which is the living body under the cloth.  
+**Deep truth.** In the Sweater and Ice Test, the ice wrapped in wool lasted longer than the bare ice. The wool gave the ice no heat, and it gives you none either. Your body makes the heat, and the wool only slows it from leaving. The same wool slowed the room's heat from reaching the ice. So a sweater has no heat of its own, and works the same way in both directions.  
+*Habit it breaks:* We say 'a warm sweater' and 'a hot blanket'. Those words put the heat inside the cloth. They hide the real source, which is the living body under the cloth.  
 *Evidence:* Two ice cubes of the same size sat in the same room. The bare one melted first. The one wrapped in woollen cloth was still mostly ice.
 
-- *who am i:* The warmth under your sweater is yours. Your body makes it from the food you ate, all day and all night. Clothes only help you hold on to what you make.
+- *who am i:* The heat under your sweater is yours. Your body makes it from the food you ate, all day and all night. Clothes only help you hold on to what you make.
 - *what is life:* Your shirt was a cotton plant, your sweater was a sheep's coat and your silk was a caterpillar's house. Each of them first made that covering for their own life. The plant made the fibres to carry her seeds, the sheep made her coat to keep warm, and the caterpillar made the cocoon to change inside. When you dress, you are wrapped in the work of other living beings.
-- *what is this world:* Warmth always moves from a warmer thing to a cooler thing, through everything in between. Your body, your shirt, the air and the ice cube are all part of one flow of warmth. A cloth cannot stop the flow. It can only slow it.
+- *what is this world:* Heat always moves from a warmer thing to a cooler thing, through everything in between. Your body, your shirt, the air and the ice cube are all part of one flow of heat. A cloth cannot stop the flow. It can only slow it.
 
-The test showed that the cloth is only a go-between. The warmth belongs to the body, and the body got it from food, and the food got it from sunlight on leaves. So the warmth under your sweater began in the Sun and passed through a plant on the way to you. The cloth itself was also once alive, as a plant, a sheep's coat or a cocoon. Old Indian poets used cloth to think about the body and the self, and their words are given below. Not everyone accepts what they taught, and that view is given too.
+The test showed that the cloth is only a go-between. The heat belongs to the body, and the body got it from food, and the food got it from sunlight on leaves. So the heat under your sweater began in the Sun and passed through a plant on the way to you. The cloth itself was also once alive, as a plant, a sheep's coat or a cocoon. Old Indian poets used cloth to think about the body and the self, and their words are given below. Not everyone accepts what they taught, and that view is given too.
 
-- **Bhagavad Gita, chapter 2, verse 22:** As a person takes off worn-out clothes and puts on new ones, the Gita says, the self leaves a worn-out body and takes a new one. (The lesson found that clothes are a covering we can change, while the warmth comes from the wearer. The Gita uses that same everyday fact as a picture: the body is the covering, and the self is the wearer. Science has not found a self that changes bodies, so this is a teaching and not a finding.)
+- **Bhagavad Gita, chapter 2, verse 22:** As a person takes off worn-out clothes and puts on new ones, the Gita says, the self leaves a worn-out body and takes a new one. (The lesson found that clothes are a covering we can change, while the heat comes from the wearer. The Gita uses that same everyday fact as a picture: the body is the covering, and the self is the wearer. Science has not found a self that changes bodies, so this is a teaching and not a finding.)
 - **Kabir, the song 'Jhini jhini bini chadariya', 15th century CE:** Kabir was a weaver of Varanasi. He sang that the body is a very fine cloth, woven with great care. Everyone wears this cloth and soils it. He tried to wear it with care and give it back clean. (You learnt that cloth must be cared for to last, cotton in one way and silk in another. Kabir asks for the same care for the body we are given.)
 - **Henry David Thoreau, 'Walden', chapter 1, 'Economy', 1854:** Thoreau warned against judging a person by their clothes. He wrote that we should look for a new wearer of clothes, and not only for new clothes. (The lesson showed that no cloth belongs by nature to girls or to boys, and that a uniform or a festival dress is a custom. The covering tells us about customs. It does not tell us who someone is.)
-- Science (settled): A resting child gives off warmth at about the rate of a small light bulb, all day and all night. All of it comes from food.
-- Other view, The Charvaka thinkers of old India, and many scientists today: There is a body, and nobody inside wearing it. When the body stops, the person ends. On this view the Gita's picture of changing clothes is a comforting story, and the warmth of a body is chemistry and nothing more.
-- Practice, Feel your own warmth (3 min): Hold your two palms close together without letting them touch. Wait and breathe slowly. Can you feel warmth between them? That warmth is being made inside you right now. Now cup your hands round your cheeks. Now slide one hand under your sleeve. Is it warmer there? Your clothes have been holding your warmth all day.
-- Ask: If the warmth is yours and the cloth only holds it, what else do you make that you had not noticed?
+- Science (settled): A resting child gives off heat at about the rate of a small light bulb, all day and all night. All of it comes from food.
+- Other view, The Charvaka thinkers of old India, and many scientists today: There is a body, and nobody inside wearing it. When the body stops, the person ends. On this view the Gita's picture of changing clothes is a comforting story, and the heat of a body is chemistry and nothing more.
+- Practice, Feel your own heat (3 min): Hold your two palms close together without letting them touch. Wait and breathe slowly. Can you feel heat between them? That heat is being made inside you right now. Now cup your hands round your cheeks. Now slide one hand under your sleeve. Is it warmer there? Your clothes have been holding your heat all day.
+- Ask: If the heat is yours and the cloth only holds it, what else do you make that you had not noticed?
 - Ask: When you take off your clothes at night, what is still you?
 - Ask: Your shirt was once a living plant. Does that change how you want to treat the shirt?
 
 ## Deep and big questions
-- *deep:* A blanket keeps a child warm and keeps a block of ice cold. So is a blanket warm, or cold, or neither? (hint: Ask where the warmth is in each case, and which way it is trying to go.)
+- *deep:* A blanket keeps a child warm and keeps a block of ice cold. So is a blanket warm, or cold, or neither? (hint: Ask where the heat is in each case, and which way it is trying to go.)
 - *big:* A silk saree is beautiful, and thousands of silkworms died for the thread. How should a person decide whether to wear silk? (hint: Think of the silkworm, the weaver's family and the wearer. There is more than one honest answer.)
 - *big:* If you met a child from long ago who had never seen clothes, how would you explain why you wear them? (hint: Try each of the five reasons. Which would the child understand first?)
 - *big:* Who decided that a skirt is for girls in one place and for men in another? (hint: Think of the veshti, the lungi and the kilt. Then ask how a custom begins.)
@@ -255,17 +256,17 @@ Iniyan stared. 'But the blanket is hot,' he said again, more quietly.
 
 'Is it?' said Mariyam akka. 'Tonight, put your blanket on the stone bench outside your door. Will the bench be hot in the morning?'
 
-Iniyan thought. 'No. The bench has no warmth to...' He stopped.
+Iniyan thought. 'No. The bench has no heat to...' He stopped.
 
 'To what?' asked Nila.
 
-'To keep,' said Iniyan slowly. 'I am warm. The blanket keeps my warmth in. The bench is not warm, so there is nothing for the blanket to keep.'
+'To keep,' said Iniyan slowly. 'I am warm. The blanket keeps my heat in. The bench is not warm, so there is nothing for the blanket to keep.'
 
 'And my ice?' asked Mariyam akka.
 
 Nila answered this time. 'The market is warm. The ice is cold. The blanket stands between them, like a wall. It keeps the market's warm out.'
 
-'So the same blanket,' said Mariyam akka, 'is a hot blanket on Iniyan and a cold blanket on my ice. The blanket does not change. What changes is which side the warmth is on.'
+'So the same blanket,' said Mariyam akka, 'is a hot blanket on Iniyan and a cold blanket on my ice. The blanket does not change. What changes is which side the heat is on.'
 
 On the way home, Iniyan was quiet for a long time. Then he said, 'My flask keeps milk hot. In summer it keeps buttermilk cold.'
 
@@ -275,7 +276,7 @@ On the way home, Iniyan was quiet for a long time. Then he said, 'My flask keeps
 
 Nila laughed. Then she stopped laughing, because she was not sure she could answer.
 
-**For the parent:** A covering does not carry warmth or cold of its own. It stands between a warm side and a cool side, and slows warmth from crossing.
+**For the parent:** A covering does not carry heat or cold of its own. It stands between a warm side and a cool side, and slows heat from crossing.
 
 - Ask: How would you answer Iniyan's question about the flask?
 - Ask: If you wore a thick coat on a very hot day, with air hotter than your body, would the coat help or harm? Why do you think so?
@@ -306,7 +307,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 
 ## Experiments
 ### e1 · The Sweater and Ice Test: which ice cube melts first? (30 min)
-- **question:** Two ice cubes are the same size. One is wrapped in a woollen cloth, and one is left bare. Which one melts first? Does a warm cloth make warmth, or does it do something else?
+- **question:** Two ice cubes are the same size. One is wrapped in a woollen cloth, and one is left bare. Which one melts first? Does a warm cloth make heat, or does it do something else?
 - **predict:** Before you start, guess. Will the bare ice, or the wrapped ice, melt first? Or will they melt at the same time? Say why you think so.
 - **fair test:** The two cubes are the same size and come from the same tray. They sit on two identical plates, side by side, away from the Sun and the fan, and they start at the same time. The only thing that changes is the woollen wrap. We look at 10, 20 and 30 minutes, because one look can mislead.
 - **record:** Fill in the table at 10, 20 and 30 minutes. Draw the two plates at the end. Then say what you think, what you saw and why.
@@ -331,17 +332,17 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
   - Wait: Leave the plates for 10 minutes
 - **e1s4 (10 min)**  
   *Parent does:* At 20 minutes, look again and fill in the table. At 30 minutes, look once more, and then unwrap the cube fully. Feel the wool. Is it warm or cold? Is it wet?  
-  *Parent says:* The room is warm and the ice is cold. Which way is the warmth trying to go? What did the wool do to it?  
+  *Parent says:* The room is warm and the ice is cold. Which way is the heat trying to go? What did the wool do to it?  
   *Child mode:* Look at 20 and 30 minutes. Fill in the table. Feel the wool.
   - Ask: What do you notice about the wool? (good: It is cold or damp where the ice was.; It is not hot.)
   - Note: In a warm room the bare cube is mostly water in 15 to 25 minutes, and the wrapped cube is still mostly ice. If both are gone in under 20 minutes, the room is very hot, so repeat with larger cubes. If neither has changed much by 30 minutes, give it another 10 minutes.
   - Wait: Leave the plates for 10 more minutes
 - **e1s5 (5 min)**  
   *Parent does:* Ask the child to draw the two plates and to say what they think, what they saw and why. Then ask what this test cannot tell us.  
-  *Parent says:* The wool did not make warmth for the ice. What did it do? What else would you test?  
+  *Parent says:* The wool did not make heat for the ice. What did it do? What else would you test?  
   *Child mode:* Draw the plates. Say what you saw and why.
-  - Note: The wool slows the room's warmth from reaching the ice, and it slows your body's warmth from leaving you. The test used ice, not a body. It does not tell us which cloth holds the most warmth. Ask the child to design a test to compare two cloths.
-  - Think: If wool slowed warmth getting in to the ice, what is the wool doing for you on a cold day?
+  - Note: The wool slows the room's heat from reaching the ice, and it slows your body's heat from leaving you. The test used ice, not a body. It does not tell us which cloth holds the most heat. Ask the child to design a test to compare two cloths.
+  - Think: If wool slowed heat getting in to the ice, what is the wool doing for you on a cold day?
 ### e2 · Which cloth lets water through? Cotton, a raincoat piece and wool (20 min)
 - **question:** Water is dropped on cotton, on a raincoat cloth and on wool. Which one lets the water soak in, and which one keeps the water on top?
 - **predict:** Guess first. Which cloth will soak up the water quickest? Which will keep the water on top? Say why you think so.
@@ -518,8 +519,8 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 2. (mcq) Why does a cook wear an apron?  
    Options: To look festive / To keep hot splashes off / To stay cool  
    **Answer:** To keep hot splashes off. *Why:* An apron is a safety cloth. It takes the splashes of hot oil so that they do not reach the cook's skin or clothes.
-3. (truefalse) A woollen sweater makes its own warmth.  
-   **Answer:** False. *Why:* False. The sweater has no warmth. It slows the warmth of your body from leaving.
+3. (truefalse) A woollen sweater makes its own heat.  
+   **Answer:** False. *Why:* False. The sweater has no heat. It slows the heat of your body from leaving.
 4. (fill) Cloth is woven from threads, and threads are twisted from thin strands called ____.  
    **Answer:** ['fibres', 'fibre']. *Why:* A fibre is a very thin strand like a hair. Many fibres twisted together make a thread.
 5. (match) Match each place to a dress that people there wear.  
@@ -535,12 +536,12 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 10. (mcq) Which is a good way to look after a cotton shirt?  
    Options: Fold it while it is wet / Leave it in a heap / Wash with soap, rinse, and dry it fully  
    **Answer:** Wash with soap, rinse, and dry it fully. *Why:* Cotton is tough. Soap and water clean it, and drying it fully keeps mould away.
-### Warmth, cloth and customs (stretch) (stretch, 10 questions)
+### Heat, cloth and customs (stretch) (stretch, 10 questions)
 1. (mcq) A tiffin of cold curd wrapped in a thick towel stays cool till lunch. Why?  
-   Options: The towel makes the curd colder / The towel makes the curd heavier / The towel slows warmth from the air reaching the curd  
-   **Answer:** The towel slows warmth from the air reaching the curd. *Why:* A towel is an insulator, like a sweater. It makes no cold. It slows the warmth of the air from getting in.
+   Options: The towel makes the curd colder / The towel makes the curd heavier / The towel slows heat from the air reaching the curd  
+   **Answer:** The towel slows heat from the air reaching the curd. *Why:* A towel is an insulator, like a sweater. It makes no cold. It slows the heat of the air from getting in.
 2. (truefalse) Two thin shirts can be warmer than one thin shirt.  
-   **Answer:** True. *Why:* True. A layer of still air is held between the shirts, and warmth passes through still air slowly.
+   **Answer:** True. *Why:* True. A layer of still air is held between the shirts, and heat passes through still air slowly.
 3. (sort) Sort each cloth by the reason it is worn.  
    **Answer:** a helmet → Safety; a raincoat → Weather; the cream and gold cloth for Onam → Custom; a firefighter's suit → Safety; a woollen cap in Shimla → Weather. *Why:* Each cloth does one job. A helmet and a firefighter's suit stop a danger. A raincoat and a cap suit the weather, and the Onam cloth is worn for a festival.
 4. (match) Match each cloth to where it comes from.  
@@ -548,7 +549,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 5. (fill) Crossing threads over and under one another to make cloth is called ____.  
    **Answer:** ['weaving']. *Why:* Weaving crosses threads over and under, like a mat. In knitting, one thread is made into loops.
 6. (write) In a very hot, wet forest, wet cloth stays wet on the skin. Why might people there wear very little?  
-   **Answer:** Cloth that cannot dry stays wet against the skin and can harm it. The air is already warm, so the body needs no extra warmth. Many forest peoples use paint, leaves and ornaments instead.. *Why:* Clothes suit the place. Where the air is always warm and damp, cloth that cannot dry does more harm than good.
+   **Answer:** Cloth that cannot dry stays wet against the skin and can harm it. The air is already warm, so the body needs no extra heat. Many forest peoples use paint, leaves and ornaments instead.. *Why:* Clothes suit the place. Where the air is always warm and damp, cloth that cannot dry does more harm than good.
 7. (odd) Which one is NOT made in a factory?  
    Options: Nylon / Polyester / Wool / A plastic raincoat  
    **Answer:** 2. *Why:* Wool comes from sheep. Nylon, polyester and plastic are made in factories.
@@ -557,14 +558,14 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 9. (perspective) Should people wear silk?  
    **Answer:** Answers vary. A good answer admits that the cost to the silkworm is real, and that weavers' work also matters.. *Why:* People weigh up the same facts and decide differently. Neither view is a straw man.
 10. (mcq) Why do people in the Rajasthan desert wear big turbans?  
-   Options: They keep off the Sun and the sand / They keep out rain / They hold in warmth for snow  
+   Options: They keep off the Sun and the sand / They keep out rain / They hold in heat for snow  
    **Answer:** They keep off the Sun and the sand. *Why:* A big cloth round the head gives shade and keeps out blowing sand. Each dress suits its place.
 ### Insulators, customs and costs (challenge) (challenge, 10 questions)
 1. (mcq) A wool blanket is wrapped round a cold drink. The drink stays cold. What does wool really do?  
-   Options: Wool adds cold to the drink / Wool slows warmth moving in or out / Wool is made of ice  
-   **Answer:** Wool slows warmth moving in or out. *Why:* Wool is an insulator. It slows warmth in both directions, so it holds in your warmth and keeps out the room's warmth.
+   Options: Wool adds cold to the drink / Wool slows heat moving in or out / Wool is made of ice  
+   **Answer:** Wool slows heat moving in or out. *Why:* Wool is an insulator. It slows heat in both directions, so it holds in your heat and keeps out the room's heat.
 2. (truefalse) A sweater left on an empty chair stays warm by itself.  
-   **Answer:** False. *Why:* False. A sweater has no warmth of its own. It feels warm only when a warm body is inside it.
+   **Answer:** False. *Why:* False. A sweater has no heat of its own. It feels warm only when a warm body is inside it.
 3. (write) Predict: one ice cube is wrapped in a thick sock, and another in a thin cloth. Which melts sooner? Say why.  
    **Answer:** A guess with a reason, then a test. Often the thin cloth lets the ice melt sooner, because a thick layer holds more still air. Bare ice melts soonest.. *Why:* A prediction is a guess that you can test. A strong answer says how to test it.
 4. (match) Match each danger to the clothing that guards against it.  
@@ -578,7 +579,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 8. (fill) Dried neem leaves are kept near stored silk and wool to keep ____ away.  
    **Answer:** ['moths', 'moth']. *Why:* Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
 9. (draw) Draw a person dressed for a very cold, windy day. Label each layer.  
-   **Answer:** A person with a vest, a shirt, a sweater, a jacket, a cap and socks, each layer labelled. A good answer adds that air between layers holds warmth.. *Why:* Layers hold still air, and still air passes warmth slowly.
+   **Answer:** A person with a vest, a shirt, a sweater, a jacket, a cap and socks, each layer labelled. A good answer adds that air between layers holds heat.. *Why:* Layers hold still air, and still air passes heat slowly.
 10. (mcq) Washing polyester clothes sends tiny plastic threads down the drain. What is this?  
    Options: A gain for the rivers / Something only wool does / A cost of a cheap cloth that people weigh up  
    **Answer:** A cost of a cheap cloth that people weigh up. *Why:* Synthetic cloth is strong and cheap, and it has a cost for rivers. People still disagree about which cloth is kindest to the Earth.
@@ -593,8 +594,8 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    Options: Weather / Safety / Custom  
    **Answer:** Safety. *Why:* A bright vest helps drivers see the worker from far away, so it is for safety. If you chose weather, think about what the vest would do in the rain. It would do nothing.
 2. (mcq) A girl puts on a sweater and feels warm. What keeps her warm?  
-   Options: Her own warmth, held in by the sweater / Heat that the wool makes as it rubs her skin / The sweater pulls warmth out of the air  
-   **Answer:** Her own warmth, held in by the sweater. *Why:* The sweater has no warmth of its own. Her body makes warmth, and the sweater slows it from leaving. Wrap a sweater round a cold bottle and you will see that the sweater gives nothing.
+   Options: Her own heat, held in by the sweater / Heat that the wool makes as it rubs her skin / The sweater pulls heat out of the air  
+   **Answer:** Her own heat, held in by the sweater. *Why:* The sweater has no heat of its own. Her body makes heat, and the sweater slows it from leaving. Wrap a sweater round a cold bottle and you will see that the sweater gives nothing.
 3. (mcq) A shirt label says 100 per cent polyester. Where did the cloth begin?  
    Options: On a sheep's back / In a cotton field / In a factory, from oil  
    **Answer:** In a factory, from oil. *Why:* Polyester is a synthetic fibre made in a factory from oil. Wool comes from a sheep and cotton from a plant. Look at the label on your own clothes.
@@ -603,7 +604,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    **Answer:** Customs about who wears what differ from place to place. *Why:* Who wears what is a custom, and customs differ and change. Cloth does not know who is wearing it.
 5. (mcq) Which dress best suits the cold of Ladakh?  
    Options: A thin cotton veshti / A thick woollen goncha / A silk saree with no layers  
-   **Answer:** A thick woollen goncha. *Why:* People use what is near and what suits the weather. Wool holds warmth, so a thick woollen robe suits cold Ladakh. Thin cotton lets warmth leave.
+   **Answer:** A thick woollen goncha. *Why:* People use what is near and what suits the weather. Wool holds heat, so a thick woollen robe suits cold Ladakh. Thin cotton lets heat leave.
 6. (mcq) A silk saree needs washing. What is the gentle way?  
    Options: Wring it hard in hot water / Scrub it with a brush / Wash gently in cold water with mild soap, and dry in shade  
    **Answer:** Wash gently in cold water with mild soap, and dry in shade. *Why:* Silk is delicate. Twisting, scrubbing and hot water harm the fibre. Cold water, mild soap and shade keep it strong.
@@ -614,8 +615,8 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    Options: The shirt becomes stiffer / Mould may grow on the shirt / Nothing at all  
    **Answer:** Mould may grow on the shirt. *Why:* Mould is a fungus who grows well in damp, dark places. Clothes must be fully dry before they are folded.
 9. (mcq) A flask keeps tea hot for hours. Which idea explains it?  
-   Options: The flask makes its own heat / The flask cools the tea from inside / The flask slows warmth from passing out  
-   **Answer:** The flask slows warmth from passing out. *Why:* A flask works like a sweater. It makes no heat and no cold. It only slows warmth from passing in or out.
+   Options: The flask makes its own heat / The flask cools the tea from inside / The flask slows heat from passing out  
+   **Answer:** The flask slows heat from passing out. *Why:* A flask works like a sweater. It makes no heat and no cold. It only slows heat from passing in or out.
 10. (mcq) A school uniform is easy to move in and shows which school you belong to. Which reasons are these?  
    Options: Safety only / Work and belonging / Weather only  
    **Answer:** Work and belonging. *Why:* A uniform is clothing for the work of school, and it shows that you belong to a group. It does not protect from a danger, and it does not suit one kind of weather.
@@ -624,13 +625,13 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
    **Answer:** T-shirts and pyjamas. *Why:* T-shirts and pyjamas are worn by girls, boys and grown-ups. No cloth belongs to one sex only.
 12. (mcq) A raincoat keeps rain out because water cannot pass through it. What is this called?  
    Options: Absorbent / Insulator / Waterproof  
-   **Answer:** Waterproof. *Why:* Waterproof means that water cannot pass through. An insulator slows warmth, and absorbent cloth soaks water up.
+   **Answer:** Waterproof. *Why:* Waterproof means that water cannot pass through. An insulator slows heat, and absorbent cloth soaks water up.
 
 ## Applications
-- A tiffin box wrapped in a thick cloth keeps curd or buttermilk cool till lunch. The cloth slows the warmth of the air from reaching the food. Wrap a bottle of cold water in a towel and see how long it stays cool.
+- A tiffin box wrapped in a thick cloth keeps curd or buttermilk cool till lunch. The cloth slows the heat of the air from reaching the food. Wrap a bottle of cold water in a towel and see how long it stays cool.
 - Ice sellers in markets pack big blocks of ice in thick sacks, so that the ice lasts through the afternoon. They use the same idea as a sweater.
 - In Meghalaya, the Khasi people wear a rain shield called a knup, made of bamboo and leaves. It keeps the rain off and leaves both hands free to work. It is a clothing that solves one problem.
-- A steel flask keeps hot tea hot, and cold buttermilk cold, because it slows warmth from passing in or out.
+- A steel flask keeps hot tea hot, and cold buttermilk cold, because it slows heat from passing in or out.
 - Kanchipuram in Tamil Nadu and Pochampally in Telangana are famous for cloth woven on handlooms. A weaver crosses threads over and under, just as you did with strips of paper.
 - Many families keep dried neem leaves among stored silk and wool, because moth caterpillars stay away from the smell. A good store keeps cloth safe for years.
 - In a hospital ward, the staff wear gloves, a mask and a cap. This is safety clothing that keeps germs from passing between people.
