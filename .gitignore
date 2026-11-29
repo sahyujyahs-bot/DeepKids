@@ -1,0 +1,3 @@
+
+# Zip files were tracked with Git LFS and used up the download allowance; keep them out.
+*.zip
