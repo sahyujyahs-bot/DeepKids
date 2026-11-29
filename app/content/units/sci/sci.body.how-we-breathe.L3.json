@@ -1,0 +1,682 @@
+{
+ "id": "sci.body.how-we-breathe.L3",
+ "title": "How we breathe: the path air takes into your lungs and out again",
+ "level": 3,
+ "summary": {
+  "text": "Your lungs have no muscle that can make them bigger. So how do they fill with air about twenty times every minute? In this lesson you build a chest from a plastic bottle and a balloon, and you find out what really fills the balloon. You follow one breath through the nose, down the windpipe and into millions of tiny air sacs, and you find out what is different about the air that comes back out. Then you meet smoke and dust, thin mountain air, fish, insects and mangrove trees, and some questions about breath that nobody has settled.",
+  "art": "A child with one hand on her chest and one on her tummy, with a see-through drawing of the nose, windpipe and two lungs over her body."
+ },
+ "intro": {
+  "hook": "Put one hand flat on your tummy and one on your chest. Breathe in slowly through your nose. Which hand moved first? Now try to breathe in while you keep your tummy and chest perfectly still. Can you do it?",
+  "text": "You cannot take air in without something in your body moving. Something below your lungs moves down, and your ribs move out. Only then does air come in. Today you will find out which parts move, why moving them brings air in, and where that air goes once it is inside you.",
+  "art": "A child lying on a mat with a small paper boat on her tummy, the boat rising as she breathes in."
+ },
+ "outcomes": [
+  "I can trace the path of air from the nose, down the windpipe and its branches, to the tiny air sacs.",
+  "I can say what the diaphragm and the rib muscles do when I breathe in and out.",
+  "I can explain that the air around me pushes into my lungs when my chest makes more room.",
+  "I can say how the air I breathe out is different from the air I breathe in.",
+  "I can explain why I breathe faster when I run.",
+  "I can count my breaths in one minute and compare resting with after exercise.",
+  "I can say what smoke and fine dust do to the air path, and how the body tries to clean itself.",
+  "I can describe one way a fish, an insect and a plant each take in air."
+ ],
+ "explanations": [
+  {
+   "concept": "Breathing moves air into the body and out again, all day and all night",
+   "status": "defined",
+   "definition": "Breathing is the moving of air into the lungs and out of them. One breath is one move in and one move out.",
+   "description": "You breathe when you play, when you eat and when you sleep. A child of eight who is sitting quietly takes about 20 breaths in a minute. That comes to more than 25,000 breaths in one day. A grown-up at rest takes fewer, about 12 to 16 in a minute. A newborn baby takes many more, about 40. You do not have to remember to do any of them. You can also take charge of a breath whenever you choose, and then let it go back to running without you.",
+   "examples": [
+    "Watch a sleeping baby or a sleeping dog. The chest and tummy rise and fall the whole time.",
+    "Count your own breaths for one minute with a clock that shows seconds. Count only the breaths in.",
+    "A singer in a Carnatic concert chooses where to breathe, so that the breath does not break a line of the song."
+   ],
+   "perspectives": [],
+   "one_view": "That we breathe in and out without stopping, and how often, is counted and agreed. The different ways of thinking about breath come in later cards.",
+   "art": "A clock face with a ring of twenty small puffs of air around it, and a child sitting cross-legged in the middle.",
+   "context": "This card says what breathing is and how many breaths a child takes in a minute and in a day."
+  },
+  {
+   "concept": "The nose cleans, warms and wets the air before it goes deeper",
+   "status": "defined",
+   "definition": "The nose is the main way in for air. Its hairs, its sticky lining and its warm, folded inside walls prepare the air for the lungs.",
+   "description": "Air comes in through two openings called nostrils. Hairs just inside catch the bigger specks of dust. Behind them the nose opens into a tall space with folded walls. The walls are covered with a sticky liquid called mucus. Dust and germs stick to the mucus. Germs are living beings too small to see, and some of them can make us ill. The walls are warm and wet, because blood runs close under them. So cold, dry air becomes warm, damp air in less than a second. The mouth can take in air too, and we use it when we need a lot of air fast. But the mouth has no hairs and far less folded wall.",
+   "examples": [
+    "After a dusty bus ride, the mucus you blow out of your nose is grey. That dust did not reach your lungs.",
+    "Breathe in through your mouth on a cold morning in Ooty or Shimla, and your throat feels the cold. Breathe in through your nose, and it does not.",
+    "A blocked nose during a cold makes you breathe through your mouth, and your mouth and throat dry out."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors who study the nose and throat",
+     "explanation": "The nose is the better way in for everyday breathing, because it filters, warms and wets the air. The mouth is a good second way in for hard exercise or a blocked nose."
+    },
+    {
+     "who": "Teachers of yoga, following old texts such as the Hatha Yoga Pradipika",
+     "explanation": "Breathing practices in yoga are done through the nose, often one nostril at a time. The texts treat the nose as the proper gate for breath and the mouth as the gate for food."
+    }
+   ],
+   "art": "A side view of a head cut through the nose, showing nostril hairs, folded inner walls coated with mucus, and dust specks stuck to the walls.",
+   "context": "This card follows air through the first part of the air path, the nose, and says what the nose does to the air."
+  },
+  {
+   "concept": "You breathe mostly through one nostril at a time, and the two take turns",
+   "status": "defined",
+   "definition": "In most people, one nostril lets more air through than the other. After a few hours the two change over. This is called the nasal cycle.",
+   "description": "Hold a cold steel plate or a small mirror under your nose and breathe out gently. Two foggy patches appear. One is usually bigger. The lining inside one nostril has swollen a little with blood, so that side is narrower. A few hours later the other side swells and the first side opens. You do not feel this happening. A German doctor, Richard Kayser, measured it in 1895. People who practised yoga in India had noticed the change long before and wrote about which nostril was flowing. Why the nose does this is not fully known.",
+   "examples": [
+    "Try the steel plate test in the morning and again in the evening. The bigger patch may have changed sides.",
+    "With a cold, you often feel one side blocked, and later the other side. The cold makes the normal swelling stronger."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study smell, such as Noam Sobel's team in 1999",
+     "explanation": "Some smells are caught better in fast air and some in slow air. Two nostrils with different flows may let the nose catch a wider range of smells in one sniff."
+    },
+    {
+     "who": "Doctors who study the nose",
+     "explanation": "Taking turns may give the lining of each side a rest from drying air, so that it can stay wet and keep cleaning."
+    },
+    {
+     "who": "Writers of Indian texts on svara yoga, the study of the breath in each nostril",
+     "explanation": "These texts tell the reader to notice which nostril is flowing and link each side to different kinds of activity. Science has confirmed the switching. It has not confirmed the links to activities."
+    }
+   ],
+   "art": "A steel plate held under a nose with two fog patches, one large and one small, and a small clock arrow showing them swapping.",
+   "context": "This card shows something about the nose that a child can test with a steel plate: the two nostrils take turns."
+  },
+  {
+   "concept": "The windpipe is a tube held open by rings, with a flap that keeps food out",
+   "status": "defined",
+   "definition": "The windpipe is the tube that carries air from the throat down towards the lungs. Doctors call it the trachea.",
+   "description": "Behind your mouth, the path splits in two. The food pipe goes to the stomach. The windpipe goes to the lungs. The windpipe is in front. Touch the front of your neck gently and you can feel its bumps. The bumps are rings of cartilage, which is the firm, bendy material in your ears and the tip of your nose. A grown-up's windpipe has about 16 to 20 rings. They hold the tube open, so that it does not flatten when you breathe in. When you swallow, a small flap folds down over the top of the windpipe. So food and water go down the food pipe.",
+   "examples": [
+    "When you laugh or talk while eating, the flap can be late. A crumb gets into the windpipe, and you cough hard until it is blown out.",
+    "A drinking straw flattens if you suck hard on a blocked end. A vacuum cleaner hose has ridges and stays open. The windpipe is built like the hose."
+   ],
+   "perspectives": [],
+   "one_view": "The shape and working of the windpipe can be seen directly in the body and on scans, and doctors agree about it.",
+   "art": "A front view of a neck and chest with the ridged windpipe in front, the smooth food pipe behind, and a small flap folding over the windpipe.",
+   "context": "This card follows air from the throat into the windpipe and explains why food does not go the same way."
+  },
+  {
+   "concept": "Your voice is made from breath on its way out",
+   "status": "defined",
+   "definition": "At the top of the windpipe is the voice box. Two folds inside it shake when air is pushed out between them, and that shaking makes the sound of the voice.",
+   "description": "Put two fingers on the front of your throat and hum. You feel a buzz. That is your voice box. Inside are two small folds called vocal cords. When you only breathe, the folds stay apart and air passes silently. When you speak or sing, muscles bring the folds close together. Air from the lungs pushes through and makes them shake, more than a hundred times each second. Your tongue, lips and teeth then shape that sound into words. So every word you say is made of air you are breathing out. That is why you cannot say a long sentence without stopping for a breath.",
+   "examples": [
+    "Try to speak while you breathe in. It sounds strange and is hard to keep up.",
+    "A flute player in Chennai and a shehnai player in Varanasi both learn to spend their breath slowly, so that a long note does not break.",
+    "Whisper, and the buzz under your fingers stops. In a whisper the folds do not shake."
+   ],
+   "perspectives": [],
+   "one_view": "Cameras passed down the throat show the vocal cords shaking, so there is one agreed account of how the voice is made.",
+   "art": "A child with two fingers on her throat, and a small circle beside her showing two folds close together with air passing up between them.",
+   "context": "This card shows a second job of the air path: the breath going out is what makes the voice."
+  },
+  {
+   "concept": "The windpipe branches again and again, like a tree turned upside down",
+   "status": "defined",
+   "definition": "In the chest, the windpipe divides into two tubes, one for each lung. Each tube divides again and again into smaller tubes.",
+   "description": "You have two lungs, one on each side of your chest. Your heart sits between them, a little to the left. At the bottom of the windpipe, the air path splits into two tubes. Inside each lung the tube splits in two, and each of those splits in two, about 23 times in all. The tubes get shorter and thinner each time. The last ones are thinner than a hair. If you draw the whole thing, it looks like a tree with the trunk at the top and the twigs at the bottom. The branching lets one windpipe reach every corner of both lungs.",
+   "examples": [
+    "Start with 1 and double it: 2, 4, 8, 16. After 23 doublings you pass 80 lakh. That is how one tube becomes millions of twig ends.",
+    "A banyan tree spreads one trunk into thousands of leaves in the same way. So does a river delta, such as the Kaveri delta near Thanjavur.",
+    "The right lung has three parts and the left lung has two. The left lung is smaller, which leaves room for the heart."
+   ],
+   "perspectives": [],
+   "one_view": "The branching of the air tubes has been traced and counted in real lungs, so only one account exists.",
+   "art": "Two lungs drawn see-through, with the windpipe as a trunk at the top and finer and finer branches filling each lung like an upside-down tree.",
+   "context": "This card shows how one windpipe divides into millions of tiny tubes, so that air can reach every part of the lungs."
+  },
+  {
+   "concept": "At the tip of every twig are tiny air sacs, where air meets blood",
+   "status": "defined",
+   "definition": "An air sac is a tiny thin-walled bag at the end of the smallest air tube. Doctors call it an alveolus. Oxygen passes through its wall into the blood, and carbon dioxide passes out.",
+   "description": "Each of the smallest tubes ends in a bunch of tiny bags, like a bunch of grapes. These are the air sacs. A grown-up has about 48 crore of them. Each one is smaller than a grain of sand. Its wall is far thinner than a hair, and very fine blood tubes are wrapped around it. Air holds a gas called oxygen, which every part of your body needs. Oxygen slips through the thin wall into the blood. Another gas, carbon dioxide, is made by your body as it works. It slips the other way, from the blood into the air sac. So the air sacs are where the air path ends and the trade happens.",
+   "examples": [
+    "If all the walls of a grown-up's air sacs were spread flat, they would cover somewhere between 50 and 100 square metres. A badminton court is about 82 square metres.",
+    "A sponge and a brick of the same size: the sponge has far more surface inside. Lungs are built like the sponge.",
+    "In 1661 the Italian doctor Marcello Malpighi looked at a frog's lung through an early microscope. He was the first to describe the air sacs and the tiny blood tubes around them."
+   ],
+   "perspectives": [],
+   "one_view": "The air sacs and the passing of gases through their walls have been seen and measured, and scientists agree. How blood carries the oxygen onward belongs to the lesson on heart, blood and breath.",
+   "art": "A zoom-in from a lung to one twig ending in a grape-like bunch of air sacs, with red and blue hair-thin blood tubes wrapped round one sac and small arrows for oxygen going in and carbon dioxide coming out.",
+   "context": "This card reaches the end of the air path, the tiny air sacs, and says what happens there."
+  },
+  {
+   "concept": "A thin soapy film stops the wet air sacs from sticking shut",
+   "status": "defined",
+   "definition": "The inside of each air sac is coated with a slippery liquid made by the lung's own cells. It is called surfactant, and it lets the sac open easily at every breath.",
+   "description": "The inside of an air sac is wet. Wet thin walls cling to each other, the way a wet plastic bag sticks shut. If the sacs stuck shut, each breath would be very hard work. Cells in the wall of the sac solve this. They make a liquid that acts like soap and weakens the cling of the water. A baby's lungs start making enough of this liquid only in the last weeks before birth. In 1959 the American doctor Mary Ellen Avery found that babies born very early were struggling to breathe because their lungs lacked it. Today such babies are given the liquid, and many more of them live.",
+   "examples": [
+    "Wet two steel plates and press them together. They are hard to pull apart. A drop of dish soap between them makes it easier.",
+    "A new balloon is hardest to blow at the very start. The first breath of a newborn baby is the hardest for the same kind of reason: the sacs have never been opened."
+   ],
+   "perspectives": [],
+   "one_view": "The soapy film has been collected and measured, and treating babies with it works, so doctors agree about what it does.",
+   "art": "Two tiny air sacs side by side: one collapsed and stuck like a wet bag, one round and open with a thin shiny film lining its inside.",
+   "context": "This card explains why millions of wet, tiny air sacs do not collapse, and names the woman who found out why early babies struggled to breathe."
+  },
+  {
+   "concept": "The lungs cannot move themselves: the diaphragm and the rib muscles change the size of the chest",
+   "status": "defined",
+   "definition": "The diaphragm is a sheet of muscle under the lungs, shaped like an upturned bowl. It and the muscles between the ribs make the chest bigger and smaller.",
+   "description": "A lung is soft and stretchy, like a sponge. It has no muscle that can make it bigger. The moving is done around it. Under your lungs lies the diaphragm, a sheet of muscle that curves upward like an upturned steel bowl. When it tightens, it flattens and moves down. Your tummy is pushed out a little. That is the hand that moved first in the test at the start. At the same time, small muscles between your ribs lift the ribs up and out, the way the handle of a bucket lifts. Both moves make more room in the chest. To breathe out, the muscles simply relax. The chest springs back and gets smaller.",
+   "examples": [
+    "Put your hands on the sides of your ribs and take a deep breath. Your hands move apart.",
+    "Hiccups happen when the diaphragm tightens suddenly without your choosing. The 'hic' is your vocal cords snapping shut.",
+    "After a hard run you may get a pain in your side called a stitch. One likely cause is the lining around the hard-working diaphragm getting rubbed, but doctors are not sure."
+   ],
+   "perspectives": [],
+   "one_view": "X-ray and scan films show the diaphragm and ribs moving at each breath, so there is one agreed account.",
+   "art": "Two side-by-side chests: breathing in with the diaphragm flat and low and the ribs lifted, breathing out with the diaphragm domed and the ribs lowered.",
+   "context": "This card names the two sets of muscles that do the work of breathing, because the lungs cannot do it themselves."
+  },
+  {
+   "concept": "When the chest makes more room, the air outside pushes in",
+   "status": "defined",
+   "definition": "Air is all around us and presses on everything all the time. When the chest gets bigger, the air inside the lungs is spread thinner and presses less, so outside air is pushed in through the nose.",
+   "description": "Air has weight. We live at the bottom of a layer of air many kilometres deep, and all that air presses on us. On each patch of skin the size of a fingernail, it presses about as hard as a 1 kilogram packet of rice would. We do not feel it, because it presses equally from every side and from inside us too. When your diaphragm moves down, the air in your lungs has more room and presses a little less. The air outside is now pressing harder than the air inside. So outside air is pushed in through your nose until the two are equal again. Breathing out is the reverse. The chest gets smaller, the air inside presses harder, and some is pushed out.",
+   "examples": [
+    "In a bottle chest, pull the bottom sheet down and the balloon inside fills, though nobody blows into it.",
+    "Squeeze an empty plastic bottle, put its mouth under water and let go. Water is pushed up into the bottle.",
+    "A harmonium player pulls the bellows open and air is pushed in. Closing the bellows pushes the air out past the reeds."
+   ],
+   "perspectives": [
+    {
+     "who": "Many thinkers in Europe and West Asia before 1643, following Aristotle",
+     "explanation": "They held that nature does not allow an empty space. So when the chest opened, air was drawn in to stop an empty space from forming. This fitted what people saw, and it treated the lungs as doing the pulling."
+    },
+    {
+     "who": "Evangelista Torricelli in 1643 and Blaise Pascal in 1648",
+     "explanation": "Torricelli showed that the weight of the air can hold up a column of liquid in a tube. Pascal had the tube carried up a mountain, where the column was shorter because less air lay above. After this, scientists explained such filling by the push of the outside air."
+    }
+   ],
+   "art": "A child's chest drawn as a box getting wider, with small arrows of outside air pressing on the body from all sides and one stream of arrows going in through the nose.",
+   "context": "This card explains what actually moves the air: the push of the air around us, after the muscles have made room."
+  },
+  {
+   "concept": "The air you breathe out still holds most of its oxygen",
+   "status": "defined",
+   "definition": "Air breathed in is about 21 parts oxygen in every 100. Air breathed out is about 16 parts oxygen and about 4 parts carbon dioxide in every 100, and it is warmer and wetter.",
+   "description": "Air is a mixture of gases. In every 100 parts of the air around you, about 78 are a gas called nitrogen and about 21 are oxygen. Carbon dioxide is a tiny share, far less than 1 part. Your body takes some oxygen from each breath, but not all of it. The air that comes out still has about 16 parts of oxygen in every 100. It has about 4 parts of carbon dioxide, which is about a hundred times more than went in. It has also picked up warmth and water from the wet walls of the air path. The nitrogen goes in and comes out unchanged.",
+   "examples": [
+    "Breathe out onto a cold steel tumbler. It fogs. The fog is water from your breath.",
+    "On a cold morning in Munnar or Darjeeling you can see your breath as a small cloud.",
+    "A person trained in first aid can breathe into the mouth of someone who has stopped breathing. It helps because breathed-out air still has plenty of oxygen."
+   ],
+   "perspectives": [],
+   "one_view": "The gases in breathed-in and breathed-out air are measured with instruments and the figures are agreed.",
+   "art": "Two bars of 100 squares side by side, one for air in and one for air out, coloured to show nitrogen, oxygen and carbon dioxide, with water drops beside the second bar.",
+   "context": "This card compares the air going in with the air coming out, with numbers."
+  },
+  {
+   "concept": "Breathing moves air, and respiration is what cells do with the oxygen",
+   "status": "defined",
+   "definition": "Breathing is moving air in and out. Respiration is what happens inside each cell: oxygen is used to get energy out of food, and carbon dioxide and water are made.",
+   "description": "Your body is built of tiny living units called cells. You have many lakh crore of them. Every cell needs energy to do their work. A cell gets energy by joining oxygen with sugar from your food. This makes carbon dioxide and water, which is why both come out in your breath. Scientists call this respiration. So breathing happens in the chest, and respiration happens in every cell, down to your toes. Energy is a word that science uses every day and has not finally defined. Scientists can count it and track it, and nobody can say what it is made of.",
+   "examples": [
+    "A candle joins oxygen with wax quickly and gives off heat, light, carbon dioxide and water. A cell joins oxygen with sugar slowly, in small steps, and keeps you warm.",
+    "A sprouting moong seed has no lungs and does not breathe, but the seed's cells respire. A bowl of sprouting seeds feels slightly warm."
+   ],
+   "perspectives": [
+    {
+     "who": "Galen, a Greek doctor in Rome about 170 CE, whose books were followed for more than a thousand years",
+     "explanation": "He taught that breathing cools the heat of the heart, the way fanning cools a fire, and feeds a fine breath-like spirit to the blood. It fitted what people saw: hard work makes you hot, and you breathe faster."
+    },
+    {
+     "who": "Antoine Lavoisier and Marie-Anne Paulze Lavoisier, in Paris in the 1780s",
+     "explanation": "They measured the gases an animal took in and gave out, and the heat the animal made. They found that respiration is a slow kind of burning that makes heat. Marie-Anne drew the equipment and kept the records of the experiments."
+    }
+   ],
+   "art": "A child running, with a zoom-in circle on one leg muscle cell showing sugar and oxygen going in and carbon dioxide, water and a small warm glow coming out.",
+   "context": "This card separates two words that are often mixed up: breathing, done by the chest, and respiration, done by every cell."
+  },
+  {
+   "concept": "You breathe faster when you run because carbon dioxide builds up",
+   "status": "defined",
+   "definition": "The body sets the speed of breathing mainly by sensing how much carbon dioxide is in the blood. More carbon dioxide brings faster and deeper breaths.",
+   "description": "When you run, your leg muscles work hard. Their cells use more oxygen and make much more carbon dioxide. The carbon dioxide goes into the blood. A part at the base of your brain senses the rise within seconds. It sends faster signals to the diaphragm and the rib muscles. So you breathe faster and also deeper. A child may go from about 20 breaths a minute to 40 or more. When you stop, the extra carbon dioxide is cleared, and your breathing slows over a few minutes. The strong need to breathe that you feel when you hold your breath is also caused by carbon dioxide building up.",
+   "examples": [
+    "Count your breaths for one minute sitting. Do star jumps for one minute and count again. Count once more after three minutes of rest.",
+    "A dog who has run pants with the tongue out. Panting also cools the dog, because dogs sweat very little."
+   ],
+   "perspectives": [],
+   "one_view": "The body's sensing of carbon dioxide has been measured in many experiments. Who sets the pace of heart and lungs is taken further in the lesson on organs.",
+   "art": "A girl running with small grey puffs labelled carbon dioxide leaving her leg muscles into the blood, an arrow to a sensor at the base of the brain, and an arrow back to the diaphragm.",
+   "context": "This card answers why running makes you breathe faster, and names the signal the body listens to."
+  },
+  {
+   "concept": "Breath runs without you, and you can also take charge of it",
+   "status": "defined",
+   "definition": "Breathing is controlled automatically by the base of the brain, and it can also be controlled on purpose for a while. Very few body actions work both ways.",
+   "description": "You cannot stop your heart by deciding to. You cannot stop your stomach from churning. But you can hold your breath, slow it down, or blow out a candle whenever you choose. Then, when you stop choosing, breathing carries on. This makes breath a meeting place between what your body does without asking and what you decide. Slow breathing, with a long breath out, slows the heartbeat a little. Many people find it calms them. That effect on the heart is measured. How much slow breathing helps with health over months and years is still being studied.",
+   "examples": [
+    "Breathe in for a count of 4 and out for a count of 6, five times. Many children feel calmer afterwards.",
+    "Divers who collected chank shells off the coast of Thoothukudi in Tamil Nadu worked on one held breath at a time.",
+    "Nobody can hold their breath until they come to harm. The build-up of carbon dioxide forces a breath, or the person faints and breathing starts again."
+   ],
+   "perspectives": [
+    {
+     "who": "Patanjali, in the Yoga Sutras, chapter 2, sutras 49 to 51",
+     "explanation": "Patanjali describes pranayama as regulating the breath in and the breath out: watching its place, its length and its count, until it becomes long and fine. He presents it as a step towards a steady mind."
+    },
+    {
+     "who": "The Buddha, in the Anapanasati Sutta, Majjhima Nikaya 118",
+     "explanation": "Here the practice is to know a long breath as long and a short breath as short. The breath is watched closely as it comes and goes. It is not held or forced."
+    },
+    {
+     "who": "Scientists who study the body's rhythms",
+     "explanation": "They measure that slow breathing changes the heartbeat and the signals in a large nerve between the brain and the body. They ask for larger and longer trials before saying how much it improves health."
+    }
+   ],
+   "art": "A child blowing gently on a pinwheel, with a small picture of the base of the brain marked 'runs without asking' and the front of the brain marked 'can take charge'.",
+   "context": "This card shows that breathing is both automatic and chosen, and gives three ways people have used that fact."
+  },
+  {
+   "concept": "A moving carpet of mucus sweeps dust out, and coughs and sneezes blast it out",
+   "status": "defined",
+   "definition": "The air tubes are lined with mucus and with millions of tiny waving hairs called cilia. The cilia push the mucus, with the dust stuck in it, up towards the throat.",
+   "description": "Some dust gets past the nose. The windpipe and the larger air tubes have a second guard. Their walls are coated with mucus, and the cells of the wall carry tiny hairs called cilia. The cilia wave together many times each second, all in one direction, upward. They move the sheet of mucus up the tubes at about a centimetre a minute. At the top it reaches the throat, and you swallow it without noticing. The stomach's acid deals with the germs. When something large or irritating lands in the air path, the body uses force. A cough is a sudden blast of air from the lungs. A sneeze is a blast through the nose.",
+   "examples": [
+    "Chilli powder frying in a kitchen in Guntur makes everyone in the room cough and sneeze. The body is clearing the irritant.",
+    "Coughs and sneezes carry germs in tiny drops. Cough into your elbow, so the drops do not land on your hands or on other people."
+   ],
+   "perspectives": [],
+   "one_view": "The cilia and the moving mucus can be watched under a microscope and timed, so there is one agreed account.",
+   "art": "A zoom-in on the wall of an air tube: a row of cells with tiny hairs all bending the same way, carrying a sheet of mucus dotted with dust specks upward.",
+   "context": "This card shows how the air path cleans itself, with mucus, tiny hairs, coughs and sneezes."
+  },
+  {
+   "concept": "Smoke and very fine dust get past the guards and harm the air path",
+   "status": "defined",
+   "definition": "Smoke is a mix of gases and very small specks made when something burns. The smallest specks reach the air sacs, and smoke slows down the cilia that clean the tubes.",
+   "description": "The nose and the mucus catch large dust well. The finest specks are a different matter. Specks about 30 times thinner than a hair float past every guard and settle deep in the lungs. Scientists call them PM2.5. They come from vehicle exhaust, burning rubbish, firecrackers, factory chimneys and cooking fires. Smoke also slows the cilia, so mucus and germs stay in the tubes longer. The tubes swell and narrow, and breathing takes more work. Children are affected more than grown-ups, because their lungs are still growing and they breathe faster. Tobacco smoke does all of this, and it harms the people nearby as well as the smoker.",
+   "examples": [
+    "Kalpana Balakrishnan and her team in Chennai measured the smoke in village kitchens across India where food is cooked on wood and dung fires. The cooks, mostly women, and the small children beside them breathed heavily smoky air every day.",
+    "A chimney, a window near the stove, or a gas or electric stove cuts kitchen smoke greatly.",
+    "On high-smoke days, such as the days after Deepavali in many cities, a well-fitted N95 mask filters most fine specks. A loose cloth mask filters far fewer.",
+    "People with asthma have air tubes that narrow easily. Smoke and dust can set off wheezing, and an inhaler opens the tubes again."
+   ],
+   "perspectives": [],
+   "one_view": "The harm done by smoke and fine dust is measured in many studies in many countries. What is not settled is how low the level must be before it is fully safe, and that is given in the open questions.",
+   "art": "A cut-through air tube with large dust stuck in mucus near the top and tiny smoke specks drifting past limp, flattened hairs down into the air sacs.",
+   "context": "This card says what smoke and fine dust do to the air path, where they come from, and what lowers them."
+  },
+  {
+   "concept": "In high mountains each breath holds less oxygen",
+   "status": "defined",
+   "definition": "The higher you go, the less air lies above you, so the air is spread thinner. Each breath then holds less air and less oxygen.",
+   "description": "At the seashore in Kochi or Puri, the full depth of the air presses down, and the air is packed closely. In Leh, in Ladakh, you are about 3,500 metres up, and much of the air is below you. The air there is still 21 parts oxygen in every 100. But each breath holds only about two-thirds as much air as at the sea. So a visitor breathes faster and tires quickly, and may get a headache. Doctors tell visitors to rest for the first day or two. Over some days the body adjusts. People whose families have lived high up for thousands of years, in Ladakh, Tibet and the Andes, have bodies that handle thin air better.",
+   "examples": [
+    "Bar-headed geese fly across the Himalayas between Central Asia and India each year. They have been tracked flying higher than 6,000 metres.",
+    "Climbers on the highest peaks often carry oxygen in cylinders.",
+    "An aeroplane cabin is pumped full of extra air, because the air outside at cruising height is far too thin to breathe."
+   ],
+   "perspectives": [],
+   "one_view": "The thinning of air with height is measured with instruments, and its effect on breathing is agreed.",
+   "art": "A tall column of air dots above a seashore child, closely packed, beside a short column above a child in Leh, loosely spread, with a goose flying over mountain peaks.",
+   "context": "This card uses the push of the air again, to explain why breathing is harder in high mountains."
+  },
+  {
+   "concept": "Other animals take in oxygen through gills, skin and air tubes, and all of them use a thin wet surface",
+   "status": "defined",
+   "definition": "Animals have different body parts for taking in oxygen. In every one of them, oxygen passes through a thin, wet surface with body fluid close behind it.",
+   "description": "Lungs are one way among several. A fish has gills, which are feathery red folds behind the head. Water flows over the gills, and oxygen dissolved in the water passes into the blood. An earthworm has neither lungs nor gills. Oxygen passes straight through the worm's thin, damp skin. That is why an earthworm on a hot dry road is in danger. A frog uses lungs and wet skin both. An insect such as a cockroach has small holes along the sides of the body. Each hole opens into fine air tubes that branch to every part. Look at all of them, and at your own air sacs, and one thing is shared: a thin, wet surface.",
+   "examples": [
+    "Water holds about 30 times less oxygen than the same amount of air. So a fish must pass a great deal of water over the gills.",
+    "A dolphin in the Ganga or off the Goa coast has lungs and must come to the surface to breathe through a blowhole on top of the head.",
+    "A bird's lungs are stiff, and air flows through them in one direction, pushed by thin bags called air sacs. This is part of how geese can fly in thin air."
+   ],
+   "perspectives": [],
+   "one_view": "These body parts can be seen and their working is measured. The lesson on lungs, gills and air tubes compares them in detail.",
+   "art": "Four small panels: a fish with red gills, an earthworm with arrows through the skin, a cockroach with dots along the side and fine tubes inside, and a child's air sacs, each with a blue wet layer marked.",
+   "context": "This card looks at how other animals take in oxygen, and finds the one thing all the ways share."
+  },
+  {
+   "concept": "Plants take in and give out gases through tiny pores",
+   "status": "defined",
+   "definition": "A plant's leaves have tiny openings called stomata. Gases pass in and out through them. Every living cell of a plant respires day and night, as animal cells do.",
+   "description": "A plant has no lungs and no muscles for breathing. Gases simply drift in and out through tiny pores. Most are on the underside of leaves. A patch of leaf the size of your fingernail can have thousands. Each pore has two guard cells who open and close it. The plant opens the pores when light and water are plentiful, and closes them to save water. Plant cells respire all the time. They take in oxygen and give out carbon dioxide. In sunlight the leaves also make food, and that uses carbon dioxide and gives out oxygen, more than the plant uses. Roots need air as well, which is why a plant in a pot with no drainage hole can drown.",
+   "examples": [
+    "Mangrove trees at Pichavaram in Tamil Nadu and in the Sundarbans grow in airless mud. They send special roots straight up out of the mud to take in air at low tide.",
+    "The bark of a mango or neem twig has small rough dots. These are pores through which the stem exchanges gases.",
+    "Paint clear nail polish on the underside of a leaf, peel it off when dry, and look at the peel through a strong lens. The pores show as tiny dots."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists who study guard cells",
+     "explanation": "Guard cells sense light, water, carbon dioxide and signals from the roots, and open or close the pore to suit. The plant is deciding, hour by hour, how to trade water for gas. Some scientists prefer to call this an automatic response."
+    },
+    {
+     "who": "The common saying that plants breathe in carbon dioxide and breathe out oxygen",
+     "explanation": "This is half the picture. It describes food-making in sunlight. It leaves out that plant cells, like ours, use oxygen all day and all night."
+    }
+   ],
+   "art": "The underside of a leaf under a lens showing many tiny bean-shaped pairs of guard cells, some open and some closed, with a mangrove root poking out of mud in the corner.",
+   "context": "This card shows how plants exchange gases, and corrects a common half-truth about plants and oxygen."
+  },
+  {
+   "concept": "Why do we yawn? Nobody is sure",
+   "status": "debated",
+   "definition": "A yawn is a slow, deep breath in with the mouth wide open, followed by a shorter breath out. Scientists do not agree on what a yawn is for.",
+   "description": "Everybody yawns. Babies yawn before they are born. Dogs, cats, birds, snakes and fish yawn. Yet the purpose of a yawn is not known. For a long time people said that a yawn brings in extra oxygen when the body is short of it. In 1987 the American scientist Robert Provine tested this. He had people breathe air with extra oxygen, and air with extra carbon dioxide. Neither changed how often they yawned. So that idea lost support. Seeing or hearing a yawn often makes a person yawn too. You may even be yawning now, just from reading about it.",
+   "examples": [
+    "Pet dogs sometimes yawn after watching a person yawn.",
+    "People yawn most when they are sleepy, bored, or just waking up."
+   ],
+   "perspectives": [
+    {
+     "who": "Andrew Gallup and others, since 2007",
+     "explanation": "A yawn pulls cool air in and pushes blood through the head, and so may cool the brain slightly. In their tests people yawned less when they held something cold against the forehead."
+    },
+    {
+     "who": "Robert Provine",
+     "explanation": "A yawn may be the body's way of changing state: from sleep to waking, or from bored to alert. The big stretch of the jaw and chest stirs the body up."
+    },
+    {
+     "who": "Scientists who study animals who live in groups",
+     "explanation": "Yawns that spread from one to another may help a group stay in step, so that all become alert or all settle down together. Critics say the evidence for this is thin."
+    }
+   ],
+   "art": "A child, a dog and a parrot all yawning at once, with three thought bubbles holding a snowflake, an alarm clock and a group of linked figures.",
+   "context": "This card takes one everyday kind of breath, the yawn, and shows that science has several ideas about it and no settled answer."
+  },
+  {
+   "concept": "Is breath only moving air, or is it life itself? Prana, qi and spirit",
+   "status": "idea",
+   "definition": "Many old traditions use one word for breath and for the life in a living being. Science describes breath as the moving of gases and has no agreed definition of life.",
+   "description": "A living being breathes, and a dead body does not. People noticed this everywhere, and many languages show it. In Sanskrit the word prana means both breath and the force of life. In Chinese thought, qi is both air and the energy that moves through living things. The Latin word spiritus means breath, and from it come both 'spirit' and 'respiration'. The Chandogya Upanishad, in section 5.1, tells of a contest. Speech, sight, hearing and the mind each leave the body for a year, and the body lives on. When prana starts to leave, all the others are pulled up with it, and they agree that prana is the chief. Science today explains breathing by gases and cells. But science has no final definition of what life is.",
+   "examples": [
+    "Doctors once checked for life by holding a mirror to the nose to look for fog.",
+    "A dry seed does not breathe and shows almost no respiration for years, and yet the seed is alive and can sprout."
+   ],
+   "perspectives": [
+    {
+     "who": "The Chandogya Upanishad, section 5.1",
+     "explanation": "Prana is the oldest and best of the powers in the body. Speech, sight, hearing and mind all depend on it, and none of them can stay if it leaves."
+    },
+    {
+     "who": "Most biologists since Antoine Lavoisier's experiments of the 1780s",
+     "explanation": "Breath is a movement of ordinary gases, and respiration is chemistry that can be measured. No separate life force has been found, and none is needed to explain breathing."
+    },
+    {
+     "who": "Scientists who study the edges of life",
+     "explanation": "They point out that science has only working definitions of life. A resting seed, a frozen tiny animal and a virus all strain those definitions. So the question of what breath has to do with being alive is narrower than it looks, and not closed."
+    }
+   ],
+   "art": "A child breathing out a faint cloud in which the words prana, qi and spiritus float, with a small flask and gas tube drawn on the other side.",
+   "context": "This card sets the old idea that breath is life beside the scientific account of gases, and says honestly where science stops."
+  },
+  {
+   "concept": "Engineers copy the chest to help people breathe",
+   "status": "defined",
+   "definition": "Machines and tools for breathing work by the same rule as the chest: change the push of the air, and air moves.",
+   "description": "Once people understood that air moves from where it presses harder to where it presses less, they could build helpers. A ventilator is a machine that pushes air gently into the lungs of a person who cannot breathe well alone, and then lets it out. For babies born early, a simple set-up bubbles air through water to keep a gentle push in the tiny lungs, so that the air sacs stay open. A stethoscope lets a doctor hear air moving in the tubes. A peak flow meter measures how fast a person can blow, which shows if the tubes have narrowed. An N95 mask is a filter made of tangled fibres that trap fine specks.",
+   "examples": [
+    "An oxygen concentrator takes in ordinary air and holds back much of the nitrogen, so the air a patient breathes is richer in oxygen.",
+    "A diver carries squeezed air in a tank. A valve lets the diver's own breath in draw out just enough.",
+    "A blacksmith's bellows, used in India for thousands of years, pulls air in and pushes it out exactly as a chest does."
+   ],
+   "perspectives": [],
+   "one_view": "These machines are built and tested, and they work on measured rules about the push of air.",
+   "art": "A row of five tools: a blacksmith's bellows, a stethoscope, a peak flow meter, an N95 mask and a hospital ventilator, each with a small arrow showing which way air moves.",
+   "context": "This card shows how the rule behind breathing is used in tools that listen to, measure, clean and assist the breath."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Before birth, a baby does not breathe air. Oxygen comes from the mother's blood through the cord at the baby's navel.",
+   "evidence": "The baby's lungs are filled with fluid until birth. Ultrasound scans show babies making practice breathing movements in the womb, moving fluid in and out. At birth the fluid is cleared and the first breaths open the air sacs."
+  },
+  {
+   "text": "Almost all the oxygen in the air was put there by living beings.",
+   "evidence": "Rocks older than about 240 crore years show that the early air had almost no free oxygen. Rocks formed after that carry rust-like bands. Tiny water-living beings called cyanobacteria had begun making food with sunlight and giving out oxygen. Plants and their relatives in the sea still keep the oxygen level up today."
+  },
+  {
+   "text": "The right lung and the left lung are not the same size or shape.",
+   "evidence": "X-rays, scans and the study of bodies show that the right lung has three parts and the left has two. The left lung has a hollow on its inner side where the heart sits."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A few potted plants clean the air of a room well enough to matter for our lungs.",
+   "who": "Many articles and shops, drawing on a 1989 study by Bill Wolverton for the American space agency NASA",
+   "for": "In small sealed test chambers, plants and the soil microbes around their roots removed some harmful gases from the air over a day.",
+   "against": "A home is not a sealed chamber. In 2019 Bryan Cummings and Michael Waring went through the studies and worked out that a room would need a very large number of plants, far more than would fit, to match what an open window does.",
+   "status": "minority",
+   "context": "Plants do exchange gases, so this claim sounds right. It is here to show how a true finding in a small test can be stretched too far."
+  },
+  {
+   "claim": "Regular breathing practice, such as pranayama, improves the health of people with asthma.",
+   "who": "Yoga teachers, and some doctors who have run trials",
+   "for": "Several trials found that people with asthma who did breathing exercises reported a better quality of life and fewer symptoms.",
+   "against": "Many of the trials were small and short, and the people knew which treatment they were getting. Measures of how well the lungs worked changed little. Doctors say such practice can go alongside medicine and cannot replace an inhaler.",
+   "status": "debated",
+   "context": "Breathing practice is old and widely loved in India. This is here so that families see what has been tested and what has not."
+  },
+  {
+   "claim": "Lungs developed from the swim bladder, the gas-filled bag that helps many fish float.",
+   "who": "Charles Darwin, in 1859",
+   "for": "The two organs look alike and both grow as a pouch from the food pipe. It seemed natural that a float came first and was later used for breathing.",
+   "against": "Fossils and the study of living fish now point the other way. Very early bony fish seem to have had simple lungs for gulping air in poor water. In most later fish the lung became a swim bladder.",
+   "status": "rejected",
+   "context": "This shows a famous scientist's reasonable guess being turned round by later evidence."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your muscles make room and the outside air pushes in. So who or what does the breathing: you, your muscles, or the air?",
+   "kind": "deep",
+   "hint": "Think about the bottle chest. Ask what would happen with the muscles but no air, and with the air but no muscles."
+  },
+  {
+   "q": "Breathing runs without you all night, and you can also take charge of it. When it runs without you, is it still you who is breathing?",
+   "kind": "deep",
+   "hint": "Think about what you mean by 'you'. Does it include the part of your brain that never asks your permission?"
+  },
+  {
+   "q": "The air in your lungs right now was outside you a few seconds ago, and will be outside again in a few more. At what moment did it become part of you?",
+   "kind": "deep",
+   "hint": "Try out different places to draw the line: the nostril, the air sac wall, the blood, a cell."
+  },
+  {
+   "q": "A dry seed does not breathe, and the seed is alive. A bellows moves air in and out, and it is not alive. So what does breathing have to do with being alive?",
+   "kind": "deep",
+   "hint": "List things that breathe and things that are alive. See where the two lists do not match."
+  },
+  {
+   "q": "A fish, a worm, a cockroach, a neem tree and you all take in oxygen in different ways. Is one way the best, or does 'best' depend on something?",
+   "kind": "deep",
+   "hint": "Think about where each one lives, and how big each one is."
+  },
+  {
+   "q": "Everyone in a city breathes the same air, but only some people make most of the smoke. Who should decide what may be put into air that all must breathe?",
+   "kind": "big",
+   "hint": "Think about a kitchen fire, a lorry, a factory and a firecracker. Who gains from each, and who breathes it?"
+  },
+  {
+   "q": "A cook at a wood fire breathes smoke for hours so that a family can eat. If the harm falls mostly on one person in a home, how would anyone else come to notice it?",
+   "kind": "big",
+   "hint": "Think about harm that builds up slowly and cannot be seen on any one day."
+  },
+  {
+   "q": "Many languages use one word for breath and for life or spirit. Did all those people make the same mistake, or did they notice something that the science of gases leaves out?",
+   "kind": "big",
+   "hint": "Ask what each side is trying to explain. Is 'what moves the air?' the same question as 'what is it to be alive?'"
+  }
+ ],
+ "story": {
+  "title": "Low Tide at Pichavaram",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the Pichavaram mangrove forest in Tamil Nadu. Nila, Aadhi and Mariyam akka are imagined. What is real: mangrove trees there send up roots that take in air at low tide, mudskippers are fish who take in air through wet skin and a mouthful of water, and trees build their wood from carbon dioxide taken from the air. The saying that the sea breathes is a way of speaking that the story gives to one family, and is not a scientific claim.",
+  "text": [
+   "Nila, who was eight, sat at the front of a rowing boat in the Pichavaram mangrove forest. Her cousin Aadhi, who was six, sat behind her. At the back sat Mariyam akka, who had rowed these green channels for twenty years. She dipped her oars without a splash. The tide was going out.",
+   "As the water dropped, the mud banks came into view. They were covered in thin grey sticks, hundreds of them, standing straight up like pencils pushed into the ground.",
+   "'Who planted all the pencils?' asked Aadhi.",
+   "'The trees did,' said Mariyam akka. 'Those are roots.'",
+   "Nila turned round. 'Roots grow down. They go down to find water.'",
+   "'These trees stand in water all day,' said Mariyam akka. 'Water is the one thing they are never short of. What their roots are short of is air. This mud has almost none. So the tree sends some roots up. Each one has tiny pores in its skin. When the tide goes out, the pores meet the air.'",
+   "'The tree is breathing through pencils,' said Nila.",
+   "'Twice a day,' said Mariyam akka. 'Each time the tide is low.'",
+   "A small brown fish sat on the mud, right out of the water, propped up on two front fins. The fish's cheeks were puffed out and their eyes stuck up like a frog's.",
+   "'That fish is stuck!' said Aadhi. 'Akka, put them back or they will die.'",
+   "'That one is a mudskipper,' said Mariyam akka. 'They are not stuck. They carry a mouthful of water over their gills, the way you might carry a tiffin box. And they take in air straight through their wet skin. As long as they stay damp, they can sit in the air for a long time.' The mudskipper blinked one eye, flipped, and skipped away across the mud.",
+   "Nila thought about the roots waiting under water for the tide to drop. She pinched her nose and shut her mouth, to see what waiting was like. She counted in her head. At thirty-one she let go with a gasp.",
+   "'What did that feel like?' asked Mariyam akka.",
+   "'Like something inside me was shouting,' said Nila.",
+   "'That was your body noticing the used air piling up,' said Mariyam akka. 'The roots have spongy insides that hold some air. People who study these trees say that is what the root lives on until the mud is bare again.'",
+   "She rowed a few strokes. 'My grandmother put it differently. She said the sea breathes. In for six hours, out for six hours. When the sea breathes out, the roots get their turn. When the sea breathes in, the fish get theirs. She said the whole forest takes turns at one breath.'",
+   "'The sea has no nose,' said Aadhi.",
+   "'Neither has the tree,' said Nila. 'Neither has the mudskipper's skin.'",
+   "She counted on her fingers. She breathed about twenty times a minute. The root breathed twice a day. The mudskipper breathed through their whole skin, all the time. Three different doors. One air.",
+   "She blew out a long breath and watched it. There was nothing to see. But she knew what was in it now: water, and carbon dioxide. 'Akka, where does my breath go?'",
+   "Mariyam akka pointed up with her chin. Above them the mangrove leaves were thick and shiny. 'The leaves take in carbon dioxide. With sunlight they build it into sugar, and from sugar into leaf and wood. And they let out oxygen.'",
+   "Nila looked at the nearest trunk. 'So some of this tree was made from breath.'",
+   "'From the breath of fish and crabs and egrets and boatwomen,' said Mariyam akka. 'And small girls who hold their noses.'",
+   "'And I am breathing in what the tree let out,' said Nila slowly.",
+   "Aadhi frowned at the two of them. 'Then whose air is it?'",
+   "Nobody answered. Under the boat the water had stopped moving. The tide was at its lowest. In a little while it would turn.",
+   "Nila put her hand on her chest. It rose. She had not decided to make it rise. 'Akka,' she said, 'when I am not thinking about it, who is doing my breathing?'",
+   "Mariyam akka lifted her oars and let the boat drift. 'I have asked myself that at every turn of the tide for twenty years,' she said. 'Tell me if you find out.'"
+  ],
+  "epiphany": "A child, a fish and a tree each have a different door for air, and behind every door is the same air, passed from one to another.",
+  "ask": [
+   "Aadhi asked whose air it is. What would you tell him?",
+   "Mariyam akka's grandmother said the sea breathes. In what ways is a tide like a breath, and in what ways is it different?",
+   "Nila asked who does her breathing when she is not thinking about it. What do you think?"
+  ],
+  "art": [
+   "A rowing boat in a narrow green channel between mangrove trees, with a woman rowing and two children looking at a mud bank covered in thin upright roots.",
+   "A mudskipper propped on two fins on wet mud, with cheeks puffed out and eyes on top of the head.",
+   "A girl with her hand on her chest looking up at shiny mangrove leaves, with faint arrows going from her mouth to the leaves and from the leaves back to her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than a thousand years, doctors from Rome to Baghdad followed Galen, who wrote about 170 CE. He taught that breathing cools the heart, as a fan cools a fire. It was easy to believe, because work makes us hot and makes us breathe hard. About 1242 CE in Cairo, Ibn al-Nafis wrote that blood from the heart must pass through the lungs and mix with air there. Few people read his book for centuries. In 1661 Marcello Malpighi saw the air sacs in a frog's lung through a microscope. In the 1770s Carl Scheele in Sweden and Joseph Priestley in England each made the gas we now call oxygen. In Paris, Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, measured what an animal breathed in and out and how much heat the animal made. In 1783 they showed that breathing feeds a slow burning in the body. Breath does not cool the body's fire. It keeps it going.",
+  "who": "Galen, Ibn al-Nafis, Marcello Malpighi, Carl Scheele, Joseph Priestley, Antoine Lavoisier, Marie-Anne Paulze Lavoisier",
+  "when": "About 170 CE to 1783",
+  "wrong_idea": "Breathing exists to cool the heat of the heart. It was believable because hard work makes a body hot and makes it breathe faster, just as a hot person fans themselves."
+ },
+ "roots": {
+  "context": "You have followed a breath from your nose to your air sacs and back out. Now we ask what breathing tells us about who we are and what kind of world we live in.",
+  "deep_truth": {
+   "truth": "In the Bottle Chest, the balloon filled when you pulled the bottom sheet down. You never blew into it. Pulling made more room, and the air outside pushed in. When you opened a hole in the bottle, the balloon stayed flat however hard you pulled. So your lungs are filled by the air around you, and your muscles only make the room.",
+   "habit": "We say 'I breathe in' or 'I take a breath', as if a person reaches out and pulls air inside. That way of speaking makes breathing look like something one body does alone. The model shows that a breath needs the whole layer of air around the Earth to do the pushing.",
+   "evidence": "The balloon in the bottle filled only when the sheet was pulled down and the bottle was sealed. With the hole open, the same pull moved the same sheet and the balloon did not fill."
+  },
+  "three": {
+   "who_am_i": "Each breath is a small job shared between you and the air of the whole Earth. You make room and the world fills it. So even in the most private thing you do, you are never working alone. And your breath runs when you are not choosing it, which makes you ask how much of you is the part that chooses.",
+   "what_is_life": "The oxygen you take in was given out by plants and tiny water-living beings. The carbon dioxide you give out is taken in by them and built into leaves and wood. A living being is always trading with other living beings through the air. To be alive is to be in that trade.",
+   "what_is_this_world": "We live at the bottom of a deep layer of air that presses on everything. A fish's gills, a worm's skin, a leaf's pores and your air sacs are all thin wet doors onto it. The world is not a set of sealed boxes. It is one air, with many doors."
+  },
+  "thread": "Your chest does not pull air in. It makes a space, and the air of the whole planet leans in to fill it. That air has passed through leaves, fish, cooking fires and other people's lungs. So a breath joins you to everything else that touches the air. Consciousness is the ground from which air, lungs and the one who breathes all arise, and in a breath that ground is trading with itself. Many scientists would stop before that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 5.1",
+    "teaching": "The powers of the body argue about who is greatest. Speech leaves for a year, then sight, then hearing, then the mind, and each time the body lives on. When prana, the breath, starts to leave, all the others are dragged out with it. They agree that prana is the one they all rest on.",
+    "link": "The lesson's science agrees on the plain fact: a body can live without speech or sight, and cannot live many minutes without breath. The Upanishad goes further and treats breath as the support of every power. Science says the cells need the oxygen, and leaves the larger claim open."
+   },
+   {
+    "source": "Anapanasati Sutta, Majjhima Nikaya 118",
+    "teaching": "The Buddha teaches a person to sit and know: breathing in long, I know I breathe in long. Breathing out short, I know I breathe out short. Nothing is forced. The breath is only watched.",
+    "link": "This uses the fact from the lesson that breath runs without us and can also be attended to. Watching the breath is a way to stand at the meeting point of the two and see for yourself who is doing it."
+   },
+   {
+    "source": "Hatha Yoga Pradipika, chapter 2, verse 2",
+    "teaching": "When the breath moves, the mind moves. When the breath is still, the mind is still.",
+    "link": "The lesson found that slow breathing slows the heartbeat a little, which is measured. The text claims a wider tie between breath and mind. A child can test a small part of it: count your breaths when you are upset and when you are calm."
+   }
+  ],
+  "science": [
+   {
+    "text": "The oxygen in the air was made by living beings, and it is kept up by them today. Animals and plants pass the same atoms of oxygen and carbon back and forth through the air.",
+    "status": "settled"
+   },
+   {
+    "text": "Slow breathing changes the heartbeat and may calm the body. How large and lasting the effect on health is has not been settled.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Most biologists and doctors, and the Charvaka thinkers of ancient India",
+   "view": "Breath is a movement of ordinary gases, driven by muscles and the weight of the air. It joins us to plants only in the plain sense that atoms are shared. Nothing in the measurements calls for a life force or a ground of consciousness, and when breath stops the person simply ends. Old words such as prana named something real, the need for air, before people could say what air was."
+  },
+  "practice": {
+   "title": "Let the air come in",
+   "mins": 3,
+   "say": "Sit comfortably and put one hand on your tummy. Breathe out gently, all the way. Now do not pull any air in. Just let your tummy go soft and wait. Feel the air arrive by itself. Do this five times. Each time, notice the moment the air starts to come in. Then sit quietly for a few breaths and do nothing at all.",
+   "kid": "Sit still. Put a hand on your tummy. Breathe out all the way. Now just let your tummy go soft, and wait. Feel the air come in by itself. Do it five times."
+  },
+  "ask": [
+   "When the air came in by itself, who or what brought it in?",
+   "The tree outside is taking in some of what you breathe out. Does that make the tree a part of your breathing, or you a part of the tree's?",
+   "If you could mark one breath of air with a colour and follow it for a year, where do you think it would go?"
+  ],
+  "art": "A child sitting cross-legged under a neem tree at dawn, with soft arrows of air moving from the leaves to the child and from the child to the leaves, under a deep layer of sky."
+ },
+ "open_questions": [
+  {
+   "q": "What is a yawn for?",
+   "why_open": "The old idea that a yawn brings in extra oxygen failed its test in 1987. Cooling the brain, changing from sleepy to alert, and keeping a group in step each have some evidence, and none has convinced most scientists."
+  },
+  {
+   "q": "Why do we get hiccups?",
+   "why_open": "Doctors know what happens in a hiccup and not what it is for. One idea is that it is left over from very distant ancestors who breathed with gills. Another is that it helps a suckling baby bring up swallowed air. Neither has been shown."
+  },
+  {
+   "q": "Why do the two nostrils take turns?",
+   "why_open": "The switching has been measured since 1895. Resting the lining and widening the range of smells are both reasonable ideas. No experiment has settled which matters, or if there is another reason."
+  },
+  {
+   "q": "Is there any level of fine dust in the air that is fully safe for a growing child's lungs?",
+   "why_open": "Studies keep finding some harm at lower and lower levels, and no clear safe line has been found. Following children for many years in many places is slow and difficult work."
+  },
+  {
+   "q": "What does breath have to do with being alive?",
+   "why_open": "Science has only working definitions of life. Seeds and some tiny animals can stop almost all respiration for years and then start again. So breathing is neither a full test of life nor fully separate from it."
+  }
+ ],
+ "sources": [
+  "science: Standard physiology of breathing as given in medical textbooks (structure of the air path, diaphragm and rib muscles, gas shares of breathed-in and breathed-out air, control of breathing by carbon dioxide).",
+  "science: Mary Ellen Avery and Jere Mead, 1959, on the lack of surfactant in the lungs of babies born early.",
+  "science: Richard Kayser, 1895, on the nasal cycle. Noam Sobel and colleagues, 1999, on airflow and smell.",
+  "science: Robert Provine and colleagues, 1987, on yawning and oxygen. Andrew Gallup and colleagues, from 2007, on yawning and brain cooling.",
+  "science: Kalpana Balakrishnan and colleagues, studies of household air pollution from cooking fires in India. World Health Organization material on household and outdoor air pollution.",
+  "science: Bryan Cummings and Michael Waring, 2019, review of potted plants and indoor air.",
+  "texts: Chandogya Upanishad 5.1. Patanjali, Yoga Sutras 2.49 to 2.51. Anapanasati Sutta, Majjhima Nikaya 118. Hatha Yoga Pradipika 2.2.",
+  "founder: DeepKids philosophy, writing rules and the combined rules file."
+ ],
+ "playtest": {
+  "note": "Deep fields only. The cards were checked for one idea each and for plain words. The deep truth depends on the Bottle Chest investigation, so the later helper must write that experiment with the hole test in it. The steel plate test for the two nostrils works best with a cold plate, so in hot weather keep the plate in the fridge for ten minutes first. A grown-up must cut the bottle.",
+  "main_investigation": "The Bottle Chest: what really fills the balloon? Cut the bottom off a 1 litre plastic bottle (a grown-up cuts and tapes the edge). Push a small balloon through the neck and fold its mouth over the bottle's mouth. Stretch a piece of a big balloon or a rubber glove over the cut bottom and fix it with a rubber band. The child predicts and then tests three things, three times each: pulling the bottom sheet down, pushing it up, and pulling it down with a pencil-wide hole in the side of the bottle open and then covered with a finger. Backup if the balloon does not fill: the bottom sheet is leaking, so re-tape it, or use a smaller bottle. Second investigation for a later helper: the Breath Bottle, blowing through a bendy straw into an upturned water-filled 2 litre bottle in a bucket to measure a quiet breath and a biggest breath (a child of eight moves very roughly 1 to 2 litres in a biggest breath).",
+  "verify": [
+   "Breathing rates: about 20 a minute for a resting child of eight, 12 to 16 for a grown-up, about 40 for a newborn.",
+   "About 16 to 20 cartilage rings in a grown-up's windpipe, and about 23 rounds of branching.",
+   "About 48 crore air sacs in a grown-up, and a total wall area of 50 to 100 square metres. Badminton doubles court is about 82 square metres.",
+   "Mucus moves up the windpipe at about a centimetre a minute.",
+   "Richard Kayser 1895 and the nasal cycle. That Indian svara yoga texts describe the alternation of nostrils (no text is named in the card on purpose).",
+   "Noam Sobel's 1999 finding on different airflow in the two nostrils and smell.",
+   "Mary Ellen Avery's 1959 finding.",
+   "Kalpana Balakrishnan's kitchen smoke studies across India.",
+   "Leh is at about 3,500 metres and the air holds about two-thirds as much oxygen per breath as at sea level.",
+   "Bar-headed geese tracked above 6,000 metres.",
+   "Water holds about 30 times less oxygen than air.",
+   "Robert Provine 1987 and Andrew Gallup 2007 on yawning. Dogs catching yawns from people.",
+   "Chank divers of Thoothukudi working on a held breath.",
+   "Pascal's mountain test in 1648 and Torricelli's tube in 1643.",
+   "Ibn al-Nafis about 1242 CE in Cairo. Lavoisier's 1783 heat measurement, and Marie-Anne Paulze Lavoisier's part.",
+   "Chandogya Upanishad 5.1 (the contest of the powers), Yoga Sutras 2.49 to 2.51, Majjhima Nikaya 118, Hatha Yoga Pradipika 2.2.",
+   "Bill Wolverton 1989 and Cummings and Waring 2019 on indoor plants.",
+   "Darwin's view on swim bladders and lungs, and the present view that lungs came first.",
+   "Rocks showing little free oxygen before about 240 crore years ago.",
+   "Mudskippers live at Pichavaram and take in air through wet skin, and mangrove air roots store air in spongy tissue."
+  ],
+  "flashcard_words": [
+   "breathing", "breath", "nostril", "mucus", "germ", "nasal cycle", "windpipe", "cartilage", "food pipe", "voice box", "vocal cords", "lungs", "air tubes", "air sac", "oxygen", "carbon dioxide", "nitrogen", "gas", "surfactant", "diaphragm", "ribs", "rib muscles", "air pressure", "cell", "respiration", "energy", "cilia", "cough", "sneeze", "smoke", "fine dust (PM2.5)", "asthma", "inhaler", "gills", "pores (stomata)", "guard cells", "mangrove", "yawn", "hiccup", "prana", "ventilator", "stethoscope", "mask"
+  ]
+ }
+}

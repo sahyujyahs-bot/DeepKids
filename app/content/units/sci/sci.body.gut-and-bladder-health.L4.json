@@ -1,0 +1,681 @@
+{
+ "id": "sci.body.gut-and-bladder-health.L4",
+ "title": "A healthy gut and bladder: fibre, water and good habits",
+ "level": 4,
+ "summary": {
+  "text": "Fibre is the part of a plant that your body cannot digest at all. So why does every doctor tell you to eat it? In this lesson you soak sugar, puffed rice, oats and isabgol in water, and find out which one holds on to the water. You learn what the large intestine and the bladder do with water, why going to the toilet regularly matters, and which habits keep these organs well. Then you follow body waste out of the house, to germs, soap, toilets, the people who clean them, and the question of whether waste is really waste.",
+  "art": "Four steel tumblers in a row holding sugar water, puffed rice, oats and a swollen gel of isabgol, with a tea strainer and a measuring cup beside them."
+ },
+ "intro": {
+  "hook": "Think about yesterday. How many tumblers of water or other drinks did you have? How many times did you pass urine? Did you pass stool, and was it easy? Most people cannot answer. Why do we know so little about something our body does every single day?",
+  "text": "Your body takes in food and water at one end and lets out waste at the other. In between, two organs do quiet work with water: the large intestine and the bladder. They send you signals, and what you do with those signals makes a real difference to how you feel. Today you will find out what they need from you.",
+  "art": "A child holding a steel water bottle and looking at a simple chart with three columns: drinks, urine, stool."
+ },
+ "outcomes": [
+  "I can say what fibre is, name foods that are rich in it, and explain what it does in the gut.",
+  "I can explain what the large intestine does with water, and what stool is made of.",
+  "I can explain why regular bowel movements matter, and what happens when stool is held in.",
+  "I can say how the bladder signals that it is filling, and why urine should not be held for long.",
+  "I can use the colour of my urine to judge if I am drinking enough.",
+  "I can list the habits that keep the digestive and excretory organs healthy.",
+  "I can explain how germs from stool reach mouths, and how washing hands with soap stops them.",
+  "I can explain why every person needs a clean, safe toilet, and what happens to waste after it leaves the body."
+ ],
+ "explanations": [
+  {
+   "concept": "The body lets out solid waste and liquid waste by two separate paths",
+   "status": "defined",
+   "definition": "Stool is the solid waste that leaves the end of the food tube. Urine is the liquid waste that the kidneys take out of the blood. The digestive organs handle the first and the excretory organs handle the second.",
+   "description": "The gut is the long food tube from the mouth to the anus, which is the opening where stool comes out. Food is broken down and taken into the blood along the way. What is left over at the end, with much else added, is stool. Many families say poo or potty. Passing stool is called a bowel movement. Urine is different. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there. Excretion means getting rid of waste that the body's own work has made. Both paths need water, and both send you signals.",
+   "examples": [
+    "After a day of playing in the heat with little to drink, there is less urine and it is darker.",
+    "A baby cannot yet hold stool or urine. Learning to notice the signals and wait a little takes two to four years."
+   ],
+   "perspectives": [],
+   "one_view": "The two paths can be traced in the body, and doctors agree on them. How the kidneys clean the blood and how food is digested are in the lessons on kidneys and digestion.",
+   "art": "An outline of a child's body with the food tube in one colour ending at the anus, and the kidneys, two thin tubes and the bladder in another colour.",
+   "context": "This card names the two kinds of body waste and the two paths they take, which the rest of the lesson follows."
+  },
+  {
+   "concept": "The large intestine takes water back, and so decides how soft or hard the stool is",
+   "status": "defined",
+   "definition": "The large intestine is the last, wider part of the food tube, about 1.5 metres long in a grown-up. Its main work is to take water back into the body from what is left of the food.",
+   "description": "A grown-up's gut receives about 9 litres of liquid every day. About 2 litres come from food and drink. About 7 litres are digestive juices that the body itself pours in to break food down. The body cannot afford to lose all that. The small intestine takes most of it back. About 1.5 litres of watery mush reaches the large intestine. As the mush moves slowly along, the wall takes water out of it. By the end, only about half a tumbler of water is left in the stool. So the longer stool stays in the large intestine, the more water is taken out, and the drier and harder it gets.",
+   "examples": [
+    "Squeeze a wet sponge and it gets smaller and firmer. The large intestine does this to stool, slowly.",
+    "In diarrhoea, the mush rushes through too fast for water to be taken back, and the stool is watery."
+   ],
+   "perspectives": [],
+   "one_view": "The amounts of water taken back by each part of the gut have been measured, and doctors agree on them.",
+   "art": "The large intestine drawn as a wide tube framing the belly, with the contents shown watery at the start and firmer towards the end, and blue drops passing out through the wall.",
+   "context": "This card explains what the large intestine does with water, which is the key to hard and soft stool."
+  },
+  {
+   "concept": "Stool is mostly water and bacteria, with less leftover food than people think",
+   "status": "defined",
+   "definition": "About three-quarters of stool is water. Of the solid part, a quarter to a half is bacteria, living and dead. The rest is fibre, cells shed from the gut wall, and waste from the body's own work.",
+   "description": "It is natural to think stool is simply the part of dinner that was not used. Measurements show otherwise. Take 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest. The rest of the solid part is fibre, cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.",
+   "examples": [
+    "The gut wall replaces its inner surface every few days, so millions of worn cells are shed into the tube all the time.",
+    "A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets, because fibre and the bacteria who feed on it add bulk."
+   ],
+   "perspectives": [],
+   "one_view": "The make-up of stool has been measured in many studies, and the figures here are the agreed ranges.",
+   "art": "A bar divided into parts: three-quarters blue for water, then smaller parts labelled bacteria, fibre, shed cells and other waste.",
+   "context": "This card says what stool is really made of, which changes how we think about it."
+  },
+  {
+   "concept": "The brown of stool and the yellow of urine both come from worn-out red blood cells",
+   "status": "defined",
+   "definition": "When old red blood cells are broken down, a coloured waste is left. Part of it leaves in stool and makes it brown, and part leaves in urine and makes it yellow.",
+   "description": "Red blood cells carry oxygen in your blood. Each one lasts about four months. Then the body breaks the worn cell down and saves the useful parts. One part cannot be used again. It is a yellow-green colouring. The liver, a large organ beside the stomach, sends it into the gut with a digestive juice. There, gut bacteria change it into a brown colouring, and it leaves in the stool. A small share goes back into the blood, is taken out by the kidneys, and gives urine its yellow. So both wastes carry something that food never brought in. They carry out what is left when the body renews itself.",
+   "examples": [
+    "A bruise turns from purple to green to yellow as the same colourings are made under the skin from blood that has leaked.",
+    "Beetroot can turn stool and urine reddish for a day. That is the beetroot's own colour passing through, and it is harmless.",
+    "Pale, clay-coloured stool or black stool, lasting more than a day or two, is a reason to see a doctor."
+   ],
+   "perspectives": [],
+   "one_view": "The colourings have been traced step by step from red blood cells to stool and urine, and scientists agree on the path.",
+   "art": "A red blood cell breaking apart, with one arrow going through the liver and gut to a brown dot and another through the kidney to a yellow drop.",
+   "context": "This card answers a question children ask, why stool is brown and urine yellow, and shows that waste also carries out the body's own worn parts."
+  },
+  {
+   "concept": "Fibre is the part of plant food that our own digestive juices cannot break down",
+   "status": "defined",
+   "definition": "Fibre is the material that makes up the walls of plant cells and the tough parts of plants. Human digestive juices cannot break it down, so it reaches the large intestine.",
+   "description": "Every plant is built of tiny units called cells, and each cell has a firm wall. The walls give a carrot its crunch and a spinach stalk its strings. This wall material is fibre. Your digestive juices break down the starch, sugar, fat and protein in food, and those pass into the blood. They cannot break down fibre. So fibre travels on, mostly unchanged, to the large intestine. There are two main kinds. One kind soaks up water and turns into a soft gel. Oats, dal, fruit and isabgol are rich in it. The other kind stays stringy or flaky. The skins of vegetables and the brown outer coat of grains are rich in it. Only plants have fibre. Milk, eggs, meat and fish have none.",
+   "examples": [
+    "Chew a piece of sugarcane. You swallow the sweet juice and spit out a dry wad. The wad is mostly fibre.",
+    "The strings in a drumstick and in a banana stem are bundles of fibre.",
+    "Isabgol is the husk of the seeds of a plant grown mostly in Gujarat and Rajasthan. It is almost pure gel-forming fibre."
+   ],
+   "perspectives": [],
+   "one_view": "What fibre is and that our own juices do not digest it are agreed. How gut bacteria break some of it down is in the lesson on the digestive system.",
+   "art": "A zoom-in on a slice of carrot showing boxy plant cells with thick walls, with the walls coloured and labelled as fibre.",
+   "context": "This card says what fibre is and names its two kinds, before the next card shows what it does."
+  },
+  {
+   "concept": "Fibre holds water in the stool and gives the gut wall something to push against",
+   "status": "defined",
+   "definition": "In the large intestine, fibre soaks up water and swells. This keeps the stool soft, bulky and easy to move.",
+   "description": "The large intestine keeps taking water out of whatever is inside it. Fibre works the other way. It soaks up water and holds on to it, so some water stays in the stool. A teaspoon of isabgol can hold about half a tumbler of water as a gel. Fibre also adds bulk. The wall of the gut is muscle, and muscle pushes best on something soft and large. A small, dry, hard lump is difficult to grip and move. Fibre also feeds the gut bacteria. They multiply, and their bodies add more soft bulk. So a stool with plenty of fibre is larger, softer and quicker to pass. Fibre can only hold water if there is water to hold.",
+   "examples": [
+    "In the Soak Test, sugar disappears into the water and holds none back. Isabgol swells into a gel and holds almost all of it.",
+    "Squeeze toothpaste from a nearly empty tube and then from a full one. The full tube is easier, because your fingers have something to press on.",
+    "Eating much more fibre without drinking more water can make stool harder, because the fibre has little water to soak up."
+   ],
+   "perspectives": [],
+   "one_view": "The water-holding and bulking effects of fibre have been measured by weighing stool on different diets, and doctors agree on them.",
+   "art": "Two cut-through pieces of gut: one with a small, dark, hard lump and a tight, strained wall, the other with a large, soft, pale mass and a wall pushing it along easily.",
+   "context": "This card explains the two things fibre does in the gut, holding water and adding bulk."
+  },
+  {
+   "concept": "Whole plant foods are rich in fibre, and polishing and refining take it away",
+   "status": "defined",
+   "definition": "Fibre is highest in whole grains, millets, pulses, vegetables and fruit eaten with their edible skins. Milling a grain to make it white removes most of its fibre.",
+   "description": "A grain of wheat or rice has a brown outer coat. Most of the grain's fibre is in that coat. When wheat is milled into white maida, or rice is polished white, the coat is removed. So 100 grams of whole wheat atta has about 11 grams of fibre, and 100 grams of maida has about 3. Ragi has about 11 grams, and polished white rice about 3. A child of nine does well with about 20 to 25 grams of fibre in a day. That is easy with ragi, jowar or atta, a bowl of dal or sambar, two vegetables and two fruits. It is hard with biscuits, white bread, noodles and juice.",
+   "examples": [
+    "A whole orange has fibre in its skins and threads. Orange juice has almost none, because the fibre is left in the squeezer.",
+    "A guava, a banana, a handful of roasted chana or peanuts, and a carrot are all snacks with fibre.",
+    "Rajma, chana, moong and other pulses are among the richest everyday sources."
+   ],
+   "perspectives": [
+    {
+     "who": "Many food scientists in the early 1900s",
+     "explanation": "Food value was counted as what the body takes into the blood. Fibre is not taken in, so it was called roughage and thought to be useless, or even a nuisance. White flour and white rice were seen as purer and better."
+    },
+    {
+     "who": "Denis Burkitt and Hugh Trowell, doctors who worked in Uganda, in the 1970s",
+     "explanation": "They saw that villagers who ate a great deal of fibre passed large, soft stools and rarely had several bowel diseases common in Britain. They argued that the missing fibre was a cause. Their evidence was a comparison between peoples who differed in many other ways too."
+    },
+    {
+     "who": "Andrew Reynolds, Jim Mann and colleagues, in 2019",
+     "explanation": "They put together 185 studies of people followed for years. Those who ate about 25 to 29 grams of fibre a day had less heart disease, less diabetes and less bowel cancer than those who ate little."
+    }
+   ],
+   "art": "A wheat grain cut open to show a brown outer coat and white inside, with two piles of flour beside it, brown atta and white maida, and a small bar for fibre above each.",
+   "context": "This card says where fibre is found, with numbers, and how the view of fibre changed from useless to needed."
+  },
+  {
+   "concept": "The gut moves its contents in waves, and a meal sets off the urge to pass stool",
+   "status": "defined",
+   "definition": "The muscles of the gut wall squeeze in waves that move the contents along. Eating sets off strong waves in the large intestine, and these produce the urge to pass stool.",
+   "description": "Food does not fall through the gut. It is pushed. Rings of muscle squeeze behind it, one after another, like fingers sliding a marble along inside a rubber tube. In the large intestine the waves are slow, and most of the time gentle. A few times a day, a strong wave sweeps stool into the last part, called the rectum. The rectum stretches, sensors in its wall signal the brain, and you feel the urge. These strong waves come most often just after a meal, and above all after the first meal of the day. That is why many people feel the urge after breakfast. The urge lasts some minutes and then fades if it is not answered.",
+   "examples": [
+    "A baby often fills the nappy during or just after a feed. The same signal is at work.",
+    "Sitting on the toilet for five to ten minutes after breakfast or after dinner, without hurry, uses the body's own timing."
+   ],
+   "perspectives": [],
+   "one_view": "The waves of the gut and their link to meals have been recorded with instruments, and doctors agree on them.",
+   "art": "A length of gut drawn as a tube with a ring squeezing behind a soft lump and arrows showing the squeeze travelling along, and a small plate of idlis with an arrow to the large intestine.",
+   "context": "This card explains how stool is moved, and why the urge often comes after a meal."
+  },
+  {
+   "concept": "The gut has its own network of nerve cells, and it reacts to worry",
+   "status": "defined",
+   "definition": "The wall of the gut holds hundreds of millions of nerve cells. They sense what is inside and run the gut's movements, and they exchange signals with the brain in both directions.",
+   "description": "A nerve cell is a cell that carries signals. Most people know that the brain is made of them. Fewer know that the gut wall has its own network, with hundreds of millions. In 1899 two English scientists, William Bayliss and Ernest Starling, found that a piece of gut keeps making its ordered waves even when every nerve from the brain is cut. The gut senses, decides and acts. It also talks with the brain all the time. That is why fear before an exam can bring a stomach ache or a sudden urge. It is also why a child who feels shy or unsafe in a school toilet may find the urge simply stops.",
+   "examples": [
+    "People say they have 'butterflies in the stomach' before going on stage. The feeling is real and comes from the gut's nerves and muscles.",
+    "Many children pass stool easily at home and not at all on a school trip."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Gershon, an American scientist, in his 1998 book 'The Second Brain'",
+     "explanation": "The gut's nerve network is so large and so able to work alone that it deserves to be called a second brain. It senses, remembers its rhythm, and controls a complicated organ."
+    },
+    {
+     "who": "Scientists who prefer more careful words",
+     "explanation": "The gut's network runs reflexes and rhythms very well. Calling it a brain suggests thoughts and feelings that nobody has shown it to have. They would rather say 'the gut's own nervous system'."
+    }
+   ],
+   "art": "A piece of gut wall with a fine net of nerve cells drawn through it, and a two-way arrow between the gut and the brain.",
+   "context": "This card shows that the gut runs itself with its own nerve cells, and explains why feelings affect the toilet."
+  },
+  {
+   "concept": "A healthy bowel movement is soft, easy and regular for you",
+   "status": "defined",
+   "definition": "Regular means passing stool at a steady rhythm of your own, without pain or hard pushing. For most children that is between three times a day and once every two days.",
+   "description": "There is no single correct number. Some healthy children go after every meal, and some go every other day. What matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like goat droppings. Type 4 is a smooth, soft sausage. Type 7 is all liquid. They showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through.",
+   "examples": [
+    "A healthy bowel movement takes a minute or two and needs no hard pushing.",
+    "A change that lasts, such as going far less often than is usual for you, or pain, or blood, is worth telling a grown-up about."
+   ],
+   "perspectives": [
+    {
+     "who": "Many families, and much advertising for stomach remedies",
+     "explanation": "A person must pass stool once every morning, and anything else is a problem to be treated. This rule is simple to remember and suits many people."
+    },
+    {
+     "who": "Doctors who treat children's stomachs",
+     "explanation": "Healthy rhythms vary widely. They look at ease, softness and comfort first, and count the days second. A child who goes every second day with a soft stool is healthy."
+    }
+   ],
+   "art": "A row of seven simple shapes from separate hard pellets to a smooth sausage to a puddle, with the middle two circled in green.",
+   "context": "This card says what 'regular' really means and gives a chart doctors use, so that a family can talk about stool plainly."
+  },
+  {
+   "concept": "Why regular bowel movements matter: stool that is held in gets harder, and then holding becomes a habit",
+   "status": "defined",
+   "definition": "Constipation means stool that is hard, dry and difficult or painful to pass, or passed much less often than usual. It often begins with holding stool in.",
+   "description": "When you ignore the urge, the rectum relaxes and the stool waits. The large intestine goes on taking water out. In a day or two the stool is dry and large. Passing it hurts, and it may tear the skin of the anus a little. A child who has been hurt once is afraid, and holds again. Now a circle has started: holding, harder stool, pain, more holding. If the rectum stays stretched for weeks, its sensors grow dull and the urge weakens. The child may feel full and tired, have a stomach ache, eat poorly, and sometimes leak soft stool round the hard lump without knowing. About one child in ten has this trouble at some time. It is common, it is nobody's fault, and a doctor can help.",
+   "examples": [
+    "Children often hold on because a game is too good to leave, the school toilet is dirty or has no door, or they are travelling.",
+    "The way out of the circle is soft stool: water, fibre, unhurried toilet time after meals, and medicine from a doctor if needed."
+   ],
+   "perspectives": [],
+   "one_view": "The circle of holding and hardening is well described in children's medicine, and doctors agree on it. How much extra fibre and water help once it has started is debated, and that is given under challenging views.",
+   "art": "A circle of four pictures joined by arrows: a child ignoring the urge to keep playing, a hard dry stool in the gut, a child in pain on the toilet, and the child holding on again.",
+   "context": "This card answers the question the school board asks: why regular bowel movements matter."
+  },
+  {
+   "concept": "A full bowel crowds the bladder next to it",
+   "status": "defined",
+   "definition": "The rectum and the bladder lie side by side low in the belly. A rectum packed with hard stool presses on the bladder and disturbs its working.",
+   "description": "Low in your belly, the bladder sits just in front of the rectum. There is not much spare room. When the rectum is packed with held stool, it pushes into the bladder's space. The bladder cannot fill properly, so the child needs to pass urine more often and in a hurry. It also may not empty fully, and a little urine left behind gives germs a place to grow. Doctors have found that children with constipation have more wetting accidents, more bed-wetting and more bladder infections. When the constipation is treated, the bladder trouble often gets better too. So the two organs in this lesson are neighbours, and the health of one depends on the other.",
+   "examples": [
+    "Two water balloons squeezed into one small tiffin box: fill one more, and the other is squashed.",
+    "A doctor who is asked about a child's bed-wetting will usually ask about stool as well."
+   ],
+   "perspectives": [],
+   "one_view": "The link between constipation and bladder trouble in children has been found in many clinic studies, and doctors agree on it.",
+   "art": "A side view of the lower belly showing the bladder in front and the rectum behind, first with both at normal size and then with a swollen rectum pressing the bladder flat.",
+   "context": "This card joins the two halves of the lesson by showing that the bowel and the bladder share a small space."
+  },
+  {
+   "concept": "The bladder is a stretchy bag that signals when it is about half full",
+   "status": "defined",
+   "definition": "The bladder is a hollow bag of muscle that stores urine. Sensors in its wall signal the brain as it stretches, and a ring of muscle at its outlet stays shut until you choose to let go.",
+   "description": "Urine drips into the bladder from the kidneys all day and night. The bladder wall is muscle, folded like an empty cloth bag. As it fills, the folds open out. A nine-year-old's bladder holds about 300 millilitres, which is one large tumbler. A grown-up's holds about 400 to 600. When it is about half full, stretch sensors send the first signal, and you notice a mild need. At the outlet, a ring of muscle stays tight. When you sit on the toilet and relax that ring, the bladder wall squeezes and the urine flows down a short tube and out. A healthy child passes urine about four to seven times a day.",
+   "examples": [
+    "The need comes on faster in cold weather, because you sweat less and so more water leaves as urine.",
+    "A child who rushes and stops early leaves urine behind. Sitting until the flow has fully stopped empties the bladder."
+   ],
+   "perspectives": [],
+   "one_view": "The size and working of the bladder are measured in clinics, and doctors agree on them.",
+   "art": "Three bladders in a row: nearly empty and folded, half full with a small signal arrow to the brain, and full and round, with a ring of muscle at the outlet.",
+   "context": "This card explains how the bladder stores urine and how it tells you it is filling."
+  },
+  {
+   "concept": "Holding urine for long, and drinking too little, both give germs a chance",
+   "status": "defined",
+   "definition": "A urinary infection happens when bacteria grow in the bladder or the tubes of the urinary path. Regular emptying and enough water wash bacteria out before they can settle.",
+   "description": "The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by. Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often. Then the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 girls in 100 and about 2 boys in 100 have one during childhood.",
+   "examples": [
+    "Wiping from front to back after passing stool moves the bacteria away from the urine outlet.",
+    "Holding on once in a while, on a bus or in a class, does no harm. The trouble comes from doing it every day.",
+    "An infection needs a doctor and a short course of medicine. It does not clear with water alone."
+   ],
+   "perspectives": [],
+   "one_view": "The causes of urinary infections in children are well studied, and doctors agree on them.",
+   "art": "A bladder with a few small bacteria near its outlet, shown twice: washed out by a strong stream in one picture, and multiplying in still urine in the other.",
+   "context": "This card explains why not holding on, and drinking enough, protect the bladder."
+  },
+  {
+   "concept": "How much water is enough? Thirst and the colour of urine tell you better than a fixed number",
+   "status": "defined",
+   "definition": "The body needs enough water to make pale urine and soft stool. The amount changes with heat, play, body size and food, so the body's own signs are the best guide.",
+   "description": "You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day, and more on a hot day in Chennai or after an hour of football. Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count. The simplest check is in the toilet. Pale yellow urine, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more. When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together.",
+   "examples": [
+    "The first urine of the morning is darker, because you did not drink all night. That is normal.",
+    "Thirst arrives a little late. On a hot day, a headache and tiredness can come before a child notices being thirsty.",
+    "Some vitamins and medicines turn urine bright yellow whatever you drink."
+   ],
+   "perspectives": [
+    {
+     "who": "The widely repeated rule 'drink eight glasses of water a day'",
+     "explanation": "A fixed number is easy to remember and pushes people who drink too little to drink more."
+    },
+    {
+     "who": "Heinz Valtin, a kidney scientist, in 2002",
+     "explanation": "He searched for the evidence behind the eight-glass rule and found none. Needs differ greatly between people and days, and the water in food and other drinks counts too. Healthy people can trust thirst and urine colour."
+    }
+   ],
+   "art": "A strip of five colour patches from very pale yellow to dark amber, with a steel tumbler under the dark end and a tick under the pale end.",
+   "context": "This card gives a way to judge water needs that works in any season: the colour of urine."
+  },
+  {
+   "concept": "Germs in stool reach other people's mouths by fingers, flies, fields, fluids and food",
+   "status": "defined",
+   "definition": "Many illnesses of the gut spread when tiny traces of one person's stool reach another person's mouth. Safe toilets and washing hands with soap block the routes.",
+   "description": "Germs are living beings too small to see, some of which can make us ill. The stool of a person with a gut illness carries huge numbers of them, and a trace too small to see is enough to pass the illness on. In 1958 two sanitation engineers, Edmund Wagner and Joseph Lanoix, drew the routes as a chart. Stool reaches fingers, flies, fields, and fluids such as well water. From these it reaches food, and then a new mouth. A toilet blocks the first step. Soap blocks the fingers. Water alone does not, because germs cling in the skin's natural oil. Soap loosens the oil, and rubbing for 20 seconds lifts the germs so that water carries them away.",
+   "examples": [
+    "In Karachi in 2005, Stephen Luby's team gave soap to some neighbourhoods and not to others. In the soap homes, children had about half as much diarrhoea.",
+    "Wash with soap after the toilet, before eating, before cooking, and after cleaning a baby.",
+    "Where there is no soap, rubbing hands with clean ash or soil and then rinsing removes many germs, though less well."
+   ],
+   "perspectives": [],
+   "one_view": "The routes by which gut germs spread, and the effect of soap, have been tested in many trials, and scientists agree on them.",
+   "art": "A chart with stool on the left, a mouth on the right, and five routes between them marked fingers, flies, fields, fluids and food, with a toilet blocking the start and a bar of soap blocking the fingers route.",
+   "context": "This card explains how gut illness spreads from stool, and why soap is needed and water alone is not enough."
+  },
+  {
+   "concept": "When the gut loses water too fast, sugar and salt in water save lives",
+   "status": "defined",
+   "definition": "Diarrhoea is frequent watery stool. The danger is the loss of water and salts. Oral rehydration solution, called ORS, is water with measured sugar and salt that the gut can take in even while diarrhoea continues.",
+   "description": "In diarrhoea, germs or their poisons make the gut pour water out and rush everything through. A small child can lose a dangerous amount of water in a day. For a long time the only treatment was to drip salt water into a vein in a hospital. Then scientists found that the gut wall takes in salt and sugar together, as a pair, and water follows them. This still works during diarrhoea. In 1971, in crowded camps for people fleeing the war in Bangladesh, Dilip Mahalanabis, a doctor from Kolkata, ran out of drips. He had helpers give a sugar and salt drink by mouth to thousands of patients. Far fewer died. ORS packets now cost a few rupees and have saved crores of lives.",
+   "examples": [
+    "The home recipe taught by health workers is 6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water.",
+    "In 1959 Sambhu Nath De, working in Kolkata, showed that the cholera germ harms by making a poison that causes the gut wall to pour out water.",
+    "A child with diarrhoea who is very sleepy, has a dry mouth or passes no urine needs a doctor quickly."
+   ],
+   "perspectives": [],
+   "one_view": "The way sugar and salt carry water across the gut wall is measured, and ORS has been tested in many countries, so doctors agree on it.",
+   "art": "A gut wall with pairs of sugar and salt dots crossing into the blood and blue water drops following them, beside a jug, a teaspoon, a packet and a tumbler.",
+   "context": "This card shows what happens when the gut loses its water balance, and credits the Indian doctors behind a simple cure."
+  },
+  {
+   "concept": "Using the toilet well: go when the urge comes, sit or squat without hurry, and clean up",
+   "status": "defined",
+   "definition": "Good toilet use means answering the body's signals in time, taking a position that lets the body empty fully, cleaning the body the safe way, and leaving the toilet fit for the next person.",
+   "description": "Go when you first feel the urge, for stool or urine. Give yourself time. For stool, the body empties best with the knees higher than the hips and the body leaning a little forward. A squat toilet gives this position by itself. On a seat toilet, a child whose feet dangle can put them on a low stool. Do not push hard or hold your breath. Let the urine finish fully. Clean with water or paper, front to back. Flush, or pour water, and look that the toilet is clean. Then wash your hands with soap. None of this is shameful. Every person and every other animal does it, every day.",
+   "examples": [
+    "A step stool of about 15 to 20 centimetres under the feet makes a seat toilet easier for a child.",
+    "Reading or playing on a phone on the toilet for a long time is not helpful. Sitting long and straining can swell the blood tubes at the anus."
+   ],
+   "perspectives": [
+    {
+     "who": "Dov Sikirov, a doctor in Israel, in 2003",
+     "explanation": "He asked 28 healthy people to time their bowel movements squatting and sitting. Squatting took less than half the time and felt easier. Squatting straightens the bend at the end of the rectum."
+    },
+    {
+     "who": "Doctors who want larger studies",
+     "explanation": "The studies of posture are small. Healthy people empty well either way, and older people or those with knee trouble are safer on a seat. A footstool gives most of the benefit of a squat."
+    }
+   ],
+   "art": "Two toilets side by side: a squat toilet with a child squatting, and a seat toilet with a child's feet on a small stool, both with a mug of water and a soap dish nearby.",
+   "context": "This card gives the practical steps of using a toilet in a way that suits the body."
+  },
+  {
+   "concept": "Seven habits that keep the digestive and excretory organs healthy",
+   "status": "defined",
+   "definition": "The digestive and excretory organs stay healthy with enough fibre, enough water, movement, answering the urge in time, unhurried toilet time, clean hands and clean, safe food and water.",
+   "description": "Each habit follows from something this lesson has shown. One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long. Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water. None of these needs money or medicine.",
+   "examples": [
+    "A day that fits: ragi dosa with sambar, a guava at school, rice with dal and two vegetables, curd, a banana, and a water bottle that comes home empty.",
+    "A child who walks or cycles to school and plays outside for an hour is helping the gut as well as the heart."
+   ],
+   "perspectives": [],
+   "one_view": "These habits are the common advice of children's doctors in India and elsewhere, and each rests on findings given in the other cards.",
+   "art": "Seven small pictures in a ring: a plate of whole foods, a water bottle, a child running, a child heading to the toilet, feet on a stool, hands with soap, and a covered pot of water.",
+   "context": "This card gathers the habits the school board asks for, each with its reason."
+  },
+  {
+   "concept": "Why every person needs a toilet, and who has gone without",
+   "status": "defined",
+   "definition": "Sanitation means keeping human waste safely away from people, food and water. Where it is missing, gut illness spreads, and people, above all girls and women, hold on, drink less and are unsafe.",
+   "description": "The cities of the Indus valley, such as Mohenjo-daro and Lothal, had house toilets and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time. Today about 350 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year.",
+   "examples": [
+    "In 1970 Bindeshwar Pathak designed a low-cost toilet with two pits used in turn. While one fills, the waste in the other rests and becomes safe, soil-like compost.",
+    "Bezwada Wilson, born in Karnataka to a family made to do this work, has led a movement since the 1990s to end it.",
+    "Engineers in Kerala built a robot named Bandicoot that goes down a manhole to clear it, so that no person has to."
+   ],
+   "perspectives": [
+    {
+     "who": "Some older people in villages, as recorded by Diane Coffey and Dean Spears in their 2017 book 'Where India Goes'",
+     "explanation": "Going in the open fields, far from the house, feels cleaner than keeping a pit of waste next to the kitchen. And a pit must one day be emptied, which caste rules made a task nobody in the family would do."
+    },
+    {
+     "who": "Public health workers",
+     "explanation": "When a village was small and fields were wide, the open field did less harm. In a crowded village, germs from the fields reach every child by flies, feet and water. A pit toilet that rests before emptying holds safe compost."
+    }
+   ],
+   "art": "Three linked scenes: a brick drain in an ancient Indus city street, a twin-pit toilet with one pit resting, and a small robot being lowered into a manhole while a worker stands safely above.",
+   "context": "This card explains why toilet access matters for health, safety and fairness, and names the people who have paid for its lack."
+  },
+  {
+   "concept": "Is body waste really waste? For many living beings it is food",
+   "status": "idea",
+   "definition": "Waste is what one living being has no more use for. The same material is food or building material for others, so whether something is waste depends on who is asked.",
+   "description": "Stool and urine are dangerous to the person next door, because of the germs. They are also rich in exactly what plants need to grow. Follow what happens outdoors. A dung beetle rolls a ball of dung away and lays an egg in it, and the young beetle eats their way out. Bacteria and fungi in soil break stool down in months into crumbly, harmless compost. Plant roots take up the nitrogen and phosphorus that urine carries. Farmers across Asia used composted human waste on fields for centuries. Today some towns turn sewage into cooking gas and fertiliser. The danger is real, and the value is real. The skill lies in keeping the germs away from mouths while giving the rest back to the soil.",
+   "examples": [
+    "Cow dung is dried for fuel, mixed into floors and fields, and fed into gobar gas plants that make cooking gas.",
+    "An earthworm's waste is so good for plants that gardeners buy it by the bag.",
+    "Scientists test a city's sewage to find out which illnesses are going round. Mumbai's sewage has long been checked for the polio virus."
+   ],
+   "perspectives": [
+    {
+     "who": "Sanitary engineers since the 1800s",
+     "explanation": "Human waste is a hazard first. The great gain in health came from flushing it far away from people as fast as possible. Any reuse must come after the germs are destroyed."
+    },
+    {
+     "who": "Ecologists, and farmers who compost",
+     "explanation": "Nature has no rubbish heap. Everything one being lets go of is taken up by another. Flushing nutrients into rivers pollutes the water and starves the soil. A well-made composting toilet does both jobs."
+    },
+    {
+     "who": "Valerie Curtis, a scientist in London who studied disgust",
+     "explanation": "The strong 'ugh' we feel at stool is not foolish. It is an old protection that keeps people and other animals away from things that carry disease. It should be respected and also understood."
+    }
+   ],
+   "art": "A circle: a toilet, a resting compost pit, crumbly soil, a ragi plant, a plate of food and a child, with a dung beetle rolling a ball beside the path.",
+   "context": "This card asks if waste is really waste, and gives three honest views of the same material."
+  },
+  {
+   "concept": "Do curd and other fermented foods help the gut? The evidence is mixed",
+   "status": "debated",
+   "definition": "Fermented foods are foods changed by bacteria or yeasts, such as curd, idli batter and kanji. Probiotics are live microbes taken in the hope that they improve health. How much they help a healthy gut is debated.",
+   "description": "Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach. Science has tested the idea, with mixed results. Some particular bacteria, given in measured doses, shorten diarrhoea in children by about a day. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes. So 'curd is good for the gut' is neither proved nor disproved as a general rule.",
+   "examples": [
+    "Steaming idlis kills the microbes in the batter. The idli is still easy to digest, because the microbes have already begun breaking the food down.",
+    "Curd is a good food for other reasons too. It has protein and calcium."
+   ],
+   "perspectives": [
+    {
+     "who": "Ayurvedic tradition and many Indian families",
+     "explanation": "Buttermilk and curd in the right season and amount are held to strengthen digestion. Generations of experience stand behind the practice."
+    },
+    {
+     "who": "Scientists who have reviewed the trials of probiotics",
+     "explanation": "A few named bacteria help in a few conditions. For healthy people, the benefit of probiotic drinks and pills is unproved, and advertising runs far ahead of the evidence."
+    },
+    {
+     "who": "Scientists who study gut bacteria and fibre",
+     "explanation": "Feeding the bacteria you already have, with fibre from many kinds of plants, may matter more than swallowing new ones. A small study at Stanford University in 2021 found fermented foods increased the variety of gut microbes, and it needs repeating."
+    }
+   ],
+   "art": "A clay pot of curd, a plate of idlis and a tumbler of buttermilk, with a question mark and a zoom-in showing a few new microbes passing a crowd of resident ones.",
+   "context": "This card looks at a much-loved Indian belief about curd and the gut, and says honestly what trials have and have not found."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Cholera and many other gut illnesses spread through water and food carrying traces of stool. They do not spread through bad smells.",
+   "evidence": "In 1854 John Snow mapped the cholera deaths in one part of London and traced them to a single water pump. In 1883 and 1884 Robert Koch, working in Egypt and Kolkata, found the bacteria in patients and in a pond used for drinking. Towns that cleaned their water saw cholera vanish."
+  },
+  {
+   "text": "The gut passes gas every day, and this is a sign that gut bacteria are at work.",
+   "evidence": "Gas collected in careful studies is mostly made by bacteria in the large intestine as they break down fibre. Healthy people pass gas about 10 to 20 times a day. Beans, chana and cabbage produce more because they carry kinds of fibre the bacteria feed on well."
+  },
+  {
+   "text": "Urine in a healthy bladder carries very few germs, and it is mostly water.",
+   "evidence": "Laboratory tests show urine is about 95 parts water in 100, with dissolved waste and salts. Very sensitive tests have found small numbers of bacteria even in healthy bladders, which corrected the older claim that urine is completely germ-free."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Stool that stays in the body poisons the blood, so the gut should be flushed out with special cleanses.",
+   "who": "Many doctors around 1900, including the London surgeon Arbuthnot Lane, and sellers of 'detox' and colon-cleansing products today",
+   "for": "Constipated people often feel tired, heavy and headachy, and feel better after emptying. It seemed that poisons must be leaking from the stool into the blood.",
+   "against": "By the 1920s tests had found no such poisons in the blood. The tired, heavy feeling comes from the stretching of the gut and passes when it empties. The liver and kidneys clear real wastes. Cleanses can upset the body's salts and harm the gut wall.",
+   "status": "rejected",
+   "context": "This old idea is still used to sell products. It is here so that families can recognise it."
+  },
+  {
+   "claim": "Children who grow up too clean get more allergies, because their bodies never meet enough microbes.",
+   "who": "David Strachan in 1989, and Graham Rook, who revised the idea in 2003",
+   "for": "Strachan found that children with more older brothers and sisters had less hay fever. Children raised on farms, around animals and soil, have fewer allergies in many studies.",
+   "against": "Later work points to missing contact with harmless microbes from soil, animals and other people. It does not point to washing hands. Handwashing after the toilet removes dangerous germs and has not been linked to allergies. So the first, simple form of the idea is no longer held.",
+   "status": "debated",
+   "context": "This seems to argue against washing hands. It is here to show how scientists refined an idea so that both findings fit."
+  },
+  {
+   "claim": "A child with constipation mainly needs more fibre and more water.",
+   "who": "Common advice in homes and many clinics",
+   "for": "Low fibre and low water do lead to hard stools, and children who eat well-balanced meals have less constipation.",
+   "against": "In 2014 the European and North American societies of children's stomach doctors reviewed the trials. They found no good evidence that fibre or water beyond a normal healthy amount cures constipation once it has set in. Unhurried toilet routines and, where needed, medicine that softens stool work better. Then normal fibre and water keep it away.",
+   "status": "debated",
+   "context": "This matters because families can blame a child's eating when the child needs a doctor's help to break the circle of holding."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Fibre gives your body no food, and you need it. So what does 'useful' mean for something you eat?",
+   "kind": "deep",
+   "hint": "Think about what you measured in the Soak Test, and about who else in your gut is eating."
+  },
+  {
+   "q": "A quarter to a half of the solid part of stool is bacteria who lived inside you. When they leave, is a part of you leaving?",
+   "kind": "deep",
+   "hint": "Ask what those bacteria were doing while they were inside, and if you could have managed without them."
+  },
+  {
+   "q": "Your gut has its own nerve cells and runs its waves without asking your brain. Does your gut make decisions? What would count as deciding?",
+   "kind": "deep",
+   "hint": "Think about what the gut senses, what it does about it, and how that differs from, or matches, what you do when you decide."
+  },
+  {
+   "q": "The same stool is a danger to a neighbour, food to a beetle and fertiliser to a field. Is 'waste' a kind of thing, or a point of view?",
+   "kind": "deep",
+   "hint": "Try the question on a fallen leaf, a peel and an old newspaper."
+  },
+  {
+   "q": "Everybody passes stool and urine every day, and almost nobody talks about it. Where does that silence come from, and whom does it harm?",
+   "kind": "big",
+   "hint": "Think about a child with constipation, a girl at a school with no working toilet, and the people who clean."
+  },
+  {
+   "q": "A toilet that one person uses protects everybody else's water and food. So is a toilet a private thing or a shared thing, and who should pay for it?",
+   "kind": "big",
+   "hint": "Follow the five routes that germs take, and count how many households they cross."
+  },
+  {
+   "q": "For centuries the work of cleaning toilets was forced on certain families, and the people who did it were treated as unclean. Who was really keeping whom clean?",
+   "kind": "big",
+   "hint": "Ask what would have happened to a town's health without that work."
+  },
+  {
+   "q": "Disgust at stool protects us from disease. It has also been turned against people. How can you tell when a feeling of disgust is protecting you and when it is being unfair?",
+   "kind": "big",
+   "hint": "Ask what the disgust is aimed at: a thing that carries germs, or a person."
+  },
+  {
+   "q": "Your body tells you when to drink, when to pass urine and when to pass stool. When is it wise to obey the body at once, and when is it right to make it wait?",
+   "kind": "big",
+   "hint": "Think of times when you held on for a good reason, and what it cost. Then think about doing that every day."
+  }
+ ],
+ "story": {
+  "title": "Where the Pipe Ends",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village school near Mandya in Karnataka. Bhagya, Imran, Lakshmamma, Shobha miss and Ajji are imagined. What is real: children who avoid a school toilet often stop drinking and get headaches and dark urine, germs from stool travel by flies, feet and water, and waste in a resting pit becomes safe compost after about two years. The view that fields are cleaner than a toilet near the house is one that researchers have recorded in many villages.",
+  "text": [
+   "Bhagya was nine, and for three weeks her steel water bottle had come home from school as full as it left.",
+   "Nobody noticed except Lakshmamma, who swept the school. She noticed things. That was most of her work.",
+   "On a hot Thursday she found Bhagya on the back step at lunch break, with her head on her knees.",
+   "'Headache?' said Lakshmamma. 'And you have not drunk since morning. And you will not, because if you drink you will have to go, and you do not want to go.' She nodded towards the girls' toilet at the end of the yard. The latch was broken and the floor was wet.",
+   "Bhagya said nothing. It was all true.",
+   "Imran, a boy from her class, was kicking a stone nearby. 'Just go behind the wall,' he said. 'That is what the boys do.'",
+   "'Come here, both of you,' said Lakshmamma. She turned her broom upside down and drew in the dust with the handle. First a circle. 'A mouth.' Then a long wavy line. 'The food tube. Seven, eight metres, all folded up inside you. Shobha miss taught you that.' The line ended in a dot. 'And here it comes out. Now tell me, does the tube end there?'",
+   "'Yes,' said Imran.",
+   "Lakshmamma kept drawing. From the dot she drew a pan, then a pipe, then a square. 'Toilet. Pipe. Pit. In the pit, small living things too small to see break it all down. After two years of resting, what is in there is like soil. It goes on a field.' She drew a plant. 'Ragi.' From the plant she drew a line that curved all the way back up to the first circle. 'And the ragi goes into a mouth.'",
+   "She tapped the long loop. 'This is all one tube. The part inside you is the short part. The toilet is part of your gut. So is the pit. So is the field.'",
+   "Imran looked at the wall where the boys went. 'What about behind the wall?'",
+   "Lakshmamma drew a shorter line from the dot. A fly. A foot. A puddle running to the tank after rain. Each line went straight to the mouth, with no pit and no two years. 'That is a tube too,' she said. 'A fast one. It carries the germs along with it.'",
+   "Bhagya lifted her head. 'My Ajji says a toilet near the house is dirty. She says the fields were clean enough when she was small.'",
+   "'Your Ajji is right about when she was small,' said Lakshmamma. 'Forty houses, wide fields, and the sun did the cleaning. Now there are four hundred houses and the same fields. The fast tube got very crowded.'",
+   "She leaned on her broom. 'Shall I tell you something? When I carry the bucket to that toilet, people look away. Some will not take water from my hand. But think about my drawing. I am looking after a part of every child's gut. The part they would rather forget they have.'",
+   "Nobody had ever said anything like that to Bhagya. She looked at the loop in the dust. Her own body was in it, and the toilet, and the ragi mudde she had eaten last night, and Lakshmamma's bucket.",
+   "'If the toilet is part of everybody's gut,' she said slowly, 'then a broken latch is like... everybody having a stomach ache.'",
+   "'A stomach ache that only you feel,' said Lakshmamma. 'That is the trouble with it.'",
+   "Imran scuffed the short, fast line with his toe until it was gone. Then he looked embarrassed, as if he had been caught agreeing.",
+   "'Drink,' said Lakshmamma to Bhagya, and held out the steel bottle. 'I will stand at the door today. Tomorrow we will ask Shobha miss about the latch.'",
+   "Bhagya drank half the bottle. The water was warm and tasted of steel, and it was the best thing she had drunk in three weeks.",
+   "On the way to the toilet she turned round. 'Lakshmamma, if it is everybody's gut, why is it only your job?'",
+   "Lakshmamma did not answer straight away. She looked at the drawing for a while. 'That,' she said, 'is a question I would like to hear you ask in class.'"
+  ],
+  "epiphany": "The food tube does not stop at the body. It runs on through the toilet, the pit and the field and back to a mouth, so a toilet and the person who cleans it are looking after everyone's health.",
+  "ask": [
+   "Bhagya asked why it is only Lakshmamma's job. What would you answer?",
+   "Bhagya's Ajji said the fields were clean enough when she was small. What had changed, and what had stayed the same?",
+   "Is there a place in your own day where you hold on or do not drink? What would need to change?"
+  ],
+  "art": [
+   "A girl sitting on a school step with her head on her knees and a full steel water bottle beside her, while a woman with a broom looks at her kindly.",
+   "A loop drawn in the dust with a broom handle: a mouth, a wavy tube, a toilet, a pit, a ragi plant and back to the mouth, with a shorter line through a fly and a puddle.",
+   "A girl drinking from a steel bottle while the woman with the broom stands by a toilet door."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the mid-1800s, most doctors in Europe and many in India held that illnesses such as cholera spread through bad-smelling air. It was a reasonable belief, because sickness was worst where the stench was worst. In 1854 John Snow, a London doctor, marked each cholera death on a street map and found them clustered round one water pump. He argued that something in water fouled by sewage was the cause. In the same year Filippo Pacini in Italy saw comma-shaped bacteria in the guts of people who had died, and was ignored. In 1883 and 1884 Robert Koch grew the same bacteria from patients in Egypt and Kolkata. In 1959 Sambhu Nath De in Kolkata showed how they harm: they make a poison that causes the gut to pour out water. In 1971 Dilip Mahalanabis proved in refugee camps near the Bangladesh border that a drink of sugar, salt and water could replace that loss. Fewer than 4 in 100 of his patients died, where about 30 in 100 had been dying.",
+  "who": "John Snow, Filippo Pacini, Robert Koch, Sambhu Nath De, Dilip Mahalanabis",
+  "when": "1854 to 1971",
+  "wrong_idea": "Gut illnesses such as cholera are carried by bad air. It was believable because the places with the worst smells, where sewage lay in the open, were also the places with the most illness."
+ },
+ "roots": {
+  "context": "You have learned what fibre, water and good habits do for the gut and bladder. Now we ask what the body's waste tells us about who we are and how the world is joined together.",
+  "deep_truth": {
+   "truth": "In the Soak Test, the sugar vanished into the water and held none of it back. The isabgol swelled and held nearly all of it. Your body takes sugar into the blood and cannot take in the husk at all. Yet the husk is what keeps water in the stool and gives the gut wall something to push. So the part of food that never becomes part of you still does work that you need.",
+   "habit": "We sort food into 'nutrients', which count, and 'roughage' or 'waste', which does not. That sorting measures food only by what enters the blood. The test shows a material doing a needed job by staying out.",
+   "evidence": "After 20 minutes, almost all the water poured back out of the sugar tumbler, and almost none could be poured from the isabgol tumbler. Fibre behaves in the gut as the isabgol did in the tumbler."
+  },
+  "three": {
+   "who_am_i": "Things pass through you all day: water, food, and the worn parts of your own blood. Some of what does you the most good never becomes you at all. So you are less like a container that keeps things and more like a place that things move through. Asking 'who am I?' includes asking what you let go of.",
+   "what_is_life": "What leaves your body is food for bacteria, beetles, fungi and roots. What they let go of becomes soil, and the soil becomes ragi and rice. A living being cannot be drawn as a box with an arrow going in and an arrow going out to nowhere. The arrow going out is always an arrow going in for someone else.",
+   "what_is_this_world": "Germs from one person's stool reach another person's mouth by five routes, and soap and toilets block them. This shows that no household is sealed off. The world has no place called 'away'. Whatever is flushed, thrown or let go arrives somewhere and comes back by some path."
+  },
+  "thread": "You found that the undigested part of food does a job, and that stool is mostly water, bacteria and your own worn-out cells. Then you followed waste out of the body, to germs, soil and crops. Each step showed the same thing: what looks like an end is a handing on. Consciousness is the ground from which eater, eaten and soil all arise, and the passing of food and waste is that one ground moving through its own forms. The handing on is measured science. The last sentence is a way of understanding it that many scientists do not share, and their view is below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad 3.10.6",
+    "teaching": "At the end of the teaching on food, the one who has understood sings: I am food, I am food, I am food. I am the eater of food, I am the eater of food, I am the eater of food.",
+    "link": "The lesson found that your waste feeds bacteria, beetles and fields, and the fields feed you. In plain science, every living being is both an eater and food for others. The Upanishad takes this further and says the one who sees it knows what they are."
+   },
+   {
+    "source": "Charaka Samhita, Sutrasthana, chapter 7",
+    "teaching": "A person should not hold back the natural urges of the body, among them the urge to pass urine, to pass stool, to sneeze, to drink when thirsty and to sleep. Holding each one back is said to bring its own illness.",
+    "link": "The lesson found the same for two of these: held stool hardens and held urine lets germs grow. The old text reached the advice by long observation, without knowing about water uptake or bacteria. Its claims about the other urges have not all been tested."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988, the chapter on roses and garbage",
+    "teaching": "Look deeply at a rose and you see that in a few days it will be garbage. Look deeply at garbage and you see that in a few months it can be a rose. The two need each other. He calls this 'interbeing'.",
+    "link": "A resting compost pit turns stool into soil in about two years, and soil into grain in one season. That is the same turn, measured. The teaching asks us to feel no disgust at one end of the turn, and science adds that the germs must first be made safe."
+   }
+  ],
+  "science": [
+   {
+    "text": "The nitrogen, phosphorus and carbon in living bodies are passed round and round between living beings, soil, water and air. No living being makes these atoms or uses them up.",
+    "status": "settled"
+   },
+   {
+    "text": "Gut bacteria affect health well beyond the gut. How far, and in what ways, is being studied and argued over.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Sanitary engineers, and Valerie Curtis, who studied disgust",
+   "view": "It is true that atoms cycle. But for human health the safest way to treat stool is as a hazard to be kept strictly apart from people. Separation, and not a feeling of oneness with waste, is what ended cholera in cities. Disgust is a protection that serves all animals well. Calling waste 'food for others' is fine for a compost heap and risky as a guide to living."
+  },
+  "practice": {
+   "title": "Listen to the two signals",
+   "mins": 3,
+   "say": "Sit comfortably and put a hand on your lower belly. Take three slow breaths. Now ask your body two quiet questions. Am I thirsty? Do I need the toilet, even a little? Do not answer from habit. Wait and feel. Whatever your body says, thank it for telling you, and do what it asks. Try this again after breakfast tomorrow.",
+   "kid": "Put a hand on your lower tummy. Take three slow breaths. Ask your body: am I thirsty? Do I need the toilet? Wait for the answer. Then do what your body asks."
+  },
+  "ask": [
+   "What else in your life does a needed job without ever becoming 'yours'?",
+   "If nothing can be thrown 'away', where does the thing you last threw away go next?",
+   "Your body sends you signals all day. Which ones do you usually obey, and which do you usually ignore?"
+  ],
+  "art": "A child sitting quietly with a hand on her belly, and a faint loop passing through her body, down into the soil, up through a ragi plant and back to her plate."
+ },
+ "open_questions": [
+  {
+   "q": "How much do gut bacteria affect mood, weight and health outside the gut?",
+   "why_open": "Studies in mice show strong effects. In people the findings are weaker and often disagree, and it is hard to tell if a change in bacteria causes an illness or is caused by it."
+  },
+  {
+   "q": "Do toilets alone make children grow taller and healthier?",
+   "why_open": "Places with more open defecation have shorter children, which suggested a strong link. But large trials in Bangladesh, Kenya and Zimbabwe that gave families toilets and handwashing stations found little change in growth. Scientists are still working out why, and what else is needed."
+  },
+  {
+   "q": "Which fermented foods and live bacteria really help a healthy gut, and for whom?",
+   "why_open": "Each product carries different microbes, people's own gut communities differ, and most trials are small. No general rule has stood up yet."
+  },
+  {
+   "q": "Is the gut's nerve network doing something that deserves to be called thinking?",
+   "why_open": "It senses, adjusts and keeps rhythms without the brain. Scientists disagree about what word fits, partly because science has no agreed definition of thinking or of mind."
+  },
+  {
+   "q": "What is the safest and fairest way to deal with human waste in a crowded, water-short country?",
+   "why_open": "Sewers use a great deal of water and money. Pits and composting toilets save both and need care and emptying. Engineers, health workers and communities are still testing which designs people will really use and maintain."
+  }
+ ],
+ "sources": [
+  "science: Standard physiology of the large intestine, bladder and water balance as given in medical textbooks.",
+  "science: C. Rose and colleagues, 2015, review of the make-up of human stool and urine.",
+  "science: Ken Heaton and Stephen Lewis, 1997, the Bristol stool chart. William Bayliss and Ernest Starling, 1899, on the movements of the intestine. Michael Gershon, 'The Second Brain', 1998.",
+  "science: Denis Burkitt and Hugh Trowell on fibre, 1970s. Andrew Reynolds and colleagues, The Lancet, 2019, on fibre and health.",
+  "science: Guidelines on constipation in children from the European and North American societies for children's gastroenterology, 2014.",
+  "science: Edmund Wagner and Joseph Lanoix, 1958, on routes of spread. Stephen Luby and colleagues, The Lancet, 2005, on soap in Karachi. Heinz Valtin, 2002, on the eight-glass rule. Dov Sikirov, 2003, on posture.",
+  "science: Sambhu Nath De, 1959, on cholera toxin. Dilip Mahalanabis and colleagues, 1973, on oral rehydration in refugee camps.",
+  "science: World Health Organization and UNICEF figures on sanitation and on child deaths from diarrhoea. Diane Coffey and Dean Spears, 'Where India Goes', 2017.",
+  "texts: Taittiriya Upanishad 3.10.6. Charaka Samhita, Sutrasthana, chapter 7. Thich Nhat Hanh, 'The Heart of Understanding', 1988.",
+  "founder: DeepKids philosophy, writing rules and the combined rules file."
+ ],
+ "playtest": {
+  "note": "Deep fields only. Both board points are taught by named cards: 'Why regular bowel movements matter' and 'Seven habits that keep the digestive and excretory organs healthy'. The words stool, urine, anus and bowel movement are used plainly and explained, with the family words poo and wee given once. Nothing in the lesson asks a child to report on their own toilet habits to anyone but themselves. The card on sanitation names caste-based forced cleaning factually. A later helper should keep that tone and aim no joke or game at any person or body.",
+  "main_investigation": "The Soak Test: which food holds on to water? Put half a tumbler of water (100 millilitres, measured with the same cup each time) into each of four steel tumblers. Add 1 teaspoon of sugar to the first, 1 tablespoon of puffed rice to the second, 1 tablespoon of rolled oats or of bran sifted from whole wheat atta to the third, and 1 teaspoon of isabgol husk or sabja seeds to the fourth. The child predicts which will give back the most and the least water, with a reason. Stir each, wait 20 minutes, then pour each through a tea strainer into the measuring cup for one minute and note how much water comes out. Do the whole test twice, because one try can be a fluke. Expected: nearly all the water returns from the sugar, most from the puffed rice, less from the oats, and almost none from the isabgol or sabja, which have become a gel. Backup: if there is no isabgol or sabja, use chia seeds, or soak a tablespoon of methi seeds for an hour instead of 20 minutes. Works in any season. Do not let children swallow dry isabgol.",
+  "verify": [
+   "About 9 litres of liquid entering a grown-up's gut daily, about 1.5 litres reaching the large intestine, and about 100 to 150 millilitres leaving in stool.",
+   "Stool about 75 parts water in 100, and bacteria a quarter to a half of the solid part.",
+   "Red blood cells lasting about four months, and the colourings of stool and urine coming from their breakdown.",
+   "Fibre per 100 grams: whole wheat atta about 11 grams, maida about 3, ragi about 11, polished white rice about 3. About 20 to 25 grams a day for a child of nine.",
+   "A teaspoon of isabgol holding about half a tumbler of water.",
+   "Denis Burkitt and Hugh Trowell in Uganda. Reynolds and colleagues 2019: 185 studies, 25 to 29 grams a day.",
+   "Bayliss and Starling 1899. Michael Gershon 1998. Hundreds of millions of nerve cells in the gut wall.",
+   "Bristol stool chart, Heaton and Lewis, 1997.",
+   "About one child in ten having constipation at some time. The link between constipation and bladder trouble in children.",
+   "Bladder size of about 300 millilitres at nine years and 400 to 600 in grown-ups. Four to seven urinations a day.",
+   "About 8 girls in 100 and 2 boys in 100 having a urinary infection in childhood.",
+   "Heinz Valtin 2002. Dov Sikirov 2003: 28 people, squatting less than half the time.",
+   "Wagner and Lanoix 1958. Stephen Luby, Karachi, 2005, about half as much diarrhoea.",
+   "Home ORS recipe: 6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water.",
+   "Dilip Mahalanabis 1971 and the death rates quoted. Sambhu Nath De 1959. Pacini 1854. Koch 1883 to 1884. John Snow 1854.",
+   "About 350 crore people without safely managed sanitation. More than 4 lakh deaths of children under five from diarrhoea each year.",
+   "Indus valley toilets and drains about 4,500 years ago at Mohenjo-daro and Lothal.",
+   "Laws of 1993 and 2013 against manual scavenging. Bezwada Wilson. Bindeshwar Pathak's twin-pit toilet of 1970 and the two-year resting time. The Bandicoot robot from Kerala.",
+   "Coffey and Spears 2017 on views of toilets in villages.",
+   "Sewage testing for polio in Mumbai.",
+   "The 2021 Stanford study of fermented foods and gut microbe variety. Trials of particular bacteria shortening diarrhoea by about a day.",
+   "Arbuthnot Lane and the idea of self-poisoning. David Strachan 1989 and Graham Rook 2003.",
+   "The 2014 guideline finding on fibre and fluids in childhood constipation.",
+   "Gas passed 10 to 20 times a day. Urine about 95 parts water in 100, and the finding of bacteria in healthy bladders.",
+   "Large trials in Bangladesh, Kenya and Zimbabwe on toilets and child growth.",
+   "Taittiriya Upanishad 3.10.6. Charaka Samhita Sutrasthana chapter 7. Thich Nhat Hanh's 'The Heart of Understanding', the roses and garbage chapter."
+  ],
+  "flashcard_words": [
+   "gut", "stool", "urine", "anus", "bowel movement", "excretion", "digestive organs", "excretory organs", "large intestine", "rectum", "kidney", "bladder", "bacteria", "cell", "red blood cell", "liver", "fibre", "gel", "isabgol", "whole grain", "maida", "pulses", "muscle", "urge", "nerve cell", "regular", "constipation", "diarrhoea", "infection", "germ", "soap", "ORS", "thirst", "sanitation", "toilet", "sewer", "compost", "nitrogen", "fermented food", "probiotic", "disgust"
+  ]
+ }
+}

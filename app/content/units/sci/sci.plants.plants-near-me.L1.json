@@ -1,0 +1,544 @@
+{
+ "id": "sci.plants.plants-near-me.L1",
+ "title": "Plants near me: plants of land and water, and plants that heal",
+ "level": 1,
+ "summary": {
+  "text": "Every plant needs water. So why does a drop of water roll straight off a cabbage leaf, as if the leaf did not want it? In this lesson you test kitchen leaves with drops of water. You meet the plants that live near you on land and in water: tulsi, neem, banyan, coconut, grass, lotus and water hyacinth. You find out which plants families use for healing, what is safe, and how to look after a plant as a living being.",
+  "art": "A round drop of water sitting like a bead on a cabbage leaf, beside a palak leaf with a flat wet patch."
+ },
+ "intro": {
+  "hook": "Look out of your window or door. Count every plant you can see in one minute. Count the big trees, the plants in pots, and the tiny ones growing in cracks. Did anyone plant the ones in the cracks?",
+  "text": "Plants are the quietest neighbours you have. Some stand in soil, some float on ponds, and some grow out of walls where no one put them. People eat them, sit in their shade and use them when someone is ill. Today you will get to know the plants near your home, and you will test how their leaves deal with water.",
+  "art": "A view from a window showing a coconut tree, a tulsi pot on a ledge, grass by the road and a tiny plant growing from a crack in a wall."
+ },
+ "outcomes": [
+  "I can name five plants that grow on land near me and two that grow in water.",
+  "I can say how a water plant such as the lotus is built for living in water.",
+  "I can test leaves with drops of water and tell which leaves push water away.",
+  "I can name four plants that families use for healing, and say the safety rule: never taste or use a plant unless a grown-up who knows the plant says yes.",
+  "I can look after a plant by checking light, soil and water.",
+  "I can speak of a plant as a living being who senses and responds."
+ ],
+ "explanations": [
+  {
+   "concept": "Plants live almost everywhere near us",
+   "status": "defined",
+   "definition": "A plant is a living being who makes their own food from light, air and water, and who mostly stays rooted in one place.",
+   "description": "Plants are in the park and in pots. They are also in places nobody planned: a crack in the pavement, a gap in a wall, the edge of a drain, a roof gutter. Wind, water, birds and ants carry seeds, and a seed starts to grow wherever there is a little soil, water and light. Some plants near you were planted by people. Many planted themselves.",
+   "examples": [
+    "A peepal seedling growing high on a building came from a seed in a bird's droppings.",
+    "The soft green carpet on a damp wall is moss, made of thousands of tiny plants.",
+    "Grass comes up between paving stones within days of the first rain."
+   ],
+   "perspectives": [
+    {
+     "who": "Gardeners and farmers",
+     "explanation": "They call a plant who grows where they did not want one a weed, and they pull such plants out. For them, the place decides the name."
+    },
+    {
+     "who": "People who study wild plants in cities",
+     "explanation": "They point out that the same uninvited plants feed bees and butterflies, hold soil together and cool hot streets. For them, there is no such thing as a weed, only a plant with no invitation."
+    }
+   ],
+   "art": "A city wall with a small peepal growing from a crack, moss at the base and grass between paving stones, each circled.",
+   "context": "This card asks you to notice every plant near your home, including the ones that nobody planted."
+  },
+  {
+   "concept": "Land plants stand in soil: tulsi and neem",
+   "status": "defined",
+   "definition": "A land plant is a plant whose roots grow in soil. The roots hold the plant in place and take in water.",
+   "description": "Tulsi is a small, bushy plant with a strong, sweet smell. Many Indian homes keep tulsi in a pot. Neem is a tall tree with thin, saw-edged leaves that taste very bitter. Both have roots in soil, a stem that holds them up and leaves that face the light. One is knee-high and lives a few years. The other grows taller than a house and can live for more than a hundred years.",
+   "examples": [
+    "Rub a tulsi leaf gently and smell your fingers.",
+    "Under a neem tree at noon, the air feels cooler than on the open road.",
+    "Curry leaf, hibiscus and jasmine are land plants found near many homes in South India."
+   ],
+   "perspectives": [],
+   "one_view": "That land plants root in soil is plain to see. How each part works is taught in other lessons on plant parts.",
+   "art": "A small tulsi in a clay pot beside a tall neem tree, with their roots shown under the soil.",
+   "context": "This card introduces two land plants that many Indian children can find near home."
+  },
+  {
+   "concept": "A banyan grows roots from the branches and becomes many trunks",
+   "status": "defined",
+   "definition": "A banyan is a kind of fig tree. Roots grow down from the branches, reach the ground and thicken into new trunks.",
+   "description": "Thin brown ropes hang from a banyan's branches. They are roots that begin in the air. When a hanging root touches the soil, the root grows thick and woody and holds up the branch like a pillar. Then the branch can grow longer. Over many years one banyan can look like a whole forest. Thimmamma Marrimanu, a banyan in Andhra Pradesh, spreads over about two hectares. That is larger than two football fields.",
+   "examples": [
+    "The banyan is India's national tree.",
+    "Village meetings and weekly markets are often held in a banyan's shade.",
+    "Birds, bats, squirrels and monkeys come to eat the small red figs."
+   ],
+   "perspectives": [],
+   "one_view": "How a banyan spreads by roots from the branches has been watched and measured, and is agreed.",
+   "art": "A wide banyan with many hanging roots, some thin and loose and some thick as pillars reaching the ground.",
+   "context": "This card shows a land plant who breaks the rule that roots grow only under the ground."
+  },
+  {
+   "concept": "A coconut palm grows near the sea, and the seed can travel by water",
+   "status": "defined",
+   "definition": "A coconut palm is a tall tree with no branches and a crown of long leaves at the top. The coconut is the palm's fruit, with one large seed inside.",
+   "description": "Coconut palms grow well in the sandy soil of the coasts of Kerala, Tamil Nadu, Karnataka and Goa. A coconut has a thick coat of dry fibre with air trapped in it. So a coconut floats. A coconut that falls into the sea can drift for weeks, land on another beach and sprout there. People use every part: the water and the white flesh as food, the fibre for rope, the shell for ladles and the leaves for roofs.",
+   "examples": [
+    "Shake a ripe coconut and hear the water inside. That water is food for the baby plant.",
+    "Coir, the rope and matting made from coconut fibre, is an old craft of Kerala."
+   ],
+   "perspectives": [],
+   "one_view": "That coconuts float and can sprout after a sea journey has been tested, and is agreed.",
+   "art": "A coconut palm leaning over a beach, with one coconut floating on a wave and another sprouting on the sand.",
+   "context": "This card shows a land plant whose seed is built to travel across water."
+  },
+  {
+   "concept": "Grass grows from the bottom, so being eaten does not stop it",
+   "status": "defined",
+   "definition": "Grasses are plants with long, narrow leaves and jointed stems. A grass leaf grows from its base, near the ground.",
+   "description": "Most plants grow at their tips. If a goat bites off the tip, that shoot stops. A grass leaf grows from the bottom. So when a cow eats the top, the leaf keeps coming up from below. That is how grass can feed so many animals and still cover the ground. Grass looks small, but the grass family feeds most of the world. Rice, wheat, ragi, jowar, maize and sugarcane are all grasses. So is bamboo, the tallest grass of all.",
+   "examples": [
+    "A cut lawn is green again in a week.",
+    "The rice in your idli and the ragi in your mudde both came from grasses."
+   ],
+   "perspectives": [],
+   "one_view": "Where a grass leaf grows from, and which food plants are grasses, has been studied and is agreed.",
+   "art": "A cow grazing on grass, with a zoomed-in picture of one grass leaf showing an arrow of growth at its base.",
+   "context": "This card shows why the most stepped-on plant near you is one of the most important."
+  },
+  {
+   "concept": "Water plants are built for water: the lotus",
+   "status": "defined",
+   "definition": "A water plant is a plant who lives in a pond, a lake or a slow river. Some are rooted in the mud at the bottom, and some float freely.",
+   "description": "A lotus is rooted in the mud under a pond. The leaves and flowers stand on long stalks at the top of the water. Mud under water has almost no air, and roots need air. So lotus stalks have hollow tubes running through them. Air goes in at the leaf and travels down the tubes to the roots. The lotus is India's national flower.",
+   "examples": [
+    "Slices of lotus stem, sold in markets as kamal kakdi or thamarai thandu, show a ring of round holes. Those holes are the air tubes.",
+    "Water lilies, whose leaves lie flat on ponds, carry air to their roots in the same way."
+   ],
+   "perspectives": [],
+   "one_view": "The air tubes of the lotus can be seen in any cut stalk, and how they work is agreed.",
+   "art": "A pond cut open from the side: lotus roots in mud, long stalks with hollow tubes, and leaves and a pink flower at the surface, with arrows of air going down.",
+   "context": "This card shows how a plant rooted under water gets air to the roots."
+  },
+  {
+   "concept": "A lotus leaf pushes water off and stays clean",
+   "status": "defined",
+   "definition": "A waxy leaf is a leaf with a thin coat of wax on the surface. Water does not stick to wax.",
+   "description": "Pour water on a lotus leaf, and the water gathers into bright round drops and rolls away. The leaf has a wax coat, and the wax is laid over tiny bumps, far too small to see. A drop sits on the tips of the bumps and hardly touches the leaf. As the drop rolls, it picks up dust and carries it off. So the leaf stays dry and clean, and light and air can reach it. A cabbage leaf has a wax coat that works in a similar way.",
+   "examples": [
+    "Colocasia leaves, called seppankizhangu or arbi leaves, also make water run about in shining beads.",
+    "Wilhelm Barthlott, a plant scientist in Germany, studied these bumps under a powerful microscope and in 1997 named this the 'lotus effect'. Paints and cloths that clean themselves in rain now copy it."
+   ],
+   "perspectives": [
+    {
+     "who": "The Bhagavad Gita, chapter 5, verse 10",
+     "explanation": "The Gita uses this leaf as a picture. A person who works without clinging to the results stays untouched by wrong, as a lotus leaf is untouched by water. People had watched this leaf closely long before microscopes."
+    }
+   ],
+   "art": "A large lotus leaf with round silver drops of water rolling towards its centre, one drop carrying specks of dust.",
+   "context": "This card explains what you saw in the Rolling Drop Test: some leaves are built to push water away."
+  },
+  {
+   "concept": "Water hyacinth floats, spreads fast and changes a pond",
+   "status": "defined",
+   "definition": "Water hyacinth is a floating water plant with shiny green leaves, swollen spongy stalks full of air, and pale purple flowers.",
+   "description": "Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water. Water hyacinths came from South America and were brought to India in the late 1800s for their flowers. Here they found warm water and few animals who eat them. They can double their number in about two weeks. A thick mat shuts out light and air from the pond below, and fish and other water plants suffer.",
+   "examples": [
+    "In the backwaters of Kerala, thick mats of water hyacinth block boats and fishing nets.",
+    "In Assam and Manipur, craftspeople dry the stalks and weave them into baskets, bags and mats."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishing families and boat workers",
+     "explanation": "For them these plants are a daily trouble. The mats tear nets, stop boats and leave less fish. They want the plants cleared."
+    },
+    {
+     "who": "Weavers, and people who clean water",
+     "explanation": "They see a plant with uses. The stalks make strong craft goods. The roots also take up some poisons from dirty water, so the plants are sometimes grown on purpose in ponds that clean waste water."
+    },
+    {
+     "who": "People who study how living beings share a place",
+     "explanation": "They say the plants did nothing wrong. People carried them to a place where nothing keeps their numbers down. The trouble is the move, and people made it."
+    }
+   ],
+   "art": "A pond half covered by a green mat of water hyacinth with purple flowers, a boat stuck at its edge, and a woman on the bank weaving a basket from dried stalks.",
+   "context": "This card shows a floating water plant, and how one plant can be a trouble and a help in the same pond."
+  },
+  {
+   "concept": "Families have used healing plants for thousands of years",
+   "status": "defined",
+   "definition": "A healing plant, or medicinal plant, is a plant that people use to feel better when they are ill or hurt. A herb is a small, soft-stemmed plant, and many herbs are used for food and healing.",
+   "description": "Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn. They chew a neem twig to clean the teeth, and bathe a child who has an itchy rash in neem-leaf water. This knowledge was kept and passed on mostly by women at home, and by healers in every community.",
+   "examples": [
+    "Ginger and pepper in hot rasam are a comfort for a blocked nose.",
+    "Ajwain or omam water is given for a stomach ache in many homes.",
+    "India's old systems of healing, Ayurveda and Siddha, describe hundreds of plants. Siddha grew in the Tamil country."
+   ],
+   "perspectives": [
+    {
+     "who": "Adivasi healers, such as those of the Kani people of Kerala",
+     "explanation": "Forest communities know many plants that city people have never heard of. The Kani people showed scientists a plant they call arogyapacha, whose fruit they eat to keep off tiredness on long walks."
+    }
+   ],
+   "art": "A kitchen shelf with a tulsi sprig, a piece of turmeric root, a cut aloe leaf with gel showing and a neem twig, each labelled.",
+   "context": "This card names the healing plants many families use and says who kept that knowledge."
+  },
+  {
+   "concept": "Which plant cures really work, and what is safe?",
+   "status": "debated",
+   "definition": "A medicine is tested when it has been tried on many people and compared, fairly, with people who did not get it.",
+   "description": "Some home cures have been tested and seem to help. Aloe gel helps small burns heal a little sooner. Neem twigs do clean teeth. For others, such as turmeric for many illnesses, tests in people give mixed answers. And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons. So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor.",
+   "examples": [
+    "Arali, or oleander, has pretty pink flowers, and every part of the plant is poisonous.",
+    "The seeds of the castor plant and of datura are poisonous.",
+    "The flame lily, Tamil Nadu's state flower, has a poisonous root."
+   ],
+   "perspectives": [
+    {
+     "who": "Practitioners of Ayurveda and Siddha",
+     "explanation": "They say these plants have been used on millions of people for two thousand years and more, and that is a test of its own kind. They add that their medicines are mixtures, and work on the whole person."
+    },
+    {
+     "who": "Doctors and scientists of modern medicine",
+     "explanation": "They say long use is a good clue, not proof. People get better from many illnesses with or without a cure, so only a fair comparison shows what the plant did. They also want the amount to be measured, because too much of a medicine can harm."
+    },
+    {
+     "who": "Tu Youyou, a scientist in China, who won a Nobel Prize in 2015",
+     "explanation": "She did both. She read a remedy for fever in a Chinese book about 1,600 years old, tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives."
+    }
+   ],
+   "art": "A child pointing at a pink oleander flower and looking up at a grown-up, who is gently shaking her head.",
+   "context": "This card gives the safety rule for healing plants and the honest debate about which cures are proven."
+  },
+  {
+   "concept": "Who owns what people know about plants?",
+   "status": "debated",
+   "definition": "A patent is a paper from a government that says: this person invented this, and for some years only they may sell it.",
+   "description": "In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A patent on a use of neem was also fought, by Vandana Shiva and others, and it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue.",
+   "examples": [
+    "India has now written down many thousands of old remedies in a large digital library, so that patent offices can check them."
+   ],
+   "perspectives": [
+    {
+     "who": "Companies that make medicines",
+     "explanation": "They say turning a plant into a safe, measured medicine takes many years and a great deal of money. Without a patent, nobody would pay for that work."
+    },
+    {
+     "who": "Communities who kept the knowledge",
+     "explanation": "They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was one of the first such agreements in the world."
+    }
+   ],
+   "art": "A piece of turmeric root on a table between an old palm-leaf book and a modern printed certificate.",
+   "context": "This card tells how India defended turmeric and neem, and asks who owns old knowledge."
+  },
+  {
+   "concept": "Looking after a plant means checking light, soil and water",
+   "status": "defined",
+   "definition": "To care for a plant is to give them what they need to live: light, water, air round the roots, and room to grow.",
+   "description": "Put a pot where light reaches it. Before you water, push a finger into the soil up to the first joint. If the soil feels dry, water the plant. If it feels damp, wait. Roots need air as well as water, and soil that is always soaked has no air. The pot must have a hole in the bottom so that extra water can drain out. Watch the leaves. Drooping leaves, yellow leaves or dry tips are how the plant shows you that something is wrong.",
+   "examples": [
+    "A tulsi plant kept in a dark corner grows thin and pale, and leans towards the nearest window.",
+    "Too much water is a common reason that potted plants die."
+   ],
+   "perspectives": [],
+   "one_view": "What a potted plant needs has been tested by gardeners and scientists and is agreed. Other lessons test light and water more closely.",
+   "art": "A child pushing one finger into the soil of a potted plant near a sunny window, with a small watering mug waiting.",
+   "context": "This card gives the daily steps for looking after a plant, and the finger test for watering."
+  },
+  {
+   "concept": "Plants are beings who sense and respond",
+   "status": "defined",
+   "definition": "To sense is to pick up what is happening around you, such as light, touch or water. To respond is to do something because of it.",
+   "description": "Plants sense light, touch, water, warmth and the pull of the Earth. They respond by growing, turning, folding or sending out chemicals. A touch-me-not folds their leaves at a touch. A tamarind tree folds their leaflets at dusk and opens them at dawn. Plants feel, remember and decide. Some scientists prefer to call these automatic responses, and say that we cannot know what a plant feels. Either way a plant is a living someone, and we say 'they', never 'it'.",
+   "examples": [
+    "Jagadish Chandra Bose of Kolkata built a machine in the early 1900s, the crescograph, that could show a plant's tiny movements of growth. He argued that plants respond much as animals do.",
+    "A creeper's tip circles slowly until it touches a support, and then winds round it."
+   ],
+   "perspectives": [
+    {
+     "who": "Tolkappiyam, the oldest Tamil grammar, in its section called Marabiyal, about 2,000 years ago",
+     "explanation": "It sorts living beings by how many senses they have. Grass and trees are living beings with one sense, the sense of touch. So plants were counted among sensing beings in one of the oldest Tamil books."
+    },
+    {
+     "who": "Robin Wall Kimmerer, a plant scientist of the Potawatomi people of North America, in 'Braiding Sweetgrass', 2013",
+     "explanation": "In her people's language, a plant is spoken of as a someone, never as a thing. She asks what would change in how we treat plants if English did the same."
+    },
+    {
+     "who": "Lincoln Taiz and other plant scientists, in 2019",
+     "explanation": "They agree that plants sense and respond in clever ways. But they argue that feeling needs a brain, and plants have none, so a plant responds without any inner feeling."
+    }
+   ],
+   "art": "A touch-me-not plant with one branch of leaves folded where a child's finger has touched, and the other leaves open.",
+   "context": "This card says why we treat a plant as a living being, and gives the views of those who agree and those who doubt."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A lotus seed can stay alive for more than a thousand years and still sprout.",
+   "evidence": "Jane Shen-Miller, a plant scientist in America, collected old lotus seeds from the bed of a dried-up lake in north-east China. In the 1990s she sprouted one that tests showed to be about 1,300 years old. The seed's hard, waterproof coat had kept the tiny plant inside safe."
+  },
+  {
+   "text": "A wounded leaf sends a signal to the plant's other leaves within minutes.",
+   "evidence": "In 2018 Masatsugu Toyota, Simon Gilroy and their team made a small plant whose signals glow under a special light. When a caterpillar bit one leaf, a wave of light spread to far leaves in about two minutes, and those leaves began to make defence chemicals."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A tulsi plant gives out oxygen day and night.",
+   "who": "A popular saying in many Indian homes",
+   "for": "Tulsi is a healthy plant to keep, and like every green plant tulsi makes oxygen in the light.",
+   "against": "No plant makes oxygen without light. Measurements show that tulsi, like other plants, makes oxygen by day and takes in a little at night.",
+   "status": "rejected",
+   "context": "This saying is repeated often and has been checked. It is here to show how to test a claim about a plant you love."
+  },
+  {
+   "claim": "Plants feel something like pain when they are cut.",
+   "who": "Jagadish Chandra Bose in the early 1900s, and plant scientists such as Monica Gagliano today",
+   "for": "A cut leaf sends fast signals through the whole plant, and the plant changes what they do. Some plants respond differently after repeated harmless touches, as if remembering.",
+   "against": "Lincoln Taiz and others say these are signals without feeling, because a plant has no brain to make an inner experience. Nobody has a way to measure feeling from outside, in a plant or in anyone else.",
+   "status": "debated",
+   "context": "Scientists agree on what plants do. They disagree about what, if anything, a plant experiences."
+  },
+  {
+   "claim": "Water hyacinth should be removed from every pond in India.",
+   "who": "Many fishing communities and water officials",
+   "for": "Thick mats take the light and air from a pond, harm fish and block boats.",
+   "against": "The plants return within months unless the dirty water that feeds them is cleaned. Some people would rather harvest them for crafts, compost and cleaning waste water.",
+   "status": "debated",
+   "context": "This is a real argument about how to live with a plant that people moved across the world."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A plant needs water to live. So why would a leaf be built to push water off?",
+   "kind": "deep",
+   "hint": "Think about where a plant takes water in, and what a leaf needs to reach it from above."
+  },
+  {
+   "q": "Nobody planted the peepal growing from the wall. Does that plant have a right to be there?",
+   "kind": "big",
+   "hint": "Think about the wall's owner, the bird who dropped the seed, and the plant."
+  },
+  {
+   "q": "A banyan has a hundred trunks joined by branches. Is that one tree or many?",
+   "kind": "deep",
+   "hint": "Ask what would happen if you cut the branch joining two trunks."
+  },
+  {
+   "q": "A plant cannot run away or cry out. How can you tell what a plant needs?",
+   "kind": "deep",
+   "hint": "Think about what you can see changing over a day or a week."
+  },
+  {
+   "q": "If your great-grandmother's people found that a leaf cures a fever, and a company now sells it as a pill, who should be thanked and who should be paid?",
+   "kind": "big",
+   "hint": "Think about who did which part of the work."
+  },
+  {
+   "q": "Is a plant growing in the 'wrong' place a problem with the plant, or with the word 'wrong'?",
+   "kind": "big",
+   "hint": "Think of water hyacinth in the Amazon river and in a Kerala backwater."
+  }
+ ],
+ "story": {
+  "title": "The Plant Nobody Planted",
+  "mins": 6,
+  "read_aloud": true,
+  "note": "A made-up story set in Thrissur, Kerala. Devika, Sulekha chechi and Basheer are imagined. What is real: birds eat the figs of peepal and banyan trees and drop the seeds in their droppings, the seeds sprout in cracks in walls, and the roots can widen the cracks as they grow.",
+  "text": [
+   "Devika, who was six, saw it first. High on the wall of the flats, just under the second-floor window, a small plant was growing out of a crack. The plant had four leaves. Each leaf was shaped like a heart with a long, thin tail.",
+   "'Who planted that up there?' she asked.",
+   "'Nobody,' said Basheer, the watchman. He was looking up too, and he was not pleased. 'That is a peepal. Their roots go into the crack and push. In five years, the wall splits. I will pull the plant out today.'",
+   "'No!' said Devika.",
+   "Sulekha chechi was sitting on the step, stringing jasmine for her flower stall. She laughed. 'Somebody did plant that peepal, Basheer. I saw her do it.'",
+   "'Who?'",
+   "'A koel. In March. She ate figs from the big peepal by the temple pond. Then she sat on that window ledge and did what birds do.' Sulekha chechi flicked a jasmine bud off her thumb. 'The seed was in her droppings. The rain did the rest.'",
+   "Devika stared at the little plant. A bird had carried the seed across the whole town, without knowing.",
+   "'So the plant belongs to the koel?' she asked.",
+   "'Ask the koel,' said Basheer. 'She has forgotten already. But I must mend this wall.'",
+   "'The wall belongs to the flats,' said Sulekha chechi. 'The seed came from the temple tree. The koel carried the seed. The rain woke the seed. And the plant is doing the growing. Who is the owner in all that?'",
+   "Nobody answered.",
+   "Devika thought hard. 'Basheer uncle is right about the wall,' she said at last. 'But the plant did not choose a wall. The plant chose light and a little water. The wall was just where they landed.'",
+   "'So?' said Basheer.",
+   "'So can we move them, and not kill them?'",
+   "Basheer scratched his head. Then he fetched the ladder. He worked the little roots loose with an old spoon, slowly, so that they would not tear. They were as thin as white threads, and already longer than the whole plant.",
+   "Sulekha chechi gave an empty paint tin with holes punched in the bottom. Devika filled it with soil from under the hibiscus. They set the plant in, and she pushed a finger into the soil, as she had been taught, and watered them.",
+   "'One day they will be too big for a tin,' said Basheer.",
+   "'Then we will find them some ground,' said Devika. 'Near the pond. Then a koel can eat their figs.'",
+   "Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Basheer's wall,' she said."
+  ],
+  "epiphany": "A plant near you is there because of a chain of others: a parent tree, a bird, the rain, a crack. No single one of them planted it, and all of them did.",
+  "ask": [
+   "Who planted the peepal: the koel, the rain, the temple tree, or the plant?",
+   "Basheer wanted to save the wall, and Devika wanted to save the plant. Was either of them wrong?",
+   "Is there a plant near your home that nobody planted? How do you think they got there?"
+  ],
+  "art": [
+   "A small peepal plant with four heart-shaped, long-tipped leaves growing from a crack high on a painted wall.",
+   "A koel sitting on a window ledge with a fig tree and a temple pond in the distance.",
+   "A girl watering a tiny peepal in an old paint tin while a watchman holds a ladder and a spoon."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, books written in Europe told the story of plant science as if it began there. One of the greatest early plant books says otherwise. Between 1678 and 1693, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had kept palm-leaf books on plants for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. Each of the four signed a statement, printed in the first volume, saying the knowledge was theirs. European scientists used the books for more than a hundred years, and few remembered the four men. From the 1950s, K. S. Manilal, a plant scientist in Kozhikode, spent about fifty years on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again.",
+  "who": "Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Hendrik van Rheede, K. S. Manilal",
+  "when": "1678 CE to 2008 CE",
+  "wrong_idea": "Careful knowledge of plants began with European scientists, and local healers had only superstition."
+ },
+ "roots": {
+  "context": "We have been learning about the plants that live near us on land and in water. Now we ask what these quiet neighbours tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Rolling Drop Test, the drop on the cabbage leaf stayed round and rolled off, taking dust away. On the palak leaf, the drop spread flat and stayed. Both plants need water, and they take it in through their roots. Water lying on top of a leaf blocks light and air, and lets mould grow. So a plant can need water and still be built to push water away.",
+   "habit": "We say 'plants love water', as if water were good for a plant anywhere and in any amount. That one word hides where the plant takes water in, and what else the leaf must do.",
+   "evidence": "The same drop of water, from the same spoon, made a rolling bead on the waxy leaf and a flat wet patch on the palak leaf."
+  },
+  "three": {
+   "who_am_i": "You also need water, and you also keep water out. You drink through your mouth, and your skin keeps the bath water from soaking in. Like the leaf, your body chooses where the world may enter.",
+   "what_is_life": "The lotus sends air down to roots in airless mud. The grass grows from the bottom so that grazing cannot stop them. Each plant near you has worked out how to live in their own place. Being alive means answering the place you are in.",
+   "what_is_this_world": "The peepal on the wall came from a tree, a bird, a rain cloud and a crack. No plant near you stands alone. Each one is where many other lives and happenings met."
+  },
+  "thread": "A leaf that pushes water off is not refusing water. The whole plant is sorting what should come in, where, and how much. That sorting is something every living being does, and you do it with every breath and every sip. The plants near you are doing, in their own bodies, what you do in yours. Teachers in India and elsewhere saw in a plant the same life that is in us, and their words are below. Some scientists hold that a plant only reacts and feels nothing, and that view is given too.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad, chapter 6, section 12",
+    "teaching": "A teacher asks his son to bring a fig from a banyan, break it open, and then break one tiny seed. 'What do you see inside?' 'Nothing,' says the son. The teacher says that from this fine essence, which he cannot see, the whole great banyan grows. That same essence is the self of everything, and 'you are that'.",
+    "link": "In this lesson a banyan spread over two hectares, and a peepal grew from a seed in a bird's dropping. Science can now name much of what is inside a seed. The teaching asks what it is that makes a seed alive at all, and science does not yet have a full answer."
+   },
+   {
+    "source": "Acharanga Sutra, book 1, lecture 1, lesson 5",
+    "teaching": "This old Jain text compares a plant with a person. Both are born and grow. Both need food. Both wither when hurt and die when cut. So, the text says, a careful person does not harm plants without need.",
+    "link": "The lesson showed plants sensing, responding and sending signals when a leaf is wounded. The Jain teachers reached the same care for plants by watching closely, long before there were instruments."
+   },
+   {
+    "source": "Robin Wall Kimmerer, 'Braiding Sweetgrass', 2013, the chapter 'Learning the Grammar of Animacy'",
+    "teaching": "Kimmerer, a scientist and a member of the Potawatomi nation, writes that her people's language speaks of plants as persons. To call a living being 'it', she says, makes that being easier to use up.",
+    "link": "In this lesson we said 'they' for every plant. That small word keeps in mind what the science shows: a plant is a living being who senses and responds."
+   }
+  ],
+  "science": [
+   {
+    "text": "Plants and animals share a common ancestor from more than a billion years ago, and still share many of the same genes for the basic work of a living cell.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether plants have any inner experience is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Lincoln Taiz and other plant scientists, and many people who study the brain",
+   "view": "A plant is a living thing that reacts to light, touch and chemicals in fixed ways. Feeling and choosing need a brain. To speak of a plant as a person is kind, but it mixes up a reaction with an experience."
+  },
+  "practice": {
+   "title": "Sit with a plant",
+   "mins": 3,
+   "say": "Choose one plant, in a pot or outside. Sit close and be quiet. Look at one leaf for as long as five slow breaths. See the lines on it, the edge, the colour. Now breathe out gently towards the leaf. The plant will use some of the air you breathed out. Breathe in. Some of the air you take in was made by plants. Do this three times.",
+   "kid": "Sit near one plant. Be quiet. Look at one leaf for five slow breaths. Breathe out towards the leaf. The plant uses your breath. Breathe in. Plants made some of this air. Do it three times."
+  },
+  "ask": [
+   "You keep some things out and let some things in. What are they?",
+   "If the plant near you could ask you for one thing, what do you think they would ask for?",
+   "Where did the plants near your home come from, before they were near your home?"
+  ],
+  "art": "A child sitting cross-legged in front of a potted tulsi, face close to one leaf, with a soft arrow of breath going from child to leaf and another coming back."
+ },
+ "open_questions": [
+  {
+   "q": "Does a plant experience anything when a leaf is torn?",
+   "why_open": "Scientists can track the signals that spread through the plant. Nobody has a way to tell from outside if those signals come with a feeling, in a plant or in any other being."
+  },
+  {
+   "q": "How many of the healing plants families use really work, and for what?",
+   "why_open": "Thousands of plants are used in Indian homes and by healers. Only a small number have been tested in fair trials on people, because such tests are slow and costly."
+  },
+  {
+   "q": "How can a lotus seed stay alive for a thousand years?",
+   "why_open": "The hard coat keeps water and air out, and the seed has ways to repair itself. Scientists do not yet fully know how the tiny plant inside avoids wearing out over so long a time."
+  },
+  {
+   "q": "What is the best way to live with water hyacinth in India's ponds?",
+   "why_open": "Clearing by hand, harvesting for crafts, and bringing in insects who eat the plants have each worked in some places and failed in others."
+  }
+ ],
+ "sources": [
+  "science: W. Barthlott and C. Neinhuis (1997), 'Purity of the sacred lotus, or escape from contamination in biological surfaces', Planta.",
+  "science: J. Shen-Miller and colleagues (1995), on the germination of an ancient lotus seed, American Journal of Botany.",
+  "science: M. Toyota, S. Gilroy and colleagues (2018), 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science.",
+  "science: L. Taiz and colleagues (2019), 'Plants neither possess nor require consciousness', Trends in Plant Science.",
+  "science: Tu Youyou, Nobel Lecture (2015), on artemisinin and the text of Ge Hong.",
+  "science: K. S. Manilal (2003), English edition of Van Rheede's Hortus Malabaricus, University of Kerala.",
+  "science: Council of Scientific and Industrial Research, India, on the turmeric patent case (1995 to 1997) and the Traditional Knowledge Digital Library.",
+  "text: Chandogya Upanishad 6.12. Bhagavad Gita 5.10. Acharanga Sutra 1.1.5. Tolkappiyam, Porulatikaram, Marabiyal. Robin Wall Kimmerer, 'Braiding Sweetgrass' (2013).",
+  "founder: DeepKids stance that plants feel, remember and decide, and are never called 'it'."
+ ],
+ "playtest": {
+  "note": "The main investigation was thought through for a city flat in any season, using leaves from the kitchen and from pots: one cabbage leaf, one palak or other spinach leaf, and two or three others such as curry leaf, coriander, mint, a money plant leaf or a colocasia leaf. Each leaf is laid flat on a plate and patted dry. The child guesses, then puts three drops of water on each with a spoon or a fingertip, looks from the side, and then tilts the leaf. On cabbage and colocasia the drop stays round and rolls off. On palak it spreads and wets the leaf. For the cleaning part, a pinch of turmeric powder or atta is dusted on the cabbage leaf, and a rolling drop picks it up. Use an outer cabbage leaf that has not been scrubbed, because rubbing removes the wax. If the cabbage has been washed hard, use the next leaf in. The healing-plant cards never ask a child to taste or apply anything, and the safety rule is stated as an outcome. The later helper must not write any activity that has a child eat or apply a plant without a knowing grown-up.",
+  "main_investigation": "The Rolling Drop Test: put drops of water on a cabbage leaf, a palak leaf and other kitchen leaves, to find out which leaves get wet and which push water off, and why a plant would be built that way.",
+  "verify": [
+   "Thimmamma Marrimanu's canopy is about 2 hectares (about 19,000 square metres), in Anantapur district, Andhra Pradesh.",
+   "A coconut can float for weeks and still sprout.",
+   "Grass leaves grow from the base. Bamboo is the tallest grass.",
+   "Lotus stalks carry air to the roots through hollow tubes, and water lilies do the same.",
+   "Barthlott and Neinhuis named the 'lotus effect' in 1997. Cabbage and colocasia leaves show a similar effect.",
+   "Bhagavad Gita 5.10: the lotus leaf untouched by water.",
+   "Water hyacinth came to India in the late 1800s from South America, and can double in about two weeks.",
+   "Water hyacinth crafts in Assam and Manipur, and use in ponds that clean waste water.",
+   "The Kani people and arogyapacha (Trichopus zeylanicus), the tonic made in the 1990s and the benefit-sharing agreement.",
+   "Aloe gel helps small burns heal a little sooner. Neem twigs clean teeth. Trials of turmeric in people give mixed results.",
+   "Oleander is poisonous in every part. Castor and datura seeds are poisonous. The flame lily (Gloriosa superba) is Tamil Nadu's state flower and has a poisonous root.",
+   "Tu Youyou: Nobel Prize 2015, the text of Ge Hong about 1,600 years old, sweet wormwood.",
+   "Turmeric patent: granted 1995 to two scientists in America, challenged by CSIR under R. A. Mashelkar, cancelled 1997.",
+   "Neem patent challenged by Vandana Shiva and others and cancelled.",
+   "Tamarind leaflets fold at dusk.",
+   "J. C. Bose's crescograph, early 1900s.",
+   "Tolkappiyam, Marabiyal: grass and trees have one sense, touch. The age 'about 2,000 years' is approximate and debated.",
+   "Kimmerer, 'Braiding Sweetgrass' (2013), chapter 'Learning the Grammar of Animacy'.",
+   "Taiz and colleagues, 2019. Monica Gagliano's work on plant learning.",
+   "Jane Shen-Miller sprouted a lotus seed about 1,300 years old from a dry lake bed in north-east China in the 1990s.",
+   "Toyota and Gilroy 2018: a signal spreading to far leaves in about two minutes.",
+   "Tulsi does not give out oxygen at night.",
+   "Hortus Malabaricus: 12 volumes, 1678 to 1693, Amsterdam, about 740 plants, Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, signed statements in volume 1.",
+   "K. S. Manilal: about fifty years of work, English 2003, Malayalam 2008, based in Kozhikode.",
+   "Chandogya Upanishad 6.12 (the banyan seed). Acharanga Sutra 1.1.5 (plants compared with people).",
+   "Plants and animals share a common ancestor from more than a billion years ago.",
+   "Koels eat peepal figs."
+  ],
+  "flashcard_words": [
+   "plant",
+   "seed",
+   "soil",
+   "root",
+   "stem",
+   "leaf",
+   "land plant",
+   "tulsi",
+   "neem",
+   "banyan",
+   "fig",
+   "coconut palm",
+   "fibre",
+   "grass",
+   "bamboo",
+   "water plant",
+   "lotus",
+   "stalk",
+   "waxy leaf",
+   "wax",
+   "microscope",
+   "water hyacinth",
+   "pond",
+   "moss",
+   "healing plant",
+   "herb",
+   "turmeric",
+   "aloe",
+   "medicine",
+   "poisonous",
+   "tested",
+   "patent",
+   "healer",
+   "drain",
+   "sense",
+   "respond",
+   "living being",
+   "mould",
+   "malaria",
+   "oxygen"
+  ]
+ }
+}

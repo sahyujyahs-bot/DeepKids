@@ -1,0 +1,692 @@
+{
+ "id": "sci.plants.new-plants-without-seeds.L5",
+ "title": "Plants without seeds: new plants from leaves, stems and roots",
+ "level": 5,
+ "summary": {
+  "text": "A banana has no seeds, so where do new banana plants come from? In this lesson you put pieces of a plant in water and find out which pieces can grow into a whole new plant. You learn how stems, roots and leaves make new plants with no seed, which is called vegetative reproduction, and how that differs from making seeds. Then you ask what the new plant inherits, why farmers like plants that are all the same, and why sameness is risky.",
+  "art": "A row of plastic tumblers on a windowsill, each with a mint stem piece in water, some with white roots and some with none."
+ },
+ "intro": {
+  "hook": "Look in the vegetable basket for a potato, an onion or a piece of ginger that has been lying there for some weeks. Is anything growing out of it? Nobody planted it and nobody watered it. So what is it doing?",
+  "text": "A potato in a dark basket puts out pale shoots from small dents in the skin. Ginger grows green tips. An onion sends up a green leaf from the middle. Each one is starting a new plant with no seed, no soil and no help. Today you will test which pieces of a plant can do this, and find out what the pieces have in common.",
+  "art": "A kitchen basket holding a potato with pale shoots, a piece of ginger with green tips and an onion with a green leaf coming out of the top."
+ },
+ "outcomes": [
+  "I can say what vegetative reproduction is, and how it differs from sexual reproduction by seeds.",
+  "I can give examples of new plants that grow from stems, underground stems, roots and leaves, such as rose, sugarcane, potato, ginger, sweet potato, carrot and Bryophyllum.",
+  "I can test which piece of a plant can grow into a new plant, and explain why a bud is needed.",
+  "I can explain what a new plant grown from a piece inherits, and why a plant grown from seed is different from both parents.",
+  "I can give reasons why gardeners and farmers grow plants from pieces, and what grafting is.",
+  "I can explain why a field of plants that are all the same is at risk from one disease.",
+  "I can discuss what counts as 'one plant' when pieces of a plant live on separately."
+ ],
+ "explanations": [
+  {
+   "concept": "A new plant can grow from a piece of a plant, with no seed",
+   "status": "defined",
+   "definition": "Vegetative reproduction is the growing of a new plant from a piece of one parent plant, such as a stem, a root or a leaf. No flower, pollen or seed is needed.",
+   "description": "Break a stem of mint from a bunch bought at the market. Stand the stem in a tumbler of water on a windowsill. In about a week, white roots grow from the lower end. Plant the stem in soil, and in a month you have a mint plant as bushy as the first. No seed was used. Botanists call the stem, roots and leaves the vegetative parts of a plant, which means the growing body. So this way of making new plants is called vegetative reproduction. One parent is enough, and the new plant starts as a piece of the parent's own body.",
+   "examples": [
+    "A money plant stem with one leaf, kept in a bottle of water, grows roots and then new leaves.",
+    "A potato left in a basket sends out shoots that can each become a potato plant.",
+    "A leaf of Bryophyllum, called ranakalli in Tamil and patharchatta in Hindi, grows tiny whole plants along the edge.",
+    "Doob grass, called arugampul in Tamil, spreads over a whole playground from a few starting plants."
+   ],
+   "perspectives": [
+    {
+     "who": "Gardeners and farmers across India, for thousands of years",
+     "explanation": "People who grow plants have always shared them as cuttings, bulbs and suckers. A neighbour gives a stem of hibiscus or a few curry leaf suckers, never a seed. To a gardener this is simply how many plants are passed on."
+    },
+    {
+     "who": "Botanists, who call it asexual reproduction",
+     "explanation": "Botanists put this beside all other ways of making young from one parent with no joining of cells. They use the same word for a bacterium dividing in two and for a hydra growing a bud."
+    }
+   ],
+   "art": "A mint stem in a plastic tumbler of water with white roots growing from the lower end, beside a small pot holding a bushy mint plant.",
+   "context": "This card says what vegetative reproduction is, using a mint stem that grows roots in water."
+  },
+  {
+   "concept": "A seed is the other way: sexual reproduction joins cells from two parents",
+   "status": "defined",
+   "definition": "In sexual reproduction, a male cell from a pollen grain joins an egg cell in a flower. The joined cell grows into the baby plant inside a seed, which carries instructions from both parents.",
+   "description": "Most plants you know also make flowers. In a flower, pollen is carried to the seed-making part. A male cell from a pollen grain joins an egg cell, and the joined cell grows into the baby plant inside a seed. This is called sexual reproduction. The seed has two parents, even when both are parts of one flower. So plants have two ways of making new plants. One goes through a flower and a seed and mixes two sets of instructions. The other skips the flower and grows straight from a piece. Many plants, such as potato, mint and grass, use both ways.",
+   "examples": [
+    "A bean, a mustard seed, a grain of rice and a mango stone are all seeds, each made in a flower.",
+    "A potato plant also flowers and can make small green berries with true seeds inside. The berries are poisonous and must not be eaten. Farmers still plant pieces of potato.",
+    "A strawberry plant makes seeds on the outside of each fruit, and also sends out long runners that root as new plants."
+   ],
+   "perspectives": [],
+   "one_view": "These are the two agreed meanings of the words, used the same way by botanists everywhere.",
+   "art": "A split picture: on the left a flower, a bee and a seed marked 'two parents', on the right a stem piece growing roots marked 'one parent'.",
+   "context": "This card sets seeds beside pieces, so the two ways of making new plants can be compared."
+  },
+  {
+   "concept": "A piece can become a plant only if it has a bud",
+   "status": "defined",
+   "definition": "A bud is a small growing point where cells keep dividing and can make new stems and leaves. On a stem, buds sit at the nodes, the places where leaves join. A piece of a plant with a bud can grow into a new plant.",
+   "description": "Cut a mint stem into pieces. Make some pieces that include the place where a pair of leaves joins the stem. That place is called a node. Make other pieces from the bare stem between two nodes. Stand them all in water. After a week or two, the pieces with a node have roots and new shoots. The bare pieces have nothing, and soon rot. The node holds a bud, a tiny group of cells that never stopped dividing. A potato's 'eye' is a bud. So is the tip of a ginger finger. Wherever a plant makes a new plant from a piece, look for the bud.",
+   "examples": [
+    "Cut a potato so that one piece has an eye and one has none. Only the piece with the eye sprouts.",
+    "A sugarcane stem has a ring at every joint, and on each ring sits one bud.",
+    "On a money plant stem, each node also has a small brown bump. The bump is the start of a root, already waiting."
+   ],
+   "perspectives": [],
+   "one_view": "That a bud is needed can be tested at home with a blade and a tumbler of water, and gardeners and botanists agree on it. A later card shows what laboratories can do without a bud.",
+   "art": "A mint stem with the nodes circled, cut into two kinds of piece: one with a node growing roots and shoots, one bare piece with nothing.",
+   "context": "This card explains what a piece of plant must have before it can grow into a new plant."
+  },
+  {
+   "concept": "Stems above the ground: cuttings of rose, hibiscus, sugarcane and tapioca",
+   "status": "defined",
+   "definition": "A cutting is a piece of stem with one or more nodes, cut from a plant and placed in soil or water so that it grows roots and becomes a new plant.",
+   "description": "Rose growers do not sow rose seeds. They cut a healthy stem about as long as a pencil, with three or four nodes. They push the lower half into damp soil. In a few weeks roots grow from the buried nodes and leaves from the upper ones. Hibiscus, jasmine, money plant, betel vine and pepper vine are all grown this way. So are two of India's largest crops. A sugarcane field is planted with pieces of cane, each with two or three buds, laid flat in a furrow. Tapioca, grown across Kerala and Tamil Nadu, is planted as stem pieces pushed upright into the soil.",
+   "examples": [
+    "A drumstick tree is often started by pushing a thick branch, as long as an arm, into the ground.",
+    "Jasmine growers near Madurai also bend a low branch down, bury the middle under soil, and cut the branch free once the buried part has rooted. This is called layering.",
+    "Guava and litchi growers wrap damp moss around a cut ring on a branch that is still on the tree. Roots grow into the moss, and then the branch is cut off and planted."
+   ],
+   "perspectives": [],
+   "one_view": "How cuttings are taken and rooted is practical knowledge that growers and botanists share.",
+   "art": "A sugarcane piece with three buds lying in a furrow with shoots rising from each bud, beside a rose cutting in a pot.",
+   "context": "This card gives the most common way of growing a plant from a stem: the cutting."
+  },
+  {
+   "concept": "Runners and suckers: plants that spread by sending stems sideways",
+   "status": "defined",
+   "definition": "A runner is a thin stem that grows along the ground and puts down roots at its nodes, making a new plant at each one. A sucker is a new shoot that comes up from the base or the underground parts of the parent.",
+   "description": "Some plants take their own cuttings. Doob grass sends thin stems along the soil. At every node a tuft of roots goes down and a tuft of leaves comes up. If the stem between them is cut or rots, each tuft lives on alone. Mint does the same just under the soil. A banana plant does it from below. The banana's true stem is a swollen lump underground. A banana 'trunk' is made of rolled leaf bases, flowers once, gives one bunch and dies. Before that, new shoots called suckers come up around the base. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.",
+   "examples": [
+    "Vallarai, the Indian pennywort eaten as a green in Tamil Nadu, creeps by runners over damp ground.",
+    "Water hyacinth floats on ponds and sends out short runners with a new plant at each tip. A patch can double in about two weeks, which is how these plants cover a whole lake.",
+    "Curry leaf plants send up suckers from their roots, a hand-width or more from the parent."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishing families on lakes and backwaters, such as Vembanad in Kerala and Loktak in Manipur",
+     "explanation": "To people who fish, a sheet of water hyacinth blocks boats and nets, and shades the water below. They see the plants' fast spreading as a harm."
+    },
+    {
+     "who": "Craft groups in Assam, West Bengal and Tamil Nadu",
+     "explanation": "These groups pull the plants out and dry the stalks to weave baskets, mats and bags. They see the same fast growth as a supply that never runs out. The plants are doing one thing, and people judge the result by what they need from the water."
+    }
+   ],
+   "art": "A banana plant cut away at ground level to show the underground stem with three small suckers rising around the parent, and doob grass with a runner rooting at each node.",
+   "context": "This card shows plants that spread sideways without any help from people, and how a seedless banana plant continues."
+  },
+  {
+   "concept": "Underground stems that store food and carry buds: potato, ginger, onion and garlic",
+   "status": "defined",
+   "definition": "A tuber, such as a potato, is a swollen underground stem with buds called eyes. A rhizome, such as ginger, is a stem that grows sideways under the soil. A bulb, such as an onion, is a very short stem wrapped in thick, food-filled leaf bases.",
+   "description": "A potato farmer plants potatoes, not seeds. Each 'seed potato', or each piece with an eye or two, grows a shoot from the bud. The shoot lives on the food packed in the potato until its leaves reach the light. Later the plant swells new potatoes underground. Ginger and turmeric work the same way. A farmer breaks the rhizome into fingers with a bud each. Garlic is planted as single cloves. Each clove is one bud wrapped in food. The stored food is why these pieces can start life in dry soil, in the dark, with no leaves. A tiny seed could not do that.",
+   "examples": [
+    "One potato with eight eyes can be cut into several pieces and give several plants.",
+    "Turmeric growers around Erode in Tamil Nadu save part of each harvest as planting pieces for the next year.",
+    "Nearly all garlic is grown from cloves, because most garlic plants no longer make good seed.",
+    "Cut an onion from top to bottom. The flat disc at the base is the stem, and the small pointed shape in the middle is the bud."
+   ],
+   "perspectives": [],
+   "one_view": "Which parts these are can be checked by finding the buds and the leaf scars, and botanists agree.",
+   "art": "A potato with shoots from the eyes, a ginger rhizome with green tips, and an onion cut in half to show the base disc and the central bud.",
+   "context": "This card shows how potato, ginger, onion and garlic make new plants, and why their stored food matters."
+  },
+  {
+   "concept": "Roots that make new plants: sweet potato and dahlia, and the truth about a carrot top",
+   "status": "defined",
+   "definition": "Some plants can grow new shoots from their roots. A sweet potato is a swollen root that can sprout many shoots, and each shoot can be planted as a new plant.",
+   "description": "Stand a sweet potato half in water. In two or three weeks, leafy shoots rise from the top and thin roots grow from the bottom. Farmers twist off these shoots, called slips, and plant each one. Roots do not usually carry buds, so a root that can make new buds is special. Now try a carrot top in a saucer of water. Green leaves grow, and many books call this a new plant from a root. Look closer. The leaves come from the crown at the very top, which is a short piece of stem with a bud. The orange root grows no new carrot. So a carrot top regrows a shoot, which may even flower and give seeds.",
+   "examples": [
+    "Dahlias have a bunch of swollen roots. A root planted alone does not sprout. It must have a piece of the old stem base, where the buds are.",
+    "Seedless breadfruit trees, grown in Kerala, are multiplied from pieces of root that sprout shoots.",
+    "A radish top and a beetroot top in water behave like the carrot top: leaves from the crown, no new root to eat."
+   ],
+   "perspectives": [
+    {
+     "who": "Many school textbooks",
+     "explanation": "Textbooks often list the carrot beside the sweet potato as an example of a new plant from a root. It is a handy experiment, and leaves really do grow."
+    },
+    {
+     "who": "Botanists and vegetable growers",
+     "explanation": "They point out that the carrot top's new growth comes from stem tissue at the crown, and that no farmer multiplies carrots this way. Carrots are grown from seed. The experiment is worth doing because it shows where the bud is."
+    }
+   ],
+   "art": "A sweet potato in a tumbler of water with leafy shoots on top and roots below, beside a carrot top in a saucer with green leaves and an arrow marking the crown.",
+   "context": "This card covers roots that sprout new plants, and corrects a common textbook claim about the carrot."
+  },
+  {
+   "concept": "Leaves that make new plants: Bryophyllum and begonia",
+   "status": "defined",
+   "definition": "A few plants can grow whole new plants from a leaf. A Bryophyllum leaf has buds in the notches along its edge, and each bud can grow roots and leaves of its own.",
+   "description": "A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. In about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves. One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off. A begonia does it differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut.",
+   "examples": [
+    "A Bryophyllum leaf pressed inside a notebook will often sprout plantlets in the dark, using only the water stored in the leaf.",
+    "The snake plant kept in many flats can be grown from a piece of leaf pushed upright into soil.",
+    "Most leaves cannot do this. A mango leaf or a hibiscus leaf laid on soil simply dries."
+   ],
+   "perspectives": [],
+   "one_view": "That these leaves grow plantlets can be seen at home in two weeks, and there is no disagreement about it.",
+   "art": "A thick Bryophyllum leaf lying on soil with a tiny plant, complete with roots and two leaves, in each notch of the edge.",
+   "context": "This card shows the rarest kind of vegetative reproduction: a whole plant from a leaf."
+  },
+  {
+   "concept": "A piece can rebuild the whole because every living plant cell carries the full set of instructions",
+   "status": "defined",
+   "definition": "Every living cell of a plant holds the complete instructions for building the whole plant. These instructions are called genes. A cell that can grow into a whole new plant is called totipotent.",
+   "description": "A piece of mint stem has no roots. So how do the cells at the cut end know how to make a root? Every cell in the stem holds the complete instructions for the whole plant: roots, leaves, flowers and all. These instructions are called genes. A stem cell normally reads only the part about being a stem. When the stem is cut, signals inside the piece change. Some cells near the cut begin to read the instructions for roots. In 1958 Frederick Steward showed how far this goes. He took tiny bits of a carrot root, grew them in coconut water, and raised whole carrot plants with flowers from them.",
+   "examples": [
+    "A plant signal called auxin flows down a stem and gathers at the cut end. Where it gathers, roots begin. Gardeners' rooting powder contains a similar chemical.",
+    "A stem cutting planted upside down still grows roots from the end that was lower on the parent. The piece keeps track of which end is which."
+   ],
+   "perspectives": [
+    {
+     "who": "August Weismann, a German biologist, in the 1890s",
+     "explanation": "Weismann proposed that as a body grows, each kind of cell keeps only the instructions it needs, and loses the rest. Only the cells that make eggs, pollen or sperm were thought to keep the full set. This was a reasonable guess, since a leaf cell never seems to do anything but be a leaf."
+    },
+    {
+     "who": "Gottlieb Haberlandt in 1902, and Frederick Steward in 1958",
+     "explanation": "Haberlandt predicted that a single plant cell could be grown into a whole plant, and tried for years without success. Steward's carrots showed he was right. Body cells keep everything. They only leave most of the instructions unread."
+    }
+   ],
+   "art": "A carrot root with a tiny cube cut from it, an arrow to a flask of cloudy liquid, and an arrow to a whole carrot plant with leaves and flowers.",
+   "context": "This card explains why a piece of a plant is able to grow the parts it lacks."
+  },
+  {
+   "concept": "What the new plant inherits: the same genes as the parent, which makes it a clone",
+   "status": "defined",
+   "definition": "A plant grown from a piece has the same genes as the parent plant. Such a plant is called a clone of the parent. To inherit means to receive from a parent.",
+   "description": "A plant grown from a cutting did not get a new mix of genes from two parents. The cutting's cells simply went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide: the colour and scent of the flower, the taste of the fruit, the shape of the leaf, and also any weakness to a disease. A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower. A grower who has found one excellent plant can have a thousand more just like that one.",
+   "examples": [
+    "Every sugarcane plant of one named variety is a clone, grown from pieces of pieces of one first plant.",
+    "All the mint in a pot grown from one stem is one clone.",
+    "The word clone comes from a Greek word for a twig."
+   ],
+   "perspectives": [],
+   "one_view": "That plants grown from pieces share the parent's genes has been confirmed by reading the genes directly. The next cards look at how far 'the same' really goes.",
+   "art": "One red hibiscus plant with ten dotted arrows to ten smaller plants, all with the same red flower.",
+   "context": "This card answers what a plant grown from a piece inherits from the parent."
+  },
+  {
+   "concept": "A plant grown from seed differs from both parents, which is why mango growers do not trust the stone",
+   "status": "defined",
+   "definition": "A seed carries a new mix of genes from two parents. So a plant grown from a seed is like the parents in many ways and is not the same as either.",
+   "description": "Eat the sweetest Banganapalle mango you have ever tasted, and plant the stone. A tree will grow. After many years the tree will fruit. The mangoes will almost never taste like the one you ate. They may be small, sour or full of fibre. The stone was a seed. Half of its genes came from the pollen of some other mango tree, carried in by a fly. Even the half from the mother tree was a fresh shuffle. Seeds give variety, and a grower who wants this exact mango does not want variety. The answer is to grow the next tree from a piece of the old tree.",
+   "examples": [
+    "Plant the seeds from one apple, and each seedling tree gives a different apple.",
+    "Children of the same two parents are different from one another for the same reason: each began from a different shuffle.",
+    "Now and then a seedling turns out better than the parents. Every named mango variety began once as a lucky seedling."
+   ],
+   "perspectives": [],
+   "one_view": "That seeds mix genes from two parents is settled science, first worked out with garden peas by Gregor Mendel in the 1860s.",
+   "art": "A sweet yellow mango with an arrow from its stone to a grown tree bearing small green mangoes of a different shape.",
+   "context": "This card shows why growing from seed does not keep a favourite variety, using a mango stone."
+  },
+  {
+   "concept": "Grafting joins a piece of a chosen tree onto the roots of another",
+   "status": "defined",
+   "definition": "Grafting is joining a cut shoot of one plant to the cut stem of a rooted plant so that they grow together as one. The shoot keeps its own genes and bears its own kind of fruit.",
+   "description": "A mango branch does not root easily as a cutting. So growers borrow roots. They raise a seedling from any mango stone. Then they cut a shoot from the tree they want to copy, such as an Alphonso or a Malgova. They shape the two cut ends to fit, bind them tightly together and keep them shaded. In a few weeks the water pipes and food pipes of the two join. From then on the seedling's roots feed a top that is pure Alphonso. So every Alphonso tree is a piece of one first tree, joined to roots that are someone else. Most mango, apple, orange, sapota and grape plants in India are grafted.",
+   "examples": [
+    "A grafted mango tree often fruits in three to five years. A seedling tree may take eight years or more.",
+    "Some gardeners graft several varieties onto one tree, which then bears different mangoes on different branches.",
+    "Vegetable growers graft tomato tops onto the roots of wild brinjal relatives that stand up to soil diseases."
+   ],
+   "perspectives": [
+    {
+     "who": "Varahamihira, in the Brihat Samhita, in the chapter on the care of trees, written in the 6th century CE at Ujjain",
+     "explanation": "The text describes joining a cut branch of one tree to the cut stem or root of another, sealing the join with mud and binding it. It lists trees suited to this, and the seasons for doing it. So grafting was written down in India about 1,500 years ago."
+    },
+    {
+     "who": "Mango growers of Goa and the Konkan coast, from the 1500s",
+     "explanation": "Portuguese settlers and local growers together made grafting of mangoes common on the west coast. The Alphonso is said to be named after Afonso de Albuquerque. Before grafting spread, most mango trees in India were seedlings, each with fruit of their own kind."
+    }
+   ],
+   "art": "A mango seedling with its top cut off and a shoot from another tree bound onto it with tape, with the join circled.",
+   "context": "This card explains grafting, the method that keeps fruit varieties the same for hundreds of years."
+  },
+  {
+   "concept": "Same genes, different lives: a clone is not a copy in everything",
+   "status": "defined",
+   "definition": "Two plants with the same genes can still grow differently, because light, water, soil and chance events shape how the genes are used. Now and then one bud's genes change a little, and the branch from that bud is different. Gardeners call such a branch a sport.",
+   "description": "Plant two cuttings from one hibiscus. Keep one on a sunny balcony and one in a dim corner. In six months they do not look alike. One is short, dark and full of flowers. The other is tall, pale and has none. The genes are the same, and the lives were different. Genes are instructions, and how a plant uses them depends on what the plant meets. There is a second reason clones differ. Each time a cell divides, the genes are copied, and once in a while a copy has a small change. If that happens in a bud, the whole branch that grows from the bud carries the change.",
+   "examples": [
+    "A hibiscus bush with red flowers may one day put out a branch with pink or streaked flowers. A cutting from that branch keeps the new colour.",
+    "Seedless navel oranges are said to come from one changed branch found on an orange tree in Brazil in about 1820.",
+    "A very old oak in Switzerland was tested in 2017. Leaves from different branches of the one tree had slightly different genes."
+   ],
+   "perspectives": [],
+   "one_view": "Both effects have been measured, so this is agreed. What they mean for the question 'is it the same plant?' is taken up on the last card.",
+   "art": "Two hibiscus plants from the same parent: a short flowering one in sun and a tall pale one in shade, and a third bush with one branch of different-coloured flowers.",
+   "context": "This card shows the limits of the word clone: the same genes do not give the same plant in every way."
+  },
+  {
+   "concept": "Why growers choose pieces: speed, sameness and seedless plants",
+   "status": "defined",
+   "definition": "Growers use vegetative reproduction because the new plants are the same as a chosen parent, grow and bear sooner than seedlings, and can be made from plants that have no seeds.",
+   "description": "A farmer has three strong reasons to plant pieces. The first is sameness. A whole field of one potato variety ripens together, cooks alike and sells at one price. The second is speed. A piece starts with a large store of food and a ready-made bud, and a cutting from a grown plant is already grown-up enough to flower. The third is that some plants leave no choice. Shop bananas are seedless. Sugarcane and garlic seldom make good seed. A plant with no seeds can be kept going only from pieces. Gardeners add a fourth reason: it costs nothing. A cutting from a neighbour is free.",
+   "examples": [
+    "A seed potato weighs about 40 grams. A true potato seed is smaller than a mustard seed. The piece starts with thousands of times more food.",
+    "A rose grown from a cutting may flower within the year. A rose grown from seed takes longer, and the flower is a surprise.",
+    "Tea bushes on many estates in Assam and the Nilgiris are raised from cuttings of a few chosen bushes."
+   ],
+   "perspectives": [],
+   "one_view": "These are practical reasons that growers themselves give, and there is no dispute about them. What they cost is on the next two cards.",
+   "art": "A potato field with every plant the same height, and an inset comparing a 40-gram seed potato with a tiny true seed on a fingertip.",
+   "context": "This card gives the reasons gardeners and farmers grow plants from pieces instead of seeds."
+  },
+  {
+   "concept": "What a seed can do that a piece cannot: travel, wait, and leave diseases behind",
+   "status": "defined",
+   "definition": "Seeds are small, dry and able to rest for a long time, so they can travel far and wait for good conditions. A piece of a plant is wet and alive, cannot wait long, and carries along any germs living inside the parent.",
+   "description": "Pieces have weaknesses. A potato or a cutting is mostly water. It cannot be kept for years, and it cannot blow away on the wind. So plants that spread only by pieces spread slowly, a step at a time. A seed is dry and tough. A seed can ride in fur, float down a river, pass through a bird, and then rest in the soil for years until rain comes. Seeds also make a fresh start with health. Many viruses that live inside a plant do not get into the seeds. A piece carries them all. Year after year of planting pieces, the viruses build up and the harvest shrinks.",
+   "examples": [
+    "Potato farmers in the plains buy fresh 'seed potatoes' grown in cool hills, where the insects that spread potato viruses are few.",
+    "Seeds of the sacred lotus about 1,300 years old, dug from a dry lake bed in China, were sprouted by scientists in the 1990s.",
+    "A coconut can float across a sea and sprout on a far beach. No cutting could survive that."
+   ],
+   "perspectives": [],
+   "one_view": "These differences have been measured by seed scientists and by plant doctors, and are agreed.",
+   "art": "A coconut floating towards an island and a dandelion-like seed in the wind on one side, and on the other a crate of potatoes marked with a small virus symbol.",
+   "context": "This card compares the two ways of reproducing by what each can and cannot do."
+  },
+  {
+   "concept": "When every plant is the same, one disease can take them all",
+   "status": "defined",
+   "definition": "Plants of one clone share every weakness. A germ that can attack one of them can attack all of them, so a disease can spread through a whole crop.",
+   "description": "Until the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone. Then a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist. Growers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them, and it reached India in the 2010s.",
+   "examples": [
+    "In Ireland in the 1840s, most poor families lived on one potato variety, the Lumper. A disease called blight rotted the crop for several years. About a million people died of hunger and sickness, and about a million more left the country.",
+    "India grows many kinds of banana: Poovan, Nendran, Rasthali, Karpuravalli, the red banana and the small Elakki. A disease that takes one kind may spare the others.",
+    "The National Research Centre for Banana at Tiruchirappalli keeps hundreds of kinds of banana plants growing, as a store of variety for the future."
+   ],
+   "perspectives": [
+    {
+     "who": "Large banana exporters and supermarket buyers",
+     "explanation": "One variety means every fruit ripens, ships and sells the same way. They argue that the answer to a disease is a new resistant variety, grown at the same scale."
+    },
+    {
+     "who": "Small farmers in South India and plant scientists such as M. S. Swaminathan",
+     "explanation": "They argue that safety lies in growing many varieties side by side, as home gardens in Kerala and Tamil Nadu have always done. Swaminathan warned in the 1960s that planting huge areas with one variety invites disease."
+    }
+   ],
+   "art": "Two banana gardens: one with rows of the same plant, all wilting, and one with five different kinds of banana plant where only one kind is wilting.",
+   "context": "This card shows the danger of growing only clones, with the story of the banana the world lost."
+  },
+  {
+   "concept": "Plant breeders use both ways together: a seed to make a new variety, pieces to multiply it",
+   "status": "defined",
+   "definition": "A plant breeder crosses two parent plants to get seeds with new mixes of genes, grows many seedlings, and chooses the best. The chosen seedling is then multiplied from pieces, so that every plant of the new variety is the same.",
+   "description": "Where does a new potato or sugarcane variety come from, if farmers only plant pieces? From a seed, once. At the Sugarcane Breeding Institute in Coimbatore, founded in 1912, breeders carry pollen from one cane's flowers to another's. They sow the tiny seeds and grow thousands of seedlings, each one different. They test them for years and keep perhaps one. That one seedling is cut into pieces, and the pieces into more pieces, until there is enough to plant whole districts. Canes bred there carry names starting with 'Co', for Coimbatore. So the two ways work as a pair. Seeds make something new, and pieces keep it.",
+   "examples": [
+    "E. K. Janaki Ammal, a botanist from Thalassery in Kerala, worked at Coimbatore in the 1930s. She crossed sugarcanes and studied their genes to help breed sweeter canes suited to India.",
+    "Potato varieties bred at the Central Potato Research Institute in Shimla have names beginning with Kufri, after a village in the hills nearby.",
+    "A new rose or hibiscus colour begins as one seedling in a breeder's tray and reaches gardens as cuttings."
+   ],
+   "perspectives": [],
+   "one_view": "This is how breeding of these crops is done, and breeders describe it the same way.",
+   "art": "A flow picture: two sugarcane flowers joined by an arrow, a tray of many different seedlings, one seedling circled, and then a field of identical canes.",
+   "context": "This card shows how seeds and pieces are used together to make and keep a new crop variety."
+  },
+  {
+   "concept": "Tissue culture grows thousands of plants from one small shoot tip",
+   "status": "defined",
+   "definition": "Tissue culture is growing plant cells or tiny pieces of a plant in clean jars, on a jelly that holds food and plant signals, until they become whole small plants.",
+   "description": "A banana plant gives only a few suckers a year. A laboratory can do far better. A worker cuts out the growing tip of one healthy sucker, a piece smaller than a grain of rice. The tip is cleaned of all germs and placed in a jar on a jelly that holds sugar, minerals and plant signals. The tip grows into a clump of shoots. The clump is divided, and each bit is given a new jar. After several rounds, one tip has become thousands of small plants. Many banana farmers in Maharashtra, Tamil Nadu and Gujarat now buy such plants. The very tip of a shoot is usually free of viruses, so the plants start clean.",
+   "examples": [
+    "Orchids, which are slow to multiply, are grown by tissue culture for flower markets.",
+    "In 1964 Sipra Guha and S. C. Maheshwari at the University of Delhi grew whole plants from pollen grains of a datura flower. A pollen grain carries only half of the parent's set of genes, so these plants were not clones of the parent.",
+    "Tissue culture is used to save rare plants when only a few are left alive."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant doctors who study crop diseases",
+     "explanation": "They welcome clean planting material, and they also warn that a laboratory can send a million plants of one clone across a country in a year. If a disease later finds that clone, the loss is as wide as the planting."
+    }
+   ],
+   "art": "A row of glass jars on a shelf, each with small green banana shoots on clear jelly, and an inset showing a tiny shoot tip on a fingertip.",
+   "context": "This card describes the laboratory form of vegetative reproduction and credits the Delhi scientists who grew plants from pollen."
+  },
+  {
+   "concept": "Other living beings copy themselves too: hydra, aphids, twins and Dolly the sheep",
+   "status": "defined",
+   "definition": "Reproduction from one parent, with no joining of cells from two, is called asexual reproduction. Many animals, fungi and all bacteria can do it.",
+   "description": "Plants are not alone in this. A hydra is a small pond animal like a thread with arms. A bump grows on the side of the hydra's body, forms a mouth and arms, and drops off as a new hydra. Yeast, the fungus in bread dough, buds in the same way. A bacterium simply grows and divides in two. In warm months, female aphids on a rose bush give birth to daughters with no father, and the daughters are clones of their mother. Humans do it once, by chance. Identical twins come from one fertilised egg that split in two. And in 1996 scientists in Scotland raised a sheep, Dolly, from one body cell of a grown ewe.",
+   "examples": [
+    "A flatworm called a planarian can be cut into several pieces, and each piece regrows a whole worm.",
+    "Some sea stars can regrow a whole body from one arm, if a part of the centre comes with the arm.",
+    "Dolly showed that a body cell of an animal, too, keeps the full instructions. It took 277 tries to get one lamb."
+   ],
+   "perspectives": [],
+   "one_view": "These examples have all been observed directly, and biologists agree on them.",
+   "art": "Four small pictures: a hydra with a bud on the side, an aphid with a line of small daughters, two identical twin children, and a sheep.",
+   "context": "This card looks beyond plants to animals and other beings that make young from one parent."
+  },
+  {
+   "concept": "Can a line of clones go on for ever? Biologists disagree",
+   "status": "debated",
+   "definition": "A clone line is a chain of plants or animals, each grown from the one before with no mixing of genes. Biologists argue about whether such a line must weaken and die out in the end.",
+   "description": "Every time genes are copied, a few small mistakes creep in. Most do nothing, and some do harm. With seeds, the shuffle of two parents lets some young escape the harmful ones. A clone line has no shuffle. The mistakes can only pile up. So one group of biologists expects every clone line to run down in time. Another group points to clones that are very old and still healthy. Both sides have real evidence. The question matters for bananas and potatoes, and it reaches a puzzle older than farming: why did living beings begin to mix their genes at all?",
+   "examples": [
+    "A shrub in Tasmania called King's lomatia makes no seeds. Every known plant is one clone, and fossil leaves of the same clone nearby are at least 43,000 years old.",
+    "Tiny pond animals called bdelloid rotifers appear to have lived without males for tens of millions of years."
+   ],
+   "perspectives": [
+    {
+     "who": "Hermann Muller, a geneticist, in 1964",
+     "explanation": "Muller compared a clone line to a ratchet, a wheel that turns only one way. Harmful changes can be added and never removed, so the line can only get worse. Biologists call this Muller's ratchet."
+    },
+    {
+     "who": "Thomas Andrew Knight, an English fruit grower, in 1795",
+     "explanation": "Knight saw old apple varieties doing badly in orchards. He argued that a variety ages along with the first tree, however many times it is grafted, and must die out. Later growers found that most of the decline came from viruses, and that cleaned plants grew strongly again."
+    },
+    {
+     "who": "Biologists who study very old clones such as King's lomatia",
+     "explanation": "They point out that plants have ways of slowing the pile-up. A harmful change in one bud stays in that branch, and a weak branch is outgrown by healthy ones. The plant sorts the cell lines inside their own body."
+    }
+   ],
+   "art": "A long chain of identical plants fading towards the right, with a question mark at the end, beside a single ancient shrub on a hillside.",
+   "context": "This card gives the scientists' argument about whether copying without mixing can last for ever."
+  },
+  {
+   "concept": "What counts as one plant? Biology has no single answer",
+   "status": "idea",
+   "definition": "An individual is one living being counted as separate from others. For plants that spread by pieces, biologists have no agreed way of deciding where one individual ends and the next begins.",
+   "description": "In Utah in the United States there is a forest of about 47,000 aspen trunks, covering about 43 hectares. Every trunk has the same genes, and all rise from one root system. Biologists call the forest Pando and count Pando as one plant, among the heaviest living beings known. Nobody knows Pando's age. Guesses run from a few thousand years to many tens of thousands. Now think of the Great Banyan near Kolkata. The first trunk rotted and was removed in 1925. The tree lives on through thousands of prop roots that became trunks. Is the Great Banyan still the tree that sprouted more than 250 years ago? Science uses the word individual every day and cannot fully define it.",
+   "examples": [
+    "Thimmamma Marrimanu, a banyan in Anantapur district of Andhra Pradesh, spreads over nearly 2 hectares and is counted as one tree.",
+    "A lawn of doob grass may be a handful of plants or thousands, depending on whether you count by genes or by separate rooted tufts.",
+    "Every Alphonso tree could be counted as a separate tree, or all of them as one tree living in lakhs of places."
+   ],
+   "perspectives": [
+    {
+     "who": "John Harper, a plant ecologist, in 1977",
+     "explanation": "Harper gave two words to keep the meanings apart. A genet is everything that grew from one seed, however many pieces it is now in. A ramet is each separate rooted piece. Both counts are correct, and they answer different questions."
+    },
+    {
+     "who": "Foresters and tree-lovers",
+     "explanation": "A forester counts trunks, because trunks are what can be measured, cut and climbed. To a person who has grown up under a tree, the tree is one being with a name, whatever a count of genes says."
+    },
+    {
+     "who": "Nagasena, a Buddhist monk, in the Milinda Panha, about 2,000 years ago",
+     "explanation": "King Milinda asks whether the one who is born again is the same or another. Nagasena answers with a lamp lit from another lamp. The flame is neither the same flame nor a wholly different one. A cutting taken from a plant fits his picture closely."
+    }
+   ],
+   "art": "A wide aspen forest with one shared root system drawn underground, beside a banyan with many trunks and an empty space in the middle where the first trunk stood.",
+   "context": "This card asks where one plant ends and another begins, and shows that science has no final answer."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Roots form on a cutting where a plant signal called auxin gathers.",
+   "evidence": "In the 1930s Frits Went and Kenneth Thimann showed that a substance moving down from the shoot tip made cut stems grow roots. They and others identified it as auxin. Stems given extra auxin at the cut end rooted faster, and this is the basis of the rooting powder that nurseries use today."
+  },
+  {
+   "text": "At a graft, the two plants do more than share water and food. Some genes can cross the join.",
+   "evidence": "In 2009 Sandra Stegemann and Ralph Bock in Germany grafted two tobacco plants, each marked with a different gene. Cells right at the join were found to carry both marker genes. So genes had moved between the two partners across the graft, though only close to the join."
+  },
+  {
+   "text": "Many of the crops that feed the most people in hungry seasons are grown from pieces and not from seeds.",
+   "evidence": "Potato, sweet potato, tapioca, yam, banana, plantain and sugarcane are all planted as tubers, stem pieces or suckers. Counts by the Food and Agriculture Organization of the United Nations place several of these among the world's largest crops by weight."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A plant that spreads by pieces is one individual, however many separate pieces there are.",
+   "who": "John Harper in 1977, and biologists who count by genes",
+   "for": "All the pieces grew from one seed and share one set of genes. For questions about how life changes over time, the whole clone lives or dies as one.",
+   "against": "The pieces are not joined, do not share food, and can die separately. Over time their genes drift apart a little. Other biologists, such as those who follow Ellen Clarke's work from 2012, argue that an individual is whatever unit lives and competes as a whole, and that the answer differs from plant to plant.",
+   "status": "debated",
+   "context": "Biologists disagree about how to count plants that spread by pieces. It is here because the lesson's own experiment raises the question."
+  },
+  {
+   "claim": "A cutting from an old tree is as old as that tree and will wear out with it.",
+   "who": "Thomas Andrew Knight in 1795, and some fruit growers since",
+   "for": "Cuttings from old trees often root poorly and grow slowly. Several famous old fruit varieties became weak in orchards.",
+   "against": "Most of that weakness turned out to be viruses built up over many years. Once the viruses are removed by tissue culture, old varieties grow as strongly as new ones. Some grafted varieties have been grown for hundreds of years.",
+   "status": "rejected",
+   "context": "This was a leading idea for a century, and most scientists no longer hold it. Part of it survives in the open question of how long a clone can last."
+  },
+  {
+   "claim": "The way to save the shop banana from disease is to change the plant's genes in a laboratory.",
+   "who": "James Dale and his team in Australia, who added a gene from a wild banana to the Cavendish, and reported in 2017 that the plants resisted the fungus",
+   "for": "The Cavendish has no seeds and cannot be bred in the usual way. Adding one resistance gene keeps the fruit that buyers know and protects it now.",
+   "against": "Farmers' groups and many plant scientists reply that a single new clone, planted everywhere, sets up the same risk again. They argue for growing many varieties. Some people also do not want to eat plants with added genes.",
+   "status": "debated",
+   "context": "People who agree that the banana is in danger still disagree about what to do. Both sides are trying to protect the crop."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You take a cutting from a hibiscus bush that is fifty years old. How old is your new plant?",
+   "kind": "deep",
+   "hint": "Decide what you would measure: the roots, the pot, the cells, or the unbroken line of living cells going back."
+  },
+  {
+   "q": "Every Alphonso mango tree is a piece of one first tree. So how many Alphonso trees are there in India: lakhs, or one?",
+   "kind": "deep",
+   "hint": "Try counting the way a farmer would, and then the way someone reading the genes would. Ask what each count is useful for."
+  },
+  {
+   "q": "Identical twins have the same genes and are two different people. So what makes someone who they are, if not their genes alone?",
+   "kind": "big",
+   "hint": "Think about two cuttings from one plant grown in sun and in shade, and about what happens to each twin after birth."
+  },
+  {
+   "q": "A potato eye grows a whole plant. A carrot top grows only leaves. A bare piece of mint stem grows nothing. What exactly must a piece have before we can say it is able to become a plant?",
+   "kind": "deep",
+   "hint": "Compare what each piece has: a bud, stored food, a store of water. Then think about what a laboratory can do with a single cell."
+  },
+  {
+   "q": "A field of one variety is easy to grow and sell, and can be wiped out by one disease. Where else in life do people choose sameness and take on a hidden risk?",
+   "kind": "big",
+   "hint": "Look at shops, school lessons, the food on your own plate, or the languages people speak."
+  },
+  {
+   "q": "If every cell of a plant holds the instructions for the whole plant, why does a leaf cell stay a leaf cell? What tells a cell which part of the instructions to read?",
+   "kind": "deep",
+   "hint": "Think about what changed for the cells of the mint stem when the stem was cut."
+  },
+  {
+   "q": "A plant can be cut in two and both halves live on as whole plants. Most animals cannot do this. Does that make a plant one being, or a community of parts that each could be a being?",
+   "kind": "big",
+   "hint": "Ask what holds an animal's body together as one, and whether a plant has the same thing."
+  },
+  {
+   "q": "When the first tree of a variety dies and its grafts live on in a thousand orchards, has that tree died?",
+   "kind": "big",
+   "hint": "Decide what 'that tree' means to you. Then see whether your meaning also works for the Great Banyan."
+  },
+  {
+   "q": "Seeds shuffle and pieces copy. In a place that never changed, which way would do better? And in a place that changes every year?",
+   "kind": "deep",
+   "hint": "Think about a plant who is already doing well in one spot, and then about a new disease arriving."
+  }
+ ],
+ "story": {
+  "title": "The Hibiscus That Moved House",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Coimbatore, Tamil Nadu, at the festival of Karthigai Deepam, when lamps are lit in the evening. Thenmozhi, Imran, Stella aunty and Deepa are imagined, and so is the hibiscus and its history. The science is real: hibiscus grows from cuttings, cuttings carry the parent's genes, and a branch can change and bear different flowers. The picture of a lamp lit from another lamp comes from the Milinda Panha, a Buddhist text about 2,000 years old.",
+  "text": [
+   "Stella aunty was moving to Nagercoil to live with her brother, and the lorry was coming on Friday. Her house at the end of the lane in Coimbatore had been sold. The new owners were going to pull it down and build flats.",
+   "'And the hibiscus?' asked Thenmozhi, who was ten. The bush by Stella aunty's gate was taller than the gate. The flowers were the colour of a ripe papaya, with a dark red eye, and nobody else in the lane had one like that.",
+   "'The hibiscus goes with the house,' said Stella aunty. Then she fetched her kitchen knife. She cut six pieces from the bush, each as long as her hand. She stripped the lower leaves and wrapped the cut ends in a wet cloth. 'For you. Push them in damp soil up to here. Keep them out of the hot sun. Half will take.'",
+   "Imran, who was nine and lived next door to Thenmozhi, watched over her shoulder. 'Those are sticks,' he said.",
+   "'So was this bush,' said Stella aunty. 'I brought a stick from my mother's yard in Nagercoil in a wet cloth, forty years ago, on the night train. She had cut hers from a bush at the convent. Before that, I do not know.'",
+   "Four of the six sticks rotted. Two put out small red-brown leaves in the third week. By the time the diggers came for Stella aunty's house, Thenmozhi's two pots had a hand-width of new growth each.",
+   "Thenmozhi and Imran stood in the lane and watched the old bush go into the lorry with the broken bricks.",
+   "'The bush is dead now,' said Imran.",
+   "'The bush is on my balcony,' said Thenmozhi.",
+   "'That is a new plant. New roots, new pot, new leaves. You planted the sticks in October. Your plant is two months old.'",
+   "'This plant is forty years old, and older than that. This plant was at the convent.'",
+   "'Then where is the bush, in your pot or in the lorry? One bush cannot be in both.'",
+   "Thenmozhi had no answer, and that annoyed her. She took the question to her cousin Deepa, who was studying botany at the agricultural university across town.",
+   "'You are both right, which is the trouble,' said Deepa. 'Imran is counting plants. Two pots, two plants, two months old. You are counting something else. No seed came between Stella aunty's bush and yours. The cells in your cutting are cells of her bush. They just kept dividing. If you read the genes, you would find the same ones in Nagercoil, in the lorry and on your balcony.'",
+   "'So mine is the same plant.'",
+   "'Is that so? Yours will grow in a pot, in less sun, with you forgetting to water. Yours will be a different shape. And look.' Deepa turned the taller cutting round. One of the new leaves had a pale streak down the middle. 'Something changed in that bud. It happens. If a branch grows from there, the flowers might be different. Would that still be Stella aunty's bush?'",
+   "That Sunday was Karthigai. At dusk Thenmozhi's father filled the small clay lamps with oil and set them along the balcony wall, between the two pots. He lit the first with a match. He lit the second from the first, and the third from the second, tilting each wick into the flame beside it.",
+   "Imran had come over with a plate of pori urundai from his mother. He watched the row of flames grow.",
+   "'Is that one fire or twelve?' he said.",
+   "'Twelve lamps,' said Thenmozhi.",
+   "'I said fire.'",
+   "She looked along the wall. Nobody had struck a second match. Each flame had come out of the flame before. If the first lamp went out now, the others would go on burning. Yet the twelfth flame had never been anywhere but on the twelfth wick.",
+   "'It is not the same fire,' she said slowly. 'And it is not a different fire. It did not start again. It just went on, somewhere else.'",
+   "Imran looked at the two pots, and then down the lane at the gap where the house had been.",
+   "'So the bush did not die,' he said. 'And the bush did not move. The bush went on, somewhere else.'",
+   "'When mine is big enough,' said Thenmozhi, 'you can have a stick.'"
+  ],
+  "epiphany": "A plant grown from a cutting never had a beginning of the kind a seed has. The living cells simply carried on in a new place. So 'the same plant' and 'a new plant' are both honest answers, and each depends on what you choose to count.",
+  "ask": [
+   "Imran said the plant was two months old. Thenmozhi said it was more than forty years old. What was each of them counting, and which count would you use?",
+   "If the streaked leaf grows into a branch with different flowers, would that still be Stella aunty's hibiscus?",
+   "Is there anything about you that has 'gone on, somewhere else' from people before you, without starting again?"
+  ],
+  "art": [
+   "An old woman at a garden gate cutting pieces from a tall hibiscus bush with papaya-coloured flowers, while two children watch.",
+   "Two small pots on a balcony, each with a short stick bearing a few new red-brown leaves.",
+   "A balcony wall at dusk with a row of small clay lamps being lit one from the next, and two potted cuttings between them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Gardeners have grown plants from pieces for thousands of years, and nobody could say why it worked. In the 1890s the German biologist August Weismann offered an idea that seemed to make it stranger. He proposed that as a body grows, each cell keeps only the instructions for its own job. A root cell would hold root instructions and nothing else. It fitted what people saw, because a leaf cell stays a leaf cell for life. In 1902 Gottlieb Haberlandt in Austria disagreed. He predicted that any living plant cell, kept alone and fed, could grow into a whole plant. He tried for years and his cells never divided. The foods and plant signals that cells need had not yet been discovered. In 1958 Frederick Steward, working in the United States, fed bits of carrot root on coconut water and raised whole flowering carrot plants. In 1964 Sipra Guha and S. C. Maheshwari in Delhi grew plants from pollen grains. In 1965 Vimla Vasil and Albert Hildebrandt grew a whole tobacco plant from one single cell. Weismann's idea was wrong for plants. Each cell keeps the whole set.",
+  "who": "August Weismann, Gottlieb Haberlandt, Frederick Steward, Sipra Guha, S. C. Maheshwari, Vimla Vasil, Albert Hildebrandt",
+  "when": "The 1890s to 1965",
+  "wrong_idea": "Each cell of a grown body holds only the instructions for its own job, so only a seed can carry the plan for a whole plant. It was believable because a leaf cell never seems to become anything but a leaf."
+ },
+ "roots": {
+  "context": "You have grown new plants from pieces and asked what they inherit. Now we ask what a plant that can be divided tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "You cut a mint stem into pieces, and each piece with a bud grew into a whole plant. No piece was ever a seed or a baby. Every piece was already alive, and as old as the stem it came from. So when a plant grows from a piece, no new life begins. One life carries on in two places.",
+   "habit": "We say 'parent plant' and 'new plant' as if a clear line divides one life from the next, the way a seed seems to. The words make us look for a moment when the new plant began. With a cutting there is no such moment, only a cut.",
+   "evidence": "In the bud test, the mint pieces with a node grew roots and shoots within about two weeks. Nothing was added to them except water. The living cells of the old stem simply went on dividing."
+  },
+  "three": {
+   "who_am_i": "Every cell in your body came from a cell before it, by dividing. That line of living cells goes back through your parents and their parents without one break. You are a new mix, and you are also a part of something that never stopped living.",
+   "what_is_life": "A cutting shows that life is passed on without ever being switched off and on again. No dead piece of a plant has been seen to come back to life. Life comes from life, and each living being is the present end of a very long unbroken thread.",
+   "what_is_this_world": "A lawn, a banana garden and a forest of aspens may each be one being in many places. The world holds fewer separate things than our counting suggests. Where we see many, the roots or the genes often say one."
+  },
+  "thread": "Cut a plant in two, and you do not get two halves. You get two wholes. Each cell held the full plan all along, so the whole was present in every part. That is a finding of biology, tested with carrots and tobacco. It also changes how a part and a whole look. A part of a living being is not a fragment of the being, the way a piece of a broken pot is. Consciousness is the ground from which every living being arises, and it is whole in each of them in the way the plan of the plant is whole in each cell. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The peace verse that opens the Isha Upanishad, also found at Brihadaranyaka Upanishad 5.1.1",
+    "teaching": "That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, what remains is still whole.",
+    "link": "The sages were speaking of the ground of all that exists, and not of gardening. A cutting gives a small picture with the same shape: a whole plant is taken from a plant, and the plant that remains is still whole."
+   },
+   {
+    "source": "Milinda Panha, 'The Questions of King Milinda', a Buddhist text of about 2,000 years ago",
+    "teaching": "The monk Nagasena tells the king that when one lamp is lit from another, the flame does not cross over, and yet the second flame comes from the first. In the same way, he says, what is born again is neither the same as before nor another.",
+    "link": "A plant grown from a piece is neither the same plant as the parent in every way nor a different one. Biologists reached for two separate words, genet and ramet, to say what the monk said with a lamp."
+   },
+   {
+    "source": "Plutarch, 'Life of Theseus', section 23, written about 100 CE",
+    "teaching": "The Greek writer tells of a ship kept by the people of Athens, whose old planks were replaced one by one as they rotted. Philosophers argued about whether it was still the same ship when no first plank was left.",
+    "link": "The Great Banyan has lost the first trunk and lives on in later ones. The question the Athenians asked about a ship is asked by this lesson about a living tree, where the planks replace themselves."
+   }
+  ],
+  "science": [
+   {
+    "text": "All living cells known today came from earlier living cells by division. Biologists have traced this unbroken line back more than three billion years.",
+    "status": "settled"
+   },
+   {
+    "text": "What counts as one individual has no agreed definition in biology. Different definitions give different counts for the same plants.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The Buddha's teaching of anatta, 'no fixed self', and many present-day biologists",
+   "view": "On this view the puzzle has a plainer answer. Nothing whole or lasting is passed along at all. There are only cells dividing and conditions changing, and 'the same plant' is a name we find useful. The cutting does not show a deeper unity. It shows that 'one being' was always a way of speaking."
+  },
+  "practice": {
+   "title": "The oldest thing in the room",
+   "mins": 3,
+   "say": "Sit beside a plant that you know was grown from a cutting, or beside your tumbler of mint. Breathe slowly three times. Touch one leaf gently. Say to yourself: this leaf is new, and the life in it is old. Try to think back along the line. This plant came from a piece of another, and that from another. Now put a hand on your own chest and feel it rise. Say the same words about yourself. Sit with that for five more breaths.",
+   "kid": "Sit by your mint or any plant grown from a cutting. Take three slow breaths. Touch a leaf and think: this leaf is new, and the life in it is old. Then put a hand on your chest and think the same about yourself."
+  },
+  "ask": [
+   "If a cutting has no moment of beginning, does a seed really have one, or does life carry on through the seed too?",
+   "Each cell of the mint held the whole plan. Is there anything about you that is whole in every part of you?",
+   "When you count living beings in a garden, what are you really counting?"
+  ],
+  "art": "A child touching a leaf of a potted plant, with a faint chain of the same plant stretching back behind the pot in older and older pots and gardens."
+ },
+ "open_questions": [
+  {
+   "q": "How long can one clone live?",
+   "why_open": "Some clones, such as the aspens of Pando and King's lomatia in Tasmania, appear to be many thousands of years old. Whether harmful changes in the genes must end every clone line in time, or whether plants can sort them out for ever, has not been settled."
+  },
+  {
+   "q": "Why do pieces of some plants root in a week, while pieces of others will not root at all?",
+   "why_open": "Mint and money plant root in plain water. A coconut palm cannot be grown from any cutting, and a branch from an old mango tree roots very poorly. Plant signals such as auxin are part of the answer, but nobody can yet predict from a plant's genes how easily a piece will root."
+  },
+  {
+   "q": "How does a cell 'decide' to stop being a stem cell and start building a root?",
+   "why_open": "Scientists know many of the signals involved and many of the genes that switch on. They cannot yet explain why one cell near a cut changes course while its neighbour does not."
+  },
+  {
+   "q": "What is one individual?",
+   "why_open": "For animals such as cows the answer seems plain. For a grass, a banyan or an aspen forest, counting by genes, by bodies or by shared roots gives different answers, and biologists and philosophers have not agreed on one."
+  },
+  {
+   "q": "Will the Cavendish banana survive the new form of Panama disease?",
+   "why_open": "The fungus stays alive in soil for decades and no spray removes it. Plants with added resistance genes exist, and so do other varieties, but nobody knows yet which answer farmers and buyers around the world will take up, or how fast."
+  }
+ ],
+ "sources": [
+  "Steward, F. C., Mapes, M. O. and Mears, K. (1958). Growth and organized development of cultured cells. American Journal of Botany 45.",
+  "Haberlandt, G. (1902). Kulturversuche mit isolierten Pflanzenzellen. Sitzungsberichte der Akademie der Wissenschaften, Wien.",
+  "Guha, S. and Maheshwari, S. C. (1964). In vitro production of embryos from anthers of Datura. Nature 204.",
+  "Vasil, V. and Hildebrandt, A. C. (1965). Differentiation of tobacco plants from single, isolated cells in microcultures. Science 150.",
+  "Went, F. W. and Thimann, K. V. (1937). Phytohormones. New York: Macmillan.",
+  "Stegemann, S. and Bock, R. (2009). Exchange of genetic material between cells in plant tissue grafts. Science 324.",
+  "Harper, J. L. (1977). Population Biology of Plants. London: Academic Press.",
+  "Muller, H. J. (1964). The relation of recombination to mutational advance. Mutation Research 1.",
+  "Lynch, A. J. J., Barnes, R. W., Cambecèdes, J. and Vaillancourt, R. E. (1998). Genetic evidence that Lomatia tasmanica is an ancient clone. Australian Journal of Botany 46.",
+  "Schmid-Siegert, E. and others (2017). Low number of fixed somatic mutations in a long-lived oak tree. Nature Plants 3.",
+  "Dale, J. and others (2017). Transgenic Cavendish bananas with resistance to Fusarium wilt tropical race 4. Nature Communications 8.",
+  "Clarke, E. (2012). Plant individuality: a solution to the demographer's dilemma. Biology and Philosophy 27.",
+  "Varahamihira, Brihat Samhita, chapter on Vrikshayurveda (the care of trees).",
+  "Isha Upanishad, opening peace verse. Milinda Panha. Plutarch, Life of Theseus 23.",
+  "Council for the Indian School Certificate Examinations, Science curriculum for Class 5, theme on plant reproduction. NCERT Science, Class 7, chapter on reproduction in plants."
+ ],
+ "playtest": {
+  "note": "Deep fields only. The cards assume the child has already set up pieces of a plant in water and watched them for a week or more, so the lesson needs a lead time of about two weeks. Mint from a vegetable seller is the most reliable plant in any season. Shop potatoes are sometimes treated so that they do not sprout, so potato is a backup and not the main test. Potato berries and sprouted green potato skin are poisonous and are named as such. A blade is used to cut pieces, so an adult does the cutting.",
+  "main_investigation": "With a Bud, Without a Bud: which piece can become a plant? The child cuts mint stems into pieces with a node and pieces with no node, stands at least five of each in separate tumblers of water on a bright windowsill, predicts which will grow, and checks for roots and shoots every two days for two weeks. Works in a city flat in any season. Backup if no mint: money plant pieces with and without a node, or potato pieces with and without an eye on damp cloth in a dark box.",
+  "verify": [
+   "Mint stem pieces with a node root in water in about a week, and pieces with no node do not.",
+   "Local names for Bryophyllum: ranakalli in Tamil, patharchatta in Hindi. Plantlets appear in about two weeks.",
+   "Carrot top growth comes from the stem crown, and no new storage root forms. Dahlia roots need a piece of stem base.",
+   "Seedless breadfruit is multiplied from root pieces in Kerala.",
+   "Water hyacinth can double in about two weeks.",
+   "Steward's 1958 carrot work used coconut water and gave flowering plants.",
+   "Weismann's view of body cells in the 1890s and Haberlandt's 1902 prediction, as summarised.",
+   "A cutting keeps track of which end was lower on the parent.",
+   "Brihat Samhita describes grafting in its chapter on the care of trees. Check the chapter number, the 6th century CE date and the Ujjain link.",
+   "Grafting of mangoes on the west coast from the 1500s, and the naming of the Alphonso.",
+   "Grafted mango fruits in three to five years, seedling in eight or more.",
+   "Navel oranges from a changed branch in Brazil in about 1820.",
+   "Oak study of 2017 finding small gene differences between branches.",
+   "Seed potato of about 40 grams. Tea raised from cuttings in Assam and the Nilgiris.",
+   "Lotus seeds about 1,300 years old sprouted in the 1990s.",
+   "Gros Michel given up by the 1950s and 1960s. Cavendish is about half of world banana production. The new form of the fungus reached India in the 2010s.",
+   "Irish famine: the Lumper potato, about a million deaths and about a million who left.",
+   "National Research Centre for Banana at Tiruchirappalli keeps hundreds of kinds.",
+   "M. S. Swaminathan's warning in the 1960s about planting one variety over huge areas.",
+   "Sugarcane Breeding Institute, Coimbatore, founded 1912. Janaki Ammal worked there in the 1930s.",
+   "Kufri potato varieties are named after Kufri near Shimla.",
+   "Guha and Maheshwari 1964 grew plants from datura pollen at the University of Delhi. Vasil and Hildebrandt 1965.",
+   "Dolly the sheep, 1996, one lamb from 277 tries.",
+   "King's lomatia clone at least 43,000 years old. Bdelloid rotifers without males for tens of millions of years.",
+   "Thomas Andrew Knight 1795 on varieties ageing. Hermann Muller 1964.",
+   "The view that a plant outgrows weak branches and so sorts cell lines inside their own body, given to biologists who study old clones.",
+   "Pando: about 47,000 trunks, about 43 hectares, age unknown.",
+   "Great Banyan near Kolkata: main trunk removed in 1925, more than 250 years old. Thimmamma Marrimanu spreads over nearly 2 hectares.",
+   "John Harper 1977 coined genet and ramet.",
+   "Milinda Panha lamp simile, and its age of about 2,000 years. Plutarch, Life of Theseus, section 23.",
+   "Went and Thimann on auxin and rooting in the 1930s. Stegemann and Bock 2009.",
+   "James Dale's team reported fungus-resistant Cavendish plants in 2017.",
+   "Karthigai Deepam customs in Coimbatore, and pori urundai as a festival food."
+  ],
+  "flashcard_words": [
+   "reproduction", "vegetative reproduction", "sexual reproduction", "asexual reproduction", "seed", "pollen", "egg cell", "bud", "node", "cutting", "layering", "runner", "sucker", "tuber", "eye of a potato", "rhizome", "bulb", "clove", "slip", "crown", "plantlet", "cell", "gene", "totipotent", "auxin", "inherit", "clone", "variety", "seedling", "grafting", "sport", "virus", "fungus", "disease", "resistant", "plant breeder", "tissue culture", "identical twins", "individual", "genet", "ramet"
+  ]
+ }
+}

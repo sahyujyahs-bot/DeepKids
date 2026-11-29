@@ -1,0 +1,791 @@
+{
+ "id": "sci.body.bones-and-joints.L5",
+ "title": "Bones, joints and strong bones: what bone is made of, how it grows, heals and stays strong",
+ "level": 5,
+ "summary": {
+  "text": "A bone in a museum is dry, white and still. The bones inside you are pink, wet and busy, and by the time you are twenty most of the bone you have today will have been taken apart and built again. In this lesson you test how a hollow tube of paper can carry a stack of notebooks, and find out why your thigh bone is a tube too. Then you follow bone inwards to minerals, protein and living cells, and outwards to joints, healing, food, sunshine, posture and the bones of old age. Some of what bones do is still being argued about.",
+  "art": "A child standing a rolled paper tube upright on a table and lowering a stack of notebooks onto it, with a faint drawing of a thigh bone beside the tube."
+ },
+ "intro": {
+  "hook": "Press a fingernail into the bone on the back of your hand. Now press it into the tip of your nose and bend the tip from side to side. Both hold a shape. Why is one hard and the other bendy?",
+  "text": "The back of your hand is bone. The tip of your nose is cartilage, a firm, springy material with no hard mineral in it. Before you were born, most of your skeleton was made of cartilage like your nose. Bit by bit, living cells replaced it with bone, and they are still at work in you now. Today you will find out what those cells build with, why they build tubes, and what they need from you.",
+  "art": "A child pressing a fingernail on the back of one hand and wiggling the tip of the nose with the other, with small labels 'bone' and 'cartilage'."
+ },
+ "outcomes": [
+  "I can say what bone is made of: a hard mineral that holds calcium, a stretchy protein called collagen, and living cells.",
+  "I can explain, from my own test, why a hollow tube is a strong shape for a bone.",
+  "I can describe how a hinge joint, a ball and socket joint and a pivot joint each move, and find one of each on my body.",
+  "I can explain how bones grow longer and how a broken bone mends.",
+  "I can name foods on an Indian plate that give calcium and protein, and say how sunshine and jumping help bones.",
+  "I can sit and stand so that my bones carry my weight, and do four simple exercises for my back and bones.",
+  "I can say what osteoporosis and rickets are, in kind and correct words.",
+  "I can name one thing about bones or posture that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "Bone is living tissue, not a dry frame",
+   "status": "defined",
+   "definition": "A tissue is a group of cells of a similar kind, together with the material they make around themselves, doing one job in the body. Bone is a tissue with blood vessels, nerves and living cells.",
+   "description": "The bones most people have seen are dry ones, on a plate after a meal or in a museum. Those bones are what is left when the living part has gone. Inside your body a bone is pinkish, because blood runs through it. A bone bleeds when it breaks, and hurts, because it has nerves. Tiny canals run through even the hardest part, carrying blood to cells who live walled inside. A cell is the smallest living unit of a body. So a bone is not like a steel rod inside a concrete pillar. A bone is alive in the way your skin and heart are alive.",
+   "examples": [
+    "In 1691 the English doctor Clopton Havers looked at bone under a microscope and described fine canals running along it. Blood vessels pass through these canals.",
+    "About a tenth of the blood your heart pumps while you rest goes to your bones.",
+    "A tooth's outer layer, the enamel, has no living cells in it. That is why a chipped tooth cannot mend and a broken bone can."
+   ],
+   "perspectives": [
+    {
+     "who": "The everyday picture, from bones seen after death",
+     "explanation": "Dry bones last for thousands of years, so people in many places have thought of the skeleton as the lasting, lifeless part of a person. Words like 'dry as a bone' keep that picture alive."
+    },
+    {
+     "who": "Ayurveda texts such as the Charaka Samhita and the Sushruta Samhita, about two thousand years old",
+     "explanation": "These texts count asthi, bone, among seven dhatus, the tissues of the body. They say each dhatu is fed in turn from the food a person eats. So they treated bone as something nourished and changing."
+    },
+    {
+     "who": "John Belchier and John Hunter, surgeons in London in the 1700s",
+     "explanation": "They fed animals the red dye of the madder plant and found that new bone turned red while old bone stayed white. This showed for the first time that bone takes in material and is rebuilt during life."
+    }
+   ],
+   "art": "A long bone cut open to show pink living bone with fine red blood vessels and a nerve entering it, beside a white dry bone on a museum stand.",
+   "context": "This card corrects the picture most of us carry, that bones are dead supports, because everything else in the lesson depends on bone being alive."
+  },
+  {
+   "concept": "Bone is two materials in one: a hard mineral and a stretchy protein",
+   "status": "defined",
+   "definition": "Bone is made of collagen, a protein that forms tough fibres, packed with tiny crystals of a mineral that holds calcium and phosphate.",
+   "description": "A mineral is a hard substance of the kind found in rocks. A protein is a large molecule that living cells build, and collagen is the protein that makes fibres like fine rope. Bone cells first lay down collagen fibres. Then crystals of mineral form in and around the fibres. By weight, roughly two-thirds of dry bone is mineral and most of the rest is collagen. Each material alone would fail. Mineral alone is like a stick of chalk: hard, and quick to snap. Collagen alone is like rubber: tough, and too bendy to stand on. Together they make a material that is stiff and also hard to break.",
+   "examples": [
+    "If your home uses chicken, soak a cleaned leg bone in vinegar for about five days. The acid dissolves the mineral and the bone turns rubbery, because only collagen is left.",
+    "A bone that has been in a fire for a long time keeps its shape and crumbles at a touch, because the collagen has burnt away and only mineral is left.",
+    "Builders do the same thing when they set steel rods inside concrete. Village builders did it long before, by mixing straw into mud for walls.",
+    "Your body needs vitamin C to make collagen, which is one reason amla, guava and lemon matter to your bones."
+   ],
+   "perspectives": [],
+   "one_view": "The make-up of bone has been measured by weighing and by microscope many times. The different views come when we ask what bone does, in later cards.",
+   "art": "A zoom-in from a bone to rope-like collagen fibres studded with tiny flat crystals, with a stick of chalk on one side and a rubber band on the other.",
+   "context": "This card says what bone is made of, and why two materials together do what neither can do alone."
+  },
+  {
+   "concept": "A long bone is a tube: hard outside, a sponge of struts at the ends, marrow within",
+   "status": "defined",
+   "definition": "Compact bone is the dense outer layer. Spongy bone is a mesh of fine struts found mostly at the ends. Marrow is the soft tissue that fills the spaces inside.",
+   "description": "Your thigh bone is not solid. The middle part is a thick-walled tube of compact bone. The ends are filled with spongy bone, a network of thin bars with spaces between, like the inside of a loofah. Your Hollow Tube Test shows why this shape works. A sheet of paper rolled into a wide tube carries far more than the same sheet rolled tight, because material placed far from the centre resists bending best. So a tube gives the most strength for the least weight. The spaces are not wasted either. They hold marrow, and red marrow is where your blood cells are made.",
+   "examples": [
+    "Red marrow makes about two million new red blood cells every second.",
+    "Bicycle frames, bamboo scaffolding on Indian building sites and the legs of steel chairs are all tubes, for the same reason.",
+    "Many bird bones have large air spaces crossed by struts. Yet a bird's whole skeleton is about as heavy for the bird's size as a mammal's, because the bone itself is denser."
+   ],
+   "perspectives": [],
+   "one_view": "The layout of a long bone is seen in every cut bone and every scan. There is one accepted description.",
+   "art": "A thigh bone cut lengthways: a thick tube wall in the middle, a honeycomb of fine struts at each end, and red marrow in the spaces, beside a paper tube carrying notebooks.",
+   "context": "This card explains the shape of a bone using the result of the Hollow Tube Test."
+  },
+  {
+   "concept": "Three kinds of cells look after bone: builders, dissolvers and sensors",
+   "status": "defined",
+   "definition": "Osteoblasts are cells who build new bone. Osteoclasts are cells who dissolve old bone. Osteocytes are cells who live inside the bone and sense the loads on it.",
+   "description": "An osteoblast lays down collagen and helps mineral to form on it. As the bone grows around her, the osteoblast becomes walled in and changes into an osteocyte. Osteocytes are by far the most common bone cells. Each sits in a tiny chamber and reaches out through hair-fine channels to touch her neighbours, so the whole bone is wired with living cells. When a bone bends a little under load, fluid moves in these channels, and the osteocytes sense the movement. They then signal where bone is needed and where it can be spared. Osteoclasts are large cells who stick to old bone and dissolve it with acid, clearing the way for builders.",
+   "examples": [
+    "An osteocyte can live for decades, which makes these cells among the longest-lived in the body.",
+    "One osteoclast can dissolve in a few weeks what many osteoblasts take months to rebuild.",
+    "The names come from Greek: 'osteo' means bone, 'blast' a bud, 'clast' a breaker and 'cyte' a cell."
+   ],
+   "perspectives": [
+    {
+     "who": "Most cell biologists",
+     "explanation": "They describe what osteocytes do as mechanical sensing followed by chemical signalling. On this account, words like 'decide' are a convenient shorthand."
+    },
+    {
+     "who": "Biologists who study how single cells behave, such as Michael Levin at Tufts University",
+     "explanation": "They argue that cells take in information, compare it and act on it together, and that this is a real form of problem solving. On this account the cells of a bone think about loads in their own way."
+    }
+   ],
+   "art": "A cross-section of bone showing star-shaped osteocytes in small chambers linked by fine lines, a row of builder cells on one surface and a large many-armed dissolver cell on another.",
+   "context": "This card introduces the three kinds of living cells that make, remove and watch over bone."
+  },
+  {
+   "concept": "Your skeleton is taken apart and rebuilt all your life",
+   "status": "defined",
+   "definition": "Remodelling is the steady removal of old bone and building of new bone in the same place.",
+   "description": "At millions of small sites in your skeleton, dissolver cells are removing a patch of old bone right now, and builder cells are filling an earlier patch with new bone. In a grown-up, roughly a tenth of the skeleton is replaced each year. In a growing child the work is faster still. Remodelling repairs the tiny cracks that everyday loads make. It also lets the body use bone as a store. Almost all of the body's calcium, about 99 parts in 100, is kept in bones and teeth. Nerves, muscles and the heart need a little calcium in the blood at every moment. When the blood runs low, bone is dissolved to top it up.",
+   "examples": [
+    "If you eat too little calcium, your blood level still stays steady for a long time. The cost is paid quietly by your bones.",
+    "A woman who is breastfeeding lends calcium from her bones to her milk, and her bones rebuild after the baby is weaned.",
+    "A hen takes calcium from special bone inside her leg bones to build each eggshell."
+   ],
+   "perspectives": [],
+   "one_view": "Remodelling can be watched with dyes and scans, and the calcium store is measured. There is one accepted account.",
+   "art": "A small patch of bone shown in three steps: a dissolver cell making a pit, the empty pit, and builder cells filling it with fresh bone, with a blood vessel carrying calcium away and back.",
+   "context": "This card shows that even hard bone is replaced through life, and that bone is the body's store of calcium."
+  },
+  {
+   "concept": "Bone grows thicker where it is loaded and thinner where it is not",
+   "status": "defined",
+   "definition": "A load is a force that presses, pulls or bends something. Bone adds material where loads are large and removes it where loads are small. This rule is known as Wolff's law.",
+   "description": "In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. They lose about 1 part in 100 of the bone in their hips each month, even though they are healthy and well fed. Back on Earth, most of it slowly returns.",
+   "examples": [
+    "The bones of a tennis player's racket arm are noticeably thicker than the bones of the other arm.",
+    "An arm kept in a plaster cast for six weeks comes out with thinner bone and smaller muscles, and both recover with use.",
+    "Astronauts on the space station exercise against springs and straps for about two hours a day to slow their bone loss."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists who study how trees grow",
+     "explanation": "A tree that sways in the wind grows a thicker trunk and stronger roots than a tree tied to a stake. Trees, like bones, put material where the loads are. Living beings with no bones follow the same rule."
+    },
+    {
+     "who": "Bone researchers since Harold Frost, an American surgeon, in the 1960s to 1980s",
+     "explanation": "Frost refined Wolff's rule. He proposed that bone cells respond to how much the bone bends, with one level that triggers building and a lower level below which bone is removed. Sharp, varied loads count for more than long gentle ones."
+    }
+   ],
+   "art": "An X-ray style drawing of a tennis player's two forearms, the racket arm with thicker bone, beside a small astronaut floating with legs relaxed.",
+   "context": "This card gives the rule that links bone to movement, which later cards on exercise and old age rely on."
+  },
+  {
+   "concept": "Bones grow longer at growth plates of cartilage near their ends",
+   "status": "defined",
+   "definition": "A growth plate is a thin layer of cartilage near each end of a long bone, where new cells are made and then replaced by bone.",
+   "description": "A bone cannot stretch, because mineral does not stretch. So how does a thigh bone get longer? Near each end is a growth plate. Cartilage cells there divide and pile up in columns, pushing the end of the bone away from the middle. Behind them, the older cartilage is replaced by bone. The plate stays about the same thickness while the bone lengthens. In the late teens the plates themselves turn to bone, and growth in height stops. Growth hormone, a chemical messenger made in a small gland under the brain, drives the plates. Most of it is released during deep sleep.",
+   "examples": [
+    "On an X-ray of a child's wrist or knee, growth plates show as dark gaps near the ends of the bones. A doctor can judge from them how much growing is left.",
+    "Children of your age grow about 5 to 6 centimetres a year.",
+    "A break that passes through a growth plate needs careful treatment, so that the bone goes on growing straight."
+   ],
+   "perspectives": [],
+   "one_view": "Growth plates are seen on every child's X-ray, and how they work has been followed under the microscope. There is one accepted account.",
+   "art": "A child's shin bone with a thin blue band of cartilage near each end, and a zoom-in showing columns of stacked cells with bone forming beneath them.",
+   "context": "This card explains how a hard bone manages to grow longer, and why sleep matters for growing."
+  },
+  {
+   "concept": "How many bones do you have? The answer depends on your age and on how you count",
+   "status": "defined",
+   "definition": "A grown-up human usually has 206 bones. A newborn baby has many more separate pieces, which join as the child grows.",
+   "description": "A baby is born with about 270 to 300 pieces of bone and cartilage. Many join over the years. The skull begins as separate plates with soft gaps between, which lets the head squeeze through at birth and gives the brain room to grow. The plates knit together later. Five separate bones at the base of the backbone fuse into one. So the count falls as you grow. Even the grown-up number is not the same for everyone. Some people have an extra rib, and the small bones set inside tendons, like the kneecap, vary in number from person to person.",
+   "examples": [
+    "You can feel a soft spot on top of a young baby's head, where the skull plates have not yet met. It must be touched very gently.",
+    "A giraffe has seven bones in the neck, the same number as you. Each giraffe neck bone is far longer.",
+    "More than half of your bones are in your hands and feet."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sushruta Samhita, Sharira Sthana, chapter 5",
+     "explanation": "This surgeons' text counts 300 bones in the body. It notes that another tradition counts 360, and says that surgeons recognise 300."
+    },
+    {
+     "who": "The Charaka Samhita, Sharira Sthana, chapter 7",
+     "explanation": "This physicians' text gives 360. Scholars who have compared the lists find that the old counts included teeth, nails and pieces of cartilage as 'bones', and may also reflect the unjoined bones of children."
+    },
+    {
+     "who": "Modern anatomy books",
+     "explanation": "They count 206 by a fixed rule: a typical grown-up, with teeth and cartilage left out and fused bones counted as one. The number is a result of that rule as much as of the body."
+    }
+   ],
+   "art": "A baby's skull seen from above with separate plates and soft gaps, beside a grown-up skull with the plates knitted along wavy lines, and the numbers 300, 360 and 206 on three old and new book pages.",
+   "context": "This card shows that even a simple count of bones depends on age and on rules of counting, in old Indian texts and in modern ones."
+  },
+  {
+   "concept": "A broken bone mends itself in four stages",
+   "status": "defined",
+   "definition": "A fracture is a break or crack in a bone. A callus is the lump of new tissue that forms around a fracture and joins the broken ends.",
+   "description": "Stage one takes hours. Blood from torn vessels clots around the break. Stage two takes two or three weeks. Cells move in and build a soft callus of cartilage and fibre, which holds the ends loosely. Stage three takes several weeks more. Builders turn the soft callus into a hard callus of quickly made bone. At this point the bone can carry load again, and a child's forearm often reaches it in about four to six weeks. Stage four takes months or years. Remodelling trims the lump and lays the bone along the lines of load, until an X-ray may show no sign of the break. The doctor's part is to line up the ends and hold them still. The mending is done by the bone.",
+   "examples": [
+    "Children's bones mend faster than grown-ups' bones, and their remodelling can even straighten a bone that healed with a slight bend.",
+    "Young bone can bend and crack on one side only, like a green twig. Doctors call this a greenstick fracture.",
+    "The plaster bandage, cloth filled with plaster of Paris that sets hard when wet, was introduced by the Dutch army surgeon Antonius Mathijsen in 1851."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sushruta Samhita, in its chapters on bhagna, which means fracture",
+     "explanation": "This text sorts breaks and joint slips into kinds, and tells the surgeon to pull the limb straight, set the ends, wrap them and hold them with splints of bark or bamboo. Pulling, setting and holding still remain the three steps today."
+    },
+    {
+     "who": "The traditional bone setters of Puttur in Andhra Pradesh, working since the 1880s",
+     "explanation": "They set breaks by hand and bind them with a herb paste, cloth and bamboo splints. Many families trust them and go first to them. They have great skill in simple breaks of the arm and leg."
+    },
+    {
+     "who": "Orthopaedic surgeons, the doctors of bones and joints",
+     "explanation": "They agree that the bone heals itself once held. They warn that without an X-ray, a break that enters a joint or a growth plate can be missed, and then the bone may heal crooked. They ask for an X-ray first, whoever sets the bone."
+    }
+   ],
+   "art": "Four drawings of the same forearm bone: a break with a red clot, a soft blue lump, a hard white lump, and a smooth bone with a faint line.",
+   "context": "This card follows a broken bone through its own repair, and gives the old and new ways people have helped it."
+  },
+  {
+   "concept": "A joint is where two bones meet, and cartilage and fluid let them slide",
+   "status": "defined",
+   "definition": "A joint is a place where two or more bones meet. In a joint that moves freely, the bone ends are capped with smooth cartilage and held in a bag of slippery fluid.",
+   "description": "If bone rubbed on bone, the ends would grind away. So in a moving joint each bone end wears a cap of cartilage a few millimetres thick. The joint is wrapped in a bag, and the lining of the bag makes synovial fluid, which looks like raw egg white. Wet cartilage sliding on wet cartilage is more slippery than ice sliding on ice. Ligaments, strong bands of collagen, tie the two bones together so that the joint moves only in the ways it should. Not every joint moves freely. The plates of your skull meet in joints that do not move, and the bones of your backbone are joined by discs that allow only a little bending each.",
+   "examples": [
+    "Cartilage has no blood vessels of its own. Joint cartilage is fed by the fluid, and movement pumps the fluid in and out, so joints are fed by being used.",
+    "A sprain is a ligament stretched or torn, which is why a twisted ankle swells though no bone is broken.",
+    "Your backbone has 33 bones when counted at birth, and the small bending between each pair adds up to a deep bow."
+   ],
+   "perspectives": [],
+   "one_view": "The parts of a moving joint are seen in every dissection and scan. There is one accepted description.",
+   "art": "A cut-away knee joint showing two bone ends with glossy blue caps, a bag around them filled with pale fluid, and bands of ligament at the sides.",
+   "context": "This card says what a joint is and how its parts stop bone from wearing on bone, before we meet the kinds of joint."
+  },
+  {
+   "concept": "A hinge joint bends and straightens in one direction, like a door",
+   "status": "defined",
+   "definition": "A hinge joint lets a bone swing forwards and backwards along one line only.",
+   "description": "Hold your upper arm still and bend your elbow. Your forearm swings up and down like a door on its hinges. Try to bend the elbow sideways and you cannot. The end of the upper arm bone is shaped like a spool, and the forearm bone has a notch that fits around it. That shape allows one kind of movement and blocks the rest. What a hinge gives up in freedom it gains in steadiness. A hinge is hard to pull out of place, and it can carry large loads along its one line. The joints inside your fingers and toes are hinges too.",
+   "examples": [
+    "Each finger has two hinge joints beyond the knuckle. Count the creases on the inside of a finger to find them.",
+    "The knee works mostly as a hinge and is the largest joint in your body. When bent, it can also twist a little, which is how you turn your foot while sitting cross-legged.",
+    "The two shells of a mussel or clam open and shut on a hinge of springy protein."
+   ],
+   "perspectives": [],
+   "one_view": "How a hinge joint moves follows from the shape of its bone ends, which anyone can check on their own elbow.",
+   "art": "An elbow drawn with the spool-shaped end of the upper arm bone sitting in a notch of the forearm bone, a curved arrow showing the swing, and a door hinge beside it.",
+   "context": "This card describes the first of three kinds of joint named in this lesson, and where to find it on your own body."
+  },
+  {
+   "concept": "A ball and socket joint turns in every direction, and pays for that freedom",
+   "status": "defined",
+   "definition": "In a ball and socket joint the round end of one bone sits in a cup in another, so the bone can swing in all directions and also spin.",
+   "description": "Swing one arm in a full circle. Your shoulder allows it because the top of the upper arm bone is a ball that sits in a cup on the shoulder blade. Your hip is the same kind of joint. Now compare the two. The shoulder's cup is shallow, like a saucer. The arm can reach almost anywhere, and the shoulder is the joint most often pulled out of place. The hip's cup is deep, and strong ligaments wrap it. The leg moves less freely than the arm, and the hip is very hard to pull out. A body cannot have the most movement and the most steadiness in the same joint.",
+   "examples": [
+    "A bowler in cricket and a Bharatanatyam dancer both depend on the wide reach of the shoulder.",
+    "Sitting cross-legged on the floor and squatting use the hip's turning movement in a way that chairs never ask for.",
+    "Gibbons, the apes of north-east India's forests who swing from branch to branch, have very free shoulder joints."
+   ],
+   "perspectives": [],
+   "one_view": "How these joints move, and how often each is dislocated, follows from their shapes and is recorded in hospitals. There is one accepted account.",
+   "art": "A shoulder with a ball resting on a shallow saucer beside a hip with a ball deep in a cup, with circular arrows showing a wide sweep for the shoulder and a smaller one for the hip.",
+   "context": "This card describes the second kind of joint and the trade it makes between moving freely and staying in place."
+  },
+  {
+   "concept": "A pivot joint turns one bone around another, as when you shake your head to say no",
+   "status": "defined",
+   "definition": "In a pivot joint, one bone turns around a peg or beside another bone, like a wheel on an axle.",
+   "description": "Turn your head left and right. That turning happens between the top two bones of your neck. The second bone has a peg that points upwards. The first bone is a ring that sits over the peg and carries your skull. When you say no, ring and skull turn together around the peg. You have a second pair of pivots in each forearm. Lay your arm on the table, palm up. Now turn the palm down. One of the two forearm bones has rolled across the other. A pivot gives turning and nothing else. Your body has other kinds of joint as well, for other jobs.",
+   "examples": [
+    "An owl can turn the head about three-quarters of a full circle, with 14 neck bones to our 7.",
+    "The small bones of your wrist slide over one another. These are gliding joints.",
+    "The joint at the base of your thumb is shaped like two saddles fitted together. It lets the thumb swing across the palm to touch each finger."
+   ],
+   "perspectives": [],
+   "one_view": "The peg and ring of the neck and the rolling forearm bones are seen on every X-ray. There is one accepted description.",
+   "art": "The top two neck bones drawn apart, one a ring and one with an upright peg, with a curved arrow around the peg, and a forearm shown palm up and palm down with one bone crossed over the other.",
+   "context": "This card describes the third kind of joint and points to the other kinds your body uses."
+  },
+  {
+   "concept": "What makes the pop when a knuckle cracks? Scientists have argued about it for about a hundred years",
+   "status": "debated",
+   "definition": "The cracking sound of a joint comes from a bubble of gas in the joint fluid. Scientists disagree on whether the sound is made as the bubble forms or as it collapses.",
+   "description": "Joint fluid has gas dissolved in it, as a fizzy drink has. When you pull or bend a knuckle, the space inside the joint grows suddenly and the pressure in the fluid drops. A bubble of gas appears. Up to here, everyone agrees. The argument is about the sound. In 2015 Gregory Kawchuk and colleagues in Canada filmed a knuckle cracking inside an MRI scanner. The pop came as a dark gap opened in the fluid. In 2018 V. Chandran Suja and Abdul Barakat worked through the mathematics and found that the partial collapse of a bubble could give the sound that microphones record. Both groups hold their ground.",
+   "examples": [
+    "After a crack you must wait about twenty minutes before the same knuckle will crack again, the time the gas takes to dissolve back.",
+    "Donald Unger, an American doctor, cracked the knuckles of his left hand only, for more than sixty years. Neither hand developed arthritis. Larger studies agree that cracking knuckles does not seem to cause it.",
+    "A joint that clicks with pain or swelling is a different matter and needs a doctor's look."
+   ],
+   "perspectives": [
+    {
+     "who": "Gregory Kawchuk and colleagues at the University of Alberta, in 2015",
+     "explanation": "Their films show a gap forming in the fluid at the instant of the sound, and the gap is still there afterwards. They conclude that the pop is the sound of the bubble forming."
+    },
+    {
+     "who": "V. Chandran Suja and Abdul Barakat, at Stanford University and the École Polytechnique in France, in 2018",
+     "explanation": "Their mathematical model shows that a bubble need only collapse partly to give a pop of the right loudness and pitch. A small bubble would remain, which fits the films. They conclude that the pop is the sound of collapse."
+    }
+   ],
+   "art": "A finger joint in cross-section being pulled, with a small dark bubble appearing in the fluid between the bone ends and sound lines coming from it.",
+   "context": "This card takes an everyday sound and shows that scientists still disagree about its cause, with films on one side and mathematics on the other."
+  },
+  {
+   "concept": "Bones are built from food: calcium and protein on an Indian plate",
+   "status": "defined",
+   "definition": "A nutrient is a substance in food that the body needs. Bones need calcium for their mineral and protein for their collagen, every day.",
+   "description": "India's nutrition guide of 2020 advises about 650 milligrams of calcium a day for children of seven to nine, and about 850 for children of ten to twelve. A glass of milk, 200 millilitres, gives about 240 milligrams. Milk is only one source. Ragi, the finger millet of Karnataka and Tamil Nadu, holds about 340 milligrams in 100 grams of flour, more than any other common grain. Sesame seeds, drumstick leaves, amaranth greens, curd, paneer and small fish eaten with their bones are all rich in calcium. Protein comes from dals, milk, eggs, fish, meat, groundnuts and soya. A plate with a grain, a dal and a green covers much of what bones ask for.",
+   "examples": [
+    "Two ragi dosas or a bowl of ragi porridge can give as much calcium as a glass of milk.",
+    "Spinach holds plenty of calcium, and your gut absorbs very little of it. A substance in spinach called oxalate locks the calcium up. So a number on a food chart is not always what reaches your bones.",
+    "A til laddu or ellu urundai, made of sesame and jaggery, is an old winter sweet that happens to be rich in calcium."
+   ],
+   "perspectives": [
+    {
+     "who": "ICMR-National Institute of Nutrition, Hyderabad",
+     "explanation": "India's guide sets calcium needs lower than the guides of some other countries. It reasons that the body absorbs calcium more efficiently when the diet holds less of it."
+    },
+    {
+     "who": "Researchers who compared countries, such as Mark Hegsted at Harvard University in 1986",
+     "explanation": "They noticed that countries drinking the most milk also record many hip fractures in old age. They do not conclude that milk harms bones. They conclude that calcium is one factor among several, and that sunshine, movement and length of life matter as much."
+    }
+   ],
+   "art": "A steel plate with ragi mudde, a bowl of dal, a heap of drumstick-leaf poriyal, a small cup of curd and a sesame sweet, each with a small calcium or protein tag.",
+   "context": "This card names the foods that build bone and shows that Indian plates have many sources of calcium besides milk."
+  },
+  {
+   "concept": "Sunshine on skin makes vitamin D, which lets the gut take in calcium",
+   "status": "defined",
+   "definition": "Vitamin D is a substance the body needs in small amounts in order to absorb calcium from food. Skin makes it when ultraviolet rays from the Sun fall on it.",
+   "description": "Without vitamin D, most of the calcium you eat passes straight through. Few foods hold much vitamin D. Your skin makes it, using ultraviolet rays, a part of sunlight that eyes cannot see. The useful rays reach the ground mainly when the Sun is high, from late morning to mid-afternoon. They do not pass through window glass. Here is a puzzle. India is one of the sunniest countries, and many studies find that more than half of the Indians tested are low in vitamin D. People spend the bright hours indoors. Clothing covers most skin. Dirty air blocks the rays. Darker skin protects itself well from sunburn and so needs longer in the sun to make the same amount.",
+   "examples": [
+    "About 15 to 30 minutes of midday sun on bare arms and legs, a few times a week, is a common guide. Skin should never be allowed to burn.",
+    "Eggs, oily fish and milk with added vitamin D give some. A doctor can prescribe drops or tablets when a blood test shows a shortage.",
+    "From 1919 to 1922 Harriette Chick and her team worked in a children's hospital in Vienna. They showed that sunlight or cod liver oil cured the soft bones of children with rickets."
+   ],
+   "perspectives": [
+    {
+     "who": "Many Indian bone doctors",
+     "explanation": "They see low vitamin D in most patients they test and advise sunshine, fortified foods and supplements widely."
+    },
+    {
+     "who": "Researchers who question the cut-off, such as JoAnn Manson and colleagues in 2016",
+     "explanation": "They argue that the blood level used to call someone 'low' was set too high, so that healthy people are labelled as short of vitamin D. On their reading, true shortage is real but less common than the surveys say."
+    }
+   ],
+   "art": "A child playing in a yard at midday with sun rays falling on bare arms, a small arrow from skin to bone, and a window beside with rays stopped by the glass.",
+   "context": "This card explains why sunshine matters for bones, and why so many people in sunny India still run short."
+  },
+  {
+   "concept": "Bones need jumps and loads, and childhood is when the bone bank is filled",
+   "status": "defined",
+   "definition": "Peak bone mass is the greatest amount of bone a person ever has. It is reached in the twenties, and most of it is built before the end of the teens.",
+   "description": "Bone builds in answer to load. So the exercise that helps bones most is the kind that jolts them: jumping, skipping, running, climbing, dancing and games with sudden turns. Swimming and cycling are excellent for the heart and lungs and load the bones less, because water or a saddle carries the body's weight. Timing matters too. Through childhood and the teens, builders work faster than dissolvers, and the skeleton gains bone every year. After the twenties the balance slowly tips the other way. A person who reaches a high peak has more to spare in old age.",
+   "examples": [
+    "In school trials, children who did a few minutes of jumping several times a week gained more bone at the hip than classmates who did not.",
+    "Skipping rope, kabaddi, kho-kho, football, badminton and most kinds of dance are all bone-loading.",
+    "Carrying your own body weight on your hands also counts: hanging from a bar, crawling like a bear, climbing a tree."
+   ],
+   "perspectives": [],
+   "one_view": "That bone responds to impact and that most bone is gained before adulthood are both well measured. There is one accepted account.",
+   "art": "A line graph of bone mass rising steeply through childhood, peaking in the twenties and sloping gently down, with small figures skipping, playing kabaddi and dancing along the rising part.",
+   "context": "This card says which kinds of exercise build bone, and why the years you are living now count the most."
+  },
+  {
+   "concept": "Posture: sitting and standing so that bones carry your weight, with four exercises to practise",
+   "status": "defined",
+   "definition": "Posture is the way you hold your body when you sit, stand or move. In a balanced posture the bones are stacked so that they carry the weight, and muscles work only a little.",
+   "description": "Stand with your back to a wall. Let your heels, bottom, shoulder blades and the back of your head touch it. Your ears are now above your shoulders, and your shoulders above your hips. Step away and keep that shape, with weight on both feet and knees soft. That is balanced standing. For sitting, put both feet flat on the floor or on a stool. Sit back so the chair holds your lower back. Keep the book or screen high enough that your head does not hang forward. A head is heavy, about 4 to 5 kilograms. When it hangs forward, neck muscles must hold it all the time, and they tire and ache.",
+   "examples": [
+    "Wall stand: hold the wall position for ten slow breaths.",
+    "Tadasana, the mountain pose: stand tall, rise onto your toes with arms stretched up, hold for five breaths, and come down slowly.",
+    "Cat and cow: on hands and knees, round your back up like a cat, then let it dip like a cow, ten times.",
+    "Twenty jumps on the spot, landing softly with bent knees. Then get up from your seat and move for two minutes after every half hour of sitting."
+   ],
+   "perspectives": [
+    {
+     "who": "Patanjali, Yoga Sutra 2.46",
+     "explanation": "The sutra says 'sthira sukham asanam': a posture should be steady and comfortable. It asks for both together, firmness without strain."
+    },
+    {
+     "who": "India's School Bag Policy of 2020",
+     "explanation": "It advises that a school bag should weigh no more than about a tenth of the child's weight and be carried on both shoulders, so that the backbone is not pulled to one side day after day."
+    }
+   ],
+   "art": "A child standing against a wall with dotted lines joining ear, shoulder, hip and ankle, and beside it the same child sitting with feet flat, back supported and book raised on a stand.",
+   "context": "This card teaches balanced sitting and standing and four simple exercises, so you can practise them today."
+  },
+  {
+   "concept": "Is there one correct posture? Researchers disagree",
+   "status": "debated",
+   "definition": "Many people hold that sitting up straight prevents back pain. Studies have not been able to show this clearly.",
+   "description": "The posture on the last card is a good place to start from. Is it the only right one? In 2019 a group of physiotherapists, people who treat the body through movement, reviewed the research. They found no good evidence that any one sitting posture prevents back pain, or that slouching causes it. People with strong, healthy backs sit in many ways. What the studies do agree on is that staying in any one position for a long time is hard on the body. Joint cartilage and the discs of the backbone are fed by movement. So many researchers now say that the best posture is the next one.",
+   "examples": [
+    "In many Indian homes people sit cross-legged on the floor to eat, squat to work, and get up and down many times a day. Each change moves the hips, knees and back through their full range.",
+    "A child who fidgets on a chair is changing the load on the backbone, which is what the research favours.",
+    "Back pain that lasts, or pain with numbness in a leg, needs a doctor and not a posture rule."
+   ],
+   "perspectives": [
+    {
+     "who": "School health teaching, including the ICSE syllabus",
+     "explanation": "It teaches children to sit and stand upright. An upright, stacked posture lets you breathe freely and tires the muscles least, and it is a sound habit for long hours at a desk."
+    },
+    {
+     "who": "Peter O'Sullivan and other physiotherapy researchers, in 2019",
+     "explanation": "They hold that fear of 'bad posture' does more harm than slouching does. They advise comfortable, varied positions and plenty of movement, and no worry over sitting straight."
+    },
+    {
+     "who": "Teachers of yoga and of floor-sitting traditions",
+     "explanation": "They hold that an upright spine matters during practice, for breath and attention, and that the body should otherwise move through many shapes every day."
+    }
+   ],
+   "art": "One child shown in six positions through a day: upright at a desk, cross-legged on the floor, squatting, lying on the tummy reading, leaning back, and stretching.",
+   "context": "This card sets the advice about posture beside what studies have found, and shows where teachers and researchers differ."
+  },
+  {
+   "concept": "Osteoporosis and rickets: when bone loses more than it gains",
+   "status": "defined",
+   "definition": "Osteoporosis is a condition in which bones have lost so much mineral and inner structure that they break easily. Rickets is a condition of childhood in which growing bones stay soft for want of vitamin D or calcium.",
+   "description": "In osteoporosis the dissolvers have outpaced the builders for many years. The struts of spongy bone grow thin and some break through, and the outer wall thins. Nothing is felt. The first sign is often a broken wrist or hip after a small fall. It is more common in older women. The hormone oestrogen holds the dissolver cells in check, and its level drops in a woman's late forties or fifties. Men get osteoporosis too, usually later. Rickets is the other end of life. A growing child's new bone does not harden properly, and the leg bones may bow under the child's weight. Both conditions can be prevented in large part, and both can be treated.",
+   "examples": [
+    "A scan that uses very weak X-rays measures how dense a person's bones are, so thinning can be found before any break.",
+    "Walking, climbing stairs, sunshine, enough calcium and protein, and medicines that slow the dissolver cells all help a person with osteoporosis.",
+    "An older person at home is helped by small things: dry floors, good light at night, a handrail, and unhurried company on stairs."
+   ],
+   "perspectives": [],
+   "one_view": "What happens to bone in these two conditions is seen on scans and under the microscope. There is one accepted account of each.",
+   "art": "Two zoom-ins of spongy bone side by side, one with thick well-joined struts and one with thin struts and gaps, and an older woman walking in morning sun with a child.",
+   "context": "This card explains two bone conditions, one of old age and one of childhood, in plain and kind words."
+  },
+  {
+   "concept": "Do bones send chemical messages to the rest of the body? An open argument",
+   "status": "debated",
+   "definition": "A hormone is a chemical messenger carried in the blood. Bone cells release a protein called osteocalcin, and scientists disagree about whether it acts as a hormone.",
+   "description": "For a long time bone was seen as a receiver of messages only. In 2007 Gerard Karsenty and his team in New York reported something new. Mice bred without osteocalcin, a protein made by bone-building cells, handled sugar badly and grew fat. The team concluded that bone sends osteocalcin out as a hormone that helps to control sugar and energy. Later they linked it to muscle power, memory and the body's alarm response. Then, in 2020, two other teams bred their own mice without osteocalcin. Those mice handled sugar normally. Nobody has yet explained the difference.",
+   "examples": [
+    "Bone cells do make one hormone that is not in doubt. It is called FGF23, and it tells the kidneys how much phosphate to keep.",
+    "In people, studies link higher osteocalcin with better sugar control, but a link does not show which one causes the other.",
+    "Exercise raises osteocalcin in the blood. Whether that matters for anything beyond bone is part of the argument."
+   ],
+   "perspectives": [
+    {
+     "who": "Gerard Karsenty and colleagues at Columbia University, from 2007",
+     "explanation": "Their mice show bone acting on the pancreas, muscles and brain through osteocalcin. They see the skeleton as an organ that helps to run the whole body's use of energy."
+    },
+    {
+     "who": "Bart Williams and colleagues in the United States, and Toshihisa Komori and colleagues in Japan, in 2020",
+     "explanation": "Their mice without osteocalcin had normal sugar levels and normal muscle. They conclude that osteocalcin's main work is inside bone, in lining up the mineral crystals, and that the wider claims need fresh proof."
+    }
+   ],
+   "art": "A bone with small arrows going outwards to a pancreas, a muscle and a brain, each arrow marked with a question mark.",
+   "context": "This card tells a present-day disagreement among scientists about whether the skeleton helps to control the rest of the body."
+  },
+  {
+   "concept": "Engineers learn from bone and build for joints: cranes, new hips and the Jaipur Foot",
+   "status": "defined",
+   "definition": "A prosthesis is a made part that replaces a missing or worn part of the body.",
+   "description": "In 1866 the Swiss engineer Karl Culmann saw a drawing by the anatomist Hermann von Meyer of the struts inside the top of a thigh bone. Culmann recognised the pattern. The struts ran along the same curved lines of force that he had worked out for a loaded crane. Bone had already solved the engineer's problem. Traffic now runs the other way too. In the 1960s the English surgeon John Charnley made a working replacement for a worn hip: a metal ball on a stem, turning in a plastic cup. And in Jaipur, in 1968, the craftsman Ram Chandra Sharma and the surgeon P. K. Sethi made an artificial foot of rubber and wood for people who had lost a leg.",
+   "examples": [
+    "Earlier artificial feet were stiff and needed a shoe. The Jaipur Foot bends at the ankle, so the wearer can squat, sit cross-legged, walk barefoot in a field and climb a tree. It costs very little and has been fitted to people in many countries.",
+    "Titanium plates and screws hold badly broken bones in line. Bone cells grow onto titanium and grip it.",
+    "Engineers now print light metal parts with inner struts copied from spongy bone."
+   ],
+   "perspectives": [],
+   "one_view": "These are recorded inventions with known makers and dates. They are here to show bone and joint science in use.",
+   "art": "Three panels: the struts inside the top of a thigh bone beside a curved crane with matching lines, a metal ball and plastic cup hip joint, and a person squatting comfortably in a field wearing a Jaipur Foot.",
+   "context": "This card shows how knowledge of bones and joints is used, including an Indian invention made by a craftsman and a surgeon together."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "X-rays pass through skin and muscle and are stopped by the mineral in bone, which is why a bone shows as a shadow.",
+   "evidence": "Wilhelm Röntgen found the rays in Germany in late 1895. One of his first pictures showed the bones of his wife Anna Bertha's hand, with her ring. Within months, doctors were using X-rays to see broken bones without cutting."
+  },
+  {
+   "text": "The skeletons of sharks and rays are made of cartilage and hold no true bone.",
+   "evidence": "Dissections and scans of many species show cartilage stiffened with a thin crust of mineral. This is one reason shark fossils are mostly teeth."
+  },
+  {
+   "text": "The calcium in your bones was made inside stars.",
+   "evidence": "In 1957 Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed how stars build the heavier elements from lighter ones. Calcium forms in large stars and is scattered when they explode. The light from such explosions carries the marks of freshly made calcium."
+  },
+  {
+   "text": "Arthritis of wear, called osteoarthritis, is a thinning of joint cartilage and is the most common joint condition in older people.",
+   "evidence": "X-rays show the gap between bone ends narrowing as cartilage thins, and samples seen under the microscope show its surface roughened. Staying active and keeping muscles strong around the joint are the best-supported ways to ease it."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Slouching damages the backbone and causes back pain.",
+   "who": "Much school and workplace advice through the 1900s",
+   "for": "A hanging head and rounded back make neck and back muscles work for hours, and many people with desk jobs report aches.",
+   "against": "Studies that follow people over years have not found that those who slouch get more back pain. Lack of movement, poor sleep, worry and low fitness predict back pain better than the shape of sitting.",
+   "status": "debated",
+   "context": "The lesson teaches balanced posture as a useful habit. This entry is here so that the habit is not taught with fear."
+  },
+  {
+   "claim": "The skeleton is an organ that helps to control sugar, energy and memory through hormones.",
+   "who": "Gerard Karsenty and colleagues, from 2007",
+   "for": "Their mice without osteocalcin show poor sugar control and weaker muscles, and injecting osteocalcin reverses some of this.",
+   "against": "Two other teams bred mice without osteocalcin in 2020 and found normal sugar control. The effect may depend on the strain of mouse or on the method.",
+   "status": "debated",
+   "context": "This is an argument at the front edge of bone science, and it changes how we think of what a skeleton is for."
+  },
+  {
+   "claim": "Everyone should take calcium tablets to prevent broken bones.",
+   "who": "Much health advice and advertising from the 1980s onwards",
+   "for": "Bone mineral needs calcium, and people who eat very little calcium do lose bone.",
+   "against": "Large reviews, such as one by Mark Bolland and colleagues in New Zealand in 2015, found that calcium tablets in healthy older people prevent few fractures. Food sources, sunshine and loading the bones do more. Tablets help people whom a doctor has found to be short.",
+   "status": "minority",
+   "context": "This entry shows that a sensible-sounding piece of advice was tested and found to help much less than expected."
+  },
+  {
+   "claim": "Bones are a lifeless frame that only holds the body up.",
+   "who": "A common belief in many places until the 1700s",
+   "for": "Dry bones outlast everything else in the body and look like stone.",
+   "against": "Dye experiments in the 1700s showed bone being added and removed in living animals. Microscopes show living cells and blood vessels throughout.",
+   "status": "rejected",
+   "context": "This old belief is here because it was reasonable from what people could see, and because it still shapes how we talk about bones."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Most of the bone you have today will be replaced within about ten years. In what sense will it still be your skeleton?",
+   "kind": "deep",
+   "hint": "Think about what stays when the material changes. A kolam drawn fresh each morning may help you think."
+  },
+  {
+   "q": "A bone is hard because of mineral, the stuff of rocks. A bone is alive because of cells. Where in a bone does the non-living part end and the living part begin?",
+   "kind": "deep",
+   "hint": "Picture a single crystal of mineral sitting on a collagen fibre that a cell laid down. Ask who made it and who can remove it."
+  },
+  {
+   "q": "Your bones are shaped partly by the Earth's pull. An astronaut's bones thin without it. So is the Earth part of what builds your body?",
+   "kind": "deep",
+   "hint": "List what a bone needs in order to stay strong. Notice which things on the list are inside your skin and which are outside."
+  },
+  {
+   "q": "The shoulder moves freely and slips out easily. The hip is steady and moves less. Can you think of anything, in a body or outside one, that has complete freedom and complete steadiness together?",
+   "kind": "big",
+   "hint": "Try a door, a kite, a friendship, a rule at home. See if gaining one always costs some of the other."
+  },
+  {
+   "q": "Bone cells sense a load, signal their neighbours and build where building is needed. Is that a kind of thinking?",
+   "kind": "deep",
+   "hint": "Say what you mean by thinking first. Then check each part of your meaning against what the cells do."
+  },
+  {
+   "q": "Old texts counted 300 or 360 bones, and modern books count 206. Were the old counts wrong, or were they counting something different?",
+   "kind": "big",
+   "hint": "Ask what each counter decided to call 'a bone', and whose body they were looking at."
+  },
+  {
+   "q": "A bone setter in a village and a surgeon in a hospital both mend a broken arm. What does each one know that the other may not?",
+   "kind": "big",
+   "hint": "Think about hands and long practice on one side, and X-rays and anatomy on the other. Think about what a patient needs from both."
+  },
+  {
+   "q": "You will not feel any difference today between a day with jumping and sunshine and a day without. The difference shows fifty years later. How do people choose well when the result is so far away?",
+   "kind": "big",
+   "hint": "Think of other things that are built slowly and unseen, like a tree, a friendship or a skill."
+  },
+  {
+   "q": "Researchers cannot agree whether sitting up straight prevents back pain. When experts disagree, how should a school decide what to teach?",
+   "kind": "big",
+   "hint": "Ask what is known for sure, what is likely, and what harm could come from teaching it with too much certainty."
+  }
+ ],
+ "story": {
+  "title": "The Kolam and the X-ray",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Thanjavur, Tamil Nadu. The people are imagined. What is real: an arm kept in a cast loses some bone and muscle and regains them with use, a healing bone forms a lump called a callus that is later trimmed away, bone is replaced throughout life, and in osteoporosis more bone is removed than is built. The comparison between a bone and a kolam is the story's own picture.",
+  "text": [
+   "The saw buzzed, the plaster fell open like a split shell, and Nilofer saw her left arm for the first time in six weeks. It did not look like hers. It was thinner than the right one, the skin was pale and flaky, and the arm smelt like a wet school bag.",
+   "'Everybody's does,' said Dr Mary Kurian, and clipped two X-rays to the light box. 'Here is the day you fell from the guava tree. Here is today.'",
+   "On the first picture the bone had a dark line right across it. On the second, the line was hidden inside a cloudy lump, as if someone had pressed a ball of dough around the break.",
+   "'It has healed wrong,' said Nilofer. 'It is fat in the middle.'",
+   "'It has healed quickly,' said Dr Mary. 'That lump is bone made in a hurry. Your arm cared more about being joined than about being neat. Now the slow workers will take over. Come back in a year and you will not find the lump.'",
+   "'Where will it go?'",
+   "'It will be taken away, a speck at a time, and proper bone laid down where the arm needs it. You tell the workers where, by using the arm.'",
+   "Nilofer's cousin Imran, who was thirteen and had come along to carry the bag, looked at her thin arm. 'Is the bone thinner too, or only the muscle?'",
+   "'Both,' said Dr Mary. 'Six weeks of rest, and the body began to take the arm apart. It does not keep what is not used.'",
+   "Nilofer did not like that at all. She had thought of her bones as the part of her that stayed. Skin peeled, hair fell, teeth came out, but bones were bones. Museums were full of them.",
+   "She was still thinking about it at six the next morning, when she sat on the front step watching Kamala akka next door. Kamala akka swept her patch of street, sprinkled water, and bent from the hips with a bowl of rice flour. Dots first, a grid of them. Then one white line that looped around every dot and came back to where it began.",
+   "'That is the same kolam as yesterday,' said Nilofer.",
+   "'Is it?' said Kamala akka, without looking up. 'Yesterday's is on the feet of everyone who walked here, and inside a good many ants. This is today's flour.'",
+   "'But the same pattern.'",
+   "'Almost. The milk van parks here now, so I have moved the whole thing a hand to the left. Last year the neem dropped a branch, and I made it smaller to fit round that. The street tells me, and I draw.'",
+   "Nilofer looked at her arm. Yesterday's is gone. This is today's. The street tells me, and I draw.",
+   "'What if you stopped?' she asked. 'For six weeks?'",
+   "Kamala akka laughed. 'Then there would be no kolam. There would be a step. The pattern is not kept in the flour, kanna. It is kept in the drawing.'",
+   "On the other side lived Mr Raghavan, who was seventy-eight and came out each morning to read the paper in the sun. He had been listening. 'Mine are being rubbed out faster than they are drawn,' he said, and tapped his hip. 'Osteoporosis. That is what the scan says. The doctor has given me tablets to slow the rubbing out. And she has ordered me to walk to the temple tank and back every day, to give the drawers a reason.'",
+   "'Does it hurt?' asked Nilofer.",
+   "'Not at all. That is the trouble with it. You feel nothing until something breaks.' He folded his paper. 'When I was your age nobody told me I was filling a bank. I would have jumped more.'",
+   "Imran came out with two tumblers of milk and gave one to Nilofer. She held it in her left hand, on purpose. The tumbler felt heavier than it should, and her wrist shook a little.",
+   "'Heavy?' said Imran.",
+   "'I am telling the workers where to build,' said Nilofer.",
+   "She looked at the kolam, bright and whole on the wet ground. By evening it would be smudged by feet and wheels. Tomorrow at six it would be there again, a hand to the left of where it used to be. She wondered what, exactly, she had meant all these years when she said 'my arm'. The flour, or the drawing?"
+  ],
+  "epiphany": "A bone is kept the way a kolam is kept, by being made again and again. What lasts is the pattern, and the pattern follows the use.",
+  "ask": [
+   "Kamala akka said the pattern is kept in the drawing and not in the flour. What is the flour in a bone, and who does the drawing?",
+   "The kolam moved a hand to the left because of the milk van. What in your own day tells your bones where to build?",
+   "Mr Raghavan felt nothing until the scan. How can a person look after something they cannot feel?",
+   "When Nilofer says 'my arm', do you think she means the material or the pattern? What do you mean when you say 'my body'?"
+  ],
+  "art": [
+   "A doctor's light box with two X-rays of a forearm, one with a dark line across the bone and one with a cloudy lump around it, and a girl holding up a thin pale arm beside them.",
+   "Early morning on a Thanjavur street: a woman bent from the hips drawing a looping white kolam on wet ground, with a girl watching from a step and a faint smudge of yesterday's kolam nearby.",
+   "An old man sitting in morning sun with a newspaper, tapping his hip, while a girl holds a steel tumbler carefully in her thinner left hand."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, people who studied the body took bone to be a hard, finished material, closer to stone than to flesh. It fitted what they saw, because bones outlast everything else. In 1691 Clopton Havers in London put thin slices of bone under a microscope and described canals running through it. In 1736 the London surgeon John Belchier was served pork whose bones were red. He learnt that the pig had eaten bran soaked in the red dye of the madder plant. He fed madder to other animals and found that only bone took the colour. The surgeon John Hunter carried the idea further. He fed young animals madder for some weeks, then stopped, then started again. Their bones showed red layers and white layers, with red bone missing from places where it had earlier been laid down. Bone was being added in some places and removed in others, all through life. In 1892 Julius Wolff in Berlin argued that this building and removing follows the loads on the bone. From 1895, Wilhelm Röntgen's X-rays let doctors watch living bone grow and heal. The cells that do the removing were named by Albert Kölliker in 1873.",
+  "who": "Clopton Havers, John Belchier, John Hunter, Albert Kölliker, Julius Wolff, Wilhelm Röntgen",
+  "when": "1691 to 1895",
+  "wrong_idea": "Bone is a lifeless, finished frame, like the pillars of a house, that stays the same once it has formed."
+ },
+ "roots": {
+  "context": "You have tested a paper tube and learnt how living cells build, mend and reshape bone. Now we ask what the hardest part of you tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Hollow Tube Test, one sheet of paper carried far more notebooks as a wide tube than as a tight roll. Nothing was added to the paper. The strength came from where the paper was placed. Your bone cells place bone in the same way, wherever your weight and your movements press. So the Earth's pull and your own play help to shape the skeleton inside you.",
+   "habit": "We speak of 'my body' as a thing that is finished and sealed inside the skin, with the ground and the air outside it. We think of bones most of all as fixed and private. The habit hides how much of a body is made by what the body meets.",
+   "evidence": "The same sheet carried a different number of notebooks each time its shape changed. Astronauts lose hip bone in space, and a tennis player's racket arm grows thicker bone."
+  },
+  "three": {
+   "who_am_i": "Your skeleton is a record of what you have done. The running, jumping and carrying of your childhood are written into the thickness of your bones. So you are partly made by your own doing, and the child you are now is building the grown-up's frame.",
+   "what_is_life": "A crystal of mineral in a rock stays as it is. The same kind of crystal in a bone is watched over by cells, who remove it and replace it as the need changes. Life here is a steady making and unmaking that holds a shape.",
+   "what_is_this_world": "The calcium in your bones was made in stars and came to you through rock, soil, plants and food. The Earth's pull tells your cells where to put it. Sunlight helps your gut take it in. A bone is a meeting of star, Earth, Sun and living cell."
+  },
+  "thread": "Bone looks like the most separate and lasting part of a person. This lesson shows that bone is borrowed, rebuilt and shaped from outside. The calcium is on loan from the Earth and goes back to it. The shape answers the ground under your feet. The strength needs the Sun on your skin. So the firmest part of 'me' turns out to be a place where the world passes through and takes a form for a while. Consciousness is the ground from which the mineral, the cell and the one who jumps all arise, and in a bone they are plainly one work. Many scientists would accept every step except that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 3.9.28",
+    "teaching": "The sage Yajnavalkya compares a person to a great tree. The hairs are the leaves, the skin is the bark, the flesh is the sapwood, and the bones are the hard wood within, with marrow like the pith. Then he asks: when a tree is cut, it grows again from the root. From what root does a person grow again?",
+    "link": "The sage is asking about what lies beneath a person, which science does not measure. His comparison holds in the science too: wood and bone are both living tubes that thicken where the loads fall."
+   },
+   {
+    "source": "Tao Te Ching, chapter 76",
+    "teaching": "Laozi says that a living being is soft and supple, and a dead one is hard and stiff. So the hard and unbending belongs with death, and the soft and yielding belongs with life.",
+    "link": "Bone seems to go against this, being hard and alive. The lesson shows that it does not. Bone is tough only because soft collagen runs through the hard mineral, and a bone with the soft part gone snaps like chalk."
+   },
+   {
+    "source": "Heraclitus, as reported by Plato in the 'Cratylus' 402a, about 500 BCE",
+    "teaching": "Heraclitus, a Greek thinker, said that you cannot step twice into the same river, because fresh water is always flowing in.",
+    "link": "A skeleton is like his river, only slower. The form stays and the material flows through, about a tenth of it each year in a grown-up."
+   }
+  ],
+  "science": [
+   {
+    "text": "Bone is removed and rebuilt throughout life, and its structure follows the loads placed on it.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the sensing and signalling of bone cells should be called a simple form of thinking is not agreed among scientists.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most biologists and doctors",
+   "view": "On this view a bone is a material with cells that follow chemical rules, and nothing more needs to be said. Calling it 'a meeting of star, Earth and Sun' is poetry laid over mechanics. The mechanics are what mend a broken arm, and they work the same whatever one believes about the ground of things."
+  },
+  "practice": {
+   "title": "Standing on the Earth",
+   "mins": 3,
+   "say": "Stand barefoot with your child, feet a little apart. Say: 'Close your eyes. Feel your weight going down through your leg bones into the floor.' Wait for three breaths. Say: 'Now feel the floor pushing back up, just as hard, through your feet, your shins, your thighs, your back, up to the top of your head.' Wait for three breaths. Say: 'Your bones are listening to that push right now. Rise slowly onto your toes, and come down gently. Do it three times.'",
+   "kid": "Stand barefoot with your eyes closed. Feel your weight go down through your legs into the floor for three breaths. Then feel the floor push back up through your bones to the top of your head for three breaths. Rise onto your toes and come down gently, three times."
+  },
+  "ask": [
+   "If your bones are rebuilt from food, shaped by the ground and helped by the Sun, where does your body stop and the world begin?",
+   "What have you done this week that your bones will remember?",
+   "A dry bone in a museum and a living bone in you are made of the same mineral. What is the difference between them?"
+  ],
+  "art": "A child standing barefoot on the ground at sunrise, the leg bones faintly visible, with soft arrows going down into the Earth and up from it, and a few stars still in the sky."
+ },
+ "open_questions": [
+  {
+   "q": "Does the skeleton act as an organ that sends hormones to control sugar, muscle and memory?",
+   "why_open": "One group's mice say yes. Two other groups' mice, made in a different way, say no. Until someone explains why the mice differ, and tests the idea in people, it stays unsettled."
+  },
+  {
+   "q": "How exactly do osteocytes turn a bend in the bone into a signal?",
+   "why_open": "The moving fluid in their channels is the leading idea, and several sensing molecules have been found. How the cells measure the size of a load, and how thousands of them agree on where to build, is still being worked out."
+  },
+  {
+   "q": "What blood level of vitamin D is enough?",
+   "why_open": "Expert groups set different cut-offs, so the same person can be 'short' by one guide and 'fine' by another. Trials of vitamin D tablets in people who are not clearly short have mostly shown little benefit, and scientists disagree on what that means."
+  },
+  {
+   "q": "Is there a best posture for the human back?",
+   "why_open": "Studies have not found one posture that prevents pain. It is hard to measure how people really sit over years, and pain has many causes, so the question may not have a single answer."
+  },
+  {
+   "q": "Why can a salamander regrow a whole leg, bones and joints included, while a human can only mend a break?",
+   "why_open": "Human bone heals without a scar, which is rare among our tissues, so some of the ability is there. Which signals are missing for regrowing a whole limb is being studied and is not known."
+  }
+ ],
+ "sources": [
+  "Clopton Havers, 'Osteologia Nova' (1691)",
+  "John Belchier, 'An account of the bones of animals being changed to a red colour by aliment only', Philosophical Transactions (1736)",
+  "Julius Wolff, 'The Law of Bone Remodelling' (1892)",
+  "Harriette Chick and others, 'Studies of Rickets in Vienna 1919 to 1922', Medical Research Council (1923)",
+  "ICMR-National Institute of Nutrition, 'Nutrient Requirements for Indians' (2020) and 'Indian Food Composition Tables' (2017)",
+  "Gregory Kawchuk and others, 'Real-time visualization of joint cavitation', PLOS ONE (2015)",
+  "V. Chandran Suja and Abdul Barakat, 'A mathematical model for the sounds produced by knuckle cracking', Scientific Reports (2018)",
+  "Na Kyung Lee, Gerard Karsenty and others, 'Endocrine regulation of energy metabolism by the skeleton', Cell (2007)",
+  "Cassandra Diegel, Bart Williams and others, and Takeshi Moriishi, Toshihisa Komori and others, PLOS Genetics (2020)",
+  "Diane Slater, Peter O'Sullivan and others, 'Sit up straight: time to re-evaluate', Journal of Orthopaedic and Sports Physical Therapy (2019)",
+  "Mark Bolland and others, 'Calcium intake and risk of fracture: systematic review', BMJ (2015)",
+  "Ministry of Education, Government of India, 'School Bag Policy' (2020)",
+  "Council for the Indian School Certificate Examinations, Science syllabus for Class 5",
+  "Sushruta Samhita and Charaka Samhita, Sharira Sthana; Patanjali, Yoga Sutra 2.46; Brihadaranyaka Upanishad 3.9.28; Tao Te Ching 76"
+ ],
+ "playtest": {
+  "note": "The deep part only. The main investigation needs only A4 or notebook paper, sticky tape and a stack of notebooks of equal size, and gives a clear result in any season. The vinegar bone on the second card is an optional extra for homes that use chicken, and takes about five days. Sun advice says never to let skin burn. The four posture exercises are safe on a dry floor with bare feet. Osteoporosis and rickets are described without fear. A later helper should make sure no question asks a child about an older relative's health.",
+  "main_investigation": "The Hollow Tube Test: roll one sheet of paper into a wide tube, a second into a narrow tight roll and fold a third into a flat strip, stand or bridge each in the same way, and count how many notebooks each carries before it buckles, three tries each.",
+  "verify": [
+   "Clopton Havers 1691; John Belchier 1736 and the madder-fed pig; John Hunter's madder experiments; Kölliker naming osteoclasts in 1873",
+   "Bone by dry weight roughly two-thirds mineral",
+   "About a tenth of resting heart output going to bone",
+   "About two million red blood cells made each second",
+   "Bird skeletons about as heavy for body size as mammal skeletons",
+   "Osteocytes living for decades and being the most common bone cell",
+   "About a tenth of the adult skeleton replaced each year; 99 percent of body calcium in bones and teeth",
+   "Wolff 1892; Frost's refinements; astronauts losing about 1 percent of hip bone a month and exercising about two hours a day; thicker racket-arm bone in tennis players",
+   "Staked trees growing weaker trunks",
+   "Growth of about 5 to 6 centimetres a year in middle childhood; growth hormone released mostly in deep sleep",
+   "A newborn's 270 to 300 pieces; more than half of adult bones in hands and feet; 33 backbone bones at birth",
+   "Sushruta Samhita, Sharira Sthana, chapter 5: 300 bones and mention of 360; Charaka Samhita, Sharira Sthana, chapter 7: 360",
+   "Asthi among the seven dhatus in the Charaka and Sushruta Samhitas",
+   "Sushruta Samhita chapters on bhagna and the use of splints; Puttur bone setters since the 1880s",
+   "Mathijsen and the plaster bandage, 1851; healing times for a child's forearm",
+   "Cartilage on cartilage more slippery than ice on ice",
+   "Owl head rotation of about three-quarters of a circle and 14 neck bones",
+   "Kawchuk 2015; Chandran Suja and Barakat 2018; the twenty-minute wait; Donald Unger",
+   "ICMR-NIN 2020 calcium figures of about 650 and 850 milligrams; ragi about 340 milligrams per 100 grams; milk about 120 milligrams per 100 millilitres; poor absorption of spinach calcium",
+   "Hegsted 1986 on milk-drinking countries and hip fractures",
+   "More than half of Indians tested low in vitamin D; Harriette Chick in Vienna 1919 to 1922; Manson and colleagues 2016 on the cut-off",
+   "School jumping trials and hip bone; peak bone mass in the twenties",
+   "Head weight of about 4 to 5 kilograms; Yoga Sutra 2.46; School Bag Policy 2020 and the one-tenth guide",
+   "O'Sullivan and colleagues 2019 on sitting posture",
+   "Oestrogen and osteoclasts; FGF23 as a bone hormone",
+   "Karsenty 2007; the two 2020 studies from the Williams and Komori groups",
+   "Culmann and von Meyer 1866; Charnley's hip in the 1960s; Jaipur Foot 1968 by Ram Chandra Sharma and P. K. Sethi",
+   "Röntgen 1895 and the picture of Anna Bertha's hand; Burbidge, Burbidge, Fowler and Hoyle 1957",
+   "Bolland 2015 on calcium supplements and fractures",
+   "Brihadaranyaka Upanishad 3.9.28; Tao Te Ching 76; Heraclitus in Plato's 'Cratylus' 402a",
+   "Michael Levin's view on problem solving by cells"
+  ],
+  "flashcard_words": [
+   "tissue",
+   "cell",
+   "cartilage",
+   "blood vessel",
+   "nerve",
+   "mineral",
+   "calcium",
+   "phosphate",
+   "protein",
+   "collagen",
+   "crystal",
+   "compact bone",
+   "spongy bone",
+   "marrow",
+   "osteoblast",
+   "osteoclast",
+   "osteocyte",
+   "remodelling",
+   "load",
+   "growth plate",
+   "hormone",
+   "growth hormone",
+   "fracture",
+   "callus",
+   "splint",
+   "X-ray",
+   "joint",
+   "ligament",
+   "synovial fluid",
+   "hinge joint",
+   "ball and socket joint",
+   "pivot joint",
+   "sprain",
+   "nutrient",
+   "vitamin D",
+   "ultraviolet rays",
+   "peak bone mass",
+   "posture",
+   "disc",
+   "osteoporosis",
+   "rickets",
+   "oestrogen",
+   "density",
+   "prosthesis",
+   "arthritis"
+  ]
+ }
+}

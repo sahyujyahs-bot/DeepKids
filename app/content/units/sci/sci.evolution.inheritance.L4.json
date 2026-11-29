@@ -1,0 +1,777 @@
+{
+ "id": "sci.evolution.inheritance.L4",
+ "title": "Alike and different: variation within a species, and genes as instructions",
+ "level": 4,
+ "summary": {
+  "text": "Pour out a handful of rajma. Every bean is a rajma bean, yet no two are the same length. Why are members of one kind of living being so alike, and never exactly alike? In this lesson you measure thirty beans and find the pattern that their differences make. Then you follow that pattern down to genes, the instructions that pass from birth parents to their young, and out to rice fields, banana farms and questions that scientists still argue about.",
+  "art": "A child's hand spreading thirty rajma beans in a row on a steel plate beside a ruler, the beans clearly differing a little in length."
+ },
+ "intro": {
+  "hook": "Hold your hand beside the hand of someone at home. Both are human hands, with a thumb and four fingers. Now find three ways in which the two hands differ.",
+  "text": "You probably found differences in size, in the lines on the palm and in the shape of the nails. Two hands of the same kind are built to the same plan, and the plan never comes out twice in the same way. Today you will measure this sameness and difference in a bowl of beans. Then you will ask where the sameness comes from, where the differences come from, and why living beings need both.",
+  "art": "Two open hands side by side on a table, one larger and one smaller, with small arrows pointing at three differences."
+ },
+ "outcomes": [
+  "I can say what variation is, and show it by measuring thirty beans of one kind.",
+  "I can explain why a measured feature crowds near the middle, with few members at the two ends.",
+  "I can say what a gene is: an instruction passed from birth parents to their young, which tells a cell how to make a protein.",
+  "I can explain how a feature can stay hidden in a parent and still show up in a child.",
+  "I can give an example of a feature shaped by many genes together with food, light or warmth.",
+  "I can explain why variation keeps a species safe, using bananas or rice as my example.",
+  "I can name one thing about genes that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "A species is one kind of living being, and scientists do not fully agree on where one kind ends",
+   "status": "debated",
+   "definition": "A species is a kind of living being. The most used test is this: members of one species can have young together, and those young can have young of their own.",
+   "description": "A Rajapalayam hound and a small Pomeranian look very different. They can still have puppies together, and those puppies can grow up and have puppies. So all dogs are one species. A horse and a donkey can also have a young one together, called a mule. But a mule almost never has young. So horses and donkeys are counted as two species. This test works well for many animals. For other living beings the test is hard to use, and scientists use other tests beside it.",
+   "examples": [
+    "All mango trees are one species, whether they bear Banganapalli, Alphonso or Neelam fruit.",
+    "A house crow and a jungle crow live in the same city and do not have young together. They are two species.",
+    "Lions and tigers have had cubs together in zoos. In forests they keep apart."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernst Mayr, a German-born biologist, in 1942",
+     "explanation": "A species is a group whose members have young with one another and not with outsiders. This is the test most school books use. Mayr himself said that the test cannot be used for living beings who make young without a partner."
+    },
+    {
+     "who": "Botanists, who study plants",
+     "explanation": "Many plant species cross with their neighbours and have healthy young. Bread wheat arose long ago from crosses between three kinds of wild grass. So for plants, the line between two species is often a wide blur."
+    },
+    {
+     "who": "Microbiologists, who study bacteria",
+     "explanation": "A bacterium makes young by dividing in two, with no partner. So the test of having young together cannot be used. Microbiologists group bacteria by how alike their DNA is, and they agree that the cut-off they use is a choice."
+    },
+    {
+     "who": "The mountain people of New Guinea whom Ernst Mayr met in 1928",
+     "explanation": "Mayr counted 137 species of birds in their forest. The people who lived there already had 136 names for them. People who live closely with other beings sort the kinds by look, call and habit, and their sorting often matches the scientists' sorting."
+    }
+   ],
+   "art": "A tall Rajapalayam hound and a small Pomeranian with a puppy between them, and beside them a horse, a donkey and a mule with a small cross mark after the mule.",
+   "context": "This card says what a species is, because the whole lesson is about differences inside one species."
+  },
+  {
+   "concept": "Variation: no two members of a species are exactly alike",
+   "status": "defined",
+   "definition": "Variation means the differences among members of the same species.",
+   "description": "Look closely at any group of one kind and you find differences. Thirty rajma beans from one packet differ in length, in weight and in the pattern of their skin. The leaves on one neem tree differ in size. Street dogs of one lane differ in colour, ear shape and how bold they are. Variation is in every feature that anyone has measured: size, colour, shape, the chemicals inside the body and the way a being behaves. Some of it is easy to see. Much of it is hidden and needs a test to find, like a blood group.",
+   "examples": [
+    "No two tigers have the same stripes. Forest staff in India tell tigers apart in camera photographs by matching stripe patterns.",
+    "The ridges on your fingertips match nobody else's, and your ten fingers differ from one another too.",
+    "In one row of marigold plants grown from one packet of seed, some plants flower days before the others."
+   ],
+   "perspectives": [],
+   "one_view": "That members of a species differ is measured wherever anyone looks. The different ways of thinking about what the differences mean come in the next cards.",
+   "art": "Three tigers seen from the side, with a magnifying circle on each flank showing that the stripe patterns do not match.",
+   "context": "This card gives the word variation and shows that variation is found in every feature of every species."
+  },
+  {
+   "concept": "Measured variation makes a hump: most members are near the middle and few are at the ends",
+   "status": "defined",
+   "definition": "When you measure one feature in many members of a species and count how many fall at each size, the counts usually pile up near the middle value and thin out on both sides.",
+   "description": "Measure the length of thirty rajma beans in millimetres. Make a tally with one column for each length. You will probably find one or two beans of 12 millimetres, one or two of 18, and a tall pile at 14, 15 and 16. Drawn as a picture, the tally looks like a hill. The same hill appears when a class of children is measured for height. Very short and very tall children are few, and most stand near the middle. The middle value is called the average. Notice that the average is something you work out. A bean does not have to exist at that exact length.",
+   "examples": [
+    "In the 1840s Adolphe Quetelet, a Belgian mathematician, studied the chest sizes of about 5,700 Scottish soldiers. The counts made a smooth hill around the middle size.",
+    "Shoe shops stock many pairs in the middle sizes and only a few pairs in the smallest and largest sizes.",
+    "The weights of 50 groundnut pods from one field also make a hill."
+   ],
+   "perspectives": [
+    {
+     "who": "Adolphe Quetelet, in his writings of the 1830s and 1840s",
+     "explanation": "Quetelet thought the average showed nature's true plan for a kind, which he called the 'average man'. He treated every difference from the average as a small error, as if nature had aimed at one target and missed slightly each time."
+    },
+    {
+     "who": "Charles Darwin, in 'On the Origin of Species' in 1859",
+     "explanation": "Darwin turned this around. For him the differences were the real thing. He argued that small differences among members are what allow a species to change over many generations. Without them nothing could change."
+    },
+    {
+     "who": "Ernst Mayr, writing in 1959",
+     "explanation": "Mayr gave the two views names. Thinking of a kind as one ideal type with flawed copies is 'type thinking'. Thinking of a kind as a crowd of members who all differ is 'population thinking'. He said biology made sense only after it moved to the second."
+    }
+   ],
+   "art": "A tally chart of bean lengths from 12 to 18 millimetres drawn as stacked beans, forming a hill that is tallest at 15.",
+   "context": "This card shows the pattern that variation makes when you measure it, which you find for yourself in the Thirty Beans Test."
+  },
+  {
+   "concept": "Some variation comes in separate kinds with nothing in between",
+   "status": "defined",
+   "definition": "A feature that falls into a few clear groups, with no members in between, is said to vary in separate kinds. A feature that can take any value along a range, like height, varies smoothly.",
+   "description": "Bean length varies smoothly. A bean can be 14 millimetres, or 14 and a half, or anything between. Blood groups are different. Every person's blood belongs to one of four main groups, named A, B, AB and O. Nobody is halfway between A and B. A garden pea seed is either round or wrinkled. So variation comes in two styles. Keep both styles in mind, because for about twenty years scientists argued over which style was the real one. You will meet that argument later in this lesson.",
+   "examples": [
+    "Karl Landsteiner, a doctor in Vienna, found the first three blood groups in 1901 by mixing drops of blood from the people in his laboratory and seeing which mixtures clumped.",
+    "A hospital must know your blood group before giving you blood, because the wrong group can clump inside the body.",
+    "Pea flowers on one kind of garden pea are either purple or white."
+   ],
+   "perspectives": [],
+   "one_view": "That blood groups and pea shapes fall into separate kinds is a plain observation. What causes the two styles of variation is explained in later cards.",
+   "art": "On the left a smooth row of beans from short to long. On the right four separate boxes labelled A, B, AB and O with a drop of blood in each.",
+   "context": "This card shows that some differences come as a smooth range and others as separate kinds, a clue that matters when we reach genes."
+  },
+  {
+   "concept": "Inheritance: young are like their birth parents, and people have explained this in many ways",
+   "status": "defined",
+   "definition": "Inheritance is the passing of features from birth parents to their young.",
+   "description": "A rajma seed grows into a rajma plant and never into a mango tree. A kitten grows up with a cat's body. So something must pass from parents to young that carries the plan for the whole body. Every animal and plant that has two birth parents begins as one cell. That cell forms when an egg cell from the mother joins a sperm cell, or a pollen cell in plants, from the father. Whatever is passed on must fit inside that one cell. For most of history nobody could see inside the cell, so people reasoned from what they could see: children resemble both sides of their family.",
+   "examples": [
+    "A child may have the chin of one birth parent and the hair of the other.",
+    "A child who is adopted has features from birth parents, and habits, language and love from the family who brings them up. Both are real, and they are different kinds of passing on.",
+    "A calf can have a coat pattern that neither the cow nor the bull shows."
+   ],
+   "perspectives": [
+    {
+     "who": "The Hippocratic doctors of Greece, about 400 BCE",
+     "explanation": "They taught that every part of each parent's body sends a little of itself into the seed. The child's hand comes from the parents' hands, and so on. This explained why children look like both parents."
+    },
+    {
+     "who": "Aristotle, in 'Generation of Animals', about 350 BCE",
+     "explanation": "Aristotle found holes in that idea. Children sometimes resemble a grandparent more than a parent. A young father passes on grey hair before his own hair has turned grey. So the seed cannot be made of little pieces of the parents' present bodies."
+    },
+    {
+     "who": "The Charaka Samhita, Sharira Sthana, chapter 3, an Ayurveda text of about two thousand years ago",
+     "explanation": "This text says an unborn child is formed from several sources together. Some parts come from the mother and some from the father. Others come from food, from habits, from the mind and from the self. No single source is enough."
+    },
+    {
+     "who": "Most European naturalists of the early 1800s",
+     "explanation": "They held that the features of two parents blend in the child, the way red and white paint blend into pink. It fitted what they saw: a tall parent and a short parent often have a child of middle height."
+    }
+   ],
+   "art": "A round egg cell and a small sperm cell meeting, with an arrow to a single new cell, and faint outlines of a kitten, a calf and a bean seedling beyond.",
+   "context": "This card gives the word inheritance and the main explanations people gave for it before genes were known."
+  },
+  {
+   "concept": "Gregor Mendel's pea count showed that features do not blend: a hidden feature can come back whole",
+   "status": "defined",
+   "definition": "Mendel found that each feature of a pea plant is controlled by a pair of 'factors', one from each parent. The factors stay whole and separate. One can hide the other without changing it.",
+   "description": "Gregor Mendel was a monk and teacher in Brno, in what is now the Czech Republic. From 1856 to 1863 he grew thousands of pea plants in the monastery garden. He crossed plants with round seeds and plants with wrinkled seeds. Every seed in the next generation was round. Wrinkled seemed to have vanished. Then he let those round-seeded plants make seeds of their own, and he counted. He found 5,474 round seeds and 1,850 wrinkled seeds. That is close to 3 round for every 1 wrinkled. The wrinkled feature had not blended away. It had been carried, hidden and unchanged, inside plants with round seeds.",
+   "examples": [
+    "Mendel followed seven features of peas, such as seed shape, seed colour and flower colour. Each gave nearly the same 3 to 1 count.",
+    "If features blended like paint, a wrinkled seed could never come back from two round-seeded parents.",
+    "Mendel published his results in 1866. Almost nobody noticed for 34 years."
+   ],
+   "perspectives": [
+    {
+     "who": "Ronald Fisher, an English statistician, in 1936",
+     "explanation": "Fisher checked Mendel's numbers and found them closer to a perfect 3 to 1 than chance should allow. He admired Mendel, and he suspected that the counts had been tidied by someone, perhaps a helper who knew what result was expected."
+    },
+    {
+     "who": "Allan Franklin and four other scholars, in a book of 2008 on this argument",
+     "explanation": "They went through the evidence again and found no good reason to think that Mendel cheated. Peas can be re-counted until a doubtful seed is settled, and that alone can make numbers look neater. The argument is quieter now and not fully closed."
+    }
+   ],
+   "art": "Three rows of peas: a round pea and a wrinkled pea, then four round peas, then three round peas and one wrinkled pea with the numbers 5,474 and 1,850 beneath.",
+   "context": "This card tells the experiment that ended the blending idea and first showed that inheritance comes in whole units."
+  },
+  {
+   "concept": "A gene is an instruction passed on from birth parents, and you carry two copies of most genes",
+   "status": "defined",
+   "definition": "A gene is an inherited instruction that affects how a living body is built and how the body works. Genes are written along very long molecules called DNA, which sit inside cells.",
+   "description": "Mendel's 'factors' are now called genes. A cell is the tiny living unit that every body is made of, and nearly every cell of your body carries a full set of your genes. A human set holds about 20,000 genes that carry instructions for building proteins. Proteins are explained two cards from now. You have two copies of most genes. One copy came in the egg cell of your birth mother, and one came in the sperm cell of your birth father. When a person grows up and makes egg cells or sperm cells, each of those cells gets only one copy of each gene. Chance decides which of the two copies goes in.",
+   "examples": [
+    "One gene carries the instruction for keratin, the tough material of hair and nails.",
+    "A pea plant has two copies of the gene for seed shape, one from the pollen and one from the egg cell inside the flower.",
+    "The word 'gene' was made up in 1909 by Wilhelm Johannsen, a Danish plant scientist, long before anyone knew what genes were made of."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working meaning of the word gene that all biologists share. A later card shows that the exact edges of the word are still argued over.",
+   "art": "A cell drawn large with two long threads inside, one tinted for the birth mother and one for the birth father, each with a matching marked stretch labelled 'gene'.",
+   "context": "This card says what a gene is and that each of us holds two copies, which the next card needs."
+  },
+  {
+   "concept": "A gene comes in versions, and one version can hide another",
+   "status": "defined",
+   "definition": "Different versions of the same gene are called alleles. A version that shows even when only one copy is present is called dominant. A version that shows only when both copies are the same is called recessive.",
+   "description": "The gene for your main blood group comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, and so on. A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies. A and B do not hide each other, so a person with both has group AB. This explains a puzzle. Two birth parents who both have group A can have a child with group O, if each parent carried a hidden O and passed that copy on.",
+   "examples": [
+    "In peas, the round version of the seed-shape gene is dominant and the wrinkled version is recessive. That is why wrinkled vanished for one generation in Mendel's garden.",
+    "Dominant does not mean stronger, better or more common. Blood group O is recessive, yet O is among the most common groups in India and in the world.",
+    "The gene version for an extra finger is dominant in many families, and extra fingers are still rare, because that version is rare."
+   ],
+   "perspectives": [],
+   "one_view": "How the A, B and O versions combine was worked out by Felix Bernstein in 1924 and has been confirmed in millions of families. There is one accepted account.",
+   "art": "Two parent figures each holding one red card marked A and one grey card marked O, and four possible children below holding AA, AO, AO and OO.",
+   "context": "This card explains how a feature can be carried without showing, using the ABO blood groups."
+  },
+  {
+   "concept": "What a gene's instruction says: how to build a protein",
+   "status": "defined",
+   "definition": "Most genes carry the instruction for building one protein. A protein is a large molecule that does a job in the body, such as cutting up food, carrying oxygen or forming hair.",
+   "description": "DNA is written in an alphabet of four chemical letters, called A, T, C and G. One human set of DNA is about 3 billion letters long. A gene is a stretch of these letters. The cell reads the stretch and joins small building blocks in the order the letters give. The chain that results folds up into a protein. Proteins do most of the work of living. So a gene does not say 'be tall' or 'have curly hair'. A gene says 'build this protein'. Features appear later, from thousands of proteins working together as a body grows.",
+   "examples": [
+    "One gene tells cells in the gut how to build lactase, the protein that cuts milk sugar. In most mammals this gene is switched off after babyhood. In many people, more of them in north-western India than in the south and east, a small change in DNA keeps the gene switched on for life.",
+    "Other genes guide the making of melanin, the dark colour in skin, hair and eyes.",
+    "A rice plant has more than 30,000 genes for proteins, which is more than a human has. The number of genes does not tell you how a being lives or thinks."
+   ],
+   "perspectives": [],
+   "one_view": "That DNA letters set the order of building blocks in a protein was worked out in the 1960s and is used every day in laboratories. The agreed part is given here, and the open parts come later.",
+   "art": "A strip of letters A, T, C, G feeding into a small cell machine, with a chain of beads coming out and folding into a blob labelled 'protein'.",
+   "context": "This card says what kind of instruction a gene holds, so that 'a gene for' a feature is not misunderstood."
+  },
+  {
+   "concept": "Most features come from many genes together, and many small effects make the hump",
+   "status": "defined",
+   "definition": "A feature that is shaped by many genes, each adding a small effect, varies smoothly and makes a hill-shaped tally.",
+   "description": "After Mendel's work was found again in 1900, a quarrel began. One group said: Mendel's factors give separate kinds, like round or wrinkled, yet height varies smoothly, so genes cannot explain height. In 1918 Ronald Fisher showed with mathematics that there was no clash. Suppose height is shaped by many genes, and each gene version adds or takes away a few millimetres. You can copy this with coins. Toss six coins and count the heads. Do it thirty times. Three heads comes up often, and zero or six heads comes up rarely. The tally makes the same hill as your beans.",
+   "examples": [
+    "In 2022 a study of the DNA of more than 5 million people found about 12,000 places in human DNA that each affect height a little.",
+    "Skin colour, hair texture and the length of a rice grain are each shaped by many genes.",
+    "Eye colour was once taught as the work of one gene. Several genes are now known to share that work."
+   ],
+   "perspectives": [
+    {
+     "who": "Karl Pearson and Raphael Weldon in London, from about 1900",
+     "explanation": "They measured thousands of living beings and saw smooth variation everywhere. They held that Mendel's sharp either-or rules were a special case, true for a few features of peas and of little use elsewhere."
+    },
+    {
+     "who": "William Bateson in Cambridge, in the same years",
+     "explanation": "Bateson translated Mendel into English and held that Mendel's rules were the key to all inheritance. He thought the measurers were hiding real units under their averages. Edith Saunders worked with him on many of the plant crosses that supported the rules."
+    },
+    {
+     "who": "Ronald Fisher, in a paper of 1918",
+     "explanation": "Fisher showed that both groups were right about what they saw. Many Mendel-style genes, each with a small effect, add up to exactly the smooth hill that the measurers found."
+    }
+   ],
+   "art": "Six coins in a row above a tally of 'number of heads' from 0 to 6 forming a hill, and beside it the same hill made of children of different heights.",
+   "context": "This card joins the two styles of variation: separate gene versions, added up, give the smooth hill you measured."
+  },
+  {
+   "concept": "Tongue rolling is not a one-gene feature, though many school books said so",
+   "status": "defined",
+   "definition": "A one-gene feature is decided by the versions of a single gene. Very few easily seen human features are like this.",
+   "description": "Many books still tell children that rolling the tongue into a tube is decided by one gene, with 'roller' dominant. The idea came from Alfred Sturtevant, an American geneticist, in 1940. In 1952 Philip Matlock tested it with identical twins. Identical twins grow from one fertilised egg cell and so start with the same genes. If one gene decided tongue rolling, both twins would always match. Matlock found pairs in which one twin could roll and the other could not. Sturtevant accepted the result. Some children also learn to roll the tongue with practice. The one-gene story lived on in books because it made a neat classroom example.",
+   "examples": [
+    "Earlobes are also taught as 'attached or free'. Looked at closely, earlobes vary smoothly from one to the other.",
+    "Clear one-gene features do exist. The ABO blood group is one, and the condition called sickle cell disease is another.",
+    "A good test for any 'one gene' claim: do identical twins always match, and do the family counts fit Mendel's 3 to 1?"
+   ],
+   "perspectives": [],
+   "one_view": "The twin results are measured and the first proposer withdrew the claim. No scientist now defends the one-gene account of tongue rolling.",
+   "art": "Two identical twin girls face to face, one with her tongue rolled into a tube and the other with her tongue flat, and an old textbook page with a question mark over it.",
+   "context": "This card corrects a popular classroom example and shows how a claim about genes can be tested."
+  },
+  {
+   "concept": "The same genes can build different bodies in different surroundings",
+   "status": "defined",
+   "definition": "A feature grows out of genes and surroundings acting together. Surroundings include food, light, warmth, illness and everything a being does.",
+   "description": "Cut two pieces from one money plant and root both in water. They have the same genes, because both came from one plant. Keep one near a bright window and one in a dim corner. After some weeks their leaves differ in size and colour. The genes did not change. The surroundings did. The same holds for people. Genes barely change in a hundred years, yet people in many countries are taller than their great-grandparents were, because of better food and less illness in childhood. So for most features, asking 'genes or surroundings?' is the wrong question. Both act, always.",
+   "examples": [
+    "Women in South Korea grew about 20 centimetres taller on average between 1914 and 2014, by one large study.",
+    "A flamingo's feathers are pink from the colour in the tiny water animals and algae the flamingo eats. A flamingo fed without them grows pale feathers.",
+    "For crocodiles, including the mugger of Indian rivers, the warmth of the nest decides which eggs hatch as males and which as females."
+   ],
+   "perspectives": [
+    {
+     "who": "Francis Galton, an English scientist, in 1874",
+     "explanation": "Galton set the two against each other with the phrase 'nature and nurture', and he argued that nature mostly wins. He went on to propose that only some people should have children. That idea, called eugenics, did great harm in many countries and is rejected today."
+    },
+    {
+     "who": "Most geneticists today",
+     "explanation": "They hold that the two cannot be pulled apart for one person. A saying often credited to the psychologist Donald Hebb puts it this way: asking which matters more is like asking if a field's area comes more from its length or from its width."
+    }
+   ],
+   "art": "Two money plant cuttings in identical bottles, one by a sunny window with large bright leaves and one in a dim corner with small dark leaves, joined by a label 'same genes'.",
+   "context": "This card shows that genes alone do not fix a feature, with a test using two cuttings of one plant."
+  },
+  {
+   "concept": "New gene versions begin as copying changes, called mutations",
+   "status": "defined",
+   "definition": "A mutation is a change in the letters of DNA. Mutations are the source of every new gene version.",
+   "description": "Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation. Studies that compare children with both birth parents find a few dozen new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone. Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past.",
+   "examples": [
+    "The change that keeps the lactase gene switched on in adults is a single changed letter that arose a few thousand years ago.",
+    "A seedless fruit, such as some oranges, began as a mutation on one branch that a farmer noticed and kept by grafting.",
+    "Sunlight's ultraviolet rays and some chemicals raise the number of mutations, which is one reason for sun protection."
+   ],
+   "perspectives": [
+    {
+     "who": "Salvador Luria and Max Delbrück in 1943, and Esther and Joshua Lederberg in 1952",
+     "explanation": "Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg invented the velvet-stamp method that made the second test possible."
+    },
+    {
+     "who": "Grey Monroe and colleagues, in a study of a small weed in 2022",
+     "explanation": "They reported fewer mutations in the genes this plant most needs than in the rest of the DNA. They suggest that cells guard some stretches better than others. Other scientists question the method, and the matter is being tested."
+    }
+   ],
+   "art": "Two long strips of DNA letters, one above the other, identical except for one letter circled in red on the lower strip.",
+   "context": "This card says where new gene versions come from, so that the source of variation is not left as a mystery."
+  },
+  {
+   "concept": "One gene version can protect in one place and harm in another: sickle cell and malaria",
+   "status": "defined",
+   "definition": "Whether a gene version helps or harms depends on how many copies a being holds and on where that being lives.",
+   "description": "Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels, which causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often.",
+   "examples": [
+    "In India this gene version is found most often in communities of central India and in parts of the Nilgiri hills, places where malaria was once very common.",
+    "India began a national programme in 2023 to test for sickle cell disease and to care for people who have the condition.",
+    "A gene version that helps a plant survive drought may slow the same plant's growth in a wet year."
+   ],
+   "perspectives": [],
+   "one_view": "The link between one copy of this gene version and protection from malaria has been confirmed many times since 1954. There is one accepted account.",
+   "art": "A map of India with central India and the Nilgiris shaded, a round red blood cell and a curved one beside it, and a small mosquito.",
+   "context": "This card shows why no gene version can simply be called good or bad, using a real condition found in India."
+  },
+  {
+   "concept": "Variation keeps a species safe, and a crop of look-alikes is in danger",
+   "status": "defined",
+   "definition": "When the members of a group differ, a new disease or a change in weather is less likely to harm all of them at once.",
+   "description": "Most bananas are grown from cuttings and not from seed. So every plant of one variety has the same genes. Until the 1950s the world's export banana was a variety called Gros Michel. A fungus in the soil could kill a Gros Michel plant, and so the fungus could kill every one. Plantations were lost across whole countries. Farmers changed to another variety, Cavendish, and a new form of the fungus now threatens Cavendish in the same way. India is safer than most places here, because Indian farmers grow many varieties.",
+   "examples": [
+    "Nendran, Poovan, Rasthali, the red banana and the hill banana of the Palani hills are a few of India's many banana varieties.",
+    "From 1845 to 1849 a disease destroyed the potato crop of Ireland, where most farmers grew a single variety. About one million people died of hunger and illness.",
+    "In the 1970s a virus was destroying rice across Asia. Scientists tested thousands of kinds of rice. One wild rice, collected in Uttar Pradesh, could resist the virus, and that gene version was bred into new varieties."
+   ],
+   "perspectives": [
+    {
+     "who": "Seed keepers such as the women farmers of the Deccan Development Society in Telangana, and Debal Deb in Odisha",
+     "explanation": "They grow and store hundreds of old varieties of millets and rice. They hold that each variety is suited to some soil, flood, drought or illness, and that farmers who lose their own seed lose their safety and their freedom to choose."
+    },
+    {
+     "who": "M. S. Swaminathan and the plant breeders of the Green Revolution in the 1960s",
+     "explanation": "They spread a few high-yield varieties of wheat and rice across India. Harvests rose greatly and the fear of famine fell. Swaminathan himself later warned that planting too few varieties was a danger, and he asked that old varieties be saved."
+    }
+   ],
+   "art": "A banana plantation of identical plants with one wilting and the wilt spreading down the row, beside a small mixed plot where only one plant in five has wilted.",
+   "context": "This card says why variation matters for survival, with bananas, potatoes and rice as evidence."
+  },
+  {
+   "concept": "Both birth parents give half the genes, and the egg cell gives something more",
+   "status": "defined",
+   "definition": "A child receives one set of genes from each birth parent. The egg cell also supplies the first cell's whole body, including mitochondria, which carry a few genes of their own.",
+   "description": "The egg cell and the sperm cell each bring one full set of genes. So each birth parent gives half of the main set, and neither parent's share is the stronger one. The egg cell brings more besides. The egg is a large cell full of working parts, and the sperm is tiny. Among the egg's parts are mitochondria, small units that release energy from food. Mitochondria carry 37 genes of their own, kept apart from the main set. In humans and most other animals, a child's mitochondria come from the egg. So this small extra piece of inheritance passes down the mother's line.",
+   "examples": [
+    "You have the same mitochondrial genes as your birth mother, and as her birth mother before her, unless a mutation has come in.",
+    "Scientists use mitochondrial DNA to trace mother-lines of people, tigers and elephants back over thousands of years.",
+    "In a flowering plant, the egg cell inside the flower plays the same double part, and the pollen brings the other set of genes."
+   ],
+   "perspectives": [
+    {
+     "who": "The seed-and-field picture, found in the Greek play 'Eumenides' by Aeschylus of 458 BCE and discussed in the Manusmriti, chapter 9",
+     "explanation": "In this old picture the father gives the seed and the mother is the field where the seed grows. In the Greek play a god argues that the mother is not a true parent. Many societies used this picture to give fathers more rights over children."
+    },
+    {
+     "who": "The Charaka Samhita, Sharira Sthana, chapter 3",
+     "explanation": "This Ayurveda text lists parts of the child that come from the mother and parts that come from the father. It treats both as sources of the child's body, which is closer to what was found later."
+    },
+    {
+     "who": "Biologists since the 1870s and 1880s, when Oscar Hertwig and others watched egg and sperm join under the microscope",
+     "explanation": "They saw two cells meet and their contents combine. Later work showed that the gene sets are equal and that the egg adds the mitochondria. The seed-and-field picture does not fit what is seen."
+    }
+   ],
+   "art": "A large egg cell dotted with small bean-shaped mitochondria and a tiny sperm cell touching it, with two equal coloured threads of DNA meeting in the middle.",
+   "context": "This card says what each birth parent passes on and sets right an old picture that gave the mother a smaller part."
+  },
+  {
+   "concept": "Genes also move sideways: bacteria share them, and viruses have left genes in us",
+   "status": "defined",
+   "definition": "Passing genes to a neighbour who is not one's offspring is called horizontal gene transfer.",
+   "description": "So far, genes have passed downwards, from parents to young. Bacteria can also pass genes sideways. One bacterium can join to a neighbour by a thin tube and hand over a copy of some genes. In 1946 Joshua Lederberg and Edward Tatum showed this in the laboratory. Around 1959 scientists in Japan found that bacteria were passing one another the genes for surviving medicines. That is why a medicine that once cured an infection can stop working in a whole hospital. Sideways movement has happened in our own line too. About 8 percent of human DNA is made of the remains of viruses that entered our ancestors' cells long ago.",
+   "examples": [
+    "One gene that came from a virus now helps to build the placenta, the organ that feeds a baby in the womb.",
+    "Doctors ask patients to finish a course of antibiotic medicine and never to take one without need, so that fewer bacteria survive to share their resistance genes.",
+    "Some sea slugs who eat algae keep the algae's green food-making parts working inside their own bodies for months."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 1859",
+     "explanation": "Darwin drew the history of life as a tree. Each branch splits from an older branch and never joins another again. Genes flow only down the branches."
+    },
+    {
+     "who": "W. Ford Doolittle, a Canadian biologist, in 1999",
+     "explanation": "Doolittle argued that so many genes have moved sideways among microbes that the base of the tree is better drawn as a web. For animals and plants the tree still fits well. For bacteria, scientists still argue over how much of a tree is left."
+    }
+   ],
+   "art": "Two rod-shaped bacteria joined by a thin tube with a small ring of DNA passing through, and below them a long human DNA strip with short stretches coloured to show virus remains.",
+   "context": "This card adds a path of inheritance that most people never hear of, and explains why some medicines stop working."
+  },
+  {
+   "concept": "Can what happens to a parent be inherited? An old idea that has partly come back",
+   "status": "debated",
+   "definition": "Cells put small chemical marks on DNA that switch genes up or down without changing the letters. The study of these marks is called epigenetics.",
+   "description": "In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups, who carried the same genes as other pups, were born brown and lean where the others were yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes.",
+   "examples": [
+    "In the Netherlands, babies who were in the womb during the hunger winter of 1944 and 1945 had more illness in later life. Sixty years on, some marks on their DNA still differed from those of their sisters and brothers.",
+    "In some plants, marks on a gene have been followed through many generations.",
+    "A weightlifter's child is not born with large muscles, and a child does not inherit a parent's scar."
+   ],
+   "perspectives": [
+    {
+     "who": "Lars Olov Bygren and Marcus Pembrey, studying old village records from Överkalix in Sweden, from 2001",
+     "explanation": "They found that how much food a grandfather had as a boy was linked to how long his grandsons lived. They suggest that marks made by food can pass through two generations in humans."
+    },
+    {
+     "who": "Edith Heard and Robert Martienssen, in a review of the evidence in 2014",
+     "explanation": "They point out that in mammals nearly all marks are wiped clean when egg cells and sperm cells form. The human studies are small, and families also pass on habits, food and money. They hold that inheritance of marks in humans is not yet shown."
+    },
+    {
+     "who": "Plant scientists",
+     "explanation": "In plants the wiping is less complete, and inherited marks are well shown. So the answer to Lamarck's question may be 'sometimes, in some beings', and not a plain yes or no."
+    }
+   ],
+   "art": "Two mouse pups side by side, one yellow and round and one brown and slim, each with the same DNA strip above, but with small flags on one stretch of the brown pup's strip.",
+   "context": "This card tells an open argument: whether a parent's life can change what the young inherit, beyond the genes themselves."
+  },
+  {
+   "concept": "What exactly is a gene? Science has a working meaning and no final definition",
+   "status": "idea",
+   "definition": "Scientists use the word gene for a stretch of DNA that is inherited and does something. They have no single definition that covers every case.",
+   "description": "When Johannsen made up the word in 1909, a gene was only a unit you could count in crosses. In the 1940s George Beadle and Edward Tatum proposed 'one gene, one protein'. Then the picture grew untidy. One stretch of DNA can be read in several ways and give several proteins. Two genes can overlap. Some genes never make a protein and do their work as RNA, a close relative of DNA. Long stretches between genes act as switches. So a biologist asked 'how many genes does a human have?' must first ask 'what do you count as a gene?' This is normal in science. A word can be useful for a hundred years while its edges stay unsettled.",
+   "examples": [
+    "Only about 1 or 2 percent of human DNA spells out proteins.",
+    "An onion has about five times as much DNA in each cell as a human has. Nobody thinks an onion needs five times as many instructions.",
+    "What would you count as one instruction in a recipe book where some lines are used in three different dishes?"
+   ],
+   "perspectives": [
+    {
+     "who": "The ENCODE project, a team of more than 400 scientists, in 2012",
+     "explanation": "They tested human DNA stretch by stretch and reported that about 80 percent of human DNA shows some chemical activity. They concluded that very little of our DNA is idle."
+    },
+    {
+     "who": "Dan Graur and other evolutionary biologists, in 2013",
+     "explanation": "They answered that activity is not the same as usefulness. If most of our DNA mattered, mutations would harm us far more than they do. They hold that most human DNA has no job, and they point to the onion."
+    },
+    {
+     "who": "Evelyn Fox Keller, a physicist and historian of science, in 'The Century of the Gene' in 2000",
+     "explanation": "Keller argued that the word gene had been asked to mean too many things at once. She thought biology might need new words for the different jobs."
+    }
+   ],
+   "art": "A long DNA strip with coloured stretches that overlap, some marked 'protein', some 'RNA', some 'switch', and a puzzled scientist holding a counter.",
+   "context": "This card says honestly that the central word of this lesson has no final definition, and shows the argument."
+  },
+  {
+   "concept": "People use variation and genes: breeding, DNA matching and gene editing",
+   "status": "defined",
+   "definition": "Breeding means choosing which plants or animals become parents, so that chosen features become more common. Gene editing means changing chosen letters of DNA directly.",
+   "description": "Farmers have used variation for about ten thousand years, long before the word gene. Each season they saved seed from the plants they liked best. That slow choosing made rice, wheat, mangoes and every breed of dog. In the 1930s E. K. Janaki Ammal, a botanist from Thalassery in Kerala, worked at Coimbatore on crosses between sugarcane and other grasses. Her work helped to give India sweeter canes that suited Indian fields. Today DNA can be read letter by letter. Courts use DNA matching to settle who is related to whom. Since 2012 a tool named CRISPR has let scientists change a chosen letter in a living cell.",
+   "examples": [
+    "Alec Jeffreys in England invented DNA matching in 1984. Lalji Singh in Hyderabad developed a method for India, and Indian courts have used DNA evidence since about 1990.",
+    "Since the early 1980s the insulin that many people with diabetes inject has been made by bacteria or yeast who were given the human insulin gene.",
+    "Jennifer Doudna and Emmanuelle Charpentier described CRISPR gene editing in 2012 and shared a Nobel Prize for the work in 2020."
+   ],
+   "perspectives": [
+    {
+     "who": "Many plant scientists and doctors",
+     "explanation": "They hold that editing can do in a few years what breeding does in decades, such as rice that survives floods. They see editing body cells as a hopeful treatment for conditions like sickle cell disease, and the first such treatments were approved in 2023."
+    },
+    {
+     "who": "Many farmers' groups and ethicists, who study right and wrong",
+     "explanation": "They ask who will own edited seeds, and what happens to old varieties. They draw a firm line at changing the genes of future children, who cannot agree to the change. In 2018 a scientist in China did this and was punished by a court."
+    }
+   ],
+   "art": "Three panels: a farmer choosing the fullest ear of paddy, a woman botanist beside tall sugarcane, and a scientist at a screen showing DNA letters with one letter highlighted.",
+   "context": "This card shows how people put variation and genes to use, from the first farmers to gene editing, and what is argued about."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Genes are made of DNA, and not of protein as most scientists once guessed.",
+   "evidence": "In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty showed that pure DNA taken from one kind of bacterium could pass a feature to another kind. In 1952 Alfred Hershey and Martha Chase followed a virus entering a bacterium and found that the virus's DNA went in while the protein coat stayed outside."
+  },
+  {
+   "text": "Nearly all living beings read DNA with the same code.",
+   "evidence": "In the 1960s Har Gobind Khorana, who was born in a village in Punjab, worked out the code together with Marshall Nirenberg and others. The proof used every day is that a bacterium given a human gene builds the correct human protein."
+  },
+  {
+   "text": "Every dog, from a street dog to a Mudhol hound, descends from wolves.",
+   "evidence": "Comparisons of the DNA of dogs and wolves from many countries, and of old bones, show that dogs branched from wolves more than 15,000 years ago. Scientists still debate where and how many times this happened."
+  },
+  {
+   "text": "Any two humans are alike in about 999 of every 1,000 DNA letters.",
+   "evidence": "Comparisons of full sets of DNA from thousands of people across the world, begun with the Human Genome Project that finished in 2003, give this figure for single-letter differences."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Genes are a blueprint or a computer program for the body.",
+   "who": "François Jacob and Jacques Monod, who wrote of a 'genetic program' in 1961, and many textbooks since",
+   "for": "Change one gene and a feature can change in a way that can be predicted. A fertilised egg cell of a cat always grows into a cat. So the DNA seems to hold the plan.",
+   "against": "Denis Noble, in 'The Music of Life' in 2006, and Susan Oyama, in 1985, answer that DNA does nothing alone. The cell chooses which genes to read, and when. They compare DNA to a set of sheet music, which needs players and can be played in many ways.",
+   "status": "debated",
+   "context": "The lesson calls genes 'instructions'. This entry shows that scientists argue about how far that picture can be trusted."
+  },
+  {
+   "claim": "The features of two parents blend in their children, like paints.",
+   "who": "Most naturalists before 1900",
+   "for": "A tall parent and a short parent often have children of middle height, and many crosses of flowers give in-between colours.",
+   "against": "In 1867 the engineer Fleeming Jenkin pointed out that blending would wash out all variation within a few generations, which does not happen. Mendel's pea counts showed features returning whole after being hidden. Many genes of small effect explain the in-between heights.",
+   "status": "rejected",
+   "context": "This was the leading idea before Mendel. It is here because it was reasonable, and because seeing why it failed makes genes clearer."
+  },
+  {
+   "claim": "Humans are divided into a few races that are separate biological kinds.",
+   "who": "Many European and American scientists of the 1800s and early 1900s",
+   "for": "People from distant places can differ in skin colour, hair and face shape, which are easy to see.",
+   "against": "In 1972 Richard Lewontin measured variation in blood proteins across the world. About 85 percent of all human variation was found inside any one local group, and only a small part lay between the so-called races. DNA studies since have agreed. The visible features involve a small number of genes, and they change gradually from place to place with no sharp borders.",
+   "status": "rejected",
+   "context": "This claim was used to treat people cruelly. It is here because measuring variation, which you learn in this lesson, is what showed the claim to be false."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If you measured every rajma bean in the world, would one of them be the 'real' rajma bean, with the rest as copies that came out slightly wrong?",
+   "kind": "deep",
+   "hint": "Think about how you got the average in your tally, and ask whether any bean had to match that number."
+  },
+  {
+   "q": "A parent can carry the instruction for a feature and never show the feature. In what sense does that parent 'have' it?",
+   "kind": "deep",
+   "hint": "Think of the round peas that carried wrinkled. Ask what you would need to do to find out what a being carries."
+  },
+  {
+   "q": "Identical twins begin with the same genes. If a new baby were grown with a copy of all your genes, would that baby be you?",
+   "kind": "big",
+   "hint": "List the things that make you who you are. Mark which ones were present in the first cell and which came later."
+  },
+  {
+   "q": "We call a change in DNA a 'copying mistake'. Without such changes there would be no variation at all. So is 'mistake' the right word?",
+   "kind": "deep",
+   "hint": "Ask who decides what the correct copy is, and what would have happened to life if every copy had been perfect."
+  },
+  {
+   "q": "A gene is called an instruction. An instruction needs a reader. Who or what reads a gene, and where did the first reader come from?",
+   "kind": "deep",
+   "hint": "Remember that the cell that reads the DNA was itself built by reading DNA. Follow that back as far as you can."
+  },
+  {
+   "q": "Any two people are alike in 999 of every 1,000 DNA letters. Why do people pay so much attention to the one letter that differs?",
+   "kind": "big",
+   "hint": "Notice what you looked at first when you compared two hands. Then ask what that habit is useful for, and what harm it can do."
+  },
+  {
+   "q": "A farmer can plant one variety that gives the most grain this year, or twenty varieties that give less. Who should decide, and what would they need to know?",
+   "kind": "big",
+   "hint": "Think about a good year and a bad year separately. Think about who eats if the crop fails."
+  },
+  {
+   "q": "About 8 percent of human DNA came from viruses, and one of those genes helps to build the placenta. So where does 'human' DNA begin and end?",
+   "kind": "deep",
+   "hint": "Try to say what makes a gene 'ours': where the gene came from, or what the gene does now."
+  },
+  {
+   "q": "If people could choose the gene versions of children not yet born, which differences should count as illness and which as ordinary variety? Who should draw that line?",
+   "kind": "big",
+   "hint": "Remember the gene version that brings sickle cell disease with two copies and protection from malaria with one."
+  }
+ ],
+ "story": {
+  "title": "Forty Pots of Paddy",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Kumbakonam in the Kaveri delta of Tamil Nadu. The people, the packet rice and the flood are imagined. What is real: Kattuyanam is a traditional rice of Tamil Nadu that grows very tall, farmers in many parts of India keep many kinds of seed, and scientists found a gene version that lets rice survive under water in a farmers' variety from Odisha and bred that version into high-yield rice.",
+  "text": [
+   "The back room of Chellamma's house smelt of dry straw and neem. Along its walls stood forty clay pots, each closed with a mud lid. Chellamma was the oldest farmer in the village, and every pot held a different kind of paddy seed. Thenmozhi, who was ten, came every June to help her dry the seed in the sun. This year her cousin Iniyan, who was eight, came too, and counted the pots twice to be sure.",
+   "On the third morning a scooter stopped at the gate. Ms Shalini, the new agriculture officer, had a packet in her bag. She poured some seed into Chellamma's palm. Every grain was the same size and the same pale gold.",
+   "'One kind,' said Ms Shalini. 'Short strong stems. All the plants ripen on the same day, so one machine can cut the whole field. In the trials this gave twice the grain of the old kinds. Why keep forty when one is the best?'",
+   "Chellamma rolled the grains with her thumb. 'Best in which year?'",
+   "'We tested for five years.'",
+   "'My pots have been tested for longer than anyone remembers,' said Chellamma. 'Come.' She opened three lids. In the first pot the grains were short and red. 'This one ripens early, before the canal runs dry. Somebody kept this seed after a year of little rain.' The second held long grains with a rough husk. 'Kattuyanam. The plants grow taller than I am. When water stands in the field, they keep their heads above.' From the third pot rose a sweet smell. 'This one is for feasts.'",
+   "Thenmozhi had learnt about genes at school that year. 'So each pot holds different instructions,' she said.",
+   "Ms Shalini looked at her with interest. 'Different versions of the same instructions. Every rice plant has genes that set how long the stem grows. The versions differ. In my packet every plant carries the same versions. That is why they ripen together.'",
+   "'And in these pots?' asked Iniyan.",
+   "'In these pots,' said Ms Shalini, 'nobody has ever read them.'",
+   "Chellamma planted the packet seed in her big field, because twice the grain is twice the grain. Along one edge she kept a strip for twelve of her own kinds, as she did every year.",
+   "In November the rain came for six days without a break. The river climbed over the bund. For ten days the fields lay under water as deep as Iniyan's knees. The short plants from the packet were wholly covered. In the strip, the tall Kattuyanam plants stood with their top leaves in the air.",
+   "When the water went down, the big field was brown. In the strip, three of the twelve kinds had died as well, and two had fallen flat. The tall ones lived. So did one other kind, a short one, whose plants had spent ten days under water and were now putting out new green leaves.",
+   "Ms Shalini came and stood for a long time at the edge of the strip. Iniyan could not wait. 'So the old kinds are better!'",
+   "'No,' said Chellamma. 'Last year there was no flood, and a field of her kind fed three families. In a dry year my tall ones give almost nothing. No kind is better. Each kind is better at something.'",
+   "Ms Shalini knelt by the short survivors. 'These were under water like mine. Why are they alive?'",
+   "'I do not know,' said Chellamma. 'The seed came from my mother's pots.'",
+   "'Then these plants carry an instruction that neither of us can see,' said Ms Shalini. 'Some way of holding still under water and waiting. Scientists once found such a gene version in a farmers' rice in Odisha. They bred that version into high-yield kinds, and those kinds now live through floods. May I take a handful to the research station?'",
+   "Chellamma filled her hand. 'Take. But the pot stays here. You will look for one answer in these seeds. There may be other answers in there, to questions that have not come yet.'",
+   "That evening Thenmozhi sat in the back room. In June she had seen forty pots of nearly the same thing, and it had seemed untidy to keep so many. Now she saw them differently. The flood had asked the field a question. Until the question came, nobody could have said which pot held the answer. With one pot, there would have been one answer, and that answer had been wrong.",
+   "She looked across at Iniyan, who was counting the pots a third time. His ears stuck out. He hated coriander. He had not caught a cold in two years, when everyone else in the family had. She wondered which of his differences were answers, and to what."
+  ],
+  "epiphany": "The differences among plants of one kind were not untidiness. They were a store of answers, and nobody could say ahead of time which difference would matter.",
+  "ask": [
+   "Chellamma said that no kind is better, and each kind is better at something. Can you think of a feature that helps in one place and gets in the way in another?",
+   "Ms Shalini wanted every plant to ripen on the same day. Chellamma wanted plants that differ. What was each of them trying to protect?",
+   "Nobody had 'read' the instructions in the pots. How would you find out what a seed can do without reading its DNA?",
+   "Thenmozhi wondered which of her cousin's differences were answers. Is every difference an answer to something, or are some just differences?"
+  ],
+  "art": [
+   "A dim back room lined with forty clay pots with mud lids, an old woman lifting one lid while a girl and a younger boy look in.",
+   "A flooded paddy field under grey rain, with one strip of very tall rice plants holding their top leaves above the water.",
+   "A woman officer kneeling in the mud beside a few short green rice plants, with brown flattened field behind her and an old farmer standing by."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time most people who studied living beings held that the features of two parents blend in the child, like two colours of paint. It fitted what they saw, because children are often in between their parents. From 1856 to 1863 Gregor Mendel, a monk in Brno, crossed pea plants and counted the results. A feature such as wrinkled seeds vanished for a generation and came back whole in the next, in about one seed out of four. He concluded that features are carried by separate factors that do not blend. He published in 1866 and was hardly read. In 1900 three botanists, Hugo de Vries, Carl Correns and Erich von Tschermak, each found similar results and then found Mendel's paper. Around 1902 Walter Sutton and Theodor Boveri noticed that tiny threads in cells, called chromosomes, come in pairs and separate just as Mendel's factors do. In 1905 Nettie Stevens showed that one particular chromosome decides whether a beetle grows as a male or a female, the first feature tied to a chromosome. In 1944 Oswald Avery's team showed that the factors are made of DNA. In 1952 Rosalind Franklin and Raymond Gosling took the X-ray picture that revealed DNA's twisted-ladder shape, which James Watson and Francis Crick described in 1953.",
+  "who": "Gregor Mendel, Hugo de Vries, Carl Correns, Erich von Tschermak, Walter Sutton, Theodor Boveri, Nettie Stevens, Oswald Avery, Rosalind Franklin, Raymond Gosling, James Watson, Francis Crick",
+  "when": "1856 to 1953",
+  "wrong_idea": "The features of two parents blend in their children like paints, so a feature that has been mixed away can never come back."
+ },
+ "roots": {
+  "context": "You have measured how beans of one kind differ and learnt how instructions pass from parents to young. Now we ask what this sameness and difference tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Thirty Beans Test, every bean had a length of their own, and most lengths crowded near the middle. You worked out the average length, and perhaps no bean in the bowl had exactly that length. The average was a sum you did. The thirty different beans were what was really in the bowl. Every species is like that bowl, so a species has no one true form.",
+   "habit": "We use the words 'normal' and 'typical' as if each kind of living being had one correct form, with every difference a small fault. The habit comes from averages, which are useful for making shoes and school desks. It makes us see a member who differs as a poor copy of something.",
+   "evidence": "Your tally had a tall middle and thin ends, and each mark in it was a real bean. The average came only when you added the lengths and divided by thirty."
+  },
+  "three": {
+   "who_am_i": "You carry gene versions that were copied, hand to hand, through every one of your ancestors, and a few dozen spellings that began with you. So you are very old and brand new at once. Nothing about you is a wrong copy of a 'normal' child, because no such child exists to be copied.",
+   "what_is_life": "Life copies itself and never copies exactly. The copying keeps a rajma plant a rajma plant. The small changes let life meet floods, droughts and illnesses that have not come yet. A living kind lasts by staying the same and differing, both together.",
+   "what_is_this_world": "A rice plant, a tiger, a bacterium and you read DNA with the same code. That points to one beginning for all of us, long ago. The world's many kinds of beings are one family who have been varying for about four billion years."
+  },
+  "thread": "Variation can look like untidiness in nature's work. This lesson shows the reverse. The differences are how a kind stays alive, and each member carries a part of the kind's store that no other member carries in quite the same way. Follow the gene versions back and they join: your line meets the line of every other human, then of every ape, then of rice and of bacteria. Life is one process that has been trying many forms, and each being, you included, is that one life meeting the world in a particular way. Many scientists accept the shared ancestry and would stop before the last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.12",
+    "teaching": "The teacher Uddalaka asks his son Shvetaketu to break open a banyan fruit, and then one of the tiny seeds inside. The boy sees nothing in the seed. The father says that from this fine essence, which the boy cannot see, the great banyan tree stands.",
+    "link": "The sage is speaking of the unseen ground of all things, and not of DNA. The lesson gives a small picture with the same shape: the whole plan of a banyan passes through a seed in a form too fine for the eye."
+   },
+   {
+    "source": "Milindapanha, 'The Questions of King Milinda', the simile of one lamp lit from another",
+    "teaching": "King Milinda asks the Buddhist monk Nagasena what passes from one life to the next. Nagasena answers with a lamp lit from another lamp. The second flame is not the first flame, and it is not a wholly separate flame either.",
+    "link": "The monk is speaking of rebirth, which science does not test. A child and a birth parent fit his words in a plain way: the child's genes are copies, not the parent's own molecules, and yet they are not something separate from the parent."
+   },
+   {
+    "source": "Charles Darwin, 'On the Origin of Species' (1859), the last sentence",
+    "teaching": "Darwin ends his book by saying that from so simple a beginning, endless forms most beautiful and most wonderful have been, and are being, evolved.",
+    "link": "This is a scientist's statement and matches the lesson directly. Small inherited differences, kept over a very long time, are how one beginning became rice, tigers and people."
+   }
+  ],
+  "science": [
+   {
+    "text": "All known living beings use DNA or RNA and read their genes with nearly the same code, which is strong evidence that all life on Earth shares one ancestry.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether a cell reading and acting on its genes is a kind of knowing, shared by all life, or only chemistry that looks like knowing, is not something science has settled.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Plato, in dialogues such as the 'Phaedo' and the 'Republic', about 380 BCE",
+   "view": "Plato taught that each kind of thing has one perfect Form, which is more real than any single member. On this view the beans in your bowl are imperfect copies of the true Bean, and the differences among them are shortfalls. Many thoughtful people held this for two thousand years, and it still shapes how we use the word 'normal'."
+  },
+  "practice": {
+   "title": "Two hands",
+   "mins": 3,
+   "say": "Sit beside your child and each lay one hand flat on the table, side by side. Say: 'Let us look without talking for one minute. Look for what is the same.' After a minute say: 'Now look for what is different, for one more minute.' Then say: 'Close your eyes. Think of the people these hands came from, and the people before them. Take three slow breaths.'",
+   "kid": "Put your hand flat next to another person's hand, or next to your own other hand. Look for one minute at what is the same. Look for one more minute at what is different. Then close your eyes and take three slow breaths, thinking of all the hands before yours."
+  },
+  "ask": [
+   "Is there such a thing as a normal bean? Is there such a thing as a normal child?",
+   "Your gene versions were all carried by people before you. What, then, is new about you?",
+   "A rice plant and you read DNA with the same code. What does that make the rice plant to you?"
+  ],
+  "art": "A child's open hand holding thirty rajma beans, each bean slightly different, with a faint tree of branching lines behind joining the child, a rice plant and a tiger."
+ },
+ "open_questions": [
+  {
+   "q": "What should count as a gene?",
+   "why_open": "Stretches of DNA overlap, give several products and act as switches for one another. Scientists use working definitions that differ between laboratories, and no single one covers every case."
+  },
+  {
+   "q": "How much of human DNA does a job?",
+   "why_open": "One large project reported activity across about 80 percent of our DNA. Other scientists argue that the useful part is far smaller. They disagree on what 'doing a job' should mean and on how to test it."
+  },
+  {
+   "q": "Why can scientists not yet predict a person's height from their DNA alone?",
+   "why_open": "Family studies say that most height differences among well-fed people come from genes. Even with about 12,000 known places in DNA, predictions from DNA explain only part of that. Rare gene versions, and genes acting together in ways not yet mapped, may hold the rest."
+  },
+  {
+   "q": "Can marks made on genes by a person's life pass to grandchildren in humans?",
+   "why_open": "The marks are real, and they pass in some plants and in some tests on mice. In humans the studies are small and hard to separate from the habits and wealth that families also pass on."
+  },
+  {
+   "q": "How do thousands of proteins, each built from one gene, add up to the shape of a hand or a leaf?",
+   "why_open": "Scientists can name many of the genes involved. They cannot yet start from a set of DNA and work out the body that will grow. The steps between a protein and a shape are only partly understood."
+  }
+ ],
+ "sources": [
+  "Gregor Mendel, 'Experiments on Plant Hybridization' (1866)",
+  "Ronald Fisher, 'The Correlation between Relatives on the Supposition of Mendelian Inheritance' (1918) and 'Has Mendel's Work Been Rediscovered?' (1936)",
+  "Allan Franklin and others, 'Ending the Mendel-Fisher Controversy' (2008)",
+  "Philip Matlock, 'Identical twins discordant in tongue-rolling', Journal of Heredity (1952)",
+  "Loic Yengo and others, 'A saturated map of common genetic variants associated with human height', Nature (2022)",
+  "Anthony Allison, 'Protection afforded by sickle-cell trait against subtertian malarial infection', British Medical Journal (1954)",
+  "Robert Waterland and Randy Jirtle, 'Transposable elements: targets for early nutritional effects on epigenetic gene regulation', Molecular and Cellular Biology (2003)",
+  "Edith Heard and Robert Martienssen, 'Transgenerational epigenetic inheritance: myths and mechanisms', Cell (2014)",
+  "ENCODE Project Consortium, Nature (2012), and Dan Graur and others, Genome Biology and Evolution (2013)",
+  "Richard Lewontin, 'The Apportionment of Human Diversity' (1972)",
+  "Kenong Xu and others, 'Sub1A is an ethylene-response-factor-like gene that confers submergence tolerance to rice', Nature (2006)",
+  "Evelyn Fox Keller, 'The Century of the Gene' (2000)",
+  "Denis Noble, 'The Music of Life' (2006)",
+  "NCERT, Science textbooks, chapters on heredity",
+  "Chandogya Upanishad 6.12; Milindapanha; Charaka Samhita, Sharira Sthana"
+ ],
+ "playtest": {
+  "note": "The deep part only. The main investigation uses thirty dry rajma beans, a ruler with millimetre marks and paper for a tally, followed by thirty rounds of tossing six coins. Rajma varies enough in length to give a clear hill. Chana or groundnut kernels are the backup, measured the same way. The money plant cuttings on the surroundings card take three to four weeks and belong outside the core path. Sickle cell disease and adoption are mentioned plainly and kindly. No question should ask a child about their own family's features or blood groups.",
+  "main_investigation": "The Thirty Beans Test: measure the length of thirty rajma beans in millimetres, tally how many fall at each length, then toss six coins thirty times and tally the heads, and compare the two hills.",
+  "verify": [
+   "Mendel's counts of 5,474 round and 1,850 wrinkled seeds, his years 1856 to 1863 and publication in 1866",
+   "Ernst Mayr in New Guinea in 1928: 137 bird species and 136 local names",
+   "Quetelet's Scottish soldiers: about 5,700 chest measurements, 1840s",
+   "Landsteiner 1901 for the first three blood groups; Felix Bernstein 1924 for ABO inheritance",
+   "O and B as common blood groups in India",
+   "Sturtevant 1940 and Matlock 1952 on tongue rolling and identical twins",
+   "About 20,000 human protein genes; rice with more than 30,000; about 3 billion letters in one human set",
+   "Lactase persistence more common in north-western India than in the south and east",
+   "Height study of 2022: more than 5 million people and about 12,000 places in DNA",
+   "South Korean women about 20 centimetres taller between 1914 and 2014",
+   "Mugger crocodile sex decided by nest warmth",
+   "A few dozen new mutations per child",
+   "Luria and Delbrück 1943; Esther and Joshua Lederberg 1952; Monroe and others 2022",
+   "Allison 1954; sickle cell gene version in central India and the Nilgiris; India's national programme of 2023",
+   "Gros Michel and Panama disease in the 1950s; Irish famine 1845 to 1849 and about one million deaths",
+   "Rice grassy stunt virus resistance from one wild rice collected in Uttar Pradesh",
+   "Deccan Development Society women seed keepers; Debal Deb's rice collection in Odisha; Swaminathan's later warnings",
+   "37 mitochondrial genes; mitochondria inherited through the egg",
+   "Aeschylus 'Eumenides' 458 BCE and Manusmriti chapter 9 on seed and field; Charaka Samhita, Sharira Sthana, chapter 3 on the sources of the unborn child",
+   "Lederberg and Tatum 1946; resistance transfer found in Japan about 1959; about 8 percent of human DNA from viruses; a virus-derived gene in the placenta",
+   "Weismann's mice in the 1880s; Waterland and Jirtle 2003; Dutch hunger winter marks; Överkalix studies; Heard and Martienssen 2014",
+   "ENCODE 2012 figure of about 80 percent; Graur 2013; onion with about five times the DNA of a human",
+   "Janaki Ammal at Coimbatore in the 1930s; Lalji Singh and DNA evidence in Indian courts about 1990; Jeffreys 1984; CRISPR 2012 and Nobel Prize 2020; first CRISPR treatments approved 2023",
+   "Avery, MacLeod and McCarty 1944; Hershey and Chase 1952; Khorana's birthplace",
+   "Lewontin 1972: about 85 percent of variation within local groups",
+   "Fleeming Jenkin 1867; Jacob and Monod 1961; Noble 2006; Oyama 1985",
+   "Nettie Stevens 1905; Franklin and Gosling 1952",
+   "Kattuyanam as a tall traditional rice of Tamil Nadu; the submergence gene version from an Odisha farmers' variety",
+   "Chandogya Upanishad 6.12; the lamp simile in the Milindapanha; the last sentence of Darwin's 'Origin'; Mayr 1959 on population thinking",
+   "The Hebb quotation about length and width; Galton 1874 and the phrase 'nature and nurture'"
+  ],
+  "flashcard_words": [
+   "species",
+   "variation",
+   "feature",
+   "average",
+   "tally",
+   "blood group",
+   "inheritance",
+   "birth parent",
+   "cell",
+   "egg cell",
+   "sperm cell",
+   "pollen",
+   "generation",
+   "gene",
+   "DNA",
+   "allele",
+   "dominant",
+   "recessive",
+   "protein",
+   "molecule",
+   "melanin",
+   "lactase",
+   "identical twins",
+   "surroundings",
+   "mutation",
+   "haemoglobin",
+   "sickle cell disease",
+   "malaria",
+   "variety",
+   "fungus",
+   "virus",
+   "mitochondria",
+   "bacteria",
+   "antibiotic",
+   "epigenetics",
+   "RNA",
+   "breeding",
+   "gene editing",
+   "ancestor",
+   "chromosome"
+  ]
+ }
+}
