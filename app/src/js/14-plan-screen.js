@@ -1338,8 +1338,15 @@ const SHOPR = {
   month: ["This month", 31],
   year: ["This year", 366],
 };
-// steps rather than things: no shop button for these
-const SHOPNOT = /^(keep|read|find|ask|write|clear|charge|choose|plan|check|watch|look|make|set|put|cut|draw|fill)\b/i;
+// "paper and a pencil, for the table" and "a sheet of paper and a pencil, for the mat" are one line: what is needed, not what for
+const shopName = (name) => name.replace(/\s*,?\s+for (the|a) .*$/i, "");
+const shopKey = (name) =>
+  shopName(name)
+    .toLowerCase()
+    .replace(/\(.*?\)/g, "")
+    .replace(/\b(a|an|the|some|sheets? of)\b/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
 function shopItems(r) {
   const [, days] = SHOPR[r],
     from = r === "tomorrow" ? addDays(today, 1) : today,
@@ -1350,12 +1357,13 @@ function shopItems(r) {
       if (x.date < from || x.date > to) return;
       prepFor(x.u, x.n, x.tot).forEach((p) => {
         if (LEARNK.has(p.kind) || p.kind === "print") return;
-        const name = p.task.replace(/^(Get|Gather):? /, ""),
-          g = G.get(name.toLowerCase()) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+        const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
+          key = shopKey(name) || name.toLowerCase(),
+          g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
         g.ids.push(p.id);
         g.buy = g.buy || p.kind === "buy";
         g.lessons.add(chT(x.u));
-        G.set(name.toLowerCase(), g);
+        G.set(key, g);
       });
     }),
   );
@@ -1365,7 +1373,7 @@ function shopView() {
   const r = SHOPR[ui.shopr] ? ui.shopr : "week",
     L = shopItems(r),
     row = (g) =>
-      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy || !SHOPNOT.test(g.name) ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
+      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
     left = L.filter((g) => !g.got);

@@ -1252,6 +1252,8 @@ function fxMap() {
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
 // things to do with your hands are done when the family says so, not when the page has been scrolled to the end
 const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
+// parts whose work is the answers: answering what they ask is as good as reading to the end
+const FXANS = ["quiz", "worksheets"];
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),
@@ -1344,7 +1346,10 @@ function fxClose() {
   voxCtl("stop");
   fxUnwatch();
   const d = document.getElementById("fxDlg");
-  if (d?.open) d.close();
+  if (d?.open) {
+    d.close();
+    render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
+  }
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -1921,8 +1926,8 @@ function fxPS(id, p) {
   if (D["man:" + p[0]]) return "done";
   let a = 0;
   if (p[6]) for (const k in D) if (k.startsWith("q:" + p[6])) a++;
-  const reached = !!D["sec:" + p[0]],
-    ok = a >= (p[4] || 0);
+  const ok = a >= (p[4] || 0),
+    reached = !!D["sec:" + p[0]] || (FXANS.includes(p[2]) && p[4] > 0 && ok);
   if (reached && ok) {
     if ((p[5] || 1) > 1) {
       const s0 = D["start:" + p[0]];
