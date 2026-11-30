@@ -1,0 +1,76 @@
+# Project Led: categories and projects (draft list, nothing written yet)
+
+Long, substantial projects (2–8 weeks), one question or goal each, something real at the end. (yours) = founder's idea, (new) = suggested. Solarpunk and biomimicry versions are marked ☀ and 🦎. Every project runs at every age: younger children draw, sort and tell; older children measure, research and write.
+
+## 1. Grow and Cook
+- Balcony farm: pots, small spaces, with a research paper on kinds of farming, seedless seeds, seed banks, native plants and seasons, talking to farmers (yours)
+- Foraging and gathering: was it easy for our ancestors, and what does it mean today (yours)
+- Grow one meal, seed to plate, with cost against the market (new)
+- Seed saver: keep, swap and grow a seed from our own region (new)
+- Pickle lab: salt, oil and sun in jars (new)
+- Curd, idli batter and wild-yeast bread: the tiny cooks (new)
+- Milk to paneer to ghee (new)
+- Sun-drying: papad, vadam, dried fruit; how food was kept without a fridge (new)
+- Millet week: forgotten grains, cost, taste, and what elders ate (new)
+- Family recipe book: 10 recipes from elders, in grams, with a map of the ingredients (new)
+
+## 2. Build and Make
+- Cardboard chair that passes any strength test (yours)
+- Cardboard furniture set: stool, shelf, table (new)
+- Fashion: choose a kind of clothing and make it, step by step (yours)
+- Spacesuit design (yours, from StayQrious)
+- Sun cooker ☀ (new)
+- Bottle lamp and balcony mirror ☀ (new)
+- Termite-tower cooler 🦎 (new)
+- Banana-leaf rain hat 🦎 (new)
+- Bridge that holds the most (new)
+
+## 3. Electronics (Arduino and similar)
+- Plant-watering alert with a soil sensor ☀ (new)
+- Rain gauge that logs itself (new)
+- Solar tracker or sun-cooker thermometer ☀ (new)
+- A cane or helper that senses distance, like a bat 🦎 (new)
+- Crow water station that tells us when it is empty (new)
+
+## 4. Code and AI
+- Build an app: the child's own idea, with a guided path from first principles (yours)
+- A website about me, with a self-portrait redrawn over time, hosting and a step-by-step guide (yours)
+- Video game (yours)
+- Generative art: rules plus chance, kolam and rangoli first (yours, from StayQrious)
+- Animoji: a character that copies your face (yours, from StayQrious)
+- Train a machine to tell two things apart, then fool it (new)
+- Next-word game: how a language model works (new)
+- Why does AI fail at our language? Build a small mother-tongue dictionary (new)
+
+## 5. Books and Research
+- Picture book (yours)
+- Story book (yours)
+- Dictionary: the Gen Z dictionary, with the child's own drawings (yours)
+- Researched-topic book (yours)
+- Research paper (yours)
+- Genetically modified crops: both sides, with farmers' and scientists' views (yours, from StayQrious)
+- The scientist nobody named: a small book or play (new)
+- Street book: who lives on our street (new)
+
+## 6. Art, Film, Music and Games
+- Movie: live, animated, or both (yours)
+- Music: lyrics, tune, singing, instruments; solo or a band (yours)
+- Board game, card game (yours)
+- Illusion sculpture (yours, from StayQrious)
+- A year of the sky: a hand-drawn calendar (new)
+
+## 7. Solve and Start
+- Problem solutioning: find a problem at home or around you and build a solution, as hardware, software, a paper, or teaching others (yours)
+- Business plan: idea, what to think about, profit and loss, pitch deck (yours)
+- AdMad: ads, posters, whole campaigns, with a small budget from parents (yours)
+- The family stall: sell something at a real small market (new)
+- A cause campaign: a speech we record and upload for those who stay off social media (yours)
+
+## 8. Teach and Share
+- KidsTeach: children learn and teach other children; we match them with learners. Needs users first (yours)
+- Teach a grandparent a new thing (new)
+- Show-and-tell day: the family and friends see what the child made (new)
+
+## Open points
+- Children's photos, accounts and money (website, ads, social media, KidsTeach): parent-run, no real name or face shown by default, safeguarding rules before launch.
+- Some projects appear in two places (generative art, dictionary): decide the one home for each.
