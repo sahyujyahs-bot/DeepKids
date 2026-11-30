@@ -233,6 +233,21 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   check("each thing is on the list once, with no 'Gather:' or generic parent guide", pr.unique && pr.noOld);
   check("the time is believable (" + pr.mins + " min, not hours)", pr.mins > 0 && pr.mins <= 45);
   check("every lesson of the day has its own brief (" + pr.briefs + ")", pr.briefs >= 1 && pr.asks);
+  // 9. study time is counted without lunch, breaks and the refresher
+  const df = await p.evaluate(() => {
+    const keep = [S.subjects, S.hpd, S.days];
+    S.subjects = ["math", "sci", "eng"];
+    S.hpd = { math: 1, sci: 1, eng: 1 };
+    S.days = { math: [0, 1, 2, 3, 4, 5, 6], sci: [0, 1, 2, 3, 4, 5, 6], eng: [0, 1, 2, 3, 4, 5, 6] };
+    const f = dayFit();
+    [S.subjects, S.hpd, S.days] = keep;
+    return f;
+  });
+  check(
+    "three 1-hour subjects are 3 h 15 min of study (with the warm-up), not more (" + df.need + ")",
+    df.need === 195,
+  );
+  check("the day's room for study has lunch and breaks taken out (" + df.have + ")", df.have === 540 - 45 - 3 * 15);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;

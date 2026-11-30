@@ -351,7 +351,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -499,7 +500,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",

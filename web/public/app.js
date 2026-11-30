@@ -1781,7 +1781,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -1929,7 +1930,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -13001,24 +13003,24 @@ const DTF = [
   ["endAt", "Learning ends by", "time"],
   ["eveAt", "Evening prep", "time"],
 ];
-// does the busiest day fit? subject time, breaks, lunch, warm-up, refresher and finishing, against start to end
+// does the busiest day fit? Its study time (the lessons and the 15-minute warm-up) against the day, once lunch and a break after
+// each subject are taken out. The refresher has no planned time, so it is not counted.
 function dayFit() {
   const d = dayDefaults(),
-    have = toMins(d.endAt) - toMins(d.start),
     worst = [0, 1, 2, 3, 4, 5, 6]
       .map((w) => {
         const L = S.subjects.filter((s) => (daysOf(s) || []).includes(w)),
           lesson = L.reduce((a, s) => a + hpdOf(s) * 60, 0);
-        return { w, n: L.length, need: lesson + L.length * +d.brk + +d.lunchMin + 15 + RFS().mins + 45 };
+        return { w, n: L.length, need: lesson + 15 };
       })
       .sort((a, b) => b.need - a.need)[0];
-  return { have, ...worst };
+  return { have: toMins(d.endAt) - toMins(d.start) - +d.lunchMin - (worst?.n || 0) * +d.brk, ...worst };
 }
 const hmTxt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : m + " min");
 function dayFitNote() {
   const f = dayFit();
   if (!f.n || f.need <= f.have) return "";
-  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} with breaks, lunch, the warm-up, the refresher and finishing time need about ${hmTxt(f.need)}, but your day runs ${dayDefaults().start} to ${dayDefaults().endAt}, which is ${hmTxt(f.have)}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
+  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
 function dayTimesCard() {
   const sc = ui.dts || "all",
@@ -17729,7 +17731,7 @@ function obNext() {
     setTimeout(
       () =>
         toast(
-          `⏰ Your plan needs about ${hmTxt(f.need)} on a lesson day, but your day is ${hmTxt(f.have)}. Change the times in Plan → Plan settings.`,
+          `⏰ Your plan has about ${hmTxt(f.need)} of study on a lesson day, but your day has room for ${hmTxt(Math.max(0, f.have))} once breaks and lunch are taken out. Change the times in Plan → Plan settings.`,
           8000,
         ),
       1200,

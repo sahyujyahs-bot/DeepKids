@@ -190,7 +190,7 @@ function obNext() {
     setTimeout(
       () =>
         toast(
-          `⏰ Your plan needs about ${hmTxt(f.need)} on a lesson day, but your day is ${hmTxt(f.have)}. Change the times in Plan → Plan settings.`,
+          `⏰ Your plan has about ${hmTxt(f.need)} of study on a lesson day, but your day has room for ${hmTxt(Math.max(0, f.have))} once breaks and lunch are taken out. Change the times in Plan → Plan settings.`,
           8000,
         ),
       1200,
