@@ -67,3 +67,27 @@ The older chat's point: the app's units already carry short projects (2 days to 
 
 ## About StayQrious (for reference)
 `app/content/sources/stayqrious.json`: StayQrious Neoschool, live online pods of 8 children with 1 coach, 4 hours a day, Cambridge pathway, fully project-based, classes 3–8. We compete on a different footing: homeschool at home, India first, works without AI.
+
+## "Project Led": the special projects section (founder, 30 Nov 2026)
+Long and substantial projects, separate from the small per-unit projects (which stay in the library under Projects). Approach: **Project Led**, a menu option beside Today, Plan, Progress and Library. Each project is a track the family works through step by step, with first-principles guides.
+
+### Categories, as she listed them
+- **Farming Lite:** in pots and small areas, balcony and such.
+- **Furniture and builds:** cardboard instead of wood.
+- **Cooking:** pickling, and better ones ("chocolate cake is stupid").
+- **Hardware:** Arduino and similar.
+- **Books:** picture books, story books, dictionary, researched-topic books.
+- **Research papers.**
+- **Build an app:** the child's own idea; what all needs doing (SSL, SEO and the rest), each step guided from first principles. "It all boils down to first-principles thinking."
+- **A website for you:** who am I; draw a profile picture, redraw it now and then and see how self-image changes over time; hosting and everything else, step by step.
+- **KidsTeach:** children learn and teach other children (Zoom); we enable and find kids or adults to learn from them. Works better once we have users.
+- **Hardware and software projects as solarpunk or biomimicry** where possible.
+- **Problem solutioning:** find a problem at home or in their world and build a solution: hardware, software, a research paper, or educating people (social media, or a recorded speech we upload and market for those who stay off social media).
+- **AdMad:** make an ad (video, posters, Insta posts, whole campaigns); a small budget from parents; see what following they can build.
+- **Game dev:** board game, card game, video game.
+- **Fashion design:** choose a type of clothing and make it step by step.
+- **Movie:** shot live, animated, or both.
+- **Music:** lyrics, tune, singing, instruments; solo or a band.
+- **StayQrious ones to explain:** spacesuit design, illusion sculpture, genetically modified corn, generative art, animoji.
+- **Business plan:** an idea, what to think about, profit and loss projection, pitch deck.
+- **ML and LLM projects.**
