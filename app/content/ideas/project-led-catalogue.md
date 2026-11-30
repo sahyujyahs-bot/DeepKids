@@ -74,3 +74,11 @@ Long, substantial projects (2–8 weeks), one question or goal each, something r
 ## Open points
 - Children's photos, accounts and money (website, ads, social media, KidsTeach): parent-run, no real name or face shown by default, safeguarding rules before launch.
 - Some projects appear in two places (generative art, dictionary): decide the one home for each.
+
+## How science and maths concepts attach to a project (proposal, 30 Nov 2026)
+Every project carries a concept map: the science, maths, and other ideas (language, art, money, safety) it uses, each tied to an existing unit by id and level. They are taught in three ways:
+1. **Just in time.** The stage that needs an idea opens the one short part of the unit that teaches it (10–15 minutes), at the child's level (units come in levels L1–L5). If the child has done that unit already, the stage says "you know this, now use it".
+2. **Inside the doing.** Each project keeps a record (data table, graph, costing, drawing) that uses the idea, so the proof is something the child made, not a quiz.
+3. **Afterwards.** The project's end page lists the ideas the child met and offers the full unit if they want to go deeper; the planner can bring it back tomorrow, as it does for linked units today.
+Where we have no unit yet (profit and loss, how SSL works, perspective drawing, Arduino circuits), the project lists a unit to write.
+Example, cardboard chair: forces and load, triangles and arches, materials; measuring, symmetry, averages from repeated tests.
