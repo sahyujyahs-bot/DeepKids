@@ -208,6 +208,31 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   }));
   check("IAm tucks into a badge (kept), without opening the chat", m1.min && m1.saved === 1 && !m1.chat);
   check("the badge brings him back, without opening the chat", !m2.min && m2.saved === 0 && !m2.chat);
+  // 8. Morning prep: everything in one list by where to find it, each thing once, a believable time, and a brief that fits the day
+  const pr = await p.evaluate(async () => {
+    document.querySelectorAll("canvas").forEach((c) => c.remove());
+    openSheet({ mode: "prep", date: today, when: "am" });
+    await new Promise((r) => setTimeout(r, 2500));
+    const body = document.getElementById("sheetBody"),
+      rows = [...body.querySelectorAll(".shoprow b")].map((b) => b.textContent.trim().toLowerCase()),
+      mins = +(body.textContent.match(/about (\d+) min/) || [])[1];
+    return {
+      groups: [...body.querySelectorAll("section.card h3.fs5")].map((h) => h.textContent.trim()),
+      rows: rows.length,
+      unique: new Set(rows).size === rows.length,
+      mins,
+      briefs: body.querySelectorAll(".prepbrief section").length,
+      asks: [...body.querySelectorAll(".prepbrief")].every((e) => /Start by asking:/.test(e.textContent)),
+      noOld: !/Parent guide|Gather:/.test(body.textContent),
+    };
+  });
+  check(
+    "the prep list is grouped by where to find things (" + pr.groups.join(", ") + ")",
+    pr.groups.length >= 2 && pr.rows > 3,
+  );
+  check("each thing is on the list once, with no 'Gather:' or generic parent guide", pr.unique && pr.noOld);
+  check("the time is believable (" + pr.mins + " min, not hours)", pr.mins > 0 && pr.mins <= 45);
+  check("every lesson of the day has its own brief (" + pr.briefs + ")", pr.briefs >= 1 && pr.asks);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;

@@ -1351,7 +1351,7 @@ const SHOPR = {
   year: ["This year", 366],
 };
 // "paper and a pencil, for the table" and "a sheet of paper and a pencil, for the mat" are one line: what is needed, not what for
-const shopName = (name) => name.replace(/\s*,?\s+for (the|a) .*$/i, "");
+const shopName = (name) => name.replace(/(\s*,\s+(to|so that|for (the|a)) |\s+for (the|a) ).*$/i, ""); // what it is for is left off
 const shopKey = (name) =>
   shopName(name)
     .toLowerCase()
