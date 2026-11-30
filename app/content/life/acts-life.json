@@ -113,6 +113,10 @@
     "bedtime",
     "woke up",
     "sleepy",
+    "nap",
+    "napped",
+    "took a nap",
+    "rested",
     "went to bed"
    ],
    "type": "did",
