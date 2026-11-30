@@ -22854,9 +22854,8 @@ const lifeSubj = (k) => {
   return SUBJ[x.u?.subj || x.tag?.subj] || (x.tag?.subj === "social" ? "Social studies" : "");
 };
 // only what happened: "Did not cook dosa; we watched a movie instead" keeps the movie, "space but not dinosaurs"
-// keeps space. A clause that says it didn't happen is dropped, and a day of rest teaches no topics.
+// keeps space. A clause that says it didn't happen is dropped.
 const LIFE_NOT = /\b(not|never|no|nothing|without|skipped|didn'?t|couldn'?t|wasn'?t|weren'?t|won'?t|cannot)\b/;
-const LIFE_REST = /\b(nap|napped|slept|sleep|did nothing|lazy day|took a rest|rested all)\b/;
 const lifeHappened = (text) =>
   text
     .split(/[;.,\n]|\bbut\b|\bexcept\b|\binstead\b/i)
@@ -22883,7 +22882,6 @@ function lifeGuess(text) {
       .slice(0, 2)
       .map((x) => x.a),
     links = [];
-  if (!A.length && LIFE_REST.test(t)) return { skill: null, cat: null, links, known: true };
   A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
   const W = [...shelfWords(text)].filter((w) => !SHELF_SKIP.has(w));
   if (W.length && links.length < 3)
