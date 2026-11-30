@@ -26,6 +26,8 @@ node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/sessiontag.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/itemshow.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/dayfixes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/addflow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/findbar.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/khan.js" http://127.0.0.1:8777/app.html

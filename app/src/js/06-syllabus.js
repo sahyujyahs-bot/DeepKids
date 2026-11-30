@@ -182,6 +182,8 @@ const estHours = (u) =>
           ? u.c.x.hours.reduce((a, h) => a + h[1], 0)
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
+// what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
+const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
 const sessionsFor = (u) =>
   u.board === "unit"
     ? fxLogged(u.c.unit) + fxDays(u).length

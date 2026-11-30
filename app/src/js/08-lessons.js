@@ -103,7 +103,7 @@ function nextMsg(s, k) {
     u = unitBy(k);
   if (sc && sc.u.k === k)
     return sc.date === today
-      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, Part ${sc.n} of ${sc.tot}.`
+      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${pw(sc.u)} ${sc.n} of ${sc.tot}.`
       : `Done. ${chT(sc.u)} is your next ${SUBJ[s]} lesson, on ${fmt(sc.date)}.`;
   return `Done. ${chT(u)} is now first in the ${SUBJ[s]} queue.`;
 }
@@ -732,7 +732,7 @@ function playerView() {
   if (!it.u) return "";
   const st = stepState(it),
     pct = Math.min(100, (st.filter((x) => x.ok).length / st.length) * 100);
-  setSheetTitle(`${chT(it.u)} · Part ${P.n} of ${P.tot}`);
+  setSheetTitle(`${chT(it.u)} · ${pw(it.u)} ${P.n} of ${P.tot}`);
   let h = `<div class="ptrack"><span style="width:${pct}%"></span>${sblob(P.s, "happy", "rider", `style="left:${Math.max(5, pct)}%"`)}</div>`;
   h += secBar(st, P.i);
   if (P.i >= st.length) {

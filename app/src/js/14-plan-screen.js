@@ -495,15 +495,16 @@ function setOrder(ty, s, refs) {
 /* add to the front or the end of a line-up; returns its place */
 // topics linked from something the family did go to the front of their subject's queue, so they come up on the next
 // lesson day; the message says which day
+// topics linked to something the child did or read come right after whatever is already started, so nothing begun is pushed back
 function qLinked(units) {
-  [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "first"));
+  [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "soon"));
   _sess = null;
   const days = units
     .map((u) => schedule(u.subj, 60).find((x) => x.u.k === u.k)?.date)
     .filter(Boolean)
     .sort();
   const first = days[0];
-  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
+  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}, after anything already started${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
 }
 // a lesson the family chose is part of their plan: its subject comes into the plan if it was not there, and the lesson is
 // added if it was not already planned
@@ -525,7 +526,18 @@ function qPut(ty, s, r, where) {
       cur = plannedAt(s, S.levels[s])
         .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
         .map((z) => z.k);
-    S.next = { ...(S.next || {}), [s]: where === "first" ? [k, ...nx] : [...new Set([...nx, ...cur]), k] };
+    // "soon": right after whatever is already started, ahead of everything not begun; "last": after all of this class's topics
+    const all = [...new Set([...nx, ...cur])],
+      begun = all.filter((x) => statusOf(x) === "learning");
+    S.next = {
+      ...(S.next || {}),
+      [s]:
+        where === "first"
+          ? [k, ...nx]
+          : where === "soon"
+            ? [...begun, k, ...all.filter((x) => !begun.includes(x))]
+            : [...all, k],
+    };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     commit();
     return qPos(u);

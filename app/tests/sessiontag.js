@@ -56,7 +56,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       tab = "today";
       render();
       const t = unitBy("unit|" + id).title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-        m = document.getElementById("main").innerText.match(new RegExp("SESSION (\\d+) OF (\\d+)\n[^\n]*\n" + t));
+        m = document.getElementById("main").innerText.match(new RegExp("SESSION (\\d+) OF (\\d+)\n(?:[^\n]*\n){1,2}" + t));
       return m ? `Session ${m[1]} of ${m[2]}` : "(no tag)";
     }, id);
   const id = await p.evaluate(() =>

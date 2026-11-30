@@ -440,13 +440,19 @@ function fxMcq(u, key, q, opts, a, why, it) {
 }
 function fxItem(u, key, it, i, n) {
   const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
-    opts = it.opts || it.options;
+    opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
+    // an odd-one-out gives its answer as a place in the list or as the words themselves
+    at =
+      typeof it.a === "number"
+        ? it.a
+        : (opts || []).findIndex((x) => String(x).toLowerCase() === String(it.a).toLowerCase());
   if (it.t === "mcq") return head + fxMcq(u, key, it.p, opts, it.a, it.why, it);
+  if (it.t === "odd" && opts && at >= 0) return head + fxMcq(u, key, it.p, opts, at, it.why, it);
   if (it.t === "truefalse") return head + fxMcq(u, key, it.p, ["True", "False"], it.a ? 0 : 1, it.why, it);
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p><input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}<input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
     );
   const lines = (L, ordered) =>
       `<${ordered ? "ol" : "ul"} class="fxlist">${L.map((x) => `<li>${x}</li>`).join("")}</${ordered ? "ol" : "ul"}>`,
@@ -483,7 +489,9 @@ function fxItem(u, key, it, i, n) {
             ? `<p class="fxsm">Draw an arrow for each:</p>${lines(it.options.map(esc))}`
             : it.t === "perspective"
               ? `<div class="fxviews">${views}</div><p class="fxsm">${esc(it.ask)}</p>`
-              : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
+              : it.t === "label" && (it.labels || it.items)
+                ? `<p class="fxsm">Put these on the picture:</p>${lines((it.labels || it.items).map(esc))}`
+                : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
   const q = it.t === "sort" ? it.p.replace(/^Sort (these|them|each one)\.\s*/i, "") : it.p;
   return (
     head +
@@ -1392,7 +1400,7 @@ function fxRecordAnswer(u, key, ok, q) {
                 ? it.a
                   ? "True"
                   : "False"
-                : it.t === "mcq"
+                : o && typeof it.a === "number"
                   ? o[it.a]
                   : Array.isArray(it.a)
                     ? it.a[0]
@@ -1767,6 +1775,13 @@ function fxPack(u, L) {
   }
   if (cur.length) D.push(cur);
   return D;
+}
+// how much of a unit's main parts are done, 0 to 1
+function fxCover(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    core = fxCoreOf(P);
+  return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
 }
 // "Session 2 of 6" for a unit, counted from its parts and not from the days logged: the unit's sessions are fixed (its
 // main parts packed into days), and the session now is the first one with a part still to do.
