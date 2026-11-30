@@ -1768,6 +1768,15 @@ function fxPack(u, L) {
   if (cur.length) D.push(cur);
   return D;
 }
+// "Session 2 of 6" for a unit, counted from its parts and not from the days logged: the unit's sessions are fixed (its
+// main parts packed into days), and the session now is the first one with a part still to do.
+function fxSessionNo(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    G = fxPack(u, fxCoreOf(P)),
+    i = G.findIndex((g) => g.some((p) => X[P.indexOf(p)] !== "done"));
+  return { n: i < 0 ? G.length : i + 1, tot: Math.max(1, G.length) };
+}
 // The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
 // time; whatever is still pending when the day ends moves up into the next session.
 function fxDays(u) {
