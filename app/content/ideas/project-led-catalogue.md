@@ -82,3 +82,12 @@ Every project carries a concept map: the science, maths, and other ideas (langua
 3. **Afterwards.** The project's end page lists the ideas the child met and offers the full unit if they want to go deeper; the planner can bring it back tomorrow, as it does for linked units today.
 Where we have no unit yet (profit and loss, how SSL works, perspective drawing, Arduino circuits), the project lists a unit to write.
 Example, cardboard chair: forces and load, triangles and arches, materials; measuring, symmetry, averages from repeated tests.
+
+## How we hand-hold, one step at a time (proposal, 30 Nov 2026)
+**Step card** (one sitting, 15–30 minutes): Do (one clear thing), Why (one line), Keep (a photo, drawing or note that proves it), Stuck? (2–3 common snags, each with a way out), and a Parent line (a question to ask, not a job to do). The next step opens when the Keep is done.
+**Open-choice projects** have a fixed spine plus branches:
+- The spine (same for every child): notice, choose, understand, imagine many answers, plan the smallest version, make a rough first one, test and change, share, look back.
+- At the choose step the child gets a chooser (questions, a short list, and a "my own" path).
+- Each common choice has a written branch (e.g. fashion: tote bag, apron, kurta, shorts, skirt; problem solving: build, code, research, teach). "Own idea" uses the spine's generic questions, with no AI needed; AI can help (cheapest model) only when the family wants it.
+- Stuck ladder: hint, simpler version, smaller goal, who to ask (with words to say), AI last.
+- Pace: a stage is 1–2 weeks; the planner spreads the steps over the days, as it does for multi-day projects now.
