@@ -8862,6 +8862,15 @@ function fxPack(u, L) {
   if (cur.length) D.push(cur);
   return D;
 }
+// "Session 2 of 6" for a unit, counted from its parts and not from the days logged: the unit's sessions are fixed (its
+// main parts packed into days), and the session now is the first one with a part still to do.
+function fxSessionNo(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    G = fxPack(u, fxCoreOf(P)),
+    i = G.findIndex((g) => g.some((p) => X[P.indexOf(p)] !== "done"));
+  return { n: i < 0 ? G.length : i + 1, tot: Math.max(1, G.length) };
+}
 // The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
 // time; whatever is still pending when the day ends moves up into the next session.
 function fxDays(u) {
@@ -11724,7 +11733,7 @@ function ioptsView() {
   const a = (act, label, sub, cls = "line", extra = "") =>
     `<button class="iopt ${cls}" data-act="${act}" data-id="${it.id}" data-date="${date}" ${extra}><b>${label}</b>${sub ? `<span>${sub}</span>` : ""}</button>`;
   const started = L && stepState(it).some((x) => x.ok);
-  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · Part ${it.n} of ${it.tot}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
+  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · Part ${sessionOf(it).n} of ${sessionOf(it).tot}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
   if (L) {
     h +=
       (date === today
@@ -11962,6 +11971,8 @@ function dayPic(it) {
   if (DAYPIC[it.kind]) return img(`media/ui/day-${DAYPIC[it.kind]}.webp`, "draw");
   return `<span class="ic">${icon(DAYICON[it.kind] || "spark")}</span>`;
 }
+// a lesson's place in its unit: a DeepKids unit counts from its parts done; a chapter from the sessions logged
+const sessionOf = (it) => (it.u?.board === "unit" && !it.done ? fxSessionNo(it.u) : { n: it.n, tot: it.tot });
 // a lesson's last finished part and its next one, for its row on the day
 function lessonLines(it) {
   if (it.u.board === "unit") {
@@ -12004,11 +12015,11 @@ function tRow(it, date, focus) {
   const drag = date === today && !it.done && !it.anytime && DAYMOVE.has(it.kind),
     L = it.kind === "lesson" ? lessonLines(it) : null,
     mid = L
-      ? `<div class="lmid"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">Session ${it.n}${it.tot ? ` of ${it.tot}` : ""}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">Session ${sessionOf(it).n}${sessionOf(it).tot ? ` of ${sessionOf(it).tot}` : ""}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${it.n}${it.tot ? " of " + it.tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${sessionOf(it).n}${sessionOf(it).tot ? " of " + sessionOf(it).tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -17396,7 +17407,6 @@ function accountCard() {
     return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
    <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
-   ${membershipLine()}
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d
@@ -17728,33 +17738,71 @@ const aiError = (e, hint = "") =>
     images_unavailable: "Photos can't be sent from this view. Type it instead.",
     needs_plan: "You're out of AI credits. Top up to keep going.",
   })[e?.code] || "Something went wrong. Try again.";
-/* Membership (a free week, then paid by the month) and the AI credits that the features using AI spend */
-// what Settings says about the free week or membership, with a button to pay or renew
-function membershipLine() {
+/* Membership (a free week, then a subscription that renews by itself, like Netflix) and the AI credits that the features using
+   AI spend. Settings → Plan and subscription is where a family sees its plan, pays, cancels and reads its payments. */
+const rupees = (paise) => "₹" + (paise / 100).toLocaleString("en-IN");
+const dayOf = (t) => fmt(iso(new Date(t)));
+// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+function planSay(P) {
+  const sub = P.subscription,
+    now = Date.now(),
+    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+  if (live && sub.cancel_at_period_end)
+    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active")
+    return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : ""}`;
+  if (live && days > 0)
+    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
+  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
+}
+// the first card in Settings: the plan in a line, and the way into the whole page
+function billingCard() {
   const P = window.DK_PLATFORM?.plus?.();
   if (!P?.loaded) return "";
-  const now = Date.now(),
-    paid = P.until && new Date(P.until) > now,
-    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0;
-  const say = paid
-    ? `Member until ${fmt(iso(new Date(P.until)))}`
-    : days > 0
-      ? `Free week: ${days} day${days > 1 ? "s" : ""} left`
-      : "Membership needed";
-  return `<div class="row" style="justify-content:space-between"><span class="sm"><b>${say}</b></span><button class="btn soft sm" data-act="membership">${paid ? "Renew" : "See plans"}</button></div>`;
+  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
 }
-async function membershipGo() {
-  const P = window.DK_PLATFORM;
-  if (!P?.upgrade) return toast("Plans open soon.");
+function billingView() {
+  setSheetTitle("Plan and subscription");
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
+  const sub = P.subscription,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    ending = live && sub.cancel_at_period_end,
+    busy = ui.bill?.busy,
+    plans = P.prices
+      .map(
+        (p) =>
+          `<div class="row" style="justify-content:space-between"><span class="sm"><b>${p.months === 1 ? "Monthly" : p.months === 12 ? "Yearly" : p.months + " months"}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="subscribe" data-m="${p.months}" ${busy ? "disabled" : ""}>${ending ? "Resume" : "Subscribe"}</button></div>`,
+      )
+      .join("");
+  const hist = (P.history || [])
+    .map(
+      (h) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+    )
+    .join("");
+  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
+    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
+    ${live && !ending ? "" : `<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time. In the free week you are charged only when it ends."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+async function billingDo(fn) {
+  ui.bill = { busy: true };
+  renderSheet();
   let ok = false;
   try {
-    ok = await P.upgrade({ kind: "member" });
-  } catch (e) {}
-  if (ok) {
-    sfx("win");
-    toast("Thank you! Your membership is on.");
-    render();
+    ok = await fn();
+  } catch (e) {
+    ok = false;
   }
+  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
+  if (ok) sfx("win");
+  render();
+  if (ui.sheet) renderSheet();
 }
 // a call to AI that finds no credits left opens the top-up, so a parent is never left at a dead end
 function needsCredits() {
@@ -18290,8 +18338,15 @@ Object.assign(ACT, {
   plusgo(b, e, a, k) {
     plusGo();
   },
-  membership(b, e, a, k) {
-    membershipGo();
+  billing(b, e, a, k) {
+    openSheet({ mode: "billing" });
+  },
+  subscribe(b, e, a, k) {
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+  },
+  cancelsub(b, e, a, k) {
+    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });
 
@@ -19277,7 +19332,7 @@ function settingsView() {
   const grp = (id, t, sub, body, open) =>
     `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
   const R = S.rem || {},
-    out = `${accountCard()}
+    out = `${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -19381,6 +19436,7 @@ function renderSheetBody(top) {
     prep: prepView,
     games: gamesView,
     settings: settingsView,
+    billing: billingView,
     night: nightView,
     parent: parentView,
     swap: swapView,

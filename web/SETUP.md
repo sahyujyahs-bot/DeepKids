@@ -65,23 +65,25 @@ If you prefer the command line: `npx supabase login`, `npx supabase link --proje
 
 ## 4b. The free week, membership and AI credits, with Razorpay
 
-Every family gets a free week of the whole app except AI, starting at its first sign-in. After that the app waits at a plans page until membership is paid. AI is paid separately, in credit packs (one credit = one Claude call).
+Every family gets a free week of the whole app except AI, starting at its first sign-in. After that the app waits at a plans page until a subscription is on. Membership is a subscription that renews by itself, like Netflix (Razorpay Subscriptions: card or UPI AutoPay), and can be cancelled in the app. AI is paid separately, in credit packs (one credit = one Claude call).
+
+**Razorpay Subscriptions must be switched on for your account** (Dashboard → Subscriptions; in Live Mode Razorpay may ask for a short approval). You do not create plans by hand: the payment function makes the Razorpay plan for each price the first time it is used.
 
 Do this in **Test Mode** first: test payments use test cards and UPI, and no money moves.
 
-1. **Database:** Supabase → SQL Editor → New query. Paste the part of [`supabase/schema.sql`](supabase/schema.sql) from `-- 8. DeepKids Plus` to the end (it includes `-- 10. Membership and AI credits`), and **Run**. It is safe to run again.
+1. **Database:** Supabase → SQL Editor → New query. Paste the part of [`supabase/schema.sql`](supabase/schema.sql) from `-- 8. DeepKids Plus` to the end (it includes `-- 10. Membership and AI credits` and `-- 11. Subscriptions`), and **Run**. It is safe to run again.
 2. **Razorpay keys:** in the Razorpay Dashboard, switch to **Test Mode** (toggle at the top), then **Account & Settings → API Keys → Generate Key**. Keep the Key Secret private; don't paste it into chat.
 3. **The payment function:** Supabase → **Edge Functions → Deploy a new function → Via Editor**, name it exactly `plus`, paste all of [`supabase/functions/plus/index.ts`](supabase/functions/plus/index.ts), and **Deploy**. In the function's **Details / Settings**, turn **Enforce JWT verification OFF**. The function checks the sign-in itself, and Razorpay's webhook can't send one.
 4. **Secrets** (Edge Functions → Secrets):
    - `RAZORPAY_KEY_ID` = the Key Id (starts `rzp_test_`)
    - `RAZORPAY_KEY_SECRET` = the Key Secret
-   - `MEMBER_PRICES` = membership prices in rupees, e.g. `[{"months":1,"inr":199},{"months":12,"inr":1999}]`. Change it any time; no code change is needed.
+   - `MEMBER_PRICES` = what a family pays each period, in rupees, e.g. `[{"months":1,"inr":199},{"months":12,"inr":1999}]`. A new price makes a new Razorpay plan; families already subscribed keep the price they signed up at.
    - `AI_PACKS` = AI credit packs in rupees, e.g. `[{"credits":100,"inr":99},{"credits":300,"inr":249}]`.
    - Optional: `TRIAL_DAYS` = `7` (the free week).
-5. **Webhook (recommended):** this counts a payment even if the parent closes the page mid-way. Razorpay → **Account & Settings → Webhooks → Add New Webhook**:
+5. **Webhook (required):** renewals, failed payments and cancellations reach the app only through it. Razorpay → **Account & Settings → Webhooks → Add New Webhook**:
    - URL: `https://<your-project>.supabase.co/functions/v1/plus`
    - Secret: make up a long password
-   - Events: `payment.captured` and `order.paid`
+   - Events: `payment.captured`, `order.paid`, and all the `subscription.*` events (authenticated, activated, charged, pending, halted, cancelled, completed, paused)
    - Then add the same secret in Supabase as `RAZORPAY_WEBHOOK_SECRET`.
 6. **Give yourself membership and AI credits** for testing without paying. In the SQL Editor, using your sign-in email:
    ```sql
@@ -91,7 +93,7 @@ Do this in **Test Mode** first: test payments use test cards and UPI, and no mon
    select public.add_ai_credits(id, 500) from auth.users where email = 'you@gmail.com';
    ```
    Add other test families the same way. `select * from public.plans;` shows each family's free week and membership; `select * from public.ai_credits;` shows credits; `select * from public.payments;` shows every order.
-7. **Try a test payment:** sign in with another Google account, tap a 🔒 button, then **Top up AI credits** (or let the free week pass to see the plans page). Pay with card `4111 1111 1111 1111` (any future date, any CVV), or UPI `success@razorpay`. The credits or membership switch on straight away.
+7. **Try a test payment:** sign in with another Google account, tap a 🔒 button, then **Top up AI credits** (or open Settings → Plan and subscription and subscribe; use a card, or UPI AutoPay in test mode). Pay with card `4111 1111 1111 1111` (any future date, any CVV), or UPI `success@razorpay`. The credits or membership switch on straight away.
 8. **Going live:** in Razorpay switch to **Live Mode**, generate live keys (`rzp_live_`), and replace the two key secrets in Supabase. Add the webhook again in Live Mode. Razorpay must have activated your account for live payments (yours already takes payments on deepkids.in).
 
 ## 5. Connect the website code
@@ -135,7 +137,7 @@ Do this in **Test Mode** first: test payments use test cards and UPI, and no mon
   - Storage over 1 GB: add Cloudflare R2, free to 10 GB.
   - A free Supabase project pauses after 7 days with no use. Any family opening the app keeps it awake.
 - **Updating the app:** Claude rebuilds `web/public` with `python3 web/build_web.py` after app changes. Pushing to the branch redeploys automatically.
-- **Testing locally:** `python3 web/build_web.py && node web/tests/test_web.js && node web/tests/test_plus.js` runs the whole site, including a stubbed Plus payment, against a fake backend.
+- **Testing locally:** `python3 web/build_web.py && node web/tests/test_web.js && node web/tests/test_plus.js` runs the whole site, including stubbed payments, against a fake backend. The payment function itself (free week, subscribing, renewals, cancelling, AI packs) is checked with Deno: `deno test --no-check --import-map=web/tests/plus_server/import_map.json --allow-env web/tests/plus_server/plus_server.test.ts`.
 
 ## What isn't on the website yet
 

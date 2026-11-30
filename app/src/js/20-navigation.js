@@ -145,7 +145,7 @@ function settingsView() {
   const grp = (id, t, sub, body, open) =>
     `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
   const R = S.rem || {},
-    out = `${accountCard()}
+    out = `${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -249,6 +249,7 @@ function renderSheetBody(top) {
     prep: prepView,
     games: gamesView,
     settings: settingsView,
+    billing: billingView,
     night: nightView,
     parent: parentView,
     swap: swapView,

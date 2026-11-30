@@ -7,19 +7,23 @@ const PUB = path.join(__dirname, '..', 'public'), FAKE = fs.readFileSync(path.jo
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml' };
 const server = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); if (p === '/') p = '/index.html'; const f = path.join(PUB, p);
   if (!f.startsWith(PUB) || !fs.existsSync(f)) { res.writeHead(404); return res.end('nf') } res.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res) });
-const FAKE_RZP = `window.Razorpay=function(o){this.open=()=>{window.__rzp=o;setTimeout(()=>o.handler({razorpay_order_id:o.order_id,razorpay_payment_id:"pay_test1",razorpay_signature:"sig"}),200)};this.on=()=>{}};`;
+const FAKE_RZP = `window.Razorpay=function(o){this.open=()=>{window.__rzp=o;setTimeout(()=>o.handler(o.subscription_id?{razorpay_subscription_id:o.subscription_id,razorpay_payment_id:"pay_test1",razorpay_signature:"sig"}:{razorpay_order_id:o.order_id,razorpay_payment_id:"pay_test1",razorpay_signature:"sig"}),200)};this.on=()=>{}};`;
 const NOW = '2026-10-26T10:00:00';
 const PRICES = [{ months: 1, inr: 199 }, { months: 12, inr: 1999 }], PACKS = [{ credits: 100, inr: 99 }, { credits: 300, inr: 249 }];
 let ok = 0, bad = 0; const check = (n, v) => { v ? ok++ : bad++; console.log((v ? 'ok   ' : 'FAIL ') + n) };
 // one family on a stand-in server; the same rules as the real functions: the order is priced by the server, a paid order gives its credits once
-async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 0, statusFails = false } = {}, run) {
+async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 0, statusFails = false, initialSub = null } = {}, run) {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
   await ctx.clock.install({ time: new Date(NOW) }); await ctx.addInitScript(FAKE); await ctx.addInitScript(() => { window.DK_TEST.ai = 'plus' });
-  const st = { trial, until, credits, orders: [], claude: [] };
+  const st = { trial, until, credits, orders: [], claude: [], sub: initialSub, history: [] };
+  const live = () => st.sub && ['active', 'authenticated'].includes(st.sub.status);
   await ctx.route('**/functions/v1/plus', async route => { const body = JSON.parse(route.request().postData()); let j = {};
-    if (body.action === 'status') { if (statusFails) return route.fulfill({ status: 500, body: '{}' }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits, prices: PRICES, packs: PACKS, payments: true } }
-    if (body.action === 'order') { const ai = body.kind === 'ai', item = ai ? PACKS.find(p => p.credits === body.credits) : PRICES.find(p => p.months === body.months); st.orders.push({ kind: body.kind, item }); j = { key_id: 'rzp_test_x', order_id: 'order_' + st.orders.length, amount: item.inr * 100, currency: 'INR', what: ai ? item.credits + ' AI credits' : item.months + ' month', email: 'parent@example.in', name: 'P' } }
-    if (body.action === 'verify') { const o = st.orders[st.orders.length - 1]; if (o.kind === 'ai') st.credits += o.item.credits; else st.until = '2026-11-26T10:00:00Z'; j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
+    if (body.action === 'status') { if (statusFails) return route.fulfill({ status: 500, body: '{}' }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits, prices: PRICES, packs: PACKS, payments: true, subscription: st.sub, history: st.history } }
+    if (body.action === 'order') { const item = PACKS.find(p => p.credits === body.credits); st.orders.push({ kind: 'ai', item }); j = { key_id: 'rzp_test_x', order_id: 'order_' + st.orders.length, amount: item.inr * 100, currency: 'INR', what: item.credits + ' AI credits', email: 'parent@example.in', name: 'P' } }
+    if (body.action === 'verify') { const o = st.orders[st.orders.length - 1]; st.credits += o.item.credits; st.history.unshift({ paid_at: '2026-10-26T10:00:00Z', amount: o.item.inr * 100, kind: 'ai', credits: o.item.credits }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
+    if (body.action === 'subscribe') { const item = PRICES.find(p => p.months === body.months); st.orders.push({ kind: 'member', item }); j = { key_id: 'rzp_test_x', subscription_id: 'sub_1', what: 'DeepKids membership', email: 'parent@example.in', name: 'P' } }
+    if (body.action === 'subscribe_verify') { const o = st.orders[st.orders.length - 1], inTrial = new Date(st.trial) > new Date(NOW); st.sub = { status: inTrial ? 'authenticated' : 'active', months: o.item.months, inr: o.item.inr, current_end: inTrial ? null : '2026-11-26T10:00:00Z', cancel_at_period_end: false }; if (!inTrial) st.until = '2026-11-28T10:00:00Z'; j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
+    if (body.action === 'cancel') { if (st.sub.status === 'active') st.sub.cancel_at_period_end = true; else st.sub.status = 'cancelled'; j = { ok: true } }
     route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }) });
   await ctx.route('**/functions/v1/claude', async route => { const body = JSON.parse(route.request().postData()); st.claude.push(body.input);
     if (st.credits < 1) return route.fulfill({ status: 402, contentType: 'application/json', body: JSON.stringify({ code: 'needs_plan', message: 'AI needs credits.' }) });
@@ -60,12 +64,41 @@ async function setup(p) {
     await p.click('.dk-ai-go').catch(() => {}); await p.waitForTimeout(800);
     check('running out of credits opens the top-up', /AI credits/.test(await p.evaluate(() => document.querySelector('dialog[open]')?.innerText || '')));
   });
+  console.log('A2. plan and subscription, in the free week');
+  await family({}, async (p, st) => { await setup(p);
+    p.on('dialog', d => d.accept());
+    await p.evaluate(() => openSheet({ mode: 'settings' })); await p.waitForTimeout(300);
+    check('Settings starts with the plan: free week, 7 days left', /Plan and subscription[\s\S]{0,60}Free week: 7 days left/.test(await p.evaluate(() => document.querySelector('dialog[open]').textContent)));
+    await p.evaluate(() => document.querySelector('[data-act="billing"]').click()); await p.waitForTimeout(300);
+    const t = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('the page lists the plans with prices', /Monthly[\s\S]*₹199/.test(t) && /Yearly[\s\S]*₹1,999/.test(t) && /renews by itself|renew/i.test(t));
+    check('the page says nothing is charged in the free week', /charged only when it ends/.test(t));
+    await p.evaluate(() => document.querySelector('[data-act="subscribe"][data-m="1"]').click()); await p.waitForTimeout(2500);
+    check('subscribing in the free week made a monthly subscription', st.orders.at(-1)?.kind === 'member' && st.orders.at(-1).item.months === 1 && st.sub?.status === 'authenticated');
+    await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
+    const t2 = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('the page says the free week ends and then ₹199 starts', /Free week ends[\s\S]*then ₹199 starts/.test(t2) && /Cancel subscription/.test(t2));
+    await p.evaluate(() => document.querySelector('[data-act="cancelsub"]').click()); await p.waitForTimeout(800);
+    check('cancelling in the free week stops it: nothing is charged', st.sub.status === 'cancelled');
+    await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
+    check('the plans come back after cancelling', /Subscribe/.test(await p.evaluate(() => document.querySelector('dialog[open]').textContent)));
+  });
+  console.log('A3. a paying member: renewal date, cancelling at the period end, payments');
+  await family({ trial: '2026-10-25T10:00:00Z', until: '2026-11-28T10:00:00Z', initialSub: { status: 'active', months: 1, inr: 199, current_end: '2026-11-26T10:00:00Z', cancel_at_period_end: false } }, async (p, st) => { await setup(p);
+    p.on('dialog', d => d.accept()); st.history.push({ paid_at: '2026-10-26T10:00:00Z', amount: 19900, kind: 'member', months: 1 });
+    await p.evaluate(async () => { await DK_PLATFORM.refreshPlus(); openSheet({ mode: 'billing' }) }); await p.waitForTimeout(400);
+    const t = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('it renews on a date, at ₹199 a month', /Renews[\s\S]*₹199 a month/.test(t));
+    check('the payment is listed', /Monthly membership[\s\S]*₹199/.test(t));
+    await p.evaluate(() => document.querySelector('[data-act="cancelsub"]').click()); await p.waitForTimeout(800);
+    check('cancelling an active subscription keeps access to the period end', st.sub.cancel_at_period_end === true && /Ends[\s\S]*You keep everything until then/.test(await p.evaluate(() => document.querySelector('dialog[open]').textContent)));
+  });
   console.log('B. the free week is over');
   await family({ trial: '2026-10-25T10:00:00Z' }, async (p, st) => {
     const t = await p.evaluate(() => document.body.innerText);
     check('the plans page stands in front of the app', /Your free week is over/.test(t) && /₹199/.test(t) && /₹1,999/.test(t) && !(await p.evaluate(() => typeof S !== 'undefined')));
     await p.click('.plan[data-i="0"]'); await p.waitForTimeout(3000);
-    check('the order was for 1 month of membership', st.orders[0]?.kind === 'member' && st.orders[0].item.months === 1 && !!st.until);
+    check('the subscription was for 1 month of membership', st.orders[0]?.kind === 'member' && st.orders[0].item.months === 1 && st.sub?.status === 'active' && !!st.until);
     check('after paying the app opens', await p.evaluate(() => typeof S !== 'undefined'));
   });
   console.log('C. a paid member, and a failed status call');
