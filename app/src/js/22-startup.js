@@ -8,6 +8,7 @@ addEventListener("pagehide", () => {
     writeNow();
   }
 });
+window.addEventListener("dk-needs-credits", needsCredits);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);

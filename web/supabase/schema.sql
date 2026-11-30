@@ -111,6 +111,43 @@ create table if not exists public.payments (
 alter table public.payments enable row level security;   -- no policies: the app can't read or write it
 revoke all on public.payments from anon, authenticated;
 
+-- 10. Membership and AI credits (written only by the payment and Claude functions; each family can read its own)
+--   plans:      trial_ends = the end of the free week (set on a family's first visit); valid_until = the end of paid membership
+--   ai_credits: one credit per Claude call, bought in top-up packs
+alter table public.plans add column if not exists trial_ends timestamptz;
+alter table public.plans alter column valid_until drop not null;
+alter table public.plans alter column plan set default 'member';
+alter table public.payments add column if not exists kind text not null default 'member';   -- member | ai
+alter table public.payments add column if not exists credits int;                              -- for kind = ai
+alter table public.payments alter column months set default 0;
+create table if not exists public.ai_credits (
+  user_id    uuid primary key references auth.users(id) on delete cascade,
+  credits    int not null default 0 check (credits >= 0),
+  updated_at timestamptz not null default now()
+);
+alter table public.ai_credits enable row level security;
+drop policy if exists "read own credits" on public.ai_credits;
+create policy "read own credits" on public.ai_credits for select to authenticated using (user_id = auth.uid());
+revoke all on public.ai_credits from anon, authenticated;
+grant select on public.ai_credits to authenticated;
+-- takes one credit; returns what is left, or -1 when there is none
+create or replace function public.use_ai_credit(p_user uuid) returns int language plpgsql security definer set search_path = public as $$
+declare left_ int;
+begin
+  update public.ai_credits set credits = credits - 1, updated_at = now() where user_id = p_user and credits > 0 returning credits into left_;
+  return coalesce(left_, -1);
+end $$;
+-- adds credits (a top-up, or the one given back when a call fails); returns the new total
+create or replace function public.add_ai_credits(p_user uuid, p_n int) returns int language plpgsql security definer set search_path = public as $$
+declare total int;
+begin
+  insert into public.ai_credits (user_id, credits) values (p_user, p_n)
+  on conflict (user_id) do update set credits = public.ai_credits.credits + p_n, updated_at = now() returning credits into total;
+  return total;
+end $$;
+revoke all on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int) from public, anon, authenticated;
+grant execute on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int) to service_role;
+
 -- ---------- content edits: the owner rewrites any text in the app ----------
 -- After running this, add yourself as an editor (use the Google email you sign in with):
 --   insert into public.editors (email) values ('you@example.com');

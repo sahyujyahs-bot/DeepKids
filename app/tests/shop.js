@@ -51,8 +51,20 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 
   const t = [],
     check = (name, ok) => t.push((ok ? "ok   " : "FAIL ") + name);
-  const k = await p.evaluate(() => ["paper and a pencil, for the table", "a paper and pencil for the table", "a sheet of paper and a pencil, for the mat and the table", "a pencil", "a 5 rupee coin", "a 10 rupee coin"].map((x) => (typeof shopKey === "function" ? shopKey(x) : x)));
-  check("the same thing in different words is one line (" + k.slice(0, 3).join(" | ") + ")", k[0] === k[1] && k[1] === k[2]);
+  const k = await p.evaluate(() =>
+    [
+      "paper and a pencil, for the table",
+      "a paper and pencil for the table",
+      "a sheet of paper and a pencil, for the mat and the table",
+      "a pencil",
+      "a 5 rupee coin",
+      "a 10 rupee coin",
+    ].map((x) => (typeof shopKey === "function" ? shopKey(x) : x)),
+  );
+  check(
+    "the same thing in different words is one line (" + k.slice(0, 3).join(" | ") + ")",
+    k[0] === k[1] && k[1] === k[2],
+  );
   check("different things stay different", k[3] !== k[0] && k[4] !== k[5]);
   const rows = await p.evaluate(() => {
     tab = "week";
@@ -67,7 +79,10 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   });
   check("the month has a list (" + rows.length + " lines)", rows.length > 5);
   const places = rows.filter((r) => /\b(floor|balcony|window|ants walk|laundry|corridor|terrace)\b/i.test(r.name));
-  check("no shop button on places (" + places.length + " such lines)", places.every((r) => !r.shop));
+  check(
+    "no shop button on places (" + places.length + " such lines)",
+    places.every((r) => !r.shop),
+  );
   const names = rows.map((r) => r.key);
   check("no line is repeated", new Set(names).size === names.length);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);

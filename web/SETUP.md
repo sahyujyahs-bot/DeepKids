@@ -58,35 +58,40 @@ Do the steps in order. Each takes 5–15 minutes. Keep a note of the values mark
 4. Open **Edge Functions → Secrets** and add:
    - `ANTHROPIC_API_KEY` = the key from step 3
    - Optional: `DAILY_CALLS` = `80` (each family's daily cap on Claude uses)
-   - Claude only works for families with DeepKids Plus. To let everyone use it instead, add `REQUIRE_PLUS` = `false` and set `ai: true` in `public/config.js`.
+   - Claude only works for families that have AI credits (one per answer, bought as top-up packs, see 4b). To let everyone use it free instead, add `REQUIRE_PLUS` = `false` and set `ai: true` in `public/config.js`.
    - Optional: `INVITE_ONLY` = `true` to allow only emails in the `invites` table (Table Editor → invites → Insert row)
 
 If you prefer the command line: `npx supabase login`, `npx supabase link --project-ref <ref>`, `npx supabase functions deploy claude --project-ref <ref>`, `npx supabase secrets set ANTHROPIC_API_KEY=...`
 
-## 4b. DeepKids Plus with Razorpay
+## 4b. The free week, membership and AI credits, with Razorpay
+
+Every family gets a free week of the whole app except AI, starting at its first sign-in. After that the app waits at a plans page until membership is paid. AI is paid separately, in credit packs (one credit = one Claude call).
 
 Do this in **Test Mode** first: test payments use test cards and UPI, and no money moves.
 
-1. **Database:** Supabase → SQL Editor → New query. Paste the part of [`supabase/schema.sql`](supabase/schema.sql) from `-- 8. DeepKids Plus` to the end, and **Run**.
+1. **Database:** Supabase → SQL Editor → New query. Paste the part of [`supabase/schema.sql`](supabase/schema.sql) from `-- 8. DeepKids Plus` to the end (it includes `-- 10. Membership and AI credits`), and **Run**. It is safe to run again.
 2. **Razorpay keys:** in the Razorpay Dashboard, switch to **Test Mode** (toggle at the top), then **Account & Settings → API Keys → Generate Key**. Keep the Key Secret private; don't paste it into chat.
 3. **The payment function:** Supabase → **Edge Functions → Deploy a new function → Via Editor**, name it exactly `plus`, paste all of [`supabase/functions/plus/index.ts`](supabase/functions/plus/index.ts), and **Deploy**. In the function's **Details / Settings**, turn **Enforce JWT verification OFF**. The function checks the sign-in itself, and Razorpay's webhook can't send one.
 4. **Secrets** (Edge Functions → Secrets):
    - `RAZORPAY_KEY_ID` = the Key Id (starts `rzp_test_`)
    - `RAZORPAY_KEY_SECRET` = the Key Secret
-   - `PLUS_PRICES` = your prices in rupees, e.g. `[{"months":1,"inr":199},{"months":12,"inr":1999}]`. Change it any time; no code change is needed.
+   - `MEMBER_PRICES` = membership prices in rupees, e.g. `[{"months":1,"inr":199},{"months":12,"inr":1999}]`. Change it any time; no code change is needed.
+   - `AI_PACKS` = AI credit packs in rupees, e.g. `[{"credits":100,"inr":99},{"credits":300,"inr":249}]`.
+   - Optional: `TRIAL_DAYS` = `7` (the free week).
 5. **Webhook (recommended):** this counts a payment even if the parent closes the page mid-way. Razorpay → **Account & Settings → Webhooks → Add New Webhook**:
    - URL: `https://<your-project>.supabase.co/functions/v1/plus`
    - Secret: make up a long password
    - Events: `payment.captured` and `order.paid`
    - Then add the same secret in Supabase as `RAZORPAY_WEBHOOK_SECRET`.
-6. **Give yourself Plus** for testing Claude without paying. In the SQL Editor, using your sign-in email:
+6. **Give yourself membership and AI credits** for testing without paying. In the SQL Editor, using your sign-in email:
    ```sql
-   insert into public.plans (user_id, valid_until)
-   select id, '2099-01-01' from auth.users where email = 'you@gmail.com'
-   on conflict (user_id) do update set valid_until = excluded.valid_until;
+   insert into public.plans (user_id, plan, valid_until)
+   select id, 'member', '2099-01-01' from auth.users where email = 'you@gmail.com'
+   on conflict (user_id) do update set plan = 'member', valid_until = excluded.valid_until;
+   select public.add_ai_credits(id, 500) from auth.users where email = 'you@gmail.com';
    ```
-   Add other test families the same way. `select * from public.plans;` shows who has Plus until when.
-7. **Try a test payment:** sign in with another Google account, tap a 🔒 button, then **Upgrade to Plus**. Pay with card `4111 1111 1111 1111` (any future date, any CVV), or UPI `success@razorpay`. Plus switches on straight away.
+   Add other test families the same way. `select * from public.plans;` shows each family's free week and membership; `select * from public.ai_credits;` shows credits; `select * from public.payments;` shows every order.
+7. **Try a test payment:** sign in with another Google account, tap a 🔒 button, then **Top up AI credits** (or let the free week pass to see the plans page). Pay with card `4111 1111 1111 1111` (any future date, any CVV), or UPI `success@razorpay`. The credits or membership switch on straight away.
 8. **Going live:** in Razorpay switch to **Live Mode**, generate live keys (`rzp_live_`), and replace the two key secrets in Supabase. Add the webhook again in Live Mode. Razorpay must have activated your account for live payments (yours already takes payments on deepkids.in).
 
 ## 5. Connect the website code

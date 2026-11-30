@@ -38,6 +38,7 @@ function accountCard() {
     return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
    <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
+   ${membershipLine()}
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d

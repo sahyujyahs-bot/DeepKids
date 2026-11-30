@@ -7,10 +7,12 @@
   const C=window.DK_CONFIG||{},T=window.DK_TEST||null;
   const $=s=>document.querySelector(s);
   const ready=!!(C.supabaseUrl&&C.supabaseAnonKey)||!!T;
-  let sb=null,session=null,uid=null,GUEST=false,plus={until:null,prices:[],payments:false};
+  let sb=null,session=null,uid=null,GUEST=false,plus={until:null,trial:null,credits:0,prices:[],packs:[],payments:false,loaded:false};
   /* config ai: false = Claude off; "plus" = only families with DeepKids Plus; true = every signed-in family */
   const AI=T?(T.ai??true):C.ai;
-  const plusOn=()=>!!plus.until&&new Date(plus.until)>new Date();
+  /* AI works while the family has credits; the app (everything but AI) works in the free week and while membership is paid */
+  const plusOn=()=>plus.credits>0;
+  const memberOn=()=>{const n=new Date();return (!!plus.until&&new Date(plus.until)>n)||(!!plus.trial&&new Date(plus.trial)>n)};
 
   /* ---------- sign-in screen ---------- */
   const css=`.dkg{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 18px;background:#FFF6EC;font-family:system-ui,sans-serif;color:#2B2340}
@@ -135,7 +137,7 @@
   const AIK="dk-ai-ok-"+new Date().toISOString().slice(0,10);
   function aiConsent(opts){try{if(localStorage.getItem(AIK)==="1")return Promise.resolve(true)}catch(e){}
     return new Promise(res=>{const n=(opts.images||[]).length,d=document.createElement("dialog");d.className="dk-ai";
-      d.innerHTML=`<div class="dk-ai-box"><b>✦ This step uses DeepKids AI</b><p>${opts.purpose?String(opts.purpose).replace(/[<&]/g,""):"DeepKids will ask Claude, an AI model made by Anthropic, to help with this."} What you typed${n?` and ${n} photo${n>1?"s":""}`:""} will be sent to Claude through DeepKids. Nothing is kept by Claude for training.</p><p class="dk-ai-s">It uses your DeepKids Plus AI allowance (tokens).</p><label><input type="checkbox"> Don't ask again today on this device</label><div><button data-v="0">Not now</button><button data-v="1" class="dk-ai-go">Go ahead</button></div></div>`;
+      d.innerHTML=`<div class="dk-ai-box"><b>✦ This step uses DeepKids AI</b><p>${opts.purpose?String(opts.purpose).replace(/[<&]/g,""):"DeepKids will ask Claude, an AI model made by Anthropic, to help with this."} What you typed${n?` and ${n} photo${n>1?"s":""}`:""} will be sent to Claude through DeepKids. Nothing is kept by Claude for training.</p><p class="dk-ai-s">It uses one of your AI credits.</p><label><input type="checkbox"> Don't ask again today on this device</label><div><button data-v="0">Not now</button><button data-v="1" class="dk-ai-go">Go ahead</button></div></div>`;
       if(!document.getElementById("dk-ai-css")){const st=document.createElement("style");st.id="dk-ai-css";st.textContent=".dk-ai{border:0;padding:0;background:transparent;max-width:calc(100vw - 32px)}.dk-ai::backdrop{background:rgba(20,15,35,.45)}.dk-ai-box{background:#fff;color:#2B2340;border-radius:20px;max-width:380px;padding:18px;font:15px/1.45 system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.25)}.dk-ai-box b{font-size:17px}.dk-ai-box p{margin:8px 0}.dk-ai-s{font-size:13px;color:#6b6380}.dk-ai-box label{font-size:13px;display:flex;gap:6px;align-items:center;margin:6px 0 12px}.dk-ai-box div{display:flex;gap:8px;justify-content:flex-end}.dk-ai-box button{border:0;border-radius:12px;padding:10px 16px;font:600 15px system-ui;background:#f1ece4;color:#2B2340}.dk-ai-box .dk-ai-go{background:#2B2340;color:#fff}.dk-ai-run{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:99998;background:#2B2340;color:#fff;border-radius:999px;padding:8px 14px;font:600 13px system-ui}";document.head.appendChild(st)}
       d.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const ok=b.dataset.v==="1";if(ok&&d.querySelector("input").checked)try{localStorage.setItem(AIK,"1")}catch(x){}d.close();d.remove();res(ok)});
       d.addEventListener("cancel",e=>{e.preventDefault();d.close();d.remove();res(false)});
@@ -149,6 +151,8 @@
       const body={input,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       let j=null;try{j=await r.json()}catch(e){}
+      if(r.status===402){plus.credits=0;window.dispatchEvent(new Event("dk-needs-credits"))}
+      if(j&&typeof j.credits==="number")plus.credits=j.credits;
       if(!r.ok)throw err(j?.code||(r.status===429?"rate_limited":r.status===401?"not_granted":"unavailable"),j?.message||("HTTP "+r.status));
       return j}
     const sample=async(input,opts)=>{const j=await call(input,opts);if(opts?.onText)try{opts.onText({text:j.text,delta:j.text})}catch(e){}return {text:j.text||"",truncated:!!j.truncated}};
@@ -186,8 +190,8 @@
   const caps={};
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
-    window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn()})};
-    if(AI==="plus"&&plus.payments)window.DK_PLATFORM.upgrade=upgrade}
+    window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
+    if(plus.payments)window.DK_PLATFORM.upgrade=upgrade}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
@@ -196,28 +200,43 @@
     window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},user:()=>null,plus:()=>({on:false})}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
-  async function plusStatus(){if(AI!=="plus")return;try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,prices:j.prices||[],payments:!!j.payments}}catch(e){console.warn("plus status",e)}}
+  async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,prices:j.prices||[],packs:j.packs||[],payments:!!j.payments,loaded:true}}catch(e){console.warn("plus status",e)}}
   const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
   const per=p=>p.months===1?"1 month":p.months===12?"1 year":p.months+" months";
-  function pickPrice(){const P=plus.prices;if(P.length<2)return Promise.resolve(P[0]||null);
+  const monthly=p=>p.months>1?` <small>(${inr(Math.round(p.inr/p.months))}/month)</small>`:"";
+  const packName=p=>p.credits+" AI credits";
+  /* always shown, even with one choice, so a parent sees the price before paying */
+  function pick(list,title,name,extra){if(!list.length)return Promise.resolve(null);
     return new Promise(res=>{const d=document.createElement("dialog");d.className="dkpay";
-      d.innerHTML=`<style>.dkpay{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;background:rgba(43,35,64,.45);display:grid;place-items:end center;font-family:system-ui,sans-serif}.dkpay::backdrop{background:none}.dkpay .bx{background:#FFF6EC;color:#2B2340;width:100%;max-width:440px;border-radius:24px 24px 0 0;padding:22px 18px 26px;display:grid;gap:10px}.dkpay h3{margin:0 0 4px;font-size:20px}.dkpay button{padding:14px 16px;border-radius:16px;border:2px solid rgba(43,35,64,.15);background:#fff;font:600 16px system-ui,sans-serif;color:#2B2340;display:flex;justify-content:space-between;cursor:pointer}.dkpay button.x{justify-content:center;background:none;border:0;font-weight:500;color:#5d5670}.dkpay small{color:#776f8a;font-weight:500}</style>
-        <div class="bx"><h3>Choose your DeepKids Plus</h3>${P.map((p,i)=>`<button data-i="${i}"><span>${per(p)}${p.months>1?` <small>(${inr(Math.round(p.inr/p.months))}/month)</small>`:""}</span><span>${inr(p.inr)}</span></button>`).join("")}<button class="x" data-i="-1">Not now</button></div>`;
+      d.innerHTML=`<style>.dkpay{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;background:rgba(43,35,64,.45);display:grid;place-items:end center;font-family:system-ui,sans-serif}.dkpay::backdrop{background:none}.dkpay .bx{background:#FFF6EC;color:#2B2340;width:100%;max-width:420px;border-radius:22px 22px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));display:grid;gap:10px}.dkpay h3{margin:0 0 4px;font-size:19px}.dkpay button{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:14px;border:2px solid rgba(43,35,64,.15);background:#fff;font:600 16px system-ui,sans-serif;color:#2B2340;cursor:pointer}.dkpay button.x{justify-content:center;border:0;background:none;color:#5d5670}</style>
+        <div class="bx"><h3>${title}</h3>${list.map((p,i)=>`<button data-i="${i}"><span>${name(p)}${extra?extra(p):""}</span><span>${inr(p.inr)}</span></button>`).join("")}<button class="x" data-i="-1">Not now</button></div>`;
       let got=false;const end=v=>{if(got)return;got=true;d.remove();res(v)};
-      d.onclick=e=>{const b=e.target.closest("button");if(!b&&e.target!==d)return;const i=b?+b.dataset.i:-1;end(i>=0?P[i]:null)};d.oncancel=()=>end(null);document.body.appendChild(d);d.showModal()})}
+      d.onclick=e=>{const b=e.target.closest("button");if(!b&&e.target!==d)return;const i=b?+b.dataset.i:-1;end(i>=0?list[i]:null)};d.oncancel=()=>end(null);document.body.appendChild(d);d.showModal()})}
   let rzpLoad=null;
   function razorpay(){return rzpLoad=rzpLoad||(window.Razorpay?Promise.resolve():load("https://checkout.razorpay.com/v1/checkout.js").catch(e=>{rzpLoad=null;throw e}))}
-  async function upgrade(){
-    const price=await pickPrice();if(!price)return false;
-    await razorpay();const o=await fn("plus",{action:"order",months:price.months});
+  /* kind "member": membership by the month (item = a price); kind "ai": a pack of AI credits (item = a pack). Pass item to skip the choice. */
+  async function upgrade(o={}){const ai=o.kind==="ai";
+    const item=o.item||await (ai?pick(plus.packs,"Top up AI credits",packName):pick(plus.prices,"Choose your DeepKids membership",per,monthly));if(!item)return false;
+    await razorpay();const ord=await fn("plus",ai?{action:"order",kind:"ai",credits:item.credits}:{action:"order",kind:"member",months:item.months});
     /* the app's sheet is a modal dialog that would sit above Razorpay's window; close it (the app restores its state) */
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
     return new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};
-      const rzp=new window.Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"DeepKids",description:"DeepKids Plus · "+per(price),
-        prefill:{email:o.email,name:o.name},theme:{color:"#8E8DD8"},
+      const rzp=new window.Razorpay({key:ord.key_id,order_id:ord.order_id,amount:ord.amount,currency:ord.currency,name:"DeepKids",description:"DeepKids · "+ord.what,
+        prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.until=v.valid_until;if(plusOn()){caps.sample=makeSample();fin(true)}else fin(false)}catch(e){fin(false)}}});
+        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.until=v.valid_until||null;plus.trial=v.trial_ends||plus.trial;plus.credits=v.credits??plus.credits;if(plusOn()&&!caps.sample&&AI)caps.sample=makeSample();fin(ai?plusOn():memberOn())}catch(e){fin(false)}}});
       rzp.open()})}
+  /* after the free week: the app waits here until membership is paid; what the family did is kept */
+  function paywall(){return new Promise(res=>{
+    document.body.innerHTML=`<style>${css}.dkg .plan{justify-content:space-between}.dkg .plan small{font-weight:500;color:#5d5670}.dkg .out{background:none;border:0;color:#5d5670;text-decoration:underline;font-size:15px}</style><div class="dkg"><div class="box" style="text-align:center"><h1>Your free week is over</h1><p>Thank you for trying DeepKids Gurukul. To carry on, choose a plan. Everything your family did is saved and waits for you.</p>
+      ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
+      ${plus.payments?"":`<p>Payments are not open yet. Please try again soon.</p>`}<p id="dkPayMsg" style="color:#c8402f"></p>
+      <p style="font-size:13px">AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+      <button class="out" id="dkOut">Log out</button></div></div>`;
+    $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
+    document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false;
+      try{ok=await upgrade({kind:"member",item:plus.prices[+b.dataset.i]})}catch(e){console.warn("pay",e)}
+      if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent="The payment didn't go through. Nothing was charged."})})}
 
   /* ---------- service worker: serves /_blob/ photos from private storage, caches the app ---------- */
   async function startSW(){if(!("serviceWorker" in navigator)||T)return;if(GUEST){navigator.serviceWorker.register("/sw.js").catch(()=>{});return}try{
@@ -242,7 +261,7 @@
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest)GUEST=true;
       else return signInScreen(new URLSearchParams(location.search).get("error_description")||"")}
-    if(GUEST)installGuest();else{await plusStatus();install()}await startSW();
+    if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
     await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();

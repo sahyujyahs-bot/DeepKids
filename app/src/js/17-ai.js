@@ -6,8 +6,40 @@ const aiError = (e, hint = "") =>
     image_rejected: "That photo couldn't be read. Try a different one.",
     invalid_json: "We couldn't read the answer. Try again.",
     images_unavailable: "Photos can't be sent from this view. Type it instead.",
+    needs_plan: "You're out of AI credits. Top up to keep going.",
   })[e?.code] || "Something went wrong. Try again.";
-/* DeepKids Plus and the features that use AI */
+/* Membership (a free week, then paid by the month) and the AI credits that the features using AI spend */
+// what Settings says about the free week or membership, with a button to pay or renew
+function membershipLine() {
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return "";
+  const now = Date.now(),
+    paid = P.until && new Date(P.until) > now,
+    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0;
+  const say = paid
+    ? `Member until ${fmt(iso(new Date(P.until)))}`
+    : days > 0
+      ? `Free week: ${days} day${days > 1 ? "s" : ""} left`
+      : "Membership needed";
+  return `<div class="row" style="justify-content:space-between"><span class="sm"><b>${say}</b></span><button class="btn soft sm" data-act="membership">${paid ? "Renew" : "See plans"}</button></div>`;
+}
+async function membershipGo() {
+  const P = window.DK_PLATFORM;
+  if (!P?.upgrade) return toast("Plans open soon.");
+  let ok = false;
+  try {
+    ok = await P.upgrade({ kind: "member" });
+  } catch (e) {}
+  if (ok) {
+    sfx("win");
+    toast("Thank you! Your membership is on.");
+    render();
+  }
+}
+// a call to AI that finds no credits left opens the top-up, so a parent is never left at a dead end
+function needsCredits() {
+  if (!ui.sheet || ui.sheet.mode !== "plus") openSheet({ mode: "plus", r: "chat" });
+}
 async function aiCheckPhoto(k, files) {
   if (!SAMPLE || !files.length) return;
   const [uk, wid] = k.split("#"),
@@ -75,28 +107,29 @@ const PLUS_FEATS = [
 ];
 const plusList = () => `<ul class="pluslist">${PLUS_FEATS.map((f) => `<li>${f}</li>`).join("")}</ul>`;
 const lockBtn = (r, cls, label) =>
-  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: part of DeepKids Plus">${label}<span class="lk">🔒</span></button>`;
+  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: needs AI credits">${label}<span class="lk">🔒</span></button>`;
 function plusView() {
   const r = ui.sheet?.r,
     pend = S.pendAI;
-  setSheetTitle("DeepKids Plus");
-  const waiting = !!S.plusWait;
-  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids Plus</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> is part of Plus.</p>` : ""}</div>
+  setSheetTitle("AI credits");
+  const waiting = !!S.plusWait,
+    left = window.DK_PLATFORM?.plus?.()?.credits;
+  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
-  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as Plus is on, DeepKids reads it. No need to type it again.</span></div>` : ""}
-  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Upgrade to Plus"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
-  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to use Plus." : "Plus opens soon. We'll let you know here as soon as it does."}</p>` : ""}`;
+  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
+  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
+  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to top up AI credits." : "AI credits open soon. We'll let you know here as soon as they do."}</p>` : ""}`;
 }
 async function plusGo() {
   const P = window.DK_PLATFORM;
   if (P?.guest) {
-    toast("Sign in with Google first, then you can upgrade to Plus.");
+    toast("Sign in with Google first, then you can top up AI credits.");
     return;
   }
   if (P?.upgrade) {
     let ok = false;
     try {
-      ok = await P.upgrade({ reason: ui.sheet?.r || "" });
+      ok = await P.upgrade({ kind: "ai" });
     } catch (e) {}
     if (ok) {
       await afterUpgrade();
@@ -118,7 +151,7 @@ async function afterUpgrade() {
   } catch (e) {}
   sfx("win");
   confetti();
-  toast("Welcome to DeepKids Plus!");
+  toast("AI credits added. Thank you!");
   if (document.getElementById("fxChat")?.open) fxChat("");
   if (ui.sheet) goBack();
   if (S.pendAI && SAMPLE) {
@@ -307,7 +340,7 @@ function localDump(text) {
 }
 const needAICard = (D_) =>
   D_.needAI && !SAMPLE
-    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. DeepKids Plus reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
+    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. AI reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
     : "";
 function dumpChat(D_) {
   const Q = D_.questions || [],
@@ -407,8 +440,8 @@ function fxChat(about, photo, at = null, think = "") {
     });
   }
   if (!fxAIOn()) {
-    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Part of DeepKids Plus</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once DeepKids Plus is on. Here is everything it opens up:</p>${plusList()}
+    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Uses AI credits</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
+      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once you have AI credits. Here is everything they open up:</p>${plusList()}
       <button class="btn accent" data-cx="plus">Get DeepKids Plus</button><button class="btn line sm" data-cx="x">Not now</button></div></div>`;
     if (!d.open) d.showModal();
     return;
@@ -522,8 +555,8 @@ function fxFab() {
   iamPlace(b);
   iamFollow();
 }
-// AI is on for families with DeepKids Plus (on the website), or when switched on for testing
-const fxAIOn = () => S.aiPlan === "on" || !!window.DK_PLATFORM?.plus?.()?.on;
+// AI is on while a family has AI credits (on the website); outside the website it is switched on by hand, for testing
+const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S.aiPlan === "on");
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
@@ -536,5 +569,8 @@ Object.assign(ACT, {
   },
   plusgo(b, e, a, k) {
     plusGo();
+  },
+  membership(b, e, a, k) {
+    membershipGo();
   },
 });

@@ -1,42 +1,77 @@
-// DeepKids Plus on the website: locked without Plus, Razorpay checkout (stubbed), then Claude reads the saved message.
+// Membership and AI credits on the website: a free week, the plans page when it ends, AI locked without credits, Razorpay
+// checkout (stubbed), the top-up opening by itself when credits run out, and the app never locked out by a failed status call.
 //   python3 web/build_web.py && node web/tests/test_plus.js
-const { chromium } = require('/opt/node-tools/node_modules/playwright');
+const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const PUB = path.join(__dirname, '..', 'public'), FAKE = fs.readFileSync(path.join(__dirname, 'fake_supabase.js'), 'utf8');
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml' };
 const server = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); if (p === '/') p = '/index.html'; const f = path.join(PUB, p);
   if (!f.startsWith(PUB) || !fs.existsSync(f)) { res.writeHead(404); return res.end('nf') } res.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res) });
 const FAKE_RZP = `window.Razorpay=function(o){this.open=()=>{window.__rzp=o;setTimeout(()=>o.handler({razorpay_order_id:o.order_id,razorpay_payment_id:"pay_test1",razorpay_signature:"sig"}),200)};this.on=()=>{}};`;
-(async () => {
-  await new Promise(r => server.listen(8788, r));
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
-  const ctx = await b.newContext({ viewport: { width: 400, height: 860 } }); await ctx.clock.install({ time: new Date('2026-10-26T10:00:00') });
-  await ctx.addInitScript(FAKE); await ctx.addInitScript(() => { window.DK_TEST.ai = 'plus' });
-  let until = null; const plusCalls = [], claudeCalls = [];
-  await ctx.route('**/functions/v1/plus', async route => { const body = JSON.parse(route.request().postData()); plusCalls.push(body.action);
-    let j = {};
-    if (body.action === 'status') j = { valid_until: until, prices: [{ months: 1, inr: 199 }, { months: 12, inr: 1999 }], payments: true };
-    if (body.action === 'order') j = { key_id: 'rzp_test_x', order_id: 'order_1', amount: body.months === 12 ? 199900 : 19900, currency: 'INR', months: body.months, email: 'parent@example.in', name: 'P' };
-    if (body.action === 'verify') { until = '2027-10-26T10:00:00Z'; j = { valid_until: until } }
+const NOW = '2026-10-26T10:00:00';
+const PRICES = [{ months: 1, inr: 199 }, { months: 12, inr: 1999 }], PACKS = [{ credits: 100, inr: 99 }, { credits: 300, inr: 249 }];
+let ok = 0, bad = 0; const check = (n, v) => { v ? ok++ : bad++; console.log((v ? 'ok   ' : 'FAIL ') + n) };
+// one family on a stand-in server; the same rules as the real functions: the order is priced by the server, a paid order gives its credits once
+async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 0, statusFails = false } = {}, run) {
+  const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
+  await ctx.clock.install({ time: new Date(NOW) }); await ctx.addInitScript(FAKE); await ctx.addInitScript(() => { window.DK_TEST.ai = 'plus' });
+  const st = { trial, until, credits, orders: [], claude: [] };
+  await ctx.route('**/functions/v1/plus', async route => { const body = JSON.parse(route.request().postData()); let j = {};
+    if (body.action === 'status') { if (statusFails) return route.fulfill({ status: 500, body: '{}' }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits, prices: PRICES, packs: PACKS, payments: true } }
+    if (body.action === 'order') { const ai = body.kind === 'ai', item = ai ? PACKS.find(p => p.credits === body.credits) : PRICES.find(p => p.months === body.months); st.orders.push({ kind: body.kind, item }); j = { key_id: 'rzp_test_x', order_id: 'order_' + st.orders.length, amount: item.inr * 100, currency: 'INR', what: ai ? item.credits + ' AI credits' : item.months + ' month', email: 'parent@example.in', name: 'P' } }
+    if (body.action === 'verify') { const o = st.orders[st.orders.length - 1]; if (o.kind === 'ai') st.credits += o.item.credits; else st.until = '2026-11-26T10:00:00Z'; j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
     route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }) });
-  await ctx.route('**/functions/v1/claude', async route => { const body = JSON.parse(route.request().postData()); claudeCalls.push(body.input);
-    const json = { items: [{ type: 'class', title: 'Swimming', who: 'kid', days: [2, 4], start: '17:00', end: '18:00' }], questions: [] };
-    route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ text: JSON.stringify(json), json }) }) });
+  await ctx.route('**/functions/v1/claude', async route => { const body = JSON.parse(route.request().postData()); st.claude.push(body.input);
+    if (st.credits < 1) return route.fulfill({ status: 402, contentType: 'application/json', body: JSON.stringify({ code: 'needs_plan', message: 'AI needs credits.' }) });
+    st.credits--; const json = { items: [{ type: 'class', title: 'Swimming', who: 'kid', days: [2, 4], start: '17:00', end: '18:00' }], questions: [] };
+    route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ text: JSON.stringify(json), json, credits: st.credits }) }) });
   await ctx.route('https://checkout.razorpay.com/**', route => route.fulfill({ status: 200, contentType: 'text/javascript', body: FAKE_RZP }));
   const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto('http://localhost:8788/'); await p.waitForTimeout(1500);
-  await p.fill('#lgPhone', '98765 43210'); await p.fill('#lgName', 'Sahyujyah'); await p.click('[data-act="login"]'); await p.waitForTimeout(800);
-  await p.fill('#obName', 'Liri'); await p.click('[data-age="8"]'); await p.click('[data-ob="next"]'); await p.click('[data-b="ncert"]'); for (let i = 0; i < 4; i++) await p.click('[data-ob="next"]'); await p.waitForTimeout(800);
-  console.log('1. without Plus: Claude locked', await p.evaluate(() => SAMPLE === null), '| upgrade hook', await p.evaluate(() => typeof window.DK_PLATFORM.upgrade));
-  const long = 'So basically my daughter has swimming, I think it is on Tuesdays and Thursdays from five to six in the evening at the club near our house, and sometimes her cousin comes along but that depends on whether my sister can drop him, which she might or might not, so maybe just put swimming for now and we will figure out the rest.';
-  await p.click('#nav button:has-text("Plan")'); await p.waitForTimeout(300); await p.evaluate(() => { ui.seg = ui.seg || {}; ui.seg.week = 'add'; ui.addmode = 'say'; render(); }); await p.waitForTimeout(300); await p.fill('#dumpText', long); await p.click('.composer .send'); await p.waitForTimeout(500);
-  console.log('2. long message: needs-AI card', !!(await p.$('.needai')), '| kept', await p.evaluate(() => !!S.pendAI), '| claude calls', claudeCalls.length);
-  await p.click('.needai [data-act="plus"]'); await p.waitForTimeout(300); await p.click('[data-act="plusgo"]'); await p.waitForTimeout(400);
-  const opts = await p.$$eval('.dkpay button', x => x.map(e => e.textContent)); console.log('3. price picker:', opts);
-  await p.click('.dkpay button[data-i="1"]'); await p.waitForTimeout(2500);
-  console.log('4. plus calls', plusCalls, '| checkout amount', await p.evaluate(() => window.__rzp?.amount), '| sample now', await p.evaluate(() => !!SAMPLE));
-  console.log('5. claude read the saved message:', claudeCalls.some(c => String(c).includes('swimming, I think')), '| kept message cleared', await p.evaluate(() => !S.pendAI), '| found', await p.$$eval('.parsed b', x => x.map(e => e.textContent)));
-  await p.reload(); await p.waitForTimeout(1500);
-  console.log('6. after reload: sample', await p.evaluate(() => !!SAMPLE), '| plus', await p.evaluate(() => JSON.stringify(window.DK_PLATFORM.plus())));
-  console.log('errors:', errs); await b.close(); server.close();
+  await run(p, st); check('no page errors ' + errs.slice(0, 2).join(' | '), !errs.length); await b.close();
+}
+async function setup(p) {
+  await p.fill('#obName', 'Liri'); await p.click('[data-age="8"]'); await p.click('[data-b="combined"]');
+  for (let i = 0; i < 8; i++) { await p.evaluate(() => { for (let i = 0; i < 12; i++) { const c = [...document.querySelectorAll('[data-oblvl$=":3"]')].find(x => x.getAttribute('aria-pressed') !== 'true'); if (!c) break; c.click() } }); const n = await p.$('[data-ob="next"]'); if (!n) break; await n.click(); await p.waitForTimeout(150) }
+  await p.evaluate(() => { S.guide = { on: false }; ui.guide = null; document.getElementById('guide')?.remove() });
+}
+(async () => {
+  await new Promise(r => server.listen(8788, r));
+  console.log('A. in the free week: the whole app, no AI');
+  await family({}, async (p, st) => { await setup(p);
+    check('the app opens (no plans page)', await p.evaluate(() => typeof S !== 'undefined'));
+    check('AI is locked without credits', await p.evaluate(() => SAMPLE === null && !fxAIOn()));
+    await p.evaluate(() => openSheet({ mode: 'settings' })); await p.waitForTimeout(300);
+    check('Settings says how many days of the free week are left', /Free week: 7 days left/.test(await p.evaluate(() => document.body.textContent)));
+    check('the old testing unlock is gone', !(await p.$('[data-fxai]')));
+    const lock = await p.$('[data-act="plus"]');
+    check('Settings has the AI top-up button', !!lock);
+    await lock.evaluate(x => x.click()); await p.waitForTimeout(300);
+    check('the sheet is about AI credits', /AI credits/.test(await p.evaluate(() => document.querySelector('dialog[open]')?.innerText || '')));
+    await p.click('[data-act="plusgo"]'); await p.waitForTimeout(400);
+    const opts = await p.$$eval('.dkpay button', x => x.map(e => e.textContent));
+    check('the packs and their prices are shown before paying: ' + opts.join(' / '), opts.some(o => /100 AI credits.*₹99/.test(o)) && opts.some(o => /300 AI credits.*₹249/.test(o)));
+    await p.click('.dkpay button[data-i="0"]'); await p.waitForTimeout(2500);
+    check('the order was for the pack, priced by the server', st.orders.length === 1 && st.orders[0].kind === 'ai' && st.orders[0].item.credits === 100);
+    check('credits are on and AI is unlocked', await p.evaluate(() => !!SAMPLE && fxAIOn()));
+    check('Settings now shows the credits left', /100 AI credits left/.test(await p.evaluate(() => { openSheet({ mode: 'settings' }); return document.body.textContent })));
+    // credits run out while using it: the top-up opens by itself
+    st.credits = 0; await p.evaluate(() => { SAMPLE.json('hello', {}).catch(() => {}) }); await p.waitForTimeout(800);
+    await p.click('.dk-ai-go').catch(() => {}); await p.waitForTimeout(800);
+    check('running out of credits opens the top-up', /AI credits/.test(await p.evaluate(() => document.querySelector('dialog[open]')?.innerText || '')));
+  });
+  console.log('B. the free week is over');
+  await family({ trial: '2026-10-25T10:00:00Z' }, async (p, st) => {
+    const t = await p.evaluate(() => document.body.innerText);
+    check('the plans page stands in front of the app', /Your free week is over/.test(t) && /₹199/.test(t) && /₹1,999/.test(t) && !(await p.evaluate(() => typeof S !== 'undefined')));
+    await p.click('.plan[data-i="0"]'); await p.waitForTimeout(3000);
+    check('the order was for 1 month of membership', st.orders[0]?.kind === 'member' && st.orders[0].item.months === 1 && !!st.until);
+    check('after paying the app opens', await p.evaluate(() => typeof S !== 'undefined'));
+  });
+  console.log('C. a paid member, and a failed status call');
+  await family({ trial: '2026-10-25T10:00:00Z', until: '2026-11-20T10:00:00Z' }, async (p) => { await setup(p);
+    check('membership paid: the app opens, Settings says until when', await p.evaluate(() => typeof S !== 'undefined') && /Member until/.test(await p.evaluate(() => { openSheet({ mode: 'settings' }); return document.body.textContent }))) });
+  await family({ statusFails: true, trial: '2026-10-25T10:00:00Z' }, async (p) => {
+    check('if the status cannot be read, the app is never locked', await p.evaluate(() => typeof S !== 'undefined')) });
+  console.log(bad ? `plus: ${bad} problem(s)` : `plus: all ${ok} ok`); server.close(); process.exit(bad ? 1 : 0);
 })();

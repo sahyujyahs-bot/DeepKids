@@ -57,7 +57,10 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   // every question of the quiz answered (one wrong), without ever reading to its last card
   const q = await p.evaluate((id) => {
     const P = DATA.units[id].parts.find((x) => x[0] === "quiz");
-    fxGo(FXALL.sections.findIndex((s) => s.kind === "quiz"), 0);
+    fxGo(
+      FXALL.sections.findIndex((s) => s.kind === "quiz"),
+      0,
+    );
     for (let i = 0; i < P[4]; i++) fxMark(FXU, "quiz." + i, i > 0, "Q" + i);
     return { state: fxPS(id, P), unit: fxUnitSt("unit|" + id) };
   }, id);

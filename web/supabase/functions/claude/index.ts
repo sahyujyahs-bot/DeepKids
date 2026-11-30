@@ -2,7 +2,7 @@
 // The app sends { input, images, docs, tier } (docs: PDFs, such as a family's own book); this function checks the signed-in parent, applies a daily limit,
 // calls Claude with the server's API key, and returns { text, json }.
 // Secrets (Supabase dashboard -> Edge Functions -> Secrets): ANTHROPIC_API_KEY
-// REQUIRE_PLUS (default "true"): only families with an active row in public.plans can use Claude
+// REQUIRE_PLUS (default "true"): Claude needs AI credits (bought as top-up packs); each call takes one, and one is given back if the call fails
 // The app asks for a tier; each tier uses the cheapest model that does that job well:
 //   quick   (sorting what a parent typed, tagging photos, filing the home shelf)  Claude Haiku 5.5
 //   default (questions in a unit, checking work, writing quizzes and topics)      Claude Sonnet 5.5
@@ -73,11 +73,6 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  if (REQUIRE_PLUS) {
-    const { data: plan } = await admin.from("plans").select("valid_until").eq("user_id", user.id).maybeSingle();
-    if (!plan || new Date(plan.valid_until) <= new Date()) return reply(req, 402, { code: "needs_plan", message: "This is part of DeepKids Plus." });
-  }
-
   // Daily limit per family
   const day = new Date().toISOString().slice(0, 10);
   const { data: use } = await admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle();
@@ -107,6 +102,15 @@ Deno.serve(async (req) => {
   const tier = body.tier ?? "default",
     model = MODELS[tier] ?? MODELS.default;
 
+  // one credit per call, taken now and given back if Claude could not answer
+  let credits: number | null = null;
+  if (REQUIRE_PLUS) {
+    const { data: left } = await admin.rpc("use_ai_credit", { p_user: user.id });
+    if (left === null || left < 0) return reply(req, 402, { code: "needs_plan", message: "AI needs credits. Top up to use it." });
+    credits = left;
+  }
+  const giveBack = async () => { if (credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
+
   try {
     const stream = anthropic.beta.messages.stream({
       model,
@@ -129,8 +133,9 @@ Deno.serve(async (req) => {
     // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
     if (body.log?.kind === "iam" && body.log.question && text)
       await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
-    return reply(req, 200, { text, json: extractJson(text), truncated: msg.stop_reason === "max_tokens", model: msg.model });
+    return reply(req, 200, { text, json: extractJson(text), truncated: msg.stop_reason === "max_tokens", model: msg.model, credits });
   } catch (e) {
+    await giveBack();
     if (e instanceof Anthropic.RateLimitError) return reply(req, 429, { code: "rate_limited", message: "Busy right now. Try again in a minute." });
     if (e instanceof Anthropic.BadRequestError) return reply(req, 400, { code: "bad_request", message: e.message });
     if (e instanceof Anthropic.AuthenticationError) return reply(req, 500, { code: "unavailable", message: "The server's Claude key isn't set up." });
