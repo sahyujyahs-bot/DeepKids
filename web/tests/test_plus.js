@@ -106,5 +106,18 @@ async function setup(p) {
     check('membership paid: the app opens, Settings says until when', await p.evaluate(() => typeof S !== 'undefined') && /Member until/.test(await p.evaluate(() => { openSheet({ mode: 'settings' }); return document.body.textContent }))) });
   await family({ statusFails: true, trial: '2026-10-25T10:00:00Z' }, async (p) => {
     check('if the status cannot be read, the app is never locked', await p.evaluate(() => typeof S !== 'undefined')) });
+  console.log('D. trying the app as a guest lasts 3 days');
+  for (const [days, shows] of [[1, 'the app'], [4, 'the sign-in page, with no guest button']]) {
+    const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
+    await ctx.addInitScript(d => { localStorage.setItem('dk-guest', '1'); localStorage.setItem('dk-guest-since', String(Date.now() - d * 864e5)) }, days);
+    const p = await ctx.newPage(); await p.goto('http://localhost:8788/'); await p.waitForTimeout(2500);
+    const t = await p.evaluate(() => document.body.innerText), app = await p.evaluate(() => typeof S !== 'undefined');
+    if (days === 1) check('day 2 of the try-out: the app opens', app);
+    else check('after 3 days: the sign-in page, a message, no guest button', !app && /try-out is over/.test(t) && !(await p.$('#dkGuest')) && !!(await p.$('.dkgo')));
+    await b.close();
+  }
+  { const b = await chromium.launch(), ctx = await b.newContext(), p = await ctx.newPage(); await p.goto('http://localhost:8788/'); await p.waitForTimeout(1500);
+    await p.click('#dkGuest'); await p.waitForTimeout(2500);
+    check('a first-time guest gets the 3 days from now', await p.evaluate(() => Math.abs(Date.now() - Number(localStorage.getItem('dk-guest-since'))) < 60000) && await p.evaluate(() => typeof S !== 'undefined')); await b.close(); }
   console.log(bad ? `plus: ${bad} problem(s)` : `plus: all ${ok} ok`); server.close(); process.exit(bad ? 1 : 0);
 })();

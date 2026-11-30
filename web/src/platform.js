@@ -12,6 +12,11 @@
   const AI=T?(T.ai??true):C.ai;
   /* AI works while the family has credits; the app (everything but AI) works in the free week and while membership is paid */
   const plusOn=()=>plus.credits>0;
+  /* trying the app without signing in lasts GUEST_DAYS, counted from the first visit in this browser; then Google sign-in starts the free week */
+  const GUEST_DAYS=3;
+  const guestSince=()=>{try{let t=+localStorage.getItem("dk-guest-since");if(!t){t=Date.now();localStorage.setItem("dk-guest-since",String(t))}return t}catch(e){return Date.now()}};
+  const guestLeft=()=>Math.max(0,Math.ceil((guestSince()+GUEST_DAYS*864e5-Date.now())/864e5));
+  const guestOver=()=>{try{const t=+localStorage.getItem("dk-guest-since");return !!t&&Date.now()-t>GUEST_DAYS*864e5}catch(e){return false}};
   const memberOn=()=>{const n=new Date();return (!!plus.until&&new Date(plus.until)>n)||(!!plus.trial&&new Date(plus.trial)>n)};
 
   /* ---------- sign-in screen ---------- */
@@ -67,7 +72,7 @@
     const FEATS=await slides();
     document.body.innerHTML=`<style>${css}</style><div class="dkg"><div class="box"><div class="intro"><h1>DeepKids Gurukul</h1><p class="lead">The only app homeschooling parents need.</p><p class="who">For Indian families with children aged 6 to 10.</p>
       ${ready?`<button id="dkGoogle" class="dkgo">${GOOGLE}</button>`:`<p class="err">This site isn't connected to its database yet. Fill in web/public/config.js (see web/SETUP.md).</p>`}
-      <button id="dkGuest" class="dkguest">Continue without signing in</button>
+      ${guestOver()?"":`<button id="dkGuest" class="dkguest">Continue without signing in</button>`}
       ${msg?`<p class="err">${msg}</p>`:""}
       <small>We use your Google account only to sign you in. Your family's plans, progress and photos are private to you. Without signing in, your plan stays on this phone only. By continuing you agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms</a> and the <a href="/privacy.html" target="_blank" rel="noopener">Privacy page</a>.</small></div>
       <div class="show"><div class="swipe">${FEATS.map(([n,t,d,pts,tag])=>`<div class="slide"><div class="pic p-${n}">${n==="intro-iam"?`<div class="iamstage"><span class="iamfig"><img class="iamf on" src="/media/ui/iam.webp" alt=""><img class="iamf" data-f="glance" src="/media/ui/iam-glance.webp" alt=""><img class="iamf" data-f="read" src="/media/ui/iam-read.webp" alt=""><img class="iamblink" src="/media/ui/iam-blink.webp" alt=""></span></div>`:`<img src="/media/ui/${n}.jpg" alt="">`}${MOVE[n]||""}</div><div><b>${t}</b><p>${d}</p></div><div class="pts">${pts.map(([l,x])=>`<div><i>${l}</i>${x}</div>`).join("")}</div>${tag?`<span class="tag">${tag}</span>`:""}</div>`).join("")}</div>
@@ -75,7 +80,7 @@
     iamLife();
     const sw=$(".swipe");sw.onscroll=()=>{const k=Math.round(sw.scrollLeft/sw.clientWidth);document.querySelectorAll(".dots i").forEach((d,i)=>d.classList.toggle("on",i===k))};
     document.querySelectorAll(".dkgo").forEach(x=>x.onclick=async()=>{x.disabled=true;try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){signInScreen("Couldn't start Google sign-in. Try again.")}});
-    $("#dkGuest").onclick=()=>{try{localStorage.setItem("dk-guest","1");sessionStorage.setItem("dk-gs","1")}catch(e){}location.reload()};
+    const gb=$("#dkGuest");if(gb)gb.onclick=()=>{try{localStorage.setItem("dk-guest","1");guestSince();sessionStorage.setItem("dk-gs","1")}catch(e){}location.reload()};
     const b=$("#dkGoogle");
     // Google's own button signs in through a pop-up, which comes back blank on phones (most of all from the home-screen
     // app), so phones use the plain button: the whole page goes to Google and comes back signed in
@@ -197,7 +202,7 @@
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     try{if(sessionStorage.getItem("dk-gs")){sessionStorage.removeItem("dk-gs");window.gtag&&gtag("event","guest_start")}}catch(e){}
-    window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},user:()=>null,plus:()=>({on:false})}}
+    window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
   async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,prices:j.prices||[],packs:j.packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
@@ -272,8 +277,8 @@
       if(session){try{localStorage.removeItem("dk-guest")}catch(e){}
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
-      else if(wantGuest)GUEST=true;
-      else return signInScreen(new URLSearchParams(location.search).get("error_description")||"")}
+      else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
+      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
     await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}

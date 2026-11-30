@@ -17,6 +17,16 @@ const MODELS: Record<string, string> = {
   default: Deno.env.get("MODEL_DEFAULT") ?? "claude-sonnet-5-5",
   complex: Deno.env.get("MODEL_COMPLEX") ?? "claude-opus-5-5",
 };
+// One credit pays for about INR_PER_CREDIT rupees of Claude cost, so a long answer or a PDF takes more than one credit and a pack can
+// never sell below cost. Prices are USD per million tokens (input, output); an unknown model is priced as Sonnet.
+const USD_INR = Number(Deno.env.get("USD_INR") ?? "90");
+const INR_PER_CREDIT = Number(Deno.env.get("INR_PER_CREDIT") ?? "2");
+const PRICE: Record<string, [number, number]> = { "claude-haiku-5-5": [0.1, 0.5], "claude-sonnet-5-5": [2, 10], "claude-sonnet-5": [2, 10], "claude-opus-5-5": [4, 20] };
+export function creditsFor(model: string, inTok: number, outTok: number) {
+  let [i, o] = PRICE[model] ?? [2, 10];
+  if (model === "claude-haiku-5-5" && inTok > 100000) [i, o] = [0.5, 2.5];
+  return Math.max(1, Math.ceil(((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT));
+}
 const DAILY_CALLS = Number(Deno.env.get("DAILY_CALLS") ?? "80");
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const INVITE_ONLY = Deno.env.get("INVITE_ONLY") === "true";
@@ -128,6 +138,11 @@ Deno.serve(async (req) => {
       in_tokens: (use?.in_tokens ?? 0) + inTok,
       out_tokens: (use?.out_tokens ?? 0) + outTok,
     });
+    // the credit taken up front covers a typical answer; a costlier one takes the rest now
+    if (credits !== null) {
+      const more = creditsFor(msg.model, inTok, outTok) - 1;
+      if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
+    }
     if (msg.stop_reason === "refusal") return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
     const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
     // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer

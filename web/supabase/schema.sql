@@ -137,6 +137,13 @@ begin
   update public.ai_credits set credits = credits - 1, updated_at = now() where user_id = p_user and credits > 0 returning credits into left_;
   return coalesce(left_, -1);
 end $$;
+-- takes more credits after a call that cost more than one (a long answer, a PDF); never below zero; returns what is left
+create or replace function public.take_ai_credits(p_user uuid, p_n int) returns int language plpgsql security definer set search_path = public as $$
+declare left_ int;
+begin
+  update public.ai_credits set credits = greatest(credits - p_n, 0), updated_at = now() where user_id = p_user returning credits into left_;
+  return coalesce(left_, 0);
+end $$;
 -- adds credits (a top-up, or the one given back when a call fails); returns the new total
 create or replace function public.add_ai_credits(p_user uuid, p_n int) returns int language plpgsql security definer set search_path = public as $$
 declare total int;
@@ -145,8 +152,8 @@ begin
   on conflict (user_id) do update set credits = public.ai_credits.credits + p_n, updated_at = now() returning credits into total;
   return total;
 end $$;
-revoke all on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int) from public, anon, authenticated;
-grant execute on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int) to service_role;
+revoke all on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int), public.take_ai_credits(uuid, int) from public, anon, authenticated;
+grant execute on function public.use_ai_credit(uuid), public.add_ai_credits(uuid, int), public.take_ai_credits(uuid, int) to service_role;
 
 -- 11. Subscriptions: membership renews by itself (Razorpay Subscriptions); written only by the payment function
 create table if not exists public.subscriptions (
