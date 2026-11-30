@@ -91,3 +91,13 @@ Example, cardboard chair: forces and load, triangles and arches, materials; meas
 - Each common choice has a written branch (e.g. fashion: tote bag, apron, kurta, shorts, skirt; problem solving: build, code, research, teach). "Own idea" uses the spine's generic questions, with no AI needed; AI can help (cheapest model) only when the family wants it.
 - Stuck ladder: hint, simpler version, smaller goal, who to ask (with words to say), AI last.
 - Pace: a stage is 1–2 weeks; the planner spreads the steps over the days, as it does for multi-day projects now.
+
+## Can children do these alone, and how parents become the coach (proposal, 30 Nov 2026)
+Not alone at ages 6–10, but not with a tutor either: the child does the doing and thinking; a grown-up (or older sibling or friend) does a short, scripted check-in. Don't assume a particular family (single parent, working parent, no grandparent).
+- **Coach card on every step:** one question to ask, what good looks like (photo of a messy first try), and "if you don't know, say: let's find out" with how to find out.
+- **Weekly 15-minute check-in:** show me, tell me, what next. Same three questions every week.
+- **Coach's note per stage:** the idea in plain words, so the adult learns alongside, linked to the unit.
+- **Adult-only steps** (heat, blades, sockets, money, accounts, photos online) are marked and cannot be skipped.
+- **Don't do it for them:** a short rule shown at the start of every project.
+- **Not alone, not only parents:** a project buddy (a friend on the same project), an "ask someone" script for a relative or neighbour, and later, show-and-tell groups once we have users (KidsTeach).
+- IAm chat can be the optional coach's helper (cheapest model), never required.
