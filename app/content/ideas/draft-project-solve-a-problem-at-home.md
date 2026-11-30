@@ -10,6 +10,8 @@ First pilot for the Project Led section. Written as plain text so the founder ca
 ## How the project runs
 The project has five weeks. Every step is one sitting. Each step card has: **Do**, **Why**, **Keep**, **Stuck?** and a **Parent line**. The next step opens when the Keep is done.
 
+**The one rule.** A good solution does not hurt anyone. That includes people, other animals, plants and the planet. If an idea would hurt someone, it goes back to Step 7 and the child finds another. This is shown at the start, and checked again at Steps 3 and 8.
+
 Kavya, a girl in Kochi, appears in a few examples. She noticed that the pot plants on her family's window ledge dried out whenever the family travelled. She is only an example. Your child's problem can be anything.
 
 ---
@@ -39,6 +41,7 @@ Kavya, a girl in Kochi, appears in a few examples. She noticed that the pot plan
 **Why.** A problem that is too big or not yours to fix will leave you stuck. A small, real one gets finished.
 **Keep.** The one sentence, and the four answers.
 **Stuck?** All your problems are big? Cut one in half. "Our city has too much plastic" becomes "Our kitchen throws away too many plastic bags."
+**Stuck?** Is your problem a person or an animal? Then the problem is not them. It is how you feel or what happens. Write "I feel scared when a dog barks at me on the way to school", not "the dog is the problem". Someone who is hungry, afraid or protecting her puppies is not a problem to remove.
 **Parent line.** Help only with question four. If it needs an adult's permission, say yes or no now, so the child does not build something that cannot happen.
 **Example.** Kavya wrote: "The problem is dry plants for my family when we travel."
 
@@ -80,7 +83,8 @@ Kavya, a girl in Kochi, appears in a few examples. She noticed that the pot plan
 **Why.** Different kinds of answer need different steps, so we choose the kind first. Asking who it might hurt is part of good design.
 **Keep.** The sorted ideas, your choice, and your reason.
 **Stuck?** Two ideas feel equal? Pick the one that is quicker to try.
-**Parent line.** Ask "What might go wrong with it?" Welcome the answer.
+**Stuck?** Check your chosen idea against the one rule. Does it hurt a person, an animal, a plant or the planet? Then go back to Step 7 and choose again.
+**Parent line.** Ask "What might go wrong with it?" Welcome the answer. If the idea would hurt someone, do not scold. Say "That is a real feeling. Let's find a way that does not hurt anyone."
 
 ### Step 9. Plan the smallest version
 **Do.** Write the smallest version you can finish in one week. List what you need, what it costs, who will help you, and what could go wrong. A grown-up checks the plan before you start.
@@ -158,6 +162,15 @@ The child follows the path they chose in Step 8. Each path has its own three-sit
 
 ## Coach's note
 The child does the thinking, so the work will look messy. That is right. Your jobs are the weekly 15-minute check-in, the steps marked for adults, and being a kind first tester. Ask "Show me. Tell me. What next?" and do not fix it for them.
+
+## When the child's idea would hurt someone
+A child may say a dog, a crow or a sibling is the problem, and the fix is to get rid of them. Treat it as an honest feeling, not as wickedness.
+1. Say the feeling back: "You are scared when she barks."
+2. Go back to the real problem: fear, noise at night, a dog that bites, and not "the dog".
+3. In Steps 5 and 6, look at why she behaves that way (hunger, fear, her puppies) and what already works: keeping calm, not running, a feeding spot away from the gate, a call to an animal welfare group, vaccination and sterilisation programmes.
+4. Read the dog's side as well. Ask: "What does she need?"
+5. In India, hurting or killing street animals is against the law. We confirm the exact law before it goes in the app.
+The same steps work when the "problem" is a brother, a neighbour or a plant someone dislikes.
 
 ## Notes for the writer of the four path recipes
 Each path (Build, Code, Find out, Teach) needs three sittings, written as full step cards, with at least one solarpunk or biomimicry route offered where it fits.
