@@ -575,15 +575,37 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   box.scrollTop = 1e9;
 }
+// IAm can be tucked away into a small round badge in the corner, and the badge brings him back
+function fxFabMin(b, min) {
+  S.iamMin = min ? 1 : 0;
+  save();
+  b.classList.toggle("min", min);
+  b.innerHTML = min
+    ? iamFace("mini")
+    : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
+  b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
+  if (!min) iamPlace(b);
+}
+// what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
+// pointer, so the tap is found by where it landed.
+function fabTap(e) {
+  const b = document.getElementById("fxFab"),
+    x = b.querySelector(".iamx")?.getBoundingClientRect();
+  if (b.classList.contains("min")) return "restore";
+  return x && e.clientX >= x.left && e.clientX <= x.right && e.clientY >= x.top && e.clientY <= x.bottom
+    ? "tuck"
+    : "talk";
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
   b.id = "fxFab";
   b.className = "fxfab";
-  b.innerHTML = `${iamFace()}<span class="iamtag">Ask me</span>`;
-  b.setAttribute("aria-label", "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  b.onclick = () => {
+  fxFabMin(b, !!S.iamMin);
+  b.onclick = (e) => {
     if (b.dataset.dragged) return delete b.dataset.dragged;
+    const tap = fabTap(e);
+    if (tap !== "talk") return fxFabMin(b, tap === "tuck");
     iamLook();
     const at = iamWhere();
     fxChat(at.about, false, at);

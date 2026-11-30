@@ -1275,7 +1275,7 @@ function fxShowSection(si, ci) {
   const body = FXALL.filter((c) => c.sec === s.id);
   const end = {
     key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">↻ Do it again</button></div></div>`,
+    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
   };
   FXCARDS = [...body, end];
   const last = FXCARDS.length - 1,
@@ -1329,6 +1329,9 @@ function fxShowSection(si, ci) {
   FXOBS = [reading, ending];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
+  // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
+  const low = li.getBoundingClientRect().top - page.getBoundingClientRect().top;
+  if (ci === 0 && low > page.clientHeight * 0.55) page.scrollBy({ top: low - 16, behavior: "smooth" });
 }
 function fxGo(si, ci) {
   const r = fxShowSection(si, ci),
@@ -1480,7 +1483,7 @@ async function fxPractise(ids) {
   items.push(...spare.slice(0, Math.max(0, 5 - items.length)));
   FXSI = -3;
   fxSolo(
-    "↻ Refresher",
+    `${icon("again")} Refresher`,
     `${items.map(({ u: x, r, it, wrong }, i) => `<section class="fxc" data-i="${i}" data-key="rf" data-uid="${esc(x.id)}">${units.length > 1 ? `<div class="fxch"><span class="fxmeta">${esc(x.title)}</span></div>` : ""}<div class="fxtxt">${fxItem(x, "rf." + Date.now() + "~" + r.k, it, i, items.length).replace(/Question \d+ of \d+/, wrong ? "Let's try this one again" : "$&")}</div></section>`).join("")}<section class="fxc"><div class="fxtxt fxlead"><div class="fxbige">🌱</div><h2>Practice done</h2><p class="fxsm">Right answers have left your refresher list. The rest stay for next time.</p><button class="fxb" data-fx="close">Close</button></div></section>`,
   );
 }
@@ -1637,10 +1640,10 @@ function fxNote(q, ok, key) {
   n.innerHTML = key.startsWith("rf.")
     ? ok
       ? "🌱 Got it. It has left your refresher list."
-      : "↻ Still on your refresher list. Read the explanation and try again later."
+      : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : "↻ Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.";
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 function fxClick(e) {
@@ -2169,7 +2172,7 @@ function fxPrep(u, n) {
         id: `p|${u.k}|${p[0]}|${i}`,
         kind: url ? "buy" : "act",
         lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q ? ` (${q})` : ""),
+        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
         where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
         url,
       });

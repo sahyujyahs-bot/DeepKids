@@ -9,6 +9,7 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
+document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -816,7 +817,7 @@ document.addEventListener(
     if (fxAIOn()) return;
     // the buttons that open an AI feature open IAm's Plus page instead; the chat's own buttons are never blocked
     const b = e.target.closest('[data-fx="askcard"],[data-fx="thinkcard"],[data-fx="photo"],.fxfab');
-    if (!b) return;
+    if (!b || (b.id === "fxFab" && fabTap(e) !== "talk")) return; // tucking IAm away or bringing him back needs no AI
     e.preventDefault();
     e.stopPropagation();
     fxChat("");

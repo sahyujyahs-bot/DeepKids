@@ -187,7 +187,12 @@ function itemDetail(it, date, upNext) {
   if (it.kind === "plan")
     return `<p class="sm" style="font-weight:700">${esc(it.sub)}</p><div class="row"><button class="btn sm" data-act="quickplan">Open the Planner</button></div>`;
   if (it.kind === "lesson") {
-    const prep = prepFor(it.u, it.n, it.tot).filter((p) => p.lead === 0);
+    // the same thing needed by two parts of the lesson is listed once
+    const seen = new Set(),
+      prep = prepFor(it.u, it.n, it.tot).filter((p) => {
+        const k = shopKey(p.task.replace(/^(Gather|Get):? /, ""));
+        return p.lead === 0 && !seen.has(k) && seen.add(k);
+      });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
     ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}

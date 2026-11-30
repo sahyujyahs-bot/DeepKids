@@ -35,8 +35,8 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
+    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
+   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -163,6 +163,19 @@ function obNext() {
     if (!d.picked[x]) d.levels[x] = obCls(d);
     d.picked[x] = 1;
   });
+  // a board may start a subject later than the class chosen (NCERT Science starts at Class 3): start where the board does
+  const moved = [];
+  if (["ncert", "cambridge", "nios"].includes(d.board))
+    d.subjects.forEach((x) => {
+      const L = [
+        ...new Set(DATA.items.filter((u) => d.boards.includes(u.board) && u.subj === x).map((u) => u.level)),
+      ].sort();
+      if (L.length && !L.includes(d.levels[x])) {
+        const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
+        moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);
+        d.levels[x] = to;
+      }
+    });
   if (d.board === "none") d.mode = "plus";
   d.mode = d.mode || "booksplus";
   d.plus = d.mode !== "books";
@@ -182,9 +195,10 @@ function obNext() {
         ),
       1200,
     );
+  if (moved.length) setTimeout(() => toast(moved.join(" "), 8000), 600);
   if (window.DK_PLATFORM?.guest)
     setTimeout(
-      () => toast("Your plan is saved on this phone only. Sign in any time from App settings to keep it safe.", 7000),
+      () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
 }

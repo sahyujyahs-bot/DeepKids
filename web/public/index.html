@@ -4504,6 +4504,35 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
+/* tucked away: a small round badge above the tab bar; the little − on him puts him there, the badge brings him back */
+.fxfab.min {
+  left: auto !important;
+  top: auto !important;
+  right: 12px !important;
+  bottom: calc(env(safe-area-inset-bottom, 0) + 84px) !important;
+}
+.fxfab.min .iam {
+  width: 46px;
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--lift);
+}
+.iamx {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--lift);
+  font: 700 var(--fs-4) / 1 var(--body);
+  cursor: pointer;
+}
 .fxfab.lift .iam {
   transform: translateY(-6px) scale(1.12) rotate(var(--tilt, 0deg));
 }
@@ -5344,6 +5373,13 @@ strong {
   box-shadow: none !important;
   background: 0 0 !important;
   color: var(--muted);
+}
+/* the track switch sits in a narrow panel: its two choices wrap rather than clip */
+.pick.t .seg {
+  flex-wrap: wrap;
+}
+.pick.t .seg button {
+  padding: 0 10px;
 }
 .seg button[aria-pressed="true"] {
   background: var(--surface) !important;
@@ -7252,8 +7288,9 @@ header.top #backTop {
     font-size: var(--fs-3) !important;
   }
 }
-@media (min-width: 1300px) {
+@media (min-width: 900px) {
   .segmain {
+    flex-wrap: wrap;
     padding-right: 4px;
     mask-image: none;
   }
@@ -7389,6 +7426,7 @@ header.top #backTop {
   flex: none;
   border-radius: 12px;
   object-fit: contain;
+  background: var(--track); /* a soft tint shows while the picture loads */
 }
 .hrow img {
   width: 56px;
@@ -7747,9 +7785,9 @@ select.inp {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="15d222e7818f97f23c";window.DK_APPV="15d222e781";window.DK_DATAV="8f97943126"</script>
-<script src="/config.js?v=15d222e7818f97f23c"></script>
+<script>window.DK_BUILD="63ce7d4e2e8f975381";window.DK_APPV="63ce7d4e2e";window.DK_DATAV="8f97943126"</script>
+<script src="/config.js?v=63ce7d4e2e8f975381"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=15d222e7818f97f23c"></script>
+<script src="/platform.js?v=63ce7d4e2e8f975381"></script>
 </body>
 </html>

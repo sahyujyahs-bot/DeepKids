@@ -349,6 +349,7 @@ const ICONS = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
+  again: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4.5H9"/>',
   next: '<path d="M9 6l6 6-6 6"/>',
   back: '<path d="M15 6l-6 6 6 6"/>',
   sound: '<path d="M4 9.5v5h3.5L13 19V5L7.5 9.5zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
@@ -8372,7 +8373,7 @@ function fxShowSection(si, ci) {
   const body = FXALL.filter((c) => c.sec === s.id);
   const end = {
     key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">↻ Do it again</button></div></div>`,
+    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
   };
   FXCARDS = [...body, end];
   const last = FXCARDS.length - 1,
@@ -8426,6 +8427,9 @@ function fxShowSection(si, ci) {
   FXOBS = [reading, ending];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
+  // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
+  const low = li.getBoundingClientRect().top - page.getBoundingClientRect().top;
+  if (ci === 0 && low > page.clientHeight * 0.55) page.scrollBy({ top: low - 16, behavior: "smooth" });
 }
 function fxGo(si, ci) {
   const r = fxShowSection(si, ci),
@@ -8577,7 +8581,7 @@ async function fxPractise(ids) {
   items.push(...spare.slice(0, Math.max(0, 5 - items.length)));
   FXSI = -3;
   fxSolo(
-    "↻ Refresher",
+    `${icon("again")} Refresher`,
     `${items.map(({ u: x, r, it, wrong }, i) => `<section class="fxc" data-i="${i}" data-key="rf" data-uid="${esc(x.id)}">${units.length > 1 ? `<div class="fxch"><span class="fxmeta">${esc(x.title)}</span></div>` : ""}<div class="fxtxt">${fxItem(x, "rf." + Date.now() + "~" + r.k, it, i, items.length).replace(/Question \d+ of \d+/, wrong ? "Let's try this one again" : "$&")}</div></section>`).join("")}<section class="fxc"><div class="fxtxt fxlead"><div class="fxbige">🌱</div><h2>Practice done</h2><p class="fxsm">Right answers have left your refresher list. The rest stay for next time.</p><button class="fxb" data-fx="close">Close</button></div></section>`,
   );
 }
@@ -8734,10 +8738,10 @@ function fxNote(q, ok, key) {
   n.innerHTML = key.startsWith("rf.")
     ? ok
       ? "🌱 Got it. It has left your refresher list."
-      : "↻ Still on your refresher list. Read the explanation and try again later."
+      : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : "↻ Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.";
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 function fxClick(e) {
@@ -9266,7 +9270,7 @@ function fxPrep(u, n) {
         id: `p|${u.k}|${p[0]}|${i}`,
         kind: url ? "buy" : "act",
         lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q ? ` (${q})` : ""),
+        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
         where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
         url,
       });
@@ -11920,7 +11924,12 @@ function itemDetail(it, date, upNext) {
   if (it.kind === "plan")
     return `<p class="sm" style="font-weight:700">${esc(it.sub)}</p><div class="row"><button class="btn sm" data-act="quickplan">Open the Planner</button></div>`;
   if (it.kind === "lesson") {
-    const prep = prepFor(it.u, it.n, it.tot).filter((p) => p.lead === 0);
+    // the same thing needed by two parts of the lesson is listed once
+    const seen = new Set(),
+      prep = prepFor(it.u, it.n, it.tot).filter((p) => {
+        const k = shopKey(p.task.replace(/^(Gather|Get):? /, ""));
+        return p.lead === 0 && !seen.has(k) && seen.add(k);
+      });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
     ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
@@ -17469,8 +17478,8 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
+    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
+   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -17597,6 +17606,19 @@ function obNext() {
     if (!d.picked[x]) d.levels[x] = obCls(d);
     d.picked[x] = 1;
   });
+  // a board may start a subject later than the class chosen (NCERT Science starts at Class 3): start where the board does
+  const moved = [];
+  if (["ncert", "cambridge", "nios"].includes(d.board))
+    d.subjects.forEach((x) => {
+      const L = [
+        ...new Set(DATA.items.filter((u) => d.boards.includes(u.board) && u.subj === x).map((u) => u.level)),
+      ].sort();
+      if (L.length && !L.includes(d.levels[x])) {
+        const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
+        moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);
+        d.levels[x] = to;
+      }
+    });
   if (d.board === "none") d.mode = "plus";
   d.mode = d.mode || "booksplus";
   d.plus = d.mode !== "books";
@@ -17616,9 +17638,10 @@ function obNext() {
         ),
       1200,
     );
+  if (moved.length) setTimeout(() => toast(moved.join(" "), 8000), 600);
   if (window.DK_PLATFORM?.guest)
     setTimeout(
-      () => toast("Your plan is saved on this phone only. Sign in any time from App settings to keep it safe.", 7000),
+      () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
 }
@@ -18370,15 +18393,37 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   box.scrollTop = 1e9;
 }
+// IAm can be tucked away into a small round badge in the corner, and the badge brings him back
+function fxFabMin(b, min) {
+  S.iamMin = min ? 1 : 0;
+  save();
+  b.classList.toggle("min", min);
+  b.innerHTML = min
+    ? iamFace("mini")
+    : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
+  b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
+  if (!min) iamPlace(b);
+}
+// what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
+// pointer, so the tap is found by where it landed.
+function fabTap(e) {
+  const b = document.getElementById("fxFab"),
+    x = b.querySelector(".iamx")?.getBoundingClientRect();
+  if (b.classList.contains("min")) return "restore";
+  return x && e.clientX >= x.left && e.clientX <= x.right && e.clientY >= x.top && e.clientY <= x.bottom
+    ? "tuck"
+    : "talk";
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
   b.id = "fxFab";
   b.className = "fxfab";
-  b.innerHTML = `${iamFace()}<span class="iamtag">Ask me</span>`;
-  b.setAttribute("aria-label", "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  b.onclick = () => {
+  fxFabMin(b, !!S.iamMin);
+  b.onclick = (e) => {
     if (b.dataset.dragged) return delete b.dataset.dragged;
+    const tap = fabTap(e);
+    if (tap !== "talk") return fxFabMin(b, tap === "tuck");
     iamLook();
     const at = iamWhere();
     fxChat(at.about, false, at);
@@ -19156,6 +19201,7 @@ function guideStart(key = guideScreen(), manual = true) {
   ui.guide = { key, i: 0 };
   guideShow();
 }
+let GUIDERO = null;
 function guideShow() {
   const g = ui.guide,
     L = guideSteps(g.key),
@@ -19174,6 +19220,11 @@ function guideShow() {
     <span class="eyebrow">${g.i + 1} of ${L.length}</span><b>${esc(st[1])}</b><p>${esc(st[2])}</p>
     <div class="gbtns"><button class="link sm" data-g="off">Turn off walkthrough</button><span class="row">${g.i ? `<button class="btn soft sm" data-g="back">Back</button>` : ""}<button class="btn sm" data-g="next">${g.i === L.length - 1 ? "Got it" : "Next"}</button></span></div></div>`;
   guidePlace(t);
+  // pictures and cards that settle after the screen is drawn move things: keep the highlight on its part
+  if (!GUIDERO) {
+    GUIDERO = new ResizeObserver(() => ui.guide && guideResize());
+    GUIDERO.observe(document.body);
+  }
   // a finger shows the move: it presses the dots, drags down and lets go, again and again
   if (st[3] === "drag")
     requestAnimationFrame(() => {
@@ -19231,6 +19282,8 @@ function guideClick(e) {
   guideShow();
 }
 function guideEnd() {
+  GUIDERO?.disconnect();
+  GUIDERO = null;
   const key = ui.guide?.key;
   document.getElementById("guide")?.remove();
   ui.guide = null;
@@ -19393,9 +19446,21 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
+// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
+const SGLAZY = {};
+function sgroupOpen(e) {
+  const d = e.target;
+  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
+  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
+  d.dataset.done = 1;
+  setSheetTitle("App settings"); // building a group can name the sheet after itself
+}
 function settingsView() {
-  const grp = (id, t, sub, body, open) =>
-    `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+  const grp = (id, t, sub, body, open) => {
+    const now = open || ui.sopen === id || typeof body !== "function";
+    if (!now) SGLAZY[id] = body;
+    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
+  };
   const R = S.rem || {},
     out = `${billingCard()}${accountCard()}
   ${grp(
@@ -19415,7 +19480,7 @@ function settingsView() {
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", remView())}
+  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
   ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
   ${grp(
     "delete",
@@ -19865,6 +19930,7 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
+document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -20672,7 +20738,7 @@ document.addEventListener(
     if (fxAIOn()) return;
     // the buttons that open an AI feature open IAm's Plus page instead; the chat's own buttons are never blocked
     const b = e.target.closest('[data-fx="askcard"],[data-fx="thinkcard"],[data-fx="photo"],.fxfab');
-    if (!b) return;
+    if (!b || (b.id === "fxFab" && fabTap(e) !== "talk")) return; // tucking IAm away or bringing him back needs no AI
     e.preventDefault();
     e.stopPropagation();
     fxChat("");

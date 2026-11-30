@@ -118,6 +118,7 @@ function guideStart(key = guideScreen(), manual = true) {
   ui.guide = { key, i: 0 };
   guideShow();
 }
+let GUIDERO = null;
 function guideShow() {
   const g = ui.guide,
     L = guideSteps(g.key),
@@ -136,6 +137,11 @@ function guideShow() {
     <span class="eyebrow">${g.i + 1} of ${L.length}</span><b>${esc(st[1])}</b><p>${esc(st[2])}</p>
     <div class="gbtns"><button class="link sm" data-g="off">Turn off walkthrough</button><span class="row">${g.i ? `<button class="btn soft sm" data-g="back">Back</button>` : ""}<button class="btn sm" data-g="next">${g.i === L.length - 1 ? "Got it" : "Next"}</button></span></div></div>`;
   guidePlace(t);
+  // pictures and cards that settle after the screen is drawn move things: keep the highlight on its part
+  if (!GUIDERO) {
+    GUIDERO = new ResizeObserver(() => ui.guide && guideResize());
+    GUIDERO.observe(document.body);
+  }
   // a finger shows the move: it presses the dots, drags down and lets go, again and again
   if (st[3] === "drag")
     requestAnimationFrame(() => {
@@ -193,6 +199,8 @@ function guideClick(e) {
   guideShow();
 }
 function guideEnd() {
+  GUIDERO?.disconnect();
+  GUIDERO = null;
   const key = ui.guide?.key;
   document.getElementById("guide")?.remove();
   ui.guide = null;
