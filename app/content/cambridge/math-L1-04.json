@@ -1,0 +1,770 @@
+{
+ "key": "cambridge|math|1|4",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 1,
+ "n": 4,
+ "title": "Unit 2A: Ten number pairs plus ..., Addition as combining, Subtraction as take away",
+ "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 2A core activities 13.1 to 14.2 (pages 37-44). The book is a scan: the plan follows its core activity titles.",
+ "summary": "Your child builds on the pairs that make ten to work out nearby sums, adds by combining groups, subtracts by taking away, finds differences and hops two on a number line, puts numbers in order and finds every combination of a few things. The big ideas: adding and taking away undo each other, a number line shows how far apart numbers are, and we can list all the possibilities in order.",
+ "goals": [
+  "By the end your child can use the pairs of ten to work out close sums",
+  "can add by combining and subtract by taking away within 10 and a little beyond",
+  "can find the difference between two numbers on a number line",
+  "can put numbers in order",
+  "can find all the combinations of a few things"
+ ],
+ "words": [
+  [
+   "add",
+   "put groups together to find the total"
+  ],
+  [
+   "subtract",
+   "take some away and find what is left"
+  ],
+  [
+   "difference",
+   "how far apart two numbers are"
+  ],
+  [
+   "number line",
+   "a line with numbers in order, for hopping"
+  ],
+  [
+   "order",
+   "from the smallest to the largest"
+  ],
+  [
+   "combination",
+   "one choice of each kind, like a top with a skirt"
+  ],
+  [
+   "total",
+   "how many altogether"
+  ]
+ ],
+ "day_mins": 30,
+ "days": [
+  {
+   "n": 1,
+   "title": "Ten number pairs, and one more",
+   "goal": "Use the pairs that make ten to work out nearby sums.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Partners to ten",
+     "mins": 6,
+     "do": "Say a number from 1 to 9 and ask for its partner to make ten (7: 3). Do 2, 8, 5, 6, 1, 4. If stuck, show with fingers and fold the extra ones down. Ask 'How did you know?'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 13.1",
+     "mins": 12,
+     "do": "Open the book at Core activity 13.1 Ten number pairs plus .... Find the pages whose footer says '13.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use counters in two colours so your child can see the numbers. Ask 'What do you already know that helps?' (the pairs that make ten)."
+    },
+    {
+     "kind": "do",
+     "title": "From ten to the next sum",
+     "mins": 8,
+     "do": "Lay out 6 red and 4 blue counters: 6 + 4 = 10. Add one more counter and ask 'Now what is 6 + 5?' (11). Say 'We started from the pair we knew and added one.' Do the same for 7 + 3 = 10 then 7 + 4 (11), and 8 + 2 = 10 then 8 + 3 (11)."
+    },
+    {
+     "kind": "talk",
+     "title": "Why start from ten?",
+     "mins": 4,
+     "do": "Ask 'Why is ten a useful number to start from?' Good answers: 'We have ten fingers' or 'it is a round number.' Say 'People often use a friendly number and then add or take a little. Mathematicians do this too.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 13.1)",
+    "counters of two colours",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Addition as combining",
+   "goal": "See adding as putting groups together.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Two plates",
+     "mins": 5,
+     "do": "Put 3 grapes on one plate and 4 on another. Ask 'How many altogether if we put them together?' (7). Say 'Putting two groups together is adding.' Do another with beans."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 13.2",
+     "mins": 10,
+     "do": "Open the book at Core activity 13.2 Addition as combining. Find the pages whose footer says '13.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say each sum aloud: 'Three and four make seven.' Let them use counters to check."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: runs in cricket",
+     "mins": 10,
+     "do": "Do Activity a1. Play a few balls with a soft ball and keep a score on paper, adding the runs on a number line.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Does order matter?",
+     "mins": 5,
+     "do": "Ask 'Is 3 + 4 the same as 4 + 3?' Check with beans. Say 'Yes, we can add in either order.' Ask 'Is it easier to start with the bigger number? Try 2 + 7.' Say 'Starting with the bigger and counting on the smaller is quicker.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 13.2)",
+    "grapes or beans",
+    "two plates",
+    "a soft ball and paper"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Subtraction as take away",
+   "goal": "See subtraction as taking some away and count what is left; first worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Gone!",
+     "mins": 5,
+     "do": "Put 8 beans on the table. Say 'Eat 3.' Take 3 away. Ask 'How many are left?' (5). Say 'Taking away is subtracting.' Do 6 take away 2, and 9 take away 4."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 13.3",
+     "mins": 10,
+     "do": "Open the book at Core activity 13.3 Subtraction as take away. Find the pages whose footer says '13.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Cross out the pictures taken away and count the ones left. Let your child say the whole sentence: 'Eight take away three leaves five.'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 10,
+     "do": "Do Worksheet 1 (core). Ask 'How do you know?' for each answer, and let your child use beans.",
+     "ref": "ws1"
+    },
+    {
+     "kind": "talk",
+     "title": "Can we take more than we have?",
+     "mins": 5,
+     "do": "Show 3 beans. Say 'Take away 5.' Ask 'Can I?' Listen. Say 'Not with beans. But if I owe my friend 2 laddus, that is a number too: it is like having less than nothing.' Say 'We will meet this idea again when you are older.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 13.3)",
+    "10 beans",
+    "pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Number line: the difference",
+   "goal": "Find how many more or fewer by hopping on a number line.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Hop to the number",
+     "mins": 5,
+     "do": "Draw 10 stepping squares on the floor in chalk or with paper (0 to 10). Stand on 3 and ask 'Hop to 8. How many hops?' (5). Say 'The hops are the difference between 3 and 8.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 13.4",
+     "mins": 10,
+     "do": "Open the book at Core activity 13.4 Number line (1) finding the difference. Find the pages whose footer says '13.4'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child place a finger on the smaller number and count hops to the larger one."
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment: the floor number line",
+     "mins": 12,
+     "do": "Do Experiment e1. Make a number line on the floor and use it to find differences between pairs of numbers.",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "Finding how many more",
+     "mins": 3,
+     "do": "Say 'Ria has 4 mangoes and Kavi has 9. How many more has Kavi?' (5). Ask 'Which number did you start at?' (the smaller)"
+    }
+   ],
+   "need": [
+    "the book (Core activity 13.4)",
+    "chalk or paper squares numbered 0 to 10",
+    "a pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Number line: adding and subtracting two",
+   "goal": "Add and take away two by hopping.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Two hops",
+     "mins": 5,
+     "do": "On the floor line start at 4. Ask 'Jump two to the right. Where are you? (6) Jump two back. Where? (4)' Do from 7 and from 2."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 13.5",
+     "mins": 10,
+     "do": "Open the book at Core activity 13.5 Number line (2) adding and subtracting two. Find the pages whose footer says '13.5'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Draw a quick number line on paper and hop with a pencil for each question. Say aloud: 'six, then two more: seven, eight.'"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: chicks and counting",
+     "mins": 10,
+     "do": "Do Activity a2. Talk about how scientists found that newly hatched chicks seem to notice when a few things are added or taken away. Then play a hide-and-count game with beans.",
+     "ref": "a2"
+    },
+    {
+     "kind": "think",
+     "title": "Is adding two always +2?",
+     "mins": 5,
+     "do": "Ask 'What happens if we add two and then take two?' Try on the number line from 5. Ask 'Where do we land?' (5). Say 'Adding and taking away are opposites; one undoes the other.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 13.5)",
+    "the floor number line",
+    "10 beans and a cup"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Ordering numbers",
+   "goal": "Put numbers in order from smallest to largest.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Biggest first",
+     "mins": 5,
+     "do": "Write three numbers on cards, such as 7, 3 and 9. Ask your child to put them from the smallest to the largest. Ask 'How do you know 9 is the biggest?' Good answer: 'It comes later when we count.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 14.1",
+     "mins": 10,
+     "do": "Open the book at Core activity 14.1 Ordering numbers. Find the pages whose footer says '14.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use cards for each number. Let your child move them around until they are in order and say the order aloud."
+    },
+    {
+     "kind": "act",
+     "title": "Order the family",
+     "mins": 5,
+     "do": "Ask your child to line up members of the family from the youngest to the oldest, then from the tallest to the shortest. Ask 'Is the oldest person also the tallest? Why not always?' Say 'Different orders for different questions.'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 10,
+     "do": "Do Worksheet 2 (stretch). Ask your child to explain at least two answers.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "the book (Core activity 14.1)",
+    "number cards",
+    "pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Combinations",
+   "goal": "Find all the different ways to combine things or make a total.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Two tops, three bottoms",
+     "mins": 5,
+     "do": "Draw 2 shirts and 3 skirts or shorts on paper. Ask 'How many different outfits can we make?' Let your child try. Say 'We list every combination, one by one.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 14.2",
+     "mins": 10,
+     "do": "Open the book at Core activity 14.2 Combinations. Find the pages whose footer says '14.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to list the ways and tick them off, so that none is missed or repeated."
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment: how many outfits?",
+     "mins": 12,
+     "do": "Do Experiment e2. Cut out pictures of tops and bottoms and find every outfit.",
+     "ref": "e2"
+    },
+    {
+     "kind": "think",
+     "title": "Is there a pattern?",
+     "mins": 3,
+     "do": "Ask 'If we add another top, how many more outfits?' (3 more). Ask 'Why?' (each new top goes with all 3 bottoms)."
+    }
+   ],
+   "need": [
+    "the book (Core activity 14.2)",
+    "paper, scissors and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Practise and play",
+   "goal": "Practise adding, taking away and order with games.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Number story",
+     "mins": 5,
+     "do": "Make up a number story with your child, such as 'There were 8 birds on the wire; 3 flew away; 2 came back.' Ask 'How many now?' (7). Say it with beans, step by step."
+    },
+    {
+     "kind": "game",
+     "title": "Hop and add game",
+     "mins": 10,
+     "do": "Play on the floor number line with a dice: roll, hop that many to the right and say where you land. The first to reach 10 or more wins. Then play again taking away: start at 10, roll and hop back, and the first to reach 0 wins."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 10,
+     "do": "Do Worksheet 3 (challenge). Ask 'How do you know?' each time.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "talk",
+     "title": "A debt, a number",
+     "mins": 5,
+     "do": "Read Voice v1 in your own words. Ask the question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "a dice",
+    "the floor number line",
+    "pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Review the unit and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask 'What makes 10 with 6? What is 7 and 3? What is 5 and 4? 9 take away 4? Which is bigger, 14 or 12?' Let your child answer with fingers or beans."
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Write down any your child misses and look at them again tomorrow."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 12,
+     "do": "Ask your child to teach a soft toy how to add 6 and 3 on a number line, how to take 3 from 8, and how to find the difference between 4 and 9. Then ask 'Is adding the opposite of taking away? How do you know?' Listen. Ask them to draw their favourite number story from the unit."
+    }
+   ],
+   "need": [
+    "a soft toy",
+    "beans",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Adding and taking away",
+   "day": 3,
+   "sections": [
+    [
+     "A. Adding",
+     [
+      {
+       "t": "fill",
+       "p": "3 and 4 make ____.",
+       "a": [
+        "7"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "6 + 4 = ____",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A plate has 5 laddus. 2 more are put on. How many now?",
+       "opts": [
+        "3",
+        "7",
+        "8",
+        "52"
+       ],
+       "a": 1
+      },
+      {
+       "t": "match",
+       "p": "Match the sums.",
+       "pairs": [
+        [
+         "2 + 2",
+         "4"
+        ],
+        [
+         "5 + 3",
+         "8"
+        ],
+        [
+         "6 + 4",
+         "10"
+        ],
+        [
+         "7 + 2",
+         "9"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Taking away",
+     [
+      {
+       "t": "fill",
+       "p": "8 take away 3 leaves ____.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "There are 9 mangoes and 4 are eaten. How many are left?",
+       "opts": [
+        "4",
+        "5",
+        "6",
+        "13"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "10 take away 6 is ____.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "draw",
+       "p": "Draw 7 dots. Cross out 3. How many are left?"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Number lines and order",
+   "day": 6,
+   "sections": [
+    [
+     "A. Number line",
+     [
+      {
+       "t": "mcq",
+       "p": "Start at 5 and hop 3 forwards. Where do you land?",
+       "opts": [
+        "2",
+        "7",
+        "8",
+        "9"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Start at 9 and hop 4 back. Where do you land?",
+       "opts": [
+        "13",
+        "6",
+        "5",
+        "4"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "The difference between 3 and 8 is ____.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The difference between 6 and 9 is ____.",
+       "a": [
+        "3"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Order",
+     [
+      {
+       "t": "fill",
+       "p": "Smallest first: 8, 2, 5 becomes ____, ____, ____.",
+       "a": [
+        "2",
+        "5",
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the biggest?",
+       "opts": [
+        "12",
+        "17",
+        "14",
+        "9"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort the numbers into 'less than 10' and '10 or more'.",
+       "items": [
+        "4",
+        "12",
+        "9",
+        "15",
+        "10",
+        "7"
+       ],
+       "cats": [
+        "less than 10",
+        "10 or more"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Say how you would put your family in order by age.",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Think and combine",
+   "day": 8,
+   "sections": [
+    [
+     "A. Think",
+     [
+      {
+       "t": "mcq",
+       "p": "Which sum is NOT the same as 6 + 3?",
+       "opts": [
+        "3 + 6",
+        "9 + 0",
+        "5 + 4",
+        "2 + 6"
+       ],
+       "a": 3
+      },
+      {
+       "t": "fill",
+       "p": "7 + 3 = 10, so 7 + 4 = ____.",
+       "a": [
+        "11"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Sana has 4 stickers. Ravi has 9. Ravi has ____ more.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Add 2 and then take away 2 from 6. You get:",
+       "opts": [
+        "4",
+        "6",
+        "8",
+        "2"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Combinations",
+     [
+      {
+       "t": "mcq",
+       "p": "A shop has 2 kinds of dosa and 2 kinds of chutney. How many different pairs?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": 2
+      },
+      {
+       "t": "table",
+       "p": "Write all the outfits with 2 tops and 2 bottoms.",
+       "cols": [
+        "Top",
+        "Bottom"
+       ],
+       "rows": 4
+      },
+      {
+       "t": "write",
+       "p": "Why does adding 2 and then taking away 2 take us back to where we began?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The floor number line",
+   "day": 4,
+   "question": "How can hops show how far apart two numbers are?",
+   "need": [
+    "chalk, tape or 11 paper squares",
+    "a pencil and paper"
+   ],
+   "steps": [
+    "Write 0 to 10 on the squares and lay them in a line.",
+    "Stand on 3. Hop to 7 and count the hops.",
+    "Stand on 8 and hop back to 2. Count.",
+    "Try five more pairs and record each in a small table."
+   ],
+   "predict": "Ask: 'How many hops from 3 to 7?' Write the guess.",
+   "observe": "The number of hops is the difference. It is the same going up or down between the same two numbers.",
+   "why": "The difference between two numbers is how far apart they are on the line. Counting hops forwards or backwards gives the same number.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "How many outfits?",
+   "day": 7,
+   "question": "How can we find every combination without missing any?",
+   "need": [
+    "paper and pencil",
+    "scissors",
+    "coloured pens"
+   ],
+   "steps": [
+    "Draw and cut out 2 tops and 3 bottoms.",
+    "Put one top with each bottom in turn and draw the outfit.",
+    "Write how many outfits you made.",
+    "Add a third top and find the new total."
+   ],
+   "predict": "Ask: 'How many outfits do you think there are with 2 tops and 3 bottoms?'",
+   "observe": "With 2 tops and 3 bottoms there are 6 outfits. With 3 tops and 3 bottoms there are 9.",
+   "why": "Each top goes with every bottom. We find every combination by working in order, one top at a time, so none is missed or repeated.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: runs in cricket",
+   "day": 2,
+   "mins": 10,
+   "need": [
+    "a soft ball and bat or a rolled newspaper",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Take turns hitting. Count the runs for each ball (0 to 4).",
+    "Write each score and add it to the total on a number line.",
+    "After six balls, say the total.",
+    "Who scored more? What is the difference?"
+   ],
+   "outcome": "A scorecard and a child who has added runs on a number line."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: chicks and counting",
+   "day": 5,
+   "mins": 10,
+   "need": [
+    "10 beans",
+    "a cup",
+    "paper"
+   ],
+   "steps": [
+    "Say that scientists found that newly hatched chicks seem to notice when a few objects are added or taken away. They are not sure how much the chicks understand.",
+    "Put 4 beans in view, then hide 1 under a cup. Ask 'How many are under the cup?'",
+    "Do with 5 beans and 2 hidden.",
+    "Ask: 'Do you think a chick does this with numbers?'"
+   ],
+   "outcome": "A hide-and-count game and a child who has wondered about other beings and numbers."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Brahmagupta (born 598 CE), India",
+   "idea": "Brahmagupta lived in Rajasthan and wrote a book in 628 CE. In it he treated a debt as a number that is less than zero, and gave rules for adding and taking away such numbers.",
+   "then": "Many mathematicians elsewhere did not accept numbers below zero for hundreds of years.",
+   "now": "Numbers below zero are called negative numbers. We use them for temperatures below zero and for money owed. Brahmagupta's rules for adding and subtracting them are still used.",
+   "status": "accepted",
+   "ask": "If you owe your friend 2 laddus, can that be a number? What would taking away more than you have mean?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "What goes with 7 to make 10?",
+   "a": "3."
+  },
+  {
+   "q": "What is 5 and 4?",
+   "a": "9."
+  },
+  {
+   "q": "What is 9 take away 4?",
+   "a": "5."
+  },
+  {
+   "q": "What is the difference between 3 and 8?",
+   "a": "5."
+  },
+  {
+   "q": "Is 3 + 4 the same as 4 + 3?",
+   "a": "Yes, we can add in any order."
+  },
+  {
+   "q": "Put in order: 8, 2, 5.",
+   "a": "2, 5, 8."
+  },
+  {
+   "q": "How many outfits with 2 tops and 3 bottoms?",
+   "a": "6."
+  }
+ ]
+}

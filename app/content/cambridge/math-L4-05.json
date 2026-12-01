@@ -1,0 +1,796 @@
+{
+  "key": "cambridge|math|4|5",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 5,
+  "title": "Unit 2B: Angles and turning, Position and direction, Shapes and symmetry",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2B core activities 12.1 to 14.2 (pages 58-71). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child turns, measures angles with a clock and a rope, and learns to say where things are on a grid and with compass points. Then they look for lines of symmetry in kolam and butterflies, sort flat shapes, and count faces, edges and vertices to find a number that never changes. Throughout they ask what people chose (360 degrees, across then up) and what is true whatever we choose.",
+  "goals": [
+    "By the end your child can say that a quarter, half and full turn are 90, 180 and 360 degrees.",
+    "By the end your child can tell acute, right and obtuse angles apart.",
+    "By the end your child can give a position as two numbers and use the eight compass points.",
+    "By the end your child can find lines of symmetry in shapes and designs.",
+    "By the end your child can name common flat and solid shapes and say what makes them different."
+  ],
+  "words": [
+    [
+      "angle",
+      "the amount of turning between two lines that meet"
+    ],
+    [
+      "degree",
+      "a unit for measuring angles; a full turn is 360 degrees"
+    ],
+    [
+      "acute",
+      "an angle smaller than a right angle"
+    ],
+    [
+      "obtuse",
+      "an angle bigger than a right angle and smaller than a straight line"
+    ],
+    [
+      "clockwise",
+      "the way a clock's hands turn"
+    ],
+    [
+      "symmetry",
+      "when one half of a shape is the mirror picture of the other"
+    ],
+    [
+      "vertex",
+      "a corner where edges meet"
+    ],
+    [
+      "net",
+      "a flat shape that folds into a solid"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Turning and angles",
+      "goal": "Start from turning our own bodies and doors, and name quarter, half and full turns (Core activity 12.1 Angles and turning).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Turn like a top",
+          "mins": 8,
+          "do": "Ask your child to stand and face the window. Say 'Turn a quarter of the way round to the right.' Then 'a half turn', then 'a full turn'. Ask 'Where did you face after each one?' Let them notice the full turn brings them back to the start. Say 'An angle is how much something turns.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make an angle mover (Activity a1)",
+          "mins": 20,
+          "do": "Do Activity a1. Fasten two paper strips with a paper fastener or a paper clip to make a hinge. Open and close it. Ask 'When is it a right angle?' (When it matches the corner of a book: a quarter turn.) Open it wider than that: obtuse. Narrower: acute. Fully open into a straight line: a half turn. Look around the house for each kind of angle and write the list.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Degrees",
+          "mins": 17,
+          "do": "Follow the book's pages for 'Core activity 12.1 Angles and turning' (the unit starts on page 58). Say that we measure turning in degrees: a full turn is 360 degrees, a half turn 180, a quarter turn 90. Ask 'Why 360?' Say honestly that people chose it; one likely reason is the Babylonians, who counted in 60s. Some people chose 400 parts in a full turn instead (called gradians). Ask 'Does the choice change the turning itself?' (No, only the numbers we use.)"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71 (follow Core activity 12.1)",
+        "paper strips, a paper fastener or paper clip",
+        "a book with a square corner",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut four paper strips about 15 cm long",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Measuring and building angles",
+      "goal": "Compare angles with a right angle and see a right angle made with rope (Experiment e1).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Clock-hand angles",
+          "mins": 12,
+          "do": "Use a real clock or draw one. Ask 'How many degrees does the minute hand turn in 15 minutes?' (90.) 'In 30 minutes?' (180.) 'What is the angle between the hands at 3 o'clock?' (90.) 'At 1 o'clock?' (30; 360 / 12.) 'At 4 o'clock?' (120, obtuse.) If your child has a protractor, use it to check 1 o'clock; if not, use the angle mover. Good answers say how many twelfths of a turn."
+        },
+        {
+          "kind": "exp",
+          "title": "Does a rope make a right angle? (Experiment e1)",
+          "mins": 18,
+          "do": "Do Experiment e1. Tie 12 equal gaps in a string; make a triangle with sides of 3, 4 and 5 gaps. Predict first: is the corner between the 3 and 4 sides a right angle? Check with a book corner. Say that builders used this method for thousands of years.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Builders' ropes in India (Voice v1)",
+          "mins": 15,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Say that this is a real written source, not a story. Ask 'Why would priests building an altar need an exact right angle?' (So the sides are straight and the shape matches the plan.)",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71",
+        "a long string, 12 knots or marks, a ruler",
+        "a book with a square corner",
+        "a clock"
+      ],
+      "prep": [
+        {
+          "task": "Mark a string with 12 equal gaps using a marker",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Where am I? Position and direction",
+      "goal": "Say where things are using compass points and grid squares (Core activity 12.2 Position and direction).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Compass at home",
+          "mins": 8,
+          "do": "Find north in your home (use a compass or phone). Ask your child to point north, east, south and west. Say 'North-east is between north and east.' Ask 'What is opposite north?' (South.) 'What is opposite east?' (West.)"
+        },
+        {
+          "kind": "do",
+          "title": "Grid map",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 12.2 Position and direction'. Draw a 6 by 6 grid with numbers across the bottom and up the side. Mark a house at (2, 3): say 'Across 2, up 3'. Always go across first, then up; it is a rule people agreed. Ask your child to place a school at (5, 1) and a temple at (1, 5). Ask 'How would you walk from the house to the school?' (3 across and 2 down, with the directions east and south.)"
+        },
+        {
+          "kind": "act",
+          "title": "Treasure map (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2. Hide a toy. Draw a map with a grid and give your child written clues: 'Start at (1, 1), go 4 east, 3 north.' Then swap and let your child hide and write clues for you. Check the position with the grid.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71 (Core activity 12.2)",
+        "squared paper or a drawn grid",
+        "a compass or phone compass",
+        "a small toy"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Routes and turns",
+      "goal": "Give directions using turns and distances, and check with the first worksheet.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Human robot",
+          "mins": 20,
+          "do": "Your child is the robot: they can only move forward some steps and turn a quarter or half turn left or right. Give a route such as 'forward 3, turn right, forward 2, turn left, forward 4'. Then your child writes a route to the fridge and you follow it exactly. Ask 'What happens if you say turn left but I face the other way?' Say that left and right depend on which way you face, but north does not. Introduce clockwise and anticlockwise (like clock hands, and the other way)."
+        },
+        {
+          "kind": "talk",
+          "title": "Which turn is which?",
+          "mins": 10,
+          "do": "Say: you face east and turn a quarter turn clockwise. Where do you face? (South.) A half turn from north? (South.) A three-quarter turn clockwise from north? (West.) Draw each on a small compass drawing. If stuck, stand up and do it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Do Worksheet 1 together. Read each item aloud. Let your child use the angle mover and a compass drawing. Ask them to say the reason for the sorting items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71",
+        "paper and pencil",
+        "your angle mover",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Mirror, fold and kolam: symmetry",
+      "goal": "Find lines of symmetry in shapes and make a symmetrical design (Core activity 13.1 Shapes and symmetry).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fold the paper",
+          "mins": 8,
+          "do": "Fold a sheet of paper in half and cut a shape from the folded edge, then open it. Ask 'What do you notice?' (The two halves match exactly.) Say 'The fold is a line of symmetry: one half is the mirror picture of the other.'"
+        },
+        {
+          "kind": "act",
+          "title": "Kolam symmetry (Activity a3)",
+          "mins": 22,
+          "do": "Do Activity a3. Make a dot grid (pulli) and draw a simple kolam with a line of symmetry. Ask 'Where could I put a mirror so the design looks the same?' Mark all the lines of symmetry. Follow the book's pages for 'Core activity 13.1 Shapes and symmetry'. Say that kolam designs are drawn by women in southern homes every morning, and that many use mirror and turning symmetry exactly.",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "How many lines?",
+          "mins": 15,
+          "do": "Ask 'How many lines of symmetry does a square have?' (4.) 'A rectangle that is not a square?' (2.) 'An equilateral triangle?' (3.) 'The letter F?' (None.) 'A butterfly's body from the front?' (1.) Say that butterflies have a mirror pattern of two wings. Not perfectly; real wings are not exactly equal. Ask 'Is anything in nature perfectly symmetrical?' There is no single answer."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71 (Core activity 13.1)",
+        "paper, scissors",
+        "dot paper or a dot grid drawn with a ruler",
+        "pencil, a small mirror if you have one"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Flat shapes: triangles, quadrilaterals and honeycomb",
+      "goal": "Sort and name 2D shapes by their sides, angles and symmetry (Core activity 14.1 2D shapes).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Triangles and four-sided shapes",
+          "mins": 20,
+          "do": "Follow the book's pages for 'Core activity 14.1 2D shapes'. Cut out or draw: an equilateral triangle (3 equal sides), isosceles (2 equal sides), scalene (no equal sides), and a right-angled triangle. Then a square, rectangle, rhombus (4 equal sides, not necessarily right angles), parallelogram, trapezium and kite. Ask for each one 'How many sides? Any right angles? Any equal sides? Any lines of symmetry?' Good answers for the rhombus: 4 equal sides, opposite angles equal, 2 lines of symmetry. Say 'A square is a special rectangle and a special rhombus.' Names are rules people chose."
+        },
+        {
+          "kind": "act",
+          "title": "Which shapes tile the floor? Honeycomb (Activity a4)",
+          "mins": 15,
+          "do": "Do Activity a4. Cut out many copies of squares, equilateral triangles and regular hexagons of the same side. Try to cover a sheet without gaps. Say that honeybees make their cells nearly hexagons, and that in 1999 Thomas Hales proved that hexagons divide a flat area into equal cells with the shortest wall. How the bees make the shape is still discussed by scientists.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Regular and irregular",
+          "mins": 10,
+          "do": "Ask 'What does regular mean?' (All sides equal and all angles equal.) Is a rectangle regular? (No: the sides are not all equal.) Is a square? (Yes.) Ask your child to find one regular and one irregular shape in the room."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71 (Core activity 14.1)",
+        "paper, scissors, ruler",
+        "a pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Solid shapes",
+      "goal": "Name 3D shapes, count faces, edges and vertices and see nets (Core activity 14.2 3D shapes).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Kitchen solids",
+          "mins": 8,
+          "do": "Collect five things: a tin (cylinder), a matchbox (cuboid), a dice (cube), an orange (sphere), a party hat or cone cup. Ask 'Which have flat faces? Which roll?' Say 'We sort solids by their faces, edges and vertices.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Faces, edges and vertices (Experiment e2)",
+          "mins": 22,
+          "do": "Do Experiment e2 and follow the book's pages for 'Core activity 14.2 3D shapes'. Build with straws and clay a cube, a cuboid, a triangular prism and a square-based pyramid. Count F, E and V and fill the table. Ask 'Add F and V and take away E. What do you see?' (Always 2.) Say this was noticed by Euler, and works for solids with flat faces and no holes.",
+          "ref": "e2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2 together. For the nets item, ask your child to open a real box.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 58 to 71 (Core activity 14.2)",
+        "straws, clay or plasticine",
+        "a tin, a matchbox, a die, an orange, a paper cone",
+        "an empty box",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and check",
+      "goal": "Review angles, position, symmetry and shapes, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. Ask 'How do you know?' for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud. Note which ideas need another look (clockwise turns and solid-shape counting are the most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you how to find a line of symmetry, or how to give directions on a grid. Then ask: 'What did people choose in this unit, and what is true whatever we choose?' (We chose 360 degrees and the order across then up; but the corner of a square is a quarter turn whichever number we give it.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Angles, directions and positions",
+      "day": 4,
+      "sections": [
+        [
+          "A. Angles",
+          [
+            {
+              "t": "sort",
+              "p": "Sort the angle between the clock hands.",
+              "items": [
+                "1 o'clock",
+                "2 o'clock",
+                "3 o'clock",
+                "4 o'clock",
+                "5 o'clock",
+                "corner of a page"
+              ],
+              "cats": [
+                "Acute (smaller than a right angle)",
+                "Right angle",
+                "Obtuse (bigger than a right angle, smaller than a straight line)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A full turn is ____ degrees.",
+              "a": [
+                "360"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter turn is ____ degrees.",
+              "a": [
+                "90"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You face north and make a quarter turn clockwise. You now face...",
+              "opts": [
+                "north",
+                "east",
+                "south",
+                "west"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Position and direction",
+          [
+            {
+              "t": "fill",
+              "p": "Start at (2, 3). Move 4 squares right. You are at (____, ____).",
+              "a": [
+                "6",
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You face east and make a half turn. You face...",
+              "opts": [
+                "north",
+                "south",
+                "west"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match.",
+              "pairs": [
+                [
+                  "opposite of north",
+                  "south"
+                ],
+                [
+                  "opposite of east",
+                  "west"
+                ],
+                [
+                  "opposite of north-east",
+                  "south-west"
+                ],
+                [
+                  "one quarter turn clockwise from south",
+                  "west"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Why do we need both a direction word and a number of steps to give someone directions?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Symmetry, flat and solid shapes",
+      "day": 7,
+      "sections": [
+        [
+          "A. Symmetry",
+          [
+            {
+              "t": "fill",
+              "p": "A square has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An equilateral triangle has ____ lines of symmetry.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The capital letter A has ____ line(s) of symmetry.",
+              "a": [
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Flat shapes",
+          [
+            {
+              "t": "sort",
+              "p": "Which shapes always have a right angle?",
+              "items": [
+                "square",
+                "rectangle",
+                "equilateral triangle",
+                "right-angled triangle",
+                "rhombus that is not a square",
+                "regular hexagon"
+              ],
+              "cats": [
+                "Has a right angle",
+                "No right angle"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which shape always has four equal sides?",
+              "opts": [
+                "rectangle",
+                "rhombus",
+                "kite",
+                "trapezium"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Solid shapes",
+          [
+            {
+              "t": "fill",
+              "p": "A cube has ____ faces, ____ edges and ____ vertices.",
+              "a": [
+                "6",
+                "12",
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square-based pyramid has ____ faces and ____ edges.",
+              "a": [
+                "5",
+                "8"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the solid to its flat net.",
+              "pairs": [
+                [
+                  "cylinder",
+                  "2 circles and 1 rectangle"
+                ],
+                [
+                  "triangular prism",
+                  "2 triangles and 3 rectangles"
+                ],
+                [
+                  "square-based pyramid",
+                  "1 square and 4 triangles"
+                ],
+                [
+                  "cuboid",
+                  "6 rectangles"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Turning, shapes and puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Turning",
+          [
+            {
+              "t": "fill",
+              "p": "You face north and turn 270 degrees clockwise. You face ____.",
+              "a": [
+                "west",
+                "West"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The minute hand turns ____ degrees in 20 minutes.",
+              "a": [
+                "120"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The hour hand turns ____ degrees in 1 hour.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A solid has 6 faces and 8 vertices. Using F + V - E = 2, how many edges?",
+              "opts": [
+                "10",
+                "12",
+                "14"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Which shape has 2 lines of symmetry but is not a square?",
+              "opts": [
+                "rectangle that is not a square",
+                "kite",
+                "right-angled triangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "I have 5 faces and 9 edges. I am a ____ prism.",
+              "a": [
+                "triangular",
+                "triangle"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a design with exactly one line of symmetry (a kolam, a leaf or a butterfly) and mark the line."
+            },
+            {
+              "t": "write",
+              "p": "Can a triangle drawn on a flat page have two right angles? Use the corner of a book to explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "On a globe, draw a triangle from the North Pole down to the equator, along the equator a quarter of the way round, and back to the pole. Its three angles are all right angles. Why is that surprising?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The 3-4-5 rope",
+      "day": 2,
+      "question": "Does a triangle with sides 3, 4 and 5 equal gaps make a right angle?",
+      "need": [
+        "a long string with 12 equal gaps marked",
+        "a book with a square corner",
+        "pencil"
+      ],
+      "steps": [
+        "Make a loop of string with 12 gaps, tying the ends together.",
+        "Hold it at the 0 knot, the 3rd, and the 7th gap so the sides are 3, 4 and 5 gaps.",
+        "Pull it tight and lay it on the table to make a triangle.",
+        "Place the corner of the book at the corner between the 3-side and the 4-side.",
+        "Try a triangle with 4, 4 and 4 gaps, and check the angle."
+      ],
+      "predict": "Ask your child to guess first whether the corner will be a right angle, and why.",
+      "observe": "The corner between the 3 and 4 sides fits the book corner; the 4, 4, 4 triangle does not.",
+      "why": "Sides of 3, 4 and 5 make a triangle with a right angle because 3 x 3 + 4 x 4 = 5 x 5, which is the Pythagoras rule. Try other sets such as 5, 12, 13 only after this one works.",
+      "safety": "",
+      "time": "25 min"
+    },
+    {
+      "id": "e2",
+      "title": "Faces, edges and vertices",
+      "day": 7,
+      "question": "Is there a pattern in the counts of faces, edges and vertices of a solid?",
+      "need": [
+        "straws or sticks",
+        "clay or plasticine",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Build a cube with 12 straws and 8 clay balls.",
+        "Count faces, edges and vertices (corners) and write them.",
+        "Build a cuboid, a triangular prism and a square-based pyramid.",
+        "Record in a table: shape, F, V, E.",
+        "Work out F + V - E for each."
+      ],
+      "predict": "Ask your child to predict whether any pattern exists before counting.",
+      "observe": "F + V - E = 2 for each.",
+      "why": "Solids with flat faces and no holes always give 2. This was noticed by Euler in the 1750s. A ring-shaped solid does not follow it, so the rule belongs to a certain kind of shape.",
+      "safety": "",
+      "time": "25 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "The angle mover",
+      "day": 1,
+      "mins": 20,
+      "need": [
+        "2 paper strips",
+        "paper fastener or clip",
+        "pencil"
+      ],
+      "steps": [
+        "Make a hinge from two strips.",
+        "Open it to a right angle by matching a book corner.",
+        "Make an angle smaller than that (acute) and larger (obtuse).",
+        "Find five angles at home and note each as acute, right or obtuse."
+      ],
+      "outcome": "An angle mover and a list of home angles. (Maths in life: doors, laptop lids, scissors.)"
+    },
+    {
+      "id": "a2",
+      "title": "Treasure map",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "squared paper",
+        "a small toy",
+        "pencil"
+      ],
+      "steps": [
+        "Draw a 6 by 6 grid with numbers.",
+        "Hide the toy at a secret square and write clues using across and up, and compass directions.",
+        "Swap roles; check the answer on the grid."
+      ],
+      "outcome": "A grid map and clues written with coordinates and compass points."
+    },
+    {
+      "id": "a3",
+      "title": "Kolam symmetry",
+      "day": 5,
+      "mins": 22,
+      "need": [
+        "dot paper or a dot grid",
+        "pencil, eraser",
+        "a small mirror"
+      ],
+      "steps": [
+        "Make a 5 by 5 grid of dots (pulli).",
+        "Draw a kolam loop around the dots with a vertical line of symmetry.",
+        "Check by placing a mirror along the line.",
+        "Find all other lines of symmetry (if any)."
+      ],
+      "outcome": "A kolam design and a note of its lines of symmetry. (Maths in life: a daily home art.)"
+    },
+    {
+      "id": "a4",
+      "title": "Tiles and the honeycomb",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "cut-out squares, triangles and hexagons of the same side",
+        "paper"
+      ],
+      "steps": [
+        "Try to cover a sheet with only squares. Does it work without gaps?",
+        "Try only triangles.",
+        "Try only regular hexagons.",
+        "Try regular pentagons and see the gaps.",
+        "Say which shapes tile a floor."
+      ],
+      "outcome": "The discovery that squares, triangles and hexagons tile a flat sheet, and regular pentagons do not. (Everyone does maths: bees' nearly hexagonal cells.)"
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Sulba Sutras, India (composed between about 800 and 500 BCE; the dates are uncertain)",
+      "idea": "Priests building fire altars used ropes to make right angles and exact shapes. The Baudhayana Sulba Sutra states a rule equal to the Pythagoras rule and lists sets of whole numbers such as 3, 4, 5 and 5, 12, 13.",
+      "then": "Mathematicians in many cultures found the same rule independently, for example in Babylon and China.",
+      "now": "Historians accept that the rule was known in India long before Pythagoras; the exact dates and how it was found are still debated.",
+      "status": "accepted",
+      "ask": "If you had only a rope and some pegs, how would you make a right angle in a field?",
+      "day": 2
+    }
+  ],
+  "check": [
+    {
+      "q": "How many degrees in a quarter, a half and a full turn?",
+      "a": "90, 180 and 360."
+    },
+    {
+      "q": "What is the difference between an acute and an obtuse angle?",
+      "a": "Acute is smaller than a right angle; obtuse is bigger than a right angle and smaller than a straight line."
+    },
+    {
+      "q": "How do you say where (3, 2) is on a map?",
+      "a": "3 across and 2 up."
+    },
+    {
+      "q": "How many lines of symmetry does a rectangle (not a square) have?",
+      "a": "Two."
+    },
+    {
+      "q": "Why is a square a special rectangle?",
+      "a": "It has four right angles like every rectangle, and its sides are also all equal."
+    },
+    {
+      "q": "How many faces, edges and vertices does a cube have?",
+      "a": "6, 12 and 8; and 6 + 8 - 12 = 2."
+    },
+    {
+      "q": "Why do hexagons help bees?",
+      "a": "They fill a flat area without gaps and use the shortest wall around equal cells."
+    }
+  ]
+}

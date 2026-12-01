@@ -1,0 +1,775 @@
+{
+ "key": "cambridge|math|3|3",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 3,
+ "n": 3,
+ "title": "Dollars and cents, Clock times, Time to grow",
+ "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 1C core activities 9.1 to 11.2 (pages 34-43). The book is a scan: the plan follows its core activity titles.",
+ "summary": "Your child works with rupees and paise (the book's dollars and cents, same idea), reads clock times to five minutes, uses a.m. and p.m., measures time in days and weeks, and grows moong sprouts while measuring, tabulating and graphing their growth. They meet fast-growing bamboo and Jagadish Chandra Bose's instrument for measuring growth.",
+ "goals": [
+  "By the end your child can say that 100 paise make a rupee and write amounts in rupees and paise.",
+  "By the end your child can add and take away amounts of money with paise.",
+  "By the end your child can read and set clock times to five minutes and use a.m. and p.m.",
+  "By the end your child can measure in days and weeks and record and graph growth over time."
+ ],
+ "words": [
+  [
+   "paise",
+   "small money: 100 paise make one rupee"
+  ],
+  [
+   "decimal point",
+   "the dot that separates rupees from paise"
+  ],
+  [
+   "quarter past",
+   "15 minutes after the hour"
+  ],
+  [
+   "quarter to",
+   "15 minutes before the next hour"
+  ],
+  [
+   "a.m. and p.m.",
+   "before noon and after noon"
+  ],
+  [
+   "week",
+   "7 days"
+  ],
+  [
+   "harvest",
+   "to gather what has grown"
+  ],
+  [
+   "growth table",
+   "a table that records measurements over time"
+  ]
+ ],
+ "day_mins": 40,
+ "days": [
+  {
+   "n": 1,
+   "title": "Rupees and paise (core activity 9.1)",
+   "goal": "See that one rupee is 100 paise and write amounts with a point.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count the coins",
+     "mins": 5,
+     "do": "Pour out the coins you have (₹1, ₹2, ₹5, ₹10 and any old 50 paise or 25 paise coins if you have them). Ask your child to count the rupees. Ask 'How many ₹1 coins make ₹5?' (5.) Ask 'What is smaller than a rupee?' Listen for 'paise'."
+    },
+    {
+     "kind": "do",
+     "title": "Paise and rupees",
+     "mins": 12,
+     "do": "Say that 100 paise make one rupee, so 50 paise is half a rupee. Write on paper: ₹1 = 100 paise; ₹2 = 200 paise; ₹3.50 = 3 rupees and 50 paise = 350 paise. Ask 'How many paise in ₹4?' (400.) Say 'The point (dot) separates rupees from paise.' Mention that the book may use dollars and cents: the idea is exactly the same, because 100 cents make one dollar. Today the smallest everyday coin is ₹1, but price tags and bills still show paise."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 9.1 in the book",
+     "mins": 13,
+     "do": "Open the book to 'Core activity 9.1 Dollars and cents' (the unit's pages are 34 to 43; follow the book's pages). Read the instructions aloud. Your child writes the amounts shown, adds them, and changes between cents and dollars; tell them to read it as paise and rupees if they like. Ask 'How do you know 250 paise is ₹2.50?' Good answer: '200 paise is ₹2 and 50 more paise.'"
+    },
+    {
+     "kind": "act",
+     "title": "Play shop with paise",
+     "mins": 10,
+     "do": "Do Activity a1. Make price tags of ₹1.50, ₹2.25, ₹3.75 and ₹4.50. Ask your child to say each price in rupees and paise. Then ask 'What do two of these cost together?' (for example ₹1.50 + ₹2.25 = ₹3.75). Use paper money if you like.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "coins",
+    "price tags",
+    "paper and pencil",
+    "Textbook pages 34 to 43"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Adding amounts of money and planting the seeds",
+   "goal": "Add and subtract amounts with paise and start a growing experiment.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Spot the tens",
+     "mins": 5,
+     "do": "Ask 'What is ₹2.50 plus ₹2.50?' (₹5.) 'What is ₹1 minus 25 paise?' (75 paise.) Ask 'How did you do it?' Good answer: 'Two halves make a whole' or '100 − 25 = 75.'"
+    },
+    {
+     "kind": "do",
+     "title": "Add and take away money",
+     "mins": 13,
+     "do": "On paper write: ₹3.40 + ₹2.30. Add the rupees (3 + 2 = 5) and the paise (40 + 30 = 70): ₹5.70. Try ₹1.75 + ₹1.50 (paise 75 + 50 = 125, which is 1 rupee and 25 paise, so 2 + 1 = 3 rupees and 25 paise: ₹3.25; show carrying). Take away: ₹5.00 − ₹1.80 = ₹3.20 (change from ₹5 for a ₹1.80 item). Ask 'How can we check?' Good answer: 'Add back.' Use coins to show."
+    },
+    {
+     "kind": "exp",
+     "title": "Plant the seeds (on to day 8)",
+     "mins": 12,
+     "do": "Do Experiment e1: plant the soaked moong seeds (or methi seeds) in damp cotton or a cup of soil. Measure nothing yet; mark the date. Ask 'How tall do you think the shoots will be in 5 days?' Write the guess. We will measure each day.",
+     "ref": "e1"
+    },
+    {
+     "kind": "review",
+     "title": "Today in one line",
+     "mins": 10,
+     "do": "Ask 'How many paise are in ₹3.75?' (375.) 'What is ₹10 minus ₹4.50?' (₹5.50.) Ask them to make up one money sum and solve it."
+    }
+   ],
+   "need": [
+    "coins",
+    "paper and pencil",
+    "moong or methi seeds soaked overnight",
+    "damp cotton or soil in a cup",
+    "a ruler"
+   ],
+   "prep": [
+    {
+     "task": "Soak a spoon of moong or methi seeds in water",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Clock times (core activity 10.1)",
+   "goal": "Read the time to five minutes on an analogue clock.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Check the seeds",
+     "mins": 5,
+     "do": "Look at the seeds, water them if the cotton is dry. Measure any shoot in centimetres with a ruler and write it down in the table: day 1 and the number. Ask 'What do you see?'"
+    },
+    {
+     "kind": "do",
+     "title": "Clock minutes",
+     "mins": 13,
+     "do": "Take a toy clock. Say 'When the long hand moves from one number to the next, 5 minutes have gone.' Count in fives from 12: 5, 10, 15 ... 60. Set 3:20 (long hand on 4) and say 'twenty past three'. Set 3:45 and say 'quarter to four'. Ask 'Why is it called a quarter?' (A quarter of an hour, 15 minutes.) Set 6:10, 8:35, 11:05 and let your child read each."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 10.1 in the book",
+     "mins": 15,
+     "do": "Turn to 'Core activity 10.1 Clock times'. Read the instructions aloud. Your child reads the clocks and writes the times in words and digits. If the book also shows digital clocks, say 'quarter past 4 is 4:15'. If stuck, use the toy clock to copy the picture."
+    },
+    {
+     "kind": "review",
+     "title": "Daily times",
+     "mins": 7,
+     "do": "Ask 'What time do you wake, eat and sleep?' Let them show each on the clock. Ask 'How long between breakfast and lunch?' and count the hours on the clock."
+    }
+   ],
+   "need": [
+    "a toy clock",
+    "a ruler",
+    "Textbook pages 34 to 43"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Before and after noon",
+   "goal": "Use a.m. and p.m., and see the 24 hours of a day.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Check the seeds",
+     "mins": 5,
+     "do": "Measure the shoots and record in the table. Ask 'How much did they grow since yesterday?' (Subtract.)"
+    },
+    {
+     "kind": "do",
+     "title": "a.m. and p.m.",
+     "mins": 12,
+     "do": "Say 'A day has 24 hours; a clock goes round twice. The hours from midnight to noon are a.m.; from noon to midnight are p.m.' Ask 'Is 7 a.m. morning or evening?' (Morning.) 'And 7 p.m.?' (Evening.) Write the family's day on a timeline: 6 a.m. wake, 1 p.m. lunch, 9 p.m. sleep. Ask 'How many hours from 7 a.m. to 1 p.m.?' (6.)"
+    },
+    {
+     "kind": "talk",
+     "title": "Why do clocks have twelve numbers?",
+     "mins": 8,
+     "do": "Ask 'Why twelve?' Say 'People long ago split the day into 24 hours. Different peoples used different ways.' Do not give a single answer; say that the history is old and we are not sure of all of it. Ask 'What would a clock with 10 numbers be like?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: money and the clock",
+     "mins": 15,
+     "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. Let them use coins and the toy clock. Ask them to explain two answers aloud.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "a toy clock",
+    "a ruler",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Time to grow (core activity 10.2)",
+   "goal": "Measure how long things take in days, weeks and months.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Check the seeds",
+     "mins": 5,
+     "do": "Measure the shoots and write in the table. Ask 'Is it growing the same each day?'"
+    },
+    {
+     "kind": "do",
+     "title": "Days, weeks, months",
+     "mins": 13,
+     "do": "Make a table on paper: 7 days = 1 week; about 4 weeks = about 1 month; 12 months = 1 year. Ask 'How many days in 2 weeks?' (14.) 'How many weeks in 21 days?' (3.) Look at a calendar. Ask 'How long from today to your birthday?' and count together in weeks and days."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 10.2 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 10.2 Time to grow'. Read the instructions aloud. Your child works out how long things take: for example from planting to ripening. Ask 'Which takes longer?' Let them use a calendar. If stuck, count on in weeks."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: fast bamboo",
+     "mins": 10,
+     "do": "Do Activity a2. Tell your child that some kinds of bamboo can grow almost a metre in a single day, the fastest plant growth known. Ask 'How tall would a bamboo be after 3 days at 90 centimetres a day?' (270 cm, which is 2 m 70 cm.) Say 'Most plants grow much more slowly.' Ask 'Which plant do you know that grows slowly?' (A mango tree, for example, takes years to give fruit.)",
+     "ref": "a2"
+    }
+   ],
+   "need": [
+    "a calendar",
+    "a ruler",
+    "paper and pencil",
+    "Textbook pages 34 to 43"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Growing things (core activity 11.1)",
+   "goal": "Measure growing plants and record them in a table.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Check the seeds",
+     "mins": 5,
+     "do": "Measure the shoots and write in the table. Ask 'How tall now? How much more than day 1?'"
+    },
+    {
+     "kind": "do",
+     "title": "Core activity 11.1 in the book",
+     "mins": 15,
+     "do": "Turn to 'Core activity 11.1 Growing things'. Read the instructions aloud. Your child measures, records in a table and compares. Ask 'Who grew the most? How do you know?' Help them read the ruler from zero. If stuck, lay the ruler along the shoot with the 0 at the bottom."
+    },
+    {
+     "kind": "do",
+     "title": "Our growth table",
+     "mins": 10,
+     "do": "Fill in a table with one row for each day: day, height in centimetres. Then ask 'What is the biggest jump between two days?' Circle it. Ask 'Why might it be bigger on some days?' (More water, light or warmth.)"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: time and growing",
+     "mins": 10,
+     "do": "Give your child worksheet ws2 (stretch). Read each question aloud and let them use the table of growth. Ask them to explain one answer aloud.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "the growth table",
+    "a ruler",
+    "Textbook pages 34 to 43"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Growth and harvest (core activity 11.2)",
+   "goal": "Show growth in a graph and decide when something is ready to harvest.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Check the seeds",
+     "mins": 5,
+     "do": "Measure the shoots and write the number. Ask 'How many days has it been? How tall is it?'"
+    },
+    {
+     "kind": "act",
+     "title": "Draw the growth graph",
+     "mins": 15,
+     "do": "Do Activity a3. On squared paper, mark days along the bottom and centimetres up the side. Plot each measurement with a dot and join the dots. Ask 'Where is the line steepest? What does that mean?' (Fast growth that day.) Ask 'What do you think it will look like next week?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 11.2 in the book",
+     "mins": 10,
+     "do": "Turn to 'Core activity 11.2 Growth and harvest'. Read the instructions aloud. Your child decides when something is ready to harvest and records the time. Ask 'How do we know it is ready?' (Size, colour, time.)"
+    },
+    {
+     "kind": "talk",
+     "title": "Jagadish Chandra Bose and growth",
+     "mins": 10,
+     "do": "Do Voice v1. Tell your child how Bose built an instrument to measure how fast plants grow, much too slow for the eye to see. Ask 'How could we notice a plant growing if we only look once a day?' Good answer: 'We measure each day and compare.'",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "squared paper",
+    "a ruler",
+    "the growth table",
+    "Textbook pages 34 to 43"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review, harvest and check",
+   "goal": "Review money, clock times and growth; harvest the sprouts; teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Harvest day",
+     "mins": 8,
+     "do": "Measure the shoots one last time, write the number and say how many days they took to grow. Ask 'How many centimetres in all?' Wash the sprouts and eat them with a little lemon, or add to a salad, if you like. Say 'We harvested after 6 days.'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: puzzles",
+     "mins": 12,
+     "do": "Give your child worksheet ws3 (challenge). Let them work alone, then talk through each answer. If an answer is wrong, ask 'How could we check?' and use the toy clock, coins or the graph.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 12,
+     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 8,
+     "do": "Ask your child to explain to you how to change 350 paise into rupees, how to read a quarter to six, and how to find how much a plant grew in a week. Listen for each step."
+    }
+   ],
+   "need": [
+    "coins",
+    "a toy clock",
+    "the growth graph"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Money and the clock",
+   "day": 4,
+   "sections": [
+    [
+     "A. Rupees and paise",
+     [
+      {
+       "t": "fill",
+       "p": "₹3.50 is ____ paise.",
+       "a": [
+        "350"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "275 paise is ₹____.",
+       "a": [
+        "2.75"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "₹2.25 + ₹1.50 = ₹____",
+       "a": [
+        "3.75"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "You pay ₹5 for a ₹3.40 item. Your change is ₹____.",
+       "a": [
+        "1.60",
+        "1.6"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the most money?",
+       "opts": [
+        "₹1.50",
+        "₹1.05",
+        "₹0.95",
+        "₹1.25"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. The clock",
+     [
+      {
+       "t": "mcq",
+       "p": "The long hand is on 4. The short hand is just past 7. What time is it?",
+       "opts": [
+        "7:04",
+        "7:20",
+        "4:07",
+        "7:40"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Quarter to 9 is:",
+       "opts": [
+        "8:15",
+        "8:45",
+        "9:15",
+        "9:45"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "20 minutes past 5 is written ____ (digital, like 5:20).",
+       "a": [
+        "5:20"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the words to the time.",
+       "pairs": [
+        [
+         "quarter past 2",
+         "2:15"
+        ],
+        [
+         "half past 2",
+         "2:30"
+        ],
+        [
+         "quarter to 3",
+         "2:45"
+        ],
+        [
+         "3 o'clock",
+         "3:00"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Time and growing",
+   "day": 6,
+   "sections": [
+    [
+     "A. Time",
+     [
+      {
+       "t": "fill",
+       "p": "There are ____ days in 3 weeks.",
+       "a": [
+        "21"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A seed takes 14 days to sprout. That is ____ weeks.",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A bean plant grew 6 cm on Monday and is 15 cm on Tuesday. How much did it grow?",
+       "opts": [
+        "6 cm",
+        "9 cm",
+        "15 cm",
+        "21 cm"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Planting on 4 May, harvesting 3 weeks later. Which date is it?",
+       "opts": [
+        "11 May",
+        "18 May",
+        "25 May",
+        "1 June"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "B. Growth table",
+     [
+      {
+       "t": "table",
+       "p": "A plant is measured each day: Mon 2 cm, Tue 4 cm, Wed 7 cm, Thu 11 cm. Fill in how much it grew each day.",
+       "cols": [
+        "Day",
+        "Height (cm)",
+        "Growth since the day before (cm)"
+       ],
+       "rows": 4,
+       "prefill": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "On which day did the plant grow most? (Write the day.) ____",
+       "a": [
+        "Thursday",
+        "thursday"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The total growth from Monday to Thursday is ____ cm.",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why do we measure from the bottom of the ruler (zero) and not from the end?",
+       "lines": 2
+      },
+      {
+       "t": "write",
+       "p": "Why does a growth graph help more than a list of numbers?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Money, time and growth puzzles",
+   "day": 8,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "A banana costs ₹1.75. Two bananas cost ₹____.",
+       "a": [
+        "3.50",
+        "3.5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "You have ₹10. You buy 2 bananas at ₹1.75. You have ₹____ left.",
+       "a": [
+        "6.50",
+        "6.5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A train leaves at 10:25 and the journey takes 35 minutes. When does it arrive?",
+       "opts": [
+        "10:50",
+        "11:00",
+        "11:10",
+        "10:35"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A bamboo grows 90 cm a day. After 2 days it has grown:",
+       "opts": [
+        "90 cm",
+        "180 cm",
+        "270 cm",
+        "18 cm"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Think",
+     [
+      {
+       "t": "mcq",
+       "p": "A seedling was 3 cm on Monday and 3 cm on Tuesday. What could this mean?",
+       "opts": [
+        "It shrank",
+        "It did not grow that day",
+        "It was cut",
+        "Nothing is possible"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "1 hour 15 minutes is ____ minutes.",
+       "a": [
+        "75"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "A friend says '3.5 rupees is 3 rupees and 5 paise'. Is this right? Explain.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A farmer wants to know the best day to harvest. What would you measure and how often?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a clock showing quarter past 6 and write the time under it."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Grow moong sprouts and measure them",
+   "day": 2,
+   "question": "How tall do moong shoots grow each day?",
+   "need": [
+    "a spoon of moong or methi seeds soaked overnight",
+    "damp cotton or soil in a cup",
+    "a ruler in cm",
+    "paper for a growth table"
+   ],
+   "steps": [
+    "Place the soaked seeds on damp cotton or soil in a cup, in a warm place away from direct hot sun.",
+    "Keep the cotton damp, adding a little water each day.",
+    "Each day at the same time measure the tallest shoot with the ruler, and write the day and the height in a table.",
+    "After 5 or 6 days compare, draw the graph, and eat the sprouts."
+   ],
+   "predict": "Ask 'How tall do you think a shoot will be after 5 days?' and write the guess.",
+   "observe": "The shoots grow a little each day. At first they may grow slowly, then faster. Not all grow the same amount.",
+   "why": "A seed holds a tiny plant and food. With water and warmth it swells, a root and shoot come out, and the shoot grows. Measuring each day shows that growth is a change over time, which we can record and graph.",
+   "safety": "Wash sprouts before eating. Do not eat any that smell bad or have mould.",
+   "time": "6 days: 10 minutes to plant and 5 minutes a day to measure"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: play shop with paise",
+   "day": 1,
+   "mins": 10,
+   "need": [
+    "paper price tags",
+    "coins or paper money"
+   ],
+   "steps": [
+    "Write price tags: ₹1.50, ₹2.25, ₹3.75, ₹4.50.",
+    "Your child reads each in rupees and paise.",
+    "Your child adds two prices and pays.",
+    "Swap roles and give change."
+   ],
+   "outcome": "Real practice reading and adding amounts with paise."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: fast-growing bamboo",
+   "day": 5,
+   "mins": 10,
+   "need": [
+    "a calendar",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Say that some kinds of bamboo can grow close to a metre in one day.",
+    "Work out how tall a bamboo grows in 2 days and 3 days at 90 cm a day.",
+    "Compare it with the moong shoot's daily growth.",
+    "Ask which grows faster and by how much."
+   ],
+   "outcome": "A calculation using growth from another living being, and a feel for different rates of growth."
+  },
+  {
+   "id": "a3",
+   "title": "Draw the growth graph",
+   "day": 7,
+   "mins": 15,
+   "need": [
+    "squared paper",
+    "a ruler",
+    "the growth table"
+   ],
+   "steps": [
+    "Draw two lines: days along the bottom, centimetres up the side.",
+    "Plot a dot for each day's height.",
+    "Join the dots with a ruler.",
+    "Write a sentence on what the graph shows."
+   ],
+   "outcome": "A line graph of real growth and one sentence about it."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Jagadish Chandra Bose (1858 to 1937), India",
+   "idea": "Bose was a physicist and plant scientist in Kolkata. In the early 1900s he built a very sensitive instrument, the crescograph, that magnified a plant's tiny movements and growth by thousands of times, so that growth too slow to see could be measured.",
+   "then": "Many scientists at the time were not sure that a plant's tiny movements mattered, and some thought his claims went too far. His instruments were praised as precise.",
+   "now": "Measuring plant growth carefully is now common in plant science. Some of Bose's bigger claims, such as plants having something like nerves, are debated or not supported.",
+   "status": "accepted",
+   "ask": "Why might a tiny change be important even if we cannot see it with our eyes?",
+   "day": 7
+  }
+ ],
+ "check": [
+  {
+   "q": "How many paise make one rupee?",
+   "a": "100."
+  },
+  {
+   "q": "Write 275 paise in rupees.",
+   "a": "₹2.75."
+  },
+  {
+   "q": "What is ₹2.50 plus ₹1.75?",
+   "a": "₹4.25."
+  },
+  {
+   "q": "Show quarter to 4 as a digital time.",
+   "a": "3:45."
+  },
+  {
+   "q": "How many days are in 3 weeks?",
+   "a": "21."
+  },
+  {
+   "q": "A shoot was 4 cm on Monday and 7 cm on Tuesday. How much did it grow?",
+   "a": "3 cm."
+  },
+  {
+   "q": "Why do we measure a plant at the same time each day?",
+   "a": "So the comparison is fair."
+  }
+ ]
+}
