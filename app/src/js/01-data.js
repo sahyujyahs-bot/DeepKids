@@ -21,6 +21,21 @@ const BOARD_BANDS = {
     note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
   },
 };
+// what a board has for a subject: its chapters, and how many have a full day plan or a DeepKids lesson to teach from
+const boardSay = (xs) => {
+  const plans = xs.filter((i) => i.c?.p).length,
+    units = xs.filter((i) => i.c?.units?.length).length;
+  return (
+    `${xs.length} chapters` +
+    (plans === xs.length
+      ? ", each with a full plan"
+      : plans
+        ? ` · ${plans} with full plans`
+        : units
+          ? ` · ${units} with DeepKids lessons`
+          : " · lesson plans coming soon")
+  );
+};
 // the words beside a subject: how much there is to teach from, or that this track has none yet
 const subjState = (board, boards, s) => {
   const bs = boards?.length ? boards : [board],
@@ -29,7 +44,7 @@ const subjState = (board, boards, s) => {
     return [
       board === "combined"
         ? `${units} in-depth units across levels`
-        : `${DATA.items.filter((i) => i.subj === s && bs.includes(i.board)).length} chapters across classes`,
+        : boardSay(DATA.items.filter((i) => i.subj === s && bs.includes(i.board))),
       "full",
     ];
   if (board !== "combined") return [`${bs.map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
