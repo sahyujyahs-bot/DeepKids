@@ -3,7 +3,7 @@
 
 **Summary.** A tap drips once every second, and nobody is using it, so how much water has gone by this time tomorrow? In this lesson you time a drip and work out a day's loss. You learn how rain can be caught on a roof, in a tank, a johad or a stepwell, and how villages and cities plan their water. You find out what boiling and filtering can and cannot remove. Then you ask who the water belongs to, when everyone draws from the same ground and the same river.
 
-**Intro.** *Turn a tap until it only drips. Watch ten drops fall. Each one is tiny. Would the drops of one whole day fill a tumbler, a bucket or a drum?* Make your guess now, and write it down. Today you will measure the answer with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years, and this lesson follows how they did it and how we do it now.
+**Intro.** *Turn a tap until it only drips. Watch ten drops fall. Each one is tiny. Would the drops of one whole day fill a tumbler, a bucket or a drum?* Make your guess now, and write it down. Today you will measure the answer with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years. This lesson follows how they did it and how we do it now.
 
 ## Learning outcomes
 0. I can time a dripping tap, measure what it collects, and work out how much water it loses in a day.
@@ -98,14 +98,14 @@ When water goes down a drain, it still exists. It flows to a sewer, a river and 
 ### A slow drip adds up: timing drops for a minute shows the loss for a day · *defined*
 **Definition:** A rate is how much of something happens in a set time, such as drops per minute or litres per day.
 
-Count the drops from a dripping tap for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure. Catch the drips in a tumbler for ten minutes and measure the water with a tablespoon, which holds 15 millilitres. Multiply by 144, because a day holds 144 lots of ten minutes. For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.
+Count the drops from a dripping tap for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure. Catch the drips in a tumbler for ten minutes and measure the water with a tablespoon, which holds 15 millilitres. Multiply by the number of ten-minute lots in a day, which is 144. For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.
 - e.g. If ten minutes of dripping gives 6 tablespoons, that is 90 millilitres. In a day it is 90 × 144, which is 12,960 millilitres, or about 13 litres.
 - e.g. A tap left dripping for a whole month at that rate loses nearly 400 litres.
 - e.g. A thin steady stream, no thicker than a pencil lead, loses far more than a drip, often a hundred litres or more in a day.
 ### Most lost water is lost where nobody is looking: in pipes under the road · *defined*
 **Definition:** A leak is an unplanned escape of water from a pipe, tank or tap. Water engineers call water that is supplied but never reaches a paying user 'non-revenue water'.
 
-A dripping tap at home can be seen and fixed. A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it. In many Indian cities, by official estimates, about a third or more of the water put into the pipes is lost or cannot be accounted for before it reaches any tap. So a city can run short even when enough water was sent out. Finding leaks is skilled work, and it saves more than most new supply projects.
+A dripping tap at home can be seen and fixed. A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it. By official estimates, in many Indian cities about a third or more of the water put into the pipes is lost or cannot be accounted for. It never reaches a tap. So a city can run short even when enough water was sent out. Finding leaks is skilled work, and it saves more than most new supply projects.
 - e.g. Leak-finders walk the pipeline at night, when the streets are quiet, and listen for the hiss of escaping water with a listening rod.
 - e.g. A water meter on each pipe line lets engineers compare what went in with what came out.
 - e.g. A toilet cistern can leak silently into the bowl. A few drops of food colour in the cistern show it: if colour appears in the bowl without flushing, there is a leak.
@@ -155,7 +155,7 @@ This one fact lets you work out the rain on any roof. Measure the roof's length 
 - e.g. Jaisalmer in the Thar desert gets under 200 millimetres. Even so, a 100 square metre roof receives nearly 20,000 litres.
 - e.g. Mawsynram in Meghalaya gets about 11,800 millimetres, among the highest in the world. Yet nearby hill towns run short in the dry months, because the rain runs straight off the slopes.
 ### Rainwater harvesting catches rain where it falls, to store it or to refill the ground · *defined*
-**Definition:** Rainwater harvesting is collecting rain from roofs or land and either storing it in a tank or leading it into the ground to refill the groundwater, which is called recharge.
+**Definition:** Rainwater harvesting is collecting rain from roofs or land and either storing it in a tank or leading it into the ground. Water led into the ground refills the groundwater, which is called recharge.
 
 A harvesting system has four parts. A catchment, such as a clean roof, receives the rain. Pipes carry it down. A filter of gravel and sand removes leaves and dust. Then the water goes one of two ways. It may fill a covered tank for use in the dry months. Or it may flow into a recharge pit or an old well and soak down to the aquifer. Harvesting helps in several ways at once. It adds to the supply. It raises the water table. It reduces flooding in the street, because less rain runs off. It works with no pump at all, since rain arrives at roof height.
 - e.g. The first rain of the season washes dust and bird droppings off the roof, so a valve lets the first few minutes of flow run away. This is called the first flush.
@@ -164,10 +164,10 @@ A harvesting system has four parts. A catchment, such as a clean roof, receives 
 - **Supporters of storage tanks:** Stored roof water is in your own hands. You know how much you have, and it needs little cleaning for washing and gardening.
 - **Supporters of recharge:** A tank fills in the first big storm and the rest overflows. The ground can take far more, and it shares the water with every well in the area.
 ### Tanks in a chain: South India's eris pass their overflow from one village to the next · *defined*
-**Definition:** A tank, called an eri in Tamil, a kere in Kannada and a cheruvu in Telugu, is a wide, shallow reservoir made by building a curved earth bank across a gentle slope to hold monsoon rain.
+**Definition:** A tank is a wide, shallow reservoir. People make one by building a curved earth bank across a gentle slope, to hold monsoon rain. It is an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.
 
 Much of South India has hard rock below the soil and rain for only a few months. For well over a thousand years, people there have built tanks. An earth bank, the bund, holds the water. A sluice in the bund lets measured water out to the fields. A stone overflow wall, called a kalingu in Tamil, lets surplus water out when the tank is full. That surplus runs down a channel into the next tank lower down. So tanks form chains of ten, twenty or more. Water that seeps from each tank refills the wells around it.
-- e.g. Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee whose duty was to look after the tank and remove its silt each year.
+- e.g. Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank and remove the silt each year.
 - e.g. Silt dug from the tank bed in summer was spread on fields as manure, so the tank and the soil were kept up by one job.
 - e.g. In many Tamil villages, a water manager called the neerkatti, often from a Dalit family, opened the sluices and shared the water field by field.
 - **Historians of water such as Anil Agarwal and Sunita Narain, in 'Dying Wisdom', 1997:** These systems worked because the village owned and repaired them. When governments took over the tanks, local care faded, and many tanks filled with silt or were built over.
@@ -193,17 +193,17 @@ In the 1980s, the wells in many villages of Alwar district in Rajasthan were dry
 ### Each region of India invented water systems that fit its own rain, rock and slope · *defined*
 **Definition:** A traditional water system is a way of catching, storing or leading water that a community has developed for its own land over many generations.
 
-There is no single best design, because no two places have the same water problem. In the Thar desert, where the groundwater is salty, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka. In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out. In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.
+There is no single best design, because no two places have the same water problem. In the Thar desert the groundwater is salty. There, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka. In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out. In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.
 - e.g. At Dholavira in Kutch, a Harappan city of about 4,500 years ago, people cut large stone reservoirs to hold the rain of a dry land.
-- e.g. The engineer Chewang Norphel of Ladakh began building 'artificial glaciers' in 1987, by slowing stream water in shade so that it freezes. Sonam Wangchuk's ice stupas, from 2013, freeze water into tall cones that melt slowly in spring.
-- e.g. The writer Anupam Mishra recorded the water knowledge of Rajasthan's villages in his book 'Aaj Bhi Khare Hain Talaab' in 1993, and gave it away free for anyone to copy.
+- e.g. The engineer Chewang Norphel of Ladakh began building 'artificial glaciers' in 1987. He slows stream water in the shade so that it freezes. Sonam Wangchuk's ice stupas, from 2013, freeze water into tall cones that melt slowly in spring.
+- e.g. In 1993 the writer Anupam Mishra recorded the water knowledge of Rajasthan's villages in his book 'Aaj Bhi Khare Hain Talaab'. He let anyone copy it for free.
 - **Anupam Mishra:** These systems were built by ordinary people without engineering degrees, and many still stand. He held that the knowledge was a society's shared wealth, and that respect for it must come before any plan to improve it.
 - **Engineers planning for crowded modern towns:** Old systems were made for small populations. A town of ten lakh people needs them and also needs pipes, treatment plants and large stores.
 ### A watershed is all the land that drains to one point, and it is the natural unit for planning water · *defined*
 **Definition:** A watershed, also called a catchment, is the whole area of land from which rain flows to the same stream, tank or river.
 
 Pour water on a crumpled sheet of paper, and it runs along the folds and gathers in the low places. Land behaves the same way. Each stream has its own bowl of land that feeds it. That bowl is the watershed. Whatever happens anywhere in it affects the water at the bottom. So good water planning starts at the top, called the ridge, and works down to the valley. Trees and trenches on the ridge slow the first runoff. Bunds on the fields hold the next. Check dams in the stream hold what is left. By the time the water reaches the village, most of it has soaked in.
-- e.g. In Hiware Bazar in Maharashtra, villagers treated their whole watershed from the 1990s, and agreed together to limit water-hungry crops and deep borewells. Wells that had been dry filled again.
+- e.g. In Hiware Bazar in Maharashtra, villagers treated their whole watershed from the 1990s. They agreed together to limit water-hungry crops and deep borewells. Wells that had been dry filled again.
 - e.g. The Ganga's watershed covers about a quarter of India's land.
 - e.g. A city sits in a watershed too. Bengaluru's old lakes were linked along the valleys of the land, each overflowing into the next.
 ### Big dams store a river's water for millions of people, and their costs are still argued over · *debated*
@@ -215,11 +215,11 @@ India has more than 5,000 large dams. A dam holds monsoon river water for the dr
 - e.g. The Sardar Sarovar dam on the Narmada brings water to dry Kutch and Saurashtra, and its reservoir displaced tens of thousands of families.
 - **Jawaharlal Nehru and India's dam engineers in the 1950s:** Nehru called big dams the temples of modern India. Only large stores, they held, could protect a country of this size from famine and bring electricity to factories.
 - **Medha Patkar and the Narmada Bachao Andolan, from the 1980s:** The people who lose their land are seldom the people who gain the water. They asked for a full count of the costs, proper new land for every family, and smaller local works in place of some dams.
-- **The World Commission on Dams, in its report of 2000:** After studying dams worldwide, it found that dams had brought real benefits and that the price paid by displaced people and by rivers had often been too high and poorly counted. It advised that affected people must agree before a dam is built.
+- **The World Commission on Dams, in its report of 2000:** After studying dams worldwide, it found real benefits. It also found that displaced people and rivers had often paid too high a price, and that the price was poorly counted. It advised that affected people must agree before a dam is built.
 ### How a city plans its water: several sources, storage, recharge, reuse and careful use together · *defined*
-**Definition:** Water planning is deciding in advance where a place's water will come from, how it will be stored, cleaned and shared, and how much can be used.
+**Definition:** Water planning is deciding in advance where a place's water will come from. It also decides how the water will be stored, cleaned and shared, and how much can be used.
 
-A large city cannot depend on one source. Chennai draws from four rain-fed lakes, from the Veeranam tank far to the south, from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan: restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.
+A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.
 - e.g. Bengaluru has no large river nearby. Much of its water is pumped from the Kaveri, about 100 kilometres away and several hundred metres lower.
 - e.g. Many cities now give each building a water meter, and charge more for each litre above a basic amount.
 - e.g. In a dry year, cities announce cuts in supply. Hospitals and drinking water come first, and gardens and car washing come last.
@@ -246,7 +246,7 @@ Water can be unfit to drink in three different ways, and no single home method d
 **Definition:** Boiling is heating water until large bubbles rise steadily through it. A rolling boil kills the bacteria, viruses and other microbes that cause illness.
 
 Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool in the same covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.
-- e.g. In villages of Bangladesh, between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq asked women to filter pond water through old sari cloth folded at least four times. Cholera cases in those villages fell by about half.
+- e.g. Between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq worked in villages of Bangladesh. They asked women to filter pond water through old sari cloth folded at least four times. Cholera cases fell by about half.
 - e.g. Old cotton cloth worked better than new cloth, because washing had made the threads fluffy and the gaps smaller.
 - e.g. A ceramic candle filter in a steel container traps mud and most bacteria. A grown-up scrubs and boils the candle regularly.
 - **Public health scientists:** No home method is perfect, and the best one is the one a family will really use every day. A small steady reduction in microbes prevents a great deal of illness.
@@ -260,7 +260,7 @@ Most of the water that enters a home leaves it again as wastewater. In a treatme
 - e.g. Greywater from a washing machine or a bath can water a garden or flush a toilet.
 - **City engineers in Bengaluru:** Since 2018, treated wastewater from the city has been pumped to refill hundreds of dry tanks in Kolar district. Wells there have risen, and farmers are growing crops again.
 - **Scientists at the Indian Institute of Science and some Kolar farmers:** They have asked for closer testing, because wastewater treated only part of the way may carry metals and chemicals into the groundwater. They support reuse and want the cleaning to be more thorough.
-### Where did the Earth's water come from? Nobody knows for certain · *idea*
+### Nobody knows for certain where the Earth's water came from · *idea*
 **Definition:** The origin of Earth's water is the question of how and when our planet got the water of its seas, ice, air and rocks.
 
 Every drop you measured today is very old. But scientists do not agree on how water first came to the Earth, more than 4 billion years ago. The young Earth formed close to the Sun, where it was too hot for ice. One idea is that icy rocks from farther out crashed into the Earth later and brought water. Another idea is that the rocks the Earth was built from already held enough hydrogen to make water. Scientists test these ideas by comparing a heavy kind of hydrogen in sea water with the same kind in comets and space rocks. What would you want to measure?
@@ -271,21 +271,21 @@ Every drop you measured today is very old. But scientists do not agree on how wa
 - **The Rig Veda, book 10, hymn 129, the Nasadiya hymn:** The poet pictures the beginning as darkness and unbroken water, and then asks who truly knows how it all arose. He ends without an answer.
 
 ## Mostly agreed
-- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported that Rajasthan, Punjab and Haryana together had lost about 109 cubic kilometres of groundwater between 2002 and 2008.
+- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported a result. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost groundwater worth roughly 109 cubic kilometres.
 - Some of the water pumped from deep aquifers fell as rain many thousands of years ago. *How we know:* Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years and more. Such water is not being replaced at the rate it is pumped, so it can be used only once.
 - Taking the salt out of sea water works, and it needs a great deal of energy. *How we know:* Modern plants push sea water through very fine sheets at high pressure. Measured across many plants, this takes about 3 to 4 units of electricity for every 1,000 litres, several times more than cleaning river or lake water. The salty water left over must also be returned to the sea with care.
 
 ## How we found out
-**Aristotle, Varahamihira, Athanasius Kircher, Pierre Perrault, Edme Mariotte, About 350 BCE to the 1680s CE.** For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that water forms inside cold caves in the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground, and he listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.  
-*What people believed before:* People thought rain was far too little to supply rivers, so rivers must rise from the sea through the earth or form in caves. It was believable because rivers flow long after rain stops. Measuring the rain on a whole watershed showed that it is several times the river's flow, and that the ground stores it and lets it out slowly.
+**Aristotle, Varahamihira, Athanasius Kircher, Pierre Perrault, Edme Mariotte, About 350 BCE to the 1680s CE.** For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that water forms inside cold caves in the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground. He listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.  
+*What people believed before:* People thought rain was far too little to supply rivers, so rivers must rise from the sea through the earth or form in caves. It was believable because rivers flow long after rain stops. Measuring the rain on a whole watershed showed that the rain is several times the river's flow. The ground stores the rest and lets it out slowly.
 
 ## Challenging perspectives
-- **Planting trees always increases a region's water supply.** (Many tree-planting campaigns; *debated*)  
+- **Planting trees always increases a region's water supply.** (Foresters and campaigners who plant trees; *debated*)  
   For: Forest soil is spongy and lets rain soak in. Springs often dry up after a hill is cleared. David Ellison and colleagues argued in 2017 that forests also send moisture into the air that falls as rain elsewhere.  
   Against: Trees drink a great deal. In 2005 Robert Jackson and colleagues compared hundreds of catchments and found that planting fast-growing trees on grassland reduced the flow of streams. In the Western Ghats, Jagdish Krishnaswamy's team found that the kind of forest and the state of the soil decide the result.
 - **Joining India's rivers with canals, to move water from wet basins to dry ones, would end shortages and floods.** (India's National Water Development Agency and supporters of the river-linking plan; *debated*)  
   For: Some rivers flood while others run dry in the same year. Canals and reservoirs could even this out and bring water to dry farms.  
-  Against: Many hydrologists and ecologists say that few rivers truly have 'spare' water, because flood water feeds deltas, fish and groundwater. They point to the cost, the people displaced, and changing monsoons that may alter which rivers have a surplus.
+  Against: Many hydrologists and ecologists say that few rivers truly have 'spare' water, because flood water feeds deltas, fish and groundwater. They also point to the cost and to the people displaced. Changing monsoons may alter which rivers have a surplus.
 - **Coastal cities can solve their water problem by taking salt out of sea water.** (Some city planners, in Chennai and other coastal cities of the world; *debated*)  
   For: The sea does not depend on the monsoon. A plant gives the same amount in a dry year as in a wet one.  
   Against: The water costs several times more and uses much electricity. The salty leftover water can harm sea life near the outlet. Critics argue that harvesting rain, fixing leaks and reusing water give more litres for each rupee.
@@ -295,19 +295,19 @@ You have measured a dripping tap and learnt how people catch and share water. No
 
 **Deep truth.** In the Drip Count, nobody was using the tap, and nobody chose to waste anything. By your own sum, litres had gone by the next day. City pipes lose far more in the same way, unseen under the road. So most lost water is lost through no one's act. It goes wherever nobody is paying attention.  
 *Habit it breaks:* We think of wasting water as a bad deed done by a careless person, and of saving water as that person behaving better. The label puts the cause inside someone's character. The measurement shows that the largest losses have no doer at all, only a flow that no one is watching.  
-*Evidence:* The tumbler under the dripping tap filled measurably in ten minutes while everyone was elsewhere. Multiplied by 144, it came to litres in a day. The loss was found only because someone counted.
+*Evidence:* The tumbler under the dripping tap filled measurably in ten minutes while everyone was elsewhere. Multiplied by the 144 ten-minute lots in a day, it came to litres. The loss was found only because someone counted.
 
-- *who am i:* Your body is about 60 parts water in every 100. That water does not stay. About half of it is replaced within a week or two, by what you drink and eat. So you are less like a pot that holds water and more like a tank in a chain, with water arriving from others and leaving towards others.
+- *who am i:* Your body is about 60 parts water in every 100. That water does not stay. About half of it is replaced within a week or two, by what you drink and eat. So you are less like a pot that holds water than like a tank in a chain, with water arriving from others and leaving towards others.
 - *what is life:* A paddy plant, a painted stork, a bacterium and a child all run on the same water, passed between them. No living being makes water. Each borrows it for a while. To be alive is to be one of the places the water is passing through.
 - *what is this world:* A roof, a well, a tank, a river and the sea look like separate things. Rain joins them into one moving body of water with many names. What is done at one point shows up at the others, sometimes years later.
 
 The drip taught you that water leaves unnoticed, and the johad showed the reverse: water added unnoticed, seep by seep, until a dry river runs. In both, the small flow that nobody watches turns out to decide everything. The people who kept tanks for a thousand years did it by paying attention together, with a committee, a neerkatti and a mark on a stone. So caring for water is mostly a matter of where attention goes. And the one who attends is made of that same water. Consciousness is the ground from which water, well and watcher arise, and in attention that one ground looks after itself. Many scientists and engineers do not take this last step, and their view is given below.
 
-- **Tirukkural, kural 20, in the chapter in praise of rain:** Tiruvalluvar says that if the world cannot go on without water, then for no one, whoever they may be, can life's right order go on without rain. (The lesson's rain arithmetic says the same in numbers. Every tank, well and tap in this lesson is filled, in the end, only by rain. Valluvar adds that this is true of 'whoever they may be': nobody stands outside the dependence.)
+- **Tirukkural, kural 20, in the chapter in praise of rain:** Tiruvalluvar says that the world cannot go on without water. In the same way, no one's life can go on in its right order without rain. (The lesson's rain arithmetic says the same in numbers. Every tank, well and tap in this lesson is filled, in the end, only by rain. Valluvar adds that this is true of 'whoever they may be': nobody stands outside the dependence.)
 - **Tao Te Ching, chapter 8, attributed to Laozi, China, about the 4th century BCE:** The highest good is like water. Water benefits all things and does not compete. It settles in the low places that people avoid. (This is good physics as well as teaching. Water does flow to the lowest place, which is why a tank is built in a hollow and why recharge happens out of sight. The text asks whether a person could act as water does: useful to all, and not pushing ahead.)
 - **Rig Veda, book 10, hymn 9, the hymn to the Waters:** The poet speaks to the waters as givers of strength and says that all healing is held within them. He asks them to carry away whatever harm is in him. (The lesson found that water carries microbes and chemicals as easily as it carries health. The hymn praises water's power to cleanse. The science adds that water can cleanse only if it is itself kept clean.)
-- Science (settled): The amount of water on Earth has stayed nearly constant for billions of years, and the same water has cycled through sea, air, ground and living bodies again and again.
-- Science (debated): Whether attention and shared rules can protect a common pool of water better than prices or laws is studied by economists and ecologists, following Elinor Ostrom. The answer differs from place to place.
+- Science (settled): The amount of water on Earth has stayed nearly constant for billions of years. The same water has cycled through sea, air, ground and living bodies again and again.
+- Science (debated): Economists and ecologists, following Elinor Ostrom, ask a question. Can shared rules protect a common pool of water better than prices or laws can? The answer differs from place to place.
 - Other view, Many water engineers and economists, in the spirit of the Dublin Statement of 1992: Water is a substance made of hydrogen and oxygen, and a supply to be measured, priced and piped. Leaks are fixed by meters and maintenance budgets. Reverence for water has not stopped rivers from being polluted. On this view the unity of water is only the water cycle, and no deeper meaning is needed to manage it well.
 - Practice, One glass, slowly (3 min): Fill a glass of drinking water and sit down with it. Before you drink, look at the water for three slow breaths. Think back along its path: the vessel, the tap or pot, the pipe or well, the lake or the ground, the rain. Now take one sip and hold it in your mouth for a moment before you swallow. Feel it go down. Finish the glass slowly, and leave none.
 - Ask: Nobody chose to waste the drip. So who, or what, lost the water?
@@ -452,13 +452,13 @@ The two girls walked back down the dry channel together. They were not friends a
   - Note: A day has 24 hours of 60 minutes, which is 1,440 minutes. Drop size differs a lot between taps, so counting drops alone will not tell the litres. That is why we catch the water and measure it. Stay close to the sink for ten minutes, because the drip can change.
   - Think: If a drop were the size of a grain of rice, how many would fill a tumbler?
 - **s4 (6 min)**  
-  *Parent does:* After 10 minutes, move the tumbler away. Measure the water with a level tablespoon. Pour spoonful after spoonful into a second cup and count. Write the number of spoons. Multiply the spoons by 15 for millilitres. Multiply that by 144 for a day. Divide by 1,000 for litres.  
+  *Parent does:* After 10 minutes, move the tumbler away. Measure the water with a level tablespoon. Pour spoonful after spoonful into a second cup and count. Write the number of spoons. Multiply the spoons by 15 for millilitres. Multiply that by the number of ten-minute lots in a day, which is 144. Divide by 1,000 for litres.  
   *Parent says:* How many spoons did you catch? How many millilitres is that? How many litres will fall in a day? Was your guess close?  
   *Child mode:* Measure the water in level spoons. Then find the water for a whole day.
   - Ask: How many litres would the drip lose in a week? (good: Seven times the day's litres.; A child multiplies by 7.)
   - Note: A tablespoon holds about 15 millilitres. A day holds 144 lots of ten minutes. If less than 2 spoons are caught, catch for 20 minutes next time and multiply by 72. Many dripping taps lose between about 4 and 20 litres a day. Your answer is the answer, because your tap is yours.
 - **s5 (9 min)**  
-  *Parent does:* Open the tap a little more, so that it drips about twice a second. Count the drops for one minute. Catch the water for 5 minutes. Measure it in spoons. Multiply the spoons by 288 to find the day. Compare the two answers.  
+  *Parent does:* Open the tap a little more, so that it drips about twice a second. Count the drops for one minute. Catch the water for 5 minutes. Measure it in spoons. Multiply the spoons by the number of five-minute lots in a day, which is 288, to find the day. Compare the two answers.  
   *Parent says:* Is the faster drip twice as bad, or more? Why do you think so? How could you find out?  
   *Child mode:* Make the drip faster. Catch the water for 5 minutes. Measure it.
   - Note: There are 288 lots of 5 minutes in a day. A stream as thin as a pencil lead can lose a hundred litres or more in a day. Do not let a child turn the tap on strongly.
@@ -611,7 +611,7 @@ The two girls walked back down the dry channel together. They were not friends a
   *Parent says:* Who should decide? The government, a price or the users together? What happens to the fish, who cannot speak?  
   *Child mode:* Ask for the buckets you need. Say why. Agree a split, or vote.
   - Ask: Which way of deciding felt the most fair? (good: Any way with a reason.; A way that listens to the voiceless.)
-  - Note: These are the three answers from the lesson: rules made by a government, a price on each litre and an agreement among the users. Each has worked in some places and failed in others. In Rajasthan, villages along the Arvari formed a river parliament in 1999 to agree rules, such as which crops to grow. Do not pick the winner for your child.
+  - Note: These are the three answers from the lesson: rules made by a government, a price on each litre and an agreement among the users. Each answer has a record of success and failure in different places. The Arvari river parliament, on the johad card, is a real case of the third answer. Do not pick the winner for your child.
 - **a4s3 (6 min)**  
   *Parent does:* Now say what you think. Was the split fair? Who got less than they needed? What would you change? Write one sentence about it.  
   *Parent says:* Was the split fair? Who got less than they needed? What would help next time?  
@@ -696,7 +696,7 @@ The two girls walked back down the dry channel together. They were not friends a
 
 ## Worksheets
 ### Drips, rain and the water in a home (core) (core, 15 questions)
-1. (count) A drip fills 4 tablespoons of 15 ml in 10 minutes. How many ml in a day? A day has 144 lots of 10 minutes.  
+1. (count) A drip fills 4 tablespoons of 15 ml in 10 minutes. A day has 144 such spells. How many ml is that?  
    **Answer:** 8640. *Why:* 4 × 15 = 60 millilitres in 10 minutes. 60 × 144 = 8,640 millilitres, or about 8.6 litres.
 2. (mcq) A city can run short of water, though the Earth's water is never used up. Why?  
    Options: The Earth makes less water each year / The clean water may be too far or too dirty / Used water is destroyed  
@@ -778,7 +778,7 @@ The two girls walked back down the dry channel together. They were not friends a
    **Answer:** Answers vary. A government rule may be ignored or unfair. A price may leave poor families without water. User agreements may leave out people who are not at the meeting.. *Why:* A strong answer names a real risk of the chosen answer and does not say it is the only answer.
 6. (match) Match each water problem with what removes it.  
    **Answer:** mud in a pond → standing still, then a folded cloth; microbes → a rolling boil by a grown-up, or chlorine in a plant; too much fluoride → a special filter; dissolved salt → a plant that pushes water through a fine sheet. *Why:* No single home method removes all three kinds of problem, and clear water is not always safe water.
-7. (count) A roof is 12 m by 5 m and gets 500 mm of rain. The first 5 mm run away. How many litres are kept?  
+7. (count) A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres are kept?  
    **Answer:** 29700. *Why:* 12 × 5 = 60 square metres. 500 − 5 = 495 millimetres are kept. 60 × 495 = 29,700 litres.
 8. (mcq) Water is pumped from an aquifer faster than rain refills it. What happens to the wells?  
    Options: Wells fill faster / The water table falls and shallow wells go dry first / Nothing changes  
@@ -807,7 +807,7 @@ The two girls walked back down the dry channel together. They were not friends a
 1. (mcq) A tap drips 12 times in 10 seconds. About how many drops fall in one hour?  
    Options: 432 / 4,320 / 43,200  
    **Answer:** 4,320. *Why:* 12 drops in 10 seconds is 1.2 drops a second. An hour has 3,600 seconds, and 1.2 × 3,600 = 4,320.
-2. (mcq) Why is a ten-minute catch multiplied by 144 to find a day's loss?  
+2. (mcq) Why do we take 144 times a ten-minute catch to find a day's loss?  
    Options: A day has 144 hours / The tumbler holds 144 drops / A day holds 144 lots of ten minutes  
    **Answer:** A day holds 144 lots of ten minutes. *Why:* A day has 24 hours of 60 minutes, which is 1,440 minutes. And 1,440 ÷ 10 = 144.
 3. (mcq) A drain carries away used water. Which is true?  
@@ -867,7 +867,7 @@ The two girls walked back down the dry channel together. They were not friends a
 - **Where did the Earth's water come from?** Measurements of heavy hydrogen fit some asteroids well and some comets badly, and a 2020 study suggests the Earth's own building rocks held enough. Each idea explains part of the evidence, and none has been confirmed.
 - **How much usable groundwater does India have left?** Aquifers lie hidden in rock of many kinds, and wells measure only the spots where they are drilled. Mapping of India's aquifers is still under way, so the totals are estimates with wide ranges.
 - **How much water must stay in a river for the river and its living beings to survive?** Scientists call this the environmental flow. Fish, deltas, mangroves and groundwater each need different amounts at different seasons, and there is no agreed method for adding these needs up.
-- **Is it safe over many decades to refill groundwater with treated wastewater?** Projects of this kind are recent. Treatment removes most microbes and waste, but traces of metals and medicines can remain, and nobody has yet followed their effect on an aquifer for a long time.
+- **Is it safe over many decades to refill groundwater with treated wastewater?** Projects of this kind are recent. Treatment removes most microbes and waste, but traces of metals and medicines can remain. Nobody has yet followed their effect on an aquifer for a long time.
 - **Will the monsoon bring India's rain in fewer, heavier bursts in future?** Records already show more very heavy rain days in some regions. Climate models differ on how the monsoon will change place by place, and heavier bursts are harder to catch and store.
 
 ## Questions to ask kids

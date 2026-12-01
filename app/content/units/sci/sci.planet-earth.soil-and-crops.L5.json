@@ -3,7 +3,7 @@
  "title": "Soil and crops: India's soils and seasons, the farming year, and how soil is kept in place",
  "level": 5,
  "summary": {
-  "text": "A farmer picks up a lump of her field, squeezes it and decides whether to plough today. What can a hand learn from a lump of soil? In this lesson you learn how India's soils differ, why each crop has her own soil and season, and the jobs of the farming year in order. You pour the same rain on bare soil and on covered soil, and measure how much soil each loses. Then you ask whether the ground under you is as fixed as it looks.",
+  "text": "A farmer picks up a lump of her field, squeezes it and decides whether to plough today. What can a hand learn from a lump of soil? In this lesson you learn how India's soils differ and why each crop has her own soil and season. You also learn the jobs of the farming year, in order. You pour the same rain on bare soil and on covered soil, measure how much soil each loses, and ask whether the ground under you is as fixed as it looks.",
   "art": "A hand squeezing a lump of dark soil that is crumbling between the fingers, with a ploughed field and a line of trees behind."
  },
  "intro": {
@@ -108,7 +108,7 @@
    ],
    "perspectives": [
     {
-     "who": "Government crop surveys",
+     "who": "Officials who run the Government of India's crop surveys",
      "explanation": "The four groups help in planning prices, loans, storage and trade."
     },
     {
@@ -156,6 +156,10 @@
     {
      "who": "Historians of festivals",
      "explanation": "Many festivals have several roots at once: the Sun's path, a harvest, a story and a faith. The harvest is one root, and not always the oldest."
+    },
+    {
+     "who": "Farming families in Tamil Nadu, Assam and Odisha",
+     "explanation": "For many families the festival is a way of giving thanks to the Sun, the cattle and the Earth. It is more than a date on a crop calendar."
     }
    ],
    "art": "A crop calendar strip along the bottom with ripe rice in January and ripe wheat in April, and above it a Pongal pot, a Bihu straw house and a Baisakhi dance.",
@@ -164,10 +168,10 @@
   {
    "concept": "Growing a crop is a fixed order of jobs, from preparing the field to storing the grain",
    "status": "defined",
-   "definition": "The main jobs of crop growing, in order, are: preparing the soil, sowing, adding manure or fertiliser, irrigating, weeding and protecting the crop, harvesting, threshing and winnowing, and storing.",
+   "definition": "The main jobs of crop growing come in this order. First comes preparing the soil. Then come sowing, adding manure or fertiliser, irrigating, weeding and protecting the crop. Last come harvesting, threshing and winnowing, and storing.",
    "description": "Each job prepares for the next, so the order cannot be shuffled. The soil is loosened before seeds go in, because a root cannot enter a hard crust. Seeds are sown before the crop can be fed and watered. Other plants are removed while the crop is young, before they shade it. The crop is guarded while the grain fills. It is harvested when ripe and dry, then threshed to free the grain, winnowed to clean it, and stored. A farmer who misses the right week for one job pays for it in every job after.",
    "examples": [
-    "Tiruvalluvar listed the jobs about 2,000 years ago in the Tirukkural, kural 1038: manuring does more good than ploughing, and after weeding, guarding the crop does more good than watering.",
+    "Tiruvalluvar listed the jobs about 2,000 years ago in the Tirukkural, kural 1038. He said that manuring does more good than ploughing. After weeding, he said, guarding the crop does more good than watering.",
     "For cotton, picking replaces threshing: the white bolls are picked by hand over several weeks.",
     "For tea, the same bush is plucked every week or two for many years, so the jobs repeat without a new sowing."
    ],
@@ -211,7 +215,7 @@
    "perspectives": [
     {
      "who": "Edward Faulkner, in his book 'Plowman's Folly' of 1943, and the soil scientist Rattan Lal today",
-     "explanation": "Ploughing leaves soil bare and burns up its humus. Keep the soil covered and disturb it as little as possible, and it holds more water, more life and more carbon."
+     "explanation": "Ploughing leaves soil bare and burns up its humus. Keep the soil covered and disturb it as little as possible, and it holds more water, more life and extra carbon."
     },
     {
      "who": "Masanobu Fukuoka, a farmer in Japan, in 'The One-Straw Revolution' of 1975",
@@ -252,10 +256,10 @@
    "concept": "Sowing: each seed needs the right depth and enough room",
    "status": "defined",
    "definition": "Sowing is placing seeds in the soil. A seed drill is a tool that drops seeds in rows at an even depth and spacing.",
-   "description": "A seed sown too deep uses up its stored food before the shoot reaches the light. A seed left on top dries out or is eaten by birds. Seeds sown too close fight each other for light, water and minerals. So sowing means placing each seed at the right depth, with the right gap. Scattering seed by hand, called broadcasting, is quick but uneven. A seed drill drops seeds through tubes into furrows and covers them. Some crops, such as paddy, ragi, tomato and chilli, are raised in a nursery and then transplanted with a proper gap.",
+   "description": "A seed sown too deep uses up the food stored inside her before the shoot reaches the light. A seed left on top dries out or is eaten by birds. Seeds sown too close fight each other for light, water and minerals. So sowing means placing each seed at the right depth, with the right gap. Scattering seed by hand, called broadcasting, is quick but uneven. A seed drill drops seeds through tubes into furrows and covers them. Some crops, such as paddy, ragi, tomato and chilli, are raised in a nursery and then transplanted with a proper gap.",
    "examples": [
     "A small seed such as mustard is sown about 2 centimetres deep. A large seed such as groundnut goes about 5 centimetres deep.",
-    "Farmers in Karnataka and the Telugu states have long used a bamboo seed drill pulled by bullocks, called a koorige in Kannada and a gorru in Telugu.",
+    "Farmers in Karnataka and the Telugu states have long used a bamboo seed drill pulled by bullocks. It is a koorige in Kannada and a gorru in Telugu.",
     "Seed drills with several tubes were in use in China about 2,000 years ago, long before they were built in Europe."
    ],
    "perspectives": [],
@@ -296,7 +300,7 @@
    "definition": "Irrigation is supplying water to crops by human effort, when rain alone is not enough or does not come at the right time.",
    "description": "A crop needs water most at certain times: when sprouting, when flowering and when the grain is filling. Rain does not keep to that timetable. So farmers store and move water. A canal brings river water to fields. A well or tube well lifts groundwater. A tank stores monsoon rain for the dry months. Flooding a whole field is the oldest way and wastes the most water. A sprinkler throws water like rain. Drip irrigation sends water through thin pipes and lets it out drop by drop at each plant's roots, which saves a large part of the water.",
    "examples": [
-    "The Kallanai, or Grand Anicut, across the Kaveri in Tamil Nadu is credited to the Chola king Karikala, about 2,000 years ago. It still turns water into the delta's canals.",
+    "The Kallanai, or Grand Anicut, is a stone weir across the Kaveri in Tamil Nadu. It is credited to the Chola king Karikala, about 2,000 years ago. It still sends water into the delta's canals.",
     "South India has many thousands of old tanks, called eri in Tamil and kere in Kannada, built to hold rain for the fields below.",
     "In Meghalaya, Khasi and Jaintia farmers lead spring water through split bamboo pipes, so that it drips at the roots of their pepper and betel plants."
    ],
@@ -408,7 +412,7 @@
    "description": "Every method of soil conservation does one of three things. Some cover the soil, so that raindrops strike leaves or straw and not bare ground. Cover crops and mulch do this. Some bind the soil with roots. Grass strips and trees do this. Some slow the water, so that it soaks in and drops its load. Ploughing across the slope makes each furrow a tiny dam. Terraces turn a steep hill into a staircase of flat fields. Bunds and small check dams stop water in the gullies. In windy places, rows of trees called shelter belts slow the wind.",
    "examples": [
     "Terraced fields climb the hills of Uttarakhand, Sikkim, Nagaland and the Nilgiris.",
-    "Vetiver, a grass native to India and called khus in Hindi, has roots that go down two metres or more. Farmers in Karnataka plant it in hedges across slopes.",
+    "Vetiver, a grass native to India and called khus in Hindi, has roots that go down two metres or more. Farmers in Karnataka grow vetiver in hedges across slopes.",
     "The Apatani people of the Ziro valley in Arunachal Pradesh farm rice in carefully levelled, bunded fields and have kept their valley's soil for centuries."
    ],
    "perspectives": [
@@ -427,7 +431,7 @@
   {
    "concept": "Shifting cultivation, called jhum: damage to forest soil, or old wisdom?",
    "status": "debated",
-   "definition": "Shifting cultivation is clearing a patch of forest, burning the cut plants, farming the patch for a year or two, and then leaving it to regrow for many years while another patch is farmed.",
+   "definition": "Shifting cultivation is clearing a patch of forest, burning the cut plants, and farming the patch for a year or two. Then the patch is left to regrow for many years while another patch is farmed.",
    "description": "Many hill communities of Northeast India, central India and other parts of the world farm in this way. In the Northeast it is called jhum. The ash feeds the soil. Many crops are sown mixed together: rice, maize, millets, beans, pumpkins, chillies. After a year or two the patch is left, and the forest grows back and rebuilds the soil. For about a hundred years, governments called this wasteful and tried to stop it. Research since the 1970s tells a more careful story.",
    "examples": [
     "A single jhum field in Nagaland or Mizoram may hold twenty or more kinds of crops growing together.",
@@ -440,10 +444,10 @@
     },
     {
      "who": "The ecologist P. S. Ramakrishnan, who studied jhum in Meghalaya from the 1970s",
-     "explanation": "With a rest of ten years or more, the soil and forest recover fully, and the mixed crops lose little soil. The harm appeared when less land and more people forced the rest period down to a few years."
+     "explanation": "With a rest of ten years or more, the soil and forest recover fully, and the mixed crops lose little soil. The harm appeared when less land for more people forced the rest period down to a few years."
     },
     {
-     "who": "Jhum-farming communities",
+     "who": "Jhum-farming communities of the Northeast",
      "explanation": "Jhum is a whole way of life, with shared land, shared labour and seeds of many kinds. They ask to be partners in any change, and not to be told their knowledge is worthless."
     }
    ],
@@ -481,7 +485,7 @@
  "agreed": [
   {
    "text": "The world's soils hold more carbon than the air and all living plants put together.",
-   "evidence": "Soil surveys across every continent have measured the carbon in samples taken to a depth of one metre and more. The total comes to well over 1,500 billion tonnes, which is more than the carbon in the atmosphere and in all vegetation combined. So how soil is farmed affects the air."
+   "evidence": "Soil surveys across every continent have measured the carbon in samples taken to a depth of one metre or deeper. The total comes to well over 1,500 billion tonnes, which is more than the carbon in the atmosphere and in all vegetation combined. So how soil is farmed affects the air."
   },
   {
    "text": "Black soil swells when wet and cracks when dry because of the kind of clay it holds.",
@@ -621,7 +625,7 @@
   "three": {
    "who_am_i": "The calcium in your bones and the iron in your blood were once in soil. A root took them in, a plant was eaten, and now they are you. The words 'human' and 'humus' are thought to grow from one old root word meaning earth. So learning about soil is learning about what your body is made of.",
    "what_is_life": "Plants hold the soil, and the soil holds the plants. Remove either one and the other is soon gone. In a field, life is not a set of separate beings sitting on dead ground. Life and ground keep each other in place.",
-   "what_is_this_world": "A mountain becomes a field, a field becomes river mud, and river mud becomes a delta. The ground that looks most fixed is moving slowly through all of these. The world is less like a set of things and more like a set of slow journeys."
+   "what_is_this_world": "A mountain becomes a field, a field becomes river mud, and river mud becomes a delta. The ground that looks most fixed is moving slowly through all of these. The world is less like a set of things than like a set of slow journeys."
   },
   "thread": "You began with a lump of soil in a hand and ended with soil that is always on the move. In between, you saw that every job of farming, from ploughing to bunding, either speeds that movement or slows it. The test showed what does the slowing: roots, leaves and the remains of living beings. So the firm ground a person stands on is something life makes and keeps, and people are part of that life. Consciousness is the ground from which rock, root and farmer all arise, and in soil we can watch them holding each other. Many scientists do not take this last step, and their view is given below.",
   "teachings": [
@@ -643,17 +647,17 @@
   ],
   "science": [
    {
-    "text": "The mineral atoms in every land animal's body, including calcium, iron, potassium and phosphorus, reached that body through soil and plants, and they return to soil after death.",
+    "text": "The mineral atoms in every land animal's body, including calcium, iron, potassium and phosphorus, reached that body through soil and plants. After death, they return to soil.",
     "status": "settled"
    },
    {
-    "text": "James Lovelock and Lynn Margulis proposed in the 1970s that living beings, air, water and soil act together as one self-regulating system, which they named Gaia. Scientists accept that life shapes soil and air, and disagree about whether the whole should be called one living system.",
+    "text": "James Lovelock and Lynn Margulis proposed in the 1970s that living beings, air, water and soil act together as one self-regulating system, which they named Gaia. Scientists accept that life shapes soil and air. They disagree about whether the whole should be called one living system.",
     "status": "debated"
    }
   ],
   "other_view": {
    "who": "Many soil scientists and engineers, and thinkers who hold that only matter exists",
-   "view": "Soil is a mixture of minerals, rotted matter, water, air and organisms, and it can be fully described by measuring these. Calling the Earth a mother is a poem and gives no guidance on how many kilograms of manure a field needs. On this view, good measurement protects soil better than reverence does, and there is no hidden unity to find."
+   "view": "Soil is a mixture of minerals, rotted matter, water, air and organisms. Measuring these can describe it fully. Calling the Earth a mother is a poem. It does not say how many kilograms of manure a field needs. On this view, good measurement protects soil better than reverence does, and there is no hidden unity to find."
   },
   "practice": {
    "title": "Standing on the journey",
@@ -683,7 +687,7 @@
   },
   {
    "q": "How will changing monsoons shift the kharif and rabi seasons?",
-   "why_open": "Records show that heavy rain days are increasing and the timing of the rains is changing in many regions. Climate models disagree about the details for each district, so farmers and scientists cannot yet say what the crop calendar will be in fifty years."
+   "why_open": "Records show more heavy-rain days in many regions, and the timing of the rains is changing. Climate models disagree about the details for each district. So farmers and scientists cannot yet say what the crop calendar will be in fifty years."
   }
  ],
  "sources": {
@@ -818,7 +822,7 @@
    "term": "Soil",
    "meaning": "The loose top layer of the ground, made of rock grains, rotted plants, water, air and living beings.",
    "example": "A handful of garden soil holds sand grains, bits of leaf and many tiny living beings.",
-   "art": "A hand holding dark soil with a worm in it."
+   "art": "A hand holding dark soil with a worm moving through the soil."
   },
   {
    "term": "Texture",
@@ -1391,7 +1395,7 @@
       },
       {
        "f": "Marigold",
-       "b": "Horticulture crop, a flower. Farmers plant it around tomato, because it draws certain caterpillar moths away from the tomato."
+       "b": "Horticulture crop, a flower. Many farmers plant it around tomato, because it draws some insects away from the tomato."
       },
       {
        "f": "Ragi",
@@ -1638,7 +1642,7 @@
      "say": "Which cup lost more soil? How many times more? What did the cover do? What does this test not tell us?",
      "kid": "Look at both cups. Measure the soil layer. Write what I think, what I saw and why.",
      "adult": false,
-     "parent": "Bare soil usually sends brown water and leaves a visible layer of soil. The covered tray sends much clearer water. If both cups look the same, try fresh, finer soil. This test cannot tell us how a long storm, a steep field or tree roots would behave, and it uses one soil only. Ask what else your child would test. Put the soil back where it came from or add it to a plant pot.",
+     "parent": "Bare soil usually sends brown water and leaves a visible layer of soil. The covered tray sends much clearer water. If both cups look the same, try fresh, finer soil. This test cannot tell us how a long storm, a steep field or tree roots would behave, and the test uses one soil only. Ask what else your child would test. Put the soil back where it came from or add it to a plant pot.",
      "think": "The soil was the same in both trays. So what really held the soil in place?"
     }
    ]
@@ -2310,7 +2314,7 @@
     "the cut bottles and soil from the rain test, dried and crumbled",
     "strips of card, small stones, twigs, dry leaves",
     "grass tufts or a small tray of growing methi",
-    "a rain bottle: a small bottle with five holes in its cap",
+    "a bottle with five holes pierced in the cap by a grown-up, for pouring rain",
     "a tumbler, clear cups, a ruler",
     "a notebook"
    ],
@@ -3157,7 +3161,7 @@
   },
   {
    "text": "Look at the soil under a big tree and the soil on a bare patch nearby. Notice the colour, how crumbly each is, and what covers the ground.",
-   "art": "A tree trunk with dark soil and leaves under it, and pale bare soil beside it."
+   "art": "A tree trunk with dark soil and leaves beneath the tree, and pale bare soil beside the tree."
   },
   {
    "text": "At a vegetable stall, ask which vegetables were harvested in the cool months and which in the hot weeks. Notice how the stall's vegetables change from season to season.",
@@ -3462,7 +3466,7 @@
    [
     "Raindrops can knock grains loose from bare soil.",
     true,
-    "A raindrop hits bare soil hard enough to knock grains loose."
+    "Falling rain hits bare soil with enough force to knock grains loose."
    ],
    [
     "Humus is a kind of rock grain.",

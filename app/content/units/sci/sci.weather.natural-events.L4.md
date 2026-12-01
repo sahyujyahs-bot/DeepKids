@@ -1,7 +1,7 @@
 # Nature's events: cyclones, floods, landslides and droughts, and how people keep each other safe
 `sci.weather.natural-events.L4`
 
-**Summary.** In 1999 a very strong cyclone struck Odisha and about 10,000 people died, but in 2013 a cyclone of nearly the same strength struck the same coast and fewer than 50 died. What changed? In this lesson you learn how cyclones, floods, landslides and droughts happen, using safe models on a tray and on paper. You also learn the steps that keep people and other animals safe. And you see that warnings, planning and neighbours decide much of what such an event does.
+**Summary.** In 1999 a very strong cyclone struck Odisha and about 10,000 people died. In 2013 another very strong cyclone struck the same coast and fewer than 50 died. What changed? In this lesson you learn how cyclones, floods, landslides and droughts happen, using safe models on a tray and on paper. You also learn the steps that keep people and other animals safe, and see how warnings, planning and neighbours change what an event does.
 
 **Intro.** *Pour half a tumbler of water onto a dry folded towel. Now pour half a tumbler onto a steel plate. Where did the water go each time? Which one would you call a flood?* The water was the same both times. What the water met was different. That small test holds the main idea of this lesson. Heavy rain, strong wind and long dry months are events in nature, and they have always come. This lesson is calm and practical. You will learn how each event works, what the early signs are, and exactly what people do to stay safe. Knowing these things is what makes people less afraid.
 
@@ -34,7 +34,7 @@
 - **Friction**: The grip between two surfaces that rub together, which resists sliding. *e.g.* Dry soil grains grip each other. Water between them makes the grip weaker.
 - **Drought**: A long period with much less rain than is normal for that place, so that soil, rivers, tanks and wells run short of water. *e.g.* A weak monsoon can lead to a drought the following year.
 - **Monsoon**: The seasonal winds that bring about three-quarters of India's yearly rain between June and September. *e.g.* The first monsoon showers in Kerala usually arrive around the start of June.
-- **El Niño**: A warming of the surface water in the middle and east of the Pacific Ocean that happens every few years and often weakens India's monsoon. *e.g.* India's weather service watches the Pacific for El Niño months ahead.
+- **El Niño**: A warming of the surface water in the middle and east of the Pacific Ocean. It happens every few years and often weakens India's monsoon. *e.g.* India's weather service watches the Pacific for El Niño months ahead.
 - **Water storage**: The places that hold rain after it falls, such as soil, tanks, lakes, wetlands and the water under the ground. *e.g.* An eri, an old village tank in Tamil Nadu, holds rain and refills wells.
 - **Mangrove**: A tree who grows in salty mud along the coast, on a tangle of roots. *e.g.* A wide belt of mangroves slows waves and a storm surge.
 - **Early warning**: A message, given hours or days ahead, that says what is coming, where, when and what to do. *e.g.* India's weather service uses four colours: green, yellow, orange and red.
@@ -45,24 +45,30 @@
 - **112**: India's single emergency number. It connects to police, fire and ambulance services, and it works even from a phone with no balance. *e.g.* If someone is hurt in a flood, call 112 first.
 - **Community response**: The help that the people of a place give one another during and after an event, alongside trained rescue teams and the government. *e.g.* After the 2018 Kerala floods, fishers brought their boats inland to help.
 - **Embankment**: A raised wall of earth built along a river to keep floodwater out. *e.g.* Embankments along the Kosi river in Bihar were built to protect villages.
-- **Pressure**: The push of one thing on another. Air has pressure, because the air above presses down on everything below. *e.g.* Air moves from where the pressure is high to where it is low, which is why air rushes in towards the centre of a cyclone.
+- **Pressure**: The push of one thing on another. Air has pressure, because the air above presses down on everything below. *e.g.* Air moves from where the pressure is high to where it is low. That is why air rushes in towards the centre of a cyclone.
 - **Satellite**: A machine that goes round the Earth and takes pictures of weather from above. *e.g.* Satellites watch a cyclone as it crosses the sea.
 - **Tropical**: In the warm belt of the Earth near the equator. *e.g.* A tropical cyclone forms over warm sea water.
+- **Infrasound**: Infrasound is sound too low in pitch for human ears to hear. Storms and sea waves make it, and it can travel hundreds of kilometres. *e.g.* A very deep rumble from a far storm can be infrasound that people cannot hear.
+- **Johad**: A johad is a small earth dam, built across a slope to hold rain so that it can soak down into the ground. *e.g.* Villagers in Rajasthan rebuilt hundreds of johads, and their wells filled again.
+- **Climate**: Climate is the usual pattern of weather in a place over many years. *e.g.* The climate of Jaisalmer is dry. The climate of Mawsynram is very wet.
+- **Reservoir**: A reservoir is a large lake, often made by a dam, that stores water for a city or for farms. *e.g.* Chennai depends on its reservoirs for drinking water.
+- **Wetland**: A wetland is low land, such as a marsh, that stays wet or is often under shallow water. It takes in floodwater and lets it go slowly. *e.g.* The Pallikaranai marsh in Chennai is a wetland.
+- **Lakh and crore**: A lakh is 1,00,000, which is one hundred thousand. A crore is 1,00,00,000, which is ten million. *e.g.* 30 lakh people is the same as 3 million people.
 
 ## Explanations
 ### A natural event and a disaster are two different things · *defined*
 **Definition:** A natural event, also called a hazard, is something in nature that can cause harm, such as a cyclone or a flood. A disaster is the serious harm that follows when the event meets people who had no warning, no safe place or no help.
 
-A cyclone that spins over the open sea and fades there is a natural event. It harms few people. The same cyclone reaching a crowded coast at night, with no warning given, becomes a disaster. So the size of a disaster depends on two things. One is the event. The other is what the event meets: how many people live there, how strong the houses are, whether a warning came in time and whether there was somewhere safe to go. People cannot stop the event. People can change most of the second part.
+A cyclone that spins over the open sea and fades there is a natural event. It harms few people. The same cyclone reaching a crowded coast at night, with no warning given, becomes a disaster. So the size of a disaster depends on two things. One is the event. The other is what the event meets. That means how many people live there and how strong their houses are. It also means whether a warning came in time and whether there was a safe place to go. People cannot stop the event. People can change most of the second part.
 - e.g. Odisha, 1999: a super cyclone, and about 10,000 people died.
-- e.g. Odisha, 2013: Cyclone Phailin, nearly as strong. About ten lakh people had moved to safety in time, and fewer than 50 died.
+- e.g. Odisha, 2013: Cyclone Phailin, also a very strong cyclone. About ten lakh people had moved to safety in time, and fewer than 50 died.
 - e.g. The yearly flood on Majuli island in Assam is expected. Many houses stand on stilts and boats are kept ready, so most years life goes on.
 - **Everyday speech and many news reports:** A 'natural disaster' is something nature does to us. The phrase is short and everyone understands it.
 - **Phil O'Keefe, Ken Westgate and Ben Wisner, writing in the journal Nature in 1976:** No disaster is purely natural. The event is natural. The harm depends on where people have to live, what they can afford to build and whether they are warned. Most disaster scientists and the United Nations now use this view.
 ### Rain is measured as a depth, and a small depth is a great deal of water · *defined*
 **Definition:** Rainfall is measured in millimetres: the depth of water that would stand on flat ground if none soaked in or ran away. One millimetre of rain on one square metre is one litre of water.
 
-A weather report may say that 100 millimetres of rain fell in a day. That is only as deep as your hand is wide. But the depth falls on every square metre of land. On one square metre, 100 millimetres is 100 litres. Rain that lands can do three things. It can soak into the soil. It can stand in ponds, tanks and puddles. Or it can run off downhill towards a stream. A flood begins when rain arrives faster than the ground can soak it up and faster than the drains and rivers can carry it away.
+A weather report may say that 100 millimetres of rain fell in a day. That is only as deep as your hand is wide. But the depth falls on every square metre of land. On one square metre, 100 millimetres is 100 litres. Rain that lands can do three things. It can soak into the soil. It can stand in ponds, tanks and puddles. Or it can run off downhill towards a stream. A flood begins when rain arrives faster than the ground can soak it up. It also begins when rain arrives faster than the drains and rivers can carry it away.
 - e.g. 100 millimetres of rain on a flat roof of 100 square metres is 10,000 litres. That is about ten large rooftop tanks.
 - e.g. Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 200.
 - e.g. The same 100 millimetres spread over three days soaks in gently. Falling in three hours, most of it runs off.
@@ -80,22 +86,22 @@ A river's channel is sized for ordinary flow. After days of heavy rain upstream,
 
 Rain falling on a forest first hits leaves, which break its fall. On the ground it meets a soft layer of dead leaves and soil full of holes made by roots, worms and ants. Much of the water soaks in. It reaches the stream slowly, over days. Rain falling on a bare slope hits hard, seals the surface with mud and runs straight off, carrying soil with it. So trees and soil turn a sudden rush into a slow release. There is a limit. When rain goes on for days, the soil fills up like a soaked sponge. After that, even a forest sheds the extra water.
 - e.g. A dry kitchen sponge holds a few spoonfuls of water. A sponge already full lets every new drop run off.
-- e.g. Streams from forested hills in the Western Ghats often keep flowing in the dry months, fed by water the soil took in during the monsoon.
+- e.g. Streams from forested hills in the Western Ghats often keep flowing in the dry months. The soil took in water during the monsoon and feeds them.
 - e.g. Muddy brown floodwater shows that the water is carrying away soil. Water from a forested slope usually runs clearer.
 - **Many foresters, villagers and school books:** Forests prevent floods. Where hills are stripped of trees, floods downstream get worse.
 - **A 2005 report by the Food and Agriculture Organization and the Center for International Forestry Research:** Forests clearly reduce small and medium floods and hold soil in place. In the very largest floods, after long rain, the soil is full and forests make little difference. So forests help greatly and cannot be the only protection.
 ### A city floods quickly because roofs and roads cannot soak up water · *defined*
-**Definition:** An urban flood happens when rain falls on hard surfaces that do not let water through, and the drains, lakes and wetlands that would carry or hold the water are too small, blocked or built over.
+**Definition:** An urban flood happens when rain falls on hard surfaces that do not let water through. It floods because the drains, lakes and wetlands that would carry or hold the water are too small, blocked or built over.
 
 In a city most of the ground is roof, road and concrete. Almost none of the rain can soak in, so nearly all of it becomes runoff within minutes. The water needs somewhere to go. Old towns in South India were laid out with chains of lakes and tanks, joined by channels, and with marshes at the low end. Each lake filled and passed the extra on to the next. As cities grew, many of these lakes, channels and marshes were filled and built on. The planning did not keep pace with the growth. The rain still arrives, and it stands in the streets.
 - e.g. In November and December 2015, very heavy rain flooded large parts of Chennai. Studies afterwards pointed to lost lakes and to the Pallikaranai marsh, which is now a small part of its old size.
-- e.g. Bengaluru once had several hundred lakes joined in chains. Low-lying streets there flood after a single evening of heavy rain.
+- e.g. Bengaluru once had hundreds of lakes joined in chains. Low-lying streets there flood after a single evening of heavy rain.
 - e.g. A drain blocked by plastic bags floods a street in rain that an open drain would carry away.
 ### A cyclone is a giant spinning storm that gets its energy from warm sea water · *defined*
 **Definition:** A tropical cyclone is a storm hundreds of kilometres wide, with winds spiralling round a calm centre called the eye. It forms over sea water that is about 26.5 degrees Celsius or warmer.
 
 Warm sea water evaporates. It turns into a gas called water vapour and rises with the air above it. High up the vapour cools and turns back into drops, which makes cloud and rain. That change releases heat, which makes the air rise faster. More moist air rushes in along the sea surface to take its place. Because the Earth is turning, the inflowing air curves and the whole system begins to spin. North of the equator it spins anticlockwise. In the middle is the eye, a patch tens of kilometres wide where the air is nearly still. Scientists can count a storm's energy exactly, yet science has no final answer to what energy is.
-- e.g. The same kind of storm is called a cyclone in the Indian Ocean, a hurricane in the Atlantic and a typhoon in the western Pacific.
+- e.g. The same kind of storm is called a cyclone in the Indian Ocean. It is called a hurricane in the Atlantic and a typhoon in the western Pacific.
 - e.g. A cyclone weakens after it moves over land, because it is cut off from the warm water that feeds it.
 - e.g. The countries round the northern Indian Ocean take turns to name cyclones. Bangladesh gave the name Fani. Thailand gave Phailin, which means sapphire.
 ### A cyclone harms in three ways: wind, rain and a rise of the sea called a storm surge · *defined*
@@ -104,7 +110,7 @@ Warm sea water evaporates. It turns into a gas called water vapour and rises wit
 When a cyclone reaches the coast, three things happen together. Strong winds break branches, lift tin roofs and bring down poles and wires. Heavy rain falls for a day or more and floods the rivers. And the wind piles the sea up against the shore. This storm surge can raise the sea by several metres and send it far inland over flat land. The surge is usually the most dangerous of the three. People, cattle, wild animals, birds, trees and standing crops are all harmed. India's east coast, along the Bay of Bengal, meets more cyclones than the west coast.
 - e.g. After a cyclone, coconut and casuarina trees lie pointing the way the wind blew. Fields soaked by sea water can stay too salty for crops for a season or more.
 - e.g. Mangroves are trees who grow in salty mud along the coast, on a tangle of roots. A wide belt of mangroves breaks the force of waves and surge.
-- e.g. Saudamini Das studied the 1999 Odisha cyclone, village by village. With Jeffrey Vincent she reported in 2009 that villages with wider mangroves between them and the sea had fewer deaths.
+- e.g. Saudamini Das studied the 1999 Odisha cyclone village by village. In 2009 she and Jeffrey Vincent reported fewer deaths in villages with wider mangroves between them and the sea.
 ### Early warning and preparation save lives · *defined*
 **Definition:** An early warning is a message, given hours or days ahead, that says what event is coming, where, when and what people should do.
 
@@ -120,12 +126,12 @@ Soil on a hillside is held in place by friction, the grip between grains that ru
 - e.g. More signs: a stream that suddenly turns muddy or stops flowing, and a low rumbling sound from the slope.
 - e.g. In June 2013, very heavy rain in Uttarakhand caused floods and landslides round Kedarnath. In July 2024, landslides struck villages in Wayanad in Kerala after days of heavy rain. In both places many people lost their lives and homes.
 ### A drought is a slow event: many months with much less rain than usual · *defined*
-**Definition:** A drought is a long period with much less rain than is normal for that place, so that soil, rivers, tanks and wells run short of water.
+**Definition:** A drought is a long period with much less rain than is normal for that place. Soil, rivers, tanks and wells then run short of water.
 
 A drought has no single day when it starts. About three-quarters of India's yearly rain comes with the monsoon winds, in the four months from June to September. If the monsoon brings much less than usual, the shortage unfolds in steps over the following year. First the soil dries, and crops that depend on rain wilt. Then tanks and rivers shrink. Then the water under the ground, which wells and borewells draw from, sinks lower. People, cattle, wild animals and trees all go short. Because it is slow, a drought can be seen coming and planned for, if someone is measuring.
 - e.g. 'Less than usual' is judged against each place's own normal. A year's rain that would be a drought in Kerala would be a very wet year in Jaisalmer.
-- e.g. In April 2016 the city of Latur in Maharashtra had so little water that trains carried water to it from Miraj, more than 300 kilometres away.
-- e.g. In Rajasthan, villagers working with the group Tarun Bharat Sangh rebuilt hundreds of johads, small earth dams that hold rain so it can soak down. Wells filled again, and the Arvari river began to flow through the year.
+- e.g. In April 2016 the city of Latur in Maharashtra had so little water that trains carried water to it. The trains came from Miraj, more than 300 kilometres away.
+- e.g. In Rajasthan, villagers working with the group Tarun Bharat Sangh rebuilt hundreds of johads. A johad is a small earth dam that holds rain so it can soak down. Wells filled again, and the Arvari river began to flow through the year.
 ### The same place can have a flood and a drought, because both are about where water is kept · *defined*
 **Definition:** Water storage means the places that hold rain after it falls: soil, tanks, lakes, wetlands and the water under the ground. A place with little storage floods in heavy rain and runs dry soon after.
 
@@ -136,11 +142,11 @@ Chennai flooded in December 2015. In June 2019 its four main reservoirs were nea
 - **Engineers who build large dams and canals:** Store the monsoon in big reservoirs and move it by canal to where it is needed. One large dam can supply cities and farms and can hold back a flood.
 - **Anupam Mishra, in his 1993 book on India's traditional ponds, and village water groups:** Store rain where it falls, in many small tanks and in the ground, looked after by the people who use them. Small stores spread widely lose less, cost less and flood nobody's village.
 ### India's monsoon is tied to the temperature of an ocean on the other side of the world · *defined*
-**Definition:** El Niño is the name for a warming of the surface water in the middle and east of the Pacific Ocean that happens every few years. In many El Niño years, India's monsoon brings less rain than usual.
+**Definition:** El Niño is a warming of the surface water in the middle and east of the Pacific Ocean. It happens every few years. In many El Niño years, India's monsoon brings less rain than usual.
 
-The air round the Earth moves as one connected system. When a wide stretch of the Pacific Ocean near South America turns warmer than usual, the pattern of rising and sinking air shifts across half the world. Over India the monsoon winds often weaken. Most of India's big droughts of the past hundred years came in El Niño years. But the link is a tendency. In 1997 the Pacific warmed very strongly, and India's monsoon was close to normal. Forecasters watch the oceans for months ahead, so a weak monsoon is no longer a complete surprise.
-- e.g. Gilbert Walker became head of India's weather service in 1904. He searched weather records from round the world and found that air pressure over the Pacific and Indian Oceans swings back and forth like a see-saw.
-- e.g. Sulochana Gadgil of the Indian Institute of Science, with her colleagues, showed in 2004 that winds and clouds over the Indian Ocean itself also push the monsoon up or down. This helps explain years like 1997.
+The air round the Earth moves as one connected system. Sometimes a wide stretch of the Pacific Ocean near South America turns warmer than usual. Then the pattern of rising and sinking air shifts across half the world. Over India the monsoon winds often weaken. Most of India's big droughts of the past hundred years came in El Niño years. But the link is a tendency. In 1997 the Pacific warmed very strongly, and India's monsoon was close to normal. Forecasters watch the oceans for months ahead, so a weak monsoon is no longer a complete surprise.
+- e.g. Gilbert Walker became head of India's weather service in 1904. He searched weather records from round the world. He found that air pressure over the Pacific and Indian Oceans swings back and forth like a see-saw.
+- e.g. Sulochana Gadgil of the Indian Institute of Science, and her colleagues showed in 2004 something more. Winds and clouds over the Indian Ocean itself also push the monsoon up or down. This helps explain years like 1997.
 ### Flood safety has three parts: before, during and after · *defined*
 **Definition:** Preparedness means the things done before an event so that people know what to do and have what they need when it comes.
 
@@ -149,30 +155,30 @@ Before: know the highest safe place near your home and the way to it. Keep a bag
 - e.g. Snakes, scorpions and rats flee the water as people do, and may shelter in houses. Check shoes and corners with a stick, and leave the animals a way out.
 - e.g. After a flood, tip out water standing in pots and tyres, so that mosquitoes cannot lay eggs in it.
 ### In a cyclone you stay in until told it is over, and from a landslide you move out of its path · *defined*
-**Definition:** An evacuation is an organised move of people, and animals where possible, from a place of danger to a safer place before or during an event.
+**Definition:** An evacuation is an organised move from a place of danger to a safer place, before or during an event. People go, and animals where possible.
 
-Cyclone: if the authorities ask your area to move to a shelter, go early, in daylight if you can. If you are staying, stay inside a strong building, away from windows. When the eye passes over, the wind drops and the sky may clear. Do not go out. The other side of the storm arrives within about an hour, with wind from the opposite direction. Wait for the official message that the cyclone has passed. Landslide: if you live near a steep slope and notice the warning signs during heavy rain, tell a grown-up and the local authorities, and move away early. If a slide starts, move quickly out of its path to firm ground.
+Cyclone: if the authorities ask your area to move to a shelter, go early, in daylight if you can. If you are staying, stay inside a strong building, away from windows. When the eye passes over, the wind drops and the sky may clear. Do not go out. The other side of the storm arrives within an hour or two, with wind from the opposite direction. Wait for the official message that the cyclone has passed. Landslide: if you live near a steep slope and notice the warning signs during heavy rain, tell a grown-up and the local authorities. Then move away early. If a slide starts, move quickly out of its path to firm ground.
 - e.g. 112 is India's single emergency number. It connects to police, fire and ambulance services, and it works from a phone with no balance.
 - e.g. Fishers check the weather bulletin before going out, and ports hoist numbered cyclone signals that every boat crew knows.
 - e.g. After any event, stay away from damaged buildings, broken walls and fallen wires until trained helpers have checked them.
 ### A good plan counts everyone, and nobody harmed by a disaster is to blame for it · *defined*
-**Definition:** Vulnerability means how likely someone is to be harmed by an event, because of where they live, what they have and how easily they can move or get help.
+**Definition:** Vulnerability means how likely someone is to be harmed by an event. It depends on where they live, what they have and how easily they can move or get help.
 
-The same flood does not treat everyone alike. An elder who walks slowly, a person who uses a wheelchair, a person who cannot hear the loudspeaker, a baby, a cow tied in a shed: each needs something particular. A real plan names them one by one and says who will help each. Families on the lowest land or in the weakest houses are often hit hardest. They did not choose badly. Safer land costs more, and their work is often near the river or the sea. So it is never right to blame people for the harm they suffer. The useful question is what was missing: a warning, a shelter, a road, a fair share of safe land.
-- e.g. A lane plan: which neighbour knocks for the elder in the end house, who carries the medicines, and who unties the cattle and leads them to the high ground.
+The same flood does not treat everyone alike. Some people need something particular. An elder who walks slowly does. So do a person who uses a wheelchair, a person who cannot hear the loudspeaker, a baby and a cow tied in a shed. A real plan names them one by one and says who will help each. Families on the lowest land or in the weakest houses are often hit hardest. They did not choose badly. Safer land costs more, and their work is often near the river or the sea. So it is never right to blame people for the harm they suffer. The useful question is what was missing: a warning, a shelter, a road, a fair share of safe land.
+- e.g. A lane plan says which neighbour knocks for the elder in the end house. It says who carries the medicines, and who unties the cattle and leads them to high ground.
 - e.g. During the yearly flood, the rhinos, deer and elephants of Kaziranga in Assam move towards higher ground. Raised earth platforms are built for them, and vehicles on the highway they cross are made to slow down.
 - e.g. Many cyclone shelters now have ramps, and space is set aside nearby for cattle and goats.
 ### Neighbours are the first helpers, and communities rebuild together · *defined*
-**Definition:** A community response is the help that the people of a place give one another during and after an event, alongside trained rescue teams and the government.
+**Definition:** A community response is the help that the people of a place give one another during and after an event. Trained rescue teams and the government help alongside them.
 
-Trained teams such as the National Disaster Response Force, the fire service and the armed forces do skilled rescue work. They may take hours to arrive, because roads are cut. In those first hours, the helpers are the people already there. They know the lanes, who lives where and who cannot walk. Afterwards the same people cook together, share shelter, clear mud and rebuild. The Class 4 NCERT textbook tells of a village where floods had cut off the school and the hospital. The villagers built a bridge of bamboo and stone in two days. Every such story has the same parts: local knowledge, many hands and a shared decision.
-- e.g. In the Kerala floods of August 2018, fishers from the coast carried their own boats inland on lorries and rescued many thousands of people from flooded houses.
-- e.g. After the Wayanad landslides of July 2024, an army engineering team led by Major Sita Shelke put up a steel bridge in less than two days, so that helpers and supplies could cross.
+Trained teams such as the National Disaster Response Force, the fire service and the armed forces do skilled rescue work. They may take hours to arrive, because roads are cut. In those first hours, the helpers are the people already there. They know the lanes, who lives where and who cannot walk. Afterwards the same people cook together, share shelter, clear mud and rebuild. In flood after flood, villagers whose road was cut have joined to lay bamboo and planks across a stream, so that food and medicine could cross. Such stories have the same parts: local knowledge, many hands and a shared decision.
+- e.g. In the Kerala floods of August 2018, fishers from the coast carried their own boats inland on lorries. They rescued many thousands of people from flooded houses.
+- e.g. After the Wayanad landslides of July 2024, an army engineering team led by Major Sita Shelke put up a steel bridge in less than two days. Helpers and supplies could then cross.
 - e.g. The Khasi and Jaintia people of Meghalaya grow bridges from the living roots of rubber fig trees. A root bridge takes many years to grow and then stands through monsoon floods that wash away other bridges.
 ### A '100-year flood' can come two years in a row · *defined*
-**Definition:** A 100-year flood is a flood so large that it has 1 chance in 100 of happening in any one year at that place.
+**Definition:** A 100-year flood is a flood so large that it has 1 chance in a hundred of happening in any one year at that place.
 
-Engineers study a river's records and work out how often floods of each size come. A '100-year flood' is their name for a very large one. Many people hear the name and think such a flood comes once, and then stays away for 100 years. That is a mistake. The name means that each year, the chance is 1 in 100. Think of a bag with 99 white beads and 1 red bead. You draw one bead each year and put it back. Drawing red this year does not change next year's bag. The chance also adds up over time.
+Engineers study a river's records and work out how often floods of each size come. A '100-year flood' is their name for a very large one. Many people hear the name and think such a flood comes once, and then stays away for 100 years. That is a mistake. The name means that each year, the chance is 1 in a hundred. Think of a bag with 99 white beads and 1 red bead. You draw one bead each year and put it back. Drawing red this year does not change next year's bag. The chance also adds up over time.
 - e.g. Over 30 years, the chance of meeting at least one 100-year flood is about 1 in 4.
 - e.g. A flood map colours the land that such a flood would cover. Planners use it to decide where a hospital or a school should not be built.
 - e.g. If rain patterns change or a wetland is filled in, the old records no longer fit, and yesterday's 100-year flood may come more often.
@@ -186,12 +192,12 @@ For more than a hundred years the main answer to floods has been the embankment.
 - **Dinesh Kumar Mishra, an engineer who has studied Bihar's rivers for decades:** On silt-heavy rivers such as the Kosi, embankments have raised the river bed and trapped water behind them. The flood-prone area of Bihar grew as embankments were built. People lived with the river's ordinary floods better before.
 - **Yu Kongjian, a Chinese landscape architect, and the 'sponge city' planners:** Give water places to soak and wait: wetlands, ponds, parks that are allowed to flood, and paving that lets water through. Work with the water's path.
 ### Is a warmer world making these events stronger? Partly yes, and scientists are still measuring · *debated*
-**Definition:** Climate is the usual pattern of weather in a place over many years. The Earth's air and seas have become warmer over the past 150 years, mainly because burning coal, oil and gas adds heat-trapping gases to the air.
+**Definition:** Climate is the usual pattern of weather in a place over many years. The Earth's air and seas have become warmer over the past 150 years. The main reason is that burning coal, oil and gas adds heat-trapping gases to the air.
 
-Some parts of this question are settled. Warmer air holds more water vapour, about 7 parts in 100 more for each degree Celsius. So when it rains, more can fall at once, and very heavy rain days have become more common in many regions. A warmer sea surface also gives cyclones more to feed on. Other parts are open. Is the number of cyclones changing, or only their strength? How will the monsoon's total rain change? For any single event, scientists can only say how much more likely warming made it. Every event still has many causes together.
-- e.g. The Arabian Sea has warmed, and studies from the Indian Institute of Tropical Meteorology in Pune report more and stronger cyclones there in recent decades.
-- e.g. Records for central India show more days of very heavy rain and fewer days of gentle rain than in the 1950s.
-- **The Intergovernmental Panel on Climate Change, in its 2021 report:** Heavy rain events have become more frequent and more intense over most land regions, and the share of very strong cyclones has probably risen. Human-caused warming is the main driver.
+Some parts of this question are settled. Warmer air holds more water vapour, about 7 parts in a hundred more for each degree Celsius. So when it rains, more can fall at once, and very heavy rain days have become more common in many regions. A warmer sea surface also gives cyclones more to feed on. Other parts are open. Is the number of cyclones changing, or only their strength? How will the monsoon's total rain change? For any single event, scientists can only say how much more likely warming made it. Every event still has many causes together.
+- e.g. The Arabian Sea has warmed. Studies from the Indian Institute of Tropical Meteorology in Pune report that very strong cyclones there have become more common in recent decades.
+- e.g. Records for central India show more days of very heavy rain and fewer days of moderate rain than in the 1950s.
+- **The Intergovernmental Panel on Climate Change, in its 2021 report:** Heavy rain events have become more frequent over most land regions. They have also become more intense. The share of very strong cyclones has probably risen. Human-caused warming is the main driver.
 - **Scientists who study cyclone records, such as Thomas Knutson and colleagues:** Old records are patchy, because there were no satellites before the 1960s and 1970s. So trends in the number of cyclones are hard to prove. The total number may stay the same or fall, even while the strongest ones get stronger.
 - **Disaster researchers who study floods on the ground:** In many floods, lost wetlands, blocked drains and building on floodplains matter as much as the extra rain. Both must be dealt with, and blaming only the climate can hide local causes that can be fixed now.
 ### Can other animals sense a storm before people do? · *idea*
@@ -199,14 +205,14 @@ Some parts of this question are settled. Warmer air holds more water vapour, abo
 
 People in many places say that birds, ants, cattle and dogs behave differently before a storm. Such reports are hard to test, because people remember the times it seemed true and forget the rest. One careful case exists. In April 2014 Henry Streby's team in Tennessee, in the United States, had fitted tiny trackers to five golden-winged warblers. The birds left their nesting ground one to two days before a line of violent storms arrived, while the sky was still calm. The birds flew hundreds of kilometres away and came back afterwards. The team suggested the birds heard the storms' infrasound. Five birds are few. What test would you design?
 - e.g. Fishers on India's coasts read the colour of the sea, the swell and the behaviour of seabirds, and pass this knowledge on.
-- e.g. Sharks fitted with trackers have been recorded swimming to deeper water as air pressure fell before a tropical storm.
+- e.g. In one study, sharks fitted with trackers moved to deeper water before a tropical storm arrived.
 - **Henry Streby and colleagues, in the journal Current Biology:** The warblers left before any change in local weather that a person could notice. Infrasound from the distant storms is the likeliest signal.
 - **Cautious animal-behaviour scientists:** One event with five birds cannot rule out chance or another cue. The idea needs many more tracked animals and many more storms before it counts as known.
 - **Fishing and farming communities across India:** Generations of watching animals and skies have guided real decisions. This knowledge is evidence too, and it is worth recording and testing alongside instruments.
 ### Old Indian texts saw both faces of rain, and told rulers to prepare · *idea*
-**Definition:** Long before weather offices, poets and writers on government in India recorded how people understood storms, floods and droughts, and what they thought should be done.
+**Definition:** Long before weather offices, poets and writers on government in India recorded how people understood storms, floods and droughts. They also recorded what they thought should be done.
 
-The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjanya, the rain cloud, whose thunder frightens every creature and whose rain makes plants spring up and gives food to all beings. The hymn ends by asking the rain to stop when enough has fallen. The Tamil poet Tiruvalluvar put the two faces of rain into one couplet of the Tirukkural. Other writers were practical. Kautilya's Arthashastra, a book on running a kingdom, has a chapter on calamities. It tells villages near rivers to move to higher ground in the rainy season and to keep boats, planks and bamboo ready. It tells the king to share out stored grain in a famine.
+The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjanya, the rain cloud. His thunder frightens every creature. His rain makes plants spring up and gives food to all beings. The hymn ends by asking the rain to stop when enough has fallen. The Tamil poet Tiruvalluvar put the two faces of rain into one couplet of the Tirukkural. Other writers were practical. Kautilya's Arthashastra, a book on running a kingdom, has a chapter on calamities. It tells villages near rivers to move to higher ground in the rainy season and to keep boats, planks and bamboo ready. It tells the king to share out stored grain in a famine.
 - e.g. Tirukkural, chapter 2, couplet 15: rain ruins people, and rain also lifts up again those it has ruined.
 - e.g. Many old towns of South India kept public grain stores and tanks that were repaired by the whole village each year before the monsoon.
 - **The Rig Veda hymn to Parjanya, 5.83:** The storm is a being to be praised and asked. People depend on a power they do not control, and they speak to it with respect.
@@ -214,12 +220,12 @@ The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjan
 - **Weather scientists today:** Storms follow the physics of heat, air and water, and can be forecast. Asking the rain to stop does not change it. Measuring, warning and preparing do.
 
 ## Mostly agreed
-- Storms that looked like straight winds are great whirls of air. *How we know:* In 1831 William Redfield in the United States mapped trees felled by one storm and found they pointed in opposite directions on its two sides. In the 1840s Henry Piddington in Calcutta compared the logbooks of many ships caught in the same storms. He confirmed the whirl and gave it the name 'cyclone', from a Greek word for the coil of a snake.
+- Storms that looked like straight winds are great whirls of air. *How we know:* In 1831 William Redfield in the United States mapped trees felled by one storm. He found they pointed in opposite directions on its two sides. In the 1840s Henry Piddington in Calcutta compared the logbooks of many ships caught in the same storms. He confirmed the whirl and gave it the name 'cyclone', from a Greek word for the coil of a snake.
 - Cyclones almost never form within about 5 degrees of the equator. *How we know:* A century of storm tracks shows the gap. The spin a storm needs comes from the Earth's turning, and that effect falls to zero at the equator. Warm sea alone is not enough.
-- After a flood, more people fall ill from dirty water than were hurt by the flood itself, unless clean water is supplied. *How we know:* Health records after floods in India and Bangladesh show rises in diarrhoea and other water-borne illness in the following weeks. Relief teams now bring water-cleaning tablets and oral rehydration salts first.
+- After a flood, many people can fall ill from dirty water in the following weeks, unless clean water is supplied. *How we know:* Health records after floods in India and Bangladesh show rises in diarrhoea and other water-borne illness in the following weeks. Relief teams now bring water-cleaning tablets and oral rehydration salts first.
 
 ## How we found out
-**William Redfield, Henry Piddington, the many ship crews whose logbooks he used, the India Meteorological Department, 1831 to the 1960s.** For a long time, sailors and coastal people took a great storm to be a wall of wind blowing one way. It was a reasonable idea. Anyone standing in a storm feels wind from one direction for hours. In 1831 William Redfield, in the United States, walked through forests after a storm and saw that trees a few kilometres apart had fallen in opposite directions. He proposed that the storm was a huge whirl. In Calcutta in the 1840s, Henry Piddington, who ran a museum and had been a ship's captain, collected the logbooks of dozens of ships caught in Bay of Bengal storms. Plotting their wind directions on charts, he confirmed the whirl and its calm centre, and in 1848 he named it a cyclone. He also warned that a planned port on the Matla river would one day be drowned by a storm surge. The port was built, and was badly damaged by a cyclone in 1867. After the Calcutta cyclone of 1864 and severe famines, the India Meteorological Department was set up in 1875 to gather weather reports in one place. Satellites, from the 1960s onward, finally let forecasters watch a whole cyclone from above.  
+**William Redfield, Henry Piddington, the many ship crews whose logbooks he used, the India Meteorological Department, 1831 to the 1960s.** For a long time, sailors and coastal people took a great storm to be a wall of wind blowing one way. It was a reasonable idea. Anyone standing in a storm feels wind from one direction for hours. In 1831 William Redfield, in the United States, walked through forests after a storm. He saw that trees a few kilometres apart had fallen in opposite directions. He proposed that the storm was a huge whirl. In Calcutta in the 1840s, Henry Piddington ran a museum and had been a ship's captain. He collected the logbooks of dozens of ships caught in Bay of Bengal storms. Plotting their wind directions on charts, he confirmed the whirl and its calm centre, and in 1848 he named it a cyclone. He also warned that a planned port on the Matla river would one day be drowned by a storm surge. The port was built, and was badly damaged by a cyclone in 1867. The Calcutta cyclone of 1864 and severe famines came first. Then the India Meteorological Department was set up in 1875 to gather weather reports in one place. Satellites, from the 1960s onward, finally let forecasters watch a whole cyclone from above.  
 *What people believed before:* A great storm is a wind that blows in a straight line. It fitted what one person feels in one place. It was shown wrong when many reports from different places were put on one map and the winds were seen to circle a centre.
 
 ## Challenging perspectives
@@ -231,7 +237,7 @@ The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjan
   Against: A later panel led by K. Kasturirangan in 2013 proposed protecting a smaller area. It said that lakhs of farmers and workers live in the hills and need roads, homes and jobs. State governments have differed on both reports.
 - **Planting forests will stop floods.** (A widely held belief, repeated in many campaigns; *debated*)  
   For: Forest soil soaks up rain and holds slopes. Small and medium floods are lower below forested hills.  
-  Against: In the largest floods, the soil is already full after days of rain. The 2005 report by the Food and Agriculture Organization and the Center for International Forestry Research found little effect of forests on such floods.
+  Against: In the largest floods, the soil is already full after days of rain. A 2005 report on forests and floods found that forests then make little difference.
 - **Storms and floods are punishments sent for people's wrongdoing.** (A belief found in many cultures and times; *rejected*)  
   For: It gave people a reason for suffering that seemed to have none, and a sense that good conduct could protect them.  
   Against: Storms are forecast from heat, moisture and wind, with no reference to anyone's conduct. They strike kind and unkind people alike. The belief also leads to blaming those who were harmed.
@@ -239,13 +245,13 @@ The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjan
 ## Roots
 We have been learning how storms, floods, landslides and droughts happen and how people keep each other safe. Now we ask what these events show about how we are joined to the land, the water and each other.
 
-**Deep truth.** In the Sponge Hill test, one tumbler of water ran off the bare plate in seconds. The same tumbler, poured on the plate covered with a towel, mostly stayed. The water was the same, and what it met was different. Cyclones of nearly equal strength took about 10,000 lives in Odisha in 1999 and fewer than 50 in 2013. So a disaster is made by an event and by what people have prepared together.  
+**Deep truth.** In the Sponge Hill test, one tumbler of water ran off the bare plate in seconds. The same tumbler, poured on the plate covered with a towel, mostly stayed. The water was the same, and what it met was different. Two very strong cyclones took about 10,000 lives in Odisha in 1999 and fewer than 50 in 2013. So a disaster is made by an event and by what people have prepared together.  
 *Habit it breaks:* We say 'natural disaster', as if the harm came from nature alone and people only received it. That label puts nature on one side and people on the other. It also hides the part that people can change, and it can turn into blaming those who were harmed.  
-*Evidence:* The measured runoff from the bare slope and the covered slope in the Sponge Hill test, set beside the recorded figures for the 1999 and 2013 Odisha cyclones.
+*Evidence:* Compare the measured runoff from the bare slope and the covered slope in the Sponge Hill test. Then set it beside the recorded deaths in the 1999 and 2013 Odisha cyclones.
 
 - *who am i:* In a flood plan, your name is on a wall beside the name of the person you will fetch. Your safety and theirs are worked out together. Understanding this, you can see yourself as one part of a lane, a village and a river's land.
 - *what is life:* People, cattle, snakes, ants and mangrove trees all meet the same rising water. Each senses it and responds in their own way. Life goes on through such events by sensing early and by sheltering one another.
-- *what is this world:* Warm water in the Pacific weakens rain over India. Rain on a far hill raises a river in your town. The air, the sea and the land move as one connected system, and no place has weather of its own.
+- *what is this world:* Warm water in the Pacific often weakens rain over India. Rain on a far hill raises a river in your town. The air, the sea and the land move as one connected system, and no place has weather of its own.
 
 A flood cannot be described by the rain alone. You need the slope, the soil, the trees, the drains, the houses and the people who warn each other. The lesson's safety steps are this fact put to use. They work because each person's safety is tied to everyone else's. Consciousness is the ground from which the storm, the river and the helping hand all arise. Many scientists do not take that last step, and their view is given below.
 
@@ -253,7 +259,7 @@ A flood cannot be described by the rain alone. You need the slope, the soil, the
 - **Purananuru, poem 192, by Kaniyan Pungundranar:** Every town is our town, and everyone is our kin. The poet goes on to compare a life to a raft carried along by a great river, swollen with rain from the mountains. (The poem is about how to live, and it uses a river in flood as its picture. In a real flood, the lesson showed, people act out its first line. Fishers from the coast rescue strangers far inland.)
 - **Tao Te Ching, chapter 8:** The highest good is like water. Water benefits all things and does not compete. It settles in the low places that people avoid. (Floodwater goes to the lowest land by the same rule as all water. Planners who accept this leave low land as lakes and wetlands, and the water waits there without harm.)
 - Science (settled): The atmosphere and the oceans form one connected system. A change in sea temperature in the Pacific shifts rainfall over India, Africa and Australia in the same season.
-- Science (debated): Whether communities that face shared danger become more caring in a lasting way is still being studied. Researchers have recorded strong helping behaviour after many disasters, and they disagree on how long it lasts.
+- Science (debated): Do communities that face shared danger become more caring for good? This is still being studied. Researchers have recorded strong helping after many disasters. They disagree on how long it lasts.
 - Other view, Voltaire, after the Lisbon earthquake of 1755, and many scientists today: A storm or a flood has no purpose and no message. It is air, water and heat following physical laws, and the suffering it causes has no hidden meaning. People help one another because humans, like many other animals, evolved to live in groups. On this view there is no deeper unity behind the event. There is only our duty to reduce harm.
 - Practice, Who would I knock for? (3 min): Sit comfortably and close your eyes. Breathe in slowly, and out slowly, five times. Now picture your lane or your building. Go from door to door in your mind. At each door, think of who lives there. Is there someone who walks slowly? Someone who lives alone? An animal? Without opening your eyes, choose one door you would knock on first if a warning came. Hold that person or animal in your mind for three breaths. Then open your eyes.
 - Ask: The water was the same on the plate and on the towel. What in your town is the 'towel'?
@@ -261,11 +267,11 @@ A flood cannot be described by the rain alone. You need the slope, the soil, the
 - Ask: The ants, the cattle and the people all moved up before the water. What do you share with them?
 
 ## Deep and big questions
-- *deep:* If the same cyclone can harm 10,000 people or fewer than 50, where exactly is the disaster: in the storm, or in what the storm meets? (hint: Think of the water poured on the plate and on the towel. Then ask what the 'towel' was in Odisha.)
+- *deep:* A very strong cyclone can take about 10,000 lives in one year and fewer than 50 in another. Where exactly is the disaster: in the storm, or in what the storm meets? (hint: Think of the water poured on the plate and on the towel. Then ask what the 'towel' was in Odisha.)
 - *deep:* A flood drowns this year's crop and lays down the silt for next year's. Is the flood good or bad, or is that the wrong question? (hint: Ask who is answering, and over how many years they are counting.)
-- *deep:* A drought begins with warm water in an ocean far away. Where does one place's weather end and another's begin? (hint: Try to draw a line in the air round India and ask what crosses it.)
+- *deep:* A weak monsoon can follow warm water in an ocean far away. Where does one place's weather end and another's begin? (hint: Try to draw a line in the air round India and ask what crosses it.)
 - *big:* A river builds its floodplain, and then people build on it. Whose land is the floodplain? (hint: List everyone and everything that needs that land, including the river and the fish, and what each would lose.)
-- *big:* Families on the lowest land are often hit hardest. What would a fair town do about that? (hint: Think about who decides where safe houses are built and what they cost.)
+- *big:* Why are the families on the lowest land so often hit hardest, and what would a fair town do about it? (hint: Think about who decides where safe houses are built and what they cost.)
 - *big:* In the first hours, strangers and neighbours help each other without being asked. Why do you think people do that? (hint: Remember a time you helped without thinking. What did you feel just before?)
 - *big:* Should people wall a river in or move out of its way? What would you need to know before deciding for a real village? (hint: Think about silt, about cost, about who has to move, and about what happens if the wall breaks.)
 - *deep:* A warbler may hear a storm a day before a person can. What is happening in the world right now that you have no sense for? (hint: Think of what a radio, a thermometer or a dog picks up that your body does not.)
@@ -321,7 +327,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 ## Games
 ### g1 · Before, During, After or Never: a calm card game (25 min)
 - **rules:** Put the four heading cards in a row. Shuffle the 24 action cards and put them face down in a draw pile.; On your turn, take the top card and read the front aloud. Place it under the heading you think is right, and say why.; Turn the card over. If your heading matches the back, keep the card and score 2 points.; If it is wrong, put the card on the tricky pile face up. Everyone reads the back.; Some cards, such as the one about pets, have two good answers. Either is correct if you give a reason.; When the draw pile is empty, shuffle the tricky pile and play it once more. A correct answer now scores 1 point. A card answered wrongly again is put out of the game.; With 2, 3 or 4 players the 24 cards divide equally into 12, 8 or 6 cards each. With other numbers, the last cards are answered by everyone together.; The player with the most points wins. As a team, try for 30 points together. Alone, try for 30 points against the cards.
-- **Printable cards: 24 two-sided action cards: the action on the front and the answer on the back:** Find the highest safe place near your home and the way to it. (back: BEFORE. You choose the place and the way while things are calm, so you do not have to decide in a hurry.); Pack a bag with drinking water, dry food, a torch, a first-aid box and medicines. (back: BEFORE. A bag that is ready lets you leave at once.); Put your papers in a plastic cover and keep them in the bag. (back: BEFORE. Papers need to stay dry and be easy to carry.); Agree who will help the elder at the end of the lane. (back: BEFORE. A named helper means nobody is forgotten.); Write the phone numbers you need on paper, as well as in the phone. (back: BEFORE. A phone may run out of battery, and paper does not.); Listen to the warning and check its colour: green, yellow, orange or red. (back: BEFORE. Red means act now, so knowing the colours helps you decide early.); Practise the walk to the shelter on a dry day. (back: BEFORE. A walk you have done once is easier to do again.); Take your pet or your cow with you when you move to higher ground. (back: BEFORE or DURING. Both answers are good. Animals need a plan too, and moving early is best.); Move to higher ground early, in daylight if you can. (back: DURING. Moving early is safer than waiting until the water reaches the lane.); The wind drops and the sky clears for a while in the middle of a cyclone. Stay inside. (back: DURING. This may be the eye. The wind comes back from the other side.); Keep away from fallen wires and electric poles. (back: DURING. Wet ground and water carry electricity.); Call 112 if someone is hurt or trapped. (back: DURING. 112 is the one emergency number, and it works from any phone.); Stay inside a strong building, away from windows, in a cyclone. (back: DURING. Flying pieces and breaking glass are dangerous, so a strong inner room is safer.); Listen to the radio or the loudspeaker for messages from the authorities. (back: DURING. They know where the water is and where the way is open.); Tell a grown-up and move away if the hillside shows new cracks or tilting trees. (back: DURING. These are warning signs, so moving early keeps you out of the way.); Go home only when the authorities say it is safe. (back: AFTER. Water, damaged walls and wires may still be dangerous.); Drink only boiled or treated water. (back: AFTER. Floodwater carries germs that can get into drinking water.); Wash your hands well after touching floodwater or mud. (back: AFTER. Germs in the water can make you ill.); Tip out water standing in pots and old tyres. (back: AFTER. Mosquitoes lay eggs in standing water.); Stay away from damaged walls and broken buildings until helpers have checked them. (back: AFTER. A damaged wall can fall without warning.); Wade through flood water that looks shallow and moving. (back: NEVER. Moving water only about 15 centimetres deep can knock a person over, and mud hides open drains.); Go outside while the calm eye of the cyclone is overhead. (back: NEVER. The wind returns within about an hour from the other side.); Go close to a fallen wire to look at it. (back: NEVER. Keep away and tell the authorities.); Blame a family whose house was flooded for choosing where to live. (back: NEVER. Safer land costs more and work is often near the river. The question is what was missing, such as a warning or a shelter.)
+- **Printable cards: 24 two-sided action cards: the action on the front and the answer on the back:** Choose the highest safe place near home, and learn the way there. (back: BEFORE. You choose the place and the way while things are calm, so you do not have to decide in a hurry.); Pack a bag with drinking water, dry food, a torch, a first-aid box and medicines. (back: BEFORE. A bag that is ready lets you leave at once.); Put your papers in a plastic cover and keep them in the bag. (back: BEFORE. Papers need to stay dry and be easy to carry.); Agree who will help the elder at the end of the lane. (back: BEFORE. A named helper means nobody is forgotten.); Write the phone numbers you need on paper, as well as in the phone. (back: BEFORE. A phone may run out of battery, and paper does not.); Listen to the warning and check its colour: green, yellow, orange or red. (back: BEFORE. Red means act now, so knowing the colours helps you decide early.); Practise the walk to the shelter on a dry day. (back: BEFORE. A walk you have done once is easier to do again.); Take your pet or your cow with you when you move to higher ground. (back: BEFORE or DURING. Both answers are good. Animals need a plan too, and moving early is best.); Move to higher ground early, in daylight if you can. (back: DURING. Moving early is safer than waiting until the water reaches the lane.); The wind drops and the sky clears for a while in the middle of a cyclone. Stay inside. (back: DURING. This may be the eye. The wind comes back from the other side.); Keep away from fallen wires and electric poles. (back: DURING. Wet ground and water carry electricity.); Call 112 if someone is hurt or trapped. (back: DURING. 112 is the one emergency number, and it works from any phone.); Stay inside a strong building, away from windows, in a cyclone. (back: DURING. Flying pieces and breaking glass are dangerous, so a strong inner room is safer.); Listen to the radio or the loudspeaker for messages from the authorities. (back: DURING. They know where the water is and where the way is open.); Tell a grown-up and move away if the hillside shows new cracks or tilting trees. (back: DURING. These are warning signs, so moving early keeps you out of the way.); Wait for the all-clear from the authorities before going home. (back: AFTER. Water, damaged walls and wires may still be dangerous.); Drink only boiled or treated water. (back: AFTER. Floodwater carries germs that can get into drinking water.); Wash your hands well after touching floodwater or mud. (back: AFTER. Germs in the water can make you ill.); Tip out water standing in pots and old tyres. (back: AFTER. Mosquitoes lay eggs in standing water.); Stay away from damaged walls and broken buildings until helpers have checked them. (back: AFTER. A damaged wall can fall without warning.); Wade through flood water that looks shallow and moving. (back: NEVER. Moving water only about 15 centimetres deep can knock a person over, and mud hides open drains.); Go outside while the calm eye of the cyclone is overhead. (back: NEVER. The wind comes back from the opposite side, often within an hour or two.); Go close to a fallen wire to look at it. (back: NEVER. Keep away and tell the authorities.); Blame a family whose house was flooded for choosing where to live. (back: NEVER. Families often have little choice about where they live. The useful question is what was missing, such as a warning or a shelter.)
 - **Printable board: 4 heading cards: Before, During, After, Never:** BEFORE: things we do while it is calm.; DURING: things we do while the event is happening.; AFTER: things we do when it is over.; NEVER: things we never do.
 - **Printable sheet: 1 score sheet:** Player name. Points from the first round (2 points a card). Points from the second chance round (1 point a card). Total. Team target: 30 points.
 - **g1s1 (5 min)**  
@@ -368,13 +374,13 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
   *Parent says:* Bare slope. Pour one tumbler slowly onto the top of the bare plate over about 10 seconds. Count 30 seconds, then pour the water in the bowl into the jug and read it. Do this three times, drying the plate each time.  
   *Child mode:* Pour one tumbler on the bare plate. Count 30 seconds. Measure the water in the bowl. Do this three times.
   - Ask: Where did the rest of the water go? (good: It is stuck on the plate as a wet film)
-  - Note: Pour from the same height each time, about 10 centimetres above the plate. Expect about 170 to 195 millilitres to reach the bowl, with a little left as a wet film on the plate.
+  - Note: Pour from the same height each time, about 10 centimetres above the plate. Expect between 170 and 195 millilitres to reach the bowl, with a little left as a wet film on the plate.
 - **s4 (8 min)**  
   *Parent does:* Covered slope. Lay four dry sponges side by side on the second plate. Pour one tumbler on the top in the same way and count 30 seconds. Measure what reaches the bowl. Squeeze the sponges dry in a bucket and repeat, three tries in all.  
   *Parent says:* Covered slope. Lay four dry sponges side by side on the second plate. Pour one tumbler on the top in the same way and count 30 seconds. Measure what reaches the bowl. Squeeze the sponges dry in a bucket and repeat, three tries in all.  
   *Child mode:* Lay four sponges on the plate. Pour. Count 30 seconds. Measure the bowl. Squeeze the sponges dry. Do it three times.
   - Ask: Where did the missing water go? (good: Into the sponges)
-  - Note: Squeeze the sponges as dry as you can between tries. Expect clearly less water in the bowl than from the bare plate, often 60 to 130 millilitres. If a very thick towel soaks up all the water, pour another tumbler until some runs off. That is round two.
+  - Note: Squeeze the sponges as dry as you can between tries. Expect clearly less water in the bowl than from the bare plate. It may be anywhere from almost none to about 130 millilitres, because kitchen sponges soak up a lot. If a very thick towel soaks up all the water, pour another tumbler until some runs off. That is round two.
 - **s5 (6 min)**  
   *Parent does:* Round two. Without squeezing, pour three more tumblers one after the other onto the same wet sponges. Measure what reaches the bowl after each tumbler.  
   *Parent says:* Round two. Without squeezing, pour three more tumblers one after the other onto the same wet sponges. Measure what reaches the bowl after each tumbler.  
@@ -496,7 +502,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 - **a3s4 (4 min)**  
   *Parent does:* Ask your child how many litres fall on one square metre if 100 millimetres falls in a day.  
   *Parent says:* Ask your child how many litres fall on one square metre if 100 millimetres falls in a day.  
-  *Child mode:* How many litres fall on one square metre in 100 millimetres of rain?
+  *Child mode:* How many litres fall on one square metre in a hundred millimetres of rain?
   - Note: 100 litres on every square metre. A flat roof of 100 square metres gets 10,000 litres.
   - Think: Where would 10,000 litres go if the ground could not soak it up?
 
@@ -568,7 +574,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 
 ## Worksheets
 ### Events, disasters and staying safe (core) (core, 15 questions)
-1. (mcq) One cyclone fades over the open sea. Another hits a crowded coast with no warning. Which is more likely to become a disaster?  
+1. (mcq) One cyclone fades over open sea. Another hits a crowded coast with no warning. Which is more likely to become a disaster?  
    Options: The one over the open sea / The one that hits the crowded coast / Both are equally likely  
    **Answer:** The one that hits the crowded coast. *Why:* A disaster depends on what the event meets. The open sea has few people, and the crowded coast with no warning has many.
 2. (fill) 100 millimetres of rain on one square metre is ____ litres.  
@@ -593,8 +599,8 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 11. (mcq) Which is true of a drought?  
    Options: It lasts only one day / It comes after every flood / It builds slowly over months  
    **Answer:** It builds slowly over months. *Why:* A drought is many months with much less rain than normal. It shows up in steps, from dry soil to dry wells.
-12. (fill) In an emergency in India, the number to call first is ____.  
-   **Answer:** ['112']. *Why:* 112 connects to police, fire and ambulance services, and it works from any phone.
+12. (fill) The fine soil that a flood leaves on a field is called ____.  
+   **Answer:** ['silt']. *Why:* Silt is the fine soil that flowing water carries and drops where it slows down. It feeds the next crop.
 13. (mcq) After a flood or landslide, who are usually the first helpers?  
    Options: Only trained teams / Neighbours / Nobody  
    **Answer:** Neighbours. *Why:* Neighbours know the lanes and the people, and they are already there. Trained teams come as soon as they can.
@@ -603,7 +609,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 15. (write) Name two warning signs on a hill during heavy rain, and say what to do.  
    **Answer:** New cracks in the ground or walls, tilting trees or poles, jammed doors, or a stream that turns muddy or stops. Tell a grown-up and the authorities, and move away early.. *Why:* A strong answer gives two signs and a safe action.
 ### Rain, slopes and plans (stretch) (stretch, 15 questions)
-1. (mcq) From a bare slope 190 millilitres reach the bowl. From a sponge slope 80 do. About how much did the sponges hold back?  
+1. (mcq) A bare slope gives 190 ml in the bowl, a sponge slope 80 ml. How much did the sponges hold back?  
    Options: 110 millilitres / 80 millilitres / 270 millilitres  
    **Answer:** 110 millilitres. *Why:* 190 minus 80 is 110. The sponges held back the difference. 270 adds the two together, which is a mix-up.
 2. (fill) Rain of 50 millimetres falls on a roof of 40 square metres. That is ____ litres of water.  
@@ -611,8 +617,8 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 3. (truefalse) A storm surge is the same thing as heavy rain.  
    **Answer:** False. *Why:* A storm surge is the sea pushed onto the land by the wind. Heavy rain falls from the sky. They can come together.
 4. (mcq) A city has a flood one year and a water shortage three years later. Which is one cause?  
-   Options: The city has too many lakes / Lakes and wetlands were filled in and rain ran straight to the sea / Rain always stops after one flood  
-   **Answer:** Lakes and wetlands were filled in and rain ran straight to the sea. *Why:* Where soil, tanks and wetlands cannot hold the rain, it rushes away in a flood and nothing is left for the dry months.
+   Options: The city has too many lakes / Lakes and wetlands were filled in, so rain ran off / Rain always stops after one flood  
+   **Answer:** Lakes and wetlands were filled in, so rain ran off. *Why:* Where soil, tanks and wetlands cannot hold the rain, it rushes away in a flood and nothing is left for the dry months.
 5. (match) Match each danger of a cyclone to the harm it does.  
    **Answer:** Wind → Breaks branches and lifts tin roofs; Heavy rain → Floods rivers inland; Storm surge → Covers low land with salt water. *Why:* A cyclone harms in three ways at once. The surge is often the most dangerous because it comes fast over flat land.
 6. (sort) Sort each one into an event or a disaster.  
@@ -626,8 +632,8 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 10. (perspective) Engineers disagree about a river. Should it be walled in, or given room?  
    **Answer:** Answers vary. A strong answer weighs cost, land and risk and says what would help decide.. *Why:* Both choices have real benefits and costs. Embankments can fail suddenly, and open land takes space that people also need.
 11. (mcq) A '100-year flood' happened this year. What is the chance of another next year?  
-   Options: Nothing, it has to wait 100 years / 1 in 2 / 1 in 100 again  
-   **Answer:** 1 in 100 again. *Why:* The chance each year is 1 in 100 and does not depend on last year, like drawing a bead from a full bag again.
+   Options: Nothing, it has to wait 100 years / 1 in 2 / 1 in a hundred again  
+   **Answer:** 1 in a hundred again. *Why:* The chance each year is 1 in a hundred and does not depend on last year, like drawing a bead from a full bag again.
 12. (fill) The normal yearly rain is 1,000 mm. A drought year gets 600 mm. The shortage is ____ per cent.  
    **Answer:** ['40']. *Why:* 1,000 minus 600 is 400, and 400 out of 1,000 is 40 per cent.
 13. (mcq) Why can neighbours help before trained teams arrive?  
@@ -644,8 +650,8 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 2. (truefalse) A thick forest can stop every flood.  
    **Answer:** False. *Why:* Soil and trees slow rain, up to a limit. After days of rain the soil is full and even a forest sheds the extra water.
 3. (fill) Over 30 years, the chance of meeting at least one 100-year flood is about 1 in ____.  
-   **Answer:** ['4']. *Why:* Each year has a 1 in 100 chance. Over 30 years the chance adds up to about 26 in 100, which is about 1 in 4.
-4. (mcq) Normal yearly rain is 3,000 mm in Kerala and 300 mm in Jaisalmer. This year Kerala got 1,200 mm and Jaisalmer got 250 mm. Which is in drought?  
+   **Answer:** ['4']. *Why:* Each year has a 1 in a hundred chance. Over 30 years the chance adds up to about 26 in a hundred, which is about 1 in 4.
+4. (mcq) Normal rain: Kerala 3,000 mm, Jaisalmer 300 mm. This year: Kerala 1,200 mm, Jaisalmer 250 mm. Which has a drought?  
    Options: Kerala / Jaisalmer / Neither  
    **Answer:** Kerala. *Why:* Kerala got 40 per cent of its normal rain and Jaisalmer got about 83 per cent. A drought is judged against each place's own normal.
 5. (write) A friend says people who live in low, flooded houses chose badly. How do you reply?  
@@ -666,7 +672,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
    **Answer:** Check on the elders and the person in the end house. Share water and food. Tell the authorities by phone. Move people away from the slope. Keep animals safe.. *Why:* A strong answer names helpers and actions and includes people who need help.
 12. (draw) Draw a coast with a cyclone's three dangers: the wind, the rain and the storm surge.  
    **Answer:** A coastline with wind arrows, rain clouds and a wave pushed far over flat land.. *Why:* A cyclone brings wind, rain and a rise of the sea together.
-13. (count) A tray is 25 cm by 40 cm. How many millilitres of water make a layer 5 millimetres deep? One cubic centimetre is one millilitre.  
+13. (count) A 25 cm by 40 cm tray has water 5 mm deep. How many ml? One cubic cm is 1 ml.  
    **Answer:** 500. *Why:* The area is 25 × 40 = 1,000 square centimetres. 5 millimetres is 0.5 centimetre, so the volume is 1,000 × 0.5 = 500 millilitres.
 14. (mcq) Why does a wet slope slip when water fills the soil?  
    Options: The soil is heavier and the grains grip less / The soil dissolves / The slope becomes steeper by itself  
@@ -680,7 +686,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 - **What makes a hillside slip in heavy rain** (to be found, 5 min) id `to find`: To see how water adds weight and loosens the grip between grains in a model slope. *Check:* Not yet found. Check that it shows the warning signs on a real slope.
 
 ## Quiz
-1. (mcq) A strong cyclone hits two coastal villages. One had a warning and a shelter. The other had neither. What mostly decides how much harm each suffers?  
+1. (mcq) A strong cyclone hits two villages. One had a warning and a shelter. The other had neither. What mostly decides the harm?  
    Options: Only the strength of the wind / The warning, shelter and plan as well as the wind / Luck, which nobody can change  
    **Answer:** The warning, shelter and plan as well as the wind. *Why:* The event is the same, but harm depends on what it meets. A warning, a shelter and a plan are things people can change. Choosing wind alone ignores this.
 2. (mcq) A child pours one tumbler of water on a plate with sponges. Less reaches the bowl than from a bare plate. Why?  
@@ -697,7 +703,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
    **Answer:** A storm surge. *Why:* A storm surge is wind pushing sea water onto the land. A tsunami is a wave made by a shaking of the sea floor, and the monsoon is a seasonal wind.
 6. (mcq) The wind drops and the sky clears. A cyclone's eye is passing overhead. What should people do?  
    Options: Go out to look at the damage / Stay inside until officials say it is over / Open the windows to let in air  
-   **Answer:** Stay inside until officials say it is over. *Why:* The calm is short. The wind returns from the other side within about an hour. Staying in until the message says it is over is safe.
+   **Answer:** Stay inside until officials say it is over. *Why:* The calm is short. The wind returns from the other side within an hour or two. Staying in until the message says it is over is safe.
 7. (mcq) Which is a warning sign of a landslide on a wet hill?  
    Options: Trees or poles begin to tilt / The slope stays green / The rain falls more gently  
    **Answer:** Trees or poles begin to tilt. *Why:* Tilting trees and poles, new cracks, jammed doors and a stream that turns muddy or stops all mean the ground is moving. A green slope is not a safe sign.
@@ -717,35 +723,35 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
    Options: Wading through knee-deep moving water / Touching a fallen wire with a dry stick / Moving early to higher ground  
    **Answer:** Moving early to higher ground. *Why:* Moving early keeps you out of the water. Moving water 15 centimetres deep can knock a person over, and wires can carry electricity through wet things.
 13. (mcq) Which lane plan counts everyone?  
-   Options: One that names who helps each elder, person with a disability and animal / One that lists only people who can walk fast / One that tells everyone to look after themselves  
-   **Answer:** One that names who helps each elder, person with a disability and animal. *Why:* A good plan names each person who needs something particular and who will help them. A plan that leaves people out leaves them at risk.
+   Options: One that names a helper for each person and animal / One that lists only people who can walk fast / One that tells everyone to look after themselves  
+   **Answer:** One that names a helper for each person and animal. *Why:* A good plan names each person who needs something particular and who will help them. A plan that leaves people out leaves them at risk.
 14. (mcq) A landslide cuts the road. In the first hours, who usually helps first?  
    Options: Nobody until trained teams arrive / Neighbours, who know the lanes and who needs help / Only the army  
    **Answer:** Neighbours, who know the lanes and who needs help. *Why:* Trained teams may take hours to reach a cut-off place. The people already there know the lanes and the people, so they are first helpers.
 15. (mcq) Engineers disagree about whether to wall a river in or give it room. What is true?  
-   Options: Only walls are safe / Only open land is safe / Each choice has real benefits and costs, and it depends on the place  
-   **Answer:** Each choice has real benefits and costs, and it depends on the place. *Why:* Walls keep floods out of homes but can raise the river bed and fail suddenly. Room for the river is cheaper in land but needs space. Neither is best everywhere.
+   Options: Only walls are safe / Only open land is safe / Each has real benefits and costs, depending on the place  
+   **Answer:** Each has real benefits and costs, depending on the place. *Why:* Walls keep floods out of homes but can raise the river bed and fail suddenly. Room for the river is cheaper in land but needs space. Neither is best everywhere.
 16. (truefalse) A '100-year flood' cannot come two years in a row.  
-   **Answer:** False. *Why:* It means a 1 in 100 chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.
+   **Answer:** False. *Why:* It means a 1 in a hundred chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.
 
 ## Applications
 - Odisha's cyclone shelters stand on pillars and are used for schools and meetings in ordinary times. After 1999 the state trained village volunteers who warned lanes and led people to the shelters. By 2013 about ten lakh people moved to safety before Cyclone Phailin.
-- The India Meteorological Department uses satellites, radar and weather stations to track cyclones and issues colour warnings by district. Fishers read the cyclone signals raised at ports and stay ashore when the signal is high.
-- Tarun Bharat Sangh, a group in Rajasthan, worked with villagers to rebuild hundreds of johads, small earth dams that hold rain. Wells filled again and the Arvari river began to flow through the year.
-- The Mishing people of Assam build chang ghar houses on bamboo stilts so that the yearly flood passes under the floor. In Meghalaya the Khasi and Jaintia people grow bridges from the living roots of rubber fig trees that stand through the monsoon.
+- The India Meteorological Department tracks cyclones with satellites, radar and weather stations. It issues colour warnings for each district. Fishers read the cyclone signals raised at ports and stay ashore when the signal is high.
+- Tarun Bharat Sangh, a group in Rajasthan, worked with villagers to rebuild hundreds of johads, small earth dams that hold rain. Wells in the area filled again, and the Arvari river now flows all year.
+- Houses on bamboo stilts in Assam, called chang ghar, let the yearly flood flow underneath. In Meghalaya, living root bridges of rubber fig trees stay standing through the monsoon.
 - Engineers make flood maps that show which land a very large flood would cover. A planner uses the map to decide where a school, hospital or colony should not be built.
 - Building codes ask for strong roofs, raised floors and bolted frames in cyclone areas. Farmers on the coast plant belts of casuarina and coconut trees, and groups plant mangroves, to break the wind and the waves.
 
 ## Spotted around us
 - After the next heavy shower, watch where the water goes on your street. Notice which way it runs, where it collects, and whether the water is clear or brown.
-- Look at the plinth, the steps or the raised floor of houses in your area, and at the shops with a high step at the door. Notice how high the step is and ask who decided on the height.
+- Look at the plinth, the steps or the raised floor of houses in your area. Look too at the shops with a high step at the door. Notice how high the step is and ask who decided on the height.
 - Look at the drain next to your building after rain. Notice whether it is open or blocked by bags, leaves or silt, and whether the water is going down or standing.
 - At a pond, a temple tank or a lake near you, look at the edge and the trees. Notice that the tank is lower than the land around it, and that water runs into it from several sides.
 - On a phone or the news, find the colour of the weather warning for your district. Notice what the colour means and what the message says to do.
 - On a walk, look at a slope beside a road or a railway cutting. Notice whether it is covered with plants, has walls at the foot, or has water pipes through it.
 
 ## Open questions
-- **Will a warmer world have more cyclones, fewer cyclones, or the same number with more of them very strong?** Reliable worldwide records begin only with satellites, about sixty years ago. Computer models of the future disagree on the number, though most agree that the strongest storms will carry more rain.
+- **Will a warmer world have more cyclones, fewer cyclones, or the same number with more of them very strong?** Reliable worldwide records begin only with satellites, about sixty years ago. Computer models of the future disagree on the number. Most agree that the strongest storms will carry more rain.
 - **Why does India's monsoon stay normal in some El Niño years?** Winds and sea temperatures in the Indian Ocean, snow cover and dust all play a part. Scientists such as Sulochana Gadgil have found some of the links. Nobody can yet forecast the whole season with certainty months ahead.
 - **Can the exact hour and slope of a landslide be forecast?** Scientists can map which slopes are at risk and can warn when rainfall passes a danger level. They cannot yet say which slope will fail and when, because the inside of each hillside is different and hidden.
 - **Do birds and other animals really sense distant storms, and if so, how?** A few tracking studies suggest that some birds do. The numbers are small, and the signal they use has not been proved.
@@ -770,9 +776,9 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
 - What is a drought's favourite song? *'Dry me a river.'*
 
 ## Connected maths
-- A flat roof of 80 square metres gets 25 millimetres of rain. How many litres of water fall on the roof? **2,000 litres.**. One millimetre of rain on one square metre is one litre. So 25 millimetres on each square metre is 25 litres. For 80 square metres, 25 × 80 = 2,000 litres. (queues `math.weight-capacity.capacity.L4`)
+- A terrace of 60 square metres has 30 millimetres of rain fall on it. How many litres of water is that? **1,800 litres.**. One millimetre of rain on one square metre is one litre. So 30 millimetres on each square metre is 30 litres. For 60 square metres, 30 × 60 = 1,800 litres. (queues `math.weight-capacity.capacity.L4`)
 - A town's normal yearly rain is 800 millimetres. In a drought year it gets 560 millimetres. By what percentage was the rain short? **30 per cent.**. The shortage is 800 − 560 = 240 millimetres. 240 out of 800 is 3 out of 10, which is 30 per cent. (queues `math.fractions.decimals-and-percentages.L4`)
-- A '100-year flood' has a 1 in 100 chance each year, which is a 0.99 chance of no such flood. What is the chance that no such flood comes in two years, and so the chance of at least one in two years? **No flood in two years: 0.9801. At least one: about 0.02, or 2 in 100.**. Each year is separate, so multiply: 0.99 × 0.99 = 0.9801. The chance of at least one flood is 1 − 0.9801 = 0.0199, which is about 2 in 100. (queues `math.probability.likely-and-unlikely.L4`)
+- A '100-year flood' has a 1 in a hundred chance each year, which is a 0.99 chance of no such flood. What is the chance that no such flood comes in two years, and so the chance of at least one in two years? **No flood in two years: 0.9801. At least one: about 0.02, or 2 in a hundred.**. Each year is separate, so multiply: 0.99 × 0.99 = 0.9801. The chance of at least one flood is 1 − 0.9801 = 0.0199, which is about 2 in a hundred. (queues `math.probability.likely-and-unlikely.L4`)
 
 ## Song
 Ready Before the Rain (sci.weather.L4): Topic-level song
@@ -787,12 +793,11 @@ Ready Before the Rain (sci.weather.L4): Topic-level song
 - [Printing the game cards, the heading cards, the score sheet and the three worksheets](https://www.amazon.in/s?k=a4+printing+paper) (print): To cut out the 24 cards and fill in the sheets. About ₹3 to ₹5 a page, 8 to 10 pages. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto 24 pieces of paper.
 
 ## Warm-up
-- What is the name of the calm centre of a cyclone? → The eye.
-- Which number do you call first in an emergency in India? → 112.
-- Why does a bare slope shed more rain than a covered one? → The cover soaks up some water, and a bare slope has nothing to hold it.
-- How many litres of water is one millimetre of rain on one square metre? → One litre.
-- Is a drought fast or slow? → Slow. It builds over months.
-- Who are usually the first helpers after a flood or landslide? → Neighbours and people who live there.
+- What does a storm surge push onto the land? → Sea water.
+- Which colour of weather warning means act now? → Red.
+- What is the flat land beside a river, which floods spread over, called? → A floodplain.
+- What do the roots of mangrove trees do at the coast? → They slow waves and the storm surge.
+- Which state built hundreds of cyclone shelters after 1999? → Odisha.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, a2

@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Turn a tap until it only drips. Watch ten drops fall. Each one is tiny. Would the drops of one whole day fill a tumbler, a bucket or a drum?",
-  "text": "Make your guess now, and write it down. Today you will measure the answer with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years, and this lesson follows how they did it and how we do it now.",
+  "text": "Make your guess now, and write it down. Today you will measure the answer with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years. This lesson follows how they did it and how we do it now.",
   "art": "A child sitting beside a dripping tap with a watch in one hand and a pencil and paper in the other, a tumbler under the tap."
  },
  "outcomes": [
@@ -40,7 +40,7 @@
    "concept": "A slow drip adds up: timing drops for a minute shows the loss for a day",
    "status": "defined",
    "definition": "A rate is how much of something happens in a set time, such as drops per minute or litres per day.",
-   "description": "Count the drops from a dripping tap for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure. Catch the drips in a tumbler for ten minutes and measure the water with a tablespoon, which holds 15 millilitres. Multiply by 144, because a day holds 144 lots of ten minutes. For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.",
+   "description": "Count the drops from a dripping tap for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure. Catch the drips in a tumbler for ten minutes and measure the water with a tablespoon, which holds 15 millilitres. Multiply by the number of ten-minute lots in a day, which is 144. For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.",
    "examples": [
     "If ten minutes of dripping gives 6 tablespoons, that is 90 millilitres. In a day it is 90 × 144, which is 12,960 millilitres, or about 13 litres.",
     "A tap left dripping for a whole month at that rate loses nearly 400 litres.",
@@ -55,7 +55,7 @@
    "concept": "Most lost water is lost where nobody is looking: in pipes under the road",
    "status": "defined",
    "definition": "A leak is an unplanned escape of water from a pipe, tank or tap. Water engineers call water that is supplied but never reaches a paying user 'non-revenue water'.",
-   "description": "A dripping tap at home can be seen and fixed. A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it. In many Indian cities, by official estimates, about a third or more of the water put into the pipes is lost or cannot be accounted for before it reaches any tap. So a city can run short even when enough water was sent out. Finding leaks is skilled work, and it saves more than most new supply projects.",
+   "description": "A dripping tap at home can be seen and fixed. A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it. By official estimates, in many Indian cities about a third or more of the water put into the pipes is lost or cannot be accounted for. It never reaches a tap. So a city can run short even when enough water was sent out. Finding leaks is skilled work, and it saves more than most new supply projects.",
    "examples": [
     "Leak-finders walk the pipeline at night, when the streets are quiet, and listen for the hiss of escaping water with a listening rod.",
     "A water meter on each pipe line lets engineers compare what went in with what came out.",
@@ -184,7 +184,7 @@
   {
    "concept": "Rainwater harvesting catches rain where it falls, to store it or to refill the ground",
    "status": "defined",
-   "definition": "Rainwater harvesting is collecting rain from roofs or land and either storing it in a tank or leading it into the ground to refill the groundwater, which is called recharge.",
+   "definition": "Rainwater harvesting is collecting rain from roofs or land and either storing it in a tank or leading it into the ground. Water led into the ground refills the groundwater, which is called recharge.",
    "description": "A harvesting system has four parts. A catchment, such as a clean roof, receives the rain. Pipes carry it down. A filter of gravel and sand removes leaves and dust. Then the water goes one of two ways. It may fill a covered tank for use in the dry months. Or it may flow into a recharge pit or an old well and soak down to the aquifer. Harvesting helps in several ways at once. It adds to the supply. It raises the water table. It reduces flooding in the street, because less rain runs off. It works with no pump at all, since rain arrives at roof height.",
    "examples": [
     "The first rain of the season washes dust and bird droppings off the roof, so a valve lets the first few minutes of flow run away. This is called the first flush.",
@@ -207,10 +207,10 @@
   {
    "concept": "Tanks in a chain: South India's eris pass their overflow from one village to the next",
    "status": "defined",
-   "definition": "A tank, called an eri in Tamil, a kere in Kannada and a cheruvu in Telugu, is a wide, shallow reservoir made by building a curved earth bank across a gentle slope to hold monsoon rain.",
+   "definition": "A tank is a wide, shallow reservoir. People make one by building a curved earth bank across a gentle slope, to hold monsoon rain. It is an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.",
    "description": "Much of South India has hard rock below the soil and rain for only a few months. For well over a thousand years, people there have built tanks. An earth bank, the bund, holds the water. A sluice in the bund lets measured water out to the fields. A stone overflow wall, called a kalingu in Tamil, lets surplus water out when the tank is full. That surplus runs down a channel into the next tank lower down. So tanks form chains of ten, twenty or more. Water that seeps from each tank refills the wells around it.",
    "examples": [
-    "Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee whose duty was to look after the tank and remove its silt each year.",
+    "Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank and remove the silt each year.",
     "Silt dug from the tank bed in summer was spread on fields as manure, so the tank and the soil were kept up by one job.",
     "In many Tamil villages, a water manager called the neerkatti, often from a Dalit family, opened the sluices and shared the water field by field."
    ],
@@ -277,11 +277,11 @@
    "concept": "Each region of India invented water systems that fit its own rain, rock and slope",
    "status": "defined",
    "definition": "A traditional water system is a way of catching, storing or leading water that a community has developed for its own land over many generations.",
-   "description": "There is no single best design, because no two places have the same water problem. In the Thar desert, where the groundwater is salty, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka. In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out. In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.",
+   "description": "There is no single best design, because no two places have the same water problem. In the Thar desert the groundwater is salty. There, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka. In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out. In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.",
    "examples": [
     "At Dholavira in Kutch, a Harappan city of about 4,500 years ago, people cut large stone reservoirs to hold the rain of a dry land.",
-    "The engineer Chewang Norphel of Ladakh began building 'artificial glaciers' in 1987, by slowing stream water in shade so that it freezes. Sonam Wangchuk's ice stupas, from 2013, freeze water into tall cones that melt slowly in spring.",
-    "The writer Anupam Mishra recorded the water knowledge of Rajasthan's villages in his book 'Aaj Bhi Khare Hain Talaab' in 1993, and gave it away free for anyone to copy."
+    "The engineer Chewang Norphel of Ladakh began building 'artificial glaciers' in 1987. He slows stream water in the shade so that it freezes. Sonam Wangchuk's ice stupas, from 2013, freeze water into tall cones that melt slowly in spring.",
+    "In 1993 the writer Anupam Mishra recorded the water knowledge of Rajasthan's villages in his book 'Aaj Bhi Khare Hain Talaab'. He let anyone copy it for free."
    ],
    "perspectives": [
     {
@@ -302,7 +302,7 @@
    "definition": "A watershed, also called a catchment, is the whole area of land from which rain flows to the same stream, tank or river.",
    "description": "Pour water on a crumpled sheet of paper, and it runs along the folds and gathers in the low places. Land behaves the same way. Each stream has its own bowl of land that feeds it. That bowl is the watershed. Whatever happens anywhere in it affects the water at the bottom. So good water planning starts at the top, called the ridge, and works down to the valley. Trees and trenches on the ridge slow the first runoff. Bunds on the fields hold the next. Check dams in the stream hold what is left. By the time the water reaches the village, most of it has soaked in.",
    "examples": [
-    "In Hiware Bazar in Maharashtra, villagers treated their whole watershed from the 1990s, and agreed together to limit water-hungry crops and deep borewells. Wells that had been dry filled again.",
+    "In Hiware Bazar in Maharashtra, villagers treated their whole watershed from the 1990s. They agreed together to limit water-hungry crops and deep borewells. Wells that had been dry filled again.",
     "The Ganga's watershed covers about a quarter of India's land.",
     "A city sits in a watershed too. Bengaluru's old lakes were linked along the valleys of the land, each overflowing into the next."
    ],
@@ -332,7 +332,7 @@
     },
     {
      "who": "The World Commission on Dams, in its report of 2000",
-     "explanation": "After studying dams worldwide, it found that dams had brought real benefits and that the price paid by displaced people and by rivers had often been too high and poorly counted. It advised that affected people must agree before a dam is built."
+     "explanation": "After studying dams worldwide, it found real benefits. It also found that displaced people and rivers had often paid too high a price, and that the price was poorly counted. It advised that affected people must agree before a dam is built."
     }
    ],
    "art": "A large dam across a river valley: a wide blue reservoir behind it with the tops of a few trees showing, canals and green fields below, and a line of people carrying belongings up the hillside.",
@@ -341,8 +341,8 @@
   {
    "concept": "How a city plans its water: several sources, storage, recharge, reuse and careful use together",
    "status": "defined",
-   "definition": "Water planning is deciding in advance where a place's water will come from, how it will be stored, cleaned and shared, and how much can be used.",
-   "description": "A large city cannot depend on one source. Chennai draws from four rain-fed lakes, from the Veeranam tank far to the south, from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan: restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.",
+   "definition": "Water planning is deciding in advance where a place's water will come from. It also decides how the water will be stored, cleaned and shared, and how much can be used.",
+   "description": "A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.",
    "examples": [
     "Bengaluru has no large river nearby. Much of its water is pumped from the Kaveri, about 100 kilometres away and several hundred metres lower.",
     "Many cities now give each building a water meter, and charge more for each litre above a basic amount.",
@@ -409,7 +409,7 @@
    "definition": "Boiling is heating water until large bubbles rise steadily through it. A rolling boil kills the bacteria, viruses and other microbes that cause illness.",
    "description": "Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool in the same covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.",
    "examples": [
-    "In villages of Bangladesh, between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq asked women to filter pond water through old sari cloth folded at least four times. Cholera cases in those villages fell by about half.",
+    "Between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq worked in villages of Bangladesh. They asked women to filter pond water through old sari cloth folded at least four times. Cholera cases fell by about half.",
     "Old cotton cloth worked better than new cloth, because washing had made the threads fluffy and the gaps smaller.",
     "A ceramic candle filter in a steel container traps mud and most bacteria. A grown-up scrubs and boils the candle regularly."
    ],
@@ -450,7 +450,7 @@
    "context": "This card shows that used water is a source of water, and gives both the promise and the caution."
   },
   {
-   "concept": "Where did the Earth's water come from? Nobody knows for certain",
+   "concept": "Nobody knows for certain where the Earth's water came from",
    "status": "idea",
    "definition": "The origin of Earth's water is the question of how and when our planet got the water of its seas, ice, air and rocks.",
    "description": "Every drop you measured today is very old. But scientists do not agree on how water first came to the Earth, more than 4 billion years ago. The young Earth formed close to the Sun, where it was too hot for ice. One idea is that icy rocks from farther out crashed into the Earth later and brought water. Another idea is that the rocks the Earth was built from already held enough hydrogen to make water. Scientists test these ideas by comparing a heavy kind of hydrogen in sea water with the same kind in comets and space rocks. What would you want to measure?",
@@ -479,7 +479,7 @@
  "agreed": [
   {
    "text": "The ground under north-west India has been losing water, and the loss can be measured from space.",
-   "evidence": "A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported that Rajasthan, Punjab and Haryana together had lost about 109 cubic kilometres of groundwater between 2002 and 2008."
+   "evidence": "A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported a result. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost groundwater worth roughly 109 cubic kilometres."
   },
   {
    "text": "Some of the water pumped from deep aquifers fell as rain many thousands of years ago.",
@@ -493,7 +493,7 @@
  "challenging": [
   {
    "claim": "Planting trees always increases a region's water supply.",
-   "who": "Many tree-planting campaigns",
+   "who": "Foresters and campaigners who plant trees",
    "for": "Forest soil is spongy and lets rain soak in. Springs often dry up after a hill is cleared. David Ellison and colleagues argued in 2017 that forests also send moisture into the air that falls as rain elsewhere.",
    "against": "Trees drink a great deal. In 2005 Robert Jackson and colleagues compared hundreds of catchments and found that planting fast-growing trees on grassland reduced the flow of streams. In the Western Ghats, Jagdish Krishnaswamy's team found that the kind of forest and the state of the soil decide the result.",
    "status": "debated",
@@ -503,7 +503,7 @@
    "claim": "Joining India's rivers with canals, to move water from wet basins to dry ones, would end shortages and floods.",
    "who": "India's National Water Development Agency and supporters of the river-linking plan",
    "for": "Some rivers flood while others run dry in the same year. Canals and reservoirs could even this out and bring water to dry farms.",
-   "against": "Many hydrologists and ecologists say that few rivers truly have 'spare' water, because flood water feeds deltas, fish and groundwater. They point to the cost, the people displaced, and changing monsoons that may alter which rivers have a surplus.",
+   "against": "Many hydrologists and ecologists say that few rivers truly have 'spare' water, because flood water feeds deltas, fish and groundwater. They also point to the cost and to the people displaced. Changing monsoons may alter which rivers have a surplus.",
    "status": "debated",
    "context": "This is a real plan, with the first link under construction. Experts are divided about it."
   },
@@ -612,20 +612,20 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that water forms inside cold caves in the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground, and he listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.",
+  "story": "For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that water forms inside cold caves in the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground. He listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.",
   "who": "Aristotle, Varahamihira, Athanasius Kircher, Pierre Perrault, Edme Mariotte",
   "when": "About 350 BCE to the 1680s CE",
-  "wrong_idea": "People thought rain was far too little to supply rivers, so rivers must rise from the sea through the earth or form in caves. It was believable because rivers flow long after rain stops. Measuring the rain on a whole watershed showed that it is several times the river's flow, and that the ground stores it and lets it out slowly."
+  "wrong_idea": "People thought rain was far too little to supply rivers, so rivers must rise from the sea through the earth or form in caves. It was believable because rivers flow long after rain stops. Measuring the rain on a whole watershed showed that the rain is several times the river's flow. The ground stores the rest and lets it out slowly."
  },
  "roots": {
   "context": "You have measured a dripping tap and learnt how people catch and share water. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
    "truth": "In the Drip Count, nobody was using the tap, and nobody chose to waste anything. By your own sum, litres had gone by the next day. City pipes lose far more in the same way, unseen under the road. So most lost water is lost through no one's act. It goes wherever nobody is paying attention.",
    "habit": "We think of wasting water as a bad deed done by a careless person, and of saving water as that person behaving better. The label puts the cause inside someone's character. The measurement shows that the largest losses have no doer at all, only a flow that no one is watching.",
-   "evidence": "The tumbler under the dripping tap filled measurably in ten minutes while everyone was elsewhere. Multiplied by 144, it came to litres in a day. The loss was found only because someone counted."
+   "evidence": "The tumbler under the dripping tap filled measurably in ten minutes while everyone was elsewhere. Multiplied by the 144 ten-minute lots in a day, it came to litres. The loss was found only because someone counted."
   },
   "three": {
-   "who_am_i": "Your body is about 60 parts water in every 100. That water does not stay. About half of it is replaced within a week or two, by what you drink and eat. So you are less like a pot that holds water and more like a tank in a chain, with water arriving from others and leaving towards others.",
+   "who_am_i": "Your body is about 60 parts water in every 100. That water does not stay. About half of it is replaced within a week or two, by what you drink and eat. So you are less like a pot that holds water than like a tank in a chain, with water arriving from others and leaving towards others.",
    "what_is_life": "A paddy plant, a painted stork, a bacterium and a child all run on the same water, passed between them. No living being makes water. Each borrows it for a while. To be alive is to be one of the places the water is passing through.",
    "what_is_this_world": "A roof, a well, a tank, a river and the sea look like separate things. Rain joins them into one moving body of water with many names. What is done at one point shows up at the others, sometimes years later."
   },
@@ -633,7 +633,7 @@
   "teachings": [
    {
     "source": "Tirukkural, kural 20, in the chapter in praise of rain",
-    "teaching": "Tiruvalluvar says that if the world cannot go on without water, then for no one, whoever they may be, can life's right order go on without rain.",
+    "teaching": "Tiruvalluvar says that the world cannot go on without water. In the same way, no one's life can go on in its right order without rain.",
     "link": "The lesson's rain arithmetic says the same in numbers. Every tank, well and tap in this lesson is filled, in the end, only by rain. Valluvar adds that this is true of 'whoever they may be': nobody stands outside the dependence."
    },
    {
@@ -649,11 +649,11 @@
   ],
   "science": [
    {
-    "text": "The amount of water on Earth has stayed nearly constant for billions of years, and the same water has cycled through sea, air, ground and living bodies again and again.",
+    "text": "The amount of water on Earth has stayed nearly constant for billions of years. The same water has cycled through sea, air, ground and living bodies again and again.",
     "status": "settled"
    },
    {
-    "text": "Whether attention and shared rules can protect a common pool of water better than prices or laws is studied by economists and ecologists, following Elinor Ostrom. The answer differs from place to place.",
+    "text": "Economists and ecologists, following Elinor Ostrom, ask a question. Can shared rules protect a common pool of water better than prices or laws can? The answer differs from place to place.",
     "status": "debated"
    }
   ],
@@ -689,7 +689,7 @@
   },
   {
    "q": "Is it safe over many decades to refill groundwater with treated wastewater?",
-   "why_open": "Projects of this kind are recent. Treatment removes most microbes and waste, but traces of metals and medicines can remain, and nobody has yet followed their effect on an aquifer for a long time."
+   "why_open": "Projects of this kind are recent. Treatment removes most microbes and waste, but traces of metals and medicines can remain. Nobody has yet followed their effect on an aquifer for a long time."
   },
   {
    "q": "Will the monsoon bring India's rain in fewer, heavier bursts in future?",
@@ -1547,7 +1547,7 @@
     {
      "id": "s4",
      "mins": 6,
-     "do": "After 10 minutes, move the tumbler away. Measure the water with a level tablespoon. Pour spoonful after spoonful into a second cup and count. Write the number of spoons. Multiply the spoons by 15 for millilitres. Multiply that by 144 for a day. Divide by 1,000 for litres.",
+     "do": "After 10 minutes, move the tumbler away. Measure the water with a level tablespoon. Pour spoonful after spoonful into a second cup and count. Write the number of spoons. Multiply the spoons by 15 for millilitres. Multiply that by the number of ten-minute lots in a day, which is 144. Divide by 1,000 for litres.",
      "say": "How many spoons did you catch? How many millilitres is that? How many litres will fall in a day? Was your guess close?",
      "kid": "Measure the water in level spoons. Then find the water for a whole day.",
      "adult": false,
@@ -1565,7 +1565,7 @@
     {
      "id": "s5",
      "mins": 9,
-     "do": "Open the tap a little more, so that it drips about twice a second. Count the drops for one minute. Catch the water for 5 minutes. Measure it in spoons. Multiply the spoons by 288 to find the day. Compare the two answers.",
+     "do": "Open the tap a little more, so that it drips about twice a second. Count the drops for one minute. Catch the water for 5 minutes. Measure it in spoons. Multiply the spoons by the number of five-minute lots in a day, which is 288, to find the day. Compare the two answers.",
      "say": "Is the faster drip twice as bad, or more? Why do you think so? How could you find out?",
      "kid": "Make the drip faster. Catch the water for 5 minutes. Measure it.",
      "adult": false,
@@ -2234,7 +2234,7 @@
        ]
       }
      ],
-     "parent": "These are the three answers from the lesson: rules made by a government, a price on each litre and an agreement among the users. Each has worked in some places and failed in others. In Rajasthan, villages along the Arvari formed a river parliament in 1999 to agree rules, such as which crops to grow. Do not pick the winner for your child."
+     "parent": "These are the three answers from the lesson: rules made by a government, a price on each litre and an agreement among the users. Each answer has a record of success and failure in different places. The Arvari river parliament, on the johad card, is a real case of the third answer. Do not pick the winner for your child."
     },
     {
      "id": "a4s3",
@@ -2600,7 +2600,7 @@
    "items": [
     {
      "t": "count",
-     "p": "A drip fills 4 tablespoons of 15 ml in 10 minutes. How many ml in a day? A day has 144 lots of 10 minutes.",
+     "p": "A drip fills 4 tablespoons of 15 ml in 10 minutes. A day has 144 such spells. How many ml is that?",
      "a": "8640",
      "why": "4 × 15 = 60 millilitres in 10 minutes. 60 × 144 = 8,640 millilitres, or about 8.6 litres.",
      "outcome": 0
@@ -3069,7 +3069,7 @@
     },
     {
      "t": "count",
-     "p": "A roof is 12 m by 5 m and gets 500 mm of rain. The first 5 mm run away. How many litres are kept?",
+     "p": "A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres are kept?",
      "a": "29700",
      "why": "12 × 5 = 60 square metres. 500 − 5 = 495 millimetres are kept. 60 × 495 = 29,700 litres.",
      "outcome": 2
@@ -3166,7 +3166,7 @@
   },
   {
    "t": "mcq",
-   "p": "Why is a ten-minute catch multiplied by 144 to find a day's loss?",
+   "p": "Why do we take 144 times a ten-minute catch to find a day's loss?",
    "opts": [
     "A day has 144 hours",
     "The tumbler holds 144 drops",

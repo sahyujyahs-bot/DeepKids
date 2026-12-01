@@ -3,7 +3,7 @@
 
 **Summary.** Two pencil ends touch your fingertip, and you feel two. Why do the same two ends feel like one on your back? In this lesson you test how your skin feels touch, and find that only you can feel a touch from the inside. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.
 
-**Intro.** *Close your eyes. Stroke the back of your own hand with one finger, very lightly. Now ask your grown-up, 'May you do the same?' If you say yes, let them. Did the two strokes feel the same?* Your skin felt both strokes. Yet your own touch and another person's touch feel different. Today you will test your skin and find out why. Then you will learn the rules of touch that keep every child safe, and what to do if a touch ever feels wrong. The first rule is one you just used: we ask before we touch.
+**Intro.** *Close your eyes. Stroke the back of your own hand with one finger, very lightly. Now ask your grown-up to ask you, 'May I stroke your hand?' Say yes, and let them stroke the same spot. Did the two strokes feel the same?* Your skin felt both strokes. Yet your own touch and another person's touch feel different. Today you will test your skin and find out why. Then you will learn the rules of touch that keep every child safe, and what to do if a touch ever feels wrong. The first rule is one you just used: we ask before we touch.
 
 ## Learning outcomes
 0. I can say that my skin has tiny sensors, and that some parts of my skin have more than others.
@@ -30,7 +30,7 @@
 - **The body's alarm**: The body's alarm is what your body does when something feels wrong. Your heart beats faster and your tummy feels tight. *e.g.* A loud shout makes your heart beat fast, before you have time to think.
 - **Freeze**: To freeze is to go still and silent when you are scared. The body does it by itself, so it is never your fault. *e.g.* A young deer lies still when danger is near.
 - **No, Go, Tell**: No, Go, Tell is a plan with three moves. Say 'No!' loudly. Go to a place where there are other people. Tell a grown-up you trust. *e.g.* You may only manage to tell later, and that is enough.
-- **Trusted grown-up**: A trusted grown-up is any grown-up who listens to you, keeps you safe and does not ask you to keep secrets from others who care for you. You choose them. *e.g.* A teacher, a neighbour, a school helper or a friend's parent can be your trusted grown-up.
+- **Trusted grown-up**: A trusted grown-up is any grown-up who listens to you and keeps you safe. They never ask you to keep secrets from others who care for you. You choose them. *e.g.* A teacher, a neighbour, a school helper or a friend's parent can be your trusted grown-up.
 - **Secret**: A secret is something you are asked not to tell. *e.g.* 'Do not tell anyone about this touch' is a secret that is always told.
 - **Surprise**: A surprise is a happy secret that everyone will know soon. *e.g.* A gift you wrap for a grown-up's birthday is a surprise.
 - **Fault**: If something is your fault, you did a wrong thing. A child is never at fault when someone breaks a body rule. *e.g.* If someone touches you in an unsafe way, it is never your fault. The person who broke the rule did wrong.
@@ -78,7 +78,7 @@ Most touch in your day is safe touch. A hand holds yours to cross the road. A fr
 - e.g. Someone ties your shoelace or combs your hair because you asked.
 - e.g. A nurse gives an injection. It hurts for a moment, and it is still safe touch, because it keeps you well and nobody hides it.
 ### Unsafe touch hurts, or touches private parts, or has to be kept secret · *defined*
-**Definition:** An unsafe touch is a touch that hurts you, a touch to your private parts that is not for keeping you clean or well, or any touch that someone asks you to keep secret.
+**Definition:** An unsafe touch hurts you. It can also be a touch on your private parts that is not there to keep you clean or well. Any touch that someone asks you to keep secret is unsafe too.
 
 Hitting, kicking and pinching are unsafe touch. Your private parts are the parts that underwear covers. Nobody touches them, except to keep you clean or well, and then it is never a secret. Nobody should ask you to touch their private parts, or show you pictures of private parts. A touch that goes on after you say 'stop' is unsafe too. If any of these happen, it is never your fault. The person who broke the rule is the one who did wrong.
 - e.g. Someone squeezes your arm hard when they are angry.
@@ -94,7 +94,7 @@ Not every touch fits neatly into safe or unsafe. Tickling may start as fun and g
 - **School programmes that teach 'good touch and bad touch':** These two words are easy to remember, and many schools in India use them. A child learns fast that some touches are not allowed.
 - **Many teachers of child safety today:** They prefer 'safe' and 'unsafe'. An unsafe touch may not hurt, and may even feel nice, so 'bad' can mislead. A child may also think 'bad touch' means the child was bad, and that is never true.
 ### Your body has an alarm, and freezing is one of the things it does · *defined*
-**Definition:** The body's alarm is a quick change that gets you ready for danger: a faster heart, a tight tummy, and an urge to push away, to run or to stay very still.
+**Definition:** The body's alarm is a quick change that gets you ready for danger. Your heart beats faster and your tummy feels tight. You may want to push away, run or stay very still.
 
 When something feels wrong, your body acts before you think. Your heart beats faster. Your tummy feels tight. You may want to push away or run. Or you may go stiff and silent, as if you were stuck. This is called freezing. Many animals do it. A young deer lies still when danger is near. Freezing is something the body does by itself. So if you could not say no or move, you did nothing wrong.
 - e.g. Your legs feel heavy and your voice will not come out.
@@ -111,7 +111,7 @@ If a touch feels wrong, you can do three things. Say 'No!' or 'Stop!' in a loud,
 ### Tell more than one trusted grown-up, until someone helps · *defined*
 **Definition:** A trusted grown-up is any grown-up you trust: someone who listens, keeps you safe and does not ask you to keep secrets. You choose several.
 
-A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick five, one for each finger of a hand. Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong. Go to the next one, and the next. Keep telling until someone helps.
+A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick up to five, one for each finger of a hand. Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong. Go to the next one, and the next. Keep telling until someone helps.
 - e.g. 'Not now, I am busy.' You tell another grown-up on your hand.
 - e.g. 'Oh, they were only playing.' You tell someone else what you felt.
 - e.g. A trusted grown-up says, 'Thank you for telling me. I believe you. It is not your fault.'
@@ -157,11 +157,11 @@ Usually you tell a trusted grown-up. If you are in danger and no trusted grown-u
 
 ## Mostly agreed
 - The skin has special nerve fibres for slow, gentle stroking, separate from the ones that sense pressing. *How we know:* In 2002 Håkan Olausson and his team in Sweden studied a woman who had lost the nerve fibres that sense pressing. She could still feel a soft brush stroke on her arm as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it.
-- Caring touch helps very small babies to live and grow. *How we know:* Since 1978, when doctors Edgar Rey Sanabria and Héctor Martínez in Bogotá, Colombia, began it, tiny babies have been held skin to skin against a carer's chest. A large study in five countries, including India, reported in 2021 that babies held this way from birth died about a quarter less often.
+- Caring touch helps very small babies to live and grow. *How we know:* Skin-to-skin care began in 1978, when doctors Edgar Rey Sanabria and Héctor Martínez in Bogotá, Colombia, started it. Tiny babies were held against a carer's chest, skin to skin. A large study in five countries, including India, reported in 2021 that babies held this way from birth died about a quarter less often.
 - Children who are taught body-safety rules know more about how to protect themselves, and the lessons do not make them more fearful. *How we know:* In 2015 Kerryann Walsh and her team put together 24 studies of school lessons with about 5,800 children. Taught children knew more and were more likely to say what they would do. The studies found no rise in worry or fear.
 
 ## How we found out
-**Ernst Heinrich Weber, Ardem Patapoutian, Bertrand Coste, 1834 to 2021.** For a long time, people thought the skin felt touch equally well all over, and that touch was one single sense. It seemed so, because a touch anywhere on the body is felt. In 1834, in Leipzig in Germany, Ernst Heinrich Weber tested this. He opened the two points of a drawing compass a little, touched them to a person's skin, and asked, 'One point or two?' He tried the fingertips, the lips, the arm and the back, on himself and on helpers. On the fingertip, people felt two points when they were only a few millimetres apart. On the back, they felt one point until the gap was several centimetres. Weber drew the first map of how finely each part of the skin feels. Later scientists looked at skin under microscopes and found several kinds of tiny sensors. In 2010 Ardem Patapoutian and Bertrand Coste, working in California, found the molecule in a sensor that opens when the skin is pressed. Patapoutian shared a Nobel Prize for it in 2021.  
+**Ernst Heinrich Weber, Ardem Patapoutian, Bertrand Coste, 1834 to 2021.** For a long time, people thought the skin felt touch equally well all over, and that touch was one single sense. It seemed so, because a touch anywhere on the body is felt. In 1834, in Leipzig in Germany, Ernst Heinrich Weber tested this. He opened the two points of a drawing compass a little and touched them to a person's skin. He asked, 'One point or two?' He tried the fingertips, the lips, the arm and the back, on himself and on helpers. On the fingertip, people felt two points when they were only a few millimetres apart. On the back, they felt one point until the gap was several centimetres. Weber drew the first map of how finely each part of the skin feels. Later scientists looked at skin under microscopes and found several kinds of tiny sensors. In 2010 Ardem Patapoutian and Bertrand Coste, working in California, found the molecule in a sensor that opens when the skin is pressed. Patapoutian shared a Nobel Prize for it in 2021.  
 *What people believed before:* People believed the skin feels touch in the same way everywhere, as one simple sense. It was believable because every part of the skin feels something. Weber's two-point test showed large differences from one part of the body to another.
 
 ## Challenging perspectives
@@ -183,7 +183,7 @@ We have been learning how skin feels touch and how to keep our bodies safe. Now 
 
 **Deep truth.** In the Two Points Test, your fingertip felt two points and your back felt only one. The grown-up could see two pencils each time. They could not see what you felt. They had to ask you, and wait for your answer. A touch has an outside that anyone can see and an inside that only one person can feel. So your own word is the only report there is of how a touch feels to you.  
 *Habit it breaks:* Grown-ups often say 'it was only a hug' or 'he was only playing', as if a touch were fully known by watching it. That makes the watcher's view count for more than the feeler's. The test shows that the watcher is missing half of what happened.  
-*Evidence:* With eyes closed, the child said 'one' on the back and upper arm while the grown-up was holding two points on the skin, and 'two' on the fingertip with the same gap.
+*Evidence:* With eyes closed, the child said 'one' on the back and upper arm, while the grown-up held two points on the skin. On the fingertip, with the same gap, the child said 'two'.
 
 - *who am i:* You are the only one who feels your body from the inside. Nobody else has that view, and nobody can take it from you. Knowing this, you can trust what you feel and say it aloud.
 - *what is life:* Every living being has an inside. A cat feels the hand on her fur, and a touch-me-not senses a finger. Living things are not only looked at. Each one is also a someone who feels.
@@ -192,14 +192,14 @@ We have been learning how skin feels touch and how to keep our bodies safe. Now 
 Your skin is where you meet everything else. A touch always involves two: the one who touches and the one who is touched. Science can measure the press on the skin and the signal in the nerve. It cannot yet show the feeling itself to anyone but the one who has it. So respect for another being starts from a plain fact: they feel, and only they know how. Consciousness is the ground that every feeling being arises from, and in that ground the toucher and the touched are not strangers. Many scientists do not take that last step, and their view is given below.
 
 - **Thirukkural, verse 316, by Thiruvalluvar:** What you have felt to be painful for yourself, take care not to do to another. (The verse starts from your own inside feeling and reasons outward to others. The lesson does the same: you know a touch from the inside, so you can understand that others do too.)
-- **Acharanga Sutra, book 1, lecture 4, lesson 1 (a Jain text):** All breathing, living, feeling beings should not be hurt, forced or driven away. The text calls this the pure and lasting teaching. (The Jain teachers gave the rule of not harming to every being who feels. The lesson's rule of asking before touching a person, a dog or a cat is one small form of it.)
+- **Acharanga Sutra, book 1, lecture 4, lesson 1 (a Jain text):** All breathing, living, feeling beings should not be hurt, forced or driven away. The text calls this the pure and lasting teaching. (The Jain teachers gave the rule of not harming to every being who feels. The lesson's rule of asking before touching a person, a dog or a cat is one small part of that rule.)
 - **Thomas Nagel, 'What Is It Like to Be a Bat?' (1974):** This philosopher argued that there is something it is like to be a bat, which the bat has and we do not. However much we learn about a bat's body from outside, we do not get the bat's own view. (The test showed a small case of the same gap. The grown-up saw two pencils and still did not know what the child felt until the child said so.)
 - Science (settled): Touch sensors, their nerve fibres and the signals they send to the brain have been mapped in detail.
 - Science (open): Why those signals come with an inner feeling at all, and whether it can ever be measured from outside, is not known. This is called the hard problem of consciousness, a name given by David Chalmers in 1995.
 - Other view, Many neuroscientists, and the philosopher Daniel Dennett: They hold that a feeling is what the brain's activity is, and nothing extra. On this view, better and better measurements of nerves and brain may one day tell an outsider what a touch feels like to someone. The inside view would then be hard to reach, but not closed.
-- Practice, My skin, my word (3 min): Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes. Say one thing you felt that nobody else could know.
+- Practice, My skin, my word (3 min): Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes. If you like, say one thing you felt that nobody else could know.
 - Ask: When your hand rests on your arm, which one is touching and which one is being touched?
-- Ask: How do you find out what another person feels, if you cannot feel it yourself?
+- Ask: How do you find out what another person feels, when only they feel it from the inside?
 - Ask: A plant folds their leaves when touched. What might a touch be like for a plant?
 
 ## Deep and big questions
@@ -269,7 +269,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent says:* Where does this card go? Why do you think so? Turn it over and check.  
   *Child mode:* Pick a card. Where does it go? Say why.
   - Ask: Where does the card about the nurse and the injection go? Why? (good: The safe mat, because it keeps me well and nobody hides it.)
-  - Note: Cards about private parts are written plainly and calmly. If your child asks a question, answer simply. If your child tells you about a real touch, stay calm and say 'Thank you for telling me. I believe you. It is not your fault.' Then call 1098 or 112 for guidance. Nobody is blamed for a wrong guess.
+  - Note: Cards about private parts are written plainly and calmly. If your child asks a question, answer simply. If your child tells you about a real touch, stay calm and say 'Thank you for telling me. I believe you. It is not your fault.' Then call 112 or Childline 1098 for guidance. Nobody is blamed for a wrong guess.
 - **s3 (3 min)**  
   *Parent does:* Read the cards on the confusing mat together.  
   *Parent says:* For these cards we do not have to work out if the touch was safe or not. What is enough to tell a grown-up?  
@@ -289,7 +289,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent says:* I will touch your skin lightly with one end or two ends. You say 'one' or 'two'. Where do you think you will feel two best? Why?  
   *Child mode:* Guess where you will feel two best. Say why.
   - Ask: Where will you feel two best? Why? (good: My fingertip, because I use it to feel things.; My back, because it is big.)
-  - Note: Write the guess in the table and do not say what will happen. If your child does not want to be touched, they can test you instead, with you holding your own eyes shut. A child can always say stop.
+  - Note: Write the guess in the table and do not say what will happen. If your child does not want to be touched, they can test you instead, with you holding your own eyes shut. Your child may skip any place they do not want touched. A child can always say stop.
 - **s2 (10 min)**  
   *Parent does:* Ask 'May I touch your fingertip?' and wait for a yes. With your child's eyes shut, touch the fingertip 4 times: one end, two ends, two ends, one end. Ask 'one or two?' each time. Then do the palm, with a new order: two, one, one, two.  
   *Parent says:* Eyes shut. I will touch lightly. Tell me 'one' or 'two'. Ready for the next one?  
@@ -351,30 +351,30 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent says:* A visitor wants to pinch your cheek, and you do not like it. What could you do?  
   *Child mode:* What could you do if a visitor wants to pinch your cheek?
   - Check: A relative wants a hug and you do not want one. What can you do? → **Say 'No, thank you' and greet with a namaste or a wave**
-### a2 · My Trusted Hand: five grown-ups, and what to do if one is busy (10 min)
+### a2 · My Trusted Hand: the grown-ups I can tell, and what to do if one is busy (10 min)
 - **record:** Your hand picture, kept where you can see it, or shown to a grown-up you trust.
 - **s1 (2 min)**  
   *Parent does:* Help your child trace their hand on paper.  
   *Parent says:* Put your hand flat on the paper. I will draw round it.  
   *Child mode:* Put your hand flat on the paper.
 - **s2 (5 min)**  
-  *Parent does:* Your child chooses five grown-ups they trust and draws or writes one on each finger. Include some from home, some from school and some nearby, if the child can. Any grown-up the child trusts may go on the hand.  
+  *Parent does:* Your child chooses up to five grown-ups they trust and draws or writes one on each finger. Include some from home, some from school and some nearby, if the child can. Any grown-up the child trusts may go on the hand.  
   *Parent says:* Think of grown-ups who listen to you right to the end. Put one on each finger. It is your choice.  
-  *Child mode:* Pick five grown-ups you trust. Put one on each finger.
+  *Child mode:* Pick up to five grown-ups you trust. Put one on each finger.
   - Ask: What makes a grown-up someone you trust? (good: They listen to me.; They say thank you for telling.)
-  - Note: Let your child choose, and do not ask for family details. If your child can fill only two or three fingers, talk about who else could go on the hand, such as a teacher, a neighbour or a friend's parent.
+  - Note: Let your child choose, and do not ask for family details. If your child can fill only two or three fingers, talk about who else could go on the hand. It could be a teacher, a neighbour or a friend's parent.
 - **s3 (3 min)**  
   *Parent does:* Touch each finger in turn. Explain that if one grown-up is busy, does not understand or does not believe you, you go to the next finger. Keep going until someone helps.  
   *Parent says:* Touch your thumb. If this grown-up cannot help, touch the next finger. You keep going until someone helps. It does not mean you were wrong.  
   *Child mode:* Touch each finger. If a grown-up cannot help, go to the next one.
   - Think: Who would you tell first, and who next?
-### a3 · Practise No, Go, Tell with a pretend sweet (10 min)
+### a3 · Practise No, Go, Tell with a rolling paper ball (10 min)
 - **record:** Show the three moves to a trusted grown-up, one after the other.
 - **s1 (3 min)**  
-  *Parent does:* Hold out the paper ball as if offering a sweet. Your child stands tall and holds out a hand like a stop sign. Then your child says 'No, I do not want it!' in a strong voice. Do it three times.  
-  *Parent says:* I will hold out a pretend sweet. You do not want it. Stand tall, put your hand out and say 'No!' loud and clear.  
+  *Parent does:* Roll the paper ball gently along the floor towards your child. Your child stands tall, holds out a hand like a stop sign and says 'No!' in a strong voice. Do it three times.  
+  *Parent says:* I will roll a paper ball to you. Stand tall, put your hand out like a stop sign and say 'No!' loud and clear.  
   *Child mode:* Stand tall. Put out your hand. Say 'No!' in a strong voice.
-  - Note: This is practice with a harmless paper ball, never with a pretend scary person. Let your child be loud.
+  - Note: This is practice for the voice and the body, with a harmless paper ball. Do not act out a scary scene or a pretend person. Let your child be loud.
 - **s2 (3 min)**  
   *Parent does:* Your child then walks to the room where the other people are, or to a doorway. They say 'I am going to where the others are.' Repeat three times.  
   *Parent says:* After 'No!', we go. Walk to a place where there are other people.  
@@ -384,7 +384,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent does:* Your child finds you and says 'I want to tell you something.' You say 'Thank you for telling me. I am listening.' Then show that telling can be said, written or drawn.  
   *Parent says:* Now the last move. Come and tell me. You can say it, write it or draw it. I will say 'Thank you for telling me.'  
   *Child mode:* Find your grown-up. Say 'I want to tell you something.'
-  - Note: Freezing is something the body does by itself, so if a real time comes when your child cannot say no, tell them they did nothing wrong and can still tell. It is never too late to tell.
+  - Note: Freezing is something the body does by itself. If a real time comes when your child cannot say no, tell them they did nothing wrong and can still tell. It is never too late to tell.
   - Check: What are the three moves of No, Go, Tell? → **Say no loudly, go to other people, tell a trusted grown-up**
 ### a4 · My Help Card: 112 and Childline 1098 (10 min)
 - **record:** Your help card, up on a wall or the fridge.
@@ -396,12 +396,12 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent does:* Read the card aloud. Practise saying aloud: 'My name is … I am at … This is what is wrong …'. Your child says the first two parts.  
   *Parent says:* Say your name. Say where you are. We say these calmly, like reading a story.  
   *Child mode:* Say your name. Say your street.
-  - Note: Never dial 112 to practise. The numbers are for a real need. Childline 1098 is a free number for any child who needs help or wants to talk about something that happened, and a person whose job is to help children will listen.
+  - Note: Never dial 112 to practise. The numbers are for a real need. The person who answers 1098 is there to listen to any child who calls.
 - **s3 (2 min)**  
   *Parent does:* Put the card where everyone at home can see it, such as on a wall or the fridge.  
   *Parent says:* Where should the card go so that everyone can see it? Let's put it there.  
   *Child mode:* Put your card up where everyone can see it.
-  - Check: Someone is in danger and no trusted grown-up is near. Which number do you call first? → **112**
+  - Check: Which three things do you say first on a call for help? → **Your name, your place and what is wrong**
 ### a5 · If I Am Lost in a Market: stay and ask (12 min)
 - **record:** Your market drawing with the good helpers marked, and the rule said aloud.
 - **s1 (4 min)**  
@@ -418,18 +418,18 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
   *Parent does:* Say the rule together. I do not go anywhere with a person I do not know, unless a trusted grown-up is with me. I also take no ride, gift or food from them.  
   *Parent says:* The rule is simple. We do not go with a person we do not know, unless a trusted grown-up is with us. Let's say it together.  
   *Child mode:* Say the rule with your grown-up.
-  - Check: A person you do not know says 'Come and see the puppies in my car.' What do you do? → **Say no, walk to other people, and tell someone you trust**
+  - Check: Which person could a lost child ask for help? → **A police officer or a worker at a shop counter**
 
 ## Projects
 ### p1 · My Body Safety Poster: three days (30 min, 3 days)
 - **record:** The finished poster, put up where you can see it every day.
-- **schedule:** day 1: Write the title 'My body is mine' and draw No, Go, Tell with three small pictures. (10 min); day 2: Add your trusted hand with five grown-ups, and the words 'Keep telling until someone helps'. (10 min); day 3: Add 112 and 1098, and your street name. Put the poster up where you can see it, and show it to a grown-up you trust. (10 min)
+- **schedule:** day 1: Write the title 'My body is mine' and draw No, Go, Tell with three small pictures. (10 min); day 2: Add your trusted hand with its grown-ups, and the words 'Keep telling until someone helps'. (10 min); day 3: Add 112 and 1098, and your street name. Put the poster up where you can see it, and show it to a grown-up you trust. (10 min)
 - **s1 (10 min)**  
-  *Parent does:* Day 1. Your child writes 'My body is mine' across the top and draws three small pictures: a hand held out for No, a door for Go and a speech bubble for Tell.  
+  *Parent does:* Day 1. Your child writes 'My body is mine' across the top. Then they draw three small pictures: a hand held out for No, a door for Go and a speech bubble for Tell.  
   *Parent says:* Today's poster has a title and three pictures. Draw No, Go and Tell. Make them big and bold.  
   *Child mode:* Write 'My body is mine'. Draw No, Go and Tell.
 - **s2 (10 min)**  
-  *Parent does:* Day 2. Your child copies the trusted hand with five grown-ups, and writes 'Keep telling until someone helps' beside it.  
+  *Parent does:* Day 2. Your child copies the trusted hand with its grown-ups, and writes 'Keep telling until someone helps' beside it.  
   *Parent says:* Today we add your trusted hand. If one grown-up is busy, you go to the next one.  
   *Child mode:* Add your trusted hand. Write 'Keep telling until someone helps'.
   - Wait: Do this the next day
@@ -481,7 +481,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 7. (write) Say to a grown-up: how can you say no to a hug and still be kind?  
    **Answer:** Say 'No, thank you' in a kind voice, and offer a wave, a namaste or a high five instead.. *Why:* A strong answer says no clearly and offers another greeting. Saying no to a touch is not rude.
 8. (draw) Draw a hand with a different trusted grown-up on each finger. You choose who.  
-   **Answer:** A hand with five small faces or names, one on each finger.. *Why:* You choose your trusted grown-ups. Having five means that if one is busy, you go to the next.
+   **Answer:** A hand with one or more small faces or names, one on each finger.. *Why:* You choose your trusted grown-ups. Having several means that if one is busy, you go to the next.
 9. (perspective) Two ways of talking about touch.  
    **Answer:** Safe, unsafe and confusing, because that touch is neither fully good nor fully bad, and the odd feeling is enough to tell. Both want children to be safe.. *Why:* Teachers still disagree about the best words. Both ways want a child to tell a trusted grown-up.
 10. (count) In the Two Points Test, each of 5 places gets 4 touches. How many touches is that in all?  
@@ -502,11 +502,11 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 6. (write) Why does a friendly face not tell us if a person will keep the body rules?  
    **Answer:** You cannot tell by looking. The rule is about what a person does. If someone breaks a rule, we say No, Go, Tell, whoever they are.. *Why:* Most people keep the rules, and a few do not. Their faces do not tell us. So we notice what a person does.
 7. (match) Match each one to its way of saying 'no'.  
-   **Answer:** A dog → turns her head away or licks her lips; A cat → flattens her ears and swishes her tail; A touch-me-not plant → folds her leaves; A baby → turns away and cries. *Why:* Other beings say no without words, and people respect it. Children's no deserves the same respect.
+   **Answer:** A dog → turns her head away or licks her lips; A cat → flattens her ears and swishes her tail; A touch-me-not plant → folds their leaves; A baby → turns away and cries. *Why:* Other beings say no without words, and people respect it. Children's no deserves the same respect.
 8. (perspective) Two ways of greeting relatives.  
    **Answer:** A namaste, a vanakkam or a smile, because it shows respect and the child stays comfortable. A child can still greet elders kindly.. *Why:* Respect and comfort can go together. Both views want elders greeted kindly.
-9. (fill) Call ____ first if someone is in danger and no trusted grown-up is near.  
-   **Answer:** ['112']. *Why:* 112 is India's emergency number. It is free from any phone. Childline 1098 follows for any child who needs help or wants to talk.
+9. (fill) Childline is a free number for any child who needs help or wants to talk. It is ____.  
+   **Answer:** 1098. *Why:* Childline 1098 is free, day and night. If someone is in danger and no trusted grown-up is near, call 112 first.
 10. (order) Put these in order: keep telling until someone helps.  
    **Answer:** ['Tell the first grown-up', 'They are busy or do not listen', 'Tell the next grown-up on your hand', 'Keep going until someone helps']. *Why:* Sometimes the first grown-up does not help. That does not mean you were wrong. You go to the next one.
 ### Rules, asking first and open questions (challenge) (challenge, 10 questions)
@@ -518,19 +518,19 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 3. (write) A kind grown-up did not believe a child the first time. Why might that happen, and what should the child do next?  
    **Answer:** The grown-up may be busy, shocked or may not understand. The child tells another trusted grown-up, and keeps telling until someone helps.. *Why:* A grown-up not believing you does not mean you were wrong. A strong answer says to go to the next trusted grown-up.
 4. (perspective) Two views on teaching young children about unsafe touch.  
-   **Answer:** Say the rules in plain words, say that it is never the child's fault, practise No, Go, Tell with harmless examples, and name more than one trusted grown-up.. *Why:* Grown-ups still disagree about when to teach. The studies found that calm lessons help, so many teachers start early and keep it gentle.
+   **Answer:** Say the rules in plain words. Say that it is never the child's fault. Practise No, Go, Tell with harmless examples. Name more than one trusted grown-up.. *Why:* Grown-ups still disagree about when to teach. The studies found that calm lessons help, so many teachers start early and keep it gentle.
 5. (odd) Which one is NOT a respectful way to greet a visitor?  
    Options: Namaste / Vanakkam / A wave / Pinching a cheek  
    **Answer:** 3. *Why:* Namaste, vanakkam and a wave greet without touching. A cheek pinch can hurt, and the visitor did not ask first.
-6. (mcq) In the Two Points Test, why did the grown-up ask before every touch?  
-   Options: To slow the test down / Because the pencils were sharp / Every body belongs to its owner, so asking is the rule  
-   **Answer:** Every body belongs to its owner, so asking is the rule. *Why:* The rule 'ask before you touch' is the same for everyone. The test practised it every time.
-7. (write) The Two Points Test could not show how the touches felt inside you. How did the grown-up find out?  
-   **Answer:** The grown-up asked, and trusted the child's answer, because only the child can feel it.. *Why:* A touch has an outside that anyone can see and an inside that only one person feels. So your own word is the only report of how a touch feels to you.
+6. (mcq) A cousin says 'stop' while you are wrestling. What should you do?  
+   Options: Do one more go / Keep going if they laugh / Stop at once  
+   **Answer:** Stop at once. *Why:* Every body belongs to its owner, so a stop means stop at once. A laugh is something the body does, and it does not mean yes.
+7. (write) A grown-up sees a child laugh while being tickled. How can the grown-up find out if the child wants it to stop?  
+   **Answer:** The grown-up asks the child, and believes the answer, because only the child can feel the touch from the inside.. *Why:* A touch has an outside that anyone can see and an inside that only one person feels. So your own word is the only report of how a touch feels to you.
 8. (draw) Draw yourself saying 'No!' with a hand held out like a stop sign and standing tall.  
    **Answer:** A figure standing tall with one hand held out, and a speech bubble that says 'No!'.. *Why:* A strong, clear 'No!' with a hand held out is the first move of No, Go, Tell. You may be loud with any person.
 9. (truefalse) Other animals can say no without words.  
-   **Answer:** True. *Why:* True. A dog turns her head away, a cat flattens her ears, and a touch-me-not plant folds her leaves.
+   **Answer:** True. *Why:* True. A dog turns her head away, a cat flattens her ears, and a touch-me-not plant folds their leaves.
 10. (write) Write a question about touch that nobody can answer yet. How could someone find out?  
    **Answer:** For example: why do people laugh when tickled, even if they dislike it? Scientists could test it by timing tickles and watching the brain.. *Why:* Scientists do not yet know why we laugh when tickled, or what touch feels like to a cat or a fish. A good answer asks a real question and names one way to look.
 
@@ -558,16 +558,16 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 6. (mcq) What are the three moves of No, Go, Tell?  
    Options: Say no loudly, go to other people, tell a trusted grown-up / Stay still, say nothing, forget it / Run away alone, hide, say nothing  
    **Answer:** Say no loudly, go to other people, tell a trusted grown-up. *Why:* You may not manage all three. If you only manage to tell later, that is enough. It is never too late to tell.
-7. (mcq) Your voice would not come out when you wanted to say no. What is true?  
-   Options: You did something wrong / Your body froze by itself, and you can still go and tell later / Then telling is not allowed  
-   **Answer:** Your body froze by itself, and you can still go and tell later. *Why:* Freezing is something the body does by itself. It is never your fault, and you can still tell later.
+7. (mcq) A child's voice would not come out when she wanted to say no. What is true?  
+   Options: She did something wrong / Her body froze by itself, and she can still tell later / Then telling is not allowed  
+   **Answer:** Her body froze by itself, and she can still tell later. *Why:* Freezing is something the body does by itself. It is never your fault, and you can still tell later.
 8. (mcq) The first grown-up you tell does not listen. What do you do?  
    Options: Stop telling, because it was not important / Wait until next month / Tell another grown-up, and keep telling until someone helps  
    **Answer:** Tell another grown-up, and keep telling until someone helps. *Why:* A grown-up may be busy or may not understand the first time. That does not mean you were wrong. You go to the next one on your hand.
 9. (mcq) Someone gives you a sweet and says 'Do not tell anyone about this touch.' What do you do?  
    Options: Tell a trusted grown-up, even if you promised / Keep the promise, because promises must be kept / Tell only after a year  
    **Answer:** Tell a trusted grown-up, even if you promised. *Why:* A secret about touch is always told. A promise to keep an unsafe secret does not count, and you will not be in trouble.
-10. (mcq) A touch happened a long time ago, and you did not tell. Can you still tell?  
+10. (mcq) A touch happened a long time ago, and a child did not tell. Can that child still tell?  
    Options: No, it is too late / Yes, it is never too late to tell / Only if it happens again  
    **Answer:** Yes, it is never too late to tell. *Why:* You can tell at any time, even days or years later. A trusted grown-up will listen and believe you.
 11. (mcq) A person you do not know says 'Come and see the puppies in my car.' What do you do?  
@@ -594,7 +594,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 ## Spotted around us
 - A grown-up holding a child's hand at a zebra crossing.
 - A cat who walks away when she has had enough of being stroked.
-- A touch-me-not plant folding her leaves when you brush them.
+- A touch-me-not plant folding their leaves when you brush them.
 - A baby turning her head away from someone who wants to hold her.
 - A nurse or a doctor saying what they are going to do before they start.
 - A mosquito landing on your arm, and the single hair she bends.
@@ -616,9 +616,9 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
 - Why can you not tickle yourself? *Your brain is a spoilsport. It already knows the joke!*
 - What did the back say to the fingertip? *You get all the attention!*
 - What is a hug's favourite question? *May I?*
-- Why was the touch-me-not plant such a good teacher? *She showed everyone how to say no thank you without a word.*
+- Why was the touch-me-not plant such a good teacher? *They showed everyone how to say no thank you without a word.*
 - What did the cat say when you stroked her too long? *Paws for a moment, please!*
-- Why did the dog turn her head away? *She was saying 'no, thank you' politely.*
+- How does a dog say 'no thank you' to a hug? *She turns her head and looks very busy at the wall!*
 - Why did the pencil go to the skin doctor? *It wanted to find its point.*
 - Knock knock. Who is there? Stop. Stop who? *Stop means stop!*
 
