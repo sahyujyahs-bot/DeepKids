@@ -29,6 +29,8 @@ for (subj, lvl), (book, chs) in NCERT.items():
         if subj == "sci": c = {**(c or {}), "covers": SCI_NCERT[lvl][i - 1][2], "unit": SCI_NCERT[lvl][i - 1][0]}
         add(k=f"ncert|{subj}|{lvl}|{i}", board="ncert", subj=subj, level=lvl, book=f"{book} · Class {lvl}", n=str(i), title=title,
             dk=NCERT_DK.get((lvl, i), []) if subj == "sci" else [], c=c)
+CMF = os.path.join(HERE, "..", "content", "curriculum", "cambridge_math_units.json")
+CAM_MATH_UNITS = json.load(open(CMF)) if os.path.exists(CMF) else {}
 for subj, (book, strands) in CAMBRIDGE.items():
     for lvl in LEVELS:
         if subj == "sci":  # units from the uploaded Learner's Books
@@ -36,6 +38,12 @@ for subj, (book, strands) in CAMBRIDGE.items():
             for i, (u, strand, tops) in enumerate(units, 1):
                 add(k=f"cam|sci|{lvl}|{i}", board="cambridge", subj="sci", level=lvl, book=bk.replace("Cambridge Primary Science ", ""), n=str(i), title=u.split(" ", 1)[1], dk=[],
                     c={"covers": "; ".join(tops), "topics": tops, "strand": strand})
+            continue
+        CMU = CAM_MATH_UNITS.get(str(lvl), {}).get("units") if subj == "math" else None
+        if CMU:  # Maths units as printed in the Learner's Book contents (content/curriculum/cambridge_math_units.json)
+            for u in CMU:
+                add(k=f"cam|math|{lvl}|{u['n']}", board="cambridge", subj="math", level=lvl, book=f"{book} · Stage {lvl}", n=str(u["n"]), title=u["title"], dk=[],
+                    c={"covers": "; ".join(u.get("topics") or [u["title"]]), "topics": u.get("topics") or [u["title"]]})
             continue
         for i, s in enumerate(strands, 1):
             add(k=f"cam|{subj}|{lvl}|{i}", board="cambridge", subj=subj, level=lvl, book=f"{book} · Stage {lvl}", n="Strand", title=s, dk=[])
