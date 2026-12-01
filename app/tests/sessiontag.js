@@ -64,13 +64,15 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       .find((l) => l.u.board === "unit")
       .u.k.replace("unit|", ""),
   );
-  const first = await tag(id);
-  check("the first day says Session 1 of 6 (" + first + ")", first === "Session 1 of 6");
-  // two parts of the first session done on an earlier day: still session 1, same total
+  // the total is the unit's own number of sessions: it depends on which unit the plan starts with
+  const N = await p.evaluate((id) => fxDays(unitBy("unit|" + id)).length, id),
+    first = await tag(id);
+  check(`the first day says Session 1 of ${N} (${first})`, first === `Session 1 of ${N}`);
+  // all but one part of the first session done on an earlier day: still session 1, same total
   await p.evaluate((id) => {
     const u = unitBy("unit|" + id),
       g = fxDays(u)[0];
-    g.slice(0, 2).forEach((q) => {
+    g.slice(0, g.length - 1).forEach((q) => {
       fxSt().done[id] = fxSt().done[id] || {};
       fxSt().done[id]["man:" + q[0]] = 1;
       fxSt().done[id]["at:" + q[0]] = addDays(today, -1);
@@ -78,7 +80,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     save();
   }, id);
   const some = await tag(id);
-  check("two parts of five done: still Session 1 of 6 (" + some + ")", some === "Session 1 of 6");
+  check(`all but one part of the first session done: still Session 1 of ${N} (${some})`, some === `Session 1 of ${N}`);
   // the whole first session done over two days, nothing logged: it is session 2
   await p.evaluate((id) => {
     const u = unitBy("unit|" + id),
@@ -90,7 +92,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     save();
   }, id);
   const next = await tag(id);
-  check("the first session's parts done over two days: Session 2 of 6 (" + next + ")", next === "Session 2 of 6");
+  check(`the first session's parts done over two days: Session 2 of ${N} (${next})`, next === `Session 2 of ${N}`);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;
