@@ -192,14 +192,14 @@
           "kind": "act",
           "title": "Everyone does maths: the ant that counts steps (Activity a4)",
           "mins": 15,
-          "do": "Do Activity a4. Tell your child about the silver desert ant of the Sahara. It wanders far from its nest to find food and then walks straight back home. Scientists (Matthias Wittlinger and Rüdiger Wehner and colleagues, 2006) glued tiny stilts to some ants' legs and shortened the legs of others. The long-legged ants walked too far past the nest, and the short-legged ones stopped too soon. This suggests the ants measure distance by counting steps. Ask 'Why would stilts make the ant go too far?' (Each step is longer but it counts the same number of steps.)",
+          "do": "Do Activity a4. Tell your child about the silver desert ant of the Sahara. She wanders far from her nest to find food and then walks straight back home. (The foraging ants are females.) Scientists (Matthias Wittlinger and Rüdiger Wehner and colleagues, 2006) glued tiny stilts to some ants' legs and shortened the legs of others. The long-legged ants walked too far past the nest, and the short-legged ones stopped too soon. This suggests the ants measure distance by counting steps. Ask 'Why would stilts make the ant go too far?' (Each step is longer but she counts the same number of steps.)",
           "ref": "a4"
         },
         {
           "kind": "talk",
           "title": "Do ants know the metre?",
           "mins": 10,
-          "do": "Ask 'Does the ant use metres?' (No. It uses its own step and counts.) 'Do people use their own step?' (Sometimes, as you did yesterday.) 'Why do people need a common unit and an ant does not?' Listen for 'the ant only needs to get itself home; we need to tell others'. Say 'Every living being measures in its own way. We made a shared unit so we can talk to each other and build things together.'"
+          "do": "Ask 'Does the ant use metres?' (No. She uses her own step and counts.) 'Do people use their own step?' (Sometimes, as you did yesterday.) 'Why do people need a common unit and an ant does not?' Listen for 'the ant only needs to get herself home; we need to tell others'. Say 'Every living being measures in its own way. We made a shared unit so we can talk to each other and build things together.'"
         }
       ],
       "need": [
@@ -732,7 +732,7 @@
             },
             {
               "t": "write",
-              "p": "A silver ant that has stilts glued on its legs walks too far past its nest. What does this tell us about how it measures distance?",
+              "p": "A silver ant that has stilts glued on its legs walks too far past her nest. What does this tell us about how she measures distance?",
               "lines": 3
             },
             {
@@ -939,7 +939,7 @@
     },
     {
       "q": "How does the silver desert ant know how far home is?",
-      "a": "It seems to count its steps. Stilts made ants walk too far, shortened legs made them stop too soon."
+      "a": "She seems to count her steps. Stilts made ants walk too far, shortened legs made them stop too soon."
     }
   ]
 }
