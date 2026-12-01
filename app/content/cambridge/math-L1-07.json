@@ -1,0 +1,1039 @@
+{
+ "key": "cambridge|math|1|7",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 1,
+ "n": 7,
+ "title": "Unit 3A: Counting in tens, Ten more and ten less, Tens and ones",
+ "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 3A core activities 20.1 to 23.3 (pages 62-76). The book is a scan: the plan follows its core activity titles.",
+ "summary": "Your child counts in tens, finds ten more and ten less, sees numbers as tens and ones, adds on a number line and by counting on, subtracts by counting back, learns that equals means the same amount, doubles and halves numbers and shapes, shares fairly, adds through ten, checks a subtraction by adding and finds missing numbers. The big ideas: ten is a group we choose and the place of a digit tells its value, adding and taking away undo each other, and sharing fairly means equal parts.",
+ "goals": [
+  "By the end your child can count in tens to 100 and find ten more and ten less",
+  "can say a number as tens and ones",
+  "can add and subtract on a number line and by counting on and back",
+  "can use doubles, near doubles and near tens to add",
+  "can find halves of small numbers and shapes and share fairly",
+  "can check a take-away by adding"
+ ],
+ "words": [
+  [
+   "tens and ones",
+   "a number made of groups of ten and single ones"
+  ],
+  [
+   "counting on",
+   "adding by counting up from the bigger number"
+  ],
+  [
+   "counting back",
+   "taking away by counting backwards"
+  ],
+  [
+   "equal",
+   "the same amount"
+  ],
+  [
+   "double",
+   "two of the same number added"
+  ],
+  [
+   "half",
+   "one of two equal parts"
+  ],
+  [
+   "share",
+   "split into equal groups"
+  ],
+  [
+   "near ten",
+   "a number like 9 or 8 that is close to ten"
+  ]
+ ],
+ "day_mins": 30,
+ "days": [
+  {
+   "n": 1,
+   "title": "Counting in tens",
+   "goal": "Count in tens up to 100 with bundles of ten.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Ten fingers, twenty fingers",
+     "mins": 5,
+     "do": "Hold up your ten fingers and ask your child to hold up theirs. Ask 'How many fingers together?' (20). Bring in a helper's hands: 30. Say 'We counted in tens: 10, 20, 30.' Count to 100 in tens together, clapping on each ten."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 20.1",
+     "mins": 10,
+     "do": "Open the book at Core activity 20.1 Counting in tens. Find the pages whose footer says '20.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Count the groups of ten in each picture. Say the tens out loud: 10, 20, 30."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: ₹10 notes",
+     "mins": 10,
+     "do": "Do Activity a1. Lay out play ₹10 notes (paper squares marked ₹10). Count them in tens: ₹10, ₹20, ₹30 up to ₹100. Ask 'How many notes to make ₹50?' (5).",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Why tens?",
+     "mins": 5,
+     "do": "Ask 'Why do we count in tens? What if we had only eight fingers?' Listen. Say 'People chose ten because of our fingers. Some peoples counted in twenties (fingers and toes) and some in twelves. It is a choice.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 20.1)",
+    "paper squares marked ₹10",
+    "pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Ten more and ten less",
+   "goal": "Add or take away a ten and see what changes.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Jump ten",
+     "mins": 5,
+     "do": "Say a number such as 23 and ask 'What is ten more?' (33). Say 'Ten less than 23?' (13). Do 45, 61. Ask 'Which digit changed? Which stayed the same?' (the tens digit changes by one; the ones stay)."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 20.2",
+     "mins": 10,
+     "do": "Open the book at Core activity 20.2 Ten more and ten less. Find the pages whose footer says '20.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use a hundred square if the book shows one. Say 'One row down is ten more; one row up is ten less.'"
+    },
+    {
+     "kind": "do",
+     "title": "Make a hundred square",
+     "mins": 10,
+     "do": "On paper draw a 10 by 10 grid and write the numbers 1 to 100 (or help with this). Put a counter on 34. Move it down one row and say the number (44). Move up two rows (14). Ask 'What do you notice about the numbers in one column?' (they end in the same digit)."
+    },
+    {
+     "kind": "talk",
+     "title": "Looking for patterns",
+     "mins": 5,
+     "do": "Ask 'What is the pattern in the column that starts with 3?' (3, 13, 23, 33...). Say 'Patterns in numbers help us calculate fast.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 20.2)",
+    "a 10 by 10 grid on paper",
+    "counters"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tens and ones",
+   "goal": "See numbers as tens and ones; first worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Bundles and singles",
+     "mins": 5,
+     "do": "Show 3 bundles of ten sticks (tied with a band) and 4 single sticks. Ask 'How many?' (34). Say '3 tens and 4 ones is thirty-four.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 20.3",
+     "mins": 8,
+     "do": "Open the book at Core activity 20.3 Tens and ones. Find the pages whose footer says '20.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'How many tens? How many ones?' for each number."
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment: bundle the sticks",
+     "mins": 9,
+     "do": "Do Experiment e1. Count a pile of sticks by making bundles of ten, then write the number as tens and ones.",
+     "ref": "e1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 8,
+     "do": "Do Worksheet 1 (core). Let your child use the bundles for any hard question.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "the book (Core activity 20.3)",
+    "about 40 sticks, straws or matchsticks",
+    "rubber bands",
+    "pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Addition on a number line",
+   "goal": "Add by hopping along a number line.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Hop on the floor line",
+     "mins": 5,
+     "do": "Use the floor number line from earlier or make one (0 to 20). Stand on 5 and ask 'Hop 3 more. Where are you?' (8). Say 'Adding is hopping forwards.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 21.1",
+     "mins": 10,
+     "do": "Open the book at Core activity 21.1 Addition on a number line. Find the pages whose footer says '21.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Draw the hops on the line with a pencil: 'seven, then three more: ten.'"
+    },
+    {
+     "kind": "do",
+     "title": "Draw your own number line",
+     "mins": 10,
+     "do": "On paper draw a line with the numbers 0 to 20 spaced evenly. Draw hops to show 6 + 4, 8 + 5 and 9 + 7. Write the answer under each. Ask 'Which sum was hardest? How did you hop?' Say 'Some hop a ten first: 8 + 5 is 8 and 2 to get to 10, then 3 more.'"
+    },
+    {
+     "kind": "talk",
+     "title": "Do hops tell the truth?",
+     "mins": 5,
+     "do": "Ask 'How do we know our hops give the right answer? How could we check?' Good answer: 'Count with beans.' Say 'A picture and a count should agree.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 21.1)",
+    "a floor number line or a drawn one",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Adding by counting on",
+   "goal": "Count on from the bigger number.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count on",
+     "mins": 5,
+     "do": "Say 'Start at 7 and count on 3: eight, nine, ten.' Do 9 + 2, 6 + 4, 12 + 3. Say 'Put the bigger number in your head and count on the smaller.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 21.2",
+     "mins": 10,
+     "do": "Open the book at Core activity 21.2 Adding by counting on. Find the pages whose footer says '21.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say the bigger number, then count on out loud, using fingers to track how many."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: birds and more",
+     "mins": 10,
+     "do": "Take a walk or look out of the window. Count the birds, trees, cars. Ask 'If 5 birds sit on a wire and 3 more come, how many now?' Count on from 5: six, seven, eight. Say 'Scientists have found that some birds can tell when there are more of something, even without words.' Use beans to play it again."
+    },
+    {
+     "kind": "talk",
+     "title": "Why start with the bigger?",
+     "mins": 5,
+     "do": "Ask 'Is it easier to count on from 2 for 2 + 7 or from 7?' Try both with beans. Say 'Counting on from the bigger takes fewer steps.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 21.2)",
+    "beans",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Subtraction by counting back",
+   "goal": "Take away by counting backwards.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count back",
+     "mins": 5,
+     "do": "Count back from 10 to 0 together like a rocket count. Then ask 'Start at 9 and count back 3: eight, seven, six.' Do 12 − 2 and 15 − 3."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 21.3",
+     "mins": 10,
+     "do": "Open the book at Core activity 21.3 Subtraction by counting back. Find the pages whose footer says '21.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say the start number, then count back the number to take away, using fingers to track."
+    },
+    {
+     "kind": "do",
+     "title": "Back on the number line",
+     "mins": 10,
+     "do": "On the number line you drew yesterday hop backwards to show 10 − 3, 14 − 4 and 18 − 5. Write the answer. Ask 'What is the same about hopping forwards and backwards?' (the same hops, opposite directions). Do a fast round with a friend."
+    },
+    {
+     "kind": "talk",
+     "title": "Counting back or counting on?",
+     "mins": 5,
+     "do": "Ask 'For 9 − 8, is it easier to count back 8 or count on from 8 to 9?' Listen. Say 'When the numbers are close, counting on is quicker. We can choose.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 21.3)",
+    "a drawn number line",
+    "pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Equality",
+   "goal": "Understand that the equals sign means 'the same as'.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Same or not the same",
+     "mins": 5,
+     "do": "Put 5 beans in each hand. Say 'Equal.' Put 6 in one and 4 in the other. Say 'Not equal.' Ask 'What would make them equal?' (move one bean across)."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 21.4",
+     "mins": 8,
+     "do": "Open the book at Core activity 21.4 Equality. Find the pages whose footer says '21.4'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Are both sides the same?' for each. Say 'The equals sign is like a seesaw that is level.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment: balance the sums",
+     "mins": 9,
+     "do": "Do Experiment e2. Show that 3 + 4 and 5 + 2 balance on a balance with beans.",
+     "ref": "e2"
+    },
+    {
+     "kind": "talk",
+     "title": "Recorde and the equals sign",
+     "mins": 8,
+     "do": "Read Voice v1 in your own words and ask the question at the end. Write 3 + 4 = 5 + 2 and ask 'Is it true?' Write 3 + 4 = 8 and ask 'Is it true?'",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "the book (Core activity 21.4)",
+    "a balance (coat hanger and two bags)",
+    "beans",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Doubles and near doubles",
+   "goal": "Double numbers and use doubles to add numbers that are close.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Quick doubles",
+     "mins": 5,
+     "do": "Ask 'Double 3? Double 5? Double 7? Double 9?' (6, 10, 14, 18). Say 'We know our doubles because two of the same number is easy to see.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 22.1",
+     "mins": 10,
+     "do": "Open the book at Core activity 22.1 Doubles and near doubles. Find the pages whose footer says '22.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Is it a double? Is it a near double?' Show with two rows of counters, one longer by one."
+    },
+    {
+     "kind": "act",
+     "title": "Domino doubles",
+     "mins": 10,
+     "do": "Do Activity a2. Find double dominoes (or draw them), then dominoes that are 'near doubles' like 3 and 4. Say 'Near double: 6 + 7 is 6 + 6 and one more: 13.'",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "A trick to share",
+     "mins": 5,
+     "do": "Ask 'If you know double 8 is 16, how could you find 8 + 9?' (16 and one more: 17). Say 'Mathematicians love tricks like this.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 22.1)",
+    "dominoes or paper squares drawn with dots",
+    "pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Halves of numbers",
+   "goal": "Find half of a number by sharing into two equal groups.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Half and half",
+     "mins": 5,
+     "do": "Hold up 8 beans. Share them between two plates, one at a time. Ask 'How many on each plate?' (4). Say 'Half of 8 is 4. Half means two equal parts.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 22.2",
+     "mins": 8,
+     "do": "Open the book at Core activity 22.2 Halves of numbers. Find the pages whose footer says '22.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Share counters into two equal groups to find the half."
+    },
+    {
+     "kind": "exp",
+     "title": "Do all numbers have a half?",
+     "mins": 5,
+     "do": "Share 6, 7, 8, 9 and 10 beans between two plates. Ask 'Which numbers share evenly? Which leave one over?' (6, 8, 10 share evenly; 7 and 9 leave one over). Say 'Half of 7 is not a whole number; we get 3 and one bean left to cut.' Do not go further into fractions yet."
+    },
+    {
+     "kind": "talk",
+     "title": "Ahmes and the shared loaves",
+     "mins": 5,
+     "do": "Read Voice v2 in your own words: a scribe in Egypt copied a maths book about sharing loaves. Ask the question at the end and listen.",
+     "ref": "v2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 7,
+     "do": "Do Worksheet 2 (stretch): sums on a number line, counting on and back, equality and doubles. Let your child use beans or the drawn number line, and ask for a reason for each answer.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "the book (Core activity 22.2)",
+    "beans",
+    "two plates",
+    "pencil"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Halves of shapes",
+   "goal": "Fold shapes into two equal parts.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Fold in half",
+     "mins": 5,
+     "do": "Fold a square of paper so that the two parts match exactly. Ask 'Are the parts equal? How do you know?' Say 'They fit on top of each other.' Fold in another way: also half? (a square can be folded in half in different ways)."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 22.3",
+     "mins": 8,
+     "do": "Open the book at Core activity 22.3 Halves of shapes. Find the pages whose footer says '22.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Is this shape split into two equal halves?' Check by looking at whether the parts could fit on top of each other."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: half a roti",
+     "mins": 12,
+     "do": "Do Activity a3. Fold a paper roti (circle) in half, and a paper triangle. Then, with a real roti or dosa, share it between two people with a fold or a cut that makes two equal parts. Ask 'Is each half the same?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "talk",
+     "title": "Not half",
+     "mins": 5,
+     "do": "Cut a paper into two parts, one bigger. Ask 'Is this half?' (No.) Say 'Half must be equal: two parts the same size.' Ask 'Have you been given a smaller piece? How did it feel?'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 22.3)",
+    "paper squares, circles and triangles",
+    "scissors",
+    "a roti or dosa if you like"
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Sharing",
+   "goal": "Share fairly between groups.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Fair shares",
+     "mins": 5,
+     "do": "Give 6 beans to two people and ask 'Is that fair?' Then 6 to one and 0 to the other. Ask 'Why is that not fair?' Say 'Sharing fairly means giving everyone the same.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 22.4",
+     "mins": 10,
+     "do": "Open the book at Core activity 22.4 Sharing. Find the pages whose footer says '22.4'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'How many each? Are there any left over?' Share counters one at a time into groups."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: ants share",
+     "mins": 10,
+     "do": "Do Activity a4. Tell your child that ants share food with nestmates: a fed ant passes food mouth to mouth to hungry ones. Share 12 beans among 3 plates, then 2 plates, then 4. Ask 'Did every share come out equal?'",
+     "ref": "a4"
+    },
+    {
+     "kind": "talk",
+     "title": "Who decides what is fair?",
+     "mins": 5,
+     "do": "Ask 'If the biggest person gets the most, is that fair? What if someone is hungrier?' Listen. Say 'People disagree about what is fair; equal is one way.' Ask 'What would you do?'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 22.4)",
+    "12 beans",
+    "plates"
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Near tens",
+   "goal": "Use ten to add numbers close to ten.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Ten and a bit",
+     "mins": 5,
+     "do": "Show 9 beans and ask 'How many to make ten?' (1). Say 'Nine is a near ten.' Ask 'What is 9 + 5?' Let your child try. Show: take 1 from 5 to make 10, and 4 left: 14."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 23.1",
+     "mins": 10,
+     "do": "Open the book at Core activity 23.1 Near tens. Find the pages whose footer says '23.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use a ten frame to see how to fill the ten first. Say 'Make the ten, then add the rest.'"
+    },
+    {
+     "kind": "do",
+     "title": "Fill the ten frame",
+     "mins": 10,
+     "do": "Use the ten frame from earlier. Put 8 counters in. Ask 'Add 6. How many go in to fill it? (2) How many are left over? (4) So 8 + 6 = 14.' Do 9 + 4 and 7 + 5. Write each as 'make ten, then more'."
+    },
+    {
+     "kind": "talk",
+     "title": "Why is it easier?",
+     "mins": 5,
+     "do": "Ask 'Why is it easier to add through ten?' Good answer: 'Ten is a friendly number.' Say 'Many people calculate this way in their heads.'"
+    }
+   ],
+   "need": [
+    "the book (Core activity 23.1)",
+    "a ten frame (paper with two rows of five)",
+    "counters"
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Check subtraction and what's missing",
+   "goal": "Check a take-away by adding, and find missing numbers; third worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Undo it",
+     "mins": 5,
+     "do": "Show 10 beans. Take away 4 (6 left). Put 4 back. Ask 'How many now?' (10). Say 'Adding undoes taking away, so we can check.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 23.2",
+     "mins": 6,
+     "do": "Open the book at Core activity 23.2 Check subtraction. Find the pages whose footer says '23.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to check each take-away by adding the numbers back."
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 23.3",
+     "mins": 6,
+     "do": "Open the book at Core activity 23.3 What's missing?. Find the pages whose footer says '23.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'What number goes in the box?' Use counters or the number line to find it."
+    },
+    {
+     "kind": "act",
+     "title": "Missing-number cards",
+     "mins": 5,
+     "do": "Do Activity a5. Write sums with a gap such as 6 + __ = 10, __ + 3 = 8. Let your child fill them using beans.",
+     "ref": "a5"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 8,
+     "do": "Do Worksheet 3 (challenge). Ask for the reason for each answer.",
+     "ref": "ws3"
+    }
+   ],
+   "need": [
+    "the book (Core activities 23.2 and 23.3)",
+    "beans",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Review and teach it back",
+   "goal": "Review the unit and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask 'What is ten more than 24? Double 6? Half of 10? 8 + 6? Is 7 + 3 equal to 5 + 5? What is 12 − 5? Check it.'"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud, letting your child use beans, and note any to look at again."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 12,
+     "do": "Ask your child to teach a soft toy how to count in tens, how to find half of 8, how to add 9 + 5 through ten, and what the equals sign means. Then ask 'Is zero a number to count in tens? What comes after 90?' Ask 'What will you use these tricks for?' Listen and ask them to draw their favourite activity from the unit."
+    }
+   ],
+   "need": [
+    "a soft toy",
+    "beans",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Tens and ones",
+   "day": 3,
+   "sections": [
+    [
+     "A. Counting in tens",
+     [
+      {
+       "t": "fill",
+       "p": "10, 20, 30, ____, 50",
+       "a": [
+        "40"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Ten more than 24 is ____.",
+       "a": [
+        "34"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Ten less than 52 is ____.",
+       "a": [
+        "42"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many tens are in 36?",
+       "opts": [
+        "3",
+        "6",
+        "9",
+        "36"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Tens and ones",
+     [
+      {
+       "t": "fill",
+       "p": "4 tens and 7 ones make ____.",
+       "a": [
+        "47"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the number to its tens and ones.",
+       "pairs": [
+        [
+         "23",
+         "2 tens 3 ones"
+        ],
+        [
+         "40",
+         "4 tens 0 ones"
+        ],
+        [
+         "15",
+         "1 ten 5 ones"
+        ],
+        [
+         "31",
+         "3 tens 1 one"
+        ]
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many bundles of ten and single sticks make 58?",
+       "opts": [
+        "5 and 8",
+        "8 and 5",
+        "58 and 0",
+        "13 and 0"
+       ],
+       "a": 0
+      },
+      {
+       "t": "write",
+       "p": "Why do we put the tens first when we write a number?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Number lines, equality and doubles",
+   "day": 9,
+   "sections": [
+    [
+     "A. Hops",
+     [
+      {
+       "t": "mcq",
+       "p": "Start at 6 and hop 4 forwards. Where do you land?",
+       "opts": [
+        "2",
+        "8",
+        "10",
+        "12"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Start at 15 and count back 3. Where do you land?",
+       "opts": [
+        "12",
+        "13",
+        "14",
+        "18"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "8 + 5: make ten first with 2, then add 3 more. The answer is ____.",
+       "a": [
+        "13"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "14 − 4 = ____",
+       "a": [
+        "10"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Equal, doubles",
+     [
+      {
+       "t": "mcq",
+       "p": "Which is equal to 3 + 4?",
+       "opts": [
+        "5 + 3",
+        "6 + 2",
+        "5 + 2",
+        "4 + 4"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Is 6 + 2 = 4 + 4 true?",
+       "opts": [
+        "yes",
+        "no"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "Double 7 is ____.",
+       "a": [
+        "14"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Near double: 6 + 7 is double 6 and one more, which is ____.",
+       "a": [
+        "13"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Halves, sharing and missing numbers",
+   "day": 13,
+   "sections": [
+    [
+     "A. Halves and sharing",
+     [
+      {
+       "t": "fill",
+       "p": "Half of 10 is ____.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Half of 8 is ____.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "12 sweets are shared fairly between 3 plates. Each plate gets ____.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these is split into two equal halves?",
+       "opts": [
+        "a paper cut into a big and a small part",
+        "a roti folded so both parts match",
+        "a dosa torn in two odd pieces"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Check and missing",
+     [
+      {
+       "t": "fill",
+       "p": "6 + ____ = 10",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "____ + 3 = 8",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "12 − 5 = 7. To check, add:",
+       "opts": [
+        "7 + 5",
+        "12 + 5",
+        "7 + 7",
+        "5 + 5"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "9 + 5: make ten with 1, then add 4. The answer is ____.",
+       "a": [
+        "14"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Name one thing in the house that should be shared equally. Why?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Bundle the sticks",
+   "day": 3,
+   "question": "How can we count a big pile quickly, and what do the bundles tell us?",
+   "need": [
+    "about 40 sticks or straws",
+    "rubber bands",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Guess how many sticks are in the pile. Write the guess.",
+    "Make bundles of ten with a band round each.",
+    "Count the bundles and the sticks left over.",
+    "Write the number as 'tens and ones'.",
+    "Try a different pile."
+   ],
+   "predict": "Ask: 'About how many sticks?' Write the guess.",
+   "observe": "For 34 sticks you get 3 bundles and 4 single sticks. Counting the bundles in tens is much quicker than one by one.",
+   "why": "Ten is a group we choose. When we write 34, the 3 stands for 3 tens and the 4 for 4 ones, so the place of a digit tells its value.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Balance the sums",
+   "day": 7,
+   "question": "What does it mean for two sums to be equal?",
+   "need": [
+    "a balance (coat hanger and two bags)",
+    "beans"
+   ],
+   "steps": [
+    "Put 3 beans and then 4 beans in the left bag.",
+    "Put 5 beans and then 2 beans in the right bag.",
+    "Watch the balance: is it level?",
+    "Try 6 + 2 against 4 + 4.",
+    "Try 3 + 4 against 8 and see what happens."
+   ],
+   "predict": "Ask: 'Will 3 + 4 balance 5 + 2?' Write the guess.",
+   "observe": "3 + 4 and 5 + 2 balance (both 7). 3 + 4 and 8 do not: the side with 8 goes down.",
+   "why": "The equals sign says the two sides are the same amount, like a level seesaw. It does not mean 'the answer comes next'.",
+   "safety": "",
+   "time": "15 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: ₹10 notes",
+   "day": 1,
+   "mins": 10,
+   "need": [
+    "10 paper squares marked ₹10",
+    "play coins"
+   ],
+   "steps": [
+    "Lay the ₹10 notes in a row.",
+    "Touch each and say ₹10, ₹20, ₹30 up to ₹100.",
+    "Ask: how many notes to make ₹50?",
+    "Swap 5 notes for one ₹50 note (paper) and say they are worth the same."
+   ],
+   "outcome": "A child who counts rupees in tens."
+  },
+  {
+   "id": "a2",
+   "title": "Domino doubles",
+   "day": 8,
+   "mins": 10,
+   "need": [
+    "dominoes or paper squares with dots"
+   ],
+   "steps": [
+    "Find the dominoes that have the same number of dots on both sides. Say 'double'.",
+    "Find the dominoes with one more on one side. Say 'near double'.",
+    "Write the sum for each: 3 + 3 = 6, 3 + 4 = 7.",
+    "Make a table of doubles from 1 to 10."
+   ],
+   "outcome": "A table of doubles and near doubles."
+  },
+  {
+   "id": "a3",
+   "title": "Maths in life: half a roti",
+   "day": 10,
+   "mins": 12,
+   "need": [
+    "paper circles and triangles",
+    "scissors",
+    "a roti or dosa"
+   ],
+   "steps": [
+    "Fold a paper circle so that the halves match.",
+    "Fold a paper triangle and find a fold that makes two equal parts if you can.",
+    "Share a roti between two people by folding.",
+    "Check that the two parts fit on top of each other."
+   ],
+   "outcome": "Paper halves and a shared roti."
+  },
+  {
+   "id": "a4",
+   "title": "Everyone does maths: ants share",
+   "day": 11,
+   "mins": 10,
+   "need": [
+    "12 beans",
+    "plates"
+   ],
+   "steps": [
+    "Say that ants share food with nestmates: a fed ant passes food mouth to mouth to hungry ones.",
+    "Share 12 beans among 3 plates, one bean at a time.",
+    "Share the same 12 among 2 plates, then among 4.",
+    "Write how many each time."
+   ],
+   "outcome": "A table of 12 shared among 2, 3 and 4."
+  },
+  {
+   "id": "a5",
+   "title": "Missing-number cards",
+   "day": 13,
+   "mins": 5,
+   "need": [
+    "small cards",
+    "pencil",
+    "beans"
+   ],
+   "steps": [
+    "Write sums with a gap, such as 6 + __ = 10.",
+    "Use beans to find the missing number.",
+    "Turn each card into a take-away: 10 − 6 = __.",
+    "Swap cards with someone."
+   ],
+   "outcome": "A set of missing-number cards."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Robert Recorde (about 1512 to 1558), Wales",
+   "idea": "Robert Recorde was a Welsh doctor and mathematician. In a book of 1557 he wrote two short parallel lines to mean 'is equal to', because, he said, no two things can be more equal.",
+   "then": "His sign was not used by everyone at first. Some writers used other signs or words for many years.",
+   "now": "His equals sign is now used all over the world.",
+   "status": "accepted",
+   "ask": "Why do you think he chose two lines that are the same length? What other sign could we use?",
+   "day": 7
+  },
+  {
+   "id": "v2",
+   "who": "Ahmes the scribe, Egypt (about 1550 BCE)",
+   "idea": "Ahmes copied a long maths book on papyrus that is now called the Rhind Papyrus. It has problems about sharing loaves among people, and he says he copied it from an older work.",
+   "then": "We do not know who wrote the older book; scribes kept the knowledge in writing, but the farmers and bakers who first shared the loaves are not named.",
+   "now": "The papyrus is in the British Museum, and historians still study it.",
+   "status": "accepted",
+   "ask": "How would you share 9 loaves among 10 people fairly? What would you need to cut?",
+   "day": 9
+  }
+ ],
+ "check": [
+  {
+   "q": "Count in tens from 10 to 60.",
+   "a": "10, 20, 30, 40, 50, 60."
+  },
+  {
+   "q": "What is ten more than 34?",
+   "a": "44."
+  },
+  {
+   "q": "What is half of 8?",
+   "a": "4."
+  },
+  {
+   "q": "What is double 6?",
+   "a": "12."
+  },
+  {
+   "q": "What does the equals sign mean?",
+   "a": "The two sides are the same amount."
+  },
+  {
+   "q": "How can you check 12 − 5 = 7?",
+   "a": "Add 7 + 5 to get 12."
+  },
+  {
+   "q": "How do you add 9 + 5 through ten?",
+   "a": "Take 1 from 5 to make 10 with the 9, then add the 4 left: 14."
+  }
+ ]
+}

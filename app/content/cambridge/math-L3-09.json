@@ -1,0 +1,1030 @@
+{
+  "key": "cambridge|math|3|9",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 9,
+  "title": "Unit 3C: Journey times, Time puzzles, Adding and subtracting money",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 3C core activities 29.1 to 32.2 (pages 120-138). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child works out journey times and time puzzles, adds and subtracts money and finds change, and meets doubling and the question of whether money can really double. They then measure capacity in litres and millilitres, length in metres and centimetres, and weight in kilograms and grams. The big ideas: units are choices people agreed on, doubling grows far faster than adding, and weight is not the same as size.",
+  "goals": [
+    "By the end your child can work out how long a journey takes from the start and end times.",
+    "By the end your child can solve time puzzles by counting on a number line.",
+    "By the end your child can add and subtract money and find change by counting up.",
+    "By the end your child can measure capacity (l, ml), length (m, cm, mm) and weight (kg, g) and change between the units.",
+    "By the end your child can say how doubling differs from adding the same amount each time.",
+    "By the end your child can say why people agree on units of measure."
+  ],
+  "words": [
+    [
+      "journey time",
+      "the time between starting and arriving"
+    ],
+    [
+      "change",
+      "the money you get back when you pay more than the price"
+    ],
+    [
+      "double",
+      "two times a number"
+    ],
+    [
+      "capacity",
+      "how much a container holds"
+    ],
+    [
+      "litre",
+      "a unit of capacity: 1000 millilitres"
+    ],
+    [
+      "centimetre",
+      "a unit of length: 100 in a metre"
+    ],
+    [
+      "kilogram",
+      "a unit of weight: 1000 grams"
+    ],
+    [
+      "gram",
+      "a small unit of weight"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "title": "Journey times",
+      "goal": "Work out how long a journey takes from the start and end times (core activity 29.1, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How long is the wait?",
+          "mins": 8,
+          "do": "Ask 'If we leave home at 5 o'clock and get to Ammamma's house at 6 o'clock, how long did the journey take?' (1 hour.) 'And 5:15 to 6:45?' (1 hour 30 minutes.) Use a real clock face with movable hands. Ask 'How did you count: the hours first or the minutes first?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 29.1 Journey times",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 29.1 Journey times' (the unit starts at page 120) and follow the book's pages together. Look at any timetable or clock picture. Ask 'When does the journey start? When does it end? How can we find the time in between?' Teach counting on with a number line: from 8:40 to 9:00 is 20 minutes, from 9:00 to 9:25 is 25 minutes, so 45 minutes in all."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our own timetable",
+          "mins": 18,
+          "do": "Do Activity a1. Look up a real bus or train timetable on paper or a phone for a trip you might take. Your child writes the start and end times of three journeys and finds how long each takes by counting on with a number line. Ask 'Which is the fastest? Which has the longest wait at a station?'",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "a clock with movable hands",
+        "a bus or train timetable (paper or phone)",
+        "paper and pencil",
+        "book (core activity 29.1)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Journey times: across the hour",
+      "goal": "Handle journeys that cross the hour and add the minutes (core activity 29.1, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Number line journeys",
+          "mins": 14,
+          "do": "Draw number lines for these journeys: 7:50 to 9:10 (10 + 60 + 10 = 80 minutes, 1 hour 20 minutes); 10:15 start, 50 minutes long (ends 11:05); 3:35 to 5:05 (25 + 60 + 5 = 90 minutes). Ask your child to say the steps aloud. Check on the clock."
+        },
+        {
+          "kind": "talk",
+          "title": "Who made the clock?",
+          "mins": 8,
+          "do": "Ask 'There are 60 minutes in an hour and 24 hours in a day. Who decided that?' Say 'People did: the Babylonians, long ago, liked counting in sixties. Other people have divided the day in other ways.' Read Voice v1 (nazhigai) in your own words.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "The big stone clock: Jantar Mantar",
+          "mins": 10,
+          "do": "Read Voice v2 in your own words, about the giant stone sundial in Jaipur. Take a stick in the sun and mark the tip of its shadow every ten minutes with a pebble. Ask 'Which way do the pebbles move? Does the shadow move at the same speed?' (It moves in one direction, almost steadily.)",
+          "ref": "v2"
+        },
+        {
+          "kind": "do",
+          "title": "Quick drill: how long?",
+          "mins": 8,
+          "do": "Give five journeys: 2:15 to 3:00 (45 min), 9:30 to 10:50 (1 h 20 min), 11:45 to 12:20 (35 min), 6:10 to 7:40 (1 h 30 min), 1:05 to 2:00 (55 min). Let your child draw a number line for each."
+        }
+      ],
+      "need": [
+        "number lines drawn on paper",
+        "a stick and some pebbles (for the shadow clock)",
+        "a sunny spot"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Time puzzles",
+      "goal": "Solve puzzles about time (core activity 29.2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 29.2 Time puzzles",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 29.2 Time puzzles' and follow the book's pages. Read each puzzle aloud. Ask your child to say what we know and what we need to find. Draw a number line or clock for each. Praise good questions more than quick answers."
+        },
+        {
+          "kind": "think",
+          "title": "Our own time puzzle",
+          "mins": 12,
+          "do": "Write three puzzles for each other. Examples: 'Anu walks to school in 25 minutes and must be there at 8:30. When must she leave?' (8:05.) 'A film starts at 4:20 and lasts 1 hour 45. When does it end?' (6:05.) Swap and solve, then check by counting on."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the plant clock",
+          "mins": 14,
+          "do": "Do Activity a2. Show the leaves of a touch-me-not (Mimosa pudica) plant or a tamarind or any plant whose leaves close at night. Say that in 1729 a French scientist, Jean-Jacques d'Ortous de Mairan, put a Mimosa in a dark cupboard and saw the leaves still open and close each day. Scientists later showed that plants have an inner daily clock. Ask 'How might a plant keep time without a brain?' Say that scientists are still studying how.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a plant, if you can find one (touch-me-not is common in India)",
+        "book (core activity 29.2)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Adding and subtracting money",
+      "goal": "Add and subtract amounts of money and find change (core activity 30.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the coins",
+          "mins": 8,
+          "do": "Give your child a mix of real or play coins and notes (₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100). Ask for the total. Ask 'Which way of counting is quickest: biggest first?' (Yes: the biggest first, then smaller.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 30.1 Adding and subtracting money",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 30.1 Adding and subtracting money' and follow the book's pages. Read the prices. Ask your child to add two prices by splitting: ₹45 + ₹38 = ₹40 + ₹30 + ₹5 + ₹8 = ₹70 + ₹13 = ₹83. Teach finding change by counting up: ₹63 paid with ₹100: ₹63 to ₹70 (₹7), to ₹100 (₹30): ₹37 change."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the play market",
+          "mins": 16,
+          "do": "Do Activity a3. Set up a small shop with labelled things from the kitchen (₹12 pen, ₹45 rice, ₹38 notebook, ₹63 ...). Your child buys three things, adds the bill and pays with a ₹100 note. You count out the change. Swap roles. Ask 'If the shopkeeper gives you the wrong change, how could you check?' (Add the change to the bill: it must make the amount you paid.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Spot the mistake",
+          "mins": 4,
+          "do": "Say 'I bought a ₹56 book and a ₹27 pen and paid ₹100. I got ₹27 change.' Ask 'Is this right?' (Bill ₹83, change ₹17.) Ask 'How did you find it?'"
+        }
+      ],
+      "need": [
+        "play money or real coins",
+        "labelled grocery items with prices",
+        "paper and pencil",
+        "book (core activity 30.1)"
+      ],
+      "n": 4
+    },
+    {
+      "title": "Double your money",
+      "goal": "Doubling and adding the same amount, and what 'double your money' means (core activity 30.2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 30.2 Double your money",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 30.2 Double your money' and follow the book's pages. Work through the doubling problems together. Ask your child to say each doubling step aloud, such as ₹5, ₹10, ₹20, ₹40."
+        },
+        {
+          "kind": "act",
+          "title": "Doubling or adding?",
+          "mins": 14,
+          "do": "Do Activity a4. Two children save: one starts with ₹5 and doubles the amount each week (₹5, ₹10, ₹20, ₹40, ₹80), the other starts with ₹5 and adds ₹5 each week (₹5, ₹10, ₹15, ₹20, ₹25). Draw a table for 5 weeks. Ask 'When does the doubling saver pull ahead?' (From week 3.) Then ask 'After 8 weeks?' (₹640 against ₹40.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Can money really double?",
+          "mins": 8,
+          "do": "Ask 'If someone says, 'Give me ₹1000 and I will give you ₹2000 next month', what would you ask?' Good questions: where does the extra money come from? who loses? Say honestly: real savings in a bank grow slowly, and promises of quick doubling are usually not true. Ask 'Is more always better?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: time and money",
+          "mins": 6,
+          "do": "Start Worksheet 1 (core), section A on time. Read each item aloud and let your child use the clock or a number line. Finish the money section tomorrow or later in the week.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "coins to model the doubling",
+        "book (core activity 30.2)"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Capacity",
+      "goal": "Measure how much a container holds in litres and millilitres (core activity 31.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much does it hold?",
+          "mins": 6,
+          "do": "Line up a glass, a steel tumbler, a bucket and a spoon. Ask your child to order them by how much they hold, without measuring. Say 'The amount a container holds is its capacity.' Then check by pouring water from one into the other."
+        },
+        {
+          "kind": "exp",
+          "title": "How many tumblers in a litre?",
+          "mins": 16,
+          "do": "Do Experiment e1. Your child predicts how many tumblers of water fill a 1-litre bottle, then pours and counts, and writes the answer in millilitres.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 31.1 Capacity",
+          "mins": 10,
+          "do": "Open the book at 'Core activity 31.1 Capacity' and follow the book's pages. Learn: 1 litre = 1000 millilitres; half a litre = 500 ml. Ask 'What do we measure in litres? In millilitres?' (Milk, water in litres; medicine in ml.) Ask your child to find the capacity labels on a milk packet and a bottle."
+        },
+        {
+          "kind": "act",
+          "title": "Make nimbu pani",
+          "mins": 8,
+          "do": "Make lemonade for the family: 1 litre of water, 4 lemons, a pinch of salt and sugar. Measure the water in a jug marked in ml. Ask 'How many 250 ml glasses will it fill?' (4.)"
+        }
+      ],
+      "need": [
+        "a 1-litre bottle",
+        "a tumbler, a glass, a bucket and a spoon",
+        "a measuring jug",
+        "lemons, salt and sugar",
+        "book (core activity 31.1)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Measuring length",
+      "goal": "Measure lengths in centimetres and metres and choose the right unit (core activity 31.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hands, feet and steps",
+          "mins": 8,
+          "do": "Ask your child to measure the table with their hand-span and then you measure with yours. Compare. Ask 'Why did we get different numbers?' Say 'That is why we agree on units: the metre and the centimetre.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 31.2 Measuring length",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 31.2 Measuring length' and follow the book's pages. Learn: 1 metre = 100 centimetres; 1 cm = 10 mm. Ask 'What would you use to measure the width of a book? The length of a classroom? The length of a field?' (cm, m, m.) Practise placing the zero of a ruler at the start of the object, reading to the nearest cm."
+        },
+        {
+          "kind": "do",
+          "title": "Estimate then measure",
+          "mins": 12,
+          "do": "Ask your child to estimate, then measure with a ruler or tape: a pencil, a book, a door, the room. Record estimate, measure and difference. Ask 'Are your estimates getting better?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the ant that counts steps",
+          "mins": 8,
+          "do": "Do Activity a5. Tell your child about desert ants in Tunisia that wander far from their nest looking for food and then walk home in a straight line. Scientists added tiny stilts to the legs of some ants and trimmed others. The longer-legged ants overshot their nest and the shorter-legged ones stopped short. This suggests the ants measure distance by counting steps. Ask 'How might we measure the distance in steps?' Do it and compare.",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "ruler and tape measure",
+        "pencil, book and small things to measure",
+        "book (core activity 31.2)"
+      ],
+      "n": 7
+    },
+    {
+      "title": "More length measuring",
+      "goal": "Convert between metres and centimetres, and add and compare lengths (core activity 31.3).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 31.3 More length measuring",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 31.3 More length measuring' and follow the book's pages. Practise: 3 m 20 cm = 320 cm; 250 cm = 2 m 50 cm; 1 m 5 cm = 105 cm. Ask 'How many cm in half a metre?' (50.) 'In 2 metres?' (200.)"
+        },
+        {
+          "kind": "do",
+          "title": "Measure the garden with string",
+          "mins": 14,
+          "do": "Cut string to mark 1 metre. Use it to measure the courtyard or room, counting whole metres and then centimetres left over. Write the length as metres and centimetres and then as centimetres. Ask 'Which is easier to compare: 3 m 20 cm or 320 cm?'"
+        },
+        {
+          "kind": "do",
+          "title": "Add lengths",
+          "mins": 8,
+          "do": "Give: a ribbon 1 m 30 cm and another 85 cm: total? (215 cm, or 2 m 15 cm.) A rope 3 m minus 75 cm: (225 cm.) Draw bars to show these."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: capacity and length",
+          "mins": 6,
+          "do": "Start Worksheet 2 (stretch), section A on capacity. Read each item aloud and let your child use the jug and glasses to check the answers, then do the length items later.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "string and scissors",
+        "a metre ruler or tape",
+        "paper and pencil",
+        "book (core activity 31.3)"
+      ],
+      "n": 8
+    },
+    {
+      "title": "Units of weight",
+      "goal": "Learn kilograms and grams, and compare weights (core activity 32.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which is heavier?",
+          "mins": 6,
+          "do": "Hold a bag of rice and a bag of puffed rice (the same size). Ask 'Which is heavier? How can we tell for sure?' Use a balance or kitchen scale. Say 'We say mass or weight; at home we say weight.'"
+        },
+        {
+          "kind": "exp",
+          "title": "One kilo of what?",
+          "mins": 14,
+          "do": "Do Experiment e2. Your child uses a kitchen scale or balance to find 1 kg of rice, then compares it with 1 kg of something very different, and finds out whether bigger means heavier.",
+          "ref": "e2"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 32.1 Units of weight",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 32.1 Units of weight' and follow the book's pages. Learn: 1 kilogram = 1000 grams; half a kilo = 500 g. Ask 'What do we weigh in grams? In kilograms?' (A pinch of salt in grams, a person in kilograms.) Read the scale in the book: where is the pointer between 1 kg and 2 kg?"
+        },
+        {
+          "kind": "do",
+          "title": "Weigh the kitchen",
+          "mins": 8,
+          "do": "Weigh five things in the kitchen (onion, packet of tea, bottle of oil). Write their weights as kg and g, and order them. Ask 'Which is easier to compare: 0.5 kg or 500 g?'"
+        }
+      ],
+      "need": [
+        "a kitchen scale or balance",
+        "rice, puffed rice, onions and other kitchen things",
+        "book (core activity 32.1)"
+      ],
+      "n": 9
+    },
+    {
+      "title": "Using weight",
+      "goal": "Solve weight problems, adding and subtracting grams and kilograms (core activity 32.2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 32.2 Using weight",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 32.2 Using weight' and follow the book's pages. Practise: 2 kg 500 g + 1 kg 250 g = 3 kg 750 g (3750 g). A 2 kg bag minus 450 g = 1 kg 550 g. Draw a bar model for each."
+        },
+        {
+          "kind": "do",
+          "title": "Market weights",
+          "mins": 14,
+          "do": "Role-play a vegetable shop. The seller weighs 750 g of tomatoes, 1 kg 250 g of onions and 500 g of beans. Your child adds the weight and the cost (for example ₹40 per kg). Ask 'How much for half a kilo?' (₹20.) Then 250 g? (₹10.)"
+        },
+        {
+          "kind": "think",
+          "title": "Mixed problems",
+          "mins": 14,
+          "do": "Give word problems: 3 packets of 250 g tea (750 g); 4 bags of 500 g sugar (2 kg); how many 250 g packets from 2 kg? (8). Ask your child to draw each. Check by doing the opposite sum."
+        }
+      ],
+      "need": [
+        "kitchen scale",
+        "kitchen things to weigh",
+        "paper and pencil",
+        "book (core activity 32.2)"
+      ],
+      "n": 10
+    },
+    {
+      "title": "Putting it all together",
+      "goal": "Mix time, money, capacity, length and weight in real problems.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: finish",
+          "mins": 8,
+          "do": "Finish Worksheet 2 (stretch), section B on length. Check that your child writes the unit with each answer.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: weights and mixed problems",
+          "mins": 18,
+          "do": "Do Worksheet 3 (challenge). Read each item aloud. Let your child draw bar models or number lines. For the writing questions, ask 'How do you know? What would you change?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "act",
+          "title": "Plan a picnic",
+          "mins": 14,
+          "do": "Plan a small family picnic. Choose a start time and journey time to the park (what time must you leave?), the money for food (a budget of ₹300), the drinks in litres, the rope length for a game, and the weight of fruit to carry. Write each answer and check it. Ask 'Which of the five kinds of measure took the most thinking?'"
+        }
+      ],
+      "need": [
+        "worksheets",
+        "paper and pencil"
+      ],
+      "n": 11
+    },
+    {
+      "title": "Review and check",
+      "goal": "Review time, money, capacity, length and weight and check.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Who chose the units?",
+          "mins": 8,
+          "do": "Ask 'We use litres, metres and kilograms. Long ago, people used a hand-span, a cubit or a handful of grain. Why did people agree on the same units? What would go wrong in a market without them?' Say 'Units are choices that people made so that everyone gets the same answer.'"
+        },
+        {
+          "kind": "do",
+          "title": "Quick fire",
+          "mins": 12,
+          "do": "Say: how many minutes in 2 hours (120)? 1 litre = how many ml (1000)? 3 m 20 cm in cm (320)? Half a kg in g (500)? Double ₹35 (₹70)? 7:50 to 9:10 (1 h 20 min). Mark which need more practice."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach one measure (time, money, capacity, length or weight) to you or a toy, using real things. Listen for the units and how they relate (1000, 100, 60)."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. Note which ideas need more practice and revisit them in the next few days."
+        }
+      ],
+      "need": [
+        "check questions",
+        "worksheets"
+      ],
+      "n": 12
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Time and money",
+      "day": 5,
+      "sections": [
+        [
+          "A. Time",
+          [
+            {
+              "t": "fill",
+              "p": "A bus leaves at 8:40 and arrives at 9:25. The journey takes ____ minutes.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A train leaves at 10:15 and the journey takes 50 minutes. It arrives at ____.",
+              "a": [
+                "11:05"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many minutes are there in 2 hours?",
+              "opts": [
+                "100",
+                "120",
+                "200",
+                "60"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1 hour 30 minutes = ____ minutes",
+              "a": [
+                "90"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A journey from 7:50 to 9:10 takes ____.",
+              "opts": [
+                "1 hour 20 minutes",
+                "1 hour 40 minutes",
+                "2 hours 20 minutes",
+                "1 hour"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Anu takes 25 minutes to walk to school and must be there at 8:30. The latest she can leave is ____.",
+              "a": [
+                "8:05"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Money",
+          [
+            {
+              "t": "fill",
+              "p": "₹45 + ₹38 = ₹____",
+              "a": [
+                "83"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Change from ₹100 for something that costs ₹63 is ₹____.",
+              "a": [
+                "37"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Three pens at ₹12 each cost ₹____.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Double ₹35 is ____.",
+              "opts": [
+                "₹55",
+                "₹70",
+                "₹60",
+                "₹65"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Start with ₹5 and double each week. In week 4 you have ₹____ (week 1 is ₹5).",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "After 5 weeks, which is more: ₹5 doubled each week (₹5, 10, 20, 40, 80) or ₹5 added each week (₹5, 10, 15, 20, 25)?",
+              "opts": [
+                "The doubling",
+                "The adding",
+                "They are the same",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Someone says 'Give me ₹1000 now and I will give you ₹2000 next month.' What would you ask them?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Capacity and length",
+      "day": 8,
+      "sections": [
+        [
+          "A. Capacity",
+          [
+            {
+              "t": "fill",
+              "p": "1 litre = ____ ml",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 litres = ____ ml",
+              "a": [
+                "2000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A jug holds 1 litre. A glass holds 250 ml. ____ glasses fill the jug.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is most likely the capacity of a bucket?",
+              "opts": [
+                "10 ml",
+                "10 litres",
+                "1 litre",
+                "1000 litres"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1 litre 500 ml = ____ ml",
+              "a": [
+                "1500"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Length",
+          [
+            {
+              "t": "fill",
+              "p": "1 m = ____ cm",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 m 20 cm = ____ cm",
+              "a": [
+                "320"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "250 cm = 2 m and ____ cm",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 mm = ____ cm",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each thing to its likely length.",
+              "pairs": [
+                [
+                  "a pencil",
+                  "about 15 cm"
+                ],
+                [
+                  "a door",
+                  "about 2 m"
+                ],
+                [
+                  "a cricket pitch",
+                  "about 20 m"
+                ],
+                [
+                  "an ant",
+                  "about 5 mm"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which unit would you use for the length of a field?",
+              "opts": [
+                "metres",
+                "millimetres",
+                "grams",
+                "litres"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Why do we need units that everyone agrees on? What if everyone measured with their own hand-span?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Weight and mixed problems",
+      "day": 11,
+      "sections": [
+        [
+          "A. Weight",
+          [
+            {
+              "t": "fill",
+              "p": "1 kg = ____ g",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half a kilogram = ____ g",
+              "a": [
+                "500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 kg 500 g + 1 kg 250 g = ____ g",
+              "a": [
+                "3750"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is heavier: 1 kg of cotton or 1 kg of nails?",
+              "opts": [
+                "Cotton",
+                "Nails",
+                "They weigh the same",
+                "Cannot tell"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Priya buys 3 packets of 250 g of tea. The total weight is ____ g.",
+              "a": [
+                "750"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A 2 kg bag of sugar loses 450 g. ____ g is left.",
+              "a": [
+                "1550"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Mixed problems",
+          [
+            {
+              "t": "fill",
+              "p": "Ramu buys onions for ₹35, tomatoes for ₹48 and chillies for ₹17. The bill is ₹____.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "He pays with ₹150. His change is ₹____.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A film starts at 4:20 pm and lasts 1 hour 45 minutes. It ends at ____ pm.",
+              "a": [
+                "6:05"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A scale pointer is halfway between 1 kg and 2 kg. It shows ____.",
+              "opts": [
+                "1 kg 500 g",
+                "1 kg 50 g",
+                "2 kg",
+                "1500 kg"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "You have a 2 litre bottle and 250 ml glasses. How many glasses can you fill? Explain how you know.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "1 kg of puffed rice needs a bigger bag than 1 kg of rice but weighs the same. Explain why.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "How many tumblers in a litre?",
+      "day": 6,
+      "question": "How many tumblers of water fill a 1-litre bottle?",
+      "need": [
+        "a 1-litre bottle",
+        "a steel tumbler",
+        "a bowl or tray to catch spills",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the tumbler and the bottle. Guess how many tumblers fill the bottle and write it down.",
+        "Fill the tumbler to the top and pour it into the bottle. Count each tumbler.",
+        "Stop when the bottle is full. Count the last part of a tumbler if needed.",
+        "Write the answer as tumblers, and as millilitres (1000 ml divided by the number of tumblers)."
+      ],
+      "predict": "Ask 'How many tumblers do you think? More or less than 3?' and ask why.",
+      "observe": "Number of tumblers. How close was your guess? How many ml is one tumbler?",
+      "why": "A tumbler holds about 200 to 250 ml, so four or five fill a litre. Capacity is how much a container holds, and we use litres and millilitres, where 1 litre is 1000 ml.",
+      "safety": "",
+      "time": "15 minutes",
+      "id": "e1"
+    },
+    {
+      "title": "One kilo of what?",
+      "day": 9,
+      "question": "Does a bigger pile always weigh more?",
+      "need": [
+        "kitchen scale or balance",
+        "rice",
+        "puffed rice (murmura)",
+        "bowls"
+      ],
+      "steps": [
+        "Weigh out 1 kg of rice in a bowl.",
+        "Weigh 1 kg of puffed rice in a bowl. Look at the two bowls side by side.",
+        "Which pile is bigger? Which weighs more?",
+        "Weigh a small stone and a handful of puffed rice. Predict first."
+      ],
+      "predict": "Ask 'Will 1 kg of puffed rice be a bigger pile than 1 kg of rice?'",
+      "observe": "The two piles weigh the same but one is much bigger. A small heavy thing and a big light thing.",
+      "why": "Weight tells how heavy something is, not how big. Puffed rice has air inside, so it takes more space for the same weight.",
+      "safety": "",
+      "time": "15 minutes",
+      "id": "e2"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Maths in life: our own timetable",
+      "day": 1,
+      "mins": 18,
+      "need": [
+        "a bus or train timetable",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Find a real timetable for a trip you might take.",
+        "Choose three journeys.",
+        "Write the start and end time for each.",
+        "Find how long each takes with a number line.",
+        "Say which is fastest and which has the longest wait."
+      ],
+      "outcome": "Three journey times worked out from a real timetable.",
+      "id": "a1"
+    },
+    {
+      "title": "Everyone does maths: the plant clock",
+      "day": 3,
+      "mins": 14,
+      "need": [
+        "a plant with leaves that fold at night, such as a touch-me-not",
+        "a notebook"
+      ],
+      "steps": [
+        "Look at the leaves in the morning, afternoon and evening. Draw how they look.",
+        "Record the times you looked.",
+        "Say what changes and when.",
+        "Ask 'What tells the plant it is evening?' Write your ideas."
+      ],
+      "outcome": "A drawing record of a plant's daily rhythm and honest questions.",
+      "id": "a2"
+    },
+    {
+      "title": "Maths in life: the play market",
+      "day": 4,
+      "mins": 16,
+      "need": [
+        "labelled kitchen things",
+        "play money",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put price tags on ten things, up to ₹100.",
+        "Buy three things and find the bill.",
+        "Pay with a ₹100 note and get change.",
+        "Check the change by adding it back.",
+        "Swap and play again."
+      ],
+      "outcome": "Bills and change worked out in a real game.",
+      "id": "a3"
+    },
+    {
+      "title": "Doubling or adding?",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "paper",
+        "pencil",
+        "coins"
+      ],
+      "steps": [
+        "Draw a table for 8 weeks with two columns: doubling and adding.",
+        "Start both at ₹5.",
+        "Double one each week. Add ₹5 each week to the other.",
+        "Colour the week where doubling first goes ahead.",
+        "Say what you notice."
+      ],
+      "outcome": "A table showing doubling growing faster than adding.",
+      "id": "a4"
+    },
+    {
+      "title": "Everyone does maths: the ant that counts steps",
+      "day": 7,
+      "mins": 8,
+      "need": [
+        "a ruler or tape",
+        "chalk"
+      ],
+      "steps": [
+        "Walk from one chalk line to another counting your steps.",
+        "Walk back on tiptoe (small steps) and count again.",
+        "Compare the numbers and say what changed.",
+        "Tell the story of the ants on stilts."
+      ],
+      "outcome": "A feel for how counting steps measures a distance, with an honest scientific story.",
+      "id": "a5"
+    }
+  ],
+  "voices": [
+    {
+      "who": "Nazhigai and ghati: time in India",
+      "idea": "In old Tamil and Sanskrit books the day and night together, 24 hours, were divided into 60 parts called nazhigai in Tamil and ghati in Sanskrit, each lasting 24 minutes of our time. Each was split into 60 smaller parts. Time was measured with a water clock: a copper bowl with a small hole floated in a bigger bowl of water and sank in one nazhigai.",
+      "then": "The system lasted for centuries in temples and in daily life. When clocks and the 24-hour day with 60-minute hours came from Europe, they replaced the older measure for most people.",
+      "now": "Some temples, astrologers and almanacs still use nazhigai. We cannot be sure how exactly every region measured it long ago.",
+      "status": "accepted",
+      "ask": "If a day is 24 hours of 60 minutes or 60 nazhigai of 60 parts, which is easier to count? Does the answer depend on what you want to do?",
+      "day": 2,
+      "id": "v1"
+    },
+    {
+      "who": "Maharaja Sawai Jai Singh II (1688–1743) and the Jantar Mantar, Jaipur",
+      "idea": "Jai Singh II, ruler of Amber and Jaipur, built stone observatories in the early 1700s, with astronomers and craftspeople. In Jaipur is the Samrat Yantra, a giant stone sundial about 27 metres tall. The shadow of its edge moves along a curved scale and, by the observatory's guides, can show local time to within a few seconds.",
+      "then": "The instruments were built large so that their markings could be read more finely than on small brass instruments. Court astronomers used the readings for calendars and the study of the sky.",
+      "now": "The Jantar Mantar in Jaipur is a World Heritage Site and still works as a sundial. Astronomers today have better tools; the stone instruments show how far careful measuring could go without electronics.",
+      "status": "accepted",
+      "ask": "Why would a bigger sundial be more exact than a small one? Who built the stones and who is not named?",
+      "day": 2,
+      "id": "v2"
+    }
+  ],
+  "check": [
+    {
+      "q": "How long is a journey from 8:40 to 9:25?",
+      "a": "45 minutes."
+    },
+    {
+      "q": "How many ml in a litre?",
+      "a": "1000 ml."
+    },
+    {
+      "q": "How many cm in a metre?",
+      "a": "100 cm."
+    },
+    {
+      "q": "How many grams in a kilogram?",
+      "a": "1000 g."
+    },
+    {
+      "q": "A pen costs ₹63. You pay ₹100. What is the change?",
+      "a": "₹37."
+    },
+    {
+      "q": "Start with ₹5 and double each week. How much in week 4?",
+      "a": "₹40."
+    },
+    {
+      "q": "Why do 1 kg of rice and 1 kg of puffed rice weigh the same but look different?",
+      "a": "Puffed rice has air in it and takes more space; weight is not size."
+    },
+    {
+      "q": "Why do we use agreed units?",
+      "a": "So that everyone gets the same answer when they measure."
+    }
+  ]
+}

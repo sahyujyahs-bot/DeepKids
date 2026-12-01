@@ -1,0 +1,705 @@
+{
+ "key": "nios|math|5|7",
+ "board": "nios",
+ "subj": "math",
+ "level": 5,
+ "n": 7,
+ "title": "Data Handling",
+ "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 7 Data Handling (pages 186 to 197)",
+ "summary": "Your child counts real things (traffic at the gate, ants on a trail), puts the counts in a tally table, and shows them in a bar chart, a pictograph and a pie chart. They learn the difference between primary data (collected yourself) and secondary data (collected by others), and read information from charts and tables. The big ideas: numbers come from people who chose what to count, where and when, and a good reader asks who is missing from the numbers.",
+ "goals": [
+  "By the end your child can say what data is and tell primary data from secondary data.",
+  "By the end your child can collect data with tally marks and arrange it in a table.",
+  "By the end your child can read and draw a bar chart.",
+  "By the end your child can read a pictograph and a simple pie chart.",
+  "By the end your child can say what a chart shows and what it may leave out."
+ ],
+ "words": [
+  [
+   "data",
+   "information given in numbers"
+  ],
+  [
+   "primary data",
+   "data you collect yourself, for example by counting or asking"
+  ],
+  [
+   "secondary data",
+   "data collected by other people, for example in a newspaper"
+  ],
+  [
+   "tally marks",
+   "lines used to count, with the fifth line crossing the four"
+  ],
+  [
+   "table",
+   "data arranged in rows and columns"
+  ],
+  [
+   "bar chart",
+   "a chart where the height of each bar shows an amount"
+  ],
+  [
+   "pictograph",
+   "a chart where a picture stands for a number of things"
+  ],
+  [
+   "pie chart",
+   "a circle divided into slices that show shares of a whole"
+  ],
+  [
+   "survey",
+   "asking or counting to collect data"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Numbers all around: what is data?",
+   "goal": "Find out what data is, why we collect it, and count something real (pages 186 to 187).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How many?",
+     "mins": 7,
+     "do": "Ask your child quick questions about their own life: 'How many people live in our house? How many steps from our door to the gate? How many family members like jalebi? How many like laddu?' Write the answers as numbers on paper. Say 'Every one of these answers is a number about something. Numbers that tell us about the world are called data.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 186 to 187: data, primary and secondary",
+     "mins": 13,
+     "do": "Read pages 186 and 187. The page gives examples of news: the population of India, the percent of voters, a cricket score, the number of votes in a village election. Ask 'Where have you seen numbers like these? On TV, in a newspaper?' Read the two ways to collect data: direct (you go and ask or count yourself, giving primary data) and indirect (you use what others collected, giving secondary data). Ask 'If you count the cars at our gate, is that primary or secondary data?' (Primary.) 'If you read the weather figures in the newspaper?' (Secondary.)"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: count the traffic (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1: your child counts the cycles, scooters, autos, cars and buses that pass your gate or window in 10 minutes, using tally marks. Ask 'Which was the most? Do you think it would be the same at 6 in the evening?'",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Does counting lie?",
+     "mins": 10,
+     "do": "Ask 'Is the count we made the same as what a different person would have counted at another time?' Listen for 'it would be different'. Ask 'What did we leave out?' Good answers: 'We counted only 10 minutes', 'we counted only from our window'. Say 'Data is true about the time and place it was collected. Always ask: who counted, where, when?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 186 to 187",
+    "paper, pencil, a watch or phone timer",
+    "a window or gate with a view of the road"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Putting data in order: tables and tally marks",
+   "goal": "Arrange data in a table and read information from it (page 187).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Tally sticks",
+     "mins": 5,
+     "do": "Show your child how to make tally marks: four lines and a fifth across them. Ask them to tally the vowels in their name, or the number of times they hear the word 'the' in a song. Ask 'Why do we cross the fifth line?' Good answer: 'It is easy to count in fives.'"
+    },
+    {
+     "kind": "read",
+     "title": "Page 187: tables",
+     "mins": 10,
+     "do": "Read page 187. The first table shows 97 families in a village grouped by income: very high 5, high 12, average 22, low 26, very low 32. Ask your child to add them (97). The second table shows the number of students in each class, with boys and girls. Ask 'Which table do you find easiest to read? Why?' Say 'A table puts the same kind of information in rows and columns.'"
+    },
+    {
+     "kind": "do",
+     "title": "Make your own table and book 8.1 (page 187)",
+     "mins": 20,
+     "do": "First, turn the tallies from Day 1 into a table with columns Vehicle, Tally, Number. Then do question 1 of 'Let us see what you have learnt 8.1' with the class table on page 187: (i) class 1 has the most girls (23); (ii) class 5 has the fewest boys (12); (iii) class 3 has 32 students; (iv) class 5 has 12 boys; (v) class 2 has 15 girls. Ask 'How do you know class 1 has the most girls?' Good answer: 'I looked down the girls column.' Then question 2: 'What are data?'"
+    },
+    {
+     "kind": "think",
+     "title": "Who decides the groups?",
+     "mins": 10,
+     "do": "Read the first table again. Ask 'Who decides what is very high income, average income and low? Would the families agree?' Let your child argue. Say 'The numbers 5, 12, 22, 26 and 32 are accurate, but the group names were chosen by someone. Whenever you read a table, ask who made the groups.'"
+    }
+   ],
+   "need": [
+    "Textbook page 187",
+    "tally sheet from Day 1",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Bar charts",
+   "goal": "Read and draw a bar chart (pages 188 to 189).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Taller means more",
+     "mins": 5,
+     "do": "Take 10 steel katoris and 6 plates. Stand them in two stacks. Ask 'Which stack is taller? Which has more?' Say 'A bar chart does the same thing: a taller bar means a bigger number.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 188 to 189: the bar chart of rainfall",
+     "mins": 10,
+     "do": "Read pages 188 and 189 about the rain in a year, month by month. Ask 'Which month has the tallest bar? Which the shortest? Which months have the same?' The book reads: the most rain was in August, the least in January, and January, April, May, June, November and December have equal bars. Ask 'What do the bars on the left tell us? What does the bottom line tell us?' Good answer: 'The side shows the amount, the bottom shows the months.'"
+    },
+    {
+     "kind": "do",
+     "title": "Draw your own bar chart",
+     "mins": 17,
+     "do": "On squared paper, draw a bar chart of the vehicle counts from Day 1. Show your child: a line along the bottom with the five names, a line up the side with numbers 0, 2, 4, and so on, and a bar for each. Ask 'How do you choose the numbers on the side?' Good answer: 'They must go up in equal steps, and reach the biggest number.' Ask them to write a title and one sentence telling what the chart shows."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 13,
+     "do": "Give your child Worksheet 1. Let them work alone. Go through it together; for any wrong answer, ask 'Show me on the chart.'",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 188 to 189",
+    "squared paper, ruler, coloured pencils",
+    "10 katoris, 6 plates",
+    "Worksheet 1"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Pie charts, pictographs and the ants' vote",
+   "goal": "Show data with pictures and a circle, and meet a scientist who changed minds with charts (pages 189 to 191).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Share the roti",
+     "mins": 5,
+     "do": "Give your child a paper roti (circle). Say '10 people were asked which sweet they like: 5 said laddu, 3 said jalebi, 2 said burfi.' Ask 'How can we show this on the roti?' Let them cut or colour slices. Say 'Each slice is a share of the whole. This is a pie chart.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 189 to 191: pie chart and pictograph",
+     "mins": 10,
+     "do": "Read pages 189 to 191. Rahi's garden has half mango trees, a quarter guava and a quarter amla; with 100 trees that is 50, 25 and 25. In a pictograph, one picture stands for a number of things: one neem tree for 5 trees. Look at the table of villages: Hamirpur has 4 pictures, so 4 × 5 = 20 trees. Ask 'Why use one picture for 5 trees instead of drawing 20?' Good answer: 'It saves space.'"
+    },
+    {
+     "kind": "do",
+     "title": "Fold a pie chart",
+     "mins": 10,
+     "do": "Take a paper circle and fold it into 4 equal parts. Ask your child to ask 20 people (or use made-up data: 10 like laddu, 5 jalebi, 5 burfi) and colour the pie: half for laddu, a quarter each for jalebi and burfi. Ask 'What fraction is jalebi? How many people is that?' (1/4 of 20 is 5.) Ask 'Could we make a pie chart if the numbers do not split into quarters?' Say 'Yes, but the slices are harder to draw; a bar chart is easier then.'"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: count the ants (Activity a2)",
+     "mins": 10,
+     "do": "Do Activity a2 outdoors if you can find an ant trail: count the ants crossing a mark in one minute, three times. Then tell your child how rock ants choose a new home by counting how many ants are in a place. Ask 'Why is counting many ants more trustworthy than following one?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Florence Nightingale's charts (Voice v1)",
+     "mins": 10,
+     "do": "Read the Voice v1 card aloud. Ask 'Why would a picture persuade people when a long list of numbers did not?' Discuss the card's question.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook pages 189 to 191",
+    "paper circles, scissors, coloured pencils",
+    "a notebook and a pencil for outdoors"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Reading charts, and a count of the whole country",
+   "goal": "Read bar charts, pictographs and tables with care, and hear how India counts (pages 191 to 196).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "One picture, ten houses",
+     "mins": 5,
+     "do": "Say 'In a pictograph one house picture stands for 10 houses. A village has 3 and a half pictures. How many houses?' Let your child say 35. Ask 'What would the half picture be?' (Half of 10, which is 5.)"
+    },
+    {
+     "kind": "do",
+     "title": "Book exercise (pages 194 to 196)",
+     "mins": 15,
+     "do": "Do question 1 on page 194: the missing words are data, primary, many, pie, bar. Then question 2 (scholarships: 18, 27, 31, 19, 22 over 2008 to 2012): the total is 117 children, the fewest were in 2008 (18) and the most in 2010 (31). Then question 3 (self help groups: wooden toys 7, papad 10, pickle 12, chattai 15, lac bangles 8): weaving chattai has the most groups, papad making has 10, and wooden toys has the fewest. For the picture questions (4, 5 and 6) read the numbers off the pictures and ask your child to say how they read them."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 13,
+     "do": "Give your child Worksheet 2 and let them work alone. Go through it together. For the last written question, there is no single right answer; the reason matters.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "talk",
+     "title": "Counting a whole country (Voice v2)",
+     "mins": 12,
+     "do": "Read the Voice v2 card aloud about P. C. Mahalanobis. Ask 'How can we know about the whole country by asking only some people?' Listen. Discuss the card's question.",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Textbook pages 191 to 196",
+    "squared paper, pencil",
+    "Worksheet 2"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Review and teach it back",
+   "goal": "Review data, tables and charts, and show you can teach it.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask quick questions: 'What is data? What is primary data? What does a tall bar mean? What does a pie slice show? In a pictograph where one tree stands for 5, what do 6 trees stand for?' Praise any method. If wrong, ask 'Show me on your chart.'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Give your child Worksheet 3. Let them explain every written answer aloud before writing. For the 'who is left out' question, say there is no single right answer; what matters is the reason.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child use their own charts. If an answer is wrong, ask 'Show me on the chart.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach someone: 'What is data? How do we collect it? How do we show it? When would you choose a bar chart, a pictograph or a pie chart?' Then ask the big question: 'A chart can be accurate and still hide something. What could be hidden in our traffic chart? Who was not counted?' Listen. Say 'Asking who is missing from the numbers is part of being good at data.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 186 to 197",
+    "your child's charts from this week"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Data words and reading charts",
+   "day": 3,
+   "sections": [
+    [
+     "A. Words",
+     [
+      {
+       "t": "mcq",
+       "p": "Information given as numbers is called:",
+       "opts": [
+        "data",
+        "graph",
+        "table",
+        "symbol"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "You count the cars at your gate. This is ____ data.",
+       "opts": [
+        "primary",
+        "secondary"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "You read the day's rainfall in a newspaper. This is ____ data.",
+       "opts": [
+        "primary",
+        "secondary"
+       ],
+       "a": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each word to its meaning.",
+       "pairs": [
+        [
+         "Primary data",
+         "collected by yourself"
+        ],
+        [
+         "Secondary data",
+         "collected by others"
+        ],
+        [
+         "Bar chart",
+         "bars show amounts"
+        ],
+        [
+         "Pictograph",
+         "a picture stands for a number"
+        ],
+        [
+         "Pie chart",
+         "a circle cut into slices"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. The class table (page 187: class, total, boys, girls: 5: 22, 12, 10; 4: 26, 13, 13; 3: 32, 15, 17; 2: 35, 20, 15; 1: 42, 19, 23)",
+     [
+      {
+       "t": "mcq",
+       "p": "Which class has the most girls?",
+       "opts": [
+        "Class 1",
+        "Class 2",
+        "Class 3",
+        "Class 5"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "Class 3 has ____ students in all",
+       "a": [
+        "32"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Class 5 has ____ boys",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Class 2 has ____ girls",
+       "a": [
+        "15"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Practice data: rain in mm in a village (made-up numbers): June 90, July 120, August 150, September 100, October 60",
+     [
+      {
+       "t": "mcq",
+       "p": "Which month has the least rain?",
+       "opts": [
+        "June",
+        "August",
+        "September",
+        "October"
+       ],
+       "a": 3
+      },
+      {
+       "t": "fill",
+       "p": "August has ____ mm more rain than October",
+       "a": [
+        "90"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Pictographs, pies and tables",
+   "day": 5,
+   "sections": [
+    [
+     "A. Pictographs (one tree picture = 5 trees)",
+     [
+      {
+       "t": "fill",
+       "p": "A village has 7 pictures. It has ____ trees",
+       "a": [
+        "35"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A village has 40 trees. It has ____ pictures",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A village has 3 and a half pictures. It has ____ trees",
+       "a": [
+        "17.5",
+        "17 and a half"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Pie charts",
+     [
+      {
+       "t": "fill",
+       "p": "A garden of 100 trees: half mango, a quarter guava, a quarter amla. Guava trees: ____",
+       "a": [
+        "25"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A quarter of 80 is ____",
+       "a": [
+        "20"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "In a pie chart a bigger slice means:",
+       "opts": [
+        "a bigger share of the whole",
+        "a smaller share",
+        "more slices",
+        "nothing"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "C. Scholarships (children per year: 2008: 18, 2009: 27, 2010: 31, 2011: 19, 2012: 22)",
+     [
+      {
+       "t": "fill",
+       "p": "Total children who received a scholarship: ____",
+       "a": [
+        "117"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "In which year were the most given?",
+       "opts": [
+        "2008",
+        "2009",
+        "2010",
+        "2012"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "The difference between the most and the fewest is ____",
+       "a": [
+        "13"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Which chart would you choose to show how many children like each sweet: a bar chart, a pictograph or a pie chart? Say why.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Spot the trick and think",
+   "day": 6,
+   "sections": [
+    [
+     "A. Numbers and groups",
+     [
+      {
+       "t": "fill",
+       "p": "Self help groups: toys 7, papad 10, pickle 12, chattai 15, bangles 8. The total is ____",
+       "a": [
+        "52"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In the same data, chattai has ____ more groups than wooden toys",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In a pictograph one symbol = 10 children. A village has 3 and a half symbols. It has ____ children",
+       "a": [
+        "35"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Primary or secondary data?",
+       "items": [
+        "Asking 10 friends which game they like",
+        "Reading cricket scores in a newspaper",
+        "Counting cars at your gate",
+        "Using a city's population from a book",
+        "Measuring heights of plants in your garden",
+        "Reading rainfall from a weather report"
+       ],
+       "cats": [
+        "Primary",
+        "Secondary"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which chart best shows parts of a whole, like shares of 100 trees?",
+       "opts": [
+        "Pie chart",
+        "Bar chart",
+        "Table",
+        "Tally"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Think",
+     [
+      {
+       "t": "table",
+       "p": "Make a tally table of your family's favourite fruit.",
+       "cols": [
+        "Fruit",
+        "Tally",
+        "Number"
+       ],
+       "rows": 4
+      },
+      {
+       "t": "write",
+       "p": "A bar chart starts its side numbers at 50 instead of 0, so a bar for 52 looks very short next to a bar for 58. Why can this mislead someone reading it?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "You ask only your friends which sweet is best and say 'everyone likes jalebi'. Who might be left out? What could you do to ask fairly?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Everyone does maths: a colony of rock ants waits until enough ants are in a new nest site before moving the colony. Why might counting many ants be a wiser way to decide than trusting one ant?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: count the traffic",
+   "day": 1,
+   "mins": 15,
+   "need": [
+    "paper and pencil",
+    "a watch or phone timer",
+    "a place with a view of the road"
+   ],
+   "steps": [
+    "Sit at a gate, window or doorstep with a clear view of the road. Draw a table with rows: cycles, scooters, autos, cars, buses, others.",
+    "Start the timer for 10 minutes. Every time a vehicle passes, make a tally mark in its row.",
+    "Count the tallies and write the totals in a column. Add them for the grand total.",
+    "Ask: which vehicle came most? Which least? What fraction of all vehicles were cycles?",
+    "Ask: would the numbers be the same at another time of day? Plan to count again at another time and compare."
+   ],
+   "outcome": "A tally table and totals of real traffic, which you will turn into a bar chart on Day 3."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: count the ants",
+   "day": 4,
+   "mins": 10,
+   "need": [
+    "paper and pencil",
+    "a watch or phone timer",
+    "a chalk or pebble to mark a line"
+   ],
+   "steps": [
+    "Find a trail of ants on a wall or the ground. Do not touch them: some ants bite. Mark a line across the trail with a chalk beside it.",
+    "Count how many ants cross the line in one minute. Write the number. Do it three times with a short break, and write all three numbers.",
+    "Add the three numbers and divide by 3 to find the average. Is it near each of your three counts?",
+    "Tell: rock ants of the species Temnothorax albipennis choose a new home by sending scouts. When a scout finds a good place she leads others there, and when enough ants are gathered inside the place (a quorum), the ants begin to carry their nest-mates over.",
+    "Ask: why might waiting for enough ants be better than going when the first ant says so?"
+   ],
+   "outcome": "Three counts of ants and an average, and an example of counting used by an animal to decide."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Florence Nightingale (1820 to 1910), England",
+   "idea": "During the Crimean War of the 1850s Florence Nightingale, a nurse, collected records of how soldiers died. She showed that many more soldiers died of disease in dirty hospitals than from wounds in battle. She drew a circular chart, with each month's deaths shown in coloured wedges, to show this clearly. In 1858 she became the first woman member of the Royal Statistical Society.",
+   "then": "Many officials did not want to hear that the hospitals were to blame. Her charts and her letters helped change how hospitals were built and cleaned.",
+   "now": "Historians agree that she was a skilled statistician as well as a nurse. Some argue that other things, such as better food and supplies, also lowered deaths.",
+   "status": "accepted",
+   "ask": "Why might a picture persuade people who would not read a long list of numbers? Can a picture also be unfair? What would you check first?",
+   "day": 4
+  },
+  {
+   "id": "v2",
+   "who": "Prasanta Chandra Mahalanobis (1893 to 1972), India",
+   "idea": "Mahalanobis, a scientist from Kolkata, founded the Indian Statistical Institute in 1931. He helped design the National Sample Survey, begun in 1950, in which trained workers ask a sample of households about their lives, such as what they eat and earn, instead of asking every household in India.",
+   "then": "Counting everyone in so large a country is slow and costly, so many people doubted that a sample could say anything about everyone. Careful designs and checks showed that a well-chosen sample can be very reliable.",
+   "now": "National surveys of this kind are now used in many countries. People still argue about how to choose samples fairly and whose answers are missing. The surveyors, mostly ordinary workers who walked from house to house, are rarely named.",
+   "status": "accepted",
+   "ask": "If you want to know which sweet your whole street likes, who would you ask? How many people? What would be unfair?",
+   "day": 5
+  }
+ ],
+ "check": [
+  {
+   "q": "What is data, and where might you see it?",
+   "a": "Information given in numbers. For example the population, a cricket score or the votes in an election."
+  },
+  {
+   "q": "What is the difference between primary and secondary data?",
+   "a": "Primary data is collected by yourself, for example by counting; secondary data was collected by others, for example in a newspaper."
+  },
+  {
+   "q": "How do tally marks work, and why do we cross the fifth line?",
+   "a": "One line for each item; the fifth crosses the four so we can count in fives."
+  },
+  {
+   "q": "What does a bar chart show, and what does a taller bar mean?",
+   "a": "It shows amounts for different things as bars; a taller bar means a bigger number."
+  },
+  {
+   "q": "In a pictograph one tree stands for 5 trees. What do 7 pictures mean?",
+   "a": "35 trees."
+  },
+  {
+   "q": "What does a pie chart show, and what does a bigger slice mean?",
+   "a": "How a whole is shared; a bigger slice means a bigger share."
+  },
+  {
+   "q": "Which chart would you choose to show shares of a whole, and which for counts over months?",
+   "a": "A pie chart for shares of a whole; a bar chart for counts month by month."
+  },
+  {
+   "q": "A chart can be accurate and still hide something. Give an example.",
+   "a": "Our traffic count covered only 10 minutes and one window, so it hides other times and places. A chart might also leave out who was not counted."
+  }
+ ]
+}

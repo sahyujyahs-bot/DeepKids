@@ -1,0 +1,705 @@
+{
+  "key": "cambridge|math|4|9",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 9,
+  "title": "Unit 3C: Tables and bar charts, Frequency tables and tree diagrams, Carroll diagrams (2)",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3C core activities 24.1 to 25.2 (pages 102-109). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child asks a question, collects data with tallies, and shows it in tables and bar charts. They throw dice to see how often totals appear, use tree diagrams to list choices, and sort with Carroll and Venn diagrams. Throughout they ask who was asked, who was left out and what the chart does not show.",
+  "goals": [
+    "By the end your child can collect data with a tally and show it in a table and a bar chart with a scale.",
+    "By the end your child can read a bar chart and answer questions about it.",
+    "By the end your child can make a frequency table and say which result is most common.",
+    "By the end your child can use a tree diagram to list choices.",
+    "By the end your child can sort with Carroll and Venn diagrams and read the overlap."
+  ],
+  "words": [
+    [
+      "data",
+      "information we collect, such as answers to a survey"
+    ],
+    [
+      "tally",
+      "a mark for each answer, grouped in fives"
+    ],
+    [
+      "frequency",
+      "how many times something happens"
+    ],
+    [
+      "scale",
+      "what each square or step of a chart is worth"
+    ],
+    [
+      "tree diagram",
+      "a diagram that branches to show choices or yes/no sorting"
+    ],
+    [
+      "Carroll diagram",
+      "a grid that sorts by two yes/no rules"
+    ],
+    [
+      "Venn diagram",
+      "overlapping rings that show what is in one group, both or neither"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Ask, tally, table",
+      "goal": "Collect information with a question, a tally and a table (Core activity 24.1 Tables and bar charts).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What do we like?",
+          "mins": 8,
+          "do": "Ask your child 'What do you think is the favourite fruit in our street?' Write guesses. Say 'Let us find out by asking people, and not just guess.' Say that a question to many people, written down, is called a survey, and that the answers are called data."
+        },
+        {
+          "kind": "act",
+          "title": "Fruit survey (Activity a1)",
+          "mins": 22,
+          "do": "Do Activity a1. Choose a question such as 'Which fruit do you like best: mango, banana, apple or guava?' Ask at least 20 people (family, neighbours, friends by phone). Make a tally chart, drawing a bar for each answer and a line across for every fifth. Follow the book's pages for 'Core activity 24.1 Tables and bar charts' (the unit starts on page 102). Ask 'Why do we group the tally in fives?' (Easier to count.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "From tally to table",
+          "mins": 15,
+          "do": "Turn the tally into a table with a column for the fruit, a column for the tally and a column for the total. Count the groups of five. Ask 'Which was the most popular? How many more people liked it than the least popular?' (Subtract.) Ask 'If we asked someone else, might we get a different result?' (Yes: data depends on who we ask.)"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109 (follow Core activity 24.1)",
+        "paper, ruler, pencil",
+        "a phone to ask friends"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Bar charts and the bee vote",
+      "goal": "Draw and read bar charts with a scale, and see how bees vote (Core activity 24.1 continued).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Draw the bar chart",
+          "mins": 18,
+          "do": "Use the survey from Day 1. Draw two lines, one across and one up. Choose a scale: if the biggest total is 12, let each square mean 2 people. Label the fruit under the bars and the scale at the side. Ask 'What would go wrong if each square meant 1?' (The chart would be too tall.) Ask 'What if the scale did not start at zero?' (The bars would look more different than they really are.) Ask your child to write three questions to ask about their chart."
+        },
+        {
+          "kind": "act",
+          "title": "The bee vote (Activity a2)",
+          "mins": 17,
+          "do": "Do Activity a2. Say that when a honeybee swarm needs a new home, scout bees explore and come back and dance to advertise the best sites; the better the site, the longer a bee dances, and more bees follow. Thomas Seeley studied this for years. Play the game with beans for four picnic spots, count the dances, and chart the result.",
+          "ref": "a2"
+        },
+        {
+          "kind": "think",
+          "title": "Says who?",
+          "mins": 10,
+          "do": "Ask 'If only grown-ups answered, would we get the same chart?' 'Who might we have forgotten?' Say that people who collect data make choices about who to ask, and that the chart can only be as good as the question and the people asked."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109",
+        "squared paper, ruler, pencil",
+        "beans or buttons"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Frequency tables and dice",
+      "goal": "Count how often each result happens, and see how real data differs from what we expect (Core activity 24.2 Frequency tables, Experiment e1).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Two dice (Experiment e1)",
+          "mins": 25,
+          "do": "Do Experiment e1 and follow the book's pages for 'Core activity 24.2 Frequency tables and tree diagrams'. Throw two dice 36 times, add the numbers and record each total in a tally, then make a frequency table. Predict first which total will come up most. The answer from mathematics is 7 (six ways out of 36), but your table will not match exactly, which is normal.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Florence Nightingale's rose chart (Voice v1)",
+          "mins": 20,
+          "do": "Read Voice v1 in your own words. Show your child that a chart can be a way to persuade. Ask the question at the end. Ask 'Who collected the numbers? Who decided what to show?' Say that she used the chart to push for cleaner hospitals.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109 (Core activity 24.2)",
+        "two dice",
+        "paper and pencil, ruler"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Tree diagrams",
+      "goal": "Use a tree diagram to list all choices and to sort things by questions (Core activity 24.2 continued).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Outfits and meals (Activity a3)",
+          "mins": 20,
+          "do": "Do Activity a3. Lay out 2 tops and 3 trousers. Draw a tree: two branches for the tops, and from each three branches for the trousers. Count the ends of the branches: 6. Then do 3 breakfasts (idli, dosa, upma) and 2 drinks (tea, milk): 6. Ask 'How can you get the answer without drawing?' (Multiply: 2 x 3.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Sorting with questions",
+          "mins": 10,
+          "do": "Draw a tree that sorts animals with yes/no questions: 'Has a backbone?' then 'Can it fly?' Try dog, crab, sparrow, earthworm, fish, butterfly. Say that a tree diagram sorts a group by questions. Ask 'Where does a bat go?' (backbone, can fly: it is a mammal; it goes with the sparrow in the 'can fly' branch, although it is not a bird. Questions give different groupings.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Do Worksheet 1 together. Read each item aloud. For the tally items let your child count aloud.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109",
+        "2 tops and 3 trousers, or paper cards",
+        "paper, pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Carroll diagrams",
+      "goal": "Sort things by two yes/no questions at once in a Carroll diagram (Core activity 25.1 Carroll diagrams (2)).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Laundry sort",
+          "mins": 8,
+          "do": "Bring a pile of clothes or cards. Ask your child to sort them into two piles by one rule (socks, not socks). Then ask 'What if we also sort by colour?' Say a grid can sort by two rules at the same time."
+        },
+        {
+          "kind": "do",
+          "title": "Make a Carroll diagram",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 25.1 Carroll diagrams (2)'. Draw a 2 by 2 grid with 'even' and 'not even' across the top, and 'multiple of 3' and 'not a multiple of 3' down the side. Sort 6, 8, 9, 10, 15, 12, 7, 18, 21, 25: 6, 12, 18 are even and multiples of 3; 8, 10 are even, not multiples; 9, 15, 21 are odd and multiples of 3; 7, 25 are neither. Ask 'Where does 14 go?' (even, not a multiple of 3.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Lewis Carroll's logic",
+          "mins": 15,
+          "do": "Say the grid was used by Charles Dodgson (1832-1898), who wrote Alice in Wonderland as Lewis Carroll and also taught logic. Ask 'Can something be in no square?' (No: every item fits one square.) Ask your child to make a Carroll diagram for people in your family: 'wears glasses' and 'likes tea'."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109 (Core activity 25.1)",
+        "number cards 6, 7, 8, 9, 10, 12, 15, 18, 21, 25",
+        "clothes or toys for the warm-up",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Venn diagrams",
+      "goal": "Show sets that overlap in a Venn diagram (Core activity 25.2 Venn diagrams (2)).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Two hoops (Activity a4)",
+          "mins": 20,
+          "do": "Do Activity a4. Use two hula hoops or two loops of string that overlap. Put number cards 1 to 20 in them: one loop for multiples of 2, one for multiples of 3. The overlap holds numbers in both (6, 12, 18). Follow the book's pages for 'Core activity 25.2 Venn diagrams (2)'. Ask 'Where do the numbers that are in neither go?' (Outside the loops: 1, 5, 7, 11, 13, 17, 19.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "John Venn and overlapping",
+          "mins": 10,
+          "do": "Say John Venn (1834-1923) made these rings popular. Ask 'In a class of 30, 18 like cricket, 15 like kabaddi and 6 like both. How many like neither?' (3: 18 + 15 - 6 = 27 like at least one.) Draw it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2 together. Ask your child to say what each part of the diagram means.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 102 to 109 (Core activity 25.2)",
+        "two hoops or loops of string",
+        "number cards 1 to 20",
+        "paper and pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and check",
+      "goal": "Review tables, charts, tree, Carroll and Venn diagrams and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. For the dice and chart items ask 'How do you know?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud. Note which ideas need another look (counting overlaps in Venn diagrams is the most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you one way to show information: a bar chart, a tree, a Carroll or a Venn. Then ask: 'What did people choose here, and what is true whatever we choose?' (We chose the scale and the groups; but if 7 children like tea and 5 like milk, 7 is more than 5 on any chart.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tables, charts and trees",
+      "day": 4,
+      "sections": [
+        [
+          "A. Tallies and bar charts",
+          [
+            {
+              "t": "fill",
+              "p": "The tally ||||| ||||| |||| means ____.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bar chart shows mango 12, banana 8, apple 5, guava 9. Each square is worth 2. How many squares tall is the mango bar?",
+              "opts": [
+                "6",
+                "12",
+                "24"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many more children like mango than apple?",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children are there in total?",
+              "a": [
+                "34"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fruit is the most popular?",
+              "opts": [
+                "mango",
+                "banana",
+                "apple",
+                "guava"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Tree diagrams",
+          [
+            {
+              "t": "fill",
+              "p": "2 tops and 3 trousers make ____ different outfits.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A menu has 3 starters and 4 mains. There are ____ meals with one of each.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the animals.",
+              "items": [
+                "dog",
+                "crab",
+                "sparrow",
+                "earthworm",
+                "fish",
+                "butterfly"
+              ],
+              "cats": [
+                "Has a backbone",
+                "No backbone"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "A survey asked only the children in one class. What might be missing if we used it to say what all children like?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Carroll and Venn diagrams",
+      "day": 6,
+      "sections": [
+        [
+          "A. Carroll diagrams",
+          [
+            {
+              "t": "sort",
+              "p": "Sort each number.",
+              "items": [
+                "6",
+                "8",
+                "9",
+                "10",
+                "15",
+                "12",
+                "7",
+                "18",
+                "21",
+                "25"
+              ],
+              "cats": [
+                "Even and a multiple of 3",
+                "Even, not a multiple of 3",
+                "Odd and a multiple of 3",
+                "Odd, not a multiple of 3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where would 14 go?",
+              "opts": [
+                "even and a multiple of 3",
+                "even, not a multiple of 3",
+                "odd and a multiple of 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many of the ten numbers above are odd?",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Venn diagrams",
+          [
+            {
+              "t": "fill",
+              "p": "Numbers 1 to 20 in two rings, multiples of 2 and multiples of 3. The numbers in both are multiples of ____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many numbers from 1 to 20 are in both rings?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many are in neither ring?",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a class of 30, 18 like cricket, 15 like kabaddi and 6 like both. How many like neither?",
+              "opts": [
+                "3",
+                "6",
+                "9"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the diagram to what it does.",
+              "pairs": [
+                [
+                  "tree diagram",
+                  "splits by choices or yes/no questions"
+                ],
+                [
+                  "Carroll diagram",
+                  "a grid sorting by two rules"
+                ],
+                [
+                  "Venn diagram",
+                  "overlapping rings"
+                ],
+                [
+                  "frequency table",
+                  "counts how often"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Draw a Venn diagram for your family: who likes tea, who likes coffee and who likes both.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and thinking",
+      "day": 7,
+      "sections": [
+        [
+          "A. Dice and combinations",
+          [
+            {
+              "t": "fill",
+              "p": "When two dice are thrown, there are ____ ways to make a total of 7.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There is ____ way to make a total of 2.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ ways to make a total of 7 or 11.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A class threw two dice 36 times and got a total of 7 only 4 times. What does that show?",
+              "opts": [
+                "7 is not the most likely total",
+                "small numbers of throws can differ from what we expect",
+                "the dice are broken"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5 shirts and 4 shorts make ____ outfits.",
+              "a": [
+                "20"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Diagrams",
+          [
+            {
+              "t": "fill",
+              "p": "A Venn diagram has 12 in A only, 5 in both, 8 in B only and 3 in neither. The total is ____.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number in A altogether is ____.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a tree diagram for 2 tops and 3 trousers."
+            },
+            {
+              "t": "write",
+              "p": "Nightingale used a chart to persuade. Can a chart with correct numbers still mislead? Think about the scale.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Write one fair survey question and one unfair (leading) question on the same topic.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Two dice",
+      "day": 3,
+      "question": "Which total is thrown most often with two dice?",
+      "need": [
+        "two dice",
+        "paper and pencil",
+        "ruler"
+      ],
+      "steps": [
+        "Draw a tally table for totals 2 to 12.",
+        "Throw both dice, add the numbers and make a tally mark.",
+        "Do this 36 times.",
+        "Make a frequency table and a bar chart.",
+        "Compare with a friend's results."
+      ],
+      "predict": "Ask your child to guess which total will win, and which will be rare.",
+      "observe": "Totals near 7 usually appear most; 2 and 12 are rare. Results will not match exactly.",
+      "why": "There are 36 equally likely pairs of dice; 7 can be made in 6 ways, 6 or 8 in 5 ways each, and 2 or 12 in just 1 way. With only 36 throws results wobble around these, and more throws would match better.",
+      "safety": "",
+      "time": "25 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Fruit survey",
+      "day": 1,
+      "mins": 22,
+      "need": [
+        "paper, pencil, ruler",
+        "20 people to ask"
+      ],
+      "steps": [
+        "Choose a question with four answers.",
+        "Ask at least 20 people and make tally marks.",
+        "Group the tally in fives and count.",
+        "Write the table."
+      ],
+      "outcome": "A tally and table of the survey. (Maths in life: shopkeepers count what people buy.)"
+    },
+    {
+      "id": "a2",
+      "title": "The bee vote",
+      "day": 2,
+      "mins": 17,
+      "need": [
+        "beans or buttons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write four picnic spots on paper.",
+        "Each family member puts dance beans on the spot they like.",
+        "The better the spot the more beans.",
+        "Count and chart the result; the spot with most beans wins."
+      ],
+      "outcome": "A vote chart and the idea that bees choose a home by something like a vote. (Everyone does maths: bees.)"
+    },
+    {
+      "id": "a3",
+      "title": "Outfits and meals",
+      "day": 4,
+      "mins": 20,
+      "need": [
+        "2 tops and 3 trousers or paper cards",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Lay out the clothes or cards.",
+        "Draw a tree to show all outfits.",
+        "Count the ends of the branches.",
+        "Check by multiplying."
+      ],
+      "outcome": "A tree diagram of 6 outfits and a multiplication check."
+    },
+    {
+      "id": "a4",
+      "title": "Two hoops",
+      "day": 6,
+      "mins": 20,
+      "need": [
+        "two hula hoops or loops of string",
+        "number cards 1 to 20"
+      ],
+      "steps": [
+        "Overlap the two hoops on the floor.",
+        "Put multiples of 2 in one and multiples of 3 in the other.",
+        "Put numbers that are in both in the overlap.",
+        "Put numbers in neither outside.",
+        "Count each part."
+      ],
+      "outcome": "A Venn diagram made with hoops."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820-1910), England",
+      "idea": "During the Crimean War of the 1850s Nightingale collected numbers on soldiers' deaths and drew a rose-shaped chart showing that most died of disease rather than wounds. She argued for cleaner hospitals. She was elected a member of the Royal Statistical Society in 1858, the first woman to be so.",
+      "then": "Some officials resisted at first, and she worked with others such as the statistician William Farr to show the numbers.",
+      "now": "Her ideas on sanitation and her charts are well known, and her use of statistics to persuade is still admired.",
+      "status": "accepted",
+      "ask": "A chart can help people see something and also help persuade them. What would you check before believing a chart?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "How many does the tally ||||| ||||| ||| show?",
+      "a": "13."
+    },
+    {
+      "q": "A bar chart has a scale of 2 per square. How many does a bar of 6 squares show?",
+      "a": "12."
+    },
+    {
+      "q": "Which total is thrown most often with two dice, and why?",
+      "a": "7, because it can be made in 6 of the 36 ways."
+    },
+    {
+      "q": "How many outfits from 4 tops and 3 trousers?",
+      "a": "12."
+    },
+    {
+      "q": "What does a Carroll diagram do?",
+      "a": "Sorts things by two yes/no rules at once."
+    },
+    {
+      "q": "In a Venn diagram, what does the overlap show?",
+      "a": "Things that are in both groups."
+    },
+    {
+      "q": "Why might a survey of one class mislead?",
+      "a": "Other children are missing, so the result may not match everyone."
+    }
+  ]
+}

@@ -1,60 +1,697 @@
 {
-  "1": {
-    "book": "Cambridge Primary Mathematics Learner's Book 1 (Cherri Moseley and Janet Rees), first published 2014",
-    "units": [],
-    "note": "The contents page is not in this scan (no contents in the first 8 pages or the last pages; the book opens with the introduction and then Unit 1A, Numbers). The newer copy (cambridge-primary-mathematics-learners-book-stage-1-cherri-moseley-and-janet-rees-cambridge-university-press_web.pdf) also has no contents page in its first 8 pages."
-  },
-  "2": {
-    "book": "Cambridge Primary Mathematics Learner's Book 2 (Cherri Moseley and Janet Rees), second edition 2021",
-    "units": [
-      {"n": 1, "title": "Numbers to 100", "pages": "10-27", "topics": ["Numbers to 100", "Counting up to 100 objects", "Comparing and ordering numbers"]},
-      {"n": 2, "title": "Geometry", "pages": "29-50", "topics": ["3D shapes", "2D shape and symmetry", "Fractions of shapes"]},
-      {"n": 3, "title": "Measures", "pages": "52-67", "topics": ["Length", "Drawing and measuring lines"]},
-      {"n": 4, "title": "Statistics", "pages": "68-78", "topics": ["Carroll diagrams and tally charts"]},
-      {"n": 5, "title": "Working with numbers to 100", "pages": "79-100", "topics": ["Addition", "Subtraction", "Multiplication", "Division"]},
-      {"n": 6, "title": "Money", "pages": "102-108", "topics": ["Money"]},
-      {"n": 7, "title": "Time", "pages": "109-114", "topics": ["Units of time and the calendar"]},
-      {"n": 8, "title": "Numbers to 100 (2)", "pages": "116-127", "topics": ["Numbers in words, rounding and regrouping", "Fractions of numbers"]},
-      {"n": 9, "title": "Statistics (2)", "pages": "128-145", "topics": ["Venn diagrams, lists and tables", "Pictograms and block graphs"]},
-      {"n": 10, "title": "Calculating", "pages": "146-167", "topics": ["Adding and subtracting two 2-digit numbers", "Connecting addition and subtraction", "Multiplication", "Division"]},
-      {"n": 11, "title": "Geometry (2)", "pages": "170-181", "topics": ["Angles and turns", "Circles"]},
-      {"n": 12, "title": "Telling the time", "pages": "182-192", "topics": ["Telling the time"]},
-      {"n": 13, "title": "Measures (2)", "pages": "193-208", "topics": ["Mass and temperature", "Capacity"]},
-      {"n": 14, "title": "Pattern and probability", "pages": "211-221", "topics": ["Pattern and probability"]},
-      {"n": 15, "title": "Symmetry, position and movement", "pages": "222-230", "topics": ["Symmetry, position and movement"]}
+ "1": {
+  "book": "Cambridge Primary Mathematics Learner's Book 1 (Cherri Moseley and Janet Rees), first edition 2014",
+  "units": [
+   {
+    "n": 1,
+    "title": "Unit 1A: Recognising and saying numbers up to ten, Counting to ten, Make ten",
+    "pages": "4-36",
+    "topics": [
+     "1.1 Recognising and saying numbers up to ten",
+     "1.2 Counting to ten",
+     "2.1 Make ten",
+     "2.2 Ten take away",
+     "2.3 Doubles",
+     "4.1 Number pairs less than ten",
+     "4.2 Ten and a bit more",
+     "5.1 Estimating",
+     "5.2 More estimating",
+     "7.1 Number pairs to ten",
+     "7.2 Beyond 20",
+     "11.1 Pairs – even numbers",
+     "11.2 Odd numbers",
+     "12.1 Numbers in order",
+     "12.2 Between"
     ]
-  },
-  "3": {
-    "book": "Cambridge Primary Mathematics Learner's Book 3 (Cherri Moseley and Janet Rees), first published 2014",
-    "units": [],
-    "note": "This scan has no contents page in its first 8 pages (it opens with the introduction and then Unit 1A, Number) and no contents page at the back. No newer copy of Stage 3 was listed for a fallback."
-  },
-  "4": {
-    "book": "Cambridge Primary Mathematics Learner's Book 4 (Emma Low), first published 2014",
-    "units": [],
-    "note": "This scan has no contents page in its first 8 pages (it opens with the introduction and then Unit 1A, Number) and no contents page at the back. No newer copy of Stage 4 was listed for a fallback."
-  },
-  "5": {
-    "book": "Cambridge Primary Mathematics Learner's Book 5 (Mary Wood and Emma Low), second edition 2021",
-    "units": [
-      {"n": 1, "title": "The number system", "pages": "10-19", "topics": ["Understanding place value", "Rounding decimal numbers"]},
-      {"n": 2, "title": "2D shape and pattern", "pages": "21-34", "topics": ["Triangles", "Symmetry"]},
-      {"n": 3, "title": "Numbers and sequences", "pages": "35-46", "topics": ["Counting and sequences", "Square and triangular numbers", "Prime and composite numbers"]},
-      {"n": 4, "title": "Averages", "pages": "49-56", "topics": ["Mode and median"]},
-      {"n": 5, "title": "Addition and subtraction", "pages": "57-66", "topics": ["Addition and subtraction including decimal numbers", "Addition and subtraction of positive and negative numbers"]},
-      {"n": 6, "title": "3D shapes", "pages": "67-73", "topics": ["Nets of cubes and drawing 3D shapes"]},
-      {"n": 7, "title": "Fractions, decimals and percentages", "pages": "74-86", "topics": ["Understanding fractions", "Percentages, decimals and fractions", "Equivalence and comparison"]},
-      {"n": 8, "title": "Probability", "pages": "88-100", "topics": ["Likelihood", "Experiments and simulations"]},
-      {"n": 9, "title": "Addition and subtraction of fractions", "pages": "101-107", "topics": ["Addition and subtraction of fractions"]},
-      {"n": 10, "title": "Angles", "pages": "108-115", "topics": ["Angles"]},
-      {"n": 11, "title": "Multiplication and division", "pages": "116-128", "topics": ["Multiplication", "Division", "Tests of divisibility"]},
-      {"n": 12, "title": "Data", "pages": "129-144", "topics": ["Representing and interpreting data", "Frequency diagrams and line graphs"]},
-      {"n": 13, "title": "Ratio and proportion", "pages": "147-153", "topics": ["Ratio and proportion"]},
-      {"n": 14, "title": "Area and perimeter", "pages": "154-163", "topics": ["Area and perimeter"]},
-      {"n": 15, "title": "Multiplying and dividing fractions and decimals", "pages": "166-174", "topics": ["Multiplying and dividing fractions", "Multiplying a decimal and a whole number"]},
-      {"n": 16, "title": "Time", "pages": "175-183", "topics": ["Time intervals and time zones"]},
-      {"n": 17, "title": "Number and the laws of arithmetic", "pages": "185-191", "topics": ["The laws of arithmetic"]},
-      {"n": 18, "title": "Position and direction", "pages": "192-199", "topics": ["Coordinates and translation"]}
+   },
+   {
+    "n": 2,
+    "title": "Unit 1B: Identifying and sorting 2D shapes, 3D solids, Symmetry and patterns",
+    "pages": "16-20",
+    "topics": [
+     "6.1 Identifying and sorting 2D shapes",
+     "6.2 3D solids",
+     "6.3 Symmetry and patterns"
     ]
-  }
+   },
+   {
+    "n": 3,
+    "title": "Unit 1C: Measuring length, Measuring capacity, Estimating capacity",
+    "pages": "10-31",
+    "topics": [
+     "3.1 Measuring length",
+     "8.1 Measuring capacity",
+     "8.2 Estimating capacity",
+     "9.1 Welcome to the class café",
+     "9.2 Money",
+     "9.3 Telling the time (1)",
+     "9.4 Telling the time (2)",
+     "10.1 Direct comparison",
+     "10.2 Using a bucket balance"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Unit 2A: Ten number pairs plus ..., Addition as combining, Subtraction as take away",
+    "pages": "37-44",
+    "topics": [
+     "13.1 Ten number pairs plus ...",
+     "13.2 Addition as combining",
+     "13.3 Subtraction as take away",
+     "13.4 Number line (1) finding the difference",
+     "13.5 Number line (2) adding and subtracting two",
+     "14.1 Ordering numbers",
+     "14.2 Combinations"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Unit 2B: Sorting into groups, Pictograms and block graphs, Venn Diagrams",
+    "pages": "56-61",
+    "topics": [
+     "19.1 Sorting into groups",
+     "19.2 Pictograms and block graphs",
+     "19.3 Venn Diagrams"
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Unit 2C: What is money?, A class shop, Length (1)",
+    "pages": "45-55",
+    "topics": [
+     "15.1 What is money?",
+     "15.2 A class shop",
+     "16.1 Length (1)",
+     "16.2 Ordering weight",
+     "17.1 Capacity",
+     "17.2 Non-standard measures of capacity",
+     "18.1 Minutes",
+     "18.2 Days of the week",
+     "18.3 Months of the year (1)"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Unit 3A: Counting in tens, Ten more and ten less, Tens and ones",
+    "pages": "62-76",
+    "topics": [
+     "20.1 Counting in tens",
+     "20.2 Ten more and ten less",
+     "20.3 Tens and ones",
+     "21.1 Addition on a number line",
+     "21.2 Adding by counting on",
+     "21.3 Subtraction by counting back",
+     "21.4 Equality",
+     "22.1 Doubles and near doubles",
+     "22.2 Halves of numbers",
+     "22.3 Halves of shapes",
+     "22.4 Sharing",
+     "23.1 Near tens",
+     "23.2 Check subtraction",
+     "23.3 What's missing?"
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Unit 3B: Counting and presenting data, Carroll diagrams, Sorting data",
+    "pages": "88-90",
+    "topics": [
+     "28.1 Counting and presenting data",
+     "28.2 Carroll diagrams",
+     "28.3 Sorting data"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Unit 3C: How much is money worth?, Enough money?, Comparing lengths",
+    "pages": "77-87",
+    "topics": [
+     "24.1 How much is money worth?",
+     "24.2 Enough money?",
+     "25.1 Comparing lengths",
+     "25.2 Solving weight problems",
+     "25.3 Comparison and ordering",
+     "26.1 Measuring capacity",
+     "26.2 Solving capacity problems",
+     "27.1 Telling the time (3)",
+     "27.2 Telling the time (4)",
+     "27.3 Months of the year (2)"
+    ]
+   }
+  ],
+  "note": "Image scan with no contents page: the units and core activities are read from the footer of every page; the unit titles are named from their first core activities."
+ },
+ "2": {
+  "book": "Cambridge Primary Mathematics Learner's Book 2 (Cherri Moseley and Janet Rees), second edition 2021",
+  "units": [
+   {
+    "n": 1,
+    "title": "Numbers to 100",
+    "pages": "10-27",
+    "topics": [
+     "Numbers to 100",
+     "Counting up to 100 objects",
+     "Comparing and ordering numbers"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Geometry",
+    "pages": "29-50",
+    "topics": [
+     "3D shapes",
+     "2D shape and symmetry",
+     "Fractions of shapes"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Measures",
+    "pages": "52-67",
+    "topics": [
+     "Length",
+     "Drawing and measuring lines"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Statistics",
+    "pages": "68-78",
+    "topics": [
+     "Carroll diagrams and tally charts"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Working with numbers to 100",
+    "pages": "79-100",
+    "topics": [
+     "Addition",
+     "Subtraction",
+     "Multiplication",
+     "Division"
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Money",
+    "pages": "102-108",
+    "topics": [
+     "Money"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Time",
+    "pages": "109-114",
+    "topics": [
+     "Units of time and the calendar"
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Numbers to 100 (2)",
+    "pages": "116-127",
+    "topics": [
+     "Numbers in words, rounding and regrouping",
+     "Fractions of numbers"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Statistics (2)",
+    "pages": "128-145",
+    "topics": [
+     "Venn diagrams, lists and tables",
+     "Pictograms and block graphs"
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Calculating",
+    "pages": "146-167",
+    "topics": [
+     "Adding and subtracting two 2-digit numbers",
+     "Connecting addition and subtraction",
+     "Multiplication",
+     "Division"
+    ]
+   },
+   {
+    "n": 11,
+    "title": "Geometry (2)",
+    "pages": "170-181",
+    "topics": [
+     "Angles and turns",
+     "Circles"
+    ]
+   },
+   {
+    "n": 12,
+    "title": "Telling the time",
+    "pages": "182-192",
+    "topics": [
+     "Telling the time"
+    ]
+   },
+   {
+    "n": 13,
+    "title": "Measures (2)",
+    "pages": "193-208",
+    "topics": [
+     "Mass and temperature",
+     "Capacity"
+    ]
+   },
+   {
+    "n": 14,
+    "title": "Pattern and probability",
+    "pages": "211-221",
+    "topics": [
+     "Pattern and probability"
+    ]
+   },
+   {
+    "n": 15,
+    "title": "Symmetry, position and movement",
+    "pages": "222-230",
+    "topics": [
+     "Symmetry, position and movement"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "book": "Cambridge Primary Mathematics Learner's Book 3 (Cherri Moseley and Janet Rees), first edition 2014",
+  "units": [
+   {
+    "n": 1,
+    "title": "Unit 1A: Place value, 10 less and 10 more, Adding several small numbers",
+    "pages": "8-23",
+    "topics": [
+     "1.3 Place value",
+     "2.1 10 less and 10 more",
+     "3.1 Adding several small numbers",
+     "4.1 Doubling and halving",
+     "5.1 Fact families",
+     "5.2 Calculation strips",
+     "6.1 Sorting multiples",
+     "6.2 Multiple fact families",
+     "6.3 Muliple patterns"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Unit 1B: 2D shapes, 3D shapes, Nets of 3D shapes",
+    "pages": "24-33",
+    "topics": [
+     "7.1 2D shapes",
+     "7.2 3D shapes",
+     "7.3 Nets of 3D shapes",
+     "8.1 Symmetry",
+     "8.2 Maze routes"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Unit 1C: Dollars and cents, Clock times, Time to grow",
+    "pages": "34-43",
+    "topics": [
+     "9.1 Dollars and cents",
+     "10.1 Clock times",
+     "10.2 Time to grow",
+     "11.1 Growing things",
+     "11.2 Growth and harvest"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Unit 2A: Three-digit numbers, Comparing numbers, Multiplying by 10",
+    "pages": "44-65",
+    "topics": [
+     "12.1 Three-digit numbers",
+     "12.2 Comparing numbers",
+     "12.3 Multiplying by 10",
+     "13.1 Rounding the nearest 10 and 100",
+     "13.2 Estimating",
+     "14.1 Doubling and halving",
+     "15.1 Investigating addition",
+     "15.2 Investigating subtraction",
+     "15.3 Adding and subtracting with three-digit numbers",
+     "16.1 Multiples of 5 and 10",
+     "16.2 Multiples of 2 and 4",
+     "16.3 Multiples of 3, 6 and 9"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Unit 2B: Digital clocks, Time intervals, The calendar",
+    "pages": "66-79",
+    "topics": [
+     "17.1 Digital clocks",
+     "17.2 Time intervals",
+     "17.3 The calendar",
+     "18.1 Estimating",
+     "18.2 Measuring",
+     "19.1 Calculating with money",
+     "19.2 More calculations with money (1)",
+     "19.3 More calculations with money (2)"
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Unit 2C: Venn diagrams, Tallying, Pictograms and bar charts",
+    "pages": "80-87",
+    "topics": [
+     "20.1 Venn diagrams",
+     "20.2 Tallying",
+     "20.3 Pictograms and bar charts"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Unit 3A: Comparing, ordering and rounding, Multiplying by 10, Fractions are numbers too",
+    "pages": "88-109",
+    "topics": [
+     "21.1 Comparing, ordering and rounding",
+     "21.2 Multiplying by 10",
+     "22.1 Fractions are numbers too",
+     "22.2 Fractions and division",
+     "22.3 More fractions",
+     "23.1 More doubles and halves",
+     "24.1 Complements to 100",
+     "24.2 Assorted addition and subtraction",
+     "24.3 Sums and differences",
+     "25.1 Multiplication with open arrays",
+     "25.2 Division with open arrays",
+     "25.3 Division stories"
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Unit 3B: Finding and drawing right angles, Lines of symmetry, Identifying symmetrical shap",
+    "pages": "110-119",
+    "topics": [
+     "26.1 Finding and drawing right angles",
+     "27.1 Lines of symmetry",
+     "27.2 Identifying symmetrical shapes",
+     "28.1 Moving and turning",
+     "28.2 Coordinates"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Unit 3C: Journey times, Time puzzles, Adding and subtracting money",
+    "pages": "120-138",
+    "topics": [
+     "29.1 Journey times",
+     "29.2 Time puzzles",
+     "30.1 Adding and subtracting money",
+     "30.2 Double your money",
+     "31.1 Capacity",
+     "31.2 Measuring length",
+     "31.3 More length measuring",
+     "32.1 Units of weight",
+     "32.2 Using weight"
+    ]
+   }
+  ],
+  "note": "Image scan with no contents page: the units and core activities are read from the footer of every page; the unit titles are named from their first core activities."
+ },
+ "4": {
+  "book": "Cambridge Primary Mathematics Learner's Book 4 (Emma Low), first edition 2014",
+  "units": [
+   {
+    "n": 1,
+    "title": "Unit 1A: Multiplying and dividing by 10 and 100, Addition (1), Subtraction (1)",
+    "pages": "6-23",
+    "topics": [
+     "1.3 Multiplying and dividing by 10 and 100",
+     "2.1 Addition (1)",
+     "2.2 Subtraction (1)",
+     "2.3 Partitioning to add and subtract",
+     "3.1 Learning and using multiplication facts",
+     "3.2 Using doubles",
+     "3.3 Multiplying a two-digit number by a single digit"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "Unit 1B: Measuring weight, Telling the time (1), Using timetables",
+    "pages": "24-33",
+    "topics": [
+     "4.1 Measuring weight",
+     "5.1 Telling the time (1)",
+     "5.2 Using timetables",
+     "6.1 Area (1)",
+     "6.2 Perimeter(1)"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Unit 1C: Tally charts and bar charts, Pictograms, Carroll diagrams (1)",
+    "pages": "34-41",
+    "topics": [
+     "7.1 Tally charts and bar charts",
+     "7.2 Pictograms",
+     "8.1 Carroll diagrams (1)",
+     "8.2 Venn diagrams (1)"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Unit 2A: Decimals in context, Positive and negative numbers, Odd and even numbers",
+    "pages": "42-57",
+    "topics": [
+     "9.1 Decimals in context",
+     "9.2 Positive and negative numbers",
+     "9.3 Odd and even numbers",
+     "10.1 Adding and subtracting near multiples of 10",
+     "10.2 Choosing the most efficient subtraction strategy",
+     "11.1 More multiplication",
+     "11.2 Dividing two-digit numbers by single-digit numbers"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Unit 2B: Angles and turning, Position and direction, Shapes and symmetry",
+    "pages": "58-71",
+    "topics": [
+     "12.1 Angles and turning",
+     "12.2 Position and direction",
+     "13.1 Shapes and symmetry",
+     "14.1 2D shapes",
+     "14.2 3D shapes"
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Unit 2C: Measuring length, Telling the time (2), Using calendars",
+    "pages": "72-81",
+    "topics": [
+     "15.1 Measuring length",
+     "16.1 Telling the time (2)",
+     "16.2 Using calendars",
+     "17.1 Area (2)",
+     "17.2 Perimeter (2)"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Unit 3A: Special numbers, Exploring fractions, Fractions, decimals and mixed numbers",
+    "pages": "82-91",
+    "topics": [
+     "18.1 Special numbers",
+     "19.1 Exploring fractions",
+     "19.2 Fractions, decimals and mixed numbers",
+     "19.3 Fractions and division",
+     "20.1 Radio and proportion"
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Unit 3B: Measuring capacity, Measuring time, Calculating time",
+    "pages": "92-101",
+    "topics": [
+     "21.1 Measuring capacity",
+     "22.1 Measuring time",
+     "22.2 Calculating time",
+     "23.1 Area and perimeter"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Unit 3C: Tables and bar charts, Frequency tables and tree diagrams, Carroll diagrams (2)",
+    "pages": "102-109",
+    "topics": [
+     "24.1 Tables and bar charts",
+     "24.2 Frequency tables and tree diagrams",
+     "25.1 Carroll diagrams (2)",
+     "25.2 Venn diagrams (2)"
+    ]
+   }
+  ],
+  "note": "Image scan with no contents page: the units and core activities are read from the footer of every page; the unit titles are named from their first core activities."
+ },
+ "5": {
+  "book": "Cambridge Primary Mathematics Learner's Book 5 (Mary Wood and Emma Low), second edition 2021",
+  "units": [
+   {
+    "n": 1,
+    "title": "The number system",
+    "pages": "10-19",
+    "topics": [
+     "Understanding place value",
+     "Rounding decimal numbers"
+    ]
+   },
+   {
+    "n": 2,
+    "title": "2D shape and pattern",
+    "pages": "21-34",
+    "topics": [
+     "Triangles",
+     "Symmetry"
+    ]
+   },
+   {
+    "n": 3,
+    "title": "Numbers and sequences",
+    "pages": "35-46",
+    "topics": [
+     "Counting and sequences",
+     "Square and triangular numbers",
+     "Prime and composite numbers"
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Averages",
+    "pages": "49-56",
+    "topics": [
+     "Mode and median"
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Addition and subtraction",
+    "pages": "57-66",
+    "topics": [
+     "Addition and subtraction including decimal numbers",
+     "Addition and subtraction of positive and negative numbers"
+    ]
+   },
+   {
+    "n": 6,
+    "title": "3D shapes",
+    "pages": "67-73",
+    "topics": [
+     "Nets of cubes and drawing 3D shapes"
+    ]
+   },
+   {
+    "n": 7,
+    "title": "Fractions, decimals and percentages",
+    "pages": "74-86",
+    "topics": [
+     "Understanding fractions",
+     "Percentages, decimals and fractions",
+     "Equivalence and comparison"
+    ]
+   },
+   {
+    "n": 8,
+    "title": "Probability",
+    "pages": "88-100",
+    "topics": [
+     "Likelihood",
+     "Experiments and simulations"
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Addition and subtraction of fractions",
+    "pages": "101-107",
+    "topics": [
+     "Addition and subtraction of fractions"
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Angles",
+    "pages": "108-115",
+    "topics": [
+     "Angles"
+    ]
+   },
+   {
+    "n": 11,
+    "title": "Multiplication and division",
+    "pages": "116-128",
+    "topics": [
+     "Multiplication",
+     "Division",
+     "Tests of divisibility"
+    ]
+   },
+   {
+    "n": 12,
+    "title": "Data",
+    "pages": "129-144",
+    "topics": [
+     "Representing and interpreting data",
+     "Frequency diagrams and line graphs"
+    ]
+   },
+   {
+    "n": 13,
+    "title": "Ratio and proportion",
+    "pages": "147-153",
+    "topics": [
+     "Ratio and proportion"
+    ]
+   },
+   {
+    "n": 14,
+    "title": "Area and perimeter",
+    "pages": "154-163",
+    "topics": [
+     "Area and perimeter"
+    ]
+   },
+   {
+    "n": 15,
+    "title": "Multiplying and dividing fractions and decimals",
+    "pages": "166-174",
+    "topics": [
+     "Multiplying and dividing fractions",
+     "Multiplying a decimal and a whole number"
+    ]
+   },
+   {
+    "n": 16,
+    "title": "Time",
+    "pages": "175-183",
+    "topics": [
+     "Time intervals and time zones"
+    ]
+   },
+   {
+    "n": 17,
+    "title": "Number and the laws of arithmetic",
+    "pages": "185-191",
+    "topics": [
+     "The laws of arithmetic"
+    ]
+   },
+   {
+    "n": 18,
+    "title": "Position and direction",
+    "pages": "192-199",
+    "topics": [
+     "Coordinates and translation"
+    ]
+   }
+  ]
+ }
 }

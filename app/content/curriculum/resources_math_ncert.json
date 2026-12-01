@@ -1,0 +1,2625 @@
+{
+ "ncert|math|1|1": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable sheets on shapes and where things sit."
+   },
+   {
+    "title": "Shapes and movement",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zkpkywx",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on moving and placing objects."
+   }
+  ]
+ },
+ "ncert|math|1|2": {
+  "videos": [
+   {
+    "id": "KvmzCbjopkE",
+    "title": "Long and Short: Comparing Lengths",
+    "channel": "CEE TV - Learn and Play",
+    "mins": 3,
+    "why": "Comparing which of two things is longer, by lining them up."
+   },
+   {
+    "id": "ftB5VU64yGA",
+    "title": "Measuring Length",
+    "channel": "Periwinkle",
+    "mins": 3,
+    "why": "Measuring and comparing length for Grade 1."
+   },
+   {
+    "id": "2wUsdsae0ro",
+    "title": "Measuring!",
+    "channel": "Scratch Garden",
+    "mins": 8,
+    "why": "Measuring objects with units, in a story-led video."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable sheets on measuring and comparing lengths."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and a quiz on measuring length."
+   }
+  ]
+ },
+ "ncert|math|1|3": {
+  "videos": [
+   {
+    "id": "6ditb-LSOx8",
+    "title": "Mango Treat: Numbers 1 to 9",
+    "channel": "Genius Mind India",
+    "mins": 3,
+    "why": "Counting and writing the numbers 1 to 9 for this chapter."
+   }
+  ],
+  "links": [
+   {
+    "title": "Number Charts worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/number-charts",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable number charts to count and order numbers."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and a quiz on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|1|4": {
+  "videos": [
+   {
+    "id": "x-4TcSc_3pE",
+    "title": "Ten Frames and Dot Cards",
+    "channel": "claudio tulipano",
+    "mins": 6,
+    "why": "Seeing numbers in ten frames and dot cards, without counting one by one."
+   },
+   {
+    "id": "wfAyddSr9_w",
+    "title": "Understanding Patterns",
+    "channel": "Periwinkle",
+    "mins": 5,
+    "why": "A Grade 1 lesson on patterns, like the dot patterns in this chapter."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable addition sheets, which start from making 10."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting small numbers."
+   }
+  ]
+ },
+ "ncert|math|1|5": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Word Problems worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/word-problems",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable word problems about putting numbers together."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|1|6": {
+  "videos": [
+   {
+    "id": "D-l6lRdYhoU",
+    "title": "Addition by Counting On",
+    "channel": "MATH-N-ROLL",
+    "mins": 6,
+    "why": "Adding by counting on from the bigger number."
+   },
+   {
+    "id": "maz2Khj4WXM",
+    "title": "Addition to 20",
+    "channel": "FuseSchool Kids",
+    "mins": 5,
+    "why": "Adding numbers up to 20, with examples."
+   },
+   {
+    "id": "A_-xMW1-ZcA",
+    "title": "Vegetable Farm: NCERT Chapter 6",
+    "channel": "Genius Mind India",
+    "mins": 5,
+    "why": "The NCERT Vegetable Farm chapter, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable addition sheets."
+   },
+   {
+    "title": "Subtraction worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable subtraction sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Short lessons and games on adding and taking away."
+   }
+  ]
+ },
+ "ncert|math|1|7": {
+  "videos": [
+   {
+    "id": "hA8-xgHITTc",
+    "title": "Tall and Short: Compare Heights",
+    "channel": "CEE TV - Learn and Play",
+    "mins": 6,
+    "why": "Comparing who is taller and shorter."
+   },
+   {
+    "id": "iBq-MA1WT1A",
+    "title": "Length and Height (Part 1)",
+    "channel": "FuseSchool Kids",
+    "mins": 4,
+    "why": "Comparing length and height, with examples."
+   },
+   {
+    "id": "pSnDRuwQrC4",
+    "title": "Tall and Short: Lina's Family",
+    "channel": "Prosper India - Education",
+    "mins": 3,
+    "why": "The NCERT Lina's Family chapter on tall and short."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and a quiz on measuring."
+   }
+  ]
+ },
+ "ncert|math|1|8": {
+  "videos": [
+   {
+    "id": "1F3AycEDksY",
+    "title": "Place Value: Tens and Ones",
+    "channel": "Math & Learning Videos 4 Kids",
+    "mins": 4,
+    "why": "Tens and ones for first graders, with lots of practice."
+   },
+   {
+    "id": "Er1RrnMe_6I",
+    "title": "Understand Ten and Ones",
+    "channel": "MATH-N-ROLL",
+    "mins": 3,
+    "why": "Tens and ones, one step at a time."
+   },
+   {
+    "id": "eC1dPiC9PyM",
+    "title": "Ones and Tens with Place Value Blocks",
+    "channel": "Kids Academy",
+    "mins": 13,
+    "why": "Tens and ones shown with blocks."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/place-value",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable place value sheets."
+   },
+   {
+    "title": "Numberblocks – Numbers to 100",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zm2dfdm",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Numberblocks videos and games for counting to 100."
+   }
+  ]
+ },
+ "ncert|math|1|9": {
+  "videos": [
+   {
+    "id": "s85T1Z0Q4xY",
+    "title": "Patterns in Our Surroundings and Shapes",
+    "channel": "ANNAI Academy Online School",
+    "mins": 14,
+    "why": "Patterns with shapes and things around us, for Class 1."
+   },
+   {
+    "id": "afoC1oAGhwI",
+    "title": "Learning by Doing: Pattern Activity",
+    "channel": "Kishore chandra Murmu",
+    "mins": 7,
+    "why": "A hands-on pattern activity for Chapter 9, Utsav."
+   },
+   {
+    "id": "2_VHHCUCYqs",
+    "title": "Growing Patterns",
+    "channel": "Learning with Santino",
+    "mins": 5,
+    "why": "Patterns that grow step by step."
+   }
+  ],
+  "links": [
+   {
+    "title": "Number Patterns worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/number-patterns",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable sheets with number patterns to extend."
+   },
+   {
+    "title": "Shapes and movement",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zkpkywx",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on shapes and how they move."
+   }
+  ]
+ },
+ "ncert|math|1|10": {
+  "videos": [
+   {
+    "id": "ER-fVkhudLU",
+    "title": "How Do I Spend My Day? (Time)",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 4,
+    "why": "The NCERT chapter on the parts of the day."
+   },
+   {
+    "id": "OsqIhxF-saE",
+    "title": "Morning, Afternoon, Evening and Night",
+    "channel": "Mrs. Briggs' Maths Junction",
+    "mins": 2,
+    "why": "Parts of the day and telling time."
+   }
+  ],
+  "links": [
+   {
+    "title": "Telling Time worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/telling-time",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable clock sheets to read the time."
+   },
+   {
+    "title": "Time",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zhk82hv",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on telling the time."
+   }
+  ]
+ },
+ "ncert|math|1|11": {
+  "videos": [
+   {
+    "id": "fZFwHpiAVE0",
+    "title": "Concept of Multiplication",
+    "channel": "Periwinkle",
+    "mins": 4,
+    "why": "Multiplication as equal groups and repeated addition."
+   },
+   {
+    "id": "ZpbYgpLqZno",
+    "title": "Multiplication as Repeated Addition",
+    "channel": "MathHero",
+    "mins": 7,
+    "why": "Repeated addition shown as groups."
+   },
+   {
+    "id": "BdbuZe5_ZCM",
+    "title": "What Is Repeated Addition?",
+    "channel": "Bright Ideas",
+    "mins": 3,
+    "why": "Repeated addition explained for Grade 1."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable addition sheets, the first step to repeated addition."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Short lessons, games and quizzes on equal groups."
+   }
+  ]
+ },
+ "ncert|math|1|12": {
+  "videos": [
+   {
+    "id": "M9R-WlCutPs",
+    "title": "Rupee Coins and Notes for Children",
+    "channel": "Catrack Kids TV",
+    "mins": 3,
+    "why": "Learning the coins and notes of rupees."
+   },
+   {
+    "id": "GtlL_5Ct5rU",
+    "title": "Calculating and Understanding Money",
+    "channel": "Periwinkle",
+    "mins": 6,
+    "why": "Adding up coins and notes."
+   },
+   {
+    "id": "p196an1oCOQ",
+    "title": "Class 1 Chapter Money",
+    "channel": "Learning Notebook",
+    "mins": 13,
+    "why": "The NCERT money chapter, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Counting Money worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/counting-money",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable sheets for counting coins and notes."
+   },
+   {
+    "title": "Money",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zp8dmp3",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on coins, notes and shopping."
+   }
+  ]
+ },
+ "ncert|math|1|13": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Comparing Numbers worksheets (Grade 1)",
+    "url": "https://www.k5learning.com/free-math-worksheets/first-grade-1/comparing-numbers",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 1",
+    "what": "Printable sheets to compare numbers: more, less, equal."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|2|1": {
+  "videos": [
+   {
+    "id": "_dHu5TFxPtk",
+    "title": "Place Value: Ones and Tens",
+    "channel": "Kids Academy",
+    "mins": 3,
+    "why": "Ones and tens with blocks and examples."
+   },
+   {
+    "id": "1F3AycEDksY",
+    "title": "Place Value: Tens and Ones",
+    "channel": "Math & Learning Videos 4 Kids",
+    "mins": 4,
+    "why": "Tens and ones, with lots of practice."
+   },
+   {
+    "id": "Er1RrnMe_6I",
+    "title": "Understand Ten and Ones",
+    "channel": "MATH-N-ROLL",
+    "mins": 3,
+    "why": "Tens and ones, one step at a time."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value Rounding worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/place-value-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable place value and rounding sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting in tens and ones."
+   }
+  ]
+ },
+ "ncert|math|2|2": {
+  "videos": [
+   {
+    "id": "61lZpLRnXUM",
+    "title": "2D and 3D Shapes",
+    "channel": "Goyal Brothers Prakashan",
+    "mins": 6,
+    "why": "Naming and comparing 2D and 3D shapes."
+   },
+   {
+    "id": "gk_u1xr7jQg",
+    "title": "2D and 3D Shapes for Kids",
+    "channel": "Twinkl Teaching Resources - United States and Twinkl Kids TV",
+    "mins": 8,
+    "why": "Shapes and their faces, with examples."
+   },
+   {
+    "id": "x_e91QTrOPA",
+    "title": "Which 3-D Shape Is That?",
+    "channel": "MilkTeeth TV",
+    "mins": 3,
+    "why": "Spotting 3D shapes in everyday things."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on 2D and 3D shapes."
+   }
+  ]
+ },
+ "ncert|math|2|3": {
+  "videos": [
+   {
+    "id": "HfuJ6t9sSao",
+    "title": "Using a Number Line to 100",
+    "channel": "Plytime Learning",
+    "mins": 4,
+    "why": "Using a number line to count and find numbers to 100."
+   },
+   {
+    "id": "Tkn70lm20uI",
+    "title": "Hundred Chart Construction",
+    "channel": "ABCmouse",
+    "mins": 3,
+    "why": "Building and reading a hundred chart."
+   },
+   {
+    "id": "jMmATUvMEsA",
+    "title": "How to Count 1 to 100 Chart",
+    "channel": "Kiddos World TV",
+    "mins": 6,
+    "why": "Counting from 1 to 100 on a chart."
+   }
+  ],
+  "links": [
+   {
+    "title": "Skip Counting worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/skip-counting",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable skip-counting sheets, counting in steps."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on numbers up to 100."
+   }
+  ]
+ },
+ "ncert|math|2|4": {
+  "videos": [
+   {
+    "id": "KcjuIImBrfA",
+    "title": "How Do Shadows Change During the Day?",
+    "channel": "curiouscub",
+    "mins": 4,
+    "why": "Why a shadow's length changes through the day."
+   },
+   {
+    "id": "fy7eoMef3e8",
+    "title": "Light and Shadows",
+    "channel": "learning junction",
+    "mins": 4,
+    "why": "How shadows form, with examples."
+   },
+   {
+    "id": "3Fmd__s6fPI",
+    "title": "Light and Shadows: Transparent and Opaque",
+    "channel": "NS LEARNING TOOLS",
+    "mins": 5,
+    "why": "Transparent and opaque objects, and how shadows form."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable sheets on measuring lengths, as when measuring a shadow."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on measuring lengths."
+   }
+  ]
+ },
+ "ncert|math|2|5": {
+  "videos": [
+   {
+    "id": "d-migW4hkgc",
+    "title": "Playing with Lines",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 5,
+    "why": "The NCERT chapter on lines, explained."
+   },
+   {
+    "id": "d-FeQpT0OAg",
+    "title": "Geometric Lines for Kids",
+    "channel": "Smile and Learn - English",
+    "mins": 5,
+    "why": "Straight, curved and zigzag lines."
+   },
+   {
+    "id": "doeDRKm8DhU",
+    "title": "Straight and Curved Lines: Part 1",
+    "channel": "TicTacLearn English",
+    "mins": 6,
+    "why": "Straight and curved lines, with examples."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable sheets on lines and shapes."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on shapes and lines."
+   }
+  ]
+ },
+ "ncert|math|2|6": {
+  "videos": [
+   {
+    "id": "IdmgRIXH-9s",
+    "title": "Decoration for Festival (Addition and Subtraction)",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 5,
+    "why": "The NCERT chapter on adding two-digit numbers."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable addition sheets, including two-digit numbers."
+   },
+   {
+    "title": "Subtraction worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable subtraction sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|2|7": {
+  "videos": [
+   {
+    "id": "FrQqkwdAK2M",
+    "title": "Length: Uniform Non-Standard Units",
+    "channel": "Periwinkle",
+    "mins": 3,
+    "why": "Measuring with hand spans and other equal units."
+   },
+   {
+    "id": "DKITz616-Dc",
+    "title": "Rani's Gift (Measurement)",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 3,
+    "why": "The NCERT chapter on measuring length."
+   },
+   {
+    "id": "If5zBNphqAg",
+    "title": "Rani's Gift: Measurement",
+    "channel": "Let's Learn Himachal",
+    "mins": 8,
+    "why": "The NCERT chapter on measurement, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|2|8": {
+  "videos": [
+   {
+    "id": "Q-fe7eY0cME",
+    "title": "Grouping and Sharing (Multiplication)",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 7,
+    "why": "The NCERT chapter on multiplication as equal groups."
+   },
+   {
+    "id": "IIpy29sAoxA",
+    "title": "Multiplication Concept",
+    "channel": "Periwinkle",
+    "mins": 6,
+    "why": "What multiplication means, with groups."
+   },
+   {
+    "id": "gzFbUZ8VjEg",
+    "title": "Equal Groups Multiplication Song",
+    "channel": "Numberock",
+    "mins": 3,
+    "why": "Repeated addition with arrays, in a song."
+   }
+  ],
+  "links": [
+   {
+    "title": "Multiplication worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable multiplication sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on equal groups and sharing."
+   }
+  ]
+ },
+ "ncert|math|2|9": {
+  "videos": [
+   {
+    "id": "HrYdAfeqmDM",
+    "title": "Calendar: Year, Months, Weeks and Days",
+    "channel": "Periwinkle",
+    "mins": 3,
+    "why": "How a calendar works: days, weeks and months."
+   },
+   {
+    "id": "bGzwyWBbiHM",
+    "title": "Learning the 12 Months of the Year",
+    "channel": "Kiddos World TV",
+    "mins": 8,
+    "why": "The months of the year, with weather and seasons."
+   },
+   {
+    "id": "YNSNeOKvznE",
+    "title": "How to Use a Calendar for Kids",
+    "channel": "Little Academy TV",
+    "mins": 10,
+    "why": "Reading a calendar: days, months and seasons."
+   }
+  ],
+  "links": [
+   {
+    "title": "Telling Time worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/telling-time",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable time sheets."
+   },
+   {
+    "title": "Time",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zhk82hv",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on telling the time."
+   }
+  ]
+ },
+ "ncert|math|2|10": {
+  "videos": [
+   {
+    "id": "QKOdF1XcOlQ",
+    "title": "Money (Fun at the Fair)",
+    "channel": "iprep junior",
+    "mins": 8,
+    "why": "The NCERT chapter on money, explained."
+   },
+   {
+    "id": "usXUZKPCLA8",
+    "title": "Rupees and Paise",
+    "channel": "Periwinkle",
+    "mins": 6,
+    "why": "Rupees and paise, and converting them."
+   },
+   {
+    "id": "0jF-6e2kJ3Y",
+    "title": "Addition and Subtraction of Money",
+    "channel": "Shruti Academy",
+    "mins": 11,
+    "why": "Adding and taking away money."
+   }
+  ],
+  "links": [
+   {
+    "title": "Counting Money worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/counting-money",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable sheets for counting money."
+   },
+   {
+    "title": "Money",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zp8dmp3",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on coins, notes and shopping."
+   }
+  ]
+ },
+ "ncert|math|2|11": {
+  "videos": [
+   {
+    "id": "zF_dBk8EPDk",
+    "title": "Data!",
+    "channel": "Scratch Garden",
+    "mins": 8,
+    "why": "Tables, tally marks and graphs, as a story."
+   },
+   {
+    "id": "41Nz3-W0UoY",
+    "title": "Tally Chart, Bar Chart and Pictograph",
+    "channel": "Learning with Mr. González",
+    "mins": 6,
+    "why": "Tally charts, bar charts and pictographs."
+   },
+   {
+    "id": "mL_COXoZfA4",
+    "title": "Second Grade: Data and Graphs",
+    "channel": "KIPEDU",
+    "mins": 5,
+    "why": "Making and reading data graphs."
+   }
+  ],
+  "links": [
+   {
+    "title": "Data Graphing worksheets (Grade 2)",
+    "url": "https://www.k5learning.com/free-math-worksheets/second-grade-2/data-graphing",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 2",
+    "what": "Printable graphing sheets to read and make charts."
+   },
+   {
+    "title": "Collecting data",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zg6tyrd",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on collecting and showing data."
+   }
+  ]
+ },
+ "ncert|math|3|1": {
+  "videos": [
+   {
+    "id": "gbScJ5LVqbo",
+    "title": "Tally Marks",
+    "channel": "Periwinkle",
+    "mins": 4,
+    "why": "Tally marks for counting and recording."
+   }
+  ],
+  "links": [
+   {
+    "title": "Data Graphing worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/data-graphing",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable sheets for reading and making data charts."
+   },
+   {
+    "title": "Collecting data",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zg6tyrd",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on collecting and recording data."
+   }
+  ]
+ },
+ "ncert|math|3|2": {
+  "videos": [
+   {
+    "id": "CYVmmTaqIPU",
+    "title": "Faces, Edges and Vertices of 3D Shapes",
+    "channel": "Noodle Kidz",
+    "mins": 9,
+    "why": "Counting faces, edges and vertices of 3D shapes."
+   },
+   {
+    "id": "Uxq5wEOJZ9s",
+    "title": "Cube and Cuboid: 3D Shapes",
+    "channel": "TutWay",
+    "mins": 6,
+    "why": "Cubes and cuboids, their faces and edges."
+   },
+   {
+    "id": "on-HdPf19ig",
+    "title": "Class 3 Maths Chapter 2: Toy Joy",
+    "channel": "EduVibe",
+    "mins": 6,
+    "why": "The NCERT Toy Joy chapter, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on 3D shapes."
+   }
+  ]
+ },
+ "ncert|math|3|3": {
+  "videos": [
+   {
+    "id": "tALP1YGoF3I",
+    "title": "The Invention of Zero",
+    "channel": "Peekaboo Kidz",
+    "mins": 7,
+    "why": "How the number zero came to be."
+   },
+   {
+    "id": "aKhM4bZZLRU",
+    "title": "Numbers from 1000 to 9999",
+    "channel": "Gurukulam Gyanodaya Vidyapeeth",
+    "mins": 13,
+    "why": "Reading and writing numbers in the thousands."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value And Rounding worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/place-value-and-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable place value sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|3|4": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable addition sheets."
+   },
+   {
+    "title": "Subtraction worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable subtraction sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|3|5": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on 2D shapes."
+   }
+  ]
+ },
+ "ncert|math|3|6": {
+  "videos": [
+   {
+    "id": "_KTBiLmVkXw",
+    "title": "Read & Write 3-Digit Numbers",
+    "channel": "Allison Wahlberg",
+    "mins": 3,
+    "why": "Reading and writing 3-digit numbers."
+   },
+   {
+    "id": "kBal8QObgO8",
+    "title": "Reading 3-Digit Numbers",
+    "channel": "MATH FOR ALL",
+    "mins": 4,
+    "why": "Reading 3-digit numbers, step by step."
+   },
+   {
+    "id": "7_qIqq6lI4M",
+    "title": "Introducing Hundreds",
+    "channel": "Just Tutors",
+    "mins": 4,
+    "why": "Introducing hundreds, and reading and writing 3-digit numbers."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value And Rounding worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/place-value-and-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable place value sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|3|7": {
+  "videos": [
+   {
+    "id": "ZpbYgpLqZno",
+    "title": "Multiplication as Repeated Addition",
+    "channel": "MathHero",
+    "mins": 7,
+    "why": "Repeated addition shown as groups."
+   },
+   {
+    "id": "gLcD7otUHxw",
+    "title": "How to Multiply Using Repeated Addition",
+    "channel": "Maggie Bell Teaching",
+    "mins": 3,
+    "why": "Multiplying with repeated addition, step by step."
+   },
+   {
+    "id": "wrznc11VDEI",
+    "title": "Using Equal Groups to Understand Multiplication",
+    "channel": "Attainable Academics",
+    "mins": 8,
+    "why": "Equal groups as a way into multiplication."
+   }
+  ],
+  "links": [
+   {
+    "title": "Multiplication worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable multiplication sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on equal groups."
+   }
+  ]
+ },
+ "ncert|math|3|8": {
+  "videos": [
+   {
+    "id": "MVzlbOK_vhU",
+    "title": "Equal Parts for Kids: Fair Shares",
+    "channel": "Homeschool Pop",
+    "mins": 7,
+    "why": "Sharing equally and halves, with examples."
+   },
+   {
+    "id": "0b4beyJ4oG4",
+    "title": "Sharing Equally",
+    "channel": "MatholiaChannel",
+    "mins": 3,
+    "why": "Sharing things equally between people."
+   },
+   {
+    "id": "ViCHYwRnNmw",
+    "title": "Fractions as Equal Parts",
+    "channel": "Reaby - The Learning Lab",
+    "mins": 3,
+    "why": "Fractions as equal parts of a whole."
+   }
+  ],
+  "links": [
+   {
+    "title": "Fractions And Decimals worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/fractions-and-decimals",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable fraction and decimal sheets."
+   },
+   {
+    "title": "Fractions",
+    "url": "https://www.bbc.co.uk/bitesize/topics/z3rbg82",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on fractions."
+   }
+  ]
+ },
+ "ncert|math|3|9": {
+  "videos": [
+   {
+    "id": "Ju3kQjmcH5g",
+    "title": "What Is Place Value?",
+    "channel": "Learn Bright",
+    "mins": 7,
+    "why": "Ones, tens and hundreds explained."
+   },
+   {
+    "id": "kddvqION1qk",
+    "title": "Place Value: Hundreds, Tens, Ones",
+    "channel": "Bright Math Kids",
+    "mins": 5,
+    "why": "Hundreds, tens and ones, for 3rd graders."
+   },
+   {
+    "id": "_4unqPLi8ig",
+    "title": "Hundreds, Tens and Ones",
+    "channel": "Maths with Mrs B.",
+    "mins": 3,
+    "why": "Place value of 3-digit numbers."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value And Rounding worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/place-value-and-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable place value sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|3|10": {
+  "videos": [
+   {
+    "id": "LU4Duyexa1o",
+    "title": "Informal Units of Measurement",
+    "channel": "Learn and Play Online!",
+    "mins": 3,
+    "why": "Measuring with informal units, with a free worksheet."
+   },
+   {
+    "id": "sbr9uMxh538",
+    "title": "Hand Span, Foot Span and Cubit",
+    "channel": "FEFDY Prime",
+    "mins": 5,
+    "why": "Measuring with hand spans, foot spans and cubits."
+   },
+   {
+    "id": "2wUsdsae0ro",
+    "title": "Measuring!",
+    "channel": "Scratch Garden",
+    "mins": 8,
+    "why": "Measuring with everyday units."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|3|11": {
+  "videos": [
+   {
+    "id": "XOvxggo3Re8",
+    "title": "Capacity (ml and l)",
+    "channel": "FuseSchool Kids",
+    "mins": 6,
+    "why": "Millilitres and litres, and comparing capacity."
+   },
+   {
+    "id": "Twln-3S-uXc",
+    "title": "Measuring Capacity Made Easy",
+    "channel": "ANNAI Academy Online School",
+    "mins": 4,
+    "why": "Capacity of containers, for Class 3."
+   },
+   {
+    "id": "Yp0KftRMoec",
+    "title": "Which Holds More? Comparing Capacity",
+    "channel": "MagicalMathsMaster",
+    "mins": 3,
+    "why": "Comparing how much different containers hold."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|3|12": {
+  "videos": [
+   {
+    "id": "8_X680JiWDc",
+    "title": "3-Digit Subtraction with Regrouping",
+    "channel": "Underwater Math",
+    "mins": 3,
+    "why": "3-digit subtraction with regrouping, step by step."
+   },
+   {
+    "id": "1Al2Fc3wOIQ",
+    "title": "3-Digit Addition with Regrouping",
+    "channel": "Underwater Math",
+    "mins": 3,
+    "why": "3-digit addition with carrying."
+   },
+   {
+    "id": "_N3vMdjDYzA",
+    "title": "3-Digit Subtraction with Regrouping",
+    "channel": "Engage & Inspire with Mrs. Schneider",
+    "mins": 5,
+    "why": "Borrowing from hundreds to tens and tens to ones."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable addition sheets."
+   },
+   {
+    "title": "Subtraction worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable subtraction sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|3|13": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Telling Time worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/telling-time",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable time sheets."
+   },
+   {
+    "title": "Time",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zhk82hv",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on telling the time."
+   }
+  ]
+ },
+ "ncert|math|3|14": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on shapes."
+   }
+  ]
+ },
+ "ncert|math|4|1": {
+  "videos": [
+   {
+    "id": "eVDqk-39TZQ",
+    "title": "Faces, Edges and Vertices of Prisms and Pyramids",
+    "channel": "Tutoring Hour",
+    "mins": 5,
+    "why": "Faces, edges and vertices of prisms and pyramids."
+   },
+   {
+    "id": "OTJ8xakBcZM",
+    "title": "Prisms and Pyramids",
+    "channel": "TutWay",
+    "mins": 7,
+    "why": "Prisms and pyramids, for Grades 3 and 4."
+   },
+   {
+    "id": "6BtrWUft6Wo",
+    "title": "Faces, Edges, and Vertices",
+    "channel": "Math with Mr. J",
+    "mins": 5,
+    "why": "How to identify and count the parts of solid shapes."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on 2D and 3D shapes."
+   }
+  ]
+ },
+ "ncert|math|4|2": {
+  "videos": [
+   {
+    "id": "cpsE2UleptU",
+    "title": "Top View, Front View, Side View",
+    "channel": "CBSE Learning App",
+    "mins": 3,
+    "why": "Top, front and side views of objects, for Chapter 2."
+   },
+   {
+    "id": "6iUraH4kNfs",
+    "title": "Hide and Seek: Position and Direction",
+    "channel": "Brain Up Kids - Learn with Fun",
+    "mins": 13,
+    "why": "The NCERT Hide and Seek chapter, on position and direction."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable sheets on shapes and positions."
+   },
+   {
+    "title": "Shapes and movement",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zkpkywx",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on shapes and movement."
+   }
+  ]
+ },
+ "ncert|math|4|3": {
+  "videos": [
+   {
+    "id": "gkrUftmihAg",
+    "title": "Patterns Around Us",
+    "channel": "RABITA PATHSHALA",
+    "mins": 18,
+    "why": "The NCERT chapter on patterns in arrangements."
+   },
+   {
+    "id": "EtRANTPm8QU",
+    "title": "Patterns Around Us: Notes and Worksheet",
+    "channel": "Rekha's Knowledge Hub",
+    "mins": 18,
+    "why": "The chapter's patterns, with notes and a worksheet."
+   },
+   {
+    "id": "JfjWe-BaIDo",
+    "title": "Pattern Around Us",
+    "channel": "Agent Adda",
+    "mins": 5,
+    "why": "Patterns in arrangements, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Mental Multiplication worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/mental-multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable quick-multiplication sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on equal rows and groups."
+   }
+  ]
+ },
+ "ncert|math|4|4": {
+  "videos": [
+   {
+    "id": "JuTKESMTcNc",
+    "title": "Place Value: Grades 3 and 4",
+    "channel": "TutWay",
+    "mins": 6,
+    "why": "Place value for Grades 3 and 4."
+   },
+   {
+    "id": "1jVWFJWHtIU",
+    "title": "Place Value in 4-Digit Numbers",
+    "channel": "CENTURY Tech",
+    "mins": 5,
+    "why": "Place value of 4-digit numbers, step by step."
+   },
+   {
+    "id": "QS32l5WhSuY",
+    "title": "Place Values for Kids",
+    "channel": "Homeschool Pop",
+    "mins": 10,
+    "why": "Ones, tens, hundreds and thousands."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value Rounding worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/place-value-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable place value and rounding sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on counting and ordering numbers."
+   }
+  ]
+ },
+ "ncert|math|4|5": {
+  "videos": [
+   {
+    "id": "4VzN-7M_KnA",
+    "title": "Sharing and Measuring",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 8,
+    "why": "The NCERT chapter on halves, quarters and thirds."
+   },
+   {
+    "id": "akxO8eNSXJ8",
+    "title": "Fractions for Kids: Halves and Quarters",
+    "channel": "Learn and Play Online!",
+    "mins": 6,
+    "why": "Halves and quarters of a whole."
+   },
+   {
+    "id": "5arM5wpCNUo",
+    "title": "Fractions for Kids: Full Lesson",
+    "channel": "Homeschool Pop",
+    "mins": 11,
+    "why": "A full lesson on fractions as parts of a whole."
+   }
+  ],
+  "links": [
+   {
+    "title": "Fractions worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/fractions",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable fraction sheets."
+   },
+   {
+    "title": "Fractions",
+    "url": "https://www.bbc.co.uk/bitesize/topics/z3rbg82",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on fractions."
+   }
+  ]
+ },
+ "ncert|math|4|6": {
+  "videos": [
+   {
+    "id": "Lbu_ohRZRx0",
+    "title": "Using Meter and Centimeter",
+    "channel": "Teacher Lee YT",
+    "mins": 4,
+    "why": "Metres and centimetres."
+   },
+   {
+    "id": "i1sUWP80cmA",
+    "title": "Measurement: mm, cm, m and km",
+    "channel": "Learn and Play Online!",
+    "mins": 8,
+    "why": "Millimetres, centimetres, metres and kilometres."
+   },
+   {
+    "id": "RSc7JBRLNS8",
+    "title": "Length Measurements for Kids",
+    "channel": "Amazesphere Kids",
+    "mins": 5,
+    "why": "Measuring length in mm, cm, m and km."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|4|7": {
+  "videos": [
+   {
+    "id": "_YSAZo5hutw",
+    "title": "Convert Rupees into Paise",
+    "channel": "Learning Notebook",
+    "mins": 8,
+    "why": "Converting rupees into paise, from the NCERT money chapter."
+   },
+   {
+    "id": "eQop8HnDysk",
+    "title": "Money: Addition",
+    "channel": "Periwinkle",
+    "mins": 3,
+    "why": "Adding amounts of money."
+   },
+   {
+    "id": "EWSGjLn-LiE",
+    "title": "Money Chapter Explained: Rupees and Paise",
+    "channel": "Maths Fundamentals by PlanetSpark Class 4th to 8th",
+    "mins": 7,
+    "why": "Rupees and paise, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Decimals worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/decimals",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable decimal sheets. Rupees and paise are decimals."
+   },
+   {
+    "title": "Money",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zp8dmp3",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on coins, notes and shopping."
+   }
+  ]
+ },
+ "ncert|math|4|8": {
+  "videos": [
+   {
+    "id": "ss4TEbiro6s",
+    "title": "Grams, Kilograms and Tonnes",
+    "channel": "Learn and Play Online!",
+    "mins": 5,
+    "why": "Grams, kilograms and tonnes for kids."
+   },
+   {
+    "id": "XOvxggo3Re8",
+    "title": "Capacity (ml and l)",
+    "channel": "FuseSchool Kids",
+    "mins": 6,
+    "why": "Millilitres and litres."
+   },
+   {
+    "id": "JG9KEy1RlFo",
+    "title": "Measuring Mass: Grams and Kilograms",
+    "channel": "IQ Learning - Home Schooling",
+    "mins": 4,
+    "why": "Grams and kilograms, the Year 4 lesson."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|4|9": {
+  "videos": [
+   {
+    "id": "w-Zu57RY6ms",
+    "title": "Grouping Equally",
+    "channel": "MatholiaChannel",
+    "mins": 3,
+    "why": "Sharing into equal groups."
+   },
+   {
+    "id": "CFDCG1b4ahk",
+    "title": "Multiplication for Kids",
+    "channel": "Learn and Play Online!",
+    "mins": 5,
+    "why": "Multiplication as equal groups."
+   },
+   {
+    "id": "BsQo5SF-uLo",
+    "title": "Multiplying With a Number Line",
+    "channel": "Ramy Melhem",
+    "mins": 7,
+    "why": "Multiplying by counting in equal jumps on a number line."
+   }
+  ],
+  "links": [
+   {
+    "title": "Mental Multiplication worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/mental-multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable quick-multiplication sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on equal groups."
+   }
+  ]
+ },
+ "ncert|math|4|10": {
+  "videos": [
+   {
+    "id": "46Ey1WY3B48",
+    "title": "Carrying When Adding Large Numbers",
+    "channel": "Educational Math Videos",
+    "mins": 4,
+    "why": "Carrying when adding, with examples."
+   },
+   {
+    "id": "2RFqFvI6TyI",
+    "title": "Adding Large Numbers",
+    "channel": "Educational Math Videos",
+    "mins": 7,
+    "why": "Adding large numbers column by column."
+   },
+   {
+    "id": "D73V89OOu28",
+    "title": "Elephants, Tigers, and Leopards",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 5,
+    "why": "The NCERT chapter on addition."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable addition sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|4|11": {
+  "videos": [
+   {
+    "id": "_Xs56r9o3Tw",
+    "title": "Line of Symmetry",
+    "channel": "Periwinkle",
+    "mins": 3,
+    "why": "Lines of symmetry, explained."
+   },
+   {
+    "id": "QHq3CSoal0I",
+    "title": "Symmetry",
+    "channel": "mathantics",
+    "mins": 12,
+    "why": "Symmetry and lines of symmetry."
+   },
+   {
+    "id": "J_EdfhdIr5A",
+    "title": "Line of Symmetry, Mirror Images",
+    "channel": "Learning Notebook",
+    "mins": 7,
+    "why": "Lines of symmetry and mirror images."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on shapes."
+   }
+  ]
+ },
+ "ncert|math|4|12": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Time",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zhk82hv",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on telling the time."
+   }
+  ]
+ },
+ "ncert|math|4|13": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Mental Multiplication worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/mental-multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable quick-multiplication sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on multiplying and dividing."
+   }
+  ]
+ },
+ "ncert|math|4|14": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Data Graphing worksheets (Grade 4)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fourth-grade-4/data-graphing",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 4",
+    "what": "Printable graphing sheets to read and make charts."
+   },
+   {
+    "title": "Collecting data",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zg6tyrd",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on collecting and showing data."
+   }
+  ]
+ },
+ "ncert|math|5|1": {
+  "videos": [
+   {
+    "id": "YGECfQLd0yU",
+    "title": "Large Numbers, Place Value and Rounding",
+    "channel": "Little Lantern World",
+    "mins": 5,
+    "why": "Expanded form, place value and rounding."
+   },
+   {
+    "id": "0Bhl0MOSUso",
+    "title": "Large Numbers and Place Value",
+    "channel": "CBSE Learning App",
+    "mins": 8,
+    "why": "Place value of large numbers, the full chapter."
+   },
+   {
+    "id": "4_Suvx3EBCI",
+    "title": "We the Travellers I",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 5,
+    "why": "The NCERT chapter on large numbers."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value Rounding worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/place-value-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable place value and rounding sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on numbers and their order."
+   }
+  ]
+ },
+ "ncert|math|5|2": {
+  "videos": [
+   {
+    "id": "KNdUJQ_qd4U",
+    "title": "Comparing Fractions",
+    "channel": "mathantics",
+    "mins": 7,
+    "why": "Comparing fractions."
+   },
+   {
+    "id": "u_QTuWj107o",
+    "title": "Comparing Fractions",
+    "channel": "Math with Mr. J",
+    "mins": 8,
+    "why": "Comparing fractions, explained."
+   },
+   {
+    "id": "dBZ2QGZBH6M",
+    "title": "Equivalent Fractions",
+    "channel": "Math with Mr. J",
+    "mins": 6,
+    "why": "Equivalent fractions, explained."
+   }
+  ],
+  "links": [
+   {
+    "title": "Converting Fractions worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/converting-fractions",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable sheets converting and comparing fractions."
+   },
+   {
+    "title": "Fractions",
+    "url": "https://www.bbc.co.uk/bitesize/topics/z3rbg82",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on fractions."
+   }
+  ]
+ },
+ "ncert|math|5|3": {
+  "videos": [
+   {
+    "id": "p8nwiJoJfPU",
+    "title": "Whole, Half and Quarter Turns",
+    "channel": "The Learning Oasis",
+    "mins": 7,
+    "why": "Whole, half and quarter turns."
+   },
+   {
+    "id": "LSsv5lEvjuk",
+    "title": "Clockwise and Anticlockwise",
+    "channel": "Learn with fun",
+    "mins": 5,
+    "why": "Clockwise and anticlockwise directions."
+   },
+   {
+    "id": "JxYjvrtGeBA",
+    "title": "Turns: Part 1",
+    "channel": "MatholiaChannel",
+    "mins": 3,
+    "why": "Turns and how far they go around."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "Shapes and movement",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zkpkywx",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on shapes and how they move."
+   }
+  ]
+ },
+ "ncert|math|5|4": {
+  "videos": [
+   {
+    "id": "YFyOsvnr9ig",
+    "title": "Addition and Subtraction of Large Numbers",
+    "channel": "Professor Dave Explains",
+    "mins": 6,
+    "why": "Adding and subtracting large numbers."
+   },
+   {
+    "id": "186wdnoAYJc",
+    "title": "How to Add and Subtract Large Numbers",
+    "channel": "Math with Mr. J",
+    "mins": 10,
+    "why": "Addition and subtraction without a calculator."
+   },
+   {
+    "id": "rDA5TMlyQ4s",
+    "title": "5-Digit Addition with Regrouping",
+    "channel": "LampoFilm",
+    "mins": 3,
+    "why": "Five-digit addition with carrying."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition Subtraction worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/addition-subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable addition and subtraction sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on adding and subtracting."
+   }
+  ]
+ },
+ "ncert|math|5|5": {
+  "videos": [
+   {
+    "id": "kOJFSH_Bn9U",
+    "title": "Metric Units of Length",
+    "channel": "Math with Mr. J",
+    "mins": 6,
+    "why": "Converting mm, cm, m and km."
+   },
+   {
+    "id": "sFr7o9X-Iwc",
+    "title": "Centimetres, Metres, and Kilometres",
+    "channel": "Periwinkle",
+    "mins": 4,
+    "why": "Centimetres, metres and kilometres."
+   },
+   {
+    "id": "A0MEl6aLSaM",
+    "title": "Metric Units of Length",
+    "channel": "TutWay",
+    "mins": 10,
+    "why": "Length unit conversion, in detail."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|5|6": {
+  "videos": [
+   {
+    "id": "0IZyGB1qQmM",
+    "title": "Factors and Multiples",
+    "channel": "Periwinkle",
+    "mins": 7,
+    "why": "Factors and multiples, the number facts behind multiplication."
+   },
+   {
+    "id": "dp_DxsV3Xwg",
+    "title": "Multiples and Factors",
+    "channel": "DeltaStep",
+    "mins": 9,
+    "why": "Multiples and factors for CBSE and NCERT."
+   },
+   {
+    "id": "1qPfLkOEuYY",
+    "title": "Multiples vs. Factors",
+    "channel": "Math with Mr. J",
+    "mins": 5,
+    "why": "How multiples and factors differ."
+   }
+  ],
+  "links": [
+   {
+    "title": "Multiplication Division worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/multiplication-division",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable multiplication and division sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on multiplying and dividing."
+   }
+  ]
+ },
+ "ncert|math|5|7": {
+  "videos": [
+   {
+    "id": "TP4H-19Upx0",
+    "title": "Tessellations",
+    "channel": "Learning Notebook",
+    "mins": 6,
+    "why": "Tessellations, from the NCERT chapter."
+   },
+   {
+    "id": "ZXU28FhYY_M",
+    "title": "Tessellation",
+    "channel": "Periwinkle",
+    "mins": 4,
+    "why": "Shapes that fit together with no gaps."
+   },
+   {
+    "id": "Dh10SehfV0s",
+    "title": "Easy Paper Mat DIY",
+    "channel": "Crafty Minds",
+    "mins": 7,
+    "why": "Weaving paper into a pattern, as a craft."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on 2D shapes."
+   }
+  ]
+ },
+ "ncert|math|5|8": {
+  "videos": [
+   {
+    "id": "rEb_P8ZGxd4",
+    "title": "Reading Different Weighing Scales",
+    "channel": "Kev Maher",
+    "mins": 12,
+    "why": "Reading different weighing scales."
+   },
+   {
+    "id": "ss4TEbiro6s",
+    "title": "Grams, Kilograms and Tonnes",
+    "channel": "Learn and Play Online!",
+    "mins": 5,
+    "why": "Grams, kilograms and tonnes for kids."
+   },
+   {
+    "id": "8GtzHOliACo",
+    "title": "Measurement of Weight: Kilograms and Grams",
+    "channel": "Jayakumar Digital Maths",
+    "mins": 10,
+    "why": "Kilograms and grams, for Class 5."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|5|9": {
+  "videos": [
+   {
+    "id": "HJ88DNbHJ-c",
+    "title": "Coconut Farm: Division Part 1",
+    "channel": "LERNIRO",
+    "mins": 5,
+    "why": "Division as sharing and grouping, from the NCERT chapter."
+   },
+   {
+    "id": "P5ESdhtgGZM",
+    "title": "Parts of a Division Problem",
+    "channel": "Math with Mr. J",
+    "mins": 3,
+    "why": "Dividend, divisor, quotient and remainder."
+   },
+   {
+    "id": "fc2zif8oKt8",
+    "title": "Division and Multiplication",
+    "channel": "MightyOwl",
+    "mins": 5,
+    "why": "How division and multiplication are linked."
+   }
+  ],
+  "links": [
+   {
+    "title": "Multiplication Division worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/multiplication-division",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable multiplication and division sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on multiplying and dividing."
+   }
+  ]
+ },
+ "ncert|math|5|10": {
+  "videos": [
+   {
+    "id": "KVem0i8qOek",
+    "title": "Lines of Symmetry of 2D Shapes",
+    "channel": "Minity Maths",
+    "mins": 4,
+    "why": "Lines of symmetry in 2D shapes."
+   },
+   {
+    "id": "dAqDwuHOi4g",
+    "title": "Intro to Symmetry",
+    "channel": "Math with Mr. J",
+    "mins": 4,
+    "why": "What symmetry is, and lines of symmetry."
+   },
+   {
+    "id": "-0wDI6xM3zw",
+    "title": "Reflection and Rotational Symmetry",
+    "channel": "Periwinkle",
+    "mins": 5,
+    "why": "Reflection and rotational symmetry in 2D shapes."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on shapes."
+   }
+  ]
+ },
+ "ncert|math|5|11": {
+  "videos": [
+   {
+    "id": "fDdlSFLWmjk",
+    "title": "Perimeter and Area: Part 1",
+    "channel": "LERNIRO",
+    "mins": 5,
+    "why": "Perimeter and area, from the NCERT chapter."
+   },
+   {
+    "id": "Hbulm09zZXE",
+    "title": "Grandmother's Quilt Explained",
+    "channel": "Krishna Gurukul Academy",
+    "mins": 6,
+    "why": "Area and perimeter of the quilt pieces."
+   },
+   {
+    "id": "wCYctr0C1Ck",
+    "title": "Area and Perimeter of a Rectangle",
+    "channel": "Planetskool",
+    "mins": 10,
+    "why": "Area and perimeter of a rectangle."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on measuring."
+   }
+  ]
+ },
+ "ncert|math|5|12": {
+  "videos": [
+   {
+    "id": "q1o31jnrWuY",
+    "title": "Racing Seconds",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 7,
+    "why": "The NCERT chapter on seconds, minutes and hours."
+   },
+   {
+    "id": "Lj4YxVZWLVU",
+    "title": "The 24-Hour Clock",
+    "channel": "Periwinkle",
+    "mins": 9,
+    "why": "Reading the 24-hour clock."
+   },
+   {
+    "id": "ULR9LWiaKRQ",
+    "title": "Seconds, Minutes and Hours",
+    "channel": "Homeschool Pop",
+    "mins": 11,
+    "why": "Seconds, minutes and hours for kids."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable measuring sheets."
+   },
+   {
+    "title": "Time",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zhk82hv",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on telling the time."
+   }
+  ]
+ },
+ "ncert|math|5|13": {
+  "videos": [
+   {
+    "id": "PrSf78pnTyE",
+    "title": "How to Find Multiples and Factors",
+    "channel": "Cognito",
+    "mins": 6,
+    "why": "Finding multiples and factors."
+   },
+   {
+    "id": "N_S_wrN8ue8",
+    "title": "Factors vs. Multiples",
+    "channel": "Math with Mr. J",
+    "mins": 10,
+    "why": "Common factors, GCF and LCM."
+   },
+   {
+    "id": "L7Hm7eAwS70",
+    "title": "Factors and Multiples Made Easy",
+    "channel": "Bhanzu",
+    "mins": 4,
+    "why": "Factors and multiples, made easy."
+   }
+  ],
+  "links": [
+   {
+    "title": "Factoring worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/factoring",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable factoring sheets."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on multiplying and dividing."
+   }
+  ]
+ },
+ "ncert|math|5|14": {
+  "videos": [
+   {
+    "id": "PgL8SWQB6O4",
+    "title": "Maps and Locations",
+    "channel": "EduRev Class 1 to Class 5",
+    "mins": 5,
+    "why": "The NCERT chapter on compass directions."
+   },
+   {
+    "id": "mtsx8V3mE8o",
+    "title": "Maps and Directions",
+    "channel": "learning junction",
+    "mins": 4,
+    "why": "Types of maps and the compass directions."
+   },
+   {
+    "id": "hUgsUgLQDYk",
+    "title": "How to Find Your Way",
+    "channel": "Smile and Learn - English",
+    "mins": 6,
+    "why": "Compass directions, maps and the sun."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable shape sheets."
+   },
+   {
+    "title": "Shapes and movement",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zkpkywx",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons and games on shapes and how they move."
+   }
+  ]
+ },
+ "ncert|math|5|15": {
+  "videos": [
+   {
+    "id": "V4vijfX-3u0",
+    "title": "Pictographs: Scaled Pictographs",
+    "channel": "Tutoring Hour",
+    "mins": 7,
+    "why": "Reading and drawing pictographs with a scale."
+   },
+   {
+    "id": "RQsHOeoz57s",
+    "title": "Data Representation: Pictograph",
+    "channel": "Periwinkle",
+    "mins": 5,
+    "why": "Reading and making pictographs."
+   },
+   {
+    "id": "vVdY36jjmXI",
+    "title": "Pictographs (with Activity)",
+    "channel": "Bahay- Aralan",
+    "mins": 8,
+    "why": "Pictographs, with an activity."
+   }
+  ],
+  "links": [
+   {
+    "title": "Data Graphing worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/data-graphing",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Printable graphing sheets to read and make charts."
+   },
+   {
+    "title": "Collecting data",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zg6tyrd",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Lessons, games and quizzes on collecting and showing data."
+   }
+  ]
+ }
+}

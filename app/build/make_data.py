@@ -59,10 +59,15 @@ NIOS_MATH_A = ["Reading, Understanding, Forming and Writing Numbers", "Addition 
 NIOS_MATH_B = ["Numbers", "Addition, Subtraction, Multiplication and Division", "Fractions", "Decimals", "Perimeter, Area and Volume", "Geometry", "Data Handling"]
 for lvl, bk, L in ((3, "Mathematics (A 103) · Level A", NIOS_MATH_A), (5, "Mathematics (B 103) · Level B", NIOS_MATH_B)):
     for i, t in enumerate(L, 1): add(k=f"nios|math|{lvl}|{i}", board="nios", subj="math", level=lvl, book=bk, n=str(i), title=t, dk=[], c={"covers": t.lower()})
+# more to use with a chapter: videos on the same topic (not made for the exact book) and worksheets, games and activities from other sites
+RES = {}
+for rf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "resources_*.json"))): RES.update(json.load(open(rf)))
 for it in items:  # attach chapter packs and videos
     pk = it["k"].replace("cam|", "cambridge|", 1)
     if pk in PACKS: it["c"] = {**(it.get("c") or {}), "p": PACKS[pk]}
     if VIDS.get(pk): it["c"] = {**(it.get("c") or {}), "vids": VIDS[pk]}
+    r = RES.get(pk) or {}
+    if r.get("videos"): it["c"] = {**(it.get("c") or {}), "tvids": r["videos"]}
 
 # what each chapter covers, from the board syllabus files (app/content/boards)
 BOARD_SUBJ = {"math": "maths", "eng": "english", "hin": "hindi"}
