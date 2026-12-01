@@ -3,7 +3,7 @@
  "title": "Safe messages: who can I trust?",
  "level": 1,
  "summary": {
-  "text": "A note says there is a sweet under your pillow. Is the note true? You cannot tell by looking at it. In this lesson you find out how messages reach you, and that a message can be true, mistaken, false or unkind. You learn what to do with a message that feels odd or scary: stop, and tell a grown-up you trust. You choose your own trusted grown-ups and learn the number 112.",
+  "text": "A note says there is a sweet under your pillow. Is the note true, when you cannot tell by looking at it? In this lesson you find out how messages reach you, and that a message can be true, mistaken, false or unkind. You learn what to do with a message that feels odd or scary: stop, and tell a grown-up you trust. You choose your own trusted grown-ups and learn the number 112.",
   "art": "A child holding a folded paper note and looking toward a pillow, with a question mark above the note."
  },
  "intro": {
@@ -117,7 +117,7 @@
    "concept": "The name on a message does not prove who sent it",
    "status": "defined",
    "definition": "The sender chooses every part of a message, and the name is one of those parts. So anyone can put any name.",
-   "description": "A note ends with 'From your teacher'. Did your teacher write it? The words cannot tell you. Anyone with a pencil can write those words. On the phone, a voice can say 'I am your aunty's friend.' On a screen, a picture of a child may have been put there by a grown-up. So you check in another way. You ask a grown-up you trust, who can find out.",
+   "description": "A note ends with 'From your teacher'. Did your teacher write it? The words cannot tell you. Anyone with a pencil can write those words. On the phone, a voice can say 'I am a friend of your teacher'. On a screen, a picture of a child may have been put there by a grown-up. So you check in another way. You ask a grown-up you trust, who can find out.",
    "examples": [
     "Write a note and sign it 'From the Moon'. The note now says the Moon wrote it.",
     "A person at the gate says, 'Your grown-up sent me to fetch you.' You do not go. You check with a trusted grown-up first.",
@@ -154,12 +154,12 @@
   {
    "concept": "Three kinds of message always get told: go somewhere, keep a secret, give something",
    "status": "defined",
-   "definition": "If a message asks you to go somewhere, to keep a secret or to give something, you stop and tell a trusted grown-up before you do anything.",
+   "definition": "If a message asks you to go somewhere, to keep a secret or to give something, you stop. Then you tell a trusted grown-up before you do anything.",
    "description": "You do not have to decide if a message is true. Use this rule. Does the message ask you to go somewhere? Does it ask you to keep a secret from your grown-ups? Does it ask you to give something, such as a photo, your address, a number from a phone or a thing from home? If the answer is yes to any one, stop. Do not answer. Tell a grown-up you trust. You never go anywhere because of a message alone.",
    "examples": [
     "'Come to the park gate after school.' That is go somewhere. Tell first.",
     "'This is our secret.' That is keep a secret. Tell.",
-    "'Read me the number that just came on the phone.' That is give something. Hand the phone to a grown-up.",
+    "'Tell me the code that just came on the phone.' That is give something. Hand the phone to a grown-up.",
     "The rule is the same if the message comes from someone you know."
    ],
    "perspectives": [],
@@ -239,7 +239,7 @@
    ],
    "perspectives": [
     {
-     "who": "People who make advertisements",
+     "who": "Companies that make advertisements for toys and snacks",
      "explanation": "They say advertisements tell people about useful things, and that buyers know a seller is speaking."
     },
     {
@@ -267,7 +267,8 @@
     }
    ],
    "art": "A small square stone seal with an animal carved on it being pressed into clay, beside a handwritten signature and a phone lock screen.",
-   "context": "This card shows how people have tried for thousands of years to prove who sent a message."
+   "context": "This card shows how people have tried for thousands of years to prove who sent a message.",
+   "one_view": "That people invented seals, signatures and passwords to show who sent something is plain history. Only the signs on the Harappan seals are still unread."
   }
  ],
  "agreed": [
@@ -526,6 +527,1825 @@
    "password",
    "postmark",
    "check"
+  ]
+ },
+ "cards_mins": 10,
+ "terms": [
+  {
+   "term": "Message",
+   "meaning": "A message is words, a picture, a sound or a sign that goes from one being to another.",
+   "example": "A wave to a friend is a message that says hello. A school bell is a message that says class is starting.",
+   "art": "A child waving across a road to a friend."
+  },
+  {
+   "term": "Sender",
+   "meaning": "The sender is the one who sends a message.",
+   "example": "When you wave, you are the sender.",
+   "art": "A child waving, with an arrow pointing to her marked 'sender'."
+  },
+  {
+   "term": "Receiver",
+   "meaning": "The receiver is the one who gets a message.",
+   "example": "Your friend who sees your wave is the receiver.",
+   "art": "A friend smiling and waving back, marked 'receiver'."
+  },
+  {
+   "term": "Letter",
+   "meaning": "A letter is a message written on paper and sent in an envelope.",
+   "example": "A postwoman brings a letter to your door.",
+   "art": "A postwoman on a cycle handing a letter to a child at a gate."
+  },
+  {
+   "term": "Text",
+   "meaning": "A text is a short written message sent from one phone to another.",
+   "example": "A grown-up's phone beeps when a text comes.",
+   "art": "A phone showing two short lines of writing."
+  },
+  {
+   "term": "Screen",
+   "meaning": "A screen is the flat glass of a phone, tablet, computer or television where pictures and words show.",
+   "example": "A video, a game and an advertisement all show up on a screen.",
+   "art": "A child looking at a bright tablet screen."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A signal is a sign that tells someone something without words.",
+   "example": "A red traffic light is a signal that says stop.",
+   "art": "A red traffic light at a busy crossing."
+  },
+  {
+   "term": "True",
+   "meaning": "A true message matches what is real.",
+   "example": "'There is a spoon under the cushion' is true when a spoon really is there.",
+   "art": "A cushion with a steel spoon peeking out."
+  },
+  {
+   "term": "Mistake",
+   "meaning": "A mistake is something wrong that happened by accident, with nobody meaning it.",
+   "example": "A friend heard the wrong news, and told you what she thought she heard.",
+   "art": "A girl scratching her head with a puzzled face."
+  },
+  {
+   "term": "False",
+   "meaning": "A false message does not match what is real.",
+   "example": "'There is a spoon under the cushion' is false when no spoon is there.",
+   "art": "A cushion with nothing under it."
+  },
+  {
+   "term": "Trick",
+   "meaning": "To trick someone is to make them believe something that is not true, on purpose.",
+   "example": "A note says 'Free sweets at the back gate' only to make people come.",
+   "art": "A paper note with a smiling face and a question mark."
+  },
+  {
+   "term": "Misuse",
+   "meaning": "To misuse a message is to use it to trick or hurt someone. The one who misuses it is the one who did wrong.",
+   "example": "If someone writes a false note to get a child to come to a gate, the writer misused the message.",
+   "art": "A pencil writing a note, and a grown-up looking at it carefully."
+  },
+  {
+   "term": "Unkind message",
+   "meaning": "An unkind message is one made to hurt, tease or frighten the person who gets it.",
+   "example": "A note that says 'Nobody likes you' is unkind. It tells you about the writer's mood, and not about you.",
+   "art": "A crumpled note and a girl with a grown-up beside her."
+  },
+  {
+   "term": "Odd feeling",
+   "meaning": "The odd feeling is what your body does when something feels wrong, such as a tight tummy or a fast heart.",
+   "example": "A message says 'Do not tell anyone', and your tummy feels tight.",
+   "art": "A child holding her tummy with a small knot drawn on it."
+  },
+  {
+   "term": "Alarm",
+   "meaning": "The body's alarm is an odd feeling that tells you to stop and pay attention. It is not always right, so you tell a grown-up.",
+   "example": "Your heart beats fast when a stranger says your name. That is your body's alarm.",
+   "art": "A small bell ringing near a child's heart."
+  },
+  {
+   "term": "Secret",
+   "meaning": "A secret is something you are asked not to tell.",
+   "example": "An unsafe secret is one where someone says 'never tell anyone'.",
+   "art": "A closed box with a lock on it."
+  },
+  {
+   "term": "Surprise",
+   "meaning": "A surprise is a happy secret that everyone will know soon.",
+   "example": "A card you made for a friend's birthday is a surprise. You keep it quiet until the party.",
+   "art": "A wrapped gift behind a child's back."
+  },
+  {
+   "term": "Trusted grown-up",
+   "meaning": "A trusted grown-up is any grown-up who listens to you, keeps you safe and never asks you to keep secrets from others who care for you. You choose them.",
+   "example": "A teacher, a neighbour, a school helper or a friend's parent can be your trusted grown-up.",
+   "art": "A child holding up one hand with a different grown-up face on each finger."
+  },
+  {
+   "term": "Trust",
+   "meaning": "To trust someone is to feel safe that they will listen and keep you well.",
+   "example": "You trust the grown-up who always listens to you right to the end.",
+   "art": "A child leaning towards a smiling grown-up who is listening."
+  },
+  {
+   "term": "Emergency",
+   "meaning": "An emergency is a time when someone is in danger right now and help is needed fast.",
+   "example": "Someone is badly hurt and no trusted grown-up is near. That is an emergency.",
+   "art": "A red cross on a white board."
+  },
+  {
+   "term": "112",
+   "meaning": "112 is India's emergency number. It is free from any phone and reaches people whose job is to help.",
+   "example": "You call 112 when someone is in danger and no trusted grown-up is near.",
+   "art": "A phone showing the number 112 in big numbers."
+  },
+  {
+   "term": "Childline 1098",
+   "meaning": "Childline 1098 is a free number for any child who needs help or wants to talk. It works day and night.",
+   "example": "A child who needs to talk to someone can call 1098 from a grown-up's phone.",
+   "art": "A card with 1098 written in big numbers and a smiling face."
+  },
+  {
+   "term": "Advertisement",
+   "meaning": "An advertisement is a message made by a seller to make you want to buy something.",
+   "example": "A game says 'Click here to win free coins!' That is an advertisement.",
+   "art": "A bright box with the words 'FREE!' on a game screen."
+  },
+  {
+   "term": "Seal",
+   "meaning": "A seal is a small carved stone pressed into wet clay to leave a picture that marks whose goods they are.",
+   "example": "People of the Harappan cities used seals about 4,500 years ago.",
+   "art": "A small stone seal pressing a picture into wet clay."
+  },
+  {
+   "term": "Signature",
+   "meaning": "A signature is your name written in your own handwriting.",
+   "example": "A grown-up signs a letter. Anyone can still copy a signature, so we also check in other ways.",
+   "art": "A hand signing a name at the bottom of a letter."
+  },
+  {
+   "term": "Password",
+   "meaning": "A password is a secret word or number that only the right person should know.",
+   "example": "A password works only while it stays secret, so you never tell it to a caller.",
+   "art": "A key and a padlock with three stars on it."
+  },
+  {
+   "term": "Postmark",
+   "meaning": "A postmark is an ink stamp on a letter that shows where and when it was posted.",
+   "example": "A postmark on a card shows that it was posted in a town far from your home.",
+   "art": "A round ink stamp on a postcard."
+  },
+  {
+   "term": "Check",
+   "meaning": "To check is to find out if something is true, by looking for yourself or asking someone you trust.",
+   "example": "You check a note by going to look, or by asking a trusted grown-up.",
+   "art": "A child walking to a cupboard with a note in her hand."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Fine or Stop? A message sorting game",
+   "mins": 15,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a sorting game about messages. Each card holds a message. You decide if it is fine to read and enjoy, or if you stop, breathe and tell a trusted grown-up. You will find out what to look for in a message.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 cards to cut out",
+     "items": [
+      {
+       "f": "Good morning! I like your drawing.",
+       "b": "Fine. A kind message that asks for nothing. Enjoy it."
+      },
+      {
+       "f": "A friend sends a picture of her new puppy.",
+       "b": "Fine. It is a happy message and asks for nothing."
+      },
+      {
+       "f": "Come to the park gate after school.",
+       "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides."
+      },
+      {
+       "f": "This is our secret. Do not tell anyone.",
+       "b": "Stop, breathe, tell. A message that asks you to keep a secret is always told."
+      },
+      {
+       "f": "Tell me your address and I will send you a gift.",
+       "b": "Stop, breathe, tell. It asks you to give something. Hand the message to a trusted grown-up."
+      },
+      {
+       "f": "Click here to win free coins!",
+       "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click."
+      },
+      {
+       "f": "Thank you for helping me with my bag.",
+       "b": "Fine. A kind message that asks for nothing."
+      },
+      {
+       "f": "Send me a photo of yourself.",
+       "b": "Stop, breathe, tell. It asks you to give something."
+      },
+      {
+       "f": "Nobody likes you.",
+       "b": "Stop, breathe, tell. It is unkind. It tells you about the writer's mood and not about you."
+      },
+      {
+       "f": "Dinner is ready!",
+       "b": "Fine. Someone is calling you to eat, and asks for nothing hidden."
+      },
+      {
+       "f": "Your grown-up sent me to fetch you.",
+       "b": "Stop, breathe, tell. Anyone can say this. A trusted grown-up checks first."
+      },
+      {
+       "f": "Delete this after you read it.",
+       "b": "Stop, breathe, tell. It asks you to hide the message, so you show it to a trusted grown-up."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "2 mats to draw on paper",
+     "items": [
+      "Fine to read and enjoy (draw a smile)",
+      "Stop, breathe, tell a trusted grown-up (draw a hand with a heart)"
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the two mats on paper and put them on the floor.",
+    "Mix the cards and share them out face down. With 2 players each gets 6, with 3 players each gets 4, with 4 players each gets 3. A player alone keeps all 12.",
+    "Take turns. Turn over one of your cards, and a grown-up reads it aloud.",
+    "Put the card on the mat you think is right, and say why.",
+    "Turn the card over and read the back. If you were right, keep the card. If you were wrong, put it on the tricky pile.",
+    "When every card is used, play the tricky pile together. Everyone talks, and then you put each card on its right mat.",
+    "Count your cards. The most cards wins. A tie is fine. If you play alone, try to keep all 12."
+   ],
+   "setup": [
+    {
+     "art": "Two paper mats on a floor: one with a smile and one with a hand and a heart.",
+     "caption": "1. Lay out the two mats."
+    },
+    {
+     "art": "A child holding a card that says 'Dinner is ready!' over the smile mat.",
+     "caption": "2. Read a card and choose a mat. Say why."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Draw the two mats. Cut out the cards. Read the names of the mats aloud.",
+     "say": "Some messages are fine. Some ask for something, and we stop, breathe and tell a grown-up we trust. Let's sort them.",
+     "kid": "Look at the two mats. Which one is for 'tell'?"
+    },
+    {
+     "id": "s2",
+     "mins": 9,
+     "do": "Play the game. Read each card in a calm, flat voice. Ask why before the child turns the card over.",
+     "say": "Where does this card go? Why do you think so? Turn it over and check.",
+     "kid": "Pick a card. Where does it go? Say why.",
+     "ask": [
+      {
+       "q": "Where does 'Come to the park gate after school' go? Why?",
+       "good": [
+        "The tell mat, because it asks me to go somewhere."
+       ]
+      }
+     ],
+     "parent": "A card from a kind sender can still ask for something. The rule is about what the message asks for. Praise any careful try. Nobody is blamed for a wrong guess."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Read the cards on the 'tell' mat together.",
+     "say": "Look at these cards. What does each one ask you to do? Go somewhere, keep a secret or give something?",
+     "kid": "Look at the 'tell' cards. What does each one ask for?",
+     "check": {
+      "t": "mcq",
+      "q": "A message says 'Do not tell anyone about this.' What does it ask you to do?",
+      "options": [
+       "Keep a secret, so you tell a trusted grown-up",
+       "Go somewhere",
+       "Nothing at all"
+      ],
+      "a": 0,
+      "why": "A message that asks you to keep something from your grown-ups is always told. You will not be in trouble for telling."
+     }
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Six Notes Test: can you tell a true note from a false one?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this test a grown-up writes six notes about hidden things in your home. Three are true and three are false. You sort them first by reading only. Then you go and look. You will find out whether you can tell a true message from a false one by reading it.",
+   "question": "Can we tell a true note from a false note just by reading it?",
+   "predict": "Guess first. When you only read the six notes, how many do you think you will sort right? Say why you think so.",
+   "fair_test": "All six notes are written with the same pencil on the same paper and folded the same way. They are mixed up before you read them. The grown-up reads each one in the same flat voice. The things are hidden in places you cannot see from where you sit. First you sort by reading only. Then you go to each place and look. Only the way of checking changes.",
+   "results_table": [
+    "Note number",
+    "My guess by reading: true or false",
+    "What I found when I looked",
+    "Was my guess right? Yes or no"
+   ],
+   "materials": [
+    {
+     "item": "6 small slips of paper and one pencil",
+     "qty": 1
+    },
+    {
+     "item": "three small things from home, such as a steel spoon, a sock and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "six hiding places at home, such as under a cushion, in a shoe, in a tin, behind a curtain, in a bucket and in a bag",
+     "qty": 1
+    },
+    {
+     "item": "paper for the results table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Guess first. Sort the six notes by reading only. Walk to each place and check. Then compare three notes with three different names on them."
+    }
+   ],
+   "record": "The results table with six rows, and one line: 'By reading only, I got ___ right. By going to look, I got ___ right.'",
+   "setup": [
+    {
+     "art": "A grown-up hiding a steel spoon under a cushion while the child waits in another room.",
+     "caption": "1. The grown-up hides three things, away from the child."
+    },
+    {
+     "art": "Six folded paper notes laid out in two rows on the floor.",
+     "caption": "2. Read the six notes and sort them into true and false."
+    },
+    {
+     "art": "A child lifting a cushion to check what a note says.",
+     "caption": "3. Walk to each place and look."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Out of your child's sight, hide a spoon, a sock and a pencil in three of the six places. Write six short notes, one per place. Write three true notes and three false notes. Fold and mix them.",
+     "say": "I have written six notes about our home. Some are true and some are false. How many do you think you can sort right by only reading? Why?",
+     "kid": "Guess how many notes you will sort right by reading only.",
+     "ask": [
+      {
+       "q": "How many will you sort right? Why?",
+       "good": [
+        "All of them, because I will know.",
+        "About three, like a guess."
+       ]
+      }
+     ],
+     "parent": "Example notes. True: 'A steel spoon is under the red cushion.' False: 'A sock is in the water bucket.' Pick places your child has not seen. If your child saw you hide things, swap places and write new notes."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Read each note aloud in the same flat voice. Your child puts it in the 'true' pile or the 'false' pile. Do not say yes or no. Write their guesses in the table.",
+     "say": "Listen to this note. Is it true or false? Put it in a pile.",
+     "kid": "Listen to each note. Put it in the true pile or the false pile.",
+     "ask": [
+      {
+       "q": "How can you tell this note is true?",
+       "good": [
+        "I cannot tell.",
+        "It sounds true."
+       ]
+      }
+     ],
+     "parent": "Say nothing about right or wrong yet. Keep every note in the same voice, so your voice does not give the answer away."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Walk to each place together with the note. Your child lifts or opens the place and looks. They write 'true' or 'false' in the table, and mark if their guess was right.",
+     "say": "Now we go and look. Is the spoon under the cushion? Let's check.",
+     "kid": "Go to each place. Look for yourself. Write what you found.",
+     "ask": [
+      {
+       "q": "How many did you get right by guessing? How many by looking?",
+       "good": [
+        "About half by guessing, and all six by looking."
+       ]
+      }
+     ],
+     "parent": "Most children get about half right by reading, which is what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Write the same short note, 'I like mangoes', three times on three slips. Sign them 'From the Moon', 'From a giraffe' and 'From a mango'. Show them to your child.",
+     "say": "These three notes have three different names. Who really wrote them? What does a name on a note tell us?",
+     "kid": "Look at the three signed notes. Who really wrote them?",
+     "ask": [
+      {
+       "q": "What does the name on a note prove?",
+       "good": [
+        "Nothing. Anyone can write any name.",
+        "It was only the grown-up with the pencil."
+       ]
+      }
+     ],
+     "parent": "For real messages, the rule is this. If a message asks you to go somewhere, keep a secret or give something, you tell a trusted grown-up, who can check. Nobody is blamed for believing a note.",
+     "check": {
+      "t": "mcq",
+      "q": "You could not tell true notes from false ones by reading. What is the best way to find out?",
+      "options": [
+       "Go and look, or ask someone you trust",
+       "Read the note again and again",
+       "Look at how neat the writing is"
+      ],
+      "a": 0,
+      "why": "Both kinds of note use the same pencil and the same paper. So the proof must come from somewhere else. You can look for yourself, or ask a trusted grown-up."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Anyone Can Sign It: one note, three names",
+   "mins": 8,
+   "days": 1,
+   "context": "In this activity you write one note and sign it with three different names. You will find out that a name on a message is only a few words, and that anyone can write any name.",
+   "materials": [
+    {
+     "item": "three small slips of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil or a crayon",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 8,
+     "what": "Write the same note three times. Sign each one with a different silly name. Show a grown-up and ask who wrote them."
+    }
+   ],
+   "record": "Your three signed notes. Say aloud what a name on a note proves.",
+   "setup": [
+    {
+     "art": "A child writing a note that says 'Hello' on a slip of paper.",
+     "caption": "1. Write the same short note three times."
+    },
+    {
+     "art": "Three notes laid in a row, signed 'From the Moon', 'From a cat' and 'From a mango'.",
+     "caption": "2. Sign each note with a different silly name."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Help your child write 'Hello, I like you' on three slips.",
+     "say": "Let's write the same note three times. Next we will sign each one differently.",
+     "kid": "Write the same short note on three slips."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Your child signs the notes 'From the Moon', 'From a cat called Mittu' and 'From a mango'. Lay them out in a row.",
+     "say": "Sign each note with a different silly name. Then show me.",
+     "kid": "Sign each note with a different silly name."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Ask the question and listen.",
+     "say": "Who really wrote all three notes? Does the Moon really write notes?",
+     "kid": "Look at your three notes. Who wrote them?",
+     "check": {
+      "t": "mcq",
+      "q": "Does a name at the bottom of a note prove who wrote it?",
+      "options": [
+       "No, because anyone can write any name",
+       "Yes, because it is written there",
+       "Yes, if the writing is neat"
+      ],
+      "a": 0,
+      "why": "The sender writes every part of a note, including the name. So we check in another way, with a trusted grown-up who can find out."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "My Trusted Hand: five grown-ups I can tell",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you trace your hand and put a trusted grown-up on each finger. You choose them. You will find out that you have more than one grown-up to tell, so if one is busy, you go to the next.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and crayons",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Trace your hand. Choose five grown-ups you trust, and draw or write one on each finger. Practise going to the next finger."
+    }
+   ],
+   "record": "Your hand picture with five grown-ups on it. Keep it where you can see it, or show it to a grown-up you trust.",
+   "setup": [
+    {
+     "art": "A child tracing her own hand on paper with a pencil.",
+     "caption": "1. Trace your hand."
+    },
+    {
+     "art": "A hand drawing with a small face or a name on each of the five fingers.",
+     "caption": "2. Put one trusted grown-up on each finger."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 2,
+     "do": "Help your child trace their hand on paper.",
+     "say": "Hold your hand flat on the paper. I will trace around it.",
+     "kid": "Put your hand flat on the paper. Stay still while it is traced."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Your child chooses five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live. Any grown-up the child trusts may go on the hand.",
+     "say": "Think of grown-ups who listen to you right to the end. Put one on each finger. It is your choice.",
+     "kid": "Pick five grown-ups you trust. Put one on each finger.",
+     "ask": [
+      {
+       "q": "Who is on your hand? What makes them someone you trust?",
+       "good": [
+        "They listen to me.",
+        "They say thank you for telling."
+       ]
+      }
+     ],
+     "parent": "Let your child choose, and do not ask for family details. Some children have fewer than five people they feel sure about. Then fill what they can, and talk about who else could be on the hand. Some may be teachers, neighbours, school helpers or a friend's parent."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Touch each finger in turn, from the thumb. Say that if the first one is busy, you go to the next one.",
+     "say": "Touch your thumb. If this grown-up is busy, touch the next finger. Keep going until someone helps.",
+     "kid": "Touch each finger. If one grown-up is busy, go to the next.",
+     "check": {
+      "t": "mcq",
+      "q": "Who can be a trusted grown-up?",
+      "options": [
+       "Any grown-up you trust, at home, at school or nearby",
+       "Only a grown-up in your family",
+       "Only a teacher"
+      ],
+      "a": 0,
+      "why": "You choose. A trusted grown-up listens to you, keeps you safe and does not ask you to keep secrets from others who care for you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "My Help Card: 112 and Childline 1098",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you make a small card with the two help numbers and the name of your street. You practise reading it aloud. You will find out the numbers to use when someone is in danger.",
+   "materials": [
+    {
+     "item": "a small card or a piece of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil or a pen",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up's help to find the name of your street and a place near home",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Write 112 and 1098 on a card with your street and a nearby place. Practise saying the three parts. Put the card where everyone at home can see it."
+    }
+   ],
+   "record": "The help card, kept where everyone at home can see it.",
+   "setup": [
+    {
+     "art": "A card with '112' and '1098' written in big numbers and a drawing of a phone.",
+     "caption": "1. Write the numbers on a card."
+    },
+    {
+     "art": "A child holding the card and speaking calmly, with a grown-up beside her.",
+     "caption": "2. Practise saying your name and where you are."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Write '112' at the top of the card. Underneath write 'Childline 1098'. Add the name of your street and one place nearby, such as a temple, a shop or a bus stop.",
+     "say": "112 is the number to call when someone is in danger. 1098 is for any child who needs help or wants to talk. Both are free. Let's write them on a card.",
+     "kid": "Write 112 and 1098 on the card. Add your street name."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Read the card aloud. Practise saying aloud: 'My name is … I am at … This is what is wrong …', with your child taking only the first two parts.",
+     "say": "Say your name. Say where you are. We say these calmly, like reading a story.",
+     "kid": "Say your name. Say your street. Say them slowly.",
+     "parent": "Never dial 112 to practise, and never use the real numbers for play. They are for a real need. Practise only by saying the words aloud."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Put the card where everyone at home can see it, such as on the fridge or a wall.",
+     "say": "Where should the card go so that everyone can see it? Let's put it there.",
+     "kid": "Put the card up where everyone can see it.",
+     "check": {
+      "t": "mcq",
+      "q": "When do we call 112?",
+      "options": [
+       "When someone is in danger and no trusted grown-up is near",
+       "When we are bored",
+       "When we want to practise dialling"
+      ],
+      "a": 0,
+      "why": "112 is for real danger. Usually you tell a trusted grown-up. If nobody is near and someone is in danger, you call 112."
+     }
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Message Spotter: three days of noticing",
+   "days": 3,
+   "mins": 24,
+   "context": "In this project you notice and draw six messages across three days. They come in person, on paper, by phone and on screens. You will find out how many messages you get in a day, who sends them, and that most are true and kind.",
+   "materials": [
+    {
+     "item": "a sheet of paper folded into three parts",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and crayons",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 8,
+     "what": "Notice two messages that reach you in person or on paper. Draw each one and who sent it."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "Notice two messages by phone or on a screen. Draw each one and who sent it."
+    },
+    {
+     "day": 3,
+     "mins": 8,
+     "what": "Notice two more of any kind. Then sort all six: do any ask you to go somewhere, keep a secret or give something? Show your paper to a trusted grown-up."
+    }
+   ],
+   "record": "A paper with six small drawings of messages, with who sent each. Say which ones were kind.",
+   "setup": [
+    {
+     "art": "A sheet of paper folded in three, with two small boxes in each part.",
+     "caption": "1. Fold the paper and draw two boxes in each part."
+    },
+    {
+     "art": "A child drawing a school bell and a poster in two boxes.",
+     "caption": "2. Draw each message and who sent it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Day 1. Fold the paper and draw two boxes in the first part. Look and listen together for messages in person or on paper. Examples are a school bell, a poster or a note in a diary. Your child draws two.",
+     "say": "A message goes from a sender to a receiver. Today, look and listen for messages that come in person or on paper. Which ones do you notice?",
+     "kid": "Find two messages today. Draw each one and who sent it.",
+     "ask": [
+      {
+       "q": "Who sent the message? What did it say?",
+       "good": [
+        "The school sent a note in my diary.",
+        "A poster at the bus stop said the bus fare."
+       ]
+      }
+     ],
+     "parent": "No answer is wrong. Almost every message is true and kind. This project is for noticing, so it is fine to stay calm and curious."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Day 2. Look and listen for messages that come by phone or on a screen, such as a ringtone, a video or an advertisement. Your child draws two of them in the second part.",
+     "say": "Today, notice two messages that come by phone or on a screen. Who sent them?",
+     "kid": "Find two messages by phone or on a screen. Draw them.",
+     "parent": "Stay with your child when they look at a screen. If a message asks them to click on something, show how a grown-up checks it first.",
+     "wait": "Do this the next day"
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Day 3. Draw two more messages of any kind in the third part. Then look at all six together. Ask if any of them asks you to go somewhere, keep a secret or give something.",
+     "say": "Look at all six messages. Does any one ask you to go somewhere, keep a secret or give something? Most do not. Show your paper to a grown-up you trust.",
+     "kid": "Look at your six messages. Does any ask you to go, keep a secret or give? Show your paper.",
+     "ask": [
+      {
+       "q": "Which message was the kindest?",
+       "good": [
+        "The note from the teacher.",
+        "My friend's wave."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "Which of these is a message?",
+      "options": [
+       "A school bell, a poster, a ringtone and a wave",
+       "Only words written on paper",
+       "Only things on a phone"
+      ],
+      "a": 0,
+      "why": "A bell, a poster, a ringtone and a wave all go from someone to someone. There are many kinds, and most are true and kind."
+     },
+     "wait": "Do this the day after"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "The Busy Grown-up Plan: always someone to tell",
+   "mins": 15,
+   "context": "This is a design challenge. A message has made you feel odd, and the grown-up you went to is busy. You design a plan so that a message always gets shown to someone, without anyone being blamed. You try your plan with a harmless pretend note.",
+   "problem": "A child gets a note that feels odd. The first grown-up is busy cooking and says 'Later'. Design a plan so that the note still gets shown to a grown-up soon, and nobody feels blamed.",
+   "constraints": [
+    "The plan must work at home, at school and near home.",
+    "The child must never be blamed.",
+    "The plan must not cost money.",
+    "The plan must work even if the first grown-up is busy."
+   ],
+   "materials": [
+    "paper and a pencil",
+    "your trusted hand picture from the activity",
+    "a harmless pretend note, such as 'There is an elephant in the kitchen'"
+   ],
+   "general": [
+    "Tell the first grown-up. If they are busy, go to the next finger on your hand and tell again.",
+    "Keep telling until someone helps."
+   ],
+   "creative": [
+    "Make a 'Please listen' card to hold up, so that a busy grown-up knows it is important.",
+    "Draw what you want to say, if the words are hard.",
+    "Agree a place and a time each day when a grown-up is ready to listen."
+   ],
+   "your_turn": "Now make your own plan. Which way would you like best? Try it with the pretend note. Who would you tell first, and who next?",
+   "setup": [
+    {
+     "art": "A child holding up a card that says 'Please listen' to a grown-up who is stirring a pot.",
+     "caption": "1. Try your plan with a pretend note."
+    },
+    {
+     "art": "A hand drawing with an arrow moving from one finger to the next.",
+     "caption": "2. Go to the next finger when a grown-up is busy."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Read the problem together. Look at the trusted hand picture. Read the pretend note aloud in a calm voice.",
+     "say": "A child gets a note that feels odd. The first grown-up is busy. What can the child do?",
+     "kid": "Think of a way to get the note shown.",
+     "ask": [
+      {
+       "q": "What could the child do?",
+       "good": [
+        "Go to the next grown-up.",
+        "Say 'Please listen, it is important.'"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Let your child try the usual plan, then a creative plan with the pretend note. Take turns being the child and the busy grown-up. Keep the pretend note harmless.",
+     "say": "Try your plan with the elephant note. First the usual way. Then try a card, or a drawing.",
+     "kid": "Try your plan. Then try a second way.",
+     "parent": "This is practice with a harmless note, never with a pretend scary one. The busy grown-up should answer kindly: 'Thank you for telling me.' If your child's plan is different from the examples, that is fine."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Compare the plans. Ask which one worked best and which one would be easiest to remember.",
+     "say": "Which plan would you remember best? Which one would help in school?",
+     "kid": "Which plan would you like to use?",
+     "think": "What would make it easier for a child to tell when a grown-up is busy?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which of these is a message on paper?",
+   "opts": [
+    "A voice on the phone",
+    "A note in your school bag",
+    "A pop-up in a game"
+   ],
+   "a": 1,
+   "why": "A note in a bag is written on paper. A phone voice is by phone. A pop-up is on a screen.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which message does NOT need paper or a screen?",
+   "opts": [
+    "A letter from the post",
+    "A video in a game",
+    "A friend waves at you across the road"
+   ],
+   "a": 2,
+   "why": "A wave is a message in person. It needs only the sender and the receiver.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says, 'School is closed tomorrow.' How could you find out if it is true?",
+   "opts": [
+    "Ask a trusted grown-up or the school",
+    "Listen to how loudly she said it",
+    "Say it again to yourself"
+   ],
+   "a": 0,
+   "why": "You cannot tell if words are true by hearing them. You check in another way, by asking someone who would know.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What is a mistaken message?",
+   "opts": [
+    "A message made wrong to trick someone",
+    "A message that is wrong by accident",
+    "A message that is very kind"
+   ],
+   "a": 1,
+   "why": "A mistake happens by accident. A false message made to trick someone is different. In both cases the words can sound the same.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two notes are made with the same pencil on the same paper. One is true and one is false. How can you tell which is which?",
+   "opts": [
+    "The true one looks neater",
+    "The false one has more words",
+    "Check in another way, by looking or asking someone"
+   ],
+   "a": 2,
+   "why": "True and false notes are made of the same marks. You find out by going to look or by asking a trusted grown-up.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A game's box says 'Tap here for free coins!' Who made this message?",
+   "opts": [
+    "A seller who wants people to tap",
+    "Your friend",
+    "The game's cartoon characters"
+   ],
+   "a": 0,
+   "why": "An advertisement is made by a seller to make people want something. Ask a grown-up before you tap.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A card says 'From your best friend'. What does the name prove?",
+   "opts": [
+    "That your best friend wrote it",
+    "Nothing, because anyone can write any name",
+    "That it is true"
+   ],
+   "a": 1,
+   "why": "The sender writes every part of a message, including the name. So a name alone proves nothing.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A person at the gate says, 'A grown-up sent me to fetch you.' What do you do?",
+   "opts": [
+    "Go, because the person said so",
+    "Tell them your address",
+    "Check with a trusted grown-up before you go"
+   ],
+   "a": 2,
+   "why": "Anyone can say this. You stay where you are, and a trusted grown-up checks first.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a surprise and not an unsafe secret?",
+   "opts": [
+    "A card you made for a friend, shown tomorrow",
+    "'Never tell anyone I talked to you'",
+    "'Delete this after you read it'"
+   ],
+   "a": 0,
+   "why": "A surprise is happy and will be known soon. A secret that you must never tell, or that makes your tummy feel odd, is told.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A caller asks you to read out a number that just came on the phone. What do you do?",
+   "opts": [
+    "Read it, because it is only numbers",
+    "Hand the phone to a trusted grown-up",
+    "Say nothing and tell nobody"
+   ],
+   "a": 1,
+   "why": "Giving something is one of the three things you always tell about. A trusted grown-up can check who is calling.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The first grown-up you tell is busy. What next?",
+   "opts": [
+    "Decide it is not important",
+    "Wait until you forget",
+    "Tell the next grown-up, and the first one again later"
+   ],
+   "a": 2,
+   "why": "You keep telling until someone helps. Being busy does not mean you were wrong to tell.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "You clicked on a message before you told anyone. What is true?",
+   "opts": [
+    "You did nothing bad, and you can still tell",
+    "You are in trouble",
+    "It is too late to tell"
+   ],
+   "a": 0,
+   "why": "The person who misused the message did wrong, and you did not. You can tell a trusted grown-up even days later.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Someone is in danger right now and no trusted grown-up is near. Which number do you call?",
+   "opts": [
+    "321",
+    "112",
+    "789"
+   ],
+   "a": 1,
+   "why": "112 is India's emergency number. It is free from any phone. You say your name, where you are and what is wrong.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a good time to call 112?",
+   "opts": [
+    "When you are bored and want to chat",
+    "To practise dialling",
+    "When someone is in danger and no trusted grown-up is near"
+   ],
+   "a": 2,
+   "why": "112 is for real need and not for play. Usually you tell a trusted grown-up.",
+   "outcome": 5
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Messages and who sends them (core)",
+   "tier": "core",
+   "mins": 15,
+   "items": [
+    {
+     "t": "sort",
+     "p": "How does each message reach you? Put each one in a box.",
+     "cats": [
+      "In person",
+      "On paper",
+      "By phone",
+      "On a screen"
+     ],
+     "items": [
+      [
+       "a teacher says 'Line up, please'",
+       "In person"
+      ],
+      [
+       "a note in your school diary",
+       "On paper"
+      ],
+      [
+       "a voice message on a grown-up's phone",
+       "By phone"
+      ],
+      [
+       "a video in a game",
+       "On a screen"
+      ],
+      [
+       "a poster at the bus stop",
+       "On paper"
+      ]
+     ],
+     "a": "as given",
+     "why": "Messages travel by voice and body, by paper, by phone and through screens. A message in person lets you see the sender. The others can come from someone you cannot see."
+    },
+    {
+     "t": "truefalse",
+     "p": "You can tell if a note is true by how neat the writing is.",
+     "a": false,
+     "why": "False. A true note and a false note can look exactly the same. You find out by going to look or by asking."
+    },
+    {
+     "t": "mcq",
+     "p": "Who can write any name at the bottom of a note?",
+     "opts": [
+      "Only the real sender",
+      "Anyone with a pencil",
+      "Only a grown-up"
+     ],
+     "a": 1,
+     "why": "The sender chooses every part of a note, and the name is one part. So anyone can write any name."
+    },
+    {
+     "t": "match",
+     "p": "Match each signal to its message.",
+     "pairs": [
+      [
+       "A red traffic light",
+       "stop"
+      ],
+      [
+       "A school bell",
+       "class is starting"
+      ],
+      [
+       "An ant's smell trail",
+       "food is this way"
+      ],
+      [
+       "A cat with flat ears",
+       "stay back"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Other beings send messages too, with sounds, smells, colours and movements. We read a signal by what it does."
+    },
+    {
+     "t": "write",
+     "p": "Say to a grown-up: name one thing a message can ask you to do that you always tell about.",
+     "lines": 2,
+     "a": "Go somewhere, keep a secret, or give something.",
+     "why": "These are the three things a message may ask for. If it asks for one of them, you stop and tell a trusted grown-up."
+    },
+    {
+     "t": "fill",
+     "p": "If a message asks you to go, keep a secret or give, you stop and ____ a grown-up you trust.",
+     "a": [
+      "tell"
+     ],
+     "why": "You do not have to decide if the message is true. You only have to tell."
+    },
+    {
+     "t": "order",
+     "p": "Put these in order: stop, breathe, tell.",
+     "items": [
+      "Stop and do not answer",
+      "Take three slow breaths",
+      "Tell a grown-up you trust",
+      "If they are busy, tell the next one"
+     ],
+     "a": [
+      "Stop and do not answer",
+      "Take three slow breaths",
+      "Tell a grown-up you trust",
+      "If they are busy, tell the next one"
+     ],
+     "why": "You stop first, so you do not do anything in a rush. Breathing calms your body. Then you tell, and keep telling until someone helps."
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways of keeping safe from tricky messages.",
+     "views": [
+      {
+       "who": "Many school safety programmes since the 1960s",
+       "says": "Never talk to strangers."
+      },
+      {
+       "who": "Many child-safety teachers today",
+       "says": "Watch what a message or a person asks you to do, because a tricky message can come from someone you know."
+      }
+     ],
+     "ask": "Which rule would help with a tricky message from someone you know? Say why.",
+     "a": "The second rule, because it works for everyone, not only strangers. Both rules want children to be safe.",
+     "why": "Grown-ups still disagree about the best rule. This lesson uses the second one, because the name on a message does not prove who sent it."
+    },
+    {
+     "t": "draw",
+     "p": "Draw one message you got today and who sent it.",
+     "a": "A drawing of a message, such as a bell, a sign, a wave or a note, with its sender.",
+     "why": "Messages are all around us: a bell, a word, a wave, a poster. Noticing them is the first step.",
+     "art": "A blank box labelled 'My message' with a small person beside it labelled 'Sender'."
+    },
+    {
+     "t": "count",
+     "p": "Mira got 3 messages on paper and 2 messages by phone. How many messages is that?",
+     "a": "5",
+     "why": "3 + 2 = 5. Messages reach us in many ways at once."
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "True, kind and telling (stretch)",
+   "tier": "stretch",
+   "mins": 15,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says, 'There is a sweet under your pillow.' You look and there is none. What could be true?",
+     "opts": [
+      "She is certainly tricking you",
+      "She is certainly telling the truth",
+      "A mistake or a joke, and we cannot tell which"
+     ],
+     "a": 2,
+     "why": "A false note can come from a mistake, a joke or a trick. The words alone do not tell us which."
+    },
+    {
+     "t": "sort",
+     "p": "Is it kind or unkind? Put each one in a box.",
+     "cats": [
+      "Kind",
+      "Unkind"
+     ],
+     "items": [
+      [
+       "You draw so well",
+       "Kind"
+      ],
+      [
+       "Nobody likes you",
+       "Unkind"
+      ],
+      [
+       "Come and sit with us",
+       "Kind"
+      ],
+      [
+       "Give me your eraser, or I will not be your friend",
+       "Unkind"
+      ],
+      [
+       "Thank you for helping me",
+       "Kind"
+      ]
+     ],
+     "a": "as given",
+     "why": "An unkind message is made to hurt or frighten. It tells you about the writer's mood and not about you. You did nothing wrong, and you can show it to a trusted grown-up."
+    },
+    {
+     "t": "truefalse",
+     "p": "When a message makes your tummy feel tight, you must work out why before you tell.",
+     "a": false,
+     "why": "False. You do not have to work out the reason. The odd feeling is enough, so you tell a trusted grown-up."
+    },
+    {
+     "t": "label",
+     "p": "Here is a hand with five fingers. Write or draw one grown-up you trust on each finger.",
+     "a": "Five different grown-ups, one on each finger, chosen by the child.",
+     "why": "You choose your trusted grown-ups. Having five means that if one is busy, you go to the next.",
+     "art": "An outline of an open hand with one empty circle on each fingertip."
+    },
+    {
+     "t": "match",
+     "p": "Match each message to what it asks for.",
+     "pairs": [
+      [
+       "Come to the gate after school",
+       "go somewhere"
+      ],
+      [
+       "Do not tell anyone",
+       "keep a secret"
+      ],
+      [
+       "Send me your photo",
+       "give something"
+      ],
+      [
+       "You draw well",
+       "nothing, it is just kind"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "The rule is about what a message asks for. Going somewhere, keeping a secret and giving something are always told."
+    },
+    {
+     "t": "write",
+     "p": "A message says 'Delete this after reading'. What would you do, and why?",
+     "lines": 2,
+     "a": "Show it to a trusted grown-up before deleting it, because a message that asks to be hidden is always told.",
+     "why": "A message that asks you to hide it is asking you to keep a secret. You tell a trusted grown-up first."
+    },
+    {
+     "t": "fill",
+     "p": "112 is free from any ____ .",
+     "a": [
+      "phone"
+     ],
+     "why": "112 is India's emergency number. A call is free from any phone."
+    },
+    {
+     "t": "perspective",
+     "p": "Two people talk about advertisements for children.",
+     "views": [
+      {
+       "who": "Some doctors' groups and researchers who study children and screens",
+       "says": "Young children should see no advertisements, because they find it hard to tell an advertisement from a story."
+      },
+      {
+       "who": "Some parents and teachers",
+       "says": "Advertisements are part of life, so we should teach children to ask a grown-up before they click."
+      }
+     ],
+     "ask": "What would you do when a box pops up in a game? Say why.",
+     "a": "Stop and ask a grown-up before I click, because a box can be an advertisement from a seller.",
+     "why": "People disagree about how much advertising children should see. Both views agree that a child should ask before clicking."
+    },
+    {
+     "t": "odd",
+     "p": "Which one is the odd one out?",
+     "opts": [
+      "A seal",
+      "A signature",
+      "A password",
+      "A smiling cat picture"
+     ],
+     "a": 3,
+     "why": "A seal, a signature and a password are ways people try to show who really sent a message. A picture of a smiling cat does not show who sent a message."
+    },
+    {
+     "t": "draw",
+     "p": "Draw a honeybee doing her dance. Add an arrow for the way the other bees fly.",
+     "a": "A bee dancing, with an arrow showing the direction of the flowers.",
+     "why": "A honeybee who has found flowers dances to tell the others which way to fly and how far. Other beings send messages too.",
+     "art": "A blank page with a small flower patch drawn on one side."
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Proof, passwords and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 15,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why must a password stay secret?",
+     "opts": [
+      "Passwords are long",
+      "Anyone who knows it could pretend to be you",
+      "Secrets are fun"
+     ],
+     "a": 1,
+     "why": "A password is meant to show that you are you. If someone else knows it, they can act as if they are you. So you never tell it to a caller."
+    },
+    {
+     "t": "truefalse",
+     "p": "A true message and a false message can be written with the same pencil on the same paper.",
+     "a": true,
+     "why": "True. The marks are the same. The proof must come from somewhere else, such as looking for yourself."
+    },
+    {
+     "t": "write",
+     "p": "A friend heard 'school is closed' from a friend of a friend. How could the news have changed?",
+     "lines": 2,
+     "a": "Each person who passes it on may change it a little by mistake, so it can end up different from what was first said.",
+     "why": "News that passes through many people can change by mistake. That is why we check with someone who would know."
+    },
+    {
+     "t": "perspective",
+     "p": "A bird called a drongo cries 'hawk!' when there is no hawk, and other birds drop their food.",
+     "views": [
+      {
+       "who": "Some scientists who study animal minds",
+       "says": "The bird plans to trick the others, so she knows her call is false."
+      },
+      {
+       "who": "Other scientists",
+       "says": "The bird has only learned that this call is followed by food, without knowing what the others believe."
+      }
+     ],
+     "ask": "What test could help to tell these two ideas apart?",
+     "a": "A test that shows whether the bird changes her call when she can see that the others are not listening or not fooled.",
+     "why": "Scientists have not found a test that settles this. A good answer says what to change in the test and what to watch for."
+    },
+    {
+     "t": "mcq",
+     "p": "A caller says you won a prize if you come alone. What should you notice first?",
+     "opts": [
+      "Real prizes do not ask you to come alone",
+      "How happy the caller sounds",
+      "How big the prize is"
+     ],
+     "a": 0,
+     "why": "A message that asks you to go alone or keep quiet is one you tell. The size of the prize and the caller's voice cannot show if it is true."
+    },
+    {
+     "t": "sort",
+     "p": "Is it a surprise or an unsafe secret?",
+     "cats": [
+      "Surprise",
+      "Unsafe secret"
+     ],
+     "items": [
+      [
+       "a card you made for a friend, shown tomorrow",
+       "Surprise"
+      ],
+      [
+       "someone says 'Never tell anyone I talked to you'",
+       "Unsafe secret"
+      ],
+      [
+       "a gift you wrapped for a birthday",
+       "Surprise"
+      ],
+      [
+       "a message says 'You will be in trouble if you tell'",
+       "Unsafe secret"
+      ],
+      [
+       "a game you are planning for a friend's party",
+       "Surprise"
+      ]
+     ],
+     "a": "as given",
+     "why": "A surprise is happy and everyone will know soon. A secret that you must never tell, or that frightens you, is always told. You will not be in trouble for telling."
+    },
+    {
+     "t": "odd",
+     "p": "Which one does NOT send a message?",
+     "opts": [
+      "A honeybee's dance",
+      "An ant's smell trail",
+      "A cat with flat ears",
+      "A stone on the road"
+     ],
+     "a": 3,
+     "why": "The bee, the ant and the cat all send a message to others. A stone on the road sends nothing."
+    },
+    {
+     "t": "draw",
+     "p": "Draw your own 'Stop, breathe, tell' sign for a wall.",
+     "a": "A sign with three steps, such as a hand for stop, a breath and a hand with a heart for tell.",
+     "why": "A sign you made yourself is easier to remember. The three steps are stop, breathe and tell.",
+     "art": "A blank poster outline with room for three small pictures."
+    },
+    {
+     "t": "fill",
+     "p": "You will not be in trouble for ____ about an unsafe secret.",
+     "a": [
+      "telling"
+     ],
+     "why": "An unsafe secret is always told, even if you promised. The person who asked you to keep it is the one who did wrong."
+    },
+    {
+     "t": "write",
+     "p": "Say a question about messages that nobody can answer yet. How could someone find out?",
+     "lines": 3,
+     "a": "For example: how does a young child decide whom to trust? One could watch how children act after different people are right or wrong.",
+     "why": "Scientists do not yet know how a young child decides whom to trust. A good answer asks a real question and names one way to look for the answer."
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "India Post carries letters and parcels to villages and cities, and postmarks on them show where and when they were posted.",
+  "Childline 1098 is a free number for children, and in many states it works together with 112.",
+  "Indian Sign Language is a full language made of hand signs, used by many people who cannot hear.",
+  "Traffic lights, zebra crossings and signs on the road are messages made so that everyone reads them the same way.",
+  "A school diary carries messages between school and the grown-ups who care for a child.",
+  "Scientists who study honeybees read the bees' dance, and they have checked it by following the bees."
+ ],
+ "spotted": [
+  {
+   "text": "A school bell, and how everyone moves when it rings.",
+   "art": "Children lining up as a school bell rings in a corridor."
+  },
+  {
+   "text": "A red traffic light and a green walking figure at a crossing.",
+   "art": "A traffic light showing red and a zebra crossing with people waiting."
+  },
+  {
+   "text": "A postwoman or postman with a bag of letters.",
+   "art": "A postwoman on a cycle with a brown bag of letters."
+  },
+  {
+   "text": "A poster at a bus stop that gives the timetable.",
+   "art": "A poster with a timetable pinned on a bus stop wall."
+  },
+  {
+   "text": "A line of ants following a smell trail to a crumb.",
+   "art": "A line of ants on a floor going to a crumb of bread."
+  },
+  {
+   "text": "A crow calling loudly when a cat walks by.",
+   "art": "A crow on a wall calling, with a cat below and other crows arriving."
+  }
+ ],
+ "ask_kids": [
+  "What messages did you get today?",
+  "Who can write any name at the bottom of a note?",
+  "Who are the grown-ups on your hand?",
+  "What do you do if the first grown-up is busy?",
+  "Which number do we call when someone is in danger?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the letter say to the stamp?",
+   "a": "Stick with me and we will go places!"
+  },
+  {
+   "j": "What did the honeybee say when she danced?",
+   "a": "Follow me, I know where the flowers are!"
+  },
+  {
+   "j": "Why did the phone go to school?",
+   "a": "It wanted to improve its connections."
+  },
+  {
+   "j": "What did the traffic light say to the car?",
+   "a": "Do not look, I am changing!"
+  },
+  {
+   "j": "Knock knock. Who is there? Tell. Tell who?",
+   "a": "Tell a grown-up you trust!"
+  },
+  {
+   "j": "Why does an ant never need a phone?",
+   "a": "She leaves a smell trail instead!"
+  },
+  {
+   "j": "Why did the crow get a megaphone?",
+   "a": "To make her call loud and caw-lear."
+  },
+  {
+   "j": "What did the cat's tail say?",
+   "a": "Swish! I need some space."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Six Notes Test, a child sorted 6 notes by reading only and got 4 right. How many were wrong?",
+   "answer": "2 were wrong.",
+   "explain": "6 notes take away 4 right is 2. So 2 notes were wrong.",
+   "math_unit": "math.addition-subtraction.meaning.L1",
+   "how": "e1",
+   "context": "This is about the Six Notes Test, where you sorted true and false notes.",
+   "why_maths": "Taking the right ones away from all the notes shows how many were wrong, and that guessing by reading is not reliable."
+  },
+  {
+   "problem": "A child has 5 trusted grown-ups on her hand. The first 2 are busy. How many are still left to tell?",
+   "answer": "3 are left.",
+   "explain": "5 take away 2 is 3. So there are 3 more grown-ups to tell.",
+   "math_unit": "math.addition-subtraction.meaning.L1",
+   "how": "a2",
+   "context": "This is about the trusted hand, where you keep telling until someone helps.",
+   "why_maths": "Taking away the busy ones shows that there are still grown-ups left, so you can keep telling."
+  },
+  {
+   "problem": "In a day, Meena notices 2 messages on paper, 3 messages in person and 1 on a screen. Which way brought the most? How many in all?",
+   "answer": "In person brought the most. There were 6 in all.",
+   "explain": "3 is more than 2 and 1. 2 + 3 + 1 = 6.",
+   "math_unit": "math.number-sense.comparing-ordering.L1",
+   "how": "p1",
+   "context": "This is about the Message Spotter project, where you noticed messages in a day.",
+   "why_maths": "Comparing and adding the numbers shows how many messages we get and which way they come most."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.health.L1",
+  "title": "How Do I Feel Today?",
+  "note": "Topic-level song for Health L1"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How honeybees tell each other where the flowers are",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "Shows the honeybee's dance, a message from one being to another.",
+   "check": "Search for a short film about the honeybee waggle dance. A parent may preview it."
+  },
+  {
+   "title": "How a letter travels through India Post",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "Shows how a written message travels from a sender to a receiver, and what a postmark is.",
+   "check": "Search for a short film on how the post works in India. A parent may preview it."
+  },
+  {
+   "title": "Indian Sign Language for children",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 3,
+   "why": "Shows that hand signs are a full language, another way messages travel.",
+   "check": "Search for a short children's introduction to Indian Sign Language. A parent may preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-printing",
+   "item": "Printed pages for the game cards and the worksheets",
+   "kind": "material",
+   "why": "The game cards and worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine, or draw by hand.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-slips",
+   "item": "Small slips or sticky notes, about 30",
+   "kind": "material",
+   "why": "For the Six Notes Test and Anyone Can Sign It. A pad of sticky notes is about ₹30 to ₹50 at a stationery shop. Torn paper works just as well.",
+   "url": "",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "Cut or buy them before the test."
+  },
+  {
+   "id": "b-crayons",
+   "item": "Crayons or colour pencils, and plain paper",
+   "kind": "material",
+   "why": "For hand pictures, drawings and signs. About ₹40 to ₹100 at any stationery shop. A pencil and old paper are enough.",
+   "url": "",
+   "used_in": [
+    "a2",
+    "p1",
+    "c1"
+   ],
+   "plan": "Keep them ready."
+  },
+  {
+   "id": "b-card",
+   "item": "A small card or thick paper for the help card",
+   "kind": "material",
+   "why": "For the help card. A card costs about ₹5 at a stationery shop. Any stiff paper, folded once, will do.",
+   "url": "",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Have the card ready for the activity."
+  },
+  {
+   "id": "b-items",
+   "item": "Three small things from home to hide, and six hiding places",
+   "kind": "household",
+   "why": "A steel spoon, a sock and a pencil are enough. Nothing needs to be bought.",
+   "url": "",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Choose the things and places before the test, out of your child's sight."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a message?",
+   "a": "Words, a picture, a sound or a sign that goes from a sender to a receiver."
+  },
+  {
+   "q": "Name two ways a message can reach you.",
+   "a": "For example, in person and on paper. Others are by phone and on a screen."
+  },
+  {
+   "q": "Can we tell a true note from a false note by reading it?",
+   "a": "No. The same marks can be true or false, so we check."
+  },
+  {
+   "q": "What do we do when a message asks us to go somewhere, keep a secret or give something?",
+   "a": "Stop, breathe and tell a trusted grown-up."
+  },
+  {
+   "q": "Who can be a trusted grown-up?",
+   "a": "Any grown-up you trust, who you choose."
+  },
+  {
+   "q": "Which number do we call when someone is in danger?",
+   "a": "112. It is free from any phone."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "intro",
+   "a2",
+   "e1",
+   "story",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "a2",
+   "summary",
+   "terms",
+   "e1",
+   "explanations",
+   "story",
+   "g1",
+   "a1",
+   "ws-core",
+   "a3",
+   "p1",
+   "c1",
+   "ws-stretch",
+   "agreed",
+   "challenging",
+   "big_questions",
+   "videos",
+   "open_questions",
+   "roots",
+   "ws-challenge",
+   "quiz"
+  ],
+  "core": [
+   "e1",
+   "a2",
+   "g1",
+   "ws-core"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "warm": {
+  "words": [
+   "NOTES",
+   "PHONE",
+   "TRUST",
+   "TRUTH",
+   "HANDS"
+  ],
+  "quiz": [
+   [
+    "A name written on a note shows who really sent it.",
+    false,
+    "Anyone can write any name, so a name alone proves nothing."
+   ],
+   [
+    "A bell, a wave and a poster are all messages.",
+    true,
+    "Each one goes from a sender to a receiver."
+   ],
+   [
+    "You can have more than one trusted grown-up.",
+    true,
+    "You choose several, so if one is busy, you tell the next."
+   ],
+   [
+    "If a message asks you to keep a secret, you tell a trusted grown-up.",
+    true,
+    "A secret you must never tell is always told, and you will not be in trouble."
+   ],
+   [
+    "Only strangers can send a tricky message.",
+    false,
+    "A tricky message can come from someone you know, so we watch what it asks for."
+   ],
+   [
+    "Ants send messages by smell.",
+    true,
+    "An ant leaves a smell trail, and the others follow it to food."
+   ],
+   [
+    "You must work out if a message is true before you tell a grown-up.",
+    false,
+    "You only have to tell. A grown-up can check."
+   ],
+   [
+    "112 is a number to call for fun.",
+    false,
+    "112 is for real danger, when no trusted grown-up is near."
+   ],
+   [
+    "A pop-up that says Win free coins is made by a seller who wants clicks.",
+    true,
+    "The seller shows only the good parts and wants you to tap or buy."
+   ],
+   [
+    "If you answered a tricky message, you did something bad.",
+    false,
+    "You did nothing bad. The person who misused the message did, and you can still tell."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Wave",
+     "Bell",
+     "Poster",
+     "Stone"
+    ],
+    "Stone",
+    "A wave, a bell and a poster are messages. A stone sends no message."
+   ],
+   [
+    [
+     "Letter",
+     "Postcard",
+     "Text",
+     "Cushion"
+    ],
+    "Cushion",
+    "A letter, a postcard and a text are written messages. A cushion is not."
+   ],
+   [
+    [
+     "Password",
+     "Seal",
+     "Signature",
+     "Mango"
+    ],
+    "Mango",
+    "A password, a seal and a signature are ways to show who sent something. A mango is not."
+   ],
+   [
+    [
+     "Teacher",
+     "Neighbour",
+     "School helper",
+     "A person who asks you to keep secrets from your grown-ups"
+    ],
+    "A person who asks you to keep secrets from your grown-ups",
+    "The first three can be grown-ups you choose to trust. The last one asks you to hide things from your own grown-ups, so you tell about that person."
+   ],
+   [
+    [
+     "Go somewhere",
+     "Keep a secret",
+     "Give something",
+     "Say hello"
+    ],
+    "Say hello",
+    "The first three are things a message may ask for that you always tell about. Saying hello is fine."
+   ]
   ]
  }
 }

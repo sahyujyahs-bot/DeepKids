@@ -3,7 +3,7 @@
  "title": "Nature's events: cyclones, floods, landslides and droughts, and how people keep each other safe",
  "level": 4,
  "summary": {
-  "text": "In 1999 a very strong cyclone struck Odisha and about 10,000 people died. In 2013 a cyclone of nearly the same strength struck the same coast, and fewer than 50 people died. What changed? In this lesson you learn how cyclones, floods, landslides and droughts happen, using safe models on a tray and on paper. You learn the steps that keep people and other animals safe before, during and after. And you see that warnings, planning and neighbours decide much of what such an event does.",
+  "text": "In 1999 a very strong cyclone struck Odisha and about 10,000 people died, but in 2013 a cyclone of nearly the same strength struck the same coast and fewer than 50 died. What changed? In this lesson you learn how cyclones, floods, landslides and droughts happen, using safe models on a tray and on paper. You also learn the steps that keep people and other animals safe. And you see that warnings, planning and neighbours decide much of what such an event does.",
   "art": "A calm drawing of a coastal village with a cyclone shelter on pillars, people walking towards it with a goat and a bag, and a spiral of cloud far out at sea."
  },
  "intro": {
@@ -18,8 +18,7 @@
   "I can explain why slopes slip in heavy rain, and name four warning signs of a landslide.",
   "I can explain why a drought is a slow event, and how a place can have a flood and a drought.",
   "I can say what to do before, during and after a flood, and that 112 is the number to call first.",
-  "I can make a plan that includes elders, people with disability and animals.",
-  "I can give examples of communities and local helpers responding together.",
+  "I can make a plan that counts elders, people with disability and animals, and give examples of neighbours and communities helping one another.",
   "I can give more than one view on how to live with rivers and storms."
  ],
  "explanations": [
@@ -679,7 +678,2312 @@
    "Anupam Mishra's book year, 1993."
   ],
   "flashcard_words": [
-   "natural event", "hazard", "disaster", "rainfall", "millimetre", "runoff", "soak", "flood", "channel", "bank", "floodplain", "silt", "stilt house", "wetland", "marsh", "drain", "cyclone", "evaporate", "water vapour", "eye of a cyclone", "energy", "storm surge", "mangrove", "early warning", "satellite", "cyclone shelter", "evacuation", "landslide", "friction", "slope", "drought", "monsoon", "tank", "groundwater", "reservoir", "El Niño", "preparedness", "emergency", "vulnerability", "community", "embankment", "chance", "climate", "infrasound", "famine"
+   "natural event",
+   "hazard",
+   "disaster",
+   "rainfall",
+   "millimetre",
+   "runoff",
+   "soak",
+   "flood",
+   "channel",
+   "bank",
+   "floodplain",
+   "silt",
+   "stilt house",
+   "wetland",
+   "marsh",
+   "drain",
+   "cyclone",
+   "evaporate",
+   "water vapour",
+   "eye of a cyclone",
+   "energy",
+   "storm surge",
+   "mangrove",
+   "early warning",
+   "satellite",
+   "cyclone shelter",
+   "evacuation",
+   "landslide",
+   "friction",
+   "slope",
+   "drought",
+   "monsoon",
+   "tank",
+   "groundwater",
+   "reservoir",
+   "El Niño",
+   "preparedness",
+   "emergency",
+   "vulnerability",
+   "community",
+   "embankment",
+   "chance",
+   "climate",
+   "infrasound",
+   "famine"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Natural event",
+   "meaning": "Something in nature that can cause harm, such as a cyclone, a flood, a landslide or a drought. It is also called a hazard.",
+   "example": "A cyclone that spins over the open sea and fades there is a natural event.",
+   "art": "A cyclone seen from space over open sea."
+  },
+  {
+   "term": "Disaster",
+   "meaning": "The serious harm that follows when a natural event meets people who had no warning, no safe place or no help.",
+   "example": "The same cyclone reaching a crowded coast at night with no warning can become a disaster.",
+   "art": "A calm drawing of a flooded lane with neighbours helping each other."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge storm hundreds of kilometres wide, with winds spiralling round a calm centre. It gets its energy from warm sea water.",
+   "example": "Cyclone Phailin crossed the coast of Odisha in 2013.",
+   "art": "A spiral of cloud over the Bay of Bengal with an eye at the centre."
+  },
+  {
+   "term": "Eye of a cyclone",
+   "meaning": "The calm patch at the middle of a cyclone, tens of kilometres wide, where the wind drops.",
+   "example": "When the eye passes over, the sky may clear for a short time, but the wind comes back from the other side.",
+   "art": "The middle of a spiral storm with a clear calm centre."
+  },
+  {
+   "term": "Storm surge",
+   "meaning": "A rise in sea level at the coast, caused by a cyclone's winds pushing sea water towards the land.",
+   "example": "A storm surge can cover low fields with salt water within an hour or two.",
+   "art": "Waves pushed up a flat shore with fields beyond."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "Water turning into an invisible gas called water vapour, usually because of heat.",
+   "example": "Wet clothes dry on a line because their water evaporates.",
+   "art": "A steel plate of water with arrows rising from it."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as an invisible gas in the air.",
+   "example": "When you breathe on a cold mirror, the vapour in your breath turns back into tiny drops and mists the mirror.",
+   "art": "A breath of mist on a mirror."
+  },
+  {
+   "term": "Condensation",
+   "meaning": "Water vapour cooling and turning back into tiny drops of water.",
+   "example": "Drops form on the outside of a cold steel tumbler of water on a warm day.",
+   "art": "Drops on the outside of a cold steel tumbler."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or change. Scientists can count it, but nobody has a final answer to what energy is.",
+   "example": "A cyclone gets its energy from the heat of warm sea water.",
+   "art": "Warm sea water and a spinning storm above it."
+  },
+  {
+   "term": "Rainfall",
+   "meaning": "The depth of rain that falls, measured in millimetres. One millimetre of rain on one square metre of land is one litre of water.",
+   "example": "A weather report may say 100 millimetres fell in a day. That is 100 litres on every square metre.",
+   "art": "A flat roof with a ruler standing in a shallow layer of rain."
+  },
+  {
+   "term": "Runoff",
+   "meaning": "Rainwater that flows over the surface of the land instead of soaking in.",
+   "example": "Rain on a tin roof runs off at once. Rain on a leaf-covered forest floor mostly soaks in.",
+   "art": "Rain running off a bare slope into a stream."
+  },
+  {
+   "term": "Flood",
+   "meaning": "Too much water arriving where it cannot soak in or drain away fast enough, so that it covers land that is usually dry.",
+   "example": "A river can spill over its banks after heavy rain upstream.",
+   "art": "A river spilling over its banks onto fields."
+  },
+  {
+   "term": "Floodplain",
+   "meaning": "The flat land beside a river that the river spreads over in a flood. Past floods built it.",
+   "example": "The Ganga plains and the Kaveri delta are floodplains and are very fertile.",
+   "art": "A river with flat farmland on both sides under water."
+  },
+  {
+   "term": "Silt",
+   "meaning": "Very fine soil carried by flowing water and left behind when the water slows down.",
+   "example": "After a flood, a thin layer of silt is left on the field and feeds the next crop.",
+   "art": "A field with a thin layer of brown silt."
+  },
+  {
+   "term": "Landslide",
+   "meaning": "The sudden movement of soil, mud and rock down a slope.",
+   "example": "Heavy rain can make a steep hillside slip.",
+   "art": "A hillside with a patch of earth sliding down."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The grip between two surfaces that rub together, which resists sliding.",
+   "example": "Dry soil grains grip each other. Water between them makes the grip weaker.",
+   "art": "Two rough surfaces gripping each other."
+  },
+  {
+   "term": "Drought",
+   "meaning": "A long period with much less rain than is normal for that place, so that soil, rivers, tanks and wells run short of water.",
+   "example": "A weak monsoon can lead to a drought the following year.",
+   "art": "A cracked dry pond bed with a few cattle."
+  },
+  {
+   "term": "Monsoon",
+   "meaning": "The seasonal winds that bring about three-quarters of India's yearly rain between June and September.",
+   "example": "The first monsoon showers in Kerala usually arrive around the start of June.",
+   "art": "Rain clouds moving over the Western Ghats."
+  },
+  {
+   "term": "El Niño",
+   "meaning": "A warming of the surface water in the middle and east of the Pacific Ocean that happens every few years and often weakens India's monsoon.",
+   "example": "India's weather service watches the Pacific for El Niño months ahead.",
+   "art": "A map of the Pacific with a warm patch."
+  },
+  {
+   "term": "Water storage",
+   "meaning": "The places that hold rain after it falls, such as soil, tanks, lakes, wetlands and the water under the ground.",
+   "example": "An eri, an old village tank in Tamil Nadu, holds rain and refills wells.",
+   "art": "A chain of village tanks along a slope."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A tree who grows in salty mud along the coast, on a tangle of roots.",
+   "example": "A wide belt of mangroves slows waves and a storm surge.",
+   "art": "A mangrove forest with roots in water."
+  },
+  {
+   "term": "Early warning",
+   "meaning": "A message, given hours or days ahead, that says what is coming, where, when and what to do.",
+   "example": "India's weather service uses four colours: green, yellow, orange and red.",
+   "art": "A phone showing an orange warning message."
+  },
+  {
+   "term": "Cyclone shelter",
+   "meaning": "A strong building raised on pillars where people, and animals where possible, stay during a cyclone.",
+   "example": "After 1999, Odisha built hundreds of cyclone shelters.",
+   "art": "A concrete building on pillars with a ramp."
+  },
+  {
+   "term": "Evacuation",
+   "meaning": "An organised move of people, and animals where possible, from a place of danger to a safer place.",
+   "example": "Families walked to the cyclone shelter in daylight before the storm.",
+   "art": "A line of people and a goat walking to a shelter."
+  },
+  {
+   "term": "Preparedness",
+   "meaning": "Things done before an event so that people know what to do and have what they need when it comes.",
+   "example": "A bag with drinking water, dry food and a torch is part of being prepared.",
+   "art": "A packed go-bag beside a door."
+  },
+  {
+   "term": "Vulnerability",
+   "meaning": "How likely someone is to be harmed, because of where they live, what they have and how easily they can get help.",
+   "example": "An elder who walks slowly needs a neighbour to knock on the door.",
+   "art": "A neighbour holding the arm of an elder in a lane."
+  },
+  {
+   "term": "112",
+   "meaning": "India's single emergency number. It connects to police, fire and ambulance services, and it works even from a phone with no balance.",
+   "example": "If someone is hurt in a flood, call 112 first.",
+   "art": "A phone with the number 112 on the screen."
+  },
+  {
+   "term": "Community response",
+   "meaning": "The help that the people of a place give one another during and after an event, alongside trained rescue teams and the government.",
+   "example": "After the 2018 Kerala floods, fishers brought their boats inland to help.",
+   "art": "Neighbours passing buckets of mud in a line."
+  },
+  {
+   "term": "Embankment",
+   "meaning": "A raised wall of earth built along a river to keep floodwater out.",
+   "example": "Embankments along the Kosi river in Bihar were built to protect villages.",
+   "art": "A river with a raised earth wall on both sides."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "The push of one thing on another. Air has pressure, because the air above presses down on everything below.",
+   "example": "Air moves from where the pressure is high to where it is low, which is why air rushes in towards the centre of a cyclone.",
+   "art": "Arrows of air flowing in towards a low-pressure centre."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A machine that goes round the Earth and takes pictures of weather from above.",
+   "example": "Satellites watch a cyclone as it crosses the sea.",
+   "art": "A satellite above a swirl of cloud."
+  },
+  {
+   "term": "Tropical",
+   "meaning": "In the warm belt of the Earth near the equator.",
+   "example": "A tropical cyclone forms over warm sea water.",
+   "art": "A globe with the warm belt shaded."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sponge Hill Test: bare slope and covered slope",
+   "mins": 40,
+   "days": 1,
+   "question": "The same rain falls on two hills. One is bare. One is covered with something that soaks up water. How much water reaches the bottom of each?",
+   "predict": "Guess how much of one tumbler of water will reach the bowl from the bare slope and from the covered slope. Say why you think so.",
+   "fair_test": "The slope is the same gentle tilt each time. The same amount, one tumbler of 200 millilitres, is poured at the same speed from the same height onto the top. Only the cover changes. Each is tried three times and the middle value is used, because one try can be a fluke. The sponges are squeezed dry between tries.",
+   "results_table": [
+    "Slope",
+    "Try 1 (ml in 30 seconds)",
+    "Try 2 (ml in 30 seconds)",
+    "Try 3 (ml in 30 seconds)",
+    "Middle value (ml)"
+   ],
+   "materials": [
+    {
+     "item": "two steel plates or trays",
+     "qty": 2
+    },
+    {
+     "item": "two bowls to catch the water",
+     "qty": 2
+    },
+    {
+     "item": "four dry kitchen sponges, or a folded dry cotton towel",
+     "qty": 4
+    },
+    {
+     "item": "a steel tumbler holding about 200 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring jug or a bottle marked in millilitres",
+     "qty": 1
+    },
+    {
+     "item": "books to prop up the plates",
+     "qty": 4
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 2
+    }
+   ],
+   "record": "Fill in the table for the bare slope and the covered slope. Circle the middle value for each. Write the number of millilitres the sponges held back. Then record the three tumblers of round two in a second table.",
+   "context": "In this test you pour measured water on a bare slope and on a slope covered with sponges, and measure what reaches the bottom. Then you find out when the covering is full. Last you draw a map of your own lane.",
+   "setup": [
+    {
+     "art": "A steel plate tilted on a pile of books with its low end over a bowl.",
+     "caption": "1. Prop one end of a plate on two books so that the other end hangs over a bowl."
+    },
+    {
+     "art": "A hand pouring water from a steel tumbler onto the top of a tilted plate.",
+     "caption": "2. Pour one tumbler slowly onto the top of the bare plate and count thirty seconds."
+    },
+    {
+     "art": "A tilted plate covered with four sponges, water being poured on the top.",
+     "caption": "3. Lay four dry sponges on the second plate and pour in the same way."
+    },
+    {
+     "art": "A measuring jug with a line at 150 millilitres.",
+     "caption": "4. Pour the water in the bowl into the measuring jug and read the line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Prop each plate on two books so that its low end hangs over a bowl. Make the tilt gentle and the same for both. Put a measuring jug nearby.",
+     "say": "Prop each plate on two books so that its low end hangs over a bowl. Make the tilt gentle and the same for both. Put a measuring jug nearby.",
+     "kid": "Prop both plates at the same gentle tilt. Put a bowl at each low end.",
+     "adult": false,
+     "parent": "A gentle tilt means about one hand's height at the high end. The plates must not wobble. Do this on a tray or near a sink, since water will splash a little.",
+     "ask": [
+      {
+       "q": "Why must both plates have the same tilt?",
+       "good": [
+        "Otherwise the slope changes, not the cover"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess how much of the water will reach the bowl from each plate, and to say why. Write the guess down. Do not say whether it is right.",
+     "say": "Ask your child to guess how much of the water will reach the bowl from each plate, and to say why. Write the guess down. Do not say whether it is right.",
+     "kid": "Guess first. How much water reaches the bowl from the bare plate and the covered plate? Say why.",
+     "adult": false,
+     "parent": "Many children say the same amount will reach each bowl, since the same rain falls. Write the guess down and let the test answer."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Bare slope. Pour one tumbler slowly onto the top of the bare plate over about 10 seconds. Count 30 seconds, then pour the water in the bowl into the jug and read it. Do this three times, drying the plate each time.",
+     "say": "Bare slope. Pour one tumbler slowly onto the top of the bare plate over about 10 seconds. Count 30 seconds, then pour the water in the bowl into the jug and read it. Do this three times, drying the plate each time.",
+     "kid": "Pour one tumbler on the bare plate. Count 30 seconds. Measure the water in the bowl. Do this three times.",
+     "adult": false,
+     "parent": "Pour from the same height each time, about 10 centimetres above the plate. Expect about 170 to 195 millilitres to reach the bowl, with a little left as a wet film on the plate.",
+     "ask": [
+      {
+       "q": "Where did the rest of the water go?",
+       "good": [
+        "It is stuck on the plate as a wet film"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Covered slope. Lay four dry sponges side by side on the second plate. Pour one tumbler on the top in the same way and count 30 seconds. Measure what reaches the bowl. Squeeze the sponges dry in a bucket and repeat, three tries in all.",
+     "say": "Covered slope. Lay four dry sponges side by side on the second plate. Pour one tumbler on the top in the same way and count 30 seconds. Measure what reaches the bowl. Squeeze the sponges dry in a bucket and repeat, three tries in all.",
+     "kid": "Lay four sponges on the plate. Pour. Count 30 seconds. Measure the bowl. Squeeze the sponges dry. Do it three times.",
+     "adult": false,
+     "parent": "Squeeze the sponges as dry as you can between tries. Expect clearly less water in the bowl than from the bare plate, often 60 to 130 millilitres. If a very thick towel soaks up all the water, pour another tumbler until some runs off. That is round two.",
+     "ask": [
+      {
+       "q": "Where did the missing water go?",
+       "good": [
+        "Into the sponges"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Round two. Without squeezing, pour three more tumblers one after the other onto the same wet sponges. Measure what reaches the bowl after each tumbler.",
+     "say": "Round two. Without squeezing, pour three more tumblers one after the other onto the same wet sponges. Measure what reaches the bowl after each tumbler.",
+     "kid": "Pour three more tumblers on the same wet sponges. Measure after each one.",
+     "adult": false,
+     "parent": "The first of these tumblers may still soak in a little, but by the second and third most of the water runs through. This is what a soaked hillside does after days of rain. If your sponges are very large, add a fourth tumbler.",
+     "ask": [
+      {
+       "q": "What happens to the soaking power when the sponges are full?",
+       "good": [
+        "It stops. Extra water runs off"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Compare the two tables. Say what the sponges did, and what they could not do when full. Ask what this test cannot tell us.",
+     "say": "Compare the two tables. Say what the sponges did, and what they could not do when full. Ask what this test cannot tell us.",
+     "kid": "Compare your tables. Say what the sponges did. Say what happened when they were full.",
+     "adult": false,
+     "parent": "Real soil is not a sponge. Soil also lets water through to the layers below, and tree roots slow the flow. A sponge only models the idea of soaking. The test cannot tell us how much rain a real forest can take.",
+     "check": {
+      "t": "mcq",
+      "q": "What does the covered slope show about a forest soaked by days of rain?",
+      "options": [
+       "It keeps soaking up the same amount",
+       "It stops soaking and sheds extra water",
+       "It makes more water"
+      ],
+      "a": 1,
+      "why": "Soil can only hold so much. Once it is full, extra rain runs off, just like the full sponges in round two."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 8,
+     "do": "Draw a map of your lane on paper. Mark the highest ground and the way to it. Mark where an elder, a baby or a person who cannot walk far lives. Mark where animals are kept.",
+     "say": "Draw a map of your lane on paper. Mark the highest ground and the way to it. Mark where an elder, a baby or a person who cannot walk far lives. Mark where animals are kept.",
+     "kid": "Draw your lane. Mark high ground and a safe route. Mark who needs help.",
+     "adult": false,
+     "parent": "Do not ask the child to draw anything frightening. This is a calm planning map. If your home is a flat in a tall building, mark the stairs, the highest safe floor and the way out. Ask your child who should help each person.",
+     "think": "If water came to your lane, who would knock on whose door first?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "A hill in a tray: when does a wet slope slip?",
+   "mins": 30,
+   "days": 1,
+   "question": "Soil stays on a slope when it is dry. How much water does it take before a wet slope begins to slip, and do roots help?",
+   "predict": "Guess how many spoonfuls of water a soil heap can take before it slips, and whether roots will change it. Say why you think so.",
+   "fair_test": "The same amount of soil, the same slope, and the same spoon of water poured at the top every 20 seconds. Only the roots change. Each heap is tried three times and the middle value is used.",
+   "results_table": [
+    "Heap",
+    "Try 1 (spoonfuls)",
+    "Try 2 (spoonfuls)",
+    "Try 3 (spoonfuls)",
+    "Middle value"
+   ],
+   "materials": [
+    {
+     "item": "a tray with a rim, or a deep steel plate",
+     "qty": 1
+    },
+    {
+     "item": "dry soil from a pot plant or garden, 2 cups",
+     "qty": 2
+    },
+    {
+     "item": "a tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "a tumbler of water",
+     "qty": 1
+    },
+    {
+     "item": "about 30 pieces of dry grass, thin string or coir, each 3 centimetres long",
+     "qty": 30
+    },
+    {
+     "item": "newspaper to put under the tray",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    }
+   ],
+   "safety": "Wash your hands well after touching soil.",
+   "record": "Fill in the table of how many spoonfuls it took for each heap to slip. Draw the heap before and after. Write what you noticed just before the first slip.",
+   "context": "In this test you build a soil hill in a tray, add water a spoonful at a time, and see when it slips. Then you add roots and see if the hill holds better.",
+   "setup": [
+    {
+     "art": "A tray with a heap of dry soil at one end, on newspaper.",
+     "caption": "1. Pile dry soil at one end of a tray to make a slope, over a sheet of newspaper."
+    },
+    {
+     "art": "A spoon pouring water at the top of a soil heap with a crack starting to form.",
+     "caption": "2. Add one spoonful of water at the top every 20 seconds and watch the slope."
+    },
+    {
+     "art": "A second heap with small pieces of dry grass pushed in like roots.",
+     "caption": "3. Push pieces of dry grass or string into a second heap to make roots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Put newspaper under the tray. Pile 1 cup of dry soil at one end. Shape it into a slope about as steep as a roof, with the back of a spoon. Make the second heap the same size.",
+     "say": "Put newspaper under the tray. Pile 1 cup of dry soil at one end. Shape it into a slope about as steep as a roof, with the back of a spoon. Make the second heap the same size.",
+     "kid": "Make a soil hill with a steep slope at one end of the tray.",
+     "adult": false,
+     "parent": "Dry potting soil works best. If the soil is lumpy, crush it with your fingers. If the heap slides on its own, make it a little less steep.",
+     "wait": "Do this over newspaper."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess how many spoonfuls the heap will take before it slips, and whether roots will help. Write the guesses down.",
+     "say": "Ask your child to guess how many spoonfuls the heap will take before it slips, and whether roots will help. Write the guesses down.",
+     "kid": "Guess first. How many spoonfuls before the hill slips? Will roots help? Say why.",
+     "adult": false,
+     "parent": "Do not say what will happen. Write the guess down."
+    },
+    {
+     "id": "s3",
+     "mins": 9,
+     "do": "Bare hill. Add one spoonful of water at the top of the heap every 20 seconds. Count the spoonfuls until a part of the slope slips. Do this three times, rebuilding the heap each time.",
+     "say": "Bare hill. Add one spoonful of water at the top of the heap every 20 seconds. Count the spoonfuls until a part of the slope slips. Do this three times, rebuilding the heap each time.",
+     "kid": "Add one spoonful of water every 20 seconds. Count until the slope slips. Do it three times.",
+     "adult": false,
+     "parent": "The first spoonfuls make the soil damp and it may hold well. The slip usually comes when the soil is full of water. Expect about 6 to 15 spoonfuls. If nothing slips after 25 spoonfuls, make the heap steeper and start again.",
+     "ask": [
+      {
+       "q": "What do you see just before the slip?",
+       "good": [
+        "A crack",
+        "The soil looks shiny and wet"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 9,
+     "do": "Heap with roots. Push the pieces of dry grass or string into the second heap, a few centimetres apart, like roots. Add water in the same way and count the spoonfuls until a part slips. Do this three times.",
+     "say": "Heap with roots. Push the pieces of dry grass or string into the second heap, a few centimetres apart, like roots. Add water in the same way and count the spoonfuls until a part slips. Do this three times.",
+     "kid": "Push grass pieces into the heap like roots. Add water the same way. Count the spoonfuls.",
+     "adult": false,
+     "parent": "Roots usually make the heap take more water before it slips, or slip in smaller pieces. The result is less clear than the sponge test, so repeat it if you see a doubtful one. Real roots go much deeper than these pieces.",
+     "ask": [
+      {
+       "q": "Did the roots change how many spoonfuls it took?",
+       "good": [
+        "Usually more spoonfuls",
+        "Smaller slips"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Tip the soil back into a plant pot or a garden. Wash your hands. Ask what the test cannot tell us, and what signs on a real hill would tell people to move away.",
+     "say": "Tip the soil back into a plant pot or a garden. Wash your hands. Ask what the test cannot tell us, and what signs on a real hill would tell people to move away.",
+     "kid": "Tip the soil back. Wash your hands. Say what this test cannot tell you.",
+     "adult": false,
+     "parent": "A tray model is much smaller than a hill. It cannot show how deep layers of rock or a road cut change the slope. The warning signs on a real slope are new cracks, tilting trees or poles, stuck doors and a stream that suddenly turns muddy or stops.",
+     "think": "What would a hill need to be like to hold in heavy rain?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The go-bag check: what goes in and why",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you sort things from around the house into a flood and cyclone go-bag. It is a calm planning job, and it makes people feel ready.",
+   "materials": [
+    {
+     "item": "a bag or a plastic box",
+     "qty": 1
+    },
+    {
+     "item": "about 15 household items, such as a water bottle, dry food, a torch, a first-aid box, a toy, a comb and a heavy book",
+     "qty": 15
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 2
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Lay out the items, choose what goes in the go-bag, and write a list on paper."
+    }
+   ],
+   "record": "Write the list of what is in the bag, and one reason for each item. Add one thing you would put in for an elder and one for an animal.",
+   "setup": [
+    {
+     "art": "Fifteen household things on a mat, with an empty bag.",
+     "caption": "1. Lay all the items on a mat and pick what a family needs for a day away from home."
+    },
+    {
+     "art": "A packed bag with a card list tied to the handle.",
+     "caption": "2. Pack the bag and write the list on a card to tie to the handle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Lay out the items on a mat. Ask your child to say what each is used for.",
+     "say": "Lay out the items on a mat. Ask your child to say what each is used for.",
+     "kid": "Lay out the items. Say what each one is for.",
+     "adult": false,
+     "parent": "Use a mix of useful things and a few that do not belong, such as a television remote. Let your child decide."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Ask your child to pack the bag with water, dry food, a torch, a first-aid box and medicines. Add papers in a plastic cover and a paper list of phone numbers. It must be light enough to carry.",
+     "say": "Ask your child to pack the bag with water, dry food, a torch, a first-aid box and medicines. Add papers in a plastic cover and a paper list of phone numbers. It must be light enough to carry.",
+     "kid": "Pack the bag. Keep it light enough to carry. Say why each thing goes in.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which things did you leave out, and why?",
+       "good": [
+        "The heavy book",
+        "The remote does not help"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Ask your child to add one thing for an elder and one thing for an animal. Write the list on paper.",
+     "say": "Ask your child to add one thing for an elder and one thing for an animal. Write the list on paper.",
+     "kid": "Add one thing for an elder and one for an animal. Write the list.",
+     "adult": false,
+     "parent": "Examples: spare spectacles or medicines for an elder, and a lead or some dry fodder for a pet or cow."
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Ask your child where in the home the bag should be kept so that anyone can find it.",
+     "say": "Ask your child where in the home the bag should be kept so that anyone can find it.",
+     "kid": "Where should the bag be kept so everyone can find it?",
+     "adult": false,
+     "parent": "A bag near the door or at a known high place is best. Check it twice a year, and change the water and food."
+    }
+   ],
+   "think": "What would you put in the bag if you had to leave for three days?"
+  },
+  {
+   "id": "a2",
+   "title": "Practise a call to 112, with a toy phone",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you practise what to say when you call 112, India's one emergency number, using a pretend phone. A real call is never made as practice.",
+   "materials": [
+    {
+     "item": "a toy phone or a block of wood as a phone",
+     "qty": 1
+    },
+    {
+     "item": "paper and pencil",
+     "qty": 2
+    }
+   ],
+   "safety": "Never call 112 for practice. Use only a pretend phone.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Practise calling 112 with a pretend phone, taking turns as caller and helper."
+    }
+   ],
+   "record": "Write the three things you will say: where you are, what has happened, and who needs help.",
+   "setup": [
+    {
+     "art": "Two people sitting with a toy phone between them.",
+     "caption": "1. Sit facing each other with a pretend phone in between."
+    },
+    {
+     "art": "A child speaking into a toy phone while an adult writes on paper.",
+     "caption": "2. One is the caller and one answers. Say where, what and who."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 3,
+     "do": "Say that 112 is India's one emergency number and that it works from any phone, even with no balance. Say that real calls are only for real emergencies.",
+     "say": "Say that 112 is India's one emergency number and that it works from any phone, even with no balance. Say that real calls are only for real emergencies.",
+     "kid": "112 is the emergency number. It works from any phone.",
+     "adult": false,
+     "parent": "The number connects to police, fire and ambulance services. Say it twice. A child may also be told to call a grown-up first if one is nearby."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Take turns. The caller says where they are, what has happened and who is hurt. The other answers calmly with the questions a helper would ask. Swap.",
+     "say": "Take turns. The caller says where they are, what has happened and who is hurt. The other answers calmly with the questions a helper would ask. Swap.",
+     "kid": "Say where you are, what has happened and who needs help.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the caller say where first?",
+       "good": [
+        "So that help knows where to go"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Practise with different cases, such as a person hurt in a flood, or a fallen wire in the lane. Remind the caller to stay on the line until the helper says they can hang up.",
+     "say": "Practise with different cases, such as a person hurt in a flood, or a fallen wire in the lane. Remind the caller to stay on the line until the helper says they can hang up.",
+     "kid": "Try two new cases. Stay on the line until the helper says to hang up.",
+     "adult": false,
+     "parent": "Keep it calm and short. A child who knows what to say feels more able."
+    },
+    {
+     "id": "a2s4",
+     "mins": 2,
+     "do": "Write the three things on paper and keep them by the phone.",
+     "say": "Write the three things on paper and keep them by the phone.",
+     "kid": "Write down where, what and who. Keep it near the phone.",
+     "adult": false,
+     "parent": "Add your lane's name and a landmark to the card."
+    }
+   ],
+   "think": "What would you do if you could not describe where you are?"
+  },
+  {
+   "id": "a3",
+   "title": "How much is a millimetre of rain?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you turn a weather report of 'millimetres' into real water, using a tray. This shows why even a small depth of rain adds up to a very great amount.",
+   "materials": [
+    {
+     "item": "a rectangular steel tray or dish about 20 centimetres by 25 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring jug",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a steel tumbler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Measure the tray, pour in water to different depths and work out how many litres fall on one square metre."
+    }
+   ],
+   "record": "Write the depth, the volume of water, and the litres on one square metre for 2, 5 and 10 millimetres.",
+   "setup": [
+    {
+     "art": "A ruler laid along a steel tray.",
+     "caption": "1. Measure the length and width of the tray's flat bottom."
+    },
+    {
+     "art": "A tray with water 5 millimetres deep and a ruler standing in it.",
+     "caption": "2. Pour water until a ruler shows 5 millimetres, then pour it into the jug."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 4,
+     "do": "Measure the tray's flat bottom. A tray 20 centimetres by 25 centimetres has an area of 500 square centimetres.",
+     "say": "Measure the tray's flat bottom. A tray 20 centimetres by 25 centimetres has an area of 500 square centimetres.",
+     "kid": "Measure the bottom of the tray. Multiply length by width.",
+     "adult": false,
+     "parent": "If your tray is a different size, use your numbers. The idea stays the same."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Pour in water until it is 5 millimetres deep, measured with the ruler. Pour the water into the jug. Read how much there is. For a 500 square centimetre tray it is about 250 millilitres.",
+     "say": "Pour in water until it is 5 millimetres deep, measured with the ruler. Pour the water into the jug. Read how much there is. For a 500 square centimetre tray it is about 250 millilitres.",
+     "kid": "Pour in 5 millimetres of water. Measure it in the jug.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much water is 5 millimetres on this tray?",
+       "good": [
+        "About 250 millilitres for a 20 by 25 centimetre tray"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Work out how much would fall on one whole square metre. A square metre is 10,000 square centimetres, which is 20 trays like yours. So 5 millimetres of rain on one square metre is 20 times 250 millilitres, which is 5 litres.",
+     "say": "Work out how much would fall on one whole square metre. A square metre is 10,000 square centimetres, which is 20 trays like yours. So 5 millimetres of rain on one square metre is 20 times 250 millilitres, which is 5 litres.",
+     "kid": "Work out how much 5 millimetres of rain is on one square metre.",
+     "adult": false,
+     "parent": "So a depth of 5 millimetres on one square metre is 5 litres."
+    },
+    {
+     "id": "a3s4",
+     "mins": 4,
+     "do": "Ask your child how many litres fall on one square metre if 100 millimetres falls in a day.",
+     "say": "Ask your child how many litres fall on one square metre if 100 millimetres falls in a day.",
+     "kid": "How many litres fall on one square metre in 100 millimetres of rain?",
+     "adult": false,
+     "parent": "100 litres on every square metre. A flat roof of 100 square metres gets 10,000 litres.",
+     "think": "Where would 10,000 litres go if the ground could not soak it up?"
+    }
+   ],
+   "think": "Where does the rain on your roof go when it rains hard?"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Our safety plan: a lane map, a bag and a helper list over five days",
+   "days": 5,
+   "mins": 60,
+   "context": "In this project you and your family make a calm, written safety plan for your home and lane over five days. It is the kind of planning that helped Odisha in 2013. It uses paper and walking only.",
+   "materials": [
+    {
+     "item": "paper and pencil",
+     "qty": 4
+    },
+    {
+     "item": "your lane map from the main test",
+     "qty": 1
+    },
+    {
+     "item": "a bag or plastic box for the go-bag",
+     "qty": 1
+    },
+    {
+     "item": "a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw a clean copy of the lane map with high ground, the safe route, and who needs help."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Ask a neighbour or elder what floods or storms they remember and where people went."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Pack and label the go-bag."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Walk the route to the high place on a dry day."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Write the helper list and a phone number card, and share the plan."
+    }
+   ],
+   "record": "Keep one page with the map, the helper list, the phone numbers and the go-bag list. Write what you learned from a neighbour.",
+   "setup": [
+    {
+     "art": "A neat lane map with a red route to a high building.",
+     "caption": "1. Day 1: draw the lane map neatly and mark high ground and the safe route."
+    },
+    {
+     "art": "A page with a helper list and a column of phone numbers.",
+     "caption": "2. Day 5: write a helper list and put it with the phone numbers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Draw a clean copy of the lane map. Mark the highest safe place, the way to it, the houses of people who need help, and where animals are kept.",
+     "say": "Draw a clean copy of the lane map. Mark the highest safe place, the way to it, the houses of people who need help, and where animals are kept.",
+     "kid": "Draw your lane map neatly. Mark high ground and a safe route.",
+     "adult": false,
+     "parent": "If you did not draw a map in the main test, start here. Keep the map calm and clear, not frightening.",
+     "wait": "Do day 2 on the next day"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Ask a neighbour or an older person what floods or storms they remember, what they did and what helped. Write what they say in three sentences.",
+     "say": "Ask a neighbour or an older person what floods or storms they remember, what they did and what helped. Write what they say in three sentences.",
+     "kid": "Ask a neighbour what they remember. Write three sentences.",
+     "adult": false,
+     "parent": "Many older people carry local knowledge, such as which lane floods first. Let them speak. If a neighbour was harmed, listen kindly and do not press.",
+     "wait": "Do day 3 on the next day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Pack the go-bag with water, dry food, a torch, a first-aid box and medicines. Add papers in a plastic cover and a list of numbers. Write a label on it.",
+     "say": "Pack the go-bag with water, dry food, a torch, a first-aid box and medicines. Add papers in a plastic cover and a list of numbers. Write a label on it.",
+     "kid": "Pack and label the go-bag. Keep it light.",
+     "adult": false,
+     "wait": "Do day 4 on the next day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "On a dry day, walk the route to the high place. Time it. Count the steps. Note anything on the way that might be in the way in a flood.",
+     "say": "On a dry day, walk the route to the high place. Time it. Count the steps. Note anything on the way that might be in the way in a flood.",
+     "kid": "Walk the route to high ground on a dry day. Time it.",
+     "adult": false,
+     "parent": "Walk with a grown-up. Do this in daylight on a dry day. Check if the way has steps or steep parts for an elder.",
+     "wait": "Do day 5 on the next day"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Write the helper list: who will knock on whose door, who will carry the bag, and who will lead the animals. Write 112 and two other numbers on a card by the phone. Share the plan with a neighbour.",
+     "say": "Write the helper list: who will knock on whose door, who will carry the bag, and who will lead the animals. Write 112 and two other numbers on a card by the phone. Share the plan with a neighbour.",
+     "kid": "Write the helper list and the numbers card. Share the plan.",
+     "adult": false,
+     "parent": "Make sure the plan includes people who use wheelchairs, people who cannot hear a loudspeaker, elders and animals. Keep one copy in the go-bag."
+    }
+   ],
+   "think": "What would you add to the plan after talking to your neighbour?"
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Slow the flood: design a hill that holds back the rain",
+   "mins": 35,
+   "context": "This is a design problem. You use the plate and bowl from the main test. You design a way to slow the rain on the slope, so that less water reaches the bottom.",
+   "problem": "Design a cover so that less than half as much water reaches the bowl in 30 seconds as from the bare plate.",
+   "constraints": [
+    "The plate tilts at the same gentle slope as in the main test.",
+    "Use only things from home, no more than 10 items.",
+    "The water is poured at the top, one tumbler of 200 millilitres, over about 10 seconds.",
+    "The cover must stay on the plate and not touch the bowl."
+   ],
+   "materials": [
+    "a steel plate, a bowl and books to tilt it",
+    "sponges, a folded cloth, scraps of paper or cardboard",
+    "small cups, bottle caps, thread",
+    "a measuring jug",
+    "a tumbler of water"
+   ],
+   "setup": [
+    {
+     "art": "A bare tilted plate with a bowl at the foot and a measuring jug.",
+     "caption": "1. Set up the tilted bare plate and measure what reaches the bowl."
+    },
+    {
+     "art": "A tilted plate with cardboard strips across it and a cup sunk in the middle.",
+     "caption": "2. Add barriers and holders across the slope, then pour and measure."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Pour one tumbler on the bare plate and measure what reaches the bowl in 30 seconds. This is the number to beat. Write it down.",
+     "say": "Pour one tumbler on the bare plate and measure what reaches the bowl in 30 seconds. This is the number to beat. Write it down.",
+     "kid": "Pour on the bare plate. Write down how much reaches the bowl.",
+     "adult": false,
+     "parent": "Use the middle value from the main test if you did it. The target is less than half of that number."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual ideas. Lay sponges, a folded cloth or strips of cardboard across the slope. Pour and measure each time. Write which gave the least water in the bowl.",
+     "say": "Try the usual ideas. Lay sponges, a folded cloth or strips of cardboard across the slope. Pour and measure each time. Write which gave the least water in the bowl.",
+     "kid": "Try sponges or strips across the slope. Pour and measure each one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which design held back the most water?",
+       "good": [
+        "The sponges or the cup holes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a creative idea. Sink small cups into a layer of cloth to hold water. Build little walls like terraces, or a chain of cups like village tanks. Pour and measure.",
+     "say": "Try a creative idea. Sink small cups into a layer of cloth to hold water. Build little walls like terraces, or a chain of cups like village tanks. Pour and measure.",
+     "kid": "Try a creative idea. Use cups as tanks or walls as terraces.",
+     "adult": false,
+     "parent": "Real ideas also work this way. Terraces on hill farms and chains of tanks in Tamil Nadu hold rain in steps."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Choose your best design. Tell your family how it works and why it slows the water. Ask what would happen if the rain lasted for three days.",
+     "say": "Choose your best design. Tell your family how it works and why it slows the water. Ask what would happen if the rain lasted for three days.",
+     "kid": "Tell your family how your design slows the water.",
+     "adult": false,
+     "parent": "A design that only soaks will fill up. A design that holds water in steps, then lets it go slowly, works longer."
+    },
+    {
+     "id": "ch1s5",
+     "mins": 4,
+     "do": "Compare designs with a friend or family member and say what you would change.",
+     "say": "Compare designs with a friend or family member and say what you would change.",
+     "kid": "Compare your design with another one. Say what you would change.",
+     "adult": false,
+     "parent": "There is more than one good answer. Praise the thinking behind each design."
+    }
+   ],
+   "general": [
+    "Lay sponges or a thick cloth over the slope to soak up the water, as soil does.",
+    "Place strips of card across the slope like terraces, so that the water slows and spreads.",
+    "Use a layer of crumpled paper to break the fall of the water and slow it."
+   ],
+   "creative": [
+    "Sink small cups into the slope like a chain of village tanks, so each one fills and passes the extra to the next.",
+    "Make a wetland at the bottom with a tray of sponges that holds the water and lets it go slowly.",
+    "Build small walls with channels so that the water flows in a zig-zag and takes longer to reach the bottom.",
+    "Plant a row of small sticks or thread like roots and see how they slow the flow."
+   ],
+   "your_turn": "Design your own way to slow the water on the slope. Draw it, build it, test it three times and write down the numbers. Say what you would do if the rain were ten times as much."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Before, During, After or Never: a calm card game",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a sorting card game for 1 to 4 players. Each card is an action. You say whether it belongs to Before an event, During it, After it, or Never, and then check the back.",
+   "setup": [
+    {
+     "art": "A table with four heading cards and a pile of face-down cards.",
+     "caption": "1. Cut out the 24 cards and a sheet with four headings: Before, During, After and Never. Put the cards face down."
+    },
+    {
+     "art": "A child placing a card under the heading During while an adult holds the back.",
+     "caption": "2. Take turns. Read a card, say its heading, then turn it over to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 two-sided action cards: the action on the front and the answer on the back",
+     "items": [
+      {
+       "f": "Find the highest safe place near your home and the way to it.",
+       "b": "BEFORE. You choose the place and the way while things are calm, so you do not have to decide in a hurry."
+      },
+      {
+       "f": "Pack a bag with drinking water, dry food, a torch, a first-aid box and medicines.",
+       "b": "BEFORE. A bag that is ready lets you leave at once."
+      },
+      {
+       "f": "Put your papers in a plastic cover and keep them in the bag.",
+       "b": "BEFORE. Papers need to stay dry and be easy to carry."
+      },
+      {
+       "f": "Agree who will help the elder at the end of the lane.",
+       "b": "BEFORE. A named helper means nobody is forgotten."
+      },
+      {
+       "f": "Write the phone numbers you need on paper, as well as in the phone.",
+       "b": "BEFORE. A phone may run out of battery, and paper does not."
+      },
+      {
+       "f": "Listen to the warning and check its colour: green, yellow, orange or red.",
+       "b": "BEFORE. Red means act now, so knowing the colours helps you decide early."
+      },
+      {
+       "f": "Practise the walk to the shelter on a dry day.",
+       "b": "BEFORE. A walk you have done once is easier to do again."
+      },
+      {
+       "f": "Take your pet or your cow with you when you move to higher ground.",
+       "b": "BEFORE or DURING. Both answers are good. Animals need a plan too, and moving early is best."
+      },
+      {
+       "f": "Move to higher ground early, in daylight if you can.",
+       "b": "DURING. Moving early is safer than waiting until the water reaches the lane."
+      },
+      {
+       "f": "The wind drops and the sky clears for a while in the middle of a cyclone. Stay inside.",
+       "b": "DURING. This may be the eye. The wind comes back from the other side."
+      },
+      {
+       "f": "Keep away from fallen wires and electric poles.",
+       "b": "DURING. Wet ground and water carry electricity."
+      },
+      {
+       "f": "Call 112 if someone is hurt or trapped.",
+       "b": "DURING. 112 is the one emergency number, and it works from any phone."
+      },
+      {
+       "f": "Stay inside a strong building, away from windows, in a cyclone.",
+       "b": "DURING. Flying pieces and breaking glass are dangerous, so a strong inner room is safer."
+      },
+      {
+       "f": "Listen to the radio or the loudspeaker for messages from the authorities.",
+       "b": "DURING. They know where the water is and where the way is open."
+      },
+      {
+       "f": "Tell a grown-up and move away if the hillside shows new cracks or tilting trees.",
+       "b": "DURING. These are warning signs, so moving early keeps you out of the way."
+      },
+      {
+       "f": "Go home only when the authorities say it is safe.",
+       "b": "AFTER. Water, damaged walls and wires may still be dangerous."
+      },
+      {
+       "f": "Drink only boiled or treated water.",
+       "b": "AFTER. Floodwater carries germs that can get into drinking water."
+      },
+      {
+       "f": "Wash your hands well after touching floodwater or mud.",
+       "b": "AFTER. Germs in the water can make you ill."
+      },
+      {
+       "f": "Tip out water standing in pots and old tyres.",
+       "b": "AFTER. Mosquitoes lay eggs in standing water."
+      },
+      {
+       "f": "Stay away from damaged walls and broken buildings until helpers have checked them.",
+       "b": "AFTER. A damaged wall can fall without warning."
+      },
+      {
+       "f": "Wade through flood water that looks shallow and moving.",
+       "b": "NEVER. Moving water only about 15 centimetres deep can knock a person over, and mud hides open drains."
+      },
+      {
+       "f": "Go outside while the calm eye of the cyclone is overhead.",
+       "b": "NEVER. The wind returns within about an hour from the other side."
+      },
+      {
+       "f": "Go close to a fallen wire to look at it.",
+       "b": "NEVER. Keep away and tell the authorities."
+      },
+      {
+       "f": "Blame a family whose house was flooded for choosing where to live.",
+       "b": "NEVER. Safer land costs more and work is often near the river. The question is what was missing, such as a warning or a shelter."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "4 heading cards: Before, During, After, Never",
+     "items": [
+      "BEFORE: things we do while it is calm.",
+      "DURING: things we do while the event is happening.",
+      "AFTER: things we do when it is over.",
+      "NEVER: things we never do."
+     ]
+    },
+    {
+     "kind": "sheet",
+     "title": "1 score sheet",
+     "items": [
+      "Player name. Points from the first round (2 points a card). Points from the second chance round (1 point a card). Total. Team target: 30 points."
+     ]
+    }
+   ],
+   "rules": [
+    "Put the four heading cards in a row. Shuffle the 24 action cards and put them face down in a draw pile.",
+    "On your turn, take the top card and read the front aloud. Place it under the heading you think is right, and say why.",
+    "Turn the card over. If your heading matches the back, keep the card and score 2 points.",
+    "If it is wrong, put the card on the tricky pile face up. Everyone reads the back.",
+    "Some cards, such as the one about pets, have two good answers. Either is correct if you give a reason.",
+    "When the draw pile is empty, shuffle the tricky pile and play it once more. A correct answer now scores 1 point. A card answered wrongly again is put out of the game.",
+    "With 2, 3 or 4 players the 24 cards divide equally into 12, 8 or 6 cards each. With other numbers, the last cards are answered by everyone together.",
+    "The player with the most points wins. As a team, try for 30 points together. Alone, try for 30 points against the cards."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the four heading cards from the printed sheet. Lay the headings in a row and shuffle the cards.",
+     "say": "Cut out the 24 cards and the four heading cards from the printed sheet. Lay the headings in a row and shuffle the cards.",
+     "kid": "Cut out the cards. Lay the four headings in a row.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. This game is calm. If a card feels upsetting for a child who lived through a flood, put it aside."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play the draw pile. Each player takes the top card, reads it, places it under a heading and checks the back. Keep correct cards. Wrong cards go on the tricky pile.",
+     "say": "Play the draw pile. Each player takes the top card, reads it, places it under a heading and checks the back. Keep correct cards. Wrong cards go on the tricky pile.",
+     "kid": "Take a card. Say its heading. Check the back.",
+     "adult": false,
+     "parent": "Ask each player to say why. Praise a good reason even if the answer was wrong."
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Play the tricky pile once for 1 point a card. Add up the points and check if the team reached 30.",
+     "say": "Play the tricky pile once for 1 point a card. Add up the points and check if the team reached 30.",
+     "kid": "Play the tricky pile once more. Add your points.",
+     "adult": false,
+     "parent": "If a player is stuck, ask when the action would be useful: early, in the middle or late?"
+    },
+    {
+     "id": "g1s4",
+     "mins": 2,
+     "do": "Ask each player which card they most want to remember. Ask what card they would add.",
+     "say": "Ask each player which card they most want to remember. Ask what card they would add.",
+     "kid": "Which card do you want to remember? Make a new one.",
+     "adult": false,
+     "think": "Write a new card for your own lane."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Events, disasters and staying safe (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell an event from a disaster, explain a flood and a landslide, and say what to do before, during and after.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One cyclone fades over the open sea. Another hits a crowded coast with no warning. Which is more likely to become a disaster?",
+     "opts": [
+      "The one over the open sea",
+      "The one that hits the crowded coast",
+      "Both are equally likely"
+     ],
+     "a": 1,
+     "why": "A disaster depends on what the event meets. The open sea has few people, and the crowded coast with no warning has many.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "100 millimetres of rain on one square metre is ____ litres.",
+     "a": [
+      "100"
+     ],
+     "why": "One millimetre of rain on one square metre is one litre, so 100 millimetres is 100 litres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Muddy brown flood water shows that the water is carrying away soil.",
+     "a": true,
+     "why": "Fast water lifts and carries soil. Water from a covered slope usually runs clearer.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The calm middle of a cyclone is called the:",
+     "opts": [
+      "Eye",
+      "Surge",
+      "Monsoon"
+     ],
+     "a": 0,
+     "why": "The eye is the calm patch tens of kilometres wide. The wind comes back from the other side after it passes.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each action by when it is done.",
+     "cats": [
+      "Before",
+      "During",
+      "After"
+     ],
+     "items": [
+      [
+       "Pack a bag with water and a torch",
+       "Before"
+      ],
+      [
+       "Move to higher ground early",
+       "During"
+      ],
+      [
+       "Go home only when told it is safe",
+       "After"
+      ],
+      [
+       "Practise the walk to the shelter",
+       "Before"
+      ],
+      [
+       "Keep away from fallen wires",
+       "During"
+      ]
+     ],
+     "a": "as given",
+     "why": "Before means getting ready while it is calm. During means acting safely while it happens. After means waiting for the all-clear and staying healthy.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show how a cyclone gets its energy.",
+     "a": [
+      "Warm sea water evaporates into vapour",
+      "The vapour rises and cools into cloud and rain",
+      "Heat is released and the air rises faster",
+      "Air rushes in and begins to spin"
+     ],
+     "why": "Each step feeds the next. Without warm sea water the chain stops, which is why a cyclone weakens over land.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each event to what it needs.",
+     "pairs": [
+      [
+       "Cyclone",
+       "Warm sea water"
+      ],
+      [
+       "Landslide",
+       "A steep slope full of rain water"
+      ],
+      [
+       "Drought",
+       "Many months with little rain"
+      ],
+      [
+       "River flood",
+       "More water than the channel can hold"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each event has its own cause. A cyclone feeds on warm water, a landslide on a wet steep slope, and a drought on missing rain.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Name three things that go into a flood go-bag and say why each is there.",
+     "lines": 3,
+     "a": "Drinking water because water may be unsafe. A torch because the lights may be out. Medicines because they may be hard to get. Dry food, a first-aid box, or papers in a plastic cover are also good.",
+     "why": "A strong answer names a thing and gives its job, not just a list.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a lane map with the high ground, a safe route, and a house where an elder lives.",
+     "a": "A map with a marked high place, an arrow route to it, and the elder's house with a note of who will help.",
+     "why": "A plan names the high ground and the route and also the people who need help.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A village on a river floods every year. Should the people move to higher land?",
+     "views": [
+      {
+       "who": "A Mishing family in Assam, in a house on bamboo stilts (an imagined view)",
+       "says": "The flood is a regular guest. We build to let the water pass under our floors and we keep our land and our fertile fields."
+      },
+      {
+       "who": "A family choosing safer land (an imagined view)",
+       "says": "Moving takes us out of the water's way, so our children do not have to leave in the night."
+      }
+     ],
+     "ask": "Which would you choose for your village? What would you ask the people there?",
+     "a": "Answers vary. A strong answer weighs the harm of the flood, the cost of leaving and the way of life, and asks people who live there.",
+     "why": "Both are real ways of living with a river. Moving means leaving fields and homes, and staying means preparing every year. People who live there should decide.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which is true of a drought?",
+     "opts": [
+      "It lasts only one day",
+      "It comes after every flood",
+      "It builds slowly over months"
+     ],
+     "a": 2,
+     "why": "A drought is many months with much less rain than normal. It shows up in steps, from dry soil to dry wells.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "In an emergency in India, the number to call first is ____.",
+     "a": [
+      "112"
+     ],
+     "why": "112 connects to police, fire and ambulance services, and it works from any phone.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "After a flood or landslide, who are usually the first helpers?",
+     "opts": [
+      "Only trained teams",
+      "Neighbours",
+      "Nobody"
+     ],
+     "a": 1,
+     "why": "Neighbours know the lanes and the people, and they are already there. Trained teams come as soon as they can.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A flood plan only needs to list people who can walk to a shelter on their own.",
+     "a": false,
+     "why": "A plan must count everyone, including elders, people with disabilities, babies and animals, and say who will help each.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Name two warning signs on a hill during heavy rain, and say what to do.",
+     "lines": 2,
+     "a": "New cracks in the ground or walls, tilting trees or poles, jammed doors, or a stream that turns muddy or stops. Tell a grown-up and the authorities, and move away early.",
+     "why": "A strong answer gives two signs and a safe action.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Rain, slopes and plans (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks you to use numbers about rain and storms, and to explain why events turn into disasters or are held back.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "From a bare slope 190 millilitres reach the bowl. From a sponge slope 80 do. About how much did the sponges hold back?",
+     "opts": [
+      "110 millilitres",
+      "80 millilitres",
+      "270 millilitres"
+     ],
+     "a": 0,
+     "why": "190 minus 80 is 110. The sponges held back the difference. 270 adds the two together, which is a mix-up.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Rain of 50 millimetres falls on a roof of 40 square metres. That is ____ litres of water.",
+     "a": [
+      "2000"
+     ],
+     "why": "Each square metre gets 50 litres, and 50 × 40 = 2,000 litres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A storm surge is the same thing as heavy rain.",
+     "a": false,
+     "why": "A storm surge is the sea pushed onto the land by the wind. Heavy rain falls from the sky. They can come together.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A city has a flood one year and a water shortage three years later. Which is one cause?",
+     "opts": [
+      "The city has too many lakes",
+      "Lakes and wetlands were filled in and rain ran straight to the sea",
+      "Rain always stops after one flood"
+     ],
+     "a": 1,
+     "why": "Where soil, tanks and wetlands cannot hold the rain, it rushes away in a flood and nothing is left for the dry months.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each danger of a cyclone to the harm it does.",
+     "pairs": [
+      [
+       "Wind",
+       "Breaks branches and lifts tin roofs"
+      ],
+      [
+       "Heavy rain",
+       "Floods rivers inland"
+      ],
+      [
+       "Storm surge",
+       "Covers low land with salt water"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cyclone harms in three ways at once. The surge is often the most dangerous because it comes fast over flat land.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one into an event or a disaster.",
+     "cats": [
+      "Natural event only",
+      "Disaster"
+     ],
+     "items": [
+      [
+       "A cyclone fades over open sea",
+       "Natural event only"
+      ],
+      [
+       "A cyclone hits a crowded coast with no warning",
+       "Disaster"
+      ],
+      [
+       "The yearly flood in Majuli, where houses stand on stilts",
+       "Natural event only"
+      ],
+      [
+       "A landslide buries a road with many people on it",
+       "Disaster"
+      ]
+     ],
+     "a": "as given",
+     "why": "An event becomes a disaster when it meets people with no warning, no safe place or no help. Preparation can keep an event from becoming a disaster.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for what to do in a flood.",
+     "a": [
+      "Hear the warning",
+      "Move to higher ground early",
+      "Stay away from fallen wires",
+      "Go home only when told it is safe"
+     ],
+     "why": "First you learn, then you move, then you stay safe while the water is there, then you return when the all-clear comes.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write a plan line for an elder who walks slowly, a person who cannot hear a loudspeaker, and a goat.",
+     "lines": 3,
+     "a": "A named neighbour knocks on the elder's door and walks with them. A neighbour taps on the door of the person who cannot hear, or a message goes to them by phone or by a note. A neighbour leads the goat to high ground.",
+     "why": "A strong answer gives each a named helper and an action that suits them.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a slope with water in the soil. Show why it slips, with an arrow for weight and an arrow for grip.",
+     "a": "A slope with a layer of wet soil. A long arrow down the slope for the weight and a short arrow up for the grip.",
+     "why": "Water adds weight and reduces grip, so the pull down the slope beats the grip.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Engineers disagree about a river. Should it be walled in, or given room?",
+     "views": [
+      {
+       "who": "An engineer who builds embankments (an imagined view)",
+       "says": "A wall keeps the water out of the town and the fields behind it."
+      },
+      {
+       "who": "A planner who gives the river room (an imagined view)",
+       "says": "Letting the river spread on open land is safer for the town below, and it also feeds the soil."
+      }
+     ],
+     "ask": "Which would you choose for your town, and what would you ask first?",
+     "a": "Answers vary. A strong answer weighs cost, land and risk and says what would help decide.",
+     "why": "Both choices have real benefits and costs. Embankments can fail suddenly, and open land takes space that people also need.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A '100-year flood' happened this year. What is the chance of another next year?",
+     "opts": [
+      "Nothing, it has to wait 100 years",
+      "1 in 2",
+      "1 in 100 again"
+     ],
+     "a": 2,
+     "why": "The chance each year is 1 in 100 and does not depend on last year, like drawing a bead from a full bag again.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The normal yearly rain is 1,000 mm. A drought year gets 600 mm. The shortage is ____ per cent.",
+     "a": [
+      "40"
+     ],
+     "why": "1,000 minus 600 is 400, and 400 out of 1,000 is 40 per cent.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why can neighbours help before trained teams arrive?",
+     "opts": [
+      "They are there and know the lanes and people",
+      "They have special equipment",
+      "The law says only neighbours may help"
+     ],
+     "a": 0,
+     "why": "Roads may be cut and teams may take hours. People who live there know where everyone is.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Cutting a steep slope for a road without support makes a landslide more likely.",
+     "a": true,
+     "why": "A cut makes the slope steeper and removes the soil that held it. A support wall or planting helps.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why must a warning be given in sound as well as in writing?",
+     "lines": 3,
+     "a": "Some people cannot read, and some are not looking at a screen. A loudspeaker or neighbour's voice reaches more people. A warning also must be in the local language.",
+     "why": "A strong answer says the warning must reach everyone, including people who cannot read the message.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find faulty reasoning, work with odds and measures, and think about questions that experts still argue about.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A report says, 'Nature killed thousands in the cyclone.' What is missing?",
+     "opts": [
+      "Nothing, because wind alone decides the harm",
+      "The number of trees on the coast",
+      "What the event met, such as warnings and shelters"
+     ],
+     "a": 2,
+     "why": "Harm depends on both the event and what people have prepared. The same event killed far fewer people when warnings and shelters were ready.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A thick forest can stop every flood.",
+     "a": false,
+     "why": "Soil and trees slow rain, up to a limit. After days of rain the soil is full and even a forest sheds the extra water.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Over 30 years, the chance of meeting at least one 100-year flood is about 1 in ____.",
+     "a": [
+      "4"
+     ],
+     "why": "Each year has a 1 in 100 chance. Over 30 years the chance adds up to about 26 in 100, which is about 1 in 4.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Normal yearly rain is 3,000 mm in Kerala and 300 mm in Jaisalmer. This year Kerala got 1,200 mm and Jaisalmer got 250 mm. Which is in drought?",
+     "opts": [
+      "Kerala",
+      "Jaisalmer",
+      "Neither"
+     ],
+     "a": 0,
+     "why": "Kerala got 40 per cent of its normal rain and Jaisalmer got about 83 per cent. A drought is judged against each place's own normal.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says people who live in low, flooded houses chose badly. How do you reply?",
+     "lines": 3,
+     "a": "Safer land costs more, and many people work near the river or the sea. They did not choose badly. The useful question is what was missing, such as a warning, a shelter or a fair share of safe land.",
+     "why": "A strong answer replies kindly and names what was missing, not who is to blame.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the fastest event to the slowest.",
+     "a": [
+      "Landslide",
+      "Flash flood",
+      "Cyclone's approach",
+      "Drought"
+     ],
+     "why": "A landslide takes minutes, a flash flood hours, a cyclone's approach days, and a drought months.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Storm surge",
+       "Sea pushed onto the land by the wind"
+      ],
+      [
+       "Eye",
+       "The calm centre of a cyclone"
+      ],
+      [
+       "Runoff",
+       "Rain that flows over the land"
+      ],
+      [
+       "Floodplain",
+       "Flat land that a river spreads over"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names one part of the story of a storm or a flood. Knowing them lets you read a warning clearly.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a cyclone weaken after it reaches the land?",
+     "opts": [
+      "The land is higher than the sea",
+      "It is cut off from the warm sea water that fed it",
+      "The wind gets tired"
+     ],
+     "a": 1,
+     "why": "A cyclone gets its energy from the heat of the sea. Over land, that supply ends.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? A lake, a marsh, an eri tank, a tin roof.",
+     "opts": [
+      "A lake",
+      "A marsh",
+      "An eri tank",
+      "A tin roof"
+     ],
+     "a": "A tin roof, because it sheds water and the others hold it.",
+     "why": "A lake, a marsh and a tank all store rain. A tin roof makes rain run off at once.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is a warmer world making storms and floods stronger?",
+     "views": [
+      {
+       "who": "A scientist who points to warmer sea water (an imagined view)",
+       "says": "Warm sea water feeds cyclones, so a warmer sea can mean stronger storms."
+      },
+      {
+       "who": "A scientist who is careful about counting (an imagined view)",
+       "says": "Storms change a lot from year to year, so we need many years of records before we can be sure."
+      }
+     ],
+     "ask": "What would you want to measure? What would you tell your family now?",
+     "a": "Answers vary. A strong answer says both are true: the sea is warmer and scientists are still measuring.",
+     "why": "Both views are held by scientists, and both agree that more records are needed.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A landslide cuts off your lane. How could the neighbours help in the first hour?",
+     "lines": 3,
+     "a": "Check on the elders and the person in the end house. Share water and food. Tell the authorities by phone. Move people away from the slope. Keep animals safe.",
+     "why": "A strong answer names helpers and actions and includes people who need help.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a coast with a cyclone's three dangers: the wind, the rain and the storm surge.",
+     "a": "A coastline with wind arrows, rain clouds and a wave pushed far over flat land.",
+     "why": "A cyclone brings wind, rain and a rise of the sea together.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A tray is 25 cm by 40 cm. How many millilitres of water make a layer 5 millimetres deep? One cubic centimetre is one millilitre.",
+     "a": "500",
+     "why": "The area is 25 × 40 = 1,000 square centimetres. 5 millimetres is 0.5 centimetre, so the volume is 1,000 × 0.5 = 500 millilitres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a wet slope slip when water fills the soil?",
+     "opts": [
+      "The soil is heavier and the grains grip less",
+      "The soil dissolves",
+      "The slope becomes steeper by itself"
+     ],
+     "a": 0,
+     "why": "Water adds weight and pushes the grains slightly apart. When the pull down beats the grip, the slope slips.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about storms or floods that nobody can answer yet. Say how someone might start to find out.",
+     "lines": 3,
+     "a": "Answers vary. For example, how much stronger will storms be in fifty years? A good answer names a first step, such as keeping records of storms and sea heat.",
+     "why": "A strong answer is a real open question and gives a first step.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A strong cyclone hits two coastal villages. One had a warning and a shelter. The other had neither. What mostly decides how much harm each suffers?",
+   "opts": [
+    "Only the strength of the wind",
+    "The warning, shelter and plan as well as the wind",
+    "Luck, which nobody can change"
+   ],
+   "a": 1,
+   "why": "The event is the same, but harm depends on what it meets. A warning, a shelter and a plan are things people can change. Choosing wind alone ignores this.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A child pours one tumbler of water on a plate with sponges. Less reaches the bowl than from a bare plate. Why?",
+   "opts": [
+    "The sponges make the water lighter",
+    "The water evaporates at once",
+    "The sponges soak up some of the water"
+   ],
+   "a": 2,
+   "why": "A covering with many small holes soaks water in, as soil does. Evaporation is far too slow to remove that much in 30 seconds.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "It has rained for three days and the soil is full. What does more rain do?",
+   "opts": [
+    "Most of it runs off",
+    "It soaks in as well as before",
+    "It stops raining on its own"
+   ],
+   "a": 0,
+   "why": "A full sponge cannot hold more, and neither can full soil. Extra rain runs over the top and into streams.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A city street floods after one hour of heavy rain. What is one reason?",
+   "opts": [
+    "The rain is heavier on cities",
+    "Concrete makes more water",
+    "Roads and roofs cannot soak water up"
+   ],
+   "a": 2,
+   "why": "Hard surfaces let nearly all the rain run off within minutes, and the drains may be blocked or too small. Rain is not heavier in a city.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What is the name for the rise of the sea at the coast that a cyclone's winds push over low land?",
+   "opts": [
+    "A storm surge",
+    "A tsunami",
+    "A monsoon"
+   ],
+   "a": 0,
+   "why": "A storm surge is wind pushing sea water onto the land. A tsunami is a wave made by a shaking of the sea floor, and the monsoon is a seasonal wind.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The wind drops and the sky clears. A cyclone's eye is passing overhead. What should people do?",
+   "opts": [
+    "Go out to look at the damage",
+    "Stay inside until officials say it is over",
+    "Open the windows to let in air"
+   ],
+   "a": 1,
+   "why": "The calm is short. The wind returns from the other side within about an hour. Staying in until the message says it is over is safe.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a warning sign of a landslide on a wet hill?",
+   "opts": [
+    "Trees or poles begin to tilt",
+    "The slope stays green",
+    "The rain falls more gently"
+   ],
+   "a": 0,
+   "why": "Tilting trees and poles, new cracks, jammed doors and a stream that turns muddy or stops all mean the ground is moving. A green slope is not a safe sign.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does heavy rain make a steep slope slip?",
+   "opts": [
+    "Water melts the soil",
+    "Water makes soil heavier and weakens the grip between grains",
+    "Water makes the slope steeper"
+   ],
+   "a": 1,
+   "why": "Water in the gaps adds weight and pushes the grains slightly apart, so friction falls. When the pull downhill is greater than the grip, the slope slips.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a drought called a slow event?",
+   "opts": [
+    "It starts on one day and ends on one day",
+    "It only happens after a flood",
+    "It builds over months as soil, tanks and wells dry in turn"
+   ],
+   "a": 2,
+   "why": "A drought has no one starting day. The dry soil comes first, then the tanks and rivers, then the water under the ground.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "One city floods in one year and runs short of water in another. What is a cause they share?",
+   "opts": [
+    "Rain rushes away because the city cannot hold it",
+    "The sea is always too close",
+    "Rain falls only in some years"
+   ],
+   "a": 0,
+   "why": "Where rain cannot soak in or be stored, it runs off in a flood and nothing is left for the dry months. Holding rain in soil, tanks and wetlands helps with both.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Someone is hurt in a flooded lane. Which number is called first?",
+   "opts": [
+    "A friend's number",
+    "112",
+    "The school's number"
+   ],
+   "a": 1,
+   "why": "112 is India's emergency number. It connects to police, fire and ambulance services and works from any phone.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is safe during a flood?",
+   "opts": [
+    "Wading through knee-deep moving water",
+    "Touching a fallen wire with a dry stick",
+    "Moving early to higher ground"
+   ],
+   "a": 2,
+   "why": "Moving early keeps you out of the water. Moving water 15 centimetres deep can knock a person over, and wires can carry electricity through wet things.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which lane plan counts everyone?",
+   "opts": [
+    "One that names who helps each elder, person with a disability and animal",
+    "One that lists only people who can walk fast",
+    "One that tells everyone to look after themselves"
+   ],
+   "a": 0,
+   "why": "A good plan names each person who needs something particular and who will help them. A plan that leaves people out leaves them at risk.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A landslide cuts the road. In the first hours, who usually helps first?",
+   "opts": [
+    "Nobody until trained teams arrive",
+    "Neighbours, who know the lanes and who needs help",
+    "Only the army"
+   ],
+   "a": 1,
+   "why": "Trained teams may take hours to reach a cut-off place. The people already there know the lanes and the people, so they are first helpers.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Engineers disagree about whether to wall a river in or give it room. What is true?",
+   "opts": [
+    "Only walls are safe",
+    "Only open land is safe",
+    "Each choice has real benefits and costs, and it depends on the place"
+   ],
+   "a": 2,
+   "why": "Walls keep floods out of homes but can raise the river bed and fail suddenly. Room for the river is cheaper in land but needs space. Neither is best everywhere.",
+   "outcome": 7
+  },
+  {
+   "t": "truefalse",
+   "p": "A '100-year flood' cannot come two years in a row.",
+   "a": false,
+   "why": "It means a 1 in 100 chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.",
+   "outcome": 1
+  }
+ ],
+ "applications": [
+  "Odisha's cyclone shelters stand on pillars and are used for schools and meetings in ordinary times. After 1999 the state trained village volunteers who warned lanes and led people to the shelters. By 2013 about ten lakh people moved to safety before Cyclone Phailin.",
+  "The India Meteorological Department uses satellites, radar and weather stations to track cyclones and issues colour warnings by district. Fishers read the cyclone signals raised at ports and stay ashore when the signal is high.",
+  "Tarun Bharat Sangh, a group in Rajasthan, worked with villagers to rebuild hundreds of johads, small earth dams that hold rain. Wells filled again and the Arvari river began to flow through the year.",
+  "The Mishing people of Assam build chang ghar houses on bamboo stilts so that the yearly flood passes under the floor. In Meghalaya the Khasi and Jaintia people grow bridges from the living roots of rubber fig trees that stand through the monsoon.",
+  "Engineers make flood maps that show which land a very large flood would cover. A planner uses the map to decide where a school, hospital or colony should not be built.",
+  "Building codes ask for strong roofs, raised floors and bolted frames in cyclone areas. Farmers on the coast plant belts of casuarina and coconut trees, and groups plant mangroves, to break the wind and the waves."
+ ],
+ "spotted": [
+  {
+   "text": "After the next heavy shower, watch where the water goes on your street. Notice which way it runs, where it collects, and whether the water is clear or brown.",
+   "art": "A street after rain with arrows showing the flow towards a low corner and a brown puddle."
+  },
+  {
+   "text": "Look at the plinth, the steps or the raised floor of houses in your area, and at the shops with a high step at the door. Notice how high the step is and ask who decided on the height.",
+   "art": "A row of houses with raised steps and one with a tall plinth."
+  },
+  {
+   "text": "Look at the drain next to your building after rain. Notice whether it is open or blocked by bags, leaves or silt, and whether the water is going down or standing.",
+   "art": "A roadside drain with plastic bags caught at its mouth."
+  },
+  {
+   "text": "At a pond, a temple tank or a lake near you, look at the edge and the trees. Notice that the tank is lower than the land around it, and that water runs into it from several sides.",
+   "art": "A temple tank with steps and channels running into it."
+  },
+  {
+   "text": "On a phone or the news, find the colour of the weather warning for your district. Notice what the colour means and what the message says to do.",
+   "art": "A phone screen with a colour warning banner."
+  },
+  {
+   "text": "On a walk, look at a slope beside a road or a railway cutting. Notice whether it is covered with plants, has walls at the foot, or has water pipes through it.",
+   "art": "A road cutting with a plant-covered slope and a low stone wall."
+  }
+ ],
+ "ask_kids": [
+  "Where does the rain from our roof go? Follow it with a grown-up, and say what it joins.",
+  "Who is the person in our lane who would need the most help in a flood? Who could help them?",
+  "Where would you go if water came up our lane? How would you get there?",
+  "A neighbour says storms are nature's fault. What would you add to that?",
+  "Think of a puddle drying on a hot day. Where does the water go?",
+  "What is one thing in our home that would help in a power cut or a storm, and where is it kept?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the sponge win the flood race?",
+   "a": "It was great at soaking up the competition."
+  },
+  {
+   "j": "What did the cyclone say to the little cloud?",
+   "a": "'Do not worry. I am just going round in circles.'"
+  },
+  {
+   "j": "Why can a river never get a good night's sleep?",
+   "a": "It keeps leaving its bed."
+  },
+  {
+   "j": "What did the village tank say to the rain?",
+   "a": "'Come in. There is plenty of room, and no need to rush.'"
+  },
+  {
+   "j": "Why was the monsoon so popular at school?",
+   "a": "It always arrived in June and made a splash."
+  },
+  {
+   "j": "What did the eye of the cyclone say to the rest of the storm?",
+   "a": "'Everyone relax. I am the calm one in the family.'"
+  },
+  {
+   "j": "Why did the mangrove tree win the hug contest?",
+   "a": "Because her roots hold on to everyone."
+  },
+  {
+   "j": "What is a drought's favourite song?",
+   "a": "'Dry me a river.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A flat roof of 80 square metres gets 25 millimetres of rain. How many litres of water fall on the roof?",
+   "answer": "2,000 litres.",
+   "explain": "One millimetre of rain on one square metre is one litre. So 25 millimetres on each square metre is 25 litres. For 80 square metres, 25 × 80 = 2,000 litres.",
+   "math_unit": "math.weight-capacity.capacity.L4",
+   "context": "This problem turns a weather report of millimetres into the real volume of water on a roof.",
+   "why_maths": "A depth of rain times an area gives a volume, so we can tell how big a tank must be to hold a storm's rain."
+  },
+  {
+   "problem": "A town's normal yearly rain is 800 millimetres. In a drought year it gets 560 millimetres. By what percentage was the rain short?",
+   "answer": "30 per cent.",
+   "explain": "The shortage is 800 − 560 = 240 millimetres. 240 out of 800 is 3 out of 10, which is 30 per cent.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem shows how a drought is judged against a place's own normal rain.",
+   "why_maths": "A percentage compares a shortage with each place's own normal, so a dry place and a wet place can be judged fairly."
+  },
+  {
+   "problem": "A '100-year flood' has a 1 in 100 chance each year, which is a 0.99 chance of no such flood. What is the chance that no such flood comes in two years, and so the chance of at least one in two years?",
+   "answer": "No flood in two years: 0.9801. At least one: about 0.02, or 2 in 100.",
+   "explain": "Each year is separate, so multiply: 0.99 × 0.99 = 0.9801. The chance of at least one flood is 1 − 0.9801 = 0.0199, which is about 2 in 100.",
+   "math_unit": "math.probability.likely-and-unlikely.L4",
+   "context": "This problem shows why a 100-year flood can come two years in a row, and how the chance builds up.",
+   "why_maths": "Multiplying the chance of no flood each year shows how a small yearly chance adds up over time, and why the name '100-year' misleads."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.weather.L4",
+  "title": "Ready Before the Rain",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a cyclone forms and why it spins",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 5,
+   "youtube": "",
+   "why": "To see the warm sea, the rising air and the spin, and the calm eye at the centre.",
+   "check": "Not yet found. Check that it says a cyclone gets energy from warm sea water at about 26.5 degrees Celsius or more."
+  },
+  {
+   "title": "How India's weather warnings and cyclone shelters work",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 5,
+   "youtube": "",
+   "why": "To see the colour warnings, the volunteers and the shelters used in Odisha.",
+   "check": "Not yet found. Check that it uses accurate numbers for the Odisha cyclones of 1999 and 2013."
+  },
+  {
+   "title": "What makes a hillside slip in heavy rain",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 5,
+   "youtube": "",
+   "why": "To see how water adds weight and loosens the grip between grains in a model slope.",
+   "check": "Not yet found. Check that it shows the warning signs on a real slope."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-jug",
+   "item": "A measuring jug of 500 millilitres or 1 litre, marked in millilitres",
+   "kind": "tool",
+   "why": "For measuring the water that reaches the bowl. About ₹50 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+jug+500+ml",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "A clear plastic bottle marked with a marker, using a tablespoon (15 millilitres) to mark each 150 millilitres."
+  },
+  {
+   "id": "b-sponge",
+   "item": "Kitchen sponges, a pack of 4 to 6",
+   "kind": "material",
+   "why": "For the covered slope. About ₹40 to ₹60.",
+   "url": "https://www.amazon.in/s?k=kitchen+sponge+pack",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A folded dry cotton towel or an old thick cloth, in four layers."
+  },
+  {
+   "id": "b-aid",
+   "item": "A small first-aid box",
+   "kind": "tool",
+   "why": "For the go-bag. About ₹150 to ₹300.",
+   "url": "https://www.amazon.in/s?k=first+aid+kit+home",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "A plastic box with a few bandages, antiseptic cream and a strip of paracetamol that a grown-up adds."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small battery torch",
+   "kind": "tool",
+   "why": "For the go-bag, for a power cut. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=led+torch+battery",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "A phone torch, though the battery may run out."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards, the heading cards, the score sheet and the three worksheets",
+   "kind": "print",
+   "why": "To cut out the 24 cards and fill in the sheets. About ₹3 to ₹5 a page, 8 to 10 pages.",
+   "url": "https://www.amazon.in/s?k=a4+printing+paper",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 24 pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the name of the calm centre of a cyclone?",
+   "a": "The eye."
+  },
+  {
+   "q": "Which number do you call first in an emergency in India?",
+   "a": "112."
+  },
+  {
+   "q": "Why does a bare slope shed more rain than a covered one?",
+   "a": "The cover soaks up some water, and a bare slope has nothing to hold it."
+  },
+  {
+   "q": "How many litres of water is one millimetre of rain on one square metre?",
+   "a": "One litre."
+  },
+  {
+   "q": "Is a drought fast or slow?",
+   "a": "Slow. It builds over months."
+  },
+  {
+   "q": "Who are usually the first helpers after a flood or landslide?",
+   "a": "Neighbours and people who live there."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FLOOD",
+   "STORM",
+   "SHELL",
+   "ELDER",
+   "AFTER"
+  ],
+  "quiz": [
+   [
+    "A cyclone gets its energy from warm sea water.",
+    true,
+    "Warm water evaporates and rises, and the heat released feeds the storm."
+   ],
+   [
+    "The calm eye of a cyclone means the storm is over.",
+    false,
+    "The wind returns from the other side within about an hour."
+   ],
+   [
+    "It is safe to walk through shallow moving flood water.",
+    false,
+    "Moving water about 15 centimetres deep can knock a person over."
+   ],
+   [
+    "A drought has one starting day.",
+    false,
+    "A drought builds over months."
+   ],
+   [
+    "112 works from a phone with no balance.",
+    true,
+    "It is the single emergency number for police, fire and ambulance."
+   ],
+   [
+    "A plan for a flood should list who helps each elder and animal.",
+    true,
+    "A plan counts everyone."
+   ],
+   [
+    "A '100-year flood' can come two years in a row.",
+    true,
+    "The chance is 1 in 100 each year."
+   ],
+   [
+    "People whose homes were flooded are to blame.",
+    false,
+    "Safer land costs more, and the question is what was missing."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "e2",
+   "a1",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a2"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -3,7 +3,7 @@
  "title": "My body is mine: safe touch and who to tell",
  "level": 2,
  "summary": {
-  "text": "Two pencil ends touch your fingertip, and you feel two. The same two touch your back, and you feel one. Why? In this lesson you test how your skin feels touch, and find that only you can feel a touch from the inside. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.",
+  "text": "Two pencil ends touch your fingertip, and you feel two. Why do the same two ends feel like one on your back? In this lesson you test how your skin feels touch, and find that only you can feel a touch from the inside. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.",
   "art": "A child with eyes closed holding out a hand, while a grown-up gently touches the fingertip with the blunt ends of two pencils."
  },
  "intro": {
@@ -61,7 +61,8 @@
     }
    ],
    "art": "A child trying to tickle their own ribs with a bored face, beside the same child laughing as a feather held by another hand comes near.",
-   "context": "This card shows that the body itself tells apart its own touch and another person's touch."
+   "context": "This card shows that the body itself tells apart its own touch and another person's touch.",
+   "one_view": "Other teams have repeated this kind of test and found the same weaker feeling for self-touch. How the brain does it is still being studied, and no rival explanation is known."
   },
   {
    "concept": "My body belongs to me, every part of it",
@@ -156,7 +157,8 @@
     }
    ],
    "art": "A child standing stiff with a fast-beating heart drawn on the chest, and beside the child a small spotted fawn lying still in grass.",
-   "context": "This card explains the body's alarm and why a child who froze is never to blame."
+   "context": "This card explains the body's alarm and why a child who froze is never to blame.",
+   "one_view": "That bodies react to danger by speeding up, running or freezing is well measured. Scientists still study which reaction a body picks and why."
   },
   {
    "concept": "No, Go, Tell: three things you can do",
@@ -322,7 +324,7 @@
   {
    "claim": "Teaching young children about unsafe touch frightens them and should wait.",
    "who": "Some parents and some school leaders",
-   "for": "They want childhood to be free of worry, and fear that the topic will make children anxious or distrustful of loving adults.",
+   "for": "They want childhood to be free of worry, and fear that the lesson will make children anxious or distrustful of loving adults.",
    "against": "Studies of such lessons have not found a rise in fear. Children who do not know the rules cannot use them, and unsafe touch does not wait for a child to be older.",
    "status": "minority",
    "context": "This worry is honest and common. The evidence so far does not support it."
@@ -451,8 +453,8 @@
   "practice": {
    "title": "My skin, my word",
    "mins": 3,
-   "say": "Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes and say one thing you felt that nobody else could know.",
-   "kid": "Close your eyes and rest one hand on your other arm. Feel the touch from both sides. Take three slow breaths and say, 'This body is mine.' Then tell someone one thing you felt."
+   "say": "Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes. Say one thing you felt that nobody else could know.",
+   "kid": "Close your eyes and rest one hand on your other arm. Feel the touch from both sides. Take three slow breaths. Say, 'This body is mine.' Then tell someone one thing you felt."
   },
   "ask": [
    "When your hand rests on your arm, which one is touching and which one is being touched?",
@@ -543,6 +545,2033 @@
    "emergency",
    "112",
    "Childline 1098"
+  ]
+ },
+ "cards_mins": 12,
+ "terms": [
+  {
+   "term": "Skin",
+   "meaning": "Skin is the soft covering of your whole body. It is full of tiny sensors that feel touch, heat, cold and pain.",
+   "example": "You feel a mosquito land on your arm because your skin senses it.",
+   "art": "A child's arm with tiny dots spread across the skin."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A sensor is a tiny part of the body that notices something and sends a signal about it. Your skin has thousands.",
+   "example": "Some sensors in your skin notice a light press. Others notice heat or cold.",
+   "art": "A close-up of skin with small round sensors."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A nerve is a thin thread in the body that carries signals between the skin and the brain.",
+   "example": "When you touch a hot cup, a nerve carries the signal to your brain very fast.",
+   "art": "A thin line from a fingertip to a brain."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A signal is a message sent from one part of the body to another.",
+   "example": "A touch on your fingertip sends a signal along a nerve to your brain.",
+   "art": "Little sparks travelling along a thread from a hand to a head."
+  },
+  {
+   "term": "Fingertip",
+   "meaning": "A fingertip is the end of a finger. It has many more touch sensors close together than most parts of the body.",
+   "example": "You can find one grain of sugar with a fingertip, but not with an elbow.",
+   "art": "A finger pressing one grain of sugar on a table."
+  },
+  {
+   "term": "Tickle",
+   "meaning": "To tickle is to touch lightly so that the skin feels itchy and a person may laugh. Laughing is something the body does by itself.",
+   "example": "A feather stroked on the sole of your foot can tickle.",
+   "art": "A feather near a bare foot."
+  },
+  {
+   "term": "My body",
+   "meaning": "My body belongs to me. Nobody else lives in it or feels what I feel.",
+   "example": "You may say yes or no to a hug, because your body is yours.",
+   "art": "A child standing tall with her arms around herself, smiling."
+  },
+  {
+   "term": "Safe touch",
+   "meaning": "A safe touch keeps you cared for, and nobody needs to hide it.",
+   "example": "A hand holds yours to cross the road, or a nurse gives you an injection while a grown-up you trust is with you.",
+   "art": "A grown-up holding a child's hand at a zebra crossing."
+  },
+  {
+   "term": "Unsafe touch",
+   "meaning": "An unsafe touch hurts, or touches your private parts, or has to be kept secret. It is never your fault.",
+   "example": "Hitting and a touch that goes on after you say stop are unsafe touch.",
+   "art": "A hand held up in a stop sign."
+  },
+  {
+   "term": "Private parts",
+   "meaning": "Your private parts are the parts that underwear covers. Nobody touches them except to keep you clean or well, and it is never a secret.",
+   "example": "A grown-up helps a very small child to wash. That is care and not a secret.",
+   "art": "A child in shorts and a vest standing at a washing place."
+  },
+  {
+   "term": "Confusing touch",
+   "meaning": "A confusing touch is one that does not seem clearly safe or unsafe. The odd feeling is enough to tell a trusted grown-up.",
+   "example": "A hug that is too tight, or tickling that goes on too long.",
+   "art": "A child with a question mark above her head."
+  },
+  {
+   "term": "The body's alarm",
+   "meaning": "The body's alarm is what your body does when something feels wrong. Your heart beats faster and your tummy feels tight.",
+   "example": "A loud shout makes your heart beat fast, before you have time to think.",
+   "art": "A small bell ringing near a child's chest."
+  },
+  {
+   "term": "Freeze",
+   "meaning": "To freeze is to go still and silent when you are scared. The body does it by itself, so it is never your fault.",
+   "example": "A young deer lies still when danger is near.",
+   "art": "A young deer lying still in tall grass."
+  },
+  {
+   "term": "No, Go, Tell",
+   "meaning": "No, Go, Tell is a plan with three moves. Say 'No!' loudly. Go to a place where there are other people. Tell a grown-up you trust.",
+   "example": "You may only manage to tell later, and that is enough.",
+   "art": "Three signs: a hand held out, a door, and a speech bubble."
+  },
+  {
+   "term": "Trusted grown-up",
+   "meaning": "A trusted grown-up is any grown-up who listens to you, keeps you safe and does not ask you to keep secrets from others who care for you. You choose them.",
+   "example": "A teacher, a neighbour, a school helper or a friend's parent can be your trusted grown-up.",
+   "art": "A child holding up one hand with a different grown-up face on each finger."
+  },
+  {
+   "term": "Secret",
+   "meaning": "A secret is something you are asked not to tell.",
+   "example": "'Do not tell anyone about this touch' is a secret that is always told.",
+   "art": "A closed box with a lock."
+  },
+  {
+   "term": "Surprise",
+   "meaning": "A surprise is a happy secret that everyone will know soon.",
+   "example": "A gift you wrap for a grown-up's birthday is a surprise.",
+   "art": "A wrapped gift behind a child's back."
+  },
+  {
+   "term": "Fault",
+   "meaning": "If something is your fault, you did a wrong thing. A child is never at fault when someone breaks a body rule.",
+   "example": "If someone touches you in an unsafe way, it is never your fault. The person who broke the rule did wrong.",
+   "art": "A child with a heart on her chest and a stop sign in front of an unseen person."
+  },
+  {
+   "term": "Stranger",
+   "meaning": "A stranger is a person you do not know. Most strangers are kind, and their faces do not tell you which are not.",
+   "example": "A shopkeeper you have never met is a stranger.",
+   "art": "A friendly face at a shop counter."
+  },
+  {
+   "term": "Lost",
+   "meaning": "To be lost is to not know where your grown-ups are. If you are lost, you stay where you are and ask for help.",
+   "example": "You cannot see your grown-up in a busy market.",
+   "art": "A child standing still near a shop counter in a market."
+  },
+  {
+   "term": "Consent",
+   "meaning": "Consent means a person says yes to a touch, freely. If they say no, or do not answer, the answer is no.",
+   "example": "'May I hug you?' 'Not today.' 'Okay.'",
+   "art": "Two friends asking and answering with a smile."
+  },
+  {
+   "term": "Ask first",
+   "meaning": "To ask first is to check before you touch someone, and to stop at once if they say no.",
+   "example": "You ask 'Can I hug you?' before you hug a friend.",
+   "art": "A child holding out her arms and asking a friend."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a tiny group of atoms joined together. It is far too small to see.",
+   "example": "A smell is made of molecules that float from a flower to your nose.",
+   "art": "A few small balls joined together by short sticks."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "Pressure is how hard something pushes on a part of your skin.",
+   "example": "A light press on a fingertip is low pressure. A hard squeeze is high pressure.",
+   "art": "A finger pressing lightly on a palm and another pressing hard."
+  },
+  {
+   "term": "Emergency",
+   "meaning": "An emergency is a time when someone is in danger right now and help is needed fast.",
+   "example": "Someone is badly hurt and no trusted grown-up is near.",
+   "art": "A red cross on a white board."
+  },
+  {
+   "term": "112",
+   "meaning": "112 is India's emergency number. It is free from any phone.",
+   "example": "You call 112 if someone is in danger and no trusted grown-up is near.",
+   "art": "A phone showing 112 in big numbers."
+  },
+  {
+   "term": "Childline 1098",
+   "meaning": "Childline 1098 is a free number for any child who needs help or wants to talk about something that happened. It works day and night.",
+   "example": "A person whose job is to help children listens when you call.",
+   "art": "A card with 1098 in big numbers."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Safe, Unsafe or Confusing? A touch sorting game",
+   "mins": 15,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a sorting game about touch. You put each card on the mat where it belongs: safe touch, unsafe touch or confusing touch. You will find out what to do about each kind.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 cards to cut out",
+     "items": [
+      {
+       "f": "A grown-up takes your hand at a busy crossing.",
+       "b": "Safe touch. It keeps you cared for, and nobody hides it."
+      },
+      {
+       "f": "A friend gives you a hug that you wanted.",
+       "b": "Safe touch. You wanted it, and you can say no another day."
+      },
+      {
+       "f": "A nurse gives you an injection while a grown-up you trust stays beside you.",
+       "b": "Safe touch. It hurts for a moment, but it keeps you well and nobody hides it."
+      },
+      {
+       "f": "A pat on the back after a race.",
+       "b": "Safe touch. A kind touch that nobody needs to hide."
+      },
+      {
+       "f": "A classmate pinches your arm hard when they are cross.",
+       "b": "Unsafe touch. It hurts. Say No, go to other people, and tell. It is never your fault."
+      },
+      {
+       "f": "A friend keeps tugging your plait after you said stop.",
+       "b": "Unsafe touch. When a touch goes on after you say stop, say No, Go, Tell."
+      },
+      {
+       "f": "An older child says, 'This touch is our secret.'",
+       "b": "Unsafe touch. A secret about touch is always told. You will not be in trouble."
+      },
+      {
+       "f": "A touch on a private part, other than to keep you clean or well.",
+       "b": "Unsafe touch. Say No, Go, Tell, whoever it is. It is never your fault."
+      },
+      {
+       "f": "A hug from a person you like feels too tight.",
+       "b": "Confusing touch. You do not need to work out why. Tell a trusted grown-up."
+      },
+      {
+       "f": "An older child wrestles with you and it stops being fun.",
+       "b": "Confusing touch. Say stop. If it goes on, tell a trusted grown-up."
+      },
+      {
+       "f": "A person keeps asking you to sit on their lap, and you do not like it.",
+       "b": "Confusing touch. Your odd feeling is enough. Tell a trusted grown-up."
+      },
+      {
+       "f": "A touch that makes your tummy feel odd, and you cannot say why.",
+       "b": "Confusing touch. The odd feeling is enough. Tell a trusted grown-up."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "3 mats to draw on paper",
+     "items": [
+      "Safe touch (draw a heart)",
+      "Unsafe touch: No, Go, Tell (draw a hand held up like a stop sign)",
+      "Confusing touch: tell a trusted grown-up (draw a question mark)"
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the three mats on paper and put them on the floor.",
+    "Mix the cards and share them out face down. With 2 players each gets 6, with 3 players each gets 4, with 4 players each gets 3. A player alone keeps all 12.",
+    "Take turns. Turn over one of your cards, and a grown-up reads it aloud in a calm voice.",
+    "Put the card on the mat you think is right, and say why.",
+    "Turn the card over and read the back. If you were right, keep the card. If you were wrong, put it on the tricky pile.",
+    "When every card is used, play the tricky pile together. Everyone talks, and then you put each card on its right mat.",
+    "Count your cards. The most cards wins. A tie is fine. If you play alone, try to keep all 12."
+   ],
+   "setup": [
+    {
+     "art": "Three paper mats on a floor: a heart, a stop-sign hand and a question mark.",
+     "caption": "1. Lay out the three mats."
+    },
+    {
+     "art": "A child holding a card that says 'A hand holds yours to cross the road' over the heart mat.",
+     "caption": "2. Read a card and choose a mat. Say why."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Draw the three mats. Cut out the cards. Read the names of the mats aloud.",
+     "say": "There are three kinds of touch. Safe touch is cared for and never hidden. Unsafe touch hurts or has to be hidden. Confusing touch feels odd, and we tell.",
+     "kid": "Look at the three mats. Which one is for the odd feeling?"
+    },
+    {
+     "id": "s2",
+     "mins": 9,
+     "do": "Play the game. Read each card aloud in a calm voice. Ask why before the child turns it over.",
+     "say": "Where does this card go? Why do you think so? Turn it over and check.",
+     "kid": "Pick a card. Where does it go? Say why.",
+     "ask": [
+      {
+       "q": "Where does the card about the nurse and the injection go? Why?",
+       "good": [
+        "The safe mat, because it keeps me well and nobody hides it."
+       ]
+      }
+     ],
+     "parent": "Cards about private parts are written plainly and calmly. If your child asks a question, answer simply. If your child tells you about a real touch, stay calm and say 'Thank you for telling me. I believe you. It is not your fault.' Then call 1098 or 112 for guidance. Nobody is blamed for a wrong guess."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Read the cards on the confusing mat together.",
+     "say": "For these cards we do not have to work out if the touch was safe or not. What is enough to tell a grown-up?",
+     "kid": "Look at the confusing cards. What is enough to tell a grown-up?",
+     "check": {
+      "t": "mcq",
+      "q": "A touch is confusing, and you feel odd about it. What is enough?",
+      "options": [
+       "The odd feeling is enough, so you tell a trusted grown-up",
+       "You must be sure it was bad first",
+       "You must wait to see if it happens again"
+      ],
+      "a": 0,
+      "why": "You do not have to decide if a touch was safe or unsafe. Your odd feeling is a good reason to tell. A trusted grown-up can help you think about it."
+     }
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Points Test: where does your skin feel two touches?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this test a grown-up touches your skin lightly with one or two blunt ends, with your eyes shut, after asking you first each time. You say 'one' or 'two'. You will find out which parts of your skin feel two close touches as two, and which feel them as one.",
+   "question": "On which parts of my skin can I feel two touches that are 1 centimetre apart as two?",
+   "predict": "Guess first. Which part of you will feel two touches best: the fingertip, the palm, the forearm, the upper arm or the upper back? Say why you think so.",
+   "fair_test": "The same two blunt ends are used every time, held 1 centimetre apart, and touched lightly for about one second. Each place gets 4 touches: 2 with one end and 2 with two ends, in a mixed-up order. Your eyes stay shut. Only the place on the body changes. One touch can be a fluke, so every place gets four.",
+   "results_table": [
+    "Place on my body",
+    "My guess: will I feel two? Yes or no",
+    "Times I said 'two' when there were two ends (out of 2)",
+    "Times I said 'one' when there was one end (out of 2)"
+   ],
+   "materials": [
+    {
+     "item": "two pencils, with the unsharpened rubber ends used as touchers",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, to set the ends 1 centimetre apart",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil, for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only the blunt rubber ends, never the sharpened points. Touch lightly and never press hard.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Guess first. Test five places with your eyes shut, asking before every touch. Then try the upper back with the ends 4 centimetres apart."
+    }
+   ],
+   "record": "The results table for the five places. Say which place felt two touches best, and which place felt them as one.",
+   "setup": [
+    {
+     "art": "Two pencils held together with their rubber ends 1 centimetre apart, with a ruler beside them.",
+     "caption": "1. Set the two ends 1 centimetre apart."
+    },
+    {
+     "art": "A child with eyes shut holding out a fingertip while a grown-up asks 'May I touch your fingertip?'",
+     "caption": "2. Ask first. Then touch lightly."
+    },
+    {
+     "art": "A grown-up lightly touching a child's forearm with two pencil ends.",
+     "caption": "3. Say 'one' or 'two' each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Hold the two pencils side by side with the rubber ends 1 centimetre apart, using the ruler. Draw the table with five places. Say that you will ask before every touch and stop the moment your child says stop.",
+     "say": "I will touch your skin lightly with one end or two ends. You say 'one' or 'two'. Where do you think you will feel two best? Why?",
+     "kid": "Guess where you will feel two best. Say why.",
+     "ask": [
+      {
+       "q": "Where will you feel two best? Why?",
+       "good": [
+        "My fingertip, because I use it to feel things.",
+        "My back, because it is big."
+       ]
+      }
+     ],
+     "parent": "Write the guess in the table and do not say what will happen. If your child does not want to be touched, they can test you instead, with you holding your own eyes shut. A child can always say stop."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Ask 'May I touch your fingertip?' and wait for a yes. With your child's eyes shut, touch the fingertip 4 times: one end, two ends, two ends, one end. Ask 'one or two?' each time. Then do the palm, with a new order: two, one, one, two.",
+     "say": "Eyes shut. I will touch lightly. Tell me 'one' or 'two'. Ready for the next one?",
+     "kid": "Shut your eyes. Say 'one' or 'two' each time.",
+     "ask": [
+      {
+       "q": "Could you tell one end from two at your fingertip?",
+       "good": [
+        "Yes, I could tell every time."
+       ]
+      }
+     ],
+     "parent": "Mix the order so that your child cannot guess a pattern. Keep your touch the same each time, about one second, and light. The fingertip should feel two almost every time. Write each answer in the table."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Ask each time before you touch. Test the forearm, the upper arm and the upper back, 4 touches each, in a mixed order. Write the answers in the table.",
+     "say": "Now your forearm. Now your upper arm. Now your back. 'One' or 'two'?",
+     "kid": "Keep your eyes shut. Say 'one' or 'two' each time.",
+     "parent": "Many children say 'one' on the forearm, upper arm and back, even when there are two ends. That is the result, and it is not a mistake. If your child says 'two' on every place, move the ends to 5 millimetres apart and test again."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Now set the ends 4 centimetres apart, about the width of two fingers. Ask first, then touch the upper back twice with both ends. Then look at the table together.",
+     "say": "This time the ends are far apart. Do you feel two on your back now? What did the table show?",
+     "kid": "Do you feel two on your back now? What did your table show?",
+     "ask": [
+      {
+       "q": "Why could you feel two on your fingertip but not on your back?",
+       "good": [
+        "My fingertip has many more sensors.",
+        "The sensors on my back are far apart."
+       ]
+      }
+     ],
+     "parent": "The test records only what your child says. You had to ask, and then believe the answer.",
+     "check": {
+      "t": "mcq",
+      "q": "Two ends 1 centimetre apart felt like one on the back but like two on the fingertip. Why?",
+      "options": [
+       "The fingertip has far more touch sensors close together",
+       "The back is not part of the skin",
+       "The fingertip is closer to the pencils"
+      ],
+      "a": 0,
+      "why": "Two close touches on the back land on the same sensor, because the back has far fewer sensors than a fingertip."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "My Touch, Your Touch: do the two strokes feel the same?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this experiment you stroke your own forearm with a feather and rate the feeling. Then a grown-up strokes the same place the same way, after asking first, and you rate it again. You will find out if your own touch feels different from someone else's.",
+   "question": "Does a stroke that I make myself feel different from the same stroke made by someone else?",
+   "predict": "Guess first. Will your own stroke feel weaker, stronger or the same as the grown-up's stroke? Say why you think so.",
+   "fair_test": "The same feather is used each time. The stroke is the same length, about one hand-span, along the inside of the forearm. It takes the same time, about two counts. Your eyes stay shut. Six strokes are made in this mixed order: own, other, other, own, own, other. Only who makes the stroke changes.",
+   "results_table": [
+    "Stroke number",
+    "Who made it: me or the grown-up",
+    "How strong did it feel? Pick 1 (a little) to 5 (a lot)"
+   ],
+   "materials": [
+    {
+     "item": "a soft feather, or a thin strip of tissue paper",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil, for the table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Guess first. Make six strokes in a mixed order, three by you and three by a grown-up, and rate each. Compare the two sets."
+    }
+   ],
+   "record": "The results table with six rows. Write whether your own strokes felt weaker, the same or stronger.",
+   "setup": [
+    {
+     "art": "A child with eyes shut stroking the inside of her own forearm with a feather.",
+     "caption": "1. Stroke your own forearm. Rate it."
+    },
+    {
+     "art": "A grown-up asking 'May I stroke your arm?' and then stroking the same place with the feather.",
+     "caption": "2. Ask first. Then the grown-up strokes the same place."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Show the feather. Say what you will do. Draw the table with six rows. Write 'me', 'grown-up', 'grown-up', 'me', 'me', 'grown-up' in the second column.",
+     "say": "You will stroke your own arm three times, and I will stroke it three times. Which will feel stronger? Why?",
+     "kid": "Guess which stroke will feel stronger. Say why.",
+     "ask": [
+      {
+       "q": "Which will feel stronger, your stroke or the grown-up's? Why?",
+       "good": [
+        "The grown-up's, because I do not know when it will come.",
+        "Mine, because I press harder."
+       ]
+      }
+     ],
+     "parent": "Your child may swap places with you, so that you are the one stroked. If your child does not want to be stroked, the child strokes you instead."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Your child shuts their eyes. For a 'me' stroke, they stroke their own forearm. For a 'grown-up' stroke, ask 'May I stroke your arm?', wait for yes, and stroke the same place the same way. After each stroke, they say a number from 1 to 5.",
+     "say": "Eyes shut. For this one, you stroke your arm. For this one, I will ask first, and then stroke. How strong, from 1 to 5?",
+     "kid": "Eyes shut. Say a number from 1 to 5 after each stroke.",
+     "parent": "Keep every stroke the same length and speed. Count 'one, two' for each stroke. Write each number in the table straight away."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Add up the numbers for the three own strokes and the three grown-up strokes. Compare the two totals.",
+     "say": "Which total is bigger? Did your own stroke feel different from mine? Why do you think it did?",
+     "kid": "Which total is bigger? Was your guess right?",
+     "ask": [
+      {
+       "q": "Why might your own stroke feel weaker?",
+       "good": [
+        "My brain already knows where I will touch.",
+        "I knew it was coming."
+       ]
+      }
+     ],
+     "parent": "If the two totals are the same, that is a result too, and not a mistake. Scientists found that the difference is clear for light, tickle-like strokes, and it varies from person to person. This test cannot show how the brain does it. Scientists studied that with machines that delayed the touch.",
+     "check": {
+      "t": "mcq",
+      "q": "Many people feel their own stroke as weaker than a stroke by someone else. What is a likely reason?",
+      "options": [
+       "The brain already knows where and when its own touch will land",
+       "Your own fingers are weaker than other people's",
+       "Feathers only work on other people"
+      ],
+      "a": 0,
+      "why": "Your brain sent the order to your own hand, so it expects the touch and makes it feel smaller. A touch from someone else arrives as news."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Other Ways to Say Hello: my body, my choice of greeting",
+   "mins": 8,
+   "days": 1,
+   "context": "In this activity you practise saying hello in different ways, and saying 'No, thank you' to a hug in a kind way. You will find out that you can choose how to greet someone, and that your choice is respected.",
+   "materials": [
+    {
+     "item": "a grown-up or a friend to practise with",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 8,
+     "what": "Practise six ways to greet: a wave, a namaste, a vanakkam, a high five, a smile and a kind 'No, thank you'."
+    }
+   ],
+   "record": "Tell a grown-up which greeting you like best and why.",
+   "setup": [
+    {
+     "art": "A child joining her hands in a namaste to greet a visitor.",
+     "caption": "1. Greet with joined hands."
+    },
+    {
+     "art": "Two friends giving each other a high five.",
+     "caption": "2. Try a high five, a wave and a smile."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Show your child the six greetings one at a time, and practise each together. Say them aloud as you do them.",
+     "say": "Here are six ways to say hello. Wave. Namaste, with joined hands. Vanakkam. A high five. A smile. Let's try each one.",
+     "kid": "Try each greeting with your grown-up."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Say 'May I give you a hug?' to your child. Let them answer 'Yes, please' or 'No, thank you'. If they say no, you say 'Okay' and offer another greeting.",
+     "say": "I ask: may I give you a hug? You may say yes or no. If you say no, I will say 'okay', and we will pick another greeting.",
+     "kid": "Say 'No, thank you' in a kind voice. Then pick another greeting.",
+     "ask": [
+      {
+       "q": "What greeting would you choose today?",
+       "good": [
+        "A high five.",
+        "A namaste."
+       ]
+      }
+     ],
+     "parent": "Say 'okay' every time your child says no, with no sulking or teasing. That tells your child that their no is respected. A child may change their mind from day to day."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Ask the question and listen.",
+     "say": "A visitor wants to pinch your cheek, and you do not like it. What could you do?",
+     "kid": "What could you do if a visitor wants to pinch your cheek?",
+     "check": {
+      "t": "mcq",
+      "q": "A relative wants a hug and you do not want one. What can you do?",
+      "options": [
+       "Say 'No, thank you' and greet with a namaste or a wave",
+       "Hug to be polite",
+       "Run away and hide"
+      ],
+      "a": 0,
+      "why": "Your body belongs to you, so you may say no. A wave, a namaste or a smile is a polite greeting too. That is not rude."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "My Trusted Hand: five grown-ups, and what to do if one is busy",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you trace your hand and put a trusted grown-up on each finger. You choose them. You will find out that you have more than one grown-up to tell, and that you keep telling until someone helps.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and crayons",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Trace your hand. Put one trusted grown-up on each finger. Practise going to the next finger."
+    }
+   ],
+   "record": "Your hand picture, kept where you can see it, or shown to a grown-up you trust.",
+   "setup": [
+    {
+     "art": "A child tracing her own hand on paper.",
+     "caption": "1. Trace your hand."
+    },
+    {
+     "art": "A hand drawing with a small face on each fingertip.",
+     "caption": "2. Put one trusted grown-up on each finger."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 2,
+     "do": "Help your child trace their hand on paper.",
+     "say": "Put your hand flat on the paper. I will draw round it.",
+     "kid": "Put your hand flat on the paper."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Your child chooses five grown-ups they trust and draws or writes one on each finger. Include some from home, some from school and some nearby, if the child can. Any grown-up the child trusts may go on the hand.",
+     "say": "Think of grown-ups who listen to you right to the end. Put one on each finger. It is your choice.",
+     "kid": "Pick five grown-ups you trust. Put one on each finger.",
+     "ask": [
+      {
+       "q": "What makes a grown-up someone you trust?",
+       "good": [
+        "They listen to me.",
+        "They say thank you for telling."
+       ]
+      }
+     ],
+     "parent": "Let your child choose, and do not ask for family details. If your child can fill only two or three fingers, talk about who else could go on the hand, such as a teacher, a neighbour or a friend's parent."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Touch each finger in turn. Explain that if one grown-up is busy, does not understand or does not believe you, you go to the next finger. Keep going until someone helps.",
+     "say": "Touch your thumb. If this grown-up cannot help, touch the next finger. You keep going until someone helps. It does not mean you were wrong.",
+     "kid": "Touch each finger. If a grown-up cannot help, go to the next one.",
+     "think": "Who would you tell first, and who next?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Practise No, Go, Tell with a pretend sweet",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you practise three moves with a harmless pretend sweet that you do not want. You use a strong voice, walk to other people and find a grown-up to tell. You will find out how the moves feel in your body.",
+   "materials": [
+    {
+     "item": "a pretend sweet, such as a paper ball",
+     "qty": 1
+    },
+    {
+     "item": "a room with other people in it, or a doorway to walk to",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Practise a loud 'No!', walking to the room with people, and telling. Say each move three times."
+    }
+   ],
+   "record": "Show the three moves to a trusted grown-up, one after the other.",
+   "setup": [
+    {
+     "art": "A child standing tall with one hand held out, saying 'No!' to a paper ball held out by a grown-up.",
+     "caption": "1. Say 'No!' in a strong voice."
+    },
+    {
+     "art": "A child walking through a doorway into a room with people sitting in it.",
+     "caption": "2. Go to where the other people are."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Hold out the paper ball as if offering a sweet. Your child stands tall and holds out a hand like a stop sign. Then your child says 'No, I do not want it!' in a strong voice. Do it three times.",
+     "say": "I will hold out a pretend sweet. You do not want it. Stand tall, put your hand out and say 'No!' loud and clear.",
+     "kid": "Stand tall. Put out your hand. Say 'No!' in a strong voice.",
+     "parent": "This is practice with a harmless paper ball, never with a pretend scary person. Let your child be loud."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Your child then walks to the room where the other people are, or to a doorway. They say 'I am going to where the others are.' Repeat three times.",
+     "say": "After 'No!', we go. Walk to a place where there are other people.",
+     "kid": "Walk to where other people are.",
+     "ask": [
+      {
+       "q": "Where is a good place to go if you want to be with people?",
+       "good": [
+        "The room where everyone is sitting.",
+        "Near a shop counter."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Your child finds you and says 'I want to tell you something.' You say 'Thank you for telling me. I am listening.' Then show that telling can be said, written or drawn.",
+     "say": "Now the last move. Come and tell me. You can say it, write it or draw it. I will say 'Thank you for telling me.'",
+     "kid": "Find your grown-up. Say 'I want to tell you something.'",
+     "parent": "Freezing is something the body does by itself, so if a real time comes when your child cannot say no, tell them they did nothing wrong and can still tell. It is never too late to tell.",
+     "check": {
+      "t": "mcq",
+      "q": "What are the three moves of No, Go, Tell?",
+      "options": [
+       "Say no loudly, go to other people, tell a trusted grown-up",
+       "Stay still, say nothing, forget it",
+       "Run away alone, hide, say nothing"
+      ],
+      "a": 0,
+      "why": "Each move is something you can do. On the day you may manage only one, and that is fine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "My Help Card: 112 and Childline 1098",
+   "mins": 10,
+   "days": 1,
+   "context": "In this activity you make a small card with the two help numbers and your street name. You practise reading it aloud. You will find out which numbers to use when someone is in danger and no trusted grown-up is near.",
+   "materials": [
+    {
+     "item": "a small card or a piece of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil or a pen",
+     "qty": 1
+    },
+    {
+     "item": "your street name and a well-known place near home, from a grown-up",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Write 112 and 1098 on a card with your street and a nearby place. Practise saying your name and where you are. Put the card where everyone at home can see it."
+    }
+   ],
+   "record": "Your help card, up on a wall or the fridge.",
+   "setup": [
+    {
+     "art": "A card with 112 and 1098 written in big numbers and the name of a street.",
+     "caption": "1. Write the numbers and your street on a card."
+    },
+    {
+     "art": "A child holding the card and speaking calmly to a grown-up.",
+     "caption": "2. Practise saying your name and where you are."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Write '112' at the top of the card. Underneath write 'Childline 1098'. Add the name of your street and one well-known place nearby, such as a temple, a shop or a bus stop.",
+     "say": "112 is the number to call if someone is in danger and no trusted grown-up is near. Both numbers are free. Let's write them on a card.",
+     "kid": "Write 112 and 1098 on the card. Add your street name."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Read the card aloud. Practise saying aloud: 'My name is … I am at … This is what is wrong …'. Your child says the first two parts.",
+     "say": "Say your name. Say where you are. We say these calmly, like reading a story.",
+     "kid": "Say your name. Say your street.",
+     "parent": "Never dial 112 to practise. The numbers are for a real need. Childline 1098 is a free number for any child who needs help or wants to talk about something that happened, and a person whose job is to help children will listen."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Put the card where everyone at home can see it, such as on a wall or the fridge.",
+     "say": "Where should the card go so that everyone can see it? Let's put it there.",
+     "kid": "Put your card up where everyone can see it.",
+     "check": {
+      "t": "mcq",
+      "q": "Someone is in danger and no trusted grown-up is near. Which number do you call first?",
+      "options": [
+       "112",
+       "321",
+       "789"
+      ],
+      "a": 0,
+      "why": "112 is India's emergency number, free from any phone."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "If I Am Lost in a Market: stay and ask",
+   "mins": 12,
+   "days": 1,
+   "context": "In this activity you draw a busy market and mark the grown-ups you could ask for help if you were ever lost. You will find out what to do if you cannot see your grown-up, and why you do not go with anyone you do not know.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "crayons or a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Draw a busy market. Mark a good place to stay and three grown-ups you could ask. Say the rule about going with people you do not know."
+    }
+   ],
+   "record": "Your market drawing with the good helpers marked, and the rule said aloud.",
+   "setup": [
+    {
+     "art": "A drawing of a market with a shop counter, a police officer, a family with children and a stall.",
+     "caption": "1. Draw a busy market with different people."
+    },
+    {
+     "art": "The same drawing with circles round the shop counter and the police officer.",
+     "caption": "2. Circle the helpers you could ask."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Your child draws a busy market. Include a shop counter, a police officer, a grown-up with children, and a stall with a person selling things.",
+     "say": "Draw a busy market with different people in it. Put in a shop counter, a police officer and a grown-up with children.",
+     "kid": "Draw a busy market. Add a shop counter, a police officer and a family."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Talk through what to do if you cannot see your grown-up. Your child circles the people they could ask for help. They put a star where they would stay.",
+     "say": "If you cannot see your grown-up, you stay where you are. You ask a worker at a shop counter, a police officer or a grown-up with children. Which ones would you circle?",
+     "kid": "Circle three people you could ask. Put a star where you would stay.",
+     "ask": [
+      {
+       "q": "Why do we stay where we are?",
+       "good": [
+        "So that my grown-up can find me.",
+        "It is hard to find a moving child."
+       ]
+      }
+     ],
+     "parent": "Many children walk away to look for their grown-up, which makes it harder to be found. Staying put and asking a worker or a grown-up with children is the plan."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Say the rule together. I do not go anywhere with a person I do not know, unless a trusted grown-up is with me. I also take no ride, gift or food from them.",
+     "say": "The rule is simple. We do not go with a person we do not know, unless a trusted grown-up is with us. Let's say it together.",
+     "kid": "Say the rule with your grown-up.",
+     "check": {
+      "t": "mcq",
+      "q": "A person you do not know says 'Come and see the puppies in my car.' What do you do?",
+      "options": [
+       "Say no, walk to other people, and tell someone you trust",
+       "Go, because puppies are nice",
+       "Go if they promise to bring you back"
+      ],
+      "a": 0,
+      "why": "Most strangers are kind, but their faces do not tell you which are not. The rule is the same for everyone you do not know. You say no, go to other people and tell."
+     }
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "My Body Safety Poster: three days",
+   "days": 3,
+   "mins": 30,
+   "context": "In this project you make a poster over three days. Day 1 is 'My body is mine' and No, Go, Tell. Day 2 is the trusted hand. Day 3 is the help numbers. At the end the poster goes up where you can see it.",
+   "materials": [
+    {
+     "item": "a big sheet of paper or chart paper",
+     "qty": 1
+    },
+    {
+     "item": "crayons or colour pencils",
+     "qty": 1
+    },
+    {
+     "item": "your trusted hand picture and your help card, if you made them",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Write the title 'My body is mine' and draw No, Go, Tell with three small pictures."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Add your trusted hand with five grown-ups, and the words 'Keep telling until someone helps'."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Add 112 and 1098, and your street name. Put the poster up where you can see it, and show it to a grown-up you trust."
+    }
+   ],
+   "record": "The finished poster, put up where you can see it every day.",
+   "setup": [
+    {
+     "art": "A big sheet of paper with the title 'My body is mine' at the top.",
+     "caption": "1. Write the title and draw No, Go, Tell."
+    },
+    {
+     "art": "A poster with a drawn hand, a phone and the numbers 112 and 1098.",
+     "caption": "2. Add your trusted hand and the help numbers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Day 1. Your child writes 'My body is mine' across the top and draws three small pictures: a hand held out for No, a door for Go and a speech bubble for Tell.",
+     "say": "Today's poster has a title and three pictures. Draw No, Go and Tell. Make them big and bold.",
+     "kid": "Write 'My body is mine'. Draw No, Go and Tell."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Day 2. Your child copies the trusted hand with five grown-ups, and writes 'Keep telling until someone helps' beside it.",
+     "say": "Today we add your trusted hand. If one grown-up is busy, you go to the next one.",
+     "kid": "Add your trusted hand. Write 'Keep telling until someone helps'.",
+     "wait": "Do this the next day"
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Day 3. Your child adds 112 and 1098, and the street name. Put the poster up where your child can see it.",
+     "say": "Today we add the help numbers. Then we put the poster up where you can see it every day.",
+     "kid": "Add 112 and 1098. Put your poster up.",
+     "check": {
+      "t": "mcq",
+      "q": "What goes on the poster for 'Tell'?",
+      "options": [
+       "Keep telling trusted grown-ups until someone helps",
+       "Tell only one grown-up and stop",
+       "Tell nobody if you promised"
+      ],
+      "a": 0,
+      "why": "You keep telling until someone helps. A promise of silence about touch is never kept."
+     },
+     "wait": "Do this the day after"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "A Way to Say Stop Without a Voice",
+   "mins": 15,
+   "context": "This is a design challenge. Sometimes the body freezes and the voice will not come out. You design a way to say 'stop' or 'I need help' without words. You try your design in a harmless way, with a pretend request such as 'Please stop, I want to finish my drawing alone'.",
+   "problem": "A child wants to say 'stop' or 'I need help' but the words will not come out. Design a way to send the message without a voice, so that a trusted grown-up understands.",
+   "constraints": [
+    "The signal must be quick to make.",
+    "The signal must be easy for a grown-up to understand.",
+    "The signal must not need any money.",
+    "The child is never blamed if they cannot say the words."
+   ],
+   "materials": [
+    "paper and a pencil",
+    "crayons",
+    "a trusted grown-up, as a partner"
+   ],
+   "general": [
+    "Hold up a hand like a stop sign.",
+    "Walk to a trusted grown-up and tug their sleeve."
+   ],
+   "creative": [
+    "Draw a picture that says what you want to say.",
+    "Make a small card with 'I need help' to hand to a grown-up.",
+    "Agree a family signal that says 'I need to talk' without anyone else noticing.",
+    "Write a note and put it in the grown-up's hand."
+   ],
+   "your_turn": "Now invent your own signal. Try it with a harmless request. Does the grown-up understand it straight away? How could you make it clearer?",
+   "setup": [
+    {
+     "art": "A child holding up a hand like a stop sign beside a grown-up.",
+     "caption": "1. Try the hand signal for 'stop'."
+    },
+    {
+     "art": "A child handing a small card that says 'I need help' to a grown-up.",
+     "caption": "2. Try the card."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Read the problem together. Explain that sometimes the voice will not come out, and that is the body's own way of reacting, never the child's fault.",
+     "say": "Sometimes your body freezes and the words will not come. What other ways can you think of to say 'stop' or 'help'?",
+     "kid": "Think of ways to say 'stop' without a voice.",
+     "ask": [
+      {
+       "q": "How could you say 'stop' without words?",
+       "good": [
+        "A hand held up.",
+        "A drawing.",
+        "A card."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Let your child try each signal with a harmless request, such as 'Please stop, I want to finish my drawing alone'. You answer kindly each time with 'I see, thank you for showing me'.",
+     "say": "Try each signal. I will tell you if I understood. Which one is the clearest?",
+     "kid": "Try a signal. Ask your grown-up if they understood.",
+     "parent": "Keep the pretend request harmless, never a scary one. Praise every signal your child invents. There is more than one good answer."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Compare the signals. Talk about which is quickest and which is clearest.",
+     "say": "Which signal is the quickest? Which is the clearest? Which one would you use?",
+     "kid": "Which signal would you use?",
+     "think": "If you could not say it at the time, how could you tell later?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Two touches 1 centimetre apart feel like one on your back, but like two on your fingertip. Why?",
+   "opts": [
+    "The back is not a part of your skin",
+    "The fingertip has far more touch sensors close together",
+    "The fingertip is closer to the pencils"
+   ],
+   "a": 1,
+   "why": "Touch sensors are not spread evenly. The fingertip has many close together, and the back has far fewer, so two close touches land on one sensor.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A visitor wants a hug and you do not. What can you do?",
+   "opts": [
+    "Hug anyway so that you are polite",
+    "Hide so that nobody sees you",
+    "Say 'No, thank you' and greet with a wave or a namaste"
+   ],
+   "a": 2,
+   "why": "Your body belongs to you, so you may say no. A namaste, a wave or a smile is a polite hello too.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "You wanted a hug yesterday and do not want one today. What is true?",
+   "opts": [
+    "You may change your mind",
+    "You must give the same answer as yesterday",
+    "Only grown-ups can change their minds"
+   ],
+   "a": 0,
+   "why": "Your yes today does not mean yes tomorrow. Your body is yours, so you decide each time.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A nurse gives an injection while a grown-up you trust stays with you. Is it safe touch?",
+   "opts": [
+    "No, because it hurts",
+    "Yes, it keeps you well and nobody hides it",
+    "No, because the nurse is a stranger"
+   ],
+   "a": 1,
+   "why": "A safe touch keeps you cared for and is never a secret. An injection hurts for a moment, but it is still safe touch.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which touch should you tell a trusted grown-up about, even if it feels confusing?",
+   "opts": [
+    "A high five from a friend you chose",
+    "A hand held to cross the road",
+    "A hug that feels too tight, from someone you like"
+   ],
+   "a": 2,
+   "why": "The odd feeling is enough. You do not have to work out if the touch was bad. A trusted grown-up can help you think about it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What are the three moves of No, Go, Tell?",
+   "opts": [
+    "Say no loudly, go to other people, tell a trusted grown-up",
+    "Stay still, say nothing, forget it",
+    "Run away alone, hide, say nothing"
+   ],
+   "a": 0,
+   "why": "You may not manage all three. If you only manage to tell later, that is enough. It is never too late to tell.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Your voice would not come out when you wanted to say no. What is true?",
+   "opts": [
+    "You did something wrong",
+    "Your body froze by itself, and you can still go and tell later",
+    "Then telling is not allowed"
+   ],
+   "a": 1,
+   "why": "Freezing is something the body does by itself. It is never your fault, and you can still tell later.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The first grown-up you tell does not listen. What do you do?",
+   "opts": [
+    "Stop telling, because it was not important",
+    "Wait until next month",
+    "Tell another grown-up, and keep telling until someone helps"
+   ],
+   "a": 2,
+   "why": "A grown-up may be busy or may not understand the first time. That does not mean you were wrong. You go to the next one on your hand.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Someone gives you a sweet and says 'Do not tell anyone about this touch.' What do you do?",
+   "opts": [
+    "Tell a trusted grown-up, even if you promised",
+    "Keep the promise, because promises must be kept",
+    "Tell only after a year"
+   ],
+   "a": 0,
+   "why": "A secret about touch is always told. A promise to keep an unsafe secret does not count, and you will not be in trouble.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A touch happened a long time ago, and you did not tell. Can you still tell?",
+   "opts": [
+    "No, it is too late",
+    "Yes, it is never too late to tell",
+    "Only if it happens again"
+   ],
+   "a": 1,
+   "why": "You can tell at any time, even days or years later. A trusted grown-up will listen and believe you.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A person you do not know says 'Come and see the puppies in my car.' What do you do?",
+   "opts": [
+    "Go, because puppies are nice",
+    "Go if they promise to bring you back",
+    "Say no, move away to other people, and tell"
+   ],
+   "a": 2,
+   "why": "The rule is the same for everyone you do not know. You do not go anywhere with them unless a trusted grown-up is with you.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "You are lost in a busy market. What is a good plan?",
+   "opts": [
+    "Stay put and ask a shop worker or a police officer",
+    "Walk away to look for your grown-up alone",
+    "Go with the first person who offers help"
+   ],
+   "a": 0,
+   "why": "Staying put makes it easier to be found. A shop worker, a police officer or a grown-up with children can help you find your grown-up.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Someone is in danger and no trusted grown-up is near. Which number do you call first?",
+   "opts": [
+    "321",
+    "112",
+    "789"
+   ],
+   "a": 1,
+   "why": "112 is India's emergency number. It is free from any phone. Childline 1098 is a free number for any child who needs help or wants to talk.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "You want to hug a friend. What do you do first?",
+   "opts": [
+    "Just hug, so it is a surprise",
+    "Wait until they smile",
+    "Ask 'Can I hug you?' and accept the answer"
+   ],
+   "a": 2,
+   "why": "Every body belongs to its owner. So you ask before you touch, and you stop at once if the answer is no.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Touch, my body and No, Go, Tell (core)",
+   "tier": "core",
+   "mins": 20,
+   "items": [
+    {
+     "t": "sort",
+     "p": "Is it safe touch or unsafe touch? Put each one in a box.",
+     "cats": [
+      "Safe touch",
+      "Unsafe touch"
+     ],
+     "items": [
+      [
+       "a friend gives you a high five",
+       "Safe touch"
+      ],
+      [
+       "someone hits you",
+       "Unsafe touch"
+      ],
+      [
+       "a doctor looks at your throat while a grown-up you trust sits beside you",
+       "Safe touch"
+      ],
+      [
+       "a person says 'Do not tell anyone about this touch'",
+       "Unsafe touch"
+      ],
+      [
+       "someone helps you up when you fall and scrape your knee",
+       "Safe touch"
+      ]
+     ],
+     "a": "as given",
+     "why": "Safe touch keeps you cared for and is never hidden. Unsafe touch hurts or has to be kept secret."
+    },
+    {
+     "t": "truefalse",
+     "p": "Only strangers can break the body rules.",
+     "a": false,
+     "why": "False. A person who breaks the rules may be someone you know. So you notice what a person does, and not only who the person is."
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a good way to greet a visitor without a hug?",
+     "opts": [
+      "Pinch their cheek",
+      "Hide behind a door",
+      "Join your hands and say namaste"
+     ],
+     "a": 2,
+     "why": "A namaste, a vanakkam, a wave, a high five or a smile are all polite greetings. You may choose the one you like."
+    },
+    {
+     "t": "fill",
+     "p": "No, Go, ____.",
+     "a": [
+      "Tell"
+     ],
+     "why": "The three moves are No, Go and Tell. You say no, you go to other people, and you tell a trusted grown-up."
+    },
+    {
+     "t": "order",
+     "p": "Put No, Go, Tell in order.",
+     "items": [
+      "Say 'No!' in a loud, strong voice",
+      "Go to a place where there are other people",
+      "Tell a grown-up you trust",
+      "If they are busy, tell the next one"
+     ],
+     "a": [
+      "Say 'No!' in a loud, strong voice",
+      "Go to a place where there are other people",
+      "Tell a grown-up you trust",
+      "If they are busy, tell the next one"
+     ],
+     "why": "You say no first, then move to safety, and then tell. You keep telling until someone helps."
+    },
+    {
+     "t": "match",
+     "p": "Match each part of the body to what it feels.",
+     "pairs": [
+      [
+       "A fingertip",
+       "finds two close touches"
+      ],
+      [
+       "The back",
+       "needs the touches far apart"
+      ],
+      [
+       "A mosquito landing",
+       "bends one tiny hair"
+      ],
+      [
+       "Lips",
+       "crowded with touch sensors"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Touch sensors are not spread evenly. Fingertips and lips have the most close together, and the back has far fewer."
+    },
+    {
+     "t": "write",
+     "p": "Say to a grown-up: how can you say no to a hug and still be kind?",
+     "lines": 2,
+     "a": "Say 'No, thank you' in a kind voice, and offer a wave, a namaste or a high five instead.",
+     "why": "A strong answer says no clearly and offers another greeting. Saying no to a touch is not rude."
+    },
+    {
+     "t": "draw",
+     "p": "Draw a hand with a different trusted grown-up on each finger. You choose who.",
+     "a": "A hand with five small faces or names, one on each finger.",
+     "why": "You choose your trusted grown-ups. Having five means that if one is busy, you go to the next.",
+     "art": "An outline of an open hand with a circle on each fingertip."
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways of talking about touch.",
+     "views": [
+      {
+       "who": "School programmes that teach 'good touch and bad touch'",
+       "says": "Good touch and bad touch are easy words for young children to remember."
+      },
+      {
+       "who": "Many teachers of child safety today",
+       "says": "Use safe, unsafe and confusing touch, because some touches are not clearly good or bad."
+      }
+     ],
+     "ask": "Which words help more when a touch is fun at first and then goes on too long? Say why.",
+     "a": "Safe, unsafe and confusing, because that touch is neither fully good nor fully bad, and the odd feeling is enough to tell. Both want children to be safe.",
+     "why": "Teachers still disagree about the best words. Both ways want a child to tell a trusted grown-up."
+    },
+    {
+     "t": "count",
+     "p": "In the Two Points Test, each of 5 places gets 4 touches. How many touches is that in all?",
+     "a": "20",
+     "why": "5 places, with 4 touches each: 4 + 4 + 4 + 4 + 4 = 20. Four touches at each place keep one lucky guess from fooling us."
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Brains, secrets and helpers (stretch)",
+   "tier": "stretch",
+   "mins": 20,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why is it hard to tickle yourself?",
+     "opts": [
+      "Your brain already knows where and when your own touch will land",
+      "Your fingers are too weak",
+      "Skin only feels touch from others"
+     ],
+     "a": 0,
+     "why": "Your brain sent the order to your own hand, so it expects the touch and makes it feel smaller. A touch from someone else arrives as news."
+    },
+    {
+     "t": "truefalse",
+     "p": "If you laugh while being tickled, it means you want it to go on.",
+     "a": false,
+     "why": "False. Laughing is something the body does by itself, even when you want the tickling to stop. Say stop, and a person should stop at once."
+    },
+    {
+     "t": "sort",
+     "p": "Is it a surprise or a secret about touch? Put each one in a box.",
+     "cats": [
+      "Surprise",
+      "Secret about touch"
+     ],
+     "items": [
+      [
+       "a card for a friend's birthday, shown tomorrow",
+       "Surprise"
+      ],
+      [
+       "a person says 'Do not tell anyone about this touch'",
+       "Secret about touch"
+      ],
+      [
+       "a gift you wrapped for a grown-up's birthday",
+       "Surprise"
+      ],
+      [
+       "a person gives you a sweet and says to be quiet about a touch",
+       "Secret about touch"
+      ],
+      [
+       "a plan for a game at a party",
+       "Surprise"
+      ]
+     ],
+     "a": "as given",
+     "why": "A surprise is happy, and everyone will know soon. A secret about touch is always told, even if you promised."
+    },
+    {
+     "t": "label",
+     "p": "A child is lost in a market. Circle each person who could help.",
+     "a": "Circles round the shop counter worker, the police officer and the grown-up with children. No circle round the person offering a ride.",
+     "why": "A lost child stays where they are and asks a worker, a police officer or a grown-up with children. They do not go with someone who offers a ride.",
+     "art": "A busy market with a shop counter worker, a police officer, a person offering a ride by a car and a grown-up with two children."
+    },
+    {
+     "t": "mcq",
+     "p": "A person says your grown-up sent them to fetch you. What do you do?",
+     "opts": [
+      "Go, because they said so",
+      "Say nothing",
+      "Go back inside and check with a trusted grown-up"
+     ],
+     "a": 2,
+     "why": "Anyone can say a name or a message. You do not go. You check with a trusted grown-up first."
+    },
+    {
+     "t": "write",
+     "p": "Why does a friendly face not tell us if a person will keep the body rules?",
+     "lines": 2,
+     "a": "You cannot tell by looking. The rule is about what a person does. If someone breaks a rule, we say No, Go, Tell, whoever they are.",
+     "why": "Most people keep the rules, and a few do not. Their faces do not tell us. So we notice what a person does."
+    },
+    {
+     "t": "match",
+     "p": "Match each one to its way of saying 'no'.",
+     "pairs": [
+      [
+       "A dog",
+       "turns her head away or licks her lips"
+      ],
+      [
+       "A cat",
+       "flattens her ears and swishes her tail"
+      ],
+      [
+       "A touch-me-not plant",
+       "folds her leaves"
+      ],
+      [
+       "A baby",
+       "turns away and cries"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Other beings say no without words, and people respect it. Children's no deserves the same respect."
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways of greeting relatives.",
+     "views": [
+      {
+       "who": "Many families in India",
+       "says": "Children greet elders with a hug or by touching their feet, as a sign of respect."
+      },
+      {
+       "who": "Many teachers of child safety",
+       "says": "A child may choose how to greet, with a namaste, a wave or a smile, and that is respectful too."
+      }
+     ],
+     "ask": "What greeting could a child choose that is respectful and comfortable? Say why.",
+     "a": "A namaste, a vanakkam or a smile, because it shows respect and the child stays comfortable. A child can still greet elders kindly.",
+     "why": "Respect and comfort can go together. Both views want elders greeted kindly."
+    },
+    {
+     "t": "fill",
+     "p": "Call ____ first if someone is in danger and no trusted grown-up is near.",
+     "a": [
+      "112"
+     ],
+     "why": "112 is India's emergency number. It is free from any phone. Childline 1098 follows for any child who needs help or wants to talk."
+    },
+    {
+     "t": "order",
+     "p": "Put these in order: keep telling until someone helps.",
+     "items": [
+      "Tell the first grown-up",
+      "They are busy or do not listen",
+      "Tell the next grown-up on your hand",
+      "Keep going until someone helps"
+     ],
+     "a": [
+      "Tell the first grown-up",
+      "They are busy or do not listen",
+      "Tell the next grown-up on your hand",
+      "Keep going until someone helps"
+     ],
+     "why": "Sometimes the first grown-up does not help. That does not mean you were wrong. You go to the next one."
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Rules, asking first and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 20,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which sentence about the body rules is best?",
+     "opts": [
+      "Only strangers break them",
+      "Watch what a person does, since the rules are for everyone",
+      "A friendly person never breaks them"
+     ],
+     "a": 1,
+     "why": "Most people keep the body rules, and a few do not. You cannot tell by looking, so you watch what a person does."
+    },
+    {
+     "t": "truefalse",
+     "p": "A promise to keep an unsafe secret must be kept.",
+     "a": false,
+     "why": "False. A secret about touch is always told, even if you promised. You will not be in trouble for telling."
+    },
+    {
+     "t": "write",
+     "p": "A kind grown-up did not believe a child the first time. Why might that happen, and what should the child do next?",
+     "lines": 3,
+     "a": "The grown-up may be busy, shocked or may not understand. The child tells another trusted grown-up, and keeps telling until someone helps.",
+     "why": "A grown-up not believing you does not mean you were wrong. A strong answer says to go to the next trusted grown-up."
+    },
+    {
+     "t": "perspective",
+     "p": "Two views on teaching young children about unsafe touch.",
+     "views": [
+      {
+       "who": "Some parents",
+       "says": "It may frighten young children, so it should wait."
+      },
+      {
+       "who": "Researchers who looked at many studies of body-safety lessons",
+       "says": "Lessons that are calm and clear help children, and there was no sign that they made children more afraid."
+      }
+     ],
+     "ask": "How could a lesson be calm and clear? What would you include?",
+     "a": "Say the rules in plain words, say that it is never the child's fault, practise No, Go, Tell with harmless examples, and name more than one trusted grown-up.",
+     "why": "Grown-ups still disagree about when to teach. The studies found that calm lessons help, so many teachers start early and keep it gentle."
+    },
+    {
+     "t": "odd",
+     "p": "Which one is NOT a respectful way to greet a visitor?",
+     "opts": [
+      "Namaste",
+      "Vanakkam",
+      "A wave",
+      "Pinching a cheek"
+     ],
+     "a": 3,
+     "why": "Namaste, vanakkam and a wave greet without touching. A cheek pinch can hurt, and the visitor did not ask first."
+    },
+    {
+     "t": "mcq",
+     "p": "In the Two Points Test, why did the grown-up ask before every touch?",
+     "opts": [
+      "To slow the test down",
+      "Because the pencils were sharp",
+      "Every body belongs to its owner, so asking is the rule"
+     ],
+     "a": 2,
+     "why": "The rule 'ask before you touch' is the same for everyone. The test practised it every time."
+    },
+    {
+     "t": "write",
+     "p": "The Two Points Test could not show how the touches felt inside you. How did the grown-up find out?",
+     "lines": 2,
+     "a": "The grown-up asked, and trusted the child's answer, because only the child can feel it.",
+     "why": "A touch has an outside that anyone can see and an inside that only one person feels. So your own word is the only report of how a touch feels to you."
+    },
+    {
+     "t": "draw",
+     "p": "Draw yourself saying 'No!' with a hand held out like a stop sign and standing tall.",
+     "a": "A figure standing tall with one hand held out, and a speech bubble that says 'No!'.",
+     "why": "A strong, clear 'No!' with a hand held out is the first move of No, Go, Tell. You may be loud with any person.",
+     "art": "A blank box with a speech-bubble outline at the top."
+    },
+    {
+     "t": "truefalse",
+     "p": "Other animals can say no without words.",
+     "a": true,
+     "why": "True. A dog turns her head away, a cat flattens her ears, and a touch-me-not plant folds her leaves."
+    },
+    {
+     "t": "write",
+     "p": "Write a question about touch that nobody can answer yet. How could someone find out?",
+     "lines": 3,
+     "a": "For example: why do people laugh when tickled, even if they dislike it? Scientists could test it by timing tickles and watching the brain.",
+     "why": "Scientists do not yet know why we laugh when tickled, or what touch feels like to a cat or a fish. A good answer asks a real question and names one way to look."
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "Readers of Braille use the crowded touch sensors in their fingertips to feel raised dots and read.",
+  "Doctors and nurses say what they are about to do and why, and a grown-up the child trusts can stay close during a check-up.",
+  "Hospitals encourage skin-to-skin care, in which a very small baby is held against a parent's bare chest.",
+  "Some schools teach body-safety rules, and many use the words safe touch, unsafe touch and confusing touch.",
+  "Childline 1098 and the emergency number 112 are free numbers from any phone, for children and others who need help.",
+  "People who work with animals learn to read a dog's turned head or a cat's flat ears as a clear 'no'."
+ ],
+ "spotted": [
+  {
+   "text": "A grown-up holding a child's hand at a zebra crossing.",
+   "art": "A grown-up and a child holding hands at a zebra crossing."
+  },
+  {
+   "text": "A cat who walks away when she has had enough of being stroked.",
+   "art": "A cat walking away from a child's hand with her tail swishing."
+  },
+  {
+   "text": "A touch-me-not plant folding her leaves when you brush them.",
+   "art": "A small plant with half of her leaves folded shut."
+  },
+  {
+   "text": "A baby turning her head away from someone who wants to hold her.",
+   "art": "A baby turning away and hiding her face in a parent's shoulder."
+  },
+  {
+   "text": "A nurse or a doctor saying what they are going to do before they start.",
+   "art": "A nurse speaking to a child while a grown-up holds the child's hand."
+  },
+  {
+   "text": "A mosquito landing on your arm, and the single hair she bends.",
+   "art": "A close-up of a mosquito on a child's forearm."
+  }
+ ],
+ "ask_kids": [
+  "What parts of your skin feel touch best?",
+  "How could you greet a visitor without a hug?",
+  "Which three moves go in No, Go, Tell?",
+  "Who are the grown-ups on your hand?",
+  "Which numbers do we call for help?"
+ ],
+ "jokes": [
+  {
+   "j": "Why can you not tickle yourself?",
+   "a": "Your brain is a spoilsport. It already knows the joke!"
+  },
+  {
+   "j": "What did the back say to the fingertip?",
+   "a": "You get all the attention!"
+  },
+  {
+   "j": "What is a hug's favourite question?",
+   "a": "May I?"
+  },
+  {
+   "j": "Why was the touch-me-not plant such a good teacher?",
+   "a": "She showed everyone how to say no thank you without a word."
+  },
+  {
+   "j": "What did the cat say when you stroked her too long?",
+   "a": "Paws for a moment, please!"
+  },
+  {
+   "j": "Why did the dog turn her head away?",
+   "a": "She was saying 'no, thank you' politely."
+  },
+  {
+   "j": "Why did the pencil go to the skin doctor?",
+   "a": "It wanted to find its point."
+  },
+  {
+   "j": "Knock knock. Who is there? Stop. Stop who?",
+   "a": "Stop means stop!"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Two Points Test, each place gets 2 touches with one end and 2 touches with two ends. The test has 5 places. How many touches use two ends?",
+   "answer": "10 touches.",
+   "explain": "2 touches with two ends at each of 5 places. 2 + 2 + 2 + 2 + 2 = 10.",
+   "math_unit": "math.addition-subtraction.meaning.L2",
+   "how": "e1",
+   "context": "This is about the Two Points Test, where each place was touched four times.",
+   "why_maths": "Adding equal groups shows how many two-end touches the test needs, so that every place gets a fair set."
+  },
+  {
+   "problem": "A child said 'two' correctly 2 out of 2 times on her fingertip, and 0 out of 2 times on her upper back. How many more times did she say 'two' correctly on the fingertip?",
+   "answer": "2 more times.",
+   "explain": "2 take away 0 is 2. So the fingertip got 2 more right answers.",
+   "math_unit": "math.addition-subtraction.meaning.L2",
+   "how": "e1",
+   "context": "This is about the results table in the Two Points Test.",
+   "why_maths": "Comparing the counts shows which place feels two touches better, and by how much."
+  },
+  {
+   "problem": "A touch sorting game has 12 cards. 4 are safe touch and 4 are unsafe touch. The rest are confusing touch. How many are confusing?",
+   "answer": "4 cards.",
+   "explain": "4 + 4 = 8 safe and unsafe cards. 12 take away 8 is 4.",
+   "math_unit": "math.addition-subtraction.meaning.L2",
+   "how": "g1",
+   "context": "This is about the card game Safe, Unsafe or Confusing.",
+   "why_maths": "Adding two groups and taking them away from the whole shows the group that is left."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.health.L2",
+  "title": "Handle, Cool and Hold",
+  "note": "Topic-level song for Health and well-being L2"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How your skin feels touch",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "Shows touch sensors in the skin and why fingertips feel more than the back.",
+   "check": "Search for a short children's film on how skin feels touch. A parent may preview it."
+  },
+  {
+   "title": "A calm body-safety lesson for young children",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "Shows No, Go, Tell and telling more than one trusted grown-up, in a calm way.",
+   "check": "Search for a short, calm body-safety film for young children, ideally from an Indian child-protection group. A parent should watch it first."
+  },
+  {
+   "title": "How cats and dogs say no with their bodies",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 3,
+   "why": "Shows the head turn, the flat ears and the swishing tail that mean 'no'.",
+   "check": "Search for a short film on dog and cat body language. A parent may preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-printing",
+   "item": "Printed pages for the game cards and the worksheets",
+   "kind": "material",
+   "why": "The game cards and worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine, or draw by hand.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-pencils",
+   "item": "Two pencils with rubber ends, and a ruler",
+   "kind": "material",
+   "why": "For the Two Points Test. A pencil costs about ₹5 and a ruler about ₹10 to ₹20 at a stationery shop. Two pen caps with rounded tops also work.",
+   "url": "",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Check that the rubber ends are blunt and clean."
+  },
+  {
+   "id": "b-feather",
+   "item": "A soft feather, or tissue paper",
+   "kind": "material",
+   "why": "For My Touch, Your Touch. A feather costs about ₹10 to ₹20 at a craft shop. A thin strip of tissue paper works as well.",
+   "url": "",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Have it ready before the experiment."
+  },
+  {
+   "id": "b-crayons",
+   "item": "Crayons or colour pencils, and plain paper or chart paper",
+   "kind": "material",
+   "why": "For drawings and the poster. About ₹40 to ₹100 at a stationery shop. Chart paper is about ₹10 a sheet. A pencil and old paper are enough.",
+   "url": "",
+   "used_in": [
+    "a2",
+    "a5",
+    "p1",
+    "c1"
+   ],
+   "plan": "Keep them ready."
+  },
+  {
+   "id": "b-card",
+   "item": "A small card or thick paper for the help card",
+   "kind": "material",
+   "why": "For the help card. About ₹5 at a stationery shop. Any stiff paper, folded once, will do.",
+   "url": "",
+   "used_in": [
+    "a4",
+    "c1"
+   ],
+   "plan": "Have it ready for the activity."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Where is your skin best at feeling two close touches?",
+   "a": "On your fingertips and lips, which have the most touch sensors."
+  },
+  {
+   "q": "May you say no to a hug from someone you love?",
+   "a": "Yes. Your body belongs to you, and you can greet in another way."
+  },
+  {
+   "q": "What are the three moves in No, Go, Tell?",
+   "a": "Say no loudly, go to other people, and tell a grown-up you trust."
+  },
+  {
+   "q": "What do you do if the first grown-up does not help?",
+   "a": "Tell the next one, and keep telling until someone helps."
+  },
+  {
+   "q": "What does 'It is never your fault' mean?",
+   "a": "If someone breaks a body rule, the person who broke it did wrong, and the child did not."
+  },
+  {
+   "q": "Which number do you call if someone is in danger and no trusted grown-up is near?",
+   "a": "112. It is free from any phone."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "intro",
+   "e1",
+   "a1",
+   "story",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "a1",
+   "summary",
+   "terms",
+   "e1",
+   "explanations",
+   "story",
+   "g1",
+   "a2",
+   "ws-core",
+   "a3",
+   "e2",
+   "a4",
+   "a5",
+   "p1",
+   "c1",
+   "ws-stretch",
+   "agreed",
+   "challenging",
+   "big_questions",
+   "videos",
+   "open_questions",
+   "roots",
+   "ws-challenge",
+   "quiz"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "a2",
+   "a3",
+   "g1",
+   "ws-core"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "warm": {
+  "words": [
+   "TOUCH",
+   "HANDS",
+   "TRUST",
+   "ASKED",
+   "VOICE"
+  ],
+  "quiz": [
+   [
+    "You may say no to a touch you do not want.",
+    true,
+    "Your body belongs to you, so you decide."
+   ],
+   [
+    "Laughing while being tickled means you want more.",
+    false,
+    "Laughing is something the body does by itself. Say stop, and a person should stop."
+   ],
+   [
+    "You must keep an unsafe secret if you promised.",
+    false,
+    "A secret about touch is always told, even if you promised."
+   ],
+   [
+    "You can tell more than one grown-up until someone helps.",
+    true,
+    "If the first one is busy, you go to the next one."
+   ],
+   [
+    "Fingertips have more touch sensors than the back.",
+    true,
+    "That is why fingertips can feel two close touches as two."
+   ],
+   [
+    "It is your fault if your body froze and you did not say no.",
+    false,
+    "Freezing is something the body does by itself. It is never your fault."
+   ],
+   [
+    "You ask before you hug a friend.",
+    true,
+    "Every body belongs to its owner, so you ask first."
+   ],
+   [
+    "A person you do not know may take you somewhere if they say your grown-up sent them.",
+    false,
+    "You do not go. A trusted grown-up checks first."
+   ],
+   [
+    "112 is free from any phone.",
+    true,
+    "It is India's emergency number, for someone in danger."
+   ],
+   [
+    "It is too late to tell if a long time has passed.",
+    false,
+    "It is never too late to tell."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Namaste",
+     "Wave",
+     "High five",
+     "Pinching a cheek"
+    ],
+    "Pinching a cheek",
+    "The first three are greetings that you may choose. A cheek pinch is a touch the person did not ask for."
+   ],
+   [
+    [
+     "Fingertip",
+     "Lips",
+     "Back",
+     "Tongue"
+    ],
+    "Back",
+    "The fingertip, lips and tongue are crowded with touch sensors. The back has far fewer."
+   ],
+   [
+    [
+     "Say No!",
+     "Go to people",
+     "Tell a trusted grown-up",
+     "Stay silent forever"
+    ],
+    "Stay silent forever",
+    "No, Go and Tell are the three moves. Staying silent forever is not one of them."
+   ],
+   [
+    [
+     "Teacher",
+     "Neighbour",
+     "School helper",
+     "Someone who says keep it secret"
+    ],
+    "Someone who says keep it secret",
+    "A trusted grown-up never asks you to keep a secret from others who care for you."
+   ],
+   [
+    [
+     "Cat's flat ears",
+     "Dog's turned head",
+     "Plant's folded leaves",
+     "A friendly wave"
+    ],
+    "A friendly wave",
+    "The first three are ways other beings say no. A friendly wave says hello."
+   ]
   ]
  }
 }
