@@ -12249,7 +12249,7 @@ function chapterView() {
   return (
     `<section class="card fxnew"><span class="eyebrow">How this topic works</span><p class="sm"><b>1. The topic lesson</b>${n ? ` (${n} short parts)` : ""}: ${own ? "our own lesson that covers the whole topic" : "follows the book's chapter"}. Start here.</p><p class="sm"><b>2. Units</b> (${U.length}): each one goes deep into a single idea from this topic. Do them after the lesson, or whenever you want more.</p></section>` +
     chapterPage() +
-    `<section class="card fxnew"><span class="eyebrow">2 · Units: go deeper</span>${fxUnitBtns(U)}</section>` +
+    `<section class="card fxnew"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` +
     more
   );
 }
