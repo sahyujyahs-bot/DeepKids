@@ -1,0 +1,934 @@
+{
+  "key": "ncert|math|5|5",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 5,
+  "title": "Far and Near",
+  "source": "NCERT Maths Mela, Class 5, Chapter 5 (pages 57–69)",
+  "summary": "Your child chooses the right unit for different things, matches lengths in cm and m with double number lines, learns the kilometre by walking and planning a race, and meets the millimetre by measuring sprouts and small things. They convert between mm, cm, m and km, add, subtract, multiply and divide lengths, estimate heights, and meet feet and inches. The big ideas: every unit is a choice, and people agreed on standard units so that measures match.",
+  "goals": [
+    "By the end your child can choose the sensible unit (mm, cm, m or km) for different things.",
+    "By the end your child can convert between mm, cm, m and km using multiplication or division by 10, 100 and 1,000.",
+    "By the end your child can add and subtract lengths given in two units.",
+    "By the end your child can multiply and divide a length by a whole number, and find cost per metre.",
+    "By the end your child can estimate a height or a distance using a reference, and measure small things in mm."
+  ],
+  "words": [
+    [
+      "length",
+      "how long something is from one end to the other"
+    ],
+    [
+      "millimetre (mm)",
+      "one tenth of a centimetre; 1,000 make a metre"
+    ],
+    [
+      "centimetre (cm)",
+      "a hundredth of a metre; 10 mm make 1 cm"
+    ],
+    [
+      "metre (m)",
+      "a standard length; 100 cm make 1 m"
+    ],
+    [
+      "kilometre (km)",
+      "1,000 metres; used for long distances"
+    ],
+    [
+      "double number line",
+      "two number lines together showing the same quantity in two units"
+    ],
+    [
+      "estimate",
+      "a sensible guess for a measure, made using a reference"
+    ],
+    [
+      "inch",
+      "a unit of length of about 2 cm 5 mm"
+    ],
+    [
+      "foot",
+      "12 inches, about 30 cm"
+    ],
+    [
+      "convert",
+      "to change a measure from one unit to another"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Which unit fits?",
+      "goal": "Choose the right unit for different things (page 57) and meet the oldest rulers we know of.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess the unit",
+          "mins": 8,
+          "do": "Point to things in the room and ask: 'Would you measure this in centimetres or metres?' Use a pencil, a door, a window, a bed, a cooking pot, your thumb. Ask them to hold their hands apart to show about 1 cm, 1 m, 10 cm. Say: 'We choose the unit that gives a sensible number. 600 cm for a room is correct, but 6 m is easier to say.'"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Find (page 57)",
+          "mins": 12,
+          "do": "Open page 57 and do the table 'Identify the appropriate units'. For each quantity, a number is already given. Your child circles metre or centimetre. Ask for each: 'Does that number look right? Is it a big height, or a small length?' For example, the height of India Gate is given as 42: it must be in metres, because 42 cm would be shorter than a school ruler. Ask them to say why."
+        },
+        {
+          "kind": "act",
+          "title": "Measure and choose",
+          "mins": 12,
+          "do": "Do Activity a1. With a ruler and a tape or a rope marked at every 10 cm, measure five things around your home: the length of a pencil, a book, the dining table, a door, and the width of the room. Write each in a table with two columns: the measurement in cm and in m. Ask: 'For which did you choose cm and for which m? Why?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Rulers from long ago",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Show your child a ruler and let them look at the fine marks. Ask: 'Why do equal marks matter? What would go wrong if the marks were not equal?' Say that very old rulers have been found in India, so measuring accurately is an old human skill.",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Preview: double number lines",
+          "mins": 5,
+          "do": "Look at the double number line on page 57: a line for centimetres and a line for metres, with the same points. Ask: 'What do you notice?' (100 cm is above 1 m, 200 cm above 2 m.) Say: 'Tomorrow we will use it to match lengths.'"
+        }
+      ],
+      "need": [
+        "Textbook page 57",
+        "a ruler",
+        "a measuring tape or a rope marked every 10 cm",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Same length, different names",
+      "goal": "Use a double number line to match lengths in cm and m (pages 57–58) and compare long things.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The double number line (page 57)",
+          "mins": 12,
+          "do": "Look at the double number line again. Fill in the blanks: 100 cm = 1 m, 200 cm = 2 m, 400 cm = 4 m, 500 cm = 5 m, 700 cm = 7 m. Ask: 'What do we multiply by to go from metres to centimetres?' (100.) Say: 'The line shows the same distance with two names.' Ask: 'Where would 250 cm be?' (Between 2 m and 3 m, halfway: 2 m 50 cm.)"
+        },
+        {
+          "kind": "do",
+          "title": "Match saris and stoles (page 58)",
+          "mins": 12,
+          "do": "Do the matching task at the top of page 58: pair each length in cm with the same length written in metres and cm. Say: 'To read 540 cm, think 500 + 40, so 5 m 40 cm.' Ask: 'Which pairs are tricky? Is 404 cm the same as 4 m 4 cm or 4 m 40 cm?' (4 m 4 cm; 404 = 400 + 4.) Draw the number line to check any you doubt."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Compare (page 58)",
+          "mins": 10,
+          "do": "Do Let Us Compare 1 with < = >. Change both sides into the same unit first. For 6 m 5 cm and 6 m 50 cm: both have 6 m, then 5 cm is less than 50 cm. Ask: 'Why is 5 cm not 50 cm?' For (e) change 238 cm and 138 cm + 1 m into cm. Ask: 'Which would you change if you had to compare 2 m 80 cm and 270 cm?'"
+        },
+        {
+          "kind": "do",
+          "title": "The world's tallest statues (page 58)",
+          "mins": 11,
+          "do": "Look at the statues table on page 58. Do questions (a) to (d): the difference with the Statue of Liberty, the closest and furthest pair, and which statue would be as tall as the Statue of Unity if doubled. Read the heights aloud. Ask: 'Which operation do you use for each question? Why subtract for difference and double for equal?' Note that the Statue of Unity in Gujarat is in India."
+        }
+      ],
+      "need": [
+        "Textbook pages 57–58",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Long distances and the kilometre",
+      "goal": "Measure long distances, learn the kilometre (page 59), and find how many of your steps make 100 m.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Ways to measure long distances (page 59)",
+          "mins": 5,
+          "do": "Look at the pictures on page 59: a long tape, a rangefinder, a laser distance meter and a rodometer (a measuring wheel). Ask: 'Which would you use to measure a cricket pitch? A football ground? A road?' Say: 'A wheel counts its turns, and one turn is a known distance.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: how many steps in 100 m?",
+          "mins": 20,
+          "do": "Do Activity a2. Mark 100 m (or 20 m if there is no space) in a field or park with a long tape, or ask the family to pace. Walk it at your normal speed and count your steps. Write the steps, and work out how many steps for 1 m (about 1 or 2). Then use your step length to estimate the distance to a shop, a temple or a friend's house. Check one with a map or by asking.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Do (page 59)",
+          "mins": 10,
+          "do": "Do (a) to (c) on page 59: the nearest and the farthest place from home you have walked to, their distances in increasing order, and a place 1,000 m or more away. Ask: 'Which one did you walk by counting steps? Which one did you estimate?'"
+        },
+        {
+          "kind": "do",
+          "title": "1 km and the ropes (page 59)",
+          "mins": 10,
+          "do": "Read 'Let Us Explore' on page 59: 1,000 m = 1 km, kilo means thousand. Look at the table of rope lengths: a 100 m rope, 10 m rope and so on, and find how many ropes make 1 km. Ask: 'How many 100 m ropes? How many 250 m ropes?' (10; 4.) Ask: 'What other words begin with kilo?' (kilogram, kilowatt.)"
+        }
+      ],
+      "need": [
+        "Textbook page 59",
+        "a long tape or a rope",
+        "a pencil and paper",
+        "a map of your area"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kilometre races and the longest train",
+      "goal": "Plan a race (page 60) and answer questions about the Vivek Express (pages 60–61). Start the sprouts.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Plan the 3 km race (page 60)",
+          "mins": 12,
+          "do": "Do Activity a3. Use a model: let 1 metre of string or tape on the floor stand for 1 km, so 3 m is the 3 km race. Mark water stations every 500 m (every half metre on the model), children at every 300 m and flags at every 50 m. Ask: 'How many water stations? Is the one at the finish line useful? Where is the last child?' Write the positions as a list. Give your own answers and check against your child's.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "The Vivek Express (pages 60–61)",
+          "mins": 15,
+          "do": "Do Let Us Do on pages 60 and 61 using the table of stations. Ask: 'What is the total distance of the route? Which two stations are far apart? Which are near?' Practise subtracting distances from Dibrugarh: the distance between two stations is the difference. Do questions 1 to 5 on page 61. For each ask: 'Which stations do you need to subtract?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: units and conversions",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use the ruler or a double number line for the conversion items.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "exp",
+          "title": "Start the sprouts",
+          "mins": 6,
+          "do": "Do Experiment e1. The seeds should have soaked overnight. Tie them in a damp cloth. Put them in a warm place, and keep the cloth damp. Starting tomorrow, once a day take one seed out and measure its sprout in mm.",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook pages 60–61",
+        "a long string or tape",
+        "a handful of moong or chana seeds",
+        "a clean damp cloth"
+      ],
+      "prep": [
+        {
+          "task": "Soak a handful of moong or chana seeds in water",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The world of small things: millimetres",
+      "goal": "Measure small things in mm (page 61), draw lines and check the sprout (page 62).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Millimetres (page 61)",
+          "mins": 8,
+          "do": "Read the page about small things. Look at your ruler between 1 cm and 2 cm: count the small marks. 10 equal parts, each a millimetre. Say: 'Milli means thousandth. 1,000 mm make a metre.' Ask: 'How many mm in 1 cm? In 5 cm?' (10; 50.)"
+        },
+        {
+          "kind": "do",
+          "title": "Measure the lines in the design (page 61)",
+          "mins": 8,
+          "do": "Do 'Let Us Measure' on page 61. For each line, line up the zero of your ruler with one end. Read the cm, then the small marks. Write it two ways: for example 4 cm 3 mm and 43 mm. Ask: 'How can the same line have two names?'"
+        },
+        {
+          "kind": "act",
+          "title": "Small things around us",
+          "mins": 12,
+          "do": "Do Activity a4. Measure ten small things with a ruler: a rice grain, a paper clip, a coin thickness stack (10 coins), your fingernail, a lentil. Write each in mm. Ask: 'Which is the smallest thing you measured? Is a mm good enough?' Say: 'Scientists use even smaller units for what the eye cannot see.'",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Draw lines (page 62)",
+          "mins": 10,
+          "do": "Do 'Let Us Draw' on page 62: draw lines of 5 cm 5 mm, 3 cm 6 mm, 8 cm 3 mm, 36 mm and 67 mm. Ask: 'How did you draw 36 mm? Do we count 36 marks or read 3 cm and 6 mm?' Good answer: either, and 3 cm 6 mm is faster."
+        },
+        {
+          "kind": "exp",
+          "title": "Sprout day 1",
+          "mins": 7,
+          "do": "Take one sprouted seed from the cloth and measure its sprout in mm, using a thread laid along the sprout and then held to the ruler. Write the length. Ask: 'Is it longer than yesterday? What do you think it will be tomorrow?' Put the others back in the damp cloth."
+        }
+      ],
+      "need": [
+        "Textbook pages 61–62",
+        "a ruler with mm",
+        "thread",
+        "small things to measure",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Relationships between units",
+      "goal": "Learn how mm, cm, m and km connect (pages 62–64) and meet the metre's story.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The three relationships (page 62)",
+          "mins": 7,
+          "do": "Read the boxed list on page 62: 10 mm = 1 cm, 100 cm = 1 m, 1,000 m = 1 km. Ask: 'What do we multiply by to go from m to cm? From km to m? From cm to mm?' Write them on a card. Ask: 'To change to a smaller unit, do we multiply or divide?' (Multiply, because there are more small units.) Check the sprout: measure day 2 and write it."
+        },
+        {
+          "kind": "do",
+          "title": "Double number lines (page 63)",
+          "mins": 13,
+          "do": "Do the three double number lines in task 1 on page 63. Say: 'In each line, find the multiplier first.' For cm and mm the multiplier is 10; for m and cm it is 100; for km and m it is 1,000. Ask for each blank: 'Which way are we going, big to small or small to big?'"
+        },
+        {
+          "kind": "do",
+          "title": "Convert: task 2 (pages 63–64)",
+          "mins": 15,
+          "do": "Do task 2 parts (a) to (n) on pages 63 and 64. Do a few aloud first: 4 cm 5 mm = 40 + 5 = 45 mm. 6 m 34 cm = 600 + 34 = 634 cm. 34 km = 34,000 m. 6,870 m = 6 km 870 m. Ask your child to say how they split the number. Ask: 'Which are the tricky ones?' (Ones with a zero, like 20 m 12 cm = 2,012 cm.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Who decided how long a metre is?",
+          "mins": 10,
+          "do": "Read Voice v2 in your own words. Ask: 'Why was a measure that every country could use better than the length of one king's foot?' Say: 'The metre was chosen by people, then checked and re-checked.' Ask: 'Does it matter that everyone agrees?'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 62–64",
+        "a card to write the three relationships",
+        "the sprout cloth and ruler"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Adding and subtracting lengths",
+      "goal": "Add and subtract lengths with units (pages 64–66).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Saji's walk (page 64)",
+          "mins": 12,
+          "do": "Read page 64. Saji walked 3 km 450 m in the morning and 4 km 650 m in the evening. Ask your child to say how to add them: add like units (km with km, m with m), or change everything to metres. Do both ways: 7 km + 1,100 m = 8 km 100 m; and 3,450 + 4,650 = 8,100 m. Ask: 'Do the two ways agree? Which is easier for you?' Check the sprout: day 3."
+        },
+        {
+          "kind": "do",
+          "title": "The cable left (page 65)",
+          "mins": 10,
+          "do": "Read page 65. A house needs 63 m of cable and the first room used 16 m 75 cm. Change all to cm: 6,300 − 1,675 = 4,625 cm = 46 m 25 cm. Or subtract like units after regrouping 1 m into 100 cm. Ask: 'Why do we regroup the metres into centimetres?' Read the teacher's note: when numbers are friendly, calculate in your head."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Do 1 to 4 (page 66)",
+          "mins": 13,
+          "do": "Do tasks 1 to 4 on page 66. Say: 'Choose the way you like and check with the other if you can.' For task 4, change both lengths into the same unit before comparing. Ask: 'Which is longer: 20 cm or 201 mm? How do you know?' (201 mm = 20 cm 1 mm; longer by 1 mm.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: lengths and sums",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Allow the number line and rough paper. Ask your child to explain two answers aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 64–66",
+        "paper and pencil",
+        "the sprout cloth and ruler"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Multiplying and dividing lengths",
+      "goal": "Multiply and divide lengths (pages 66–67) and learn how a bat measures distance.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The cloth for shirts (page 66)",
+          "mins": 10,
+          "do": "Read the shirt problem at the bottom of page 66: 1 m 80 cm of cloth for one shirt, and 20 children. Say: 'Break it into metres and centimetres: 20 × 1 m = 20 m, 20 × 80 cm = 1,600 cm = 16 m. Total 36 m.' Or change to 180 cm × 20 = 3,600 cm = 36 m. Ask: 'Which is easier?' Check the sprout: day 4."
+        },
+        {
+          "kind": "do",
+          "title": "Cost of cloth (page 67)",
+          "mins": 8,
+          "do": "Read task 2 on page 67: a 5 m cloth costs ₹100, so 1 m costs 100 ÷ 5 = ₹20. Do the double number line: 5 m, 10 m, 20 m, 40 m against ₹100, ₹200, ₹400, ₹800, and find the length for ₹2,000. Ask: 'If the length doubles, what happens to the cost?' Ask: 'How can the line help when we need a length that is not in the table?'"
+        },
+        {
+          "kind": "do",
+          "title": "Thread and road (page 67)",
+          "mins": 10,
+          "do": "Do tasks 3 and 4 on page 67. For the embroidery, 1 m of thread for each 50 cm of border: 5 m = 500 cm needs 10 m of thread. For the road of 12 km 600 m in 6 days, divide: 12,600 m ÷ 6 = 2,100 m = 2 km 100 m each day. Ask: 'Which would you do first, divide the km or change to m?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bat's ruler",
+          "mins": 17,
+          "do": "Do Activity a5. Tell your child that a bat flies in the dark by sending out a sound and listening for the echo. The longer the wait before the echo, the further the thing is. Sound goes about 340 m in one second, so an echo from a wall 1 m away comes back in about 6 thousandths of a second. Clap in a large hall or at a wall and listen. Walk further from the wall, and hear the gap grow. Ask: 'Is the bat using a ruler or a clock?' (A clock, turned into a distance.) Say honestly that the bat's brain does not count in numbers as we do, and that scientists are still learning how it does the sum.",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "Textbook pages 66–67",
+        "a wall or large hall for echo",
+        "paper and pencil",
+        "the sprout cloth and ruler"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Estimating, inches and my height",
+      "goal": "Estimate heights (page 68), meet feet and inches, and measure your height (pages 68–69).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Let Us Estimate (page 68)",
+          "mins": 12,
+          "do": "Read page 68. Ask your child to estimate the height of the tallest building and tree nearby, using a reference such as 'one storey is about 3 m' or 'a door is about 2 m'. Look at the single-storeyed house and the electric pole pictures: how many door heights tall is each? Ask: 'What did you use as your reference? Is your estimate more than 5 m or less?' Say: 'Estimating is a good guess with a reason.'"
+        },
+        {
+          "kind": "do",
+          "title": "Inches and feet (page 68)",
+          "mins": 8,
+          "do": "Look at a ruler with inches. Find: 1 inch is about 2 cm 5 mm, and 1 foot = 12 inches = about 30 cm. Ask: 'How many inches in 2 feet?' (24.) Ask: 'Why do some shops use feet and inches?' (Old units still used.) Say that units from many places are still around us."
+        },
+        {
+          "kind": "act",
+          "title": "Measure your height",
+          "mins": 12,
+          "do": "Do Activity a6. Stand against a wall with heels and back to the wall. Mark the top of your head with a pencil. Measure from the floor in cm and also in feet and inches. Measure your parent's height too. Ask: 'Who is taller? By how many cm?' Write the heights in order. Say: 'Your height will change as you grow. Measure again in a few months.'",
+          "ref": "a6"
+        },
+        {
+          "kind": "exp",
+          "title": "Sprout results",
+          "mins": 5,
+          "do": "Look at the sprout lengths from the four days. Write them in a table: day 1, day 2, day 3, day 4. Ask: 'Which day did it grow the most?' Ask: 'What does a plant need to grow?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles with length",
+          "mins": 8,
+          "do": "Do Worksheet 3 (challenge). Allow the ruler and rough paper. Ask your child to explain one answer aloud.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 68–69",
+        "a ruler with inches",
+        "pencil and a wall",
+        "your sprout table"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review all the units, check, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 10,
+          "do": "Ask: 'What are the four units we used? Which did we use for a sprout, a room, a road?' Look at the sprout table, the heights and the step-count work. Ask your child to pick the page they liked best and to say why."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud one at a time. Let your child answer first, using the ruler or a double number line. For any wrong answer, go back to the page named in the day."
+        },
+        {
+          "kind": "talk",
+          "title": "Why so many units?",
+          "mins": 8,
+          "do": "Ask: 'Why do we have mm, cm, m and km? Why not use only one?' Listen for: 'numbers would be too big or too small.' Say: 'Each unit fits a size of thing. We chose factors of 10, 100 and 1,000 so that changing is easy. People in other times used hand, foot or cubit.' Ask: 'If you invented a unit for the length of your own step, what would you call it?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to be the teacher. They teach you how to change 6 m 34 cm into cm and how to add 3 km 450 m and 4 km 650 m. Ask one question as a student: 'Why do we multiply by 100 here?' If they are stuck, say: 'How many small units fit in one big one?' Thank them."
+        }
+      ],
+      "need": [
+        "Textbook pages 57–69",
+        "a ruler",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Units and conversions",
+      "day": 4,
+      "sections": [
+        [
+          "A. Choosing units",
+          [
+            {
+              "t": "mcq",
+              "p": "Which unit is best for the length of a pencil?",
+              "opts": [
+                "mm",
+                "cm",
+                "m",
+                "km"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which unit is best for the distance from Chennai to Madurai?",
+              "opts": [
+                "cm",
+                "m",
+                "mm",
+                "km"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "Choose the best unit for each.",
+              "items": [
+                "length of a bus",
+                "distance from Chennai to Bengaluru",
+                "width of a thumbnail",
+                "thickness of a coin"
+              ],
+              "cats": [
+                "mm",
+                "cm",
+                "m",
+                "km"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Changing units",
+          [
+            {
+              "t": "match",
+              "p": "Match the two ways of writing the same length.",
+              "pairs": [
+                [
+                  "3 m",
+                  "300 cm"
+                ],
+                [
+                  "2 km",
+                  "2,000 m"
+                ],
+                [
+                  "50 mm",
+                  "5 cm"
+                ],
+                [
+                  "1 m 20 cm",
+                  "120 cm"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 cm 5 mm = ____ mm",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 m = ____ cm",
+              "a": [
+                "600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7,000 m = ____ km",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain why we use km for the distance between towns and mm for the width of a pencil lead.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Lengths and sums",
+      "day": 7,
+      "sections": [
+        [
+          "A. Adding and subtracting",
+          [
+            {
+              "t": "fill",
+              "p": "2 km 700 m + 1 km 500 m = ____ km ____ m",
+              "a": [
+                "4",
+                "200"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 m 20 cm - 2 m 75 cm = ____ cm",
+              "a": [
+                "245"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Three ribbons are each 1 m 50 cm long. How long are they together?",
+              "opts": [
+                "3 m 50 cm",
+                "4 m 50 cm",
+                "4 m 5 cm",
+                "3 m 150 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5,350 m = ____ km ____ m",
+              "a": [
+                "5",
+                "350"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Multiplying and dividing",
+          [
+            {
+              "t": "fill",
+              "p": "A 6 m cloth costs ₹300. 1 m costs ₹____.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "12 uniforms need 1 m 50 cm of cloth each. How much cloth is needed?",
+              "opts": [
+                "12 m",
+                "15 m",
+                "18 m",
+                "20 m"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A road of 8 km 400 m is laid in 4 equal days. Each day ____ km ____ m.",
+              "a": [
+                "2",
+                "100"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Which is longer, 2,050 mm or 2 m? By how much? Show your working.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles with length",
+      "day": 9,
+      "sections": [
+        [
+          "A. Thinking with units",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the longest?",
+              "opts": [
+                "2 m 40 cm",
+                "250 cm",
+                "2,450 mm",
+                "2 m 5 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A sprout is 4 mm on day 1 and grows 6 mm each day. On day 4 it is ____ cm ____ mm.",
+              "a": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A person is 5 feet tall. About how many cm is that?",
+              "opts": [
+                "125 cm",
+                "150 cm",
+                "175 cm",
+                "60 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If your step is 50 cm, you take ____ steps to walk 1 km.",
+              "a": [
+                "2000",
+                "2,000"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Races and trains",
+          [
+            {
+              "t": "fill",
+              "p": "A 2 km walk has a tea stall after every 250 m up to the finish. There are ____ stalls.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A train is 2,800 km from the start at one station and 3,675 km at another. The distance between them is ____ km.",
+              "a": [
+                "875"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7,000 mm = ____ m",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "If every person used their own foot as a unit of length, what problems would we have? Give two examples.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your friend says 1 km is bigger than 1,000 m. Is she right? Explain.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How fast does a sprout grow? (page 62)",
+      "day": 4,
+      "question": "How long is a sprout each day for four days?",
+      "need": [
+        "a handful of moong or chana seeds, soaked overnight",
+        "a clean damp cloth",
+        "a ruler with mm",
+        "thread"
+      ],
+      "steps": [
+        "Wrap the soaked seeds in a damp cloth.",
+        "Keep the cloth damp and in a warm place.",
+        "Each day take out one seed.",
+        "Lay a thread along its sprout and measure the thread with a ruler.",
+        "Write the length in mm in a table."
+      ],
+      "predict": "Ask: 'How long will the sprout be on day 4? Will it grow the same amount each day?' Write the guess.",
+      "observe": "Look at the numbers in your table. Does the sprout grow more in the later days? Plot the numbers on a graph if you wish.",
+      "why": "A seed that has soaked up water starts to grow; the root comes out first, using stored food. Most seeds grow slowly at first and then faster. The exact numbers depend on the seed and the temperature.",
+      "safety": "Wash hands after handling damp seeds. Do not eat seeds that smell bad.",
+      "time": "6 minutes today, then 5 minutes each day for 4 days"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Measure and choose the unit (page 57)",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "a ruler",
+        "a tape or a rope marked every 10 cm",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose five things: a pencil, a book, the dining table, a door, the room.",
+        "Measure each.",
+        "Write each in cm and in m.",
+        "Circle the unit that is easier to say.",
+        "Say why."
+      ],
+      "outcome": "A table of five measurements in two units."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: how many steps in 100 m? (page 59)",
+      "day": 3,
+      "mins": 20,
+      "need": [
+        "a long tape or rope",
+        "a field or park",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure and mark 100 m (or 20 m).",
+        "Walk it at your normal pace and count steps.",
+        "Work out steps for 1 m.",
+        "Estimate the distance to a shop or a temple using your step.",
+        "Check one against a map."
+      ],
+      "outcome": "A step-to-metre rule for your child and some estimated distances."
+    },
+    {
+      "id": "a3",
+      "title": "The 3 km race on the floor (page 60)",
+      "day": 4,
+      "mins": 12,
+      "need": [
+        "a long string or tape",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Lay out 3 m of string. Let 1 m stand for 1 km.",
+        "Mark water stations every 500 m (every half metre).",
+        "Mark children's spots every 300 m.",
+        "Mark flags every 50 m, alternating red and blue.",
+        "Count the stations, children and flags."
+      ],
+      "outcome": "A model of the race and the counts."
+    },
+    {
+      "id": "a4",
+      "title": "Measure small things in mm (page 61)",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "a ruler with mm",
+        "10 small things"
+      ],
+      "steps": [
+        "Collect ten small things.",
+        "Measure each in mm.",
+        "Write the results in a table.",
+        "Order from smallest to biggest.",
+        "Say which is easiest to measure."
+      ],
+      "outcome": "A table of lengths in mm."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: the bat's ruler",
+      "day": 8,
+      "mins": 17,
+      "need": [
+        "a large hall or a long wall"
+      ],
+      "steps": [
+        "Stand about 5 m from a wall and clap once.",
+        "Listen for the echo.",
+        "Move further and clap again.",
+        "Notice that the echo comes later when you are further.",
+        "Talk about how a bat turns time into distance."
+      ],
+      "outcome": "An experience of an echo and the idea that time can measure distance."
+    },
+    {
+      "id": "a6",
+      "title": "Measure your height (page 69)",
+      "day": 9,
+      "mins": 12,
+      "need": [
+        "a wall",
+        "a pencil",
+        "a measuring tape"
+      ],
+      "steps": [
+        "Stand against a wall.",
+        "Mark the top of the head.",
+        "Measure from the floor in cm.",
+        "Change it to feet and inches.",
+        "Measure a parent and write both heights."
+      ],
+      "outcome": "A record of two heights in cm, feet and inches."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The rulers of the Harappan cities (about 2500 BCE)",
+      "idea": "People in the Indus Valley civilisation made rulers of shell and ivory with equal marks. Pieces have been found at sites such as Mohenjo-daro and Lothal. Their bricks were also made in the same proportions across many cities.",
+      "then": "These finds showed archaeologists that Harappan builders and traders used a common measure, probably so that houses, drains and trade goods matched from city to city.",
+      "now": "Most historians accept that the Harappans used standard measures. The exact size of their basic unit is still debated, because the surviving rulers are not all the same.",
+      "status": "accepted",
+      "ask": "If every builder in your town used his own foot as a unit, what would go wrong with the bricks? Why would a common ruler matter?",
+      "day": 1
+    },
+    {
+      "id": "v2",
+      "who": "The makers of the metre (France, 1790s)",
+      "idea": "After the French Revolution, scientists proposed a measure for all people, with a metre chosen as one ten-millionth of the distance from the North Pole to the equator. Two astronomers, Jean-Baptiste Delambre and Pierre Méchain, measured part of that distance on the ground from 1792 to 1798.",
+      "then": "Many countries liked the idea of a measure that did not depend on a king's foot. Méchain found a mistake in his own measurements and was troubled by it for years.",
+      "now": "The metre has since been defined in more exact ways, today from the speed of light. India began changing to the metric system in the late 1950s and early 1960s. Measuring, like all science, is done by people who can make mistakes and can correct them.",
+      "status": "accepted",
+      "ask": "Why is it important to tell others when we find a mistake in our own work? What might Méchain have felt?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Which unit would you use for the length of an ant, a classroom and the distance from Chennai to Delhi?",
+      "a": "mm (or cm) for the ant, m for the classroom, km for the distance."
+    },
+    {
+      "q": "How many mm make 1 cm, how many cm make 1 m, and how many m make 1 km?",
+      "a": "10 mm, 100 cm, 1,000 m."
+    },
+    {
+      "q": "Write 4 cm 7 mm in mm, and 6 m 34 cm in cm.",
+      "a": "47 mm; 634 cm."
+    },
+    {
+      "q": "Add 3 km 450 m and 4 km 650 m.",
+      "a": "8 km 100 m."
+    },
+    {
+      "q": "A house needs 63 m of cable and 16 m 75 cm is used. How much is left?",
+      "a": "46 m 25 cm."
+    },
+    {
+      "q": "If 5 m of cloth costs ₹100, what do 8 m cost?",
+      "a": "₹160, because 1 m costs ₹20."
+    },
+    {
+      "q": "A 3 km race has a water station every 500 m. How many stations are there?",
+      "a": "6 (at 500 m, 1,000 m, 1,500 m, 2,000 m, 2,500 m and 3,000 m), counting the finish; 5 if you do not count the finish line."
+    },
+    {
+      "q": "Why do we need standard units of length?",
+      "a": "So that everyone's measures match. If each person used their own hand or foot, a metre of cloth would be different for each seller."
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "key": "ncert|math|5|11",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 11,
+  "title": "Grandmother's Quilt",
+  "source": "NCERT Maths Mela, Class 5, Chapter 11 (pages 142–154)",
+  "summary": "Your child finds the perimeter (the border) of squares and rectangles, draws rectangles with a given perimeter, and covers surfaces with tiles to learn area. They count squares on a grid, find area as length times breadth and perimeter by adding sides, and see that shapes with the same area can have different perimeters. They play a tile game to make perimeter 24. The big ideas: area and perimeter answer different questions, and a square is a fair unit because it is easy to count in rows.",
+  "goals": [
+    "By the end your child can find the perimeter of a square or rectangle and choose the right length of lace for a border.",
+    "By the end your child can draw rectangles with a given perimeter on squared paper.",
+    "By the end your child can say what area is, and why tiles must leave no gaps and no overlaps.",
+    "By the end your child can find area by counting squares and by length times breadth.",
+    "By the end your child can show that the same area can have different perimeters, and the reverse.",
+    "By the end your child can measure area and perimeter of things at home."
+  ],
+  "words": [
+    [
+      "perimeter",
+      "the length of the border around a shape"
+    ],
+    [
+      "area",
+      "the space inside a shape, measured in unit squares"
+    ],
+    [
+      "tile",
+      "a shape used to cover a surface, with no gaps or overlaps"
+    ],
+    [
+      "square unit",
+      "a square whose sides are 1 unit long, used to measure area"
+    ],
+    [
+      "length",
+      "the longer side of a rectangle"
+    ],
+    [
+      "breadth",
+      "the shorter side of a rectangle"
+    ],
+    [
+      "tessellation",
+      "covering a surface with copies of a shape with no gaps and no overlaps"
+    ],
+    [
+      "square grid",
+      "a page ruled into equal squares"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "The border of a quilt: perimeter",
+      "goal": "Choose the right length of lace for a quilt border on page 142 and remember what perimeter is.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Walk around the room",
+          "mins": 8,
+          "do": "Ask your child to walk once all the way around the edge of a room or the courtyard, counting steps. Ask 'How many steps was the whole way round?' Then ask them to walk across the middle. Say 'The way around the edge is the border. The length of the border is called the perimeter.' Ask 'Where have you seen a border? (a saree's border, a kolam's outline, a fence, a lace on a dupatta)'"
+        },
+        {
+          "kind": "read",
+          "title": "Grandmother's quilt and the lace (page 142)",
+          "mins": 15,
+          "do": "Open page 142 and read the story of Preetha and Adrit's grandmother who made a quilt cover from old clothes and wants to decorate it with lace. Look at the three lace options (40, 50 and 25 units). Add up the four sides of the quilt in the picture and tick the lace that is long enough to go all the way round. Ask 'Why is a lace that is too short no good? What if it is much too long?' Then ask 'If she uses two kinds of lace, how much of each is needed for the whole border?' Let your child add the sides in two groups and check that the total equals the whole border."
+        },
+        {
+          "kind": "do",
+          "title": "Perimeter of equal-sided shapes (page 142)",
+          "mins": 15,
+          "do": "Do 'Let Us Do' 1: find the perimeter of the shapes where all sides are equal (the 4 cm and 5 cm shapes). Ask 'Is there a quick way if all the sides are equal?' (number of sides × one side). Say 'A square of side 4 cm: 4 + 4 + 4 + 4 = 16, or 4 × 4 = 16 cm.' If a shape has 5 sides of 5 cm, the perimeter is 5 × 5 = 25. Remind them to write the unit (cm)."
+        },
+        {
+          "kind": "talk",
+          "title": "Is the perimeter the number of squares?",
+          "mins": 7,
+          "do": "Draw a 3 by 3 square of nine small squares. Ask 'How many small squares are there?' (9) and 'How many small sides go around the edge?' (12). Say 'These are two different questions. Today and tomorrow we learn which question is which.'"
+        }
+      ],
+      "need": [
+        "Textbook page 142",
+        "string or a tape measure",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Rectangles with a given perimeter",
+      "goal": "Draw rectangles that each have the perimeter 26 cm and 18 cm (page 142) and see that one perimeter can fit many rectangles.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Draw rectangles with perimeter 26 cm and 18 cm (page 142)",
+          "mins": 20,
+          "do": "Do 'Let Us Do' 2 on page 142 on squared paper (1 square = 1 cm). For perimeter 18 cm, the length and breadth must add up to 9 (half of 18). Ask 'Which two numbers add to 9?' (1 and 8, 2 and 7, 3 and 6, 4 and 5). Draw two of them. For perimeter 26 cm they add to 13: 1 and 12, 2 and 11, 3 and 10, 4 and 9, 5 and 8, 6 and 7. Ask 'How many different rectangles can you find with perimeter 26 cm, using whole centimetres?' (6). Check by walking a string around each."
+        },
+        {
+          "kind": "talk",
+          "title": "Same border, different shapes",
+          "mins": 10,
+          "do": "Take one piece of string 24 cm long and tie its ends. Ask your child to stretch it on the table into different rectangles, a long thin one and a square one. Ask 'Same border length. Do they all cover the same space inside?' Let them guess, then trace each shape onto squared paper and count the squares. Do not tell the answer; they will see the square holds more. Say 'This is what the rest of the chapter explains.'"
+        },
+        {
+          "kind": "do",
+          "title": "Count the patches in the rug (page 143)",
+          "mins": 10,
+          "do": "Look at the picture of the rug at the top of page 143. Ask 'How many square patches have been used?' Let your child count by rows (not one by one). Ask 'How many in each row? How many rows?' Say 'Counting by rows is quicker than counting every patch.'"
+        },
+        {
+          "kind": "review",
+          "title": "What we know so far",
+          "mins": 5,
+          "do": "Ask your child to say, in their own words, what perimeter means and give one example from home. Write 'perimeter = distance around' in their notebook."
+        }
+      ],
+      "need": [
+        "Textbook pages 142–143",
+        "squared paper",
+        "a 24 cm piece of string",
+        "pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Covering a surface: area and tiles",
+      "goal": "Cover tables with shapes on page 143 and learn what area is, then do Worksheet 1.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Which shapes cover a table? (page 143)",
+          "mins": 15,
+          "do": "Read the story on page 143: Preetha covers a table with triangles and circles and Adrit with squares and rectangles. Look at the four tables and fill in the blanks about which shapes cover with no gaps and no overlaps. Read the box that says 'area' is the region covered. Ask 'Do circles tile? Can we use them to cover a region?' (No: round shapes leave gaps.) Say 'Tiles need to fit together with no gap and no overlap.' Then count how many triangles cover Table 1, squares Table 3 and rectangles Table 4, filling the blanks."
+        },
+        {
+          "kind": "do",
+          "title": "Cover your own table (page 143)",
+          "mins": 12,
+          "do": "Try the last part of page 143: cover the top of your table with notebooks, lunch boxes, pencil boxes or your maths textbook, all the same size. Ask 'Which one covers the table completely, with no gaps?' Count how many it took. Say 'That count is the area of the table in those units. The area of a table in notebooks is different from the area in pencil boxes, so the unit matters.'"
+        },
+        {
+          "kind": "do",
+          "title": "Preetha's desk (page 144)",
+          "mins": 8,
+          "do": "Do 'Let Us Do' on page 144: count how many green triangles, red triangles and blue squares cover the desk. Ask 'Why are there more triangles than squares?' (the triangles are smaller). Say 'A smaller tile takes more of them.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: perimeter and area",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use squared paper to check. For the item about why the unit is a square, a good answer says that a square has equal sides and rows and columns of squares are easy to count.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 143–144",
+        "notebooks, lunch box, pencil box, textbook",
+        "squared paper",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The square grid and the honeycomb",
+      "goal": "Compare areas on a square grid (pages 144–146) and look at tiling in nature.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Comparing three rectangles (page 144–145)",
+          "mins": 14,
+          "do": "Look at the rectangles A, B and C at the bottom of page 144. Trace them onto paper and cut them out. Place A on B to compare. Ask 'Which is largest? How do we compare A with C?' Then lay each on a square grid (graph paper) and count the squares. Say 'A square with each side of 1 unit has an area of 1 square unit. Using squares makes it fair to compare.' Read the note in the box on page 145 about why a square is chosen."
+        },
+        {
+          "kind": "do",
+          "title": "Gardens, palms and leaves (pages 145–146)",
+          "mins": 13,
+          "do": "Do the two gardens on page 145 (count the squares to find each area; the answer for each is in square cm). Then trace your child's palm on the grid on page 146, count whole squares and count a half square as half. Compare with your palm. Then trace two leaves of different kinds and compare their areas: ask which leaf is largest. Say this counting gives an estimate, not an exact number."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the honeycomb",
+          "mins": 12,
+          "do": "Do Activity a2. Look at a picture of a honeycomb and compare shapes that tile and shapes that do not.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Why square units?",
+          "mins": 6,
+          "do": "Ask 'Could we measure area with triangles?' (Yes, the book did on page 143.) 'Why do people agree to use squares?' Good answer: they are easy to count in rows and columns, and the same unit lets everyone compare. Say 'This is a choice that people made, like the metre.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 144–146",
+        "graph or squared paper (1 cm squares)",
+        "scissors",
+        "leaves",
+        "picture of a honeycomb"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Same area, different perimeter",
+      "goal": "Use the mats, the shapes on pages 147–149 and Trisha's claim to see that area and perimeter are different things, then do Worksheet 2.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Two mats (page 147)",
+          "mins": 10,
+          "do": "On page 147 look at the mats made of square patches. Count the patches in each and the length of the border. Fill in the blanks. Ask 'Do both need the same number of patches? Do they have the same perimeter?' Then read Trisha's sentence: 'I increased the area of my rectangle, and the perimeter increased.' Ask 'Is this always true?' Let your child test with rectangles on squared paper before answering."
+        },
+        {
+          "kind": "do",
+          "title": "Same area (page 147–148, Let Us Explore 1)",
+          "mins": 13,
+          "do": "Do Let Us Explore 1: tick the shapes with the same area (count the squares) and find the perimeter of each. Ask 'What do you notice?' Good answer: shapes with the same area can have different perimeters. Draw one example: 1 by 12 has area 12 and perimeter 26; 3 by 4 has area 12 and perimeter 14."
+        },
+        {
+          "kind": "do",
+          "title": "Same perimeter (page 148–149)",
+          "mins": 10,
+          "do": "Do Let Us Explore 2: tick the shapes with the same perimeter and find their areas. Ask 'What do you notice?' (same perimeter, different area). Then the first 'Let Us Do' on page 149: draw different shapes with the same area as the given shape and write each perimeter. Say 'The area of the shape does not tell you its perimeter.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: area or perimeter?",
+          "mins": 12,
+          "do": "Do Worksheet 2 (stretch). Use squared paper to try rectangles. For the 'prove it' item, a good answer gives a pair such as 1 by 6 (area 6, perimeter 14) and 3 by 3 (area 9, perimeter 12).",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 147–149",
+        "squared paper",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Length times breadth",
+      "goal": "Find area by rows times columns on page 150, learn the perimeter formulas on page 151, and meet Baudhayana.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Rows times columns (page 150)",
+          "mins": 14,
+          "do": "Read the patchwork on page 150. Ask 'Without counting every patch: how many rows? How many in each row?' (6 rows of 4 is 24 patches). Say 'Area of a rectangle is length times breadth.' Go back to the shapes of earlier pages and check that length × breadth matches the counts. Ask 'Why does multiplication give the count?' (equal groups, the rows). Note the teachers' note that area is a model of multiplication."
+        },
+        {
+          "kind": "read",
+          "title": "Perimeter formulas and the square (page 151)",
+          "mins": 12,
+          "do": "Read page 151. For a rectangle the perimeter is 2 × length + 2 × breadth because opposite sides are equal. For a square all four sides are equal, so perimeter = 4 × side and area = side × side. Try a 5 cm square (area 25 square cm, perimeter 20 cm). Ask 'Why is the area unit square cm but the perimeter unit cm?' (area counts squares, perimeter is a length)."
+        },
+        {
+          "kind": "do",
+          "title": "Measure the classroom floor (page 151)",
+          "mins": 11,
+          "do": "Do 'Let Us Do' 1 on page 151 with your own room: measure length and breadth in metres with a tape (or in steps of known size), find the area in square metres and the perimeter. Ask 'How many 1-metre-square tiles would cover this floor?' If tiles are in a floor, count them to check."
+        },
+        {
+          "kind": "watch",
+          "title": "Voice: Baudhayana and the fire altar ropes",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the ask-question at the end.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 150–151",
+        "a tape measure or string and ruler",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Shapes and objects around us",
+      "goal": "Find area and perimeter of shapes (page 152) and real objects (page 153) and plan a quilt.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Area and perimeter of shapes (page 152)",
+          "mins": 12,
+          "do": "Do the shapes (a) to (e) on page 152. Label the sides in cm, add for perimeter and count squares or multiply for area. For shapes with steps (an L shape), split them into rectangles and add areas, or count squares. Say 'Always say what you are finding: area (inside) or perimeter (around).'"
+        },
+        {
+          "kind": "do",
+          "title": "Measure objects (page 153)",
+          "mins": 10,
+          "do": "Fill the table on page 153 with area and perimeter of the notebook cover, a newspaper, a ludo board and two other things at home. Use a ruler or tape. Round to the nearest whole centimetre. Ask 'Which has the largest area? The largest perimeter? Is it the same object?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: plan a patchwork quilt",
+          "mins": 15,
+          "do": "Do Activity a1. Plan a small patchwork cover with squares from old cloth, as the grandmother in the story does.",
+          "ref": "a1"
+        },
+        {
+          "kind": "review",
+          "title": "Mixed practice",
+          "mins": 8,
+          "do": "Give three quick oral problems: 'A square rug has side 3 m. Area? Perimeter?' (9 sq m, 12 m). 'A rectangle has length 8 and breadth 5. Area? Perimeter?' (40, 26). 'A rectangle has area 20 and length 5. Breadth?' (4)."
+        }
+      ],
+      "need": [
+        "Textbook pages 152–153",
+        "ruler or tape",
+        "old cloth or coloured paper, scissors, glue",
+        "paper"
+      ],
+      "prep": [
+        {
+          "task": "Ask the family for old clothes or coloured paper to cut into squares",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "The perimeter game, review and check",
+      "goal": "Play the perimeter game on page 154, finish Worksheet 3, and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Perimeter game (page 154)",
+          "mins": 12,
+          "do": "Play the tile game on page 154 with a die and square tiles (small cards or paper squares of equal size). Players take turns rolling the die, picking as many tiles as the dots and adding them to one shared figure so that each tile touches another along a whole side. After each turn, say the new perimeter. The player who makes the perimeter exactly 24 wins. Ask 'Did the perimeter always go up when you added tiles?' (It can stay the same or go down.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 13,
+          "do": "Do Worksheet 3. It asks for the best and worst rectangles for a given area or perimeter. Use squared paper.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud. Ask for an example or a drawing with every answer."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you, with squared paper, the difference between area and perimeter, and why we cannot tell one from the other. Listen for 'perimeter is around, area is the space inside', and for a rectangle with the same area but a different perimeter."
+        }
+      ],
+      "need": [
+        "Textbook page 154",
+        "a die",
+        "20 to 30 small square tiles or paper squares",
+        "Worksheet 3",
+        "squared paper"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Perimeter and area",
+      "day": 3,
+      "sections": [
+        [
+          "A. Perimeter",
+          [
+            {
+              "t": "fill",
+              "p": "A square with side 5 cm has perimeter ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square with side 4 cm has perimeter ____ cm.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle 7 cm long and 3 cm broad has perimeter ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A quilt is 6 m long and 4 m broad. How much lace goes round its border?",
+              "opts": [
+                "10 m",
+                "20 m",
+                "24 m",
+                "48 m"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has perimeter 26 cm and length 8 cm. Its breadth is ____ cm.",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Area",
+          [
+            {
+              "t": "fill",
+              "p": "A rug has 5 rows of 6 square patches. It has ____ patches.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The area of a rectangle 6 cm by 4 cm is ____ square cm.",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The area of a square with side 5 cm is ____ square cm.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these cannot cover a table without gaps if all the pieces are the same size?",
+              "opts": [
+                "squares",
+                "rectangles",
+                "triangles",
+                "circles"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "The length of the border of a shape is its",
+              "opts": [
+                "area",
+                "perimeter",
+                "square unit",
+                "breadth"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match each word to what it means.",
+              "pairs": [
+                [
+                  "Perimeter",
+                  "the distance around a shape"
+                ],
+                [
+                  "Area",
+                  "the space inside a shape"
+                ],
+                [
+                  "Square unit",
+                  "a square with sides of 1 unit"
+                ],
+                [
+                  "Tile",
+                  "a shape that covers a surface with no gaps or overlaps"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we use a square as the unit to measure area?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Area or perimeter?",
+      "day": 5,
+      "sections": [
+        [
+          "A. Same area, same perimeter?",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle 6 by 2 and a rectangle 4 by 3 both have area ____ square cm.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The perimeter of the 6 by 2 rectangle is ____ cm and of the 4 by 3 rectangle is ____ cm.",
+              "a": [
+                "16",
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Trisha says: 'I increased the area of my rectangle, so the perimeter increased.' This is",
+              "opts": [
+                "always true",
+                "not always true"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Rectangle 1 by 6: area ____, perimeter ____. Square 3 by 3: area ____, perimeter ____.",
+              "a": [
+                "6",
+                "14",
+                "9",
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Rectangles with perimeter 18 cm: 4 by 5 has area ____ and 1 by 8 has area ____.",
+              "a": [
+                "20",
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which rectangle with perimeter 20 cm has the largest area?",
+              "opts": [
+                "1 by 9",
+                "2 by 8",
+                "3 by 7",
+                "5 by 5"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Using the rules",
+          [
+            {
+              "t": "fill",
+              "p": "A floor is 5 m by 4 m. Its area is ____ square m and its perimeter is ____ m.",
+              "a": [
+                "20",
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square patchwork has side 8 cm. Its area is ____ square cm and its perimeter ____ cm.",
+              "a": [
+                "64",
+                "32"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has area 36 square cm and length 9 cm. Its breadth is ____ cm.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square has perimeter 28 cm. Its side is ____ cm.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An L-shaped mat is a 4 by 3 rectangle with a 2 by 1 corner cut away. Its area is ____ square units.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Give an example that shows 'more area means more perimeter' is not always true.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Best and worst rectangles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Rectangles with whole-number sides",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle has area 24 square cm. Of 1 by 24, 2 by 12, 3 by 8 and 4 by 6, the smallest perimeter is ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The largest perimeter among those four rectangles is ____ cm.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these can be the perimeter of a rectangle with whole-number sides and area 12 square cm?",
+              "opts": [
+                "14",
+                "18",
+                "15",
+                "10"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A rope 24 m long makes a square garden. Its area is ____ square m.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A palm covers about 80 whole squares and 20 half squares. Its area is about ____ square cm.",
+              "a": [
+                "90"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tiles, quilts and thinking",
+          [
+            {
+              "t": "fill",
+              "p": "A straight row of 5 unit tiles has perimeter ____ units.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You add a tile to a figure and it touches the figure along exactly one side. The perimeter",
+              "opts": [
+                "goes up by 2",
+                "stays the same",
+                "goes down by 2",
+                "goes up by 4"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "You add a tile and it touches the figure along two sides. The perimeter",
+              "opts": [
+                "goes up by 2",
+                "stays the same",
+                "goes down by 2",
+                "goes up by 4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A quilt has 12 by 8 patches, each 10 cm square. Its perimeter is ____ cm.",
+              "a": [
+                "400"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The area of the same quilt is ____ square cm.",
+              "a": [
+                "9600"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "For which job do we need area, and for which do we need perimeter: buying lace for a border, buying tiles for a floor? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do circles not cover a table without gaps?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: plan a patchwork quilt",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "old clothes or coloured paper",
+        "scissors",
+        "glue and a big sheet of paper",
+        "a ruler"
+      ],
+      "steps": [
+        "Decide the size of one patch: cut squares 5 cm by 5 cm from old cloth or coloured paper. Cut 24 or more.",
+        "Plan a rectangle of 6 rows and 4 patches in each row on the big sheet. Work out how many patches it needs (24) and how much lace (a length of thread) is needed for the border: a quilt 30 cm by 20 cm needs 100 cm.",
+        "Arrange the colours so it looks the same after a half turn if you can (that links to the last chapter).",
+        "Glue the patches down. Count the patches and measure the border."
+      ],
+      "outcome": "A paper quilt with its area counted in patches and its border measured."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the honeycomb",
+      "day": 4,
+      "mins": 12,
+      "need": [
+        "a picture of a honeycomb",
+        "paper circles and paper hexagons (or just draw them)",
+        "pencil"
+      ],
+      "steps": [
+        "Look at the picture. The small wax cells of a honeybee comb are close to hexagons (six-sided shapes) and fit together with no gaps.",
+        "Draw circles that touch each other. Colour the gaps. Then draw hexagons side by side. Is there any gap?",
+        "Say 'In 1999 the mathematician Thomas Hales proved that dividing a flat surface into equal areas with a hexagon grid uses the least border length of any such grid. Bees do not do this sum: scientists are still debating how bees get such neat cells. Some think the wax is shaped by physical forces as it softens.'",
+        "Ask 'Which shapes tile with no gaps? Which do not?'"
+      ],
+      "outcome": "A drawing showing circles leave gaps and hexagons do not."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Baudhayana, India (about 800 to 500 BCE; the dates are uncertain)",
+      "idea": "He is named as the author of one of the Sulba Sutras, old Sanskrit texts on how to mark out squares and rectangles on the ground with ropes, for building fire altars. It gives rules for making a square, for the diagonal of a rectangle, and for changing a rectangle into a square of the same area.",
+      "then": "The texts were passed on carefully by teachers. Later mathematicians in India and elsewhere knew of these rules.",
+      "now": "Historians agree that the Sulba Sutras state, in words, the rule that the square on the diagonal of a rectangle equals the squares on its two sides together. They still discuss when exactly it was written and how it was shown to be true.",
+      "status": "accepted",
+      "ask": "The builders measured area and perimeter with ropes. Why would a rope be a good tool for making a square? What could you check by walking round a field with a rope?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is perimeter? How do you find it for a rectangle?",
+      "a": "The distance around a shape. Add all four sides, or 2 × length + 2 × breadth."
+    },
+    {
+      "q": "What is area? What unit do we use?",
+      "a": "The space inside a shape, counted in unit squares such as square cm."
+    },
+    {
+      "q": "A rectangle is 8 cm by 5 cm. Find its area and perimeter.",
+      "a": "Area 40 square cm; perimeter 26 cm."
+    },
+    {
+      "q": "Can two shapes have the same area but different perimeters? Give an example.",
+      "a": "Yes: 1 by 12 and 3 by 4 both have area 12, but perimeters 26 and 14."
+    },
+    {
+      "q": "Why do circles not tile a surface?",
+      "a": "Round shapes leave gaps; tiles need to fit with no gaps and no overlaps."
+    },
+    {
+      "q": "A square has side 6 cm. Find area and perimeter.",
+      "a": "Area 36 square cm; perimeter 24 cm."
+    },
+    {
+      "q": "Is it always true that more area means more perimeter? Why or why not?",
+      "a": "No. 3 by 3 has more area than 1 by 6 but less perimeter."
+    }
+  ]
+}

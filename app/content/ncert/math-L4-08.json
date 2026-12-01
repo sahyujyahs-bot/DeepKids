@@ -1,0 +1,880 @@
+{
+ "key": "ncert|math|4|8",
+ "board": "ncert",
+ "subj": "math",
+ "level": 4,
+ "n": 8,
+ "title": "Weigh It, Pour It",
+ "source": "NCERT Maths Mela, Class 4, Chapter 8 (pages 115–127)",
+ "summary": "Your child estimates weights by lifting, then checks with a balance, and finds that 1 kg is 1000 g and that 500 g, 250 g and 100 g are parts of a kilogram. They then do the same for pouring: 1 litre is 1000 ml and smaller bottles fill it. They use these in shop problems, test a dripping tap and learn that weights are something people agreed on, from the Harappan stone weights to the kilogram today.",
+ "goals": [
+  "By the end your child can estimate whether things weigh more or less than 1 kg and check with a balance or scale.",
+  "By the end your child can say that 1 kg is 1000 g and that 500 g is 1/2 kg and 250 g is 1/4 kg.",
+  "By the end your child can say that 1 l is 1000 ml and find how many 500 ml, 250 ml, 200 ml, 100 ml and 50 ml bottles make 1 litre.",
+  "By the end your child can choose grams or kilograms, millilitres or litres for what is being measured.",
+  "By the end your child can say that units are a human agreement and that small amounts repeated many times add up."
+ ],
+ "words": [
+  [
+   "weight",
+   "how heavy something is"
+  ],
+  [
+   "gram (g)",
+   "a small unit of weight; a paper clip is about 1 g"
+  ],
+  [
+   "kilogram (kg)",
+   "1000 grams; the salt packet in the kitchen"
+  ],
+  [
+   "capacity",
+   "how much liquid a container can hold"
+  ],
+  [
+   "litre (l)",
+   "a unit of capacity; a big water bottle"
+  ],
+  [
+   "millilitre (ml)",
+   "one thousandth of a litre; 1000 ml make 1 l"
+  ],
+  [
+   "estimate",
+   "a careful guess before we measure"
+  ],
+  [
+   "weighing balance",
+   "a machine with two pans; the heavier side goes down"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Heavy or light? Estimating weight",
+   "goal": "Open the chapter with your child's own school bag and kitchen, and start guessing weights before checking them (pages 115 and 116).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Bag in one hand, bag in the other",
+     "mins": 5,
+     "do": "Ask your child to lift their school bag with one hand and a full water bottle with the other. Ask 'Which feels heavier? How do you know?' Good answers: 'my arm goes down', 'I have to use more effort'. Say 'Our body is the first weighing machine. Today we learn to guess weights and then check them.'"
+    },
+    {
+     "kind": "read",
+     "title": "Think about heavy things (page 115)",
+     "mins": 12,
+     "do": "Open page 115. Read the opening lines about the 1 kg salt packet and the 1 litre bottle from Grade 3, then do questions 1 to 5 aloud. Q1: the animals from the heaviest to the lightest: let your child tell you the order and give a reason for each (for example 'the elephant is biggest'). Q2 and Q4: ask which is the heaviest thing at home and in the school bag and how they know. Good answer: they lifted both or compared in their hands. Q5, their own weight: if you have a bathroom scale, weigh them now; if not, say you will find out at a clinic or shop. Then read 'Fun at Vegetable Market!' and ask 'What do you think the half pumpkin weighs?' Accept any sensible guess and write it down. Do not say yet whether it is right; keep the guess for day 3."
+    },
+    {
+     "kind": "do",
+     "title": "Tick the table: less or more than 1 kg (page 116)",
+     "mins": 18,
+     "do": "Put out a 1 kg packet of salt or sugar. Open page 116, the 'Let Us Do' table: 6 bananas, 5 potatoes, 10 tomatoes, 15 onions. For each, your child holds the 1 kg packet in one hand and the real fruit or vegetable in the other, then ticks 'less than 1 kg' or 'more than 1 kg' in the estimation columns before weighing. Then use a kitchen scale, or the shop later, to fill the actual columns. Ask 'Were you right? Were you close?' If a scale is not at home, move the vegetables into a carry bag and compare it with the 1 kg packet by hand again and write 'about'. If your child is stuck, say 'Is it as heavy as the salt packet, a little lighter, or much lighter?'"
+    },
+    {
+     "kind": "talk",
+     "title": "Why guess first?",
+     "mins": 10,
+     "do": "Ask 'Why do shopkeepers and cooks guess a weight before they weigh?' Listen for: 'to save time', 'to know roughly what to expect'. Say 'A good guess comes from lifting many things. The more you handle, the better you guess.' Then ask 'If your guess for onions was a bit off, what will you change next time?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 115–116",
+    "a 1 kg packet of salt or sugar",
+    "6 bananas, 5 potatoes, 10 tomatoes, 15 onions (or what is at home)",
+    "a kitchen scale if you have one",
+    "pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Half and quarter of a kilogram",
+   "goal": "Build the idea that 1 kg is 1000 g and see 500 g, 250 g and 100 g packets as parts of a kilogram (pages 116 and 117).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Packets at home",
+     "mins": 5,
+     "do": "Show your child the packets in the kitchen: salt (1 kg), dal (500 g), sugar (250 g), tea (100 g) or whatever you have. Ask them to read the number printed on each. Ask 'Which is heaviest? Which is lightest? How many of the small ones do you think make the big one?' Write the guesses on a slip."
+    },
+    {
+     "kind": "read",
+     "title": "Let Us Explore a, b, c (pages 116–117)",
+     "mins": 10,
+     "do": "Open page 116. Read the note that kg stands for kilogram and g for gram. Read picture a: two 500 g packets make 1000 g, which is 1 kg, so one 500 g packet is half a kilogram. Then picture b on page 117: four 250 g packets make 1 kg, so 250 g is one quarter of a kilogram. Then picture c: ten 100 g packets make 1 kg. Ask your child to say each one in their own words, e.g. '4 packets of 250 g make one kilogram'. Ask 'Is 250 g half of a kilogram?' (No, it is a quarter: it takes 4 of them.) Be clear that '1/2' means one of 2 equal parts and '1/4' one of 4 equal parts."
+    },
+    {
+     "kind": "exp",
+     "title": "Make a balance on a coat hanger",
+     "mins": 20,
+     "do": "Do Experiment e1. Hang the coat hanger from a rail so it hangs level. Tie one bag at each end, then use the packets to find out which ones balance. Then do the book's 'Let Us Find' question 1 on page 117: how many 250 g packets balance one 500 g packet? Draw them on the pan in the book after you have tried it for real. Fill in '250 g = ___ of 500 g' (1/2).",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "Say it three ways",
+     "mins": 10,
+     "do": "Ask your child to say how much salt is in a 500 g packet in three ways: '500 grams', 'half a kilo', 'two of these make one kilo'. Do the same for 250 g (a quarter kilo, four make a kilo). Ask 'Which way would you say it at a shop?' Many shopkeepers say 'aadha kilo' or 'paav kilo' (half kilo, quarter kilo)."
+    }
+   ],
+   "need": [
+    "Textbook pages 116–117",
+    "packets of 1 kg, 500 g, 250 g and 100 g from the kitchen",
+    "a wire coat hanger and 2 small bags or cups",
+    "string",
+    "a rail or nail to hang it from"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tipping scales and units",
+   "goal": "Tell which pan of a balance tilts, find how many small things weigh as much as one bigger thing, and meet the oldest weights we know in India (pages 118 and 119).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Which side will tilt? (page 118)",
+     "mins": 10,
+     "do": "Open page 118, question 2. Four balances are drawn, one is done for you. Ask your child to draw an arrow showing which pan goes down for each. Ask 'How do you know?' The answer to listen for: 'the heavier side goes down'. If stuck, say 'Think of a seesaw with a big child on one end and a small child on the other.' If both sides hold the same weight, the balance stays level. Then question 3 on the page: match each picture to the unit that suits it, kilograms or grams. Ask 'Why would we not measure a pinch of turmeric in kilograms?'"
+    },
+    {
+     "kind": "do",
+     "title": "Erasers and haldi (page 119)",
+     "mins": 10,
+     "do": "Open page 119, 'Let Us Do'. Each eraser weighs 10 g. Ask: 'How many erasers weigh the same as a 50 g haldi packet?' (5) 'A 100 g soap bar?' (10) 'How many erasers weigh the same as 250 g sugar?' (25). Let your child say how they worked it out. Good answer: 'ten grams goes into 50 five times', or 'ten erasers make 100 and I need 15 more... 25'. If stuck, count up in tens: 10, 20, 30, 40, 50. Then 'Let Us Think' about the sweet shop owner: 1 kg of kaju katli packed in 500 g, 250 g, 100 g and 50 g boxes. The boxes needed are 2, 4, 10 and 20. Ask 'What do you notice? When the box gets half as big, what happens to the number of boxes?' (It doubles.)"
+    },
+    {
+     "kind": "talk",
+     "title": "Weights from 4,500 years ago",
+     "mins": 8,
+     "do": "Read Voice v1 in your own words, about the small stone weights of the Harappan towns. Show your child that the weights double: 1, 2, 4, 8, 16. Ask the 'ask' question. Say that nobody has found the names the Harappans used for these weights, so we do not know what they called them.",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: weights and litres (core)",
+     "mins": 17,
+     "do": "Do Worksheet 1 together. Read each item aloud and let your child answer before looking at the options. In the sorting item, ask them to pick up a real object for each one if they can. After finishing, return to the half pumpkin guess from page 115 and ask 'Would you change your guess now?' Whatever they say, praise the reason they give, not the number.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 118–119",
+    "an eraser or two (about 10 g each; you can check with a scale) if you have",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Weights around us and strong animals",
+   "goal": "Notice weights in daily life, learn the rough weight of familiar things and see that other animals handle weight too (pages 120 to 122).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Weighing machines and the month's shopping (page 120)",
+     "mins": 10,
+     "do": "Open page 120. Ask 'What machines have you seen that weigh things?' (kitchen scale, a spring balance at a vegetable shop, a weighing machine at a railway station or pharmacy.) Then the table: with your child, find out how much atta, rice, pulses and sugar your family uses in a month. Ask a parent or look at what you buy. Write the numbers, e.g. 'rice 10 kg'. Then read the question about Taran and his sister lifting packets. Ask 'What do you feel when you lift a heavy packet?' Good answers: 'my arms ache', 'I need both hands'."
+    },
+    {
+     "kind": "do",
+     "title": "Easy to lift, hard to lift (page 121)",
+     "mins": 12,
+     "do": "Open page 121. Question 1: your child lifts three things easily and three things with effort (a full bucket? a chair? a school bag with books?) and writes a guess of each weight. Check one or two on a scale if you have one. Question 3: how many 1 kg packets are in 10 kg, 20 kg, 50 kg and 25 kg? (10, 20, 50, 25). Ask 'What do you notice?' (The number of packets is the same as the number of kilograms.) Question 4: match the animals and objects with their estimated weights. Ask them to find the matches for the elephant (more than 1000 kg), cat (3 kg to 5 kg) and leaf (1 g to 5 g) first and leave the harder ones for last."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone lifts: ants and elephants",
+     "mins": 14,
+     "do": "Do Activity a2. Tell your child about ants that carry loads many times their own weight, and about how much water an elephant drinks in a day. Do the 'pretend sum' with made-up numbers and say plainly they are made up. Then compare with the elephant: scientists' estimates vary, so ask your child to look one up with you and write the source.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Mirabai Chanu (page 122)",
+     "mins": 9,
+     "do": "Read the 'Do You Know?' box on page 122. Mirabai Chanu, from Manipur, won silver in weightlifting at the Tokyo Olympics (held in 2021) in the women's 49 kg group and lifted a total of 202 kg, says the book. Ask 'How many 1 kg packets of salt is that?' (202) 'How many 50 kg rice sacks is it about?' (about 4, a little over). Ask 'What do you think she needs: strength only, or also to practise and plan?' Say that athletes use numbers all the time: weights on the bar, number of lifts, number of attempts."
+    }
+   ],
+   "need": [
+    "Textbook pages 120–122",
+    "a kitchen scale or the family's monthly shopping list",
+    "a bucket, chair or school bag to lift",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Pouring: litres and millilitres",
+   "goal": "Measure capacity by pouring, and see that 1 litre is 1000 ml (pages 122 to 124).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How much does our bottle hold?",
+     "mins": 5,
+     "do": "Page 122 asks 'How much does your water bottle hold?' Look for the number printed on your child's bottle. Ask 'Is it more than a litre, less, or the same?' Write it down. Let your child guess what a steel glass or katori holds before you measure."
+    },
+    {
+     "kind": "do",
+     "title": "Find bottles: less, equal, more (page 122)",
+     "mins": 10,
+     "do": "Gather bottles and containers: a 1 litre bottle, a 500 ml, a 250 ml, a 100 ml and a 10 ml dosing cup if you can. Make the table on page 122: write the names of containers that hold less than 1 litre, exactly 1 litre or more than 1 litre. Ask 'How can you check without reading the label?' Answer: pour water from the 1 litre bottle into it, or the other way round."
+    },
+    {
+     "kind": "do",
+     "title": "How many small bottles fill a big one? (pages 123–124)",
+     "mins": 14,
+     "do": "Open page 123, 'Let Us Find'. Fill the 1 litre bottle by pouring from the 500 ml bottle: 2 times. From the 250 ml bottle: 4 times. From the 100 ml bottle: 10 times. Write '1000 ml = 1 l' beside each. Then page 124: how many 250 ml fit in half a litre (2), in 750 ml (3); how many 100 ml fit in half a litre (5), in 800 ml (8). Ask 'Which is easier: counting the pourings or thinking in your head?' If stuck, take 750 ml and pour 250 ml three times."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: our kitchen measures",
+     "mins": 16,
+     "do": "Do Activity a1. Use the family's own glass and katori, measure how many fill a 1 litre jug, and make nimbu pani for the whole family from 1 litre of water.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "Textbook pages 122–124",
+    "bottles or containers of 1 l, 500 ml, 250 ml, 100 ml (any you have)",
+    "a 10 ml dosing cup or spoon",
+    "water and a tray to catch spills",
+    "a steel glass and a katori",
+    "lemon, sugar and salt for nimbu pani"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Small amounts, big totals",
+   "goal": "Use litres and millilitres in shop problems, estimate capacities, and start a leaking-tap test (pages 124 to 127).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Dosing cup and dropper (page 124)",
+     "mins": 10,
+     "do": "Open page 124, 'Let Us Do'. If you have a 10 ml dosing cup from a medicine bottle, find how many 10 ml cups fill a 100 ml bottle (10). Then work out without pouring how many fill a 250 ml glass (25), a 500 ml vessel (50) and a 1 l bottle (100). Say the pattern aloud: 'ten times ten is one hundred'. A 1 ml dropper: how many fill a 10 ml cup? (10). If you have no dropper, say 'think of the little eye-drop bottle: one drop is far less than 1 ml'. Note that the book says eye drops are used less than 1 ml at a time."
+    },
+    {
+     "kind": "do",
+     "title": "Perfumed oils and the market (page 125)",
+     "mins": 10,
+     "do": "Open page 125, question 4. Mr Krishna sells 1 l of perfumed oil in different bottles. Ask how many bottles for 500 ml (2), 200 ml (5), 100 ml (10) and 50 ml (20). Let your child draw the bottles. Ask 'What do you notice? As the bottle gets smaller what happens to how many we need?' Then question 5: the estimate table. Your child guesses and then measures the water bottle, a glass, a mug, a jug, a bucket, a teaspoon and a bowl, and fills the table."
+    },
+    {
+     "kind": "read",
+     "title": "How much water do we use? (pages 126–127)",
+     "mins": 8,
+     "do": "Read page 126. Questions: how many litres do you drink in a day, how much milk, how much water does a crow drink at a time, an elephant in a day? Say that nobody carries a measuring jug for a crow, so we make sensible guesses and check a book. Ask 'What is the thing at home that uses the most water?' (bathing, washing clothes, plants?). Write the child's list from most to least."
+    },
+    {
+     "kind": "exp",
+     "title": "Start the drip test (page 127)",
+     "mins": 9,
+     "do": "Read the water conservation box on page 127. Start Experiment e2 now: make a slow dripping bottle (steps in e2), put a measuring cup under it and note the time. Come back at the end of the day or tomorrow morning to measure what was collected.",
+     "ref": "e2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: shop and kitchen problems (stretch)",
+     "mins": 8,
+     "do": "Start Worksheet 2 and do the first section, the packets and weights. Keep the rest for tomorrow. Ask your child to say how they got each answer in a sentence.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 124–127",
+    "a 10 ml dosing cup (from a medicine bottle) if you have",
+    "a 1 ml dropper if you have",
+    "bottles you collected",
+    "a plastic bottle with a pin-hole for the drip test",
+    "a measuring cup or a bottle marked in ml",
+    "a clock",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Wash and keep two empty plastic bottles with caps",
+     "when": "night before"
+    },
+    {
+     "task": "Find a measuring cup or a bottle with ml marks",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Where does the water go?",
+   "goal": "Check the drip, scale it up to a day and a week, and finish Worksheet 2 (page 127).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Read the drip test",
+     "mins": 15,
+     "do": "Look at the cup under the dripping bottle. Read how many ml it collected and note how long it took. Now scale up: what would it be in an hour, in a day (24 hours), in a week? Do the sums with your child on paper using 'ten times' and 'twenty-four times'. Ask 'Did the drip surprise you? What would it add up to in a month?' Do not tell them the answer before they calculate.",
+     "ref": "e2"
+    },
+    {
+     "kind": "talk",
+     "title": "How much water does a leak waste?",
+     "mins": 10,
+     "do": "Ask the book's questions on page 127: 'How would this wastage of water affect us?' Listen for answers about wells running dry, tanker prices, people far from taps. Ask 'Who in the world has to walk to fetch water? What do you think their litre of water is worth?' Say that many families in India carry water from far away, often women and girls. This is a fact about how the world's water is shared; no need to preach, just ask 'What do you think?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: finish (stretch)",
+     "mins": 15,
+     "do": "Finish Worksheet 2. Go through section B (the shop and kitchen problems) and C (guess and sort). For the written question, ask 'Which is harder to carry, 5 kg of rice or 5 l of water?' and listen. Say that 1 l of water weighs about 1 kg, which is why the answers are close. (This is a rule of thumb that works for water, not for oil or honey.)",
+     "ref": "ws2"
+    },
+    {
+     "kind": "act",
+     "title": "Check on the 1 kg and 1 l together",
+     "mins": 5,
+     "do": "Put a 1 litre bottle of water and a 1 kg packet of sugar on the pan balance (or your hanger balance from day 2) and see that they are about equal. Ask 'Why do you think people chose the kilogram and the litre to go together?' It is a human choice, made on purpose: scientists in France in the 1790s, when making the metric system, chose a litre of water to weigh about a kilo. India adopted the metric system for weights and measures in the late 1950s."
+    }
+   ],
+   "need": [
+    "Textbook page 127",
+    "the dripping bottle and cup from day 6",
+    "a clock",
+    "paper and pencil",
+    "a 1 l bottle of water and a 1 kg packet of sugar"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review, think harder, teach it back",
+   "goal": "Put the chapter together with the challenge worksheet and a final check.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick review: measures",
+     "mins": 8,
+     "do": "Ask aloud: '1 kg is how many grams? How many 250 g packets? How many 100 g packets? 1 litre is how many millilitres? How many 250 ml cups?' Let them answer quickly, then ask 'Which of these gives you an idea you can use at a shop?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: puzzle weights and leaks (challenge)",
+     "mins": 18,
+     "do": "Do Worksheet 3. In section A, give your child 1 g, 2 g, 4 g and 8 g in turn as small coins, beans or paper strips marked with the numbers. Ask them to make 11, 13 and 15 by choosing some of them. Say that the Harappan weights in Voice v1 doubled too, and that doubling lets you make any amount with few weights. In section B, let them try on paper first. If they are stuck on the 'use both 250 g and 100 g packets' question, say 'try 2 packets of 250 g first and see how much is left'.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 9,
+     "do": "Ask the check questions aloud one at a time and listen. Do not help for the first try. If an answer is off, say 'Show me with the packets or bottles'."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 10,
+     "do": "Ask your child to be the teacher. They teach you, a younger child, or a toy how to weigh a bag of rice, how many 250 g packets are in a kilogram and why a 1 litre bottle holds 1000 ml. Listen for 'one kilogram is one thousand grams' and for the use of real packets or bottles. End by asking 'What is one thing about weighing that you want to try at the market this week?'"
+    }
+   ],
+   "need": [
+    "All the packets and bottles used in the week",
+    "Worksheet 3",
+    "small paper strips marked 1, 2, 4, 8 (or 15 beans)"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Weights and litres",
+   "day": 3,
+   "sections": [
+    [
+     "A. Kilograms and grams",
+     [
+      {
+       "t": "fill",
+       "p": "1 kg = ____ g",
+       "a": [
+        "1000"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A 500 g packet of dal is what part of 1 kg?",
+       "opts": [
+        "1/2 of a kilogram",
+        "1/4 of a kilogram",
+        "1/10 of a kilogram",
+        "1/5 of a kilogram"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "How many 250 g packets weigh the same as 1 kg?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "10 packets of 100 g make ____ g, which is 1 kg.",
+       "a": [
+        "1000"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort each thing by the unit that suits it best.",
+       "items": [
+        "a tiger",
+        "a postage stamp",
+        "a sack of rice",
+        "a pencil",
+        "a pumpkin",
+        "a leaf"
+       ],
+       "cats": [
+        "Best measured in grams",
+        "Best measured in kilograms"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A sweet shop packs 1 kg of kaju katli in 250 g boxes. The shop needs ____ boxes.",
+       "a": [
+        "4"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Litres and millilitres",
+     [
+      {
+       "t": "fill",
+       "p": "1 l = ____ ml",
+       "a": [
+        "1000"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many 250 ml cups fill a 1 litre jug?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "10"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "How many 250 ml cups are in 750 ml? ____",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many 100 ml bottles are in half a litre (500 ml)? ____",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which holds more water?",
+       "opts": [
+        "800 ml",
+        "1 l",
+        "They hold the same"
+       ],
+       "a": 1
+      },
+      {
+       "t": "table",
+       "p": "Fill the number of bottles needed to make 1 litre.",
+       "cols": [
+        "Bottle size",
+        "Number of bottles"
+       ],
+       "rows": 3,
+       "prefill": [
+        "500 ml",
+        "200 ml",
+        "50 ml"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Shop and kitchen problems",
+   "day": 6,
+   "sections": [
+    [
+     "A. Packets and weights",
+     [
+      {
+       "t": "fill",
+       "p": "A shop has 3 packets of 250 g and 2 packets of 500 g. Together they weigh ____ g.",
+       "a": [
+        "1750"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1750 g is 1 kg ____ g.",
+       "a": [
+        "750"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A recipe needs 250 g of flour. From a 1 kg bag you can make it ____ times.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Amma buys 2 kg of rice and 500 g of dal. Together they weigh",
+       "opts": [
+        "2 kg 500 g",
+        "2 kg 50 g",
+        "25 kg",
+        "2500 kg"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Litres and drips",
+     [
+      {
+       "t": "fill",
+       "p": "A bottle holds 750 ml. To fill 1 l you need ____ ml more.",
+       "a": [
+        "250"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A tap drips 5 ml every minute. In 60 minutes it loses ____ ml.",
+       "a": [
+        "300"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In 2 hours it loses ____ ml.",
+       "a": [
+        "600"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "300 ml is",
+       "opts": [
+        "more than half a litre",
+        "exactly half a litre",
+        "less than half a litre"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "C. Guess and sort",
+     [
+      {
+       "t": "sort",
+       "p": "Is each container more or less than 1 litre?",
+       "items": [
+        "teaspoon",
+        "mug",
+        "bucket",
+        "overhead water tank",
+        "medicine dosing cup",
+        "water drum"
+       ],
+       "cats": [
+        "Less than 1 l",
+        "More than 1 l"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the equal amounts.",
+       "pairs": [
+        [
+         "1/2 l",
+         "500 ml"
+        ],
+        [
+         "1/4 l",
+         "250 ml"
+        ],
+        [
+         "1/10 l",
+         "100 ml"
+        ],
+        [
+         "3/4 l",
+         "750 ml"
+        ]
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Which is harder to carry, 5 kg of rice or 5 l of water? What do you think, and why?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzle weights and leaks",
+   "day": 8,
+   "sections": [
+    [
+     "A. Doubling weights",
+     [
+      {
+       "t": "mcq",
+       "p": "You have weights of 1 g, 2 g, 4 g and 8 g, each used at most once. How can you make 11 g?",
+       "opts": [
+        "8 + 2 + 1",
+        "4 + 4 + 2 + 1",
+        "It cannot be made",
+        "8 + 4"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "With one each of 1 g, 2 g, 4 g and 8 g, the biggest weight you can make is ____ g.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "To make 13 g you could use 8 g, 4 g and ____ g.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which set of weights, each used at most once, can make every whole number of grams from 1 to 7?",
+       "opts": [
+        "1 g, 2 g, 4 g",
+        "1 g, 3 g, 5 g",
+        "2 g, 3 g, 4 g",
+        "1 g, 1 g, 1 g"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Think it through",
+     [
+      {
+       "t": "fill",
+       "p": "You balance 1 kg using 2 packets of 250 g and ____ packets of 100 g.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Can you make exactly 1 kg from 3 packets of 250 g and some 100 g packets?",
+       "opts": [
+        "Yes",
+        "No"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A tap loses 1 l every 4 hours. In a day (24 hours) it loses ____ l.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In 30 days it loses ____ l.",
+       "a": [
+        "180"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why do you think a shopkeeper's 1 kg weight must be the same everywhere in India? What could go wrong if every shop used a different 'kilo'?",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "The Harappan weights doubled: 1, 2, 4, 8, 16... Why might doubling be a clever way to choose weights for a balance?",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "A balance on a coat hanger",
+   "day": 2,
+   "question": "Which packets balance each other, and how many small ones weigh the same as one big one?",
+   "need": [
+    "a wire coat hanger",
+    "2 small bags or steel cups with handles",
+    "string",
+    "a rail, nail or door-knob to hang it from",
+    "packets of 500 g, 250 g and 100 g from the kitchen",
+    "onions and potatoes"
+   ],
+   "steps": [
+    "Hang the hanger by its hook from a rail so it can swing freely. Check it hangs level with nothing on it.",
+    "Tie a bag at each end with equal lengths of string, the same distance from the middle.",
+    "Put the 500 g packet in one bag. Put 250 g packets in the other bag, one at a time, until the hanger is level again. Count how many.",
+    "Now balance the 500 g packet with 100 g packets. Count them.",
+    "Balance 1 onion against the 100 g packet, then 2, 3... Find how many onions make about 250 g."
+   ],
+   "predict": "Ask: 'How many 250 g packets will balance one 500 g packet? How many 100 g?' Write the guesses first.",
+   "observe": "2 packets of 250 g balance 500 g and 5 packets of 100 g balance 500 g. The hanger tilts to the heavier side and sits level when the weights are equal. Onions will not be exactly 100 g each, so the answer is 'about'.",
+   "why": "A balance compares weights. When the pull down is equal on both arms the beam stays level; the heavier side goes down. A coat hanger is not exact, so we say 'about', and a shop uses a more accurate balance with fixed weights people agreed on.",
+   "safety": "Hang it low, so nothing heavy can fall on feet; use small packets only.",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "A drip, a day, a week",
+   "day": 6,
+   "question": "How much water does a slow drip lose in an hour, a day and a week?",
+   "need": [
+    "a plastic bottle with a cap",
+    "a pin or small nail (parent pierces the bottle)",
+    "a measuring cup or a bottle marked in ml",
+    "a clock",
+    "water",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Parent: pierce one small hole near the bottom of the bottle with a pin, so water drips slowly rather than running.",
+    "Fill the bottle with water. Stand it on the edge of a table or in a bucket, with a measuring cup under the hole. Start the clock and write the time.",
+    "After 10 minutes, read how many ml are in the cup and write it. Keep topping the bottle up to the same level.",
+    "Multiply: 10 minutes is a sixth of an hour. So an hour is 6 times as much. A day is 24 times the hour amount, a week is 7 times that.",
+    "Write the numbers in a table: 10 min, 1 hour, 1 day, 1 week."
+   ],
+   "predict": "Ask: 'Do you think a tiny drip matters? How much do you think it will be in a day: a cup, a bucket or more?'",
+   "observe": "The number of ml in 10 minutes is small but when it is multiplied by 6, then 24, then 7, it grows large. A real tap dripping in a house can lose tens of litres a day in some cases; this is why the book asks us to fix leaks. Your pin-hole drip slows when the bottle is low, so keep topping up.",
+   "why": "Small amounts repeated many times add up. It is a multiplication idea. Water is a shared resource; the drip is not 'gone', but it is no longer available to anyone who could use it.",
+   "safety": "Parent pierces the bottle. Put the bottle in a tray so water does not spill on the floor.",
+   "time": "10 minutes to set up, 10 minutes to read, then the sums next day"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: our kitchen measures and a jug of nimbu pani",
+   "day": 5,
+   "mins": 16,
+   "need": [
+    "a 1 litre jug or bottle",
+    "a steel glass and a katori",
+    "lemons, sugar and salt",
+    "a spoon",
+    "water"
+   ],
+   "steps": [
+    "Fill the katori from the tap, pour it into the 1 litre jug, and count until the jug is full. Write how many katoris make 1 litre. Do the same with the glass.",
+    "Ask 'If one glass holds about 250 ml, how many glasses is 1 litre?' Check it against what you counted. Do not worry if the numbers are a bit different: kitchen glasses are not all exactly 250 ml.",
+    "Make nimbu pani: fill the jug to 1 litre, squeeze in 2 lemons, add sugar and a pinch of salt. Stir.",
+    "Pour equal glasses for the family. Ask 'How many glasses can we pour? If 6 people each want a glass, is it enough?'",
+    "Write the numbers you found on a card and stick it on the kitchen shelf."
+   ],
+   "outcome": "A jug of nimbu pani, and your child's own measurements of the kitchen glass and katori in ml."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: ants that lift, elephants that drink",
+   "day": 4,
+   "mins": 14,
+   "need": [
+    "a paper clip (about 1 g)",
+    "a bucket (about 10 litres)",
+    "paper and pencil",
+    "a book or website about animals"
+   ],
+   "steps": [
+    "Tell your child: leafcutter ants walk back to the nest carrying pieces of leaf. Scientists who have weighed ants and their loads find that ants can carry loads many times their own weight.",
+    "Do a pretend sum (made-up numbers, not facts): if a creature weighing 30 g lifts 10 times its own weight, how much does it lift? (300 g.) How many 100 g packets is that? (3.) Say clearly these numbers are for practice.",
+    "Ask 'A paper clip is about 1 g. How many paper clips would an ant need to lift if it lifted 20 of its own weights?' Do not answer for the child; the point is to talk about big multiples.",
+    "Ask: how much water does an elephant drink in a day? Look it up together; estimates quoted vary a lot, often between about 100 and 200 litres. Write what you found and the source.",
+    "With a 10 litre bucket: how many bucketfuls is 100 litres? 200 litres? (10 and 20.)"
+   ],
+   "outcome": "A card with one ant fact, one elephant fact, the source, and the sums done."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "The people of the Harappan (Indus) towns, more than 4,000 years ago, India and Pakistan",
+   "idea": "Archaeologists have dug up many small stone cubes in Harappan towns such as Mohenjo-daro, Harappa and Lothal. They look like weights. The smaller ones follow a doubling pattern (1, 2, 4, 8, 16, 32, 64 times the smallest weight) and larger ones follow other steps. They were made carefully to match each other from town to town.",
+   "then": "Scholars have studied them for about a hundred years. They agree that the weights were standard and carefully made. They do not agree on what each weight was used for, or what the people called their units, because the writing on their seals has not been read.",
+   "now": "The weights being standardised is well accepted. What exactly they weighed (beads, grain, metal) and how they ran their trade is still a matter for guessing from evidence.",
+   "status": "accepted",
+   "ask": "Why would a town want all its shops to use the same weights? What would happen if every shop had its own idea of a 'kilo'?",
+   "day": 3
+  }
+ ],
+ "check": [
+  {
+   "q": "How many 250 g packets make 1 kg? What fraction of a kilogram is one packet?",
+   "a": "4 packets. One packet is 1/4 of a kilogram."
+  },
+  {
+   "q": "How many grams are in 1 kg, and how many millilitres in 1 l?",
+   "a": "1000 g in 1 kg and 1000 ml in 1 l."
+  },
+  {
+   "q": "Mr Shrinathan packs 1 kg of kaju katli in 100 g boxes. How many boxes? What if the boxes are 50 g?",
+   "a": "10 boxes of 100 g. 20 boxes of 50 g."
+  },
+  {
+   "q": "How many 250 ml cups are in 750 ml of water?",
+   "a": "3."
+  },
+  {
+   "q": "On a balance, which side goes down and what does it tell you?",
+   "a": "The heavier side goes down. If both stay level, the weights are equal."
+  },
+  {
+   "q": "A tap drips 5 ml a minute. How much is that in an hour?",
+   "a": "300 ml (5 times 60)."
+  },
+  {
+   "q": "Is a kilogram a fact of nature or something people agreed on? Say why.",
+   "a": "People agreed on it, so everyone can trade fairly. Other groups used other units, such as the seer. What matters is that all shops use the same one."
+  }
+ ]
+}

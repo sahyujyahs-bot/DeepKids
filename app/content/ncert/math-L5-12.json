@@ -1,0 +1,778 @@
+{
+  "key": "ncert|math|5|12",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 12,
+  "title": "Racing Seconds",
+  "source": "NCERT Maths Mela, Class 5, Chapter 12 (pages 155–163)",
+  "summary": "Your child reads time in hours and minutes and meets the second, estimates and measures how long actions take, and compares durations such as painting times and race times. They convert between 12-hour and 24-hour times, hours and minutes, and minutes and seconds, and find elapsed time and finish times by hopping to the next hour. The big ideas: we chose 60 for seconds, minutes and hours, small units catch small differences, and living things keep time too.",
+  "goals": [
+    "By the end your child can say that 1 minute is 60 seconds and 1 hour is 60 minutes, and estimate whether an action takes seconds or minutes.",
+    "By the end your child can time short actions and compare estimates with real times.",
+    "By the end your child can find elapsed time between two clock times, and a start or finish time when the other is known.",
+    "By the end your child can write times in the 12-hour and the 24-hour format.",
+    "By the end your child can convert hours to minutes, and minutes to seconds, and back.",
+    "By the end your child can compare durations and say who took the longest or the shortest."
+  ],
+  "words": [
+    [
+      "second",
+      "a small unit of time; 60 seconds make a minute"
+    ],
+    [
+      "minute",
+      "60 seconds; 60 of them make an hour"
+    ],
+    [
+      "hour",
+      "60 minutes"
+    ],
+    [
+      "elapsed time",
+      "the time that passes between a start and a finish"
+    ],
+    [
+      "12-hour clock",
+      "a clock that counts 1 to 12 twice a day, with a.m. and p.m."
+    ],
+    [
+      "24-hour clock",
+      "a clock that counts from 00 to 23 in one day, with no a.m. or p.m."
+    ],
+    [
+      "estimate",
+      "a careful guess close to the real answer"
+    ],
+    [
+      "duration",
+      "how long something takes"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "How long did it take?",
+      "goal": "Read start, finish and time spent from clocks on page 155 and work out elapsed time.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess and time",
+          "mins": 8,
+          "do": "Say 'Close your eyes and put up your hand when you think one minute has passed.' Use a clock or phone to check. Ask 'Was it longer or shorter than you thought?' Say 'Time feels long when we are bored and short when we are having fun, but the clock stays the same.' Try 30 seconds if there is time."
+        },
+        {
+          "kind": "read",
+          "title": "Raghav's yoga (page 155)",
+          "mins": 15,
+          "do": "Open page 155 and look at the clocks that show when Raghav started and finished yoga. Ask your child to read the start time, the finish time and then work out how long he practised. Let them count up from the start to the next full hour, and then the minutes after it. Ask 'How did you work it out?' A good strategy is to jump to the next hour, then add the rest. Share another strategy: count minutes on a number line."
+        },
+        {
+          "kind": "do",
+          "title": "Elapsed time (page 155, question 4)",
+          "mins": 15,
+          "do": "Do the three examples on page 155 together: 1:15 p.m. to 1:42 p.m. (27 minutes: count to 1:30 is 15, then 12 more); 3:18 p.m. to 8:18 p.m. (5 hours, the minutes match); 9:15 a.m. to 11:30 a.m. (2 hours 15 minutes: 9:15 to 11:15 is 2 hours, then 15 more). Draw a small timeline for each. Ask 'Which is easiest and why?' (the one where the minutes are the same)."
+        },
+        {
+          "kind": "do",
+          "title": "Who took the longest? (page 155, question 5)",
+          "mins": 7,
+          "do": "Look at the table of painting times: Raghav 1 hour 20 minutes, Rani 2 hours 10 minutes, Ritu 1 hour 35 minutes. Ask 'Who took longest? Who took least?' (Rani, Raghav). Ask 'How much more time did Rani take than Raghav?' (50 minutes: 2 h 10 min minus 1 h 20 min). If stuck, change everything to minutes (130 and 80)."
+        }
+      ],
+      "need": [
+        "Textbook page 155",
+        "a clock or phone",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The 24-hour clock",
+      "goal": "Write times in 12-hour and 24-hour formats (page 156).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "12-hour to 24-hour (page 156, question 6)",
+          "mins": 14,
+          "do": "Look at the table on page 156. Explain that in the 12-hour clock we add a.m. (before noon) or p.m. (after noon), and in the 24-hour clock the hours go from 00 to 23 with no a.m. or p.m. For a.m. times the numbers are the same (05:30 a.m. is 05:30 hours). For p.m. times add 12 to the hour (02:30 p.m. is 14:30 hours). Fill the blanks: 08:35 hours is 08:35 a.m.; 11:55 a.m. is 11:55 hours; 05:30 p.m. is 17:30 hours; 09:35 p.m. is 21:35 hours."
+        },
+        {
+          "kind": "do",
+          "title": "Matching (page 156, question 7)",
+          "mins": 10,
+          "do": "Do the matching on page 156. Ask your child to say how they decide each pair. Good answers: 'p.m. means add 12'. Ask 'What time is 12 noon in 24-hour time?' (12:00) and 'Midnight?' (00:00, or 24:00 at the end of a day). Say that this is a choice people made, so there are no a.m. and p.m. mix-ups."
+        },
+        {
+          "kind": "talk",
+          "title": "Why does the railway use 24 hours?",
+          "mins": 10,
+          "do": "Show a train ticket or a picture of a railway timetable with times such as 22:40. Ask 'Why do you think trains and aeroplanes use the 24-hour clock?' (No confusion between 7 in the morning and 7 in the evening.) Ask 'Which clock does our home use?' Let your child write the time they go to bed in both."
+        },
+        {
+          "kind": "review",
+          "title": "Quick quiz",
+          "mins": 11,
+          "do": "Say times aloud and ask for the other format: 6:15 a.m., 3 p.m., 18:45, 23:10, 09:05. (06:15, 15:00, 6:45 p.m., 11:10 p.m., 9:05 a.m.) Let your child quiz you back."
+        }
+      ],
+      "need": [
+        "Textbook page 156",
+        "a train ticket or timetable picture",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Seconds: the school race",
+      "goal": "Meet the second as a new unit on pages 156–157 and sort everyday actions by seconds or minutes.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The school race (pages 156–157)",
+          "mins": 12,
+          "do": "Read about Akira, Sunita and Mary in the 200 m walking race on pages 156–157. Look at the three stopwatch pictures, which show times in minutes and seconds. Ask 'Each took one minute. How much more did each take?' Say 1 minute = 60 seconds. Ask 'Who won? How do you know?' (the smallest time). Ask 'Why do races need seconds?' (the differences are too small for minutes)."
+        },
+        {
+          "kind": "do",
+          "title": "Seconds or minutes? (page 157)",
+          "mins": 13,
+          "do": "Do the table on page 157: for each action (blinking, switching a light on and off, counting 1 to 20, filling a glass from the tap, melting of an ice cube, a phone call, sitting down on the floor, drinking a glass of water, snapping fingers, washing hands) tick seconds or minutes. Then test two of them with a phone timer to check. Ask 'Which were hard to decide?' Say that some depend on the person (a phone call can be 20 seconds or 20 minutes)."
+        },
+        {
+          "kind": "act",
+          "title": "Watch the second hand",
+          "mins": 10,
+          "do": "Watch the second hand of an analogue clock for one minute. Ask 'How many small steps does the second hand take to go once round?' (60) and 'When it has gone once round, what happens to the minute hand?' (it moves one step). Say 'Sixty seconds make a minute, sixty minutes make an hour.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: seconds, minutes, hours",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). For conversion items let your child use the clock. Check answers together.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 156–157",
+        "an analogue clock or watch with a second hand",
+        "phone timer",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Estimate and time it",
+      "goal": "Estimate, then time, short actions (page 158) and time something real from home.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Events under a minute (page 158)",
+          "mins": 8,
+          "do": "Ask your child to list on page 158 as many events as they can that take less than a minute (a sneeze, a clap, tying a lace, drinking a cup of water). Ask 'Which takes the longest of your list?'"
+        },
+        {
+          "kind": "do",
+          "title": "Estimate and verify (page 158)",
+          "mins": 15,
+          "do": "Do the table 'estimated number' and 'actual number' for: balloons blown, push-ups, breaths and hops on one leg in one minute. Let your child write an estimate first, then time one minute and count. For balloons use any one safe activity if there are no balloons. Ask 'How close was your estimate? What makes the numbers differ?' Say 'An estimate is a good guess: it can be wrong, and we learn from it.'"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Find (page 158)",
+          "mins": 7,
+          "do": "Do 'Let Us Find': how many skips in 10 seconds, how long to write the word FRIEND, how long to run 100 m (if there is room). Record the times in seconds. Ask 'If you skipped for 60 seconds at this speed, how many skips? ' (multiply by 6)."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: time the morning",
+          "mins": 15,
+          "do": "Do Activity a1. Time real actions in your family's morning and plan the morning.",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook page 158",
+        "phone timer or watch with seconds",
+        "rope for skipping (optional)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Reading the second hand and plants that keep time",
+      "goal": "Read and draw the second hand (pages 159–160) and see how plants keep time.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill in the seconds (page 159)",
+          "mins": 12,
+          "do": "Look at the clocks on page 159. Rani, Raghav, Ritu and Raghu each took some seconds. The second hand starts at 12 and the child reads how far it went: each number on the clock face is 5 seconds (1 is 5, 2 is 10, 3 is 15, 6 is 30, 9 is 45, 12 is 60). Count by fives. Write the seconds in the blanks. Ask 'How can you read the seconds faster?' (skip count by 5)."
+        },
+        {
+          "kind": "do",
+          "title": "Draw the seconds hand (page 160)",
+          "mins": 10,
+          "do": "On page 160 draw the missing second hand: 20 seconds (4 on the clock), 30 seconds (6), 60 seconds (back at 12), 40 seconds (8). Ask 'Why does 60 seconds bring the hand back to 12?' (one full round is one minute). Let your child say how each is found."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the plant that tells time",
+          "mins": 13,
+          "do": "Do Activity a2. Touch the leaves of a touch-me-not plant (lajwanti) and time how many seconds the leaves take to close and how long to open again.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Do plants count?",
+          "mins": 10,
+          "do": "Ask 'Does the plant know it is seconds?' Say that we do not say a plant counts seconds; we say its leaves respond very quickly to touch and that scientists study how, and that plants also have a slow clock that follows day and night. Ask 'What other living things keep time? (roosters at dawn, flowers that open at dusk like jasmine)'"
+        }
+      ],
+      "need": [
+        "Textbook pages 159–160",
+        "a touch-me-not plant (lajwanti, Mimosa pudica) or a picture",
+        "phone timer"
+      ],
+      "prep": [
+        {
+          "task": "Find a touch-me-not plant (lajwanti) growing nearby, or use a video or pictures",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Hours, minutes and seconds in a double number line",
+      "goal": "Convert hours to minutes and minutes to seconds on pages 161–162 and meet the Jaipur observatory.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Zainab and Remo (page 161)",
+          "mins": 12,
+          "do": "Read the Zainab and Remo speech bubbles: 2 hours is 2 × 60 = 120 minutes; 180 minutes is 3 hours. Fill in the double number line on page 161: each hour is 60 minutes (1 hr 60 min, 2 hr 120, 4 hr 240, 7 hr 420, 8 hr 480, 9 hr 540, 11 hr 660, 12 hr 720). Ask 'What do you notice?' (the minutes are always 60 times the hours)."
+        },
+        {
+          "kind": "do",
+          "title": "Mixed conversions (pages 161–162)",
+          "mins": 15,
+          "do": "Do (b) on page 161: 1 hr 10 min = 70 min; 2 hr 45 min = 165 min; 3 hr 15 min = 195; 4 hr 20 min = 260; 75 min = 1 hr 15 min; 150 = 2 hr 30; 220 = 3 hr 40; 390 = 6 hr 30. Then (c) on page 162: minutes to seconds (× 60): 320 sec = 5 min 20 sec; 225 sec = 3 min 45 sec; 700 sec = 11 min 40 sec; 1000 sec = 16 min 40 sec; 10 min 13 sec = 613 sec; 4 min 8 sec = 248 sec; 15 min 40 sec = 940 sec. Say 'Find the full minutes first, then the rest.'"
+        },
+        {
+          "kind": "watch",
+          "title": "Voice: the observatory in Jaipur",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words and ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: elapsed time",
+          "mins": 10,
+          "do": "Start Worksheet 2 (stretch). Do the first six items; the rest can wait for Day 7. Let your child use a number line or a clock face to hop forward.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 161–162",
+        "paper and pencil",
+        "a clock face (drawn or real)",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Time problems, review and check",
+      "goal": "Solve the elapsed-time problems on pages 162–163, finish the worksheets and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Study hours and arrival times (pages 162–163)",
+          "mins": 15,
+          "do": "Do these orally, as the teachers' note on page 163 asks. Raghav studies 4 subjects for 50 minutes each: 200 minutes = 3 hours 20 minutes. Raghu left at 08:00 and arrived at 09:05: 1 hour 5 minutes. Jyoti left at 06:15 p.m. and returned after 1 hour 45 minutes: 08:00 p.m. Ragini finished at 09:40 p.m. after 1 hour 10 minutes: she started at 08:30 p.m. The picnic left at 08:30 a.m. and returned after 4 hours 10 minutes: 12:40 p.m. Ask 'Which sums go forward, which go back?'"
+        },
+        {
+          "kind": "do",
+          "title": "More problems (page 163)",
+          "mins": 10,
+          "do": "Do problems 7 to 10 on page 163: Raji 06:00 p.m. + 1 hr 30 min = 07:30 p.m.; Alya 05:30 p.m. + 1 hr 10 min = 06:40 p.m.; lunch 12:30 p.m. + 35 min = 01:05 p.m.; 08:35 p.m. + 8 hr 25 min = 05:00 a.m. Ask your child to hop to the next full hour first."
+        },
+        {
+          "kind": "ws",
+          "title": "Finish Worksheet 2 and do Worksheet 3",
+          "mins": 10,
+          "do": "Finish Worksheet 2 and start Worksheet 3 (challenge). The challenge items include an overnight train and an old Indian unit of time.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions and teach it back",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Then ask your child to teach you how to find how long something took when the start is 3:40 p.m. and the end is 6:10 p.m. Listen for hopping to the next hour and adding the pieces (20 min + 2 h + 10 min = 2 h 30 min)."
+        }
+      ],
+      "need": [
+        "Textbook pages 162–163",
+        "paper and pencil",
+        "Worksheets 2 and 3"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Seconds, minutes and hours",
+      "day": 3,
+      "sections": [
+        [
+          "A. Units and formats",
+          [
+            {
+              "t": "fill",
+              "p": "1 minute = ____ seconds.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1 hour = ____ minutes.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 hours = ____ minutes, and 180 minutes = ____ hours.",
+              "a": [
+                "120",
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which action takes seconds, not minutes?",
+              "opts": [
+                "blinking an eye",
+                "boiling rice",
+                "a bus ride to town",
+                "sleeping at night"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "In a race the winner is the one who took",
+              "opts": [
+                "the least time",
+                "the most time"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each 12-hour time to the same time in 24-hour format.",
+              "pairs": [
+                [
+                  "05:30 a.m.",
+                  "05:30 hours"
+                ],
+                [
+                  "02:30 p.m.",
+                  "14:30 hours"
+                ],
+                [
+                  "05:30 p.m.",
+                  "17:30 hours"
+                ],
+                [
+                  "09:35 p.m.",
+                  "21:35 hours"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Conversions and elapsed time",
+          [
+            {
+              "t": "fill",
+              "p": "320 seconds = ____ minutes ____ seconds.",
+              "a": [
+                "5",
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 minutes 8 seconds = ____ seconds.",
+              "a": [
+                "248"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "75 minutes = ____ hour ____ minutes.",
+              "a": [
+                "1",
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 hours 45 minutes = ____ minutes.",
+              "a": [
+                "165"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From 1:15 p.m. to 1:42 p.m. is ____ minutes.",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Raghav took 1 h 20 min to paint, Rani took 2 h 10 min and Ritu took 1 h 35 min. Who took the least time?",
+              "opts": [
+                "Rani",
+                "Raghav",
+                "Ritu"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Elapsed time",
+      "day": 6,
+      "sections": [
+        [
+          "A. Clock problems",
+          [
+            {
+              "t": "fill",
+              "p": "Raghu left home at 08:00 and arrived at 09:05. He took ____ hour ____ minutes.",
+              "a": [
+                "1",
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Jyoti went out to play at 06:15 p.m. and came back after 1 hour 45 minutes. She came back at",
+              "opts": [
+                "07:45 p.m.",
+                "08:00 p.m.",
+                "08:15 p.m.",
+                "07:00 p.m."
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Ragini finished homework at 09:40 p.m. after working 1 hour 10 minutes. She started at",
+              "opts": [
+                "08:30 p.m.",
+                "08:40 p.m.",
+                "08:10 p.m.",
+                "10:50 p.m."
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "The picnic group left at 08:30 a.m. and came back after 4 hours 10 minutes. They returned at",
+              "opts": [
+                "12:30 p.m.",
+                "12:40 p.m.",
+                "01:10 p.m.",
+                "11:40 a.m."
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Lunch break starts at 12:30 p.m. and lasts 35 minutes. It ends at",
+              "opts": [
+                "12:55 p.m.",
+                "01:05 p.m.",
+                "01:15 p.m.",
+                "12:05 p.m."
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "It is 08:35 p.m. What time will it be after 8 hours 25 minutes?",
+              "opts": [
+                "05:00 a.m.",
+                "04:00 a.m.",
+                "05:00 p.m.",
+                "06:00 a.m."
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Conversions and thinking",
+          [
+            {
+              "t": "fill",
+              "p": "Raghav studies 4 subjects for 50 minutes each. That is ____ minutes, or ____ hours ____ minutes.",
+              "a": [
+                "200",
+                "3",
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "15:45 hours in the 12-hour clock is",
+              "opts": [
+                "03:45 a.m.",
+                "03:45 p.m.",
+                "05:45 p.m.",
+                "01:45 p.m."
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "00:30 hours is",
+              "opts": [
+                "12:30 a.m.",
+                "12:30 p.m.",
+                "06:30 a.m.",
+                "00:30 p.m."
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "1000 seconds = ____ minutes ____ seconds.",
+              "a": [
+                "16",
+                "40"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A bus leaves at 09:15 and the ride takes 2 hours 50 minutes. When does it arrive? Show how you added.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Estimate how many seconds it takes you to write the word FRIEND, then time yourself. How close were you? What would you change next time?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Longer times and smaller times",
+      "day": 7,
+      "sections": [
+        [
+          "A. Long and short times",
+          [
+            {
+              "t": "fill",
+              "p": "A train leaves at 22:40 and arrives at 05:10 the next morning. The journey takes ____ hours ____ minutes.",
+              "a": [
+                "6",
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A film starts at 18:50 and runs for 2 hours 25 minutes. It ends at ____ : ____ (24-hour clock).",
+              "a": [
+                "21",
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In old Indian timekeeping a day and night had 60 ghatikas of 24 minutes each. That is ____ minutes, or ____ hours.",
+              "a": [
+                "1440",
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ seconds in one hour.",
+              "a": [
+                "3600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 minutes 5 seconds = ____ seconds.",
+              "a": [
+                "125"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A song takes 3 minutes 40 seconds. Played 3 times in a row it takes ____ minutes.",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A heart beating 60 times a minute beats ____ times in 10 seconds.",
+              "a": [
+                "10"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Races and reasoning",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena ran in 58 seconds, Divya in 1 minute 3 seconds and Anu in 62 seconds. Who was fastest?",
+              "opts": [
+                "Meena",
+                "Divya",
+                "Anu"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Divya was ____ seconds slower than Meena.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Estimate first, then time yourself, in seconds.",
+              "cols": [
+                "Activity",
+                "My estimate (sec)",
+                "My time (sec)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Clap 20 times",
+                "Write the word FRIEND",
+                "Wash hands",
+                "Hop 10 times on one leg"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do races need seconds, but a school day is planned in minutes and hours?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do trains use the 24-hour clock? Give an example of a mix-up the 12-hour clock could cause.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: time the morning",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "a phone timer or a watch with seconds",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pick four real actions from your family's morning, such as brushing teeth, washing hands, filling a water bottle, and tying shoes.",
+        "Before timing, ask your child to estimate each in seconds. Write the estimates.",
+        "Time each action with the timer. Write the real time in seconds.",
+        "Find which action was the longest and the shortest, and how far off the estimates were.",
+        "Make a morning plan: wake time, and the start time and finish time of each action, with how long each took in minutes. Find the total time from waking up to leaving home."
+      ],
+      "outcome": "A table of estimates and real times, and a morning timetable with start and finish times."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the plant that tells time",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "a touch-me-not plant (lajwanti, Mimosa pudica), or pictures or a video of one",
+        "a phone timer",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Touch one leaflet gently with a fingertip. The leaflets fold within a few seconds. Time how many seconds they take to fold completely.",
+        "Watch until the leaves open again. Time how long it takes (it may take some minutes).",
+        "Try touching it twice in a row. Does it react the same? Write what you see.",
+        "Say 'The plant responds to touch much faster than most plants do. Scientists are still studying exactly how this works and why it evolved, and have several ideas, such as scaring off hungry insects.'",
+        "Say 'Plants also have a slow body clock of about a day. In 1729 a French scientist, Jean-Jacques d'Ortous de Mairan, noticed that a mimosa plant kept in a dark cupboard still opened and folded its leaves on a day-night rhythm.'"
+      ],
+      "outcome": "A record of seconds to close and minutes to open, and one fact about plant clocks."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Maharaja Sawai Jai Singh II and the Jantar Mantar, Jaipur, India",
+      "idea": "In the early 1700s Sawai Jai Singh II built five observatories in India, including the Jantar Mantar in Jaipur (built in the years around 1728 to 1734). They use large stone and masonry instruments, such as the Samrat Yantra, a very large sundial, to measure time and the positions of stars and planets by the shadow of a pointer.",
+      "then": "People at the time used it for the calendar and for fixing the times of festivals and for forecasting. Astronomers in Europe were also building instruments, and Jai Singh knew of their work.",
+      "now": "The Jaipur observatory is now a World Heritage Site. Its keepers say that the big sundial can show the time to within a couple of seconds, and visitors can still read the time from the shadow. Some experts discuss how accurate it really is.",
+      "status": "accepted",
+      "ask": "Why would a stone sundial need to be so huge to show seconds? What are the good and the bad things about telling time by a shadow?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "How many seconds in a minute? How many minutes in an hour?",
+      "a": "60 seconds; 60 minutes."
+    },
+    {
+      "q": "How do you convert 3 hours 15 minutes to minutes?",
+      "a": "3 × 60 = 180, plus 15 is 195 minutes."
+    },
+    {
+      "q": "How long is it from 9:15 a.m. to 11:30 a.m.?",
+      "a": "2 hours 15 minutes."
+    },
+    {
+      "q": "Write 09:35 p.m. in the 24-hour clock.",
+      "a": "21:35 hours."
+    },
+    {
+      "q": "Raji starts homework at 6:00 p.m. and works for 1 hour 30 minutes. When does she finish?",
+      "a": "7:30 p.m."
+    },
+    {
+      "q": "Why do we use seconds in a race?",
+      "a": "The runners' times differ by small amounts, too small for minutes."
+    },
+    {
+      "q": "Tell one way to work out elapsed time.",
+      "a": "Hop to the next hour, then add the hours and minutes; or change all to minutes."
+    }
+  ]
+}

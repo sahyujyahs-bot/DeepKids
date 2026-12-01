@@ -1,0 +1,874 @@
+{
+  "key": "ncert|math|5|1",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 1,
+  "title": "We the Travellers – I",
+  "source": "NCERT Maths Mela, Class 5, Chapter 1 (pages 1–16)",
+  "summary": "Your child starts from the trips the family has taken and learns to read, write, compare and round numbers beyond 10,000 using the new ten thousands place. They also meet travelling speeds, vehicle problems and three train-journey puzzles, and see that our number writing came from India. The big ideas: numbers are built from places, ten is a human choice of grouping, and a good strategy can beat guessing.",
+  "goals": [
+    "By the end your child can read and write numbers up to 99,999 in figures and in words.",
+    "By the end your child can compare and order numbers by their digits, place by place.",
+    "By the end your child can round a number to the nearest ten, hundred and thousand and say why.",
+    "By the end your child can solve a problem about how many vehicles are needed, and say why we round up.",
+    "By the end your child can find a winning plan for the pebble game and explain the corner-counting mistake in the king's horses puzzle."
+  ],
+  "words": [
+    [
+      "place value",
+      "the value a digit has because of where it sits in a number"
+    ],
+    [
+      "ten thousand",
+      "the number 10,000: ten thousands, or a 1 followed by four zeros"
+    ],
+    [
+      "digit",
+      "one of the ten signs 0 to 9 we use to write numbers"
+    ],
+    [
+      "number name",
+      "a number written in words"
+    ],
+    [
+      "round off",
+      "to replace a number by a nearby ten, hundred or thousand"
+    ],
+    [
+      "ascending",
+      "going up from smallest to biggest"
+    ],
+    [
+      "descending",
+      "going down from biggest to smallest"
+    ],
+    [
+      "expanded form",
+      "a number written as a sum of its places, such as 4,203 = 4,000 + 200 + 3"
+    ],
+    [
+      "estimate",
+      "a close guess made by thinking, not counting"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Ten thousand: the long trip",
+      "goal": "Start from a real trip your family has made, and discover that ten 1,000s make a new number, ten thousand (page 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Counting up in thousands",
+          "mins": 12,
+          "do": "Write 1,000 on ten small slips of paper. Put them in a pile face down. Turn them over one at a time and say the total aloud: 1,000, 2,000, 3,000 and so on. When you reach 9,000, stop and ask: 'What do we get if we add one more thousand?' Listen for 'ten thousand'. Ask: 'How many digits does it need? Which digit is new?' Good answer: 1 followed by four zeros, 10,000. If your child says 'nine thousand ten', go back to 9,000 and add the last slip slowly, counting the slips on the table."
+        },
+        {
+          "kind": "read",
+          "title": "Page 1: how people have travelled",
+          "mins": 8,
+          "do": "Open the book to page 1 and read the opening questions and the paragraph about travelling long ago. Ask: 'How did people travel before cars? What would you take on a trip with a bullock cart?' Note the book says boats were probably the first transport. Ask your child: 'What do you think the book means by duration and distance?' Say: duration is how long, distance is how far. Do not hurry; the questions are the lesson today."
+        },
+        {
+          "kind": "talk",
+          "title": "Your family's long trip",
+          "mins": 10,
+          "do": "Ask the questions at the top of page 1 about the last long trip your family took: where, how you travelled, how long, how far. Let your child say it first. Then ask: 'Who in the family can tell us the distance in km?' If nobody knows, look it up on a map or a bus or train ticket. Ask: 'Would the distance be written with 3 digits, 4 digits, or 5?' Say plainly: Kanyakumari to Kashmir by road is several thousand km, so some trips need four-digit numbers."
+        },
+        {
+          "kind": "act",
+          "title": "Trip log with an elder",
+          "mins": 15,
+          "do": "Do Activity a1. Ask an elder (grandparent, aunt or uncle) about one long journey they remember. Write the answers in a small table: where from, where to, how they travelled, how long, how far. Help your child work out the average distance per hour if the numbers are friendly (for example, 300 km in 6 hours is 50 km in each hour).",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook page 1",
+        "10 small slips of paper and a pen",
+        "a map or an atlas",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The new column: TTh",
+      "goal": "Meet the ten thousands column and read and write numbers like 10,458 and 45,867 (pages 2–4).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The place value chart (page 2)",
+          "mins": 10,
+          "do": "Read page 2 with your child. Point at the chart and the arrows marked ×10. Say: 'Ten ones make one ten. Ten tens make a hundred. Ten hundreds make a thousand. Ten thousands make a new place, ten thousand.' Ask: 'What do you notice every time we move one place to the left?' Good answer: the value becomes ten times bigger. Point at the commas and say they only help the eyes. If your child is stuck, say: 'Slide the 1 one place left and fill the gap with 0.'"
+        },
+        {
+          "kind": "act",
+          "title": "Paper token place value",
+          "mins": 15,
+          "do": "Do Activity a2. Cut paper tokens marked 1, 10, 100, 1,000 and 10,000 (the book has printed tokens at the end, you can use those too). Build 10,001, then 10,024, then 10,458 and 13,520 as on pages 3 and 4. Each time, write the number in the chart under TTh, Th, H, T and O, and then say its name aloud. Ask: 'Which token do we need the most of?' Ask: 'Why do we write a 0 in an empty place?' (It holds the place, so the other digits stay in the right column.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: reading and writing big numbers",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Read each item aloud. For the match item, let your child say the number name aloud first. If a number name is confusing, put it in the chart and read each place.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why ten?",
+          "mins": 8,
+          "do": "Ask: 'Why do we count in tens?' Good answer: we have ten fingers. Then say honestly: this was a human choice. The Maya counted in twenties, the Babylonians used sixties (we still have 60 minutes in an hour), and some people counted on finger joints in twelves. All of them could write any number. Ask: 'If we had eight fingers, what would we count in?' There is no single right answer."
+        }
+      ],
+      "need": [
+        "Textbook pages 2–4",
+        "paper tokens (or the tokens at the end of the book)",
+        "scissors",
+        "pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Patterns, names, order and digit swap",
+      "goal": "Do the sequences, number names, ordering and digit swap tasks on pages 5–7 and decide who is right about 9,990 and 49,014.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Mental counting patterns",
+          "mins": 5,
+          "do": "Count aloud in jumps: in 100s from 1,250 (1,250, 1,350, 1,450 ...), then in 1,000s from 45,300. Ask: 'Which digit changes and which stay the same?' Good answer: only one place changes each time (unless you cross to the next place)."
+        },
+        {
+          "kind": "do",
+          "title": "Sequences (page 5)",
+          "mins": 10,
+          "do": "Do Let Us Do 1 on page 5. For each row, ask: 'How much does it go up or down each time?' before filling blanks. Note the rows that count down and the ones that jump by 100 or 1,000. Ask your child to make one row for you to complete. If stuck, say: 'Find the gap between the first two numbers.'"
+        },
+        {
+          "kind": "do",
+          "title": "Number names (page 6)",
+          "mins": 10,
+          "do": "Do task 2 on page 6, filling both ways: figures to words and words to figures. Let your child write the words in their own handwriting. Common slip: forgetting a zero, for example 'twenty thousand nine' is 20,009, not 2,009. Ask: 'How many digits will it have?' and 'Which places are empty?'"
+        },
+        {
+          "kind": "think",
+          "title": "Ordering and the 9,990 claim (pages 6–7)",
+          "mins": 10,
+          "do": "Do task 3 on page 6 and task 4 on page 7. First order the numbers by looking at digits from the left, then place a few on the number line. For task 4 ask: 'A student says 9,990 is bigger than 49,014 because 9 is bigger than 4. Is she right?' Listen for: 9,990 has 4 digits, 49,014 has 5, so 49,014 is bigger. Say: 'More digits means a bigger number, if the first digit is not zero.' Good question to leave open: 'What if both have the same number of digits? How do you decide?' (Compare from the left, place by place.)"
+        },
+        {
+          "kind": "do",
+          "title": "Digit swap (page 7)",
+          "mins": 10,
+          "do": "Do task 5 on page 7. Say: 'Swap any two digits, only two.' For 'as big as possible', ask: 'Which digit should go in the biggest place?' Let your child try more than one swap and compare. Ask: 'Is your swap the best? How do you know?' If stuck, write the digits on slips of paper and physically swap them."
+        }
+      ],
+      "need": [
+        "Textbook pages 5–7",
+        "paper slips",
+        "pencil and eraser"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The hungry rabbit: nearest ten, hundred, thousand",
+      "goal": "Round a number to its nearest ten, hundred and thousand using the rabbit on a number line (pages 7–9).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Rabbit on a floor number line",
+          "mins": 15,
+          "do": "Do Activity a3. Lay a piece of string or a line of chalk or masking tape on the floor with marks for 2,300, 2,350, 2,400. Your child is the rabbit standing at 2,346 (a toy or coin works). Ask: 'Which two tens is 2,346 between? How many jumps to each?' Count the jumps. Repeat for hundreds and thousands.",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "The rabbit's three questions (pages 7–8)",
+          "mins": 10,
+          "do": "Read the rabbit questions on pages 7 and 8 together. Do each one aloud. Say: 'To find the nearest ten, look at the ones digit. If it is 5 or more, go up to the next ten; if less than 5, stay with the lower ten.' Note: 5 itself is a halfway point, and we agree to go up. This is a rule people chose, so everyone gets the same answer. Ask: 'Why does everyone need the same rule?'"
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table on page 8",
+          "mins": 10,
+          "do": "Fill the table on page 8 with nearest tens, hundreds and thousands. Ask your child to say how many jumps for each and to check by looking at the digit to the right. For 4,017 the nearest hundred and nearest thousand are both 4,000: ask 'Why are they the same?'"
+        },
+        {
+          "kind": "think",
+          "title": "Let Us Think (pages 8–9)",
+          "mins": 10,
+          "do": "Do Let Us Think 1 on page 8 and tasks 2 and 3 on page 9. Say: 'You are not looking for one answer. You are looking for examples.' Ask: 'Can you find two numbers with the same nearest hundred? How about the same nearest hundred and thousand?' Say: 'This is how mathematicians play: make an example, then ask why it works.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 7–9",
+        "string, chalk or masking tape",
+        "a small toy or coin",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Travelling now and then",
+      "goal": "Read about travel speeds on page 10, solve the vehicle problems, and meet ants that seem to count their steps.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Travelling, now and then (page 9)",
+          "mins": 8,
+          "do": "Read the passage on page 9. Ask: 'Which animals were used for travel in your own state? Which ones are still used?' (Bullocks, horses and elephants are in many places; camels in Rajasthan.) Ask: 'What do the animals think about it?' Say: animals carry loads and people on journeys; their work deserves a mention."
+        },
+        {
+          "kind": "do",
+          "title": "How far in an hour? (page 10)",
+          "mins": 12,
+          "do": "Look at the list of travel speeds on page 10. Ask: 'Which is the fastest? Which is the slowest?' Then do task 1 (cyclist, 4 hours). Next do the school vehicles problem, task 2. Use a smaller number first: 36 people with the 4-seat car, 6-seat big car and 25-seat minibus. Ask: 'Why do you need to round up? Can you leave out part of a vehicle?' (36 ÷ 4 = 9 cars; 36 ÷ 25 = 1 full minibus and 11 left, so 2 minibuses.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: ants that count steps",
+          "mins": 10,
+          "do": "Do Activity a4. Tell your child about the Sahara desert ants. Scientists in 2006 glued tiny stilts to some ants' legs and cut other ants' legs shorter. The ants with stilts walked past their nest, and the ants with shorter legs stopped short. The best explanation is that ants keep a count of their steps, like a pedometer, and use the sun to find direction. Ask: 'How does your phone know how many steps you took?' Say that scientists are still studying how ants do this.",
+          "ref": "a4"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: rounding and digit swap",
+          "mins": 15,
+          "do": "Do Worksheet 2 (stretch). For the rounding items, let your child draw the number line if they need to. For the digit swap items, let them swap slips of paper first.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 9–10",
+        "paper and pencil",
+        "a toy car, optional"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Puzzles for a train ride",
+      "goal": "Play the three pastime puzzles on pages 11–13: the river crossing, the pebble game, and Mira's digit subtraction.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "River crossing with toys",
+          "mins": 15,
+          "do": "Do Activity a5. Use three small things for the lion, sheep and grass, and a toy boat or a plate. Read the puzzle on page 11 and let your child try. Ask: 'Which one can we never leave alone with another?' Let your child struggle a little. The solution takes 7 crossings: sheep over, boatman back empty, lion over, sheep back, grass over, boatman back empty, sheep over. Ask: 'Why do we bring the sheep back?' Say: 'The trick is that going backwards can help.'",
+          "ref": "a5"
+        },
+        {
+          "kind": "exp",
+          "title": "Pebble game: find the winning plan",
+          "mins": 15,
+          "do": "Do Experiment e1. Play with 7 pebbles in each of two piles (page 12). Then try 1 in each pile, 2 each, 3 each. Ask before playing: 'Who has the advantage, the player who goes first or second?' Write the guess. After a few games ask what plan the second player found.",
+          "ref": "e1"
+        },
+        {
+          "kind": "exp",
+          "title": "Mira's puzzle: why always 9?",
+          "mins": 15,
+          "do": "Do Experiment e2. Use the subtraction puzzle on pages 12–13. Try three different pairs of digits and fill in a table with the digits, the two numbers formed, and their difference. Ask: 'What do the differences have in common?' (They all are in the 9 times table.) Ask your child to try the table on page 13 for one pair of digits.",
+          "ref": "e2"
+        }
+      ],
+      "need": [
+        "Textbook pages 11–13",
+        "toy boat or plate and 3 small objects",
+        "14 pebbles or beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Practice, expanded form and notes of money",
+      "goal": "Work through the practice tasks on pages 13–15 and learn how Indian numbers have a long history.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Between, bigger and in order (pages 13–14)",
+          "mins": 12,
+          "do": "Do tasks 1 to 6 on pages 13 and 14. Let your child choose the numbers for 'between' tasks and check by saying 'Is it more than the smaller one and less than the bigger one?'. For the electric bike prices and the towns, ask them to write each number on a card and sort the cards. Say: 'Ascending means going up, descending means going down.' Task 6 asks for numbers whose ones, tens and hundreds digits are all zero: ask 'What do these numbers look like?'"
+        },
+        {
+          "kind": "do",
+          "title": "Expanded form and notes (pages 14–15)",
+          "mins": 12,
+          "do": "Do tasks 7, 8 and 9. For task 7 write the number as a sum of its places (for example, 4,203 = 4,000 + 200 + 3). For tasks 8 and 9, use toy notes if you have them, or draw notes. Say: 'How many ₹100 notes make ₹7,900? ₹7,934?' Ask: 'Which digits do you look at?' Note that the ₹500 note question needs the answer from the hundreds."
+        },
+        {
+          "kind": "talk",
+          "title": "Where did our numbers come from?",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Tell your child that the system of ten digits and place value came from India. Ask: 'What does a zero do in 10,005? What would happen if there were no zero?' Then, if your family uses lakh and crore, show them: 1,00,000 is one lakh, which is the same as 100,000 written the international way. Ask: 'Is there only one right way to place commas? Who chose?' (People agreed; the number is the same.)",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: travel sums and puzzles",
+          "mins": 11,
+          "do": "Do Worksheet 3 (challenge). Allow rough paper. Ask your child to explain two answers aloud.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 13–15",
+        "toy or paper notes",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "The king's horses, review and teach it back",
+      "goal": "Solve the king's horses puzzle (pages 15–16), review the chapter and let your child teach it back.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "King's horses on the stable",
+          "mins": 12,
+          "do": "Do Activity a6. Draw a square on paper and place counters around it, five on each side. Read the story on pages 15 and 16 and ask your child to find the mistake in the caretaker's counting. Listen for: the corner horses were counted twice, once for each side they touch. Then try to arrange 18 horses with 5 on each side. Ask: 'What is the fewest horses for five along each side?' (16, with all four corners used.)",
+          "ref": "a6"
+        },
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 8,
+          "do": "Ask: 'What is new in this chapter? What is the biggest number we can write? What did we do with 9,999 plus one?' Look at your child's work from days 2 to 7. Ask them to choose the task they found hardest and show it again. Praise effort and the way they checked, not 'being smart'."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer without the book, then check with them. For anything missed, go back to the page named in the answer. Write down any you want to revisit."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to be the teacher. They teach you, using paper tokens or the place value chart, how to write 23,406 and how to find its nearest hundred. Listen and ask one question as a student: 'Why is there a zero there?' Thank them. If they get stuck, say: 'What would you tell a younger child?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 15–16",
+        "counters or coins (20)",
+        "paper",
+        "pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Reading and writing big numbers",
+      "day": 2,
+      "sections": [
+        [
+          "A. Ten thousand and its names",
+          [
+            {
+              "t": "mcq",
+              "p": "We add one more 1,000 to 9,000. What do we get?",
+              "opts": [
+                "9,100",
+                "10,000",
+                "90,000",
+                "10,100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The number just before 10,000 is ____.",
+              "a": [
+                "9999",
+                "9,999"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In 24,516 the digit 2 is in which place?",
+              "opts": [
+                "Ones",
+                "Hundreds",
+                "Thousands",
+                "Ten thousands"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match each number to its name.",
+              "pairs": [
+                [
+                  "10,058",
+                  "Ten thousand fifty-eight"
+                ],
+                [
+                  "13,520",
+                  "Thirteen thousand five hundred twenty"
+                ],
+                [
+                  "40,009",
+                  "Forty thousand nine"
+                ],
+                [
+                  "20,300",
+                  "Twenty thousand three hundred"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Which is bigger?",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number is the greatest?",
+              "opts": [
+                "9,990",
+                "12,005",
+                "10,999",
+                "8,999"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers are more than 10,000?",
+              "items": [
+                "31,250",
+                "9,876",
+                "45,001",
+                "10,010",
+                "7,999",
+                "20,000"
+              ],
+              "cats": [
+                "More than 10,000",
+                "Less than 10,000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The expanded form of 40,305 is 40,000 + ____ + 5.",
+              "a": [
+                "300"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A child says 9,876 is more than 12,000 because 9 is more than 1. Is she right? Explain.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Rounding and digit swap",
+      "day": 5,
+      "sections": [
+        [
+          "A. Nearest ten, hundred and thousand",
+          [
+            {
+              "t": "fill",
+              "p": "3,482 to the nearest ten is ____.",
+              "a": [
+                "3480",
+                "3,480"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3,482 to the nearest hundred is ____.",
+              "a": [
+                "3500",
+                "3,500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3,482 to the nearest thousand is ____.",
+              "a": [
+                "3000",
+                "3,000"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "5,849 to the nearest thousand is",
+              "opts": [
+                "5,000",
+                "5,800",
+                "6,000",
+                "5,850"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Fill in the nearest ten, hundred and thousand for each number.",
+              "cols": [
+                "Number",
+                "Nearest ten",
+                "Nearest hundred",
+                "Nearest thousand"
+              ],
+              "rows": 3,
+              "prefill": [
+                "7,264",
+                "2,981",
+                "6,505"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Digit swap",
+          [
+            {
+              "t": "mcq",
+              "p": "Swap two digits of 2,718 to make the biggest number you can.",
+              "opts": [
+                "8,712",
+                "7,218",
+                "2,817",
+                "8,217"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Swap two digits of 35,462 to make the smallest number you can: ____.",
+              "a": [
+                "25463",
+                "25,463"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain how you decide which two digits to swap to make a number as big as possible.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Write two different numbers that both round to 6,000 when rounded to the nearest thousand. How do you know?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Travel sums and puzzles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Travel sums",
+          [
+            {
+              "t": "mcq",
+              "p": "An aeroplane has 180 seats. How many aeroplanes are needed for 540 people?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A bus holds 45 people. ____ buses are needed for 270 people.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A cyclist rides 15 km each hour. How far does she go in 6 hours?",
+              "opts": [
+                "60 km",
+                "90 km",
+                "75 km",
+                "120 km"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A train goes 60 km each hour. In 5 hours it goes ____ km.",
+              "a": [
+                "300"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "A square stable has 5 horses on each side, counting the corners. What is the fewest horses possible?",
+              "opts": [
+                "20",
+                "18",
+                "16",
+                "12"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Mira's puzzle: 82 - 28 = ____.",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Digits 1 and 4: 41 - 14 = ____.",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Digits 6 and 7: 76 - 67 = ?",
+              "opts": [
+                "1",
+                "9",
+                "13",
+                "18"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "In the pebble game with two equal piles, who should win and how? Explain your plan.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Look at 54, 27 and 9. What do these numbers have in common? Why might that happen in Mira's puzzle?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Pebble game: the winning plan",
+      "day": 6,
+      "question": "With two equal piles, can the second player always win?",
+      "need": [
+        "14 pebbles or beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make two piles of 1 pebble each. Play once and see who wins.",
+        "Try two piles of 2, then 3, then 4.",
+        "Each turn, a player takes any number of pebbles from one pile only.",
+        "The player who takes the last pebble wins.",
+        "Write down what the winner did each time."
+      ],
+      "predict": "Ask: 'Is it better to go first or second?' Write the guess.",
+      "observe": "Whoever goes second can copy the first player's move on the other pile, keeping the two piles equal. Look for who wins each time.",
+      "why": "If the piles are equal and the first player takes some from one pile, the second takes the same number from the other pile, so the piles are equal again. At the end the second player takes the last pebble. This is a strategy: a plan that works whatever the other player does.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Why do the differences always end at 9?",
+      "day": 6,
+      "question": "What is common to the differences in Mira's puzzle?",
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose two different digits and make two 2-digit numbers, such as 52 and 25.",
+        "Subtract the smaller from the bigger.",
+        "Repeat with the digits of the answer until you get a 1-digit number.",
+        "Do this with at least three pairs of digits.",
+        "Write the differences in a list. What is common?"
+      ],
+      "predict": "Ask: 'Will the last number always be the same?' Write the guess.",
+      "observe": "All the differences are in the 9 times table (9, 18, 27, 36, 45, 54, 63, 72, 81). The last one-digit number is 9.",
+      "why": "A number with tens digit a and ones digit b equals 10a + b. Swap them to get 10b + a. The difference is 9a - 9b, which is 9 times (a - b). So every first difference is a multiple of 9 and the chain of multiples of 9 ends at 9. At this level you can say it by testing examples; the letter explanation is how mathematicians know it works for all digits.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the trip log",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "a map or an atlas"
+      ],
+      "steps": [
+        "Ask an elder about a long journey they remember.",
+        "Write where from, where to, how they travelled, how long and how far.",
+        "Write the distance in figures and in words.",
+        "Work out km per hour if the numbers are friendly.",
+        "Ask: would you take the same trip today? How long would it take?"
+      ],
+      "outcome": "A trip log with a distance written in figures and in words, and a feel for how large distances are."
+    },
+    {
+      "id": "a2",
+      "title": "Paper tokens: build the numbers (pages 3–4)",
+      "day": 2,
+      "mins": 15,
+      "need": [
+        "paper",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Cut tokens for 1, 10, 100, 1,000 and 10,000.",
+        "Build 10,001, 10,024, 10,458 and 13,520.",
+        "Write each in a place value chart.",
+        "Say each number name aloud.",
+        "Make a number of your own and read it to a family member."
+      ],
+      "outcome": "A place value chart with tokens and a set of numbers built and named by your child."
+    },
+    {
+      "id": "a3",
+      "title": "The rabbit on the floor number line (pages 7–8)",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "string, chalk or masking tape",
+        "a small toy or coin",
+        "paper"
+      ],
+      "steps": [
+        "Make a number line on the floor with marks for 2,300, 2,350 and 2,400.",
+        "Place the rabbit at 2,346.",
+        "Find the nearest ten and count the jumps.",
+        "Find the nearest hundred and the nearest thousand.",
+        "Try other numbers: 3,176 and 5,789."
+      ],
+      "outcome": "A child who has walked the rounding rule on a number line."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: desert ants count steps",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Tell the story of the Sahara desert ants and the stilts.",
+        "Ask: what did the ants with long stilts do? What about the short legs?",
+        "Draw an ant path from its nest to food and back in a straight line.",
+        "Count your own steps from the door to the gate.",
+        "Ask: do you count your steps, or does something count them for you?"
+      ],
+      "outcome": "A talk about whether an ant with a tiny brain keeps a count, and your own step count."
+    },
+    {
+      "id": "a5",
+      "title": "River crossing puzzle (page 11)",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "3 small objects for lion, sheep and grass",
+        "a plate or toy boat"
+      ],
+      "steps": [
+        "Set up the objects on one side of a table.",
+        "Try to move them one at a time with the boat.",
+        "Keep the rule: the sheep cannot be left with the grass, nor with the lion.",
+        "Count the crossings.",
+        "Try to say the plan in words."
+      ],
+      "outcome": "A plan for 7 crossings and the idea that going backwards sometimes helps."
+    },
+    {
+      "id": "a6",
+      "title": "The king's horses (pages 15–16)",
+      "day": 8,
+      "mins": 12,
+      "need": [
+        "20 counters or coins",
+        "paper"
+      ],
+      "steps": [
+        "Draw a square stable on paper.",
+        "Place counters with 5 on each side.",
+        "Count the horses one by one and find the mistake.",
+        "Arrange 18 horses with 5 on each side.",
+        "Find the fewest horses possible with 5 on each side."
+      ],
+      "outcome": "A discovery that corners are counted twice, and the number 16."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Bakhshali manuscript and Indian place value",
+      "idea": "Our way of writing numbers, with ten digits where the place of a digit gives its value and zero holds an empty place, was developed in India. The Bakhshali manuscript, found in 1881 by a farmer in a village called Bakhshali (now in Pakistan), is a hand-written birch bark book of maths problems and uses a dot as a placeholder, which is an early form of zero.",
+      "then": "For hundreds of years, people in many lands counted with Roman numerals or with letters. Traders and scholars in the Arab world learned the Indian system and carried it west; in Europe it came to be called Hindu-Arabic numerals.",
+      "now": "In 2017 researchers at Oxford used radiocarbon dating on the bark and said the oldest pages are from around the 3rd or 4th century CE. Some historians still debate how to read these results. That Indian mathematicians developed place value and the zero is well established.",
+      "status": "debated",
+      "ask": "People once thought a number for 'nothing' was strange. Why is a zero so useful in writing 10,005? What would you do if you had no zero?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "How many thousands make ten thousand? How do you write it in figures?",
+      "a": "Ten 1,000s make 10,000, written with a 1 and four zeros."
+    },
+    {
+      "q": "Write twenty thousand nine hundred five in figures.",
+      "a": "20,905."
+    },
+    {
+      "q": "Which is bigger, 9,990 or 49,014? Why?",
+      "a": "49,014, because it has 5 digits and 9,990 has only 4."
+    },
+    {
+      "q": "Round 4,682 to the nearest ten, hundred and thousand.",
+      "a": "4,680; 4,700; 5,000."
+    },
+    {
+      "q": "A bus holds 25 people. How many buses for 110 people?",
+      "a": "5 buses, because 4 buses hold 100 and 10 people are left over."
+    },
+    {
+      "q": "In the pebble game with two equal piles, how does the second player win?",
+      "a": "By copying the first player's move on the other pile so the piles stay equal."
+    },
+    {
+      "q": "Why did the caretaker's count of 20 horses go wrong?",
+      "a": "The corner horses were counted twice, once for each side."
+    },
+    {
+      "q": "Who gave the world the way we write numbers with place value and zero?",
+      "a": "It was developed in India; it travelled to the Arab world and Europe."
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+  "key": "ncert|math|5|14",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 14,
+  "title": "Maps and Locations",
+  "source": "NCERT Maths Mela, Class 5, Chapter 14 (pages 171–178)",
+  "summary": "Your child finds east, west, north and south by facing the rising Sun, describes the position of things in a room and on a street map, follows a school bus route and a metro route, and gives directions with turns. They read an ant's path on a grid and find animals on a zoo grid by two numbers, an east number first and a north number second. The big ideas: directions are agreed by people but come from the Sun and the Earth, and two numbers can say where any point is.",
+  "goals": [
+    "By the end your child can find east, west, north and south by facing the rising Sun.",
+    "By the end your child can say which hand points to which direction and what direction they face after a turn.",
+    "By the end your child can describe where things are from a landmark using compass directions.",
+    "By the end your child can follow a route on a map and describe each turn.",
+    "By the end your child can read a map key and make a simple map with a direction arrow.",
+    "By the end your child can write the position of a point as two numbers on a grid."
+  ],
+  "words": [
+    [
+      "east",
+      "the direction where the Sun rises"
+    ],
+    [
+      "west",
+      "the direction where the Sun sets"
+    ],
+    [
+      "north",
+      "the direction to your left when you face east"
+    ],
+    [
+      "south",
+      "the direction to your right when you face east"
+    ],
+    [
+      "compass",
+      "a tool with a magnetic needle that points north"
+    ],
+    [
+      "map key",
+      "a list that says what the symbols on a map mean"
+    ],
+    [
+      "route",
+      "the way you take to go from one place to another"
+    ],
+    [
+      "grid",
+      "lines that cross to make squares, used to locate points"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Facing the rising Sun",
+      "goal": "Find east, west, north and south by facing the rising Sun, as on page 171.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Where does the Sun come up?",
+          "mins": 8,
+          "do": "Ask your child 'From which window or side of our house do you see the Sun come up in the morning? Where does it go down?' Let them point. Write 'rising' and 'setting' on a card. Say 'People everywhere have used the Sun to know directions. Today we learn the four main directions.'"
+        },
+        {
+          "kind": "read",
+          "title": "Four little chicks and the cranes (page 171)",
+          "mins": 12,
+          "do": "Open page 171. Read the story of the Siberian Cranes at the Bharatpur Bird Sanctuary and the rhyme of the four little chicks in your own words. Ask 'How do birds know where to go when they fly so far?' Say 'Nobody knows everything yet. Scientists think birds use the Sun, the stars, landmarks and the Earth's magnetic field.' Add that in earlier years Siberian cranes visited Bharatpur in winter, but they have not been seen there for many years: a sad story for a bird in danger."
+        },
+        {
+          "kind": "do",
+          "title": "Be Manu: face the rising Sun (page 171)",
+          "mins": 15,
+          "do": "Go outside early in the morning if you can, or use a drawing. Stand with your child facing the direction where the Sun rises. Say 'This direction is east.' Ask 'Which hand points in which direction?' Your child should find that the left hand points north and the right hand points south. Behind you is west. Fill in the blanks on page 171 and answer 'which way is west?' Say honestly that the Sun rises exactly in the east on only two days of the year; on other days it rises a little north or south of east, but east is still a good first guide."
+        },
+        {
+          "kind": "talk",
+          "title": "Our four directions in our own words",
+          "mins": 10,
+          "do": "Write the four directions on a card with the Sanskrit and Hindi names: purva or poorab (east), paschim (west), uttar (north), dakshin (south). Say 'Dakshin also means the right hand side, because when you face the rising Sun in the east, south is on your right.' Ask 'What do you call the south of India? Which cities are in the south?' (Chennai, Kochi, Madurai, Bengaluru). Ask your child to stick the card on a wall for the week."
+        }
+      ],
+      "need": [
+        "Textbook page 171",
+        "index cards",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tents, a room and a compass rose",
+      "goal": "Read the bird-watching camp map on page 172 and the map of a room, then do Worksheet 1.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Bird watching camp (page 172)",
+          "mins": 15,
+          "do": "Look at the camp map on page 172 with the road, lake and tents. Read the four clues one at a time and colour the tents. Each time ask 'Which way is the lake from this tent? Is the tent to the west of the road?' Draw an N arrow and ask for the direction of each tent from the lake. Then draw a tent to the east of the lake, as the page asks. If stuck, say 'On a map, north is at the top, east on the right, west on the left and south at the bottom, unless the map shows an arrow that says otherwise.'"
+        },
+        {
+          "kind": "do",
+          "title": "Map of a room (page 172)",
+          "mins": 12,
+          "do": "Look at the picture of the room on page 172. The girl stands in the middle. Write the direction of the window, bed, cupboard and bedside table in relation to her. Ask 'If the girl turns to face the window, which hand is toward the bed?' This keeps the child thinking about left, right and the compass."
+        },
+        {
+          "kind": "act",
+          "title": "Make a compass rose",
+          "mins": 8,
+          "do": "On paper draw a plus sign, write N at the top, S at the bottom, E on the right and W on the left. Mark where the Sun rises and sets. Ask 'What would be between north and east?' Say 'People call it north-east. Such directions are in between.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: directions",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child stand and face a direction to check the left and right items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 172",
+        "colour pencils",
+        "paper",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "A map of my room",
+      "goal": "Draw a direction arrow for your own room (page 173) and find things by direction.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Draw my room (page 173)",
+          "mins": 20,
+          "do": "Do the task on page 173. Ask your child to stand in the middle of their room, facing east, and draw a plan of the room from above, as if a bird were looking down. Put the bed, door, window, cupboard and other things where they are. Draw the direction arrow N on the plan. Then fill the table: what is to the east, west, north and south. Check the answers by pointing. If the room has a doorway in a different direction, mark it with a gap in the wall."
+        },
+        {
+          "kind": "talk",
+          "title": "Which way do you face?",
+          "mins": 10,
+          "do": "Ask your child 'If I stand at the door and face the window, which direction am I facing?' Let them answer, and then ask 'Now I turn right. Which direction do I face?' Play 'Simon says': 'Face east. Now turn left. Which way do you face?' (north). Keep going for several turns."
+        },
+        {
+          "kind": "think",
+          "title": "Where is north in this house?",
+          "mins": 8,
+          "do": "Ask your child to find north with the rising Sun on a sunny morning and put a small paper arrow on the wall or floor. Then ask 'If we want to dry papad where the sun is strongest at noon, which side of the house is best? (For much of the year in most of India the noon Sun is in the south part of the sky, but check on your own day.)' Say this is a thing farmers and builders have used for ages."
+        },
+        {
+          "kind": "review",
+          "title": "Mark a friend's house",
+          "mins": 7,
+          "do": "Draw a simple map of your street with two houses on each side. Ask your child to write 'north' on one side of the street, then say where the neighbour's house is from yours. Write down one sentence: 'The temple is to the ____ of our house.'"
+        }
+      ],
+      "need": [
+        "Textbook page 173",
+        "paper",
+        "pencil and colours"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The bus route on a street map",
+      "goal": "Follow the school bus to the stops on pages 173–174 and describe each turn.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Zoo trip (page 173)",
+          "mins": 10,
+          "do": "Read the letter on page 173 about the school bus to the Qutb Minar in Delhi and then the zoo. Trace the dotted bus route on the map with a finger. Ask 'Where does the bus start? Which way does it go first?'"
+        },
+        {
+          "kind": "do",
+          "title": "Bus route (page 174)",
+          "mins": 20,
+          "do": "Do the Bus Route on page 174. Read each blank: the bus goes north and turns right on a road; ask 'If the bus goes north and turns right, which way is it now going?' (east). Fill the road names and directions in the blanks, then the second stop with a left or right turn. Then answer (a) to (e): who lives east of Jaideep's house, mark the route from Ravi's house to the park, which stop is closer to Lali's house, trace Golu's route to the nearest stop, and which way Prem walks to reach Stop 2. Ask for the direction at every step, not just the name of the road."
+        },
+        {
+          "kind": "talk",
+          "title": "Left, right and compass",
+          "mins": 8,
+          "do": "Ask 'Does the bus need to know east and west, or is left and right enough?' Say 'Left and right depend on which way you face; east and west do not change. A driver needs both. If a bus goes north, then right is east; if it goes south, then right is west.'"
+        },
+        {
+          "kind": "review",
+          "title": "Give directions to a place",
+          "mins": 7,
+          "do": "Ask your child to give you directions from your front door to a nearby shop, using at least three directions with both 'turn left or right' and a compass direction. Walk or imagine it."
+        }
+      ],
+      "need": [
+        "Textbook pages 173–174",
+        "a finger and pencil",
+        "paper"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The metro map and a treasure map",
+      "goal": "Read the Delhi metro map on pages 175–176 and make a map with hidden things.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The metro map (page 175)",
+          "mins": 13,
+          "do": "Read page 175: the children get off the bus at the Qutb Minar metro station and take the metro to the Supreme Court station. Look at the key to the symbols and say what the coloured lines show (different routes). Mark Qutb Minar on the Yellow Line and Supreme Court on the Blue Line. Note that metro maps do not show real distances; they show the order of stations and how lines meet."
+        },
+        {
+          "kind": "do",
+          "title": "Trace routes (page 176)",
+          "mins": 12,
+          "do": "Do (a) to (d) on page 176. Trace two different routes between the two stations. Check Lali's idea: Yellow Line, change at Hauz Khas to the Magenta Line, and then which station to change again. Count the stations on each route and say which has the fewest. Ask 'Is the fewest stations always the best? What else matters? (changing lines, waiting time, price)'. Use the map in the book to count, because lines and stations may change over time."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: a treasure map",
+          "mins": 15,
+          "do": "Do Activity a1. Make a map of a place at home or in school with a key and hidden objects, as in 'Let Us Do' on page 176.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we need a key?",
+          "mins": 5,
+          "do": "Ask 'What would happen to your treasure map without the key?' Listen for 'no one could know what the symbols mean'. Say that a key is a promise between the map-maker and the reader."
+        }
+      ],
+      "need": [
+        "Textbook pages 175–176",
+        "paper and pencil",
+        "a small object to hide"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Ant on the grid and (x, y)",
+      "goal": "Follow the ant on page 177, locate animals on the zoo grid on page 178 and meet Descartes.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The ant and the anthill (page 177)",
+          "mins": 14,
+          "do": "Do the ant problem on page 177. The ant can only walk along dotted lines, and each square is 1 cm. Read each question and ask your child to trace the path with a finger: the laddoos are 2 cm east; find the sugar, the bread and the apple by counting the squares and writing the direction after each leg. Ask for another route to the apple and which one is shortest (the one with the fewest cm). Note that the shortest routes along the grid can be several."
+        },
+        {
+          "kind": "read",
+          "title": "Locating animals on the zoo grid (page 178)",
+          "mins": 13,
+          "do": "Read page 178. The zoo is on a grid with numbered columns and rows. To reach the panda we start at 0, move one step east and then one step north: (1, 1). The tortoise is at (4, 1): 4 east, 1 north. Say 'We always write east first, then north.' Ask what is at (1, 4). Do questions 1 to 3 with the map: read the animals at (11,11), (2,6), (6,4), (3,10), (11,3), (10,9); find the positions of the lion, elephant, tortoise, deer, panda and crocodile; place coloured dots. Ask 'Are (2,6) and (6,2) the same place?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: how birds find their way",
+          "mins": 10,
+          "do": "Do Activity a2. Try to walk to a goal by landmarks and by a compass, as a bird might.",
+          "ref": "a2"
+        },
+        {
+          "kind": "watch",
+          "title": "Voice: Descartes and the grid",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Then ask your child to describe the place of the bed in their room with two numbers on a grid (for example 3 steps east, 2 north of the door).",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 177–178",
+        "squared paper",
+        "a magnetic compass or phone compass app (optional)",
+        "colour pencils"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and check",
+      "goal": "Finish Worksheets 2 and 3, check, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: routes and turns",
+          "mins": 12,
+          "do": "Do Worksheet 2 (stretch). Let your child act out turns by standing and turning. Check the answers one at a time.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: grid points",
+          "mins": 13,
+          "do": "Do Worksheet 3 (challenge). Let your child use squared paper and draw each point. For the last items, accept clear directions in words, such as '3 east, 2 south'.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud. Ask your child to point to the directions in the room when answering."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you how to find the four directions using the morning Sun and how to describe the way from the front door to a shop. Listen for east first, left hand north, right hand south, and a route with turns and compass directions."
+        }
+      ],
+      "need": [
+        "Worksheets 2 and 3",
+        "squared paper",
+        "pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Finding directions",
+      "day": 2,
+      "sections": [
+        [
+          "A. Facing the rising Sun",
+          [
+            {
+              "t": "mcq",
+              "p": "When you face the rising Sun, you face",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Then your right hand points",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Then your left hand points",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Behind you is",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match each direction to where it is.",
+              "pairs": [
+                [
+                  "East",
+                  "where the Sun rises"
+                ],
+                [
+                  "West",
+                  "opposite to east"
+                ],
+                [
+                  "North",
+                  "on your left when you face east"
+                ],
+                [
+                  "South",
+                  "on your right when you face east"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If I face west, my back is towards the ____ (write east, west, north or south).",
+              "a": [
+                "east"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Turning",
+          [
+            {
+              "t": "fill",
+              "p": "If I face north, my right hand points ____ (write east, west, north or south).",
+              "a": [
+                "east"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A tent is north of the lake. So the lake is ____ of the tent.",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Facing north, you turn right. You now face",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Facing east, you turn left. You now face",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Facing south, you turn all the way round (a half turn). You now face",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Explain how to find north if you know where the Sun rises.",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a compass rose with N, E, S and W and mark where the Sun rises."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Routes and turns",
+      "day": 7,
+      "sections": [
+        [
+          "A. Turns on the road",
+          [
+            {
+              "t": "mcq",
+              "p": "A bus travels north and turns right. It now travels",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A bus travels east and turns left. It now travels",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A bus travels south and turns left. It now travels",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A bus travels west and turns right. It now travels",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "From school you go 2 blocks east and then 3 blocks north. To come straight back, you go ____ blocks south and then ____ blocks west.",
+              "a": [
+                "3",
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Reena walks 4 steps north, 2 steps east and 4 steps south. She is now ____ steps ____ of where she began (write a number and east or west).",
+              "a": [
+                "2",
+                "east"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The house is east of the market. So the market is ____ of the house.",
+              "opts": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Maps",
+          [
+            {
+              "t": "table",
+              "p": "Name 4 things in your room and say which direction each is from the middle of the room.",
+              "cols": [
+                "Thing in my room",
+                "Direction from the middle"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "write",
+              "p": "Why does a map need a key? Make one symbol for a tree and say what it means.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw the way from your house to a place nearby, with at least three turns. Write the direction at each turn."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Grid points",
+      "day": 7,
+      "sections": [
+        [
+          "A. Points on a grid",
+          [
+            {
+              "t": "fill",
+              "p": "On a zoo grid the panda is at (1, 1) and the tortoise is at (4, 1). The tortoise is ____ steps east of the panda.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In a point (x, y), the first number counts steps ____ and the second counts steps ____ (write east or north).",
+              "a": [
+                "east",
+                "north"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which point is 3 steps east and 5 steps north of 0?",
+              "opts": [
+                "(5, 3)",
+                "(3, 5)",
+                "(3, 3)",
+                "(5, 5)"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "(2, 6) and (6, 2) are",
+              "opts": [
+                "the same place",
+                "different places"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A point 4 steps east and 7 steps north is written (____, ____).",
+              "a": [
+                "4",
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From (2, 3), moving 3 steps east takes you to (____, ____).",
+              "a": [
+                "5",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From (5, 5), moving 2 steps south and 1 step west takes you to (____, ____).",
+              "a": [
+                "4",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has corners (1, 1), (4, 1) and (4, 3). The fourth corner is (____, ____).",
+              "a": [
+                "1",
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Routes",
+          [
+            {
+              "t": "mcq",
+              "p": "An ant goes 2 cm east then 3 cm north. Another ant goes 3 cm north then 2 cm east. Their paths are",
+              "opts": [
+                "different in length",
+                "the same in length"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "To go 4 cm east and 3 cm north along grid lines, the ant walks ____ cm.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A metro line goes from station 3 to station 9. There are ____ stations in between.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we give two numbers to find a place on a grid map, and why does the order matter?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Draw a grid. Put your school at (2, 3) and your house at (5, 1). Write how to go from school to house.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a treasure map",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "paper",
+        "pencil and colours",
+        "a small object to hide"
+      ],
+      "steps": [
+        "Choose a place: your home, a garden, or a classroom. Draw it from above, with north marked by an arrow N.",
+        "Draw symbols for the door, window, tree, table and so on. Make a key that says what each symbol means.",
+        "Hide a small object. Mark where it is hidden with a red dot, and write a clue: 'It is 3 steps east of the tree'.",
+        "Give the map to another person and let them find it by reading directions. Watch where they get stuck and improve your map."
+      ],
+      "outcome": "A map with a key and a hidden object that another person finds."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: how birds find their way",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "a magnetic compass or a compass app (optional)",
+        "a landmark across a field or room",
+        "a partner"
+      ],
+      "steps": [
+        "Choose a goal across a room or garden. Walk straight to it with eyes open. Then walk to it with your eyes closed (a partner keeps you safe). How far from the goal did you end up?",
+        "Next, pick a landmark (a tree or a pillar) and keep walking toward it. Is it easier with a landmark?",
+        "If you have a compass, watch the needle. Ask 'Why does the needle point north?' (The Earth acts like a giant magnet.)",
+        "Say 'Many migrating birds seem to use the Sun, the stars, landmarks and the Earth's magnetic field to keep their direction. Scientists agree that birds can sense the magnetic field, but how they do it is still debated: one idea is that special molecules in their eyes are involved.'",
+        "Ask 'What direction do you think the Siberian cranes fly to reach India from Siberia?' (south or south-west)."
+      ],
+      "outcome": "A short note on what helped you walk straight, and one fact about bird navigation."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "René Descartes (1596–1650), France",
+      "idea": "In a book of 1637 he showed how to describe a point on a flat page with two numbers, measured along two lines at right angles. We now call these coordinates, and the lines the axes. A story says he got the idea by watching a fly on the ceiling, but this story is only a legend and nobody can be sure of it.",
+      "then": "Another French mathematician, Pierre de Fermat, was working on similar ideas at around the same time. Some people at first found the new way of mixing algebra and geometry hard.",
+      "now": "Coordinates are used everywhere now: in maps, graphs, computer games and GPS. The same idea lets us write a place as two numbers.",
+      "status": "accepted",
+      "ask": "In a map grid, why must (3, 5) and (5, 3) be different places? What if everyone chose to write north first, then east: would the maths change?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "How can you find east using the Sun?",
+      "a": "Face the direction the Sun rises: that is east."
+    },
+    {
+      "q": "If you face east, which hand points north and which south?",
+      "a": "Left hand points north; right hand points south."
+    },
+    {
+      "q": "A bus goes north and turns right. Which way is it going now?",
+      "a": "East."
+    },
+    {
+      "q": "What does a map key tell us?",
+      "a": "What each symbol or colour on the map means."
+    },
+    {
+      "q": "How do we write the place 4 steps east and 1 step north on the zoo grid?",
+      "a": "(4, 1)."
+    },
+    {
+      "q": "Why are (2, 6) and (6, 2) different places?",
+      "a": "The first number is steps east and the second is steps north, so they are in different spots."
+    },
+    {
+      "q": "Name one way a bird might find its way when flying far.",
+      "a": "It may use the Sun, stars, landmarks or the Earth's magnetic field."
+    }
+  ]
+}

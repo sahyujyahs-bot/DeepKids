@@ -1,0 +1,825 @@
+{
+  "key": "ncert|math|5|3",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 3,
+  "title": "Angles as Turns",
+  "source": "NCERT Maths Mela, Class 5, Chapter 3 (pages 32–41)",
+  "summary": "Your child plays the statue game and finds that an angle is a turn: full, half and quarter turns, and then the right, acute, obtuse and straight angles. They make their own angle measuring tools from paper, measure and draw turns in eighths, sixths and twelfths, read the clock as turns, and learn clockwise and anti-clockwise. The big ideas: an angle is how far something turns, and everyone must agree on the whole turn.",
+  "goals": [
+    "By the end your child can show a full, half and quarter turn with their body.",
+    "By the end your child can name right, acute, obtuse and straight angles and show each as a turn.",
+    "By the end your child can make and use an angle tool to measure and draw turns in eighths, sixths and twelfths.",
+    "By the end your child can say what part of a turn the minute hand makes in a given number of minutes.",
+    "By the end your child can say which way is clockwise and anti-clockwise and use it to say which way they face after a turn."
+  ],
+  "words": [
+    [
+      "turn",
+      "moving round a fixed point, from a start to an end"
+    ],
+    [
+      "full turn",
+      "a turn that comes back to where it began"
+    ],
+    [
+      "half turn",
+      "half of a full turn: two make a full turn"
+    ],
+    [
+      "quarter turn",
+      "a quarter of a full turn: four make a full turn"
+    ],
+    [
+      "angle",
+      "the amount of turn between two lines that meet at a point"
+    ],
+    [
+      "right angle",
+      "an angle that is a quarter turn, like the corner of a book"
+    ],
+    [
+      "acute angle",
+      "an angle smaller than a right angle"
+    ],
+    [
+      "obtuse angle",
+      "an angle bigger than a right angle but smaller than a straight angle"
+    ],
+    [
+      "straight angle",
+      "an angle that is a half turn"
+    ],
+    [
+      "clockwise",
+      "the way the hands of a clock go round"
+    ],
+    [
+      "anti-clockwise",
+      "the opposite way to the hands of a clock"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Statue: turning and stopping",
+      "goal": "Play the statue game from page 32 and see full, half and quarter turns everywhere.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Statue game",
+          "mins": 15,
+          "do": "Do Activity a1. Stand in an open space. Your child stands facing a fixed spot, such as the door. Say 'Keep turning around ... STATUE!' Your child freezes. Ask: 'How much have you turned from where you started?' Use words: not yet a half, about a quarter, a full turn. Play 6 rounds. Then swap: you turn, they call 'statue' and judge your turn. Use a chalk mark or a mat to mark the start.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Page 32: full and half turns",
+          "mins": 10,
+          "do": "Open page 32. Ask your child to look at the picture of children turning and answer the opening questions: who made a full turn, who made a half turn, and how do they know. Good answer: the full-turn child ends facing the same way as she began; the half-turn child ends facing the opposite way. Read about Ashutosh (a complete circle) and Sahana (a half-moon shape with a half turn). Ask: 'What did each one keep fixed?' (One foot.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Turns in everyday things",
+          "mins": 10,
+          "do": "Ask: 'Where do you see turns?' Collect a list on paper: a tap, a fan, the wheel of a cycle, a key in a lock, a door, a giant wheel at a fair. For each ask: 'Does it go round and round, or only part of a turn?' (A fan goes round; a door goes about a quarter.) Say: 'We measure a turn by where we end, compared to where we began.'"
+        },
+        {
+          "kind": "do",
+          "title": "The clock hands make turns",
+          "mins": 10,
+          "do": "Look at a clock. Ask: 'When does the minute hand make a full turn?' (When it comes back to where it started: after 60 minutes, one hour.) Ask: 'And the hour hand?' (12 hours.) Put the minute hand at 12, then move it to 3, 6, 9 and back to 12 with your finger. Ask: 'What part of a full turn is each step?' (A quarter each.) If your child says 'fifteen', say: 'Yes, 15 minutes, and it is a quarter of the way round.'"
+        }
+      ],
+      "need": [
+        "Textbook page 32",
+        "chalk or a mat",
+        "a clock with moving hands"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Half, quarter and full turns together",
+      "goal": "Add turns together (page 33), find which everyday things turn how far, and learn where the full turn got its number.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Two half turns and four quarter turns",
+          "mins": 12,
+          "do": "Do the questions on page 33. Say: 'Stand and face the door. Make a half turn to the right. Now another half turn to the right in the same direction. Where are you facing?' (The door again, a full turn.) Do the same with two quarter turns (a half turn, facing the other way) and four quarter turns (a full turn). Say: 'Two halves make a whole; four quarters make a whole.' Let your child fill the blanks in the book."
+        },
+        {
+          "kind": "do",
+          "title": "Objects that turn (page 33)",
+          "mins": 15,
+          "do": "Fill the table on page 33. For each object (clothes clip, hinged door, tongs, scissors, file cover) open it as far as it goes and ask: 'Less than a quarter turn, about a quarter, or more?' Let your child test each with their hand and make a tick. Ask: 'Does any of them make a half turn?' (A door can open to a half turn if it opens flat against the wall.) Add objects of your own: a tap, a screwdriver. Say: 'Some things can only turn a little; some things go on turning.'"
+        },
+        {
+          "kind": "talk",
+          "title": "What is the longest turn?",
+          "mins": 10,
+          "do": "Ask: 'What is the biggest turn each of these things can make? Why do tongs stop?' Listen for: the arms are joined at one end and hit each other or a stopper. Ask: 'Can a pedal turn all the way round? Can a door?' Say: 'A wheel can go on forever, because nothing stops it.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why a full turn is 360",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Tell your child that later in school they will measure turns in degrees, where a full turn is 360 degrees, a half turn 180 and a quarter turn 90. Ask: 'Why is 360 a good number to divide?' (It can be divided by 2, 3, 4, 5, 6, 8, 9, 10, 12 and many more.) Ask: 'Why did the Babylonians count in sixties?'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 33",
+        "a clothes clip, tongs, scissors and a file cover",
+        "a door"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Pragya's straws and the names of angles",
+      "goal": "Make turns with two straws (pages 33–34) and meet the right, acute, obtuse and straight angles.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Straws and a paper fan",
+          "mins": 17,
+          "do": "Do Activity a2. Join a green and a yellow straw with a paper clip, as Pragya does on page 33, and hold the green one still while you turn the yellow. Show a quarter turn, then less than a quarter, then more than a quarter but less than a half, then a half turn. Then make a paper fan as on page 34: fold a rectangle of paper every 2 cm like a concertina, stick ice-cream sticks on the ends. Open the fan wider and narrower and see the turns.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Names of angles (page 34)",
+          "mins": 8,
+          "do": "Read page 34 with your child. Say: 'An angle is made when something turns. A quarter turn makes a right angle (like the corner of a book). Less than a quarter makes an acute angle. More than a quarter but less than a half makes an obtuse angle. A half turn makes a straight angle.' Ask your child to show each with their straws and say its name aloud."
+        },
+        {
+          "kind": "think",
+          "title": "Two acute turns together",
+          "mins": 5,
+          "do": "Ask: 'Can two acute turns together make another acute turn?' Let your child try with the straws. Good answer: sometimes yes (two tiny turns), sometimes no (two big acute turns together make a right or obtuse angle). Ask for an example of each."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: turns and angle names",
+          "mins": 15,
+          "do": "Do Worksheet 1 (core). Let your child use the straws to check each answer. For the writing item, ask them to show it with the straws too.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 33–34",
+        "2 straws and a paper clip",
+        "a rectangular sheet of paper",
+        "ice-cream sticks and glue",
+        "scissors"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Angles in houses, bodies and dance",
+      "goal": "Find angles in the house on page 35 and in gymnasts, and notice turns in dance.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Angles in the house (page 35)",
+          "mins": 10,
+          "do": "Look at the house picture on page 35 and name each marked angle as right, acute or obtuse. Use the corner of a notebook as a check: if the angle fits the corner exactly, it is a right angle; a smaller angle (fits inside the corner) is acute; a bigger one is obtuse. Ask: 'How do you know without measuring?'"
+        },
+        {
+          "kind": "do",
+          "title": "Draw a 5-sided shape (page 35)",
+          "mins": 15,
+          "do": "Read task (c) on page 35: make a 5-sided shape with 2 right angles, 2 obtuse angles and 1 acute angle. Let your child try on plain paper using a ruler. Hint if stuck: start with a rectangle and cut off one corner (that makes a 5-sided shape); or draw a house shape and look at the angles. A house shape with a pointed roof has 2 right angles at the bottom, 2 obtuse angles at the sides of the roof, and 1 acute angle at the very top if the roof is narrow. Ask: 'Can you make an acute roof?' Let them try more than one design."
+        },
+        {
+          "kind": "think",
+          "title": "Gymnasts (page 35)",
+          "mins": 10,
+          "do": "Look at the pictures of the gymnasts on page 35. Ask: 'What angle do the legs make: acute, right, obtuse or straight?' Ask your child to copy each pose with their own legs or arms, and to name the angle. Say: 'Your elbow and knee are joints that turn: can they make a full turn?' (No; they stop.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: turns in dance",
+          "mins": 10,
+          "do": "Do Activity a3. Put on a song. Teach a short turning dance: a quarter turn right, a clap, a half turn left, a full turn with a jump. Many dance forms count turns: in Bharatanatyam and in folk dances such as garba, dancers turn through quarter, half and full turns in time to the beat. Ask: 'Which turn is the hardest to stop exactly?' (A half turn is easy if you end by facing the opposite wall.)",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook page 35",
+        "a ruler and plain paper",
+        "a notebook with a square corner",
+        "music, if you like"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Making an angle measuring tool",
+      "goal": "Make your own tool to measure turns with eighths (page 36) and sixths and twelfths (page 37).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Make the eighths tool (page 36)",
+          "mins": 17,
+          "do": "Do Activity a4. Cut a circle from tracing paper or thin paper, about 12 cm across. Fold it in half, in half again and in half again to make 8 equal parts, then open it. Mark a centre and a starting line. Push a straw through the centre, or fix it with a pin, and mark the start. Ask your child to show 1/8, 2/8, 3/8 up to 8/8 of a turn with the straw and say which is a quarter (2/8), a half (4/8) and a whole (8/8).",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Questions on page 36",
+          "mins": 10,
+          "do": "Answer the questions on page 36 using the tool. Ask: 'What angle is made by 1/8 of a turn? By 2/8? By 3/8?' (1/8: acute; 2/8: right angle, because 2/8 = 1/4; 3/8: obtuse.) Ask: 'Which turn is half of a quarter turn?' (1/8.) Continue to 5/8, 6/8, 7/8 and 8/8 and say what is bigger than a straight angle. Where does 3/4 turn show up? (6/8.)"
+        },
+        {
+          "kind": "do",
+          "title": "Sixths and twelfths (page 37)",
+          "mins": 13,
+          "do": "Look at page 37. Do Let Us Think 1 first: draw arrows to show the starting points for 1/2, 1/8 and 1/4 turns on the given circles. Then fold a second circle into 6 equal parts (fold in half, then into 3) to make a tool for sixths. Then fold one 1/6 part in half to make a 1/12 turn. Ask: 'Why is half of a sixth a twelfth?' (Twelve of these make the circle.) Paste the parts on card and keep them as tools."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we need a standard tool?",
+          "mins": 5,
+          "do": "Ask: 'If everyone made their own tool, would our answers agree?' Say: 'People agreed on what a turn is. The tool works because everyone cuts equal parts.' Link to the chart: tools only work because we agreed on one whole, a full turn."
+        }
+      ],
+      "need": [
+        "Textbook pages 36–37",
+        "tracing paper or thin paper",
+        "scissors",
+        "straws and drawing pins or glue",
+        "card for pasting"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Measure and draw turns",
+      "goal": "Guess, measure and draw angles in terms of turns (pages 38–39).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Guess then check (page 38)",
+          "mins": 15,
+          "do": "Do tasks 1, 2 and 3 on page 38. For each angle, ask your child to guess its turn (quarter, half, eighths) before using the angle tools. Say: 'A guess first is the real skill; the tool is to check.' For 2(a), the angle is 1/4 + 1/8 = 3/8 turn, which is obtuse. Let them place tools one after another to build the angle, adding turns. For 3, write the turn and say acute, right or obtuse."
+        },
+        {
+          "kind": "do",
+          "title": "Draw turns (pages 38–39)",
+          "mins": 15,
+          "do": "Do tasks 4 and 5 on pages 38 and 39. Draw each turn using the angle tools: 1/4, 1/8, 1/2, 1 1/4 and 1 1/2 turns. Say: 'A turn bigger than a full turn goes round once and a bit more.' For 1 1/4, the arm is where a quarter turn would be, after one full turn. Draw a small curved arrow to show the turn."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: measuring turns",
+          "mins": 15,
+          "do": "Do Worksheet 2 (stretch). Use the tools for every item that gives a turn. For the clock items, use a real clock and move the minute hand with a finger.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 38–39",
+        "your angle tools from day 5",
+        "a ruler and pencil",
+        "a clock"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "The minute hand, clockwise and directions",
+      "goal": "Use clock turns (pages 39–40), clockwise and anti-clockwise, and the direction game (pages 40–41).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The minute hand (pages 39–40)",
+          "mins": 10,
+          "do": "Do task 6 on page 39 and the remaining parts on page 40. Move the minute hand: 15 minutes is a 1/4 turn, 30 a 1/2 turn, 45 a 3/4 turn. Ask: 'How many minutes make 1/12 of a turn?' (5.) 'And 1/6?' (10.) 'And 4/12?' (20; the same as 1/3.) Ask: 'Which way does the minute hand go?' Say: 'That way is called clockwise. The other way is anti-clockwise.' Then do the creatures on page 40: tick clockwise or anti-clockwise."
+        },
+        {
+          "kind": "do",
+          "title": "Which way do things turn?",
+          "mins": 8,
+          "do": "Do 'Try these' on page 40. Ask your child to open a tap, unscrew a jar lid and turn a screwdriver, and say which way each moves. Ask: 'To loosen a lid, which way do we turn?' (Usually anti-clockwise; to tighten, clockwise.) Ask: 'To close a tap?' (Usually clockwise.) Say: 'Most screws and lids follow one rule that people agreed on.' Say plainly that a few things, such as some gas fittings, use the opposite rule on purpose."
+        },
+        {
+          "kind": "do",
+          "title": "Turning to face a direction (pages 40–41)",
+          "mins": 12,
+          "do": "Do the game on pages 40 and 41. Mark North on the floor with a chair or book, then East, South and West. Your child stands facing North. Call: 'Two right angles clockwise.' (South.) Ask them to fill the table as they play. Try: 'Four right angles anti-clockwise from East' (East again, a full turn). Then Padma on page 41: if she turns a half turn clockwise, where does she face? Ask: 'What other way can she turn to face the same place?' (A half turn anti-clockwise.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the dancing bee",
+          "mins": 5,
+          "do": "Do Activity a5. Tell your child that a honeybee that has found flowers comes back to the hive and dances on the comb. The angle of her straight 'waggle' run from straight up tells other bees the angle between the Sun and the flowers. Karl von Frisch won a Nobel prize for working this out. Ask: 'How would a bee say: turn a quarter to the right of the Sun?'",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: turn it up",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Allow the tools and the clock. Ask your child to explain one answer aloud.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 39–41",
+        "a clock",
+        "your angle tools",
+        "a tap, a jar and a screwdriver",
+        "a book or chair to mark North"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Aryabhata, review and teach it back",
+      "goal": "Meet an Indian astronomer who studied the circle, review turns and teach them back.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Where does 'sine' come from?",
+          "mins": 8,
+          "do": "Read Voice v2 in your own words. Tell your child that Aryabhata studied the sky and the circle. Ask: 'Why did astronomers need to measure turns and angles?' (To track the Sun, Moon and stars.) Say honestly that his tables were made for these jobs and that students meet 'sine' much later in school.",
+          "ref": "v2"
+        },
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 10,
+          "do": "Ask: 'What is an angle? What do right, acute, obtuse and straight mean?' Let your child show each with straws or arms. Look at the angle tools and the work from days 3 to 7. Ask: 'Which turn did you find hardest? Show me again.' Say: 'We said a full turn is a whole. Which fractions of a turn did we use?'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud, one at a time. Let your child use the tools, the straws and the clock to show their answers. Write down what to revisit."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to be the teacher. They teach you, with their tools, the four kinds of angle and how to tell which way is clockwise. Ask one question as a student: 'Why is a half turn a straight angle?' If they get stuck, say: 'What do the two arms of the angle look like?' Thank them."
+        }
+      ],
+      "need": [
+        "Textbook pages 32–41",
+        "angle tools",
+        "straws",
+        "a clock"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Turns and the names of angles",
+      "day": 3,
+      "sections": [
+        [
+          "A. Adding turns",
+          [
+            {
+              "t": "mcq",
+              "p": "Two half turns in the same direction make",
+              "opts": [
+                "a quarter turn",
+                "a half turn",
+                "a full turn",
+                "three quarter turns"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Four quarter turns in the same direction make",
+              "opts": [
+                "a half turn",
+                "three quarters",
+                "a full turn",
+                "a right angle"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Two quarter turns make a ____ turn.",
+              "a": [
+                "half",
+                "1/2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Names of angles",
+          [
+            {
+              "t": "match",
+              "p": "Match the turn to the name of the angle.",
+              "pairs": [
+                [
+                  "a quarter turn",
+                  "right angle"
+                ],
+                [
+                  "a half turn",
+                  "straight angle"
+                ],
+                [
+                  "less than a quarter turn",
+                  "acute angle"
+                ],
+                [
+                  "more than a quarter and less than a half",
+                  "obtuse angle"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort each by the kind of angle it makes.",
+              "items": [
+                "the corner of a notebook",
+                "the tip of a sharp pencil",
+                "the hands of a clock at 3 o'clock",
+                "the hands of a clock at 1 o'clock",
+                "the hands of a clock at 4 o'clock"
+              ],
+              "cats": [
+                "Acute",
+                "Right",
+                "Obtuse"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A turn between a quarter turn and a half turn makes an ____ angle.",
+              "a": [
+                "obtuse"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the biggest angle?",
+              "opts": [
+                "acute",
+                "right",
+                "obtuse",
+                "they are the same"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Can two acute angles together make another acute angle? Give an example for yes or no.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Measuring turns",
+      "day": 6,
+      "sections": [
+        [
+          "A. Eighths and quarters",
+          [
+            {
+              "t": "fill",
+              "p": "1/4 turn = ____/8 turn.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "3/8 of a turn is",
+              "opts": [
+                "acute",
+                "right",
+                "obtuse",
+                "straight"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "5/8 of a turn is",
+              "opts": [
+                "less than a half turn",
+                "exactly a half turn",
+                "more than a half turn",
+                "a full turn"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "1/8 + 1/8 + 1/8 + 1/8 makes a ____ turn.",
+              "a": [
+                "half",
+                "1/2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. The minute hand",
+          [
+            {
+              "t": "fill",
+              "p": "The minute hand moves 15 minutes. It makes ____ of a full turn.",
+              "a": [
+                "1/4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The minute hand moves 10 minutes. It makes ____ of a full turn.",
+              "a": [
+                "1/6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The minute hand turns 3/4 of a full turn. It has moved ____ minutes.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The minute hand turns 1/12 of a full turn. How many minutes is this?",
+              "opts": [
+                "1",
+                "5",
+                "12",
+                "15"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Draw a circle and show a 1/6 turn and a 1/12 turn. Which is bigger and why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Turn it up",
+      "day": 7,
+      "sections": [
+        [
+          "A. Directions",
+          [
+            {
+              "t": "fill",
+              "p": "Facing East, you make a quarter turn clockwise. You now face ____.",
+              "a": [
+                "South"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Facing North, you make three right angles clockwise. You now face ____.",
+              "a": [
+                "West"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Facing West, you make a half turn anti-clockwise. You now face",
+              "opts": [
+                "North",
+                "East",
+                "South",
+                "West"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Facing South, you make 5 quarter turns clockwise. You now face",
+              "opts": [
+                "South",
+                "West",
+                "North",
+                "East"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Clocks and tools",
+          [
+            {
+              "t": "mcq",
+              "p": "Which turn is exactly half of a quarter turn?",
+              "opts": [
+                "1/2",
+                "1/4",
+                "1/8",
+                "1/12"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A minute hand starts at 12 and turns 1/4 + 1/12 of a full turn. Where does it point?",
+              "opts": [
+                "at 4",
+                "at 5",
+                "at 6",
+                "at 8"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A turn of 1 1/2 means one full turn and one more ____ turn.",
+              "a": [
+                "half",
+                "1/2"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A bee dances at 90 degrees to the right of straight up. What do you think she tells the other bees? Draw it.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do you think lids are made to tighten one way and loosen the other? What would happen if a lid went the same way both ways?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Statue game (page 32)",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "chalk or a mat to mark the start"
+      ],
+      "steps": [
+        "Mark the starting spot.",
+        "Turn around until 'statue' is called.",
+        "Say how much you turned: not yet half, a quarter, a half, a full turn.",
+        "Swap roles.",
+        "Play six rounds."
+      ],
+      "outcome": "A body feeling for quarter, half and full turns."
+    },
+    {
+      "id": "a2",
+      "title": "Straws and a paper fan (pages 33–34)",
+      "day": 3,
+      "mins": 17,
+      "need": [
+        "2 straws and a paper clip",
+        "a rectangular sheet of paper",
+        "ice-cream sticks and glue"
+      ],
+      "steps": [
+        "Join two straws with a paper clip.",
+        "Hold one still and turn the other.",
+        "Show a quarter, half, acute and obtuse turn.",
+        "Fold a paper concertina and stick sticks to make a fan.",
+        "Open the fan to show different angles."
+      ],
+      "outcome": "A straw turner and a paper fan to show angles."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: turns in dance",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "music"
+      ],
+      "steps": [
+        "Make four moves: quarter turn right, clap, half turn left, full turn.",
+        "Say each turn as you dance.",
+        "Do it in time to a song.",
+        "Teach it to a family member.",
+        "Ask: which turn is the easiest to stop at?"
+      ],
+      "outcome": "A short dance that counts turns."
+    },
+    {
+      "id": "a4",
+      "title": "Angle measuring tool: eighths, sixths, twelfths (pages 36–37)",
+      "day": 5,
+      "mins": 17,
+      "need": [
+        "tracing paper or thin paper",
+        "scissors",
+        "straws",
+        "drawing pin or glue",
+        "card"
+      ],
+      "steps": [
+        "Cut a circle and fold it into 8 equal parts.",
+        "Fix a straw at the centre and mark the start.",
+        "Show 1/8, 2/8, 3/8 and so on up to a whole turn.",
+        "Make a circle of sixths and fold one sixth to find a twelfth.",
+        "Stick the parts on card as tools."
+      ],
+      "outcome": "A set of angle tools showing 1/12, 1/8, 1/6 and 1/4 turns."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: the dancing bee",
+      "day": 7,
+      "mins": 5,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a honeycomb standing up with a straight up arrow.",
+        "Draw the Sun on one side.",
+        "Draw the bee's waggle run at an angle from straight up.",
+        "Ask: how does the other bee know where to fly?",
+        "Try a different angle."
+      ],
+      "outcome": "An understanding that a bee passes on an angle by dancing."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Babylonians and the 360-degree circle",
+      "idea": "Astronomers in Babylon, in what is now Iraq, counted in sixties, as we do for minutes and seconds. Many historians think this is why a full turn is divided into 360 degrees today.",
+      "then": "The Babylonians kept careful records of the movements of the Sun, Moon and planets on clay tablets. Greek astronomers later copied their divisions of the circle and passed them on.",
+      "now": "It is widely accepted that we got the 60-based counting of time and angles from Babylon. Why 360 was chosen, rather than another number, is still discussed; some think it is because a year is close to 360 days, and others point to how many ways 360 can be divided.",
+      "status": "accepted",
+      "ask": "360 can be shared equally in many ways. Why is that useful? Can you find three ways to split a full turn?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Aryabhata (born 476 CE), India",
+      "idea": "Aryabhata was an Indian mathematician and astronomer who wrote the Aryabhatiya when he was young. It includes a table that gives the length of a chord of a circle for equal steps of turn, called jya in Sanskrit, which we now call the sine.",
+      "then": "His work was studied in India for centuries and was translated into Arabic. The word jya travelled through Arabic and was written in Latin as sinus, which gave us the word sine.",
+      "now": "Historians agree that Aryabhata's table is an early and important table of sines, and that the word 'sine' comes by this long road from the Sanskrit. He also gave a good value of pi, about 3.1416, and he said the Earth turns on its axis. Exactly where he lived and worked is still discussed.",
+      "status": "accepted",
+      "ask": "People turned angles into numbers so they could predict the sky. What might you want to know about the sky that you could work out with turns?",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "How many quarter turns make a full turn? How many half turns?",
+      "a": "Four quarter turns; two half turns."
+    },
+    {
+      "q": "What kind of angle is a quarter turn? A half turn?",
+      "a": "A quarter turn is a right angle; a half turn is a straight angle."
+    },
+    {
+      "q": "What is the difference between an acute angle and an obtuse angle?",
+      "a": "An acute angle is less than a quarter turn; an obtuse angle is more than a quarter turn and less than a half turn."
+    },
+    {
+      "q": "A minute hand moves from 12 to 4. What part of a full turn is that?",
+      "a": "4/12, which is 1/3 of a turn, since each number on the clock is 1/12 of a turn."
+    },
+    {
+      "q": "You face East and make a half turn. Which way do you face now?",
+      "a": "West."
+    },
+    {
+      "q": "Which way does the minute hand of a clock turn?",
+      "a": "Clockwise. The other way is anti-clockwise."
+    },
+    {
+      "q": "Which is bigger, a 1/8 turn or a 1/6 turn? How do you know?",
+      "a": "1/6, because the circle is cut into fewer pieces, so each piece is bigger."
+    },
+    {
+      "q": "How does a honeybee tell the others where flowers are?",
+      "a": "She dances; the angle of her waggle run from straight up matches the angle between the Sun and the food."
+    }
+  ]
+}

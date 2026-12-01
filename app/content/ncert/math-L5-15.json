@@ -1,0 +1,725 @@
+{
+  "key": "ncert|math|5|15",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 15,
+  "title": "Data Through Pictures",
+  "source": "NCERT Maths Mela, Class 5, Chapter 15 (pages 179–187)",
+  "summary": "Your child collects data, tallies it and records it in a table, and reads pictographs where one icon stands for 3, 5 or more items. They choose a scale of their own, read bar graphs, compare Raman's and Sheela's daily routines, make a bar graph of their own day, and judge true or false statements from a picture by counting. The big ideas: a scale is a choice, a good graph tells a fair story, and we should ask who was counted and who was not.",
+  "goals": [
+    "By the end your child can collect data with tally marks and record it in a table.",
+    "By the end your child can read a pictograph with a scale and find totals and differences.",
+    "By the end your child can make a pictograph, choosing a scale and writing the key.",
+    "By the end your child can read and draw a simple bar graph and compare two sets of data.",
+    "By the end your child can decide if a statement about data is true or false by counting.",
+    "By the end your child can ask who or what is missing from a set of data."
+  ],
+  "words": [
+    [
+      "data",
+      "facts or numbers that we collect"
+    ],
+    [
+      "tally marks",
+      "strokes used to count; four lines and a fifth across make 5"
+    ],
+    [
+      "table",
+      "an arrangement of data in rows and columns"
+    ],
+    [
+      "pictograph",
+      "a graph that uses small pictures (icons) to show data"
+    ],
+    [
+      "icon",
+      "a small picture that stands for a number of things"
+    ],
+    [
+      "scale",
+      "what one icon (or one step on a graph) stands for"
+    ],
+    [
+      "bar graph",
+      "a graph that uses bars whose heights show amounts"
+    ],
+    [
+      "key",
+      "a note that says what a symbol or scale means"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Child TV reporter: collecting data",
+      "goal": "Collect data from friends and read the table on pages 179–180.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count and tally",
+          "mins": 8,
+          "do": "Ask your child to ask four people in the house 'What is your favourite fruit?' and make a mark for each answer. Show tally marks: four straight lines and a fifth line across them make a group of 5, which makes counting quicker. Ask 'Which fruit won? How many more than the next?'"
+        },
+        {
+          "kind": "read",
+          "title": "Samaira and Kabir (page 179)",
+          "mins": 12,
+          "do": "Read page 179 in your own words: Samaira and Kabir, acting as reporters, ask 35 friends 'How many hours a day do you spend watching TV?' and record the answers in a notebook. Ask 'Why would a reporter use a table?' Good answers: easy to read, easy to count. Ask 'What would happen if they only asked 5 friends?'"
+        },
+        {
+          "kind": "do",
+          "title": "Read the table (page 180)",
+          "mins": 15,
+          "do": "Open page 180. The table lists hours of TV (half an hour, 1 hour, 1 and a half hours, 2 hours, more than 2 hours) with a count of children. Answer the four questions on the page by adding the counts in the right rows: how many watch for more than half an hour; for less than two hours; for more than two hours; and decide whether it is true or false that more children watch for two hours than half an hour. Ask 'Which rows did you add? Why those?' If the child is stuck, shade the rows on the table in colour first."
+        },
+        {
+          "kind": "talk",
+          "title": "Eyes and screens",
+          "mins": 10,
+          "do": "Read the speech bubble on page 180: 'Can watching TV for a long time be harmful to the eyes?' Ask your child 'What do you think? How could we find out?' Say that doctors suggest breaks and looking at far things, and that data from many children helps, but one small survey cannot decide it. Ask 'How many hours of screen are good for you? Who decides?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 179–180",
+        "paper and pencil",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Stock-taking: one picture for many items",
+      "goal": "Show big numbers with a scale on pages 180–181.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Joseph Uncle's shop (page 180)",
+          "mins": 12,
+          "do": "Read about Joseph Uncle, who takes stock of toys, board games and sports items before the summer break and wants to show them in a pictograph. Ask 'There are too many items to draw one picture for each. What can he do?' Let your child suggest ideas before reading Dipesh's idea: one icon for every 5 items."
+        },
+        {
+          "kind": "do",
+          "title": "Read his pictograph (page 181)",
+          "mins": 15,
+          "do": "Look at the pictograph on page 181 with the key (one icon = 5 toys, 5 board games, 5 sports items). Count the icons in each row and multiply by 5. Answer: how many toys, how many board games, how many play items in all. Show skip counting by 5 along the icons. Ask 'What if there is half an icon?' (half an icon would show 2 and a half, which is awkward for things we count one by one, so we choose a scale that fits the data)."
+        },
+        {
+          "kind": "do",
+          "title": "Choose your own scale (page 181)",
+          "mins": 12,
+          "do": "The page asks: is there another scale? Let your child pick one (1 icon = 10, or 1 icon = 2) and redraw the same data in the notebook. Ask 'How many icons now? Which is easier to read and why?' Say 'A scale is a choice. There is no one right scale, but some are easier to read than others.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why not draw every item?",
+          "mins": 6,
+          "do": "Ask 'If there were 1000 toys, what scale would you choose?' Listen for bigger scales such as 100 or 50. Ask what the problem would be if the scale were too big (small numbers disappear)."
+        }
+      ],
+      "need": [
+        "Textbook pages 180–181",
+        "paper and pencil",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Counting two-wheelers",
+      "goal": "Read the pictograph on pages 181–182 with a scale of 3, make your own, and do Worksheet 1.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Deepti's pictograph (pages 181–182)",
+          "mins": 12,
+          "do": "Read about Deepti, who counted two-wheelers passing her house for one hour on Monday, Wednesday and Friday, with one icon for 3 two-wheelers. Look at the pictograph on page 182. Answer the five questions: which day had most; total over three days; how many fewer on Wednesday than Monday; how many more on Friday than Wednesday. Skip count by 3 along the row. Ask 'Why did she choose 3?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: count the traffic on our lane",
+          "mins": 20,
+          "do": "Do Activity a1. Count the two-wheelers (or cars, or cycles) passing your home for 15 minutes on three days and make a pictograph.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Another scale (page 182)",
+          "mins": 5,
+          "do": "Do question 5 on page 182: draw Deepti's data with a different scale. Ask 'With a scale of 1 icon = 6, how many icons for 18? For 15?' (3; 2 and a half: not neat, so 3 was a good choice)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: pictographs and tables",
+          "mins": 8,
+          "do": "Start Worksheet 1 (core) and finish it on Day 4 if needed. Remind your child to read the key before anything else.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 181–182",
+        "a watch or phone timer",
+        "paper and pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Recording a day: tables and bar graphs",
+      "goal": "Compare Raman's table with Sheela's bar graph (pages 182–183).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Raman's table (page 182)",
+          "mins": 10,
+          "do": "Look at Raman's table on page 182: each icon stands for 1 hour; the rows are sleeping, school, studying, eating and playing, and other. Count the icons for each row and add them. Ask 'Do all rows add up to 24 hours?' (they should, since a day has 24 hours). If they do not, ask why."
+        },
+        {
+          "kind": "read",
+          "title": "Sheela's bar graph (page 183)",
+          "mins": 12,
+          "do": "Look at Sheela's graph on page 183: the vertical line shows the number of hours, the horizontal line shows the activities, and the height of each bar shows the time. Say 'This is a bar graph.' Ask 'How is Sheela's way different from Raman's?' (bars show the same data without drawing icons; easier for bigger numbers and for comparing). Read the height of each bar at the top."
+        },
+        {
+          "kind": "do",
+          "title": "Compare their days (page 183)",
+          "mins": 15,
+          "do": "Answer the five questions on page 183: whose routine has more sleep; who spends more hours in school; how many more hours Sheela studies; whether they spend the same time on any activity; and whose routine looks more balanced and why. For the last, there is no single right answer: ask for reasons. Ask 'Is a day with more play and less study better or worse? Better for whom?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: finish",
+          "mins": 8,
+          "do": "Finish Worksheet 1 (core). Go through wrong answers by checking the key and counting again.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 182–183",
+        "paper and pencil",
+        "coloured pencils",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Day in my life and index fingers",
+      "goal": "Record your own day (page 184) and make a bar graph with paper strips (pages 184–185).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Day in my life (page 184)",
+          "mins": 15,
+          "do": "Ask your child to record how they spent yesterday in hours: sleeping, school (or lessons), studying, eating, and play. Write the hours in the table on page 184. Check that all the hours add up to 24. If the answer is not 24, find which activity was forgotten. Round to the nearest half hour if needed."
+        },
+        {
+          "kind": "do",
+          "title": "Bar graph of my day (page 184)",
+          "mins": 12,
+          "do": "On the grid on page 184, draw a bar for each activity. Label the vertical line 'number of hours' and the horizontal line 'activities'. Ask 'Which bar is the tallest? The shortest?' Ask 'If we did this on a holiday, how would the graph change?'"
+        },
+        {
+          "kind": "do",
+          "title": "Whose index finger is longer? (pages 184–185)",
+          "mins": 13,
+          "do": "Cut paper strips of the same width. Each person lays a strip along their index finger and tears off the extra, so the strip is the length of the finger. Paste the strips as bars along the base line on page 185. Answer the questions: whose index finger is longest and how many cm; the smallest and whose. Measure the strips with a ruler. Ask 'Is a longer finger a better finger?' (No, just different.)"
+        },
+        {
+          "kind": "talk",
+          "title": "What does my day say?",
+          "mins": 5,
+          "do": "Look at the bar graph of the day. Ask 'If a stranger saw this graph, what would they learn about you? What would they not know?' Say that a graph shows some things and hides others."
+        }
+      ],
+      "need": [
+        "Textbook pages 184–185",
+        "paper strips",
+        "ruler",
+        "glue",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Food wastage, Florence Nightingale and desert ants",
+      "goal": "Read the food wastage graph (pages 185–186), meet Florence Nightingale, and count steps.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Food wastage in the canteen (pages 185–186)",
+          "mins": 15,
+          "do": "Read about Rani's residential school, where the dining hall shows the food wasted and the number of children it could have fed. Look at the bar graph on page 186 (sandwich, paratha, khichdi, puri-sabzi, idli-sambar; Monday to Friday). Answer the six questions: highest wastage, least, total, how many children could be fed if 1 kg feeds 3 children, comparing two days, and predicting next week. Ask 'What can we do with leftover food? How could the school waste less?'"
+        },
+        {
+          "kind": "watch",
+          "title": "Voice: Florence Nightingale",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words and ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: ants count their steps",
+          "mins": 14,
+          "do": "Do Activity a2. Measure your own steps and read about desert ants.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Who is missing from the graph?",
+          "mins": 8,
+          "do": "Ask 'Which children's food is in the graph? Whose food is not?' Ask 'The graph says how much was wasted. Does it say why?' Say that data tells us what happened, not always why, and that a good reporter asks both questions."
+        }
+      ],
+      "need": [
+        "Textbook pages 185–186",
+        "a ruler",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "True or false? Review and check",
+      "goal": "Check statements about a picture on page 187, do Worksheets 2 and 3, and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "True or false (page 187)",
+          "mins": 12,
+          "do": "Look at the picture of the children on page 187 carefully. Read each statement and decide true or false by counting in the picture: all girls wearing glasses; 10 children wearing caps; more boys holding books than girls; more than half the children wearing glasses; the number holding books is greater than the number wearing caps; the number of boys wearing glasses is greater than the number of girls wearing glasses; some children wear glasses and caps; no child has a cap, a book and a backpack. Ask 'How can you be sure?' and 'What can we count to check?' Make a small tally for each."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: bar graphs",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Draw the bars on paper if it helps. Check the totals together.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3. Items on missing voices ask your child to think about who was not asked. Accept any clear idea.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions and teach it back",
+          "mins": 13,
+          "do": "Ask the check questions aloud. Then ask your child to teach you how to make a pictograph from a table of counts: choose a scale, divide each count by the scale, draw that many icons, write the key. Listen for 'choose a scale' and 'divide'."
+        }
+      ],
+      "need": [
+        "Textbook page 187",
+        "Worksheets 2 and 3",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Pictographs and tables",
+      "day": 3,
+      "sections": [
+        [
+          "A. Reading pictographs",
+          [
+            {
+              "t": "fill",
+              "p": "One flower icon stands for 5 flowers. 4 flower icons mean ____ flowers.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One icon stands for 3 two-wheelers. A row of 6 icons shows ____ two-wheelers.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One icon stands for 10 stamps. A row of 8 icons shows ____ stamps.",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One icon stands for 5 items. 35 items need ____ icons.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we use a scale in a pictograph?",
+              "opts": [
+                "to show big numbers with fewer pictures",
+                "to make the numbers smaller",
+                "to change the data",
+                "to avoid counting"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. A table of TV hours",
+          [
+            {
+              "t": "table",
+              "p": "Look at this table of 35 children: half an hour 6, one hour 9, one and a half hours 8, two hours 7, more than two hours 5. Copy it with a total in the last row.",
+              "cols": [
+                "Hours of TV",
+                "Number of children"
+              ],
+              "rows": 6,
+              "prefill": [
+                "Half an hour",
+                "1 hour",
+                "1 and a half hours",
+                "2 hours",
+                "More than 2 hours",
+                "Total"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number of children who watch TV for less than 2 hours is ____.",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number of children who watch TV for more than half an hour is ____.",
+              "a": [
+                "29"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "True or false: more children watch for 1 hour than for 2 hours.",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "____ more children watch for 1 hour than for more than 2 hours.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A shop sold 40 bananas on Monday. With 1 icon = 5 bananas, it needs ____ icons.",
+              "a": [
+                "8"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Bar graphs",
+      "day": 7,
+      "sections": [
+        [
+          "A. A day in hours",
+          [
+            {
+              "t": "fill",
+              "p": "A bar graph shows sleeping 8 hours, school 6, studying 2, eating and playing 4, other 4. The sleeping bar is ____ hours tall.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "All the bars together are ____ hours.",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which activity has the shortest bar?",
+              "opts": [
+                "sleeping",
+                "school",
+                "studying",
+                "other"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The child spends ____ more hours at school than studying.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "School and studying together are ____ hours, the same as sleeping.",
+              "a": [
+                "8"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Food wasted in a week",
+          [
+            {
+              "t": "fill",
+              "p": "Food wasted (kg): Monday 5, Tuesday 3, Wednesday 7, Thursday 4, Friday 6. The total is ____ kg.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The most food was wasted on",
+              "opts": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Friday"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "If 1 kg of food can feed 3 children, 25 kg could feed ____ children.",
+              "a": [
+                "75"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The least waste in one day was ____ kg.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these days had less waste than Monday?",
+              "opts": [
+                "Tuesday",
+                "Wednesday",
+                "Friday",
+                "none of them"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Give two ideas the canteen could use to reduce waste. Use the numbers.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "We can say 'Wednesday had more waste', but can we say 'the food on Wednesday was bad'? Explain.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Scales, fair graphs and who is missing",
+      "day": 7,
+      "sections": [
+        [
+          "A. Scales and totals",
+          [
+            {
+              "t": "fill",
+              "p": "Toys 35, board games 20, sports items 45. With 1 icon = 5, the icons are ____, ____ and ____.",
+              "a": [
+                "7",
+                "4",
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The total number of items is ____.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which scale shows all three counts exactly with whole icons, using the fewest icons?",
+              "opts": [
+                "1 icon = 1",
+                "1 icon = 5",
+                "1 icon = 10"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A pictograph (1 icon = 3 two-wheelers) shows Monday 7 icons, Wednesday 5, Friday 6. The total is ____ two-wheelers.",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There were ____ fewer two-wheelers on Wednesday than on Monday.",
+              "a": [
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think like a reporter",
+          [
+            {
+              "t": "mcq",
+              "p": "True or false: the bars of a bar graph should start at 0 so we can compare them fairly.",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "True or false: if the vertical line of a bar graph starts at 50, a small difference can look large.",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Ask 5 people their favourite fruit and fill the table with tally marks and the count.",
+              "cols": [
+                "Fruit",
+                "Tally",
+                "Count"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "write",
+              "p": "In a survey of 35 friends about TV, who might not have been asked? Why does that matter?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A shop's pictograph says 'sports items: 9 icons'. What does it tell you, and what does it not tell you?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make one true and one false statement about the food-wastage graph in the book (page 186).",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: count the traffic on our lane",
+      "day": 3,
+      "mins": 20,
+      "need": [
+        "a watch or phone timer",
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Choose a place to sit safely where you can see your lane or road, such as a balcony or a gate, with an adult nearby.",
+        "Count the two-wheelers (or cars, or cycles, or cows) that pass in 15 minutes. Use tally marks.",
+        "Do this on three different days at the same time (for example Monday, Wednesday and Friday), as Deepti did.",
+        "Make a table with the days and counts. Choose a scale (for example 1 icon = 2). Draw the pictograph with a key.",
+        "Ask 'Which day was busiest? Why do you think so? Does the count tell us how many people?'"
+      ],
+      "outcome": "A table and a pictograph of the traffic counts, with a key."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: ants count their steps",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "a ruler or tape",
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Measure your child's step. Walk 10 steps in a straight line, mark the distance and measure it. Do it three times and write the results in a table.",
+        "Draw a bar graph of the three distances. Are they the same? Why do the numbers differ a little?",
+        "Tell the story: desert ants (Cataglyphis) in the Sahara wander far to find food, and then walk almost straight home. In 2006 scientists tested whether the ants count their steps: ants given longer legs (stilts) walked too far past the nest, and ants with shortened legs stopped short. So the ants seem to keep a count of their steps, like a built-in pedometer. The ants also use the Sun to know direction.",
+        "Say 'Scientists studied this carefully with several tests, and it is accepted as strong evidence, but it is still being studied how the ant's tiny brain keeps the count.'",
+        "Ask 'How would you check how far home is, without a ruler?'"
+      ],
+      "outcome": "A table and bar graph of your step lengths, and one fact about ants."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820–1910), England",
+      "idea": "She is best known as a nurse in the Crimean War (1854 to 1856). She also kept careful records and used pictures to show them. In 1858 she drew diagrams (now called rose or coxcomb diagrams) that showed that far more soldiers died of disease than of wounds. She was the first woman elected to the Royal Statistical Society, in 1858. She also wrote about health and sanitation in India.",
+      "then": "Government officials had been slow to act on tables of numbers. Her pictures helped to persuade people that cleaner hospitals and barracks would save lives.",
+      "now": "She is remembered as a pioneer of using data and pictures to argue for change. Historians still discuss how much each of her charts changed things, but her records and campaigning were important.",
+      "status": "accepted",
+      "ask": "Why might a picture persuade a busy official better than a long table? What numbers do you think were never counted?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What does a pictograph's key tell us?",
+      "a": "What one icon stands for, such as 1 icon = 5 toys."
+    },
+    {
+      "q": "One icon stands for 5 toys and a row has 7 icons. How many toys?",
+      "a": "7 × 5 = 35 toys."
+    },
+    {
+      "q": "Why do we choose a scale for a pictograph?",
+      "a": "So we can show large numbers with fewer pictures."
+    },
+    {
+      "q": "What is a bar graph? What does the height of each bar show?",
+      "a": "A graph with bars along a base line; the height shows how many or how much."
+    },
+    {
+      "q": "Raman's table showed his day with icons. How would you check it is a full day?",
+      "a": "The hours must add up to 24."
+    },
+    {
+      "q": "In a table of 35 children, 6 watch half an hour and 9 watch an hour. How many watch more than an hour?",
+      "a": "35 − 6 − 9 = 20 children (more than one hour includes one and a half, two, and more than two hours)."
+    },
+    {
+      "q": "Why is it useful to ask who is missing from a survey?",
+      "a": "The results may not describe everyone: some people may not have been asked."
+    }
+  ]
+}
