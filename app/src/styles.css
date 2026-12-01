@@ -6068,6 +6068,9 @@ header.top #backTop {
 .lifelink p {
   margin: 4px 0 0;
 }
+.lifeexplain h3 {
+  margin: 14px 0 4px;
+}
 .lifeskill {
   padding: 8px 12px;
   border-radius: 12px;
