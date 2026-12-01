@@ -1,0 +1,624 @@
+{
+ "ncert|sci|3|1": {
+  "videos": [
+   {
+    "id": "ucHv9lAbwZw",
+    "title": "Family and Friends, Part 1",
+    "channel": "Mint Talk India",
+    "mins": 11,
+    "why": "Full explanation of the chapter in English."
+   },
+   {
+    "id": "NWc9oYOW7jE",
+    "title": "Family and Friends, Part 1 (Unit 1)",
+    "channel": "Kaliyaan TV",
+    "mins": 15,
+    "why": "Full chapter explanation for Class 3."
+   },
+   {
+    "id": "2yxSirq_a84",
+    "title": "Families Can Be Different",
+    "channel": "Aasoka",
+    "mins": 3,
+    "why": "Short, gentle look at different families."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|3|2": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|3|3": {
+  "videos": [
+   {
+    "id": "fm_IwR7kz20",
+    "title": "Our Festivals",
+    "channel": "Rachna Sagar",
+    "mins": 10,
+    "why": "Explores festivals in a child-friendly way."
+   },
+   {
+    "id": "9NZWqlIwYT0",
+    "title": "Celebrating Festivals (Animation)",
+    "channel": "Genius Mind India",
+    "mins": 3,
+    "why": "Short animated explanation."
+   },
+   {
+    "id": "ZIwqYQuF1e0",
+    "title": "Celebrating Festivals",
+    "channel": "EduRev",
+    "mins": 3,
+    "why": "Quick chapter explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|3|4": {
+  "videos": [
+   {
+    "id": "AI3DS8fT0sE",
+    "title": "Getting to Know Plants (Easy Explanation)",
+    "channel": "Little Learners with Vaibhavi",
+    "mins": 4,
+    "why": "Easy explanation of plant types and parts."
+   },
+   {
+    "id": "sPKHE8UQmJg",
+    "title": "Herbs, Grasses, Climbers & Creepers",
+    "channel": "NCERT-SCERT HUB",
+    "mins": 6,
+    "why": "Explains the types of plants."
+   }
+  ],
+  "links": [
+   {
+    "title": "Living Things worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/living-things",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on living things, linked to plants and animals."
+   }
+  ]
+ },
+ "ncert|sci|3|5": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Ecosystems worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/ecosystems",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on how plants and animals depend on each other."
+   }
+  ]
+ },
+ "ncert|sci|3|6": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Environment worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/environment",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on caring for the environment and nature."
+   }
+  ]
+ },
+ "ncert|sci|3|7": {
+  "videos": [
+   {
+    "id": "sKMO4a93sSQ",
+    "title": "Every Drop Counts",
+    "channel": "iPrep Junior",
+    "mins": 5,
+    "why": "Kid-friendly talk on saving water."
+   },
+   {
+    "id": "aljnp3gzAiU",
+    "title": "Water: A Precious Gift, Explained Like a Movie",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Story-style chapter explanation."
+   },
+   {
+    "id": "oeQ8fRWu68k",
+    "title": "Water – A Precious Gift: Lesson Explanation",
+    "channel": "EduRev",
+    "mins": 5,
+    "why": "Lesson walk-through for Class 3."
+   }
+  ],
+  "links": [
+   {
+    "title": "Environment worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/environment",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on the environment and caring for water and nature."
+   }
+  ]
+ },
+ "ncert|sci|3|8": {
+  "videos": [
+   {
+    "id": "5xl06r5HWRg",
+    "title": "Foods We Eat (Part 1/2)",
+    "channel": "TicTacLearn English",
+    "mins": 6,
+    "why": "Explains the foods we eat, in English."
+   },
+   {
+    "id": "pmgkj01uUTw",
+    "title": "Food Groups for Kids",
+    "channel": "Learn Bright",
+    "mins": 7,
+    "why": "Explains the five food groups."
+   },
+   {
+    "id": "ZHWZ3BLMKQA",
+    "title": "Healthy Food",
+    "channel": "Periwinkle",
+    "mins": 8,
+    "why": "Kids' science on healthy food."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|3|9": {
+  "videos": [
+   {
+    "id": "k4NshS_2qNE",
+    "title": "Staying Healthy and Happy",
+    "channel": "NCERT Primary Pathshala",
+    "mins": 4,
+    "why": "Short NCERT chapter explanation."
+   },
+   {
+    "id": "3-2z8Lbdddg",
+    "title": "Staying Healthy and Happy (Animation)",
+    "channel": "Genius Mind India",
+    "mins": 3,
+    "why": "Short animated explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|3|10": {
+  "videos": [
+   {
+    "id": "vAnvSnwe238",
+    "title": "The World of Things",
+    "channel": "EduRev",
+    "mins": 3,
+    "why": "Short chapter explanation."
+   },
+   {
+    "id": "ThsJVFMiQJ8",
+    "title": "This World of Things (Worksheet Explanation)",
+    "channel": "Let's Learn Primary Basics",
+    "mins": 15,
+    "why": "Walks through the chapter questions."
+   },
+   {
+    "id": "XE843cv-Dew",
+    "title": "This World of Things (Quick Revision)",
+    "channel": "NCERT QuickPrep",
+    "mins": 7,
+    "why": "Quick chapter revision."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|3|11": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|3|12": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Environment worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/environment",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on keeping the surroundings clean and caring for nature."
+   }
+  ]
+ },
+ "ncert|sci|4|1": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|4|2": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|4|3": {
+  "videos": [
+   {
+    "id": "FJXteTe0lZM",
+    "title": "Nature Trail (Animated)",
+    "channel": "Moyna's Learning",
+    "mins": 11,
+    "why": "Animated explanation for children."
+   },
+   {
+    "id": "t6luwLHNRYo",
+    "title": "Nature Trail: Complete Chapter",
+    "channel": "Physics Wallah",
+    "mins": 17,
+    "why": "Full chapter explanation."
+   },
+   {
+    "id": "vd9TX-nLv9I",
+    "title": "Nature Trail",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Short chapter explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|4|4": {
+  "videos": [
+   {
+    "id": "OsapW7bwo7c",
+    "title": "Growing Up with Nature",
+    "channel": "Genius Mind India",
+    "mins": 6,
+    "why": "Short animated explanation."
+   },
+   {
+    "id": "a0-kGjBCK_o",
+    "title": "Growing Up with Nature",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter explanation."
+   },
+   {
+    "id": "4iYflAakCIs",
+    "title": "Growing up with Nature, Part 1",
+    "channel": "Little Lantern World",
+    "mins": 3,
+    "why": "Village life and nature for children."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|4|5": {
+  "videos": [
+   {
+    "id": "pmgkj01uUTw",
+    "title": "Food Groups for Kids",
+    "channel": "Learn Bright",
+    "mins": 7,
+    "why": "Explains the five food groups."
+   },
+   {
+    "id": "ZHWZ3BLMKQA",
+    "title": "Healthy Food",
+    "channel": "Periwinkle",
+    "mins": 8,
+    "why": "Kids' science on healthy food."
+   },
+   {
+    "id": "YqaUzWiYCec",
+    "title": "How Does Food Keep Me Healthy?",
+    "channel": "Miacademy",
+    "mins": 7,
+    "why": "Explains nutrition for kids."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|4|6": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|4|7": {
+  "videos": [
+   {
+    "id": "Yur7CB3kbgg",
+    "title": "How Things Work",
+    "channel": "Genius Mind India",
+    "mins": 5,
+    "why": "Short animated explanation."
+   },
+   {
+    "id": "51eEg4Ke3Xw",
+    "title": "How Things Work for Kids",
+    "channel": "Little Lantern World",
+    "mins": 3,
+    "why": "Spinning, floating and sinking, with examples."
+   },
+   {
+    "id": "GmnamchkTwU",
+    "title": "How Things Work Explained",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter explanation."
+   }
+  ],
+  "links": [
+   {
+    "title": "Forces Motion worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/forces-motion",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on pushes, pulls and how things move."
+   }
+  ]
+ },
+ "ncert|sci|4|8": {
+  "videos": [
+   {
+    "id": "r-Y6dI-u-WE",
+    "title": "How Things Are Made (Recycled Paper)",
+    "channel": "NCERT Primary Pathshala",
+    "mins": 6,
+    "why": "NCERT channel explanation of the chapter."
+   },
+   {
+    "id": "erf9uATKXR8",
+    "title": "How Things Are Made: Complete Chapter",
+    "channel": "PW Class 4 & 5",
+    "mins": 10,
+    "why": "Complete chapter overview."
+   },
+   {
+    "id": "RUTRK9Eo8CA",
+    "title": "How Things Are Made?",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|4|9": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|4|10": {
+  "videos": [
+   {
+    "id": "RnVSHjHjk98",
+    "title": "Our Sky Explained",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter explanation."
+   },
+   {
+    "id": "w7KR0tTLPY4",
+    "title": "Our Sky",
+    "channel": "Genius Mind India",
+    "mins": 6,
+    "why": "Short animated explanation."
+   },
+   {
+    "id": "PeNuj2GH8xg",
+    "title": "All About Stars for Kids",
+    "channel": "Free School",
+    "mins": 5,
+    "why": "Kid-friendly look at stars and space."
+   }
+  ],
+  "links": [
+   {
+    "title": "Earth Science worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/earth-science",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on the Earth, the sun and space."
+   }
+  ]
+ },
+ "ncert|sci|5|1": {
+  "videos": [
+   {
+    "id": "3xcREkwh8bg",
+    "title": "Water – The Essence of Life (Part 1)",
+    "channel": "Moyna's Learning",
+    "mins": 4,
+    "why": "Animated explanation for children."
+   },
+   {
+    "id": "_RMndMc37mM",
+    "title": "Water – The Essence of Life (Part 2)",
+    "channel": "Moyna's Learning",
+    "mins": 4,
+    "why": "Second part of the animated explanation."
+   },
+   {
+    "id": "S1yixx3OFbQ",
+    "title": "Water: The Essence of Life",
+    "channel": "Little Lantern World",
+    "mins": 4,
+    "why": "Short educational video."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|2": {
+  "videos": [
+   {
+    "id": "bTogMbV06Ss",
+    "title": "All About Rivers",
+    "channel": "Explore Planet English",
+    "mins": 5,
+    "why": "Kid-friendly geography of rivers."
+   },
+   {
+    "id": "y8ZefORto7k",
+    "title": "Rivers: Life of a River",
+    "channel": "Science Trek",
+    "mins": 4,
+    "why": "Explains a river's journey."
+   },
+   {
+    "id": "Yye2_nUWmII",
+    "title": "Journey of a River",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|3": {
+  "videos": [
+   {
+    "id": "KFQ3xOYnzpM",
+    "title": "The Mystery of Food",
+    "channel": "EduRev",
+    "mins": 4,
+    "why": "Quick chapter summary."
+   },
+   {
+    "id": "Sp_0nJ1ePPo",
+    "title": "Class 5 EVS Chapter 3: The Mystery of Food",
+    "channel": "Genius Mind India",
+    "mins": 11,
+    "why": "Animated explanation of the chapter."
+   },
+   {
+    "id": "Ks6xOj_jg9A",
+    "title": "The Mystery of Food Revealed",
+    "channel": "Little Lantern World",
+    "mins": 3,
+    "why": "Story-style explanation of food and teeth."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|4": {
+  "videos": [
+   {
+    "id": "CbZx2jyzTg0",
+    "title": "Our School – A Happy Place: Be a Buddy, Not a Bully",
+    "channel": "NCERT OFFICIAL",
+    "mins": 9,
+    "why": "Official NCERT chapter reading on kindness at school."
+   },
+   {
+    "id": "rpUR55YM4hg",
+    "title": "Our School – A Happy Place",
+    "channel": "Xylem CBSE Class 5",
+    "mins": 4,
+    "why": "Short overview of the chapter."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|5": {
+  "videos": [
+   {
+    "id": "mTd613qp4vY",
+    "title": "Our Vibrant Country (Animated Lesson)",
+    "channel": "NCERT Primary Pathshala",
+    "mins": 8,
+    "why": "NCERT channel animated lesson."
+   },
+   {
+    "id": "tQgou47OMQc",
+    "title": "Our Vibrant Country – Special Days",
+    "channel": "Xylem CBSE Class 5",
+    "mins": 5,
+    "why": "Covers national days and celebrations."
+   },
+   {
+    "id": "tJE2-5CmGKI",
+    "title": "Our Vibrant Country – The Constitution of India",
+    "channel": "Xylem CBSE Class 5",
+    "mins": 3,
+    "why": "Short explanation of the Constitution."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|6": {
+  "videos": [
+   {
+    "id": "KuPTo4R-Lb4",
+    "title": "Some Unique Places",
+    "channel": "EduRev",
+    "mins": 6,
+    "why": "Quick chapter explanation."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|7": {
+  "videos": [
+   {
+    "id": "SgxQclvpE1E",
+    "title": "Energy—How Things Work: The Journey of Time Machine",
+    "channel": "NCERT OFFICIAL",
+    "mins": 7,
+    "why": "Official NCERT reading of the chapter."
+   },
+   {
+    "id": "qXcZ5gYBDTM",
+    "title": "Energy – How Things Work: Sources of Energy",
+    "channel": "Xylem CBSE Class 5",
+    "mins": 4,
+    "why": "Explains sources of energy."
+   },
+   {
+    "id": "5T-XXBvUgGc",
+    "title": "Energy—How Things Work",
+    "channel": "NCERT QuickPrep",
+    "mins": 6,
+    "why": "Quick chapter revision."
+   }
+  ],
+  "links": []
+ },
+ "ncert|sci|5|8": {
+  "videos": [],
+  "links": []
+ },
+ "ncert|sci|5|9": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Weather Climate worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/weather-climate",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on weather, seasons and climate."
+   }
+  ]
+ },
+ "ncert|sci|5|10": {
+  "videos": [
+   {
+    "id": "iqlplRrIa3c",
+    "title": "Earth—Our Shared Home",
+    "channel": "NCERT QuickPrep",
+    "mins": 6,
+    "why": "Quick chapter revision."
+   }
+  ],
+  "links": [
+   {
+    "title": "Environment worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/science-worksheets/third-grade-3/environment",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3 level",
+    "what": "Practice on caring for the environment and our shared planet."
+   }
+  ]
+ }
+}
