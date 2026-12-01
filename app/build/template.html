@@ -8935,7 +8935,15 @@ function plannedAt(s, l) {
         }
       }),
     );
-    return orderUnits(s, fxExpand(base), [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
+    // a class's own units first; the earlier-class units of its topics follow, so the plan starts at the class they chose
+    const all = fxExpand(base),
+      early = (u) => u.board === "unit" && u.level < l;
+    return orderUnits(
+      s,
+      [...all.filter((u) => !early(u)), ...all.filter(early)],
+      [...c.ex, ...c.gen],
+      m === "plus" ? 1 : 2,
+    );
   }
   const c = collateAt(s, l),
     m = modeOf();
@@ -15041,6 +15049,7 @@ const fxSt = () => {
   return S.fx;
 };
 let FXCUR = 0,
+  FXFROM = "", // the unit the family came from when they opened an earlier class's unit
   FXU = null,
   FXPU = {},
   FXCARDS = [],
@@ -16051,7 +16060,7 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn) {
+async function fxOpen(id, straightIn, from) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
@@ -16063,6 +16072,7 @@ async function fxOpen(id, straightIn) {
     return toast("Couldn't open this unit just now. Check your connection and try again.");
   }
   FXU = u;
+  FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
   FXSI = -1;
@@ -16210,7 +16220,7 @@ function fxDraw(open, cards) {
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
@@ -16644,6 +16654,23 @@ function fxNote(q, ok, key) {
       : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
+// under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
+function fxBuildsOn(u) {
+  if (FXFROM && DATA.units?.[FXFROM])
+    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+  const id = fxEarlier(u),
+    e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
+  return e
+    ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="builds" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
+    : "";
+}
+// the same unit in an earlier class: what this one builds on
+function fxEarlier(u) {
+  const line = u.id.replace(/\.L\d+$/, "");
+  return Object.keys(DATA.units || {})
+    .filter((id) => id.replace(/\.L\d+$/, "") === line && DATA.units[id] && +id.split(".L")[1] < +u.id.split(".L")[1])
+    .sort((a, b) => +b.split(".L")[1] - +a.split(".L")[1])[0];
+}
 function fxClick(e) {
   const b = e.target.closest("[data-fx]");
   if (!b) return;
@@ -16653,6 +16680,9 @@ function fxClick(e) {
     F = fxSt(),
     d = document.getElementById("fxDlg");
   if (a === "close") return fxClose();
+  // "builds on" opens the earlier class's unit; its Back button returns here
+  if (a === "builds") return fxOpen(b.dataset.u, false, u.id);
+  if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
     const D = (F.done[u.id] = F.done[u.id] || {});
     if (D["unit:man"]) delete D["unit:man"];

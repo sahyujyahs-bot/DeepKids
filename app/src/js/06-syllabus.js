@@ -82,7 +82,15 @@ function plannedAt(s, l) {
         }
       }),
     );
-    return orderUnits(s, fxExpand(base), [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
+    // a class's own units first; the earlier-class units of its topics follow, so the plan starts at the class they chose
+    const all = fxExpand(base),
+      early = (u) => u.board === "unit" && u.level < l;
+    return orderUnits(
+      s,
+      [...all.filter((u) => !early(u)), ...all.filter(early)],
+      [...c.ex, ...c.gen],
+      m === "plus" ? 1 : 2,
+    );
   }
   const c = collateAt(s, l),
     m = modeOf();
