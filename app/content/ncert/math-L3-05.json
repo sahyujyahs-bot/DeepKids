@@ -112,7 +112,7 @@
      "kind": "act",
      "title": "Make an envelope (page 46)",
      "mins": 14,
-     "do": "Do Activity a2. Use a square sheet of paper (cut a rectangle from a notebook page into a square by folding one corner over to the opposite edge and cutting the extra strip). Fold it as the pictures on page 46 show: fold in the corners to the middle, then the bottom up, and the top down. Make a card for a grandparent and put it in the envelope. Ask 'Which shapes do you see in the folded envelope?'",
+     "do": "Do Activity a2. Use a square sheet of paper (cut a rectangle from a notebook page into a square by folding one corner over to the opposite edge and cutting the extra strip). Fold it as the four pictures on page 46 show, one fold at a time, pressing each crease flat. Ask your child to say what shape they see after each fold. Make a card for a grandparent and put it in the envelope. Ask 'Which shapes do you see in the folded envelope?'",
      "ref": "a2"
     },
     {
@@ -775,8 +775,8 @@
    ],
    "steps": [
     "Make a square from a sheet of paper by folding one corner to the opposite edge and cutting the extra.",
-    "Fold the left and right corners to the middle.",
-    "Fold the bottom corner up to the middle, then the top one down.",
+    "Follow the four pictures on page 46, one fold at a time.",
+    "Press each crease flat with a finger.",
     "Tuck or tape the flaps.",
     "Write a message and give it to a grandparent."
    ],
@@ -841,9 +841,9 @@
   {
    "id": "v1",
    "who": "Gift Siromoney (1932-1988), Rani Siromoney and Kamala Krithivasan, Chennai, India",
-   "idea": "The kolam is a design drawn each morning on the ground by women across south India, with rice flour, around a grid of dots (pulli). In the 1970s, a group of mathematicians in Chennai, led by Gift Siromoney at Madras Christian College with Rani Siromoney and Kamala Krithivasan, studied kolams as mathematics. They showed that the patterns can be described by rules, like a language of pictures, and that a computer could follow the same rules to draw them.",
+   "idea": "The kolam is a design drawn each morning on the ground by women across south India, with rice flour, around a grid of dots (pulli). In the 1970s, mathematicians in Chennai, led by Gift Siromoney of Madras Christian College and working with Rani Siromoney and Kamala Krithivasan, studied kolams as mathematics. They showed that the patterns can be described by rules, like a language of pictures, and that a computer could follow the same rules to draw them.",
    "then": "The women who made kolams had been doing this by memory and by hand for generations. The mathematicians learned from them. The work became a part of a branch of computer science about pictures and patterns.",
-   "now": "Kolam ideas are used to study patterns and are taught in schools in many places. How kolams began, and how old the tradition is, is not settled.",
+   "now": "Kolams have since been studied by many mathematicians and computer scientists as a way to think about patterns. How kolams began, and how old the tradition is, is not settled.",
    "status": "accepted",
    "ask": "The women knew the rules without writing them down. The mathematicians wrote them down. Who knew more? What is the difference between making a pattern and describing it?",
    "day": 1

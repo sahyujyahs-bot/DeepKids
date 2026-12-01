@@ -153,7 +153,7 @@
           "kind": "talk",
           "title": "Many halves, one idea",
           "mins": 6,
-          "do": "Ask: 'How many different folds did you find? Is there a last one?' Say 'For a square, any straight fold that goes through the middle point gives two equal halves, so there are endlessly many. They are all halves because they are equal in size, even when they do not look alike.'"
+          "do": "Ask: 'How many different folds did you find? Is there a last one?' Say 'Any straight cut that goes through the middle point of a square gives two equal halves, so there are endlessly many ways. Only some of them fold flat so one half lands on the other. They are all halves because they are equal in size, even when they do not look alike.'"
         }
       ],
       "need": [
@@ -263,7 +263,7 @@
         },
         {
           "kind": "act",
-          "title": "Quarter of a day",
+          "title": "Four equal quarters",
           "mins": 12,
           "do": "Do Activity a4. Cut an idli, dosa, chapati or a sheet of paper into 4 equal quarters by folding in half twice. Then make 4 different-looking quarters from a square (4 squares, or 4 strips, or 4 triangles from the two diagonals). Ask 'Do all quarters have to look the same?' Say 'They must have the same size. The shape may change.' Count the quarters you ate.",
           "ref": "a4"
@@ -674,13 +674,12 @@
       "steps": [
         "Fold a rectangle so the long edges meet. Open it, draw the fold line and check the halves by stacking.",
         "Fold it so the short edges meet. Draw the fold line.",
-        "Try folding corner to corner (diagonal) and check whether the two triangles match.",
-        "Try other folds that pass through the middle point of the sheet. Draw each fold on a new copy.",
-        "Do the same with a square. Count how many different folds you found."
+        "Try folding corner to corner (diagonal) on the rectangle. Do the halves lie exactly on top of each other? (They do not. Cut along the diagonal and turn one triangle round: now it fits, so the halves are equal in size but not matching by folding.)",
+        "Do the same with a square. Count the folds where the two halves match exactly. Draw each fold on a new copy."
       ],
       "predict": "Ask: 'How many ways do you think there are for a rectangle? For a square?' Write the guess.",
-      "observe": "The straight folds through the middle point all make two halves. For a rectangle: long-edges fold, short-edges fold and both diagonals. Folds that do not pass through the middle make unequal parts.",
-      "why": "Every straight line through the middle point of a rectangle or a square cuts it into two equal halves, so there are endlessly many. Halves are about equal size, not shape. A fold off-centre makes parts of different size. Some folds also give shapes that look different, such as two triangles or two rectangles.",
+      "observe": "The straight folds through the middle point all make two halves. A rectangle folds into matching halves in 2 ways (the two middle lines). A square folds into matching halves in 4 ways (two middle lines and two diagonals). Any straight cut through the middle point of a rectangle or square makes two equal pieces, though they may need to be turned round to fit. A cut that misses the middle makes unequal parts.",
+      "why": "Every straight cut through the middle point of a rectangle or a square gives two pieces of equal size, so there are endlessly many ways to make a half. Only a few of them are folds where one half lands exactly on the other (these are lines of symmetry, which come in Chapter 14). Halves are equal in size, not always in look. A cut off the middle makes parts of different size.",
       "safety": "",
       "time": "20 minutes"
     }
@@ -809,7 +808,7 @@
     },
     {
       "q": "Can two halves look different?",
-      "a": "Yes, if they are the same size, such as two triangles from a diagonal fold of a rectangle or two rectangles."
+      "a": "Yes, if they are the same size, such as two triangles from cutting a rectangle along its diagonal, or two rectangles."
     },
     {
       "q": "Amit and Bala shared by time and parts. Why might that still not be fair?",

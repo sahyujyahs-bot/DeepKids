@@ -1,0 +1,864 @@
+{
+ "key": "ncert|math|3|6",
+ "board": "ncert",
+ "subj": "math",
+ "level": 3,
+ "n": 6,
+ "title": "House of Hundreds - I",
+ "source": "NCERT Maths Mela, Class 3, Chapter 6 (pages 64-81)",
+ "summary": "Your child counts beyond 200 at a mela, in tens and hundreds, and sees 299 become 300. They read and write 3-digit numbers as hundreds, tens and ones with sticks, play money and boxes, place them on number lines, find house numbers in a building of hundreds, add or take away 1, 10 and 20, and compare numbers with > and <. The big ideas: where a digit stands tells what it is worth, ten tens make a hundred, and number names are a human choice.",
+ "goals": [
+  "By the end your child can count past 200 in tens and ones and say what comes after 299.",
+  "By the end your child can say the hundreds, tens and ones of any number up to 999.",
+  "By the end your child can place 3-digit numbers on a number line.",
+  "By the end your child can add or take away 1, 10 and 20 to a 3-digit number.",
+  "By the end your child can compare two 3-digit numbers and use the signs > and <.",
+  "By the end your child can make and order numbers from given digits."
+ ],
+ "words": [
+  [
+   "hundred",
+   "ten tens; one more than 99"
+  ],
+  [
+   "hundreds, tens, ones",
+   "the three places in a 3-digit number; each place is worth ten times the one to its right"
+  ],
+  [
+   "place value",
+   "what a digit is worth because of where it stands"
+  ],
+  [
+   "number line",
+   "a line with numbers in order where we mark and jump"
+  ],
+  [
+   "more than (>)",
+   "bigger; the open end of the sign faces the bigger number"
+  ],
+  [
+   "less than (<)",
+   "smaller; the point of the sign faces the smaller number"
+  ],
+  [
+   "digit",
+   "one of the ten symbols 0 to 9"
+  ],
+  [
+   "greatest",
+   "the biggest in a group"
+  ],
+  [
+   "smallest",
+   "the least in a group"
+  ],
+  [
+   "estimate",
+   "a good guess of how many, made before counting"
+  ]
+ ],
+ "day_mins": 40,
+ "days": [
+  {
+   "n": 1,
+   "title": "At the mela: counting past 200 (pages 64-65)",
+   "goal": "Count torans, bangles and toffees in tens and hundreds, and see 299 turn into 300.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The bangle stall",
+     "mins": 8,
+     "do": "Ask your child 'Imagine a bangle seller at a temple fair with a heap of bangles. How could she count them without losing count?' Listen. Good ideas: put them in sets of ten, tie them in bundles, count a set at a time. Say 'Today we count very big heaps the way the seller does, by tens and hundreds.'"
+    },
+    {
+     "kind": "read",
+     "title": "Torans, bangles and toffees (pages 64-65)",
+     "mins": 12,
+     "do": "Open page 64. Read how three children go to the mela and see torans, the leaf strings that hang on doors. Ask 'Can you guess how many torans?' Write the guess. Read: 2 hundreds, then 10, 20, 30, 40, 50 more: 250. Then the bangles: 200 and 80 more is 280; read the counting 'ten, twenty, ... 200, 210 ... 270, 271, 272 ... 279, 280'. Then the toffees: 298, then 299, then 300. Ask 'What happens after 299?' (300, one more hundred.) Ask the questions at the end of page 65: how many more torans to make 300? (50.) How many bangles less than 300? (20.) Which is more, bangles or torans? (Bangles.)"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the mela stall with play money",
+     "mins": 14,
+     "do": "Do Activity a1. Play shopkeeper with play money: ₹100 notes (hundreds), ₹10 notes (tens) and ₹1 coins (ones). Your child 'buys' things at a price like ₹250 by giving two ₹100 notes and five ₹10 notes. Do prices 235, 280, 298. Say 'Notice that the shopkeeper counts the hundreds first, then the tens, then the ones.' Ask 'How many notes do you give for 298?' (2 hundreds, 9 tens, 8 ones = 19 notes and coins.)",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "What comes after 299?",
+     "mins": 6,
+     "do": "Ask 'We counted 298, 299, and then we said 300. Why do the tens and ones both become zero?' Good answer: 9 ones and one more makes a ten; 9 tens and one more ten makes a hundred; so 2 hundreds and one more hundred makes 3 hundreds. Say 'This is like a trip meter: 299 turns over to 300.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 64-65",
+    "play money: paper ₹100 and ₹10 notes and ₹1 coins (cut from paper)",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Cut out paper ₹100 notes (10), ₹10 notes (30) and ₹1 coins (20)",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Count a crowd, and the number path (pages 66-67)",
+   "goal": "Fill number paths, count a crowd in two ways, and write numbers as 'hundreds and more'.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Number paths (page 66)",
+     "mins": 10,
+     "do": "Open page 66. Questions 1 to 4 have tiled paths and gaps to fill: 211, 212, then gaps up to 216; 294, 295 ...; 302 to 310; 227, 230, 234; 382, 387, 390. Your child fills each in. Ask 'How did you know what comes next?' (One more each time.) Where the numbers jump (227, 230), ask 'What jump is this?' (+3, +4: count on.)"
+    },
+    {
+     "kind": "exp",
+     "title": "Count a crowd of beans",
+     "mins": 16,
+     "do": "Do Experiment e1 (this is question 5 on page 66, the ants with food). Guess how many beans in a heap on a plate (more than 100). Count them in ones. Then count them again with someone else, in tens. Compare the two counts. Read the teacher's note: when people get different answers, groups of ten make counting more reliable.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Matchsticks, number and number sentence (page 67)",
+     "mins": 10,
+     "do": "Do question 6 on page 67: fill in the table. For example 235 is '200 and 35 more' (200 + 35); '15 less than 250' is 250 − 15; '300 and 16 more' is 316. Your child writes the number for each, and the number sentence, using sticks or play money if needed. Ask 'How are 235 and 250 − 15 the same?' (Both are 235.)"
+    },
+    {
+     "kind": "do",
+     "title": "Number line for 235 (page 67)",
+     "mins": 4,
+     "do": "Do question 7: place 235, 316, 59 and 109 on the number line 0 to 350. Read the model: 235 lies between 200 and 250. Ask your child to say between which two hundreds, and which tens, each number lies."
+    }
+   ],
+   "need": [
+    "Textbook pages 66-67",
+    "a heap of 100 to 150 beans on a plate",
+    "bowls for groups of ten",
+    "play money",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The number slider and the magical count (pages 68-70)",
+   "goal": "Make a number slider, play the flag game, and find where every number name leads.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Write the numbers (page 68)",
+     "mins": 8,
+     "do": "Do question 8 on page 68: look at the pictures of matchstick bundles and loose sticks and write the number each shows. Say each number aloud: 'two hundred and fifty-three'. Ask 'Which picture was easiest to read?'"
+    },
+    {
+     "kind": "act",
+     "title": "Make a number slider (page 68)",
+     "mins": 14,
+     "do": "Do Activity a2. Cut three paper strips, write 0 to 9 on each in order, and thread them through slits in a card so one digit of each shows. Show 285. Ask 'Increase the number by one.' (286.) Then do questions a to e on page 68: 285 up by 1, 147 up by 10, 367 down by 2, 289 down by 10, 290 up by 20. Ask 'Which strip did you move when you added 10? Why?' (The tens strip.)",
+     "ref": "a2"
+    },
+    {
+     "kind": "game",
+     "title": "Flag game (page 69)",
+     "mins": 8,
+     "do": "Play the guessing game on page 69. Think of a number between 200 and 210. Your child guesses; you say 'more' or 'less' and move a flag on a number line drawn from 200 to 210. See how few guesses they need. Swap. Make it between 200 and 300 and ask 'What is a good first guess?' (250: it cuts the range in half.)"
+    },
+    {
+     "kind": "think",
+     "title": "Magical count (page 70)",
+     "mins": 10,
+     "do": "Do 'Magical count' on page 70. Take 235, written as 'two hundred and thirty-five': 23 letters. Write 23 as 'twenty-three': 11 letters. Eleven has 6 letters. Six has 3. Three has 5. Five has 4. Four has 4. Ask 'What happened at the end?' (It stays at four.) Try 187 (24, 10, 3, 5, 4), then 204 (17, 9, 4). Say 'We checked every number from 1 to 999 in English and all end in four.' Ask 'Would it be the same in Hindi, Tamil or another language?' (We do not know: try it. Names are a human choice.)"
+    }
+   ],
+   "need": [
+    "Textbook pages 68-70",
+    "3 paper strips for the slider, scissors (adult use) and a card",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "On the number line, and in the sweet shop (pages 71-72)",
+   "goal": "Place 3-digit numbers on number lines and read trays of hundreds.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Locate on number lines (page 71)",
+     "mins": 14,
+     "do": "Open page 71. Question 1: locate 216, 243 and 257 on the line 200 to 260. Question 2: locate 329, 332, 337, 375 and 387. Questions 3 and 4: how far is 387 from 400? (13.) Which is more, 393 or 400? Show by jumping from 393 to 400. Ask before each: 'Which tens is it near? Is it closer to the left or the right?'"
+    },
+    {
+     "kind": "do",
+     "title": "Farooq Chacha's sweet shop (page 72)",
+     "mins": 14,
+     "do": "Do question 5 on page 72: the trays are full of sweets, 100 in each tray. Your child reads how many Mysore pak in one tray, the total, laddoos, dhoklas, how many more laddoos fill the tray, and the total laddoos after the last tray is full. Then question g: mark 423, 487, 438, 476 and 500 on the line. Ask 'How did you decide where 487 goes?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 12,
+     "do": "Do Worksheet 1. Let your child use the play money to check any answer.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 71-72",
+    "play money",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The apartment of hundreds (pages 73-75)",
+   "goal": "Find house numbers by patterns, floors and columns, and solve 'Who am I?' puzzles.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "House numbers in the apartment (page 73)",
+     "mins": 12,
+     "do": "Open page 73: the big apartment where each floor holds ten houses. Read the model: one floor above 105 is 115, and 113 is 10 floors above 13. Your child fills the shaded houses without counting every house: they look for the pattern, going up adds 10 and going right adds 1. Ask 'How do you know the number of the house above 138?' (148.) Read the teacher's note: first fill in by counting, then look for the pattern."
+    },
+    {
+     "kind": "do",
+     "title": "Delivering sweets (page 74)",
+     "mins": 10,
+     "do": "Do question 2 on page 74. Arvind Dada must deliver sweets to houses 209, 228, 242, 258, 267, 276, 290, 315, 346, 367, 389 and 395. Your child colours each on the building. Ask 'Which floor is 258? How did you find it?' Note: floor means the tens, and column the ones: in house 258, the 25 tells the floor and the 8 tells how far along."
+    },
+    {
+     "kind": "do",
+     "title": "Floor and column, and who am I? (page 75)",
+     "mins": 12,
+     "do": "Do questions 3 and 4: write the floor and column for each house (13 is the first floor, third house; 67; 106; 159; 192; 231; 245; 328; 380; 399). Ask 'What do you notice about the number and the floor?' Then do question 5, the 'Who am I?' puzzles: 'I have digits 9, 1 and 5, I am greater than 300 but less than 400, and I have no tens'. Let your child check each clue one at a time."
+    },
+    {
+     "kind": "talk",
+     "title": "The ground floor",
+     "mins": 6,
+     "do": "Ask 'In our building, which floor is the ground floor? Which floor is on top of the ground floor?' Say 'In India we call the floor above the ground floor the first floor. In some other countries that floor is called the second floor. Names of floors are a choice too.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 73-75",
+    "pencil and coloured pencils",
+    "paper"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Hundreds, tens and ones as boxes (pages 76-78)",
+   "goal": "Draw sweets as boxes of 100, boxes of 10 and loose sweets, and read an old Indian book of numbers.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Draw the sweets (page 76)",
+     "mins": 10,
+     "do": "Open page 76. Arvind Dada packs sweets in boxes of 100 (H), boxes of 10 (T) and loose sweets (O). The number of sweets for each house is the house number. Question 6: for each house number (309, 275, 423, 365, 343, 458, 562, 606, 800) your child draws boxes and writes the sum: for 211 it is 2H + 1T + 1O, which is 200 + 10 + 1. Use base-10 blocks (cut from square-ruled paper) as the teacher's note says: a flat of 100 squares, a strip of 10, a single square. Ask 'Why does 606 have no tens boxes?'"
+    },
+    {
+     "kind": "do",
+     "title": "Boxes of 10 in boxes of 100 (page 77)",
+     "mins": 8,
+     "do": "Do questions 7 and 8 on page 77. For 7, look at the numbers on the houses on the building and write the pattern. For 8: how many boxes of 10 fit in a box of 100? (10.) In two boxes of 100? (20.) In four? (40.) Ask 'How many boxes of ten will he find if he opens a box of 100?' (10.)"
+    },
+    {
+     "kind": "do",
+     "title": "Number hunt and the clap game (page 78)",
+     "mins": 8,
+     "do": "Do question 9, the number hunt: write the numbers between 200 and 300 that have a 5 as a digit. 245 is one. Ask 'How can you find all of them in order?' (Check 205, 215, 225 ... and 250 to 259.) There are 19. Then play the clap-snap-pat game again from chapter 3, and write each number in the table of Hundreds, Tens, Ones and Number."
+    },
+    {
+     "kind": "game",
+     "title": "Show and tell: I have, who has?",
+     "mins": 8,
+     "do": "Do Activity a3. Make a chain of cards like the one on page 78. Each card says 'I have 216. Who has the number that is ten more?' and the next player's card says 'I have 226. Who has...?' Deal the cards round the family and play until the chain comes back to the start.",
+     "ref": "a3"
+    },
+    {
+     "kind": "talk",
+     "title": "Names for big places",
+     "mins": 6,
+     "do": "Read Voice v1 in your own words. Say the Sanskrit names slowly and let your child repeat them. Then ask the ask-question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook pages 76-78",
+    "grid paper for base-10 blocks",
+    "pencil and coloured pencils",
+    "paper for cards"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "More than, less than (pages 79-81)",
+   "goal": "Compare 3-digit numbers with the signs > and <, order them, and meet fish that choose the bigger group.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Comparing with > and < (page 79)",
+     "mins": 10,
+     "do": "Open page 79. 487 laddoos is more than 423 laddoos, so 487 > 423; 423 < 487. The open mouth points to the bigger number (like a hungry crocodile). Then compare 321 and 231: 3 hundreds is more than 2 hundreds, so the other digits do not matter. 209 and 290: both have 2 hundreds, but 9 ones is less than 9 tens, so 209 < 290. Do question 1: 199 and 201; 285 and 275. Ask 'Which place do you look at first?' (Hundreds.)"
+    },
+    {
+     "kind": "do",
+     "title": "Reasons, smallest, greatest (pages 80-81)",
+     "mins": 12,
+     "do": "Do questions 2 to 4 on page 80: match each pair with the reason (for example 157 and 153 both have one hundred and 5 tens, but 157 has 7 ones and 153 has 3). Circle the smallest and the greatest in each row. Then questions 5, 6 and 7 on page 81: make numbers using the digits 3, 2 and 4 without repeating (there are six: 234, 243, 324, 342, 423, 432) and colour the greatest red and the smallest yellow. Then with repeating allowed. Arrange the lists from smallest to biggest."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: fish choose the bigger group",
+     "mins": 8,
+     "do": "Do Activity a4. Tell your child that small fish like guppies and mosquitofish, when given the choice, usually swim to the bigger shoal. Researchers have tested this with groups of different sizes. The fish choose well when the groups are very different, and make mistakes when the groups are close. Play the 'which is more' game with two heaps of beans.",
+     "ref": "a4"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 10,
+     "do": "Do Worksheet 2. Let your child use play money to check comparisons.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 79-81",
+    "two heaps of beans",
+    "play money",
+    "pencil and paper"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and teach it back",
+   "goal": "Pull the chapter together, do the challenge sheet, and teach it back.",
+   "steps": [
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3. For the written items, ask your child to say their idea aloud before writing.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "game",
+     "title": "Hundreds, tens, ones hop",
+     "mins": 6,
+     "do": "Say a number between 100 and 999, such as 347. Your child shows it with play money: 3 hundreds, 4 tens, 7 ones. Then say 'Add one ten.' They add a ten note and say the new number. Do five different numbers."
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. If an answer is wrong, show it with play money and ask again."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 10,
+     "do": "Ask your child to teach a sibling or a toy how to read, write and compare 3-digit numbers. Ask 'What does the 5 in 250 stand for? What does the 5 in 205 stand for?' Do not correct small slips; ask 'Can you say that another way?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 64-81",
+    "play money",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Hundreds, tens and ones",
+   "day": 4,
+   "sections": [
+    [
+     "A. Hundreds, tens and ones",
+     [
+      {
+       "t": "fill",
+       "p": "200 and 50 more is ____.",
+       "a": [
+        "250"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One less than 300 is ____.",
+       "a": [
+        "299"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many more make 300 from 250?",
+       "opts": [
+        "30",
+        "40",
+        "50",
+        "60"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "235 is",
+       "opts": [
+        "2 hundreds, 3 tens, 5 ones",
+        "3 hundreds, 2 tens, 5 ones",
+        "2 tens, 3 hundreds, 5 ones",
+        "23 tens only"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "200 + 30 + 7 = ____.",
+       "a": [
+        "237"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "400 + 8 = ____.",
+       "a": [
+        "408"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the pieces to the number.",
+       "pairs": [
+        [
+         "3 hundreds, 1 ten, 6 ones",
+         "316"
+        ],
+        [
+         "4 hundreds, 0 tens, 5 ones",
+         "405"
+        ],
+        [
+         "2 hundreds, 9 tens",
+         "290"
+        ],
+        [
+         "5 hundreds, 5 tens, 5 ones",
+         "555"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. On the number line",
+     [
+      {
+       "t": "mcq",
+       "p": "287 is between which two tens?",
+       "opts": [
+        "270 and 280",
+        "280 and 290",
+        "290 and 300",
+        "260 and 270"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which is nearer to 300?",
+       "opts": [
+        "289",
+        "310",
+        "They are the same distance"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "One more than 299 is ____.",
+       "a": [
+        "300"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "10 more than 285 is ____.",
+       "a": [
+        "295"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "20 less than 310 is ____.",
+       "a": [
+        "290"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Comparing and making numbers",
+   "day": 7,
+   "sections": [
+    [
+     "A. Compare",
+     [
+      {
+       "t": "mcq",
+       "p": "Which sign makes this true? 487 __ 423",
+       "opts": [
+        "<",
+        ">",
+        "="
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which sign makes this true? 209 __ 290",
+       "opts": [
+        "<",
+        ">",
+        "="
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the smallest?",
+       "opts": [
+        "374",
+        "473",
+        "347",
+        "437"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the greatest?",
+       "opts": [
+        "466",
+        "437",
+        "439",
+        "447",
+        "483"
+       ],
+       "a": 4
+      },
+      {
+       "t": "sort",
+       "p": "Which numbers are less than 300?",
+       "items": [
+        "299",
+        "301",
+        "250",
+        "310",
+        "189",
+        "400"
+       ],
+       "cats": [
+        "Less than 300",
+        "300 or more"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Digits",
+     [
+      {
+       "t": "fill",
+       "p": "Using the digits 3, 2 and 4 once each, the greatest number is ____.",
+       "a": [
+        "432"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Using the digits 3, 2 and 4 once each, the smallest number is ____.",
+       "a": [
+        "234"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many different numbers can you make with 3, 2 and 4 using each once?",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which number has 5 in the tens place?",
+       "opts": [
+        "425",
+        "452",
+        "542",
+        "524"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "Put 305, 150, 98, 512 and 240 in order from smallest. The middle number is ____.",
+       "a": [
+        "240"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "I am between 300 and 400. My tens digit is 5. My hundreds and ones digits are the same. I am ____.",
+       "a": [
+        "353"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why is 209 less than 290, even though both have 2 hundreds and a 9?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking about hundreds",
+   "day": 8,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "'Seven' has 5 letters. 'Five' has 4 letters. 'Four' has ____ letters.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "3 trays of 100 laddoos and 5 loose laddoos make",
+       "opts": [
+        "35",
+        "305",
+        "350",
+        "53"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A box of 100 sweets is opened and put into packets of 10. How many packets?",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Four boxes of 100 hold ____ boxes of 10.",
+       "a": [
+        "40"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many numbers between 200 and 300 end in 5?",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many numbers from 200 to 299 have a 5 as a digit?",
+       "a": [
+        "19"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the next 'hundred' number after 300?",
+       "opts": [
+        "310",
+        "400",
+        "301",
+        "500"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Think",
+     [
+      {
+       "t": "write",
+       "p": "In 205 the tens place is empty. What does the zero do? Explain with boxes of 100, 10 and 1.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "In India we say lakh and crore. Other countries say million. Why might different places have different names for the same numbers?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw 346 as boxes: how many boxes of 100, of 10, and how many loose sweets?"
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Count a crowd of beans",
+   "day": 2,
+   "question": "Do we get the same answer when we count a crowd one by one, and when we count it in tens?",
+   "need": [
+    "a heap of 100 to 150 dry beans or seeds on a plate",
+    "small bowls or cups",
+    "paper and pencil",
+    "a second person to count"
+   ],
+   "steps": [
+    "Look at the heap and write a guess.",
+    "Count the beans one by one, putting each aside. Write the number.",
+    "Mix the heap again. Ask someone else to count it in groups of ten, putting each ten in a cup. Write the number.",
+    "Compare the two numbers. Are they the same?",
+    "Count it again in tens yourself. Does it agree?"
+   ],
+   "predict": "Ask: 'Which way will give the same answer each time? Which way is quicker?' Write the guess.",
+   "observe": "Counting one by one often gives different answers if you lose your place. Counting in tens usually agrees. The guess was usually close but not exact.",
+   "why": "When we count in groups of ten, each group is easy to check and the groups can be counted again. Counting hundreds of things one at a time is slow and mistakes creep in. The count 'ten tens make a hundred' is a rule people agreed on; it is how we get the 3-digit numbers.",
+   "safety": "Keep beans away from small children who may put them in their mouths.",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the mela stall with play money (page 64)",
+   "day": 1,
+   "mins": 14,
+   "need": [
+    "paper ₹100 notes, ₹10 notes and ₹1 coins",
+    "a few 'things' with price tags such as ₹235, ₹280, ₹298"
+   ],
+   "steps": [
+    "Make the price tags.",
+    "Your child is the shopkeeper. You pay for each thing using notes and coins.",
+    "Check that the money matches: hundreds notes first, then tens, then ones.",
+    "Swap roles.",
+    "Ask: 'How many notes and coins did you use for ₹298?'"
+   ],
+   "outcome": "A real-life way of seeing hundreds, tens and ones, and counting past 200."
+  },
+  {
+   "id": "a2",
+   "title": "Make a number slider (page 68)",
+   "day": 3,
+   "mins": 14,
+   "need": [
+    "3 paper strips",
+    "a card with 3 slits",
+    "pencil, scissors (adult use)"
+   ],
+   "steps": [
+    "Write the digits 0 to 9 in order on each of the three strips.",
+    "Cut slits in the card, side by side.",
+    "Thread each strip through a slit so one digit shows.",
+    "Make 285 and then change it by the amounts on page 68.",
+    "Notice which strip moves when you add 1, 10, or 100."
+   ],
+   "outcome": "A slider that shows how the hundreds, tens and ones places change."
+  },
+  {
+   "id": "a3",
+   "title": "Show and tell: I have, who has? (page 78)",
+   "day": 6,
+   "mins": 8,
+   "need": [
+    "10 to 15 paper cards",
+    "pencil"
+   ],
+   "steps": [
+    "Write on card 1: 'I have 216. Who has ten more than this?'",
+    "Write on card 2: 'I have 226. Who has twenty more?' and so on, ending with a card that points back to card 1.",
+    "Hand out the cards.",
+    "The player with card 1 reads aloud. The player who has the answer reads next.",
+    "Play until the chain returns to the start."
+   ],
+   "outcome": "A game that practises adding tens and hundreds."
+  },
+  {
+   "id": "a4",
+   "title": "Everyone does maths: fish choose the bigger group",
+   "day": 7,
+   "mins": 8,
+   "need": [
+    "two heaps of beans",
+    "two plates"
+   ],
+   "steps": [
+    "Tell your child that small fish such as guppies and mosquitofish, offered two groups of fish, usually go to the bigger one.",
+    "Researchers have tested this with different group sizes. The fish choose well when the groups are very different and make more mistakes when they are close.",
+    "Put 12 beans on one plate and 20 on the other. Ask 'Which is more? How did you tell?'",
+    "Try 15 and 17. Is it harder to tell without counting?",
+    "Ask: 'How might a fish tell without counting?'"
+   ],
+   "outcome": "A talk about telling which is more without counting, and why close numbers are harder."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Mahavira, 9th century, Karnataka, India",
+   "idea": "Mahavira was a Jain mathematician who lived in the 9th century, in the time of the Rashtrakuta kings in what is now Karnataka. He wrote a book in verse called the Ganita Sara Sangraha, about arithmetic. It gives names for the places in a number, and the Sanskrit names are still in use: eka (one), dasa (ten), shata (hundred), sahasra (thousand), and names for much larger places beyond.",
+   "then": "Numbers were taught in verse, so that students could learn them by heart. Place-value names helped traders and scholars to speak about big numbers.",
+   "now": "In India we still use names like lakh and crore, which come from this tradition of place names. Other countries use million and billion. Both are fine; they group the places in different ways. It is a human choice.",
+   "status": "accepted",
+   "ask": "The same number can have different names in different languages. Is a number still the same number when it has a different name? What stays the same?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "What number comes after 299, and why does it have two zeros?",
+   "a": "300: 99 plus one makes another hundred, so there are no tens and no ones."
+  },
+  {
+   "q": "Show 235 as hundreds, tens and ones.",
+   "a": "2 hundreds, 3 tens, 5 ones."
+  },
+  {
+   "q": "What does the 5 mean in 250? In 205?",
+   "a": "5 tens (fifty). 5 ones (five)."
+  },
+  {
+   "q": "Which is more, 321 or 231, and how do you know?",
+   "a": "321, because 3 hundreds is more than 2 hundreds."
+  },
+  {
+   "q": "Which is more, 209 or 290, and why?",
+   "a": "290: both have 2 hundreds, but 9 tens is more than 9 ones."
+  },
+  {
+   "q": "How many boxes of 10 fit in one box of 100? In 4 boxes of 100?",
+   "a": "10. 40."
+  },
+  {
+   "q": "Using the digits 3, 2 and 4 once each, what are the biggest and smallest numbers you can make?",
+   "a": "432 and 234."
+  }
+ ]
+}
