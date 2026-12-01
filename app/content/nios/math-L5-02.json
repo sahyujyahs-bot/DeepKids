@@ -1,0 +1,935 @@
+{
+ "key": "nios|math|5|2",
+ "board": "nios",
+ "subj": "math",
+ "level": 5,
+ "n": 2,
+ "title": "Addition, Subtraction, Multiplication and Division",
+ "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 2 Addition, Subtraction, Multiplication and Division (pages 23 to 51)",
+ "summary": "Your child adds and subtracts numbers up to seven digits with carrying and borrowing, multiplies by two- and three-digit numbers, and divides by one- and two-digit numbers, checking every answer. They learn the rules for zero, one and ten in multiplication and division, and learn to estimate by rounding. The big ideas: each column method is a way of splitting a sum into pieces, estimates are useful and also leave things out, and other beings, such as the desert ant, may count and multiply too.",
+ "goals": [
+  "By the end your child can add and subtract numbers up to seven digits, with carrying and borrowing.",
+  "By the end your child can multiply a number by a two-digit or three-digit number and say why each row is where it is.",
+  "By the end your child can divide by a one- or two-digit number, find the remainder and check with Dividend = Quotient × Divisor + Remainder.",
+  "By the end your child can use the rules for multiplying and dividing by 0, 1, 10, 100 and 1,000.",
+  "By the end your child can round to the nearest 10, 100 and 1,000 and estimate sums and differences."
+ ],
+ "words": [
+  [
+   "carry",
+   "a ten (or a hundred and so on) moved to the next place when a column adds to ten or more"
+  ],
+  [
+   "borrow",
+   "taking one from the next place to the left to make ten more in the place you are subtracting from"
+  ],
+  [
+   "product",
+   "the answer to a multiplication"
+  ],
+  [
+   "quotient",
+   "the whole number answer to a division"
+  ],
+  [
+   "remainder",
+   "what is left over when we cannot share any more equally"
+  ],
+  [
+   "dividend",
+   "the number being divided"
+  ],
+  [
+   "divisor",
+   "the number we divide by"
+  ],
+  [
+   "estimate",
+   "a quick answer close to the exact one"
+  ],
+  [
+   "round",
+   "to change a number to a nearby simpler number such as the nearest ten or hundred"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Adding big numbers",
+   "goal": "Open Lesson 2 at the school fair stall and add numbers up to seven digits with carrying, as on pages 23 to 25.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How much did we collect?",
+     "mins": 7,
+     "do": "Say 'At our school fair, the tea stall made ₹2,420 in the morning and ₹6,342 in the afternoon. How much altogether?' Let your child think for a minute and say how they would find it. Listen for 'add' and for splitting into thousands and hundreds. Do not give the answer yet. Say 'The book begins with a very similar story on page 23. Let us see how it writes the sum.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 23 to 25: addition with carry-over",
+     "mins": 15,
+     "do": "Read page 23 and the example of Ramu's deposits (₹2,420 + ₹6,342 = ₹8,762). Show the rule: write ones under ones, tens under tens. Then read page 24 about 246 + 367. Write it on paper and say 'Ones: 6 + 7 is 13 ones. We cannot write 13 in one place. We keep 3 and carry one ten.' Ask 'Where does the carried ten go?' Good answer: 'Into the tens column.' Work 4,56,789 + 3,78,639 together if your child wants a harder one (answer 8,35,428)."
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.1 questions 1 to 3 (pages 25 to 26)",
+     "mins": 15,
+     "do": "Do questions 1, 2 and 3 of 'Let us see what you have learnt 2.1'. For each, ask your child to say the numbers in words first and then add on paper in columns. Answers: Q1 ₹34,854; Q2 ₹18,20,874; Q3 (i) 10,677, (ii) 1,17,036, (iii) 48,89,561. If an answer is wrong, ask 'Show me the column where we carried.' Never rub it out at once; ask them to find the slip."
+    },
+    {
+     "kind": "think",
+     "title": "Check by adding in another order",
+     "mins": 8,
+     "do": "Ask 'How can we check 5,688 + 4,989 without a calculator?' Let your child add in the other order (4,989 + 5,688) and say if the answer is the same. Say 'Adding in any order gives the same total. That is a fact of addition, not just of this sum.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 23 to 26",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Taking away: subtraction and a stall's accounts",
+   "goal": "Subtract with borrowing, check by adding back, and keep the accounts of a school fair stall.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Girls and boys",
+     "mins": 5,
+     "do": "Say 'In a village there are 9,834 children. 4,456 are girls. How many boys?' Ask 'Is this adding or taking away?' Listen for 'taking away' or 'subtract'. Ask 'How can we check our answer when we have it?' Listen for 'add the boys and girls and see if we get back 9,834'."
+    },
+    {
+     "kind": "read",
+     "title": "Pages 26 to 28: subtraction with borrowing",
+     "mins": 15,
+     "do": "Read pages 26 to 28. Work 9,834 − 4,456 on paper with your child. Say 'We cannot take 6 from 4. We borrow one ten from the 3 tens, so 4 ones become 14 ones.' Ask 'What happens to the 3 tens?' Good answer: 'It becomes 2 tens.' Then ask 'Why can we borrow? Is the number the same?' Good answer: 'Yes: one ten is the same as ten ones.' Then do 93,46,217 − 22,43,278 (the hospital example, answer 71,02,939) slowly, with a finger on each borrowed place."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the fair stall (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1, the fair stall accounts. Your child uses addition, subtraction and multiplication to find a stall's takings and profit. Ask 'Which sum did you do first? Why?'",
+     "ref": "a1"
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.2 (page 28)",
+     "mins": 10,
+     "do": "Do questions 1 to 4 of 'Let us see what you have learnt 2.2' on page 28, writing each in columns. Answers: Q1 (i) 21,421; (ii) 11,092; Q2 (i) 5,06,346; (ii) 2,06,211; Q3 17,846 animals; Q4 ₹2,60,248. For each, ask 'How can you check it?' Let your child add the answer to the number taken away."
+    }
+   ],
+   "need": [
+    "Textbook pages 26 to 28",
+    "paper and pencil",
+    "a calculator is allowed only to check at the end"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "What multiplication really is",
+   "goal": "See multiplication as repeated adding and as rows of squares, and multiply a two-digit number by a two-digit number.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Buses and people",
+     "mins": 5,
+     "do": "Say 'One bus carries 75 people. How many in four buses?' Let your child try. Listen for 75 + 75 + 75 + 75 or for 70 × 4 plus 5 × 4. Write both on paper. Say 'Both give 300. Multiplication is a quick way to add the same number again and again.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 28 to 30: multiplying by two-digit numbers",
+     "mins": 12,
+     "do": "Read pages 28 to 30. Look at the example of a labourer who saves ₹85 a day: 85 × 25. Show how the book does 85 × 5 = 425 and then 85 × 20 = 1,700 and adds them (2,125). Ask 'Why is the second row 1,700 and not 170?' Good answer: 'Because we are multiplying by 2 tens, which is 20.' Then read 'Look at and understand': 40 × 90 = 3,600."
+    },
+    {
+     "kind": "exp",
+     "title": "Why two rows? Area boxes (Experiment e1)",
+     "mins": 20,
+     "do": "Do Experiment e1 on squared paper. Your child draws a rectangle 14 squares long and 13 squares tall, splits it into a 10 by 13 part and a 4 by 13 part, and counts. Then they compare it with the column method. Do not explain; ask 'Where do you see the 130? Where do you see the 52?'",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.3 (page 30), first two parts",
+     "mins": 8,
+     "do": "Do parts (i) and (ii) of the question in 'Let us see what you have learnt 2.3' on page 30: 472 × 43 and 583 × 72. Answers: 20,296 and 41,976. Ask 'Estimate first: is 472 × 43 more than 4,000? More than 20,000?' Good answer: 'About 470 × 40, which is 18,800, so the answer should be near that.' Let them see the exact answer is close to the estimate."
+    }
+   ],
+   "need": [
+    "Textbook pages 28 to 30",
+    "squared paper, ruler, pencil, two colours"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Three-digit multipliers",
+   "goal": "Multiply by three-digit numbers and by numbers with zeros, and use multiplication in a shopping bill.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Rows and zeros",
+     "mins": 5,
+     "do": "Ask 'What is 40 × 90? What is 300 × 7?' Listen for 'multiply 4 by 9 and then put two zeros'. Ask 'Why does it work?' Good answer: 'Because 40 is 4 tens and 90 is 9 tens, so it is 36 hundreds.' If stuck, draw four bundles of ten sticks."
+    },
+    {
+     "kind": "read",
+     "title": "Pages 30 to 33: 3-digit × 2-digit, 3-digit × 3-digit",
+     "mins": 15,
+     "do": "Read pages 30 to 32. Work 182 × 47 with your child as the book does: 182 × 7 = 1,274, then 182 × 4 tens = 7,280, total 8,554. Ask 'Why does the second row end in a zero?' Good answer: 'Because it is tens, not ones.' Then do 605 × 206 on page 31, where the tens row has only zeros, and say 'The zero row is still a row; it keeps the next row in the right place.'"
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.3 and 2.4 (pages 30 to 32)",
+     "mins": 15,
+     "do": "Do parts (iii) and (iv) of 2.3: 804 × 85 = 68,340 and 178 × 57 = 10,146. Then 2.4 question 1: 326 × 40 = 13,040; 372 × 310 = 1,15,320; 326 × 302 = 98,452. Do question 2 on page 32 aloud: 345 girls at ₹175 each = ₹60,375. Ask 'Estimate first by rounding to hundreds.' Good estimate: 300 × 200 = 60,000."
+    },
+    {
+     "kind": "think",
+     "title": "Spot the mistake",
+     "mins": 10,
+     "do": "Write this on paper: 705 × 55 = 3,525 + 3,525 = 7,050. Ask 'What did the person do wrong?' Good answer: 'They added the same row twice; the second row should be 35,250 because it is tens.' Ask your child to fix it (3,525 + 35,250 = 38,775) and say how they know it is right. Say 'Finding a mistake is real maths, just as good as getting it right first time.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 30 to 33",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Rules of multiplication, and Lilavati",
+   "goal": "Learn the rules for order, one, zero and 10, 100, 1000, and hear how Indian mathematicians wrote problems.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Same either way?",
+     "mins": 5,
+     "do": "Ask 'Is 3 × 7 the same as 7 × 3?' Let your child draw 3 rows of 7 dots and then turn the page sideways. Say 'The dots are the same dots. That is why order does not matter.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 33 to 34: properties of multiplication",
+     "mins": 13,
+     "do": "Read pages 33 and 34. Cover (A) order, (B) multiplying by 1, (C) multiplying by 0, (D) multiplying by 10, 100, 1000. For each, ask your child to give one example of their own. Ask 'Why is any number times 0 equal to 0?' Good answer: 'Zero groups of something is nothing.' Note for you: the book's line '23 × 1,000 = 2,300' on page 34 is a printing slip; it is 23,000. Show your child 23 × 10 = 230, × 100 = 2,300, × 1,000 = 23,000."
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.6 (page 34) and 2.5 (page 33)",
+     "mins": 12,
+     "do": "Do the ten questions in 'Let us see what you have learnt 2.6' aloud. Answers: 45, 45, 170, 2,100, 40,000, 37,500, 31,500, 0, 0, 27,000. Then ask 'What is 47,639 × 204?' as a challenge; the answer is 97,18,356. Let your child estimate first (50,000 × 200 = 10,000,000, close)."
+    },
+    {
+     "kind": "talk",
+     "title": "Lilavati: arithmetic in verse (Voice v1)",
+     "mins": 7,
+     "do": "Read the Voice v1 card aloud: Bhaskaracharya and the book Lilavati. Ask 'Why would anyone write a sums book in verse? What does it help?' Listen for 'it is easy to remember'. Then discuss the question on the card.",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core), sections A and B",
+     "mins": 8,
+     "do": "Give your child sections A and B of Worksheet 1 today and section C tomorrow. Let them work alone first, then check together.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 33 to 34",
+    "Worksheet 1",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Sharing equally: division",
+   "goal": "Divide by one-digit and two-digit numbers, find the remainder and check an answer.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Plants to water",
+     "mins": 5,
+     "do": "Say '675 plants, and each child waters 4. How many children, and how many plants are left?' Let your child try with a rough guess first. Listen for 'about 170 children, and a few left over'. Say 'The book works this out on page 35.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 34 to 36: division and checking",
+     "mins": 15,
+     "do": "Read pages 34 to 36. Work 675 ÷ 4 on paper: quotient 168 and remainder 3. Then 2,548 ÷ 6 = 424 remainder 4. Show the names: dividend, divisor, quotient, remainder. Ask 'How do we check 675 ÷ 4 = 168 remainder 3?' Good answer: '168 × 4 + 3 = 675'. Write the rule Dividend = Quotient × Divisor + Remainder in big letters."
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.7 and 2.8 (pages 35 to 36)",
+     "mins": 17,
+     "do": "Do question 1 of 2.7 on page 35: 714 ÷ 3 = 238, 456 ÷ 2 = 228, 848 ÷ 8 = 106, 1,525 ÷ 5 = 305. Then try 8,747 ÷ 12 from page 35 and 36 on paper: 728 remainder 11. Ask 'Why do we take two digits to start when dividing by 12?' Good answer: 'Because 8 is smaller than 12.' Ask your child to check with the rule. If stuck on the first digit, write the 12-times table up to 9 × 12 beside the sum."
+    },
+    {
+     "kind": "act",
+     "title": "Share the laddus",
+     "mins": 8,
+     "do": "Give your child 47 dried beans (laddus) and ask them to share equally among 12 friends (plates). They find 3 each and 11 left over. Ask 'Can I cut the leftover beans? What if they were real laddus?' Say 'The remainder is what is left when we cannot share equally. Later, in the lesson on fractions, we will learn to share even those.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 34 to 36",
+    "47 dried beans, 12 small plates or paper circles",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Bigger divisions and the ants that count",
+   "goal": "Divide four-, five- and seven-digit numbers, use the rules for dividing by 0, 1 and 10, and meet an animal that counts steps.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Zero and one",
+     "mins": 5,
+     "do": "Ask 'What is 8 ÷ 1? What is 8 ÷ 8? What is 0 ÷ 8?' Listen for 8, 1, 0. Then ask 'What is 8 ÷ 0?' Let your child think. Say 'Share 8 laddus among 0 friends: nobody to share with. Mathematicians say it cannot be done.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 37 to 39: properties and long divisions",
+     "mins": 12,
+     "do": "Read pages 37 and 38 on dividing 0, by 1, by itself, and by 10, 100, 1,000. Ask your child to do 2,560 ÷ 10 and 3,942 ÷ 100 aloud (256 remainder 0; 39 remainder 42). Say 'When you divide by 10, the last digit is the remainder.' Then read 2.10 on page 39 and try 8,743,065 ÷ 35 together if your child is keen (answer 2,49,801 remainder 30)."
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.8, 2.9 and 2.10 (pages 36 to 40)",
+     "mins": 13,
+     "do": "Do 21,278 ÷ 16 = 1,329 remainder 14 and 17,852 ÷ 22 = 811 remainder 10 from 2.8. Then 2.9 question 1 (2,560 ÷ 10: 256 r 0; 93,468 ÷ 1,000: 93 r 468; 3,942 ÷ 100: 39 r 42; 5,87,314 ÷ 10,000: 58 r 7,314). Then 2.10 questions 1 to 3: ₹25, ₹6,000 and 8,754. Check every answer with the rule from Day 6."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the ant that counts steps (Activity a2)",
+     "mins": 10,
+     "do": "Do Activity a2, the ant game. Your child counts steps to the gate, then walks back blindfolded with the same number of steps. After it, tell the story of the Saharan desert ants, whose steps scientists measured. Ask 'How does multiplying help an ant know how far it has walked?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 5,
+     "do": "Begin Worksheet 2: do section A only, finish the rest tomorrow.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 37 to 40",
+    "a scarf for a blindfold (optional), tape or chalk",
+    "Worksheet 2"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Rounding and estimating",
+   "goal": "Round numbers to the nearest 10, 100 and 1,000, and estimate sums and differences.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "About how much?",
+     "mins": 5,
+     "do": "Hold up a shop bill or price tag, say ₹399.95, and ask 'About how much is it?' Listen for '₹400'. Ask 'Why did you say 400 and not 399?' Good answer: 'It is easier and nearly the same.' Say 'That is called estimating: a quick answer close to the exact one.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 40 to 41: estimate in 10, 100 and 1,000",
+     "mins": 15,
+     "do": "Read pages 40 and 41. The rule: to round to the nearest ten, look at the ones digit: 0 to 4 rounds down, 5 to 9 rounds up. For the nearest hundred, look at the tens digit; for the nearest thousand, the hundreds digit. Write 26,757 on paper and round it three ways: 26,760; 26,800; 27,000. Ask 'Which digit decides each time?' Good answer: 'The one just to the right of the place.' Show the book's table on page 45."
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.11 question 1 (page 44)",
+     "mins": 15,
+     "do": "Do the first three rows of the table in question 1 of 'Let us see what you have learnt 2.11'. Answers: 2,557 gives 2,560, 2,600, 3,000; 49,273 gives 49,270, 49,300, 49,000; 75,392 gives 75,390, 75,400, 75,000. Add 13,254 and 32,736 too: 13,250; 13,300; 13,000 and 32,740; 32,700; 33,000. Ask 'When is rounding down a bit sad?' Listen to anything honest."
+    },
+    {
+     "kind": "think",
+     "title": "Does rounding lie?",
+     "mins": 10,
+     "do": "Ask 'If I say the village has about 9,000 people, is that true when the exact number is 8,775?' Listen. Say 'It is true to the nearest thousand, but it hides 225 people. Who might need the exact number?' Good answers: 'a shopkeeper counting money, a doctor counting vaccines'. Say 'Estimates are useful and also leave things out.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 40 to 45",
+    "a shop bill or price tag",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Estimating in real life",
+   "goal": "Use estimates to check sums and to plan before paying.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Quick check",
+     "mins": 5,
+     "do": "Say '4,317 + 439 + 334: estimate it before I tell you the exact answer.' Let your child round to the nearest hundred (4,300 + 400 + 300 = 5,000) and to the nearest ten (4,320 + 440 + 330 = 5,090). Then say the exact answer is 5,090. Ask 'Which estimate is closer?'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 42 to 43: estimates of sums and differences",
+     "mins": 13,
+     "do": "Read pages 42 and 43. Read the examples of ₹730 + ₹998 (1,700 in hundreds) and 28,792 − 21,496 in thousands (29,000 − 21,000 = 8,000). Ask 'The exact answer for the second is 7,296. How close is 8,000?' Good answer: 'About 700 too many, but it tells us it is nearly 8,000.' The book's note: estimating to the nearest ten is usually closer than to the nearest hundred."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: estimate before you pay (Activity a3)",
+     "mins": 17,
+     "do": "Do Activity a3. Your child estimates the total of items from a shop list or flyer before the exact bill is worked out, then compares. Ask 'Did you estimate too high or too low? Which is safer when you have a fixed amount in your purse?' Good answer: 'Estimating high, so I never run short.'",
+     "ref": "a3"
+    },
+    {
+     "kind": "do",
+     "title": "Book 2.11 questions 2 and 3 (page 44)",
+     "mins": 10,
+     "do": "Do question 2 (2,442 + 2,612 + 3,772 in hundreds; estimate 2,400 + 2,600 + 3,800 = 8,800) and question 3 (7,68,454 − 4,32,596 in thousands; estimate 7,68,000 − 4,33,000 = 3,35,000). Ask 'What is the exact answer? How close was your estimate?' (8,826 and 3,35,858.)"
+    }
+   ],
+   "need": [
+    "Textbook pages 42 to 44",
+    "a shop price list or newspaper flyer",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Collect a shop price list, flyer or bill from a grocery or sweet shop",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Review and teach it back",
+   "goal": "Review all four operations and estimation, and show you can teach it.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask quick questions: '6,000 + 3,500? 10,000 − 1? 25 × 40? 360 ÷ 6? Round 4,368 to the nearest hundred? What is 15 ÷ 0?' Praise any method. If an answer is wrong, ask 'How could you check?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3. For the written items, say there is no single right answer; the reason matters. Let your child explain every answer aloud before writing.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child use paper. If an answer is wrong, ask 'Show me a way to check it.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach someone: 'How do we add with carry-over? What is borrowing? Why do we need a zero in the second row of a multiplication? What is a remainder? How do we estimate?' Then the big question: 'People once did sums on the ground with pebbles; we write them in columns. Does the way we write the sum change the answer?' Listen. Say 'The answer does not change; the written method is a choice that is quick and tidy.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 23 to 51",
+    "paper and pencil",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "The four operations",
+   "day": 5,
+   "sections": [
+    [
+     "A. Add and subtract",
+     [
+      {
+       "t": "fill",
+       "p": "4,556 + 3,789 = ____",
+       "a": [
+        "8345",
+        "8,345"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "9,834 − 4,456 = ____",
+       "a": [
+        "5378",
+        "5,378"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "18,796 + 4,205 = ____",
+       "a": [
+        "23001",
+        "23,001"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "50,000 − 1,234 = ____",
+       "a": [
+        "48766",
+        "48,766"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Multiply",
+     [
+      {
+       "t": "fill",
+       "p": "75 × 4 = ____",
+       "a": [
+        "300"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "85 × 25 = ____",
+       "a": [
+        "2125",
+        "2,125"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "40 × 90 = ____",
+       "a": [
+        "3600",
+        "3,600"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the same as 15 × 13?",
+       "opts": [
+        "13 × 15",
+        "15 + 13",
+        "13 × 13",
+        "15 × 15"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "643 × 0 = ____",
+       "a": [
+        "0"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Divide",
+     [
+      {
+       "t": "fill",
+       "p": "8,747 ÷ 12: the quotient is ____ and the remainder is ____",
+       "a": [
+        "728",
+        "11"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "98,520 ÷ 10 = ____",
+       "a": [
+        "9852",
+        "9,852"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Dividend = ",
+       "opts": [
+        "Quotient × Divisor + Remainder",
+        "Quotient + Divisor",
+        "Divisor − Remainder",
+        "Quotient × Remainder"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "325 ÷ 325 = ____",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "What is 15 ÷ 0?",
+       "opts": [
+        "15",
+        "0",
+        "1",
+        "It cannot be done"
+       ],
+       "a": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Bigger sums, estimates and stories",
+   "day": 7,
+   "sections": [
+    [
+     "A. Multiply and divide",
+     [
+      {
+       "t": "fill",
+       "p": "472 × 43 = ____",
+       "a": [
+        "20296",
+        "20,296"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "326 × 302 = ____",
+       "a": [
+        "98452",
+        "98,452"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "23 × 1,000 = ?",
+       "opts": [
+        "2,300",
+        "23,000",
+        "230",
+        "2,30,000"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "2,548 ÷ 6: quotient ____, remainder ____",
+       "a": [
+        "424",
+        "4"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Estimate",
+     [
+      {
+       "t": "fill",
+       "p": "26,757 rounded to the nearest ten is ____",
+       "a": [
+        "26760",
+        "26,760"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "26,757 rounded to the nearest hundred is ____",
+       "a": [
+        "26800",
+        "26,800"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "26,757 rounded to the nearest thousand is ____",
+       "a": [
+        "27000",
+        "27,000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "₹730 + ₹998, each rounded to the nearest hundred, gives ₹____",
+       "a": [
+        "1700",
+        "1,700"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Stories",
+     [
+      {
+       "t": "fill",
+       "p": "A school buys 26 chairs at ₹650 each. The cost is ₹____",
+       "a": [
+        "16900",
+        "16,900"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A farmer packs 8,775 mangoes in boxes of 25. The number of full boxes is ____",
+       "a": [
+        "351"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Meena says: 'If I round both numbers up before subtracting, my answer will be exactly right.' Is she right? Explain with an example.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Spot the mistake and puzzles",
+   "day": 10,
+   "sections": [
+    [
+     "A. Mistakes and puzzles",
+     [
+      {
+       "t": "write",
+       "p": "A child worked out 705 × 55 and wrote 3,525 + 3,525 = 7,050. What went wrong, and what is the right answer?",
+       "lines": 3
+      },
+      {
+       "t": "mcq",
+       "p": "439 + 334 + 4,317 is exactly 5,090. Which estimate is closer?",
+       "opts": [
+        "Nearest ten: 5,090",
+        "Nearest hundred: 5,000",
+        "They are equally close",
+        "Neither"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A number divided by 100 gives quotient 39 and remainder 42. The number is ____",
+       "a": [
+        "3942",
+        "3,942"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The greatest three-digit number times the smallest two-digit number is ____",
+       "a": [
+        "9990",
+        "9,990"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort each calculation by its answer.",
+       "items": [
+        "5 × 0",
+        "0 ÷ 9",
+        "9 ÷ 9",
+        "9 ÷ 0",
+        "1 × 1",
+        "0 × 1,000"
+       ],
+       "cats": [
+        "Answer is 0",
+        "Answer is 1",
+        "Cannot be done"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Think and plan",
+     [
+      {
+       "t": "table",
+       "p": "Plan a stall bill: fill in the missing columns.",
+       "cols": [
+        "Item",
+        "Price (₹)",
+        "How many",
+        "Cost (₹)"
+       ],
+       "rows": 3,
+       "prefill": [
+        "Samosa",
+        "Tea cup",
+        "Laddu"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why can we not share 12 laddus among 0 friends? Explain in your own words, and say what the answer to 12 ÷ 0 should be.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Everyone does maths: a desert ant counts its steps to find its way home. Why do you think the ant might need to multiply as well as count?",
+       "lines": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these always gives the same answer in any order?",
+       "opts": [
+        "Addition",
+        "Subtraction",
+        "Division",
+        "None"
+       ],
+       "a": 0
+      },
+      {
+       "t": "write",
+       "p": "Is estimating a lie? When is an estimate useful, and when must you use the exact number? Give two examples.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Why two rows? Area boxes",
+   "day": 3,
+   "question": "Why does multiplying by a two-digit number need two rows?",
+   "need": [
+    "squared paper",
+    "ruler",
+    "pencil",
+    "two coloured pencils"
+   ],
+   "steps": [
+    "On squared paper draw a rectangle 14 squares long and 13 squares tall.",
+    "Count all the squares by ones if you like; it takes a while. Write the number.",
+    "Now draw a line to split the rectangle into two parts: a block 10 squares long and 13 tall, and a block 4 squares long and 13 tall. Colour them differently.",
+    "Count each part by multiplying: 10 × 13 and 4 × 13. Add the two.",
+    "Compare with the column method for 14 × 13: the first row is 14 × 3 and the second row is 14 × 10.",
+    "Try another: 23 × 12. Predict the two parts before drawing."
+   ],
+   "predict": "Ask your child 'Will counting all the squares and adding the two parts give the same number? Why or why not?' Write the guess.",
+   "observe": "The whole rectangle has 182 squares. The two parts have 130 and 52, and 130 + 52 = 182. In the column method, the first row is 14 × 3 = 42 and the second row is 14 × 10 = 140, and 42 + 140 = 182. For 23 × 12 the parts are 230 and 46, giving 276.",
+   "why": "Splitting the length in the tens and ones does not change the area. Each row of the column method is one of the pieces. The zero at the end of the second row is there because that piece is made of tens. This works for any two numbers, so multiplying by a big number is just adding the pieces.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the fair stall",
+   "day": 2,
+   "mins": 15,
+   "need": [
+    "paper and pencil",
+    "a calculator to check at the end (optional)"
+   ],
+   "steps": [
+    "Set the scene: 'Our class runs a stall at the school fair. We sold 215 cups of tea at ₹10 each and 148 samosas at ₹15 each. The ingredients and cups cost us ₹1,865.'",
+    "Your child works out the money from tea: 215 × 10 = ₹2,150, and from samosas: 148 × 15 = ₹2,220.",
+    "Add them for the total takings: ₹4,370. Ask 'Estimate first: is it near ₹4,000?'",
+    "Subtract the cost ₹1,865. The profit is ₹2,505.",
+    "Ask 'If the class gives half of the profit to a village school, how much goes? How would you find half of 2,505?' (₹1,252.50, so they may need to round or talk about paise.)",
+    "Change one number (the price of tea) and see what happens to the profit."
+   ],
+   "outcome": "A written set of accounts for a fair stall using all four operations, with the profit worked out and checked."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: be an ant",
+   "day": 7,
+   "mins": 10,
+   "need": [
+    "a long space (garden path or corridor)",
+    "chalk or tape",
+    "a scarf for a blindfold (optional)",
+    "a measuring tape or a ruler"
+   ],
+   "steps": [
+    "Choose a start point. Count how many steps (heel to toe, small steps) your child takes to reach a marked spot, say 24. Do it two times; the number should be about the same.",
+    "Measure one step with a ruler, say 45 cm. Multiply: 24 × 45 = 1,080 cm, which is 10 m 80 cm. Check by measuring the whole distance.",
+    "Now let the child close their eyes (or wear a scarf) and walk back to the start counting the same number of steps. Where do they land? Is it near the start?",
+    "Tell the story: scientists studied desert ants of the Sahara. When they glued small stilts to an ant's legs, the ant walked past its nest on its way home; when they shortened the legs, it stopped short. They think the ants keep a count of their steps (as well as using the Sun for direction).",
+    "Ask: 'What would an ant have to do, as you did, to turn its step count into a distance?'"
+   ],
+   "outcome": "A measured distance from counted steps, and the idea that an animal may also use counting to find its way."
+  },
+  {
+   "id": "a3",
+   "title": "Maths in life: estimate before you pay",
+   "day": 9,
+   "mins": 17,
+   "need": [
+    "a shop price list, flyer or old bill",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose six items from the list for a family trip or festival shopping, with prices like ₹399, ₹1,250 and ₹89.",
+    "Before adding, estimate the total by rounding each price to the nearest ten and then to the nearest hundred. Write both estimates.",
+    "Add the exact prices in columns. Compare each estimate to the exact answer.",
+    "Ask: if you have exactly ₹3,000 in your purse, which estimate would you trust, the one rounded up or the one rounded down?",
+    "Try one more list with a subtraction: ₹5,000 minus the total. Estimate the change first."
+   ],
+   "outcome": "A shopping list with the exact total and two estimates, and a feeling for when each is useful."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Bhaskaracharya (born 1114 CE, India), author of the book Lilavati",
+   "idea": "In 1150 CE Bhaskaracharya wrote the Siddhanta Shiromani, a large book of astronomy and maths. One part, Lilavati, teaches arithmetic: adding, multiplying, dividing, and fractions, with problems written in verse about bees, peacocks and lotus flowers. The verses are easy to remember when they are said aloud.",
+   "then": "Lilavati was copied, studied and explained by many scholars over several centuries in India, and was translated into Persian in 1587 for the court of the emperor Akbar. A well-known story says that Lilavati was Bhaskaracharya's daughter; that story is told in later books and is not confirmed.",
+   "now": "Lilavati is a respected arithmetic text and tells us how children and merchants in India learned sums in verse. The place-value method of writing numbers that your child uses today travelled from India to the Arab world and then to Europe.",
+   "status": "accepted",
+   "ask": "Why might writing a problem as a verse make it easier to remember? Can you turn one of your own sums into a short rhyme?",
+   "day": 5
+  }
+ ],
+ "check": [
+  {
+   "q": "Add 4,556 and 3,789 and say how you carried.",
+   "a": "8,345. Ones 6 + 9 = 15: write 5, carry one ten; and so on."
+  },
+  {
+   "q": "Subtract 4,456 from 9,834 and show how you check.",
+   "a": "5,378. Check: 5,378 + 4,456 = 9,834."
+  },
+  {
+   "q": "Why does the second row of 85 × 25 end in a zero?",
+   "a": "It is 85 × 20, which is 85 × 2 tens, so the answer is in tens and the ones place holds a zero."
+  },
+  {
+   "q": "What do you get when you multiply any number by 0, and when you multiply by 1?",
+   "a": "0, and the same number."
+  },
+  {
+   "q": "Divide 8,747 by 12 and check with the rule.",
+   "a": "Quotient 728, remainder 11. Check: 728 × 12 + 11 = 8,747."
+  },
+  {
+   "q": "What is 0 ÷ 8, 8 ÷ 1, 8 ÷ 8 and 8 ÷ 0?",
+   "a": "0, 8, 1, and 8 ÷ 0 cannot be done."
+  },
+  {
+   "q": "Round 26,757 to the nearest ten, hundred and thousand.",
+   "a": "26,760; 26,800; 27,000."
+  },
+  {
+   "q": "A desert ant counts its steps to find home. Which operation could help it know the distance, and how?",
+   "a": "Multiplication: the number of steps times the length of one step is the distance."
+  }
+ ]
+}

@@ -1,0 +1,818 @@
+{
+ "key": "cambridge|math|2|12",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 2,
+ "n": 12,
+ "title": "Telling the time",
+ "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 12 'Telling the time' (pages 182–192). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (182–192) alongside it.",
+ "summary": "Your child makes a clock, learns the two hands, and reads o'clock, half past, quarter past and quarter to, then times to five minutes and in digital form. They find how long things take, watch a shadow keep time, and meet the clocks inside living beings. The big ideas: the clock face is a circle with the minute hand making a full turn each hour, and time units are an old human choice.",
+ "goals": [
+  "By the end your child can name the hour and minute hands and read o'clock, half past, quarter past and quarter to.",
+  "By the end your child can read an analogue clock to five minutes and match it with digital time.",
+  "By the end your child can say 60 minutes make an hour and 15, 30 and 45 minutes are quarter, half and three-quarters of an hour.",
+  "By the end your child can count on to find when something ends or how long it lasted.",
+  "By the end your child can say that time units are human choices and that living beings keep time too."
+ ],
+ "words": [
+  [
+   "hour hand",
+   "the short hand; shows the hour"
+  ],
+  [
+   "minute hand",
+   "the long hand; shows the minutes"
+  ],
+  [
+   "o'clock",
+   "the minute hand points to 12"
+  ],
+  [
+   "half past",
+   "30 minutes after the hour"
+  ],
+  [
+   "quarter past",
+   "15 minutes after the hour"
+  ],
+  [
+   "quarter to",
+   "15 minutes before the next hour"
+  ],
+  [
+   "digital time",
+   "time written with numbers, like 4:45"
+  ],
+  [
+   "minute",
+   "60 minutes make one hour"
+  ],
+  [
+   "hour",
+   "60 minutes; 24 hours make one day"
+  ]
+ ],
+ "day_mins": 35,
+ "days": [
+  {
+   "n": 1,
+   "title": "Our day and our clock",
+   "goal": "Start from the child's own day, name the two hands of a clock and make a clock to use all unit.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "What happens when?",
+     "mins": 7,
+     "do": "Ask your child to tell you their day in order: waking, bath, breakfast, lessons, play, dinner, sleep. Ask 'How do you know when it is time for lessons? What tells you?' Listen for 'the clock', 'the bell', 'the sun', 'Amma tells me'. Say 'People needed a way to share time so that everyone could meet. A clock is a tool for that.'"
+    },
+    {
+     "kind": "act",
+     "title": "Make a clock (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1: make a paper plate clock with 12 numbers and two hands of different lengths, joined with a paper fastener. Ask 'Which hand should be longer? Which moves faster?' Let them find out by turning the hands together on a real clock and watching.",
+     "ref": "a1"
+    },
+    {
+     "kind": "read",
+     "title": "Open the unit (start at page 182)",
+     "mins": 8,
+     "do": "Open the book at page 182 (the unit runs to page 192; the pages are a scan, so look at the pictures together). Ask 'What are the clocks on the page showing? Which times do you recognise from your own day?' Let your child name two."
+    },
+    {
+     "kind": "talk",
+     "title": "Who chose the 12?",
+     "mins": 5,
+     "do": "Ask 'Why 12 numbers on a clock and not 10?' Listen. Say 'People long ago, including the Babylonians, chose to count in sixties and twelves. We still use them. A clock could have been made another way.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "paper plate, card, a paper fastener, marker",
+    "a real clock to look at"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "O'clock and half past",
+   "goal": "Read and show o'clock and half past, and see how the two hands work together.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Hands tell",
+     "mins": 5,
+     "do": "Set your plate clock to 3 o'clock. Ask 'Which hand points to 12? Which points to 3?' Say 'When the minute hand (long) points to 12 it is o'clock, and the hour hand (short) tells which hour.'"
+    },
+    {
+     "kind": "do",
+     "title": "Set and say",
+     "mins": 14,
+     "do": "Say a time and your child sets the plate clock: 5 o'clock, 9 o'clock, 12 o'clock, 8 o'clock. Then ask them to read your clock. Now turn the minute hand to half way round (6). Ask 'How far did it turn? A quarter, a half?' (a half). Say 'Half past'. Notice where the hour hand is, halfway between two numbers. Set half past 2, 4, 7 and read. Ask 'Why is the hour hand between 2 and 3 at half past 2?' Good answer: 'it is on its way to 3'."
+    },
+    {
+     "kind": "read",
+     "title": "O'clock and half past in the book",
+     "mins": 10,
+     "do": "Look at the book's first clock pages. For each ask 'Which hand shows the hour? What time is it? Is it o'clock or half past?' Listen for 'the long hand on 6 means half past'. Let your child draw one clock on paper showing their lunch time."
+    },
+    {
+     "kind": "think",
+     "title": "Same hour, many things",
+     "mins": 6,
+     "do": "Ask 'At 7 o'clock in the evening, what do you do? What does a farmer do? What does a night watchman do? What does the owl do?' Say 'The same time is different for each. A clock gives a number; what we do at that number is up to us.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "plate clock from Day 1",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Quarter past and quarter to",
+   "goal": "Find quarter past and quarter to, and link them to quarter turns.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Quarter turns again",
+     "mins": 5,
+     "do": "Ask 'How many quarter turns make a full turn?' (4). Ask 'How many make a half turn?' (2). Say 'The minute hand turns all the way round once in an hour. How many quarter turns is that?'"
+    },
+    {
+     "kind": "exp",
+     "title": "Quarter turns on the clock (Experiment e1)",
+     "mins": 14,
+     "do": "Do Experiment e1: turn the minute hand from 12 in quarter turns and write the time after each. Ask 'How many minutes is a quarter turn? Where does the hand point?' Let them find 15, 30, 45 and 60.",
+     "ref": "e1"
+    },
+    {
+     "kind": "read",
+     "title": "Quarter past and quarter to in the book",
+     "mins": 9,
+     "do": "Look at the book's pages on quarter past and quarter to. For each clock ask 'Where is the minute hand? Is it a quarter past or a quarter to? What is the next hour?' Good answers: 'quarter to 5 means a quarter of an hour before 5, so 4:45'. Say 'Quarter to uses the next hour's number, which can feel strange.'"
+    },
+    {
+     "kind": "do",
+     "title": "Set it and say it",
+     "mins": 7,
+     "do": "Say times to your child: quarter past 3, quarter to 8, half past 11, quarter past 6, quarter to 1. They set the plate clock. Then swap roles. If stuck, ask 'Is the minute hand on the right side or the left side of the clock?' (right: past; left: to)."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "plate clock",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Counting by fives round the clock",
+   "goal": "Read the minute hand in five-minute steps.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count by fives",
+     "mins": 5,
+     "do": "Count together 5, 10, 15 ... 60. Then count round the plate clock pointing at each number: 1 is 5 minutes, 2 is 10, 3 is 15. Ask 'What would the 6 mean?' (30)."
+    },
+    {
+     "kind": "do",
+     "title": "Five-minute times",
+     "mins": 14,
+     "do": "Say times such as 'ten past 4', 'twenty-five to 9', 'five past 7', 'twenty past 2'. Your child sets them on the plate clock. Ask 'Which number does the long hand point at for ten past? For twenty to?' Good answers: 'ten past is the 2; twenty to is the 8'. Let them read three clocks you set. If stuck, count in fives from the 12, saying each number."
+    },
+    {
+     "kind": "read",
+     "title": "Telling time to five minutes in the book",
+     "mins": 8,
+     "do": "Look at the book's clock pages with five-minute times. Ask for each 'Which hand is the minute hand? Count by fives. What time is it?' Choose three clocks and let your child say the time in two ways, for example '4:10' and 'ten past 4'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 8,
+     "do": "Do Worksheet 1 (core), section A (reading clocks) now. Let your child use the plate clock to find answers before writing.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "plate clock",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Digital time and our own timetable",
+   "goal": "Read digital time and write a timetable of the child's day.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Two clocks",
+     "mins": 5,
+     "do": "Show a phone or digital clock next to the plate clock at the same time. Ask 'How are they the same? How are they different?' Good: 'one has hands, the other has numbers'. Say 'The two dots in 3:30 split the hour from the minutes.'"
+    },
+    {
+     "kind": "do",
+     "title": "Match the clocks",
+     "mins": 10,
+     "do": "Write on cards: 2:15, 4:45, 6:30, 9:00, 1:20 and their words: quarter past 2, quarter to 5, half past 6, 9 o'clock, twenty past 1. Your child matches digital with words and sets the plate clock for each. Ask 'Why is 4:45 'quarter to 5'?' Good: 'it is 15 minutes before 5'."
+    },
+    {
+     "kind": "act",
+     "title": "Our day's timetable (Activity a2)",
+     "mins": 13,
+     "do": "Do Activity a2: your child writes today's routine as a timetable in both digital time and words, such as '7:30, breakfast'. Ask 'Which is the longest part of the day? How long between lessons and lunch?' Help them read the gap on the plate clock.",
+     "ref": "a2"
+    },
+    {
+     "kind": "read",
+     "title": "Digital time in the book",
+     "mins": 7,
+     "do": "Look at the book's pages with digital times. Ask 'Write this time in words. Draw this time on a clock.' Let your child do two each way."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "plate clock",
+    "phone or digital clock",
+    "cards and pen"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Time passing: how long?",
+   "goal": "Find how long things take and meet the idea of the shadow and the ancient water clock.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Minutes or hours?",
+     "mins": 5,
+     "do": "Ask 'Is brushing teeth minutes or hours? Sleeping at night? A film? Boiling rice?' Say 'We pick the unit that fits. Seconds for a clap, minutes for rice, hours for a day.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Shadow clock (Experiment e2)",
+     "mins": 15,
+     "do": "Do Experiment e2: set a stick in the sun in the morning, mark the shadow at several hours, and look at how it changes. The first mark should be made in the morning; come back to it between lessons and write the time beside each mark.",
+     "ref": "e2"
+    },
+    {
+     "kind": "talk",
+     "title": "The ghati and the water bowl (Voice v2)",
+     "mins": 8,
+     "do": "Read Voice v2 aloud. Ask 'How could a bowl with a hole in it measure time? What would make it unfair?' Listen for 'the hole may differ' or 'water level'. Say 'Counting repeated events is how every clock works, even your phone.'",
+     "ref": "v2"
+    },
+    {
+     "kind": "do",
+     "title": "How long does it take?",
+     "mins": 7,
+     "do": "Ask your child to guess and then measure with the plate clock or a timer: how long to put on shoes? To count to 100? To drink a glass of water? Write the guesses and the real times. Ask 'Who was closest? Were the real times longer or shorter than the guess?'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "a stick, chalk, or small stones",
+    "a timer or phone",
+    "plate clock",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Put a stick in the ground or a small pole in a pot of soil in a sunny spot and mark the shadow tip with chalk or a stone",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Everyone keeps time",
+   "goal": "Meet the clocks inside living beings and the great stone clock of Jaipur.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How do you know?",
+     "mins": 5,
+     "do": "Ask 'How do you wake up some days before the alarm? How does the cockerel know it is morning?' Say 'Living things have clocks inside them. People who study life call them body clocks.'"
+    },
+    {
+     "kind": "outdoor",
+     "title": "Inside clocks (Activity a3)",
+     "mins": 15,
+     "do": "Do Activity a3: watch a plant and animals over the day. Does a touch-me-not plant or a flower open and close? Which animals are active in the morning, noon or night? Draw them on a 24-hour strip. Ask 'Who is awake when we sleep?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "talk",
+     "title": "Jai Singh and the stone clock (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 aloud. Ask the question at the end. Then say 'A clock of stone needs no battery. Where does the time come from?' Listen for 'the sun and the earth turning'. Say 'The earth's turn is the real clock.'",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 7,
+     "do": "Start Worksheet 2 (stretch): do section A (time sums) now. Let your child use the plate clock to count on from a time.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "paper strip, colours",
+    "a garden or houseplants",
+    "a touch-me-not plant if available"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and teach it back",
+   "goal": "Review telling the time and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask quick questions: 'Which hand is the minute hand? How many minutes is a half turn? What time is quarter to 4? How many minutes in an hour?' Let your child show answers on the plate clock."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 and 3",
+     "mins": 15,
+     "do": "Finish Worksheet 2 (stretch), sections B and C, then do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the last two questions say there is no single right answer; the reason is what matters.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 7,
+     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me on the plate clock.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy how to read a clock, including the two hands. Then ask 'Why do we say 60 minutes in an hour? Could it have been 100?' Listen. Say 'People chose 60. Other choices are possible. Many cultures chose different ways to cut up the day.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 182–192",
+    "plate clock, soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Reading clocks",
+   "day": 4,
+   "sections": [
+    [
+     "A. Analogue clocks",
+     [
+      {
+       "t": "mcq",
+       "p": "The minute hand points to 12 and the hour hand to 7. What time is it?",
+       "opts": [
+        "7 o'clock",
+        "12 o'clock",
+        "half past 7",
+        "1 o'clock"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "The minute hand is on 6 and the hour hand is between 3 and 4. What time is it?",
+       "opts": [
+        "6:03",
+        "3:30",
+        "4:30",
+        "half past 4"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "The minute hand is on 3 and the hour hand is just past 9. What time is it?",
+       "opts": [
+        "9:03",
+        "quarter past 9",
+        "quarter to 9",
+        "3:09"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "The minute hand is on 9 and the hour hand is nearly at 5. What time is it?",
+       "opts": [
+        "9:05",
+        "quarter past 4",
+        "quarter to 5",
+        "half past 9"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "The minute hand on 5 means ____ minutes past.",
+       "a": [
+        "25"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The minute hand on 2 means ____ minutes past.",
+       "a": [
+        "10"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Digital, minutes and hours",
+     [
+      {
+       "t": "match",
+       "p": "Match the words to the digital time.",
+       "pairs": [
+        [
+         "half past 8",
+         "8:30"
+        ],
+        [
+         "quarter past 2",
+         "2:15"
+        ],
+        [
+         "quarter to 6",
+         "5:45"
+        ],
+        [
+         "3 o'clock",
+         "3:00"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ minutes in one hour.",
+       "a": [
+        "60"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ minutes in half an hour.",
+       "a": [
+        "30"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Would you measure it in minutes or hours?",
+       "items": [
+        "Brushing teeth",
+        "Watching a film",
+        "Boiling rice",
+        "Sleeping at night",
+        "Eating a banana"
+       ],
+       "cats": [
+        "Minutes",
+        "Hours"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Time sums",
+   "day": 7,
+   "sections": [
+    [
+     "A. Counting on",
+     [
+      {
+       "t": "fill",
+       "p": "School starts at 9:00. Lessons last 45 minutes. They end at ____ (write like 9:30).",
+       "a": [
+        "9:45",
+        "9.45"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "It is 4:15. In 30 minutes it will be ____.",
+       "a": [
+        "4:45",
+        "4.45"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "It is half past 6. One hour ago it was ____ (write like 5:30).",
+       "a": [
+        "5:30",
+        "5.30"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A film starts at 2:00 and ends at 4:00. It lasts ____ hours.",
+       "a": [
+        "2"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Hands and turns",
+     [
+      {
+       "t": "mcq",
+       "p": "The minute hand makes a half turn. How many minutes have passed?",
+       "opts": [
+        "15",
+        "30",
+        "45",
+        "60"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "The minute hand makes a quarter turn: ____ minutes.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is longer?",
+       "opts": [
+        "1 hour",
+        "50 minutes",
+        "They are the same"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "C. My timetable",
+     [
+      {
+       "t": "table",
+       "p": "Write a timetable of 4 things in your day, with the time you do each.",
+       "cols": [
+        "Time",
+        "What I do"
+       ],
+       "rows": 4
+      },
+      {
+       "t": "write",
+       "p": "Why do clocks have a circle with numbers instead of a straight line? Think about what happens after 12 o'clock.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Time puzzles",
+   "day": 8,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "Meena wakes at 6:15 and Ravi 45 minutes later. Ravi wakes at ____ (write like 7:00).",
+       "a": [
+        "7:00",
+        "7.00"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A bus leaves at quarter to 4 and takes 1 hour. It arrives at ____.",
+       "a": [
+        "4:45",
+        "4.45"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ hours between 7 in the morning and 7 in the evening.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In one whole day the minute hand goes round the clock face ____ times.",
+       "a": [
+        "24"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In one whole day the hour hand goes round the clock face ____ times.",
+       "a": [
+        "2"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Thinking",
+     [
+      {
+       "t": "write",
+       "p": "Spot the mistake: Dev says 'The minute hand is on 3, so it is 3 minutes past.' Explain what is wrong.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "People chose 60 minutes in an hour. If they had chosen 100 minutes, what might be easier or harder?",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "A flower opens in the late afternoon without looking at a clock. How might it know? Do you think the flower is doing maths? Give a reason.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Quarter turns on the clock",
+   "day": 3,
+   "question": "How are quarter turns on the clock linked to minutes?",
+   "need": [
+    "plate clock from Day 1",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Set the clock at 3 o'clock. Point to the minute hand on 12.",
+    "Turn the minute hand a quarter turn clockwise. Write where it points and how many minutes have passed.",
+    "Turn another quarter turn, then another, then another. Write each.",
+    "Watch the hour hand while you do it. How far does it move in a full hour?",
+    "Try starting from 12 and turning an anticlockwise quarter turn."
+   ],
+   "predict": "Ask: 'How many minutes is a quarter turn? Will the hour hand move a lot or a little?' Write the guess.",
+   "observe": "A quarter turn is 15 minutes, a half turn 30, three quarters 45, a full turn 60. The hour hand moves only from one number to the next in a whole hour, a small part of a full turn.",
+   "why": "The clock face is a circle and the hour is one full turn of the minute hand. The same quarter turns we used in angles tell the time. The hour hand turns once in 12 hours.",
+   "safety": "",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Shadow clock",
+   "day": 6,
+   "question": "How does a shadow change through the day?",
+   "need": [
+    "a stick in a pot of soil or the ground, in a sunny spot",
+    "chalk or small stones",
+    "a ruler",
+    "paper and pencil"
+   ],
+   "steps": [
+    "In the morning, put the stick upright in the sun. Mark the tip of the shadow with a stone and write the time.",
+    "Come back each hour or two and mark the tip again.",
+    "At the end of the day, look at the marks. Measure each shadow length with the ruler.",
+    "Write the times and lengths in a table.",
+    "Ask: when was the shadow shortest?"
+   ],
+   "predict": "Ask: 'Will the shadow move? Will it get longer or shorter at midday?' Write the guess.",
+   "observe": "The shadow moves in the same direction through the day, is longest in the early morning and late afternoon, and shortest around the middle of the day.",
+   "why": "The earth turns once a day, so the sun seems to cross the sky. The shadow shows that turn. This is how sundials work, and how people kept time for thousands of years.",
+   "safety": "Never look straight at the sun.",
+   "time": "a whole day, with short checks"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Make a clock",
+   "day": 1,
+   "mins": 15,
+   "need": [
+    "paper plate",
+    "card for two hands, scissors",
+    "a paper fastener",
+    "marker"
+   ],
+   "steps": [
+    "Write the numbers 1 to 12 around the plate, with 12 at the top and 6 at the bottom.",
+    "Cut a long hand and a short hand from card.",
+    "Join them in the middle with the fastener.",
+    "Say which hand is the minute hand and which is the hour hand.",
+    "Practise turning them together: when the long one goes round once, how far does the short one move?"
+   ],
+   "outcome": "A clock your child made and can set, to use all unit."
+  },
+  {
+   "id": "a2",
+   "title": "Maths in life: our day's timetable",
+   "day": 5,
+   "mins": 13,
+   "need": [
+    "paper and pencil",
+    "plate clock"
+   ],
+   "steps": [
+    "Write 6 things your child does today.",
+    "Write beside each the time it begins, in digital form and in words.",
+    "Mark the longest and shortest parts.",
+    "Say how long it is from breakfast to lunch.",
+    "Ask: if we moved lunch an hour later, who would be hungry first?"
+   ],
+   "outcome": "A timetable of the child's real day, in digital and in words."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: inside clocks",
+   "day": 7,
+   "mins": 15,
+   "need": [
+    "a garden, houseplants or a pot of touch-me-not (Mimosa pudica)",
+    "paper strip and colours"
+   ],
+   "steps": [
+    "Choose a plant and watch if its flowers or leaves open and close at certain times. A touch-me-not folds its leaves at night.",
+    "Note animals you see or hear at different times: crow, owl, cockerel, ants, bats.",
+    "On a long paper strip marked 24 hours, colour who is awake at which time.",
+    "Learn that in 1729 a French scientist, Jean-Jacques d'Ortous de Mairan, found a mimosa plant kept opening and closing its leaves on a daily rhythm even in a dark cupboard.",
+    "Ask: who set that clock? Scientists are still finding out how these clocks work."
+   ],
+   "outcome": "A 24-hour strip of living things and the idea that many living beings keep time."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Sawai Jai Singh II (1688 to 1743), Jaipur, India",
+   "idea": "From 1724 Jai Singh II built observatories with huge stone instruments in several cities, including Jaipur's Jantar Mantar. One of them, the Samrat Yantra, is a giant sundial that is said to tell local time to within about two seconds.",
+   "then": "People of his time admired the size and care of the instruments. How much new astronomy they produced is still discussed by historians.",
+   "now": "The Jantar Mantar of Jaipur is a World Heritage Site and the instruments still work. They are a reminder that stone and the sun can keep time without a battery.",
+   "status": "accepted",
+   "ask": "The shadow of a stone points to the time. What does a stone clock need that a phone clock does not? What does the phone need that the stone does not?",
+   "day": 7
+  },
+  {
+   "id": "v2",
+   "who": "Water-clock tradition (ghati) in ancient and medieval India",
+   "idea": "Many Indian texts describe a small copper bowl with a tiny hole that floats in water and sinks when it fills. The day and night were divided into 60 ghatis, each about 24 minutes in today's units. A person counted how many times the bowl sank.",
+   "then": "The exact makes and sizes varied, so different places may have counted a little differently. The idea of using a repeating event to count time was common to many cultures.",
+   "now": "We now count tiny repeats of crystals and atoms, but the idea is the same as the sinking bowl: count something that repeats at an even speed.",
+   "status": "accepted",
+   "ask": "What makes a good thing to count to tell time? What would go wrong with a bowl with a bigger hole?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "What are the two hands of a clock called, and which is longer?",
+   "a": "The minute hand is longer; the hour hand is shorter."
+  },
+  {
+   "q": "What time is it when the minute hand is on 6 and the hour hand is just past 4?",
+   "a": "Half past 4, or 4:30."
+  },
+  {
+   "q": "How many minutes is a quarter of an hour?",
+   "a": "15 minutes."
+  },
+  {
+   "q": "What does quarter to 5 mean in digital time?",
+   "a": "4:45."
+  },
+  {
+   "q": "How many minutes in an hour, and how many in half an hour?",
+   "a": "60 and 30."
+  },
+  {
+   "q": "How does a shadow clock work?",
+   "a": "The earth turns, so the sun's shadow moves through the day."
+  },
+  {
+   "q": "Name one living being that keeps its own time.",
+   "a": "For example the touch-me-not plant folds its leaves at night, and people wake without an alarm."
+  }
+ ]
+}

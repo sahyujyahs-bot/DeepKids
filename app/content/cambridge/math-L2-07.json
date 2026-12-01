@@ -1,0 +1,749 @@
+{
+  "key": "cambridge|math|2|7",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 7,
+  "title": "Time",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 7 'Time' (pages 109-114). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child puts the events of a day in order, finds how long a minute is by trying it, learns the days of the week and months of the year, reads a calendar and counts days and weeks. They make a sundial and meet the giant sundial at Jaipur. The big ideas: days and years come from the sky, but weeks and sixty-minute hours are human choices, and plants keep time too.",
+  "goals": [
+    "By the end your child can put events in order using before, after, first and last.",
+    "By the end your child can say the days of the week and months of the year in order.",
+    "By the end your child can use a calendar to count days and weeks.",
+    "By the end your child can say that there are 60 seconds in a minute and 60 minutes in an hour.",
+    "By the end your child can say which time units are chosen by people."
+  ],
+  "words": [
+    [
+      "day",
+      "24 hours; the time of one turn of the Earth"
+    ],
+    [
+      "week",
+      "7 days"
+    ],
+    [
+      "month",
+      "a part of the year, about 4 weeks"
+    ],
+    [
+      "year",
+      "12 months; the time of one trip of the Earth around the Sun"
+    ],
+    [
+      "calendar",
+      "a chart of the days, weeks and months of a year"
+    ],
+    [
+      "season",
+      "a part of the year with its own weather"
+    ],
+    [
+      "minute",
+      "60 seconds"
+    ],
+    [
+      "second",
+      "a very short time; 60 make a minute"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "My day in order",
+      "goal": "Put the events of a day in order and find how long a minute really is.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Before and after",
+          "mins": 6,
+          "do": "Ask your child to tell you five things they did today in order, starting from waking up. Write them on strips of paper. Shuffle and ask them to put them back in order. Use words: first, next, then, after, before, last. Ask 'What did you do before breakfast? What came after?'"
+        },
+        {
+          "kind": "exp",
+          "title": "How long is a minute? (Experiment e1)",
+          "mins": 16,
+          "do": "Do Experiment e1. Ask your child to close their eyes and raise a hand when they think one minute has passed while you time it on a clock. Then do other tasks for a minute and count: how many claps, how many times writing their name, how many hops. Ask 'Was a minute longer or shorter than you thought?' Say 'A minute has 60 seconds.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 109)",
+          "mins": 8,
+          "do": "Open the book at the start of Unit 7 (page 109) and look at the pictures together. Follow the pages from 109 in order. Read any 'Let's talk' box aloud and let your child answer by talking."
+        },
+        {
+          "kind": "talk",
+          "title": "Today, yesterday, tomorrow",
+          "mins": 5,
+          "do": "Ask 'What did you do yesterday? What will you do tomorrow?' Say 'Yesterday is the day before today; tomorrow is the day after. They change every night at midnight.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 109–110",
+        "a clock or phone with seconds",
+        "paper strips",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Days of the week",
+      "goal": "Say the days in order and make a family week timetable.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Say the week",
+          "mins": 6,
+          "do": "Say the days of the week together: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Say them back to front. Ask 'What is the day before Thursday? The day after Saturday?' If stuck, say the days in a row from Monday."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our week (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1. On a big sheet make 7 boxes, one for each day. Ask your child to write or draw what happens each day in your family: school or lessons, market day, a visit, a festival, yoga, a favourite show. Ask 'Which day has the most things? Which is the quietest?' Ask 'How many days of the week are lesson days?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Days pages (from page 111)",
+          "mins": 6,
+          "do": "Follow the book from page 111 on days and the week, in order. Ask your child to answer 'what day is it after...' questions aloud before writing."
+        },
+        {
+          "kind": "talk",
+          "title": "Why seven?",
+          "mins": 5,
+          "do": "Ask 'Why does a week have 7 days, not 6 or 10?' Listen. Say 'Long ago, people in Babylon, and other places, used 7 days, perhaps because of the seven bright lights they saw moving in the sky. A week is a human choice, not a thing in nature: a day and a year come from the sky, but a week does not.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 111–112",
+        "big sheet of paper",
+        "coloured pens"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Months of the year",
+      "goal": "Say the months in order and read a calendar. Practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Say the months",
+          "mins": 6,
+          "do": "Say the months together from January to December. Ask 'Which month is your birthday in? Which comes before it? Which after?' Write the months in two columns of six."
+        },
+        {
+          "kind": "do",
+          "title": "Read a calendar",
+          "mins": 12,
+          "do": "Use a real wall calendar. Ask 'What day is today? How many days in this month? On which day does the month start?' Show that a month fits in about 5 rows of 7. Ask 'How many months have 31 days?' Teach the knuckle trick: close a fist; each knuckle is a month with 31 days, each dip is shorter (30, or February). Say it together."
+        },
+        {
+          "kind": "read",
+          "title": "Month pages (from page 113)",
+          "mins": 7,
+          "do": "Follow the book from page 113 on months and the calendar, in order. If a question asks which month comes after another, let your child use the calendar."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Days and months (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Let your child use the calendar for the month question. Afterwards ask 'Which did you check on the calendar?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 113",
+        "wall calendar",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Seasons and the plant clock",
+      "goal": "See the seasons through the year and see that plants keep time too.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Six seasons",
+          "mins": 8,
+          "do": "Ask 'What is it like now? Hot, rainy, cool?' Say 'Traditionally in India the year has six seasons: Vasanta (spring), Grishma (summer), Varsha (rains), Sharad (early autumn), Hemanta (late autumn) and Shishira (winter). In the south, many people see fewer clear seasons: hot, rainy and a cooler time. Different places notice different times.' Ask 'How many seasons do you feel?'"
+        },
+        {
+          "kind": "act",
+          "title": "The plant clock (Activity a2)",
+          "mins": 14,
+          "do": "Do Activity a2. Visit a tamarind tree, a touch-me-not plant or a garden plant in the morning and again at dusk. Compare leaves: tamarind and touch-me-not leaves open in the day and fold at night. Ask 'What did the leaves do? Who told them the time?' Say that plants keep daily rhythms with their own inner timing, and no one knows all the details yet.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (page 114)",
+          "mins": 8,
+          "do": "Look at the last page of the unit (page 114). Read aloud any investigation and let your child answer by talking. Ask them what they have learned that is not on the page."
+        },
+        {
+          "kind": "talk",
+          "title": "Time and festivals",
+          "mins": 5,
+          "do": "Ask 'Which festivals happen in which month or season? How do we know when?' Say 'Some festivals follow the Moon, so their dates change on the English calendar. That is a different way to count time.'"
+        }
+      ],
+      "need": [
+        "Textbook page 114",
+        "a plant: tamarind, touch-me-not or any with folding leaves",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find a plant with folding leaves, such as a touch-me-not, to look at",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "How many days until...?",
+      "goal": "Count days and weeks on the calendar and make a sundial. Practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the days",
+          "mins": 6,
+          "do": "Ask 'How many days until your birthday? How many weeks?' Let your child count on the calendar by weeks first and then days. Say 'A week is 7 days, so 2 weeks is 14 days.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make a sundial (Activity a3)",
+          "mins": 10,
+          "do": "Do Activity a3. In the morning, stand a stick or pencil in a lump of clay on a sheet of paper in the sun. Every hour, mark the tip of the shadow and write the time. Today do the first mark and one more, and look again later. Ask 'Which way is the shadow going? Why is it longer in the morning?' (The Sun is lower.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Calendar sums",
+          "mins": 9,
+          "do": "Ask 'The 5th is a Monday. What is the date of the next Monday?' (12th.) 'What day will the 20th be?' (Count by weeks: 5, 12, 19 are Mondays, so 20th is Tuesday.) Try three more. If stuck, count one week at a time along the row."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Counting time (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Let your child use the calendar for any item they are unsure of.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "a stick or pencil, clay",
+        "white paper",
+        "a wall calendar",
+        "Worksheet 2"
+      ],
+      "prep": [
+        {
+          "task": "Put out the sundial sheet in a sunny spot",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Sundials and why 60",
+      "goal": "See how people measured time before clocks, and find why a minute is 60 seconds. Try Worksheet 3.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Check the sundial",
+          "mins": 6,
+          "do": "Look at the sundial from yesterday. Ask 'Where is the shadow now? How has it moved from the first mark?' Measure the shadow's length if you like. Ask 'Can we tell time from it?'"
+        },
+        {
+          "kind": "talk",
+          "title": "The giant sundial at Jaipur (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud and ask the question at the end. Ask 'Why would a ruler build a sundial as tall as a house?' (A bigger one has bigger marks, so the time can be read more exactly.) Compare with your small sundial.",
+          "ref": "v1"
+        },
+        {
+          "kind": "think",
+          "title": "Why 60?",
+          "mins": 6,
+          "do": "Say 'People in Babylon, who counted in sixties, gave us the idea that an hour has 60 minutes and a minute has 60 seconds. It is still with us.' Ask 'Why do you think they liked 60?' (It can be shared into many equal parts: 2, 3, 4, 5, 6, 10, 12, 15, 20, 30.) Say 'We count in tens but we tell time in sixties: both are choices.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Time puzzles (challenge)",
+          "mins": 13,
+          "do": "Give Worksheet 3. Let your child use the calendar. For the written questions, let them talk first. Ask 'Where did you find the answer?'",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "sundial from Day 5",
+        "wall calendar",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 7 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: the days in order, the months in order, how many days in a week, how many months in a year, which month before April, the day after Friday, and how many seconds in a minute."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you, a toy or a younger person how to find the date of next Monday on a calendar. Ask 'What if the calendar was lost: how could you work it out?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Open questions",
+          "mins": 5,
+          "do": "Say 'People still argue about the best way to count time. Some countries have tried a ten-day week and gone back. Why do you think the seven-day week lasted?'"
+        }
+      ],
+      "need": [
+        "Check questions",
+        "wall calendar"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Days, months and order",
+      "day": 3,
+      "sections": [
+        [
+          "A. Days and months",
+          [
+            {
+              "t": "mcq",
+              "p": "Which day comes after Wednesday?",
+              "opts": [
+                "Tuesday",
+                "Thursday",
+                "Friday",
+                "Monday"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ days in a week.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ months in a year.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which month comes before July?",
+              "opts": [
+                "May",
+                "June",
+                "August",
+                "April"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort the months.",
+              "items": [
+                "January",
+                "April",
+                "July",
+                "June",
+                "October",
+                "November"
+              ],
+              "cats": [
+                "31 days",
+                "30 days"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Order and time",
+          [
+            {
+              "t": "mcq",
+              "p": "Which comes first in the day?",
+              "opts": [
+                "Lunch",
+                "Breakfast",
+                "Dinner"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the time.",
+              "pairs": [
+                [
+                  "Clap once",
+                  "1 second"
+                ],
+                [
+                  "Brush your teeth",
+                  "2 minutes"
+                ],
+                [
+                  "A school day",
+                  "6 hours"
+                ],
+                [
+                  "A holiday",
+                  "1 week"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If today is Monday, tomorrow is ____.",
+              "a": [
+                "Tuesday"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If today is Friday, yesterday was ____.",
+              "a": [
+                "Thursday"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw three things you do in a day, in order."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Counting time",
+      "day": 5,
+      "sections": [
+        [
+          "A. Calendar sums",
+          [
+            {
+              "t": "fill",
+              "p": "2 weeks is ____ days.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 weeks is ____ days.",
+              "a": [
+                "21"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Today is Tuesday. In 3 days it will be ____.",
+              "a": [
+                "Friday"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which month is 2 months after March?",
+              "opts": [
+                "April",
+                "May",
+                "June",
+                "July"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A week after the 5th is the ____th.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is longer?",
+              "opts": [
+                "1 week",
+                "10 days",
+                "They are the same"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Units and thinking",
+          [
+            {
+              "t": "match",
+              "p": "Match the pairs.",
+              "pairs": [
+                [
+                  "60 seconds",
+                  "1 minute"
+                ],
+                [
+                  "60 minutes",
+                  "1 hour"
+                ],
+                [
+                  "24 hours",
+                  "1 day"
+                ],
+                [
+                  "7 days",
+                  "1 week"
+                ],
+                [
+                  "12 months",
+                  "1 year"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "February usually has ____ days, and 29 in a leap year.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do people need calendars?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Time puzzles",
+      "day": 6,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "How many days are in 4 weeks?",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the most days?",
+              "opts": [
+                "A week",
+                "A fortnight (2 weeks)",
+                "3 days",
+                "10 days"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Which month is 5 months after December?",
+              "a": [
+                "May"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many months have at least 28 days?",
+              "opts": [
+                "1",
+                "2",
+                "6",
+                "12"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "A film starts at 3 o'clock and lasts 2 hours. It ends at ____ o'clock.",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "A week has 7 days because people chose it. What if a week had 5 days? What would change in your life?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Which of the six Indian seasons can you feel where you live? Describe one.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A touch-me-not plant folds its leaves at night, even in a dark cupboard. How could it 'know' the time? Say what you think.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How long is a minute?",
+      "day": 1,
+      "question": "How good are we at feeling how long a minute is?",
+      "need": [
+        "a clock or phone with seconds",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Close your eyes. Raise your hand when you think a minute has passed. Your parent times it.",
+        "Write how many seconds passed.",
+        "For one minute, clap as many times as you can. Count.",
+        "For one minute, write your name as many times as you can. Count."
+      ],
+      "predict": "Ask 'Will you raise your hand too early or too late? Why?' Write the guess.",
+      "observe": "Many children raise a hand too early or too late. In a minute you can clap about 100 times, but write your name fewer times.",
+      "why": "One minute is 60 seconds. Our body does not feel time evenly: when we are busy, a minute feels short; when we wait, it feels long. That is why clocks were invented. We use a clock because the measure of time is agreed, not felt.",
+      "safety": "None.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our week",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "big sheet of paper",
+        "coloured pens"
+      ],
+      "steps": [
+        "Draw 7 boxes, one for each day.",
+        "Write or draw what happens on each day in your family.",
+        "Count which day has the most things.",
+        "Talk about the days that repeat every week."
+      ],
+      "outcome": "A family week timetable and a sense of how time repeats."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the plant clock",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "a plant with folding leaves",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the plant's leaves in the morning. Draw them.",
+        "Look again at dusk. Draw them.",
+        "Compare the drawings. What changed?",
+        "Ask: who told the leaves the time?"
+      ],
+      "outcome": "Two drawings that show a plant keeps daily time."
+    },
+    {
+      "id": "a3",
+      "title": "Make a sundial",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "a stick or pencil",
+        "clay",
+        "white paper"
+      ],
+      "steps": [
+        "Stand the stick in clay on paper in a sunny spot.",
+        "Mark the tip of the shadow now and write the time.",
+        "Mark again every hour you can.",
+        "Look at how the shadow moves."
+      ],
+      "outcome": "A set of shadow marks that show the Sun moving across the sky."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Sawai Jai Singh II (1688 to 1743), India",
+      "idea": "Jai Singh II, ruler of Amber and Jaipur, built several observatories called Jantar Mantar in the early 1700s, including one in Jaipur. The Samrat Yantra there is a huge stone sundial about 27 metres tall. Because it is so large, the shadow moves a visible distance every minute, so the time can be read very exactly.",
+      "then": "In Jai Singh's time, European and Islamic astronomers used smaller metal instruments. He thought larger stone instruments would be steadier and more exact.",
+      "now": "The instruments still work and the site is recognised by UNESCO. How exactly they can be read today is debated, but there is no doubt they measure time and the Sun's position.",
+      "status": "accepted",
+      "ask": "Why did Jai Singh build instruments bigger than anyone's before? What would you need to measure time more exactly?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Name the days of the week in order.",
+      "a": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday."
+    },
+    {
+      "q": "How many months in a year, and which comes after August?",
+      "a": "12; September."
+    },
+    {
+      "q": "How many days in two weeks?",
+      "a": "14."
+    },
+    {
+      "q": "How many seconds in a minute?",
+      "a": "60."
+    },
+    {
+      "q": "If today is Thursday, what day will it be in 4 days?",
+      "a": "Monday."
+    },
+    {
+      "q": "Why are the seven days of a week a human choice?",
+      "a": "The day and year come from the sky, but people chose the length of a week."
+    },
+    {
+      "q": "How do plants like the touch-me-not 'keep time'?",
+      "a": "They open their leaves in the day and fold them at night, following a daily rhythm kept inside them."
+    }
+  ]
+}
