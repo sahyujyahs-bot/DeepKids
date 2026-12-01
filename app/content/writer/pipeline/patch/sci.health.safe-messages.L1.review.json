@@ -1,0 +1,23 @@
+{"unit":"sci.health.safe-messages.L1","ops":[
+{"op":"set","path":"explanations.2.description","value":"People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense."},
+{"op":"set","path":"agreed.0.evidence","value":"In 2006 Charles Bond and Bella DePaulo put together the results of about two hundred studies in which people judged if a speaker was lying. People were right about 54 times out of 100. Guessing by tossing a coin gives 50 out of 100."},
+{"op":"set","path":"explanations.13.art","value":"A small square stone seal with an animal carved into its face being pressed into clay, beside a handwritten signature and a phone lock screen."},
+{"op":"append_text","path":"explanations.9.description","text":" If you cannot think of five, two or three is a good start. You can add more later."},
+{"op":"set","path":"activities.1.title","value":"My Trusted Hand: the grown-ups I can tell"},
+{"op":"set","path":"activities.1.schedule.0.what","value":"Trace your hand. Choose up to five grown-ups you trust, and draw or write one on each finger. Practise going to the next finger."},
+{"op":"set","path":"activities.1.flow.1.do","value":"Your child chooses up to five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live, if they can. Any grown-up the child trusts may go on the hand."},
+{"op":"set","path":"activities.1.flow.1.kid","value":"Pick up to five grown-ups you trust. Put one on each finger."},
+{"op":"set","path":"worksheets.1.items.3.p","value":"Here is a hand with five fingers. Write or draw a grown-up you trust on each finger you can."},
+{"op":"set","path":"worksheets.1.items.3.a","value":"One or more different grown-ups, one on each finger, chosen by the child."},
+{"op":"set","path":"worksheets.1.items.3.why","value":"You choose your trusted grown-ups. Having several means that if one is busy, you go to the next."},
+{"op":"set","path":"roots.practice.say","value":"Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. Say as many names as you can, up to five. Then say: 'If a message feels odd, I stop, I breathe and I tell.'"},
+{"op":"set","path":"roots.practice.kid","value":"Put a hand on your tummy and take three slow breaths. Then touch each finger of your other hand and name a grown-up you trust, for as many fingers as you can. Say: 'I stop, I breathe and I tell.'"},
+{"op":"set","path":"experiments.0.flow.2.parent","value":"Many children get about half right by reading, which is about what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us."},
+{"op":"set","path":"quiz.13.p","value":"Why do we never dial 112 just to practise?"},
+{"op":"set","path":"quiz.13.opts","value":["Helpers must stay free for real danger","It costs a lot of money","It wears out the phone"]},
+{"op":"set","path":"quiz.13.a","value":0},
+{"op":"set","path":"quiz.13.why","value":"112 is for real need. A call made for practice or play keeps the helpers from someone who is in danger. You practise by saying the words aloud, without dialling."},
+{"op":"set","path":"worksheets.0.items.6.items","value":["Tell a grown-up you trust","Stop and do not answer","If they are busy, tell the next one","Take three slow breaths"]},
+{"op":"set","path":"jokes.3.j","value":"Why is the traffic light so good at messages?"},
+{"op":"set","path":"jokes.3.a","value":"It only says three words, and everybody listens!"}
+]}

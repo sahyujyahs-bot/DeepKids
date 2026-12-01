@@ -56,7 +56,7 @@
    "concept": "Other living beings send messages too",
    "status": "defined",
    "definition": "Animals and plants send messages with sounds, smells, colours and movements.",
-   "description": "People are not the only senders. A dog wags her tail or tucks it under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.",
+   "description": "People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.",
    "examples": [
     "A crow who spots a cat calls loudly, and other crows come.",
     "A cat with flat ears and a swishing tail is saying 'stay back'.",
@@ -186,7 +186,7 @@
    "concept": "A trusted grown-up is any grown-up you trust, and you choose more than one",
    "status": "defined",
    "definition": "A trusted grown-up is a grown-up who listens to you, keeps you safe and never asks you to keep secrets from others who care for you.",
-   "description": "A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand.",
+   "description": "A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand. If five is hard to find, two or three is a good start. You can add more later.",
    "examples": [
     "A trusted grown-up listens right to the end.",
     "A trusted grown-up says 'Thank you for telling me.'",
@@ -266,7 +266,7 @@
      "explanation": "Most think the seals marked ownership and trade goods. Nobody can yet read the signs carved on them, so nobody is sure what they say."
     }
    ],
-   "art": "A small square stone seal with an animal carved on it being pressed into clay, beside a handwritten signature and a phone lock screen.",
+   "art": "A small square stone seal carved with a picture of a bull is pressed into clay, beside a handwritten signature and a phone lock screen.",
    "context": "This card shows how people have tried for thousands of years to prove who sent a message.",
    "one_view": "That people invented seals, signatures and passwords to show who sent something is plain history. Only the signs on the Harappan seals are still unread."
   }
@@ -274,7 +274,7 @@
  "agreed": [
   {
    "text": "People, grown-ups included, are poor at spotting a false statement by watching or listening.",
-   "evidence": "In 2006 Charles Bond and Bella DePaulo put together about 200 studies in which people judged if a speaker was lying. People were right about 54 times in 100. Guessing by tossing a coin gives 50."
+   "evidence": "In 2006 Charles Bond and Bella DePaulo put together the results of about two hundred studies in which people judged if a speaker was lying. People were right about 54 times out of 100. Guessing by tossing a coin gives 50 out of 100."
   },
   {
    "text": "Children as young as three and four already keep track of who has told them true things.",
@@ -435,8 +435,8 @@
   "practice": {
    "title": "Stop, breathe, tell",
    "mins": 3,
-   "say": "Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. When you have said five names, say: 'If a message feels odd, I stop, I breathe and I tell.'",
-   "kid": "Put a hand on your tummy and take three slow breaths. Then touch each finger of your other hand and name a grown-up you trust. Say: 'I stop, I breathe and I tell.'"
+   "say": "Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. Say as many names as you can, up to five. Then say: 'If a message feels odd, I stop, I breathe and I tell.'",
+   "kid": "Put a hand on your tummy and take three slow breaths. Then touch each finger of your other hand. Name a grown-up you trust on each finger, as many as you can. Say: 'I stop, I breathe and I tell.'"
   },
   "ask": [
    "If the truth of a message is not in the message, where is it?",
@@ -944,7 +944,7 @@
        ]
       }
      ],
-     "parent": "Most children get about half right by reading, which is what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us."
+     "parent": "Many children get about half right by reading, which is about what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us."
     },
     {
      "id": "s4",
@@ -1049,7 +1049,7 @@
   },
   {
    "id": "a2",
-   "title": "My Trusted Hand: five grown-ups I can tell",
+   "title": "My Trusted Hand: the grown-ups I can tell",
    "mins": 10,
    "days": 1,
    "context": "In this activity you trace your hand and put a trusted grown-up on each finger. You choose them. You will find out that you have more than one grown-up to tell, so if one is busy, you go to the next.",
@@ -1067,7 +1067,7 @@
     {
      "day": 1,
      "mins": 10,
-     "what": "Trace your hand. Choose five grown-ups you trust, and draw or write one on each finger. Practise going to the next finger."
+     "what": "Trace your hand. Choose up to five grown-ups you trust, and draw or write one on each finger. Practise going to the next finger."
     }
    ],
    "record": "Your hand picture with five grown-ups on it. Keep it where you can see it, or show it to a grown-up you trust.",
@@ -1092,9 +1092,9 @@
     {
      "id": "s2",
      "mins": 5,
-     "do": "Your child chooses five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live. Any grown-up the child trusts may go on the hand.",
+     "do": "Your child chooses up to five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live, if they can. Any grown-up the child trusts may go on the hand.",
      "say": "Think of grown-ups who listen to you right to the end. Put one on each finger. It is your choice.",
-     "kid": "Pick five grown-ups you trust. Put one on each finger.",
+     "kid": "Pick up to five grown-ups you trust. Put one on each finger.",
      "ask": [
       {
        "q": "Who is on your hand? What makes them someone you trust?",
@@ -1537,14 +1537,14 @@
   },
   {
    "t": "mcq",
-   "p": "Which is a good time to call 112?",
+   "p": "Why do we never dial 112 just to practise?",
    "opts": [
-    "When you are bored and want to chat",
-    "To practise dialling",
-    "When someone is in danger and no trusted grown-up is near"
+    "Helpers must stay free for real danger",
+    "It costs a lot of money",
+    "It wears out the phone"
    ],
-   "a": 2,
-   "why": "112 is for real need and not for play. Usually you tell a trusted grown-up.",
+   "a": 0,
+   "why": "112 is for real need. A call made for practice or play keeps the helpers from someone who is in danger. You practise by saying the words aloud, without dialling.",
    "outcome": 5
   }
  ],
@@ -1649,10 +1649,10 @@
      "t": "order",
      "p": "Put these in order: stop, breathe, tell.",
      "items": [
-      "Stop and do not answer",
-      "Take three slow breaths",
       "Tell a grown-up you trust",
-      "If they are busy, tell the next one"
+      "Stop and do not answer",
+      "If they are busy, tell the next one",
+      "Take three slow breaths"
      ],
      "a": [
       "Stop and do not answer",
@@ -1751,9 +1751,9 @@
     },
     {
      "t": "label",
-     "p": "Here is a hand with five fingers. Write or draw one grown-up you trust on each finger.",
-     "a": "Five different grown-ups, one on each finger, chosen by the child.",
-     "why": "You choose your trusted grown-ups. Having five means that if one is busy, you go to the next.",
+     "p": "Here is a hand with five fingers. Write or draw a grown-up you trust on each finger you can.",
+     "a": "One or more different grown-ups, one on each finger, chosen by the child.",
+     "why": "You choose your trusted grown-ups. Having several means that if one is busy, you go to the next.",
      "art": "An outline of an open hand with one empty circle on each fingertip."
     },
     {
@@ -2015,8 +2015,8 @@
    "a": "It wanted to improve its connections."
   },
   {
-   "j": "What did the traffic light say to the car?",
-   "a": "Do not look, I am changing!"
+   "j": "Why is the traffic light so good at messages?",
+   "a": "It only says three words, and everybody listens!"
   },
   {
    "j": "Knock knock. Who is there? Tell. Tell who?",

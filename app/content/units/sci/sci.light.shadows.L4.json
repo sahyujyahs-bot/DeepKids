@@ -3,7 +3,7 @@
  "title": "Shadows: why they grow and shrink through the day, and what a shadow can tell you",
  "level": 4,
  "summary": {
-  "text": "A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil. You find the rule that joins the height of a light to the length of a shadow. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide.",
+  "text": "A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil to find the rule that joins a light's height to a shadow's length. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide.",
   "art": "A pencil standing in a lump of atta dough on white paper, a torch held low on one side and a long shadow marked with a ruler."
  },
  "intro": {
@@ -262,7 +262,7 @@
   {
    "concept": "Two sticks in two towns have different shadows at the same moment, and that measured the Earth",
    "status": "defined",
-   "definition": "The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays, and the difference in their shadows gives the size of the Earth.",
+   "definition": "The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays. The difference in their shadows gives the size of the Earth.",
    "description": "About 240 BCE, Eratosthenes was the chief librarian at Alexandria in Egypt. He had heard that at midday in midsummer the Sun shone to the bottom of a well at Syene, a town to the south. A stick there had no shadow. At the same moment in Alexandria, a stick had a short shadow. The Sun's rays met it at about 7 degrees from upright. Seven degrees is about one-fiftieth of a full circle. So, he reasoned, the distance between the towns is one-fiftieth of the way round the Earth. He multiplied that distance by fifty.",
    "examples": [
     "His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 per cent of today's 40,000 kilometres.",
@@ -334,7 +334,7 @@
    "description": "X-rays are a kind of light our eyes cannot see. They pass through skin and muscle easily. Bone blocks more of them. Put a hand between an X-ray lamp and a plate that X-rays darken, and the bones leave a pale shadow on the plate. An X-ray picture is a shadow. Astronomers use shadows too. A planet going round a distant star is far too small and dim to see. When the planet crosses in front of the star, the planet blocks a little of the starlight that reaches us. The star dims slightly, on a regular beat.",
    "examples": [
     "In December 1895 Wilhelm Röntgen made an X-ray shadow of the hand of his wife, Anna Bertha Röntgen. Her bones and her ring showed clearly.",
-    "A planet the size of Jupiter dims a star like our Sun by about 1 part in 100. A planet the size of the Earth dims it by less than 1 part in 10,000.",
+    "A planet the size of Jupiter dims a star like our Sun by about 1 per cent. A planet the size of the Earth dims it by less than one hundredth of 1 per cent.",
     "The Kepler space telescope found more than 2,600 planets this way, by their shadows alone."
    ],
    "perspectives": [],
@@ -423,7 +423,7 @@
   },
   {
    "text": "A sundial and an accurate clock can differ by up to about a quarter of an hour, and the gap changes through the year.",
-   "evidence": "People who compare sundial readings with clocks across a year find that the Sun's noon can come as much as about 16 minutes earlier or about 14 minutes later than the clock's noon for the same place. The Earth's path round the Sun is slightly oval and its axis is tilted, so the Sun's apparent speed across the sky is not quite even."
+   "evidence": "Compare a sundial with a clock through a year. The Sun's noon comes up to about 16 minutes earlier or 14 minutes later than clock noon in the same place. The Earth's path round the Sun is slightly oval, and its axis is tilted. So the Sun does not cross the sky at quite an even speed."
   }
  ],
  "challenging": [
@@ -455,7 +455,7 @@
    "claim": "A being called Rahu causes eclipses by swallowing the Sun or the Moon.",
    "who": "A story told in the Puranas and in many parts of Asia",
    "for": "It was a memorable way to pass on the knowledge that eclipses return in a pattern.",
-   "against": "Aryabhata in 499 CE and Varahamihira in the Brihat Samhita, in the 6th century CE, explained eclipses by shadows. Shadow geometry predicts the minute an eclipse starts and its shape. The Rahu story predicts neither.",
+   "against": "Aryabhata, in 499 CE, explained eclipses by shadows. So did Varahamihira in his Brihat Samhita, in the 6th century CE. Shadow geometry predicts when an eclipse starts and what shape it has. The Rahu story predicts neither.",
    "status": "rejected",
    "context": "This is here to show how an old explanation was replaced, in India, by Indian astronomers, with a better test."
   }
@@ -583,7 +583,7 @@
     "status": "settled"
    },
    {
-    "text": "Whether a shadow counts as a thing that exists, or only as a way of speaking about light, is a question physics does not need to answer. Philosophy has not settled it.",
+    "text": "Does a shadow count as a thing that exists, or only as a way of speaking about light? Physics does not need to answer this. Philosophy has not settled it.",
     "status": "open"
    }
   ],
@@ -595,7 +595,7 @@
    "title": "Stand in the line",
    "mins": 3,
    "say": "Stand with your back to the Sun, or to a lamp. Do not turn to look at the Sun. Look at your shadow on the ground. Breathe in slowly and out slowly, three times. Now picture one straight line. It starts at the light behind you, passes through the top of your head and ends at the top of your shadow. Lift one arm slowly and watch the line for your fingertips move. Stay still for five more breaths. You are standing between a light and a dark place, and you are what joins them.",
-   "kid": "Stand with your back to the Sun or a lamp. Never look at the Sun. Look at your shadow and breathe slowly three times. Picture a straight line. It runs from the light, through the top of your head, to your shadow's head. Lift an arm slowly and watch. Stand still for five breaths."
+   "kid": "Stand with your back to the Sun or a lamp. Never look at the Sun. Look at your shadow and breathe slowly three times. Picture a straight line. It runs from the light, through your head, to your shadow's head. Lift an arm slowly and watch. Stand still for five breaths."
   },
   "ask": [
    "Your shadow needs you, a light and a surface. Is there anything about you that needs nothing else at all?",
@@ -1003,7 +1003,7 @@
     }
    ],
    "safety": "Do not shine the torch into anyone's eyes. A phone torch is bright.",
-   "record": "Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then write the shadow length you would expect if every size were doubled: a 20 centimetre pencil, a torch 40 centimetres up and 20 centimetres away.",
+   "record": "Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then double every size: a 20 centimetre pencil, with a torch 40 centimetres up and 20 centimetres away. Write the shadow length you expect.",
    "context": "In this test you change the height of a torch and measure a pencil's shadow. Then you move an object between a torch and a wall. Last, you work out where a hidden torch was from a shadow alone.",
    "setup": [
     {
@@ -1814,7 +1814,7 @@
       },
       {
        "f": "The shortest mark of a stick's shadow is at 12:40 by the clock. What moment is it?",
-       "b": "Local noon, when the Sun is highest at your place."
+       "b": "Local noon. The shadow is shortest when the Sun is highest."
       },
       {
        "f": "Two equal shadows of one stick, one in the morning and one in the afternoon. Which way does the line joining their tips run?",
@@ -1877,7 +1877,7 @@
        "b": "Use a proper solar filter, or use a pinhole with your back to the Sun. Never look at the Sun directly."
       },
       {
-       "f": "Hold your hand near a torch and it casts a huge shadow. In sunlight it stays hand-sized. Why?",
+       "f": "A torch makes a huge shadow of your hand, but sunlight makes a hand-sized one. Why?",
        "b": "The Sun is so far away that its rays are almost parallel, so the shadow does not grow."
       }
      ]
@@ -2173,7 +2173,7 @@
      "p": "Why do morning and evening shadows point in opposite directions?",
      "opts": [
       "The Earth tilts back and forth",
-      "The Sun is in the east in the morning and in the west in the evening",
+      "The Sun is in the east, then the west",
       "Shadows swing like a pendulum"
      ],
      "a": 1,
@@ -2252,7 +2252,7 @@
     },
     {
      "t": "write",
-     "p": "A flagpole's shadow is 8 m. A 1.5 m stick's shadow is 2 m then. How tall is the flagpole? Show your working.",
+     "p": "A flagpole's shadow is 8 m. A 1.5 m stick's shadow is 2 m then. Find the flagpole's height. Show your working.",
      "lines": 3,
      "a": "6 metres. The stick's shadow is 2 metres for a height of 1.5 metres, so the height is 0.75 of the shadow. 8 × 0.75 = 6.",
      "why": "A strong answer finds the ratio first and then uses it. A guess of 12 comes from doubling the stick.",
@@ -2374,7 +2374,7 @@
      "opts": [
       "A wrong height, because the Sun moved",
       "The right height",
-      "A height that is too small and too big at the same time"
+      "No height at all"
      ],
      "a": 0,
      "why": "The ratio of height to shadow changes as the Sun moves. Both shadows must be measured within a few minutes.",
@@ -2688,7 +2688,7 @@
  ],
  "applications": [
   "Window ledges (chajja) and stone screens with holes (jaali) in old houses in Rajasthan, Gujarat and Tamil Nadu are designed from the Sun's height. A deep ledge shades the wall in the hot months and lets the winter Sun in. Look at one near you and ask how deep it is compared with the window.",
-  "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a sundial with a gnomon about 27 metres tall. Its shadow moves about a hand's width a minute, so it can show time to within a few seconds.",
+  "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a huge sundial. Its gnomon is about 27 metres tall. The shadow edge moves steadily along a scale, so the time can be read to within a few seconds.",
   "Builders and surveyors find true east and west from a stick and a circle. The old Indian Shulba Sutras describe this method for laying out an altar. A magnetic compass can point slightly off true north, and this method does not.",
   "Solar panel installers space rows of panels so that no row shades the next, even in December when shadows are longest. They use the shadow length rule with the Sun's lowest midday height at the place.",
   "A forest officer or a surveyor can find the height of a tall tree with a stick and a tape. They compare two shadows at one moment and never need to climb.",

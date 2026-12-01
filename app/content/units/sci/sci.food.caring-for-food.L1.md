@@ -114,7 +114,7 @@ Sometimes a home cooks more than it can eat. That food can feed someone else. Th
 ### Some leftovers are safe for other animals, and some make them ill · *debated*
 **Definition:** Other animals have bodies that differ from ours. A food that is good for a person can harm a dog, a bird or a cow.
 
-A crow, a dog or a cow may eat what you leave. But their bodies are not like yours. Chocolate, grapes and onions can make a dog very ill. Salty, spicy and oily food is hard on birds. So ask a grown-up before you feed any animal. Never put food out inside a plastic bag. A hungry cow may swallow the bag with the food, and the plastic stays in her stomach. Put the food in a bowl or on a leaf, and wash your hands after.
+A crow, a dog or a cow may eat what you leave. But their bodies are not like yours. Chocolate, grapes and onions can make a dog very ill. Salty, spicy and oily food is hard on birds. Cooked and salty leftovers are not good for street dogs and cows either, so we do not put them out. Ask a grown-up before you feed any animal. Never put food out inside a plastic bag. A hungry cow may swallow the bag with the food, and the plastic stays in her stomach. Put plain food in a bowl or on a leaf, and wash your hands after.
 - e.g. A small handful of plain, unsalted grain on a clean ledge for sparrows, if a grown-up says it suits them.
 - e.g. Clean vegetable peels for a cow or a goat, given by the person who looks after them.
 - e.g. A bowl of clean water in summer helps birds and street dogs more than most food.
@@ -124,7 +124,7 @@ A crow, a dog or a cow may eat what you leave. But their bodies are not like you
 ### Food in the bin goes to a dump, where it rots and makes a gas that heats the air · *defined*
 **Definition:** Food buried in a rubbish dump rots without fresh air and gives off a gas called methane. Methane in the air traps the Sun's heat.
 
-Food in the bin does not vanish. A lorry takes the rubbish to a big heap called a dump. The food is buried under more rubbish. No fresh air reaches it. Microbes still eat it, slowly. As they eat, they give off a gas called methane. You cannot see or smell methane. Methane rises into the air. There, methane holds on to the Sun's heat like a blanket. More methane means hotter air for everyone.
+Food in the bin does not vanish. A lorry takes the rubbish to a big heap called a dump. The food is buried under more rubbish. No fresh air reaches it. Microbes still eat it, slowly. As they eat, they give off a gas called methane. You cannot see or smell methane. Methane rises into the air. There, methane holds on to the Sun's heat like a blanket. More methane means hotter air for everyone. The Sun heats the ground, and the ground sends some of that heat back up. Methane catches some of it on the way out.
 - e.g. A dump on the edge of a big city can be taller than a house.
 - e.g. Wasted food also wastes the water, the soil and the work that went into growing it.
 ### Nobody knows exactly how much food is wasted, but every count says it is a great deal · *debated*
@@ -138,7 +138,7 @@ Nobody can weigh every bin in the world. So scientists weigh the food waste in s
 ### Food is also lost before it reaches any plate, and people long ago found ways to save it · *defined*
 **Definition:** Food can spoil in the field, in storage or on the road. Drying, salting and pickling keep food good for months.
 
-Waste does not start at your plate. Grain gets wet in the rain. Tomatoes get squashed in a lorry. Mangoes all ripen in the same few weeks. So people learned to save extra food. Most of this knowledge was worked out by women in their kitchens and yards. They dried food in the Sun. The microbes who spoil food need water. Dry food gives them none, so it keeps.
+Waste does not start at your plate. Grain gets wet in the rain. Tomatoes get squashed in a lorry. Mangoes all ripen in the same few weeks. So people learned to save extra food. Much of this knowledge was kept and passed on by women in their kitchens and yards. They dried food in the Sun. The microbes who spoil food need water. Dry food gives them none, so it keeps.
 - e.g. Rice vadam and sun-dried vegetables called vathal in Tamil Nadu, and papad across India.
 - e.g. Raw mango cut and dried into amchur, or salted and oiled into pickle that lasts a year.
 - e.g. Fish salted and dried on the beaches of Kerala, Goa and Odisha.
@@ -178,7 +178,7 @@ A peel is no use to you. To an earthworm, the peel is dinner. Put peels and scra
 - **Feeding street animals and wild birds helps them.** (Many families and animal welfare groups in India; *debated*)  
   For: City animals often find little clean food or water. Feeding the right food at one clean spot keeps them healthier, and it uses food that would be wasted.  
   Against: Wildlife scientists find that fed animals gather in big numbers, lose their caution near people and may eat food that harms them. They say feeding helps the feeder's feelings more than the animals.
-- **Most food waste happens in homes, so families are the main cause.** (Some news reports that quote household waste counts; *minority*)  
+- **Most food waste happens in homes, so families are the main cause.** (Readers of the 2024 United Nations Food Waste Index who take its household figures as the whole story; *minority*)  
   For: The 2024 United Nations count found that homes throw away more food than shops and eating places do.  
   Against: That count leaves out food lost on farms, in storage and on the road. In many parts of India, more food is lost there for want of dry storage and cold rooms. Blaming families hides the part that better roads and stores could fix.
 
@@ -280,7 +280,7 @@ Who else was in there, she wondered, that she had not met yet?
   *Parent does:* Read the cards on the 'Not saved' mat together.  
   *Parent says:* These are the cards we do not save. What is the same about them?  
   *Child mode:* Look at the 'Not saved' cards. What is wrong with each one?
-  - Check: Why is cooked rice left in a hot kitchen all day not saved? → **Tiny living beings called microbes multiply in it**
+  - Check: What is the same about the cards on the 'Not saved' mat? → **Each was eaten from, left in the heat or smells odd**
 
 ## Experiments
 ### e1 · The Two Helpings Test: does a small first helping leave less on the plate? (40 min, 2 days)
@@ -339,8 +339,8 @@ Who else was in there, she wondered, that she had not met yet?
   *Parent does:* Read the three riddles slowly. Let your child guess after each one. The answers are a roti, a mango and curd.  
   *Parent says:* Here is the first riddle. I am round and flat and puffed with air. I come hot from the pan. You tear me and scoop up dal. Who am I?  
   *Child mode:* Listen to each riddle. Guess who it is.
-  - Ask: Who is the second riddle? I hang on a tree in summer. I am green and sour when young, and yellow and sweet when ripe. (good: A mango.)
-  - Ask: Who is the third? I am white and thick. A spoon of me cools a spicy meal. I am made when milk sets. (good: Curd.)
+  - Ask: Here is the second riddle. I hang on a tree in summer. I am green and sour when young, and yellow and sweet when ripe. Who am I? (good: A mango.)
+  - Ask: Here is the third riddle. I am white and thick. A spoon of me cools a spicy meal. I am made when milk sets. Who am I? (good: Curd.)
   - Note: If your child knows other riddles about food from home, in any language, use those too.
 - **s2 (5 min)**  
   *Parent does:* Help your child pick a food. They give three clues: its colour, its shape and how it is eaten. They must not say its name. You guess.  
@@ -459,7 +459,7 @@ Who else was in there, she wondered, that she had not met yet?
    **Answer:** True. *Why:* True. Microbes need water to grow. Vadam and papad are dried in the Sun, so they keep.
 4. (mcq) Mangoes ripen all at once. What did cooks do long ago to keep the extra?  
    Options: Threw it into a river / Hid it in a cupboard for a day / Dried it or made it into pickle  
-   **Answer:** Dried it or made it into pickle. *Why:* Drying and pickling keep food for months. Cooks, mostly women in their kitchens, worked this out long ago.
+   **Answer:** Dried it or made it into pickle. *Why:* Drying and pickling keep food for months. Cooks, many of them women in their kitchens, worked this out long ago.
 5. (order) Put these in order: what happens to a peel in a compost pot?  
    **Answer:** ['A peel is put in the pot with soil', 'Worms and tiny living beings eat it', 'It turns dark and crumbly', 'It feeds a new plant']. *Why:* Compost is made when small living beings eat the peel. Then the soil feeds plants, and the plants make new fruit.
 6. (fill) Rotting food in a dump gives off a gas that holds the Sun's ____ in the air.  
@@ -574,10 +574,10 @@ Who else was in there, she wondered, that she had not met yet?
 
 ## Jokes
 - What is a roti's favourite game? *Hide and seek in the dal!*
-- Why did the banana peel want to go in the compost pot? *It wanted to grow into a banana tree again.*
-- What did the tummy say to the eyes? *You order, I have to hold it, so please ask me first!*
+- Why did the banana peel want to go in the compost pot? *It heard the worms were hiring!*
+- Who is faster at lunch, your eyes or your tummy? *Your eyes! They fill your plate in one second, while your tummy is still putting on its shoes.*
 - What did the curd say to the hot curry? *Cool down, I have got you.*
-- What did the ant say about the grain of rice? *It looks small to you, but it is a whole feast for me.*
+- Why did the ant feel like a weightlifter? *She carried a grain of rice bigger than her head!*
 - Why is a pickle never in a hurry? *It has all year.*
 - Knock knock. Who is there? Dal. Dal who? *Dal be lovely if you take a little first!*
 - Why did the idli feel so soft? *It spent all day in a steamy spa.*

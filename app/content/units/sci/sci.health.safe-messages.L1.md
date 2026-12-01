@@ -63,7 +63,7 @@ Some messages come in person. Someone stands near you and speaks or signs. Some 
 ### Other living beings send messages too · *defined*
 **Definition:** Animals and plants send messages with sounds, smells, colours and movements.
 
-People are not the only senders. A dog wags her tail or tucks it under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.
+People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.
 - e.g. A crow who spots a cat calls loudly, and other crows come.
 - e.g. A cat with flat ears and a swishing tail is saying 'stay back'.
 - e.g. A ripe fruit turns from green to yellow or red. The colour tells birds the fruit is ready.
@@ -119,7 +119,7 @@ A birthday present is a surprise. It is kept for a few days. Then everyone finds
 ### A trusted grown-up is any grown-up you trust, and you choose more than one · *defined*
 **Definition:** A trusted grown-up is a grown-up who listens to you, keeps you safe and never asks you to keep secrets from others who care for you.
 
-A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand.
+A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand. If five is hard to find, two or three is a good start. You can add more later.
 - e.g. A trusted grown-up listens right to the end.
 - e.g. A trusted grown-up says 'Thank you for telling me.'
 - e.g. A trusted grown-up does not say 'Keep this from the others.'
@@ -156,7 +156,7 @@ The problem of the false name is very old. So people invented ways to check. Abo
 - **Archaeologists who study the Harappan seals:** Most think the seals marked ownership and trade goods. Nobody can yet read the signs carved on them, so nobody is sure what they say.
 
 ## Mostly agreed
-- People, grown-ups included, are poor at spotting a false statement by watching or listening. *How we know:* In 2006 Charles Bond and Bella DePaulo put together about 200 studies in which people judged if a speaker was lying. People were right about 54 times in 100. Guessing by tossing a coin gives 50.
+- People, grown-ups included, are poor at spotting a false statement by watching or listening. *How we know:* In 2006 Charles Bond and Bella DePaulo put together the results of about two hundred studies in which people judged if a speaker was lying. People were right about 54 times out of 100. Guessing by tossing a coin gives 50 out of 100.
 - Children as young as three and four already keep track of who has told them true things. *How we know:* In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed young children two speakers. One named familiar things correctly and one named them wrongly. Later, most children chose to believe the speaker who had been right.
 - Honeybees really do read the dance. *How we know:* In 2005 a team led by Joe Riley fixed tiny radar tags to bees who had watched a dance. The radar showed the bees flying off in the direction the dance pointed.
 
@@ -194,7 +194,7 @@ A message is marks on paper, sounds in the air or lights on a screen. Truth is n
 - Science (settled): People judge true and false statements only a little better than chance when they rely on looking and listening.
 - Science (idea): Most of what any person knows was learned from what others told them, and young children already choose whom to believe by who was right before. How the mind keeps this record of trust is still being worked out.
 - Other view, The Charvaka thinkers of old India: They held that only what you perceive yourself counts as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing.
-- Practice, Stop, breathe, tell (3 min): Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. When you have said five names, say: 'If a message feels odd, I stop, I breathe and I tell.'
+- Practice, Stop, breathe, tell (3 min): Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. Say as many names as you can, up to five. Then say: 'If a message feels odd, I stop, I breathe and I tell.'
 - Ask: If the truth of a message is not in the message, where is it?
 - Ask: How did you come to trust the grown-ups on your hand?
 - Ask: You are a sender too. What makes your own messages worth trusting?
@@ -299,7 +299,7 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
   *Parent says:* Now we go and look. Is the spoon under the cushion? Let's check.  
   *Child mode:* Go to each place. Look for yourself. Write what you found.
   - Ask: How many did you get right by guessing? How many by looking? (good: About half by guessing, and all six by looking.)
-  - Note: Most children get about half right by reading, which is what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us.
+  - Note: Many children get about half right by reading, which is about what guessing gives. Going to look gives all six. A wrong guess is not a failure. It shows that the words alone cannot tell us.
 - **s4 (6 min)**  
   *Parent does:* Write the same short note, 'I like mangoes', three times on three slips. Sign them 'From the Moon', 'From a giraffe' and 'From a mango'. Show them to your child.  
   *Parent says:* These three notes have three different names. Who really wrote them? What does a name on a note tell us?  
@@ -324,16 +324,16 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
   *Parent says:* Who really wrote all three notes? Does the Moon really write notes?  
   *Child mode:* Look at your three notes. Who wrote them?
   - Check: Does a name at the bottom of a note prove who wrote it? → **No, because anyone can write any name**
-### a2 · My Trusted Hand: five grown-ups I can tell (10 min)
+### a2 · My Trusted Hand: the grown-ups I can tell (10 min)
 - **record:** Your hand picture with five grown-ups on it. Keep it where you can see it, or show it to a grown-up you trust.
 - **s1 (2 min)**  
   *Parent does:* Help your child trace their hand on paper.  
   *Parent says:* Hold your hand flat on the paper. I will trace around it.  
   *Child mode:* Put your hand flat on the paper. Stay still while it is traced.
 - **s2 (5 min)**  
-  *Parent does:* Your child chooses five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live. Any grown-up the child trusts may go on the hand.  
+  *Parent does:* Your child chooses up to five grown-ups they trust and draws or writes one on each finger. Try to include some from home, some from school and some near where they live, if they can. Any grown-up the child trusts may go on the hand.  
   *Parent says:* Think of grown-ups who listen to you right to the end. Put one on each finger. It is your choice.  
-  *Child mode:* Pick five grown-ups you trust. Put one on each finger.
+  *Child mode:* Pick up to five grown-ups you trust. Put one on each finger.
   - Ask: Who is on your hand? What makes them someone you trust? (good: They listen to me.; They say thank you for telling.)
   - Note: Let your child choose, and do not ask for family details. Some children have fewer than five people they feel sure about. Then fill what they can, and talk about who else could be on the hand. Some may be teachers, neighbours, school helpers or a friend's parent.
 - **s3 (3 min)**  
@@ -436,8 +436,8 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
    **Answer:** You draw so well → Kind; Nobody likes you → Unkind; Come and sit with us → Kind; Give me your eraser, or I will not be your friend → Unkind; Thank you for helping me → Kind. *Why:* An unkind message is made to hurt or frighten. It tells you about the writer's mood and not about you. You did nothing wrong, and you can show it to a trusted grown-up.
 3. (truefalse) When a message makes your tummy feel tight, you must work out why before you tell.  
    **Answer:** False. *Why:* False. You do not have to work out the reason. The odd feeling is enough, so you tell a trusted grown-up.
-4. (label) Here is a hand with five fingers. Write or draw one grown-up you trust on each finger.  
-   **Answer:** Five different grown-ups, one on each finger, chosen by the child.. *Why:* You choose your trusted grown-ups. Having five means that if one is busy, you go to the next.
+4. (label) Here is a hand with five fingers. Write or draw a grown-up you trust on each finger you can.  
+   **Answer:** One or more different grown-ups, one on each finger, chosen by the child.. *Why:* You choose your trusted grown-ups. Having several means that if one is busy, you go to the next.
 5. (match) Match each message to what it asks for.  
    **Answer:** Come to the gate after school → go somewhere; Do not tell anyone → keep a secret; Send me your photo → give something; You draw well → nothing, it is just kind. *Why:* The rule is about what a message asks for. Going somewhere, keeping a secret and giving something are always told.
 6. (write) A message says 'Delete this after reading'. What would you do, and why?  
@@ -521,9 +521,9 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
 13. (mcq) Someone is in danger right now and no trusted grown-up is near. Which number do you call?  
    Options: 321 / 112 / 789  
    **Answer:** 112. *Why:* 112 is India's emergency number. It is free from any phone. You say your name, where you are and what is wrong.
-14. (mcq) Which is a good time to call 112?  
-   Options: When you are bored and want to chat / To practise dialling / When someone is in danger and no trusted grown-up is near  
-   **Answer:** When someone is in danger and no trusted grown-up is near. *Why:* 112 is for real need and not for play. Usually you tell a trusted grown-up.
+14. (mcq) Why do we never dial 112 just to practise?  
+   Options: Helpers must stay free for real danger / It costs a lot of money / It wears out the phone  
+   **Answer:** Helpers must stay free for real danger. *Why:* 112 is for real need. A call made for practice or play keeps the helpers from someone who is in danger. You practise by saying the words aloud, without dialling.
 
 ## Applications
 - India Post carries letters and parcels to villages and cities, and postmarks on them show where and when they were posted.
@@ -558,7 +558,7 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
 - What did the letter say to the stamp? *Stick with me and we will go places!*
 - What did the honeybee say when she danced? *Follow me, I know where the flowers are!*
 - Why did the phone go to school? *It wanted to improve its connections.*
-- What did the traffic light say to the car? *Do not look, I am changing!*
+- Why is the traffic light so good at messages? *It only says three words, and everybody listens!*
 - Knock knock. Who is there? Tell. Tell who? *Tell a grown-up you trust!*
 - Why does an ant never need a phone? *She leaves a smell trail instead!*
 - Why did the crow get a megaphone? *To make her call loud and caw-lear.*
