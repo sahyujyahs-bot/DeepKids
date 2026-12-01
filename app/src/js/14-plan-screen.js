@@ -9,24 +9,24 @@ const DTF = [
   ["endAt", "Learning ends by", "time"],
   ["eveAt", "Evening prep", "time"],
 ];
-// does the busiest day fit? subject time, breaks, lunch, warm-up, refresher and finishing, against start to end
+// does the busiest day fit? Its study time (the lessons and the 15-minute warm-up) against the day, once lunch and a break after
+// each subject are taken out. The refresher has no planned time, so it is not counted.
 function dayFit() {
   const d = dayDefaults(),
-    have = toMins(d.endAt) - toMins(d.start),
     worst = [0, 1, 2, 3, 4, 5, 6]
       .map((w) => {
         const L = S.subjects.filter((s) => (daysOf(s) || []).includes(w)),
           lesson = L.reduce((a, s) => a + hpdOf(s) * 60, 0);
-        return { w, n: L.length, need: lesson + L.length * +d.brk + +d.lunchMin + 15 + RFS().mins + 45 };
+        return { w, n: L.length, need: lesson + 15 };
       })
       .sort((a, b) => b.need - a.need)[0];
-  return { have, ...worst };
+  return { have: toMins(d.endAt) - toMins(d.start) - +d.lunchMin - (worst?.n || 0) * +d.brk, ...worst };
 }
 const hmTxt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : m + " min");
 function dayFitNote() {
   const f = dayFit();
   if (!f.n || f.need <= f.have) return "";
-  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} with breaks, lunch, the warm-up, the refresher and finishing time need about ${hmTxt(f.need)}, but your day runs ${dayDefaults().start} to ${dayDefaults().endAt}, which is ${hmTxt(f.have)}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
+  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
 function dayTimesCard() {
   const sc = ui.dts || "all",
@@ -157,7 +157,7 @@ function trackCard() {
           .map((x) => BOARDN[x])
           .filter(Boolean)
           .join(", ") || BOARDN[b])
-  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p><button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -165,7 +165,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}" aria-pressed="${S.subjects.includes(k)}" data-act="subtog" data-s="${k}">${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${SUBJ_STATE[k][0]}</small>`}</button>`,
+        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -196,7 +196,7 @@ function todoTab() {
     got = P.filter((p) => S.prep[p.id]);
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d)),
     tdRow = (t) =>
-      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p></div>${t.done ? "" : `<button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button>`}</div>`;
+      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
   const byDay = {};
   open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
   let h = `<section class="sec"><div class="sech"><h3>Your to-dos</h3><span class="pill">${T.length}</span></div>${T.length || D.length ? `<div class="col" style="gap:8px">${[...T, ...D].map(tdRow).join("")}</div>` : `<p class="note">Nothing on your list. Things you add without a time land here, like “buy chart paper” or “call the swimming coach”.</p>`}</section>`;
@@ -495,15 +495,47 @@ function setOrder(ty, s, refs) {
 /* add to the front or the end of a line-up; returns its place */
 // topics linked from something the family did go to the front of their subject's queue, so they come up on the next
 // lesson day; the message says which day
-function qLinked(units) {
-  [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "first"));
+// topics linked to something the child did or read come right after whatever is already started, so nothing begun is pushed back
+// topics through a subject's Up next one at a time, after what is started, with the usual topics between them (a family's
+// interests); lead is how many usual topics come first, gap how many sit between one and the next
+function qSpread(units, lead = 2, gap = 3) {
+  const by = {};
+  units.filter((u) => S.subjects.includes(u.subj)).forEach((u) => (by[u.subj] = by[u.subj] || []).push(u));
+  Object.entries(by).forEach(([s, us]) => {
+    us.forEach((u) => planLesson(s, u.k));
+    const mine = new Set(us.map((u) => u.k)),
+      all = [
+        ...new Set([
+          ...((S.next || {})[s] || []),
+          ...plannedAt(s, S.levels[s])
+            .filter((z) => rank[statusOf(z.k)] < 2)
+            .map((z) => z.k),
+        ]),
+      ].filter((k) => !mine.has(k)),
+      begun = all.filter((k) => statusOf(k) === "learning"),
+      rest = all.filter((k) => !begun.includes(k)),
+      out = [...begun, ...rest.slice(0, lead)];
+    let i = Math.min(lead, rest.length);
+    us.forEach((u) => {
+      out.push(u.k, ...rest.slice(i, i + gap));
+      i += gap;
+    });
+    out.push(...rest.slice(i));
+    S.next = { ...(S.next || {}), [s]: out };
+    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((k) => !mine.has(k)) };
+  });
+}
+// a number for lead spreads them through Up next (an interest); without one they come right after what is started
+function qLinked(units, lead) {
+  if (lead !== undefined) qSpread(units, lead);
+  else [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "soon"));
   _sess = null;
   const days = units
     .map((u) => schedule(u.subj, 60).find((x) => x.u.k === u.k)?.date)
     .filter(Boolean)
     .sort();
   const first = days[0];
-  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
+  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}, after anything already started${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
 }
 // a lesson the family chose is part of their plan: its subject comes into the plan if it was not there, and the lesson is
 // added if it was not already planned
@@ -525,7 +557,18 @@ function qPut(ty, s, r, where) {
       cur = plannedAt(s, S.levels[s])
         .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
         .map((z) => z.k);
-    S.next = { ...(S.next || {}), [s]: where === "first" ? [k, ...nx] : [...new Set([...nx, ...cur]), k] };
+    // "soon": right after whatever is already started, ahead of everything not begun; "last": after all of this class's topics
+    const all = [...new Set([...nx, ...cur])],
+      begun = all.filter((x) => statusOf(x) === "learning");
+    S.next = {
+      ...(S.next || {}),
+      [s]:
+        where === "first"
+          ? [k, ...nx]
+          : where === "soon"
+            ? [...begun, k, ...all.filter((x) => !begun.includes(x))]
+            : [...all, k],
+    };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     commit();
     return qPos(u);
@@ -1240,7 +1283,7 @@ function askAnswer(id, kind) {
 function dumpCard() {
   const D_ = ui.dump || {};
   if (!fxAIOn())
-    return `<button class="dumpline" data-act="plus" data-r="chat">${iamFace("mini")}<span class="dlt">Add by chatting with IAm</span><span class="dlplus">🔒 Plus</span></button>`;
+    return `<button class="dumpline" data-act="plus" data-r="chat">${iamFace("mini")}<span class="dlt">Add by chatting with IAm</span><span class="dlplus">🔒 AI</span></button>`;
   return `<div class="dump"><p class="xs muted">Type or speak your plans, or send a photo of a timetable. DeepKids adds them to your plan.</p>
    ${D_.chat?.length || D_.items ? `<div class="chat">${D_.text ? `<div class="bub me">${esc(D_.text.split("\n")[0].slice(0, 200))}${D_.text.includes("\n") ? "…" : ""}</div>` : ""}</div>` : ""}
    ${D_.items ? `<div class="col" style="gap:8px"><span class="xs muted">Here's what we found. Untick anything that's wrong.</span>${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="dkeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div><input class="ptitle" data-pi="${i}" value="${esc(it.title)}" maxlength="80" aria-label="Name (tap to change)"><p class="xs muted">${esc(parsedLine(it))}</p></div><button class="pill" data-act="dwho" data-i="${i}">${it.type === "have" ? "We have it" : it.type === "interest" ? "Interest" : ROLE[it.who] || "For you"}</button></div>`).join("")}${dumpChat(D_)}<div class="row"><button class="btn green" data-act="dadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length} to my plan</button><button class="btn line sm" data-act="dclear">Clear</button></div></div>` : dumpChat(D_)}
@@ -1249,7 +1292,7 @@ function dumpCard() {
    ${D_.files?.length ? `<div class="row" style="gap:6px"><span class="chip" style="pointer-events:none">${icon("plus")}${D_.files.length} photo${D_.files.length > 1 ? "s" : ""} attached</span><button class="link xs" data-act="dnofiles">Remove</button></div>` : ""}
    <div class="composer tall ${D_.busy ? "busy" : ""}">${IMGOK && SAMPLE ? `<label class="cbtn" aria-label="Add a photo or screenshot">📷<input type="file" id="dumpImg" accept="image/*" multiple hidden></label>` : lockBtn("photo", "cbtn", "📷")}<textarea class="inp" id="dumpText" rows="3" placeholder="${D_.items || D_.chat?.length ? "Add more…" : "Swimming every Tue and Thu, 5 to 6 pm"}">${esc(D_.items ? "" : D_.text || "")}</textarea><button class="send" data-act="dump" aria-label="Sort it into my plan" ${D_.busy ? "disabled" : ""}>${D_.busy ? `<span class="dots"><i></i><i></i><i></i></span>` : icon("next")}</button></div>
    ${D_.busy ? `<p class="xs muted">Reading it and putting it on your plan…</p>` : ""}
-   ${SAMPLE ? "" : `<p class="xs muted">Read on this phone, however long: classes, trips, times, days, dates, rest, to-dos and things you own. Reading a photo 📷 is part of DeepKids Plus.</p>`}
+   ${SAMPLE ? "" : `<p class="xs muted">Read on this phone, however long: classes, trips, times, days, dates, rest, to-dos and things you own. Reading a photo 📷 uses AI credits.</p>`}
 </div>`;
 }
 // a found item's name can be changed before it goes in
@@ -1338,8 +1381,15 @@ const SHOPR = {
   month: ["This month", 31],
   year: ["This year", 366],
 };
-// steps rather than things: no shop button for these
-const SHOPNOT = /^(keep|read|find|ask|write|clear|charge|choose|plan|check|watch|look|make|set|put|cut|draw|fill)\b/i;
+// "paper and a pencil, for the table" and "a sheet of paper and a pencil, for the mat" are one line: what is needed, not what for
+const shopName = (name) => name.replace(/(\s*,\s+(to|so that|for (the|a)) |\s+for (the|a) ).*$/i, ""); // what it is for is left off
+const shopKey = (name) =>
+  shopName(name)
+    .toLowerCase()
+    .replace(/\(.*?\)/g, "")
+    .replace(/\b(a|an|the|some|sheets? of)\b/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
 function shopItems(r) {
   const [, days] = SHOPR[r],
     from = r === "tomorrow" ? addDays(today, 1) : today,
@@ -1350,12 +1400,13 @@ function shopItems(r) {
       if (x.date < from || x.date > to) return;
       prepFor(x.u, x.n, x.tot).forEach((p) => {
         if (LEARNK.has(p.kind) || p.kind === "print") return;
-        const name = p.task.replace(/^(Get|Gather):? /, ""),
-          g = G.get(name.toLowerCase()) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+        const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
+          key = shopKey(name) || name.toLowerCase(),
+          g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
         g.ids.push(p.id);
         g.buy = g.buy || p.kind === "buy";
         g.lessons.add(chT(x.u));
-        G.set(name.toLowerCase(), g);
+        G.set(key, g);
       });
     }),
   );
@@ -1365,7 +1416,7 @@ function shopView() {
   const r = SHOPR[ui.shopr] ? ui.shopr : "week",
     L = shopItems(r),
     row = (g) =>
-      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy || !SHOPNOT.test(g.name) ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
+      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
     left = L.filter((g) => !g.got);
@@ -1914,6 +1965,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
+    if (!subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");

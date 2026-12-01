@@ -306,6 +306,14 @@ const commit = () => {
   save();
   render();
 };
+/* A family keeps only the subjects its track or boards have units for; progress in the others is kept */
+function subjTrim() {
+  if (!S?.setup || S.board === "waldorf" || S.board === "none") return;
+  const keep = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
+  if (keep.length === S.subjects.length) return;
+  S.subjects = keep.length ? keep : [...DK_OPEN];
+  save();
+}
 /* Science is one subject again: a family's old "DeepKids Science" subject (dks) moves into Science, once */
 function sciMerge() {
   if (!S || !S.setup || S.sciMerged) return;
@@ -332,7 +340,7 @@ function sciMerge() {
 }
 function dataBox() {
   const P = ui.dx;
-  return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website.</p>
+  return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website. <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="/terms.html" target="_blank" rel="noopener">Terms</a></p>
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
 }
 async function dataExport() {

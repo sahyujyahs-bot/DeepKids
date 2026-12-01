@@ -62,9 +62,11 @@ function onAct(e) {
         d.subjects = ["math", "eng", "hin", "sci"];
         d.mode = "booksplus";
       } else d.subjects = d.subjects.filter((s) => !WFS.includes(s));
+      // the DeepKids track teaches only the subjects written for it
+      if (d.board === "combined") d.subjects = [...DK_OPEN];
     }
     if (t.dataset.mode) d.mode = t.dataset.mode;
-    if (t.dataset.s) {
+    if (t.dataset.s && subjOpen(d.board, d.boards, t.dataset.s)) {
       const s = t.dataset.s;
       d.subjects = d.subjects.includes(s)
         ? d.subjects.filter((x) => x !== s)
@@ -100,11 +102,11 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`Part ${it.n} marked done`);
+      toast(`${pw(it.u)} ${it.n} marked done`);
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
-      toast(`Skipped Part ${it.n}`);
+      toast(`Skipped ${pw(it.u)} ${it.n}`);
     } else if (act === "iosnz") {
       S.snz = { ...(S.snz || {}), [key]: nowMin() + 60 };
       sfx("flip");

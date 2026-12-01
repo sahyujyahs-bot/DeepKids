@@ -6,8 +6,78 @@ const aiError = (e, hint = "") =>
     image_rejected: "That photo couldn't be read. Try a different one.",
     invalid_json: "We couldn't read the answer. Try again.",
     images_unavailable: "Photos can't be sent from this view. Type it instead.",
+    needs_plan: "You're out of AI credits. Top up to keep going.",
   })[e?.code] || "Something went wrong. Try again.";
-/* DeepKids Plus and the features that use AI */
+/* Membership (a free week, then a subscription that renews by itself, like Netflix) and the AI credits that the features using
+   AI spend. Settings → Plan and subscription is where a family sees its plan, pays, cancels and reads its payments. */
+const rupees = (paise) => "₹" + (paise / 100).toLocaleString("en-IN");
+const dayOf = (t) => fmt(iso(new Date(t)));
+// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+function planSay(P) {
+  const sub = P.subscription,
+    now = Date.now(),
+    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+  if (live && sub.cancel_at_period_end)
+    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active")
+    return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : ""}`;
+  if (live && days > 0)
+    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
+  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
+}
+// the first card in Settings: the plan in a line, and the way into the whole page
+function billingCard() {
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return "";
+  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
+}
+function billingView() {
+  setSheetTitle("Plan and subscription");
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
+  const sub = P.subscription,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    ending = live && sub.cancel_at_period_end,
+    busy = ui.bill?.busy,
+    plans = P.prices
+      .map(
+        (p) =>
+          `<div class="row" style="justify-content:space-between"><span class="sm"><b>${p.months === 1 ? "Monthly" : p.months === 12 ? "Yearly" : p.months + " months"}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="subscribe" data-m="${p.months}" ${busy ? "disabled" : ""}>${ending ? "Resume" : "Subscribe"}</button></div>`,
+      )
+      .join("");
+  const hist = (P.history || [])
+    .map(
+      (h) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+    )
+    .join("");
+  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
+    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
+    ${live && !ending ? "" : `<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time. In the free week you are charged only when it ends."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+async function billingDo(fn) {
+  ui.bill = { busy: true };
+  renderSheet();
+  let ok = false;
+  try {
+    ok = await fn();
+  } catch (e) {
+    ok = false;
+  }
+  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
+  if (ok) sfx("win");
+  render();
+  if (ui.sheet) renderSheet();
+}
+// a call to AI that finds no credits left opens the top-up, so a parent is never left at a dead end
+function needsCredits() {
+  if (!ui.sheet || ui.sheet.mode !== "plus") openSheet({ mode: "plus", r: "chat" });
+}
 async function aiCheckPhoto(k, files) {
   if (!SAMPLE || !files.length) return;
   const [uk, wid] = k.split("#"),
@@ -75,28 +145,29 @@ const PLUS_FEATS = [
 ];
 const plusList = () => `<ul class="pluslist">${PLUS_FEATS.map((f) => `<li>${f}</li>`).join("")}</ul>`;
 const lockBtn = (r, cls, label) =>
-  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: part of DeepKids Plus">${label}<span class="lk">🔒</span></button>`;
+  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: needs AI credits">${label}<span class="lk">🔒</span></button>`;
 function plusView() {
   const r = ui.sheet?.r,
     pend = S.pendAI;
-  setSheetTitle("DeepKids Plus");
-  const waiting = !!S.plusWait;
-  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids Plus</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> is part of Plus.</p>` : ""}</div>
+  setSheetTitle("AI credits");
+  const waiting = !!S.plusWait,
+    left = window.DK_PLATFORM?.plus?.()?.credits;
+  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
-  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as Plus is on, DeepKids reads it. No need to type it again.</span></div>` : ""}
-  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Upgrade to Plus"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
-  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to use Plus." : "Plus opens soon. We'll let you know here as soon as it does."}</p>` : ""}`;
+  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
+  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
+  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to top up AI credits." : "AI credits open soon. We'll let you know here as soon as they do."}</p>` : ""}`;
 }
 async function plusGo() {
   const P = window.DK_PLATFORM;
   if (P?.guest) {
-    toast("Sign in with Google first, then you can upgrade to Plus.");
+    toast("Sign in with Google first, then you can top up AI credits.");
     return;
   }
   if (P?.upgrade) {
     let ok = false;
     try {
-      ok = await P.upgrade({ reason: ui.sheet?.r || "" });
+      ok = await P.upgrade({ kind: "ai" });
     } catch (e) {}
     if (ok) {
       await afterUpgrade();
@@ -118,7 +189,7 @@ async function afterUpgrade() {
   } catch (e) {}
   sfx("win");
   confetti();
-  toast("Welcome to DeepKids Plus!");
+  toast("AI credits added. Thank you!");
   if (document.getElementById("fxChat")?.open) fxChat("");
   if (ui.sheet) goBack();
   if (S.pendAI && SAMPLE) {
@@ -307,7 +378,7 @@ function localDump(text) {
 }
 const needAICard = (D_) =>
   D_.needAI && !SAMPLE
-    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. DeepKids Plus reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
+    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. AI reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
     : "";
 function dumpChat(D_) {
   const Q = D_.questions || [],
@@ -407,8 +478,8 @@ function fxChat(about, photo, at = null, think = "") {
     });
   }
   if (!fxAIOn()) {
-    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Part of DeepKids Plus</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once DeepKids Plus is on. Here is everything it opens up:</p>${plusList()}
+    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Uses AI credits</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
+      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once you have AI credits. Here is everything they open up:</p>${plusList()}
       <button class="btn accent" data-cx="plus">Get DeepKids Plus</button><button class="btn line sm" data-cx="x">Not now</button></div></div>`;
     if (!d.open) d.showModal();
     return;
@@ -504,15 +575,37 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   box.scrollTop = 1e9;
 }
+// IAm can be tucked away into a small round badge in the corner, and the badge brings him back
+function fxFabMin(b, min) {
+  S.iamMin = min ? 1 : 0;
+  save();
+  b.classList.toggle("min", min);
+  b.innerHTML = min
+    ? iamFace("mini")
+    : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
+  b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
+  iamPlace(b);
+}
+// what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
+// pointer, so the tap is found by where it landed.
+function fabTap(e) {
+  const b = document.getElementById("fxFab"),
+    x = b.querySelector(".iamx")?.getBoundingClientRect();
+  if (b.classList.contains("min")) return "restore";
+  return x && e.clientX >= x.left && e.clientX <= x.right && e.clientY >= x.top && e.clientY <= x.bottom
+    ? "tuck"
+    : "talk";
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
   b.id = "fxFab";
   b.className = "fxfab";
-  b.innerHTML = `${iamFace()}<span class="iamtag">Ask me</span>`;
-  b.setAttribute("aria-label", "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  b.onclick = () => {
+  fxFabMin(b, !!S.iamMin);
+  b.onclick = (e) => {
     if (b.dataset.dragged) return delete b.dataset.dragged;
+    const tap = fabTap(e);
+    if (tap !== "talk") return fxFabMin(b, tap === "tuck");
     iamLook();
     const at = iamWhere();
     fxChat(at.about, false, at);
@@ -522,8 +615,8 @@ function fxFab() {
   iamPlace(b);
   iamFollow();
 }
-// AI is on for families with DeepKids Plus (on the website), or when switched on for testing
-const fxAIOn = () => S.aiPlan === "on" || !!window.DK_PLATFORM?.plus?.()?.on;
+// AI is on while a family has AI credits (on the website); outside the website it is switched on by hand, for testing
+const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S.aiPlan === "on");
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
@@ -536,5 +629,15 @@ Object.assign(ACT, {
   },
   plusgo(b, e, a, k) {
     plusGo();
+  },
+  billing(b, e, a, k) {
+    openSheet({ mode: "billing" });
+  },
+  subscribe(b, e, a, k) {
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+  },
+  cancelsub(b, e, a, k) {
+    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });

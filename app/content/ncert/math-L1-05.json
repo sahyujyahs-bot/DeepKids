@@ -1,0 +1,820 @@
+{
+  "key": "ncert|math|1|5",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 5,
+  "title": "How Many?",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 5 (pages 48–63)",
+  "summary": "Your child learns to put groups together and to take them apart. They find 'altogether' with real things, learn the signs + and =, add by drawing, on fingers, with beads, with dice and by hopping on a number strip, write addition stories, then meet taking away through a counting rhyme and write subtraction sums. The big ideas: adding is putting together, taking away is its opposite, and there are many ways to get the same answer. (The book also covers subtraction here, which the chapter list does not mention.)",
+  "goals": [
+    "By the end your child can find how many altogether by joining two small groups and can write the sentence with + and =.",
+    "By the end your child can add two numbers with a total up to 10 using fingers, beads or a number strip.",
+    "By the end your child can say how many are left when some are taken away, and write it with −.",
+    "By the end your child can say that 3 + 2 and 2 + 3 give the same total.",
+    "By the end your child can find several pairs of numbers that add to 9.",
+    "By the end your child can say that there is more than one way to get an answer."
+  ],
+  "words": [
+    [
+      "add",
+      "to put groups together to find how many altogether"
+    ],
+    [
+      "altogether",
+      "all of them counted together"
+    ],
+    [
+      "total",
+      "the number you get when you put things together"
+    ],
+    [
+      "plus (+)",
+      "the sign that means put together"
+    ],
+    [
+      "equals (=)",
+      "the sign that means is the same as"
+    ],
+    [
+      "subtract",
+      "to take away some and find how many are left"
+    ],
+    [
+      "minus (−)",
+      "the sign that means take away"
+    ],
+    [
+      "left",
+      "what remains after some are taken away"
+    ],
+    [
+      "number sentence",
+      "a sum written with numbers and signs, like 3 + 2 = 5"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Altogether: putting groups together",
+      "goal": "Start from the park picture on page 48 and learn what 'altogether' means with the first addition sentences on page 49.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many altogether?",
+          "mins": 5,
+          "do": "Put 3 spoons in one hand and 2 in the other. Say 'How many spoons altogether?' Let your child count all of them. Do it again with other small numbers (2 and 2, 4 and 1). Each time say 'altogether' clearly. Ask: 'Did the number get bigger or smaller when we put them together?' (Bigger.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Going out with Grandfather (page 48)",
+          "mins": 8,
+          "do": "Open page 48 and look at the park picture. Ask 'What are the children doing? How many are playing here? Who joined them? How many are there now?' Let your child count each group, then all. Read the note: talk about how you spend time with grandparents and how we show them respect. Ask 'What do you like to do with your grandfather, grandmother or an older person you love?'"
+        },
+        {
+          "kind": "do",
+          "title": "Fill in the blanks (page 49)",
+          "mins": 10,
+          "do": "Open page 49. For each sentence ('4 children and 2 children altogether make __ children'), use real things: put 4 beans in one group and 2 in another, push them together and count. Then write the answer in the book and read the addition sentence aloud: 'four plus two equals six.' Do all four. Say the signs: + means 'and' or 'put together', and = means 'is the same as'."
+        },
+        {
+          "kind": "think",
+          "title": "Why +, and why =?",
+          "mins": 7,
+          "do": "Say: 'People made up the plus sign and the equals sign so that everyone could write the same sum the same way. We could have used any picture.' Ask your child to invent their own sign for 'put together' (maybe a hug, or two hands joining). Write it on paper next to the plus sign. Say 'We agree on + so that we can all read it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 48–49",
+        "10 beans or stones",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Add and draw, fingers and dice",
+      "goal": "Add by drawing, counting on fingers and rolling two dice (pages 50–52).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Add and draw (page 50)",
+          "mins": 8,
+          "do": "Open page 50. Do 'Add and Draw': 6 balls and 2 balls altogether make 8 balls, and 7+1. Ask your child to draw the balls, then count them all. Then do 'Let us Count': how many brothers and sisters do your parents have altogether? how many family members do you and your friend have? Help your child ask and count. Note: if they have no friend nearby, use two relatives or two characters in a story."
+        },
+        {
+          "kind": "do",
+          "title": "Fingers (page 51)",
+          "mins": 6,
+          "do": "Do the finger sums on page 51: 4+3, 3+2, 5+3, 4+0 and 4+4. Your child shows each number on fingers, one hand then the other, and counts all fingers. Notice 4+0: adding nothing leaves the number the same."
+        },
+        {
+          "kind": "game",
+          "title": "Add with two dice (page 51)",
+          "mins": 10,
+          "do": "Do Activity a1. Take turns to roll two dice. Count the dots on both, say the sum aloud ('four and three make seven'), and write it. After 5 rolls each, add up each person's score, or just compare: who rolled more? If you have no dice, make two number cards sets 1 to 6 and pick one from each.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Kishore and Nitya's score (page 52)",
+          "mins": 6,
+          "do": "Do page 52. Kishore and Nitya played the dice game. For each round, count their dots, write the two numbers and their total, and tick the winner of that round. The first row has been done: Kishore's total 6, Nitya's 5. Ask 'Who won more rounds?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 50–52",
+        "two dice (or number cards 1 to 6, two sets)",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find two dice, or make two sets of number cards 1 to 6",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Beads and the number line",
+      "goal": "Add by colouring beads and by hopping on a number strip (pages 53–54).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Beads and string (page 53)",
+          "mins": 10,
+          "do": "Open page 53. For each sum (3+4, 4+2, 5+4, 2+7, 7+3), colour that many beads in one colour, then the next number in another colour, and count all the coloured beads. Encourage your child to find their own way: counting all from one, or counting on from the bigger number. Ask 'Which way is quicker?' Write answers: 7, 6, 9, 9, 10."
+        },
+        {
+          "kind": "do",
+          "title": "Hop on the number strip (page 54)",
+          "mins": 8,
+          "do": "Do page 54. Draw or use the strip with the numbers. For 4+2, start at 4 and hop 2 steps: 5, 6. For 3+2, 5+3 and 6+3 do the same. Make a floor number line with chalk or paper slips and let your child hop on it in real life. Answers: 6, 5, 8, 9."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: add up to 9",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core) together. Let your child try each item first. Where they get stuck, bring out beans.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which way?",
+          "mins": 4,
+          "do": "Ask: 'Today we added by counting everything, and by hopping. Which do you like better? Why?' Say plainly that people choose different ways to get the same answer."
+        }
+      ],
+      "need": [
+        "Textbook pages 53–54",
+        "crayons",
+        "chalk or paper slips 0 to 10 for a floor number line",
+        "beans"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Add in your own way, 9 in many ways",
+      "goal": "Add in two ways (page 55), explore the Konark wheel, find all the ways to make 9 (page 56), and meet ants that count steps.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Abdul and Rihana add (pages 55–56)",
+          "mins": 8,
+          "do": "Open page 55. Abdul adds by writing the numbers one under the other, and Rihana writes them in a line. Do 2+3, 5+1, 3+3 and 9+1 in both ways. Check they get the same answer: 5, 6, 6, 10. Then on page 56 do 'Let us Do' A and B: fill in the number wheel and match the sums (1+4=5, 6+3=9, 5+2=7, 0+6=6). Ask 'What do you notice about 7+1 and 1+7?' (The same answer.)"
+        },
+        {
+          "kind": "exp",
+          "title": "How many ways to make 9?",
+          "mins": 10,
+          "do": "Do Experiment e1: the page 56 project with the cards 0 to 9. Your child lays out two cards that add to 9, then finds more. Ask them to find all of them and say how they know they have them all.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "The Konark wheel",
+          "mins": 5,
+          "do": "Look at the wheel picture on page 56. Read Voice v1 in your own words and ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: desert ants add steps",
+          "mins": 7,
+          "do": "Do Activity a3. Tell your child about desert ants in the Sahara who go far from their nest looking for food, and then walk straight home. Scientists found that these ants seem to keep a running count of their steps, adding each new step to the last. Try it: let your child take 5 steps in one direction and then 3 more and say 'altogether eight!' Then ask them to walk back 8 steps to the start.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 55–56",
+        "number cards 0 to 9",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Addition stories and our own bags",
+      "goal": "Write addition stories (page 57) and use real things from your own bags and home.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Addition stories (page 57)",
+          "mins": 9,
+          "do": "Open page 57. Read the three stories (shells, marbles, coconuts) one at a time. For each, ask your child to act it out with beans or stones, and then write the number sentence. Ask 'What do the words altogether, in all and in total tell us to do?' (Put together: add.) Then let your child say the answers: 9, 9, 7."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: a small shop",
+          "mins": 11,
+          "do": "Do Activity a2. Set up a pretend shop at home using ₹1 and ₹2 coins or paper slips. Put price tags on 5 things, each costing between ₹1 and ₹5. Your child buys two things and works out the total. For example a pencil at ₹3 and an eraser at ₹2 make ₹5. Swap roles. Ask 'If I give you ₹10, how much change?' only if your child is ready for it: otherwise skip.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Write your own stories (page 57)",
+          "mins": 6,
+          "do": "Do the 'Let us see what we have in our bags' task on page 57. Your child counts the books, pencils and notebooks in their own bag and a friend's (or a family member's) bag and writes the totals. Help with the writing, not the thinking."
+        },
+        {
+          "kind": "think",
+          "title": "Think and do (page 57)",
+          "mins": 4,
+          "do": "Look at the box on page 57 about writing 1, 2 and 3 so that each line adds up to 6. A way that works: arrange the numbers in a 3 by 3 grid so that each row and each column has 1, 2 and 3 once, and every line makes 6. Try it with paper slips. If your book picture shows different lines, follow those."
+        }
+      ],
+      "need": [
+        "Textbook page 57",
+        "beans or stones",
+        "coins or paper slips marked ₹1 and ₹2",
+        "5 things to sell with price tags",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Take away: five little children",
+      "goal": "Find how many are left, with the rhyme on pages 58 and 59.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Five little children (pages 58–59)",
+          "mins": 8,
+          "do": "Open page 58. Read the rhyme aloud with actions: five children stand, one steps out, now four. Each verse takes away one child. Let your child show with fingers, folding one down each time. Ask 'How many are left now?' at each verse, and at the end ask 'How many are left when the last one steps out?' (None, zero.)"
+        },
+        {
+          "kind": "act",
+          "title": "The bus game (page 59)",
+          "mins": 10,
+          "do": "Do Activity a4. Pretend a bus has 5 children (use soft toys). At each stop one child gets down. Answer the questions on page 59: how many at the beginning, how many got off, how many are left at each stop, how many at the end. Then play again starting with 7 or 8 toys, and let more than one get down at a stop.",
+          "ref": "a4"
+        },
+        {
+          "kind": "think",
+          "title": "Take away and put together",
+          "mins": 7,
+          "do": "Ask: 'If 4 children are in the bus and one gets down, how many are left? If the same child gets on again, how many now?' (3, then 4.) Say: 'Taking away and putting back are opposites. If you know 3+1=4 then you also know 4−1=3.' Do 2+3=5 and 5−3=2 with beans to show it."
+        },
+        {
+          "kind": "talk",
+          "title": "Family count (page 59 project)",
+          "mins": 5,
+          "do": "Ask your child to find out how many people live at home, how many go to school or work, and how many stay at home. Write the numbers. Ask 'If 2 go out, how many stay?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 58–59",
+        "5 to 8 soft toys",
+        "beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "How many left, hidden dots and hopping back",
+      "goal": "Solve how-many-left problems on pages 60 and 61, play with hidden dots (page 62), and hop backwards (page 63).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "How many left? (pages 60–61)",
+          "mins": 10,
+          "do": "Open pages 60 and 61. For each picture ('6 frogs, 2 jumped away'), use beans: put out 6, take away 2, count what is left. Write 6−2=4. Do all of A and B: 7−2=5, 9−6=3, 3 pots with 1 broken leaves 2, and 7 ladoos with 4 eaten leaves 3. For 'Answer the following' on page 61: 9−3=6 bananas, and 8−5=3 butterflies. Ask your child to draw the objects that are left."
+        },
+        {
+          "kind": "act",
+          "title": "Hidden dots (page 62)",
+          "mins": 8,
+          "do": "Do Activity a5. Make a card with ten dots. Cover some with your hand or a cloth. Ask 'How many dots are hidden?' Your child knows ten dots in all and counts the ones they see: the others are hidden. Fill in the table on page 62. Look for the pattern: as visible dots go up one, hidden dots go down one.",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Hop backwards (page 63)",
+          "mins": 6,
+          "do": "Do page 63. On a number strip, start at 9 and hop back 3 steps: 8, 7, 6. So 9−3=6. Do 7−4=3. Then do 'Do the subtraction in your own way': 8−2=6, 7−3=4, 9−5=4, 6−3=3, 5−1=4, 4−2=2. Let your child pick beans, fingers or hops."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: take away",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch) together. Read each item aloud and let your child use beans for the take-away items. For the story item, write down exactly the story they tell.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 60–63",
+        "10 beans",
+        "a card and 10 dots",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make a card with 10 dots (stickers, bindis or drawn dots)",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review adding and taking away, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Mental maths round",
+          "mins": 6,
+          "do": "Ask quickly: 'Three and two? Five and four? Seven take away two?' Let your child use fingers, but ask for the answer without them for the easiest ones (like 2+2 or 5−1)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge) together. Ask your child to say how they know.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud and let your child answer with fingers, objects or by saying."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy: 'How do we find altogether? How do we find how many left?' Then ask: 'Is 3+2 the same as 2+3? Is 5−2 the same as 2−5?' (The first yes. The second: 2−5 cannot be done with the numbers we know yet.) Say 'Some questions have to wait until we learn more numbers. That is how mathematics grows.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 48–63",
+        "a soft toy",
+        "beans"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding up to 9",
+      "day": 3,
+      "sections": [
+        [
+          "A. How many altogether?",
+          [
+            {
+              "t": "fill",
+              "p": "3 mangoes and 4 mangoes make ____ mangoes.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 + 2 = ____",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 + 3 = ____",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 + 0 = ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rani has 3 bangles on one arm and 4 on the other. How many bangles altogether?",
+              "opts": [
+                "6",
+                "7",
+                "8",
+                "3"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Match and choose",
+          [
+            {
+              "t": "match",
+              "p": "Match the sum to its answer.",
+              "pairs": [
+                [
+                  "1 + 4",
+                  "5"
+                ],
+                [
+                  "3 + 3",
+                  "6"
+                ],
+                [
+                  "5 + 4",
+                  "9"
+                ],
+                [
+                  "2 + 6",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum gives 8?",
+              "opts": [
+                "4 + 4",
+                "3 + 4",
+                "5 + 2",
+                "6 + 1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which word tells us to add?",
+              "opts": [
+                "Altogether",
+                "Left",
+                "Gone",
+                "Fewer"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Taking away",
+      "day": 7,
+      "sections": [
+        [
+          "A. How many left?",
+          [
+            {
+              "t": "fill",
+              "p": "7 − 2 = ____",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 − 6 = ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 − 5 = ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "There are 8 butterflies on flowers. 5 fly away. How many are left?",
+              "opts": [
+                "3",
+                "5",
+                "13",
+                "4"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Manisha has 9 bananas and eats 3. How many are left?",
+              "opts": [
+                "12",
+                "6",
+                "5",
+                "7"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Add and take away",
+          [
+            {
+              "t": "match",
+              "p": "Match each sum with its partner that undoes it.",
+              "pairs": [
+                [
+                  "3 + 2 = 5",
+                  "5 − 2 = 3"
+                ],
+                [
+                  "4 + 4 = 8",
+                  "8 − 4 = 4"
+                ],
+                [
+                  "6 + 3 = 9",
+                  "9 − 3 = 6"
+                ],
+                [
+                  "1 + 7 = 8",
+                  "8 − 7 = 1"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are 10 dots. 4 are hidden. ____ dots are visible.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Make up a story for 7 − 3. Write it or tell it.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 8,
+      "sections": [
+        [
+          "A. Missing number",
+          [
+            {
+              "t": "fill",
+              "p": "3 + ____ = 8",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ + 4 = 9",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 − ____ = 2",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two numbers add to 9. One is 6. What is the other?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "15"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is NOT 7?",
+              "opts": [
+                "3 + 4",
+                "5 + 3",
+                "6 + 1",
+                "9 − 2"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Is 3 + 5 the same as 5 + 3? Show with beans and say what you found.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Find three different ways to make 8 by adding two numbers. Write them.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill in the table of ways to make 6.",
+              "cols": [
+                "First number",
+                "Second number",
+                "Total"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a picture for the story: 9 birds on a wire, 4 fly away. Write the number sentence."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many ways to make 9?",
+      "day": 4,
+      "question": "In how many ways can two numbers from 0 to 9 add up to 9, and how do we know we have found them all?",
+      "need": [
+        "number cards 0 to 9",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put all ten cards face up.",
+        "Pick two cards that add to 9 and put them together.",
+        "Write the sum, like 2 + 7 = 9.",
+        "Find another pair. Write it.",
+        "Keep going until you cannot find any new pair. Count them."
+      ],
+      "predict": "Ask first: 'How many pairs do you think there are?' Write the guess.",
+      "observe": "Write each pair. Notice that 3 + 6 and 6 + 3 use the same two cards. Count them both ways: counting the order separately gives 10, and counting each pair of cards once gives 5.",
+      "why": "When two numbers add to 9, one goes up as the other goes down, and the pairs run from 0 and 9 to 9 and 0. If we agree that 3 and 6 is the same as 6 and 3, there are 5 different pairs: 0 and 9, 1 and 8, 2 and 7, 3 and 6, 4 and 5. Whether we call them the same is our choice, and the answer depends on it.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Add with two dice (page 51)",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "two dice or two sets of number cards 1 to 6",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Roll both dice.",
+        "Count the dots on both together and say the sum.",
+        "Write the sum in a table.",
+        "Take turns and play 5 rounds each.",
+        "Compare scores. Who has more?"
+      ],
+      "outcome": "A score table and the habit of adding two small numbers quickly."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: a small shop",
+      "day": 5,
+      "mins": 11,
+      "need": [
+        "₹1 and ₹2 coins or paper slips",
+        "5 household things with price tags ₹1 to ₹5",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put a price on five things.",
+        "Your child chooses two things.",
+        "They add the prices to find the total.",
+        "Pay with coins and count them.",
+        "Swap: your child is the shopkeeper."
+      ],
+      "outcome": "A child who has added two prices for a real purpose, as a shopkeeper and a customer do."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: ants that count their steps",
+      "day": 4,
+      "mins": 7,
+      "need": [
+        "no things needed",
+        "chalk or paper to mark the start"
+      ],
+      "steps": [
+        "Mark a starting spot on the floor.",
+        "Walk 5 steps one way.",
+        "Walk 3 more steps in the same way.",
+        "Say how many steps altogether.",
+        "Walk back to the start, counting the same number of steps."
+      ],
+      "outcome": "A feel for adding steps, and a story of animals that do it."
+    },
+    {
+      "id": "a4",
+      "title": "The bus game (page 59)",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "5 to 8 soft toys",
+        "a box for the bus"
+      ],
+      "steps": [
+        "Put 5 toys in the bus.",
+        "At each stop, take one out and say how many are left.",
+        "Answer the questions on page 59.",
+        "Start again with 8 toys and take away two each stop.",
+        "Say the number sentence each time."
+      ],
+      "outcome": "A child who has taken away real things and said the sums."
+    },
+    {
+      "id": "a5",
+      "title": "Hidden dots card (page 62)",
+      "day": 7,
+      "mins": 8,
+      "need": [
+        "a card with ten dots",
+        "a cloth or hand"
+      ],
+      "steps": [
+        "Show all 10 dots.",
+        "Cover some dots.",
+        "Ask how many are visible and how many are hidden.",
+        "Fill in the table on page 62.",
+        "Try with 8 dots."
+      ],
+      "outcome": "A table that shows hidden dots and visible dots always make the total."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The wheels of the Konark Sun Temple, Odisha, India (13th century)",
+      "idea": "The Konark Sun Temple, built in the 13th century in Odisha, is shaped like a giant chariot with 24 carved stone wheels. The wheel pictured on page 56 is one of them. The spokes of the wheels divide each wheel into equal parts.",
+      "then": "The temple was built by craftspeople, carvers and stone workers, and the names of nearly all of them are unknown to us. The history books name the king who ordered it, but not the people who did the work.",
+      "now": "Many people say that the wheels also work as sundials: the shadow of a spoke tells the time. Guides show this today and it works well. Historians are still discussing whether the builders meant them as sundials or whether people found this use later, because there is no clear written statement from the builders themselves.",
+      "status": "debated",
+      "ask": "The wheel has equal parts, so you can count them and add them. If the people who made it never wrote their names, how would we ever know how much maths they knew?",
+      "day": 4
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 4 + 3?",
+      "a": "7."
+    },
+    {
+      "q": "What is 9 − 4?",
+      "a": "5."
+    },
+    {
+      "q": "Which sign means 'put together'? Which sign means 'is the same as'?",
+      "a": "+ means put together, and = means is the same as."
+    },
+    {
+      "q": "There are 6 balls and 2 more come. How many balls altogether?",
+      "a": "8."
+    },
+    {
+      "q": "There are 8 laddoos and 3 are eaten. How many are left?",
+      "a": "5."
+    },
+    {
+      "q": "Is 3 + 2 the same as 2 + 3? Show.",
+      "a": "Yes, both are 5."
+    },
+    {
+      "q": "Find two numbers that add to 9.",
+      "a": "Any of 0 and 9, 1 and 8, 2 and 7, 3 and 6, 4 and 5."
+    },
+    {
+      "q": "If you know 3 + 4 = 7, what else do you know?",
+      "a": "7 − 4 = 3 and 7 − 3 = 4 (and 4 + 3 = 7)."
+    }
+  ]
+}

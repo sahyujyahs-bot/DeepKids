@@ -1,0 +1,953 @@
+{
+  "key": "ncert|math|2|3",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 3,
+  "title": "Fun with Numbers",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 3 (pages 23–31)",
+  "summary": "Your child counts beads on a ginladi, moves forward and backward on a number strip, and plays a yes/no guessing game that cuts the choices in half. They skip count in twos, threes, fives and tens, count backward, find patterns and use a number window on the hundred chart, extend block patterns and play Bingo with two dice. The big ideas: where you start and how big your jump is decide where you land, the chart's rows of ten are our choice, and even ants seem to keep a count of steps.",
+  "goals": [
+    "By the end your child can count forward and backward on a number line and say where they land.",
+    "By the end your child can skip count in 2s, 3s, 5s and 10s and complete a pattern.",
+    "By the end your child can say when a skip count will land on a number and when it will not.",
+    "By the end your child can use the hundred chart to find the number above, below, left and right.",
+    "By the end your child can extend a number or block pattern and say the rule.",
+    "By the end your child can ask yes/no questions that cut the choices in half."
+  ],
+  "words": [
+    [
+      "ginladi",
+      "a frame with beads, used for counting"
+    ],
+    [
+      "number line",
+      "a line with numbers in order, used to count and jump"
+    ],
+    [
+      "skip counting",
+      "counting in steps bigger than one, like 5, 10, 15"
+    ],
+    [
+      "pattern",
+      "something that repeats by a rule"
+    ],
+    [
+      "backward",
+      "counting down, to smaller numbers"
+    ],
+    [
+      "number chart",
+      "a grid of numbers 1 to 100 in rows of ten"
+    ],
+    [
+      "before",
+      "the number just less than a number"
+    ],
+    [
+      "Bingo",
+      "a game where you cross out numbers as they are called"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "The ginladi bead frame",
+      "goal": "Count beads on the ginladi and make number cards for 38, 44, 58, 65 and 98 (page 23).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many steps to the gate?",
+          "mins": 6,
+          "do": "Ask your child to walk from the room to the front door or gate counting steps aloud. Ask: 'Did you reach a hundred? What number did you reach?' Walk it again taking bigger steps and ask 'Is the number bigger or smaller this time? Why?' (Smaller, because each step covers more.) Say 'The same walk gave two different numbers, depending on our step. Numbers depend on what we choose to count with.'"
+        },
+        {
+          "kind": "read",
+          "title": "Look at the Ginladi (page 23)",
+          "mins": 8,
+          "do": "Open page 23. Look at the picture of the ginladi, a frame of beads strung on rods, used for counting. Ask task A: 'How many beads are there?' Let your child count the beads row by row. Ask 'How can we count them faster?' (Count one row of ten and see how many rows: ten rows of ten.) Ask task B: write the numbers on the blank cards by counting beads. Touch each bead once."
+        },
+        {
+          "kind": "act",
+          "title": "Make your own ginladi",
+          "mins": 14,
+          "do": "Do Activity a1. Make a bead frame from a stiff paper or cardboard rectangle with 10 rows of 10 holes, or draw ten rows of ten circles. Place a bean on each circle. Slide or mark beads in the rows to show 38 (3 full rows and 8 more). Do task C: make number cards 38, 44, 58, 65 and 98 and place each beside the right beads. Ask 'Which rows are full? How many beads are loose?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Who counts on a frame?",
+          "mins": 7,
+          "do": "Ask: 'Why would someone use a bead frame instead of a pencil?' Good answers: 'it helps you not lose your count', 'you can see ten at once'. Say 'People in many parts of the world, India among them, have used bead counting frames for a very long time. The bead frame lets us see tens at once, like the ten strips in Chapter 1.'"
+        }
+      ],
+      "need": [
+        "Textbook page 23",
+        "cardboard or a stiff sheet",
+        "100 beans or beads (use a bowl)",
+        "glue or tape",
+        "pencil and paper cards"
+      ],
+      "prep": [
+        {
+          "task": "Collect 100 beans or beads and a stiff cardboard sheet",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Walking the number strip",
+      "goal": "Move forward and backward on a number strip to find where you land (page 23).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The number strip (page 23)",
+          "mins": 10,
+          "do": "Look at the number strip with the butterfly, bee, squirrel and frog. Do the blanks: how many steps does the butterfly take to reach the pink flower? How many steps does the bee take to the red and then the yellow flower? Let your child count steps by touching each box on the strip, starting from the animal's own box, not counting the start. Ask 'Why do we not count the box where we start?' If it gets confusing, say 'Count the jumps, not the boxes.'"
+        },
+        {
+          "kind": "do",
+          "title": "The squirrel and the frog",
+          "mins": 8,
+          "do": "Do C and D on page 23. The squirrel jumps 2 back, 5 forward, 3 back. The frog jumps 2 forward, 7 back, 3 back. Let your child use a finger or a counter on the strip. After the squirrel, ask 'How far from its start is it now?' Say it as 'forward and backward cancel each other'. Squirrel: 5 forward and 5 back in all, so it returns to its start. Frog: 2 forward, 10 back."
+        },
+        {
+          "kind": "act",
+          "title": "Walk the number line",
+          "mins": 12,
+          "do": "Do Activity a2. Draw numbers 0 to 20 in chalk on a floor or with paper slips on the floor. Your child stands on a number and follows your instructions: 'Go 5 forward. Now 3 back.' Ask 'Where are you?' Let them tell you instructions too. Try a path that ends at the start.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Forward and back",
+          "mins": 5,
+          "do": "Ask: 'If I walk 4 steps forward and 4 back, where am I?' (At the start.) 'If I go forward 7 and back 3?' (4 ahead.) Say 'We could write this as 7 − 3 = 4, which you will do in Chapter 6.'"
+        }
+      ],
+      "need": [
+        "Textbook page 23",
+        "chalk or paper slips with numbers 0 to 20",
+        "counters or buttons",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Write numbers 0 to 20 on paper slips",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Guess my number, guess my place",
+      "goal": "Play the yes/no guessing game and place ants on a number line (page 24).",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Guess my number (page 24)",
+          "mins": 14,
+          "do": "Do Activity a3. Think of a number from 1 to 100 and let your child ask yes or no questions, up to 10 of them: 'Is it more than 50? Is it less than 20? Does it have zero as a digit? Do both digits match?' Write each question. Then swap. Ask after a round: 'Which question helped the most?' Say 'A question that cuts the numbers in half is the best, like 'more than 50?'. With seven good questions, you can find any number from 1 to 100.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Three ants on the number line (page 24)",
+          "mins": 12,
+          "do": "Do 'Guess my Place' on page 24. Look at the number line from 20 to 80 and find the numbers where the black, red and brown ants sit. Ask 'How did you decide?' Teach: look for the nearest marked numbers and count the little marks. Then draw an ant on 65 and a sugar cube on 79. Ask 'Is 65 closer to 60 or to 70?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Which question was best?",
+          "mins": 9,
+          "do": "Ask: 'If I think of 73, and ask 'Is it more than 50?' and you say yes, how many numbers are left?' (50, from 51 to 100.) 'Then 'Is it more than 75?'' Let your child see that each yes or no cuts the choices about half. Ask 'Why is it silly to ask 'Is it 37?' first?' (It cuts out only one number.)"
+        }
+      ],
+      "need": [
+        "Textbook page 24",
+        "paper and pencil",
+        "a number line from 20 to 80 (draw on paper if needed)"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Jumpy the frog: skip counting",
+      "goal": "Skip count in 2s, 3s, 5s and 10s along the number line (page 25).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Jumpy the frog (page 25)",
+          "mins": 8,
+          "do": "Look at page 25. Jumpy the frog lands on some numbers in the chart and skips others. Ask 'Which numbers does the first frog land on? The second?' Let your child say them aloud. Ask 'Do you see a pattern?' (The first frog lands on every second number, 2, 4, 6; or on 1, 4, 7 with steps of 3.) If they are stuck, say 'How far does Jumpy jump each time?'"
+        },
+        {
+          "kind": "do",
+          "title": "Complete the patterns (page 25)",
+          "mins": 9,
+          "do": "Complete A, B and C on page 25: 1, 4, 7, ...; 40, 45, 50, ...; 50, 60, ... Ask what the jump is each time (3, 5, 10) before filling the blanks. Say each full pattern aloud. Ask 'How do you know what comes next?' (Add the same jump again.)"
+        },
+        {
+          "kind": "act",
+          "title": "Jump on a number line",
+          "mins": 10,
+          "do": "Do Activity a2 again with chalk or floor slips for 0 to 40. Ask your child to jump in twos from 0, then fives, then tens. Ask 'If you start from 3 and jump in twos, what numbers do you land on?' (3, 5, 7, 9, ... all odd numbers.) 'And from 4?' (4, 6, 8: all even.) Say 'Where you start changes the numbers you land on.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone does maths: ants that count steps",
+          "mins": 8,
+          "do": "Do Activity a5. Tell your child about the desert ants of the Sahara. After they search for food they walk straight back to their nest. Scientists glued tiny stilts, made of pig bristle, to some ants' legs and shortened others' legs. The ants with longer legs walked past the nest, and the ones with shorter legs stopped short. This suggests that the ants keep count of their steps. Say it plainly: scientists think so, but the ants' counting is not like ours with words. Ask 'How might an ant count without talking?'",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "Textbook page 25",
+        "chalk or floor number slips (0 to 40)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Number chart: skip counting together",
+      "goal": "Colour the number chart in 2s and 5s, and find the numbers they share (page 26).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Colour the chart (page 26, A)",
+          "mins": 8,
+          "do": "Open page 26 with the 1 to 100 chart. In one colour mark the numbers you land on by skip counting in twos. In another colour mark the numbers on skipping in fives. Ask 'Which numbers did you mark twice?' Say each aloud as you go."
+        },
+        {
+          "kind": "do",
+          "title": "Numbers in common (page 26, B to D)",
+          "mins": 10,
+          "do": "Do B: numbers common to twos and fives (10, 20, 30 and so on, all the numbers ending in 0). C: twos, threes and fives (30, 60, 90). D: fives and sevens (35 and 70). Ask your child to find them using three colours. Ask 'Why do these numbers appear in both?' (They are numbers you reach by both jumps.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Will the frog land?",
+          "mins": 9,
+          "do": "Do Experiment e1: answer yes or no for A to E on page 26 by jumping on a floor number line. Start at 10 in tens and jump to 100; start at 5 and jump in fives to 40; start at 0 in fives to 55; start at 4 in twos to 17; start at 13 in threes to 24. Record the results in a table.",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: count the coin purse",
+          "mins": 8,
+          "do": "Do Activity a4. Take a handful of ₹1, ₹2, ₹5 and ₹10 coins. Count them by skip counting: first the ₹10 coins in tens, then the ₹5 in fives, the ₹2 in twos, and the ₹1 in ones. Add the totals by counting on. Ask 'Why is skip counting faster than counting one by one?'",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook page 26",
+        "a number chart 1 to 100 (copy it on paper)",
+        "3 colour pencils",
+        "coins of ₹1, ₹2, ₹5, ₹10 (use real or make paper coins)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Counting backward",
+      "goal": "Count backward in ones, threes, fives and tens, and think about counting back (pages 27 to 28).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Back from 10 (page 27, top)",
+          "mins": 8,
+          "do": "Look at the number line on page 27. Ask 'What comes just before 10? Just before 9?' Count back from 10 aloud with your child: 10, 9, 8, 7... to 0. Do it once with your child touching the line. Ask 'When we go backward, are the numbers getting bigger or smaller?'"
+        },
+        {
+          "kind": "do",
+          "title": "Complete backward patterns (page 27)",
+          "mins": 9,
+          "do": "Do A to D: 40, 37, 34, ...; 70, 65, 60, ...; 100, 90, ...; 100, 80, ... Each time first say the jump (3, 5, 10, 20). Then read the whole pattern back. Then read the last question on the page about 100, 90, 80, 70, 60: is there a pattern, and can you extend it? (Yes: take away 10 each time, then 50, 40, 30, 20, 10, 0.) Ask 'What if I change 70 to 71, is it still a pattern?' (No.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Let us Talk (page 28)",
+          "mins": 8,
+          "do": "Ask the four questions and let your child explain: A. Rizwan counts from 20 onwards. Will he say 19? (No, 19 comes before 20.) B. Chavi counts in twos from 10. Will she say 43? (No: she says 10, 12, 14: only even numbers, and 43 is odd.) C. Mala counts backward from 20. How many steps to 0? (20 steps.) D. Viraaj counts backward in twos from 20. (10 steps.) Ask 'Why only 10?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: counting on and back",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Read items aloud. Let your child use the number chart or a number line. For the match item, ask them to say the jump before they match.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 27–28",
+        "number chart or number line",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Patterns in the number chart",
+      "goal": "Find patterns in the chart and use a number window (pages 28 to 30).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "What comes just before? (page 29, top)",
+          "mins": 8,
+          "do": "Look at the number chart on pages 28 and 29. Write the number just before 10, 20, 30 and 40 (9, 19, 29, 39). Shade them on the chart. Ask 'What do you see?' (A straight column down the chart.) Continue: 49, 59, ... Then write the green numbers 1, 12, 23, ... and ask 'What do I add each time?' (11.) 'Where do they sit on the chart?' (On a slanting line.)"
+        },
+        {
+          "kind": "act",
+          "title": "The number window (pages 29–30)",
+          "mins": 12,
+          "do": "Do Activity a6: cut a plus-shaped number window from card, with five holes: centre, up, down, left, right. Place it on the chart with the centre on 28. Read the numbers: up 18, down 38, left 27, right 29. Ask 'What do you add to go down one row?' (10.) 'What do you add to go one step right?' (1.) Do E: try on 53, 26, 74. Then fill the missing numbers in the grid in F, using what you know of the window.",
+          "ref": "a6"
+        },
+        {
+          "kind": "talk",
+          "title": "Roots: why ten in a row?",
+          "mins": 8,
+          "do": "Ask: 'What if the chart had 7 numbers in a row instead of 10?' Let your child guess. Then draw one with 7 in a row to 28: 1 to 7 in the first row, 8 to 14 next. Say 'This is a calendar! Rows of seven days. The patterns change when the row length changes. The ten-in-a-row chart is a choice that fits our counting in tens.' Ask 'What would going down one row add on a calendar?' (7.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: jumps and the chart",
+          "mins": 7,
+          "do": "Do Worksheet 2 (stretch). Let your child use the number chart and window. Ask for a reason on the last item.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 28–30",
+        "number chart 1 to 100",
+        "thin card, scissors",
+        "a 7-column calendar page",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut a plus-shaped number window from thin card",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Block patterns and Bingo",
+      "goal": "Extend number patterns made of blocks, and play Bingo with two dice (page 31).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exploring patterns (page 31)",
+          "mins": 12,
+          "do": "Look at the three block patterns A, B and C on page 31. Build each with real blocks, beans or counters. A: 1, 3, 6, next? (10: add 2, then 3, then 4, then 5.) B: 1, 4, 9, next? (16: add 3, 5, 7, 9; it is a square of blocks.) C: 5, 8, next? (Look at the picture: count how many blocks are added the second time; if it is 3, the next is 11.) For each, ask 'How many new blocks did you add each time?' and write the adding pattern."
+        },
+        {
+          "kind": "game",
+          "title": "Bingo with two dice (page 31)",
+          "mins": 15,
+          "do": "Do Activity a7. Each player draws a 3 by 4 grid and fills each box with a number from 2 to 12, repeats allowed. One person throws two dice and says the total. Players cross out that number. The first to cross out all numbers calls 'Bingo!' Play two rounds. Then ask: 'Which numbers did you pick? Did 2 and 12 come often?'",
+          "ref": "a7"
+        },
+        {
+          "kind": "talk",
+          "title": "Which numbers win?",
+          "mins": 8,
+          "do": "After two rounds, make a tally of the totals thrown. Ask 'Which total came most? Which least?' Show: 2 can only come as 1+1; 12 only as 6+6; but 7 can come as 1+6, 2+5, 3+4, 4+3, 5+2, 6+1: six ways. Say 'So 7 is the easiest number to get, and 2 and 12 are rare. That is a strategy: choose numbers that come often.' This is the start of the idea of chance, which you will meet again later."
+        }
+      ],
+      "need": [
+        "Textbook page 31",
+        "blocks, beans or counters",
+        "2 dice",
+        "paper, pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review skip counting, counting back and number patterns, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick fire",
+          "mins": 7,
+          "do": "Say: 'Count in twos from 20 to 40. In fives from 5 to 50. In tens back from 100.' Then ask 'What comes just before 30?' 'Start at 6, jump in twos. Will you land on 11?' (No.) 'The window is on 45. What is above it?' (35.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the writing items, let your child talk first. Praise reasons.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud, and let your child show answers on the number line or chart."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy: 'What is skip counting? How do we count backward? Why does the number window work?' Then ask the big question: 'If the chart had rows of seven, would the number window still work?' Listen. Say 'The jumps change, but the idea stays.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 23–31",
+        "number chart",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Counting on and back",
+      "day": 6,
+      "sections": [
+        [
+          "A. Counting on",
+          [
+            {
+              "t": "fill",
+              "p": "Start at 36 and count 4 forward. You reach ____.",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Start at 52 and count 3 back. You reach ____.",
+              "a": [
+                "49"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10, 20, 30, ____, ____",
+              "a": [
+                "40",
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5, 10, 15, ____, ____",
+              "a": [
+                "20",
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2, 4, 6, ____, ____",
+              "a": [
+                "8",
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What comes just before 60?",
+              "opts": [
+                "59",
+                "61",
+                "50",
+                "58"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Counting back",
+          [
+            {
+              "t": "fill",
+              "p": "40, 37, 34, ____, ____",
+              "a": [
+                "31",
+                "28"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "70, 65, 60, ____, ____",
+              "a": [
+                "55",
+                "50"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Counting back from 20 in ones, how many steps to reach 0?",
+              "opts": [
+                "20",
+                "10",
+                "19",
+                "21"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each pattern to its jump.",
+              "pairs": [
+                [
+                  "2, 4, 6, 8",
+                  "jumps of 2"
+                ],
+                [
+                  "5, 10, 15, 20",
+                  "jumps of 5"
+                ],
+                [
+                  "10, 20, 30, 40",
+                  "jumps of 10"
+                ],
+                [
+                  "1, 4, 7, 10",
+                  "jumps of 3"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rizwan counts from 20 onwards. Will he say 19?",
+              "opts": [
+                "No",
+                "Yes"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Jumps and the number chart",
+      "day": 7,
+      "sections": [
+        [
+          "A. Will you land?",
+          [
+            {
+              "t": "mcq",
+              "p": "Start at 10 and count in tens. Will you land on 100?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Start at 4 and count in twos. Will you land on 17?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Start at 5 and count in fives. Will you land on 40?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Start at 13 and count in threes. Will you land on 24?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Numbers common to counting in twos and fives (up to 30) are 10, 20 and ____.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A number common to counting in fives and in sevens (up to 50) is ____.",
+              "a": [
+                "35"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Number chart",
+          [
+            {
+              "t": "fill",
+              "p": "On the 1 to 100 chart, the number just below 28 is ____.",
+              "a": [
+                "38"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number just above 28 is ____.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number to the right of 28 is ____ and the number to its left is ____.",
+              "a": [
+                "29",
+                "27"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A number window is centred on 53. The number above is ____ and below is ____.",
+              "a": [
+                "43",
+                "63"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers are on the slanting line 1, 12, 23, 34...?",
+              "items": [
+                "12",
+                "23",
+                "34",
+                "40",
+                "45",
+                "56"
+              ],
+              "cats": [
+                "On the line",
+                "Not on the line"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why does counting in twos from 4 never land on 17?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Patterns and puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "3, 8, 13, 18, ____",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "100, 90, 80, 70, ____",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "100, 80, 60, ____, ____",
+              "a": [
+                "40",
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Chavi counts in twos from 10: 10, 12, 14... Will she say 43?",
+              "opts": [
+                "Yes",
+                "No, she says only even numbers and 43 is odd"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Counting back in twos from 20, how many steps to reach 0?",
+              "opts": [
+                "10",
+                "20",
+                "5",
+                "2"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Block pattern 1, 3, 6, 10. What is next?",
+              "opts": [
+                "15",
+                "14",
+                "12",
+                "16"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Block pattern 1, 4, 9, 16. What is next?",
+              "opts": [
+                "25",
+                "20",
+                "24",
+                "18"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Throwing two dice, the smallest total is ____ and the largest is ____.",
+              "a": [
+                "2",
+                "12"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "In Bingo with two dice, which total is the easiest to get?",
+              "opts": [
+                "7",
+                "2",
+                "12",
+                "1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Which numbers would you put on your Bingo grid, and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You can ask 7 yes/no questions to guess a number from 1 to 100. What is your first question, and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Scientists made some desert ants' legs longer with tiny stilts, and the ants walked past their nest. What does that tell us about how the ants find home?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Will the frog land?",
+      "day": 5,
+      "question": "If we start at a number and keep jumping by the same step, which numbers do we land on?",
+      "need": [
+        "a floor number line 0 to 60 (chalk or paper slips)",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write down the five questions A to E from page 26 and a guess of yes or no for each.",
+        "Jump A: start at 10, jump in tens. Do you land on 100?",
+        "Jump B: start at 5, jump in fives. Do you land on 40?",
+        "Jump C: start at 0 in fives, 55? Jump D: start at 4 in twos, 17? Jump E: start at 13 in threes, 24?",
+        "Write the numbers you landed on each time and the answer."
+      ],
+      "predict": "Ask: 'Which jump do you think will not land on its number?'",
+      "observe": "A, B and C land (yes). D does not: 4, 6, 8, ... 16, 18 skips 17. E does not: 13, 16, 19, 22, 25 skips 24.",
+      "why": "If you start at an even number and jump in twos you only land on even numbers. Starting at 4, you can never reach the odd number 17. The jumps of 3 from 13 land on 13, 16, 19, 22, 25; 24 is 11 away, and 11 is not a number of jumps of 3. So whether we land depends on both where we start and how big the jump is.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Make your own ginladi (page 23)",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "cardboard rectangle",
+        "100 beans or beads",
+        "glue or tape",
+        "paper cards"
+      ],
+      "steps": [
+        "Draw a grid of ten rows of ten circles on the card.",
+        "Glue a bean on each circle (or place beans loose for sliding).",
+        "Show 38: three full rows and 8 more.",
+        "Make cards 38, 44, 58, 65, 98 and place each next to the right amount.",
+        "Ask: how many beans are not in the full rows?"
+      ],
+      "outcome": "A paper bead frame that shows tens at once."
+    },
+    {
+      "id": "a2",
+      "title": "Walk and jump on a number line (pages 23 and 25)",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "chalk or paper slips with numbers 0 to 40",
+        "counters"
+      ],
+      "steps": [
+        "Make a number line on the floor.",
+        "Your child stands on 0 and follows your orders: 5 forward, 3 back.",
+        "Ask where they stand each time.",
+        "Jump in twos, fives and tens.",
+        "Swap: your child gives you orders."
+      ],
+      "outcome": "A body memory of counting on and back."
+    },
+    {
+      "id": "a3",
+      "title": "Guess my number (page 24)",
+      "day": 3,
+      "mins": 14,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Think of a number from 1 to 100 and write it down secretly.",
+        "Your child asks yes or no questions, up to 10.",
+        "Write down each question and the answer.",
+        "Reveal the number. Count the questions asked.",
+        "Swap roles. Try to guess in 7 questions or fewer."
+      ],
+      "outcome": "A game that teaches questions that cut the choices in half."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: count the coin purse",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "coins of ₹1, ₹2, ₹5, ₹10",
+        "a small cloth or plate",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take a mix of coins.",
+        "Sort them into piles of each coin.",
+        "Count the tens by tens, the fives by fives, the twos by twos, the ones by ones.",
+        "Add the four totals by counting on.",
+        "Write the total in rupees."
+      ],
+      "outcome": "A total in rupees found by skip counting."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: ants count steps",
+      "day": 4,
+      "mins": 8,
+      "need": [
+        "paper",
+        "pencil"
+      ],
+      "steps": [
+        "Tell the story of the desert ants and their walk home to the nest.",
+        "Draw an ant's walk out and its straight way back.",
+        "Draw what happens if the ant's legs were longer.",
+        "Ask your child: how could an ant keep count without words?",
+        "Say that scientists think ants do keep count of steps, and that nobody is sure how they do it."
+      ],
+      "outcome": "A drawing and a talk about how a being without words may keep count."
+    },
+    {
+      "id": "a6",
+      "title": "The number window (pages 29–30)",
+      "day": 7,
+      "mins": 12,
+      "need": [
+        "thin card",
+        "scissors",
+        "a number chart 1 to 100",
+        "pencil"
+      ],
+      "steps": [
+        "Cut a plus sign out of card with five square holes that fit the chart's boxes.",
+        "Put the middle hole over 28. Read the five numbers.",
+        "Try 53, 26 and 74.",
+        "Write what you add to move right (+1), left (−1), down (+10), up (−10).",
+        "Try putting the middle hole on 10. What happens at the edge?"
+      ],
+      "outcome": "A window that shows the rules of movement on the chart."
+    },
+    {
+      "id": "a7",
+      "title": "Bingo with two dice (page 31)",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "2 dice",
+        "paper and pencil for each player"
+      ],
+      "steps": [
+        "Each player draws a grid of 3 by 4 boxes.",
+        "Fill the boxes with numbers from 2 to 12; repeats are allowed.",
+        "One player throws two dice and calls the total.",
+        "Players cross out that number once.",
+        "First to cross out the whole grid calls 'Bingo!'"
+      ],
+      "outcome": "A game and a first feeling for which totals are common."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "What do we add each time when skip counting in fives?",
+      "a": "5."
+    },
+    {
+      "q": "Count in tens from 10 to 100.",
+      "a": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100."
+    },
+    {
+      "q": "What comes just before 40?",
+      "a": "39."
+    },
+    {
+      "q": "If you start at 4 and count in twos, will you say 17?",
+      "a": "No. You say only even numbers, and 17 is odd."
+    },
+    {
+      "q": "On the 1 to 100 chart, what is directly below 28?",
+      "a": "38. Going down one row adds 10."
+    },
+    {
+      "q": "What is the next number: 1, 4, 9, 16, ...?",
+      "a": "25."
+    },
+    {
+      "q": "When two dice are thrown, which total comes most often, and why?",
+      "a": "7, because it can be made in six ways, while 2 and 12 can each be made in only one way."
+    }
+  ]
+}

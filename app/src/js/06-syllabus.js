@@ -31,20 +31,28 @@ function genUnits(subj, lvl) {
     )
     .map(genUnit);
 }
+// the lessons a board keeps for a class: a board with age bands (NIOS Level A, Level B) gives its band's lessons to each class in it
+const bandItem = (board, lvl) =>
+  BOARD_CODES.includes(S.board)
+    ? (BOARD_BANDS[board]?.bands.find((b) => lvl >= b.from && lvl <= b.to)?.item ?? lvl)
+    : lvl;
+// the classes a family's boards have lessons for in a subject
+const boardClasses = (boards, s) =>
+  [1, 2, 3, 4, 5].filter((l) =>
+    boards.some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.level === bandItem(b, l))),
+  );
+// only a Waldorf family, whose subjects the boards do not write, borrows another board's lessons where its own has none
+const BORROW = () => (S.board === "waldorf" ? BOARD_CODES : []);
 function collateAt(subj, lvl) {
   const bo = [...boardsOn()];
-  if (
-    S.board !== "waldorf" &&
-    S.board !== "none" &&
-    !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board))
-  )
-    for (const f of ["ncert", "cambridge", "nios"])
+  if (S.board === "waldorf" && !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)))
+    for (const f of BORROW())
       if (DATA.items.some((i) => i.subj === subj && i.level === lvl && i.board === f)) {
         bo.push(f);
         break;
       }
   return {
-    board: DATA.items.filter((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)),
+    board: DATA.items.filter((i) => i.subj === subj && bo.includes(i.board) && i.level === bandItem(i.board, lvl)),
     gen: genUnits(subj, lvl),
     ex: addedUnits(subj, lvl),
   };
@@ -74,12 +82,20 @@ function plannedAt(s, l) {
         }
       }),
     );
-    return orderUnits(s, fxExpand(base), [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
+    // a class's own units first; the earlier-class units of its topics follow, so the plan starts at the class they chose
+    const all = fxExpand(base),
+      early = (u) => u.board === "unit" && u.level < l;
+    return orderUnits(
+      s,
+      [...all.filter((u) => !early(u)), ...all.filter(early)],
+      [...c.ex, ...c.gen],
+      m === "plus" ? 1 : 2,
+    );
   }
   const c = collateAt(s, l),
     m = modeOf();
   let base = [];
-  for (const b of [...boardsOn(), "ncert", "cambridge", "nios"]) {
+  for (const b of [...boardsOn(), ...BORROW()]) {
     const u = c.board.filter((i) => i.board === b);
     if (u.length) {
       base = u;
@@ -182,6 +198,8 @@ const estHours = (u) =>
           ? u.c.x.hours.reduce((a, h) => a + h[1], 0)
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
+// what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
+const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
 const sessionsFor = (u) =>
   u.board === "unit"
     ? fxLogged(u.c.unit) + fxDays(u).length

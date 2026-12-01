@@ -1,0 +1,978 @@
+{
+ "key": "ncert|math|2|9",
+ "n": 9,
+ "title": "Which Season Is It?",
+ "source": "NCERT Joyful Mathematics, Class 2, Chapter 9 (pages 98–112)",
+ "summary": "Your child starts from the seasons and festivals of their own year, reads the 2023 calendar to sort months by their days, counts weeks, Sundays and days, and thinks about how long different things take. They follow a train trip to count days and hours, read o'clock times on a clock, and finish with left, right, and the four directions. The big ideas: calendars, weeks, hours and directions are agreements made by people, and other living beings follow the seasons too.",
+ "goals": [
+  "By the end your child can name the seasons and say what is special in their place in each.",
+  "By the end your child can read a calendar and tell which months have 31, 30 and 28 days.",
+  "By the end your child can count days and weeks on a calendar, and add days.",
+  "By the end your child can say whether something takes hours, days or months.",
+  "By the end your child can read and show an o'clock time on a clock with the hour hand and the minute hand.",
+  "By the end your child can use left, right, east, west, north and south to say where something is."
+ ],
+ "words": [
+  [
+   "season",
+   "a part of the year with its own kind of weather, such as the rains"
+  ],
+  [
+   "calendar",
+   "a chart that shows the days, weeks and months of the year"
+  ],
+  [
+   "month",
+   "one of the twelve parts of a year"
+  ],
+  [
+   "week",
+   "seven days"
+  ],
+  [
+   "leap year",
+   "a year in which February has 29 days; it comes about every four years"
+  ],
+  [
+   "hour",
+   "one of the 24 parts of a day"
+  ],
+  [
+   "o'clock",
+   "the time when the minute hand is on 12"
+  ],
+  [
+   "direction",
+   "the way to go: north, south, east or west"
+  ],
+  [
+   "compass",
+   "a tool that shows north and helps us find directions"
+  ]
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": "The seasons around us",
+   "goal": "Talk about seasons from your child's own life and read the seasons poem.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "What is it like outside?",
+     "mins": 6,
+     "do": "Ask your child: 'What is the weather like right now? What did you wear? What did we eat today that we do not eat in other months?' Write down two or three things. Ask: 'Is it like this all year? What changes?' Listen for words like hot, cold, rain, mango time, harvest. Do not correct them. Tell them that today we notice the year as a circle of seasons."
+    },
+    {
+     "kind": "read",
+     "title": "The seasons poem (pages 98–99)",
+     "mins": 10,
+     "do": "Read the poem on pages 98 and 99 aloud to your child, slowly, and let them act the actions: flowers blooming for spring, the sun for summer, raindrops and a dancing peacock for the rains, leaves falling for autumn, shivering for winter. The poem names five seasons. Ask: 'How many seasons does the poem say?' (5.) Say that in many parts of India people also talk of six seasons, and we will meet them on Day 2. Do not worry if your child's own place has hot and cold only; that is also a real way to see the year."
+    },
+    {
+     "kind": "do",
+     "title": "Let us discuss (page 99)",
+     "mins": 9,
+     "do": "Use the four questions on page 99: In which season do you go on a vacation? Which season is your birthday in? Your favourite season and why? What is special about it? Let your child answer, then ask them to draw one picture of their favourite season. Ask: 'What food and clothes belong to this season in our home?' The page suggests talking about local things such as the pheran in Kashmir. Ask about your own region."
+    },
+    {
+     "kind": "act",
+     "title": "Season wheel",
+     "mins": 10,
+     "do": "Do Activity a1. Draw a circle on paper, divide it into 5 parts (for the book's five seasons) and write the name of each. Under each season draw or write one food, one festival and one piece of clothing from your place. Ask your child to say the seasons in order, starting from today's season.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "Textbook pages 98–99",
+    "paper, colours",
+    "pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Seasons and festivals",
+   "goal": "Match seasons with festivals, learn season names in Hindi and other languages, and learn how the Indian six-season year works.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Match seasons and festivals (page 100)",
+     "mins": 12,
+     "do": "Open page 100. The page asks your child to match seasons (autumn, summer, spring, winter, monsoon) with festivals such as Dussehra, Holi, Lohri, Janmashtami and others. Read each festival and ask: 'When do we celebrate it in our home? What is the weather like?' Let your child match them. Say that seasons come at different times in different places, so your matching may differ from the page. Ask your child to explain their choice."
+    },
+    {
+     "kind": "talk",
+     "title": "Names of seasons in other languages",
+     "mins": 8,
+     "do": "The page asks for season names in Hindi and other languages. Teach: Vasant (spring), Grishma (summer), Varsha (rains), Sharad (autumn), Hemant (early winter), Shishir (late winter). Ask your child to find out the names in your home language and in the language of a friend. Write three names. Ask: 'Why do you think there are so many names for rain in some languages?'"
+    },
+    {
+     "kind": "talk",
+     "title": "Some festivals are not seasonal",
+     "mins": 5,
+     "do": "Say: 'The page tells us that festivals like Eid are not tied to one season.' Explain: Eid follows the Islamic lunar calendar, whose year is about 11 days shorter than ours, so it moves earlier through the seasons every year. Ask: 'Does your child know any festival that falls on a different date each year?' Do not worry about exact reasons yet."
+    },
+    {
+     "kind": "think",
+     "title": "The six ritus",
+     "mins": 10,
+     "do": "Read Voice v1 to your child. Ask the question at the end. Draw a six-part circle and fill in two months for each season using the names from the voice.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook page 100",
+    "paper and colours",
+    "your home language names for seasons"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Months and days in the calendar",
+   "goal": "Read the 2023 calendar and sort months by how many days they have, with a hand trick.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How many months?",
+     "mins": 5,
+     "do": "Ask your child to say the months in order. If they stumble, say the poem 'Thirty days has September' in your own words. Ask: 'Which month is your birthday in? How many months until your next birthday?' Count together on fingers."
+    },
+    {
+     "kind": "read",
+     "title": "The calendar for the year (page 101)",
+     "mins": 10,
+     "do": "Open page 101. The calendar is for the year 2023. Show how to read it: each month has a row of days headed S M T W T F S for Sunday to Saturday. Ask your child to find the month we are in. Ask: 'How many days in January? Count the numbers.' (31.) Do February (28 in this year) and April (30)."
+    },
+    {
+     "kind": "do",
+     "title": "Fill the table (page 101)",
+     "mins": 8,
+     "do": "On page 101, the table asks you to group months by number of days: 31 days, 28 days, and 30 days. Let your child count the days in each month on the calendar. The answers are: January, March, May, July, August, October, December have 31 days; February has 28; April, June, September, November have 30. Let your child say how many months are in each group (7, 1, 4)."
+    },
+    {
+     "kind": "exp",
+     "title": "The knuckle trick",
+     "mins": 12,
+     "do": "Do Experiment e1. Make two fists and place them side by side. Starting at the first knuckle of your left fist, name the months January, February and so on, one at each knuckle and each gap. Knuckles are months with 31 days, gaps are shorter. Let your child try it and check with the calendar.",
+     "ref": "e1"
+    }
+   ],
+   "need": [
+    "Textbook page 101",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Weeks, Sundays and my birthday",
+   "goal": "Count weeks and days, answer questions about the calendar, make a calendar for your birthday month and do Worksheet 1.",
+   "steps": [
+    {
+     "kind": "talk",
+     "title": "Let us talk (page 102)",
+     "mins": 12,
+     "do": "Open page 102. Ask the questions: Why do we use a calendar? How many days in a week? Does February have the same number of days every year? (No: 29 days in a leap year, usually every fourth year; this is a simple way to say it.) How many Sundays in April? (5.) Which months have 5 Sundays? (January, April, July, October, December.) Let your child find them by counting Sundays on page 101. If stuck, put a finger on the first Sunday and jump 7 days each time."
+    },
+    {
+     "kind": "do",
+     "title": "Days in two months (page 102)",
+     "mins": 5,
+     "do": "The page asks for the total days in April and March. Say: 'March has 31 and April has 30.' Ask your child to add: 31 + 30 = 61. Ask: 'How can we add it quickly?' Listen for: add the tens and then the ones."
+    },
+    {
+     "kind": "act",
+     "title": "My birthday month",
+     "mins": 8,
+     "do": "Do Activity a2. Make a calendar for your child's birthday month: draw seven columns with the days of the week and write the dates. Colour the birthday. Count the weeks. Ask: 'Which day of the week is your birthday this year?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 10,
+     "do": "Do Worksheet 1. Read each question aloud for your child. Where the calendar page helps, let them look at it.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 101–102",
+    "paper and pencil",
+    "a wall calendar"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "How long does it take?",
+   "goal": "Sort activities by the time they take, and learn that other beings keep time too.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Match the activity with its time (page 103)",
+     "mins": 10,
+     "do": "Open page 103. The page lists things like summer vacation, cooking, filling a water tank, knitting a sweater, a seed growing into a plant, a change of season and yoga. Your child matches each to days, hours or months. Ask: 'How long does cooking dal take?' Let them think; there can be more than one right answer. Ask them to add one thing of their own to each group."
+    },
+    {
+     "kind": "talk",
+     "title": "Everything takes time",
+     "mins": 8,
+     "do": "Ask: 'What takes the longest of all that you know?' Listen. Say a few ideas: a banyan tree takes years, a mango tree takes years to give fruit, a baby elephant is carried for about 22 months. A hen sits on eggs for about 21 days before chicks hatch. Say the numbers slowly and ask your child to compare."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: who keeps the time?",
+     "mins": 12,
+     "do": "Do Activity a3. Read together about the Amur falcons that pass over Nagaland in October and November each year on their long journey, and about how local villagers now protect them. Ask: 'How do you think the birds know when to come?' Say that scientists think they respond to changing day length and the weather, not to a calendar, and some questions are still being studied.",
+     "ref": "a3"
+    },
+    {
+     "kind": "review",
+     "title": "Which is longer?",
+     "mins": 5,
+     "do": "Ask: 'Which takes longer, cooking rice or a rainy season?' 'A summer holiday or a Sunday?' 'Seven days or one week?' Let your child answer and explain."
+    }
+   ],
+   "need": [
+    "Textbook page 103",
+    "paper and pencil",
+    "a map of India (optional)"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "A train trip",
+   "goal": "Read the trip story to count days and hours, and plan a trip of your own.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "The trip story (pages 104–105)",
+     "mins": 10,
+     "do": "Open page 104. Read the story of a family who go by train from Visakhapatnam to Vijayawada. Each picture shows a date and a time. Ask your child to point to the date and time in each picture. Ask: 'When did they leave? When did they reach?' Say the first picture shows 24 Nov at 8:25 AM and a later one 1:15 PM, with one more hour to go."
+    },
+    {
+     "kind": "do",
+     "title": "Questions about the trip (page 106)",
+     "mins": 12,
+     "do": "Go through the page 106 questions: why the family went, on which day they began and when they came back, how long the trip was, where they went. Ask the child to count dates on their fingers (24, 25, 26, 27, 28). For hours: the hills day trip started at 11 AM and they returned at 5 PM, so 6 hours; the fort trip was from 9 AM and the bus came back after 8 hours, at 5 PM. Ask: 'Which journey was longer?' Do not worry if your child's picture shows different times; follow the page."
+    },
+    {
+     "kind": "act",
+     "title": "Plan a trip",
+     "mins": 10,
+     "do": "Do Activity a4. Plan a pretend trip: choose a place, the start date, the train time, the days of sightseeing and the return. Draw a strip with dates and times, and write the number of days and nights. Ask: 'How many days away from home? How many hours in the train?'",
+     "ref": "a4"
+    },
+    {
+     "kind": "talk",
+     "title": "Amazing fact (page 106)",
+     "mins": 3,
+     "do": "Read the Amazing Fact about the Vande Bharat train. Ask: 'Why do you think it is called fast? How would a fast train change the hours?' Say that a faster train takes fewer hours for the same distance."
+    }
+   ],
+   "need": [
+    "Textbook pages 104–106",
+    "paper and pencil",
+    "a wall calendar"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Telling the time",
+   "goal": "Read o'clock times, draw the hour and minute hands, and do Worksheet 2.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The hands of a clock",
+     "mins": 5,
+     "do": "Show a real clock. Ask your child to point to the short hand and the long hand. Say: 'The short hand is the hour hand. The long hand is the minute hand.' At 6 o'clock, ask where the long hand is (at 12) and the short hand (at 6). Turn the clock and ask again for 3 o'clock."
+    },
+    {
+     "kind": "read",
+     "title": "Gargi's day (page 107)",
+     "mins": 10,
+     "do": "Open page 107. Read the pictures of Gargi's day: she wakes at 6 o'clock, draws water at 7 and so on. The child writes the time for each picture by looking at the clock. Ask the questions in Let us Talk on page 107: when does she wake up, go to school and have lunch? If stuck, look at the short hand first."
+    },
+    {
+     "kind": "do",
+     "title": "Read and draw clocks (pages 108–109)",
+     "mins": 8,
+     "do": "On page 108, the child reads four clocks and draws the hands for 3, 11, 4, 9, 12 and 6 o'clock. Say the rule: at o'clock, the minute hand points to 12 and the hour hand shows the hour. On page 109 the child marks study, play and lunch on clocks. The page 109 heading 'How old are we?' is about years: ask your child to say their age in years and yours, and talk about birthdays as the yearly clock."
+    },
+    {
+     "kind": "act",
+     "title": "My day on a clock",
+     "mins": 5,
+     "do": "Do Activity a5. Make a paper clock with a split pin and use it to show what time you do three things in the day.",
+     "ref": "a5"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 7,
+     "do": "Do the first two sections of Worksheet 2 today and leave the directions section for Day 8. Ask your child to say each answer in a sentence.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 107–109",
+    "a real clock",
+    "paper plate, card and split pin",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Which way?",
+   "goal": "Use left, right, straight and the four directions, and finish Worksheet 2.",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Blindfold directions (page 110)",
+     "mins": 10,
+     "do": "Do Activity a6. This is the game on page 110. One person closes their eyes while another gives only the words 'left', 'right' and 'straight'. Agree on a safe word such as 'stop'. Play on a soft, clear floor with nothing sharp nearby. Swap. Ask: 'Which turn was hardest?' Say that left and right depend on which way you face.",
+     "ref": "a6"
+    },
+    {
+     "kind": "do",
+     "title": "Sarah's way to school (page 110)",
+     "mins": 5,
+     "do": "The page shows Sarah's green path to school. Ask your child to draw different coloured paths for Aastha and Nia. Ask: 'Which is the shortest?' Link back to Chapter 7: use a thread."
+    },
+    {
+     "kind": "exp",
+     "title": "East and west (pages 111–112)",
+     "mins": 12,
+     "do": "Do Experiment e2. Find where the sun rises from your window or roof in the morning. Mark that direction as east. Then use the poem on page 111: face east, put the left thumb out for north, the right for south, west behind. Read the classroom page 112 using the compass. Say: 'The sun rises roughly in the east. In different seasons it rises at slightly different points.'",
+     "ref": "e2"
+    },
+    {
+     "kind": "think",
+     "title": "Aryabhata's idea",
+     "mins": 5,
+     "do": "Read Voice v2 to your child in your own words. Ask the question at the end, and let your child talk about how the sun seems to move.",
+     "ref": "v2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: directions section",
+     "mins": 3,
+     "do": "Return to Worksheet 2 and do the section on directions. Say the answers aloud.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 110–112",
+    "a safe open space",
+    "a cloth for eyes",
+    "paper and pencil",
+    "a compass (optional)"
+   ],
+   "prep": [
+    {
+     "task": "Notice where the sun rises, to be able to mark east",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Review seasons, the calendar, time and directions, work through the last worksheet and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask: 'How many months have 31 days? How many days in a week? Where does the sun rise? What do you call the long hand of a clock? What season is it now?' Draw a clock face for 5 o'clock and ask your child to draw the hands."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 12,
+     "do": "Do Worksheet 3. Ask your child to give reasons. For the write items, accept any answer that has a reason.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. Let your child answer in their own words, and use the calendar and clock as help."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy: 'What is a calendar for? How do we read a clock? How do we find east?' Then ask the big question: 'People chose that a week has 7 days and a day has 24 hours. Could they have chosen differently?' Listen. Say: 'Yes. Other peoples have used different weeks and months. We agree so we can meet each other on time.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 98–112",
+    "a clock and calendar",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Calendar and seasons",
+   "day": 4,
+   "sections": [
+    [
+     "A. The calendar",
+     [
+      {
+       "t": "sort",
+       "p": "Sort these months by the number of days they have in an ordinary year.",
+       "items": [
+        "January",
+        "February",
+        "April",
+        "July",
+        "September",
+        "December"
+       ],
+       "cats": [
+        "31 days",
+        "30 days",
+        "28 or 29 days"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many days are there in a week?",
+       "opts": [
+        "5",
+        "6",
+        "7",
+        "10"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "March has 31 days and April has 30 days. Together they have ____ days.",
+       "a": [
+        "61"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which month has the fewest days?",
+       "opts": [
+        "January",
+        "February",
+        "April",
+        "June"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "3 weeks have ____ days.",
+       "a": [
+        "21"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match each.",
+       "pairs": [
+        [
+         "Days in a week",
+         "7"
+        ],
+        [
+         "Months in a year",
+         "12"
+        ],
+        [
+         "Days in April",
+         "30"
+        ],
+        [
+         "Days in a leap year's February",
+         "29"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. How long?",
+     [
+      {
+       "t": "sort",
+       "p": "Does it take hours, days or months?",
+       "items": [
+        "a film in the cinema",
+        "a moong seed sprouts",
+        "the rainy season",
+        "cooking a pot of rice",
+        "the summer holiday"
+       ],
+       "cats": [
+        "Hours",
+        "Days",
+        "Months"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Which is your favourite season? Give one reason, and name one food or clothes from that season.",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a picture of your favourite season."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Time, trips and directions",
+   "day": 8,
+   "sections": [
+    [
+     "A. Reading time",
+     [
+      {
+       "t": "mcq",
+       "p": "At 6 o'clock, where is the minute hand?",
+       "opts": [
+        "On 12",
+        "On 6",
+        "On 3",
+        "On 9"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Which hand shows the hour?",
+       "opts": [
+        "The long hand",
+        "The short hand",
+        "Both",
+        "Neither"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "School begins at 9 in the morning and ends at 3 in the afternoon. That is ____ hours.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A train leaves at 8 in the morning and arrives at 2 in the afternoon. The journey is ____ hours.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Dev slept at 9 at night and woke at 6 in the morning. He slept ____ hours.",
+       "a": [
+        "9"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Days and trips",
+     [
+      {
+       "t": "fill",
+       "p": "Pooja's trip began on 24 November and ended on 28 November. Counting both days, she was away ____ days.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Ravi's holiday is 3 weeks and 2 days. That is ____ days.",
+       "a": [
+        "23"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Today is Monday. What day will it be after 10 days?",
+       "opts": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Sunday"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A bus leaves at 9 in the morning and the ride takes 8 hours. When does it arrive?",
+       "opts": [
+        "3 in the afternoon",
+        "5 in the afternoon",
+        "7 in the evening",
+        "8 in the morning"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "C. Directions",
+     [
+      {
+       "t": "mcq",
+       "p": "The sun rises roughly in the ____.",
+       "opts": [
+        "north",
+        "south",
+        "east",
+        "west"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "You face east. Your right hand points towards the ____.",
+       "opts": [
+        "north",
+        "south",
+        "east",
+        "west"
+       ],
+       "a": 1
+      },
+      {
+       "t": "match",
+       "p": "Match.",
+       "pairs": [
+        [
+         "Opposite of north",
+         "south"
+        ],
+        [
+         "Opposite of east",
+         "west"
+        ],
+        [
+         "Facing east, your left is",
+         "north"
+        ],
+        [
+         "Where the sun rises",
+         "east"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Time and place puzzles",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "Seven months have 31 days. How many months have fewer than 31 days?",
+       "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "In an ordinary year, the days from 1 January to 31 March are 31 + 28 + 31 = ____.",
+       "a": [
+        "90"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A clock shows 4 o'clock. After 3 hours it shows ____ o'clock.",
+       "a": [
+        "7"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "It is 11 o'clock. After 5 hours it is ____ o'clock.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "You face west and turn left. Which way do you face now?",
+       "opts": [
+        "north",
+        "south",
+        "east",
+        "west"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "The month after October is ____.",
+       "a": [
+        "November"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Think about it",
+     [
+      {
+       "t": "write",
+       "p": "Is it summer in every country at the same time? Why do you think so?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A week has 7 days and a day has 24 hours because people chose it long ago. Could they have chosen differently? What would change?",
+       "lines": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw two clocks. One shows 3 o'clock and one shows 9 o'clock."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The knuckle trick",
+   "day": 3,
+   "question": "Can our hands show which months are long and which are short?",
+   "need": [
+    "both hands",
+    "a calendar"
+   ],
+   "steps": [
+    "Make two fists and hold them side by side with the knuckles in a row.",
+    "Start at the knuckle of the first finger of the left fist. Say January there.",
+    "Move to the gap beside it for February, the next knuckle for March, and so on to July at the last knuckle.",
+    "Go back to the first knuckle of the right fist for August and continue to December.",
+    "Months on knuckles have 31 days. Months in the gaps have fewer.",
+    "Check each month with the calendar on page 101."
+   ],
+   "predict": "Ask: 'Do you think we can find the days in a month with just our hands?'",
+   "observe": "The months on the knuckles are January, March, May, July, August, October and December, all with 31 days. The ones in the gaps are February, April, June, September and November.",
+   "why": "The trick is a memory aid. It matches the real pattern of months, which people chose long ago and which we all agree on. It does not explain why months have these lengths.",
+   "safety": "",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Find east",
+   "day": 8,
+   "question": "Can we find directions by where the sun rises?",
+   "need": [
+    "a clear morning",
+    "a spot by a window or on a roof",
+    "a stick or a pencil",
+    "chalk or tape"
+   ],
+   "steps": [
+    "In the morning, stand where you can see the sun rise. Never look at the sun directly.",
+    "Mark the spot where the sun is rising with a pencil or a stick on the ground.",
+    "Face that way. This is east.",
+    "Put your left thumb out for north and your right thumb for south. West is behind you.",
+    "Label with chalk or paper. Check with a compass if you have one."
+   ],
+   "predict": "Ask: 'In which direction do you think the sun rises?'",
+   "observe": "The sun rises in roughly the same direction. It is close to east, but not exactly east on most days.",
+   "why": "The Earth turns, so the sun seems to rise. Through the year the point where it rises moves a little to the north and south. It rises exactly in the east only on two days a year, around 21 March and 23 September. So 'east' for the sun is a good rule of thumb, not exact.",
+   "safety": "Do not look at the sun directly.",
+   "time": "15 minutes in the morning"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Season wheel",
+   "day": 1,
+   "mins": 10,
+   "need": [
+    "paper",
+    "colours",
+    "pencil"
+   ],
+   "steps": [
+    "Draw a big circle and divide it into 5 parts.",
+    "Write a season in each part, starting with the one now.",
+    "Draw one food, one festival and one piece of clothing from your place in each part.",
+    "Read the wheel from today's season all the way round."
+   ],
+   "outcome": "A season wheel for your home."
+  },
+  {
+   "id": "a2",
+   "title": "My birthday month",
+   "day": 4,
+   "mins": 8,
+   "need": [
+    "paper",
+    "ruler",
+    "pencil"
+   ],
+   "steps": [
+    "Draw a grid with 7 columns and 5 rows.",
+    "Write the days S M T W T F S on top.",
+    "Look at a real calendar to find the day of the first of the month.",
+    "Write the numbers and colour your birthday.",
+    "Count the weeks."
+   ],
+   "outcome": "A calendar for your birthday month."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: who keeps the time?",
+   "day": 5,
+   "mins": 12,
+   "need": [
+    "paper",
+    "pencil",
+    "a map of India (optional)"
+   ],
+   "steps": [
+    "Read: every year in October and November, small birds called Amur falcons fly over Nagaland on their way from Siberia in the north to Africa in the south. In Pangti village, people who once hunted them now protect them.",
+    "Ask: how do the birds know when to go? Scientists think that changing day length and weather tell them, not numbers.",
+    "Write down three living things that seem to know the season: a tree that loses its leaves, a flower that blooms at a set time, a bird that comes at a certain month.",
+    "Ask: do they use a calendar? What do they use?"
+   ],
+   "outcome": "A list of living things that follow the seasons."
+  },
+  {
+   "id": "a4",
+   "title": "Plan a trip",
+   "day": 6,
+   "mins": 10,
+   "need": [
+    "paper",
+    "pencil",
+    "a wall calendar"
+   ],
+   "steps": [
+    "Choose a place you would like to visit.",
+    "Choose the date to leave and the date to return.",
+    "Write the train time for going and coming back.",
+    "Count the days and nights you are away.",
+    "Draw a strip of days and mark what you do each day."
+   ],
+   "outcome": "A trip plan with dates and times."
+  },
+  {
+   "id": "a5",
+   "title": "Maths in life: my day on a clock",
+   "day": 7,
+   "mins": 5,
+   "need": [
+    "a paper plate or card",
+    "two paper strips",
+    "a split pin"
+   ],
+   "steps": [
+    "Mark the numbers 1 to 12 on the plate.",
+    "Cut two hands, one short, one long, and fasten them with the pin.",
+    "Show the time you wake up, go to school and sleep.",
+    "Ask someone to guess the time on your clock."
+   ],
+   "outcome": "A paper clock."
+  },
+  {
+   "id": "a6",
+   "title": "Blindfold directions",
+   "day": 8,
+   "mins": 10,
+   "need": [
+    "a cloth to cover the eyes",
+    "a clear safe space"
+   ],
+   "steps": [
+    "Choose a start and a goal in a room, such as the door to the window.",
+    "Cover one person's eyes.",
+    "The other person gives only the words left, right and straight, and says stop at once if the walker is about to bump.",
+    "Swap places.",
+    "Talk about what was hard."
+   ],
+   "outcome": "A feel for left, right and straight."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "The six seasons (ritus) of the Indian tradition",
+   "idea": "Old Sanskrit texts divide the year into six seasons of two months each: Vasanta (spring), Grishma (summer), Varsha (rains), Sharad (autumn), Hemanta (early winter) and Shishira (late winter). Tamil tradition also names six seasons, among them Kaar (the rainy season) and Koothir (the early cool season).",
+   "then": "Poets, astronomers and farmers used these seasons for centuries. A classical poem on the six seasons, the Ritusamhara, is traditionally credited to Kalidasa, though scholars debate whether he wrote it.",
+   "now": "Many Indians still use these names. The book follows a five-season poem, and some places in India feel only two or three seasons. How many seasons there are is a choice about what to notice.",
+   "status": "accepted",
+   "ask": "Our year feels different in different places. How many seasons does your home town really have? What would you name them?",
+   "day": 2
+  },
+  {
+   "id": "v2",
+   "who": "Aryabhata (born 476 CE), India",
+   "idea": "Aryabhata wrote that the Earth turns about its own axis, so the stars and the sun seem to move across the sky. He wrote this in the Aryabhatiya in 499 CE.",
+   "then": "Some later Indian astronomers, including Brahmagupta, argued against it. Many people thought that the sky moved and the Earth was still.",
+   "now": "Today we know the Earth does turn once in about 24 hours, which is why the sun seems to rise and set. Aryabhata's idea about the Earth's turning is accepted.",
+   "status": "accepted",
+   "ask": "If the sun does not really rise, why do we still say the sun rises? Have you been on a train and felt that the trees were moving?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "How many days are there in a week and how many months in a year?",
+   "a": "7 days and 12 months."
+  },
+  {
+   "q": "Name three months that have 31 days.",
+   "a": "Any three of January, March, May, July, August, October, December."
+  },
+  {
+   "q": "Which month has the fewest days?",
+   "a": "February, with 28 days in an ordinary year and 29 in a leap year."
+  },
+  {
+   "q": "What does the short hand of a clock show? And the long hand?",
+   "a": "The short hand shows the hour. The long hand shows the minutes."
+  },
+  {
+   "q": "Draw or say where the hands are at 3 o'clock.",
+   "a": "The minute hand is on 12 and the hour hand is on 3."
+  },
+  {
+   "q": "A train leaves at 8 in the morning and arrives at 2 in the afternoon. How many hours?",
+   "a": "6 hours."
+  },
+  {
+   "q": "In which direction does the sun rise, roughly? If you face it, where is north?",
+   "a": "East. North is to your left."
+  }
+ ],
+ "board": "ncert",
+ "subj": "math",
+ "level": 2,
+ "day_mins": 35
+}

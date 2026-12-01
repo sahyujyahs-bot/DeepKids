@@ -103,7 +103,7 @@ function nextMsg(s, k) {
     u = unitBy(k);
   if (sc && sc.u.k === k)
     return sc.date === today
-      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, Part ${sc.n} of ${sc.tot}.`
+      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${pw(sc.u)} ${sc.n} of ${sc.tot}.`
       : `Done. ${chT(sc.u)} is your next ${SUBJ[s]} lesson, on ${fmt(sc.date)}.`;
   return `Done. ${chT(u)} is now first in the ${SUBJ[s]} queue.`;
 }
@@ -732,7 +732,7 @@ function playerView() {
   if (!it.u) return "";
   const st = stepState(it),
     pct = Math.min(100, (st.filter((x) => x.ok).length / st.length) * 100);
-  setSheetTitle(`${chT(it.u)} · Part ${P.n} of ${P.tot}`);
+  setSheetTitle(`${chT(it.u)} · ${pw(it.u)} ${P.n} of ${P.tot}`);
   let h = `<div class="ptrack"><span style="width:${pct}%"></span>${sblob(P.s, "happy", "rider", `style="left:${Math.max(5, pct)}%"`)}</div>`;
   h += secBar(st, P.i);
   if (P.i >= st.length) {
@@ -892,9 +892,14 @@ function chapterView() {
   if (u?.live) return liveView(u.live);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
-    more = M.length ? moreFromOtherSites(M) : "";
+    V = u?.c?.vids || [],
+    T = u?.c?.tvids || [],
+    more =
+      (V.length ? chapterVideos(V) : "") +
+      (T.length ? topicVideos(T, !!V.length) : "") +
+      (M.length ? moreFromOtherSites(M) : "");
   const unwritten =
-    u && u.board !== "combined" && !U.length && ["eng", "hin", "math"].includes(u.subj)
+    u && u.board !== "combined" && !U.length && !u.c?.p && ["eng", "hin", "math"].includes(u.subj)
       ? `<section class="card fxnew"><span class="eyebrow">Guide being written</span><p class="sm">We're still writing the guide for this chapter. For now: read it together, talk about it, and let ${esc(S.child || "your child")} retell it in their own words.</p></section>`
       : "";
   if (!U.length) return unwritten + chapterPage() + more;
@@ -908,13 +913,24 @@ function chapterView() {
   return (
     `<section class="card fxnew"><span class="eyebrow">How this topic works</span><p class="sm"><b>1. The topic lesson</b>${n ? ` (${n} short parts)` : ""}: ${own ? "our own lesson that covers the whole topic" : "follows the book's chapter"}. Start here.</p><p class="sm"><b>2. Units</b> (${U.length}): each one goes deep into a single idea from this topic. Do them after the lesson, or whenever you want more.</p></section>` +
     chapterPage() +
-    `<section class="card fxnew"><span class="eyebrow">2 · Units: go deeper</span>${fxUnitBtns(U)}</section>` +
+    `<section class="card fxnew"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` +
     more
   );
 }
 // free sheets made by others for this chapter, as links to their own sites (content/curriculum/free_worksheets.json)
+// videos made for this chapter's book and class, opening on YouTube
+const videoLinks = (V) =>
+  V.map(
+    (v) =>
+      `<a class="res" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><b>${esc(v.title)}</b><br><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""}</span></a>`,
+  ).join("");
+const chapterVideos = (V) =>
+  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. They open on YouTube.</p>${videoLinks(V)}</section>`;
+// videos about the same topic, by other makers: said plainly not to be made for this book
+const topicVideos = (V, also) =>
+  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. They open on YouTube.</p>${videoLinks(V)}</section>`;
 const moreFromOtherSites = (M) =>
-  `<section class="card"><span class="eyebrow">More from other sites</span><p class="xs muted">Free sheets made by others for this chapter. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
+  `<section class="card"><span class="eyebrow">Worksheets, games and activities from other sites</span><p class="xs muted">Made by others for this topic, not always for this exact book. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.kind ? " · " + esc(w.kind) : ""}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {

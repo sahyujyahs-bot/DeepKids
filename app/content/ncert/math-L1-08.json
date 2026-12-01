@@ -1,0 +1,857 @@
+{
+  "key": "ncert|math|1|8",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 8,
+  "title": "Fun with Numbers",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 8 (pages 84-97)",
+  "summary": "Your child counts and writes numbers from 21 up to 100, packing things in tens to see how many tens and ones each number holds. They count forwards and backwards on a bead string and a number line, play a slide-and-ladder game and count in a Warli painting. They also learn that grouping in tens is a human choice, and where our number system came from.",
+  "goals": [
+    "By the end your child can read, write and say the numbers from 21 to 100.",
+    "By the end your child can say how many tens and ones are in a number up to 99, and show it with tens frames or beans packed in tens.",
+    "By the end your child can count forwards and backwards from any number up to 100 and find the number just before, just after or between.",
+    "By the end your child can say why we count in tens and that this is a human choice.",
+    "By the end your child can say what the zero in 30 or 40 is doing."
+  ],
+  "words": [
+    [
+      "tens frame",
+      "a box with two rows of five spaces that holds ten; you fill it to see a number"
+    ],
+    [
+      "ones",
+      "the single things left over after the tens are packed"
+    ],
+    [
+      "tens",
+      "groups of ten things packed together"
+    ],
+    [
+      "ginladi",
+      "a string or frame of beads or cards used to show and count numbers in order"
+    ],
+    [
+      "forward",
+      "counting up, one more each time"
+    ],
+    [
+      "backward",
+      "counting down, one less each time"
+    ],
+    [
+      "zero",
+      "the digit that means no ones (or no tens) in this place; it holds a place"
+    ],
+    [
+      "hundred",
+      "ten tens"
+    ],
+    [
+      "between",
+      "in the middle of two numbers, such as 5 between 4 and 6"
+    ],
+    [
+      "Warli",
+      "a painting of the Warli people of Maharashtra, made from circles, triangles and squares"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Oranges in boxes",
+      "goal": "Start from real things at home: counting a pile bigger than 20 is easier when we pack it into groups of ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many pegs?",
+          "mins": 5,
+          "do": "Tip out a bowl of about 34 clothes-pegs, beans or bangles onto the floor. Ask: 'How many do you think there are? Guess first.' Let your child count them one by one, touching each. Notice if they lose count or skip one. Ask: 'Was that easy? What could make it easier?' Good answers: 'put them in lines', 'make small piles', 'count in groups'. Do not teach yet; the page will."
+        },
+        {
+          "kind": "read",
+          "title": "Simran's oranges (pages 84-85)",
+          "mins": 8,
+          "do": "Open to page 84 and read the question aloud: Simran packs oranges in boxes that hold 10 each. Point to the full boxes and the loose oranges. Ask: 'How many oranges are in one box?' (10.) 'How many boxes are full?' (Two.) 'How many are left outside the boxes?' (1 or 2, look at the picture together.) Then read the number names 21 (Twenty One) and 22 (Twenty Two) on page 84 and 23 to 27 on page 85 by pointing at each numeral and its name. If your child is stuck on a name, say: 'Twenty is two tens. Twenty One is two tens and one more.'"
+        },
+        {
+          "kind": "do",
+          "title": "Pack your pile into tens",
+          "mins": 10,
+          "do": "Go back to the pile of pegs or beans. Take 10 small katoris, cups or a paper plate with ten circles drawn on it. Your child packs ten into a box (a cup), then another ten, and so on. Ask: 'How many full boxes? How many left outside?' If there are 3 full boxes and 4 left, say: '3 tens and 4 ones. That is thirty four.' Write 34 on a card and point to the 3 (tens) and the 4 (ones). Do it again with a different amount (for example 27). Ask: 'Which was quicker, counting by ones or packing in tens?'"
+        },
+        {
+          "kind": "think",
+          "title": "Why do we pack in tens?",
+          "mins": 7,
+          "do": "Ask: 'Why do you think everyone counts in tens? Why not in fives, or in twelves?' Let your child answer. Then say honestly: 'People chose ten, probably because we have ten fingers. It is a choice. Some people long ago counted in twenties (the Maya, who lived in Central America) and the Babylonians counted in sixties; we still use sixty for minutes in an hour.' Ask: 'If people had chosen groups of five, how would we say 23?' (Four fives and three more. It works, just looks different.) The maths still works; the grouping is something people agreed on."
+        }
+      ],
+      "need": [
+        "Textbook pages 84-85",
+        "about 34 clothes-pegs, beans or bangles",
+        "10 small katoris, cups or a paper plate with 10 circles",
+        "blank cards and a pencil"
+      ],
+      "prep": []
+    },
+    {
+      "n": 2,
+      "title": "Twenty-eight to forty on the ginladi",
+      "goal": "Read and write number names from 21 to 40, and hang the numbers on a ginladi (a bead string or washing line) in order.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count with claps",
+          "mins": 4,
+          "do": "Clap and count together from 1 to 20, then from 20 to 30, one clap per number. Then say a number from 15 to 25 and ask your child to clap out the next three numbers. Good: they say the numbers in order without help. If stuck, hold up the fingers for the ones part."
+        },
+        {
+          "kind": "read",
+          "title": "Twenty-eight to Forty (pages 86-87)",
+          "mins": 8,
+          "do": "Read page 86: Twenty Eight, Twenty Nine, Thirty. Then do the 'Write 21 to 30' task: your child writes the numbers in the circles. Read page 87: 31 to 40, with the picture of flowers and neem daatun (neem twigs for brushing teeth), and count the flowers and twigs together. Ask: 'After Thirty Nine, what comes?' (Forty.) 'What do 30 and 40 have in common?' (They end in zero and say 'thirty' and 'forty' with no extra number.)"
+        },
+        {
+          "kind": "act",
+          "title": "Ginladi on the washing line",
+          "mins": 13,
+          "do": "Do Activity a1, based on the 'Let us Do' box on page 88. Tie a string across a doorway or between two chairs and clip on cards 1 to 40 as your child picks them, from a jumbled pile. Ask them to say the number out loud and find its place. Ask: 'What number is just after this one? Just before?' When the line is full, have them walk along it and count aloud, then walk back counting backwards.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Number detective",
+          "mins": 5,
+          "do": "Say clues one at a time and let your child point on the string: 'I come just after 27.' 'I am between 34 and 36.' 'I am one less than 40.' 'I am Thirty plus two.' Answers: 28, 35, 39, 32. If stuck, put a finger on the starting number and move along the line."
+        }
+      ],
+      "need": [
+        "Textbook pages 86-87",
+        "a string, 20 clothes-clips",
+        "cards numbered 1 to 40 (prepared today or the night before)",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make 40 number cards from old paper, 1 to 40, big digits",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Forty-one to fifty, tens frames and the matchbox",
+      "goal": "Fill tens frames to show a number, finish the numbers to 50, and start the matchbox project.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Forty-one to Fifty (page 88)",
+          "mins": 5,
+          "do": "Read page 88: 41 to 50 with their names. Point to each. Ask: 'How many tens are in 45?' (4.) 'How many ones?' (5.) If unsure, show it with 4 groups of ten beans and 5 loose ones."
+        },
+        {
+          "kind": "do",
+          "title": "Tens frames (page 89)",
+          "mins": 10,
+          "do": "On page 89, read the instructions: fill up the tens frame to show a number (one is done for you). Draw a tens frame on paper: two rows of five boxes. Your child shows 29 with dots or beans: two full frames and 9 in a third. Ask: 'How many more to fill the third frame?' (1.) 'So 29 is one less than...?' (30.) Do 41 (four full frames and 1 loose) and 30 (three full frames). Count back from each number to check."
+        },
+        {
+          "kind": "ws",
+          "title": "Core worksheet: Number names and tens",
+          "mins": 9,
+          "do": "Do Worksheet ws1 (core) aloud and on paper. For each fill-in, let your child say the answer first. For the table item, accept the answers: just after 29 is 30, just before 40 is 39, between 44 and 46 is 45, just after 49 is 50. Mark together; if wrong, go back to page 86, 87 or 88 and look at the number again.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "act",
+          "title": "Start the matchbox project (page 90)",
+          "mins": 6,
+          "do": "Read the 'Project Work' on page 90: Farha says she packed more than fifty things in her matchbox. Start Activity a2: choose a matchbox and ask your child to guess how many small things (rice grains, seeds, small beads) will fit. Write the guess on a card. Tomorrow's step finishes it. For now just choose the box and the item.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 88-90",
+        "paper, pencil, 50 dried beans or seeds",
+        "a matchbox and a bowl of tiny things (rice, mustard seeds, beads)"
+      ],
+      "prep": []
+    },
+    {
+      "n": 4,
+      "title": "Fifty-one to eighty, and counting in tens",
+      "goal": "Read numbers to 80 and test the idea that counting in groups is quicker than counting by ones.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Ankita's mirrors (pages 91-92)",
+          "mins": 8,
+          "do": "Read page 91: Ankita pastes mirrors on her house, and the numbers 51 to 60. Count the mirrors in the picture together by pairing them in tens. Then read page 92: 61 to 80. Point to the number words: Sixty, Seventy, Eighty. Ask: 'What is one more than 59?' (60.) 'One more than 69?' (70.) 'One more than 79?' (80.) Say: 'Every time we reach a number ending in 9, the next number gets one more ten.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Guess, count by ones, count by tens",
+          "mins": 14,
+          "do": "Do Experiment e1. Take a handful of dry beans or rajma, about 40 to 60. Ask your child to guess how many. Count by ones and note how long it takes (hum or count the seconds on a clock). Then mix and count again, pushing out piles of ten. Compare.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Match each number to its words",
+          "mins": 8,
+          "do": "Write 8 numbers on cards: 53, 58, 61, 67, 70, 74, 79, 80 and the words on other cards: Fifty Three, Fifty Eight, and so on. Spread them out and your child pairs them. If stuck: 'Look at the first letter, and the number of tens.' Then say a number name aloud for your child to hold up the right card."
+        }
+      ],
+      "need": [
+        "Textbook pages 91-92",
+        "40-60 dry beans or rajma",
+        "a clock or timer",
+        "cards, pencil"
+      ],
+      "prep": []
+    },
+    {
+      "n": 5,
+      "title": "Eighty-one to one hundred, and where zero came from",
+      "goal": "Read numbers to 100, count backwards, and find out where our number system came from.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Eighty-one to Hundred (page 93)",
+          "mins": 6,
+          "do": "Read page 93: 81 to 100. Point to Ninety and Hundred. Ask: 'How many tens make a hundred?' (10.) 'Ten tens!' Show with the ten cups from Day 1: ten cups of ten beans each is one hundred. Ask: 'What comes after 99?' (100.)"
+        },
+        {
+          "kind": "act",
+          "title": "Random card on the ginladi (page 94)",
+          "mins": 10,
+          "do": "Do the 'Let us Do' on page 94: tie the ginladi again and clip on numbers from a jumbled pile of cards 1 to 100, or any picked from the 51 to 100 range. Ask: 'Which numbers lie between 62 and 66?' (63, 64, 65.) 'Between 88 and 91?' (89, 90.) Then count backwards from 100 to 90 together, then from 75 to 70."
+        },
+        {
+          "kind": "think",
+          "title": "Where did our numbers come from?",
+          "mins": 10,
+          "do": "Tell the story in Voice v1 in your own words. Hold the card for 30 and point to the zero. Say: 'This little circle says there are no ones.' Ask the voice question and listen. Ask: 'Without the zero, how would you tell 3 from 30?' (You could not, or you would need extra spaces.)",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Counting backwards, and ants that count",
+          "mins": 4,
+          "do": "Say 'Count back from 20' and let your child do it. Then from 33 to 28, from 62 to 58, and from 90 to 85. If they stumble, use the string or ginladi and walk backwards along it. Then try something real: count your steps from the front door to the gate, then walk back counting down to zero. Tell your child: 'Scientists found that Saharan desert ants seem to count their steps to find their way home. In an experiment in 2006, ants whose legs were made longer with tiny stilts walked too far, and ants with shortened legs stopped short. So ants are doing a kind of counting too.'"
+        }
+      ],
+      "need": [
+        "Textbook page 93-94",
+        "the ginladi string and cards from earlier days",
+        "10 cups of 10 beans from Day 1 (or any ten groups)"
+      ],
+      "prep": []
+    },
+    {
+      "n": 6,
+      "title": "Slide and ladder game (page 95)",
+      "goal": "Complete the number grid, make a slide-and-ladder game, and apply what we know to new cases.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count and clap",
+          "mins": 4,
+          "do": "Count to 50 in tens (10, 20, 30, 40, 50) while clapping. Then count by twos: 2, 4, 6... to 20. Ask: 'What do you notice?' Listen for: 'the tens end in zero', 'twos are every other number'."
+        },
+        {
+          "kind": "do",
+          "title": "Fill the grid on page 95",
+          "mins": 8,
+          "do": "On page 95, your child fills the missing numbers on the slide-and-ladder board. The board snakes: rows go left to right, then right to left. Point out that the numbers climb as you go up. Ask: 'Why does the second row start at 20 and go back?' (So the path is one long snake with no gaps.) Check against the printed numbers."
+        },
+        {
+          "kind": "act",
+          "title": "Play on the floor",
+          "mins": 10,
+          "do": "Do Activity a3. Chalk a board with 30 or more squares (or use the book's board with a button as a counter). Roll a die and move. Use the book's idea: some squares are ladders or slides. Add a task card on a few squares: 'Say the number before', 'Count back 3'. Ask each player to say the number name when they land.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Stretch worksheet",
+          "mins": 8,
+          "do": "Do Worksheet ws2 (stretch). Read each item aloud. For the sort item, your child puts each number in a pile: less than 50 or 50 or more. Mark together and ask for the reason for each wrong answer.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 95",
+        "chalk, dice, buttons",
+        "worksheet ws2"
+      ],
+      "prep": []
+    },
+    {
+      "n": 7,
+      "title": "The Warli painting (pages 96-97)",
+      "goal": "Count in a painting, learn about Warli art, make one, and try the challenge.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Look at the picture (page 96)",
+          "mins": 9,
+          "do": "Look at page 96 together and go through the 'Let us Talk' questions: what is happening, what things you see, how many houses, how many people, and guess how many lines make the tree's leaves. Count houses and people together (circle each as you count). For the leaf lines, say: 'Do not count one by one; mark each ten and say how many tens.' Ask question G: Warli painting is famous in Maharashtra (the Warli community lives in the hills and forests near Palghar and Thane)."
+        },
+        {
+          "kind": "act",
+          "title": "Make your own Warli drawing (page 97)",
+          "mins": 12,
+          "do": "Do Activity a4. Warli art is made from three shapes: circle, triangle and square. A triangle is the body, a circle is the head. Your child draws a village with 10 or more people and a few houses using white chalk, rice paste or a white pencil on dark paper. They write at the bottom how many houses and how many people.",
+          "ref": "a4"
+        },
+        {
+          "kind": "ws",
+          "title": "Challenge worksheet",
+          "mins": 9,
+          "do": "Do Worksheet ws3 (challenge). This one has number clues, digit swaps and a counting task. Read the clues aloud and let your child say the answer. If stuck, point to the ginladi or the grid on page 95.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 96-97",
+        "dark paper and white chalk or pencil",
+        "worksheet ws3"
+      ],
+      "prep": []
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Check what we learned and let your child be the teacher.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Number walk",
+          "mins": 6,
+          "do": "Lay out the cards 1 to 100 or the ginladi and ask your child to find these and say their names: 23, 38, 41, 50, 56, 67, 72, 85, 94, 100. Ask: 'Which are closest to fifty?' (50, 56 and 41 are near.)"
+        },
+        {
+          "kind": "check",
+          "title": "Chapter check",
+          "mins": 10,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer without the book. Tick the ones answered well. For a wrong answer, look at the page together for a minute, then ask again in other words."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 14,
+          "do": "Your child is the teacher. Ask them to teach you using beans and cups: how to count 47 things quickly, what tens and ones mean, and what the zero in 40 is doing. Then ask two student questions: 'What if I wrote 4 and 7 the other way round?' (74, a different number) and 'Is 100 a big step after 99?' (It is just one more, but it is a new ten of tens.) End by asking what they want to count at home next."
+        }
+      ],
+      "need": [
+        "Textbook pages 84-97",
+        "cards, beans, cups, ginladi string"
+      ],
+      "prep": []
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Number names and tens",
+      "day": 3,
+      "sections": [
+        [
+          "A. Names and numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number is Thirty Four?",
+              "opts": [
+                "43",
+                "34",
+                "304",
+                "33"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Write Twenty Seven in digits: ____",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the number to its name.",
+              "pairs": [
+                [
+                  "31",
+                  "Thirty One"
+                ],
+                [
+                  "45",
+                  "Forty Five"
+                ],
+                [
+                  "50",
+                  "Fifty"
+                ],
+                [
+                  "22",
+                  "Twenty Two"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One more than 29 is ____",
+              "a": [
+                "30"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tens and ones",
+          [
+            {
+              "t": "mcq",
+              "p": "You have 23 beans and pack them in tens. What do you get?",
+              "opts": [
+                "2 full boxes and 3 left over",
+                "3 full boxes and 2 left over",
+                "2 full boxes and 13 left over",
+                "23 full boxes"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "35 is 3 tens and ____ ones.",
+              "a": [
+                "5",
+                "five"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 tens and 1 one make ____",
+              "a": [
+                "41"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Answer each question.",
+              "cols": [
+                "Question",
+                "My answer"
+              ],
+              "rows": 4,
+              "prefill": [
+                "What comes just after 29?",
+                "What comes just before 40?",
+                "What comes between 44 and 46?",
+                "What comes just after 49?"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Counting back",
+          [
+            {
+              "t": "fill",
+              "p": "Count back from 25: 25, 24, 23, ____",
+              "a": [
+                "22"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Count back from 40: 40, 39, ____, 37",
+              "a": [
+                "38"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Bigger numbers and the grid",
+      "day": 6,
+      "sections": [
+        [
+          "A. Numbers to 100",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number is Seventy Six?",
+              "opts": [
+                "67",
+                "76",
+                "706",
+                "75"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Write Eighty Nine in digits: ____",
+              "a": [
+                "89"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the number to its name.",
+              "pairs": [
+                [
+                  "58",
+                  "Fifty Eight"
+                ],
+                [
+                  "63",
+                  "Sixty Three"
+                ],
+                [
+                  "91",
+                  "Ninety One"
+                ],
+                [
+                  "100",
+                  "Hundred"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One more than 99 is ____",
+              "a": [
+                "100",
+                "hundred"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Moving on the board",
+          [
+            {
+              "t": "fill",
+              "p": "You stand on 78 and move forward 2. Where are you now? ____",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You stand on 60 and go back 3. Where are you now? ____",
+              "a": [
+                "57"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is between 84 and 86?",
+              "opts": [
+                "83",
+                "85",
+                "87",
+                "88"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort the numbers.",
+              "items": [
+                "12",
+                "49",
+                "50",
+                "51",
+                "73",
+                "100",
+                "38",
+                "65"
+              ],
+              "cats": [
+                "Less than 50",
+                "50 or more"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Why do we write 30 with a zero? What would happen if we left the zero out?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Tell a friend how you can count 40 beans quickly without counting one by one.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Farha packed 53 things in her matchbox. Is that more than fifty or less than fifty?",
+              "opts": [
+                "More than fifty",
+                "Less than fifty",
+                "Exactly fifty"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Clues, swaps and Warli",
+      "day": 7,
+      "sections": [
+        [
+          "A. Number detective",
+          [
+            {
+              "t": "mcq",
+              "p": "I am after 79 and before 81. Who am I?",
+              "opts": [
+                "78",
+                "80",
+                "82",
+                "90"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Count back ten steps from 70. Where do you land? ____",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I have 5 tens and 7 ones. I am ____",
+              "a": [
+                "57"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am the number between 89 and 91. I am ____",
+              "a": [
+                "90"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number has 9 tens and 9 ones?",
+              "opts": [
+                "18",
+                "99",
+                "909",
+                "90"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Digit swap",
+          [
+            {
+              "t": "fill",
+              "p": "Swap the digits of 47. You get ____",
+              "a": [
+                "74"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Which is bigger, 47 or 74? ____",
+              "a": [
+                "74"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Find two numbers that stay the same when you swap their digits.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Warli and counting",
+          [
+            {
+              "t": "draw",
+              "p": "Draw 23 small circles in groups of ten so a friend can see the number quickly."
+            },
+            {
+              "t": "write",
+              "p": "In the Warli picture on page 96, would you count the lines of the leaves one by one or in tens? Why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Is it quicker to count in tens?",
+      "day": 4,
+      "question": "Does packing a pile into tens make it quicker to count than counting one by one?",
+      "need": [
+        "40 to 60 dry beans or rajma",
+        "a clock or timer",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pour the beans in a heap. Your child guesses how many and you write the guess down.",
+        "Count by ones, touching each bean. Note how long it takes in seconds.",
+        "Mix the pile again.",
+        "Push out a pile of ten, then another, and so on. Count the piles, then the loose ones.",
+        "Say the total as tens and ones, for example '4 tens and 7 ones, forty seven'.",
+        "Compare the two times and the two answers."
+      ],
+      "predict": "Ask your child to guess first: which way will be faster? Will both ways give the same answer?",
+      "observe": "Record the guess, the two counts, and the two times. Counting in tens is usually quicker, and makes fewer mistakes because the piles can be checked by looking.",
+      "why": "Grouping in tens means we only have to say a few words (how many tens and how many ones) instead of every number. It is also easier to check because ten beans in a row look the same every time. This is the idea behind the way we write numbers: in 47 the 4 says how many tens and the 7 says how many ones. The choice of ten is a human choice, probably from our ten fingers.",
+      "safety": "Do not let a small child put beans in the nose or mouth.",
+      "time": "14 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Ginladi on the washing line (page 88)",
+      "day": 2,
+      "mins": 13,
+      "need": [
+        "a string",
+        "20 clothes-clips",
+        "cards 1 to 40"
+      ],
+      "steps": [
+        "Tie the string across a doorway.",
+        "Mix up the cards and let your child pick one.",
+        "They say its number name, then clip it where it belongs.",
+        "When the line is full, walk along it counting aloud, then back again.",
+        "Take away three cards and ask which numbers are missing."
+      ],
+      "outcome": "A number line on the washing line from 1 to 40 that can be extended to 100 on Day 5."
+    },
+    {
+      "id": "a2",
+      "title": "Matchbox project (page 90)",
+      "day": 3,
+      "mins": 6,
+      "need": [
+        "a matchbox",
+        "a bowl of rice, mustard seeds or small beads",
+        "a pencil and paper"
+      ],
+      "steps": [
+        "Choose the box and the thing to count.",
+        "Guess how many will fit and write the guess.",
+        "Fill the box to the top without pressing.",
+        "Pour out and pack in tens, then count the tens and ones.",
+        "Compare with the guess. Try again with a bigger thing, like a bead, and see how the number changes."
+      ],
+      "outcome": "A guess, a count, and the surprise that bigger things need smaller numbers."
+    },
+    {
+      "id": "a3",
+      "title": "Slide and ladder game (page 95)",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "chalk or paper board",
+        "a die",
+        "buttons or pebbles",
+        "rope for ladders"
+      ],
+      "steps": [
+        "Draw or use the board with the numbers filled in.",
+        "Choose three ladders and three slides together.",
+        "Take turns to roll and move. Say the number name when you land.",
+        "On some squares put a task: say the number after, count back 3, or find the number with digits swapped.",
+        "First to 100 wins, and the winner counts the moves."
+      ],
+      "outcome": "A game that practises reading numbers to 100, with your child making some of the rules."
+    },
+    {
+      "id": "a4",
+      "title": "Warli village (pages 96-97)",
+      "day": 7,
+      "mins": 12,
+      "need": [
+        "dark paper",
+        "white chalk, pencil or rice paste"
+      ],
+      "steps": [
+        "Draw a circle for a head and a triangle for a body.",
+        "Draw a person doing something, like dancing or farming, using only circles, triangles and lines.",
+        "Draw houses with squares and triangles.",
+        "Draw a tree with lines for leaves.",
+        "Count the people and houses and write the two numbers."
+      ],
+      "outcome": "A Warli picture and the counted numbers, and a link between art and counting."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian mathematicians and the number system we use (including Brahmagupta, born 598)",
+      "idea": "The way we write numbers, with ten digits and a place for each, grew in India over many centuries. The zero was used first as a mark for an empty place and then as a number of its own. Brahmagupta, in a book from the year 628, wrote clear rules for adding, subtracting and multiplying with zero. A birch-bark manuscript found near Bakhshali has dots used for zero, and carbon dating published in 2017 placed some of its pages around the third or fourth century.",
+      "then": "Arab scholars such as al-Khwarizmi (about 780 to 850) wrote about the system in the ninth century and carried it west. Fibonacci's book of 1202 introduced it to many people in Europe, where merchants at first distrusted it.",
+      "now": "Historians agree the place-value system with zero grew in India. They still discuss exactly when each part appeared, and some say the carbon date of a page does not by itself tell us when the maths was first written. The ordinary traders and counters who used it daily are mostly unnamed.",
+      "status": "accepted",
+      "ask": "If we had no zero, how would you tell 3 from 30? What do you think made someone want a mark for 'nothing here'?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What number comes after 49?",
+      "a": "Fifty (50)."
+    },
+    {
+      "q": "Count backwards from 33 to 28.",
+      "a": "33, 32, 31, 30, 29, 28."
+    },
+    {
+      "q": "How many tens and how many ones are in 47?",
+      "a": "4 tens and 7 ones."
+    },
+    {
+      "q": "Write seventy two in digits.",
+      "a": "72."
+    },
+    {
+      "q": "Which is more, 58 or 85? How do you know?",
+      "a": "85, because it has 8 tens and 58 has only 5 tens."
+    },
+    {
+      "q": "How many tens make a hundred, and what comes just before 100?",
+      "a": "Ten tens make a hundred. 99 comes just before it."
+    },
+    {
+      "q": "Why do we pack things into tens when we count a big pile?",
+      "a": "It is quicker and easier to check than counting by ones. People chose ten, probably because we have ten fingers; other peoples have used other groups."
+    }
+  ]
+}

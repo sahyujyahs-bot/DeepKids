@@ -1,0 +1,909 @@
+{
+  "key": "cambridge|math|2|2",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 2,
+  "title": "Geometry",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 2 'Geometry' (pages 29-50). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child meets solid shapes by testing which roll and stack, counts their faces, edges and corners, prints their flat faces to meet circles, squares, rectangles and triangles, and finds symmetry by folding paper and looking at butterflies, leaves and kolam. They cut shapes into halves and quarters. The big ideas: shapes are sorted by rules people choose, and bees, leaves and families use the same shapes.",
+  "goals": [
+    "By the end your child can name a cube, cuboid, sphere, cylinder, cone and pyramid.",
+    "By the end your child can count the faces, edges and corners of a cube and a cuboid.",
+    "By the end your child can name flat shapes by their sides and corners.",
+    "By the end your child can find a line of symmetry by folding.",
+    "By the end your child can say that halves and quarters are equal pieces."
+  ],
+  "words": [
+    [
+      "face",
+      "a flat side of a solid"
+    ],
+    [
+      "edge",
+      "where two faces of a solid meet"
+    ],
+    [
+      "corner",
+      "where edges meet; also called a vertex"
+    ],
+    [
+      "sphere",
+      "a round solid like a ball"
+    ],
+    [
+      "cylinder",
+      "a solid with two flat circles and a curved side, like a tin"
+    ],
+    [
+      "symmetry",
+      "when a shape matches itself on both sides of a line"
+    ],
+    [
+      "line of symmetry",
+      "a fold line that makes two matching halves"
+    ],
+    [
+      "half",
+      "one of two equal pieces"
+    ],
+    [
+      "quarter",
+      "one of four equal pieces"
+    ],
+    [
+      "hexagon",
+      "a flat shape with six straight sides"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Shapes with names at home",
+      "goal": "Meet the solid shapes by what they can do: roll, stack or slide.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Kitchen shape hunt",
+          "mins": 10,
+          "do": "Collect eight things from the house: a steel tumbler, a tin, a cricket or rubber ball, a matchbox, a dice, a paper cone, a biscuit packet and an orange. Ask 'Which of these will roll? Which can stand on top of each other? Which can do both?' Let your child test each one. Good answers: 'the ball only rolls', 'the box stacks but does not roll', 'the tin rolls and also stacks'. If stuck, push each gently."
+        },
+        {
+          "kind": "talk",
+          "title": "Naming the solids",
+          "mins": 10,
+          "do": "Tell your child the names: cube (the dice), cuboid (the matchbox), sphere (the ball), cylinder (the tin), cone (the paper cone), pyramid (a tent-shaped box if you have one). Ask them to point and say the name without help in a quick game; say 'Find me a cuboid.' If they mix cube and cuboid, say 'A cube has six faces that are all the same square; a cuboid can be longer on one side, like a matchbox.'"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 29)",
+          "mins": 10,
+          "do": "Open the book at the start of Unit 2 (page 29) and look at the pictures together. Read aloud any 'Let's talk' box and let your child answer by talking. Follow the pages from 29 in order today and sort the pictures into the groups the book asks for. Use your real objects to check any picture they are not sure of."
+        },
+        {
+          "kind": "think",
+          "title": "Does it look the same from everywhere?",
+          "mins": 5,
+          "do": "Hold the dice and ask 'How many different sides can you see?' then turn it. Ask 'Does a ball look different when I turn it?' (No.) Say 'Some shapes look the same from every side. We will find out why.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 29–30",
+        "tumbler, tin, ball, matchbox, dice, paper cone, biscuit packet, orange"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Roll, stack, slide (experiment)",
+      "goal": "Find out by testing which solids roll, which slide and why.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Prediction",
+          "mins": 5,
+          "do": "Show the cube, cylinder, sphere and cone. Ask your child to say which will roll down a slope and which will not, and why. Write each guess on paper."
+        },
+        {
+          "kind": "exp",
+          "title": "Roll or slide? (Experiment e1)",
+          "mins": 18,
+          "do": "Do Experiment e1. Make a slope from a thick book resting on a pile of two books. Let each solid go from the top. Watch carefully: which goes straight, which goes round, which slides, which stays? Then try the tin standing up and lying down. Ask 'What do the shapes that roll have in common?' (A curved face.) Record the results in a table.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 31)",
+          "mins": 7,
+          "do": "Follow the book from page 31 about solids and their faces. Ask your child to run a finger across each flat face they find on the real objects. Read aloud the 'Think like a mathematician' box if there is one."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do wheels roll?",
+          "mins": 5,
+          "do": "Ask 'Why are wheels round and not square? Would a bullock cart with square wheels go well?' Listen. Say 'A round shape keeps the same height as it rolls; a square lifts up at the corners, so the cart bumps.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 31–33",
+        "books for a slope",
+        "cube, tin, ball, paper cone",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Faces, edges and corners",
+      "goal": "Count the faces, edges and corners of solids and practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Face, edge, corner",
+          "mins": 8,
+          "do": "Show a cuboid box. Tell your child: a face is a flat side, an edge is where two faces meet, a corner is where edges meet. Let them run a finger along an edge and touch a corner. Ask them to point to a face, an edge and a corner on each of three objects."
+        },
+        {
+          "kind": "do",
+          "title": "Count them on a cube",
+          "mins": 10,
+          "do": "Take a small cardboard cube or dice. Mark each face with a small dot of pencil as you count, and ask 'How many faces?' (6). Do the same with edges, using a coloured pencil to trace each one, then corners (8 and 12 edges). Ask 'Is a cuboid the same?' (Yes, same count.) Then ask 'What about a square pyramid?' (5 faces, 8 edges, 5 corners.) Check with a model if you have one."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 34)",
+          "mins": 7,
+          "do": "Open the book at page 34 and follow the solids pages in order. Read the questions aloud and let your child check by touching the real objects."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: 3D shapes (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. For the sorting question, let your child test each solid by rolling it. Afterwards ask 'Which solid has the most flat faces?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 34–36",
+        "small box or dice",
+        "coloured pencils",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Printing the faces of solids",
+      "goal": "Meet the flat shapes by printing the faces of solids.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What shape is the face?",
+          "mins": 5,
+          "do": "Hold a cuboid box and say 'If I put paint on this face and press it on paper, what shape will I get?' (A rectangle.) Try a cube face (square), a tin end (circle) and a cone's flat end (circle). Let them predict each one."
+        },
+        {
+          "kind": "act",
+          "title": "Print the faces (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1. Spread a little washable paint thinly on a plate. Press a face of a box, a tin and a paper cone onto paper to print flat shapes. Print the sides of a pyramid-shaped box to get triangles. Name each printed shape: square, rectangle, circle, triangle. Ask 'Where did the circle come from?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "2D shapes pages (from page 37)",
+          "mins": 7,
+          "do": "Open the book at page 37 and work through the 2D shapes in order. Ask your child to trace each shape with a finger and say how many sides and corners it has."
+        },
+        {
+          "kind": "talk",
+          "title": "Sides and corners",
+          "mins": 5,
+          "do": "Draw a triangle, a square, a pentagon and a hexagon. Ask 'How many sides? How many corners?' Say 'A shape with straight sides always has as many corners as sides.' (This is true for flat shapes made of straight sides.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 37–39",
+        "washable paint, plate",
+        "box, tin, cone, pyramid-shaped box",
+        "paper"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Shapes from sides and corners",
+      "goal": "Sort flat shapes by sides and corners, and see shapes in buildings.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Name the shape",
+          "mins": 7,
+          "do": "Draw each shape on a card: triangle, square, rectangle, pentagon, hexagon, octagon and circle. Ask your child to name it and tell the number of sides. Say 'Pent means five, hex means six, oct means eight.' If wrong, count the sides together with a finger."
+        },
+        {
+          "kind": "do",
+          "title": "Make shapes with straws",
+          "mins": 12,
+          "do": "Use straws or ice-lolly sticks and clay to build a triangle, a square and a pentagon. Ask 'Which one stays firm when you press it?' (The triangle.) Say 'A triangle cannot change its shape when pushed. This is why bridge frames and roof supports often use triangles.' Press the square and see it lean over."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 40)",
+          "mins": 8,
+          "do": "Follow the book from page 40, doing the sorting of shapes in order. Ask your child to say the rule they used to sort."
+        },
+        {
+          "kind": "talk",
+          "title": "Same shape?",
+          "mins": 8,
+          "do": "Show a big square and a small square. Ask 'Are these the same shape?' Listen. Say 'Yes, same shape, different size. And is a square a rectangle?' Explain that in maths a square has four sides and four corners like a rectangle, but all four sides are equal, so people choose to call it a special kind of rectangle. This is a rule we agreed, and the book may say it differently."
+        }
+      ],
+      "need": [
+        "Textbook pages 40–41",
+        "shape cards",
+        "straws and clay",
+        "paper"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Symmetry: the same on both sides",
+      "goal": "Find lines of symmetry by folding, and spot symmetry in living things.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The fold test",
+          "mins": 7,
+          "do": "Cut out a paper heart (fold paper, draw half a heart, cut). Open it. Ask 'Where is the fold?' (In the middle.) Say 'That fold is a line of symmetry: both sides match exactly.' Try folding a triangle and ask 'Does this fold make two matching halves?' It does only for some triangles."
+        },
+        {
+          "kind": "outdoor",
+          "title": "Symmetry hunt (Activity a4)",
+          "mins": 14,
+          "do": "Do Activity a4. Take your child outside or to a window and look for things with symmetry: leaves of a mango or neem tree, a butterfly or dragonfly on a plant, a flower with petals, a bird. Sketch or collect three and fold the leaf to see its middle line. Ask 'Do all leaves match exactly on both sides?' (Almost, but never perfectly.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "read",
+          "title": "Symmetry pages (from page 42)",
+          "mins": 7,
+          "do": "Follow the book from page 42 on symmetry. If the book asks your child to draw the other half of a picture, give them a mirror to check."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do living things match on two sides?",
+          "mins": 7,
+          "do": "Ask 'Why does a butterfly have wings that match? Why do you have two eyes, two arms and two legs?' Say honestly that scientists give reasons such as moving in a straight line, but we do not yet know all the reasons. Say 'Many beings are nearly symmetrical, but never perfectly: look closely at your own face.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 42–43",
+        "paper, scissors",
+        "small mirror",
+        "pencil and paper for sketching"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Kolam and mirror lines",
+      "goal": "Use symmetry in a kolam and practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Letters and mirrors",
+          "mins": 6,
+          "do": "Write A, M, T, F and G in big letters. Ask which ones match on both sides with a vertical mirror line. Test with a mirror. (A, M and T do; F and G do not.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: draw a kolam (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2. Ask a family member to show how to draw a simple dot kolam, or make a grid of dots on paper. Draw a pattern on the left half with a pencil, then draw its mirror on the right. Ask 'How many dots in each row? Do both sides match?' Kolam is drawn at doors in Tamil Nadu and many other places, and many designs use symmetry.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 44)",
+          "mins": 4,
+          "do": "Work through the next page of the book from page 44, with the symmetry questions in order."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Shapes and symmetry (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. For the writing question about the butterfly, let your child speak first and then write a sentence.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 44–45",
+        "dot paper or plain paper",
+        "mirror",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Halves and quarters of shapes",
+      "goal": "Cut shapes into halves and quarters and know the pieces must be equal.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share the roti",
+          "mins": 6,
+          "do": "Take a real roti or a paper circle. Ask 'How can two of us share it fairly?' Fold it in half. Say 'Each piece is a half. They must be equal.' Ask 'What if one piece is bigger? Is it still a half?' (No: halves are equal.)"
+        },
+        {
+          "kind": "act",
+          "title": "Fold into halves and quarters (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Fold paper circles and squares into halves, then halves again to make quarters. Colour one quarter. Ask 'How many quarters make a half? A whole?' (2 and 4.) Try folding a square in more than one way to make halves; each fold gives matching pieces. If stuck, count the pieces as you open.",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Fractions of shapes (book from page 46)",
+          "mins": 8,
+          "do": "Follow the book from page 46 on halves and quarters. If the book also shows thirds, fold a strip of paper in three equal parts and ask whether the parts are equal."
+        },
+        {
+          "kind": "talk",
+          "title": "Why equal?",
+          "mins": 6,
+          "do": "Ask 'Why do we say one quarter and not one piece?' Say 'The word quarter means one of four equal pieces. Fair sharing needs equal pieces, and this is a rule people chose so that everyone knows what it means.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 46–48",
+        "a roti or paper circles",
+        "scissors, colour pencils"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Honeycomb and challenge puzzles",
+      "goal": "Meet bees and hexagons, and tackle challenge puzzles.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hexagon hunt",
+          "mins": 5,
+          "do": "Show a picture of a honeycomb or a cut-out of six triangles that make a hexagon. Ask 'How many sides on each cell?' (6.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Do bees do geometry? (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud. Ask the question at the end and listen to your child's ideas. Say 'Some scientists think bees plan their shapes; others think the warm wax flows into hexagons by itself. We do not know for sure.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Shape puzzles (challenge)",
+          "mins": 12,
+          "do": "Give Worksheet 3. Let your child choose the order. Ask for reasons on the written items, not just answers.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "do",
+          "title": "Tile the floor",
+          "mins": 8,
+          "do": "Cut ten equal triangles, ten squares and ten circles from paper. Ask 'Which shapes fit together with no gaps?' (Triangles and squares do; circles leave gaps.) Say 'Honeycomb cells, bathroom tiles and floors use shapes that fit without gaps.'"
+        }
+      ],
+      "need": [
+        "Textbook page 49",
+        "paper and scissors",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 2 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Show objects and ask 'Name the solid; how many faces? Roll or not?' for a dice, tin, ball, cone and matchbox. Then ask 'How many sides on a hexagon? Does a rectangle have a line of symmetry? What is a quarter of a roti?'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed ones and revisit them on another day."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back (book page 50)",
+          "mins": 10,
+          "do": "Open the book at page 50 and do the end-of-unit review in order. Then ask your child to teach you, a toy or a younger person how to tell a cube from a cuboid, and to show one line of symmetry. Ask 'What was the best question you had this unit?'"
+        },
+        {
+          "kind": "talk",
+          "title": "What is still a mystery",
+          "mins": 5,
+          "do": "Say 'We found shapes in houses, in bees and in kolam. Nobody knows for sure why so many living things are symmetrical, or how bees make hexagons. You could one day help find out.'"
+        }
+      ],
+      "need": [
+        "Textbook page 50",
+        "Check questions"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Solid shapes",
+      "day": 3,
+      "sections": [
+        [
+          "A. Naming solids",
+          [
+            {
+              "t": "mcq",
+              "p": "Which solid can roll and has no flat face?",
+              "opts": [
+                "Cube",
+                "Sphere",
+                "Cuboid",
+                "Pyramid"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the solid to the thing.",
+              "pairs": [
+                [
+                  "Cube",
+                  "dice"
+                ],
+                [
+                  "Cylinder",
+                  "tin of beans"
+                ],
+                [
+                  "Cone",
+                  "ice-cream cone"
+                ],
+                [
+                  "Sphere",
+                  "cricket ball"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube has ____ faces.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube has ____ corners.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A cube has how many edges?",
+              "opts": [
+                "6",
+                "8",
+                "12",
+                "10"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Rolling and faces",
+          [
+            {
+              "t": "sort",
+              "p": "Which solids can roll?",
+              "items": [
+                "Sphere",
+                "Cube",
+                "Cylinder",
+                "Cuboid",
+                "Cone",
+                "Square pyramid"
+              ],
+              "cats": [
+                "Can roll",
+                "Cannot roll"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square-based pyramid has ____ triangle faces.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square-based pyramid has ____ faces in all.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A cylinder has how many flat faces?",
+              "opts": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ],
+              "a": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw something at home shaped like a cylinder and write its name."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Flat shapes and symmetry",
+      "day": 7,
+      "sections": [
+        [
+          "A. Flat shapes",
+          [
+            {
+              "t": "fill",
+              "p": "A triangle has ____ sides.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the shape to its number of sides.",
+              "pairs": [
+                [
+                  "Triangle",
+                  "3"
+                ],
+                [
+                  "Rectangle",
+                  "4"
+                ],
+                [
+                  "Pentagon",
+                  "5"
+                ],
+                [
+                  "Hexagon",
+                  "6"
+                ],
+                [
+                  "Octagon",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many corners does a hexagon have?",
+              "opts": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which shape has no straight sides?",
+              "opts": [
+                "Circle",
+                "Square",
+                "Triangle",
+                "Pentagon"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which shapes have 4 sides?",
+              "items": [
+                "Square",
+                "Triangle",
+                "Rectangle",
+                "Pentagon",
+                "Hexagon"
+              ],
+              "cats": [
+                "4 sides",
+                "Not 4 sides"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Symmetry",
+          [
+            {
+              "t": "mcq",
+              "p": "What is a line of symmetry?",
+              "opts": [
+                "A line that cuts a shape into two matching halves",
+                "Any line across a shape",
+                "The longest side",
+                "A line made of dots"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which capital letters have a vertical line of symmetry?",
+              "items": [
+                "A",
+                "M",
+                "T",
+                "F",
+                "G",
+                "P"
+              ],
+              "cats": [
+                "Has a vertical line",
+                "Does not"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why does a butterfly look the same on both sides? Where else have you seen this?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a leaf and mark its line of symmetry."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Halves, quarters and puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Fractions of shapes",
+          [
+            {
+              "t": "mcq",
+              "p": "A roti is cut into 4 equal pieces. Each piece is:",
+              "opts": [
+                "a half",
+                "a quarter",
+                "a third",
+                "a whole"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger, one half or one quarter of the same roti?",
+              "opts": [
+                "One half",
+                "One quarter",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Two quarters make one ____.",
+              "a": [
+                "half"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Four quarters make ____ whole roti.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A shape is cut into 2 pieces, one big and one small. Are they halves?",
+              "opts": [
+                "Yes",
+                "No, halves must be equal",
+                "Only for circles",
+                "Only for squares"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "fill",
+              "p": "You fold a square paper so the two halves match exactly. How many different ways can you do this (two across the middle, others along the corners)?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Is half of a big roti the same size as half of a small roti? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a hexagon made from six triangles."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Roll or slide?",
+      "day": 2,
+      "question": "Which solids roll down a slope, and why?",
+      "need": [
+        "thick book and 2 more books",
+        "cube (dice), cuboid (matchbox), tin, ball, paper cone",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a slope by resting a book on a pile of two books.",
+        "Put each solid at the top and let it go. Watch what it does.",
+        "Try the tin standing up and then lying on its side.",
+        "Write roll, slide or stay in a table."
+      ],
+      "predict": "Ask your child 'Which will roll furthest? Why?' Write the guess.",
+      "observe": "The ball rolls straight. The tin rolls when lying on its side and does not when standing on its flat end. The cone rolls in a curve, going round in a circle. The cube and cuboid slide or stay still.",
+      "why": "Solids with a curved face can roll. Solids with only flat faces do not roll but can stack. A cone is curved on its side, so it rolls around its tip. This is why wheels, balls and pots are made the way they are.",
+      "safety": "Keep the slope low so nothing falls on feet.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Print the faces",
+      "day": 4,
+      "mins": 18,
+      "need": [
+        "washable paint, plate",
+        "box, tin, paper cone, pyramid-shaped box",
+        "paper"
+      ],
+      "steps": [
+        "Spread paint thinly on a plate.",
+        "Press one face of the box on the paint, then on paper. Do the same with the tin, the cone and the pyramid.",
+        "Look at each printed shape and name it.",
+        "Draw a face next to each solid you used."
+      ],
+      "outcome": "A page of printed shapes named: squares, rectangles, circles and triangles."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: draw a kolam with a mirror line",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "dot paper or plain paper",
+        "pencil",
+        "small mirror"
+      ],
+      "steps": [
+        "Make a grid of dots, 5 rows of 5.",
+        "Draw a pattern on the left half.",
+        "Draw its mirror image on the right half.",
+        "Check with the mirror that both sides match."
+      ],
+      "outcome": "A kolam with a line of symmetry, and a sense of how families use shape every day."
+    },
+    {
+      "id": "a3",
+      "title": "Fold halves and quarters",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "a roti or paper circles and squares",
+        "scissors",
+        "colour pencils"
+      ],
+      "steps": [
+        "Fold a paper circle in half and open it.",
+        "Fold in half again to make quarters.",
+        "Colour one quarter.",
+        "Do the same with a square."
+      ],
+      "outcome": "Shapes cut into equal halves and quarters, and a feel for why pieces must be equal."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: symmetry hunt",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "paper and pencil",
+        "leaves, flowers or a window with a view"
+      ],
+      "steps": [
+        "Look outdoors for three things that are nearly the same on both sides.",
+        "Fold a leaf along its middle to check.",
+        "Sketch each find and draw its line of symmetry.",
+        "Count petals on a flower. Are they the same number each time?"
+      ],
+      "outcome": "Three sketches and the idea that many beings are nearly symmetrical, not perfectly."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Pappus of Alexandria (about 4th century CE), Greek mathematician",
+      "idea": "Pappus wrote that bees seem to have 'a certain geometrical forethought': they build honeycomb cells in the shape of hexagons because hexagons fit with no gaps and hold the most honey for the wax used. He showed with geometry that a hexagon is better than a triangle or a square for this.",
+      "then": "Many later thinkers, including Charles Darwin, admired the honeycomb and agreed it saves wax.",
+      "now": "The saving of wax is accepted. How bees make hexagons is debated: some say bees plan and measure, others say the wax is first built as circles and flows into hexagons when it is warm.",
+      "status": "debated",
+      "ask": "If wax flows by itself into hexagons, is that bees doing maths, or the wax? Does it matter who does it?",
+      "day": 9
+    }
+  ],
+  "check": [
+    {
+      "q": "Name three solid shapes and say one thing about each.",
+      "a": "For example: a sphere is a ball and rolls; a cube has 6 square faces; a cylinder has 2 flat faces and a curved one."
+    },
+    {
+      "q": "How many faces, edges and corners does a cube have?",
+      "a": "6 faces, 12 edges and 8 corners."
+    },
+    {
+      "q": "Which flat shapes did you print from a tin and from a matchbox?",
+      "a": "A circle from the tin and a rectangle from the matchbox."
+    },
+    {
+      "q": "What is a line of symmetry?",
+      "a": "A fold line that makes two halves that match exactly."
+    },
+    {
+      "q": "How many sides on a hexagon, and who builds hexagons?",
+      "a": "6 sides; bees build them in honeycomb."
+    },
+    {
+      "q": "What must be true for pieces to be halves or quarters?",
+      "a": "The pieces must be equal in size."
+    },
+    {
+      "q": "Why is a triangle strong in a frame?",
+      "a": "It cannot change shape when pushed, unlike a square that leans over."
+    }
+  ]
+}

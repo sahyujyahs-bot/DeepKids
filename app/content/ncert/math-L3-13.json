@@ -1,0 +1,834 @@
+{
+  "key": "ncert|math|3|13",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 13,
+  "title": "Time Goes On",
+  "source": "NCERT Maths Mela, Class 3, Chapter 13 (pages 165–176)",
+  "summary": "Your child builds the July calendar, compares calendars of different years, works out ages and a birth certificate, and learns to read an analog clock and think about how long things take. They make a sand clock. The big ideas: the week is a repeating pattern of seven days; the day and the year come from the sky but the week, the hour and the minute were chosen by people; and festivals follow different calendars.",
+  "goals": [
+    "By the end your child can fill in a calendar for a month and say how many Sundays it has.",
+    "By the end your child can find the date and weekday a few days after a given date.",
+    "By the end your child can say how many days are in a week, a month and a year, and why a year has 52 weeks and a day or two.",
+    "By the end your child can work out ages and gaps in years and months from dates.",
+    "By the end your child can read the clock to quarter past and half past, and tell how many minutes an event took.",
+    "By the end your child can say which parts of time come from the sky and which are human choices."
+  ],
+  "words": [
+    [
+      "calendar",
+      "a table of the days, weeks and months of a year"
+    ],
+    [
+      "week",
+      "seven days in a row"
+    ],
+    [
+      "month",
+      "a part of the year, from 28 to 31 days"
+    ],
+    [
+      "leap year",
+      "a year with 366 days because February has 29 days"
+    ],
+    [
+      "date",
+      "the day of the month and the month, sometimes with the year"
+    ],
+    [
+      "analog clock",
+      "a clock with hands that move round a face"
+    ],
+    [
+      "digital clock",
+      "a clock that shows the time in numbers"
+    ],
+    [
+      "minute",
+      "one of the 60 parts of an hour"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "The missing July",
+      "goal": "Open with the missing-month poem on page 165 and make the July calendar.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Today's date",
+          "mins": 8,
+          "do": "Ask: 'What is today's date, and what day of the week is it? How do you know?' Show the family calendar. Ask 'How many days until your next birthday? How could we find out?' Say 'A calendar is a table that helps us count days.'"
+        },
+        {
+          "kind": "read",
+          "title": "Appa's new calendar (page 165)",
+          "mins": 8,
+          "do": "Read the poem on page 165 aloud: Appa bought a new calendar, but July is missing, and the family finds a way to make it, because July and January look the same. Ask 'Why would July look the same as January?' Say the book's year (the page shows 2024). In 2024 January and July both start on a Monday and both have 31 days, so they look exactly alike. That does not hold in every year; in other years it is different."
+        },
+        {
+          "kind": "do",
+          "title": "Make July (page 166)",
+          "mins": 14,
+          "do": "Do Activity a1. Draw the July table on the page: seven columns, Monday to Sunday, and five rows. Put 1 under Monday (as the book's table does for 2024), then fill in 1 to 31. Ask 'Where does the 8th go? Why under Monday again?' (A week is 7 days, so 7 days later is the same weekday.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Questions about July (page 166)",
+          "mins": 10,
+          "do": "Do the four questions on page 166: count the Sundays (4: 7, 14, 21, 28), list the Thursdays (4, 11, 18, 25), three days after July 22 (July 25, a Thursday), and a school that closes on July 7 for 15 days. For the last one, discuss 'Is July 7 the first closed day or not?' If it is, the closed days are July 7 to 21 and school opens on July 22; if the 8th is the first closed day, school opens on 23rd. Let your child count on the calendar and say which they chose and why."
+        }
+      ],
+      "need": [
+        "Textbook pages 165–166",
+        "a calendar",
+        "ruler and pencil",
+        "paper"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Same or changing?",
+      "goal": "Compare calendars of two years and find fixed and moving festival dates (page 167).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Two calendars side by side (page 167)",
+          "mins": 14,
+          "do": "Do the 'Let us Explore' on page 167. Collect calendars for this year and last. Look at: the names of the months, days in a month, days in a week, number of Sundays and number of weeks in a year. Tick same or changes. Say 'The names, the 7 days of the week and the 12 months stay the same. The weekday of 1 January changes, and so does the number of Sundays. February has 29 days in a leap year.'"
+        },
+        {
+          "kind": "do",
+          "title": "Festival dates table (page 167)",
+          "mins": 12,
+          "do": "Fill in the festivals table on page 167 with the dates for two years: Deepawali, Ganesh Chaturthi, Eid-ul-Fitr, Dussehra, Buddha Purnima, Christmas, Makar Sankranti, Mahavir Jayanti, Independence Day, Gurupurab, Republic Day and your birthday. Circle the ones on the same date in both years. Good answers: Independence Day (15 August), Republic Day (26 January), Christmas (25 December) and your birthday. Others move."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do some festivals move?",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that many festivals follow a calendar that counts months by the Moon, while the calendar on the wall counts by the Sun's year, so the two do not line up.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Our family calendar",
+          "mins": 6,
+          "do": "Do Activity a2. On a big sheet of paper, mark the birthdays and festivals your family keeps. Use a different colour for fixed dates and moving dates. Hang it up for the rest of the chapter.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook page 167",
+        "calendars for two different years",
+        "a big sheet of paper and colours"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Weeks and years; how old are we?",
+      "goal": "Count the weeks in a year and play with ages (pages 167 and 168).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Months and days (page 167, Let us Do)",
+          "mins": 8,
+          "do": "Do the 'Let us Do' on page 167: write the names of the 12 months, name the months with fewer than 30 days (February only), and say how many days are in a year (365; 366 in a leap year). Make a knuckle chart: months on the knuckles of a fist, 31 days on the knuckles and 30 or fewer in the dips."
+        },
+        {
+          "kind": "exp",
+          "title": "Does a year have 52 weeks?",
+          "mins": 14,
+          "do": "Do Experiment e1. Meera says there are 52 weeks in a year. Is she right? Count the Mondays in a year on the calendar (52 or 53), and work out 52 × 7 = 364. Ask 'Is 364 the same as 365? What is left over?' (One extra day, two in a leap year.) Say 'A year has 52 whole weeks and a day or two.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Age fun (page 168)",
+          "mins": 10,
+          "do": "Do the family-age questions on page 168: your age, your mother's age today, her age when you were born, her mother's age when she was born. Ask each question and let your child work out the answers using subtraction on a number line. Ask 'Who is the oldest in the family? How much older than you?'"
+        },
+        {
+          "kind": "think",
+          "title": "Hetal and her brother (page 168)",
+          "mins": 8,
+          "do": "Do the puzzle: Hetal is twice as old as her brother and also 10 years older. Ask 'Can you guess the ages?' Let them try pairs: 8 and 16 (8 years older), 9 and 18 (9 older), 10 and 20 (10 older). The answer: brother 10, Hetal 20. Say 'The test is: is one double the other, and is the gap 10?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 167–168",
+        "calendars",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Birth certificate",
+      "goal": "Read a birth certificate and make your own (pages 169 and 170).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Bincy's birth certificate (page 169)",
+          "mins": 10,
+          "do": "Open page 169. Read the birth certificate of Bincy from Kottayam in Kerala: name, date of birth, place of birth, parents, date of registration. Ask 'Why do governments keep a record of births? Why does a certificate have a date on it?' Good answer: to prove who you are and how old you are, for school and later life."
+        },
+        {
+          "kind": "do",
+          "title": "Questions about dates (page 169)",
+          "mins": 12,
+          "do": "Do the questions with Bincy's certificate: the date of birth is 2 May 2015 and the certificate was made on 18 May 2015. Ask 'On which weekday was she born? How old will she be on 2 May this year? What day was her eighth birthday? How many months old was she on 2 August 2015? After how many days of her birth was the certificate made?' Answers: she was born on a Saturday; 8th birthday on 2 May 2023; 3 months old on 2 August 2015; 16 days after birth. Use a calendar and count."
+        },
+        {
+          "kind": "do",
+          "title": "Make your own (page 170)",
+          "mins": 12,
+          "do": "Do the page 170 task. Fill in your own certificate: your date of birth, place of birth, parents' names and today's date. Work out your age today. If you have the real certificate at home, look at it together. Then write the dates you joined school and Class 1 and Class 3. Keep this private in your family; it is only for your notebook."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 6,
+          "do": "Do the first section of Worksheet 1 (core), the July 2024 calendar items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 169–170",
+        "a real birth certificate if you have one",
+        "calendars",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The clock face",
+      "goal": "Learn how the clock shows hours and minutes (page 171).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Look at a clock",
+          "mins": 8,
+          "do": "Hold a working analog clock or watch. Ask: 'What do you see? How many numbers? How many hands? Which hand is longer? Which hand moves faster?' Let your child watch for a minute. Say 'The short hand shows the hour, the long hand shows minutes.'"
+        },
+        {
+          "kind": "read",
+          "title": "Let us Play (page 171)",
+          "mins": 8,
+          "do": "Open page 171 'Let us Play': observe the clock face and how the hands move. Ask 'When the long hand goes round once, how far does the short hand go?' (From one number to the next: one hour.) Count the marks round the face: 60 small marks, 5 for each number. Count by fives: 5, 10, 15 up to 60."
+        },
+        {
+          "kind": "do",
+          "title": "Hetal's breakfast (page 171)",
+          "mins": 12,
+          "do": "Do Let us Do task 1: Hetal begins breakfast at 7 o'clock and finishes at a later time shown on a clock. Look at the two clocks on the page and ask 'How many minutes did she take? How do you know?' Count the minutes the long hand moves: from the 12 to where it stops, counting by fives. Then do task 2: draw the hands for quarter past 8 (the long hand on 3) and half past 8 (the long hand on 6)."
+        },
+        {
+          "kind": "act",
+          "title": "Our own clock",
+          "mins": 12,
+          "do": "Make a paper plate clock with two hands joined by a pin through the centre. Write the numbers 1 to 12. Ask your child to set the clock to times you call: 3 o'clock, half past 4, quarter past 7. Ask 'What does the long hand tell? The short hand?'"
+        }
+      ],
+      "need": [
+        "Textbook page 171",
+        "an analog clock",
+        "a paper plate, card and a pin (adult uses the pin)",
+        "pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "A day in Hetal's life",
+      "goal": "Match activities with times and think about how long things take (pages 172 and 173).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "A Day in the life of Hetal (page 172)",
+          "mins": 12,
+          "do": "Open page 172. Match each activity with the time in the picture: waking up, yoga at 7 o'clock, school, lunch at 1 o'clock, play at 4 o'clock, study at 5 o'clock, sleep at 9 o'clock. Draw the hour hand and the minute hand where the picture asks. Ask 'Where does the minute hand point at an o'clock time?' (At 12.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Your own day",
+          "mins": 8,
+          "do": "Ask your child to describe their own day, with times: 'When do you wake up? Eat? Play? Sleep?' Write it as a list. Ask 'Which part of the day is the longest?' Say 'We all share the same hours, but we fill them differently.'"
+        },
+        {
+          "kind": "do",
+          "title": "How long does it take? (page 173)",
+          "mins": 10,
+          "do": "Do the table on page 173. Write events from your life that take months, weeks, days, hours or minutes. The book gives examples: changing from summer to winter (months), completing a chapter in class (weeks), knitting a sweater (days), stitching a shirt (hours), taking a shower (minutes). Ask for two more examples in each column. Read the speech bubbles about radish (2 to 3 weeks) and cabbage and carrot (2 to 3 months)."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone keeps time",
+          "mins": 10,
+          "do": "Do Activity a3. Tell your child that a French scientist, Jean-Jacques d'Ortous de Mairan, in 1729 kept a mimosa plant in the dark, and its leaves still opened and closed at the right times of day. Say too that honeybees can learn to visit a feeder at the same time each day. Ask 'How might a plant or a bee know the time?' Say honestly that living beings have inner clocks, and scientists are still working out how they work.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 172–173",
+        "a paper plate clock",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Minutes",
+      "goal": "Work out minutes from a clock and feel how long they are (pages 174 and 175).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Minutes taken (page 174)",
+          "mins": 10,
+          "do": "Do the table on page 174: write the number of minutes for a school period, lunch break, play period, eating dinner and brushing teeth. If your child does not have a school period, use their own lesson or activity. Check against a clock for brushing teeth: start the clock, brush, stop and read it."
+        },
+        {
+          "kind": "exp",
+          "title": "How long is a minute?",
+          "mins": 14,
+          "do": "Do Experiment e2. Ask your child to close their eyes and say 'stop' when they think one minute has passed, while you watch the clock. Do it with 30 seconds too. Ask 'Was it too short or too long? Does a minute always feel the same?' (Time feels longer when you are bored and shorter when you are busy.)",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "What can I do in 5 minutes? (page 174)",
+          "mins": 8,
+          "do": "Do the table on page 174, task 4: write what you can do in 5, 10, 15, 20, 25, 30, 45 and 60 minutes. Ask for examples: 5 minutes - tie shoelaces and drink water; 30 minutes - a short walk; 60 minutes - one hour. Say 'Time is the same for everyone, but we fill it differently.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch). Let your child use the paper plate clock to show the times in section A.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 174",
+        "a clock with a minute hand",
+        "paper plate clock",
+        "pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Clocks of many kinds",
+      "goal": "Compare analog and digital clocks and make a sand clock (page 176).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Digital and analog (page 176)",
+          "mins": 8,
+          "do": "Read page 176. A digital clock shows time using digits. A clock with second, minute and hour hands is called an analog clock. Ask 'Where have you seen digital clocks? Which is on your school wall?' Ask 'What is the difference between the two?' (One shows numbers, one shows the position of hands.) Ask which is easier to read and why."
+        },
+        {
+          "kind": "do",
+          "title": "Read the same time two ways",
+          "mins": 8,
+          "do": "Set the paper plate clock to 4:25 and ask your child to write what a digital clock would show. Then show 4:25 on a digital watch and ask them to set the paper clock. Practise 5 times. Ask 'How many minutes past 4 is it? How many to 5?' (25; 35.)"
+        },
+        {
+          "kind": "act",
+          "title": "Make a sand clock",
+          "mins": 16,
+          "do": "Do Activity a4 together with an adult doing the gluing and the needle. Join two small bottle caps with strong glue, make a tiny hole with a fine needle, fill one bottle half with fine sand, attach the second bottle and turn it over. Time how long the sand takes to run with the clock. Say 'You may use it to time a game.' Make a note: how many minutes?",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Sand and sun",
+          "mins": 8,
+          "do": "Ask: 'Before clocks, how did people tell the time? What happens with the Sun?' Let them tell about shadows. Say that people measured time for thousands of years by the Sun, the Moon, water and sand, and that a minute and an hour are human choices, while a day and a year come from the sky."
+        }
+      ],
+      "need": [
+        "Textbook page 176",
+        "two small bottles with caps, strong glue, a fine needle, fine sand (adult helps)",
+        "a clock"
+      ],
+      "prep": [
+        {
+          "task": "Collect two small clean plastic bottles with caps",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review calendars, ages and clocks, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'How many days in a week? Months in a year? Days in a year? What is three days after Thursday? What is a quarter past 5? Half past 7? How many minutes in an hour?' Let your child use the calendar and the paper clock."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For written items, listen for reasons such as 'the Moon moves differently from the Sun'.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child answer with the calendar or the clock."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy or a sibling how to find the weekday three days after a date using a calendar, and how to tell the time. Then ask the big question: 'Who decided there are 7 days in a week and 60 minutes in an hour? Could it be different?' Listen. Say 'Day and year come from the sky; week and hour were chosen by people.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 165–176",
+        "a calendar",
+        "a clock",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Calendar and ages",
+      "day": 4,
+      "sections": [
+        [
+          "A. July 2024",
+          [
+            {
+              "t": "mcq",
+              "p": "July 2024 starts on a Monday. What day is July 8?",
+              "opts": [
+                "Monday",
+                "Tuesday",
+                "Sunday",
+                "Friday"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The number of Sundays in July 2024 is ____.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Three days after July 22 is July ____.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "July has ____ days.",
+              "a": [
+                "31"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Months, years and ages",
+          [
+            {
+              "t": "mcq",
+              "p": "Which month has fewer than 30 days?",
+              "opts": [
+                "February",
+                "April",
+                "June",
+                "September"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A year that is not a leap year has ____ days.",
+              "a": [
+                "365"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each month to its number of days (not a leap year).",
+              "pairs": [
+                [
+                  "July",
+                  "31"
+                ],
+                [
+                  "April",
+                  "30"
+                ],
+                [
+                  "February",
+                  "28"
+                ],
+                [
+                  "December",
+                  "31"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Hetal is twice as old as her brother and 10 years older. Her brother is ____ years old.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A baby is born on 2 May. On 2 August she is ____ months old.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Clocks and how long things take",
+      "day": 7,
+      "sections": [
+        [
+          "A. The clock",
+          [
+            {
+              "t": "mcq",
+              "p": "At quarter past 8, the minute hand points to",
+              "opts": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "At half past 8, the minute hand points to",
+              "opts": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "From 7:00 to 7:25 is ____ minutes.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An hour has ____ minutes.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of an hour is ____ minutes.",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. How long?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort by how long they usually take.",
+              "items": [
+                "Brushing teeth",
+                "Growing a radish",
+                "Changing from summer to winter",
+                "A whole school day"
+              ],
+              "cats": [
+                "minutes",
+                "hours",
+                "weeks",
+                "months"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You want to know how many minutes you took to eat your breakfast. How can you find out with a clock?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A minute feels longer when you are bored and shorter when you are busy. Is it really different? Explain.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Days, weeks and puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Work it out",
+          [
+            {
+              "t": "mcq",
+              "p": "Today is Tuesday. What day will it be 10 days later?",
+              "opts": [
+                "Friday",
+                "Thursday",
+                "Saturday",
+                "Monday"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A school closes on Monday the 7th. 15 days later, on the 22nd, what weekday is it?",
+              "opts": [
+                "Monday",
+                "Tuesday",
+                "Sunday",
+                "Friday"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "52 weeks make ____ days.",
+              "a": [
+                "364"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From 2 May to 2 August is ____ days.",
+              "a": [
+                "92"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Hetal is twice as old as her brother and 10 years older. In 5 years Hetal will be ____ years old.",
+              "a": [
+                "25"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "A year has 365 days but 52 weeks is only 364 days. What happens to the extra day?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The Independence Day date stays at 15 August, but Diwali's date changes on our wall calendar. Why?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some people say an hour could just as well have 100 minutes. What would change if it did? Would it be harder or easier?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a clock showing quarter past 4."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does a year have 52 weeks?",
+      "day": 3,
+      "question": "How many weeks are there in a year, and what is left over?",
+      "need": [
+        "a calendar for a full year",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count the Mondays in the year on the calendar. Write the number.",
+        "Count the Sundays. Write the number.",
+        "Work out 52 × 7 by adding 7 fifty-two times, or in groups: 50 × 7 = 350 and 2 × 7 = 14.",
+        "Compare with 365. What is left?",
+        "Try another year's calendar if you have one."
+      ],
+      "predict": "Ask: 'Will there be exactly 52 Mondays?' Write the guess.",
+      "observe": "There are 52 or 53 of each weekday. 52 × 7 is 364, so a year of 365 days has 52 weeks and 1 extra day.",
+      "why": "7 does not divide 365 exactly (365 = 52 × 7 + 1), so one weekday occurs 53 times and the weekday of 1 January shifts by one each year. In a leap year of 366 days, it shifts by two.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How long is a minute?",
+      "day": 7,
+      "question": "Can we feel how long a minute is, and does it always feel the same?",
+      "need": [
+        "a clock with a second hand or a phone timer",
+        "a friend or family member"
+      ],
+      "steps": [
+        "Close your eyes. Your partner starts the timer.",
+        "Say 'stop' when you think a minute has passed.",
+        "Your partner tells you the real time.",
+        "Try again, and then try while doing something busy such as counting beans.",
+        "Compare the results."
+      ],
+      "predict": "Ask: 'Will you say stop too early or too late?' Write the guess.",
+      "observe": "Most people guess a different time at different tries. The guesses are often shorter or longer than 60 seconds; being busy changes the feeling.",
+      "why": "The clock counts equal steps, but our feeling of time is not the same as the clock. We use clocks so that everyone agrees. For the parent: results differ from person to person; there is no right pattern.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Make July 2024 and our own month",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "a ruler",
+        "pencil",
+        "paper",
+        "a calendar for this month"
+      ],
+      "steps": [
+        "Draw a table with 7 columns (Monday to Sunday) and 5 rows.",
+        "Write 1 under Monday and fill in the days up to 31.",
+        "Colour the Sundays and circle the Thursdays.",
+        "Now make the same table for this month on this year's calendar."
+      ],
+      "outcome": "A hand-made calendar and the idea that a week repeats every 7 days."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: our family calendar",
+      "day": 2,
+      "mins": 6,
+      "need": [
+        "a big sheet of paper",
+        "colours"
+      ],
+      "steps": [
+        "Mark the birthdays, school days and festivals that your family keeps.",
+        "Use red for fixed dates and blue for dates that move each year.",
+        "Count how many days to the next family event."
+      ],
+      "outcome": "A family calendar that shows both fixed and moving dates."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: plants and bees keep time",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Read: in 1729 Jean-Jacques d'Ortous de Mairan kept a mimosa plant in the dark and noticed its leaves still opened and closed at the usual times.",
+        "Bees can learn to come to a feeder at the same time each day.",
+        "Ask your child: 'Have you noticed flowers that open at certain times, such as night jasmine?' Note the answers.",
+        "Say that many living beings have inner clocks."
+      ],
+      "outcome": "An understanding that living beings track time too, with the honest note that scientists are still working out how the inner clocks work."
+    },
+    {
+      "id": "a4",
+      "title": "Make a sand clock",
+      "day": 8,
+      "mins": 16,
+      "need": [
+        "2 small clean bottles with caps",
+        "strong glue",
+        "a fine needle",
+        "fine sand",
+        "a clock"
+      ],
+      "steps": [
+        "An adult glues the two caps top to top and makes a small hole through the middle with the needle.",
+        "Fill one bottle half with fine sand and screw on the glued caps.",
+        "Attach the second bottle and turn it over.",
+        "Time how long the sand takes to run. Write the minutes."
+      ],
+      "outcome": "A sand timer and a note of how many minutes it measures."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Calendars of India, many traditions",
+      "idea": "India has many calendars. Many communities use calendars in which each month follows the Moon, with names such as Chaitra and Vaishakha, and the Tamil calendar has months such as Chithirai and Vaikasi. The Government of India adopted the Saka calendar, along with the Gregorian one, for official use in 1957.",
+      "then": "Festivals such as Diwali and Eid follow a Moon-based calendar. The wall calendar we use follows the Sun's year, so the two do not match exactly from year to year.",
+      "now": "These calendars are all in use today. Every one is a choice made by people to count days; the Sun and Moon follow their own paths, and the calendars try to keep pace with them.",
+      "status": "accepted",
+      "ask": "If Diwali follows the Moon and Independence Day follows the Sun's year, what would you do to plan when to visit family?",
+      "day": 2
+    }
+  ],
+  "check": [
+    {
+      "q": "How many days are in a week? In a year?",
+      "a": "7; 365 (366 in a leap year)."
+    },
+    {
+      "q": "Which month has fewer than 30 days?",
+      "a": "February."
+    },
+    {
+      "q": "If 7 July is a Sunday, what day is 14 July?",
+      "a": "Sunday, because 7 days later is the same weekday."
+    },
+    {
+      "q": "Why do some festival dates change on our wall calendar every year?",
+      "a": "They follow the Moon, while the wall calendar follows the Sun's year."
+    },
+    {
+      "q": "What does the long hand show on a clock?",
+      "a": "Minutes. At 3 it means quarter past, at 6 half past."
+    },
+    {
+      "q": "How many minutes in an hour? In a quarter hour?",
+      "a": "60; 15."
+    },
+    {
+      "q": "Which parts of time come from the sky and which are chosen by people?",
+      "a": "The day and the year come from the sky; the week, the hour and the minute were chosen by people."
+    }
+  ]
+}

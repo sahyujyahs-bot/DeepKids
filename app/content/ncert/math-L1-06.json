@@ -1,0 +1,764 @@
+{
+  "key": "ncert|math|1|6",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 6,
+  "title": "Vegetable Farm",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 6 (pages 64–71)",
+  "summary": "Your child adds numbers up to 20 using baskets of vegetables, counts on from the bigger number with a bead frame, finds that the same sum can be done in more than one way, and makes ten first. They take away within 20, hop backwards and forwards on a number strip to see how different sums reach the same answer, solve short stories about diyas, buses and toffees, and plant a seed or sapling and keep a record of its growth. The big idea: the answer is the same, but there are many ways to reach it.",
+  "goals": [
+    "By the end your child can add two numbers with a total up to 20 using a bead frame or by counting on.",
+    "By the end your child can say why it helps to start from the bigger number.",
+    "By the end your child can solve one sum in two different ways, including making ten first.",
+    "By the end your child can take away within 20 and write the number sentence.",
+    "By the end your child can solve a short story problem with one or two steps.",
+    "By the end your child can plant a seed and record its growth with paper strips."
+  ],
+  "words": [
+    [
+      "count on",
+      "start from one number and count the rest, like 12 and 4 more: 13, 14, 15, 16"
+    ],
+    [
+      "double",
+      "a number added to itself, like 8 + 8"
+    ],
+    [
+      "make ten",
+      "to add by first filling up a group of ten"
+    ],
+    [
+      "ginladi",
+      "a frame of beads used for counting and adding"
+    ],
+    [
+      "sapling",
+      "a very young plant or tree"
+    ],
+    [
+      "number strip",
+      "a line of numbers in order, used for hopping"
+    ],
+    [
+      "take away",
+      "to remove some from a group and see how many are left"
+    ],
+    [
+      "story problem",
+      "a short story that asks you to find a number"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Two baskets of vegetables",
+      "goal": "Add the contents of two baskets (pages 64–65) and plant a sapling or seed that we will measure all week.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the vegetables at home",
+          "mins": 5,
+          "do": "Look in your kitchen basket or fridge. Ask: 'How many tomatoes? How many onions? How many lemons?' Count each and say the number aloud. Then ask 'How many tomatoes and onions together?' and let your child count all of them. If the number is more than 10, show them how to put 10 in one group and count the rest."
+        },
+        {
+          "kind": "read",
+          "title": "Rumi and Shami's baskets (pages 64–65)",
+          "mins": 8,
+          "do": "Open page 64 and look at the picture of Rumi and Shami in the field. Ask 'What vegetables can you see? Whose basket has more?' On page 65 read the three sums: 7 tomatoes and 5 tomatoes, 9 carrots and 4 carrots, 8 radishes and 8 radishes. For each, ask your child to count the first basket, then count on from there ('7... 8, 9, 10, 11, 12'). Answers: 12, 13, 16. Notice that 8 + 8 uses the same number twice, called a double."
+        },
+        {
+          "kind": "exp",
+          "title": "Plant a seed, keep a record",
+          "mins": 12,
+          "do": "Do Experiment e1 (the page 65 project: plant a sapling, or grow one from a seed). Soak 6 methi (fenugreek) or moong seeds overnight, or use a small ready-grown sapling from a nursery. Plant them in a cup or small pot of soil, put them on a bright windowsill, and water gently. Draw the pot and write today's date. Tell your child you will measure on Days 3, 5 and 7.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Who grew these vegetables?",
+          "mins": 5,
+          "do": "Ask: 'Who grew the tomatoes in our kitchen? How many people did it take to get a tomato from a field to our home?' (Farmers, people who pick, carry and sell.) Say that farmers, many of them women, grow most of the food in India, and their work is hard. Ask 'How could we thank the people who grow our food?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 64–65",
+        "a few vegetables from the kitchen",
+        "methi or moong seeds, a cup of soil, a small pot, water",
+        "a pencil and a notebook"
+      ],
+      "prep": [
+        {
+          "task": "Soak 6 methi or moong seeds in water",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Counting on with beads: the ginladi",
+      "goal": "Add by counting on from the bigger number, using a bead frame (pages 66–67).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Make a bead frame",
+          "mins": 10,
+          "do": "Do Activity a1. Make a simple ginladi: thread 10 beads on a string, tie it in a loop or tie both ends, and make a second string with 10 beads. Or draw two rows of ten circles on paper and use buttons. Count out 12 beads: one full row of 10 and 2 more. This shows the idea: 12 is 10 and 2.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Beads and mala (pages 66–67)",
+          "mins": 10,
+          "do": "Open page 66. Read what the children say: to add 12 and 4 on the ginladi, first count 12 beads, and then count 4 more: 13, 14, 15, 16. Do it with your own beads. Do the sums on page 67: 13+4, 14+5, 6+8 and 5+7. Use the ginladi: count the first number and then count on. Answers: 17, 19, 14, 12. For 6+8, ask 'Is it easier to start from 6 or from 8?' (Start from the bigger one: 8, then count 9, 10, 11, 12, 13, 14.)"
+        },
+        {
+          "kind": "do",
+          "title": "Hop and find the sum (page 67)",
+          "mins": 6,
+          "do": "Do 'Hop and find the sum' on page 67. Start from the first sum already done (8+5=13) and use it to do 13+3=16 and then the other sums: 2+16=18 and 4+12=16. The problem 5+3=8 gives a pattern: find other pairs that make 8, 13, 10 and 18. Accept any correct pair."
+        },
+        {
+          "kind": "talk",
+          "title": "Which number do we start from?",
+          "mins": 4,
+          "do": "Ask: 'Does 3 + 9 give the same as 9 + 3? Which one is quicker to do in your head?' (Both 12. Starting from 9 is quicker.) Say that mathematicians, too, look for short ways."
+        }
+      ],
+      "need": [
+        "Textbook pages 66–67",
+        "20 beads, thread, or 20 buttons",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Collect 20 beads or buttons",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Adding in more than one way",
+      "goal": "Solve the same sum in different ways, including 'making ten first' (page 67–68), and check the seedlings.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Check the sapling",
+          "mins": 5,
+          "do": "Look at your pot. Has anything come up? Measure the tallest shoot with a paper strip and stick the strip in your notebook. Write the date. Draw what you see. If nothing has come up yet, say 'Seeds take their own time, and that is fine.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Sapna, Gauri and the pencils (pages 67–68)",
+          "mins": 10,
+          "do": "Open page 67 and read about Sapna: 12 pencils and 6 pencils. Sapna counted 12 and then 6 more: 13, 14, 15, 16, 17, 18. Read about Gauri on page 68: she did 12 + 6 as 10 + 2 + 6, which is 10 + 8 = 18. Do it with beads: show 12 as a full row of 10 plus 2 beads. Put 6 more beads with the 2 to make 8. Now there are 10 and 8, which is 18. Ask 'Can you do it a different way?' Let your child try. A third way: 12 + 6 = 12 + 8 − 2 and so on, but do not push it."
+        },
+        {
+          "kind": "do",
+          "title": "Laddoos and bangles (page 68)",
+          "mins": 6,
+          "do": "Do questions B and C on page 68: Aman has 8 laddoos and Charanjeet brought 6 (8+6=14); Sheena has 12 bangles and gets 6 more from her sister (12+6=18). Let your child choose how to solve: beads, counting on or making ten. Ask 'Which way did you pick? Why?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: add to 20",
+          "mins": 9,
+          "do": "Do Worksheet 1 (core). Let your child use the bead frame whenever they like.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 67–68",
+        "bead frame",
+        "paper strips, pencil",
+        "your sapling pot"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The picnic, and taking away",
+      "goal": "Plan a picnic (page 68) and take away within 20 (page 69), and meet a plant that counts.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "What shall we bring to the picnic? (page 68)",
+          "mins": 8,
+          "do": "Do the picnic task on page 68. Your child draws the things they would like to take to a picnic (at least two kinds of food) and writes how many there are altogether. Ask: 'If your friend brings 5 more, how many then?' Count on from the total."
+        },
+        {
+          "kind": "read",
+          "title": "Subtraction with more numbers (page 69)",
+          "mins": 12,
+          "do": "Open page 69. The first example is done: 15 − 9 = 6. For each of these, use the bead frame: show 15 beads, take away 9, count what is left. Do 16−4=12, 12−5=7, 14−7=7, 16−6=10, 15−5=10, 15−0=15, 17−9=8, 13−3=10. Ask 'What happens when you take away 0?' (Nothing changes.) 'What happens when you take away 5 from 15?' (You get 10: a full row of beads.)"
+        },
+        {
+          "kind": "talk",
+          "title": "The plant that counts",
+          "mins": 5,
+          "do": "Do Activity a4 by talking. Tell your child about the Venus flytrap, a plant that eats insects. Its trap closes only if an insect touches the little hairs inside twice, one after another, within about twenty seconds. Scientists think this is how the plant keeps from closing on raindrops or bits of dust. Ask 'Why would counting two touches be useful to the plant?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: vegetable market",
+          "mins": 5,
+          "do": "Do Activity a2 quickly. Play 'market': use paper slips as ₹1 coins. Your child buys 8 coins' worth of tomatoes and 6 coins' worth of carrots from you. How many coins do they need? (14.) If they have 20 coins, how many are left? (6.)",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 68–69",
+        "bead frame",
+        "paper slips for coins",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Hop and jump: many ways to reach the same place",
+      "goal": "Hop forwards and back on a number strip to find different ways to reach a number (page 70), and match sums.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Anjali and Renu (page 70)",
+          "mins": 8,
+          "do": "Open page 70. Read about the two friends: one jumps 2 steps ahead from 6, the other jumps 7 steps back from 15. Ask 'Where did each end up?' (6+2=8; 15−7=8.) 'They both reach the same place: 8.' Ask your child to draw the hops on a number strip."
+        },
+        {
+          "kind": "act",
+          "title": "Make a number strip and play",
+          "mins": 12,
+          "do": "Do Activity a3. Make a number strip on the floor with chalk or paper slips from 0 to 20. Choose a place to reach, say 12. Your child tries to find as many ways as they can to get there from different starting points: 10+2, 8+4, 15−3, 20−8. Write each way down. Count how many ways you found.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Add, subtract and match (page 70)",
+          "mins": 6,
+          "do": "Do the matching on page 70. Work out each sum and find its match: 8+7 = 15 matches 17−2; 9+9 = 18 matches 18−0; 10+2 = 12 matches 15−3; 16+1 = 17 matches 18−1; 11+3 = 14 matches 16−2. Ask 'How can an adding sum and a taking-away sum give the same answer?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Check the sapling again",
+          "mins": 4,
+          "do": "Measure the tallest shoot again with a new paper strip. Stick it beside the first. How much taller is it? Write the date.",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook page 70",
+        "chalk or paper slips 0 to 20",
+        "paper strips, pencil",
+        "your sapling pot"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Problem stories",
+      "goal": "Solve word stories with more than one step (page 71).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Problem stories A and B (page 71)",
+          "mins": 10,
+          "do": "Open page 71. Read problem A aloud: a potter had 9 diyas, sold 5, then made 7 more. Let your child act it out with beads: start with 9, take away 5 (4 left), put 7 more (11). Answer: 11. Then B: 6 children are in the bus, 8 more get on, 7 get down. 6+8=14, 14−7=7. Answer: 7. Ask your child to say what happens in the story at each step."
+        },
+        {
+          "kind": "read",
+          "title": "Problem stories C, D, E (page 71)",
+          "mins": 10,
+          "do": "Problem C: 18 seats in a bus, 9 children sitting. How many more can sit? 18−9=9. Problem D: Kuljeet had 14 toffees and now has 6. How many did she share? 14−6=8. Problem E: Raman had 12 bananas and has 5 left. How many did he eat? 12−5=7. For D and E, the unknown number is the one that was taken away. Ask 'How can we find it? We can start from 6 and count up to 14, or start from 14 and count back to 6.' Let your child find a way."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stories and take away",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch) together. Let your child choose how to solve each item.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 71",
+        "bead frame or beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review, the sapling and teach it back",
+      "goal": "Review adding and taking away within 20, finish the sapling record, and teach it back.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Final sapling check",
+          "mins": 5,
+          "do": "Measure the shoot a last time and stick the strip in your notebook. Line the three strips up. Ask 'How much did it grow between the first and the last? Which days did it grow the most?' Talk about how the plant needs water and light. Plant it in the garden or keep caring for it.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 5,
+          "do": "Ask the check questions aloud and let your child answer with beads or on a number line."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy how to find 13 + 5 in two ways, and how to find 15 − 6. Then ask: 'When we add 8 + 6, does it matter which way we do it, as long as we get 14?' (No.) Add: 'Some people see 8 + 6 as 8 + 2 + 4, and some as 6 + 4 + 4. There is no one right way to think. That is something people are free to choose in maths.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 64–71",
+        "your sapling pot and three paper strips",
+        "a soft toy",
+        "bead frame"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding up to 20",
+      "day": 3,
+      "sections": [
+        [
+          "A. Add",
+          [
+            {
+              "t": "fill",
+              "p": "7 + 5 = ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 + 4 = ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 + 8 = ____",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12 + 4 = ____",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "13 + 5 = ____",
+              "a": [
+                "18"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Stories",
+          [
+            {
+              "t": "mcq",
+              "p": "Sapna has 12 pencils and Gauri has 6 pencils. How many altogether?",
+              "opts": [
+                "16",
+                "17",
+                "18",
+                "19"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Sheena has 12 bangles. Her sister gives her 6 more. How many now?",
+              "opts": [
+                "6",
+                "18",
+                "16",
+                "20"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the sum with a way to say it.",
+              "pairs": [
+                [
+                  "12 + 6",
+                  "10 + 2 + 6"
+                ],
+                [
+                  "8 + 6",
+                  "8 + 2 + 4"
+                ],
+                [
+                  "9 + 5",
+                  "9 + 1 + 4"
+                ],
+                [
+                  "7 + 7",
+                  "double 7"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To do 5 + 9 quickly, which number is best to start counting from?",
+              "opts": [
+                "5",
+                "9",
+                "Either gives the same answer",
+                "Neither"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Take away and stories",
+      "day": 6,
+      "sections": [
+        [
+          "A. Take away",
+          [
+            {
+              "t": "fill",
+              "p": "15 − 9 = ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "16 − 4 = ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "14 − 7 = ____",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "17 − 9 = ____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "15 − 0 = ____",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Story problems",
+          [
+            {
+              "t": "mcq",
+              "p": "A potter had 9 diyas, sold 5, then made 7 more. How many diyas now?",
+              "opts": [
+                "4",
+                "11",
+                "16",
+                "12"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "There are 18 seats in a bus and 9 are taken. How many are empty?",
+              "opts": [
+                "9",
+                "8",
+                "27",
+                "10"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Kuljeet had 14 toffees and now has 6. How many did she give away?",
+              "opts": [
+                "8",
+                "7",
+                "20",
+                "6"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each sum to the one with the same answer.",
+              "pairs": [
+                [
+                  "8 + 7",
+                  "17 − 2"
+                ],
+                [
+                  "9 + 9",
+                  "18 − 0"
+                ],
+                [
+                  "10 + 2",
+                  "15 − 3"
+                ],
+                [
+                  "11 + 3",
+                  "16 − 2"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Think about sums",
+      "day": 7,
+      "sections": [
+        [
+          "A. Missing numbers",
+          [
+            {
+              "t": "fill",
+              "p": "8 + ____ = 15",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ + 6 = 14",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "17 − ____ = 8",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two numbers add to 16. One of them is 9. What is the other?",
+              "opts": [
+                "6",
+                "7",
+                "8",
+                "25"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum has the same answer as 20 − 5?",
+              "opts": [
+                "10 + 6",
+                "8 + 8",
+                "9 + 6",
+                "12 + 6"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Show two different ways to find 7 + 8. Write them both.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Rani says 14 − 6 = 9. Is she right? How would you check?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill the table: three ways to get 12 by adding two numbers.",
+              "cols": [
+                "First number",
+                "Second number",
+                "Total"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a number strip from 10 to 20 and show 14 + 3 by hopping."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Grow a seedling and measure it with paper strips",
+      "day": 1,
+      "question": "How much does a seedling grow in a week, and when does it grow the most?",
+      "need": [
+        "6 methi or moong seeds, soaked overnight",
+        "a cup or small pot with soil",
+        "water",
+        "strips of paper and a pencil",
+        "a notebook"
+      ],
+      "steps": [
+        "Plant the soaked seeds about a finger deep in the soil.",
+        "Water gently and put the pot in a bright place.",
+        "Every second day, measure the tallest shoot by holding a paper strip next to it and marking the top.",
+        "Cut the strip at the mark and stick it in your notebook with the date.",
+        "Compare the strips at the end."
+      ],
+      "predict": "Ask: 'How tall do you think it will be after a week? Which day will it grow most?'",
+      "observe": "The strips: lay them in a row. Count the days. Which strip is longest? How much did it grow from one measuring to the next?",
+      "why": "Seeds wake up when they have water and warmth, and the first root and shoot grow quickly. Measuring with paper strips lets us compare lengths without numbers. Different seeds and different weather can give different results, so your plant may not match someone else's.",
+      "safety": "",
+      "time": "10 minutes setup, then 5 minutes on days 3, 5 and 7"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Make a bead frame (ginladi)",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "20 beads or buttons",
+        "thread or two pieces of string",
+        "paper"
+      ],
+      "steps": [
+        "Thread 10 beads on one string and 10 on another, or draw two rows of ten circles.",
+        "Show 12 using a full row and 2 more.",
+        "Add 4 more by counting on.",
+        "Show 17, then 20.",
+        "Take some away and count what is left."
+      ],
+      "outcome": "A bead frame that the child can use for all adding and taking away within 20."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: a vegetable market",
+      "day": 4,
+      "mins": 5,
+      "need": [
+        "paper slips as ₹1 coins",
+        "5 vegetables with prices ₹1 to ₹9"
+      ],
+      "steps": [
+        "Put a price on each vegetable.",
+        "Your child buys two vegetables.",
+        "They add the prices to find the cost.",
+        "Pay with paper coins and take away the change from 20.",
+        "Swap and be the shopkeeper."
+      ],
+      "outcome": "A child who has added and taken away money in a market game, as a vegetable seller does."
+    },
+    {
+      "id": "a3",
+      "title": "Number strip hopping: many ways to one place",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "chalk or paper slips 0 to 20",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Mark numbers 0 to 20 on the floor.",
+        "Choose a goal, such as 12.",
+        "Start at 5 and hop forward to 12. Write 5 + 7 = 12.",
+        "Start at 18 and hop back to 12. Write 18 − 6 = 12.",
+        "Find as many ways as possible to reach 12."
+      ],
+      "outcome": "A list of different sums for the same number."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: the Venus flytrap counts",
+      "day": 4,
+      "mins": 5,
+      "need": [
+        "no things needed"
+      ],
+      "steps": [
+        "Tell your child about the plant that eats insects.",
+        "Say: the trap closes when an insect touches the hairs twice, close together.",
+        "Touch your own arm once, then twice quickly.",
+        "Ask: which touch would close the trap?",
+        "Say that scientists tested this with a tiny hair and found it works."
+      ],
+      "outcome": "A talk about a plant that seems to count to two."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "What is 12 + 4? Show how you counted on.",
+      "a": "16: count 12, then 13, 14, 15, 16."
+    },
+    {
+      "q": "What is 9 + 6? Show a way.",
+      "a": "15: for example 9 + 1 + 5, or 10 + 5."
+    },
+    {
+      "q": "What is 15 − 9?",
+      "a": "6."
+    },
+    {
+      "q": "A potter has 9 diyas, sells 5 and makes 7 more. How many now?",
+      "a": "11."
+    },
+    {
+      "q": "There are 18 seats and 9 children. How many seats are empty?",
+      "a": "9."
+    },
+    {
+      "q": "Find two numbers that make 14 when added.",
+      "a": "Any such pair, such as 7 and 7, 8 and 6, 10 and 4."
+    },
+    {
+      "q": "Why start counting from the bigger number when adding 3 + 9?",
+      "a": "It saves counting: from 9 count on 3 more, giving 12."
+    }
+  ]
+}

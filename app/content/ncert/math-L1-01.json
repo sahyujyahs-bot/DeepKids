@@ -1,0 +1,730 @@
+{
+  "key": "ncert|math|1|1",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 1,
+  "title": "Finding the Furry Cat!",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 1 (pages 1–9)",
+  "summary": "Your child learns the words that tell where things are: above, below, on, under, inside, outside, near, far, before and after. They sing, hide and find things, throw a ball in and out of a basket, look at the tiranga, form a living train, and sort the same pile of things in different ways. These ideas come before numbers because counting begins with knowing which things we are talking about.",
+  "goals": [
+    "By the end your child can say where something is using on, under, above, below, inside and outside.",
+    "By the end your child can say which of two places is near and which is far.",
+    "By the end your child can say who or what comes before and after in a line, and which is first and last.",
+    "By the end your child can sort a pile of things by a rule they choose and say the rule.",
+    "By the end your child can say that the same pile can be sorted in more than one way."
+  ],
+  "words": [
+    [
+      "above",
+      "higher than something else, like a kite above a house"
+    ],
+    [
+      "below",
+      "lower than something else, like the floor below a table"
+    ],
+    [
+      "on",
+      "touching the top of something, like a book on a table"
+    ],
+    [
+      "under",
+      "lower than something and covered by it, like a slipper under a cot"
+    ],
+    [
+      "inside",
+      "within something, like rice inside a cooker"
+    ],
+    [
+      "outside",
+      "not within something, like the shoes outside the door"
+    ],
+    [
+      "near",
+      "a short way from something"
+    ],
+    [
+      "far",
+      "a long way from something"
+    ],
+    [
+      "before",
+      "earlier or in front, like the girl before me in the queue"
+    ],
+    [
+      "after",
+      "later or behind, like the boy after me in the queue"
+    ],
+    [
+      "sort",
+      "to put things into groups using a rule"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Where is it? Words for places",
+      "goal": "Start from the child's own home: find a hidden toy using only place words, and meet the rhyme on pages 1 and 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hide the slipper",
+          "mins": 6,
+          "do": "Before opening the book, hide one of your child's slippers (or a soft toy) while they close their eyes. Then give clues one at a time: 'It is under something. It is near the door.' Let them guess and search. Swap places: your child hides it and gives YOU the clues. Listen for words like on, under, inside, near, far. If they only say 'there', ask 'There where? Under what? On what?' and gently supply the word."
+        },
+        {
+          "kind": "read",
+          "title": "Sing the furry-cat rhyme (pages 1–2)",
+          "mins": 10,
+          "do": "Open to pages 1 and 2. Read the rhyme aloud, a line at a time, and ask your child to point at each picture as you read: the cat under the bed, on the window shed, inside the backpack, outside the rack. Read it again and let them join in on the 'Looking, looking, looking' lines. Then do the task in the grey box on page 2: ask 'What do you see in the picture? What is above the hat? What is below the mat?' Good answers use the place word with a thing: 'The cat is hopping above the hat.' If they are stuck, put your own finger on the thing and say 'Is the cat higher or lower than the hat?'"
+        },
+        {
+          "kind": "do",
+          "title": "Act it out with your own cat or toy",
+          "mins": 8,
+          "do": "Take any toy or a bolster pillow as the 'cat'. Say the instruction and let your child place the toy: 'Put the cat on the chair. Now under the chair. Now inside the basket. Now outside the basket. Now near the door, now far from the door.' Then swap, and make a deliberate mistake once ('The cat is above the floor' when it is on the floor) so your child can catch you and put it right. Children love catching a grown-up's mistake."
+        },
+        {
+          "kind": "talk",
+          "title": "Which animals live with you?",
+          "mins": 6,
+          "do": "Ask: 'Which animals do you see around our home or street? A cat, a dog, a cow, crows, squirrels, ants?' For each, ask where it usually is: 'Where do crows sit? Where does the cow stand? Where do ants walk?' Listen for 'on the wire', 'under the tree', 'near the shop'. Say that every one of these animals also knows where things are: a crow knows where its nest is and how far to the water. Knowing where is something every living being does."
+        }
+      ],
+      "need": [
+        "Textbook pages 1–2",
+        "a slipper or soft toy",
+        "a toy or pillow to be the cat"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Above, below, inside, outside",
+      "goal": "Choose the right place word for a picture, and sort what goes inside and what goes outside.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Where does it go?",
+          "mins": 5,
+          "do": "Hold up three things one at a time (a spoon, a book, your child's water bottle) and ask 'Is this inside or outside the bag?' Put it in the bag or out of it, then ask the opposite question. Let your child do the placing and the asking for the second round."
+        },
+        {
+          "kind": "read",
+          "title": "Circle the word (page 3)",
+          "mins": 10,
+          "do": "Open page 3. Look at the pictures from the rhyme and read the four sentences aloud, one by one (the ball and the bed, the cat and the car, the man and the tree, the cow and the house). Ask your child to look at the picture first, say the sentence in their own words, and then circle the word that fits. For each, ask 'How do you know?' and listen for 'because the ball is high up, over the bed'. If they pick the wrong word, say 'Show me with your hand where the ball is. Is it touching the bed? Is it higher than the bed?'"
+        },
+        {
+          "kind": "think",
+          "title": "Think and answer (page 3)",
+          "mins": 5,
+          "do": "Read the two questions at the bottom of page 3: where we put shoes and where we throw rubbish. Say: 'Inside or outside the dustbin? Why?' Good answers: 'Rubbish goes inside the dustbin so the street stays clean.' Add a gentle question: 'Who cleans the street when rubbish lies outside the dustbin?' (Sweepers and safai workers, whose work is hard and deserves our thanks.) Do not lecture: let your child say what they think."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: place words",
+          "mins": 10,
+          "do": "Do Worksheet 1 together. Read each question aloud and let your child tap the answer. For the sorting item, ask them to explain one choice aloud. For the 'write' item, write down exactly the sentence they say. Answers to the sorting item: Inside: banana peel in the dustbin, ball in the basket, seeds in a papaya, rice in a bowl. Outside: wrapper next to the dustbin, ball on the floor beside the basket.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 3",
+        "a spoon, a book, a water bottle, a bag",
+        "pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "In and out: throw the ball",
+      "goal": "Play the 'in or out' game from page 4 and tick things inside and outside in the pictures on pages 4 and 5.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Round one: IN or OUT?",
+          "mins": 3,
+          "do": "Put a bucket or large pot on the floor. Stand two steps away. Throw a rolled-up pair of socks at the bucket. Your child calls 'IN' or 'OUT' each time, then swap."
+        },
+        {
+          "kind": "act",
+          "title": "Throw the ball (page 4)",
+          "mins": 12,
+          "do": "Do Activity a1 together. This is the game on page 4: each throw is called IN or OUT. After 10 throws, count how many were IN and how many were OUT using fingers or small stones. Ask 'Did you get more IN or more OUT?' (They compare groups, which is the first step towards numbers.) Now make it easier or harder: move the bucket nearer ('near') and then farther ('far'). Ask 'Where is it easier to get the ball IN? Why?' Good answer: 'Near, because you do not have to throw so far.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Tick inside, tick outside (pages 4–5)",
+          "mins": 10,
+          "do": "Do tasks A, B and C on pages 4 and 5. For A and B, look at each picture and say aloud 'Is it inside or outside?' before ticking. For C, read the two sentences and ask your child to point to the boy and the birds. Task D on page 5 asks your child to draw a smile below the nose and eyebrows above the eyes. Ask them to touch their own face first: 'Where are your eyebrows? Above your eyes. Where is your mouth? Below your nose.' This is a good moment to see that your own body is full of position words."
+        },
+        {
+          "kind": "talk",
+          "title": "Why does a sound help?",
+          "mins": 5,
+          "do": "Read the small note on page 4: the book suggests tying a ghungroo to the ball so a child who cannot see well hears the ball go in. Ask your child: 'Why does the bell help? Who else does it help?' Let them think about how everyone can join in a game if we change the game a little. Maths belongs to everyone, and good games are made so that everyone can play."
+        }
+      ],
+      "need": [
+        "Textbook pages 4–5",
+        "a bucket or large pot",
+        "rolled-up socks or a soft ball",
+        "10 pebbles or beans",
+        "a small bell (optional)"
+      ],
+      "prep": [
+        {
+          "task": "Find a bucket or large pot and roll up a pair of socks into a ball",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The tiranga: top, middle, bottom",
+      "goal": "Use above, below and middle to describe the national flag on page 6.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Body words",
+          "mins": 5,
+          "do": "Ask your child to stand up and do what you say: 'Put your hand above your head. Put your hand below your knee. Put the book on your head. Put the book under your foot.' Change places and let them be the leader."
+        },
+        {
+          "kind": "read",
+          "title": "Look at the tiranga (page 6)",
+          "mins": 10,
+          "do": "Open page 6 and look at the flag. Ask your child 'How many colours are there?' (Three: saffron, white and green, and a blue wheel in the middle.) Then do the four questions: which colour is at the top, which is below the white, which is above the green, where is the chakra. Answers to listen for: saffron at the top; green below the white; white above the green; the chakra is in the middle (of the white band). If they say 'orange' for saffron, say 'Yes, saffron is a deep orange.' Tell them the wheel is the Ashoka chakra and it has 24 spokes. Do not make them count the 24 spokes now."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we raise the flag?",
+          "mins": 5,
+          "do": "Read the note at the bottom of page 6 together. Ask 'When have you seen our flag go up? What happened? How did people stand?' Listen. Then ask 'If we turned the flag upside down, which colour would be at the top?' (Green.) 'Would it still be the same flag?' Let them think. The order of the colours is something people agreed on, so that everyone makes the same flag."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: more place words",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch) together. It uses the idea of 'in the middle', 'between' and 'next to'. Let your child try each question alone first and tell you the answer, then check. Read the mcq options aloud if they find reading hard.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 6",
+        "a small paper flag or a picture of the tiranga",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Before and after: a train of friends",
+      "goal": "Learn before, after, first and last by making a train of people, and find out how a honeybee uses direction and distance.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Chhuk chhuk, our train (page 7)",
+          "mins": 8,
+          "do": "Open page 7. Read the train poem aloud, making a 'chhuk chhuk' sound. Look at the picture of the train and ask the four questions on the page: how many bogies after the engine, how many before the red one, colour the ones after red orange, colour the ones before red blue. Let your child count with a finger, touching each bogie once. Answers depend on the picture in your book. Check by counting yourself first. Ask 'Which bogie is first? Which is last? Is the engine before or after the red bogie?'"
+        },
+        {
+          "kind": "act",
+          "title": "The living train (page 8)",
+          "mins": 8,
+          "do": "Make a train of people at home: you, your child, and anyone else (stuffed toys will do). Everyone holds the shoulders of the person in front. Take turns to say: 'No one is before me, and ___ is after me' (the first person), and 'Amma is before me and no one is after me' (the last person). For a person in the middle ask 'Who is before you? Who is after you?' Swap places and play again. It is fine if the sentences are not perfect: the idea is before and after."
+        },
+        {
+          "kind": "act",
+          "title": "Where is the food? Bees ask the same question",
+          "mins": 8,
+          "do": "Do Activity a3 together: a bee-dance game. Tell your child: 'Honeybees also need to say where something is. When a bee finds flowers it comes back to the hive and does a little dance that tells the other bees which way to fly and how far.' Play the game with the steps in Activity a3. Say it is real: a scientist called Karl von Frisch studied it for years and received the Nobel Prize in 1973 for this work.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Near and far, front and back",
+          "mins": 6,
+          "do": "Ask your child to stand in the doorway. 'What is near you? What is far? Who is in front of you? Who is behind you?' Ask 'If I stand at the other end of the train, am I far from the engine or near?' Explain that 'near' and 'far' depend on where you stand: a thing can be near to you and far from your friend."
+        }
+      ],
+      "need": [
+        "Textbook pages 7–8",
+        "3 or more family members or soft toys",
+        "paper and crayons",
+        "a cushion for the 'flower'"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Sorting: one pile, many ways",
+      "goal": "Sort the same things in different ways, and tidy a shelf using place words.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Suwali and Rohit sort (pages 8–9)",
+          "mins": 6,
+          "do": "Look at the bottom of page 8: Suwali and Rohit are making groups of things. Read what each one says. Then open page 9: Suwali has put the buttons into three groups. Ask 'Why did Suwali make these groups? Can you see how the buttons in one group are the same?' (By colour, size or number of holes: check your book picture.) Ask 'Is there another way to make groups from the same buttons?' and let your child draw a new way in the box on page 9."
+        },
+        {
+          "kind": "exp",
+          "title": "Same pile, different groups",
+          "mins": 12,
+          "do": "Do Experiment e1. Give your child 15 to 20 mixed things from the house (buttons, beans, pebbles, bangles). Ask them to sort them into groups in any way they like and explain their rule. Then ask 'Can you sort the very same pile another way?' and again. Count how many different rules they find. This is a real maths idea: people decide what counts as 'the same', and different rules give different groups.",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Tidy a shelf with place words (page 9 project)",
+          "mins": 8,
+          "do": "Do Activity a2. This is the 'arrange the cupboard' project on page 9. Choose one shelf or drawer at home. Say instructions like 'Put two things on the bottom shelf and one on the top.' Your child puts, you check. Then your child tells YOU where to put things. Take a photo or draw the finished shelf.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Which rule is best?",
+          "mins": 4,
+          "do": "Ask: 'Which rule for grouping was the best? Was there one best rule?' Listen. Say plainly: 'There was no single best rule. Different rules help for different jobs. For making a rangoli by colour, colour works. For a school bag by size, size works.' Do not tell them a rule is wrong unless it leaves things out."
+        }
+      ],
+      "need": [
+        "Textbook pages 8–9",
+        "15–20 mixed small things (buttons, beans, bangles, pebbles)",
+        "a shelf or drawer to tidy",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Gather 15 to 20 mixed small household things in one bowl",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review: where is everything?",
+      "goal": "Review all the place words, try the challenge worksheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire place words",
+          "mins": 6,
+          "do": "Without the book, say instructions and let your child move a toy or point: on, under, above, below, inside, outside, near, far, before, after, top, middle, bottom. Then reverse: hide the toy and let your child give you place-word clues to find it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge) together. Ask your child to say aloud WHY for each answer. Where the item asks for their own idea, accept any answer that fits and ask 'Could it also be something else?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud, one at a time, and let your child answer in their own words or by showing. Praise the thinking ('You noticed the ball is higher than the bed'), not the child."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to be the teacher. Put a doll or soft toy in front of them: 'Teach the toy where things are: use five place words.' Offer a prompt if stuck: 'Where is the toy now? Where is the book?' Then ask: 'Does above and below always mean the same thing? ' This is an open question: what you call 'above' depends on which way you are standing. On the other side of the Earth, 'up' points the other way. Nobody finishes thinking about this one."
+        }
+      ],
+      "need": [
+        "Textbook pages 1–9",
+        "a doll or soft toy",
+        "pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Place words",
+      "day": 2,
+      "sections": [
+        [
+          "A. Where is it?",
+          [
+            {
+              "t": "mcq",
+              "p": "The book is lying on the table. The pencil is lying on the book. Where is the pencil?",
+              "opts": [
+                "Under the table",
+                "On the book",
+                "Inside the book",
+                "Far from the table"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A kite is flying high in the sky. The bird is flying below the kite. Which one is higher?",
+              "opts": [
+                "The bird",
+                "The kite",
+                "They are the same",
+                "We cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Your nose is ____ your mouth. (above or below)",
+              "a": [
+                "above"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Your feet are ____ your head. (above or below)",
+              "a": [
+                "below"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Inside or outside?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort each one: is it inside or outside its container?",
+              "items": [
+                "Banana peel in the dustbin",
+                "Wrapper lying next to the dustbin",
+                "Ball in the basket",
+                "Ball on the floor beside the basket",
+                "Seeds in a papaya",
+                "Rice in a bowl"
+              ],
+              "cats": [
+                "Inside",
+                "Outside"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where do shoes go when you come in from the rain?",
+              "opts": [
+                "Outside the door, or on the shoe rack",
+                "On the bed",
+                "In the cooking pot",
+                "On the table"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Say one thing in your house that is always inside something. Write or tell it.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "In the middle and in a line",
+      "day": 4,
+      "sections": [
+        [
+          "A. The tiranga and the rack",
+          [
+            {
+              "t": "mcq",
+              "p": "Which colour is in the middle band of the tiranga?",
+              "opts": [
+                "Saffron",
+                "White",
+                "Green",
+                "Blue"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which colour is below the white band?",
+              "opts": [
+                "Saffron",
+                "Blue",
+                "Green",
+                "Red"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The saffron band is at the ____ of the flag. (top or bottom)",
+              "a": [
+                "top"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The wheel on the flag is in the ____ of the white band. (middle or corner)",
+              "a": [
+                "middle"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. A line of friends",
+          [
+            {
+              "t": "mcq",
+              "p": "Asha, Bala, Chitra and Deepa stand in a line in this order. Who is last?",
+              "opts": [
+                "Asha",
+                "Bala",
+                "Chitra",
+                "Deepa"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the same line, who is between Bala and Deepa?",
+              "opts": [
+                "Asha",
+                "Chitra",
+                "Nobody",
+                "Deepa"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the words to the places in that line.",
+              "pairs": [
+                [
+                  "First",
+                  "Asha"
+                ],
+                [
+                  "Second",
+                  "Bala"
+                ],
+                [
+                  "Third",
+                  "Chitra"
+                ],
+                [
+                  "Last",
+                  "Deepa"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In the line Asha, Bala, Chitra, Deepa, the person after Bala is ____.",
+              "a": [
+                "Chitra"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Near, far and many ways",
+      "day": 7,
+      "sections": [
+        [
+          "A. Near and far",
+          [
+            {
+              "t": "mcq",
+              "p": "Ravi's house is next to the school. Meena's house is across the river. Whose house is farther from the school?",
+              "opts": [
+                "Ravi's",
+                "Meena's",
+                "They are the same",
+                "We cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Priya stands near the door. Her friend stands far from the door. Who can reach the door in fewer steps?",
+              "opts": [
+                "Priya",
+                "Her friend",
+                "Both",
+                "Neither"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Can something be near to you and far from your friend at the same time? Say how.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Sorting in different ways",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these things by what they are made of.",
+              "items": [
+                "Steel spoon",
+                "Wooden spoon",
+                "Steel plate",
+                "Wooden bowl",
+                "Steel glass",
+                "Wooden stick"
+              ],
+              "cats": [
+                "Steel",
+                "Wood"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Now sort the same six things by this rule: can you eat from it (spoon, plate, bowl, glass) or not?",
+              "items": [
+                "Steel spoon",
+                "Wooden spoon",
+                "Steel plate",
+                "Wooden bowl",
+                "Steel glass",
+                "Wooden stick"
+              ],
+              "cats": [
+                "You eat or drink with it",
+                "You do not"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "The same six things were sorted two ways. Which way would you choose to tidy the kitchen? Why?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw four of your toys or things at home and put a ring around the ones that share a rule. Write your rule."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Same pile, different groups",
+      "day": 6,
+      "question": "Can one pile of mixed things be sorted in more than one correct way?",
+      "need": [
+        "15 to 20 mixed small things such as buttons, beans, pebbles, bangles, bindis",
+        "paper and a pencil",
+        "a large plate"
+      ],
+      "steps": [
+        "Pour all the things on the plate and look at them together for a moment.",
+        "Ask your child to make groups using any rule they like (colour, size, hard or soft, number of holes).",
+        "Ask them to say the rule aloud. Count the things in each group together.",
+        "Sweep them together again and ask for a different rule. Do this at least three times.",
+        "Draw the groups for one rule on paper."
+      ],
+      "predict": "Ask first: 'Do you think there is only one right way to sort these things?'",
+      "observe": "Count how many different rules your child finds. Write each rule in a sentence. Notice if the number of things in each group changes when the rule changes.",
+      "why": "Sorting is a basic maths skill. The things stay the same but the groups change when the rule changes. In maths, and in life, what we call 'the same' depends on the rule we choose. People choose rules to suit the job.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Throw the ball into the basket (page 4)",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "a bucket or large pot",
+        "a soft ball or rolled-up socks",
+        "10 pebbles to keep score"
+      ],
+      "steps": [
+        "Place the bucket on the floor. Stand two steps away.",
+        "Throw. The other person calls IN or OUT. Put a pebble in a pile marked IN or in a pile marked OUT.",
+        "After 10 throws, line up the two piles next to each other and ask which is more.",
+        "Move the bucket nearer, then farther, and play again. Compare the scores.",
+        "For a child who cannot see the bucket well, tie a small bell to the ball so everyone can hear IN."
+      ],
+      "outcome": "A scoreboard of IN and OUT pebbles and a first feeling of 'more than' and 'less than'."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: tidy a shelf with place words (page 9 project)",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "a shelf or drawer with 6 to 8 things on it",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take everything off the shelf and look at it together.",
+        "Say: 'Put two on the bottom shelf, one on top, the rest in the middle.' Your child places them.",
+        "Swap: your child gives you instructions.",
+        "Now ask: 'How should we group these so we can find things fast?'",
+        "Draw the shelf when done."
+      ],
+      "outcome": "A tidier shelf, and a child who has used place words to organise a real space, like the people at home who arrange the kitchen every day."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the bee that says where",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "a cushion or paper flower for the 'food'",
+        "a family member to be the hive bees",
+        "paper"
+      ],
+      "steps": [
+        "Hide the paper flower in another room, near or far.",
+        "Your child is the bee. They go and look at the flower, then return to 'the hive' and show the others the way: with arms pointing and steps.",
+        "The other 'bees' follow the directions and find the flower.",
+        "Talk: real honeybees dance. How long they waggle tells how far the food is, and the angle of the waggle tells which way, using the Sun as a guide.",
+        "Ask: 'What did you need to say so we could find it? Direction and distance.'"
+      ],
+      "outcome": "A game that shows that place words, direction and distance are things other living beings use too."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "Say where the ball is: it is on the bed, and the bed is on the floor. What is below the ball?",
+      "a": "The bed (and the floor below the bed)."
+    },
+    {
+      "q": "Name one thing that is inside your house and one thing that is outside.",
+      "a": "Any correct pair, such as bed inside, tree outside."
+    },
+    {
+      "q": "On the tiranga, which colour is at the top and which is at the bottom?",
+      "a": "Saffron at the top, green at the bottom (white in the middle)."
+    },
+    {
+      "q": "Four children stand in a train. Who is before the last child?",
+      "a": "The third child."
+    },
+    {
+      "q": "Can you sort the same pile of buttons in two different ways? Show me.",
+      "a": "Yes. For example, by colour and then by size."
+    },
+    {
+      "q": "What is a place word? Say three.",
+      "a": "A word that tells where something is: on, under, above, below, inside, outside, near, far, before, after."
+    }
+  ]
+}

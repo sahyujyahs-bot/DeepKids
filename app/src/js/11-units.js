@@ -43,6 +43,8 @@ const fxSt = () => {
   return S.fx;
 };
 let FXCUR = 0,
+  FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
   FXCARDS = [],
@@ -341,7 +343,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose();
+  FXSI >= 0 ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -349,6 +351,7 @@ function fxShow(html) {
   d.innerHTML = html;
   if (d.open) return d;
   if (matchMedia("(min-width: 900px)").matches) {
+    FXSHEET = sheet.open ? ui.sheet : null;
     if (sheet.open) sheet.close();
     d.show();
   } else d.showModal();
@@ -404,6 +407,7 @@ function fxFlowCards(u, kind, x) {
     C.push({
       key: "pieces." + x.id,
       kind,
+      // the pieces' kind is a class: cards, board (styled "board") or tokens (styled "tokens")
       html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${p.kind.replace(/\W/g, "")}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
     });
   x.flow.forEach((s, i) => {
@@ -439,13 +443,19 @@ function fxMcq(u, key, q, opts, a, why, it) {
 }
 function fxItem(u, key, it, i, n) {
   const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
-    opts = it.opts || it.options;
+    opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
+    // an odd-one-out gives its answer as a place in the list or as the words themselves
+    at =
+      typeof it.a === "number"
+        ? it.a
+        : (opts || []).findIndex((x) => String(x).toLowerCase() === String(it.a).toLowerCase());
   if (it.t === "mcq") return head + fxMcq(u, key, it.p, opts, it.a, it.why, it);
+  if (it.t === "odd" && opts && at >= 0) return head + fxMcq(u, key, it.p, opts, at, it.why, it);
   if (it.t === "truefalse") return head + fxMcq(u, key, it.p, ["True", "False"], it.a ? 0 : 1, it.why, it);
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p><input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}<input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
     );
   const lines = (L, ordered) =>
       `<${ordered ? "ol" : "ul"} class="fxlist">${L.map((x) => `<li>${x}</li>`).join("")}</${ordered ? "ol" : "ul"}>`,
@@ -482,7 +492,9 @@ function fxItem(u, key, it, i, n) {
             ? `<p class="fxsm">Draw an arrow for each:</p>${lines(it.options.map(esc))}`
             : it.t === "perspective"
               ? `<div class="fxviews">${views}</div><p class="fxsm">${esc(it.ask)}</p>`
-              : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
+              : it.t === "label" && (it.labels || it.items)
+                ? `<p class="fxsm">Put these on the picture:</p>${lines((it.labels || it.items).map(esc))}`
+                : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
   const q = it.t === "sort" ? it.p.replace(/^Sort (these|them|each one)\.\s*/i, "") : it.p;
   return (
     head +
@@ -1044,7 +1056,7 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn) {
+async function fxOpen(id, straightIn, from) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
@@ -1056,6 +1068,7 @@ async function fxOpen(id, straightIn) {
     return toast("Couldn't open this unit just now. Check your connection and try again.");
   }
   FXU = u;
+  FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
   FXSI = -1;
@@ -1203,7 +1216,7 @@ function fxDraw(open, cards) {
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
@@ -1215,7 +1228,7 @@ function fxDraw(open, cards) {
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
-      .join("")}</div>
+      .join("")}${fxUnitLinks(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;
@@ -1252,6 +1265,8 @@ function fxMap() {
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
 // things to do with your hands are done when the family says so, not when the page has been scrolled to the end
 const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
+// parts whose work is the answers: answering what they ask is as good as reading to the end
+const FXANS = ["quiz", "worksheets"];
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),
@@ -1264,7 +1279,7 @@ function fxShowSection(si, ci) {
   const body = FXALL.filter((c) => c.sec === s.id);
   const end = {
     key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">↻ Do it again</button></div></div>`,
+    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
   };
   FXCARDS = [...body, end];
   const last = FXCARDS.length - 1,
@@ -1318,6 +1333,9 @@ function fxShowSection(si, ci) {
   FXOBS = [reading, ending];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
+  // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
+  const low = li.getBoundingClientRect().top - page.getBoundingClientRect().top;
+  if (ci === 0 && low > page.clientHeight * 0.55) page.scrollBy({ top: low - 16, behavior: "smooth" });
 }
 function fxGo(si, ci) {
   const r = fxShowSection(si, ci),
@@ -1338,13 +1356,24 @@ function fxGo(si, ci) {
   }
   return r;
 }
-function fxClose() {
+// back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+function fxClose(back) {
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
   fxUnwatch();
   const d = document.getElementById("fxDlg");
-  if (d?.open) d.close();
+  if (d?.open) {
+    d.close();
+    render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
+    if (back && FXSHEET) {
+      ui.sheet = FXSHEET;
+      sheet.showModal();
+      renderSheet(true);
+      updBack();
+    }
+  }
+  FXSHEET = null;
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -1386,7 +1415,7 @@ function fxRecordAnswer(u, key, ok, q) {
                 ? it.a
                   ? "True"
                   : "False"
-                : it.t === "mcq"
+                : o && typeof it.a === "number"
                   ? o[it.a]
                   : Array.isArray(it.a)
                     ? it.a[0]
@@ -1466,7 +1495,7 @@ async function fxPractise(ids) {
   items.push(...spare.slice(0, Math.max(0, 5 - items.length)));
   FXSI = -3;
   fxSolo(
-    "↻ Refresher",
+    `${icon("again")} Refresher`,
     `${items.map(({ u: x, r, it, wrong }, i) => `<section class="fxc" data-i="${i}" data-key="rf" data-uid="${esc(x.id)}">${units.length > 1 ? `<div class="fxch"><span class="fxmeta">${esc(x.title)}</span></div>` : ""}<div class="fxtxt">${fxItem(x, "rf." + Date.now() + "~" + r.k, it, i, items.length).replace(/Question \d+ of \d+/, wrong ? "Let's try this one again" : "$&")}</div></section>`).join("")}<section class="fxc"><div class="fxtxt fxlead"><div class="fxbige">🌱</div><h2>Practice done</h2><p class="fxsm">Right answers have left your refresher list. The rest stay for next time.</p><button class="fxb" data-fx="close">Close</button></div></section>`,
   );
 }
@@ -1623,11 +1652,56 @@ function fxNote(q, ok, key) {
   n.innerHTML = key.startsWith("rf.")
     ? ok
       ? "🌱 Got it. It has left your refresher list."
-      : "↻ Still on your refresher list. Read the explanation and try again later."
+      : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : "↻ Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.";
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
+}
+// under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
+function fxBuildsOn(u) {
+  if (FXFROM && DATA.units?.[FXFROM])
+    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+  const id = fxEarlier(u),
+    e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
+  return e
+    ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
+    : "";
+}
+// under every unit: what it builds on in earlier classes, where it goes further in later ones, and its neighbours in the topic
+function fxUnitLinks(u) {
+  const line = (id) => id.replace(/\.L\d+$/, ""),
+    lv = (id) => +id.split(".L")[1],
+    topic = u.id.split(".")[1],
+    all = Object.keys(DATA.units || {}),
+    same = all.filter((id) => line(id) === line(u.id) && id !== u.id).sort((a, b) => lv(a) - lv(b)),
+    near = all.filter((id) => id.split(".")[1] === topic && line(id) !== line(u.id) && lv(id) === lv(u.id)).slice(0, 6),
+    row = (id, tag) =>
+      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span>${icon("next")}</button>`,
+    sec = (h, ids, tag) =>
+      ids.length
+        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${ids.map((id) => row(id, tag)).join("")}</div></section>`
+        : "";
+  return (
+    sec(
+      "Before this",
+      same.filter((id) => lv(id) < lv(u.id)),
+      "Builds on",
+    ) +
+    sec(
+      "Going further",
+      same.filter((id) => lv(id) > lv(u.id)),
+      "Later class",
+    ) +
+    sec("Related units", near, "Same topic")
+  );
+}
+// the same unit in an earlier class: what this one builds on
+function fxEarlier(u) {
+  const line = u.id.replace(/\.L\d+$/, "");
+  return Object.keys(DATA.units || {})
+    .filter((id) => id.replace(/\.L\d+$/, "") === line && DATA.units[id] && +id.split(".L")[1] < +u.id.split(".L")[1])
+    .sort((a, b) => +b.split(".L")[1] - +a.split(".L")[1])[0];
 }
 function fxClick(e) {
   const b = e.target.closest("[data-fx]");
@@ -1637,7 +1711,10 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose();
+  if (a === "close") return fxClose(true);
+  // a link to another unit opens it; its Back button returns here
+  if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
+  if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
     const D = (F.done[u.id] = F.done[u.id] || {});
     if (D["unit:man"]) delete D["unit:man"];
@@ -1761,6 +1838,22 @@ function fxPack(u, L) {
   }
   if (cur.length) D.push(cur);
   return D;
+}
+// how much of a unit's main parts are done, 0 to 1
+function fxCover(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    core = fxCoreOf(P);
+  return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
+}
+// "Session 2 of 6" for a unit, counted from its parts and not from the days logged: the unit's sessions are fixed (its
+// main parts packed into days), and the session now is the first one with a part still to do.
+function fxSessionNo(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    G = fxPack(u, fxCoreOf(P)),
+    i = G.findIndex((g) => g.some((p) => X[P.indexOf(p)] !== "done"));
+  return { n: i < 0 ? G.length : i + 1, tot: Math.max(1, G.length) };
 }
 // The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
 // time; whatever is still pending when the day ends moves up into the next session.
@@ -1921,8 +2014,8 @@ function fxPS(id, p) {
   if (D["man:" + p[0]]) return "done";
   let a = 0;
   if (p[6]) for (const k in D) if (k.startsWith("q:" + p[6])) a++;
-  const reached = !!D["sec:" + p[0]],
-    ok = a >= (p[4] || 0);
+  const ok = a >= (p[4] || 0),
+    reached = !!D["sec:" + p[0]] || (FXANS.includes(p[2]) && p[4] > 0 && ok);
   if (reached && ok) {
     if ((p[5] || 1) > 1) {
       const s0 = D["start:" + p[0]];
@@ -2071,6 +2164,8 @@ function fxOngoing(date) {
         title: `${p[1]} · day ${day} of ${p[5]}` + (t ? ": " + t[2] : ""),
         name: p[1],
         day,
+        of: p[5],
+        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
@@ -2139,7 +2234,7 @@ function fxPrep(u, n) {
         id: `p|${u.k}|${p[0]}|${i}`,
         kind: url ? "buy" : "act",
         lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q ? ` (${q})` : ""),
+        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
         where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
         url,
       });

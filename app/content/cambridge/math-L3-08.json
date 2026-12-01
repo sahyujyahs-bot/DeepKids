@@ -1,0 +1,879 @@
+{
+  "key": "cambridge|math|3|8",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 8,
+  "title": "Unit 3B: Finding and drawing right angles, Lines of symmetry, Identifying symmetrical shapes",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 3B core activities 26.1 to 28.2 (pages 110-119). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child finds and draws right angles, finds lines of symmetry by folding and with a mirror, and spots symmetry in shapes, letters, kolams and butterflies. They slide, turn and flip shapes, give directions with quarter turns, and plot points with coordinates on a grid. The big ideas: a right angle is a quarter of a full turn, symmetry is everywhere but never quite perfect in nature, and coordinates are a rule people agreed on.",
+  "goals": [
+    "By the end your child can find and draw right angles and say a right angle is a quarter turn.",
+    "By the end your child can find lines of symmetry by folding or with a mirror.",
+    "By the end your child can say whether a shape or a letter is symmetrical and how many lines it has.",
+    "By the end your child can describe slides, turns and flips, using clockwise and anticlockwise.",
+    "By the end your child can read and plot coordinates in the first quarter of a grid, across first then up.",
+    "By the end your child can say that symmetry in nature is close but never exact."
+  ],
+  "words": [
+    [
+      "right angle",
+      "a quarter turn; the corner of a square"
+    ],
+    [
+      "line of symmetry",
+      "a fold line where both halves match exactly"
+    ],
+    [
+      "symmetrical",
+      "has at least one line of symmetry"
+    ],
+    [
+      "clockwise",
+      "the way a clock's hands turn"
+    ],
+    [
+      "anticlockwise",
+      "the opposite way to a clock's hands"
+    ],
+    [
+      "quarter turn",
+      "a turn of one quarter of a full circle; a right angle"
+    ],
+    [
+      "coordinates",
+      "two numbers that name a place on a grid: across, then up"
+    ],
+    [
+      "reflection",
+      "a mirror image of a shape"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "title": "Corners everywhere: right angles",
+      "goal": "Find right angles in the home with a paper checker (core activity 26.1, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make a right-angle checker",
+          "mins": 8,
+          "do": "Give your child a scrap of paper (not a perfect rectangle, a torn piece). Fold it in half, then fold it again so the first fold lines up with itself. The corner you made is a right angle. Say 'This corner is a quarter of a full turn. We call it a right angle.' Keep it for the day."
+        },
+        {
+          "kind": "act",
+          "title": "Right-angle hunt",
+          "mins": 14,
+          "do": "Do Activity a1. Walk round the house with the paper checker. Fit it into corners of the door, a book, window, table, tile, a roti board. Draw a tick if it fits exactly, a cross if the corner is bigger, a different mark if smaller. Ask 'Where did you find the most right angles? Why do builders and carpenters like them?' (Walls, doors and tables fit together neatly.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 26.1 Finding and drawing right angles",
+          "mins": 12,
+          "do": "Open the book at the start of the unit (page 110) at 'Core activity 26.1 Finding and drawing right angles' and follow the book's pages. Ask 'Which of these corners are right angles? How can you tell?' Let your child check by the paper checker, not just by looking."
+        },
+        {
+          "kind": "talk",
+          "title": "Why is it called 'right'?",
+          "mins": 6,
+          "do": "Ask 'Why do you think this angle is special? What happens if the corner of a table is a little less than a right angle?' (Plates slip, things do not fit.) Say 'A right angle is one of the angles people agreed to use as a standard: a quarter of a full turn.'"
+        }
+      ],
+      "need": [
+        "scrap paper",
+        "pencil",
+        "book (core activity 26.1)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Drawing right angles and turns",
+      "goal": "Draw right angles and link them to quarter turns (core activity 26.1, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Draw a right angle with a ruler and a book",
+          "mins": 12,
+          "do": "Ask your child to draw a line along a ruler. Place the corner of a book (or the paper checker) at one end. Draw a line up the other edge. The two lines make a right angle. Make squares and rectangles using this idea. Ask 'How many right angles does your rectangle have?' (4.)"
+        },
+        {
+          "kind": "act",
+          "title": "Quarter turns with your body",
+          "mins": 10,
+          "do": "Stand your child facing a door. Say 'Turn a quarter turn to the right.' Then 'Another quarter turn.' After four quarter turns they face the door again. Ask 'How many quarter turns make a full turn? How many right angles are in a full turn?' (Four.) Try a half turn: two quarter turns."
+        },
+        {
+          "kind": "talk",
+          "title": "The rope and the right angle: Baudhayana",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Tie 12 equal knots on a long string (or use 3 + 4 + 5 = 12 pieces). Ask your child to hold it as a triangle with sides 3, 4, 5. Check the corner opposite the long side with the paper checker. Ask the ask-question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Right angles in stitching and building",
+          "mins": 10,
+          "do": "Ask 'Where do tailors and builders need right angles? How would a mason check a corner of a wall?' Show a set square or ask your child to fold a cloth corner. Talk about how a rope with a 3, 4, 5 knot pattern was used long ago, and still is, for marking corners of a building plot."
+        }
+      ],
+      "need": [
+        "a long string with 12 equal sections marked",
+        "paper checker",
+        "ruler and a book",
+        "book (core activity 26.1)"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Lines of symmetry",
+      "goal": "Find lines of symmetry by folding (core activity 27.1).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Fold it and see",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child folds paper shapes (square, rectangle, circle, triangle) to find the lines where both halves match exactly, and records how many lines each has.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 27.1 Lines of symmetry",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 27.1 Lines of symmetry' and follow the book's pages. A line of symmetry divides a shape into two halves that fit exactly on each other when folded, like a mirror. Check each shape in the book with a small mirror: stand the mirror on the line; if the shape looks complete, it is a line of symmetry."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the kolam",
+          "mins": 13,
+          "do": "Do Activity a2. Look at a kolam, rangoli or alpana pattern (a picture is fine). Where are the lines of symmetry? Draw a small kolam on dots with a line of symmetry down the middle. Ask 'Why do you think kolams are so often symmetrical?' (Pleasing, but also the patterns are made by one rule repeated.) Say the dots and lines were made by women of the house every morning, a living maths tradition passed from mother to daughter.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "paper shapes (square, rectangle, circle, triangle)",
+        "scissors",
+        "a small mirror",
+        "dots on paper or chalk and a courtyard",
+        "book (core activity 27.1)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Identifying symmetrical shapes",
+      "goal": "Decide which shapes are symmetrical, including in letters and nature (core activity 27.2, part 1).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 27.2 Identifying symmetrical shapes",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 27.2 Identifying symmetrical shapes' and follow the book's pages. Ask your child to say for each shape: is it symmetrical? how many lines? Use the mirror to check. Key facts to listen for: square 4, rectangle (not square) 2, equilateral triangle 3, circle as many as you like, a shape with no lines is possible (a parallelogram that is not a rectangle)."
+        },
+        {
+          "kind": "do",
+          "title": "Letters and symmetry",
+          "mins": 10,
+          "do": "Write capital letters A, B, C, D, E, F, H, X, Z on cards. Ask your child to sort them: no lines, one line, two or more lines. Ask 'Where is the line in A? In B?' (A: up and down; B: across the middle.) Letters change with fonts, so say 'in a plain font'."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the butterfly",
+          "mins": 10,
+          "do": "Do Activity a3. Show a picture of a butterfly. Ask 'Where could the line of symmetry be?' (Down the middle of the body.) Paint half a butterfly on one side of a folded paper, press, and open. Say 'Most animals that move forward are nearly symmetrical left and right. A starfish has five arms in a ring, a different kind of symmetry.' Say honestly: no living body is perfectly symmetrical, only close.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: right angles and symmetry",
+          "mins": 6,
+          "do": "Start Worksheet 1 (core), section A on right angles. Read each item aloud.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "mirror",
+        "cards with letters",
+        "a picture of a butterfly (or a real, fallen one) and paint",
+        "book (core activity 27.2)"
+      ],
+      "n": 4
+    },
+    {
+      "title": "Completing and making symmetrical patterns",
+      "goal": "Complete a symmetrical picture and make your own pattern (core activity 27.2, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Finish the other half",
+          "mins": 12,
+          "do": "Draw half a pattern on squared paper, with a bold line of symmetry. Ask your child to complete the other half as a mirror image, counting squares from the line. Check with the mirror. Ask 'How far is each corner from the line? Is it the same on both sides?' (Yes.)"
+        },
+        {
+          "kind": "do",
+          "title": "Make a symmetrical design",
+          "mins": 12,
+          "do": "Fold a paper in half and cut shapes along the fold, as for paper garlands or the 'kolam' from last time. Open and look. Try two folds for a pattern with two lines of symmetry. Ask 'What happens when I cut the fold edge?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: finish",
+          "mins": 8,
+          "do": "Finish Worksheet 1 (core), section B on symmetry. Check by folding or using the mirror."
+        },
+        {
+          "kind": "talk",
+          "title": "Emmy Noether and symmetry",
+          "mins": 8,
+          "do": "Read Voice v2 in your own words, about the mathematician who found that symmetry and things that stay the same go together. Ask the ask-question and listen to your child's own ideas.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "paper and scissors",
+        "mirror",
+        "coloured pencils"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Moving and turning",
+      "goal": "Slide, turn and flip shapes, and use the words clockwise and anticlockwise (core activity 28.1, part 1).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Slide, turn, flip",
+          "mins": 14,
+          "do": "Cut a paper L shape. Put it on squared paper. Slide it 3 squares right (translation): same way up. Turn it a quarter turn clockwise around one corner (rotation). Flip it over (reflection). Draw the shape each time. Ask 'Which moves change how the shape looks? Which keep it the same?' (All keep the shape and size, only the position or direction changes.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 28.1 Moving and turning",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 28.1 Moving and turning' and follow the book's pages. Show your child clockwise (the way a clock hand goes) and anticlockwise. Give turns: 'Face north. Turn a quarter turn clockwise. Which way do you face?' (East.) 'Half turn from south?' (North.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the dancing bee",
+          "mins": 14,
+          "do": "Do Activity a4. Tell your child about how a honeybee who has found flowers comes back to the hive and dances on the vertical honeycomb, running in a straight line while wiggling. The angle of the run, from straight up, tells other bees what angle to fly from the direction of the sun. Say that Karl von Frisch worked this out and won a Nobel Prize in 1973. Your child acts it out: turn a quarter turn to the right of the sun-direction.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "paper L shape",
+        "squared paper",
+        "a compass (or a phone)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Directions and turns",
+      "goal": "Give and follow directions with turns and steps (core activity 28.1, part 2).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Robot game",
+          "mins": 16,
+          "do": "One person is a robot and the other gives commands: 'forward 3 steps, quarter turn left, forward 2'. Try to get the robot to a treasure, around furniture. Swap. Then write the commands on paper and test them. Ask 'What happens if we mix up left and right? What if the robot starts facing a different way?' (It ends up elsewhere.) Programmers use the same idea for robots and games."
+        },
+        {
+          "kind": "do",
+          "title": "Draw the path",
+          "mins": 10,
+          "do": "Draw a map of the room on squared paper. Draw the robot's path and write the commands for the turns. Check by following your own commands."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: turns and moves",
+          "mins": 14,
+          "do": "Do Worksheet 2 (stretch). Let your child act out the turn questions with their body before answering.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "masking tape or chalk for a path",
+        "squared paper",
+        "pencil"
+      ],
+      "n": 7
+    },
+    {
+      "title": "Coordinates",
+      "goal": "Name a place on a grid with two numbers (core activity 28.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Battleship in the room",
+          "mins": 8,
+          "do": "Mark squares on the floor with tape: columns A to E and rows 1 to 5. Ask your child to stand on a named square, for example C3. Ask 'Why do we need two things, a letter and a number?' (One tells across, the other up.) Say 'We will use two numbers instead of a letter and a number.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 28.2 Coordinates",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 28.2 Coordinates' and follow the book's pages. Draw a grid on squared paper with the numbers 0 to 6 across and up. Plot the point (2, 3): 2 across, then 3 up. Ask 'Is (3, 2) the same place?' (No.) 'Why does the order matter?' (We agree: across first, then up.) Say 'This is a rule people agreed on.'"
+        },
+        {
+          "kind": "act",
+          "title": "Treasure hunt on a grid",
+          "mins": 18,
+          "do": "Do Activity a5. Hide a treasure on the grid and give coordinates. Your child plots clues: (1, 4), (3, 4), (3, 1). Then swap. Ask 'What shape do the points make?' (Plot them with a fourth point (1, 1).) Ask 'What are the coordinates of the corner?'",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "tape or chalk",
+        "squared paper",
+        "pencil",
+        "book (core activity 28.2)"
+      ],
+      "n": 8
+    },
+    {
+      "title": "Review and check",
+      "goal": "Review right angles, symmetry, turning and coordinates and check.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: coordinates and puzzles",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Read each item aloud. Let your child plot the points on squared paper to check.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you how to plot a point, and how to find a line of symmetry. Use a drawing. Listen for 'across first, then up' and the folding and mirror ideas."
+        },
+        {
+          "kind": "talk",
+          "title": "Is anything perfectly symmetrical?",
+          "mins": 6,
+          "do": "Ask 'Is your face exactly symmetrical? Is a butterfly? Is a circle drawn in chalk?' Say 'Perfect symmetry lives in mathematics. Real things are close.'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. Note anything that needs more practice."
+        }
+      ],
+      "need": [
+        "worksheets",
+        "check questions",
+        "mirror",
+        "squared paper"
+      ],
+      "n": 9
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Right angles and symmetry",
+      "day": 5,
+      "sections": [
+        [
+          "A. Right angles",
+          [
+            {
+              "t": "mcq",
+              "p": "A right angle is the same as a ____ turn.",
+              "opts": [
+                "quarter",
+                "half",
+                "full",
+                "tenth"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Is each angle a right angle, smaller or bigger?",
+              "items": [
+                "clock hands at 3 o'clock",
+                "clock hands at 1 o'clock",
+                "clock hands at 4 o'clock",
+                "corner of a notebook",
+                "a slice of pizza cut from 8 equal slices"
+              ],
+              "cats": [
+                "Right angle",
+                "Smaller than a right angle",
+                "Bigger than a right angle"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ right angles in a full turn.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square has ____ right angles.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How can you check a right angle with a paper corner?",
+              "opts": [
+                "Fit the paper corner in; the edges match exactly",
+                "Look at it and guess",
+                "Measure its colour",
+                "Count the sides"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Lines of symmetry",
+          [
+            {
+              "t": "fill",
+              "p": "A square has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the shape to its lines of symmetry.",
+              "pairs": [
+                [
+                  "square",
+                  "4"
+                ],
+                [
+                  "rectangle (not a square)",
+                  "2"
+                ],
+                [
+                  "equilateral triangle",
+                  "3"
+                ],
+                [
+                  "triangle with all sides different",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "How many lines of symmetry has each capital letter (plain font)?",
+              "items": [
+                "F",
+                "A",
+                "H",
+                "E",
+                "Z",
+                "X"
+              ],
+              "cats": [
+                "No lines",
+                "One line",
+                "Two or more lines"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where is the line of symmetry on a butterfly?",
+              "opts": [
+                "Down the middle of the body",
+                "Across the wings",
+                "Round the edge",
+                "There is none"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw a butterfly with one wing painted. Draw the other wing as a mirror image."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Turns, moves and shapes",
+      "day": 7,
+      "sections": [
+        [
+          "A. Turns",
+          [
+            {
+              "t": "mcq",
+              "p": "Facing north, a quarter turn clockwise makes you face ____.",
+              "opts": [
+                "east",
+                "west",
+                "south",
+                "north"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A half turn is ____ quarter turns.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Facing south, a half turn makes you face ____.",
+              "a": [
+                "north"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Facing north, three quarter turns clockwise make you face ____.",
+              "a": [
+                "west"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which turn takes you back to the way you started?",
+              "opts": [
+                "a full turn",
+                "a quarter turn",
+                "a half turn",
+                "three quarter turns"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Moves and symmetry",
+          [
+            {
+              "t": "match",
+              "p": "Match the move to what it does.",
+              "pairs": [
+                [
+                  "slide",
+                  "the shape moves without turning"
+                ],
+                [
+                  "turn",
+                  "the shape spins about a point"
+                ],
+                [
+                  "flip",
+                  "the shape is a mirror image"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "How many lines of symmetry?",
+              "items": [
+                "rectangle",
+                "isosceles triangle",
+                "equilateral triangle",
+                "square",
+                "kite",
+                "parallelogram"
+              ],
+              "cats": [
+                "None",
+                "One",
+                "Two",
+                "Three or more"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A dancing bee's waggle run points a quarter turn clockwise from straight up. What does this tell the other bees?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Which capital letters look the same after a half turn? Say why you think so.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Coordinates",
+      "day": 8,
+      "sections": [
+        [
+          "A. Plotting",
+          [
+            {
+              "t": "fill",
+              "p": "To plot (3, 5) start at 0, go ____ across and then ____ up.",
+              "a": [
+                "3",
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which point is 2 across and 4 up?",
+              "opts": [
+                "(4, 2)",
+                "(2, 4)",
+                "(2, 2)",
+                "(4, 4)"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has corners (1, 1), (4, 1), (4, 3) and ____.",
+              "a": [
+                "(1, 3)",
+                "(1,3)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Move the point (2, 3) three squares right and one up. The new point is ____.",
+              "a": [
+                "(5, 4)",
+                "(5,4)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Points (1, 1), (1, 4), (3, 4) and (3, 1) make a ____.",
+              "a": [
+                "rectangle"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A triangle has corners (2, 1), (4, 1) and (3, 4). It has ____ line of symmetry.",
+              "a": [
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "Is (3, 2) the same place as (2, 3)?",
+              "opts": [
+                "No",
+                "Yes",
+                "Only on a big grid",
+                "Only if you turn the paper"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Describe a path with two moves from (1, 1) to (4, 5).",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do we agree to say 'across first, then up'? What would go wrong if two people used a different order?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "Fold it and see",
+      "day": 3,
+      "question": "How many lines of symmetry does each shape have?",
+      "need": [
+        "paper shapes: a square, a rectangle that is not a square, a circle, a triangle with equal sides",
+        "scissors",
+        "a table to record on"
+      ],
+      "steps": [
+        "Take the square. Fold it so the two halves match exactly. Open and draw the fold. Find every different fold that works (4).",
+        "Do the same for the rectangle (2), the circle (many: any fold through the centre) and the triangle (3).",
+        "Record in a table: shape and number of lines.",
+        "Try a hand-drawn paper shape of your own, for example a leaf; are the halves exactly alike?"
+      ],
+      "predict": "Ask 'How many lines does a square have? Will a rectangle have the same?'",
+      "observe": "Whether the two halves match exactly. The count for each shape. Which shape has the most.",
+      "why": "A line of symmetry is a mirror line: each point on one side has a matching point at the same distance on the other. The rectangle's diagonal folds do not match, so it has only 2.",
+      "safety": "",
+      "time": "15 minutes",
+      "id": "e1"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Right-angle hunt",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "paper checker",
+        "pencil and paper"
+      ],
+      "steps": [
+        "Walk through the house with the checker.",
+        "Find ten right angles, and list where.",
+        "Find three corners that are not right angles.",
+        "Say why right angles matter for fitting things."
+      ],
+      "outcome": "A list of ten right angles in real things.",
+      "id": "a1"
+    },
+    {
+      "title": "Maths in life: the kolam",
+      "day": 3,
+      "mins": 13,
+      "need": [
+        "chalk or rice flour",
+        "a picture of kolam or rangoli",
+        "paper"
+      ],
+      "steps": [
+        "Look at a kolam or rangoli. Find any lines of symmetry.",
+        "Draw a 5 by 5 grid of dots.",
+        "Make a design with a line of symmetry down the middle.",
+        "Check with the mirror."
+      ],
+      "outcome": "A symmetrical kolam on paper or in the courtyard.",
+      "id": "a2"
+    },
+    {
+      "title": "Everyone does maths: butterfly paint",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "paper",
+        "poster paint",
+        "a brush"
+      ],
+      "steps": [
+        "Fold the paper in half and open.",
+        "Paint a few blobs on one half, close and press.",
+        "Open to see a butterfly-like picture.",
+        "Find the line of symmetry. Is it perfect? Compare with a real butterfly."
+      ],
+      "outcome": "A symmetrical butterfly print.",
+      "id": "a3"
+    },
+    {
+      "title": "Everyone does maths: the dancing bee",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "a compass or phone",
+        "a lamp as the sun",
+        "paper"
+      ],
+      "steps": [
+        "Place the lamp. Your child stands facing it.",
+        "The bee dance: your child is the bee, and walks in a straight line a quarter turn to the right of the lamp's direction while waggling.",
+        "You are the other bees. Turn and walk the same angle from the lamp. Do you reach the food, a cup hidden across the room?",
+        "Swap and try a half turn."
+      ],
+      "outcome": "Understanding of how an angle can be a message.",
+      "id": "a4"
+    },
+    {
+      "title": "Treasure hunt on a grid",
+      "day": 8,
+      "mins": 18,
+      "need": [
+        "tape or chalk grid",
+        "paper",
+        "a small treasure"
+      ],
+      "steps": [
+        "Mark a 6 by 6 grid in the courtyard or on paper.",
+        "Hide a treasure and write coordinates as clues.",
+        "Your partner plots each clue and finds the treasure.",
+        "Swap roles and make the clues harder."
+      ],
+      "outcome": "A treasure found with coordinates.",
+      "id": "a5"
+    }
+  ],
+  "voices": [
+    {
+      "who": "Baudhayana and the Sulba Sutras, India",
+      "idea": "The Sulba Sutras are Indian texts for building fire altars with ropes and stakes. They were composed some time between about 800 and 500 BCE (scholars disagree on the exact dates). The text attributed to Baudhayana describes making right angles on the ground with ropes cut to the lengths of triples such as 3, 4, 5, and states a rule for the sides of a right-angled triangle that we now call Pythagoras' theorem.",
+      "then": "In much of the world the rule carries the name of the Greek Pythagoras. Babylonian clay tablets from nearly 4,000 years ago also show that people knew triples of numbers like these.",
+      "now": "Historians agree that builders in India used ropes and right-angled rules for a very long time, and that the rule was known in several places. The exact dates of the Sulba Sutras are not settled, and no one can say who first knew the rule.",
+      "status": "accepted",
+      "ask": "Why would a builder choose a rope with knots instead of a ruler? Is a rule more true or less true depending on who wrote it down first?",
+      "day": 2,
+      "id": "v1"
+    },
+    {
+      "who": "Emmy Noether (1882–1935), Germany",
+      "idea": "Noether was a German mathematician. In 1918 she proved a result, now called Noether's theorem, that links symmetry to things that stay the same. For example, if the laws of physics are the same today as tomorrow, then energy is conserved (it cannot be created or destroyed).",
+      "then": "She was not allowed a paid university post at first because she was a woman. For years she lectured under the name of her colleague David Hilbert. Physicists such as Albert Einstein praised her work.",
+      "now": "Noether's theorem is one of the main tools of modern physics. She left Germany in 1933 because she was Jewish and taught in the USA until she died in 1935.",
+      "status": "accepted",
+      "ask": "What is the same about a butterfly's two wings? What things in your life are the same today as yesterday?",
+      "day": 5,
+      "id": "v2"
+    }
+  ],
+  "check": [
+    {
+      "q": "How many right angles are in a full turn?",
+      "a": "Four."
+    },
+    {
+      "q": "How do we check a right angle with paper?",
+      "a": "Fit the folded corner in; both edges must match."
+    },
+    {
+      "q": "How many lines of symmetry has a square?",
+      "a": "Four."
+    },
+    {
+      "q": "Name a shape with no lines of symmetry.",
+      "a": "A parallelogram that is not a rectangle, or a triangle with all sides different."
+    },
+    {
+      "q": "Facing north, which way do you face after a quarter turn clockwise?",
+      "a": "East."
+    },
+    {
+      "q": "How do you plot (2, 3)?",
+      "a": "Start at 0, go 2 across, then 3 up."
+    },
+    {
+      "q": "Is (2, 3) the same place as (3, 2)?",
+      "a": "No: the order matters."
+    },
+    {
+      "q": "Why are coordinates written across first and then up?",
+      "a": "It is a rule people agreed on so everyone finds the same place."
+    }
+  ]
+}

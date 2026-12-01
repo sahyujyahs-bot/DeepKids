@@ -1,0 +1,787 @@
+{
+  "key": "ncert|math|5|9",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 9,
+  "title": "Coconut Farm",
+  "source": "NCERT Maths Mela, Class 5, Chapter 9 (pages 119–135)",
+  "summary": "Your child sees division as the reverse of multiplication, with the words dividend, divisor and quotient. They divide with patterns of tens and hundreds, with mental tricks, with chunks (partial quotients) and with place value, and meet the remainder and N = D × Q + R. All of it happens on a Kerala coconut farm with oil, husk, tender coconuts and shop bills. The big ideas: division is sharing and grouping; the same sum can be done in many ways; and the story decides what to do with the leftover.",
+  "goals": [
+    "By the end your child can write two division facts from one multiplication fact and name the dividend, divisor and quotient.",
+    "By the end your child can divide numbers like 1500 and 4000 by 3, 10, 100 and 20 by seeing the pattern.",
+    "By the end your child can divide a 3 or 4-digit number by a 1 or 2-digit number using chunks or place value.",
+    "By the end your child can find a remainder and check it with N = D × Q + R.",
+    "By the end your child can solve money word problems such as shop bills and decide what to do with the leftover.",
+    "By the end your child can say that there is more than one way to divide and choose one."
+  ],
+  "words": [
+    [
+      "dividend",
+      "the number we are dividing, the whole that is being shared"
+    ],
+    [
+      "divisor",
+      "the number we divide by; the number of groups, or the size of each group"
+    ],
+    [
+      "quotient",
+      "the answer to a division: how many in each group or how many groups"
+    ],
+    [
+      "remainder",
+      "what is left over when the sharing is not exact"
+    ],
+    [
+      "array",
+      "objects arranged in equal rows and columns"
+    ],
+    [
+      "partial quotient",
+      "a chunk of the answer that we take away step by step"
+    ],
+    [
+      "estimate",
+      "a good guess close to the real answer, made before working it out"
+    ],
+    [
+      "place value",
+      "the value of a digit because of where it sits: ones, tens, hundreds"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Sharing coconuts: two division facts",
+      "goal": "Meet the array of coconuts on page 119 and see that one multiplication fact gives two division facts.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share 24 things",
+          "mins": 8,
+          "do": "Put 24 pebbles, beans or small seeds on the table. Say 'Share these equally among 4 friends.' Let your child deal them out one by one. Ask 'How many does each friend get?' (6). Then ask 'Now put them in groups of 4. How many groups?' (6 again). Say 'Sharing equally and making equal groups are both division.' Do it once more with 20 things and 5 friends."
+        },
+        {
+          "kind": "read",
+          "title": "The array of coconuts (page 119)",
+          "mins": 15,
+          "do": "Open page 119 and look at the array: 5 rows of 7 coconuts. Ask 'How many coconuts in all?' (35, from 5 × 7). Read the two division facts the book writes: 35 ÷ 7 = 5 means 35 split into 7 groups, 5 in each group; 35 ÷ 5 = 7 means 35 split into 5 groups, 7 in each. Let your child point at the rows, then the columns, to see both facts in the same picture. Show the word names: dividend (the number being split, 35), divisor (the number we divide by) and quotient (the answer). Do the 'Think and answer' 35 ÷ 1 (35: one group holds everything). Then do the empty array and the three blanks at the bottom of the page. If your child is stuck, draw the dots and circle rows."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Play and Let Us Do 1 (page 120)",
+          "mins": 15,
+          "do": "Do the circles-and-squares puzzle on page 120 'Let Us Play': find numbers in the circles that make the square numbers by multiplying or dividing. Tell your child to start from a fact they know (for example 6 × 9 = 54, so 54 ÷ 9 = 6). Then do Let Us Do 1: 30 × 30, 15 × 60, 400 × 8 and 200 × 16, and write two division statements for each. Listen for 'I used the multiplication to get the division'. If stuck on 200 × 16, ask 'What is 2 × 16?' (32) and 'How many zeros after it?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Where does division hide at home?",
+          "mins": 7,
+          "do": "Ask 'When did we share something equally today?' (chapatis, laddoos, a pack of biscuits). Ask 'If the whole is 12 and we make groups of 3, which fact do we use?' Good answers: 12 ÷ 3 = 4 and 3 × 4 = 12. Ask 'Can division go the other way, a smaller number split into a bigger group?' Let your child try 3 ÷ 6; say that in whole numbers we cannot, and that we will meet fractions later."
+        }
+      ],
+      "need": [
+        "Textbook pages 119–120",
+        "24 pebbles or beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Patterns when we divide tens and hundreds",
+      "goal": "See why 150 ÷ 3 and 1500 ÷ 3 are close relatives, using page 121, and use the place value chart.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count by tens",
+          "mins": 6,
+          "do": "Count in tens from 0 to 200 and back. Ask 'How many 10s in 100?' (10), 'How many 10s in 200?' (20), 'How many 100s in 1000?' (10). Keep it quick and playful."
+        },
+        {
+          "kind": "do",
+          "title": "Division patterns (page 121)",
+          "mins": 18,
+          "do": "Open page 121. Do 'How many 3s in 150?' first. Ask 'How many 3s in 15?' (5). Then 'How many 3s in 150?' (50, because 150 is 15 tens). Let your child do the rest of the page: 80 ÷ 4, 500 ÷ 5, 100 ÷ 10, 300 ÷ 100, 500 ÷ 50, 200 ÷ 20, 440 ÷ 44, 630 ÷ 63. After each row ask 'What did you notice?' A good answer: 'the same digits, just a different number of zeros'. Then do the second block (10 × __ = 1000, 37 × __ = 3700 and the divisions below). Say aloud: 'If both numbers have a zero, we can take away the zero from both: 200 ÷ 20 is 20 ÷ 2.' Check with 2000 ÷ 20 = 100."
+        },
+        {
+          "kind": "do",
+          "title": "The place value chart (page 121)",
+          "mins": 11,
+          "do": "Draw an H T O chart (hundreds, tens, ones) on paper or use the chart in the book. Fill 40 ÷ 10 = 4, 400 ÷ 10 = 40, 4000 ÷ 10 = 400 and look at how the 4 slides one place to the right. Ask 'What is happening to the quotients?' (each time the dividend gets ten times bigger, the quotient does too). Do two or three from the second chart: 110 ÷ 11 = 10, 860 ÷ 86 = 10, 2400 ÷ 24 = 100. If stuck, ask 'How many 11s fit in 110?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: facts and patterns",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Read each item aloud if needed. Let your child say the multiplication fact before the division. For the writing item, accept any clear reason (for example 'I did 4000 ÷ 10 = 400, not 40').",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 121",
+        "paper and pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Word problems and mental tricks",
+      "goal": "Solve the word problems on page 122 and learn the 'split into convenient parts' and 'halve twice' tricks on page 123.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Word problems (page 122)",
+          "mins": 14,
+          "do": "Read problems 1 to 3 on page 122 aloud: Sabina cycling 160 km in 20 days, the ₹4200 of coconuts paid in ₹100 notes, and the ₹5500 Diwali gift shared among 5. Ask 'Which number is being shared?' and 'Which tells how many groups?' Good answers: 160 ÷ 20 = 8 km a day; 4200 ÷ 100 = 42 notes; 5500 ÷ 5 = 1100. Then the 'what if' part of problem 3: 10 employees means each gets less (550). Ask 'What if he wants each to still get ₹1100 with 10 employees?' (₹11000). If stuck, draw 5 boxes and share the tens and hundreds."
+        },
+        {
+          "kind": "think",
+          "title": "Place 1 to 8 in the boxes (page 122)",
+          "mins": 8,
+          "do": "Try problem 4: use the numbers 1 to 8 once each so that a division, a multiplication, an addition and a subtraction are all true. Let your child try with counters or number cards. There is more than one answer, and finding one is enough. Ask 'How did you think about it?' Listen for 'I started with the division fact I know'. If they are stuck, suggest starting with the division, since few division facts use only the numbers 1 to 8 (for example 8 ÷ 4 = 2 or 6 ÷ 3 = 2), then trying the other three."
+        },
+        {
+          "kind": "read",
+          "title": "Mental strategies (page 123)",
+          "mins": 14,
+          "do": "Read the three tricks on page 123: split 1248 into 1200 + 48, and 1992 as 2000 − 8, and halve twice for 128 ÷ 4. Let your child tell you each in their own words. Then do the 'Try It!' items. Ask 'Why does halving twice divide by 4?' (half of half is a quarter, which is dividing by 4). Say plainly that these are just a few of the many ways; there is no single right way. Ask them to invent one: 'Can you split 2040 ÷ 6 into parts that are easy?' (1800 ÷ 6 = 300, 240 ÷ 6 = 40, so 340)."
+        },
+        {
+          "kind": "talk",
+          "title": "Which trick for which sum?",
+          "mins": 9,
+          "do": "Write 4 sums on paper: 168 ÷ 8, 3003 ÷ 3, 396 ÷ 4, 2400 ÷ 8. Ask your child to choose a trick for each and say why. Listen for reasons, not for the 'one right trick'. Say 'People choose their way. Good mathematicians keep several ways in their pocket.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 122–123",
+        "number cards 1 to 8 (paper squares)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Susie's farm: partial quotients",
+      "goal": "Divide big numbers by taking away chunks, as Susie and Sunitha do on pages 124 and 125, and meet N = D × Q + R.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Susie's farm in Kerala (page 124)",
+          "mins": 15,
+          "do": "Read the story at the top of page 124: Susie and Sunitha sold 582 coconuts equally to 6 customers. First ask your child to estimate: 'Will each get more or less than 100?' (less, since 6 × 100 = 600). Show Susie's way: take away 120 (20 coconuts for each of 6) again and again until none is left. Then Sunitha's way: take away 540 at once (6 × 90), then 42 (6 × 7), answer 97. Ask 'Why did Sunitha need fewer steps?' (she chose bigger chunks). Ask which way your child prefers and why, as the book asks on page 124."
+        },
+        {
+          "kind": "do",
+          "title": "Bags of 25 and the remainder (pages 124–125)",
+          "mins": 14,
+          "do": "Work the problem on page 125: 535 coconuts packed 25 to a bag. Ask for a guess first. Then 25 × 20 = 500 leaves 35, then one more 25, leaving 10. Say 'We can fill 21 bags and 10 are left over. That 10 is the remainder.' Ask 'How many bags do we need in all?' (22, because the leftover 10 still need a bag). Say 'The answer to a question depends on the story, not only on the sum.' Then do 726 ÷ 4 and 902 ÷ 16 on the page and check N = D × Q + R."
+        },
+        {
+          "kind": "talk",
+          "title": "The rule N = D × Q + R",
+          "mins": 8,
+          "do": "On paper write 726 = 4 × 181 + 2 and 902 = 16 × 56 + 6. Ask 'What do these show?' (the whole is the groups plus what is left). Ask 'Can the remainder be as big as the divisor?' (No, then we could make one more group.) Test with 17 ÷ 5: remainder 2, never 5."
+        },
+        {
+          "kind": "act",
+          "title": "Voice: Lilavati, a maths book in verse",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words (it is short). Show how Lilavati asked questions about shares and mixtures. Ask the 'ask' question at the end and write down your child's rhyme or sentence.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 124–125",
+        "paper and pencil",
+        "25 pebbles and a small bowl as a 'bag'"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Oil, husk and tender coconuts",
+      "goal": "Use division on money and amounts (pages 126–127), then do Worksheet 2.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Kalpavruksha coconut oil (pages 126–127)",
+          "mins": 15,
+          "do": "Read page 126: 4376 coconuts give oil at 8 coconuts for 1 litre. Ask 'About how many litres?' (a bit over 500). Do 4376 ÷ 8 together by taking away 4000 (500 litres' worth), then 320, then 56: 500 + 40 + 7 = 547 litres. Do the earning: 547 × 175 rupees; let your child do the multiplication on paper (95,725). Then the coir husk problem on page 127: ₹9913 at ₹23 per kg; 9913 ÷ 23 = 431. Ask 'How can multiplying 23 × 400 help?' (9200 comes first)."
+        },
+        {
+          "kind": "do",
+          "title": "Tender coconuts at ₹35 (page 127)",
+          "mins": 12,
+          "do": "Do Ibrahim's problem: ₹8890 at ₹35 each. Chunks: 35 × 200 = 7000, 35 × 50 = 1750 (leaves 140), 35 × 4 = 140. So 254 coconuts. Then ask 'He bought each for ₹20. What did they cost?' (254 × 20 = ₹5080) and 'How much extra did he earn?' (₹3810). Ask 'Is the extra money all profit?' Listen: he also did the carrying, the cutting and the standing in the sun. Who is paid for that work?"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: share it out",
+          "mins": 13,
+          "do": "Do Worksheet 2 (stretch). Give your child a pencil and scrap paper for the working. For the written item about the samosas, a good answer finds that packs of 6 give 42 packs (252 samosas, 2 spare) and packs of 8 give 32 packs (256, 6 spare), so the 6-pack wastes less food.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "What is left over?",
+          "mins": 5,
+          "do": "Ask 'When you share 10 laddoos among 3 friends, what do you do with the extra one?' Let them suggest cutting it in 3 (that will be a fraction), giving it to someone else, or eating it later. Say 'Maths gives us the remainder; the people decide what to do with it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 126–127",
+        "paper and pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Place value division and nature's arrays",
+      "goal": "Divide with place value (pages 128–131) and look for arrays in nature.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Candies and place value (pages 128–129)",
+          "mins": 16,
+          "do": "Read page 128: 62 candies shared by 5 children. Use 6 ten-bundles of sticks and 2 loose sticks. Share the tens: each child gets 1 ten, 1 ten is left. Break it into 10 ones, now 12 ones: each gets 2, 2 left. So 62 ÷ 5 = 12 remainder 2. Do 75 ÷ 8 on the same page (9, remainder 3) and 324 ÷ 3 = 108. Ask 'Why is there a zero in 108?' (2 tens cannot be shared among 3, so each gets 0 tens). Do 136 ÷ 6 = 22 remainder 4 together. Teachers' note on page 129: if long division feels hard, use Susie's chunk method instead."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Divide and fill the gaps (pages 130–131)",
+          "mins": 12,
+          "do": "Do the long division on page 130 with a thousands place and discuss 'why write 0 here?' on the page. On page 131 do the missing-number questions and the riddle: a 3-digit number that gives 42 when divided by 5 and 420 when multiplied by 2. Answer: 210. Ask your child to check it both ways."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: rows and columns in nature",
+          "mins": 12,
+          "do": "Do Activity a2. Look at a pineapple, a sunflower head or a honeycomb picture. Count rows and columns, then write two division facts from the count.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Who gets the leftover?",
+          "mins": 5,
+          "do": "Ask 'In an ant colony, who shares the food?' Say that ants pass food mouth to mouth with their nestmates (this is called trophallaxis) and that scientists study how the sharing works. We do not say ants do division on paper; we say sharing has a pattern that we describe with division."
+        }
+      ],
+      "need": [
+        "Textbook pages 128–131",
+        "bundles of 10 ice-cream sticks or pencils with rubber bands (6 bundles) and 2 loose",
+        "pineapple or picture of a honeycomb or sunflower"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Bills and big divisions",
+      "goal": "Use division in shop bills (pages 133–134) and in the word problems on page 132.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Word problems (page 132)",
+          "mins": 14,
+          "do": "Do problems 1 to 3 on page 132: 475 theatre seats in shows of 45 (475 ÷ 45 = 10 remainder 25, so 11 shows), the ice cream shared among 23 friends (5 kg is 5000 g, minus 400 g leaves 4600 g; 4600 ÷ 23 = 200 g each), and the ragi biscuits (15 × 8 = 120 biscuits; 120 ÷ 6 people = 20 each; 20 ÷ 4 days = 5 biscuits a day). Ask for the question in plain words before any sum."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the shop bill",
+          "mins": 15,
+          "do": "Do Activity a1. Look at a real bill from a shop or the milk man. Find a price per kilo or piece and work out how many.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve: twelve divisions (page 134)",
+          "mins": 8,
+          "do": "Pick 4 of the 12 divisions on page 134 (try 506 ÷ 5, 918 ÷ 8, 934 ÷ 12, 705 ÷ 18). Ask your child to estimate first, divide, then check N = D × Q + R. Answers: 101 R1, 114 R6, 77 R10, 39 R3."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 8,
+          "do": "Start Worksheet 3 (challenge) together; the rest is for tomorrow if time is short. Remind the child to write the chunk steps down.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 132–134",
+        "a real shop bill",
+        "paper and pencil",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "True, false, sometimes: review and check",
+      "goal": "Think about statements that are always, sometimes or never true (page 135), review the chapter and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Mathematical statements (page 135)",
+          "mins": 14,
+          "do": "Do statements 1 and 2 on page 135: true or false with an equals sign (8 × 9 = 70 + 2 is true; 20 − 6 = 7 × 3 is false since 14 is not 21; 48 ÷ 3 = 4 × 4 is true). Then problem 3 and the Always/Sometimes/Never chart in 4. Ask for an example each time. Good answers: 'sum of two odds is even: 3 + 5 = 8, I cannot find one that is odd'; 'halving gives odd sometimes: half of 6 is 3'. Say that one example can prove 'sometimes' or 'not always', but a hundred examples do not prove 'always'."
+        },
+        {
+          "kind": "review",
+          "title": "Finish Worksheet 3 and fix mistakes",
+          "mins": 10,
+          "do": "Finish any unfinished items of Worksheet 3. Go through wrong answers together using N = D × Q + R to check. Say 'A wrong answer is a clue.'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 13,
+          "do": "Ask the check questions one at a time, aloud, then ask the child to write two of them. Accept any correct method."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to be the teacher. Say 'Teach me how to divide 582 by 6 and how I can check it.' Listen for: split into chunks, take away, add the chunk numbers, multiply back to check. Praise the thinking, not the label."
+        }
+      ],
+      "need": [
+        "Textbook page 135",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Facts and patterns",
+      "day": 2,
+      "sections": [
+        [
+          "A. Multiplication and division facts",
+          [
+            {
+              "t": "fill",
+              "p": "6 × 8 = 48, so 48 ÷ 6 = ____ and 48 ÷ 8 = ____.",
+              "a": [
+                "8",
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which multiplication fact goes with 63 ÷ 9 = 7?",
+              "opts": [
+                "9 × 7 = 63",
+                "9 + 7 = 63",
+                "63 × 9 = 7",
+                "7 ÷ 9 = 63"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "In 72 ÷ 8 = 9 the dividend is ____, the divisor is ____ and the quotient is ____.",
+              "a": [
+                "72",
+                "8",
+                "9"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each multiplication to a division that follows from it.",
+              "pairs": [
+                [
+                  "15 × 60 = 900",
+                  "900 ÷ 60 = 15"
+                ],
+                [
+                  "400 × 8 = 3200",
+                  "3200 ÷ 8 = 400"
+                ],
+                [
+                  "200 × 16 = 3200",
+                  "3200 ÷ 16 = 200"
+                ],
+                [
+                  "30 × 30 = 900",
+                  "900 ÷ 30 = 30"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Dividend = divisor × quotient. If the divisor is 12 and the quotient is 5, the dividend is ____.",
+              "a": [
+                "60"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Patterns with tens and hundreds",
+          [
+            {
+              "t": "fill",
+              "p": "150 ÷ 3 = ____, 1500 ÷ 3 = ____, 15000 ÷ 3 = ____.",
+              "a": [
+                "50",
+                "500",
+                "5000"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is 400 ÷ 10?",
+              "opts": [
+                "4",
+                "40",
+                "400",
+                "4000"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "2200 ÷ 20 = ____ and 220 ÷ 20 = ____.",
+              "a": [
+                "110",
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ ÷ 100 = 72.",
+              "a": [
+                "7200"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "870 ÷ ____ = 87.",
+              "a": [
+                "10"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "A friend says '4000 ÷ 10 = 40, because dividing makes it smaller'. Is she right? Explain how you know.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw an array of coconuts for 4 × 6 = 24 and write two division facts under it."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Share it out",
+      "day": 5,
+      "sections": [
+        [
+          "A. Money and tricks",
+          [
+            {
+              "t": "fill",
+              "p": "Sabina cycles 160 km in 20 days, the same distance each day. Each day she cycles ____ km.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Seema needs ₹4200 for coconuts, paid in ₹100 notes. She needs ____ notes.",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹5500 is shared among 5 workers: each gets ₹____. Shared among 10 workers: each gets ₹____.",
+              "a": [
+                "1100",
+                "550"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "If ₹5500 is shared among 10 workers instead of 5, each worker gets",
+              "opts": [
+                "more",
+                "less",
+                "the same"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1992 ÷ 4: 2000 ÷ 4 = ____, 8 ÷ 4 = ____, so 1992 ÷ 4 = ____.",
+              "a": [
+                "500",
+                "2",
+                "498"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1248 ÷ 6 = 1200 ÷ 6 + 48 ÷ 6 = ____ + ____ = ____.",
+              "a": [
+                "200",
+                "8",
+                "208"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Chunks and remainders",
+          [
+            {
+              "t": "fill",
+              "p": "582 ÷ 6 = ____.",
+              "a": [
+                "97"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "535 coconuts in bags of 25 fill ____ full bags and leave ____ coconuts over.",
+              "a": [
+                "21",
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "726 = 4 × 181 + ____.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "902 = 16 × 56 + ____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "4376 coconuts give oil at 8 coconuts for 1 litre. How many litres?",
+              "opts": [
+                "457",
+                "547",
+                "574",
+                "745"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Rani needs 250 samosas. Packs hold 6 or 8. Which pack would you buy? Show your working.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Bills and big thinking",
+      "day": 7,
+      "sections": [
+        [
+          "A. Bills and sharing",
+          [
+            {
+              "t": "fill",
+              "p": "Husk sold at ₹23 per kg earns ₹9913. The farm sold ____ kg.",
+              "a": [
+                "431"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Ibrahim earned ₹8890 selling tender coconuts at ₹35 each. He sold ____ coconuts.",
+              "a": [
+                "254"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "He bought them at ₹20 each. They cost ₹____ and he earned ₹____ extra.",
+              "a": [
+                "5080",
+                "3810"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Sofia pays ₹520 using ₹50 and ₹20 notes. One way: 8 notes of ₹50 and ____ notes of ₹20.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many different ways can Sofia make ₹520 with ₹50 and ₹20 notes?",
+              "opts": [
+                "3",
+                "4",
+                "6",
+                "10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Three friends share the bills of ₹157, ₹124 and ₹136 equally. The total is ₹____ and each pays ₹____.",
+              "a": [
+                "417",
+                "139"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Naina's 5 kg ice cream, with 400 g left over, is shared by 23 friends. Each friend ate ____ g.",
+              "a": [
+                "200"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Number riddles and statements",
+          [
+            {
+              "t": "fill",
+              "p": "I am a 3-digit number. Divide me by 5 and I give 42. Multiply me by 2 and I give 420. I am ____.",
+              "a": [
+                "210"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Is 8 × 9 = 70 + 2 true or false?",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Is 48 ÷ 3 = 4 × 4 true or false?",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "'Halving a number always gives an even number' is",
+              "opts": [
+                "always true",
+                "sometimes true",
+                "never true"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "'Multiplying a number by 5 gives a number with 0 in the ones place.' Find an example where this is not true, and say what is true instead.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the shop bill",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "a real bill from a shop, the milk or vegetable seller",
+        "a pencil and paper"
+      ],
+      "steps": [
+        "Look at a real bill together. Find what the columns say: item, price for one (or per kilo), how much, total.",
+        "Choose two lines. Check one line by multiplying price × quantity. Check another by dividing: if the total is ₹140 and a kilo costs ₹35, how many kilos? (140 ÷ 35 = 4)",
+        "Add the totals to see whether the grand total is right.",
+        "Pretend to be the shopkeeper. Make a bill for 3 things for your family with prices you choose, and let another person check it."
+      ],
+      "outcome": "A checked bill, and a bill your child made."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: rows and columns in nature",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "a pineapple, a sunflower head, a cut jackfruit or a picture of a honeycomb",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look closely at the pattern on the pineapple. The scales are in rows going round, in lines going up, and in spirals. Pick one set of lines and count them.",
+        "Count how many there are in one line and how many lines there are. Write the multiplication, for example 8 lines of 13 gives 104 scales, and write two division facts from it.",
+        "Count the spirals going the other way. Many pineapples show a pair of numbers such as 8 and 13, but your fruit may differ. Do not worry if it does.",
+        "Ask 'Did the pineapple plan this?' Say plainly that plants grow new scales at set angles, so the patterns come out neat. Scientists can describe and explain much of this, and there are still open questions about exactly how plants decide where to put each new part."
+      ],
+      "outcome": "Two division facts from a real plant's pattern."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskaracharya (Bhaskara II, born 1114 CE), India",
+      "idea": "He wrote Lilavati in Sanskrit verse in about 1150 CE, a book of arithmetic questions about shares, fractions, mixtures and prices. Many questions speak to a student in a friendly voice. A tradition says the book is named for his daughter, but we cannot be sure of that story.",
+      "then": "Teachers in India used Lilavati for centuries. In 1587 a scholar called Faizi translated it into Persian at the court of the Mughal emperor Akbar.",
+      "now": "People still study it, and Indian mathematics of that time is credited with a lot of the arithmetic we use today, including the way we write numbers with place value and zero.",
+      "status": "accepted",
+      "ask": "Why might a maths teacher put a problem into a rhyme or story? Make up one division problem about coconuts in two lines and ask someone to solve it.",
+      "day": 4
+    }
+  ],
+  "check": [
+    {
+      "q": "Write two division facts from 5 × 7 = 35.",
+      "a": "35 ÷ 5 = 7 and 35 ÷ 7 = 5."
+    },
+    {
+      "q": "What is 3700 ÷ 37, and how can you tell without long division?",
+      "a": "100, because 37 × 100 = 3700."
+    },
+    {
+      "q": "Divide 582 by 6 in chunks. Show the steps.",
+      "a": "582 − 540 = 42 (6 × 90), 42 − 42 = 0 (6 × 7). So 97."
+    },
+    {
+      "q": "535 coconuts go in bags of 25. How many bags are needed, and why is the answer not 21?",
+      "a": "535 ÷ 25 = 21 remainder 10. 21 bags are full and 10 coconuts need a 22nd bag, so 22 bags."
+    },
+    {
+      "q": "What does N = D × Q + R say? Use 726 ÷ 4.",
+      "a": "The dividend equals the divisor times the quotient plus the remainder. 726 = 4 × 181 + 2."
+    },
+    {
+      "q": "Give an example showing 'halving a number always gives an even number' is not true.",
+      "a": "Half of 6 is 3, which is odd."
+    },
+    {
+      "q": "Explain one mental strategy for 1992 ÷ 4.",
+      "a": "1992 = 2000 − 8. 2000 ÷ 4 = 500 and 8 ÷ 4 = 2, so 500 − 2 = 498."
+    }
+  ]
+}

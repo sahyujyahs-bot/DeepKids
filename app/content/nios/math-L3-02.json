@@ -1,0 +1,792 @@
+{
+  "key": "nios|math|3|2",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 2,
+  "title": "Addition and Subtraction of Numbers",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 2 (pages 31 to 52)",
+  "summary": "Your child adds and subtracts one-, two- and three-digit numbers, with and without carrying and borrowing, using sticks, bundles of ten and bowls of beans to see why each step works. They solve rupee stories, check subtraction by adding back, learn to estimate, and find out that adding in any order gives the same answer while taking away does not. They meet chicks that seem to add and a famous mental calculator.",
+  "goals": [
+    "By the end your child can add two- and three-digit numbers with and without carrying.",
+    "By the end your child can subtract two- and three-digit numbers with and without borrowing, including numbers with a zero in them.",
+    "By the end your child can explain carrying and borrowing as bundles of ten.",
+    "By the end your child can solve rupee word problems and check the answer.",
+    "By the end your child can estimate a sum or a difference to the nearest ten.",
+    "By the end your child can say that adding in any order gives the same answer, and taking away does not."
+  ],
+  "words": [
+    [
+      "add",
+      "put numbers or groups together; the sign is +"
+    ],
+    [
+      "subtract",
+      "take away; the sign is -"
+    ],
+    [
+      "sum",
+      "the answer when we add"
+    ],
+    [
+      "difference",
+      "what is left after taking away; also how much more one number is than another"
+    ],
+    [
+      "carry",
+      "when the ones add to ten or more, one ten moves to the tens column"
+    ],
+    [
+      "borrow",
+      "when we cannot take away enough ones, we break one ten into ten ones"
+    ],
+    [
+      "estimate",
+      "a careful guess close to the answer"
+    ],
+    [
+      "rupee (₹)",
+      "money in India; one rupee is 100 paise"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Putting together, taking away",
+      "goal": "Open Lesson 2 by playing shop, and add small numbers, including adding zero (pages 31 and 32).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Our pretend shop (Activity a1)",
+          "mins": 12,
+          "do": "Set up Activity a1: lay out 6 things from the kitchen (a banana, a steel spoon, a biscuit packet and so on) and put a price tag from ₹1 to ₹9 on each. Your child is the shopkeeper and you buy two things. Ask 'How much do I pay?' Let them add using coins or beans. Do three purchases. Ask 'What did you do in your head to get the answer?' Good answers: 'I counted on from the bigger one' or 'I put them together and counted.' Say 'Adding means putting together. Today is Lesson 2 of the NIOS book, addition and subtraction.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Why addition matters (page 31)",
+          "mins": 8,
+          "do": "Read section 2.1 on page 31 aloud: buying and selling, farming, household accounts and labour all need adding and taking away. Ask 'Where did you see someone adding or taking away today?' Good answers: the vendor giving change, the bus conductor, someone counting eggs. Read the example 4 + 5 = 9 and point out the plus sign and equals sign."
+        },
+        {
+          "kind": "do",
+          "title": "Add one-digit numbers and zero (pages 32 and 33)",
+          "mins": 12,
+          "do": "Read the goat example on page 32: 5 goats and 3 more goats make 8 goats. Do it with 5 beans and 3 beans. Then write it as a column sum, one number under the other. Then show adding zero: 'I have 7 beans and you give me none.' Ask 'What is 7 + 0? And 0 + 7?' Both are 7. Ask 'Does the order matter here?' Say 'Adding 0 changes nothing.' If stuck, use a bowl with nothing in it."
+        },
+        {
+          "kind": "talk",
+          "title": "What a sum looks like",
+          "mins": 8,
+          "do": "Write 6 + 3 = 9 on paper. Ask your child to point to the first number, the plus sign, the equals sign and the answer. Say 'The equals sign says: the same amount on both sides.' Now write 9 = 6 + 3 and ask 'Is that also true?' (Yes: it is the same amount.) Ask them to tell you a story for 6 + 3 (for example 6 mangoes and 3 more)."
+        }
+      ],
+      "need": [
+        "Textbook pages 31 and 32",
+        "6 kitchen things with price tags ₹1 to ₹9",
+        "beans or coins",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Adding two-digit numbers",
+      "goal": "Add two-digit numbers by tens and ones, without carrying, and test whether the order matters (pages 32 to 34).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Mental warm-up",
+          "mins": 6,
+          "do": "Ask quick questions: 'What is 4 + 5? 10 + 10? 20 + 30? 50 + 40?' Say each answer back in words. Ask 'What did you notice about 20 + 30?' Listen for 'two tens and three tens are five tens.' Say 'We can add tens like we add ones.'"
+        },
+        {
+          "kind": "do",
+          "title": "Tens and ones columns (pages 32 and 33)",
+          "mins": 12,
+          "do": "Read the class example on page 32: 35 boys and 22 girls. Show it with bundles of ten sticks and loose ones. Write the numbers one under the other with the ones under the ones. Say 'Add the ones first, then the tens.' Ask 'What is 5 + 2? 3 tens + 2 tens?' (7 and 5 tens: 57.) Do page 33 examples such as 28 + 11 and 15 + 10. Ask 'Why do we line up the ones under the ones?' (So that bundles are added to bundles.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Does the order matter? (Experiment e1)",
+          "mins": 12,
+          "do": "Do Experiment e1. Ask your child to guess if 27 + 15 and 15 + 27 are the same, and then check with beans. Then try 9 - 4 and 4 - 9. They cannot do 4 - 9 with beans. Write both. Ask 'Which one can we always swap?' Say 'Adding in any order gives the same amount, which is a fact of numbers, not a rule we chose. Taking away is different.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 2.1 (page 34)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 2.1' (i) to (iii) on page 34 together. For each sum, ask your child to say the answer in words before writing: '38, thirty-eight'. For (ii) and (iii), the word problems, ask 'Is this a putting together story?' Good answers: 'the family, the houses'. If stuck, use sticks."
+        }
+      ],
+      "need": [
+        "Textbook pages 32 to 34",
+        "20 sticks in bundles of ten and loose, beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Three-digit numbers, and how chicks add",
+      "goal": "Add three-digit numbers without carrying, and meet young chicks who seem to add and take away (pages 34 and 35).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Hundreds, tens and ones in a sum (page 34)",
+          "mins": 10,
+          "do": "Read section 2.4 on page 34: two villages with 512 and 237 voters. Draw three columns, H, T, O, and write both numbers in them. Add column by column starting with the ones. Do the other examples on page 35: 312 + 25, 427 + 361, 430 + 362. Ask 'Why does the sum of 6 and 2 tens go in the tens column?' Listen for 'it is a ten'."
+        },
+        {
+          "kind": "do",
+          "title": "Cows and buffaloes (page 35)",
+          "mins": 12,
+          "do": "Do 'Let us see what you have learnt 2.2' (i) to (v) on page 35. For each, ask your child first to guess the size of the answer ('about 900?'), then work it out. For the cows and buffaloes (207 and 312), ask 'What is the question asking us to do, put together or take away?' Let them write the answer with the unit (animals, people)."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: chicks (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2. Read the story of the chick experiment in your own words: young chicks that had grown up with five small objects watched some being hidden behind two screens and some being moved from one screen to the other. The chicks usually went to the screen with more objects behind it, as if they had added and taken away. Ask 'How might the chicks have done it?' and 'What would you need to see to be sure they were adding and not just looking?' Say 'Scientists still argue about how animals do this.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Add in a different order",
+          "mins": 8,
+          "do": "Ask 'What is 300 + 200 + 50?' Let your child choose the order in which to add. Then ask 'Is there an easier order?' Good answers: hundreds first, or the 50 last. Say 'You can add three numbers in any order, and the answer is the same.' Then try 8 + 7 + 3: 8 + 7 first or 7 + 3 first? (7 + 3 = 10 is easier.) Ask 'Which order did you like? Why?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 34 and 35",
+        "paper and pencil",
+        "beans"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Carrying: ten ones make a new ten",
+      "goal": "Add when the ones make ten or more, and see why we carry (pages 35 to 37).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Bundling the ones (page 35)",
+          "mins": 8,
+          "do": "Put 7 loose sticks on the table and add 5 more. Ask 'How many in all?' (12.) Ask 'Can I make a bundle?' Make a bundle of ten with a rubber band: one ten and 2 ones. Say 'That is carrying: ten ones become one ten.' Write 7 + 5 = 12 and circle the ten."
+        },
+        {
+          "kind": "do",
+          "title": "Add with carry, two digits (pages 35 and 36)",
+          "mins": 12,
+          "do": "Read the example on page 35: 75 + 18. Work it with sticks and bundles: 7 tens and 5 ones plus 1 ten and 8 ones. Ones: 5 + 8 = 13, make a new ten and 3 ones. Tens: 7 + 1 + 1 = 9. Answer 93. Do 65 + 29 and 17 + 75 the same way. Ask 'Where does the carried 1 go?' (The tens column, because it is a ten.) If stuck, always go back to the bundles."
+        },
+        {
+          "kind": "do",
+          "title": "Add with carry, three digits (page 36)",
+          "mins": 10,
+          "do": "Read section 2.6 on page 36: 796 + 156. Make the number with beans and bowls from Lesson 1. Add the ones: 6 + 6 = 12, carry 1 ten. Tens: 9 + 5 + 1 = 15, carry 1 hundred. Hundreds: 7 + 1 + 1 = 9. Answer 952. Do the examples on page 36 together. Ask 'Why can the carry happen twice in one sum?' (A ten and a hundred are made one after the other.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child have sticks and a place-value mat to hand and read each item aloud. For the word problems, ask 'Put together or take away?' before adding.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 35 and 36",
+        "30 sticks and rubber bands",
+        "paper, pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Rupees and word problems",
+      "goal": "Add rupee amounts and solve addition stories (pages 37 and 38).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Money in my pocket",
+          "mins": 6,
+          "do": "Ask 'You have ₹40. Your friend gives you ₹25. How much do you have?' Let them answer and say how. Say 'We write ₹ before the number. That sign means rupees.' Show a ₹10 note and some coins if you have them."
+        },
+        {
+          "kind": "read",
+          "title": "Radha and the sewing machine (page 37)",
+          "mins": 10,
+          "do": "Read the Radha example (oil ₹18 and flour ₹75) and the Ram example (sewing machine ₹588 and cloth ₹255) on page 37. Ask your child to explain each step: ones first, carry, tens, carry, hundreds. Ask 'How do you know whether to add?' Listen for 'she wants the total'. Ask 'Is ₹93 a good answer for the first? Why?' (₹75 is nearly 80 and ₹18 is nearly 20, so about ₹100.)"
+        },
+        {
+          "kind": "act",
+          "title": "Make your own bill (Activity a3)",
+          "mins": 14,
+          "do": "Do Activity a3. Your child writes a short bill for a pretend visit to a grocery shop, five items with prices from ₹5 to ₹120, and adds them up. Then do the same with a real bill from the house if you have one. Ask 'How can we check the total?' Good answers: 'add in a different order' or 'add the tens first then the ones'. Say 'Checking is the job of every shopkeeper and every customer.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 2.3 (pages 37 and 38)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 2.3' on pages 37 and 38: (i) and (ii) are word problems, (iii) to (v) are sums. Let your child do the word problems first. Ask 'Write the sum, then the answer, then the unit (₹).' Check with estimation: about how much should the answer be?"
+        }
+      ],
+      "need": [
+        "Textbook pages 37 and 38",
+        "a ₹10 note or coins, a real shopping bill",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Taking away",
+      "goal": "Take away one- and two-digit numbers and learn the sign for subtraction (pages 38 to 40).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Sparrows on a branch (page 38)",
+          "mins": 8,
+          "do": "Read the sparrow example on page 38: 6 sparrows, 4 fly away. Act it out with 6 beans. Ask 'How many are left?' (2.) Write 6 - 4 = 2. Say 'The minus sign means take away. What is left is called the difference.' Ask 'What if all 6 flew away?' (0.)"
+        },
+        {
+          "kind": "do",
+          "title": "Subtracting zero and small numbers (page 39)",
+          "mins": 8,
+          "do": "Read section 2.9 on page 39: 9 - 0 = 9. Ask 'What if I take away nothing?' Then do 'Let us see what you have learnt 2.4' (i) and (ii) on page 39. Say 'Subtract the bottom number from the top number, never the other way round.' Ask 'What is 5 - 5? 3 - 3?' (0.)"
+        },
+        {
+          "kind": "do",
+          "title": "Two-digit take away, no borrowing (page 39)",
+          "mins": 12,
+          "do": "Read section 2.10 on page 39: ₹25 in the pocket, ₹13 spent on groundnuts. Show with sticks: 2 tens and 5 ones; take 1 ten and 3 ones. Left: 1 ten and 2 ones, ₹12. Do the column examples 27 - 6, 35 - 2, 46 - 4, 45 - 15, 38 - 15. Ask 'Which column do we take away from first?' (The ones.) Ask 'How can we check using adding?' (12 + 13 = 25.) Say 'Adding and taking away are partners.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Who has more? How much more?",
+          "mins": 12,
+          "do": "Say 'Lakshmi has ₹45. Karthik has ₹30. How much more does Lakshmi have?' Let your child use sticks to find the difference, then write it as a take-away: 45 - 30 = 15. Ask 'Is this adding or taking away?' Listen. Both are true: the difference is the part Lakshmi has extra. Try 'How many more should Karthik get to have the same?' (15.) Ask 'Can we take 9 away from 4?' (Not with the numbers we know; later you will meet numbers below zero, like a debt.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 38 and 39",
+        "beans, sticks",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Borrowing: breaking a ten",
+      "goal": "Subtract when the top ones are fewer, by breaking one ten into ten ones (pages 40 and 41).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Not enough ones",
+          "mins": 8,
+          "do": "Put 2 tens (two bundles) and 5 loose sticks on the table. Ask 'Can I take away 7?' Let them try. Say 'I need to open one bundle.' Open one bundle: now 1 ten and 15 ones. Take away 7 ones: 8 ones left. Ask 'How many in all now?' (18.) Say 'That is borrowing: we break a ten into ten ones.'"
+        },
+        {
+          "kind": "do",
+          "title": "Subtract with borrowing, two digits (page 40)",
+          "mins": 12,
+          "do": "Read the cow example on page 40: 25 cows, 7 sold. Write 25 - 7 and do it with sticks and bundles. Then do 36 - 17, 54 - 18, 94 - 29, 73 - 38. For each one, ask 'Do I have enough ones?' If not, 'Break one ten.' Ask 'Why does the tens digit go down by 1?' (We opened one bundle.) Check each with adding back: 18 + 7 = 25."
+        },
+        {
+          "kind": "do",
+          "title": "Three digits with borrowing (pages 40 and 41)",
+          "mins": 10,
+          "do": "Read sections 2.12 and 2.13 on pages 40 and 41: 535 - 247 and 930 - 285. Use beans and bowls. For 535 - 247 break a ten for the ones, then a hundred for the tens. Answer 288. Check: 288 + 247 = 535. Do 'Let us see what you have learnt 2.5' (i) to (iii) on page 41 together. If stuck, use the bowls."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). For the sorting item, ask your child to decide 'Do I have enough ones?' for every problem before sorting. For the written question, listen to the spoken answer first.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 40 and 41",
+        "sticks and rubber bands, beans and bowls",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Zeros in the way",
+      "goal": "Subtract when the top number has a zero, and meet a mental calculator (pages 41 and 42).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What is 100 - 1?",
+          "mins": 6,
+          "do": "Ask 'What is 100 - 1? 100 - 10? 1000 - 1?' Let them think. Say 'We borrow from the next place when there is zero. Today you will see that trick.' Show 100 as 10 bundles of ten and ask 'How many tens in 100?' (10.)"
+        },
+        {
+          "kind": "do",
+          "title": "Zero in the middle (page 41)",
+          "mins": 12,
+          "do": "Read section 2.14 on page 41: 605 - 128. Show 6 hundreds and 5 ones with beans and bowls. You cannot take 8 from 5, and there is no ten to borrow. So open one hundred into ten tens, then one ten into ten ones. Now 5 hundreds, 9 tens, 15 ones. Take away: 4 hundreds, 7 tens, 7 ones. Answer 477. Do 'Let us see what you have learnt 2.6' (i) to (vi) on page 42 one at a time. Check each with adding."
+        },
+        {
+          "kind": "do",
+          "title": "Zeros at both ones and tens (page 42)",
+          "mins": 10,
+          "do": "Read section 2.15 on page 42: 500 - 242 = 258. Show 5 hundreds with five bowls. Open one hundred into ten tens, then one ten into ten ones. Do the examples on page 42 (800 - 345, 700 - 229, 700 - 357, 900 - 275, 600 - 345). Ask 'What if we added 258 and 242?' (500.)"
+        },
+        {
+          "kind": "talk",
+          "title": "A mind that calculates (Voice v1)",
+          "mins": 12,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Say that Shakuntala Devi became famous for calculating fast in her head, and that people who do this practise for years. Ask 'What do you think she did with the ones and tens in her head?' Try one together: '99 + 99 in your head.' (198: 100 + 100 minus 2.)",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 41 and 42",
+        "beans and bowls",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review, estimating and teach it back",
+      "goal": "Estimate answers, revise the whole lesson and teach it back (pages 43 to 52).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Estimate first (pages 43 and 44)",
+          "mins": 10,
+          "do": "Say 'Before you calculate, guess the answer to the nearest ten.' Write 48 + 31: 48 is near 50 and 31 is near 30, so about 80. The exact answer is 79. Do three more: 62 + 19, 99 - 41, 304 - 98. Ask 'Why is an estimate useful?' (To check you did not make a big mistake.) Say that the NIOS book lists estimating on page 31 as an aim of the lesson, so we practise it here. Then read 'Let us Revise' on page 43 aloud together."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud before writing. For the 'spot the mistake' item, ask them to check with adding or taking away.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Use sticks where needed. If an answer is wrong, ask 'Show me with the sticks.' You can also use the Assessment Sheet 1 on pages 47 to 50 for more practice, taking two or three questions."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person how to add 478 + 256 and how to take 258 from 500, with sticks or beans. Then ask the big question: 'We carry and borrow because we write numbers in tens. If we counted in some other way, would adding change?' Listen. Say 'The idea of putting together and taking away is the same. The way we write it follows our choice of ten.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 43 to 50",
+        "sticks, beans, bowls",
+        "a soft toy",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding with and without carrying",
+      "day": 4,
+      "sections": [
+        [
+          "A. Sums",
+          [
+            {
+              "t": "fill",
+              "p": "35 + 22 = ____",
+              "a": [
+                "57"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "28 + 11 = ____",
+              "a": [
+                "39"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "512 + 237 = ____",
+              "a": [
+                "749"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "75 + 18 = ____",
+              "a": [
+                "93"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "796 + 156 = ____",
+              "a": [
+                "952"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "305 + 408 = ____",
+              "a": [
+                "713"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Stories",
+          [
+            {
+              "t": "fill",
+              "p": "Ravi has 12 marbles and wins 15 more. He has ____ marbles now.",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Meena buys oil for ₹18 and flour for ₹75. How much does she pay?",
+              "opts": [
+                "₹83",
+                "₹93",
+                "₹103",
+                "₹57"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum needs a carry?",
+              "opts": [
+                "24 + 15",
+                "36 + 52",
+                "47 + 26",
+                "61 + 28"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A village has 207 cows and 312 buffaloes. There are ____ animals.",
+              "a": [
+                "519"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Taking away and borrowing",
+      "day": 7,
+      "sections": [
+        [
+          "A. Differences",
+          [
+            {
+              "t": "fill",
+              "p": "25 - 7 = ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "54 - 18 = ____",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "535 - 247 = ____",
+              "a": [
+                "288"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "930 - 285 = ____",
+              "a": [
+                "645"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "605 - 128 = ____",
+              "a": [
+                "477"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "500 - 242 = ____",
+              "a": [
+                "258"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sort and think",
+          [
+            {
+              "t": "sort",
+              "p": "Which of these take-aways need borrowing?",
+              "items": [
+                "87 - 35",
+                "62 - 18",
+                "450 - 230",
+                "305 - 117",
+                "900 - 100",
+                "534 - 27"
+              ],
+              "cats": [
+                "Needs borrowing",
+                "No borrowing"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum checks that 500 - 242 = 258?",
+              "opts": [
+                "258 + 242 = 500",
+                "258 - 242 = 500",
+                "500 + 242 = 258",
+                "242 - 258 = 500"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Karthik has ₹30 and Lakshmi has ₹45. Lakshmi has ₹____ more.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we break a ten when we cannot take away enough ones? Use the word bundle in your answer.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 9,
+      "sections": [
+        [
+          "A. Numbers",
+          [
+            {
+              "t": "fill",
+              "p": "____ + 47 = 100",
+              "a": [
+                "53"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Estimate 48 + 31 to the nearest ten: about ____.",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger, 99 + 1 or 100 - 1?",
+              "opts": [
+                "99 + 1",
+                "100 - 1",
+                "They are equal"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Sheela had ₹700. She bought cloth for ₹255 and thread for ₹180. She has ₹____ left.",
+              "a": [
+                "265"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "What is 999 + 1 - 1? ____",
+              "a": [
+                "999"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "mcq",
+              "p": "Radha says 325 + 198 = 513. What is wrong?",
+              "opts": [
+                "Nothing, it is right",
+                "The answer should be 523",
+                "The answer should be 423",
+                "The answer should be 613"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Adding 15 + 27 gives the same as 27 + 15. Does 9 - 4 give the same as 4 - 9? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why does the 1 you carry go on top of the tens column, not the ones column?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw 52 - 17 using bundles of ten and single sticks, and show the ten you break."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does the order matter?",
+      "day": 2,
+      "question": "Do we get the same answer if we swap the numbers in a sum? In a take-away?",
+      "need": [
+        "beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 27 with beans in one bowl and 15 in another. Put them together and count.",
+        "Now put the 15 first, then the 27. Count again.",
+        "Try 9 - 4: take 4 away from 9 beans. Count what is left.",
+        "Try 4 - 9: take 9 beans away from 4 beans. What happens?",
+        "Write all four on paper."
+      ],
+      "predict": "Ask: 'Will 27 + 15 and 15 + 27 give the same? Will 9 - 4 and 4 - 9?' Write the guess.",
+      "observe": "27 + 15 = 42 and 15 + 27 = 42. 9 - 4 = 5. 4 - 9 cannot be done with only beans.",
+      "why": "Putting together two groups gives the same total in either order: this is true for any whole numbers and was not decided by anyone. Taking away depends on the order, because you cannot take 9 beans from 4. (Later you will meet negative numbers, which let us write 4 - 9; they are a new set of numbers people made to solve this.)",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our pretend shop",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "6 kitchen things",
+        "paper price tags",
+        "beans or coins"
+      ],
+      "steps": [
+        "Choose six things from the kitchen and put a price from ₹1 to ₹9 on each.",
+        "One person is the shopkeeper and the other is the buyer.",
+        "The buyer picks two things. The shopkeeper adds the prices and says the total.",
+        "Change places and do five more purchases.",
+        "Write one of the sums on paper."
+      ],
+      "outcome": "Easy sums played in a shop, and a first feeling for money and adding."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: chicks that seem to add",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "paper and pencil",
+        "5 small objects (bottle caps)",
+        "2 cups or screens"
+      ],
+      "steps": [
+        "Hide 5 caps in a row behind one cup and 5 behind another. Ask which has more. They are equal.",
+        "Now move 2 caps from the first cup to the second while your child watches. Ask which cup has more now.",
+        "Talk: how did you know? Did you add and take away in your head?",
+        "Read the story: young chicks that grew up with five small objects watched some being hidden behind two screens and some moved from one to the other. They tended to go to the screen with more behind it.",
+        "Ask: what would you want to check to be sure that the chicks were adding and not just guessing?"
+      ],
+      "outcome": "A game that shows adding and taking away in the head, and a new question about animals."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: make a bill",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "paper and pencil",
+        "a real shopping bill if you have one",
+        "a pretend list of 5 items with prices"
+      ],
+      "steps": [
+        "Choose five things for a pretend visit to a grocery shop, with prices from ₹5 to ₹120.",
+        "Write them in a column with the ₹ sign.",
+        "Add up the total, carrying where needed.",
+        "Check by adding in a different order.",
+        "If you have a real bill, add it up yourself and compare it with the total on the bill."
+      ],
+      "outcome": "A written bill with a total, and the habit of checking."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Shakuntala Devi (1929 to 2013), India, from Bengaluru",
+      "idea": "Shakuntala Devi became famous as a 'human computer' for working out large calculations in her head. On 18 June 1980 at Imperial College London she multiplied two 13-digit numbers and gave the answer in about 28 seconds, a record Guinness World Records listed. She also wrote books about numbers, including Figuring: The Joy of Numbers (1977).",
+      "then": "People often doubted that a person could calculate like this, and she was invited to many places to show it. Accounts of her life say she had very little regular schooling.",
+      "now": "Her mental calculations are widely documented. Researchers say that great mental calculators use patterns and tricks they practise for years, not magic. Nobody has been able to say exactly how she did it.",
+      "status": "accepted",
+      "ask": "Ask your child: what do you do in your head to add 99 + 99? What trick works for you? Does your trick work for 199 + 199?",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 478 + 256? Say where you carry.",
+      "a": "734. Ones: 8 + 6 = 14, carry 1 ten. Tens: 7 + 5 + 1 = 13, carry 1 hundred. Hundreds: 4 + 2 + 1 = 7."
+    },
+    {
+      "q": "A shop sells oil for ₹18 and flour for ₹75. How much is the total?",
+      "a": "₹93."
+    },
+    {
+      "q": "What is 500 - 242? Show how you borrow.",
+      "a": "258. Open a hundred into ten tens, and one ten into ten ones: 4 hundreds, 9 tens, 10 ones."
+    },
+    {
+      "q": "How can you check that 535 - 247 = 288?",
+      "a": "Add back: 288 + 247 = 535."
+    },
+    {
+      "q": "Does 27 + 15 give the same answer as 15 + 27? Does 9 - 4 give the same as 4 - 9?",
+      "a": "Yes for adding, both 42. No for taking away: 9 - 4 = 5 and 4 - 9 cannot be done with only counting numbers."
+    },
+    {
+      "q": "Estimate 48 + 31 to the nearest ten and then find the exact answer.",
+      "a": "About 80, exactly 79."
+    },
+    {
+      "q": "Why do we carry a 1 when ones add to ten or more?",
+      "a": "Ten ones make one new ten, so we move it to the tens column."
+    }
+  ]
+}

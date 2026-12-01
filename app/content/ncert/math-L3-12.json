@@ -1,0 +1,850 @@
+{
+  "key": "ncert|math|3|12",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 12,
+  "title": "Give and Take",
+  "source": "NCERT Maths Mela, Class 3, Chapter 12 (pages 150–164)",
+  "summary": "Your child adds and subtracts three-digit numbers with tiles, box diagrams and number lines, learns when to trade ten tens for a hundred and a ten for ten ones, and solves problems about Kishan's plant nursery and Peter uncle's money box. They meet rupee notes and coins, estimate, compare sums without calculating, and play a number-card game. The big ideas: trading changes the grouping, not the amount; adding and subtracting undo each other; and money is an agreement.",
+  "goals": [
+    "By the end your child can add two 3-digit numbers with trading of ten tens for a hundred.",
+    "By the end your child can subtract a 2-digit number from a 3-digit number when a ten or hundred must be traded.",
+    "By the end your child can draw a box diagram for a word problem and solve it.",
+    "By the end your child can estimate a sum or difference to the nearest hundred.",
+    "By the end your child can make a rupee amount in more than one way and work out change.",
+    "By the end your child can say why money is an agreement and how it differs from swapping."
+  ],
+  "words": [
+    [
+      "add",
+      "to join amounts to find the total"
+    ],
+    [
+      "subtract",
+      "to take away or to find the difference"
+    ],
+    [
+      "regroup",
+      "to trade ten ones for a ten, ten tens for a hundred, or the other way round"
+    ],
+    [
+      "box diagram",
+      "a drawing of boxes that shows the parts and the whole of a problem"
+    ],
+    [
+      "estimate",
+      "to find a close answer by rounding, before working it out"
+    ],
+    [
+      "difference",
+      "how much more one number is than another"
+    ],
+    [
+      "change",
+      "the money given back when you pay with more than the price"
+    ],
+    [
+      "barter",
+      "swapping things without money"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Adding and taking away in your head",
+      "goal": "Open with mental adding and subtracting (page 151) and meet Kishan's plant nursery.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Piggy bank talk",
+          "mins": 8,
+          "do": "Ask: 'You have 45 stickers and a friend gives you 9 more. How many now? How did you work it out?' Listen to the way your child does it. Good ways: 45 + 10 and then take 1 away; or 45 + 5 is 50 and 4 more. Say 'There is more than one way to get the same answer, and all good ways are right.'"
+        },
+        {
+          "kind": "read",
+          "title": "The chart at the start (page 151)",
+          "mins": 10,
+          "do": "Open page 151. The chapter opens with a chart where each row says 'Add 2', 'Subtract 5', 'Add 9' and so on and asks for the new number. Do the rows aloud, with your child saying the answer and how they got it. For 'Add 9', teach: add 10 then take 1 back. For 'Subtract 9', take away 10 and then give 1 back. Write one example on paper."
+        },
+        {
+          "kind": "do",
+          "title": "Add 9, add 11, add 19",
+          "mins": 12,
+          "do": "Do Activity a1. Take a 3-digit number such as 246. Ask: 'What is 246 + 9? 246 + 11? 246 + 19? 246 − 9?' Let your child use the trick: ±10 then fix by 1. Check with beans in tens or with the number line. Say 'Each time, we change by a ten, and then fix the one.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Kishan's nursery (page 151)",
+          "mins": 10,
+          "do": "Read the start of the story on page 151 aloud: Kishan runs a plant nursery and villagers come to take saplings for their homes. Ask: 'Have you seen a nursery? What plants are there?' Ask 'If 364 saplings and 52 more come, how will we know the total? How could you guess it?' (A bit more than 400, since 364 is near 360 and 52 is near 50, so about 410.)"
+        }
+      ],
+      "need": [
+        "Textbook page 151",
+        "beans or counters",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Adding with box diagrams",
+      "goal": "Add 364 and 52 with the box diagram on page 151, with tiles and a number line.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The box diagram (page 151)",
+          "mins": 8,
+          "do": "Look at the box diagram on page 151: 364 saplings in one box, 52 more added, and a question mark for the total. Say 'A box diagram shows the parts and the whole. Here the parts are 364 and 52. The whole is what we want.' Ask your child to draw a box diagram for 'You have 120 beads and get 35 more.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Trade ten tens for a hundred",
+          "mins": 14,
+          "do": "Do Experiment e1. Make 364 with paper tiles (3 hundreds, 6 tens, 4 ones) and 52 with tiles (5 tens, 2 ones). Join them. Ask 'How many ones? How many tens? How many hundreds?' When there are 11 tens, trade 10 tens for a hundred, as the page says: 'combine 10 tens to form 1 hundred'. Write the answer in the hundreds, tens and ones chart.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Number line jumps of 10 (page 152)",
+          "mins": 10,
+          "do": "Look at the number line on page 152. Starting at 364, jump by tens (374, 384, 394, 404, 414) and then add the last 2. Ask 'How many tens in 52? How many ones?' Draw your own number line for 364 + 52 and check it equals the tile answer 416."
+        },
+        {
+          "kind": "do",
+          "title": "Try three more",
+          "mins": 8,
+          "do": "Ask your child to solve 273 + 45, 428 + 31 and 150 + 60 with tiles, a box diagram or a number line (answers 318, 459, 210). Ask 'Which one needed trading ten for a hundred? Why?' (150 + 60: 5 tens and 6 tens make 11 tens, so trade ten tens for a hundred.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 151–152",
+        "paper tiles (hundreds, tens, ones)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Taking away with regrouping",
+      "goal": "Take 75 from 230 using the sapling delivery on pages 152 to 153.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The delivery of 230 saplings (page 152)",
+          "mins": 8,
+          "do": "Read page 152: Kishan has an order of 230 saplings for a school and has already packed 75 in an open box. How many more must he pack? Ask 'What is the whole? What is the part we know? What is the part we want to find?' (230; 75; the part still to pack.) Draw the box diagram together."
+        },
+        {
+          "kind": "exp",
+          "title": "Trade a ten for ten ones",
+          "mins": 14,
+          "do": "Do Experiment e2. Make 230 with tiles: 2 hundreds, 3 tens, 0 ones. Take away 5 ones: there are none, so trade 1 ten for 10 ones (page 152) and take 5, leaving 5 ones. Now take away 7 tens: only 2 tens left, so trade 1 hundred for 10 tens (page 153) to get 12 tens, and take 7, leaving 5 tens. What is left? 1 hundred, 5 tens, 5 ones: 155.",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Check by adding back",
+          "mins": 8,
+          "do": "Ask: 'How can we check 155 is right?' Add the part we took to the answer: 155 + 75 = 230. Say 'Subtraction and addition are partners. They undo each other.' Do the same check for 340 − 60 = 280."
+        },
+        {
+          "kind": "do",
+          "title": "Count back on a number line",
+          "mins": 10,
+          "do": "Draw a number line from 150 to 230. Start at 230, jump back 5 to 225, then back 70 in tens: 215, 205, 195, 185, 175, 165, 155. Ask 'Where do you land?' (155.) Ask 'Which was easier, tiles or the number line? Why?' Say there is no best way, only the one you understand."
+        }
+      ],
+      "need": [
+        "Textbook pages 152–153",
+        "paper tiles",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kishan's problems",
+      "goal": "Practise with word problems and box diagrams (page 154).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Let us Do 1 to 3 (page 154)",
+          "mins": 14,
+          "do": "Do page 154: (1) 456 saplings, 63 given away. (2) 309 saplings and 80 flowering ones come. (3) 270 herb saplings against his friend's 36: how many more? For each: draw the box diagram first, guess roughly, then solve with tiles or a number line. Answers: 393, 389, 234. Ask 'Is your answer about what you guessed?' Avoid giving a rule such as 'more means add'. The teacher's notes say to read the story, not look for clue words."
+        },
+        {
+          "kind": "do",
+          "title": "Write the story for the box (pages 154 to 155)",
+          "mins": 12,
+          "do": "Do the task that gives box diagrams with numbers only: one with 234 and a question mark for girls and boys, one with 356 books, one with 305 sacks and 210 sacks. Ask your child to write a word problem for each and solve it. Say 'Same box, many stories. A box with 305 and 210 and a ? could be rice sacks, money, or marbles.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees that add and take away",
+          "mins": 8,
+          "do": "Do Activity a2. Tell your child that researchers in Australia and France taught honeybees to add or subtract one: a bee learned that a blue shape meant add one and a yellow shape meant take one away. They then chose the right answer in a test. Ask 'Is that adding like ours?' Say honestly that scientists argue about whether the bees do real arithmetic or something simpler.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 6,
+          "do": "Do the first section of Worksheet 1 (core), 'Adding and taking away'. Do the second section tomorrow in the warm-up.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 154–155",
+        "paper tiles",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Hundred chart and the village of exchange",
+      "goal": "Use the number grid on page 155 and read the barter story on page 156.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The 451 to 530 grid (page 155)",
+          "mins": 14,
+          "do": "Look at the grid on page 155: numbers from 451 to 530, 10 in a row, with the numbers going up as the rows go up. Solve the sums by colouring the answers: 456 + 10, 481 + 19, 489 + 21 + 15, 405 + 23, 467 + 51 and 519 − 40. Note the answers 466, 500, 525, 428, 518, 479 (some are off the grid: 405 + 23 is below the grid; say 'It is before the start of our grid.'). Ask 'When I add 10, which way do I move on the grid?' (One row up; the ones digit stays.)"
+        },
+        {
+          "kind": "do",
+          "title": "Add 100, 10 and 1 (page 156)",
+          "mins": 8,
+          "do": "Do the 'Add 100, Add 10, Add 1' tables with 269 and 454. Ask 'What changes when you add 100? When you add 10? When you add 1?' Good answer: the hundreds digit goes up by one; the tens digit goes up by one; the ones digit goes up by one. Ask 'What happens when the ones digit is 9 and you add 1?' (Trade ten ones for a ten.)"
+        },
+        {
+          "kind": "read",
+          "title": "Jadupur: exchange without money (page 156)",
+          "mins": 10,
+          "do": "Read the Jadupur story on page 156: Shaamu Kaka gave 5 sacks of rice to Dariya Didi, who gave back 10 sacks of vegetables; she paid Bablu Dada 5 sacks of onions for 2 sarees. Ask the class question: 'Why do people have to give different quantities for different things?' Good answer: things are worth different amounts to people. Ask 'What is hard about swapping?' (Finding someone who wants what you have; no common measure.)"
+        },
+        {
+          "kind": "talk",
+          "title": "How much is enough?",
+          "mins": 8,
+          "do": "Ask: 'Are the sacks of onions for 2 sarees fair? Who decides?' Listen; there is no single right answer. Say that people usually decide through agreement, and that money was invented as a common measure of worth. Ask: 'What is something precious that has no price?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 155–156",
+        "coloured pencils",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Notes, coins and shopping",
+      "goal": "Learn about money in rupees (pages 157 to 159) and play shop.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Notes and coins (pages 156 to 158)",
+          "mins": 10,
+          "do": "Read page 157: a ₹10 note can buy one hawa mithai or ten toffees, so a toffee costs less than a hawa mithai. Salma and Kiran buy milk and pomegranates; circle which costs more. Ask 'Name two things you can buy for the same note.' Do the matching task on page 158: notes and coins with the same value, such as one ₹10 note and two ₹5 coins. Note what the teacher says on page 158: look at the features of real notes, such as the portrait, the monument, the raised marks that help people with low vision, and number names in different languages."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: set up a shop",
+          "mins": 14,
+          "do": "Do Activity a3. Make play money from paper (₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100). Set up a small shop with 6 items priced between ₹5 and ₹95. Your child is the shopkeeper; you buy. Pay with notes and coins and ask for change. Say 'The same price can be paid in many ways.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Ways to pay (page 159)",
+          "mins": 8,
+          "do": "Do the page 159 task: find at least two ways of giving ₹55, ₹30, ₹28 and ₹20 using notes and coins you may use more than once. Example for ₹28: ₹20 + ₹5 + ₹2 + ₹1, or ₹10 + ₹10 + ₹5 + ₹2 + ₹1. Ask 'Which way uses the fewest notes and coins?' Then ask 'How many ₹100 notes make a ₹500 note?' (5.)"
+        },
+        {
+          "kind": "talk",
+          "title": "The first coins of India",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that people in India used coins about 2500 years ago, and that the word rupee comes from the Sanskrit rupya.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 156–159",
+        "play money made from paper",
+        "6 items from home with price tags"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Peter uncle's money box",
+      "goal": "Solve money problems with a box diagram and estimate to the nearest hundred (pages 160 to 162).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Peter uncle's money box (page 160)",
+          "mins": 8,
+          "do": "Read page 160: in the morning Peter uncle has ₹465 in his money box, and by afternoon more. The page asks 'how much has he earned since morning?' with a box diagram and an estimate first. Ask your child to make an estimate, a guess near the answer, before doing the sum. For ₹465 and ₹756: the difference is ₹291. Say 'The difference between the two amounts is how much he earned.' Check 465 + 291 = 756."
+        },
+        {
+          "kind": "do",
+          "title": "Peter uncle's sales (pages 160 to 161)",
+          "mins": 12,
+          "do": "Do the next problem, where Peter uncle sells rice and sugar and we find the total, and the Let us Do problems 1 and 2: Peter uncle earns some money one day and ₹250 more the next, and Reena pays with a ₹500 note for her groceries and gets change. Draw a box diagram, estimate, solve with notes (₹100, ₹10, ₹1) or a number line. For your own practice: groceries ₹285, pay ₹500, change ₹215."
+        },
+        {
+          "kind": "do",
+          "title": "Savings problems (page 162)",
+          "mins": 8,
+          "do": "Do problems 3 and 4 on page 162: Shireen has ₹150 and adds money each week for four weeks; Peter uncle saves in three months. Ask 'How much in all?' Add week by week and write a running total: 150, then 250, 350, 450, 550 for a ₹100 weekly saving."
+        },
+        {
+          "kind": "do",
+          "title": "Estimate to the nearest hundred (page 162)",
+          "mins": 12,
+          "do": "Do the table on page 162: for each number sentence write the answer to the nearest hundred. Teach: 190 is between 100 and 200, nearer 200. Say 'We estimate before we calculate, to check our answer makes sense.' Ask 'Is 156 + 34 nearer 100, 200 or 300?' Check by adding."
+        }
+      ],
+      "need": [
+        "Textbook pages 160–162",
+        "play money",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Compare without calculating",
+      "goal": "Reason about sums and differences without working them out (page 163).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Which is more? (page 163)",
+          "mins": 12,
+          "do": "Do the 'Circle the one that is more' task. Say 'Do not calculate. Think.' For example, 373 + 23 against 373 + 40: the same start, a bigger amount added, so the second is bigger. 345 − 45 against 345 − 54: the same start, a bigger amount taken away, so the second is smaller. Ask your child to say why for each, then check by calculating one to see if the reasoning worked."
+        },
+        {
+          "kind": "do",
+          "title": "Find the equal pairs (page 163)",
+          "mins": 10,
+          "do": "Do the task of finding pairs that are equal: for example, take 516 + 100 and 816 − 200: both are 616. Say 'Add 100 and take away 100 are opposites.' Let your child find the other pairs by reasoning, and check by calculating. Make your own pair with 250 + 50 and 400 − 100."
+        },
+        {
+          "kind": "do",
+          "title": "Fill the boxes (page 163)",
+          "mins": 10,
+          "do": "Do the fill-in with +3, −3, +7 and −7 jumps around a number. Say 'Plus 3 and minus 3 undo each other.' Ask your child to choose a start and make their own with +20 and −20."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch), sections A and B. Ask for a reason on the written items.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 163",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Number cards: biggest sum and smallest difference",
+      "goal": "Play the card game on page 164 and do mental sums.",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Biggest sum, smallest difference (page 164)",
+          "mins": 16,
+          "do": "Do Experiment e3, the card game on page 164. Take six number cards. Make two 3-digit numbers, add them, then subtract the smaller from the bigger. Rearrange the cards to get a bigger sum, and then a smaller difference. Compare with a family member. Ask 'Which digits go in the hundreds place for the biggest sum? Why?' (The biggest digits, since hundreds count most.)",
+          "ref": "e3"
+        },
+        {
+          "kind": "do",
+          "title": "Mental sums (page 164)",
+          "mins": 14,
+          "do": "Do the sums at the bottom of page 164: 265 + 9, 405 + 56, 825 + 175, 600 − 82, 568 − 5, 653 − 356. Do them in the head or with a number line, and ask 'How did you work it out?' Examples: 265 + 9 is 265 + 10 − 1 = 274; 825 + 175 = 1000 (they make a whole thousand). Other answers: 461, 518, 563, 297."
+        },
+        {
+          "kind": "talk",
+          "title": "Many ways to the same answer",
+          "mins": 10,
+          "do": "Ask: 'Which of today's sums did you do in the most interesting way? Show me.' Say 'Take something that was hard: how else could it be done?' Praise the thinking, not only the answer."
+        }
+      ],
+      "need": [
+        "Textbook page 164",
+        "six digit cards",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review adding and taking away with 3-digit numbers, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: '246 + 9? 500 − 5? 364 + 52? 230 − 75? How many ₹100 notes make ₹500? Which is more, 300 + 20 or 300 + 2?' Let your child use tiles or the number line to check."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the 'spot the mistake' item, ask your child to find where it went wrong.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child show with tiles."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy or a sibling how to solve 230 − 75 using tiles and trading, and how to check the answer. Then ask the big question: 'Why did people invent money? What was difficult about swapping rice for onions?' Listen. Say 'Money is an agreement, a way to count worth.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 150–164",
+        "paper tiles",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding and taking away",
+      "day": 4,
+      "sections": [
+        [
+          "A. Add and subtract",
+          [
+            {
+              "t": "fill",
+              "p": "364 + 52 = ____",
+              "a": [
+                "416"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "230 − 75 = ____",
+              "a": [
+                "155"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "274 + 100 = ____",
+              "a": [
+                "374"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To take 5 ones from 230, which trade is needed?",
+              "opts": [
+                "1 ten for 10 ones",
+                "1 hundred for 10 ones",
+                "1 one for 10 tens",
+                "no trade"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Nursery problems",
+          [
+            {
+              "t": "fill",
+              "p": "Kishan has 456 saplings and gives away 63. He has ____ left.",
+              "a": [
+                "393"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "He has 309 saplings and gets 80 more. Now he has ____.",
+              "a": [
+                "389"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The box diagram shows 305 in all and 210 as one part. The other part is ____.",
+              "a": [
+                "95"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each sum to its answer.",
+              "pairs": [
+                [
+                  "150 + 250",
+                  "400"
+                ],
+                [
+                  "500 − 125",
+                  "375"
+                ],
+                [
+                  "380 + 40",
+                  "420"
+                ],
+                [
+                  "700 − 50",
+                  "650"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Money and comparing",
+      "day": 8,
+      "sections": [
+        [
+          "A. Money",
+          [
+            {
+              "t": "fill",
+              "p": "A ₹500 note is the same as ____ notes of ₹100.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Groceries cost ₹285. You give ₹500. The change is ₹____.",
+              "a": [
+                "215"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Shireen has ₹150 and puts in ₹100 each week for 4 weeks. She now has ₹____.",
+              "a": [
+                "550"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best estimate of 198 + 105, to the nearest hundred?",
+              "opts": [
+                "200",
+                "300",
+                "400",
+                "100"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Compare and match",
+          [
+            {
+              "t": "mcq",
+              "p": "Without adding, which is more?",
+              "opts": [
+                "373 + 23",
+                "373 + 40",
+                "they are equal",
+                "cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Without taking away, which is more?",
+              "opts": [
+                "345 − 45",
+                "345 − 54",
+                "they are equal",
+                "cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the sums that are equal.",
+              "pairs": [
+                [
+                  "500 + 20",
+                  "620 − 100"
+                ],
+                [
+                  "300 + 15",
+                  "415 − 100"
+                ],
+                [
+                  "250 + 50",
+                  "400 − 100"
+                ],
+                [
+                  "700 − 8",
+                  "600 + 92"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do the sums 450 + 30 and 450 + 3 not give the same answer? Which is bigger and how do you know?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "How does a box diagram help you decide whether to add or take away?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and mistakes",
+      "day": 10,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Which sum is closest to 300?",
+              "opts": [
+                "198 + 105",
+                "410 − 120",
+                "99 + 99",
+                "150 + 120"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Use the digits 1, 2, 3, 4, 5, 6 once each to make two 3-digit numbers. The biggest sum is ____.",
+              "a": [
+                "1173"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "With the same digits, the smallest difference is ____.",
+              "a": [
+                "47"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In the morning a stall has ₹380. By the afternoon it has ₹615. It earned ₹____.",
+              "a": [
+                "235"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Ravi says 230 − 75 = 245, because 5 − 0 = 5 and 7 − 3 = 4. Where did he go wrong? What is the right answer?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Jadupur: people swapped rice for vegetables. Why is money easier than swapping? What problem can money cause?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Make up a word problem for the box diagram: 305 in all, 210 as one part, ? as the other part.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a box diagram for: Meena had ₹350 and spent ₹125."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Trade ten tens for a hundred",
+      "day": 2,
+      "question": "What happens to the tiles when we add and the tens make more than ten?",
+      "need": [
+        "paper tiles: hundreds, tens and ones",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Lay out 364 with tiles: 3 hundreds, 6 tens, 4 ones.",
+        "Lay out 52 below it: 5 tens, 2 ones.",
+        "Add the ones: 4 + 2 = 6.",
+        "Add the tens: 6 + 5 = 11 tens. Trade 10 tens for 1 hundred.",
+        "Add the hundreds: 3 + 1 = 4. Read the answer."
+      ],
+      "predict": "Ask: 'Will the answer have 3 hundreds or 4?' Write the guess.",
+      "observe": "The answer is 4 hundreds, 1 ten and 6 ones: 416.",
+      "why": "Ten tens is the same amount as one hundred, so we may trade them. The total stays the same; only how we group it changes.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Trade a hundred for ten tens",
+      "day": 3,
+      "question": "How do we take away when there are not enough ones or tens?",
+      "need": [
+        "paper tiles: hundreds, tens and ones",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 230 with tiles: 2 hundreds, 3 tens, 0 ones.",
+        "To take 5 ones there are none: trade 1 ten for 10 ones. Take 5. 5 ones are left.",
+        "To take 7 tens, only 2 tens remain: trade 1 hundred for 10 tens. Now there are 12 tens.",
+        "Take 7 tens. 5 tens are left.",
+        "Read what is left: 1 hundred, 5 tens, 5 ones."
+      ],
+      "predict": "Ask: 'Will the answer be more or less than 200? A guess?' Write it.",
+      "observe": "The answer is 155. Check by adding 75 to 155 to get 230.",
+      "why": "Trading does not change how much there is. One hundred equals ten tens; one ten equals ten ones. We trade only to be able to take away.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Biggest sum and smallest difference",
+      "day": 9,
+      "question": "How can we arrange digits to get the biggest sum and the smallest difference?",
+      "need": [
+        "six number cards (such as 1 to 6)",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pick six cards. Make two 3-digit numbers by laying three cards each.",
+        "Add them and write the sum. Subtract the smaller from the larger and write the difference.",
+        "Rearrange the cards to make the sum bigger. Then try to make it as big as possible.",
+        "Rearrange to make the difference smaller.",
+        "Compare with a family member."
+      ],
+      "predict": "Ask: 'Which digits should go in the hundreds place for the biggest sum?' Write the guess.",
+      "observe": "The biggest sum comes with the two largest digits in the hundreds place, the next two in the tens, and the smallest two in the ones. With 1 to 6, the biggest sum is 1173. The smallest difference with those digits is 47.",
+      "why": "The hundreds digit counts 100 times as much as the ones digit, so big digits go to big places for a big sum. For the smallest difference, make the two numbers close to each other. For the parent: these answers were checked by trying every arrangement.",
+      "safety": "",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Add 9, add 11, add 19",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "paper and pencil",
+        "beans or counters"
+      ],
+      "steps": [
+        "Pick a 3-digit number, such as 246.",
+        "Add 10 and take away 1 to add 9.",
+        "Add 10 and add 1 to add 11.",
+        "Add 20 and take away 1 to add 19.",
+        "Check each with beans or a number line."
+      ],
+      "outcome": "A trick for adding numbers near a ten, and a feel for how numbers change."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: honeybees add and subtract one",
+      "day": 4,
+      "mins": 8,
+      "need": [
+        "paper and pencil",
+        "two colours of paper, blue and yellow"
+      ],
+      "steps": [
+        "Read the story: researchers in Australia and France trained honeybees to treat blue shapes as 'add one' and yellow shapes as 'take one away'.",
+        "Put 2 shapes on a card. Ask your child to say what a bee would choose if the colour is blue, then yellow.",
+        "Say that scientists still debate whether bees add and subtract as we do or follow a simpler rule."
+      ],
+      "outcome": "An example of other beings handling small numbers, with the honest note that scientists still discuss what the bees do."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: our shop",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "paper money",
+        "6 items with price tags",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make play money from paper: ₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100.",
+        "Set 6 items with prices from ₹5 to ₹95.",
+        "Buy two items and pay. The shopkeeper counts the total and gives change.",
+        "Swap roles. Try paying the same price in two different ways."
+      ],
+      "outcome": "A real shop game that uses adding, subtracting and making change."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The first coins of India, India",
+      "idea": "About 2500 years ago, kingdoms in India made silver coins by punching marks into pieces of metal; these are called punch-marked coins. Much later, in the 1540s, the ruler Sher Shah Suri issued a silver coin called the rupiya, and the word rupee comes from it.",
+      "then": "Before coins, people used barter, as in the Jadupur story. Coins made trade easier because everyone agreed on what each piece was worth.",
+      "now": "Historians agree that punch-marked coins are among the oldest coins of India. The rupee remains India's money today.",
+      "status": "accepted",
+      "ask": "Why do you think kings put marks on coins? What would you put on a coin to make everyone trust it?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 246 + 9? How did you work it out?",
+      "a": "255; add 10 and take away 1."
+    },
+    {
+      "q": "What is 364 + 52?",
+      "a": "416."
+    },
+    {
+      "q": "When you take 5 from 230 there are no ones. What do you do?",
+      "a": "Trade 1 ten for 10 ones."
+    },
+    {
+      "q": "How do you check a subtraction answer?",
+      "a": "Add the answer to the part taken away; you should get the whole."
+    },
+    {
+      "q": "How many ₹100 notes make ₹500?",
+      "a": "5."
+    },
+    {
+      "q": "Without calculating, which is bigger: 373 + 23 or 373 + 40?",
+      "a": "373 + 40, because more is added to the same number."
+    },
+    {
+      "q": "Why did people start using money instead of swapping things?",
+      "a": "Swapping needs someone who wants what you have and a way to agree on worth; money gives a common measure."
+    }
+  ]
+}

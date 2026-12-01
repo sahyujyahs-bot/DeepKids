@@ -1,0 +1,898 @@
+{
+  "key": "ncert|math|5|4",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 4,
+  "title": "We the Travellers – II",
+  "source": "NCERT Maths Mela, Class 5, Chapter 4 (pages 42–56)",
+  "summary": "Your child makes sums equal by swapping numbers, adds and subtracts large numbers with regrouping, and uses the link between adding and subtracting to check answers. They explore patterns in sums of consecutive numbers, find quick ways to make 100, 1,000, subtract 9 and 99, and look at palindromes and even and odd numbers. The big ideas: addition and subtraction are partners, estimating first catches mistakes, and patterns in numbers can be explained.",
+  "goals": [
+    "By the end your child can add and subtract numbers up to 5 digits with regrouping.",
+    "By the end your child can check a subtraction by adding and write the linked addition and subtraction sentences.",
+    "By the end your child can find quick ways such as adding to 100 or 1,000 and subtracting 9 or 99.",
+    "By the end your child can find and explain patterns in sums of consecutive numbers.",
+    "By the end your child can say whether a sum of even and odd numbers is even or odd, and explain with pairs."
+  ],
+  "words": [
+    [
+      "regroup",
+      "trade 10 ones for 1 ten, or 1 ten for 10 ones, when adding or subtracting"
+    ],
+    [
+      "sum",
+      "the answer when we add"
+    ],
+    [
+      "difference",
+      "the answer when we subtract; how far apart two numbers are"
+    ],
+    [
+      "consecutive numbers",
+      "numbers that follow one another with none skipped"
+    ],
+    [
+      "estimate",
+      "a close guess made by rounding"
+    ],
+    [
+      "even number",
+      "a number that can be split into pairs with none left"
+    ],
+    [
+      "odd number",
+      "a number that has one left over when put in pairs"
+    ],
+    [
+      "palindrome",
+      "a number that reads the same from left to right and right to left"
+    ],
+    [
+      "align",
+      "line up digits so each place is under the same place"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Making sums equal",
+      "goal": "Swap numbers between two groups to make their sums equal (page 42) and find the rule behind the swap.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much is each group?",
+          "mins": 8,
+          "do": "Write two groups on paper: Group A: 4, 8, 9 and Group B: 3, 5, 6. Ask your child to add each group (21 and 14). Ask: 'Which is more? By how much?' (7.) Say: 'Today we make them equal by swapping, not by adding anything new.'"
+        },
+        {
+          "kind": "act",
+          "title": "Swap game with paper slips",
+          "mins": 20,
+          "do": "Do Activity a1 and the four problems on page 42. Write each number on a small slip of paper. For each problem, add each group first, find the difference between the sums, and then try a swap. Before the first swap, read the page's question: 'What will happen to the sums if we swap 2 and 5?' Let your child predict and then check. Ask: 'When you swap a number from A with a bigger number from B, which sum goes up? By how much?' Good answer: A goes up by the difference between the two numbers, and B goes down by the same. Say: 'If the sums are 19 and 21, the difference is 2, so we need A to go up by 1 and B to go down by 1: swap two numbers that differ by 1.' Try to use the fewest swaps: some need one swap, some need two. Let your child say which pairs to swap before trying.",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "Why does it work?",
+          "mins": 10,
+          "do": "Ask: 'Why must the two sums have an even difference for a swap to work?' Listen for: one swap moves the same amount from one group to the other, so the difference changes by double the swap gap. Try this: Group A: 3, 4 (sum 7), Group B: 5, 6 (sum 11). The difference is 4, so each side must move 2: swap a pair whose gap is 2 (3 and 5, or 4 and 6). Check: A = 5 + 4 = 9, B = 3 + 6 = 9."
+        },
+        {
+          "kind": "talk",
+          "title": "Fair shares",
+          "mins": 7,
+          "do": "Ask: 'When two children share a bag of sweets, how do they make it fair?' Listen for: counting, giving one by one, or trading. Say: 'Making two things equal is a way of being fair. In maths, equal is a very careful word.'"
+        }
+      ],
+      "need": [
+        "Textbook page 42",
+        "paper cut into small slips",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Fuel arithmetic: adding with regrouping",
+      "goal": "Add numbers with regrouping and find quick ways (pages 43–44).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Fuel for vehicles (page 43)",
+          "mins": 8,
+          "do": "Read the fuel paragraph on page 43. Ask: 'Which vehicle needs the most fuel? Which the least?' Say: 'A train takes about 5,000 litres, and a motorbike 5 to 15.' Read the reminder about saving fuel. Ask: 'Why do we want to use less fuel?' Listen for: it is limited and burning it makes smoke and gas that harms the air. Ask: 'Who in our family uses the least fuel to get around?' (Walking and cycling; a bus carries many people on one tank.)"
+        },
+        {
+          "kind": "do",
+          "title": "Add with regrouping (page 43)",
+          "mins": 12,
+          "do": "Do the lorry problem: 28 litres plus 75 litres. Write it with 28 over 75 in columns. Add the ones: 8 + 5 = 13, write 3 and carry 1 ten. Say: 'Ten ones become one ten. This is called regrouping.' Add the tens with the carried one: 2 + 7 + 1 = 10; that is 1 hundred and 0 tens. Answer 103. Then do 49 + 89 = 138. Ask: 'Which place did we regroup in?'"
+        },
+        {
+          "kind": "do",
+          "title": "Easier ways to add (page 43)",
+          "mins": 15,
+          "do": "Do Let Us Solve 1 to 6 on page 43. Say: 'Look for an easier way before you start.' Show 46 + 99: think 46 + 100 = 146, then take 1 away: 145. 5 + 89: swap to 89 + 5 = 94 (89 + 1 makes 90, 4 more). 69 + 20 = 89: no regrouping, just add the tens. Ask for a way of their own for 38 + 35 (35 + 35 = 70, plus 3 = 73). Ask: 'Is it cheating to use an easy way?' (No, maths is about finding good ways.) Check each by adding the digits in columns."
+        },
+        {
+          "kind": "do",
+          "title": "Addition and subtraction are partners (page 44)",
+          "mins": 10,
+          "do": "Do task 1 and task 2 on page 44. Say: 'If 46 + 21 = 67, we know two subtractions: 67 − 21 = 46 and 67 − 46 = 21.' Ask: 'How does 198 − 98 = 100 give an addition?' (100 + 98 = 198.) Let your child write the family of four sentences for 78 + 164 = 242. Ask: 'Why do these always go together?' Say: 'Subtraction takes back what addition put in.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 43–44",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Subtracting with regrouping, and checking",
+      "goal": "Subtract with regrouping and check by adding back (pages 44–45).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Bundles of sticks",
+          "mins": 12,
+          "do": "Do Activity a2. Make bundles of 10 ice-cream sticks or matchsticks with rubber bands, and loose ones. Show 82 as 8 bundles and 2 loose sticks. Take away 37. Say: 'We cannot take 7 loose sticks from 2.' Open one bundle into 10 loose sticks, so 7 bundles and 12 loose. Take 7 loose: 5 left; take 3 bundles: 4 left. 45 remain. This is exactly regrouping.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "More fuel (page 44)",
+          "mins": 8,
+          "do": "Read the minibus problem on page 44: it had 18 litres, and after filling the meter showed 65. Ask: 'How much fuel was put in?' Write 65 − 18. Ask: 'Can we take 8 ones from 5 ones?' Regroup one ten into 10 ones. Answer 47. Check: 18 + 47 = 65? Say: 'Always check a subtraction by adding.'"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve (pages 44–45)",
+          "mins": 15,
+          "do": "Do Let Us Solve 1 on page 45: the difference between 82 and 37, then check 37 + ___ = 82. Do 2 to 9 on page 45. For each ask: 'Which place needs regrouping?' Let your child choose two to solve by counting up instead: 70 − 43: 43 + 7 = 50, + 20 = 70, so 27. Say: 'Counting up and taking away both work.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: add, subtract and the link",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use the sticks for any regrouping they want to see. For the writing item, ask them to add back to check.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 44–45",
+        "30 ice-cream sticks or matchsticks",
+        "rubber bands",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Sums of consecutive numbers",
+      "goal": "Find patterns in sums of consecutive numbers (pages 45–46) and meet an Indian rule for sums.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Consecutive sums on paper",
+          "mins": 20,
+          "do": "Do Experiment e1. Write sums of 2, 3, 4 and 5 consecutive numbers as in the boxes on page 45. Make your own tables starting from different numbers. For each, say even or odd, and write the difference between successive sums.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Questions on page 45",
+          "mins": 10,
+          "do": "Do questions 1 to 3 on page 45 with your child. Q1: are the sums even or odd? Listen for: sums of 2 consecutive numbers are always odd; sums of 4 are always even. Ask why. Q2: the difference between successive sums: for 2 numbers it is 2 each time; for 3 it is 3; for 4 it is 4. Q3: predict for 5 and for 6 consecutive numbers, then check one."
+        },
+        {
+          "kind": "do",
+          "title": "Short cuts (page 46)",
+          "mins": 10,
+          "do": "Look at page 46: the arrows show that the sum of 3 consecutive numbers is 3 times the middle number (3 + 4 + 5 = 12 = 3 × 4), and 5 consecutive numbers is 5 times the middle number. Ask: 'How would you add 67 + 68 + 69 without adding?' (3 × 68 = 204.) Try 24 + 25 + 26 + 27: the middle is 25.5; say that two middle numbers: 24 + 27 = 51 and 25 + 26 = 51, so 102. Ask: 'Can you pair the numbers?'"
+        },
+        {
+          "kind": "talk",
+          "title": "An old rule for adding a list",
+          "mins": 5,
+          "do": "Read Voice v1 in your own words. Say that Aryabhata gave rules for adding numbers that go up in equal steps, more than 1,500 years ago. Ask: 'How did our pairing trick work?'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 45–46",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The longest road: adding big numbers",
+      "goal": "Add large numbers with the North-South Corridor, Mahesh's trip and the road trip (pages 46–48).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The North-South Corridor (pages 46–47)",
+          "mins": 15,
+          "do": "Read pages 46 and 47. The book says the longest road distance in the world is between Talon in Russia and Sagres in Portugal (15,150 km). Find Srinagar and Kanniyakumari on a map of India. Ask: 'Do you think 3,000 km is more or less than the corridor?' Then add 1,855 + 1,862 in columns: 5 + 2 = 7; 5 + 6 = 11 tens, regroup, write 1 and carry; 8 + 8 + 1 = 17 hundreds, write 7 and carry; 1 + 1 + 1 = 3 thousands. Answer 3,717 km. Then add Mahesh's costs: ₹21,880 + ₹38,900 = ₹60,780. Ask: 'Which digits needed regrouping? Does your answer seem sensible? Is it about 22,000 + 39,000 = 61,000?' Estimating first is a good habit."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve: align the digits (page 48)",
+          "mins": 10,
+          "do": "Do Let Us Solve 1 on page 48. Say: 'Line up the ones under the ones.' Ask your child to add without writing Th, H, T, O. For the one with different lengths (12 + 123) draw faint columns to keep digits lined up. Check each by estimating."
+        },
+        {
+          "kind": "do",
+          "title": "The great road trip (page 48)",
+          "mins": 10,
+          "do": "Do task 2 on page 48: add the distances on the legs of the Delhi–Mumbai–Goa–Hyderabad–Puri trip as marked on the map. Find the places on a map of India. Ask: 'Do the legs add up to more than the Srinagar–Kanniyakumari corridor? Estimate first.' Then add exactly. Ask: 'Why do we add legs, not just one distance?'"
+        },
+        {
+          "kind": "think",
+          "title": "Closest sum (page 48)",
+          "mins": 10,
+          "do": "Do task 3 on page 48: pick two numbers from the list whose sum is closest to a target. Say: 'Estimate first by rounding each to the nearest thousand.' Ask: 'How can you check which pair is closest? Try two pairs.' Let your child choose a target and make a puzzle for you."
+        }
+      ],
+      "need": [
+        "Textbook pages 46–48",
+        "a map of India",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Subtracting big numbers: ships, roads and money",
+      "goal": "Subtract large numbers in real stories (pages 49–51) and plan a trip budget.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The ship from Mumbai to Chennai (page 49)",
+          "mins": 10,
+          "do": "Read page 49 about ports and the ship route. Find Mumbai, Cochin and Chennai ports on a map. The route is 2,700 km and the ship has gone 1,083 km. Ask: 'How far is left?' Write 2,700 − 1,083. There are zeros, so regroup from the hundreds to the tens to the ones. Answer 1,617. Check: 1,083 + 1,617 = 2,700. Ask: 'Why was this one harder than the other subtractions? Is there a way to count up?' (1,083 + 17 = 1,100; + 1,600 = 2,700; 17 + 1,600 = 1,617.)"
+        },
+        {
+          "kind": "do",
+          "title": "Longest roads, Let Us Solve (page 50)",
+          "mins": 12,
+          "do": "Read the Talon–Sagres and Cairo–Cape Town comparison at the top of page 50: 15,150 − 10,228 = 4,922. Then do Let Us Solve 1 on page 50. Say: 'Do not write the place names; line up the digits and keep track in your head.' Ask your child to check each answer by adding. 5,423 − 423 and 123 − 12 are quick: say why (no regrouping needed)."
+        },
+        {
+          "kind": "do",
+          "title": "Mary's train journey (page 51)",
+          "mins": 10,
+          "do": "Read Mary's trip, task 2 on page 51: she begins with ₹12,540, spends and gets a gift. Ask: 'Which amounts do we take away, and which do we add?' Write the steps in a list on paper: start, minus ₹3,275, plus ₹4,900, minus ₹2,645, minus ₹1,275. Ask: 'Could you add all the spending first and take it from the total?' Let your child choose a way and check the other."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: a family trip budget",
+          "mins": 13,
+          "do": "Do Activity a3. Plan a pretend trip together with a budget of ₹20,000: bus or train tickets, food, a stay, a small gift. Look up or guess each cost. Add the costs and subtract the total from ₹20,000 to see what is left. If the total is too big, ask: 'What can we change?' Let your child write the numbers in a table.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 49–51",
+        "a map of India",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Council, trucks and quick sums",
+      "goal": "Estimate and check (page 51), then find quick ways with 100, 1,000, 9 and 99 (pages 51–52).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Estimate first (page 51)",
+          "mins": 10,
+          "do": "Do tasks 3 and 4 on page 51. For the school council, first estimate by rounding to the nearest ten thousand: ₹70,500 against about ₹40,000 + ₹10,000 + ₹20,000 = ₹70,000. Ask: 'Is that enough? Why is an estimate not enough to be sure?' Then add the exact amounts and compare. For the truck, add the loads and subtract from 8,250 kg."
+        },
+        {
+          "kind": "do",
+          "title": "Sukanta's quick sums to 100 and 1,000 (pages 51–52)",
+          "mins": 12,
+          "do": "Read Sukanta's puzzle and Piku's trick on pages 51 and 52. Piku adds 1 to 99 to make 100. To find 32 + ___ = 100: 32 + 67 = 99, so the missing number is 68. Ask: 'Why add the digits to make 9 and 1 more?' Show the complement: look at each digit, find what makes 9, then the last digit makes 10. Do 877 + ___ = 1,000 (123), 666 + ___ = 1,000 (334), 4,103 + ___ = 10,000 (5,897). Ask: 'What changes when the number ends in 0?' Let your child find another way: 180 + 820."
+        },
+        {
+          "kind": "do",
+          "title": "Subtract 9 and 99 (page 52)",
+          "mins": 10,
+          "do": "Read Namita's puzzle on page 52. To subtract 9, subtract 10 and add 1 (83 − 9 = 83 − 10 + 1 = 74). To subtract 99, subtract 100 and add 1 (247 − 99 = 148). Do (a) to (f) on page 52. Then, as the book says, use the answers to get the others: 32 − ___ = 9 asks for 32 − 9 = 23. Ask: 'Why does subtracting 10 then adding 1 work?' (You took away 1 too many.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: big sums and quick sums",
+          "mins": 13,
+          "do": "Do Worksheet 2 (stretch). Allow rough paper. Ask your child to explain two answers aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 51–52",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Palindromes, grids, even and odd",
+      "goal": "Look for patterns in numbers: palindromes, increasing and decreasing grids, and even and odd (pages 53–54).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Palindrome numbers (page 53)",
+          "mins": 8,
+          "do": "Read Nitin's puzzle on page 53. A palindrome reads the same from both sides, like 363. Ask your child to list the palindromes between 100 and 200: they have the form 1_1, so 101, 111, 121 ... 191 (ten of them). Ask: 'How can we be sure we have found all?' Say that a 3-digit palindrome needs the same first and last digit, and any middle digit. Try 900 to 1,200 (909, 919, ... 999, then 1,001 and 1,111). Ask: 'Is 1,000 a palindrome?'"
+        },
+        {
+          "kind": "think",
+          "title": "Increasing and decreasing grids (page 53)",
+          "mins": 10,
+          "do": "Do the 3 by 3 grid on page 53. Cut nine slips with 1 to 9. First arrange so every row and every column goes up (a good start: 1 in the top-left corner, 9 in the bottom-right). Then make every row and column go down. Then try the grids with mixed signs. Ask: 'Where must the 1 go? Where must the 9 go?' Say: 'Try, and if stuck, start with the extremes.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Even and odd with pairs",
+          "mins": 15,
+          "do": "Do Experiment e2. Use counters to make pairs. A number is even if all its counters can be put in pairs with none left. Make 18 and 23 as on page 54, then add 2 and see what changes. Add two evens, two odds, and an odd with an even, five examples each, and write what you see.",
+          "ref": "e2"
+        },
+        {
+          "kind": "think",
+          "title": "Torch and coin puzzles (page 54)",
+          "mins": 12,
+          "do": "Do Let Us Think 1 and 2 on page 54. Jincy: ₹38 from eight ₹1 coins, nine ₹2 and five ₹5: one way is 5 × ₹5 + 6 × ₹2 + 1 × ₹1 = ₹25 + ₹12 + ₹1. Ask: 'Can you find a second way?' (4 × ₹5 + 8 × ₹2 + 2 × ₹1 = 20 + 16 + 2.) For the torch: odd presses leave it ON, even presses OFF. Ask: 'After the 23rd press? After the 40th?' Say: 'This is the same idea as odd and even.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 53–54",
+        "9 slips of paper",
+        "20 counters or beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Mountains, certificates and practice",
+      "goal": "Read about a mountaineer (page 55), solve the Mela problem and practise (page 56).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Priyanka Mohite (page 55)",
+          "mins": 10,
+          "do": "Read page 55. The book says Priyanka Mohite is the first Indian woman to climb five Himalayan peaks above 8,000 metres. Do questions (a) to (d): the highest peak, the difference between highest and lowest in the table, and Elbrus compared to Kanchenjunga. For (d) ask: 'If she was 20 in 2013, which year was she born?' (1993.) Ask: 'What does it take to climb so high?' Listen. Say: 'Women who climbed, ran and built things were often left out of the story; this book tells hers.'"
+        },
+        {
+          "kind": "do",
+          "title": "Math Metric Mela certificates (page 56)",
+          "mins": 12,
+          "do": "Read the Mela problem on page 56. For each district, compare certificates printed and students who came, and say if there were enough. Chittoor: 18,225 − 18,104 = 121 extra. Jaunpur: 19,265 − 19,043 = 222 short. Raigad: 20,863 − 19,974 = 889 extra. Ask: 'Which subtraction is easiest by counting up?' Ask: 'What would an organiser do about the short ones?'"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Do 1 to 5 (page 56)",
+          "mins": 10,
+          "do": "Do any six of the add and subtract items in tasks 1 and 2, and then tasks 3 to 5 about money and runs. For Ambrish: add the three costs and subtract from ₹92,375. For the factory: 85,300 − 54,000. Ask: 'Do you need to subtract for 'how many more'? Does your answer sound sensible?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: chicks that add",
+          "mins": 8,
+          "do": "Do Activity a4. Tell your child about a study with newborn chicks. They saw balls hidden one by one behind two screens and went to the screen hiding more. Some scientists think the chicks may be doing simple adding and subtracting, while others suggest they may be using the amount differently. Ask: 'How would you test it?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "The legend of the clever boy",
+          "mins": 5,
+          "do": "Read Voice v2 in your own words. Ask: 'Would you trust a story told many years later?' Ask: 'How did we pair numbers to make a quick sum?'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 55–56",
+        "a map of the Himalaya or the world",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Practise with a challenge worksheet, review the chapter and let your child teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: patterns and puzzles",
+          "mins": 15,
+          "do": "Do Worksheet 3 (challenge). Allow counters and rough paper. Ask your child to explain two answers aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 5,
+          "do": "Ask: 'Which way of adding or subtracting do you like best: columns, easy tricks, or counting up?' Look back at the work from days 2 to 9. Ask your child to choose one page to explain."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud one at a time. Let your child answer first, using paper to calculate. For any wrong answer go back to the page or activity named."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to be the teacher. They teach you how to subtract 4,168 from 9,005 with regrouping and how to check it, and one quick trick, for example subtract 99. Ask one question as a student: 'Why did you regroup there?' Thank them."
+        }
+      ],
+      "need": [
+        "Textbook pages 42–56",
+        "counters",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Add, subtract and the link between them",
+      "day": 3,
+      "sections": [
+        [
+          "A. Adding and subtracting",
+          [
+            {
+              "t": "fill",
+              "p": "28 + 75 = ____",
+              "a": [
+                "103"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "49 + 89 =",
+              "opts": [
+                "128",
+                "138",
+                "148",
+                "118"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "82 - 37 = ____",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "65 - 18 = ____",
+              "a": [
+                "47"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. The link",
+          [
+            {
+              "t": "fill",
+              "p": "If 46 + 21 = 67, then 67 - 21 = ____.",
+              "a": [
+                "46"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If 189 + 98 = 287, then 287 - 189 = ____.",
+              "a": [
+                "98"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sentence follows from 198 - 98 = 100?",
+              "opts": [
+                "100 + 98 = 198",
+                "100 + 100 = 198",
+                "198 + 98 = 100",
+                "98 - 100 = 198"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Work out 93 - 35 and show how you check the answer by adding.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Big sums and quick sums",
+      "day": 7,
+      "sections": [
+        [
+          "A. Large numbers",
+          [
+            {
+              "t": "fill",
+              "p": "2,350 + 4,775 = ____",
+              "a": [
+                "7125",
+                "7,125"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "36,400 - 12,950 = ____",
+              "a": [
+                "23450",
+                "23,450"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A truck can carry 9,000 kg. It has 4,125 kg on it. How much more can it carry?",
+              "opts": [
+                "4,875 kg",
+                "5,125 kg",
+                "4,775 kg",
+                "13,125 kg"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Quick sums",
+          [
+            {
+              "t": "fill",
+              "p": "47 + ____ = 100",
+              "a": [
+                "53"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "765 + ____ = 1,000",
+              "a": [
+                "235"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4,206 + ____ = 10,000",
+              "a": [
+                "5794",
+                "5,794"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "83 - 9 = ____",
+              "a": [
+                "74"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "245 - 99 = ____",
+              "a": [
+                "146"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "63 - ____ = 9",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain a quick way to subtract 99 from any number, and why it works.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Patterns and puzzles",
+      "day": 10,
+      "sections": [
+        [
+          "A. Consecutive numbers",
+          [
+            {
+              "t": "fill",
+              "p": "12 + 13 + 14 = ____",
+              "a": [
+                "39"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 + 31 + 32 + 33 + 34 = ____",
+              "a": [
+                "160"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these can be the sum of 3 consecutive numbers?",
+              "opts": [
+                "20",
+                "21",
+                "25",
+                "22"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Even and odd",
+          [
+            {
+              "t": "mcq",
+              "p": "An odd number plus an odd number is always",
+              "opts": [
+                "odd",
+                "even",
+                "a palindrome",
+                "bigger than 100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "An odd number plus an even number is always",
+              "opts": [
+                "odd",
+                "even",
+                "zero",
+                "a multiple of 3"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort the numbers.",
+              "items": [
+                "398",
+                "1,205",
+                "7",
+                "50,000",
+                "999",
+                "10"
+              ],
+              "cats": [
+                "Even",
+                "Odd"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A torch is OFF. You press its switch 23 times. It is now",
+              "opts": [
+                "ON",
+                "OFF",
+                "half on",
+                "broken"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Palindromes and reasoning",
+          [
+            {
+              "t": "mcq",
+              "p": "How many palindromes are there from 100 to 199?",
+              "opts": [
+                "9",
+                "10",
+                "11",
+                "19"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Use pairs of counters to explain why the sum of two even numbers is always even.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Sums of consecutive numbers",
+      "day": 4,
+      "question": "What patterns do the sums of consecutive numbers make?",
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write the sums of 2 consecutive numbers: 1+2, 2+3, 3+4, 4+5.",
+        "Do the same for 3, 4 and 5 consecutive numbers.",
+        "For each row write whether the sums are even or odd.",
+        "Write the difference between each pair of sums next to each other.",
+        "Choose a starting number of your own and check your pattern."
+      ],
+      "predict": "Ask: 'Will sums of 2 consecutive numbers be even or odd?' Write the guess.",
+      "observe": "The sums of 2 consecutive numbers are odd, and go up by 2 each time. For 3 numbers they go up by 3, for 4 by 4. The sum of 3 consecutive numbers is 3 times the middle number; the sum of 5 is 5 times the middle one.",
+      "why": "Moving the start by 1 raises every number by 1. If there are 3 numbers, the sum rises by 3. The middle number is the average because the numbers on each side balance out, so the sum is the middle times how many numbers there are (when there is an odd count).",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Even and odd with pairs",
+      "day": 8,
+      "question": "What happens when we add even and odd numbers?",
+      "need": [
+        "20 counters or beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a number of counters, such as 12, and arrange them in pairs.",
+        "Do the same for 13: one is left alone.",
+        "Add two even numbers and put the counters in pairs.",
+        "Add two odd numbers: the two lonely counters make a pair.",
+        "Add an odd and an even: the lonely counter stays alone."
+      ],
+      "predict": "Ask: 'Odd plus odd: will the answer be odd or even?' Write the guess.",
+      "observe": "Even plus even makes even. Odd plus odd makes even. Odd plus even makes odd.",
+      "why": "An even number has no counter left alone when paired. An odd number has one. When two odd numbers meet, the two lonely counters make a pair, so there is none left alone. Because we can check this for any size of number, it is true for all numbers.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Swapping slips to make sums equal (page 42)",
+      "day": 1,
+      "mins": 20,
+      "need": [
+        "paper cut into small slips",
+        "pencil"
+      ],
+      "steps": [
+        "Write each number of a group on a slip.",
+        "Add each group and find the difference.",
+        "Decide which numbers to swap.",
+        "Swap and add again.",
+        "Try to do it with the fewest swaps."
+      ],
+      "outcome": "Two groups with equal sums, and the idea that a swap moves the same amount from one group to the other."
+    },
+    {
+      "id": "a2",
+      "title": "Bundles of sticks: regrouping (page 44)",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "30 ice-cream sticks or matchsticks",
+        "rubber bands"
+      ],
+      "steps": [
+        "Make bundles of 10 sticks.",
+        "Show 82 as 8 bundles and 2 loose.",
+        "Take away 37.",
+        "Open a bundle when there are not enough loose sticks.",
+        "Count what is left and write it."
+      ],
+      "outcome": "A feel for regrouping tens into ones."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: a family trip budget",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "paper and pencil",
+        "tickets or a list of prices"
+      ],
+      "steps": [
+        "Choose a budget of ₹20,000.",
+        "List the tickets, food, a stay and a gift with prices.",
+        "Add all the costs.",
+        "Subtract from the budget.",
+        "If you went over, decide what to change."
+      ],
+      "outcome": "A table showing the costs, the total and what is left."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: chicks that add",
+      "day": 9,
+      "mins": 8,
+      "need": [
+        "2 cups or screens",
+        "10 beans",
+        "paper"
+      ],
+      "steps": [
+        "Hide 5 beans one by one behind one cup, and 2 behind the other.",
+        "Ask your child which cup has more.",
+        "Hide more in the smaller cup and see if the answer changes.",
+        "Tell the story of the chick study.",
+        "Ask: how could we test a chick's idea of more?"
+      ],
+      "outcome": "A talk about how animals may compare and combine amounts."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Aryabhata (born 476 CE), India",
+      "idea": "In the Aryabhatiya, Aryabhata gave rules for adding a list of numbers that go up by the same step each time, such as 1, 2, 3, 4 or 5, 8, 11, 14. These rules were among the earliest written in India for such sums.",
+      "then": "Indian mathematicians after him, such as Brahmagupta and Mahavira, built on these rules and wrote about them in their own books.",
+      "now": "Historians agree that Aryabhata gave a rule for the sum of such a series. The same rule is taught in schools today.",
+      "status": "accepted",
+      "ask": "Our pairing trick adds 24 + 27 and 25 + 26. Why does pairing the first and last, second and second-last always give the same sum?",
+      "day": 4
+    },
+    {
+      "id": "v2",
+      "who": "The story of young Carl Gauss (1777–1855), Germany",
+      "idea": "A famous story says that when he was about 10, Carl Friedrich Gauss was asked to add all the numbers from 1 to 100. He paired 1 and 100, 2 and 99, and so on, to get 50 pairs of 101, which is 5,050. Gauss later became one of the greatest mathematicians.",
+      "then": "The story was first told in print after his death by a person who knew him. Different versions give different details, such as the exact numbers in the question.",
+      "now": "Historians believe Gauss was brilliant as a child, but they are not sure the story is exactly as told. The method of pairing is correct and it works.",
+      "status": "debated",
+      "ask": "If a story is told many years later, which parts would you trust, and which would you check?",
+      "day": 9
+    }
+  ],
+  "check": [
+    {
+      "q": "Add 2,468 and 3,799. Which place needed regrouping?",
+      "a": "6,267. The ones (8 + 9), tens and hundreds all needed regrouping."
+    },
+    {
+      "q": "Subtract 4,168 from 9,005 and check your answer.",
+      "a": "4,837. Check: 4,168 + 4,837 = 9,005."
+    },
+    {
+      "q": "If 123 + 45 = 168, write two subtraction sentences.",
+      "a": "168 - 45 = 123 and 168 - 123 = 45."
+    },
+    {
+      "q": "What do you add to 67 to make 100? To make 1,000 from 877?",
+      "a": "33; 123."
+    },
+    {
+      "q": "Subtract 99 from 455 quickly. How did you do it?",
+      "a": "356. Take away 100 (355) and add 1."
+    },
+    {
+      "q": "Find 6 + 7 + 8 + 9 + 10 without adding one by one.",
+      "a": "40, which is 5 times the middle number, 8."
+    },
+    {
+      "q": "Is the sum of two odd numbers odd or even? Show why.",
+      "a": "Even. The two lonely counters of each odd number make a pair."
+    },
+    {
+      "q": "Write a palindrome between 200 and 300.",
+      "a": "Any number of the form 2_2, such as 252."
+    }
+  ]
+}

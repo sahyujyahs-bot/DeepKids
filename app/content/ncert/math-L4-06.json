@@ -1,0 +1,945 @@
+{
+  "key": "ncert|math|4|6",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 6,
+  "title": "Measuring Length",
+  "source": "NCERT Maths Mela, Class 4, Chapter 6 (pages 80–94)",
+  "summary": "Your child makes ropes of one metre, half a metre and a quarter metre, walks and jumps along them, and estimates and measures real distances. They meet the centimetre, learn that a metre is 100 centimetres, convert between metres and centimetres, and measure the length around shapes (perimeter). The big ideas: we measure with a unit that people agree on, an estimate is a useful guess, and shapes with the same boundary can look different.",
+  "goals": [
+    "By the end your child can say that tall, wide, long and deep all tell us about length.",
+    "By the end your child can make and use ropes of 1 m, 1/2 m and 1/4 m and estimate lengths.",
+    "By the end your child can measure objects in centimetres with a scale or tape.",
+    "By the end your child can say 1 m = 100 cm and write lengths such as 1 m 20 cm as 120 cm.",
+    "By the end your child can say what perimeter is and find the perimeter of a shape.",
+    "By the end your child can say why we agree on one unit instead of using steps or hands."
+  ],
+  "words": [
+    [
+      "metre (m)",
+      "a unit of length, as long as 100 centimetres"
+    ],
+    [
+      "centimetre (cm)",
+      "a small unit of length; 100 of them make a metre"
+    ],
+    [
+      "length",
+      "how long something is from one end to the other"
+    ],
+    [
+      "height",
+      "how tall something is"
+    ],
+    [
+      "estimate",
+      "a good guess of a measurement"
+    ],
+    [
+      "perimeter",
+      "the length of the boundary all around a shape"
+    ],
+    [
+      "scale",
+      "a ruler with marks that show equal units"
+    ],
+    [
+      "unit",
+      "an agreed size we measure with, such as the metre"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "What are we measuring? Ropes of a metre",
+      "goal": "Notice what can be measured, test a metre against your classroom, and make ropes of 1 m, half a metre and a quarter metre (pages 80 and 81).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How long is it?",
+          "mins": 8,
+          "do": "Ask your child to hold their hands apart to show how long they think a metre is, without any ruler. Then measure it with a metre scale or tape. Ask 'Were you close? Too long or too short?' Say 'To measure well, we need a unit that everyone agrees on. Today we meet the metre again.'"
+        },
+        {
+          "kind": "read",
+          "title": "Let Us Observe (page 80)",
+          "mins": 12,
+          "do": "Open page 80. Look at the picture of students measuring. Do question 1: tick what is being measured (length, height, breadth); weight and temperature are measured too, but by different tools. Question 2: what is being used to measure height? Which other tools can measure height? (A tape, a ruler, a rope, hand spans.) Question 3: check each statement for your own house or classroom (height of most children in the class more than a metre; length of your arm less than a metre; door height; breadth of the board). Measure with a tape and say true or false."
+        },
+        {
+          "kind": "talk",
+          "title": "Tall, wide, long, deep",
+          "mins": 10,
+          "do": "Read the Note for Teachers on page 80: height, width, depth and breadth all mean length, in different directions. Ask 'How do you measure how deep a well is? How wide is a door? How tall is a tree?' Say 'They are all lengths. We use different words depending on how the thing stands. A pencil lying down is long; standing up it is tall.' Ask your child to find one thing at home that can be called tall, long and wide, depending on how you place it."
+        },
+        {
+          "kind": "act",
+          "title": "Make ropes of 1 m, 1/2 m and 1/4 m (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1 and 'Measuring is Fun' on page 81. Cut a string or rope exactly 1 m long using a metre scale. Fold it in half and cut: two ropes of 1/2 m. Fold one half again: two ropes of 1/4 m. Check: two half-metre ropes make a metre; four quarter-metre ropes make a metre; two quarter-metre ropes make a half-metre. Ask 'How many centimetres is a half-metre? A quarter-metre?' (Hint: later this chapter; ask for a guess now: 50 and 25.)",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 80–81",
+        "a metre scale or tape",
+        "string or rope (5 m), scissors",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Get a metre scale or tailor's tape and 5 m of string",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Walk, jump and crawl a metre",
+      "goal": "Use your ropes to make lines of 1 m, 5 m and 10 m and feel how long they are (page 81).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Lines of 1, 5 and 10 metres (page 81)",
+          "mins": 15,
+          "do": "Do question 1 on page 81. On the floor or in the yard, chalk a 1 m line using your 1 m rope. Ask 'How will you make a 5 m line?' (Use the rope five times, end to end.) 'How will you make a 10 m line?' (Ten times, or 5 m twice.) Draw the 10 m line. Ask 'How many 1/2 m ropes would fit in 10 m?' (20.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Walk, jump and crawl (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child walks along the 10 m line and counts steps, then jumps and counts the jumps, then crawls and counts. Write each count. Ask 'Which took the most? Why?' (Smaller steps, so more of them.) Say 'The distance is the same. The number depends on the size of the step.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Estimate and check",
+          "mins": 8,
+          "do": "Ask your child to guess how many steps from the front door to the gate, and to the kitchen. Write the guesses. Walk and count. Compare. Say 'We get better at estimates when we check them often.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why not use steps?",
+          "mins": 7,
+          "do": "Ask 'If you and I measure the yard with our own steps, will we get the same number?' (No.) 'What if we use ropes of 1 metre?' (Yes.) Say 'We agree on a unit so that everyone measures the same. The metre was agreed in France in the 1790s and is now used almost everywhere, including India, where it became the official system in the 1950s and 1960s. Before it, each place had its own measures: the length of a foot, a finger, an arm.'"
+        }
+      ],
+      "need": [
+        "Textbook page 81",
+        "your 1 m, 1/2 m and 1/4 m ropes",
+        "chalk",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Long jump and the size of a room",
+      "goal": "Measure how far children jump with ropes and estimate the size of the room (page 82).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Long jump competition (Activity a2)",
+          "mins": 20,
+          "do": "Do Activity a2, question 2 on page 82. Every child (or every person in the family) jumps from a line in the yard or hall. Estimate first: less than 1 m, 1 m, or more than 1 m. Measure using the combination of ropes. Fill in the table: name, estimate, actual measurement. Ask 'Who jumped the longest? The shortest? How much further?' Say 'Fair measurement means starting at the same line and measuring in the same way.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Length and breadth of the classroom (page 82)",
+          "mins": 12,
+          "do": "Do question 3 on page 82. Your child estimates how long and how broad a room is, in metres. Measure with the metre rope, counting how many times it fits. Write the estimate and the measure. Ask 'How far was your estimate? Is the length or the breadth longer?' If you have no ropes long enough, use a tape or the 1 m rope repeated."
+        },
+        {
+          "kind": "talk",
+          "title": "100 metres in footsteps (Note, page 82)",
+          "mins": 8,
+          "do": "Read the Note on page 82: allow children to measure 100 m with footsteps and note how many fit. If you have a safe space, measure 100 m with a long tape and pace it. Ask 'How many of your steps make 100 m? Then how many steps make 10 m?' (A tenth of that.) Say 'Now you have a built-in ruler. It is not exact, but it is always with you.'"
+        },
+        {
+          "kind": "think",
+          "title": "Is the longest jumper the tallest?",
+          "mins": 5,
+          "do": "Ask 'Does the tallest child jump the furthest?' Look at your table and decide. Say 'We guess an answer, then we test with data. Sometimes the guess is wrong.'"
+        }
+      ],
+      "need": [
+        "Textbook page 82",
+        "ropes and a tape",
+        "chalk",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Guess the length: animals and things",
+      "goal": "Use known lengths to guess big ones, and meet a desert ant that counts steps (page 83).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Guess the length (page 83)",
+          "mins": 12,
+          "do": "Open page 83. Look at the pictures with a bus, a cricket bat, blue whales, ostriches and crocodiles. The labels give lengths, for example about 30 metres for a blue whale. Do the questions: What is the length of one bus? Of one cricket bat? How many buses equal two blue whales? How many bats are needed to measure one whale? How many crocodiles equal a blue whale? Use the numbers printed on the page. Ask 'Which was easiest? Which needed you to multiply?'"
+        },
+        {
+          "kind": "think",
+          "title": "Ostriches and the height of a room",
+          "mins": 8,
+          "do": "Do question 4 on page 83: two ostriches one above another equal the height of what? Look at the numbers on the page and match with a thing of that height. Then ask 'What is the height of the door in your house in metres? Of the ceiling?' Measure the door with your 1 m rope. Say 'Comparing with something we know is how we make a good guess.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the ant that counts steps (Activity a4)",
+          "mins": 15,
+          "do": "Do Activity a4. Tell your child about the silver desert ant of the Sahara. She wanders far from her nest to find food and then walks straight back home. (The foraging ants are females.) Scientists (Matthias Wittlinger and Rüdiger Wehner and colleagues, 2006) glued tiny stilts to some ants' legs and shortened the legs of others. The long-legged ants walked too far past the nest, and the short-legged ones stopped too soon. This suggests the ants measure distance by counting steps. Ask 'Why would stilts make the ant go too far?' (Each step is longer but she counts the same number of steps.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Do ants know the metre?",
+          "mins": 10,
+          "do": "Ask 'Does the ant use metres?' (No. She uses her own step and counts.) 'Do people use their own step?' (Sometimes, as you did yesterday.) 'Why do people need a common unit and an ant does not?' Listen for 'the ant only needs to get herself home; we need to tell others'. Say 'Every living being measures in its own way. We made a shared unit so we can talk to each other and build things together.'"
+        }
+      ],
+      "need": [
+        "Textbook page 83",
+        "paper and pencil",
+        "your 1 m rope"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The centimetre and the tailor's tape",
+      "goal": "Meet the centimetre, see that 1 m = 100 cm, and measure small things (pages 84 and 85).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Measuring small things (page 84)",
+          "mins": 10,
+          "do": "Read page 84. How do we measure small things like an eraser or a rice grain? We need a smaller unit. A metre scale has 100 equal parts, and each is a centimetre (cm). Look at a scale and a tailor's tape side by side. Ask 'Are both the same length? What do you notice about the marks?' Point out that the numbers on a scale are marks, and the cm is the gap between two marks. Say 'The number 100 on the tape is not the number of marks; it is how far from the start.'"
+        },
+        {
+          "kind": "do",
+          "title": "1 m = 100 cm, and half and quarter (page 84)",
+          "mins": 8,
+          "do": "Fill in the blanks: 1 m = 100 cm; 1/2 m = 50 cm; 1/4 m = 25 cm. Check with your ropes: lay the 1/2 m rope along the tape and read 50. Do the same for the 1/4 m rope. Ask 'How many cm in 2 metres? In 3?' (200 and 300.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: be a tailor (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Your child plays the tailor and measures a family member: the length of the arm, the chest or waist (around), the length of a kurta from shoulder to knee. Use a tailor's tape and write each in cm. Ask 'Why does a tailor use cm and not m?' (Small steps give better fit.) Ask 'Where does the tailor start measuring? Why does it matter that the 0 end is at the beginning?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core) together. Let your child use the tape and ropes. For the metre and centimetre matching, ask them to say how they worked it out.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 84–85",
+        "a ruler or metre scale, a tailor's tape",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Measuring with a ruler, with a hand and with a car",
+      "goal": "Measure objects, estimate with your hand, and find how far a toy car travels (pages 85 to 88).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Measure and order (page 85)",
+          "mins": 10,
+          "do": "Do question 1 on page 85. Measure each object with a scale in cm, and write the lengths. Then list the objects from shortest to longest. Ask 'Where do you place the 0 of the scale? What if the object does not start at 0?' (Read the difference between the marks.) Do question 2 on page 86 with items such as a fingernail, an eraser, an ant picture, a grain of wheat and a rajma seed: estimate more or less than 1 cm, then measure."
+        },
+        {
+          "kind": "exp",
+          "title": "Toy car distance (Experiment e2, question 3 page 86)",
+          "mins": 15,
+          "do": "Do Experiment e2 (question 3 on page 86). Make a ramp with a board or a thick book. Release three toy cars from the same point and measure how far each travels. Measure from the bottom of the ramp. Write the distances in cm and rank them. Ask 'Is the heaviest car the farthest? Why not?' (Many things matter: wheels, weight, smoothness.) Ask 'Were the three rolls fair? Did we release them the same way?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Your hand as a ruler (questions 5 and 6, pages 88 and 89)",
+          "mins": 12,
+          "do": "Do questions 5 and 6 on page 88. Trace your hand on paper and measure it from wrist to the tip of the middle finger: ____ cm. Then use your hand span to estimate: length of your textbook, height of your chair, width of your desk, height of a flower pot. Write the estimate in cm (hands times your hand's length), then measure with the scale. Ask 'How close were you?'"
+        },
+        {
+          "kind": "think",
+          "title": "Ashwin's broken scale (question 7, page 88)",
+          "mins": 8,
+          "do": "Do question 7 on page 88: Ashwin's scale is broken (the start is missing). Look at the picture. Ask 'How can he still measure the object?' Good answer: subtract the number at one end from the number at the other. Use a real ruler with the first 2 cm broken off or covered by tape and measure a pencil from the 2 cm mark: the length is the end mark minus 2."
+        }
+      ],
+      "need": [
+        "Textbook pages 85–88",
+        "a scale, a tape, toy cars, a ramp",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Metres and centimetres together",
+      "goal": "Write lengths in two ways (1 m 20 cm and 120 cm), match wells with depths and measure heights (pages 89 and 90).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Number line and stickers (page 89)",
+          "mins": 10,
+          "do": "Do questions 8 and 9 on page 89. Fill the blanks on the number line from 0 cm to 100 cm marked in tens: 50 cm, and then 25 cm, 75 cm. Then the board problem: a 2 m board and decorative stickers 20 cm long; how many stickers cover the board? (200 divided by 20 = 10.) Draw the board and stickers as a line and count the stickers."
+        },
+        {
+          "kind": "read",
+          "title": "Ramu, Shamu and Pinki (page 89)",
+          "mins": 10,
+          "do": "Read the end of page 89. Ramu says his height is 120 cm; Shamu says 1 m 20 cm. Pinki says both are right and draws 100 cm and 20 cm making 1 m 20 cm. Ask 'Why is Pinki right?' (1 m = 100 cm, so 1 m 20 cm = 120 cm.) Practise: 2 m 30 cm = 230 cm; 3 m 5 cm = 305 cm; 450 cm = 4 m 50 cm. Ask 'What is 1 m 5 cm in cm? Why is it not 150?' (1 m is 100 and 5 more is 105.)"
+        },
+        {
+          "kind": "do",
+          "title": "The wells (page 90)",
+          "mins": 10,
+          "do": "Do 'Let Us Do' on page 90. The Sarpanch's wells are measured by two people in two ways. Fill the blanks so that both depths are the same (2 m = 200 cm; 4 m = 400 cm; 6 m = 600 cm; and 8 m = 800 cm, where the book's last line has a printing slip and writes 800 m: it should be 800 cm). Then match depths such as 1 m 40 cm with 140 cm, 4 m 60 cm with 460 cm, 2 m 30 cm with 230 cm, 5 m 50 cm with 550 cm. Ask 'How can you match fast?' (Turn each into cm.)"
+        },
+        {
+          "kind": "act",
+          "title": "Measure everyone's height",
+          "mins": 8,
+          "do": "Do 'Let Us Explore' on page 90. Measure each person's height with a tape, standing against a wall (mark with a pencil at the head, measure from the floor). Fill a table: name, height in cm, height in m and cm. Answer: who is the tallest, the shortest, how many are taller than 1 m, how many shorter? Ask 'Who is taller than 1 m 20 cm?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Harappan rulers (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 in your own words. Hold up a ruler. Ask the Ask question at the end. Say that people in the Indus cities made scales with equal marks thousands of years ago, and that bricks of equal size need a fixed measure.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 89–90",
+        "a tape, pencil, wall",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Perimeter: the length around",
+      "goal": "Measure the boundary of a shape, and find that different shapes can have the same boundary (pages 91 to 94).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Fencing and lacing (page 91)",
+          "mins": 8,
+          "do": "Read page 91. Bhola builds a brick boundary around his vegetable garden. Colour the bricks on the boundary in the picture and count them. Read the box: the length of the boundary of an object or shape is its perimeter. Ask 'Where have you seen a boundary? A fence, a compound wall, a bangle, the lace around a dupatta?' Say 'Perimeter is the distance you would walk if you went right around the edge and came back.'"
+        },
+        {
+          "kind": "do",
+          "title": "Which boundary is longest? Dot grid (pages 92 and 93)",
+          "mins": 12,
+          "do": "Do questions 1 to 4 on pages 92 and 93. Question 1: circle the longest boundary (count bricks or use a thread to follow the edge). Question 2: the dot grid with 1 cm between dots; find each shape's perimeter by counting 1 cm steps: colour the longest in blue, the shortest in green, and tick shapes of the same length. Question 3: tick shapes with equal perimeter. Question 4: tick the garden with the smallest perimeter. Ask 'How did you count: the dots or the gaps between them?' (The gaps: each gap is 1 cm.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Same string, different shapes (Experiment e3)",
+          "mins": 15,
+          "do": "Do Experiment e3 and question 5 on page 94. Take 24 cm of string (or 24 dot-grid gaps). Make a rectangle of 8 by 4, then 10 by 2, then 6 by 6, using the same string. Find how long the four sides add up to each time (24). Estimate and measure the perimeter of a desk, a book and a board, writing the estimate and the measure.",
+          "ref": "e3"
+        },
+        {
+          "kind": "do",
+          "title": "Draw shapes with perimeter 20 cm (page 94)",
+          "mins": 10,
+          "do": "Do question 6 on page 94. On the dot grid draw three different shapes each with a perimeter of 20 cm: for example, a square with side 5 cm, a rectangle 7 by 3, and a rectangle 8 by 2. Ask 'How can you check?' (Add the four sides.) Ask 'Are they all the same size inside? Do they cover the same space?' (No: the boundary is the same but the inside space differs: 25, 21 and 16 squares.) Say 'Perimeter tells the distance around, not how much space is inside.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 91–94",
+        "string, scale",
+        "dot grid paper",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review length, units and perimeter, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 4,
+          "do": "Ask rapid questions: 'How many cm in 1 m? In half a metre? Show me 25 cm on the tape. What is 1 m 30 cm in cm? A rectangle of 5 cm by 3 cm: perimeter?' (100, 50, 130, 16.) Let your child measure to check."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Let your child use the tape and string for any item they find hard, and explain each answer aloud before writing.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 11,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud before writing. For the ant question, say there is no single right answer at first; what matters is the reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child answer with the tape and ropes. If an answer is wrong, do not correct at once: ask 'Show me with the tape.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy: 'What is a metre? What is a centimetre? How do we measure the boundary of a garden?' Then ask the big question: 'We all agreed to measure with metres. A silver ant counts its steps. Who is right? Is a unit something found in nature or something we choose?' Listen. Say 'A metre is a length people chose and agreed on. The length is real, but the name and size of the unit are our choice.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 80–94",
+        "a tape, string, paper",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Metres and centimetres",
+      "day": 5,
+      "sections": [
+        [
+          "A. Units",
+          [
+            {
+              "t": "mcq",
+              "p": "1 metre is equal to:",
+              "opts": [
+                "10 cm",
+                "100 cm",
+                "1000 cm",
+                "50 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Half a metre is ____ cm.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of a metre is ____ cm.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which unit is best to measure the length of a pencil?",
+              "opts": [
+                "metre",
+                "centimetre",
+                "kilometre",
+                "litre"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is longer?",
+              "opts": [
+                "1 metre",
+                "90 cm",
+                "They are equal",
+                "Cannot say"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the lengths that are equal.",
+              "pairs": [
+                [
+                  "2 m",
+                  "200 cm"
+                ],
+                [
+                  "3 m",
+                  "300 cm"
+                ],
+                [
+                  "1 m 20 cm",
+                  "120 cm"
+                ],
+                [
+                  "4 m 50 cm",
+                  "450 cm"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Measuring",
+          [
+            {
+              "t": "fill",
+              "p": "A ribbon is 1 m long. A piece of 40 cm is cut off. ____ cm is left.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ ropes of a quarter metre make 2 metres.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Tall, wide, long and deep all tell us about:",
+              "opts": [
+                "length",
+                "weight",
+                "time",
+                "temperature"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which are measured in cm and which in m?",
+              "items": [
+                "Pencil",
+                "Classroom floor",
+                "Notebook",
+                "Cricket pitch",
+                "Your hand",
+                "Bus"
+              ],
+              "cats": [
+                "cm",
+                "m"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Changing units and perimeter",
+      "day": 9,
+      "sections": [
+        [
+          "A. Metres and centimetres",
+          [
+            {
+              "t": "fill",
+              "p": "3 m 25 cm = ____ cm.",
+              "a": [
+                "325"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "470 cm = ____ m ____ cm.",
+              "a": [
+                "4",
+                "70"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is longer?",
+              "opts": [
+                "2 m 5 cm",
+                "250 cm",
+                "They are equal",
+                "Cannot say"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A 1 m rope is cut into 4 equal pieces. Each piece is ____ cm.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A board is 2 m long. Each sticker is 20 cm. How many stickers cover it?",
+              "opts": [
+                "5",
+                "10",
+                "20",
+                "100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the depths.",
+              "pairs": [
+                [
+                  "3 m 10 cm",
+                  "310 cm"
+                ],
+                [
+                  "6 m 5 cm",
+                  "605 cm"
+                ],
+                [
+                  "1 m 75 cm",
+                  "175 cm"
+                ],
+                [
+                  "2 m 90 cm",
+                  "290 cm"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Perimeter",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle is 6 cm long and 4 cm wide. Its perimeter is ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square has a side of 5 cm. Its perimeter is ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A rectangle of 7 cm by 3 cm and a square of 5 cm side. Which has the longer boundary?",
+              "opts": [
+                "The rectangle",
+                "The square",
+                "They are the same",
+                "Cannot say"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Perimeter is:",
+              "opts": [
+                "the space inside a shape",
+                "the distance around a shape",
+                "the height of a shape",
+                "the number of corners"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Measure your own height. Write it in cm and then in m and cm.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Think about length",
+      "day": 9,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A square garden has a fence of 24 m all round. Each side is ____ m.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has a perimeter of 30 cm and a length of 10 cm. Its width is ____ cm.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A child's step is 50 cm. ____ steps make 10 m.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A rectangle is 8 cm by 2 cm. A square has the same perimeter. Its side is:",
+              "opts": [
+                "5 cm",
+                "4 cm",
+                "10 cm",
+                "16 cm"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Is it longer or shorter than 1 metre?",
+              "items": [
+                "Height of a door",
+                "Pencil",
+                "Length of a bed",
+                "Width of a katori",
+                "Cricket pitch",
+                "Mobile phone"
+              ],
+              "cats": [
+                "More than 1 m",
+                "Less than 1 m"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Why do we need a unit smaller than a metre?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A silver ant that has stilts glued on its legs walks too far past her nest. What does this tell us about how she measures distance?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You and your friend measure a room by your own steps and get different answers. Why? What can you do?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "On dot paper, draw three different shapes each with a perimeter of 16 cm."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Walk, jump and crawl 10 metres",
+      "day": 2,
+      "question": "Does the size of the step change the number of steps in the same distance?",
+      "need": [
+        "a 10 m line marked on the floor or ground",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Walk along the line counting steps. Write the number.",
+        "Jump along it, both feet together, counting jumps.",
+        "Crawl along it, counting hand moves.",
+        "Compare the three counts.",
+        "Ask someone with a different step to do it. Compare."
+      ],
+      "predict": "Ask: 'Which will have more counts, walking or jumping? Why? Guess first.'",
+      "observe": "The bigger the step, the fewer the steps. Different people get different counts for the same line.",
+      "why": "Every step covers some length. The number of steps times the length of one step equals the distance, so a bigger step means fewer steps. This is why we measure with a fixed unit, not a step that changes from person to person.",
+      "safety": "Keep the area clear and jump on level ground.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How far does a toy car go?",
+      "day": 6,
+      "question": "Which toy car travels the farthest down a ramp?",
+      "need": [
+        "3 toy cars",
+        "a board or thick book to make a ramp",
+        "a tape or scale",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a ramp with one end on a book.",
+        "Place car 1 at the top and let go (do not push).",
+        "Measure the distance from the bottom of the ramp to the front of the car, in cm.",
+        "Repeat for the other cars, always from the same spot.",
+        "Write the distances and rank the cars."
+      ],
+      "predict": "Ask: 'Which car do you think will go the farthest? Why?' Write the guess.",
+      "observe": "The cars travel different distances. A heavier car is not always the farthest.",
+      "why": "The distance depends on the wheels, the floor and how the car is released. To compare fairly, the starting point and release must be the same, and the measuring must start at the same place.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Same string, different shapes",
+      "day": 8,
+      "question": "Can shapes with the same perimeter look different?",
+      "need": [
+        "24 cm of string or dot paper",
+        "scale",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a rectangle 8 cm by 4 cm with the string. Check it uses all 24 cm.",
+        "Make another 10 cm by 2 cm.",
+        "Make a square 6 cm by 6 cm.",
+        "Try a long thin rectangle 11 cm by 1 cm.",
+        "Write the sides of each shape and add them up."
+      ],
+      "predict": "Ask: 'Will the shapes look the same? Will they have the same perimeter?' Write the guess.",
+      "observe": "All have a perimeter of 24 cm, but the shapes are different.",
+      "why": "Perimeter only counts the length around the edge. Different shapes can have the same edge length. The space inside, called area, is different, and you will study it later.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Make ropes of a metre, half a metre and a quarter metre (page 81)",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "5 m of string",
+        "a metre scale",
+        "scissors"
+      ],
+      "steps": [
+        "Cut a string exactly 1 m long using the scale.",
+        "Fold it in half and cut two ropes of 1/2 m.",
+        "Fold one 1/2 m rope in half and cut two ropes of 1/4 m.",
+        "Lay them end to end to check: two 1/2 m or four 1/4 m make 1 m.",
+        "Label each rope."
+      ],
+      "outcome": "Three sets of ropes you will use all chapter."
+    },
+    {
+      "id": "a2",
+      "title": "Long jump competition (page 82)",
+      "day": 3,
+      "mins": 20,
+      "need": [
+        "ropes",
+        "chalk",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a start line.",
+        "Each person guesses: less than 1 m, 1 m or more.",
+        "Jump from the line and mark where the heels land.",
+        "Measure each jump with the ropes.",
+        "Fill the table and say who went furthest."
+      ],
+      "outcome": "A table of estimates and real measurements."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: be a tailor",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "a tailor's tape",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure someone's arm length, from the shoulder to the wrist, in cm.",
+        "Measure the chest or waist all around.",
+        "Measure the length for a kurta, from shoulder to knee.",
+        "Write the measures in a table.",
+        "Say why a tailor writes them in cm and not in m."
+      ],
+      "outcome": "A tailor's measure card for one person."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: the ant that counts its steps",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "a pencil as a pretend ant"
+      ],
+      "steps": [
+        "Say what the silver ant does: walks far, turns, and heads straight home.",
+        "Say what happened when scientists glued stilts to some ants' legs.",
+        "Draw the nest and the route of a normal ant and a stilt ant.",
+        "Walk across the room with big steps and with small steps, counting each.",
+        "Talk: if you counted 10 steps and made each step longer, where would you stop?"
+      ],
+      "outcome": "A picture of the stilt experiment and an understanding that counting steps is a way to measure."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The people of the Indus cities (Harappa, Mohenjo-daro, Lothal), about 2500 BCE",
+      "idea": "The cities of the Indus Valley, such as Harappa and Mohenjo-daro, were built with baked bricks of a few set sizes, whose length, width and thickness were often in the ratio 4 : 2 : 1. Small scales with marked equal divisions, made of shell or ivory, have been found, for example at Mohenjo-daro and Lothal. Their weights too followed a system.",
+      "then": "Some scholars have tried to work out the length of the unit that the scales show; the proposals differ, and the exact unit is still debated. The script of these people has not been read, so we do not know what they called their units.",
+      "now": "It is accepted that a shared system of measures was used across a wide area. What exactly they were is debated.",
+      "status": "debated",
+      "ask": "Why would a city of thousands need bricks of the same size and a ruler with equal marks? What could go wrong if every builder used his own foot?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "How many centimetres are in a metre? In half a metre?",
+      "a": "100 cm. 50 cm."
+    },
+    {
+      "q": "Write 1 m 20 cm in centimetres. Is Ramu's 120 cm the same?",
+      "a": "120 cm. Yes, the same length."
+    },
+    {
+      "q": "Which unit would you use for a pencil? For a classroom?",
+      "a": "Centimetres for the pencil; metres for the classroom."
+    },
+    {
+      "q": "What do tall, wide, deep and long all tell us about?",
+      "a": "They all tell us a length."
+    },
+    {
+      "q": "A board is 2 m and each sticker 20 cm. How many stickers cover it?",
+      "a": "10 stickers."
+    },
+    {
+      "q": "What is perimeter? Find the perimeter of a 6 cm by 4 cm rectangle.",
+      "a": "The length around a shape. 6 + 4 + 6 + 4 = 20 cm."
+    },
+    {
+      "q": "Why do we agree on a common unit such as the metre?",
+      "a": "So everyone measures the same. Steps and hands differ from person to person."
+    },
+    {
+      "q": "How does the silver desert ant know how far home is?",
+      "a": "She seems to count her steps. Stilts made ants walk too far, shortened legs made them stop too soon."
+    }
+  ]
+}

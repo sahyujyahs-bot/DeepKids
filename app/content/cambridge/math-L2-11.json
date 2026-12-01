@@ -1,0 +1,855 @@
+{
+ "key": "cambridge|math|2|11",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 2,
+ "n": 11,
+ "title": "Geometry (2)",
+ "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 11 'Geometry (2)' (pages 170–181). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (170–181) alongside it.",
+ "summary": "Your child turns their own body in quarter, half and full turns, makes a right angle checker from paper, and compares angles with a right angle. They then study circles with string, find why wheels are round, and measure around and across a circle. The big ideas: an angle is an amount of turn, a circle is all the points at one distance from the middle, and the distance around is a bit more than three times across.",
+ "goals": [
+  "By the end your child can say quarter, half, three-quarter and full turns, clockwise and anticlockwise.",
+  "By the end your child can make a right angle checker and tell which angles are less than, equal to or more than a right angle.",
+  "By the end your child can say that an angle does not change with the length of its arms.",
+  "By the end your child can say what a circle and its centre are, and draw a circle with string.",
+  "By the end your child can say that the distance around a circle is a bit more than 3 times across."
+ ],
+ "words": [
+  [
+   "turn",
+   "a movement around a point, such as a quarter turn"
+  ],
+  [
+   "right angle",
+   "a quarter turn, like the corner of a book"
+  ],
+  [
+   "clockwise",
+   "turning the way clock hands turn"
+  ],
+  [
+   "anticlockwise",
+   "turning the opposite way to clock hands"
+  ],
+  [
+   "angle",
+   "the amount of turn between two lines that meet"
+  ],
+  [
+   "circle",
+   "a round shape; every point on its edge is the same distance from the centre"
+  ],
+  [
+   "centre",
+   "the point in the middle of a circle"
+  ],
+  [
+   "half turn",
+   "two quarter turns; facing the opposite way"
+  ]
+ ],
+ "day_mins": 35,
+ "days": [
+  {
+   "n": 1,
+   "title": "Turning around",
+   "goal": "Open the unit by turning your own body and noticing that a turn can be measured.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Face the door",
+     "mins": 7,
+     "do": "Stand your child in the middle of a room facing the door. Say 'Turn until you face the window.' Ask 'How much did you turn? A little, half the way round, all the way?' Let them try turning to face each wall. Ask 'Which turns bring you back to where you started?' Listen for 'a full turn'. Say 'Today we will measure turning, not with a ruler but with a turn itself.'"
+    },
+    {
+     "kind": "do",
+     "title": "Quarter, half and full turns",
+     "mins": 12,
+     "do": "Stand together. Start facing the door. Make a quarter turn to the right and notice which wall you face. Another quarter turn: now you face away from the door. Say 'Two quarter turns make a half turn.' Do it again to three quarters and a full turn. Ask your child to call the turns while you move: 'quarter turn, half turn, three-quarter turn, full turn'. Ask 'How many quarter turns make a full turn?' (4). If stuck, mark the walls with paper labels 1, 2, 3, 4."
+    },
+    {
+     "kind": "read",
+     "title": "Open the unit (start at page 170)",
+     "mins": 8,
+     "do": "Open the book at page 170 (the unit runs to page 181; the pages are a scan, so look at the pictures together). Ask 'What are the children in the pictures turning? What shapes can you see on the page?' Let your child say two things they notice. Then follow the book's first turn question together, in the book's order."
+    },
+    {
+     "kind": "think",
+     "title": "Does a turn need a start?",
+     "mins": 8,
+     "do": "Ask 'If I say turn a quarter, is that enough? What else do I need to say?' Let them find 'which way' and 'from where'. Say 'Turns have a direction. Clock hands turn one way; we call that clockwise. The other way is anticlockwise.' Show with your hand on a wall clock or a drawn clock. Say 'Clocks could have gone the other way; people chose this way long ago, and it stuck.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "paper labels 1 to 4",
+    "a clock, or a drawing of one"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Turns and directions",
+   "goal": "Name turns with clockwise and anticlockwise, and use turns to give directions.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Robot game",
+     "mins": 6,
+     "do": "Play robot: your child is the robot and you give one turn at a time: 'quarter turn clockwise', 'half turn', 'quarter turn anticlockwise'. Ask 'Where are you facing now?' Swap roles and let them give you three commands."
+    },
+    {
+     "kind": "act",
+     "title": "Dance turns (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1: build a short dance of turns, using a favourite song, with quarter, half and full turns, and one clockwise and one anticlockwise. Ask 'Which turn gets you facing the other way?' Good: 'half turn'. If your family knows a garba or kolattam step, include it.",
+     "ref": "a1"
+    },
+    {
+     "kind": "read",
+     "title": "Turns in the book",
+     "mins": 8,
+     "do": "Do two or three of the book's questions on turning. Ask for each 'Which way does it turn? How much?' Let your child use their arm as a clock hand to find answers."
+    },
+    {
+     "kind": "talk",
+     "title": "Turning with the sun",
+     "mins": 6,
+     "do": "Say 'Young sunflowers turn their heads through the day to follow the sun, from east towards west, and then at night turn back. Grown flower heads stay facing east.' Ask 'How much do you think a young flower turns in a day? Quarter or half?' Say 'Roughly a half turn. Plants do turns too.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "a song to play (optional)",
+    "a clock face"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Right angles",
+   "goal": "Meet the right angle as a quarter turn and make a checker from paper.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Corners",
+     "mins": 5,
+     "do": "Hold up a book. Ask 'What is the shape of this corner?' Let your child feel it. Ask 'Where else do you find a corner like this?' (door, window, a tile, a notebook). Say 'This corner is a quarter turn. We call it a right angle.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Make a right angle checker (Experiment e1)",
+     "mins": 15,
+     "do": "Do Experiment e1: fold a sheet of paper twice to make a right angle checker, then walk round the house and test corners. Ask 'Does it fit exactly? Is the corner bigger or smaller?'",
+     "ref": "e1"
+    },
+    {
+     "kind": "read",
+     "title": "Right angles in the book",
+     "mins": 8,
+     "do": "Look at the book's pages on right angles. Ask your child to hold the paper checker to each shape. Say which corners are right angles and which are not. Good: 'a rectangle has four'. If an answer is not sure, ask 'Show me with the checker.'"
+    },
+    {
+     "kind": "talk",
+     "title": "Same corner, different size?",
+     "mins": 7,
+     "do": "Ask 'If I draw the arms of a right angle longer, is it a bigger angle?' Let them test with their checker on the long and short corners. Good answer: 'it still fits, the angle is the same'. Say 'The angle is the amount of turn, not how long the lines are.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "sheets of paper",
+    "a book, a tile or tin"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Bigger or smaller than a right angle",
+   "goal": "Compare angles with a right angle and meet angles in nature.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Open the scissors",
+     "mins": 6,
+     "do": "Hold a pair of safety scissors (blunt) or two pencils. Open just a little. Ask 'Smaller or bigger than your checker?' Open to a right angle. Then open wide. Ask which is bigger. Say 'We compare to a right angle: less than, equal or more than.'"
+    },
+    {
+     "kind": "do",
+     "title": "Angle hunt",
+     "mins": 12,
+     "do": "Give a table with three columns: 'less than a right angle', 'a right angle', 'more than a right angle'. Walk round the house and find 3 examples for each (door half-open, clock hands, folded napkin, open book). Test with the checker. Ask 'Which column has most?' If stuck, hold the checker against the angle."
+    },
+    {
+     "kind": "outdoor",
+     "title": "Everyone does maths: ripples and sunflowers (Activity a3)",
+     "mins": 10,
+     "do": "Do Activity a3: look for turns and angles in living things, such as the angle between a leaf and its stem, a bird's open beak, or the legs of an insect. Ask 'Is it less than, equal to or more than a right angle?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 7,
+     "do": "Do Worksheet 1 (core), section A (turns and angles). Let your child answer aloud first.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "paper checker from Day 3",
+    "paper and pencil",
+    "a garden, or pictures of animals and plants"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Circles",
+   "goal": "Study circles: the centre and the round edge, and draw one with string.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Round things",
+     "mins": 5,
+     "do": "Ask 'Name five round things in this house.' (roti, bangle, coin, plate, wheel). Ask 'How is a circle different from a square?' Good: 'no corners', 'it is round'. Say 'A circle has no corners and no straight sides.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Draw a circle with string (Experiment e2)",
+     "mins": 14,
+     "do": "Do Experiment e2: use a string, a pencil and a pin or finger to draw circles. Ask 'What stays the same as the pencil moves?' Let your child find that the string stays the same length.",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Circles in the book",
+     "mins": 8,
+     "do": "Look at the book's pages on circles. Ask for each picture 'Is this a circle? Where is the centre?' Good: 'the circle is the round edge and the centre is in the middle'. If your child says a round plate (a disc) is a circle, say that the circle is the line and the flat shape inside is called a disc; at this level we use 'circle' for both."
+    },
+    {
+     "kind": "do",
+     "title": "Circle search and rubbing",
+     "mins": 8,
+     "do": "Trace around a katori, bangle, coin and a lid on paper. Mark each centre by folding in half twice. Ask 'Did the centres cross at the same point?' (Yes, for each circle.) Ask which is biggest."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "string 30 cm, pencil, drawing pin or a finger, thick card",
+    "katori, bangle, coin, lid",
+    "paper"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Why wheels are round",
+   "goal": "See what makes a circle special for rolling, and meet circles in a roti and a kolam.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Roll it",
+     "mins": 5,
+     "do": "Roll a ball, a coin and a box along a table. Ask 'Which rolls smoothly? Why?' Good: 'the round one has no corners to bump'."
+    },
+    {
+     "kind": "act",
+     "title": "Which wheel rolls well? (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2: cut a circle and a square from card, push a pencil through the middle of each as an axle and roll them on a book. Ask 'Which one bumps? Where does the middle go up and down?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Circles in life",
+     "mins": 8,
+     "do": "Ask 'Where are circles used because they are round? Where are other shapes better?' Listen for 'wheels', 'pots', 'rotis', 'coins that roll in machines'. Ask 'Why is the roti rolled round? Could it be square?' Say 'It could. A round one cooks evenly because the tawa is round, and every part of the edge is the same distance from the middle.'"
+    },
+    {
+     "kind": "do",
+     "title": "A circle kolam",
+     "mins": 7,
+     "do": "Draw a kolam of circles that touch or overlap, using a katori and then dots. Ask 'How many circles touch one circle in the middle?' Try 6 around 1. Say 'Six circles of the same size fit around one, each touching the middle circle and its two neighbours.' Let them check with coins."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "cardboard, scissors, 2 pencils, a book",
+    "a katori",
+    "paper and colours"
+   ],
+   "prep": [
+    {
+     "task": "Cut two same-size circles and a square from card (or let your child do it with your help)",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Around and across; Aryabhata",
+   "goal": "Measure round and across a circle, and meet Aryabhata's idea about it.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Guess",
+     "mins": 5,
+     "do": "Hold a katori. Ask 'Is the distance around it more or less than across the top, through the middle? About how many times?' Write the guess."
+    },
+    {
+     "kind": "exp",
+     "title": "Around and across (Experiment e3)",
+     "mins": 15,
+     "do": "Do Experiment e3: measure the distance around and across several round things with string, and compare. Ask 'How many times across fits around?' Good: 'a bit more than 3'.",
+     "ref": "e3"
+    },
+    {
+     "kind": "talk",
+     "title": "Aryabhata (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 aloud. Ask 'Why do you think he said approximate?' Say 'It is a bit more than 3 times for every circle, and the exact number cannot be written as a finished number. We call it pi today.'",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 7,
+     "do": "Do Worksheet 2 (stretch), turns and directions. Ask your child to use a real compass drawn on paper (north up).",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "string, scissors, a ruler",
+    "katori, bangle, plate, tin, lid",
+    "paper"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and teach it back",
+   "goal": "Bring turns, angles and circles together, then teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask rapid questions: 'How many quarter turns make a full turn? Show me a right angle. Which way does a clock turn? What is the middle of a circle called? Which is rounder, a square or a coin?' Accept answers with the body or with objects."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the circle and table question, say there is no single right answer; the reason is what matters.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with a turn or a drawing.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy about quarter turns, right angles and circles. Then ask 'Why do people sit in a circle for some talks? Who sits at the head of a round table?' Listen. Say 'In a circle every seat is the same distance from the centre. That is one reason some people choose a circle when everyone should be equal.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 170–181",
+    "soft toy, paper checker, string"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Turns, angles and circles",
+   "day": 4,
+   "sections": [
+    [
+     "A. Turns and angles",
+     [
+      {
+       "t": "mcq",
+       "p": "A quarter turn is the same as which angle?",
+       "opts": [
+        "A right angle",
+        "A full turn",
+        "A straight line",
+        "A circle"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "How many quarter turns make a full turn?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "8"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "Two quarter turns make one ____ turn.",
+       "a": [
+        "half"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "You face the window and make a half turn. Where do you face?",
+       "opts": [
+        "The same window",
+        "The wall behind you",
+        "The wall at your side",
+        "Up"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Is each angle less than, equal to, or more than a right angle?",
+       "items": [
+        "Corner of a notebook",
+        "Clock hands at 3 o'clock",
+        "Clock hands at 1 o'clock",
+        "Clock hands at 5 o'clock",
+        "Tip of a sharp pencil"
+       ],
+       "cats": [
+        "Less than a right angle",
+        "A right angle",
+        "More than a right angle"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which way do the hands of a clock turn?",
+       "opts": [
+        "Clockwise",
+        "Anticlockwise"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Circles",
+     [
+      {
+       "t": "mcq",
+       "p": "How many straight sides does a circle have?",
+       "opts": [
+        "0",
+        "1",
+        "2",
+        "4"
+       ],
+       "a": 0
+      },
+      {
+       "t": "match",
+       "p": "Match the word to what it means.",
+       "pairs": [
+        [
+         "Centre",
+         "the point in the middle"
+        ],
+        [
+         "Round edge",
+         "the line all the way around"
+        ],
+        [
+         "Wheel",
+         "a circle that turns on its centre"
+        ]
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Is each thing a circle or not?",
+       "items": [
+        "Katori top",
+        "Bangle",
+        "Box lid",
+        "Coin",
+        "Square tile",
+        "Bindi"
+       ],
+       "cats": [
+        "Circle",
+        "Not a circle"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Turns and directions",
+   "day": 7,
+   "sections": [
+    [
+     "A. Facing north",
+     [
+      {
+       "t": "mcq",
+       "p": "You face north and make a quarter turn clockwise. Where do you face?",
+       "opts": [
+        "North",
+        "East",
+        "South",
+        "West"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "You face north and make a half turn. Where do you face?",
+       "opts": [
+        "North",
+        "East",
+        "South",
+        "West"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "You face north and make three quarter turns clockwise. Where do you face?",
+       "opts": [
+        "North",
+        "East",
+        "South",
+        "West"
+       ],
+       "a": 3
+      },
+      {
+       "t": "mcq",
+       "p": "You face north and make a quarter turn anticlockwise. Where do you face?",
+       "opts": [
+        "North",
+        "East",
+        "South",
+        "West"
+       ],
+       "a": 3
+      }
+     ]
+    ],
+    [
+     "B. The clock",
+     [
+      {
+       "t": "fill",
+       "p": "A clock hand starts at 12 and makes a quarter turn clockwise. It points to ____.",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A half turn from 12 clockwise goes to ____.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Three quarter turns from 12 clockwise goes to ____.",
+       "a": [
+        "9"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Corners and rounds",
+     [
+      {
+       "t": "fill",
+       "p": "A square has ____ right angles.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A rectangle has ____ right angles.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Find 4 things at home and write which kind of angle each corner has.",
+       "cols": [
+        "Object",
+        "Less, right angle or more?"
+       ],
+       "rows": 4
+      },
+      {
+       "t": "write",
+       "p": "Why do wheels need to be circles? Say what would happen with a square wheel.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking about turns and circles",
+   "day": 8,
+   "sections": [
+    [
+     "A. Turn puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "Facing east, you make a half turn and then a quarter turn clockwise. Where do you face?",
+       "opts": [
+        "North",
+        "East",
+        "South",
+        "West"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "How many quarter turns does the minute hand make in one hour? ____",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many right angles are in a window frame that is a rectangle? ____",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which shape has no corners?",
+       "opts": [
+        "Square",
+        "Triangle",
+        "Circle",
+        "Rectangle"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Ravi draws a right angle with long arms and Tara draws one with short arms. Which angle is bigger?",
+       "opts": [
+        "Ravi's",
+        "Tara's",
+        "They are the same",
+        "You cannot tell"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "B. Reasons",
+     [
+      {
+       "t": "write",
+       "p": "Spot the mistake: Maya says a quarter turn means turning 4 times. What would you say to her?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "People sit in a circle for some meetings. Why might a circle make everyone feel equal? What might be a reason to sit in rows instead?",
+       "lines": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a path from your door to the kitchen using only quarter turns. Write each turn beside the path."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Make a right angle checker",
+   "day": 3,
+   "question": "Can we make a perfect corner from a plain piece of paper?",
+   "need": [
+    "A sheet of paper (not torn)",
+    "a book, a tile, a door"
+   ],
+   "steps": [
+    "Fold a sheet of paper in half and crease it.",
+    "Fold it in half again so the first crease lies exactly on top of itself.",
+    "The corner where the folds meet is a right angle.",
+    "Use it to test corners around the house: slide it into the corner.",
+    "List 5 corners that fit and 3 that do not."
+   ],
+   "predict": "Ask: 'Which corners at home will fit? Which will not?' Write the guesses.",
+   "observe": "Corners of books, tiles, doors and window frames fit; the point of a pencil, the tip of a leaf and an open door do not.",
+   "why": "A right angle is a quarter turn. Folding paper twice in half makes four equal turns around a point, so each is a quarter. This is a true right angle, and any paper folded this way gives the same angle.",
+   "safety": "",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Draw a circle with string",
+   "day": 5,
+   "question": "What makes a circle round?",
+   "need": [
+    "30 cm of string",
+    "a pencil",
+    "a thick card",
+    "a pin or your finger"
+   ],
+   "steps": [
+    "Tie a loop at each end of the string, about 10 cm apart.",
+    "Put the pin through one loop into the card (or hold it with a finger on the paper).",
+    "Put the pencil in the other loop and keep the string tight.",
+    "Move the pencil all the way round.",
+    "Make the string shorter and draw another circle inside."
+   ],
+   "predict": "Ask: 'What will the shape be? Which circle will be bigger, with the long or short string?' Write the guess.",
+   "observe": "The pencil draws a circle. The long string makes a big circle and the short string a small one. The pin is the centre.",
+   "why": "Every point on the circle is the same distance from the centre, because the string has one length. That is what makes a circle a circle. This is how builders draw circles with a rope and a peg.",
+   "safety": "Take care with the pin; hold it with a grown-up or use a finger instead.",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e3",
+   "title": "Around and across",
+   "day": 7,
+   "question": "How does the distance around a circle compare with the distance across?",
+   "need": [
+    "string, scissors, ruler",
+    "round things: katori, bangle, plate, tin",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose a round thing. Wrap a string once around it and cut it.",
+    "Measure across the widest part with another string.",
+    "Lay the 'across' string along the 'around' string. How many times does it fit?",
+    "Write your result for 4 different round things.",
+    "Compare your results."
+   ],
+   "predict": "Ask: 'Will around be 2 times, 3 times or 10 times across?' Write the guess.",
+   "observe": "For every round thing the string around is a bit more than 3 times the string across (3 and a small bit).",
+   "why": "For every circle the distance around divided by the distance across is the same number, a little more than 3. We call it pi. Your measures are rough because string stretches, but the pattern is true.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: dance turns",
+   "day": 2,
+   "mins": 15,
+   "need": [
+    "a favourite song (optional)",
+    "an open space"
+   ],
+   "steps": [
+    "Choose 6 moves. Include a quarter turn, a half turn and a full turn.",
+    "Do one turn clockwise and one anticlockwise.",
+    "Write the dance as a list: 'quarter turn right, clap, half turn, clap...'.",
+    "Teach it to another person from the list only.",
+    "Ask: which turn did you do that took you back to the start?"
+   ],
+   "outcome": "A short dance written as turns, and a feeling that turns can be named and repeated."
+  },
+  {
+   "id": "a2",
+   "title": "Maths in life: which wheel rolls well?",
+   "day": 6,
+   "mins": 15,
+   "need": [
+    "thick card, scissors",
+    "2 pencils, a book"
+   ],
+   "steps": [
+    "Cut a circle and a square of about the same width from card. Push a pencil through the middle of each, as an axle.",
+    "Rest the axle on a book and roll along a table.",
+    "Watch how high the middle goes up and down for each shape.",
+    "Ask: why do carts, bicycles and trolleys use circles?",
+    "Try an off-centre hole in the circle and see how it rolls."
+   ],
+   "outcome": "A feel for why wheels are round: the middle of a circle stays at the same height."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: turns and angles in nature",
+   "day": 4,
+   "mins": 10,
+   "need": [
+    "a garden or pictures of animals and plants",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Find a leaf joined to a stem and look at the angle.",
+    "Look at a bird's open beak or a bee's wings in a picture.",
+    "Look at a spider's web or a ripple on water: which parts look like circles?",
+    "Draw two angles and say 'less than, equal to or more than a right angle'.",
+    "Ask: who is not counted when we say nature is a pattern?"
+   ],
+   "outcome": "A page of drawn angles and circles from nature, with honest labels of what is a rough match."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Aryabhata (born 476), India",
+   "idea": "In his book Aryabhatiya of 499, Aryabhata gave a rule for the distance around a circle compared with the distance across. It works out to about 3.1416, and he called it approximate. Many mathematicians in India and elsewhere kept improving the value.",
+   "then": "Later Indian mathematicians such as Madhava of Sangamagrama (about 1340 to 1425) found ways to get more digits. The word approximate shows he knew the number could not be written exactly.",
+   "now": "We now know this number, pi, cannot be written as a finished decimal or as a fraction. Computers have calculated trillions of digits, and still we do not reach an end.",
+   "status": "accepted",
+   "ask": "Why might it be a sign of good thinking to say 'this is approximate'? How close is your string measure to 3?",
+   "day": 7
+  }
+ ],
+ "check": [
+  {
+   "q": "How many quarter turns make a full turn?",
+   "a": "Four."
+  },
+  {
+   "q": "What is a right angle?",
+   "a": "A quarter turn; the corner of a book."
+  },
+  {
+   "q": "Name an angle less than a right angle and one more than a right angle.",
+   "a": "For example a pair of scissors opened a little (less) and a door opened wide (more)."
+  },
+  {
+   "q": "Which way do clock hands turn?",
+   "a": "Clockwise."
+  },
+  {
+   "q": "What is the middle of a circle called and what is special about it?",
+   "a": "The centre; every point on the circle is the same distance from it."
+  },
+  {
+   "q": "Why do wheels roll smoothly if they are circles?",
+   "a": "The middle of a circle stays the same height from the ground."
+  },
+  {
+   "q": "How long is the distance around a circle compared with across?",
+   "a": "A bit more than 3 times across."
+  }
+ ]
+}

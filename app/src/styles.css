@@ -924,6 +924,11 @@ dialog.sheet::backdrop {
   text-decoration: line-through;
   color: var(--muted);
 }
+.taskacts {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
 .taskrow .meta {
   display: flex;
   gap: 8px;
@@ -3320,7 +3325,9 @@ a.btn {
   #main.enter > *,
   .nudge-card,
   .nudge-card .nb,
-  .tr.done .ck {
+  .tr.done .ck,
+  .lifethink i,
+  .lifethink .bob {
     animation: none !important;
   }
 }
@@ -4474,6 +4481,29 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
+/* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
+.fxfab.min .iam {
+  width: 46px;
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--lift);
+}
+.iamx {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--lift);
+  font: 700 var(--fs-4) / 1 var(--body);
+  cursor: pointer;
+}
 .fxfab.lift .iam {
   transform: translateY(-6px) scale(1.12) rotate(var(--tilt, 0deg));
 }
@@ -5315,6 +5345,13 @@ strong {
   background: 0 0 !important;
   color: var(--muted);
 }
+/* the track switch sits in a narrow panel: its two choices wrap rather than clip */
+.pick.t .seg {
+  flex-wrap: wrap;
+}
+.pick.t .seg button {
+  padding: 0 10px;
+}
 .seg button[aria-pressed="true"] {
   background: var(--surface) !important;
   color: var(--ink) !important;
@@ -6012,6 +6049,27 @@ header.top #backTop {
 }
 
 /* learning from life: the topics a moment links to */
+.lifethink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+.lifethink i {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dkdot 1s infinite;
+}
+.lifethink i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.lifethink i:nth-child(3) {
+  animation-delay: 0.3s;
+}
 .lifelinks {
   gap: 0;
 }
@@ -6031,6 +6089,9 @@ header.top #backTop {
 }
 .lifelink p {
   margin: 4px 0 0;
+}
+.lifeexplain h3 {
+  margin: 14px 0 4px;
 }
 .lifeskill {
   padding: 8px 12px;
@@ -7222,8 +7283,9 @@ header.top #backTop {
     font-size: var(--fs-3) !important;
   }
 }
-@media (min-width: 1300px) {
+@media (min-width: 900px) {
   .segmain {
+    flex-wrap: wrap;
     padding-right: 4px;
     mask-image: none;
   }
@@ -7359,6 +7421,7 @@ header.top #backTop {
   flex: none;
   border-radius: 12px;
   object-fit: contain;
+  background: var(--track); /* a soft tint shows while the picture loads */
 }
 .hrow img {
   width: 56px;
@@ -7522,7 +7585,7 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 64px minmax(0, 1fr);
+  grid-template-columns: 28px 104px minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   padding: 8px 0;
@@ -7568,12 +7631,16 @@ select.inp {
   background: var(--forest);
   border-color: var(--forest);
 }
+.chip.locked {
+  opacity: 0.55;
+}
 .lvrow.off b {
   color: var(--muted);
 }
 .lvname {
   display: grid;
   justify-items: start;
+  overflow-wrap: anywhere;
 }
 .lvrow .substate {
   grid-column: 2 / -1;

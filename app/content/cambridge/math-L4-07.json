@@ -1,0 +1,718 @@
+{
+  "key": "cambridge|math|4|7",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 7,
+  "title": "Unit 3A: Special numbers, Exploring fractions, Fractions, decimals and mixed numbers",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3A core activities 18.1 to 20.1 (pages 82-91). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child builds square and triangular numbers from beans, finds factors and primes, and builds a fraction wall to see equal fractions. They connect fractions, decimals and mixed numbers, see that a fraction is a division, and use ratio to scale a recipe.",
+  "goals": [
+    "By the end your child can name square and triangular numbers and find factors, multiples and primes.",
+    "By the end your child can find equal fractions with a fraction wall and compare fractions.",
+    "By the end your child can move between simple fractions, decimals and mixed numbers.",
+    "By the end your child can say that a fraction is a division and find a fraction of an amount.",
+    "By the end your child can use a ratio to scale a recipe."
+  ],
+  "words": [
+    [
+      "square number",
+      "a number made by multiplying a whole number by itself, such as 25"
+    ],
+    [
+      "triangular number",
+      "a number of dots that makes a triangle: 1, 3, 6, 10..."
+    ],
+    [
+      "factor",
+      "a number that divides another exactly"
+    ],
+    [
+      "multiple",
+      "a number in a times table"
+    ],
+    [
+      "prime",
+      "a number with exactly two factors, 1 and itself"
+    ],
+    [
+      "equal fractions",
+      "fractions that name the same amount"
+    ],
+    [
+      "mixed number",
+      "a whole number and a fraction together, like 1 3/4"
+    ],
+    [
+      "ratio",
+      "a way to compare amounts, such as 3 to 1"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Square and triangular numbers",
+      "goal": "Build numbers out of dots and discover square and triangular numbers (Core activity 18.1 Special numbers).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Dots in arrays",
+          "mins": 8,
+          "do": "Give your child 16 beans. Ask 'Can you make a perfect square of beans?' (4 by 4.) Try 12 beans: a 3 by 4 rectangle but no square. Say 'Numbers that make a square are called square numbers: 1, 4, 9, 16...'. Ask 'What is the next one?' (25.)"
+        },
+        {
+          "kind": "do",
+          "title": "Squares and triangles of beans",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 18.1 Special numbers' (the unit starts on page 82). Build squares of 1, 4, 9, 16, 25 beans and ask 'How many extra beans do we add each time?' (3, 5, 7, 9: odd numbers.) Then build triangles of 1, 3, 6, 10, 15 beans: rows of 1, then 2, then 3. Ask 'How many beans to add to go from 10 to 15?' (5, the next row.) Write both lists on paper. Say that these have names because people noticed the shapes, not because nature labels them."
+        },
+        {
+          "kind": "talk",
+          "title": "Two triangles make a rectangle",
+          "mins": 15,
+          "do": "Take a triangle of 6 beans (rows of 1, 2, 3) and ask your child to put another triangle of 6 upside down next to it. They make a 3 by 4 rectangle of 12. Ask 'So how many in a triangular number of rows n?' Listen for 'half of n times n + 1'. For 4 rows: half of 4 x 5 = 10. Ask 'Does this work for 5 rows?' (15.) Do not force the rule; the picture is the proof."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91 (follow Core activity 18.1)",
+        "30 beans, buttons or small stones",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Factors, multiples and primes",
+      "goal": "Find factors and multiples and spot prime numbers.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Factor pairs",
+          "mins": 15,
+          "do": "Take 12 beans. Ask 'In how many ways can you make a rectangle?' (1 by 12, 2 by 6, 3 by 4.) Say that 1, 2, 3, 4, 6 and 12 are the factors of 12. A multiple of 3 is a number in the 3 times table. Do the same for 7 beans (1 by 7 only). Say a number with exactly two factors, 1 and itself, is prime. List the primes to 20: 2, 3, 5, 7, 11, 13, 17, 19."
+        },
+        {
+          "kind": "do",
+          "title": "The sieve",
+          "mins": 15,
+          "do": "Write 1 to 50 in a grid. Cross out 1 (people agreed it is not prime), then circle 2 and cross out its multiples, circle 3 and cross out its multiples, then 5, then 7. What remains are the primes up to 50. Ask 'Which even number is prime?' (Only 2.) Ask 'Why is 1 not prime?' Say people chose that rule so every number has just one prime factorisation (12 = 2 x 2 x 3 only)."
+        },
+        {
+          "kind": "talk",
+          "title": "Short and long sounds (Voice v1)",
+          "mins": 15,
+          "do": "Read Voice v1 in your own words. Play it: clap a short beat (1) and a long beat (2), and find the ways to make 3 beats: S-S-S, S-L, L-S (3 ways). 4 beats: 5 ways. Ask for 5 beats, then see the pattern 1, 2, 3, 5, 8. Ask 'What is the next number?' (13: 5 + 8.)",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91",
+        "12 beans, 7 beans",
+        "paper and pencil, a hundred square"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Fractions: equal parts and the fraction wall",
+      "goal": "Make a fraction wall and find equal fractions (Core activity 19.1 Exploring fractions, Experiment e1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share the roti",
+          "mins": 8,
+          "do": "Ask 'If we share one roti equally between 2 people, what does each get? Between 4?' (1/2; 1/4.) Ask 'Which is bigger, one quarter or one half?' (A half.) Say a fraction needs equal parts."
+        },
+        {
+          "kind": "exp",
+          "title": "Build a fraction wall (Experiment e1)",
+          "mins": 22,
+          "do": "Do Experiment e1 and follow the book's pages for 'Core activity 19.1 Exploring fractions'. Cut strips and fold them into halves, quarters, eighths, thirds and sixths. Stack the strips to see equal fractions, for example 1/2 = 2/4 = 4/8. Do not tell the pattern; let your child find it.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which is bigger?",
+          "mins": 15,
+          "do": "Using the wall, ask 'Which is bigger, 3/5 or 2/3?' (2/3.) 'Which is smaller, 5/8 or 3/4?' (5/8.) Ask 'How do you know from the wall?' Say that to compare fractions we can use equal parts: 3/4 = 6/8, so 5/8 < 6/8."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91 (Core activity 19.1)",
+        "6 paper strips of the same size",
+        "scissors, ruler, colours"
+      ],
+      "prep": [
+        {
+          "task": "Cut 7 strips of paper 24 cm by 3 cm",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Fractions, decimals and mixed numbers",
+      "goal": "See that fractions, decimals and mixed numbers are different names for the same amounts (Core activity 19.2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "One number, many names",
+          "mins": 20,
+          "do": "Follow the book's pages for 'Core activity 19.2 Fractions, decimals and mixed numbers'. Use a metre strip: half is 50 cm = 0.5 m, a quarter 25 cm = 0.25 m, three quarters 0.75 m, one tenth 0.1 m. Ask 'What is 7/10 as a decimal?' (0.7.) Draw a number line from 0 to 2. Mark 1 3/4 (between 1 and 2, three quarters of the way). Say 1 3/4 is 7/4: 4 quarters in each whole make 4, plus 3."
+        },
+        {
+          "kind": "talk",
+          "title": "Which name is best?",
+          "mins": 10,
+          "do": "Ask 'Would you say a half, 0.5 or 50 percent?' Say it depends on what we are doing: shop prices use decimals, recipes often use fractions. Ask 'Is 1/3 a decimal?' (0.333..., and the 3s never end, so we write 1/3.) Ask 'Why can a fraction sometimes say something exactly that a decimal cannot?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Do Worksheet 1 together. Read each item aloud. For the match item let your child use the metre strip.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91 (Core activity 19.2)",
+        "metre strip or ruler",
+        "paper and pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Fractions and sharing",
+      "goal": "Connect fractions with dividing, and find a fraction of an amount (Core activity 19.3 Fractions and division).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Sharing the rotis (Activity a1)",
+          "mins": 20,
+          "do": "Do Activity a1. Share 3 rotis (paper circles) equally among 4 children and see what each gets (3/4 of a roti). Then 5 rotis among 2 (2 and a half each). Follow the book's pages for 'Core activity 19.3 Fractions and division'. Write 3 / 4 = 3/4 and 5 / 2 = 2 1/2. Ask 'What is the same here?' (A fraction is a division.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Fraction of an amount",
+          "mins": 15,
+          "do": "Say 3/4 of 20: divide by 4 (5), times 3 (15). Practise 2/5 of 35 (14), 1/3 of 24 (8), 3/10 of 50 (15). Ask 'Why does dividing first make it easy?' Use 20 beans in 4 piles if your child needs to see it."
+        },
+        {
+          "kind": "think",
+          "title": "Is 1/2 of 1/2 bigger or smaller?",
+          "mins": 10,
+          "do": "Ask 'What is half of a half?' (A quarter, smaller.) Then 'what is half of 1 roti?' Say 'Half of something is smaller, but a half of a bigger thing can be more than a half of a smaller thing: half of a big roti is more than half of a small one.' Say that fractions always refer to a whole."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91 (Core activity 19.3)",
+        "paper circles, scissors",
+        "20 beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Ratio: for every",
+      "goal": "Describe quantities with 'for every' and scale a recipe (Core activity 20.1 Ratio and proportion).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Idli batter",
+          "mins": 8,
+          "do": "Ask 'How does amma or paati make idli batter? How many cups of rice and how many of dal?' Families differ: many use about 3 or 4 cups of rice to 1 cup of urad dal. Say 'We call that a ratio: for every 3 cups of rice, 1 cup of dal.'"
+        },
+        {
+          "kind": "act",
+          "title": "Scale a recipe (Activity a2)",
+          "mins": 22,
+          "do": "Do Activity a2. Use a simple recipe the family really uses (a drink of squash, lemon rice or batter). Write the amounts for 2 people, then scale up to 4, 6 and 10 people. Follow the book's pages for 'Core activity 20.1 Ratio and proportion' (the footer in our copy reads 'Radio and proportion' but the activity is ratio). Ask 'If you double the people, what happens to every ingredient?' (They all double; the ratio is the same.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Same ratio, same taste",
+          "mins": 15,
+          "do": "Make squash with 1 spoon of syrup to 4 spoons of water. Ask 'What do I use for 3 spoons of syrup?' (12 spoons of water.) Ask 'Will it taste the same as the first?' (The same strength.) Ask 'What if I used 3 spoons of syrup and 4 of water?' (Much stronger.) Say ratio is about the relationship, not the amounts."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91 (Core activity 20.1)",
+        "rice, dal or any ingredients with a measuring cup",
+        "squash, spoons, glasses",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Proportion and nature's numbers",
+      "goal": "Solve proportion problems and look for special numbers in plants (Core activity 20.1 continued).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Missing numbers",
+          "mins": 15,
+          "do": "Do problems: '2 cups of rice for 4 people: how much for 10?' (5.) '3 girls for every 2 boys; there are 12 girls; how many boys?' (8: 4 groups of 2.) '1 mango costs ₹15; what do 4 cost?' (₹60.) Make a table with your child so they see each row multiplied by the same number. Ask 'When does proportion not work?' (If a seller gives a discount for big orders, the price per mango changes.)"
+        },
+        {
+          "kind": "act",
+          "title": "Counting spirals (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Look at a pineapple, pine cone or sunflower photo. Count the spirals going each way. In many of these plants the counts are neighbouring numbers of the list 1, 2, 3, 5, 8, 13, 21, 34. Say it is common, not a law, and scientists have ideas about why it helps the plant pack seeds or leaves, and that the explanation is still being studied.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2 together. Ask your child to say what stays the same in each ratio problem.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 82 to 91",
+        "a pineapple or a picture of a sunflower, pine cone",
+        "paper and pencil",
+        "Worksheet 2"
+      ],
+      "prep": [
+        {
+          "task": "Buy a pineapple or find a picture of a sunflower",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and check",
+      "goal": "Review special numbers, fractions and ratio, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. For each puzzle ask 'How can you check?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud. Note which ideas need another look (equal fractions and ratio scaling are the most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you how to find equal fractions with a wall, or how to scale a recipe. Then ask: 'What did people choose here, and what is true whatever we choose?' (We chose the names and that 1 is not prime; but 3/6 is the same amount as 1/2, and a 3 to 1 mix tastes the same at any size.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Special numbers and fractions",
+      "day": 4,
+      "sections": [
+        [
+          "A. Special numbers",
+          [
+            {
+              "t": "fill",
+              "p": "The first five square numbers are 1, 4, 9, 16, ____.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these numbers.",
+              "items": [
+                "2",
+                "9",
+                "13",
+                "15",
+                "16",
+                "17",
+                "21"
+              ],
+              "cats": [
+                "Prime",
+                "Not prime"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The factors of 12 are 1, 2, 3, ____, ____, 12.",
+              "a": [
+                "4",
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a triangular number?",
+              "opts": [
+                "8",
+                "10",
+                "12",
+                "14"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Fractions",
+          [
+            {
+              "t": "fill",
+              "p": "1/2 = ____/8",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger?",
+              "opts": [
+                "3/5",
+                "2/3",
+                "they are equal"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match each fraction to its decimal.",
+              "pairs": [
+                [
+                  "1/2",
+                  "0.5"
+                ],
+                [
+                  "1/4",
+                  "0.25"
+                ],
+                [
+                  "3/4",
+                  "0.75"
+                ],
+                [
+                  "7/10",
+                  "0.7"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1 3/4 as a fraction in quarters is ____/4.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain why 3/6 and 1/2 are the same amount.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Fractions, division and ratio",
+      "day": 7,
+      "sections": [
+        [
+          "A. Fractions and division",
+          [
+            {
+              "t": "fill",
+              "p": "3 divided by 4 = ____/____",
+              "a": [
+                "3",
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 divided by 2 = 2 and ____",
+              "a": [
+                "1/2",
+                "half"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3/4 of 20 = ____",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/5 of 35 = ____",
+              "a": [
+                "14"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Ratio and proportion",
+          [
+            {
+              "t": "fill",
+              "p": "A recipe uses 2 cups of rice for 4 people. For 10 people you need ____ cups.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A class has 3 girls for every 2 boys. If there are 12 girls, there are ____ boys.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Squash is 1 part syrup to 4 parts water. How much water for 3 parts of syrup?",
+              "opts": [
+                "4",
+                "12",
+                "7"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Complete the table of rice for people (2 cups rice for 4 people).",
+              "cols": [
+                "People",
+                "Rice (cups)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "4 people",
+                "8 people",
+                "12 people",
+                "20 people"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A friend says: '1 mango costs ₹15, so 8 mangoes cost ₹120.' When is that true, and when might it not be?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Numbers",
+          [
+            {
+              "t": "fill",
+              "p": "The 6th triangular number is ____.",
+              "a": [
+                "21"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ different ways to make 5 beats from short (1) and long (2) sounds.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is both a square number and a triangular number?",
+              "opts": [
+                "16",
+                "25",
+                "36",
+                "49"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "0.375 as a fraction in eighths is ____/8.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Fractions and ratio",
+          [
+            {
+              "t": "mcq",
+              "p": "In a mix, red : blue is 2 : 3. There are 15 blue. How many red?",
+              "opts": [
+                "6",
+                "10",
+                "12"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "12 sweets are shared among 5 children. Show the share as a mixed number and as a decimal.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Is 1 a prime number? Why did mathematicians choose to say no?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a fraction wall to show that 1/2, 2/4 and 4/8 are equal."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The fraction wall",
+      "day": 3,
+      "question": "Which fractions are equal, and how can you see it?",
+      "need": [
+        "6 paper strips of equal length",
+        "scissors, ruler",
+        "colours"
+      ],
+      "steps": [
+        "Leave one strip whole and label it 1.",
+        "Fold the second in half and label 1/2; the third in quarters, the fourth in eighths, the fifth in thirds and the sixth in sixths.",
+        "Stack the strips and look for fractions that end in the same place.",
+        "Write the equal fractions you find, such as 1/2 = 2/4 = 4/8 and 1/3 = 2/6."
+      ],
+      "predict": "Ask your child to guess how many eighths are in a half.",
+      "observe": "1/2 = 2/4 = 4/8 and 1/3 = 2/6; 2/3 = 4/6.",
+      "why": "Equal fractions are the same amount cut into more or fewer pieces; multiplying the top and bottom by the same number does not change the amount.",
+      "safety": "",
+      "time": "25 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Sharing the rotis",
+      "day": 5,
+      "mins": 20,
+      "need": [
+        "paper circles as rotis",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Cut 3 paper rotis for 4 children.",
+        "Share them equally; each child's share is 3 quarters.",
+        "Try 5 rotis for 2 children.",
+        "Write each as a division and as a fraction or mixed number."
+      ],
+      "outcome": "A set of shares written as divisions and fractions. (Maths in life: sharing food.)"
+    },
+    {
+      "id": "a2",
+      "title": "Scale a recipe",
+      "day": 6,
+      "mins": 22,
+      "need": [
+        "a simple recipe your family cooks",
+        "measuring cups and spoons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write the recipe for 2 people.",
+        "Make a table for 4, 6 and 10 people.",
+        "Cook or mix the recipe for 4 people.",
+        "Check the taste is the same as the original."
+      ],
+      "outcome": "A scaled recipe and the cooking of it. (Maths in life: cooking.)"
+    },
+    {
+      "id": "a3",
+      "title": "Counting spirals",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "a pineapple, pine cone or sunflower picture",
+        "a marker or sticker"
+      ],
+      "steps": [
+        "Choose one spiral and mark it with a sticker.",
+        "Count all the spirals going the same way.",
+        "Count the spirals the other way.",
+        "Compare with the list 1, 2, 3, 5, 8, 13, 21, 34."
+      ],
+      "outcome": "Two counts that are often neighbours in the Fibonacci list. (Everyone does maths: plants.)"
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Pingala, Virahanka and Hemachandra, India (about 200 BCE to 1150 CE)",
+      "idea": "Indian scholars of poetry counted the ways to build a line from short and long sounds. The count goes 1, 2, 3, 5, 8, 13, each the sum of the two before. Virahanka (about the 7th or 8th century) and Hemachandra (about 1150) wrote it clearly.",
+      "then": "In Europe the same list became famous after Fibonacci's book of 1202.",
+      "now": "Historians accept that Indian scholars described this list centuries earlier; it is called the Fibonacci numbers in school, and some people now say Virahanka-Hemachandra numbers.",
+      "status": "accepted",
+      "ask": "Who gets a mathematical pattern named after them? Does it matter whose name is on it?",
+      "day": 2
+    }
+  ],
+  "check": [
+    {
+      "q": "Name the first five square numbers.",
+      "a": "1, 4, 9, 16, 25."
+    },
+    {
+      "q": "Which numbers from 1 to 20 are prime?",
+      "a": "2, 3, 5, 7, 11, 13, 17, 19."
+    },
+    {
+      "q": "Show that 1/2 = 3/6.",
+      "a": "Cut the same whole in 2 or 6 equal parts and take 1 of 2 or 3 of 6; the amounts are equal."
+    },
+    {
+      "q": "Write 3/4 as a decimal.",
+      "a": "0.75."
+    },
+    {
+      "q": "What is 3 divided by 4 as a fraction?",
+      "a": "3/4."
+    },
+    {
+      "q": "A recipe uses 2 cups of rice for 4 people. How much for 12?",
+      "a": "6 cups."
+    },
+    {
+      "q": "Why is the ratio 3 to 1 the same at any size?",
+      "a": "Each time we multiply both parts by the same number, the mix tastes the same."
+    }
+  ]
+}

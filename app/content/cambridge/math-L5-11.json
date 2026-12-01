@@ -1,0 +1,814 @@
+{
+ "key": "cambridge|math|5|11",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 11,
+ "title": "Multiplication and division",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 11 'Multiplication and division' (pages 116-128)",
+ "summary": "Your child estimates first, then multiplies by one-digit and two-digit numbers, divides by one-digit numbers with remainders written as numbers left over and as fractions, and learns tests to tell whether a number divides by 4 or 8. They see why the methods work with area grids and the hundred grid. The big ideas: written methods are human choices that travelled across many lands, and an estimate is a way of catching mistakes.",
+ "goals": [
+  "By the end your child can estimate the answer to a multiplication or division before working it out.",
+  "By the end your child can multiply a three-digit number by a two-digit number.",
+  "By the end your child can divide a three-digit number by a one-digit number and write the remainder as a number or as a fraction.",
+  "By the end your child can check a division by multiplying.",
+  "By the end your child can use the tests of divisibility for 4 and 8.",
+  "By the end your child can say why the last two digits tell us if a number divides by 4."
+ ],
+ "words": [
+  [
+   "estimate",
+   "a careful guess close to the real answer"
+  ],
+  [
+   "product",
+   "the answer to a multiplication"
+  ],
+  [
+   "divisor",
+   "the number you divide by"
+  ],
+  [
+   "remainder",
+   "what is left over after sharing equally"
+  ],
+  [
+   "inverse operations",
+   "operations that undo each other, like multiplying and dividing"
+  ],
+  [
+   "divisible",
+   "can be divided exactly with nothing left over"
+  ],
+  [
+   "divisibility test",
+   "a quick way to tell if one number divides another exactly"
+  ],
+  [
+   "prime number",
+   "a number with only two factors, 1 and itself"
+  ],
+  [
+   "composite number",
+   "a number with more than two factors"
+  ],
+  [
+   "Venn diagram",
+   "a diagram with overlapping circles for sorting"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Tins in a warehouse",
+   "goal": "Open Unit 11 with a packing puzzle (page 117) and find what your child remembers with the Getting started questions on page 116.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How many in a box?",
+     "mins": 8,
+     "do": "Ask 'There are 12 idlis on a plate and 5 plates. How many idlis? How did you work it out?' Listen for different ways (12 × 5, 10 × 5 plus 2 × 5, counting in 12s). Say 'Multiplying has many routes to the same answer. People chose a short written way and we will learn it again this week, with a look at where it came from.'"
+    },
+    {
+     "kind": "do",
+     "title": "Getting started (page 116)",
+     "mins": 17,
+     "do": "Open page 116. Question 1: divide 97 by 7 (13 remainder 6). Question 2: the product of 829 and 9 (7461). Question 3: make a multiplication with three digit cards and ×3. Question 4: odd one out among 24 ÷ 3, 40 ÷ 5, 72 ÷ 9, 54 ÷ 6, 64 ÷ 8; the first, second, third and fifth all equal 8 and 54 ÷ 6 = 9 is the odd one. Question 5: use the digits 0, 1, 3 and 5 to find the largest even number divisible by 5 (5310) and the smallest number greater than 1000 divisible by 25 (1350). If stuck on q5, ask 'What does a number divisible by 5 end with? By 25?' Note what is hard."
+    },
+    {
+     "kind": "think",
+     "title": "The soup tins puzzle (page 117)",
+     "mins": 15,
+     "do": "Read page 117: a warehouse with soup in trays of 24 tins, 6 trays in a box. A supermarket orders 7 boxes of tomato soup, 5 of chicken soup and 4 of vegetable. Ask your child to find how many tins. Good plan: tins in a box = 24 × 6 = 144; boxes = 7 + 5 + 4 = 16; tins = 16 × 144 = 2304. Accept other ways, such as finding each soup separately, and let them use a calculator as the book says. Ask 'Is there a quicker way to check? Is 2304 about 16 × 150?' (2400, near)."
+    },
+    {
+     "kind": "talk",
+     "title": "Where do we multiply and divide?",
+     "mins": 5,
+     "do": "Ask your child to name three places where you multiply or divide in daily life (market, bus fare for a group, sharing sweets). Write them down; you will use them in later days."
+    }
+   ],
+   "need": [
+    "the book, pages 116 and 117",
+    "paper and pencil",
+    "a calculator"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Estimating and the grid method",
+   "goal": "Learn to estimate first and multiply a two-digit number by a two-digit number (pages 118 and 119).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Estimate before you calculate (pages 118 and 119)",
+     "mins": 10,
+     "do": "Read page 118 (the warehouse worker working out the mass of boxes on a lorry) and worked example 1 on page 119: 56 × 27. Estimate: 60 × 30 = 1800. Then multiply 56 by 20 (1120) and 56 by 7 (392), and add: 1512. Ask 'Why estimate first?' Good answer: to check the answer is sensible; 1512 is near 1800."
+    },
+    {
+     "kind": "exp",
+     "title": "The area grid and the lattice (experiment e1)",
+     "mins": 22,
+     "do": "Do experiment e1. Draw a grid with 56 split into 50 and 6 and 27 split into 20 and 7; find 4 products and add. Then try the lattice (gelosia) way of multiplying. Compare the answers to the book's method. See the experiment for steps.",
+     "ref": "e1"
+    },
+    {
+     "kind": "watch",
+     "title": "How did written multiplication get here? (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 about Al-Khwarizmi and the origin of the word algorithm. Ask the question at the end.",
+     "ref": "v1"
+    },
+    {
+     "kind": "review",
+     "title": "One more by estimate",
+     "mins": 5,
+     "do": "Ask 'Estimate 38 × 22, then check with a method of your choice.' Listen for 40 × 20 = 800, with the exact answer 836."
+    }
+   ],
+   "need": [
+    "squared paper",
+    "a ruler",
+    "pencil",
+    "the book, pages 118 and 119"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Multiplying by tens, hundreds and in real life",
+   "goal": "Do Exercise 11.1 questions 1 to 3 and make a real shopping plan with multiplication (page 119).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Tables and zeros",
+     "mins": 7,
+     "do": "Ask 'What is 6 × 8?' (48) 'And 60 × 8?' (480) 'And 600 × 8?' (4800). Ask what the zeros do. Say that 60 × 8 is 6 tens × 8 = 48 tens = 480, and the place of each digit is a choice we made when we wrote numbers in tens."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 11.1 questions 1 to 3 (page 119)",
+     "mins": 16,
+     "do": "Question 1: 400 × 9, 60 × 8, 300 × 7, 90 × 6, 900 × 4, 40 × 8; answers 3600, 480, 2100, 540, 3600, 320. Remind your child to estimate first. Question 2: which pairs give 2400 (30 × 80, 60 × 40 and 120 × 20; not 30 × 60 or 80 × 20). Question 3: a hummingbird beats its wings about 75 times a second; in a minute that is 75 × 60 = 4500 beats. Ask 'How can you check 75 × 60?' (75 × 6 = 450, then times 10)."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the festival order (Activity a1)",
+     "mins": 17,
+     "do": "Do Activity a1. Plan a real order of food for a school or festival gathering using multiplication in rupees. See the activity for steps.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Everyone multiplies",
+     "mins": 5,
+     "do": "Ask 'A hummingbird beats its wings 75 times a second; can it count them?' Say that the number is what we measured with cameras; the bird does not need our maths to fly. Ask what else around you repeats many times a second or minute (your heartbeat)."
+    }
+   ],
+   "need": [
+    "a pencil",
+    "paper",
+    "prices of food or a shop leaflet",
+    "the book, page 119"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Longer multiplication",
+   "goal": "Do Exercise 11.1 questions 4 to 9 and practise (page 120).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Spot Arun's mistake",
+     "mins": 8,
+     "do": "Write 24 × 12 on paper and the working from page 120 question 7: Arun wrote 2400 for 24 × 10 instead of 240, so he got 2448. Ask 'What is wrong?' Then ask what 24 × 12 should be (288) and how to check (24 × 10 = 240 and 24 × 2 = 48; total 288)."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 11.1 questions 4 to 9 (page 120)",
+     "mins": 22,
+     "do": "Question 4: the product of 31 and 76 (2356). Question 5: Sofia estimates 299 × 60 as 180 000; ask 'Is she right?' (No: 300 × 60 = 18 000, so she is out by a factor of ten.) Question 6: 12 rows of 96 boxes make 1152. Question 8: 37 × 25 (925); ask for the most efficient way (37 × 100 = 3700, then divide by 4 gives 925). Question 9: 236 × 48 (11 328), 179 × 57 (10 203), 987 × 36 (35 532). Accept any method; ask your child to explain in words."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws1: core",
+     "mins": 15,
+     "do": "Give worksheet ws1. Let your child work alone, then check together and ask them to explain one answer using an estimate.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "paper and pencil",
+    "worksheet ws1",
+    "the book, page 120"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Four cards and the start of division",
+   "goal": "Investigate with four digit cards, then begin division with estimates (pages 121 and 122).",
+   "steps": [
+    {
+     "kind": "think",
+     "title": "Four cards puzzle (page 121)",
+     "mins": 17,
+     "do": "Do the 'Think like a mathematician' task on page 121: cards 3, 5, 4 and 6. Make multiplications and find as many answers as you can; then find the largest and smallest. For two-digit by two-digit, the largest answer is 63 × 54 = 3402 and the smallest is 35 × 46 = 1610. For three-digit by one-digit (check the boxes on the page) the largest is 3258 and the smallest 1368. Ask 'How can you tell which arrangement is the biggest before you multiply?' (put the biggest digits in the tens places). Your child writes each product on paper."
+    },
+    {
+     "kind": "read",
+     "title": "Division and worked example 2 (pages 121 and 122)",
+     "mins": 13,
+     "do": "Read the start of 11.2 on page 121: a music group divides the pay; if an extra member joins, each gets less. Then read worked example 2: 736 ÷ 8. Estimate: 800 ÷ 8 = 100 and 720 ÷ 8 = 90, so the answer is between 90 and 100. Then divide: 73 tens ÷ 8 is 9 tens with 1 ten left; 16 ones ÷ 8 is 2. Answer 92. Ask 'How do we check a division?' (multiply 92 × 8 = 736)."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 11.2 questions 1 to 3 (page 122)",
+     "mins": 15,
+     "do": "Question 1: 456 ÷ 8 = 57, 868 ÷ 7 = 124, 333 ÷ 9 = 37. Question 2: Zina reads 7 pages a day in a 238-page book, so 238 ÷ 7 = 34 days. Question 3: write remainders as the number left over: 638 ÷ 5 = 127 remainder 3, 423 ÷ 4 = 105 remainder 3, 326 ÷ 8 = 40 remainder 6. Ask 'How can you check with multiplication and the remainder?' (127 × 5 + 3 = 638)."
+    }
+   ],
+   "need": [
+    "4 digit cards 3, 4, 5, 6",
+    "paper and pencil",
+    "the book, pages 121 and 122"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Remainders as fractions",
+   "goal": "Write remainders as fractions and find missing numbers (page 123).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Sharing sweets",
+     "mins": 8,
+     "do": "Give your child 7 laddus (use paper) to share equally between 2 children. 'Each gets 3 and there is 1 left. What shall we do with the last one?' Cut it in half. Say 'So 7 ÷ 2 = 3 and a half. The remainder 1 becomes 1/2: remainder over the divisor.'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 11.2 questions 4 to 7 (page 123)",
+     "mins": 20,
+     "do": "Question 4: classify the calculations 86 ÷ 3, 88 ÷ 9, 91 ÷ 9, 94 ÷ 8, 96 ÷ 6, 98 ÷ 4 into answers less than 10, between 10 and 20, more than 20 (88 ÷ 9 is less than 10; 91 ÷ 9, 94 ÷ 8 and 96 ÷ 6 are between 10 and 20; 86 ÷ 3 and 98 ÷ 4 are over 20). Use estimates, not exact division. Question 5: remainder as a fraction: 97 ÷ 5 = 19 2/5, 86 ÷ 4 = 21 2/4 = 21 1/2, 99 ÷ 7 = 14 1/7. Question 6: missing numbers: 92, 24, 4. Question 7: missing digit; work backwards by multiplying 56 × 7 = 392."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws2: stretch",
+     "mins": 12,
+     "do": "Give worksheet ws2 and let your child work alone. Then go through the answers together.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "think",
+     "title": "Digits 4, 5, 9 (page 123)",
+     "mins": 5,
+     "do": "Read the 'Think like a mathematician' box: use the digits 4, 5, 9 once each to make a number divisible by 9. Your child tries; every arrangement works (459, 495, 549, 594, 945, 954) because the digit total 18 is a multiple of 9. Largest answer: 954 ÷ 9 = 106."
+    }
+   ],
+   "need": [
+    "7 paper laddus",
+    "worksheet ws2",
+    "the book, page 123"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Divisibility by 4 and 8",
+   "goal": "Learn tests to tell if a number divides by 4 or 8 without dividing (pages 124 and 125).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Prime and composite; tests of divisibility (page 124)",
+     "mins": 10,
+     "do": "Read page 124. It says a prime number is divisible only by 1 and itself and asks for the name for numbers that are not prime: composite. The page has a 1 to 100 grid and a Venn diagram of prime numbers. Ask 'Which of 2, 9, 13, 21 are prime?' (2 and 13). Say that a divisibility test tells us whether a number divides exactly without doing the division."
+    },
+    {
+     "kind": "exp",
+     "title": "The hundred grid of fours and eights (experiment e2)",
+     "mins": 20,
+     "do": "Do experiment e2: colour multiples of 4 and of 8 on a 1 to 100 grid and look for the rule on last two digits. See the experiment for steps.",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Worked example 3 (page 125)",
+     "mins": 10,
+     "do": "Read worked example 3: use 48, 49, 50, 51 and 52 once each so that one is a multiple of 3, one divisible by 4, one by 5, one by 8 and one a square. Start with the clearest: 49 is the square, 50 by 5, 48 by 8, then 52 by 4 (52 = 4 × 13) and 51 as a multiple of 3. Ask 'Why start with 49, 50 and 48?' (they have only one choice)."
+    },
+    {
+     "kind": "review",
+     "title": "What is the rule?",
+     "mins": 5,
+     "do": "Ask 'How can you tell 3516 is divisible by 4?' (16 is divisible by 4). Ask 'What about 3516 for 8?' (516 ÷ 8 = 64.5, so no)."
+    }
+   ],
+   "need": [
+    "a printed or hand-drawn 1 to 100 grid",
+    "two colours of pencil",
+    "the book, pages 124 and 125"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Practising the tests",
+   "goal": "Do Exercise 11.3 questions 1 to 5 (pages 125 and 126).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Quick tests",
+     "mins": 7,
+     "do": "Call out numbers: 124, 130, 300, 512, 1000. For each, your child says whether it is divisible by 4 and by 8. Answers: 124 yes for 4 and no for 8 (124 ÷ 8 = 15.5); 130 no and no; 300 yes and no; 512 yes and yes; 1000 yes and yes."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 11.3 questions 1 to 5 (pages 125 and 126)",
+     "mins": 25,
+     "do": "Question 1: pick which numbers in the set are divisible by 2 and by 4. Question 2: from 113, 342, 632, 218, 488, 784, those divisible by 4 are 632, 488 and 784 (last two digits 32, 88, 84). Question 3: Venn diagram of divisible by 4 and by 5: 304 and 52 go in only 4; 25, 205 only 5; 400 in both; 203 and 502 outside. Ask 'What can you say about numbers in the middle?' (they are multiples of 20). Question 4: 114 is not in the multiples of 4 because 14 is not divisible by 4. Question 5: on the grid 151 to 180, multiples of 4 are 152, 156, 160, 164, 168, 172, 176, 180 and of 8 are 152, 160, 168, 176."
+    },
+    {
+     "kind": "talk",
+     "title": "Why does the last-two-digits test work?",
+     "mins": 13,
+     "do": "Ask 'Why only look at the last two digits for 4?' Good answer: 100 is divisible by 4, so all the hundreds in any number are, and only the last two digits can matter. For 8, 1000 is divisible by 8, so look at the last three digits. Ask 'What about a test for 5?' (last digit 0 or 5, because 10 is divisible by 5)."
+    }
+   ],
+   "need": [
+    "paper and pencil",
+    "the book, pages 125 and 126"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Sorting, sometimes-always-never and the cicadas",
+   "goal": "Finish Exercise 11.3 with Venn diagrams, and look at numbers in the lives of other beings (page 127).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Exercise 11.3 questions 6 and 7 (page 127)",
+     "mins": 15,
+     "do": "Question 6: Venn diagram of divisible by 4 and divisible by 8 with large numbers; remember every number divisible by 8 is also divisible by 4, so 8's circle sits inside 4's. Question 7: write down a number divisible by 4 and 8 (for example 48), by 4 and 5 (for example 20) and by 2, 4, 5, 10 and 100 (for example 300). Read the book's note: a number divisible by 100 is divisible by all the factors of 100."
+    },
+    {
+     "kind": "think",
+     "title": "Always, sometimes or never (page 127)",
+     "mins": 13,
+     "do": "Read the page 127 task: is it always, sometimes or never true that the sum of four even numbers is divisible by 8? Let your child test: 2 + 2 + 2 + 2 = 8 (yes), 2 + 2 + 2 + 4 = 10 (no). So it is sometimes true. Ask your child to find another example where it is true and another where it is not, and to say why it is always even but not always a multiple of 8."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: cicadas and prime numbers (Activity a2)",
+     "mins": 7,
+     "do": "Do Activity a2 for a short talk about periodical cicadas that stay underground for 13 or 17 years. See the activity.",
+     "ref": "a2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws3: challenge",
+     "mins": 10,
+     "do": "Give worksheet ws3 to work on alone, without help at first. Then check every answer together and ask your child to explain the always, sometimes, never question aloud.",
+     "ref": "ws3"
+    }
+   ],
+   "need": [
+    "paper and pencil",
+    "worksheet ws3",
+    "the book, page 127"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Review and teach it back",
+   "goal": "Do Check your progress on page 128 and teach the unit back.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Check your progress (page 128)",
+     "mins": 22,
+     "do": "Question 1: 408 × 7 = 2856; 46 × 24 = 1104; 504 ÷ 9 = 56. Question 2: remainders as fractions: 98 ÷ 5 = 19 3/5, 86 ÷ 3 = 28 2/3, 89 ÷ 7 = 12 5/7. Question 3: sort 23 456, 51 466, 62 848, 76 343, 97 631 into a diagram of even and odd, and divisible by 8: 23 456 and 62 848 are even and divisible by 8; 51 466 is even but not divisible by 8; 76 343 and 97 631 are odd (so not divisible by 8). Question 4: use cards 0, 1, 3, 5 to complete a multiplication equal to 450: 15 × 30 = 450. If anything goes wrong, go back to the day that taught it."
+    },
+    {
+     "kind": "act",
+     "title": "Estimate and check game",
+     "mins": 8,
+     "do": "Take turns: you say a multiplication or division (such as 47 × 23 or 612 ÷ 6); your child says an estimate, then the answer, then checks with the opposite operation. Score a point for each correct check."
+    },
+    {
+     "kind": "check",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach you how to multiply 56 × 27 and divide 736 ÷ 8, and how to tell if a number is divisible by 4 and by 8. Then ask the check questions in the pack aloud and note any to revisit."
+    }
+   ],
+   "need": [
+    "paper",
+    "the book, page 128"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Multiplying and dividing",
+   "day": 4,
+   "sections": [
+    [
+     "A. Multiply",
+     [
+      {
+       "t": "fill",
+       "p": "60 × 8 = ____",
+       "a": [
+        "480"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which pair gives 2400?",
+       "opts": [
+        "30 × 60",
+        "30 × 80",
+        "80 × 20",
+        "20 × 20"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "56 × 27 = ____",
+       "a": [
+        "1512"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "12 rows of 96 boxes: ____ boxes in all.",
+       "a": [
+        "1152"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Sofia estimates 299 × 60 as 180 000. A good estimate is:",
+       "opts": [
+        "18 000",
+        "180 000",
+        "1800",
+        "1 800 000"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Divide",
+     [
+      {
+       "t": "fill",
+       "p": "736 ÷ 8 = ____",
+       "a": [
+        "92"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Zina reads 7 pages a day in a book of 238 pages. She takes ____ days.",
+       "a": [
+        "34"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "638 ÷ 5 = ____ remainder ____",
+       "a": [
+        "127",
+        "3"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Arun wrote 2400 instead of 240 in 24 × 12. Explain what he did wrong and what the answer should be.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Division with remainders and estimates",
+   "day": 6,
+   "sections": [
+    [
+     "A. Divide",
+     [
+      {
+       "t": "fill",
+       "p": "868 ÷ 7 = ____",
+       "a": [
+        "124"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "97 ÷ 5 = 19 and ____/5",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "86 ÷ 4 = 21 and what fraction?",
+       "opts": [
+        "1/4",
+        "2/4 or 1/2",
+        "3/4",
+        "1/2 only"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "What number divided by 4 gives 23?",
+       "opts": [
+        "27",
+        "19",
+        "92",
+        "96"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "B. Sort by estimate",
+     [
+      {
+       "t": "sort",
+       "p": "Sort each division by its answer, without finding exact answers.",
+       "items": [
+        "86 ÷ 3",
+        "88 ÷ 9",
+        "91 ÷ 9",
+        "94 ÷ 8",
+        "96 ÷ 6",
+        "98 ÷ 4"
+       ],
+       "cats": [
+        "Less than 10",
+        "Between 10 and 20",
+        "More than 20"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Think",
+     [
+      {
+       "t": "fill",
+       "p": "24 × 12 = ____",
+       "a": [
+        "288"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why do we estimate before we calculate? Give an example where an estimate would catch a mistake.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Divisibility and puzzles",
+   "day": 9,
+   "sections": [
+    [
+     "A. Tests",
+     [
+      {
+       "t": "sort",
+       "p": "Sort each number by whether it is divisible by 4.",
+       "items": [
+        "316",
+        "530",
+        "212",
+        "750",
+        "888",
+        "1002"
+       ],
+       "cats": [
+        "Divisible by 4",
+        "Not divisible by 4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which number is divisible by 8?",
+       "opts": [
+        "124",
+        "216",
+        "342",
+        "450"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Will 114 be in the list 4, 8, 12, 16, ...?",
+       "opts": [
+        "Yes",
+        "No, because 14 is not divisible by 4",
+        "No, because it is odd",
+        "Yes, because it is even"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Digits",
+     [
+      {
+       "t": "fill",
+       "p": "Using the digits 4, 5, 9 once each: 954 ÷ 9 = ____",
+       "a": [
+        "106"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Using 0, 1, 3, 5 once each: 15 × ____ = 450",
+       "a": [
+        "30"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Always, sometimes, never",
+     [
+      {
+       "t": "mcq",
+       "p": "The sum of four even numbers is divisible by 8:",
+       "opts": [
+        "always",
+        "sometimes",
+        "never",
+        "only when all the numbers are the same"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Give one example where the sum of four even numbers is divisible by 8 and one where it is not.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Why do we only need the last two digits to test for 4?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The area grid and the lattice",
+   "day": 2,
+   "question": "Can we see why long multiplication works by drawing it?",
+   "need": [
+    "squared paper",
+    "a ruler",
+    "pencil"
+   ],
+   "steps": [
+    "Draw a rectangle with sides 56 and 27, split 56 into 50 + 6 and 27 into 20 + 7.",
+    "The rectangle has four parts: 50 × 20, 6 × 20, 50 × 7 and 6 × 7. Write each product: 1000, 120, 350 and 42.",
+    "Add the four: 1000 + 120 + 350 + 42 = 1512.",
+    "Compare with the book's method on page 119: 56 × 20 = 1120 and 56 × 7 = 392, total 1512.",
+    "Now draw a lattice (gelosia) grid: a 2 by 2 grid with diagonals, with 5 and 6 on top and 2 and 7 on the side; write each tens and ones product in its box, add along the diagonals, and read 1512."
+   ],
+   "predict": "Ask your child: 'Do you think the grid and the book's method will give the same answer? Which do you think is quicker?' and write the guess.",
+   "observe": "All three methods give 1512. The grid has four small products that add to the two bigger products in the book's method.",
+   "why": "Multiplying two numbers is finding the area of a rectangle. Splitting the sides into tens and ones splits the rectangle into pieces whose areas are easy to find, and adding them gives the total. The lattice method does the same sums and groups them by place value along diagonals; it was used in India and in Arab lands and reached Europe in medieval times.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Multiples of 4 and 8 on the hundred grid",
+   "day": 7,
+   "question": "What do the multiples of 4 and of 8 look like, and how can we tell by the last digits?",
+   "need": [
+    "a 1 to 100 grid",
+    "two colours of pencil"
+   ],
+   "steps": [
+    "Colour every multiple of 4 on the grid in yellow: 4, 8, 12, 16, up to 100.",
+    "Colour every multiple of 8 in blue (it will go over some yellow squares).",
+    "Look at the last two digits of the yellow numbers. Do you see a pattern in how they go (04, 08, 12, 16, 20, ...)?",
+    "Check numbers over 100 such as 112, 116, 120. Is each divisible by 4?",
+    "Try 8: are all multiples of 8 also multiples of 4? Are all multiples of 4 also multiples of 8?"
+   ],
+   "predict": "Ask your child: 'Will all the blue squares also be yellow? Will all the yellow be blue?' Write the guesses.",
+   "observe": "Every multiple of 8 is a multiple of 4 (blue squares are all yellow), but not every multiple of 4 is a multiple of 8 (4, 12, 20 are yellow but not blue). The multiples of 4 repeat the last-two-digit pattern every 100.",
+   "why": "A number is divisible by 4 when its last two digits make a number divisible by 4, because 100 is divisible by 4. It is divisible by 8 when its last three digits are, because 1000 is divisible by 8. Every multiple of 8 is a multiple of 4 because 8 = 2 × 4.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the festival order",
+   "day": 3,
+   "mins": 17,
+   "need": [
+    "paper",
+    "pencil",
+    "a calculator to check",
+    "prices from a shop or a leaflet"
+   ],
+   "steps": [
+    "Imagine 36 families come to a festival at your school or colony and each family gets one plate with 4 idlis and 2 vadas.",
+    "Work out how many idlis and vadas you need altogether: 36 × 4 and 36 × 2.",
+    "Find a price for one idli and one vada (for example ₹5 and ₹8) and work out the total cost in rupees.",
+    "Estimate first, then calculate, then check with a calculator.",
+    "Work out how much each family would pay if the cost were shared equally among the 36 families."
+   ],
+   "outcome": "A short order list with idlis (144), vadas (72), a total cost, and a share per family, using estimates, multiplication and division in a real task."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: cicadas and prime numbers",
+   "day": 9,
+   "mins": 7,
+   "need": [
+    "paper",
+    "pencil"
+   ],
+   "steps": [
+    "Say: in the eastern United States some cicadas, called periodical cicadas, spend 13 or 17 years underground and then come up all together.",
+    "Write 13 and 17. Are they prime? (Yes.)",
+    "One idea scientists have suggested: with a prime number of years, it is rarer for the cicadas to come out in the same year as a predator that has a cycle of 2, 3, 4, 5 or 6 years. Test: 12 years comes out together with a 2, 3, 4 and 6 year cycle; 13 years only with a 1 or 13 year cycle.",
+    "Say: this is one explanation, and scientists still discuss it; the cicadas do not know the word prime.",
+    "Ask your child to find which cycle lengths from 2 to 6 meet a 17 year cycle in the same year (none, except at year 17 itself) and a 12 year cycle (2, 3, 4 and 6)."
+   ],
+   "outcome": "A look at a real idea about prime numbers in nature, told honestly: a hypothesis, not a settled fact."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Muhammad ibn Musa al-Khwarizmi (about 780 to about 850), Baghdad",
+   "idea": "Al-Khwarizmi worked in the House of Wisdom in Baghdad. He wrote a book that explained how to write numbers and calculate with the Hindu numerals and zero, which came from India. His book is known to us in Latin translations of the 1100s. The word 'algorithm', a step by step method such as long multiplication, comes from the Latin form of his name. His other book, al-jabr, gave us the word 'algebra'.",
+   "then": "Writing numbers with nine digits and a zero, and working in columns, was very different from counting with an abacus or Roman numerals, and it took centuries to spread through Europe. Fibonacci's book Liber Abaci of 1202 helped.",
+   "now": "The way we multiply and divide on paper comes from this long story that crossed India, the Arab world and Europe. No one person invented it.",
+   "status": "accepted",
+   "ask": "The method you use to multiply was made by people over many centuries and many places. If you invented your own method, what would it look like?",
+   "day": 2
+  }
+ ],
+ "check": [
+  {
+   "q": "Why estimate before calculating 56 × 27?",
+   "a": "To know roughly what the answer should be (about 60 × 30 = 1800) so we can spot a mistake. The exact answer is 1512."
+  },
+  {
+   "q": "Calculate 37 × 25 in the quickest way you can.",
+   "a": "925. For example 37 × 100 = 3700, then ÷ 4 = 925."
+  },
+  {
+   "q": "What is 736 ÷ 8, and how can you check it?",
+   "a": "92; check 92 × 8 = 736."
+  },
+  {
+   "q": "Write 97 ÷ 5 with the remainder as a fraction.",
+   "a": "19 2/5."
+  },
+  {
+   "q": "How do you tell if a number is divisible by 4? By 8?",
+   "a": "By 4: the last two digits make a number divisible by 4. By 8: the last three digits make a number divisible by 8."
+  },
+  {
+   "q": "Is 3516 divisible by 4? Is it divisible by 8?",
+   "a": "By 4 yes (16 is). By 8 no (516 ÷ 8 = 64.5)."
+  },
+  {
+   "q": "Is it always, sometimes or never true that the sum of four even numbers is divisible by 8?",
+   "a": "Sometimes: 2 + 2 + 2 + 2 = 8 is, but 2 + 2 + 2 + 4 = 10 is not."
+  },
+  {
+   "q": "What is a composite number?",
+   "a": "A number with more than two factors, so not prime (other than 1). For example 12 or 21."
+  }
+ ]
+}

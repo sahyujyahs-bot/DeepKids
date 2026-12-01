@@ -20,10 +20,44 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
   if (!t || intSt().some((x) => x.t.toLowerCase() === t.toLowerCase())) return;
-  intSt().push({ id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] });
+  const x = { id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] };
+  intSt().push(x);
+  intQueue(x);
+  return x;
+}
+// the interest's topics not yet in Up next go in, spread out; lead 0 puts newly written ones in the first slot
+function intQueue(x, lead = 2) {
+  const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
+    msg = qLinked(
+      L.map((l) => lifeTarget(l.k).u),
+      lead,
+    );
+  x.queued = [...x.queued, ...L.map((l) => l.k)];
+  return L.length ? msg : "";
+}
+// a unit written after an interest was added joins it, and goes into Up next ahead of the usual spread. The first time, only
+// interests the family already queued are filled in
+function intSync() {
+  const stamp = Object.keys(DATA.units || {}).length + ":" + DATA.items.length;
+  if (!S?.setup || S.intStamp === stamp) return;
+  const had = !!S.intStamp,
+    fresh = [];
+  S.intStamp = stamp;
+  intSt().forEach((x) => {
+    const more = lifeGuess(x.t).links.filter((l) => !x.links.some((y) => y.k === l.k));
+    if (!more.length) return;
+    x.links = [...x.links, ...more];
+    if (had || x.queued.length) {
+      intQueue(x, 0);
+      fresh.push(x.t);
+    }
+  });
+  save();
+  if (fresh.length) toast(`New topics for ${fresh.join(", ")} are in Up next`, 5000);
 }
 const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 // the topics a moment can link to: every DeepKids unit, and the maths, English, Hindi and social topic tags
@@ -49,11 +83,54 @@ const lifeSubj = (k) => {
   const x = lifeTarget(k);
   return SUBJ[x.u?.subj || x.tag?.subj] || (x.tag?.subj === "social" ? "Social studies" : "");
 };
+// only what happened: "Did not cook dosa; we watched a movie instead" keeps the movie, "space but not dinosaurs"
+// keeps space. A clause that says it didn't happen is dropped.
+const LIFE_NOT = /\b(not|never|no|nothing|without|skipped|didn'?t|couldn'?t|wasn'?t|weren'?t|won'?t|cannot)\b/;
+const lifeHappened = (text) =>
+  text
+    .split(/[;.,\n]|\bbut\b|\bexcept\b|\binstead\b/i)
+    .filter((c) => !LIFE_NOT.test(c.toLowerCase()))
+    .join(". ");
+// the units and tags whose title, topic or summary share the most words with these (skipping keys already chosen);
+// with topics named, only units in those topics, so "pressure" in a cooker never lands on blood pressure
+function lifeUnitsFor(words, chosen, n, topics) {
+  const W = [...words].filter((w) => !SHELF_SKIP.has(w));
+  if (!W.length) return [];
+  return lifePool()
+    .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
+    .map((p) => {
+      const x = DATA.units?.[p.k.slice(5)],
+        head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
+        about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
+      return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
+    })
+    .filter((p) => p.n && !chosen.some((l) => l.k === p.k))
+    .sort((a, b) => b.n - a.n)
+    .slice(0, n)
+    .map((p) => p.k);
+}
+// one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
+const lifeNear = (a, b) => {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  return (
+    a.slice(i + 1) === b.slice(i + 1) ||
+    a.slice(i + 1) === b.slice(i) ||
+    a.slice(i) === b.slice(i + 1) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2))
+  );
+};
 // the library first (activities parents write about, each with its topics), then the parent's words against what
 // each unit and tag is about
 function lifeGuess(text) {
+  text = lifeHappened(text);
+  if (!text.trim()) return { skill: null, cat: null, links: [], known: true };
   const t = text.toLowerCase(),
-    has = (w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t),
+    words = t.match(/[a-z]{7,}/g) || [],
+    has = (w) =>
+      new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t) ||
+      (w.length >= 7 && !w.includes(" ") && words.some((x) => lifeNear(x, w))),
     A = (DATA.life?.acts || [])
       .map((a) => ({
         a,
@@ -69,20 +146,8 @@ function lifeGuess(text) {
       .map((x) => x.a),
     links = [];
   A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
-  const W = [...shelfWords(text)].filter((w) => !SHELF_SKIP.has(w));
-  if (W.length && links.length < 3)
-    lifePool()
-      .map((p) => {
-        const x = DATA.units?.[p.k.slice(5)],
-          about = shelfWords(
-            [p.t, x?.topic, x?.subtopic, x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "),
-          );
-        return { k: p.k, n: W.filter((w) => about.has(w)).length };
-      })
-      .filter((p) => p.n && !links.some((l) => l.k === p.k))
-      .sort((a, b) => b.n - a.n)
-      .slice(0, 3 - links.length)
-      .forEach((p) => links.push({ k: p.k, why: "" }));
+  if (links.length < 3)
+    lifeUnitsFor(shelfWords(text), links, 3 - links.length).forEach((k) => links.push({ k, why: "" }));
   return {
     skill: A.find((a) => a.skill)?.skill || null,
     cat: A.find((a) => a.skillcat)?.skillcat || null,
@@ -90,36 +155,50 @@ function lifeGuess(text) {
     known: A.length > 0,
   };
 }
-// links from AI when it's on (it can see how badminton teaches geometry or music teaches fractions), otherwise the map
+// the library's topics first; with AI on, DeepKids also explains what they did, and the units whose ideas it names follow
 async function lifeLink(m) {
   const given = m.links || [],
     g = lifeGuess(m.title + " " + (m.text || ""));
   m.cat = m.cat || g.cat;
   if (m.kind === "class" || m.kind === "did") m.skill = m.skill || g.skill;
   m.links = g.links;
-  // AI only for what the library doesn't know
-  if (!g.known) await lifeAsk(m);
+  await lifeAsk(m);
   // a link the caller already knew (a photo filed under a chapter) stays first
   m.links = [...given, ...m.links.filter((l) => !given.some((x) => x.k === l.k))].slice(0, 6);
 }
+// AI explains what they did (how the pressure cooker works, why unsoaked dal takes longer) and names the ideas in it;
+// the app, not the AI, finds the units that teach those ideas
 async function lifeAsk(m) {
-  if (!SAMPLE) return;
-  const P = lifePool(),
-    prompt = `A parent home-schooling a child aged ${S.age || "6 to 10"} in India told us about this:
+  delete m.noExplain;
+  if (!SAMPLE || !fxAIOn()) {
+    m.noExplain = "plus";
+    return;
+  }
+  const prompt = `A parent home-schooling a child aged ${S.age || "6 to 10"} in India told us about this:
 Kind: ${LIFEK[m.kind][1]}. Title: ${m.title}. Details: ${m.text || "(none)"}. Time: ${m.mins || 0} minutes.
-Think like a great teacher: which of the topics below does this really teach, or open a door to? Look past the obvious: badminton teaches forces, materials (the shuttle's feathers), angles and the body; music teaches sound, counting beats and history; cooking teaches measuring, heat, materials and where food comes from. Pick 2 to 6 topics, the strongest first, each with one plain sentence a parent can say to the child, linking what they did to the topic.
+Explain the actual thing they did, as a great teacher would to the parent and child together. Use only what really happened: if they say something did not happen, or was only talked about, leave it out. If it was rest or sleep, explain why the body needs it.
+Write 3 to 5 short parts. Each has a plain heading that is a question or a name for the idea (for example "How does a pressure cooker cook faster?" or "Why does dal that was not soaked take longer than rice?") and 2 to 4 plain sentences that really explain it, with the true reason, using what is in their kitchen, home or street. Go specific to this activity, not general facts about the topic.
+Rules: no baby talk and no false simplifying; say "we think" or "some people say" where people disagree; credit Indian knowledge and the people who did the work where it fits; any living being, and cells, germs and other life, is "who" or "she/he/they", never "it".
+Then list 3 to 6 science or maths ideas the explanation used, each in one to three plain words ("pressure", "boiling point", "fermentation"), and name the 1 to 3 subjects below that teach them, copied exactly: ${[...new Set(Object.values(DATA.units || {}).map((x) => x.topic))].join("; ")}.
 If this is a skill the child is building (a sport, instrument, art, dance, language, a game like chess, cooking), name the skill in one or two words ("Badminton", "Carnatic singing") and pick its kind: sport, movement, music, art, language, mind, life or other. Otherwise the skill is null.
-Topics (key | subject | title):
-${P.map((p) => `${p.k} | ${SUBJ[p.s] || p.s} | ${p.t}`).join("\n")}
-Reply with only JSON: {"skill":null,"cat":null,"links":[{"k":"<key from the list>","why":"<one sentence>"}]}`;
+Reply with only JSON: {"explain":[{"h":"<heading>","p":"<text>"}],"concepts":["<idea>"],"topics":["<subject>"],"skill":null,"cat":null}`;
   try {
-    const r = await SAMPLE.json(prompt, { modelTier: "quick", cache: false }),
-      keys = new Set(P.map((p) => p.k)),
-      L = (r?.links || []).filter((l) => l && keys.has(l.k)).slice(0, 6);
-    if (L.length) m.links = L.map((l) => ({ k: l.k, why: String(l.why || "").slice(0, 200) }));
+    const r = await SAMPLE.json(prompt, { modelTier: "default", cache: false }),
+      E = (r?.explain || []).filter((x) => x?.h && x?.p).slice(0, 5);
+    if (E.length) m.explain = E.map((x) => ({ h: String(x.h).slice(0, 120), p: String(x.p).slice(0, 700) }));
+    const U = lifeUnitsFor(
+      shelfWords((r?.concepts || []).slice(0, 6).join(" ")),
+      m.links,
+      6,
+      r?.topics?.length ? r.topics : null,
+    );
+    // the units for this activity's ideas come before the library's wider guesses
+    m.links = [...U.map((k) => ({ k, why: "" })), ...m.links].slice(0, 6);
     if (r?.skill && !m.skill) m.skill = String(r.skill).slice(0, 40);
     if (r?.cat && SKILLCAT[r.cat]) m.cat = r.cat;
-  } catch (e) {}
+  } catch (e) {
+    m.noExplain = aiError(e);
+  }
 }
 // a class or practice builds a skill named after it; tuition in a school subject doesn't
 const lifeSkillOf = (title) =>
@@ -163,22 +242,56 @@ function lifeSkills() {
   });
   return Object.values(K).sort((a, b) => b.mins - a.mins);
 }
+// a topic's name opens its lesson (Back returns to the list)
+const lifeOpen = (x) =>
+  x.u
+    ? `<button class="plain lifeopen" data-act="chapter" data-k="${esc(x.u.k)}" aria-label="Open ${esc(x.name)}"><b>${esc(x.name)}</b> ${icon("next")}</button>`
+    : `<b>${esc(x.name)}</b>`;
+// is the topic's lesson already somewhere in the plan?
+const lifeInPlan = (k) => {
+  const u = lifeTarget(k).u;
+  return !!u && plannedUnits(u.subj).some((z) => z.k === u.k);
+};
+// the topics a moment links to that are not yet in the plan or the queue
+const lifeToAdd = (m) => m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u && !lifeInPlan(l.k));
 function lifeLinkRow(m, l, i) {
   const x = lifeTarget(l.k);
   if (!x.name) return "";
-  const q = m.queued.includes(l.k);
-  return `<div class="lifelink"><div><b>${esc(x.name)}</b> <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In the queue</span>` : `<button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
+  const q = m.queued.includes(l.k),
+    plan = !q && lifeInPlan(l.k);
+  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In Up next</span>` : `<span class="xs muted">${plan ? "Later in your plan" : x.u ? "Not in your plan yet" : ""}</span><button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
 }
 function momentView() {
   const m = lifeBy(ui.sheet.id);
   setSheetTitle("What this taught");
   if (!m) return "";
   const sk = m.skill && lifeSkills().find((x) => x.name.toLowerCase() === m.skill.toLowerCase()),
-    left = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+    left = lifeToAdd(m),
+    linked = m.links.some((l) => lifeTarget(l.k).u);
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
-   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<p class="sm muted">Finding the learning in this…</p>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to the queue</button><p class="xs muted">They go to the end of each subject's queue, so the next lessons build on what they did.</p>` : ""}</section>`;
+   ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
+   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
+   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : "these " + left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
+}
+// what an interest taught the app: its topics, each with the day its lesson comes up
+function interestView() {
+  const x = intSt().find((y) => y.id === ui.sheet.id);
+  setSheetTitle("Topics for this interest");
+  if (!x) return "";
+  const T = x.links.map((l) => ({ l, ...lifeTarget(l.k) })).filter((t) => t.name);
+  return `<section class="sec"><span class="eyebrow">💡 Interest</span><h2>${esc(x.t)}</h2>
+   ${
+     T.length
+       ? `<p class="sm">${x.queued.length ? "These are in Up next, spread through the plan so the usual lessons carry on between them." : "These topics follow from it."}</p><div class="card lifelinks">${T.map(
+           (t) => {
+             const d = t.u && x.queued.includes(t.l.k) ? schedule(t.u.subj, 90).find((z) => z.u.k === t.u.k)?.date : "";
+             return `<div class="lifelink"><div>${lifeOpen(t)} <span class="xs muted">${esc(lifeSubj(t.l.k))}${d ? " · " + (d === today ? "today" : esc(fmt(d))) : ""}</span>${t.l.why ? `<p class="sm">${esc(t.l.why)}</p>` : ""}</div></div>`;
+           },
+         ).join("")}</div>`
+       : `<p class="sm muted">We have no topic for this yet. It is kept, and when we write one, it goes into Up next on its own.</p>`
+   }
+   ${T.some((t) => t.u && !x.queued.includes(t.l.k)) ? `<button class="btn" data-act="intq" data-id="${x.id}">Add the rest to Up next</button>` : ""}</section>`;
 }
 function lifeAddView() {
   const F = (ui.lf = ui.lf || { kind: "did" });
@@ -213,9 +326,10 @@ function lifeSave() {
 function lifeQueue(id) {
   const m = lifeBy(id);
   if (!m) return;
-  const L = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+  const L = lifeToAdd(m);
   const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
   m.queued = [...m.queued, ...L.map((l) => l.k)];
+  ui.qs = L[0] && lifeTarget(L[0].k).u?.subj; // Up next opens on the subject the topic went into, with it at the top
   celebrate();
   toast(msg, 4500);
   commit();
@@ -310,13 +424,11 @@ Object.assign(ACT, {
     openSheet({ mode: "moment", id: b.dataset.id });
   },
   intq(b, e, a, k) {
-    const x = intSt().find((y) => y.id === b.dataset.id),
-      L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-    const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
-    x.queued = [...x.queued, ...L.map((l) => l.k)];
+    const msg = intQueue(intSt().find((y) => y.id === b.dataset.id));
     sfx("ok");
-    toast(msg, 4500);
+    if (msg) toast(msg, 4500);
     commit();
+    if (ui.sheet?.mode === "interest") renderSheet();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

@@ -1,0 +1,785 @@
+{
+  "key": "ncert|math|5|10",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 10,
+  "title": "Symmetrical Designs",
+  "source": "NCERT Maths Mela, Class 5, Chapter 10 (pages 136–141)",
+  "summary": "Your child cuts out letters by folding paper, finds lines of symmetry in letters, digits and shapes, and makes a windmill firki to learn rotational symmetry (a shape that looks the same after turning). They make designs with both mirror and turn symmetry and look at the block printing of Rajasthan. The big ideas: a shape is symmetric when it looks the same after something is done to it, and living things are only roughly symmetric.",
+  "goals": [
+    "By the end your child can find lines of symmetry in letters, shapes and designs and test them by folding.",
+    "By the end your child can cut out a symmetrical shape by drawing half or a quarter of it on a folded paper.",
+    "By the end your child can say whether a shape looks the same after a quarter, half or three-quarter turn.",
+    "By the end your child can tell reflection symmetry from rotational symmetry and give an example of each.",
+    "By the end your child can make a design that has mirror or turn symmetry and sort designs by their symmetry.",
+    "By the end your child can say that living things are only roughly symmetric."
+  ],
+  "words": [
+    [
+      "line of symmetry",
+      "a fold line where the two halves of a shape match exactly like mirror images"
+    ],
+    [
+      "reflection symmetry",
+      "a shape has this when one half is the mirror image of the other half"
+    ],
+    [
+      "rotational symmetry",
+      "a shape has this when it looks the same after turning it by less than a full turn"
+    ],
+    [
+      "quarter turn",
+      "turning a shape one-fourth of the way round"
+    ],
+    [
+      "half turn",
+      "turning a shape halfway round"
+    ],
+    [
+      "firki",
+      "a paper windmill that spins in the wind"
+    ],
+    [
+      "block printing",
+      "printing a pattern by pressing a carved block dipped in colour on cloth"
+    ],
+    [
+      "design",
+      "a pattern made by arranging shapes in a planned way"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Cutting out letters with one fold",
+      "goal": "Learn from the Alphabet Cutout story on page 136 that folding and drawing half a letter can cut the whole letter.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The folded heart",
+          "mins": 8,
+          "do": "Fold a sheet of paper in half. Draw half a heart against the fold, cut along the line and open it. Ask 'Why is the heart the same on both sides?' Good answers: 'because I folded it', 'one side is a mirror of the other'. Say 'The fold line is called a line of symmetry: the two sides match exactly, like a mirror image.' Cut another shape of your child's choice (a leaf, a fish, a diya)."
+        },
+        {
+          "kind": "read",
+          "title": "Alphabet Cutout (page 136)",
+          "mins": 15,
+          "do": "Read the story of Prem and Manu and the Happy Birthday cutouts on page 136 in your own words. Follow the steps for the letter A: fold in half, draw half of A along the fold, cut, open. Make an A together. Then follow the quarter-fold for H: fold once vertically and once horizontally, draw one-fourth of H and cut. Ask 'Why did H need two folds and A only one?' (A has one line of symmetry, H has two). Say that Class 4 had reflection symmetry and a line of symmetry; here they come back."
+        },
+        {
+          "kind": "do",
+          "title": "Which letters? (page 136)",
+          "mins": 15,
+          "do": "Write the letters E, N, X, T, K, V and O on paper in plain capital print, as in the book. For each ask 'Is there a mirror line? Is it up-and-down (vertical) or sideways (horizontal)?' Let your child fold the paper letter, or hold a small mirror on it, to test. In plain capitals: E and K have a horizontal line; T and V have a vertical line; X and O have both; N has none. Note that other fonts can change this (K in a fancy font may not). Fill the three blanks on the page."
+        },
+        {
+          "kind": "talk",
+          "title": "Which letters could you cut with a fold?",
+          "mins": 7,
+          "do": "Ask 'Which letters of your own name can be cut by drawing only half or a quarter?' Let your child check by folding. Ask 'Why can the letter N not be cut that way?' Good answers: 'no mirror line'. Say we will meet N again on Day 4: it has another kind of symmetry."
+        }
+      ],
+      "need": [
+        "Textbook page 136",
+        "paper",
+        "scissors",
+        "a small mirror (optional)"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Cutouts of a diya and a boat",
+      "goal": "Make symmetrical cutouts from the page 136 border and sort shapes by their lines of symmetry.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Diya, boat and other designs (page 136)",
+          "mins": 18,
+          "do": "Do the 'Let Us Do' at the bottom of page 136: find the diya, boat and other pictures along the border. Let your child fold paper, draw half of the diya against the fold, cut and open it. Then do a boat, then a design chosen by your child. For each one, ask 'Where is the line of symmetry? How many lines does it have?' A diya has one; a star shape folded in two ways can have more."
+        },
+        {
+          "kind": "talk",
+          "title": "Counting lines of symmetry",
+          "mins": 9,
+          "do": "Cut a square, a rectangle (not a square) and a triangle with 3 equal sides from paper. Let your child fold each in every way so that the two halves match, marking each fold line with a pencil. Answers: square 4 lines, rectangle 2, triangle with equal sides 3. Ask 'Which folds do NOT work for the rectangle?' (the diagonal ones: the halves do not match). Say a circle has as many lines as you like, through the centre."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: lines of symmetry",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use paper cutouts to check an answer when unsure. For the written item, a good answer says 'half is drawn along the fold and the fold makes the other half like a mirror'.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "review",
+          "title": "Share one thing",
+          "mins": 6,
+          "do": "Ask 'What did you learn today that you did not know?' Let your child say it in a sentence, and write it on a sticky note for the maths notebook."
+        }
+      ],
+      "need": [
+        "Textbook page 136",
+        "paper and scissors",
+        "pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The windmill firki and turning",
+      "goal": "Make a windmill firki (page 137) and notice that it looks the same after quarter turns.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make a firki (page 137)",
+          "mins": 20,
+          "do": "Follow the nine steps on page 137: take a square paper, fold on both diagonals so an X shows, cut along the four lines of the X but stop about halfway to the centre, fold every other corner to the centre, push a pin through the folded corners and the centre, then push the pin into a straw or stick. Do the pinning yourself and keep the pin loose so it spins. Put a dot on one blade with a pen."
+        },
+        {
+          "kind": "do",
+          "title": "Quarter, half, three-quarter and full turns (page 137)",
+          "mins": 12,
+          "do": "Hold the firki and turn it a quarter, half, three-quarters and a full turn. Each time ask 'Does it look the same as at the start, if I ignore the dot?' Answers: it looks the same after every quarter turn, half turn, three-quarter turn and a full turn. The dot tells you where you started, so use it to keep track. Fill in the blank on the page. Say 'This is called rotational symmetry: a shape that looks the same after turning it less than a full turn.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Mirror or turn?",
+          "mins": 8,
+          "do": "Ask 'Does the firki have a mirror line? Try folding it.' (The folded shape with blades usually does not match, so no mirror line; check with your own firki.) Say 'A shape can have turn symmetry without mirror symmetry.' Draw a spinning ceiling fan and ask how many times it looks the same in a full turn (it depends on the number of blades: 3 blades, 3 times)."
+        },
+        {
+          "kind": "act",
+          "title": "Spin and watch",
+          "mins": 5,
+          "do": "Hold the firki in the wind or blow on it. Ask 'Why do windmills and fans have blades that look the same when turned?' Listen for ideas about balance. Say that the repeated blade makes it spin evenly."
+        }
+      ],
+      "need": [
+        "Textbook page 137",
+        "a square sheet of paper",
+        "scissors",
+        "a pin or drawing pin and a straw or pencil with an eraser",
+        "a pen"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Letters and digits that turn",
+      "goal": "Check letters on page 138 for turn symmetry and find symmetry in digits.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Do letters look the same when turned? (page 138)",
+          "mins": 15,
+          "do": "Open page 138. Cut out paper letters (or trace them), mark a dot on the top, push a pin through the centre onto a board and turn each one by a quarter, half, three-quarter and full turn. Fill the table in the book. In plain capitals, H, N, S, Z, X and O all look the same after a half turn, while A, T, E and V do not. Keep the book's table as the source of truth and let the child decide for each letter."
+        },
+        {
+          "kind": "do",
+          "title": "Digits and numbers (page 138)",
+          "mins": 12,
+          "do": "Do 'Let Us Do: Find symmetry in the digits'. In plain print: 0, 1 and 8 have both a mirror line and a half-turn symmetry; 3 has a horizontal mirror line only. Ask your child to test each digit with a mirror and by turning the page. Then look at || and |00|: both have a vertical line, a horizontal line and look the same after a half turn. Ask for a 2, 3 and 4-digit number with turn symmetry: for example 88, 101, 1881."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: symmetry in living things",
+          "mins": 12,
+          "do": "Do Activity a2. Look for mirror and turn symmetry in a leaf, a flower and a creature.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "How exact is nature?",
+          "mins": 6,
+          "do": "Ask 'Is your face exactly the same on the left and the right?' Look in a mirror, and cover one half. Say 'Living things are only roughly symmetric. In maths, a shape drawn on paper can be exactly symmetric; in nature it is close, and small differences are part of being alive.'"
+        }
+      ],
+      "need": [
+        "Textbook page 138",
+        "paper letters, pin and board",
+        "a small mirror",
+        "leaves and flowers"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Making designs and a mathematician",
+      "goal": "Add shapes to make turn symmetry (page 139), play with squares and triangles, and meet Emmy Noether.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Making designs (page 139)",
+          "mins": 15,
+          "do": "Do 'Making Designs' on page 139. Look at the printed design and decide if it looks the same after a half turn. Then draw more shapes in the notebook so it looks the same after a half turn, and then after a quarter turn. Ask 'Does your new design have a mirror line as well?' Draw the lines. If stuck, tell your child to draw the new shape in one corner and 'turn it into the other corners' by copying it on tracing paper."
+        },
+        {
+          "kind": "think",
+          "title": "Let Us Think (page 139)",
+          "mins": 10,
+          "do": "Answer the questions in 'Let Us Think'. Colour the square with two colours so that it looks the same after every quarter turn: draw a small plus sign to cut the square into four smaller squares, and in each small square colour the same part (for example the corner that touches the middle). A good test is to turn the paper a quarter turn and see that it looks the same. Ask 'How many times does the shape look the same in a full turn?' (4)."
+        },
+        {
+          "kind": "watch",
+          "title": "Voice: Emmy Noether",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the question at the end and listen. Say plainly that Noether was a woman who for years was not allowed to be paid as a professor, and that her idea is used today.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: turns and designs",
+          "mins": 12,
+          "do": "Do Worksheet 2 (stretch). Give paper cutouts of a square, a triangle with 3 equal sides and a rectangle to turn when unsure.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 139",
+        "tracing paper (or thin paper)",
+        "colour pencils",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Block printing and the Rajasthan craft",
+      "goal": "Look at block printing from Rajasthan on pages 140–141 and make vegetable prints.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Wooden block prints (page 140)",
+          "mins": 12,
+          "do": "Read the box on page 140 about block printing in Rajasthan, a craft that artisans have practised for centuries. Then do the matching: each wooden block matches the part of the print it made. Ask for each match 'How did you decide? What did you look for?' (shape, repeats, turns). Note that the block is pressed several times, so one block makes the whole pattern."
+        },
+        {
+          "kind": "do",
+          "title": "Design A and design B (page 141)",
+          "mins": 8,
+          "do": "Look at design A on page 141, which is made by pressing the block 4 times and looks the same after every quarter turn. Then design B: fill the blank with the turn after which it looks the same and say which kind of symmetry it has (read the picture carefully). Then do the final 'Let Us Do': put a tick on shapes with a mirror line and a star on those with rotational symmetry."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: print with okra and potato",
+          "mins": 20,
+          "do": "Do Activity a1. Make print blocks from vegetables and print a repeating pattern, as in the project on page 141.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Who makes the patterns?",
+          "mins": 5,
+          "do": "Ask 'Who carved the blocks and who printed the cloth? Do we know their names?' Say that many crafts-people are not named in books, even though they use deep ideas of symmetry and repeating every day."
+        }
+      ],
+      "need": [
+        "Textbook pages 140–141",
+        "okra, a potato, safe paint or ink pad",
+        "paper or an old cloth",
+        "an adult-held knife"
+      ],
+      "prep": [
+        {
+          "task": "Buy okra and a potato (bhindi and aloo)",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and check",
+      "goal": "Sort your own designs into three kinds, finish the worksheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Sort your designs (page 140)",
+          "mins": 12,
+          "do": "Take the designs your child made this week (cutouts, firki, prints). Make three piles: only reflection (mirror) symmetry; only rotational symmetry; both. Ask 'Where does the diya go? The firki? Print A?' Let your child explain each choice. Say 'Some designs can go in neither pile, and that is fine.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 13,
+          "do": "Do Worksheet 3 (challenge). The last item asks your child to prove a design has symmetry without folding; accept 'trace it and turn the tracing' or 'use a mirror'.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. Let your child answer with a drawing or a paper shape if easier. Listen for the exact words 'line of symmetry' and 'looks the same after a quarter turn'."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you how to cut out the letter H with the fewest cuts and why it works. Listen for: fold twice, draw a quarter, cut, open; H has two lines of symmetry. Ask them to show you a shape with turn symmetry but no mirror line."
+        }
+      ],
+      "need": [
+        "Textbook pages 140–141",
+        "designs made this week",
+        "Worksheet 3"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Lines of symmetry",
+      "day": 2,
+      "sections": [
+        [
+          "A. Letters",
+          [
+            {
+              "t": "mcq",
+              "p": "The letter A can be cut out by folding the paper once. This works because A has",
+              "opts": [
+                "a vertical line of symmetry",
+                "a horizontal line only",
+                "no line of symmetry",
+                "two lines of symmetry"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does the letter H have?",
+              "opts": [
+                "0",
+                "1",
+                "2",
+                "4"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "To cut out the letter H we fold the paper into ____ equal parts.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each letter (plain capital) to its lines of symmetry.",
+              "pairs": [
+                [
+                  "T",
+                  "a vertical line only"
+                ],
+                [
+                  "E",
+                  "a horizontal line only"
+                ],
+                [
+                  "X",
+                  "both a vertical and a horizontal line"
+                ],
+                [
+                  "N",
+                  "no line of symmetry"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these letters has no line of symmetry?",
+              "opts": [
+                "A",
+                "H",
+                "N",
+                "O"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Shapes",
+          [
+            {
+              "t": "fill",
+              "p": "A square has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A triangle with 3 equal sides has ____ lines of symmetry.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A circle has",
+              "opts": [
+                "no lines of symmetry",
+                "4 lines",
+                "6 lines",
+                "as many lines of symmetry as you like through the centre"
+              ],
+              "a": 3
+            },
+            {
+              "t": "draw",
+              "p": "Fold paper, draw half a diya along the fold, cut and open. Draw your diya here and mark its line of symmetry."
+            },
+            {
+              "t": "write",
+              "p": "Why can we cut out the letter A by drawing only half of it? Use the word 'fold' or 'mirror'.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Turns and designs",
+      "day": 5,
+      "sections": [
+        [
+          "A. Turning shapes",
+          [
+            {
+              "t": "fill",
+              "p": "A full turn is ____ quarter turns.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which letter looks the same after a half turn but has no line of symmetry?",
+              "opts": [
+                "A",
+                "N",
+                "T",
+                "E"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A square looks the same after",
+              "opts": [
+                "a half turn only",
+                "a quarter, a half and a three-quarter turn",
+                "a quarter turn only",
+                "no turn"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A triangle with 3 equal sides looks the same after",
+              "opts": [
+                "a quarter turn",
+                "a half turn",
+                "one-third of a turn",
+                "no turn"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A shape that looks the same 4 times in one full turn looks the same after every 1/____ of a turn.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which digit (in plain print) looks the same after a half turn?",
+              "opts": [
+                "2",
+                "3",
+                "8",
+                "7"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The digits 0, 1 and ____ all have both a mirror line and half-turn symmetry.",
+              "a": [
+                "8"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think and draw",
+          [
+            {
+              "t": "mcq",
+              "p": "The number |00| (a bar, two zeros, a bar) has",
+              "opts": [
+                "only a mirror line",
+                "only turn symmetry",
+                "both mirror and turn symmetry",
+                "neither"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "The number 69 in plain print, turned a half turn, looks like",
+              "opts": [
+                "69",
+                "96",
+                "99",
+                "66"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Colour a square with two colours so that it looks the same after every quarter turn. Tell how you coloured it.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Can a shape have turn symmetry but no mirror line? Give an example.",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a design that looks the same after a half turn but not after a quarter turn."
+            },
+            {
+              "t": "table",
+              "p": "Fill the table for each shape.",
+              "cols": [
+                "Shape",
+                "Lines of symmetry",
+                "Looks the same after"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Square",
+                "Rectangle",
+                "Triangle with 3 equal sides",
+                "Letter H"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Hexagons, rhombuses and numbers",
+      "day": 7,
+      "sections": [
+        [
+          "A. Shapes and turns",
+          [
+            {
+              "t": "fill",
+              "p": "A regular hexagon (6 equal sides, 6 equal angles) has ____ lines of symmetry.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The smallest turn after which a regular hexagon looks the same is",
+              "opts": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "1/6"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A parallelogram that is not a rectangle has",
+              "opts": [
+                "2 lines of symmetry and a half-turn",
+                "no line of symmetry but half-turn symmetry",
+                "4 lines",
+                "no symmetry at all"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A rhombus that is not a square has",
+              "opts": [
+                "2 lines of symmetry and half-turn symmetry",
+                "4 lines",
+                "no lines",
+                "1 line"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A block is printed 4 times, each time turned a quarter turn. The print looks the same after every 1/____ of a turn.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A firki looks the same ____ times in one full turn.",
+              "a": [
+                "4"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reasoning and numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "True or false: every shape with a line of symmetry also has turn symmetry.",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "True or false: every shape with turn symmetry also has a line of symmetry.",
+              "opts": [
+                "true",
+                "false"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which number looks the same after a half turn in plain print?",
+              "opts": [
+                "18",
+                "808",
+                "123",
+                "187"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two 3-digit numbers that look the same after a half turn, using only the digits 0, 1 and 8. How did you pick them?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make a design from squares and triangles with the same side length that has both mirror and turn symmetry. Describe it.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "How could you show that a design has a line of symmetry without folding it?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: print with okra and potato",
+      "day": 6,
+      "mins": 20,
+      "need": [
+        "okra (bhindi) pieces, cut across",
+        "a potato halved",
+        "safe poster paint or an ink pad",
+        "paper or an old cloth"
+      ],
+      "steps": [
+        "An adult cuts the okra across so the end looks like a small star, and cuts a potato in half. For the potato, carve a simple shape (a triangle or a leaf) by taking away the part around it.",
+        "Press the okra in paint and print it once. Ask 'Does the print have a line of symmetry? How many? Is there turn symmetry? After how big a turn?'",
+        "Make a border by printing the same block in a row. Then make a design that looks the same after every quarter turn by printing the block 4 times, each time turned a quarter turn.",
+        "Sort your prints into: only mirror, only turn, both."
+      ],
+      "outcome": "Prints on paper or cloth, sorted by their symmetry."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: symmetry in living things",
+      "day": 4,
+      "mins": 12,
+      "need": [
+        "a leaf (mango, neem or peepal)",
+        "a flower (hibiscus or jasmine)",
+        "a butterfly or moth picture",
+        "a small mirror",
+        "paper"
+      ],
+      "steps": [
+        "Put the mirror on the middle of a leaf along the vein. Does the mirror image match the other half? A leaf is roughly symmetric about its middle vein.",
+        "Look at a hibiscus or a flower with five petals. Does it look nearly the same after one-fifth of a turn? Count petals.",
+        "Look at the picture of a butterfly: the left wing and right wing nearly match, like a mirror image.",
+        "Ask 'Is it exactly the same?' Look closely: no leaf or wing is perfect.",
+        "Say 'Many living things grow in nearly mirror or turn patterns. Scientists can describe the patterns well, and they are still working out all the reasons for them.'"
+      ],
+      "outcome": "A list of three living things with the kind of symmetry each shows, roughly."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Emmy Noether (1882–1935), Germany",
+      "idea": "She was a mathematician who in 1918 proved a result now called Noether's theorem. It says that every smooth symmetry in the laws of physics comes with a quantity that stays the same. For example, if the laws work the same today as tomorrow, then energy cannot be lost or made from nothing.",
+      "then": "For years she was not allowed a paid post at the University of Göttingen because she was a woman, though famous mathematicians such as David Hilbert backed her, and she taught in his name. In 1933 she lost her job because she was Jewish and moved to the United States.",
+      "now": "Noether's theorem is a basic tool in modern physics and is taught around the world. Her name is still much less known than the names of many men whose work depended on it.",
+      "status": "accepted",
+      "ask": "A shape has symmetry if it looks the same after we do something to it, like turning. What things in your day look the same when you do something to them? What stays the same when you turn a square a quarter turn?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a line of symmetry? Show one on a paper diya.",
+      "a": "A line along which we can fold so the two halves match exactly, like a mirror."
+    },
+    {
+      "q": "How do you cut out the letter H by drawing only part of it?",
+      "a": "Fold the paper in a quarter (one fold up and down, one sideways), draw a quarter of H along the folds, cut, then open."
+    },
+    {
+      "q": "A firki looks the same after which turns?",
+      "a": "After a quarter, a half and a three-quarter turn, and a full turn."
+    },
+    {
+      "q": "How many lines of symmetry does a square have? Does it have turn symmetry?",
+      "a": "4 lines; it looks the same after quarter, half and three-quarter turns."
+    },
+    {
+      "q": "Name a letter or digit that has turn symmetry but no mirror line.",
+      "a": "N or S (or Z). In plain print, they look the same after a half turn."
+    },
+    {
+      "q": "What is the difference between mirror symmetry and rotational symmetry?",
+      "a": "Mirror: the two halves match across a line. Rotational: the whole shape looks the same after a turn less than a full turn."
+    },
+    {
+      "q": "Is a leaf exactly symmetric? What does that tell us about maths and nature?",
+      "a": "A leaf is nearly but not exactly symmetric. Maths draws exact shapes; living things are close to them."
+    }
+  ]
+}

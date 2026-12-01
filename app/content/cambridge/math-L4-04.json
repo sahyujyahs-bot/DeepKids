@@ -1,0 +1,860 @@
+{
+  "key": "cambridge|math|4|4",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 4,
+  "title": "Unit 2A: Decimals in context, Positive and negative numbers, Odd and even numbers",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2A core activities 9.1 to 11.2 (pages 42-57). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child meets decimals with a metre strip, learns that numbers go below zero, discovers the rules of odd and even sums, and then builds quick mental ways to add, subtract, multiply and divide. Throughout, they notice what people chose (the dot, the minus sign, the cricket 'overs' notation) and what is true whatever we choose.",
+  "goals": [
+    "By the end your child can read, write and order decimals with tenths and hundredths.",
+    "By the end your child can place negative numbers on a number line and say which is smaller.",
+    "By the end your child can say why odd + odd is even and show it with objects.",
+    "By the end your child can add and subtract near multiples of 10 by adjusting.",
+    "By the end your child can multiply a two-digit number by a single digit by splitting, and divide a two-digit number by a single digit with a remainder."
+  ],
+  "words": [
+    [
+      "tenth",
+      "one of ten equal parts of a whole, written 0.1"
+    ],
+    [
+      "hundredth",
+      "one of a hundred equal parts of a whole, written 0.01"
+    ],
+    [
+      "decimal point",
+      "the dot that separates whole numbers from parts"
+    ],
+    [
+      "negative number",
+      "a number below zero, written with a minus sign"
+    ],
+    [
+      "odd",
+      "a whole number that leaves one when shared in pairs"
+    ],
+    [
+      "even",
+      "a whole number that shares into pairs with none left"
+    ],
+    [
+      "remainder",
+      "what is left over after sharing equally"
+    ],
+    [
+      "estimate",
+      "a sensible guess close to the answer"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Decimals in our hands",
+      "goal": "Meet decimals through a metre strip and real measures at home (Core activity 9.1 Decimals in context).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Where do we see a decimal point?",
+          "mins": 8,
+          "do": "Before opening the book, ask your child to find numbers with a dot in them: a price on a bill such as 49.50, a height such as 1.35 m, the weight of a packet such as 0.5 kg. Ask 'What does the dot do?' Listen for 'it separates rupees from paise' or 'it shows a part of one'. Say 'A decimal is a way to write a part of one whole, using the same ten-times place value we already know.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make a metre strip (Activity a1)",
+          "mins": 22,
+          "do": "Do Activity a1. Make a paper metre strip, mark every 10 cm, and then measure things at home with it: a door width, your child's arm span, a table. Write each as metres with a decimal point, for example 1.2 m. Ask 'How many tenths of a metre is 30 cm?' (3, so 0.3 m.) Then open the book and follow the pages for 'Core activity 9.1 Decimals in context' (the unit starts on page 42). Do not copy answers; let your child say aloud how each decimal was made from the strip.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Tenths and hundredths",
+          "mins": 15,
+          "do": "Write 3.47 on paper. Say it has 3 ones, 4 tenths and 7 hundredths. Ask 'Which is bigger, 0.5 m or 0.45 m?' Many children say 0.45 because 45 is more than 5. Settle it on the strip: 0.5 m is 50 cm and 0.45 m is 45 cm. Say 'A decimal does not get bigger just because it has more digits; we compare the tenths first.' If stuck, use money: 0.5 of a rupee is 50 paise."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (follow Core activity 9.1)",
+        "paper or old newspaper strips, ruler, scissors, glue or tape",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut a 1 metre strip of paper or collect an old tailor's tape",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ordering and adding decimals",
+      "goal": "Order decimals on a number line, round to a whole number and add tenths.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Money and metres",
+          "mins": 8,
+          "do": "Ask 'How many 10 paise coins make a rupee?' (10, so one coin is 0.1 of a rupee.) 'How many 1 paise coins?' (100, so 0.01.) Say 'Tenths and hundredths work just like rupees and paise.' Ask your child to show you ₹0.30 and ₹0.07 with imaginary coins."
+        },
+        {
+          "kind": "do",
+          "title": "Number line of tenths",
+          "mins": 20,
+          "do": "Draw a number line from 0 to 2 across a page, 20 cm long, with a mark every 1 cm. Label 0, 1 and 2 and every 0.1 in between (0.1, 0.2 ... 1.9). Place these on it: 0.7, 1.3, 1.05 (halfway between 1.0 and 1.1), 1.9. Ask 'Which whole number is 1.7 closest to?' (2.) 'And 1.2?' (1.) Now order 2.3, 2.03, 2.30, 3.2 from smallest to largest: 2.03, then 2.3 and 2.30 (they are equal), then 3.2. Say 'Writing a zero on the end does not change the value of a decimal, because it is the same place, no more parts.'"
+        },
+        {
+          "kind": "do",
+          "title": "Adding tenths",
+          "mins": 17,
+          "do": "Work with metres. Ask 'A tailor uses 0.7 m of cloth for a pocket and 0.6 m for a flap. How much cloth?' Count on the number line: 0.7 + 0.6 = 1.3 m (7 tenths and 6 tenths make 13 tenths, which is 1 whole and 3 tenths). Do 0.9 + 0.4, 1.5 + 0.8 and 2.4 - 0.7. Good answers: 1.3, 2.3, 1.7. If stuck, turn the decimals into centimetres (90 cm + 40 cm) and then back."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 9.1)",
+        "paper, ruler, pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Numbers below zero",
+      "goal": "Meet negative numbers on a number line and a thermometer (Core activity 9.2 Positive and negative numbers).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Colder than nothing",
+          "mins": 8,
+          "do": "Ask 'Have you heard that it was minus 20 in Ladakh in winter?' Say that in the Himalayas in winter the temperature can fall far below 0 degrees Celsius. Ask 'What does minus mean here?' Listen for 'colder than zero'. Say 'We need numbers that go below zero.' Draw a long vertical line like a thermometer with 0 in the middle."
+        },
+        {
+          "kind": "do",
+          "title": "Number line and thermometer",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 9.2 Positive and negative numbers'. Draw a horizontal number line from -10 to 10. Practise: start at 3 and go back 5 (lands on -2); start at -4 and go up 6 (lands on 2); which is further left, -7 or -2? (-7, so -7 is smaller.) Ask your child to order 5, -3, 0, -8, 2 from smallest: -8, -3, 0, 2, 5. If stuck, say 'Further left is smaller, always.' Also ask 'Is -2 less cold than -9?' (yes, it is a higher temperature)."
+        },
+        {
+          "kind": "talk",
+          "title": "Brahmagupta and debts (Voice v1)",
+          "mins": 15,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that negative numbers were treated as debts and positive numbers as fortunes, so 'owing ₹5' is -5. Ask 'If you owe your friend ₹5 and pay back ₹3, how much do you still owe?' (₹2, so -5 + 3 = -2.) Say honestly that for centuries some mathematicians elsewhere did not trust negative numbers.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 9.2)",
+        "paper, ruler, pencil",
+        "a thermometer if you have one"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Using negatives: weather and lifts",
+      "goal": "Use negative numbers for temperature, lifts and money, and work out differences across zero.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Thermometer and lift game (Activity a2)",
+          "mins": 25,
+          "do": "Do Activity a2. Make a paper thermometer with a sliding strip, and a lift floor board with floors from -2 to 5. Your child moves the lift or the strip as you call changes: 'Start at 2, go down 4', 'Start at -3, go up 5'. Write each as a number sentence (2 - 4 = -2). Ask 'How many degrees between -4 and 3?' (7: 4 to reach zero and 3 more.) Say that in tall buildings the basement floors are often written -1 or -2.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Which is smaller?",
+          "mins": 10,
+          "do": "Ask the tricky ones: 'Is -10 bigger or smaller than -2?' (smaller; -10 is the colder one.) 'Which is bigger, -1 or -100?' (-1.) Say that a bank balance of -100 means owing a hundred. Ask your child to make up a question for you using a lift or a thermometer, and answer it."
+        },
+        {
+          "kind": "think",
+          "title": "Is zero positive or negative?",
+          "mins": 10,
+          "do": "Ask 'Where is zero on the number line? Is it positive, negative or neither?' (It is neither; it is the dividing point.) Say 'People agreed that zero is neither positive nor negative.' Ask 'Why do you think we needed that agreement?' Accept any reasoned answer; there is no single right one."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57",
+        "stiff paper, scissors, ruler, a slit made with a blade (parent only) or two strips",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut two long strips of paper for the thermometer",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Odd and even: a pattern to discover",
+      "goal": "Discover the rules for adding odd and even numbers (Core activity 9.3 Odd and even numbers).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pairs and left-overs",
+          "mins": 8,
+          "do": "Give your child 9 dry beans or small stones. Ask 'Can you put them in pairs with none left?' (No: one left over.) Do the same for 10. Say 'A number is even if it splits into pairs with none left, and odd if one is left over.' Ask for the next three odd numbers after 9 (11, 13, 15)."
+        },
+        {
+          "kind": "exp",
+          "title": "Which sums are odd? (Experiment e1)",
+          "mins": 20,
+          "do": "Do Experiment e1 and follow the book's pages for 'Core activity 9.3 Odd and even numbers'. Your child predicts first whether odd + odd, even + even and odd + even make odd or even, then tests with beans and fills in a table. The rule is found by the child, not told to them. If stuck, ask them to draw the pairs for 7 + 5 and look at the two left-over beans.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 17,
+          "do": "Do Worksheet 1 together. Read each item aloud. For the odd and even section ask your child to say the reason aloud. For the negative-number items let them use the number line from Day 3.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 9.3)",
+        "30 dry beans or small stones",
+        "paper, pencil",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Near multiples of 10: adjust and fix",
+      "goal": "Add and subtract numbers close to a multiple of 10 by adjusting (Core activity 10.1 Adding and subtracting near multiples of 10).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "How many bees can count? (Activity a3)",
+          "mins": 10,
+          "do": "Do Activity a3 as a quick opener: a counting game about honeybees, who can find food by counting landmarks. Say that nobody has asked a bee how it counts, so this is a question still open. Play the cup game with your child.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Adjust and fix",
+          "mins": 25,
+          "do": "Follow the book's pages for 'Core activity 10.1 Adding and subtracting near multiples of 10'. Teach the idea 'round, then fix'. 58 + 39: 39 is 1 less than 40, so 58 + 40 = 98 and take away 1: 97. 83 - 29: 29 is 1 less than 30, so 83 - 30 = 53 and add back 1: 54. Practise 246 + 198 (add 200 then take 2: 444), 507 - 296 (take 300 then add 4: 211) and 75 + 49 (124). Ask 'Why do we put the 1 back?' (We took away a bit too much.) Let your child make a bar picture."
+        },
+        {
+          "kind": "talk",
+          "title": "Check with the opposite",
+          "mins": 10,
+          "do": "Show how to check: if 83 - 29 = 54, then 54 + 29 should be 83. Check 54 + 29 as 54 + 30 - 1 = 83. Ask your child to check 246 + 198 by taking 198 from the answer. Say 'Maths lets us check an answer by working backwards.'"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 10.1)",
+        "5 paper cups, a small sweet or button",
+        "paper, pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Choosing the smartest subtraction",
+      "goal": "Pick a quick way to subtract that suits the numbers (Core activity 10.2 Choosing the most efficient subtraction strategy).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Three ways to take away",
+          "mins": 8,
+          "do": "Write 1002 - 997 on paper. Ask 'Would you take away in a column?' (You could, but it is hard.) Ask 'What if we count up from 997?' (3 to reach 1000, then 2 more: 5.) Say 'When the two numbers are close, count up; the answer is the gap.'"
+        },
+        {
+          "kind": "do",
+          "title": "Count up, adjust or split",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 10.2 Choosing the most efficient subtraction strategy'. Show three methods: count up (400 - 167: 3 to 170, then 230 to 400, so 233), adjust (83 - 29 = 54), and split (546 - 283: 546 - 200 = 346, then 346 - 80 = 266, then 266 - 3 = 263). Give your child six sums and ask them to say which method fits before solving: 700 - 695, 91 - 38, 364 - 152, 500 - 238, 1000 - 998, 77 - 29. There is no one right method; the best one is the one you can do in your head. Check by adding back."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2 together. Read each item aloud. For the last item ask them to compare two children's methods and explain why.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 10.2)",
+        "paper, pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "More multiplication",
+      "goal": "Multiply a two- or three-digit number by a single digit by splitting, and by doubling and halving (Core activity 11.1 More multiplication).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tables with a twist",
+          "mins": 8,
+          "do": "Ask quickly: 6 x 7, 8 x 4, 9 x 6. Then ask 'What is 15 x 6 if you do it as 30 x 3?' (90.) Say 'Doubling one number and halving the other keeps the answer the same. Try it with 25 x 8: halve 8 to 4, double 25 to 50: 50 x 4 = 200.'"
+        },
+        {
+          "kind": "do",
+          "title": "Split the big number",
+          "mins": 27,
+          "do": "Follow the book's pages for 'Core activity 11.1 More multiplication'. Show 34 x 6 as 30 x 6 = 180 plus 4 x 6 = 24, so 204. Draw a box with two parts for this (grid). Do 23 x 4 (92), 47 x 5 (47 x 10 = 470, half is 235) and 126 x 3 (300 + 60 + 18 = 378). Ask your child to explain each in words. If they get stuck, shrink the numbers: 12 x 3 as 10 x 3 and 2 x 3. Note that doubling and halving is a choice; there are many correct ways."
+        },
+        {
+          "kind": "talk",
+          "title": "Multiplying in a market",
+          "mins": 10,
+          "do": "Ask 'A shopkeeper sells 24 eggs in a tray, and you buy 6 trays. How many eggs?' (144: 20 x 6 = 120 and 4 x 6 = 24.) Ask your child to make a similar story and solve it by splitting."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 11.1)",
+        "paper, pencil, squared paper if you have it"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Dividing two-digit numbers",
+      "goal": "Divide a two-digit number by a single-digit number, with and without remainders (Core activity 11.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fair sharing",
+          "mins": 8,
+          "do": "Give 12 beans. Ask your child to share them among 4 children. (3 each.) Then 13 beans among 4. (3 each and 1 left over.) Say 'The left-over is the remainder.'"
+        },
+        {
+          "kind": "do",
+          "title": "Chunk it",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 11.2 Dividing two-digit numbers by single-digit numbers'. Teach splitting: 72 / 6 is 60 / 6 = 10 plus 12 / 6 = 2, so 12. Do 84 / 7 (70 / 7 = 10 and 14 / 7 = 2, so 12), 91 / 7 (13) and 95 / 4 (80 / 4 = 20, 15 / 4 = 3 remainder 3, so 23 remainder 3). Check with multiplication: 23 x 4 = 92 and 92 + 3 = 95. Ask 'How do you know the remainder must be smaller than the number you divide by?' (If not, you could put another one in each share.)"
+        },
+        {
+          "kind": "act",
+          "title": "Laddoos in boxes (Activity a4)",
+          "mins": 15,
+          "do": "Do Activity a4. Share 75 laddoos (or beans) into boxes of 6, find how many full boxes (12) and how many are left (3). Ask 'What do we do with the 3 left over?' Several answers are right: eat them, make a small box, share them out. Say that maths gives the number; people choose what to do.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 42 to 57 (Core activity 11.2)",
+        "75 beans or paper balls, 12 small containers",
+        "paper, pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and check",
+      "goal": "Review the whole unit, finish the challenge worksheet and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. Do not rush. For each puzzle ask 'How did you start?' and 'How can you check?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud from the end of this pack. Do not mark harshly. Note which ideas need another look (negative numbers and remainders are the two most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you one idea from the unit, as if you were a younger child: how to compare 0.5 and 0.45, how to add two odd numbers, or how to do 83 - 29 in your head. Ask them also: 'What did people choose here, and what is true whatever we choose?' (We chose the dot, the minus sign and the names; but the fact that odd + odd makes even is true.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Decimals, negatives, odd and even",
+      "day": 5,
+      "sections": [
+        [
+          "A. Decimals",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the biggest?",
+              "opts": [
+                "0.4",
+                "0.35",
+                "0.09",
+                "0.41"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "In 6.28 the digit 2 is in the ____ place.",
+              "a": [
+                "tenths",
+                "tenth"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "0.7 + 0.6 = ____",
+              "a": [
+                "1.3"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each to its decimal.",
+              "pairs": [
+                [
+                  "3 tenths and 4 hundredths",
+                  "0.34"
+                ],
+                [
+                  "1 whole and 7 tenths",
+                  "1.7"
+                ],
+                [
+                  "25 cm in metres",
+                  "0.25"
+                ],
+                [
+                  "9 hundredths",
+                  "0.09"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Negative numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the coldest?",
+              "opts": [
+                "-3 degrees",
+                "0 degrees",
+                "2 degrees",
+                "-8 degrees"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "Start at 3 on the number line and go back 5. You land on ____",
+              "a": [
+                "-2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The temperature rises from -4 to 3. It rose by ____ degrees.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the order from smallest to largest?",
+              "opts": [
+                "-5, -1, 0, 2",
+                "-1, -5, 0, 2",
+                "0, -1, -5, 2",
+                "2, 0, -1, -5"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Odd and even",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these numbers.",
+              "items": [
+                "14",
+                "27",
+                "38",
+                "51",
+                "60",
+                "73"
+              ],
+              "cats": [
+                "Odd",
+                "Even"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Odd + odd is always...",
+              "opts": [
+                "odd",
+                "even",
+                "sometimes odd, sometimes even"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Explain how you can tell that 346 is even without dividing.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Near multiples, subtraction, multiplication",
+      "day": 7,
+      "sections": [
+        [
+          "A. Adjust and fix",
+          [
+            {
+              "t": "fill",
+              "p": "58 + 39 = ____",
+              "a": [
+                "97"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "83 - 29 = ____",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "246 + 198 = ____",
+              "a": [
+                "444"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "507 - 296 = ____",
+              "a": [
+                "211"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is a quick way to do 1002 - 997?",
+              "opts": [
+                "Count up from 997",
+                "Take away 900, then 90, then 7",
+                "Always use a column"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Multiplying",
+          [
+            {
+              "t": "fill",
+              "p": "34 x 6 = ____",
+              "a": [
+                "204"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "25 x 8 = ____",
+              "a": [
+                "200"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "47 x 5 = ____",
+              "a": [
+                "235"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "15 x 6 is the same as 30 x ...",
+              "opts": [
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Rohan does 83 - 29 by taking 30 and adding 1. Mira counts up from 29. Whose way is quicker here, and why? Does your answer change for 83 - 67?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Division and puzzles",
+      "day": 10,
+      "sections": [
+        [
+          "A. Dividing",
+          [
+            {
+              "t": "fill",
+              "p": "95 / 4 = ____ remainder ____",
+              "a": [
+                "23",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "91 / 7 = ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "78 / 5 = ____ remainder ____",
+              "a": [
+                "15",
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number can be shared equally among 6 with none left?",
+              "opts": [
+                "75",
+                "78",
+                "80",
+                "83"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "I am a 2-digit number. I am even. If you divide me by 7 you get 12 exactly. I am ____",
+              "a": [
+                "84"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "-7 + ____ = 5",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two odd numbers add to 20. The smaller is 7. The other is ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each sum to a good strategy.",
+              "pairs": [
+                [
+                  "299 + 156",
+                  "round up to 300 then take 1 off"
+                ],
+                [
+                  "1000 - 996",
+                  "count up"
+                ],
+                [
+                  "15 x 6",
+                  "halve one number and double the other"
+                ],
+                [
+                  "84 / 7",
+                  "split into 70 and 14"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Reason",
+          [
+            {
+              "t": "write",
+              "p": "A shop packs 75 laddoos into boxes of 6. How many full boxes? How many left over? What could the shop do with the left-overs?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Is 0 odd or even? Give a reason.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Odd and even sums",
+      "day": 5,
+      "question": "Is the sum of two numbers odd or even? Does it depend on the numbers?",
+      "need": [
+        "30 beans or small stones",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take two piles, one of 7 beans and one of 5. Put each pile in pairs and note any bean left over.",
+        "Join the piles and pair them again. Is anything left over?",
+        "Record in a table: first number, second number, odd or even, total, odd or even.",
+        "Try at least 10 combinations: odd + odd, even + even, odd + even.",
+        "Look for the rule and say why it works."
+      ],
+      "predict": "Ask your child to guess first: 'What will odd + odd make? Why?'",
+      "observe": "Odd + odd is always even; even + even is always even; odd + even is always odd.",
+      "why": "Every odd number has one bean left over. Two odd piles have two left-overs, and those two make a pair, so there are no beans left. That shows why odd + odd is even for every pair of odd numbers, not just the ones tried.",
+      "safety": "",
+      "time": "25 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Metre strip and measuring",
+      "day": 1,
+      "mins": 22,
+      "need": [
+        "paper strips",
+        "ruler, scissors, tape",
+        "pencil"
+      ],
+      "steps": [
+        "Stick paper strips together to make 1 metre. Mark every 10 cm and label 0.1, 0.2 ... 1.0.",
+        "Divide one tenth into ten parts and see that each part is 1 cm, or 0.01 m.",
+        "Measure 5 things at home and write each as metres, for example 0.45 m.",
+        "Order the measurements from shortest to longest."
+      ],
+      "outcome": "A metre strip and a table of measures in decimals. (Maths in life: tailors measure in tenths and hundredths of a metre.)"
+    },
+    {
+      "id": "a2",
+      "title": "Thermometer and lift game",
+      "day": 4,
+      "mins": 25,
+      "need": [
+        "stiff paper",
+        "scissors, ruler",
+        "pencil"
+      ],
+      "steps": [
+        "Make a long paper thermometer from -10 to 10.",
+        "Make a lift board with floors -2 to 5.",
+        "Take turns calling moves ('up 3', 'down 4') and moving the marker.",
+        "Write each move as a number sentence.",
+        "Swap roles and check each other."
+      ],
+      "outcome": "A thermometer and a lift board your child can play with. (Maths in life: basements and cold places.)"
+    },
+    {
+      "id": "a3",
+      "title": "The bee that counts",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "5 paper cups in a row",
+        "a small sweet or button"
+      ],
+      "steps": [
+        "Line the cups on a table.",
+        "Hide a sweet near the third cup while your child looks away. Say 'I will tell you only: it is next to the third landmark.'",
+        "Move the cups a little (change the spaces). The child still finds the third cup.",
+        "Tell your child: in a study in 2008, Marie Dacke and Mandyam Srinivasan found honeybees can count up to about four landmarks to find food. How bees do it is still being studied."
+      ],
+      "outcome": "A game, and the idea that other beings also use number. (Everyone does maths.)"
+    },
+    {
+      "id": "a4",
+      "title": "Laddoos in boxes",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "75 beans or paper balls",
+        "12 containers or boxes"
+      ],
+      "steps": [
+        "Count out 75 beans.",
+        "Put 6 in each box until you cannot fill another.",
+        "Count full boxes and left-overs; write 75 / 6 = 12 remainder 3.",
+        "Check: 12 x 6 = 72 and 72 + 3 = 75.",
+        "Decide together what to do with the 3."
+      ],
+      "outcome": "A division sentence with a remainder, checked by multiplying. (Maths in life: packing sweets.)"
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Brahmagupta (born 598), India",
+      "idea": "In his book Brahmasphutasiddhanta (628) Brahmagupta gave rules for arithmetic with positive numbers, negative numbers (which he called debts) and zero. For example, he wrote that a debt taken from zero is a fortune.",
+      "then": "Mathematicians in other places did not trust negative numbers for a long time, and some called them absurd.",
+      "now": "His rules for negative numbers are the ones we use today. His rule for dividing by zero was not right by the rules we use now: we say dividing by zero has no answer.",
+      "status": "accepted",
+      "ask": "If you owe someone money, is it still a number? What would you want from a number to make it useful?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "What does 0.35 mean in tenths and hundredths?",
+      "a": "3 tenths and 5 hundredths."
+    },
+    {
+      "q": "Put -4, 3, -1 and 0 in order from smallest.",
+      "a": "-4, -1, 0, 3."
+    },
+    {
+      "q": "Why is odd + odd always even?",
+      "a": "Each odd number has one left over; the two left-overs form a pair."
+    },
+    {
+      "q": "Work out 83 - 29 by adjusting.",
+      "a": "83 - 30 = 53, add back 1: 54."
+    },
+    {
+      "q": "Work out 34 x 6 by splitting.",
+      "a": "30 x 6 = 180 and 4 x 6 = 24: 204."
+    },
+    {
+      "q": "Work out 95 / 4 and check it.",
+      "a": "23 remainder 3; 23 x 4 = 92 and 92 + 3 = 95."
+    },
+    {
+      "q": "In cricket, is 6.3 overs a decimal?",
+      "a": "No. It means 6 overs and 3 balls; the dot is a different agreement."
+    }
+  ]
+}

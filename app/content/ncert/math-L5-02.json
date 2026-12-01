@@ -1,0 +1,823 @@
+{
+  "key": "ncert|math|5|2",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 2,
+  "title": "Fractions",
+  "source": "NCERT Maths Mela, Class 5, Chapter 2 (pages 17–31)",
+  "summary": "Your child starts with Tamanna's puzzle about two chocolates and learns that fractions can be compared only when they are parts of the same whole. They make a fraction kit and find equivalent fractions, compare fractions by the top number, the bottom number, and by using 1 and 1/2 as marks, and meet fractions greater than 1 with Raman's parathas. The big ideas: equal parts, one amount with many names, and a fraction can be more than one whole.",
+  "goals": [
+    "By the end your child can say why fractions of different wholes cannot be compared.",
+    "By the end your child can find equivalent fractions using a fraction kit and by multiplying top and bottom by the same number.",
+    "By the end your child can compare fractions with the same bottom number, the same top number, and by using 1 and 1/2.",
+    "By the end your child can write a fraction greater than 1 as a mixed number, and the other way round, using a number line.",
+    "By the end your child can use fractions in cooking and sharing food."
+  ],
+  "words": [
+    [
+      "fraction",
+      "a number that names equal parts of a whole, such as 3/4"
+    ],
+    [
+      "numerator",
+      "the top number: how many parts we take"
+    ],
+    [
+      "denominator",
+      "the bottom number: how many equal parts make the whole"
+    ],
+    [
+      "equivalent fractions",
+      "different fractions that name the same part of the same whole"
+    ],
+    [
+      "whole",
+      "the full thing that is divided into equal parts"
+    ],
+    [
+      "mixed number",
+      "a whole number and a fraction together, such as 2 1/4"
+    ],
+    [
+      "unit fraction",
+      "a fraction with 1 on top, such as 1/6"
+    ],
+    [
+      "number line",
+      "a line with numbers placed in order at equal gaps"
+    ],
+    [
+      "compare",
+      "to say which is bigger, smaller or equal"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Is a third ever bigger than a half?",
+      "goal": "Start with Tamanna's two chocolates on page 17 and learn that fractions of different wholes cannot be compared.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose half is bigger?",
+          "mins": 8,
+          "do": "Show your child two rotis or two paper circles, one big (a dinner plate) and one small (a saucer). Cut or fold each in half. Ask: 'Which half would you rather have?' They will say the big one. Ask: 'Both are a half. Why is one more to eat?' Listen for: the whole roti was bigger. Say: 'Hold on to that idea; today's chapter is about it.'"
+        },
+        {
+          "kind": "read",
+          "title": "Tamanna's chocolates (page 17)",
+          "mins": 10,
+          "do": "Read the opening problem on page 17 about Tamanna and her two chocolates. Ask your child to answer before reading on: 'Is she right that one third of one chocolate can be bigger than half of the other?' Then read the picture and the sentence that says the wholes must be the same. Ask: 'When is one third of a chocolate bigger than half of another one?' Good answer: when the first chocolate is much bigger. Say: 'We say 1/2 > 1/3 only when both come from the same whole, the same size of chocolate.'"
+        },
+        {
+          "kind": "act",
+          "title": "Shading a grid",
+          "mins": 17,
+          "do": "Do Activity a1. Use a grid of 24 squares, 4 rows of 6, drawn three times, or use the three grids on page 17. Shade 1/8 in red, 1/6 in blue and 1/12 in yellow, one grid each. Ask: 'How many squares is 1/8 of 24? How did you find it?' (24 ÷ 8 = 3.) Then on a fourth grid, shade 1/3 (8 squares). Ask: 'Do you see 1/3 hiding anywhere in the other grids?' The book also asks you to find and mark 1/3 on its grids; if a grid there does not show a third, use ours and count the squares in 3 equal groups.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Same whole, different names",
+          "mins": 10,
+          "do": "Ask: 'We chose to cut into equal pieces. What does equal mean? Who decides?' Good answer: same size, and we can check by laying one piece on another. Say: 'Fractions work only if parts are equal; people agreed on this, and then everyone can compare.' Ask for a daily example where it matters: sharing a laddoo, a bar of chikki, a mango. Ask: 'Has anyone given you a bigger half?'"
+        }
+      ],
+      "need": [
+        "Textbook page 17",
+        "two circles of paper (one big, one small)",
+        "scissors",
+        "squared paper or the grid on page 17",
+        "red, blue and yellow crayons"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Equivalent fractions and the fraction kit",
+      "goal": "Find that one fraction can have more than one name (page 18) and make a fraction kit.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "1/3 equals 2/6 (page 18)",
+          "mins": 8,
+          "do": "Read page 18 with your child. Look at the picture of the shaded part with two ways of reading it. Ask: 'Are 1/3 and 2/6 the same amount?' Say: 'Two fractions with different names for the same part of the same whole are called equivalent fractions.' Ask: 'Equivalent: does it sound like equal? Where have you heard it?'"
+        },
+        {
+          "kind": "act",
+          "title": "Make a fraction kit",
+          "mins": 17,
+          "do": "Do Activity a2. Cut 8 equal strips of paper, each 24 cm long, from a sheet. Leave one as a whole. Fold the others into halves, thirds, fourths, sixths, eighths and twelfths, and cut along the folds. Write the fraction on each piece. The book has a kit at the end; you can use that too. Ask: 'How many 1/4 pieces make a whole? How many 1/2? Can you cover the 1/2 with 1/4 pieces?' Keep the kit for the next days.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Make a whole with pieces (page 18–19)",
+          "mins": 10,
+          "do": "Do Let Us Do 1 on page 19. Take a 1/3 piece and find how many 1/6 pieces cover it. Write 1/3 = 2/6. Do the same for 1/4, 1/5 and 1/6, if you have them in your kit. Ask: 'What do you notice about the top and bottom numbers?' Listen for: the top number doubles and the bottom number doubles. If stuck, say: 'Cut every piece into two equal parts.'"
+        },
+        {
+          "kind": "talk",
+          "title": "How India wrote fractions",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Show your child the fraction 3/4 and say that in old Indian books it was written with 3 above 4 and no line between them. Ask: 'Why do we need a line?' (To show the top divides the bottom; without it, the two numbers look like a pair.) Ask: 'Who should get the credit for writing numbers the way we do?'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 18–19",
+        "8 strips of paper 24 cm long",
+        "scissors",
+        "a ruler and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Making a whole and finding equivalents",
+      "goal": "Use the kit to make wholes (pages 19–20) and see the pattern in equivalent fractions (pages 20–21).",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Warm-up: top and bottom",
+          "mins": 5,
+          "do": "Write 1/2 = 2/4 = 3/6 = 4/8 on paper. Ask: 'What happens to the top number? What happens to the bottom?' Good answer: both are multiplied by the same number. Ask: 'Why must we do both?' (If you only change the bottom, the pieces change size.)"
+        },
+        {
+          "kind": "do",
+          "title": "How many small pieces fit? (page 19)",
+          "mins": 8,
+          "do": "Do Let Us Do 2 on page 19. With your kit, cover a 1/3 piece with 1/6 pieces. Then see how many 1/8 pieces cover 1/4 and 1/2, and how many 1/12 pieces cover 1/2, 1/3, 1/4 and 1/6. Ask your child to predict first: 'How many 1/12 pieces will cover 1/3?' (4.) After checking ask: 'How could you know without the kit?' (Divide 12 by 3.)"
+        },
+        {
+          "kind": "do",
+          "title": "Make a whole in different ways (page 20)",
+          "mins": 10,
+          "do": "Do task 3 on page 20. Make a whole using only 1/6 and 1/12 pieces, then with 1/12, 1/4 and 1/2 pieces, then with five pieces of the same size, and with seven pieces. Say: 'Some tasks may not work. Find out which and say why.' Ask: 'Can you make a whole with five pieces of the same size?' (Yes, five 1/5 pieces if you have them; with the kit, count what you have.) Let your child draw or write the combination."
+        },
+        {
+          "kind": "read",
+          "title": "Sameer's lines (pages 20–21)",
+          "mins": 10,
+          "do": "Read Sameer's shapes on pages 20 and 21: he shades one-third of each figure and draws more lines to make more equal parts. Do the activity on page 21: divide the wholes into more equal parts and write the equivalent fractions of 1/3, then of 2/5. Ask: 'What do you notice in the numbers?' Listen for: top and bottom both multiplied by the same number. Ask: 'Will 1/3 = 10/30 hold? Check by dividing 30 by 10.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: equivalent fractions",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use the kit for any item they find tricky. For the writing item, ask them to explain with a drawing.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 19–21",
+        "the fraction kit",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Which is bigger? Same bottom, same top",
+      "goal": "Compare fractions with the same denominator or numerator (pages 22–23).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill equivalents (page 22)",
+          "mins": 10,
+          "do": "Do Let Us Do 1, 2 and 3 on page 22. For 1, say: 'There may be many answers. Write two for each.' For 2, tick pairs that are equivalent: ask your child how they know (multiply or divide top and bottom by the same number). For 3, fill the box that is missing. Ask: 'How do you find the missing top number in 3/4 = ?/16?' (4 × 4 = 16, so 3 × 4 = 12.)"
+        },
+        {
+          "kind": "read",
+          "title": "Sevi and Shami's chikki (page 22)",
+          "mins": 7,
+          "do": "Read the chikki story on page 22: Sevi and Shami share a piece. Ask: 'Who ate more, the one who ate 2/3 or the one who ate 1/3?' Listen for: 2 pieces of the same size beat 1 piece. Say: 'When the bottom numbers are equal, the pieces are the same size, so the bigger top number is the bigger fraction.' Write 2/3 > 1/3."
+        },
+        {
+          "kind": "do",
+          "title": "Compare with < and > (page 23)",
+          "mins": 8,
+          "do": "Do Let Us Do 1 on page 23. Ask your child to read each comparison aloud: 'three fourths is greater than one fourth'. Remind them: the open mouth of the sign faces the bigger number. Ask: 'Is 7/8 greater than 3/8? How many pieces more?'"
+        },
+        {
+          "kind": "do",
+          "title": "Same top, different bottom (page 23)",
+          "mins": 10,
+          "do": "Read the second part of page 23: Sevi and Shami have 4/6 and 4/5 of a paratha. Use the kit to cover both. Ask: 'Which is bigger, 1/5 or 1/6? Why?' Good answer: when you cut into more pieces, each piece is smaller. Then do Let Us Do 1 on page 23. Ask: 'Is the bigger bottom number the bigger fraction?' (No, the opposite when the top numbers are equal.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: comparing and greater than 1",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Items on mixed numbers will come back on day 5, so skip those if they are not ready, and return to them after day 5.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 22–23",
+        "the fraction kit",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Parathas and fractions greater than 1",
+      "goal": "Raman's father makes parathas cut in halves and fourths (pages 24–26). Fractions can be more than 1.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Raman's father's parathas (pages 24–25)",
+          "mins": 15,
+          "do": "Read pages 24 and 25 with your child. Do the first task together: Maa takes 5 pieces of 1/2 paratha. How many parathas? Show it with 5 half pieces on the table: two wholes and one half. Write 5/2 = 2 1/2. Show it on the number line from 0 to 3 divided in halves. Then do Dadiji's 7 half pieces and the other three people on page 25, one at a time on the number lines. Ask: 'How many halves make one whole? How do you see wholes in 7/2?' (Divide by 2: 3 wholes and 1 half left, 3 1/2.) If stuck, put the pieces in pairs."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: share the chapatis",
+          "mins": 15,
+          "do": "Do Activity a3. Make or take 4 chapatis or paratha and cut some in halves and some in fourths. Serve family members pieces of different sizes and ask each: 'How many chapatis did you eat?' Write each as a fraction and a mixed number. Then count the number of whole chapatis. This is a real cooking job: food has to be shared fairly in many homes.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Quarter pieces (page 26)",
+          "mins": 15,
+          "do": "Read page 26. Dadaji takes 9 pieces of 1/4 paratha. Show 9/4 on a number line from 0 to 3 with each unit divided in four. Ask: 'How many fourths make one paratha? Two parathas?' Write 9/4 = 2 1/4. Then start the five family members on page 27 (7, 6, 8, 10 and 12 pieces of 1/4) and write each as a fraction and as a mixed number. Ask: 'Who ate a whole number of parathas?' (Maa ate 2 and Baba ate 3.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 24–27",
+        "4 chapatis or paper circles",
+        "scissors if using paper",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Pizza shares and the measuring cup",
+      "goal": "Finish page 27 and 28 with the pizza story and practise fractions greater than 1 (pages 27–28). Use fractions in cooking.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Raman's pizza (pages 27–28)",
+          "mins": 12,
+          "do": "Read the pizza story on pages 27 and 28. Two pizzas are cut into 3 slices each: 6 slices for 6 people. Dadiji and Dadaji give their slices to Raman, Maa and Baba to Radhika. Draw two circles split in thirds and move slices on paper. Ask: 'How many slices does Raman have now? What fraction of a pizza?' (3/3 = 1 whole pizza.) Then on page 28 Raman eats 2 slices and gives 1 to Radhika. Ask: 'How much does Radhika have?' (4/3 = 1 1/3.)"
+        },
+        {
+          "kind": "do",
+          "title": "Number lines and circling (page 28)",
+          "mins": 10,
+          "do": "Do Let Us Do 1 and 2 on page 28. For 1, draw a number line for each pair and mark the fractions. For 2, circle every fraction that is more than 1. Ask: 'How do you know without drawing? Look at the top and bottom.' Good answer: if the top number is bigger than the bottom, it is more than one whole. Say: 'These are called improper fractions, but that name is a bit unfair; they are perfectly good numbers.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the measuring cup",
+          "mins": 15,
+          "do": "Do Activity a4. Make a simple recipe with the family, such as a cup of rava or rice and 1/2 cup of water for a small portion of upma or kheer, using a set of measuring cups or a steel cup and spoon. Ask your child to measure 1/2 cup, 1/4 cup and 3/4 cup. Ask: 'If I need 1 1/2 cups, how many 1/2 cups will I fill?' (3.) Ask: 'How many 1/4 cups make 1/2 cup?' (2.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Fractions in Egypt",
+          "mins": 8,
+          "do": "Read Voice v2 in your own words. Show that the scribe Ahmes wrote most fractions as sums of unit fractions, those with 1 on top. Ask: 'Could you write 3/4 as a sum of two unit fractions?' (1/2 + 1/4.) Ask: 'Why might someone prefer unit fractions?' (Easy to share equally.)",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 27–28",
+        "paper",
+        "a set of measuring cups or a steel cup",
+        "rava or rice and water"
+      ],
+      "prep": [
+        {
+          "task": "Gather measuring cups or a steel cup and spoons",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Using 1 and 1/2 as guides",
+      "goal": "Compare fractions by using 1 and 1/2 as reference points (pages 29–31).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Compare with 1 (page 29)",
+          "mins": 10,
+          "do": "Read page 29, where one child ate 7/8 of a paratha and another ate 8/6. Ask: 'Is 7/8 more or less than 1? Is 8/7?' Say: 'One is a handy mark: a fraction with top smaller than bottom is less than 1; with top bigger, more than 1.' Do Let Us Do 1 on page 29, comparing pairs using 1 as a mark. For each ask: 'Is each one above or below 1?'"
+        },
+        {
+          "kind": "read",
+          "title": "Compare with 1/2 (pages 30–31)",
+          "mins": 12,
+          "do": "Read page 30. Ask: 'Is 5/8 more than 1/2? How do you know?' Show on the kit: 4/8 = 1/2, so 5/8 is more. Do Let Us Do 1 on page 30 (circle the fractions equal to 1/2): double the top number to get the bottom. Do task 2 (less than half). Then do page 31: pairs to compare using 1/2 where possible. Say: 'Half is the best way to compare unfriendly fractions: if one is above and the other below, you are done.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: fish choose the bigger shoal",
+          "mins": 8,
+          "do": "Do Activity a5. Tell your child that many small fish choose to swim with the larger group, a way of comparing amounts. Scientists have tested this with fish such as mosquitofish: the closer the two group sizes, the more the fish make mistakes. Ask: 'Do you find 5 of 6 harder to compare than 1 of 6? Why?' Say honestly that scientists are still studying how fish do this.",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles with fractions",
+          "mins": 15,
+          "do": "Do Worksheet 3 (challenge). Allow the kit and rough paper. Ask your child to say aloud why for the two writing items.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 29–31",
+        "the fraction kit",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Ants in a line, review and teach it back",
+      "goal": "Try the ant puzzle on page 31, review the chapter, and let your child teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Try This: ants in a line (page 31)",
+          "mins": 8,
+          "do": "Do 'Try This' on page 31 in your own way. Make a number line with marks at every 1/4 cm: draw an ant as a small dash and line up your own counting. Ask: 'If one ant is 1/4 cm long, how long are 12 ants in a line?' (12/4 = 3 cm.) Ask: 'How many ants make 1 cm?' (4.)"
+        },
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 10,
+          "do": "Ask: 'What did you find hardest?' Look at your child's work from days 1 to 7 and ask them to choose one page to redo. Say: 'We said 1/2 is not always bigger than 1/3. When is it?' (Only when the wholes are the same.) Ask: 'Which idea helped you most: the kit, the number line, or 1 and 1/2 as marks?'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer first and use the kit or a drawing to check. For any wrong answer, go back to the page and activity named in the day."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to be the teacher. They teach you, using strips or drawings, why 2/3 is bigger than 1/3 and why 1/3 = 2/6. Then ask them to explain to a younger child how to tell which of 5/8 and 3/7 is bigger. Listen and ask one question as a student. If they are stuck, say: 'Is it more or less than half?' Say thank you."
+        }
+      ],
+      "need": [
+        "Textbook page 31",
+        "the fraction kit",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Equivalent fractions and the kit",
+      "day": 3,
+      "sections": [
+        [
+          "A. Same part, different names",
+          [
+            {
+              "t": "mcq",
+              "p": "Which fraction is equivalent to 1/2?",
+              "opts": [
+                "2/3",
+                "2/4",
+                "1/4",
+                "3/5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1/3 = ____/6",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/5 = ____/10",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each fraction to an equivalent fraction.",
+              "pairs": [
+                [
+                  "1/4",
+                  "3/12"
+                ],
+                [
+                  "1/2",
+                  "4/8"
+                ],
+                [
+                  "2/3",
+                  "4/6"
+                ],
+                [
+                  "3/5",
+                  "6/10"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Pieces and wholes",
+          [
+            {
+              "t": "fill",
+              "p": "____ pieces of 1/6 cover 1/3.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ pieces of 1/12 cover 1/2.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A child says one third of a small roti is bigger than half of a big roti. Could she be right?",
+              "opts": [
+                "No, a half is always bigger",
+                "Yes, if the second roti is much bigger than the first",
+                "Yes, but only when they are the same size",
+                "They are always equal"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Draw a roti and show with lines that 1/3 = 2/6. Write one sentence on how you know.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Comparing fractions and fractions greater than 1",
+      "day": 4,
+      "sections": [
+        [
+          "A. Which is bigger?",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is greater, 3/7 or 5/7?",
+              "opts": [
+                "3/7",
+                "5/7",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is greater, 3/5 or 3/8?",
+              "opts": [
+                "3/5",
+                "3/8",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which fractions are more than half?",
+              "items": [
+                "5/9",
+                "3/8",
+                "7/12",
+                "2/5",
+                "4/7",
+                "5/12"
+              ],
+              "cats": [
+                "More than 1/2",
+                "Less than 1/2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fraction is more than 1?",
+              "opts": [
+                "7/8",
+                "9/9",
+                "11/10",
+                "5/6"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Parathas",
+          [
+            {
+              "t": "mcq",
+              "p": "Dadaji ate 9 pieces, each 1/4 of a paratha. How many parathas?",
+              "opts": [
+                "2 1/4",
+                "1 1/4",
+                "9",
+                "4 1/2"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "7 pieces of 1/2 paratha make ____ parathas (write as a mixed number).",
+              "a": [
+                "3 1/2",
+                "3½"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "11/4 as a mixed number is ____.",
+              "a": [
+                "2 3/4",
+                "2¾"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 1/2 as a fraction with 2 at the bottom is ____.",
+              "a": [
+                "7/2"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Use 1 as a guide to explain why 8/7 is bigger than 7/8.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles with fractions",
+      "day": 7,
+      "sections": [
+        [
+          "A. Equal fractions",
+          [
+            {
+              "t": "fill",
+              "p": "3/4 = 12/____",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5/9 = ____/36",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT equivalent to 2/3?",
+              "opts": [
+                "4/6",
+                "6/9",
+                "8/12",
+                "6/8"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Comparing",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is greater, 7/12 or 4/9?",
+              "opts": [
+                "7/12",
+                "4/9",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which is greater, 5/6 or 5/9?",
+              "opts": [
+                "5/6",
+                "5/9",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "12 ants, each 1/4 cm long, in a line measure ____ cm.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "Two rotis are each cut into 4 equal pieces. Aarav eats 5 pieces. How many rotis did he eat?",
+              "opts": [
+                "5",
+                "1 1/4",
+                "2 1/2",
+                "5/8"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A friend says 1/5 is bigger than 1/3 because 5 is bigger than 3. Explain what is wrong, using a picture or the kit.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Put 1/2, 1/4, 1/3 and 1/6 in order from smallest to biggest. Explain how you decided.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Playing with a grid (page 17)",
+      "day": 1,
+      "mins": 17,
+      "need": [
+        "squared paper or the grids on page 17",
+        "red, blue and yellow crayons"
+      ],
+      "steps": [
+        "Draw three grids of 24 squares (4 rows of 6).",
+        "Shade 1/8 in red, 1/6 in blue and 1/12 in yellow.",
+        "Count the shaded squares for each.",
+        "On a fourth grid shade 1/3 and count.",
+        "Look for equal groups that show 1/3 in the other grids."
+      ],
+      "outcome": "Four shaded grids and the idea that a fraction is a part of a whole made of equal parts."
+    },
+    {
+      "id": "a2",
+      "title": "Make a fraction kit (page 18)",
+      "day": 2,
+      "mins": 17,
+      "need": [
+        "8 strips of paper, each 24 cm long",
+        "scissors",
+        "ruler and pencil"
+      ],
+      "steps": [
+        "Leave one strip as the whole.",
+        "Fold the others into halves, thirds, fourths, sixths, eighths and twelfths.",
+        "Cut along the folds.",
+        "Write the fraction on each piece.",
+        "Find how many small pieces cover a bigger one."
+      ],
+      "outcome": "A fraction kit for the rest of the chapter."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: sharing the chapatis (pages 24–25)",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "4 chapatis or paper circles",
+        "scissors if using paper"
+      ],
+      "steps": [
+        "Cut some chapatis in halves and some in fourths.",
+        "Give each family member some pieces.",
+        "Ask each person how many chapatis they have.",
+        "Write each answer as a fraction and as a mixed number.",
+        "Add up all the chapatis eaten."
+      ],
+      "outcome": "A table of family shares and the idea that a fraction can be bigger than 1."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: the measuring cup",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "a set of measuring cups or a steel cup",
+        "rava or rice and water"
+      ],
+      "steps": [
+        "Fill a full cup, then a 1/2 cup and a 1/4 cup.",
+        "Pour 2 of the 1/4 cups into the 1/2 cup and see that it fits.",
+        "Measure 1 1/2 cups using the 1/2 cup.",
+        "Write each measure as a fraction.",
+        "Make a small dish with the recipe if you can."
+      ],
+      "outcome": "A real recipe in fractions."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: fish choose the bigger shoal",
+      "day": 7,
+      "mins": 8,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw two groups of fish: 5 in one, 6 in the other.",
+        "Draw another pair: 2 in one, 8 in the other.",
+        "Ask: in which pair is it easier to see which is bigger?",
+        "Talk about why a fish might want to join the bigger group.",
+        "Think: could a fish compare fractions?"
+      ],
+      "outcome": "A talk about how animals compare amounts without counting words."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian mathematicians and the way we write fractions",
+      "idea": "In old Indian maths books, including the Bakhshali manuscript, a fraction like three fourths was written with 3 above 4 and no line between them. The line between the numbers (the fraction bar) was added later.",
+      "then": "Scholars in the Arab world learned the Indian way of writing numbers and fractions and passed it on. The fraction bar came into use in the Arab world about eight hundred years ago and later spread to Europe.",
+      "now": "Historians agree that Indian writers put one number over another without the bar, and that the bar came later. Exact dates and who first used the bar are still discussed.",
+      "status": "accepted",
+      "ask": "The bar tells us the top is shared out into the bottom number of equal parts. Why might the bar help us read fractions? What do you notice in 3/4 without the bar?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Ahmes, an Egyptian scribe (about 1650 BCE)",
+      "idea": "Ahmes copied a long papyrus of maths problems, now called the Rhind papyrus. In it, almost every fraction is written as a sum of unit fractions, which have 1 on top, such as 1/2 + 1/4 for 3/4. The fraction 2/3 had its own sign.",
+      "then": "Egyptians did most of their fraction work this way for centuries, and it fitted sharing loaves and grain among workers.",
+      "now": "Historians read the papyrus as showing real practical sharing. Modern mathematicians still ask which fractions can be written as sums of unit fractions in the fewest steps.",
+      "status": "accepted",
+      "ask": "If you had to share 3 rotis among 4 children using only halves and fourths, how would you cut them? Is there more than one way?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "When is one third of one chocolate bigger than half of another?",
+      "a": "When the first chocolate is bigger. Fractions can be compared only when they are parts of the same whole."
+    },
+    {
+      "q": "Write two fractions equivalent to 1/3.",
+      "a": "For example 2/6, 3/9, 4/12. Multiply the top and the bottom by the same number."
+    },
+    {
+      "q": "Which is greater, 3/5 or 3/8? How do you know?",
+      "a": "3/5, because fifths are bigger pieces than eighths, and we have the same number of pieces."
+    },
+    {
+      "q": "Which is greater, 5/8 or 3/6?",
+      "a": "5/8, because 3/6 is half and 5/8 is more than half (4/8 is half)."
+    },
+    {
+      "q": "Write 9/4 as a mixed number.",
+      "a": "2 1/4: two wholes and one fourth."
+    },
+    {
+      "q": "How many parathas are 7 pieces of 1/2 paratha?",
+      "a": "3 1/2 parathas."
+    },
+    {
+      "q": "Is 8/7 more or less than 1?",
+      "a": "More than 1, because the top is bigger than the bottom."
+    },
+    {
+      "q": "How would you explain to a friend why 1/2 is equal to 4/8?",
+      "a": "Fold a strip in half, then fold again and again until there are 8 equal pieces. Four of the 8 pieces cover the same part as one half."
+    }
+  ]
+}

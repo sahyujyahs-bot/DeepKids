@@ -23,6 +23,12 @@ node "$ROOT/app/tests/wk1.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/accounts.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/sessiontag.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/itemshow.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/dayfixes.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/polish.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/addflow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/findbar.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/khan.js" http://127.0.0.1:8777/app.html
@@ -30,5 +36,7 @@ node "$ROOT/app/tests/whiteboard.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/iamlog.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/worklists.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/ontrack.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/obleave.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/unitreturn.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"
 exit 0

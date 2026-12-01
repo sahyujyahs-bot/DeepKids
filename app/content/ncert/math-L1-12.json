@@ -1,0 +1,820 @@
+{
+  "key": "ncert|math|1|12",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 12,
+  "title": "How Much Can We Spend?",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 12 (pages 115-119)",
+  "summary": "Riya and Sahil count coins and notes and shop at Rahim Kaka's toy stall. Your child learns the coins and notes in use, pays the same amount in different ways, adds amounts of money, and works out how much more is needed to buy something. They play shop, make a gullak and learn that money works because people agree on what it is worth.",
+  "goals": [
+    "By the end your child can name the coins and notes in the book and say their values.",
+    "By the end your child can pay a small amount in more than one way.",
+    "By the end your child can add coins and notes to find a total up to about ₹30.",
+    "By the end your child can find how much more money is needed to buy something.",
+    "By the end your child can say why we save and that money works because people agree on its value."
+  ],
+  "words": [
+    [
+      "rupee",
+      "the money used in India, written with the sign ₹"
+    ],
+    [
+      "coin",
+      "a round piece of metal money, such as ₹1, ₹2, ₹5 and ₹10"
+    ],
+    [
+      "note",
+      "a piece of paper money, such as ₹10, ₹20, ₹50 and ₹100"
+    ],
+    [
+      "value",
+      "how much something is worth"
+    ],
+    [
+      "cost",
+      "what we must pay for something"
+    ],
+    [
+      "price",
+      "the number of rupees a thing costs"
+    ],
+    [
+      "total",
+      "the whole amount when we add things together"
+    ],
+    [
+      "save",
+      "to keep money for later instead of spending it"
+    ],
+    [
+      "gullak",
+      "a small box or pot in which we keep savings"
+    ],
+    [
+      "barter",
+      "swapping one thing for another without money"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Coins and notes",
+      "goal": "Look at real coins and notes, say their values, and ask what makes money work.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What did you buy?",
+          "mins": 4,
+          "do": "Ask: 'Have you ever bought something yourself, or gone with Amma or Appa to the kirana shop or the vegetable seller? What did we buy? How did we pay?' Listen for: coins, notes, phone payment. Ask: 'Did we get anything back?' If they say yes, say 'That is change; we will meet it later.'"
+        },
+        {
+          "kind": "read",
+          "title": "Riya and Sahil count money (page 115)",
+          "mins": 8,
+          "do": "Read page 115 aloud. Riya counts coins of 1, 2, 5 and 10 rupees; Sahil counts notes of 10, 20, 50 and 100 rupees. Point to each coin and note in the picture and say its value. Then do the writing task: your child writes the value (denomination) below each. If you have real coins and notes at home, put them beside the book and match: 'This coin is the same as this picture.' Say: 'A rupee is written with a sign like a Rs with a line: ₹.'"
+        },
+        {
+          "kind": "act",
+          "title": "Coin and note sort",
+          "mins": 10,
+          "do": "Do Activity a1. Spread a handful of real coins (₹1, 2, 5, 10) and a few notes on a tray. Your child sorts them by value into piles, says each value and counts the number in each pile. Then they press a sheet of paper on a coin and rub with a crayon to see the picture. Ask: 'What do you notice? Are the pictures and numbers on each coin different? Is the biggest coin always worth the most?' Look at your own coins together: size does not always tell value, so we must read the number.",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "Why does a note work as money?",
+          "mins": 8,
+          "do": "Hold up a ₹10 note. Ask: 'What is this made of?' (Special paper.) 'Can we eat it or wear it?' (No.) 'Then why will a shopkeeper give us a biscuit for it?' Let them guess. Say: 'Because everyone agrees it is worth ten rupees. Long ago, people swapped things directly: rice for cloth. We call that barter. Money was invented so one thing can stand for the value of many. The agreement is what makes it work. If no one agreed, it would be just paper.' Ask: 'What would you swap for a pencil if there were no money?'"
+        }
+      ],
+      "need": [
+        "Textbook page 115",
+        "real coins of ₹1, ₹2, ₹5, ₹10 and a few notes (adult supervises)",
+        "paper and crayon",
+        "a tray"
+      ],
+      "prep": [
+        {
+          "task": "Collect coins of ₹1, ₹2, ₹5, ₹10 and notes of ₹10 and ₹20 (borrow if needed)",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Rahim Kaka's toy shop (page 116)",
+      "goal": "Pay for a toy with different coins and notes and see that the same amount can be paid in different ways.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Meet Rahim Kaka (page 116)",
+          "mins": 5,
+          "do": "Read the heading on page 116: Rahim Kaka is a toy seller. Look at the picture and name the toys and their prices together. Ask: 'Which toy costs the most? Which costs the least?' Let your child point and say the price aloud. Do not rush; let them find the price tags."
+        },
+        {
+          "kind": "do",
+          "title": "A to C: pay for the ball (page 116)",
+          "mins": 10,
+          "do": "Do 'Let us Do' A, B and C on page 116. A: a ball costs ₹20. Riya pays with ₹5 coins: how many? (4: 5, 10, 15, 20.) Sahil pays with ₹10 notes: how many? (2: 10, 20.) Let your child count out with real coins. B: name the toys you can buy for ₹10. C: name the toys you can buy for ₹20. Check the price tags in the picture; the answers depend on the picture, so read the tags with your child."
+        },
+        {
+          "kind": "act",
+          "title": "Rahim Kaka's shop at home",
+          "mins": 10,
+          "do": "Do Activity a2. Stick price labels (₹3, ₹5, ₹8, ₹10, ₹14, ₹20) on 6 toys or household things. Your child is the customer and you are Rahim Kaka. Give them play money or real coins for ₹20. They choose a toy and pay. Ask: 'Which coins did you use? Is there another way to pay the same price?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Same price, different coins",
+          "mins": 5,
+          "do": "Ask: 'We paid ₹10 for a toy in one way. Show me another way to pay ₹10.' (Two ₹5 coins; one ₹5, two ₹2, one ₹1; ten ₹1 coins.) Say: 'The price does not change. We can pay it in many ways.'"
+        }
+      ],
+      "need": [
+        "Textbook page 116",
+        "play money or real coins",
+        "sticky labels",
+        "6 toys or household things"
+      ],
+      "prep": [
+        {
+          "task": "Make play money from paper: coins of ₹1, ₹2, ₹5, ₹10 and notes of ₹10, ₹20 (about 20 pieces)",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "How much more? (page 116-117)",
+      "goal": "Work out how much more money is needed, and find the total of coins and notes.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "D and E (page 116)",
+          "mins": 9,
+          "do": "Do D and E on page 116. D: a car costs ₹14 and Riya has ₹10. How much more does she need? Show with coins: put 10 on the table, then add one at a time until you reach 14. (₹4 more: 10, 11, 12, 13, 14.) E: Riya and Sahil together have ₹30; which toys can they buy? Check the tags in the picture and name the toys together; more than one answer is right if the total is ₹30 or less."
+        },
+        {
+          "kind": "do",
+          "title": "Find the total (page 117)",
+          "mins": 9,
+          "do": "On page 117, find the total amount and tick the correct option. Read the coins and notes in each picture. Ask your child to say each value and add: for example 'Ten, then five, then two... seventeen.' Use real coins to check. If they get stuck, add the biggest first, then the smaller ones."
+        },
+        {
+          "kind": "act",
+          "title": "Play shop (page 117, Let us Play)",
+          "mins": 9,
+          "do": "Do Activity a3, the 'Let us Play' on page 117 (playing shop with paper money). One of you is the shopkeeper and the other the customer. Use toys or snacks priced under ₹20. The customer must pay with coins and notes, and the shopkeeper counts. Swap roles after 5 minutes.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Count on",
+          "mins": 3,
+          "do": "Ask: 'If I have ₹7 and need ₹12, how much more do I need?' Show: count on from 7: 8, 9, 10, 11, 12: five steps. (₹5 more.) Say: 'This is the same as the car: we count how many steps to get from what we have to what we need.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 116-117",
+        "play money and real coins",
+        "toys or snacks with prices",
+        "play shop labels"
+      ],
+      "prep": []
+    },
+    {
+      "n": 4,
+      "title": "Many ways to pay (page 118)",
+      "goal": "Show the same amount with different coins and notes, and find all the ways for a small amount.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill or draw the amounts (page 118)",
+          "mins": 9,
+          "do": "Open page 118: fill or draw the amount in different combinations using the given currency. Do ₹20, ₹10, ₹13 and ₹8 one at a time. For ₹20: two ₹10 notes, or four ₹5 coins, or ₹10 note + two ₹5 coins. For ₹10: one ₹10 note, or two ₹5 coins. For ₹13: ₹10 + ₹2 + ₹1, or ₹5 + ₹5 + ₹2 + ₹1. For ₹8: ₹5 + ₹2 + ₹1, or four ₹2 coins. Check each by adding aloud. Accept any combination that adds to the right amount."
+        },
+        {
+          "kind": "exp",
+          "title": "How many ways to make ten?",
+          "mins": 13,
+          "do": "Do Experiment e1. Using only ₹1, ₹2 and ₹5 coins (real or paper), find as many different ways as you can to make ₹10. Write each one. Ask your child to guess how many ways there are before you start. Count at the end.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Core worksheet: Money",
+          "mins": 8,
+          "do": "Do Worksheet ws1 (core). Read aloud and let your child use coins. For wrong answers, put the coins on the table and count again.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 118",
+        "paper coins or real coins: lots of ₹1, ₹2 and ₹5",
+        "paper and pencil",
+        "worksheet ws1"
+      ],
+      "prep": []
+    },
+    {
+      "n": 5,
+      "title": "Same amount, and saving (page 119)",
+      "goal": "Match amounts that are the same, talk about saving, and make a gullak.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Match the same amount (page 119)",
+          "mins": 8,
+          "do": "On page 119, match the same amount by drawing a line. For each pair, add the left picture and the right and compare. If your child matches wrongly, add together aloud: 'This is ten, five, two, one: eighteen. That does not match.' Let them fix it themselves."
+        },
+        {
+          "kind": "talk",
+          "title": "Saving money is a good habit",
+          "mins": 8,
+          "do": "Read aloud 'Saving money is a good habit. Discuss.' Ask: 'Why do we save?' (For something big, for a time when we need it.) 'What would you save for?' Say: 'If you put ₹2 each day for 5 days, how much do you have?' (₹10.) 'Is there something precious that you cannot buy with money?' (Love, time, a clean river, a friend's help.) Let your child think. Say: 'Some things have a price and others do not, and we choose what we value.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone saves",
+          "mins": 4,
+          "do": "Say: 'Other beings save for later too: honeybees store honey for times when flowers are few, and crows hide food and come back to it. Squirrels bury nuts.' Ask: 'Why do they save?' Say: 'They do not use money, but saving is a way to count on tomorrow.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make a gullak (Project Work, page 119)",
+          "mins": 10,
+          "do": "Do Activity a4. Use a small box, a clean jar or a tin with a slit in the lid. Decorate it. Your child chooses a goal (a book, a kite) and a plan: how much per week. Make a chart: Week 1, 2, 3, 4 and the amount saved.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook page 119",
+        "a small box or a jar",
+        "paper, crayons",
+        "scissors (adult)"
+      ],
+      "prep": []
+    },
+    {
+      "n": 6,
+      "title": "Where did the rupee come from?",
+      "goal": "Meet the history of money in India, and shop for real.",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Coins long ago",
+          "mins": 9,
+          "do": "Tell the story in Voice v1: punch-marked coins, Sher Shah Suri and the rupee sign. Show a ₹5 or ₹10 coin and a note. Ask the voice question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "A real purchase",
+          "mins": 12,
+          "do": "Do Activity a5. Go with your child to a nearby shop (or a vegetable seller) with ₹20 of real money. They choose something that costs less than ₹20, pay, and count the money they have left or check the change. Ask them to tell you what they paid and with which coins.",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Stretch worksheet",
+          "mins": 9,
+          "do": "Do Worksheet ws2 (stretch). Let your child use coins or paper money for the 'how much more' items. For the thinking questions, take any answer with a reason.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "₹20 in coins and notes",
+        "a nearby shop or seller",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Plan a short trip to a nearby shop with an adult",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Do the challenge sheet, check, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Challenge worksheet",
+          "mins": 10,
+          "do": "Do Worksheet ws3 (challenge). Let your child use coins to find the fewest-coins answers. For the 'ways to pay' items, let them make and list. Take any correct combination.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Chapter check",
+          "mins": 8,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer without the book. Tick the ones answered well. For any missed answer, show with coins and ask again."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Your child teaches you with real or play money: what each coin and note is worth, how to pay ₹10 in two different ways, how to find out how much more is needed to buy a ₹14 toy with ₹10, and why saving matters. Ask two student questions: 'Is a ₹5 coin worth the same as five ₹1 coins?' (Yes.) and 'If I have ₹3 and the toy is ₹8, how much more?' (₹5.)"
+        }
+      ],
+      "need": [
+        "worksheet ws3",
+        "coins and paper money"
+      ],
+      "prep": []
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Coins, notes and paying",
+      "day": 4,
+      "sections": [
+        [
+          "A. Value",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is worth the most?",
+              "opts": [
+                "A ₹5 coin",
+                "A ₹10 note",
+                "A ₹2 coin",
+                "A ₹1 coin"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Two ₹5 coins make ₹____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹10 + ₹10 = ₹____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Five ₹1 coins make ₹____",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Paying",
+          [
+            {
+              "t": "fill",
+              "p": "A ball costs ₹20. You pay with ₹5 coins. You need ____ coins.",
+              "a": [
+                "4",
+                "four"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You pay the same ball with ₹10 notes. You need ____ notes.",
+              "a": [
+                "2",
+                "two"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A car costs ₹14. You have ₹10. You need ₹____ more.",
+              "a": [
+                "4",
+                "four"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You have ₹10 and want a toy that costs ₹7. Do you have enough?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Different ways",
+          [
+            {
+              "t": "fill",
+              "p": "₹5 + ₹2 + ₹1 = ₹____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which way does NOT make ₹13?",
+              "opts": [
+                "₹10 + ₹2 + ₹1",
+                "₹5 + ₹5 + ₹2 + ₹1",
+                "₹10 + ₹5",
+                "₹5 + ₹5 + ₹1 + ₹1 + ₹1"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Show two different ways to pay ₹10. Write the coins and notes.",
+              "cols": [
+                "Coins and notes used",
+                "Total"
+              ],
+              "rows": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Add and find how much more",
+      "day": 6,
+      "sections": [
+        [
+          "A. Add the money",
+          [
+            {
+              "t": "fill",
+              "p": "₹5 + ₹5 + ₹5 = ₹____",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹10 + ₹5 + ₹2 = ₹____",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹20 + ₹10 = ₹____",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹50 + ₹50 = ₹____",
+              "a": [
+                "100"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. How much more?",
+          [
+            {
+              "t": "fill",
+              "p": "A pencil box costs ₹20. You have ₹15. You need ₹____ more.",
+              "a": [
+                "5",
+                "five"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A top costs ₹18. You have ₹10. You need ₹____ more.",
+              "a": [
+                "8",
+                "eight"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A kite costs ₹12. You have ₹5 and ₹2. You need ₹____ more.",
+              "a": [
+                "5",
+                "five"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Meera has ₹7. Leela has ₹9. Who has more, and how much more?",
+              "opts": [
+                "Leela, ₹2 more",
+                "Meera, ₹2 more",
+                "They have the same",
+                "Leela, ₹16 more"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Same amount, and thinking",
+          [
+            {
+              "t": "match",
+              "p": "Match the same amount.",
+              "pairs": [
+                [
+                  "A ₹10 note",
+                  "Two ₹5 coins"
+                ],
+                [
+                  "A ₹5 coin",
+                  "₹2 + ₹2 + ₹1"
+                ],
+                [
+                  "A ₹20 note",
+                  "Two ₹10 notes"
+                ],
+                [
+                  "A ₹50 note",
+                  "Five ₹10 notes"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A ₹10 note is just paper. Why do shopkeepers accept it?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Name one thing that is precious but cannot be bought with money.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Fewest coins and many ways",
+      "day": 7,
+      "sections": [
+        [
+          "A. Fewest coins",
+          [
+            {
+              "t": "fill",
+              "p": "Fewest notes to pay ₹30 using ₹10 and ₹20 notes: ____",
+              "a": [
+                "2",
+                "two"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Fewest coins to pay ₹8 using ₹1, ₹2 and ₹5 coins: ____",
+              "a": [
+                "3",
+                "three"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Fewest to pay ₹13 using a ₹10 note and ₹1, ₹2 and ₹5 coins: ____",
+              "a": [
+                "3",
+                "three"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Many ways",
+          [
+            {
+              "t": "write",
+              "p": "Find three different ways to pay ₹10 using coins. Write them.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "How many different ways can you pay ₹5 using ₹1, ₹2 and ₹5 coins?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Riya and Sahil have ₹30 together. Riya has ₹10. Sahil has ₹____",
+              "a": [
+                "20"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Saving",
+          [
+            {
+              "t": "table",
+              "p": "Plan to save for a gift. Write how much you will save each week for 4 weeks.",
+              "cols": [
+                "Week",
+                "Saved (₹)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw ₹13 in coins and notes in two different ways."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many ways can we make ten rupees?",
+      "day": 4,
+      "question": "Using only ₹1, ₹2 and ₹5 coins, how many different ways are there to make ₹10?",
+      "need": [
+        "paper coins or real coins: about ten ₹1, five ₹2 and two ₹5",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put out the coins in three piles by value.",
+        "Make ₹10 in one way and write it down, for example 5 + 5.",
+        "Find a different way and write it. A way is different if you use different numbers of each coin.",
+        "Keep going until you cannot find any more.",
+        "Count the ways you found and compare with the ones other family members found.",
+        "Check each way by adding it up."
+      ],
+      "predict": "Ask your child to guess first: how many ways do you think there are? Five? Ten? A hundred?",
+      "observe": "There are 10 ways to make ₹10 with ₹1, ₹2 and ₹5 coins. They are: 5+5; 5+2+2+1; 5+2+1+1+1; 5+1+1+1+1+1; 2×5; 2+2+2+2+1+1; 2+2+2+1+1+1+1; 2+2+1×6; 2+1×8; and ten 1s. The list found by your child may be shorter; that is fine.",
+      "why": "Money is a way of saying how much something is worth. The same worth can be shown in many ways, like the same number 10 can be made of 5 and 5, or 6 and 4. To find all the ways, it helps to be careful and organised: start with the biggest coin, then the next. Mathematicians do this too when they want to be sure they have found every case.",
+      "safety": "Real coins should not be put in the mouth.",
+      "time": "13 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Coin and note sort and rub (page 115)",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "coins of ₹1, ₹2, ₹5, ₹10 and some notes",
+        "paper",
+        "crayon",
+        "a tray"
+      ],
+      "steps": [
+        "Spread the coins and notes on a tray.",
+        "Sort them into piles by value.",
+        "Say the value of each pile and count how many in each.",
+        "Rub a coin under paper with a crayon to see the picture.",
+        "Choose two coins and say which is worth more."
+      ],
+      "outcome": "Sorted piles of money and a coin rubbing, with your child saying each value."
+    },
+    {
+      "id": "a2",
+      "title": "Rahim Kaka's toy shop at home",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "6 toys or household items",
+        "price labels",
+        "play money or real coins"
+      ],
+      "steps": [
+        "Stick price labels on the things.",
+        "One person is the shopkeeper and the other the customer.",
+        "The customer picks something and pays.",
+        "The shopkeeper counts the money.",
+        "Swap roles and try a different price."
+      ],
+      "outcome": "Practice paying exact amounts, and seeing that the same price can be paid in different ways."
+    },
+    {
+      "id": "a3",
+      "title": "Play shop with paper money (page 117)",
+      "day": 3,
+      "mins": 9,
+      "need": [
+        "play money made of paper slips",
+        "toys or snacks",
+        "price labels"
+      ],
+      "steps": [
+        "Make paper coins and notes.",
+        "Choose some things and give each a price.",
+        "One person is the shopkeeper and one is the customer.",
+        "The customer pays using different coins and notes.",
+        "The shopkeeper counts and says how much there is."
+      ],
+      "outcome": "A classroom-style shop at home, with children paying in different combinations."
+    },
+    {
+      "id": "a4",
+      "title": "Make a gullak (Project Work, page 119)",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "a small box or jar with a slit",
+        "paper and crayons",
+        "a chart"
+      ],
+      "steps": [
+        "Cut a slit in the lid.",
+        "Decorate the gullak.",
+        "Choose something to save for.",
+        "Make a chart with the weeks and how much to save.",
+        "Put in the first coin and write it on the chart."
+      ],
+      "outcome": "A gullak and a saving chart that last for weeks."
+    },
+    {
+      "id": "a5",
+      "title": "A real purchase",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "₹20 in coins and notes",
+        "a nearby shop or seller"
+      ],
+      "steps": [
+        "Decide what to buy before you go.",
+        "Count your money and say how much you have.",
+        "Choose something under ₹20 and read its price.",
+        "Pay and count what you have left.",
+        "Write down what you bought, the price and how you paid."
+      ],
+      "outcome": "A real shopping trip that uses money maths."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The punch-marked coins of ancient India, Sher Shah Suri (about 1486-1545) and the rupee sign",
+      "idea": "India is one of the places where the earliest coins were made: silver punch-marked coins were used about 2,500 years ago, stamped with symbols such as the sun, a tree or an animal. The word rupee comes from rupiya, a silver coin issued by Sher Shah Suri, who ruled from 1540 to 1545. The sign for the rupee, ₹, was chosen in 2010 from a design by D. Udaya Kumar, a designer from Tamil Nadu.",
+      "then": "People first swapped goods directly. Coins made trading across towns and kingdoms easier, as a coin could be carried and counted.",
+      "now": "Money today is agreed on by people, banks and governments, and more of it now moves by phone than by coin. Why a note has its value is about trust: what people agree it is worth. This is accepted by historians and economists.",
+      "status": "accepted",
+      "ask": "If everyone stopped trusting the ₹10 note, what would happen to it? What do we use trust for, besides money?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Name the coins and notes in the book and say their values.",
+      "a": "Coins of ₹1, ₹2, ₹5 and ₹10; notes of ₹10, ₹20, ₹50 and ₹100."
+    },
+    {
+      "q": "A ball costs ₹20. How can you pay with ₹5 coins? With ₹10 notes?",
+      "a": "With four ₹5 coins; with two ₹10 notes."
+    },
+    {
+      "q": "A car costs ₹14 and you have ₹10. How much more do you need?",
+      "a": "₹4."
+    },
+    {
+      "q": "Show two different ways to pay ₹10.",
+      "a": "Any correct combination, such as one ₹10 note, or two ₹5 coins, or ₹5 + ₹2 + ₹2 + ₹1."
+    },
+    {
+      "q": "What is ₹5 + ₹2 + ₹1?",
+      "a": "₹8."
+    },
+    {
+      "q": "Why is saving money a good habit?",
+      "a": "It lets us buy something bigger later and helps in a time of need. Honeybees and squirrels also store food for later."
+    },
+    {
+      "q": "Why does a ₹10 note work as money, even though it is only paper?",
+      "a": "Because people agree that it is worth ten rupees and trust that others will accept it."
+    }
+  ]
+}

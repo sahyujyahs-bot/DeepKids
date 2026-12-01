@@ -1,0 +1,792 @@
+{
+ "key": "cambridge|math|5|13",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 13,
+ "title": "Ratio and proportion",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 13 'Ratio and proportion' (pages 147-153)",
+ "summary": "Your child meets two ways of comparing amounts: ratio, which compares part with part, and proportion, which compares a part with the whole. They draw bead patterns, say true and false statements about boats and pens, write three-part ratios, find a proportion as a fraction and a percentage, and test whether a shadow stays in proportion to the height of what makes it. The big ideas: the same group can be described in different languages, order matters, and ratios keep their meaning when everything is made bigger.",
+ "goals": [
+  "By the end your child can say 'for every' and 'in every' and 'out of' sentences about a group.",
+  "By the end your child can write a ratio with the colon, in the right order, for two or three parts.",
+  "By the end your child can tell a ratio (part to part) from a proportion (part to whole) and write a proportion as a fraction and a percentage.",
+  "By the end your child can find a missing amount in a mix that keeps its ratio.",
+  "By the end your child can find and explain a mistake in a statement about ratio."
+ ],
+ "words": [
+  [
+   "ratio",
+   "a comparison of one part with another part, written with a colon, like 3 : 1"
+  ],
+  [
+   "proportion",
+   "a comparison of a part with the whole, like 1 out of 4 or 1/4"
+  ],
+  [
+   "for every",
+   "words used to compare part with part"
+  ],
+  [
+   "out of",
+   "words used to compare a part with the whole"
+  ],
+  [
+   "in every",
+   "words used to say a part of each group of the same size"
+  ],
+  [
+   "equivalent",
+   "having the same value or ratio, written in different ways"
+  ],
+  [
+   "percentage",
+   "a number out of 100, such as 25 percent"
+  ],
+  [
+   "order",
+   "the ratio 2 : 3 is not the same as 3 : 2"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Rice, water and the words 'for every'",
+   "goal": "Meet the two ways of comparing, ratio and proportion, through a pot of rice and a jeweller's necklace.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The rice and water pot",
+     "mins": 8,
+     "do": "Ask your child to help you decide how much water to boil with 1 cup of raw rice (many homes use about 2 cups of water, though families and rice types differ). Then ask 'If we cook 3 cups of rice, how much water?' Listen for 'twice as much: 6'. Now ask 'How much of the whole pot is rice?' Let them draw it as 3 rice cups and 6 water cups. Listen for 'a third' or '1 out of every 3 cups'. Say 'Today we have two different ways to talk about this pot: ratio and proportion.'"
+    },
+    {
+     "kind": "read",
+     "title": "Getting started, pages 147-148",
+     "mins": 12,
+     "do": "Open page 147. The page shows a multiplication table square and asks for equivalent fractions (fractions that name the same amount, like 1/2, 2/4, 3/6). Let your child use the table square to fill the gaps in questions 1 to 3, then the fraction and percentage table on page 148. Good answers: 'a half is 50 percent', '1/10 is 10 percent, so 9/10 is 90 percent'. If stuck, draw a bar of 10 boxes and shade them. Tell your child these skills are the tools for ratio."
+    },
+    {
+     "kind": "talk",
+     "title": "Proportion in the architect's model and the jeweller's beads (pages 148-149)",
+     "mins": 12,
+     "do": "Read the top of page 148 aloud in your own words: a model and the real building look the same and differ only in size, and each part of the model is the same fraction of the real part. Then look at the two necklaces on page 149. Ask your child to say each one three ways: '1/2 of the beads are blue', '1 in every 2 beads is blue', 'for every 1 blue bead there is 1 white'. For the second necklace listen for '1/3 are blue, 2/3 are white', 'for every blue bead there are 2 white beads'. Say 'We are using the word for every to compare part with part, and in every or out of to compare a part with the whole.'"
+    },
+    {
+     "kind": "act",
+     "title": "Make a necklace (Activity a1)",
+     "mins": 13,
+     "do": "Do Activity a1: make a bead necklace from seeds, buttons or paper circles, using a pattern your child chooses. Then ask them to say the pattern in words, using 'for every' and 'in every'. Do not correct yet; just listen and write one of their sentences on paper to use again on day 2.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "Textbook pages 147-149",
+    "a cup of rice and a jug",
+    "seeds, buttons or paper circles, thread",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Ratio, order and the colon",
+   "goal": "Write a ratio with the colon, see why order matters, and tell ratio from proportion.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Out of, in every",
+     "mins": 6,
+     "do": "Ask quick questions about the people and things around you: 'Out of the people in our home, how many wear glasses? How many do not? So how many in every ... ?' Then ask for a 'for every' sentence: 'For every one person with glasses there are ... without.' Listen for the right count and note whether your child compares part with whole (out of) or part with part (for every)."
+    },
+    {
+     "kind": "read",
+     "title": "Ratio on page 149",
+     "mins": 12,
+     "do": "Read the second half of page 149. The necklace has 3 circles and 1 square. Write on paper '3 : 1' and say 'three to one'. Say the ratio of circles to squares is 3 : 1 and squares to circles is 1 : 3. Ask 'Are these the same?' Listen for 'no, the order is flipped'. Then answer the page's question together: find two things around you that can be compared by a ratio (spoons of tea and sugar in a cup, pages in two books). Say a ratio compares one part with another part. If stuck, point to the necklace and count each shape."
+    },
+    {
+     "kind": "do",
+     "title": "The boats on the lake (Worked example 1, page 150)",
+     "mins": 15,
+     "do": "Make the page's picture: 10 blue and 20 red paper boats or counters on the floor. Read statements a to e on page 150 aloud, one at a time, and ask your child to decide true or false before you read the book's answer. Good reasoning: 'a: 10 out of 30 are blue, true', 'b: half would be 15 boats, false', 'c: 20 out of 30 is 2/3, true', 'd: 1/10? No, 10 out of 30 is 1/3, false', 'e: the ratio of red to blue is 20 : 10, so it is false'. Ask them to correct each false one."
+    },
+    {
+     "kind": "think",
+     "title": "Say it three ways",
+     "mins": 12,
+     "do": "Put 1 blue and 2 red counters in a row. Ask for four sentences: the ratio of blue to red (1 : 2), the ratio of red to blue (2 : 1), the proportion that is blue (1 out of 3, or 1/3), the proportion that is red (2 out of 3). Add: '1/3 as a percentage is about 33 percent; it is not exactly 33, the 3s go on for ever.' Then ask 'Is 1 : 2 the same as 1/2?' Listen for 'no: 1 : 2 is part to part, 1/3 is part to whole.' Ask them to say the difference in their own words."
+    }
+   ],
+   "need": [
+    "Textbook pages 149-150",
+    "20 red and 10 blue paper boats (or counters)",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Drawing and checking ratios (Exercise 13.1, questions 1 to 3)",
+   "goal": "Draw patterns that match 'for every' and 'in every' sentences, then judge true or false statements.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Draw it from the words",
+     "mins": 7,
+     "do": "Say a description and let your child draw it with coloured pencils in 30 seconds: 'For every 1 black bead, 3 beads are white', then 'For every 2 red beads, 1 yellow bead'. Check that the pattern repeats. Ask 'How many beads in one repeat? How many of them are black?' (4 and 1). Say 'Notice: for every 1 black there are 3 white means 1 in every 4 beads is black.'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 13.1, questions 1 and 2 (page 150-151)",
+     "mins": 18,
+     "do": "Question 1 asks for two bead patterns from descriptions: 'for every 1 black bead, 3 are white' and '1 in every 4 beads is white'. Let your child draw both and say how they differ (the second one has 3 black for each white). Question 2 shows a pattern in which 1 in every 4 squares is black. Ask for the ratio of white to black squares: 3 : 1. For the table, white squares go up 3, 6, 9 while black go up 1, 2, 3. Ask 'How many black squares go with 12 white?' Good answer: 4. If stuck, draw one block of 4 and repeat it."
+    },
+    {
+     "kind": "talk",
+     "title": "Question 3: Zara's pens, with a partner",
+     "mins": 10,
+     "do": "Zara has 10 blue pens and 5 red pens. Read the four statements on page 151 and ask your child to write true or false for each, then explain aloud. Good reasoning: 5 of 15 pens are red, that is 1 in 3, not 1 in 2 so '1/3 are red' and '1 in every 3 is red' are true; '50 percent' is false; the ratio of red to blue is 5 : 10, not 10 : 5, so that is false. You are the partner: disagree on purpose once and ask them to convince you."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 10,
+     "do": "Give your child Worksheet 1. Let them do section A alone and talk through section B with you. For the last item, which asks them to draw a pattern, ask them to say both the ratio and the proportion of the pattern.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 150-151",
+    "coloured pencils",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Three-part ratios and the idli batter (Exercise 13.1, questions 4 and 5)",
+   "goal": "Write ratios with three parts and find a proportion as a fraction and a percentage.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count what is in the bowl",
+     "mins": 7,
+     "do": "Put 2 orange, 3 blue and 5 green counters (or three kinds of dal) in a bowl without telling your child. Ask them to count and write the ratio of orange to blue to green as 2 : 3 : 5. Ask 'How many counters altogether?' (10). 'What fraction of them is green?' (5/10, which is 1/2.) Say 'A ratio can have three parts, and the order you say the colours is the order of the numbers.'"
+    },
+    {
+     "kind": "read",
+     "title": "Question 4, the bag of counters (page 151)",
+     "mins": 13,
+     "do": "Read question 4 on page 151 with your child. Ask for the three ratios a, b and c, which are the same three numbers in different orders: 2 : 3 : 5, then 3 : 5 : 2, then 5 : 3 : 2. Then ask for the proportion that is blue as a fraction and as a percentage: 3/10, which is 30 percent. Good method for the percentage: 3/10 is the same as 30/100. If stuck, shade 3 of 10 boxes in a bar."
+    },
+    {
+     "kind": "do",
+     "title": "Question 5, the pasta sauce, with a South Indian twist (page 151)",
+     "mins": 10,
+     "do": "The page gives a recipe with 1 cup mushrooms, 2 cups onions and 4 cups tomatoes and asks for the ratios in two orders and the proportion that is tomatoes. Do it, then copy the idea with a sambar masala: 2 spoons coriander seeds, 1 spoon cumin, 1 spoon pepper. Ask the three-part ratio (2 : 1 : 1) and the proportion that is coriander (2/4, which is 1/2). Say the recipe's total 7 cups means the proportion is 4/7 for tomatoes."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the idli batter (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2: find out how much rice and how much urad dal your family uses for idli or dosa batter, write the ratio, and work out what proportion of the dry ingredients is dal. If you are making batter today, measure it for real. Say 'Different families use different ratios, and none is wrong: the ratio is a choice made for taste and softness.'",
+     "ref": "a2"
+    }
+   ],
+   "need": [
+    "Textbook page 151",
+    "three kinds of dal or beans, a bowl",
+    "rice and urad dal in cups if you are making batter",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Fixing a mistake, and shadows in proportion",
+   "goal": "Explain a ratio mistake, then discover that height and shadow stay in proportion.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Beads: how much is grey?",
+     "mins": 5,
+     "do": "Make a string of 8 beads in two colours, 3 grey and 5 white, in any order. Ask for the proportion that is grey as a fraction (3/8). Ask 'Is that the same as the ratio of grey to white?' Listen for 'no, the ratio is 3 : 5'. This is the idea of question 6, which has a printed string of beads in the book."
+    },
+    {
+     "kind": "talk",
+     "title": "Question 7: Sofia's mistake (page 151)",
+     "mins": 10,
+     "do": "Look at the picture in question 7 where Sofia says the black and white circles are in the ratio 1 : 3 and the book says she is not correct. Ask your child to count the circles and find what is wrong: the numbers may be in the wrong order, or she may have counted a different thing. Ask them to write a corrected sentence in two ways, with a ratio and with an 'out of'. If stuck, ask 'What would Sofia have to say if she counted black first?'"
+    },
+    {
+     "kind": "exp",
+     "title": "Height and shadow (Experiment e1)",
+     "mins": 20,
+     "do": "Do Experiment e1 outside in the sun. Measure three objects of different heights and their shadows at the same moment, write the ratio of height to shadow length, and compare. Ask them to guess first. Listen for 'the taller one has a longer shadow' and then 'the ratios are about the same'. If it is cloudy, do it on another day, and use a torch in a dark room instead.",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "The rule of three (Voice v1)",
+     "mins": 10,
+     "do": "Read Voice v1 in your own words. Work the example from it: 3 kg of onions cost 12 rupees, so 5 kg cost 20 rupees. Ask them to solve it with 'for every' (1 kg is 4 rupees) and then with the old rule. Ask the 'Ask' question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook page 151",
+    "a tape measure or ruler",
+    "three upright objects (stick, stool, a person)",
+    "chalk or tape to mark shadows",
+    "a bowl of beads"
+   ],
+   "prep": [
+    {
+     "task": "Check the weather for a sunny day for e1",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Think like a mathematician, and the beehive",
+   "goal": "Test claims about a smoothie, estimate a height using a ratio, and meet ratio in a beehive.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Looking back (page 152)",
+     "mins": 5,
+     "do": "Read the box at the top of page 152 aloud: 'Think back over the work you have done... what have you learned?' Ask your child to tell you one thing they are sure of and one thing they still need to practise. Write both on a slip of paper to use on day 7."
+    },
+    {
+     "kind": "think",
+     "title": "The cactus and the smoothies (page 152)",
+     "mins": 15,
+     "do": "For the cactus: use the picture. Ask how many person-heights tall the cactus looks, then multiply the 160 cm person height by that to estimate. Say there is no single right answer, but a reasonable estimate with the reason is good. For the four smoothie claims: three are true and one is wrong. Help your child turn each claim into 'out of ten': Alana says 3/10 banana, Fatima says 2 kiwis for every 1 banana, Haibo says 3 bananas for every 7 kiwis, Orla says 70 percent kiwi. Good answer: Fatima is wrong, since 2 : 1 would make banana 1/3, not 3/10. Ask them to explain it to you as if you were Fatima."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 12,
+     "do": "Give your child Worksheet 2. They can do it with a pencil alone. When they finish, choose any two answers and ask 'How do you know?' Listen for a diagram or a 'for every' sentence, not only a number.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the beehive (Activity a3)",
+     "mins": 13,
+     "do": "Do Activity a3. Read the facts about the queen, the workers and the drones and let your child work out ratios and proportions from them. Say that bees do this kind of balance without writing a number, and ask 'How might a hive keep its ratios right?'",
+     "ref": "a3"
+    }
+   ],
+   "need": [
+    "Textbook page 152",
+    "paper and pencil",
+    "a pencil and slip of paper"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Check your progress and teach it back",
+   "goal": "Review ratio and proportion, check the answers, and teach it to someone else.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Paint mixing (Check your progress question 1, page 153)",
+     "mins": 7,
+     "do": "On page 153 Sue mixes green paint from 1 can of blue and 2 cans of yellow, and purple from 3 cans of red and 4 cans of blue. Ask your child to decide true or false for each statement in question 1 and correct the false ones. The correct facts: yellow to blue in green is 2 : 1, the proportion of red in purple is 3/7, 2/3 of the green is yellow, 3 in every 7 parts of the purple is red, 1/3 of the green is blue. Good habit: draw the cans first."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 13,
+     "do": "Give your child Worksheet 3. It has puzzles with a total, a mix, and a few reasoning questions. For any that they get wrong, ask them to draw the parts as a bar instead of correcting them yourself.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud and let your child answer with objects or a drawing. Use question 2 of page 153 as a bonus: Marcus says '1 out of every 2 shapes is a triangle'. Ask why he might think so, and what he should have said. If an answer is wrong, ask 'Show me with counters.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach you, or a soft toy, the difference between ratio and proportion, with the rice pot, the necklace and the shadows as examples. Then ask the big question: 'We say 1 : 3 and 1/4 for the same pattern. Who decided which to use?' Listen. Say 'People chose both languages. Each says something different, and a clear speaker picks the one that fits the question.'"
+    }
+   ],
+   "need": [
+    "Textbook page 153",
+    "counters and paper",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Ratio and proportion in words",
+   "day": 3,
+   "sections": [
+    [
+     "A. Say it",
+     [
+      {
+       "t": "mcq",
+       "p": "A bag has 3 red and 1 green marble. The ratio of red to green is:",
+       "opts": [
+        "1 : 3",
+        "3 : 1",
+        "3 : 4",
+        "4 : 3"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "In the same bag, what part of the marbles is green?",
+       "opts": [
+        "1 in 3",
+        "1 in 4",
+        "3 in 4",
+        "1 in 2"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A necklace has 2 gold beads for every 3 black beads. In 10 beads, ____ are gold.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1 in every 4 sweets is a laddu. In 12 sweets, ____ are laddus.",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Fruit bowl: 2 mangoes and 5 apples. Match each to its ratio or proportion.",
+       "pairs": [
+        [
+         "mangoes to apples",
+         "2 : 5"
+        ],
+        [
+         "apples to mangoes",
+         "5 : 2"
+        ],
+        [
+         "mangoes out of all the fruit",
+         "2 out of 7"
+        ],
+        [
+         "apples out of all the fruit",
+         "5 out of 7"
+        ]
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which sentence compares a part with the whole?",
+       "opts": [
+        "The ratio of red to blue is 3 : 2",
+        "3 out of 5 beads are red",
+        "For every 3 red there are 2 blue",
+        "Red to blue is 3 to 2"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Part to part, part to whole",
+     [
+      {
+       "t": "sort",
+       "p": "Sort each statement.",
+       "items": [
+        "2 out of 5 pens are blue",
+        "For every 2 blue pens there are 3 red pens",
+        "3/5 of the pens are red",
+        "The ratio of blue to red is 2 : 3",
+        "40% of the pens are blue"
+       ],
+       "cats": [
+        "Proportion (part to whole)",
+        "Ratio (part to part)"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "A necklace repeats 1 blue bead then 3 white beads. Write the white beads for each number of blue beads.",
+       "cols": [
+        "Blue beads",
+        "White beads"
+       ],
+       "rows": 4,
+       "prefill": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Rani says: 'The ratio of yellow to blue is 1 : 4, so 1/4 of the beads are yellow.' Is she right?",
+       "opts": [
+        "Yes",
+        "No, 1 in 5 are yellow, because the whole is 1 + 4 = 5",
+        "No, 4 are yellow",
+        "No, 1/3 are yellow"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Draw beads so that for every 2 red there is 1 white. Write the ratio of red to white, and the fraction of the beads that is white.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Ratios in recipes and mixes",
+   "day": 6,
+   "sections": [
+    [
+     "A. Mixes",
+     [
+      {
+       "t": "fill",
+       "p": "Sambar powder: 3 spoons of coriander seeds for every 1 spoon of red chillies. With 12 spoons of coriander seeds you need ____ spoons of chillies.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Green paint is 2 cans of yellow for every 1 can of blue. With 5 cans of blue you need ____ cans of yellow.",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A fruit salad has bananas : apples : grapes in the ratio 1 : 2 : 3. What fraction is grapes?",
+       "opts": [
+        "1/3",
+        "1/2",
+        "3/5",
+        "2/3"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "In the same salad, what fraction is apples?",
+       "opts": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Which ratios are the same as 2 : 3?",
+       "items": [
+        "4 : 6",
+        "6 : 9",
+        "3 : 2",
+        "20 : 30",
+        "2 : 5",
+        "8 : 12"
+       ],
+       "cats": [
+        "Same as 2 : 3",
+        "Different"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "A shelter has cats and dogs in the ratio 1 : 2. Fill in the dogs for each number of cats.",
+       "cols": [
+        "Cats",
+        "Dogs"
+       ],
+       "rows": 4,
+       "prefill": [
+        "1",
+        "2",
+        "5",
+        "10"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Spot the mistake",
+     [
+      {
+       "t": "mcq",
+       "p": "Four friends describe a jug of lemon water. Pooja: 1/4 is lemon juice. Kavi: for every 1 part juice there are 3 parts water. Anu: 25% is juice. Dev: the ratio of juice to water is 1 : 4. Who is wrong?",
+       "opts": [
+        "Pooja",
+        "Kavi",
+        "Anu",
+        "Dev"
+       ],
+       "a": 3
+      },
+      {
+       "t": "write",
+       "p": "Why does the ratio 1 : 3 not mean '1 out of 3'? Use a drawing or words.",
+       "lines": 3
+      },
+      {
+       "t": "fill",
+       "p": "A bag has 6 red and 9 blue counters. The ratio of red to blue in its simplest form is ____ : ____.",
+       "a": [
+        "2",
+        "3"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Make up a 'for every' sentence about your family or home. Then write the matching 'out of' sentence.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and reasons",
+   "day": 7,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "Blue and white beads are in the ratio 3 : 2 and there are 40 beads. How many are blue?",
+       "opts": [
+        "16",
+        "20",
+        "24",
+        "30"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A flour mix is 2 parts rice flour to 1 part urad flour. In 90 g of the mix, ____ g is rice flour.",
+       "a": [
+        "60"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "3 out of every 5 children in a class of 30 like cricket. How many do NOT like cricket?",
+       "opts": [
+        "12",
+        "18",
+        "15",
+        "20"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "Purple paint is 3 cans red to 4 cans blue. The fraction of the purple paint that is red is ____/____.",
+       "a": [
+        "3",
+        "7"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Red : blue : green is 1 : 2 : 3 in a bag. Which total numbers of counters are possible?",
+       "items": [
+        "12",
+        "18",
+        "20",
+        "30",
+        "25",
+        "60"
+       ],
+       "cats": [
+        "Possible",
+        "Not possible"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Reason it out",
+     [
+      {
+       "t": "write",
+       "p": "Meena says a lassi is 3 parts curd to 1 part water, so 1/3 of it is water. Is she right? Correct her if not.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A hive has 1 queen and 30 000 workers. Write the ratio of queens to workers and explain why the queen is 1 in 30 001 of these bees.",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a pattern where 2 in every 5 shapes are triangles and the rest are squares. Write the ratio of triangles to squares."
+      },
+      {
+       "t": "write",
+       "p": "Can the ratio of boys to girls be 1 : 1 in a class of 25? Explain.",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Height and shadow in proportion",
+   "day": 5,
+   "question": "Is the ratio of an object's height to its shadow the same for tall and short objects?",
+   "need": [
+    "a tape measure or ruler",
+    "three upright objects: a stick, a stool and a person",
+    "chalk to mark the end of each shadow",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose a sunny time and flat ground. Stand the objects in the sun.",
+    "At the same moment, measure each object's height and the length of its shadow, from its base to the tip.",
+    "Write both numbers in a table and write the ratio of height to shadow, as height : shadow.",
+    "Divide each pair to get a single number (height divided by shadow) and compare the three.",
+    "Come back 2 hours later and measure the stick again. What changed?"
+   ],
+   "predict": "Ask: 'Will the tall person's shadow be in the same ratio to the person as the short stick's shadow is to the stick?' Write the guess with a reason.",
+   "observe": "The three ratios are close to each other (for example every object is about 1.5 times its shadow, or 2 : 3), though measuring errors make them a little different. Later in the day the ratio changes for all of them together.",
+   "why": "Sunlight arrives almost in parallel lines, so each object and its shadow make a triangle of the same shape, only a different size. Shapes of the same form but different size have sides in proportion. The ratio changes with the sun's height in the sky. It is said that Thales of Miletus used this idea to find the height of a pyramid, a story told in ancient sources written long after he lived.",
+   "safety": "Do not look at the sun.",
+   "time": "25 minutes, with a second measurement 2 hours later"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the jeweller's necklace",
+   "day": 1,
+   "mins": 13,
+   "need": [
+    "seeds, buttons or paper circles",
+    "thread",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Look at the two necklaces on page 149. Say each in words.",
+    "Choose two colours. Decide a pattern, for example 2 red then 1 white, and thread 12 beads.",
+    "Count each colour and write the ratio of red to white.",
+    "Say what part of the necklace is white as 'out of'.",
+    "Make a second necklace with the ratio 1 : 3. Compare how they look."
+   ],
+   "outcome": "Two necklaces and four sentences, with ratio and proportion in each."
+  },
+  {
+   "id": "a2",
+   "title": "Maths in life: the idli batter",
+   "day": 4,
+   "mins": 15,
+   "need": [
+    "cup measures",
+    "rice and urad dal",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Ask a family cook how much rice and how much urad dal go into the batter. Many homes use about 3 or 4 cups of rice for 1 cup of dal, but homes differ.",
+    "Write the ratio of rice to dal.",
+    "Work out the proportion of the dry ingredients that is dal, as a fraction and a percentage.",
+    "Double the batter. Write the new quantities and the new ratio. What stayed the same?",
+    "Say what would happen to the ratio if you used more dal."
+   ],
+   "outcome": "A family recipe written as a ratio, with the proportion of dal and the idea that doubling keeps the ratio."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: the beehive",
+   "day": 6,
+   "mins": 13,
+   "need": [
+    "paper and pencil"
+   ],
+   "steps": [
+    "Read this: a honeybee colony has one queen, who lays the eggs. In summer there may be tens of thousands of worker bees, often between 20 000 and 60 000, and a few hundred or thousand drones. The numbers differ from hive to hive.",
+    "Write the ratio of queens to workers for a hive of 30 000 workers. Then work out the ratio for 20 000 workers and 60 000 workers.",
+    "Say what fraction of the bees is the queen. Is it more or fewer than 1 in 1 000?",
+    "Say what you think workers do that the queen does not.",
+    "Talk: when a hive grows too big, workers and the old queen leave as a swarm. Scientists such as Thomas Seeley found that scout bees dance to vote for the new home, and the swarm follows the best-supported site."
+   ],
+   "outcome": "A ratio table for a beehive, and a first look at a group of living beings making a choice together."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Indian mathematicians of the 5th to 7th centuries CE, such as Aryabhata (born 476 CE) and Brahmagupta (born 598 CE)",
+   "idea": "They wrote a rule called the rule of three (trairashika in Sanskrit). If a given quantity of goods has a known price or yield, then to find the result for a different quantity you multiply the known result by the new quantity and divide by the given quantity. For example, 3 kg of onions cost 12 rupees, so 5 kg cost 12 times 5 divided by 3, which is 20 rupees.",
+   "then": "Merchants and astronomers used it every day. Similar rules appear in Chinese and Arabic books, and the idea spread over trade routes. European traders later called it the Golden Rule.",
+   "now": "We still use it, often under the name 'unitary method'. It is the same as saying the ratio stays the same when the amount changes.",
+   "status": "accepted",
+   "ask": "Why would a trader find this rule more useful than a long list of prices? Make up a market question, solve it by 'for every' and then by the rule of three, and see if the answers agree.",
+   "day": 5
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the difference between a ratio and a proportion?",
+   "a": "A ratio compares part with part, like 2 : 3. A proportion compares a part with the whole, like 2 out of 5."
+  },
+  {
+   "q": "A bag has 3 red and 1 blue counter. Give the ratio of red to blue and the proportion that is red.",
+   "a": "The ratio is 3 : 1 and the proportion that is red is 3 out of 4, which is 3/4 or 75 percent."
+  },
+  {
+   "q": "Why does the order matter in a ratio?",
+   "a": "3 : 1 and 1 : 3 say different things. 3 : 1 is red to blue, 1 : 3 is blue to red."
+  },
+  {
+   "q": "1 in every 4 beads is white. How many are white in 12 beads?",
+   "a": "3 white beads. 12 beads is 3 groups of 4, and each group has 1 white."
+  },
+  {
+   "q": "Counters are orange : blue : green = 2 : 3 : 5. What fraction is green?",
+   "a": "5/10, which is 1/2 or 50 percent."
+  },
+  {
+   "q": "Rice and water are cooked in the ratio 1 : 2. How much water for 3 cups of rice?",
+   "a": "6 cups of water."
+  },
+  {
+   "q": "Why is the proportion not the same as the ratio for a 1 : 3 pattern?",
+   "a": "A ratio of 1 : 3 has 4 parts in all, so the proportion of the first is 1/4. Ratio is part to part, proportion is part to whole."
+  },
+  {
+   "q": "Tell me a 'for every' sentence and an 'in every' sentence about something in this room.",
+   "a": "Any true pair, for example 'for every chair there are 2 cushions' and '2 in every 3 things on the sofa are cushions'."
+  }
+ ]
+}

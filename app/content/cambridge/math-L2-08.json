@@ -1,0 +1,801 @@
+{
+  "key": "cambridge|math|2|8",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 8,
+  "title": "Numbers to 100 (2)",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 8 'Numbers to 100 (2)' (pages 116-127). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child writes numbers up to 100 in words, regroups tens and ones, rounds numbers to the nearest ten and finds a half and a quarter of numbers. They look at number names in Hindi, Tamil and English, halve a chutney recipe and meet lions that judge group size by ear. The big ideas: names and rounding rules are agreements, and a half depends on the whole.",
+  "goals": [
+    "By the end your child can write numbers up to 100 in words.",
+    "By the end your child can show a number as tens and ones in more than one way.",
+    "By the end your child can round a number to the nearest ten.",
+    "By the end your child can find a half and a quarter of a number.",
+    "By the end your child can say that rounding rules are an agreement."
+  ],
+  "words": [
+    [
+      "regroup",
+      "show the same number with tens and ones in a different way"
+    ],
+    [
+      "round",
+      "change a number to the nearest ten to make it simple"
+    ],
+    [
+      "nearest",
+      "closest"
+    ],
+    [
+      "estimate",
+      "a sensible guess close to the real number"
+    ],
+    [
+      "half",
+      "one of two equal parts"
+    ],
+    [
+      "quarter",
+      "one of four equal parts"
+    ],
+    [
+      "number word",
+      "a number written in letters, like forty-two"
+    ],
+    [
+      "odd",
+      "a number that cannot be shared into two equal whole parts"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Numbers have names",
+      "goal": "Say and read number words to 100 and notice that every language names numbers differently.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Name that number",
+          "mins": 6,
+          "do": "Write numbers 7, 12, 19, 25, 40 on cards, with their words on other cards: seven, twelve, nineteen, twenty-five, forty. Ask your child to match each. Say the numbers aloud together. Ask 'Which words are hard to spell?' (Often twelve, fifteen, forty.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Number words in other languages",
+          "mins": 10,
+          "do": "Say the words for 10 and 20 in languages your family knows: ten and twenty in English; das and bees in Hindi; paththu and irupadhu in Tamil. Ask 'Do the words look alike?' Say 'In English, numbers above twenty follow a pattern: twenty-one, twenty-two. In Hindi, every number up to 100 has its own word, like ikkis for 21. People chose their words. Numbers are the same; the names are different.'"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 116)",
+          "mins": 12,
+          "do": "Open the book at the start of Unit 8 (page 116) and look at the pictures together. Follow the pages from 116 in order. Read any 'Let's talk' or 'Think like a mathematician' box aloud and let your child answer by talking. If the book shows number words, let your child read them aloud and point to the number."
+        },
+        {
+          "kind": "do",
+          "title": "Word wall",
+          "mins": 7,
+          "do": "Choose five numbers from today's reading, write each in digits on one card and in words on another, and stick them on a wall in pairs. Ask your child to check the spellings against the book. Say 'Seeing a word many times helps you remember it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 116–117",
+        "index cards",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Writing numbers in words",
+      "goal": "Write numbers up to 100 in words, and use them on a real bill.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tens words",
+          "mins": 6,
+          "do": "Say the tens words with your child: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred. Write them. Say 'Forty has no u. Fifty and sixty do not follow four, five, six exactly.' Ask 'Which one looks trickiest?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: write a bill (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1. Look at a real shop bill or a school fee slip. Ask your child to find a number and write it in words as a shopkeeper might on a bill. Then make your own bill for three things you buy: a kilo of rice ₹60, a notebook ₹25, a pencil ₹5. Write each price in digits and in words: sixty, twenty-five, five. Add: ninety.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Number words (book from page 118)",
+          "mins": 7,
+          "do": "Follow the book from page 118 on number words, in order. Ask your child to read each number word aloud before they write the digit."
+        },
+        {
+          "kind": "talk",
+          "title": "Why words and digits?",
+          "mins": 4,
+          "do": "Ask 'Why would a shopkeeper write the amount in words on a cheque as well as digits?' Say 'Words are harder to change than digits. 100 could become 700 with one extra stroke!'"
+        }
+      ],
+      "need": [
+        "Textbook pages 118–119",
+        "a real shop bill",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tens and ones in different ways",
+      "goal": "See that a number can be regrouped, and practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Bundles again",
+          "mins": 8,
+          "do": "Show 43 with 4 bundles of ten sticks and 3 singles. Ask 'How many sticks?' (43.) Now untie one bundle: 3 bundles and 13 singles. Ask 'How many sticks now?' (Still 43.) Say 'The number did not change; we only grouped it differently. This is called regrouping.'"
+        },
+        {
+          "kind": "do",
+          "title": "Regroup",
+          "mins": 12,
+          "do": "Ask your child to show these with bundles and singles: 52 as 5 tens 2 ones, and then as 4 tens 12 ones. Do 35, 61, 74. Ask 'How many different ways can you make 35?' (3 tens 5 ones, 2 tens 15 ones, 1 ten 25 ones, 0 tens 35 ones.) If stuck, take one bundle at a time and untie it."
+        },
+        {
+          "kind": "read",
+          "title": "Regrouping pages (from page 120)",
+          "mins": 5,
+          "do": "Follow the book from page 120 on regrouping, in order. Read the 'Let's talk' box aloud if it appears."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Words and regrouping (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Let your child use sticks for the regrouping questions.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 120–121",
+        "30–40 ice-lolly sticks and rubber bands",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Rounding to the nearest ten",
+      "goal": "Round numbers to the nearest ten with a number line, and meet how lions judge numbers.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which ten is nearer?",
+          "mins": 6,
+          "do": "Ask 'Is 23 nearer to 20 or 30?' (20.) 'Is 78 nearer to 70 or 80?' (80.) 'Is 45?' (Exactly in the middle.) Say 'When a number is exactly halfway, 5 or more, people agreed to go up to the next ten. We could have gone down; that is a rule people chose.'"
+        },
+        {
+          "kind": "do",
+          "title": "Number line rounding",
+          "mins": 12,
+          "do": "Draw a number line from 20 to 30 with all the numbers marked. Ask your child to mark 23, 27 and 25 and say which end each is nearer. Round 34, 58, 61, 85, 45. Ask 'Which ten is the nearer?' If stuck, look at the ones digit: 1 to 4 go down, 5 to 9 go up."
+        },
+        {
+          "kind": "act",
+          "title": "Estimate the crowd (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2. Put out a number of beans, between 10 and 60, for 3 seconds only. Ask your child to guess to the nearest ten, then count. Tell them that scientists played recorded roars of strangers to lions in the Serengeti and found that lionesses moved towards the sound more readily when they outnumbered the roaring strangers, so lions seem to judge numbers by ear.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Rounding pages (from page 122)",
+          "mins": 7,
+          "do": "Open the book at page 122 and follow the rounding pages in order. Ask your child to say why each number goes up or down."
+        }
+      ],
+      "need": [
+        "Textbook pages 122–123",
+        "number line sheet",
+        "beans on a plate",
+        "paper"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Using rounding",
+      "goal": "Use rounding to make quick estimates, and practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "About how many?",
+          "mins": 7,
+          "do": "Ask 'About how many steps from our door to the gate? About how many people in the street?' Say 'We use about when an exact number is not needed.' Round: 38 sweets is about 40, 62 children about 60."
+        },
+        {
+          "kind": "do",
+          "title": "Estimate then count",
+          "mins": 13,
+          "do": "Fill a jar or plate with about 50 dal grains. Ask your child to round-guess (to the nearest ten) and write it. Count in tens. Compare. Do three different numbers. Ask 'Which is better for paying money: an estimate or exact?' (Exact.) For choosing how much food to make: an estimate."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 124)",
+          "mins": 5,
+          "do": "Follow the book from page 124 in order. Ask your child to explain one rounding in their own words."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Rounding (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Ask your child to use the number line from yesterday for any item they are unsure about.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 124–125",
+        "a jar or plate of dal",
+        "number line sheet",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Fractions of numbers: half and quarter",
+      "goal": "Find a half and a quarter of numbers, and halve a recipe.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half of the number",
+          "mins": 6,
+          "do": "Say 'Half of 10?' (5.) 'Half of 20?' (10.) 'Half of 8?' (4.) Show with beans: share 10 beans between two bowls. Say 'Half is sharing into 2 equal groups.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: halve the recipe (Activity a3)",
+          "mins": 18,
+          "do": "Do Activity a3. Take a coconut chutney recipe for 4 people: 8 spoons grated coconut, 4 spoons roasted gram, 2 green chillies, 4 curry leaves. Ask 'We only need to cook for 2. What is half of each?' (4, 2, 1, 2.) Then 'Just for 1 person: a quarter of each.' (2, 1, half a chilli, 1.) Ask 'Why is a quarter of 2 chillies hard?' (Less than one whole chilli.) Make and taste the chutney if you can.",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Fractions of numbers (from page 126)",
+          "mins": 7,
+          "do": "Follow the book from page 126 on halves and quarters of numbers, in order. Ask your child to show each with beans first."
+        },
+        {
+          "kind": "talk",
+          "title": "Half of what?",
+          "mins": 4,
+          "do": "Ask 'Is half of a big roti the same as half of a small roti?' (No.) Say 'A fraction depends on the whole we choose. Half of 10 is 5, half of 100 is 50.'"
+        }
+      ],
+      "need": [
+        "Textbook page 126",
+        "beans",
+        "chutney ingredients or paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Odd numbers and challenge",
+      "goal": "Find why odd numbers cannot be halved in whole numbers, and try Worksheet 3.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Quarter of the number",
+          "mins": 6,
+          "do": "Ask 'A quarter of 8? Of 12? Of 20?' (2, 3, 5.) Show with beans: 4 groups. Say 'A quarter is one of 4 equal groups.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Can we always halve? (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Take 1 to 12 beans. Share each number between two bowls, one at a time. Record which numbers share exactly and which leave one over. Ask 'What do you notice?' (Even numbers share exactly; odd leave one.) Ask 'What can we do with the one left?' (Cut it: half a bean.)",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Halves, quarters and thinking (challenge)",
+          "mins": 12,
+          "do": "Give Worksheet 3. For the written items, ask your child to speak their thinking first. Ask 'Where have you seen this at home?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (page 127)",
+          "mins": 2,
+          "do": "Look at the last page of the unit (page 127) and read aloud any investigation to your child. Let them answer by talking."
+        }
+      ],
+      "need": [
+        "Textbook page 127",
+        "12 beans, two bowls",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 8 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: write forty-six as a digit; 52 as 4 tens and how many ones; round 38 to the nearest ten; round 45; half of 18; a quarter of 20; is half of 7 a whole number?"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you, a toy or a younger person how to round 67 to the nearest ten with a number line, and how to halve 14 with beans. Ask 'What do you say about the middle number, 65?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Rules we chose",
+          "mins": 5,
+          "do": "Say 'We chose to round halfway numbers up. Computers sometimes round differently. A rule can be different and still be fair, as long as everyone agrees.'"
+        }
+      ],
+      "need": [
+        "Check questions",
+        "beans"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Number words and regrouping",
+      "day": 3,
+      "sections": [
+        [
+          "A. Number words",
+          [
+            {
+              "t": "match",
+              "p": "Match the words to the number.",
+              "pairs": [
+                [
+                  "twenty-three",
+                  "23"
+                ],
+                [
+                  "forty",
+                  "40"
+                ],
+                [
+                  "fifty-six",
+                  "56"
+                ],
+                [
+                  "ninety-nine",
+                  "99"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Write 64 in words.",
+              "a": [
+                "sixty-four",
+                "sixty four"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the number 'seventeen'?",
+              "opts": [
+                "7",
+                "17",
+                "70",
+                "71"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which spelling is right for 40?",
+              "opts": [
+                "fourty",
+                "forty",
+                "fortie"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Write eighty-one as digits: ____",
+              "a": [
+                "81"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Regrouping",
+          [
+            {
+              "t": "fill",
+              "p": "43 = 4 tens and 3 ones = 3 tens and ____ ones.",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "52 = 5 tens and 2 ones = 4 tens and ____ ones.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT another way to make 35?",
+              "opts": [
+                "3 tens 5 ones",
+                "2 tens 15 ones",
+                "1 ten 25 ones",
+                "4 tens 5 ones"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "7 tens and 6 ones make ____.",
+              "a": [
+                "76"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 tens and 14 ones make ____.",
+              "a": [
+                "74"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Rounding",
+      "day": 5,
+      "sections": [
+        [
+          "A. Round to the nearest ten",
+          [
+            {
+              "t": "mcq",
+              "p": "34 rounds to:",
+              "opts": [
+                "30",
+                "40",
+                "35",
+                "44"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "67 rounds to:",
+              "opts": [
+                "60",
+                "70",
+                "65",
+                "77"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "45 rounds to ____.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "82 rounds to ____.",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the number to its rounded number.",
+              "pairs": [
+                [
+                  "13",
+                  "10"
+                ],
+                [
+                  "28",
+                  "30"
+                ],
+                [
+                  "55",
+                  "60"
+                ],
+                [
+                  "91",
+                  "90"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers round down and which round up?",
+              "items": [
+                "21",
+                "36",
+                "44",
+                "58",
+                "62",
+                "79"
+              ],
+              "cats": [
+                "Rounds down",
+                "Rounds up"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "fill",
+              "p": "A bag has 38 sweets. To the nearest ten, about ____ sweets.",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number rounds to 70?",
+              "opts": [
+                "64",
+                "66",
+                "75",
+                "78"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do we round? When is rounding not good enough?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Everyone agreed to round 45 up to 50. We could have chosen to round it down. Does it matter?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Halves, quarters and thinking",
+      "day": 7,
+      "sections": [
+        [
+          "A. Halves and quarters",
+          [
+            {
+              "t": "fill",
+              "p": "Half of 10 is ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of 16 is ____.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of 30 is ____.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of 8 is ____.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of 20 is ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A quarter of 12 is:",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena has 24 marbles and gives half away. How many are left?",
+              "opts": [
+                "6",
+                "12",
+                "24",
+                "48"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of 40 is ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of a number is 9. The number is ____.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of a number is 5. The number is ____.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Can you share 7 sweets equally between 2 children without cutting? What can you do?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Half of a small roti and half of a big roti are different. How is that like half of 10 and half of 100?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Can we always halve?",
+      "day": 7,
+      "question": "Which numbers can be shared equally between two bowls with none left over?",
+      "need": [
+        "12 beans",
+        "2 bowls",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take 1 bean. Put it into the bowls one at a time, alternating. Is it equal?",
+        "Do the same with 2, 3, 4 up to 12 beans.",
+        "Write a list: equal or one left over.",
+        "Look at the list. What do you see?"
+      ],
+      "predict": "Ask 'Which numbers do you think will share equally? Will 9?' Write the guess.",
+      "observe": "Numbers 2, 4, 6, 8, 10, 12 share equally. Numbers 1, 3, 5, 7, 9, 11 leave one over.",
+      "why": "Even numbers can be halved into whole numbers. Odd numbers leave one over, and half of an odd number is a whole number and a half, for example half of 7 is 3 and a half. You will meet this idea as fractions later.",
+      "safety": "Beans are small. Keep them away from the mouth and nose.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: write a bill",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "a real shop bill",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at a bill from a shop and find three prices.",
+        "Write each price in words.",
+        "Make your own bill for three things and write each price in digits and in words.",
+        "Add the prices and write the total in words."
+      ],
+      "outcome": "A bill with prices in digits and words."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: estimate the crowd",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "beans on a plate",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put out between 10 and 60 beans for 3 seconds only.",
+        "Guess to the nearest ten and write it.",
+        "Count in tens to check.",
+        "Try three different numbers and see if you get closer."
+      ],
+      "outcome": "A feel for estimating, as lions do by ear."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: halve the recipe",
+      "day": 6,
+      "mins": 18,
+      "need": [
+        "coconut, roasted gram, green chillies, curry leaves, salt (or paper)",
+        "spoons"
+      ],
+      "steps": [
+        "Write the recipe for 4: 8 spoons coconut, 4 spoons gram, 2 chillies, 4 curry leaves.",
+        "Halve each amount for 2 people.",
+        "Find a quarter of each amount for 1 person.",
+        "Make and taste it."
+      ],
+      "outcome": "A halved chutney recipe and a feel for fractions of numbers."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "Write 57 in words and as tens and ones.",
+      "a": "Fifty-seven; 5 tens and 7 ones."
+    },
+    {
+      "q": "Show 43 in another way using tens and ones.",
+      "a": "3 tens and 13 ones."
+    },
+    {
+      "q": "Round 67 to the nearest ten.",
+      "a": "70."
+    },
+    {
+      "q": "Round 45 to the nearest ten. Why?",
+      "a": "50, because people agreed that a number exactly halfway goes up."
+    },
+    {
+      "q": "What is half of 18 and a quarter of 20?",
+      "a": "9 and 5."
+    },
+    {
+      "q": "Why can you not share 7 beans into two equal whole piles?",
+      "a": "7 is odd, so one is left over; half of 7 is 3 and a half."
+    },
+    {
+      "q": "Why do some languages have the same numbers with different names?",
+      "a": "Numbers are the same; people name them differently."
+    }
+  ]
+}

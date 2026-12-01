@@ -1,0 +1,785 @@
+{
+ "key": "cambridge|math|1|2",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 1,
+ "n": 2,
+ "title": "Unit 1B: Identifying and sorting 2D shapes, 3D solids, Symmetry and patterns",
+ "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 1B core activities 6.1 to 6.3 (pages 16-20). The book is a scan: the plan follows its core activity titles.",
+ "summary": "Your child learns the names and features of flat shapes (circle, triangle, square, rectangle) and solid shapes (sphere, cube, cuboid, cylinder), sorts them, and meets symmetry and repeating patterns through folding, paint and kolam. The big ideas: a shape keeps its name when it is bigger or turned, flat faces stack and round things roll, and nature and people both make symmetry.",
+ "goals": [
+  "By the end your child can name circles, triangles, squares and rectangles and say how many sides and corners they have",
+  "can name a sphere, cube, cuboid and cylinder and say which roll or stack",
+  "can find a line of symmetry by folding",
+  "can continue and make a repeating pattern"
+ ],
+ "words": [
+  [
+   "side",
+   "a straight edge of a flat shape"
+  ],
+  [
+   "corner",
+   "where two sides meet"
+  ],
+  [
+   "2D",
+   "flat, with length and width"
+  ],
+  [
+   "3D solid",
+   "a shape you can hold, with length, width and height"
+  ],
+  [
+   "face",
+   "a flat side of a solid"
+  ],
+  [
+   "symmetry",
+   "both halves match when you fold"
+  ],
+  [
+   "pattern",
+   "a part that repeats"
+  ],
+  [
+   "cube",
+   "a solid with six square faces"
+  ]
+ ],
+ "day_mins": 30,
+ "days": [
+  {
+   "n": 1,
+   "title": "Shapes all around us",
+   "goal": "Notice flat shapes and solid shapes in our own home.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Shape hunt",
+     "mins": 8,
+     "do": "Walk round one room. Ask your child to find something round (a plate, a clock), something with straight sides and corners (a window, a book), something with three sides (a slice of pizza, a samosa). Say 'Round things, straight things, pointy things.' Ask 'What do you notice about a plate and a book?' Good answer: 'The plate has no corners; the book has four.' Do Activity a1.",
+     "ref": "a1"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.1: first look",
+     "mins": 12,
+     "do": "Open the book at Core activity 6.1 Identifying and sorting 2D shapes. Find the pages whose footer says '6.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Only do the first tasks today: naming the shapes you can already name. Say 'We call a flat shape a 2D shape, because it has length and width but no thickness.' Do not push words; let your child describe in their own words first (round, pointy, long)."
+    },
+    {
+     "kind": "talk",
+     "title": "Same shape, different size?",
+     "mins": 10,
+     "do": "Cut two squares from paper, a small and a big. Ask 'Are these the same shape?' Listen. Then say 'Yes, both are squares. Size does not change the name.' Turn one square so it stands on a corner and ask again. Say 'Still a square, even when it is turned.' Ask the same about two triangles. Many children think a turned shape changes its name; let them check by laying one over the other."
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.1)",
+    "paper and scissors",
+    "things around the room"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Sides and corners",
+   "goal": "Describe 2D shapes by counting sides and corners.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Trace and count",
+     "mins": 6,
+     "do": "Draw round a plate (circle), a book (rectangle) and a coaster (square or circle) on paper. Run a finger round each edge. Ask 'Where does it turn? Those turning places are corners. How many?' Count. Circle: none. Say 'Straight edges are called sides.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.1: sides and corners",
+     "mins": 12,
+     "do": "Open the book at Core activity 6.1 Identifying and sorting 2D shapes. Find the pages whose footer says '6.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask for each shape: 'How many sides? How many corners?' and let your child touch each side once."
+    },
+    {
+     "kind": "do",
+     "title": "Make shapes with sticks",
+     "mins": 12,
+     "do": "Use matchsticks, straws or ice-cream sticks to make a triangle (3), a square (4) and a rectangle (4, with two long and two short). Ask 'How many sticks did you need? Why is a square four sticks the same length?' Then try to make a shape with only 2 sticks. Ask 'Can you? Why not?' (two sticks cannot close)"
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.1)",
+    "8 straws or sticks of equal length and some longer",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Sorting flat shapes",
+   "goal": "Sort 2D shapes by a rule and make pictures from shapes; first worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Odd one out",
+     "mins": 5,
+     "do": "Show a circle, a triangle and a square cut from paper. Ask 'Which is the odd one out? Why?' There are many good answers (curved vs straight, three sides vs four). Say 'There is no one right answer; the reason is what matters.'"
+    },
+    {
+     "kind": "act",
+     "title": "Shape pictures",
+     "mins": 12,
+     "do": "Do Activity a2. Cut out several triangles, squares, rectangles and circles. Make a picture: a house, an auto-rickshaw or a flower. Count how many of each shape you used.",
+     "ref": "a2"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.1: sorting",
+     "mins": 5,
+     "do": "Open the book at Core activity 6.1 Identifying and sorting 2D shapes. Find the pages whose footer says '6.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child sort the book's shapes by the rule the page gives."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 8,
+     "do": "Do Worksheet 1 (core) with your child. Ask 'How do you know?' for each answer.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.1)",
+    "coloured paper and scissors",
+    "glue",
+    "pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Solid shapes",
+   "goal": "Meet 3D solids by feeling, rolling and stacking them.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Feely bag",
+     "mins": 6,
+     "do": "Put a ball, a box, a tin and a dice in a bag. Let your child feel one without looking and say what it feels like (smooth, flat, pointy, round). Ask 'Which one would roll? Which has flat faces?' Take it out and check. Say 'These are 3D solids because you can hold them: they have length, width and height.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.2",
+     "mins": 9,
+     "do": "Open the book at Core activity 6.2 3D solids. Find the pages whose footer says '6.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Match the book's pictures to real things: a ball, a tin, a box. Use the names cube, cuboid, sphere and cylinder."
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment: roll, slide or stack?",
+     "mins": 15,
+     "do": "Do Experiment e1. Predict first, then test which solids roll, which slide and which stack, and why.",
+     "ref": "e1"
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.2)",
+    "a ball, a tin, a box, a dice or small cube",
+    "a tray or board for a ramp",
+    "a bag"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Faces, edges and corners",
+   "goal": "Describe solids by their faces, edges and corners.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Name that solid",
+     "mins": 5,
+     "do": "Hold up a ball, a tin, a dice and a cuboid box. Ask the name of each (sphere, cylinder, cube, cuboid). Good answer: 'A dice is a cube.' If a name is forgotten give it and ask again tomorrow."
+    },
+    {
+     "kind": "do",
+     "title": "Count the faces",
+     "mins": 10,
+     "do": "Say 'A face is a flat side of a solid.' Using a cube-shaped dice, put a sticker or a dot of ink on each face as your child counts: 6 faces, all squares. Do the same on a cuboid box (6 faces, rectangles). Ask 'Does a sphere have a flat face? A cylinder? How many?' (sphere none; cylinder two flat circles and one curved). Say 'Corners are where edges meet, and a cube has 8.'"
+    },
+    {
+     "kind": "act",
+     "title": "Build with solids",
+     "mins": 10,
+     "do": "Do Activity a3. Build a tower or a house from boxes, tins and balls. Ask 'Which solids are good for the bottom? Which are good for the top?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "talk",
+     "title": "Why is a house a box?",
+     "mins": 5,
+     "do": "Ask 'Why do builders build rooms like boxes and not like balls?' Listen. Say 'Flat faces stack and fit together with no gaps. Round things leave gaps and roll away.' Link to the experiment."
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.2)",
+    "a dice, a box, a tin, a ball",
+    "stickers or a marker",
+    "boxes and tins to build with"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Symmetry",
+   "goal": "Find symmetry by folding and find it in nature.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Butterfly paint",
+     "mins": 8,
+     "do": "Do Experiment e2. Fold a sheet of paper, put a blob of paint on one side, press and open. Ask 'What do you see? Is it the same on both sides? Where is the fold?' Say 'The fold is the line of symmetry. Both sides match.'",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.3: symmetry",
+     "mins": 10,
+     "do": "Open the book at Core activity 6.3 Symmetry and patterns. Find the pages whose footer says '6.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use a small mirror along the middle of the picture to check whether both halves match. Let your child say 'It matches' or 'It does not match'."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: symmetry in living things",
+     "mins": 12,
+     "do": "Do Activity a4. Look at a leaf, a butterfly picture, a flower and your own face. Ask 'Where could we fold or put a mirror so that both sides match? Does a bee look the same on both sides? What about a snail's shell?' Say 'Many animals and plants have symmetry; a snail shell does not have one in this way.'",
+     "ref": "a4"
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.3)",
+    "paper and paint or ink",
+    "a small mirror",
+    "a leaf, if you can find one"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Patterns and kolam",
+   "goal": "Make and continue patterns, and see symmetry in kolam.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "What comes next?",
+     "mins": 5,
+     "do": "Clap a pattern: clap, clap, stamp, clap, clap, stamp. Ask your child to continue. Say another: slap, tap, tap. Ask 'What is the part that repeats?' Say 'A pattern is a part that repeats.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 6.3: patterns",
+     "mins": 8,
+     "do": "Open the book at Core activity 6.3 Symmetry and patterns. Find the pages whose footer says '6.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say out loud the part that repeats."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: dots and kolam",
+     "mins": 12,
+     "do": "Do Activity a5. Draw a grid of dots and draw a kolam round them with a line that curves; fold the paper through the middle and check if both sides match.",
+     "ref": "a5"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 5,
+     "do": "Do the first section of Worksheet 2 (stretch) now, and finish it tomorrow.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "the book (Core activity 6.3)",
+    "paper and pencil",
+    "a mirror"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and teach it back",
+   "goal": "Review shapes, solids and symmetry and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Hold up each shape or solid from the unit and ask its name, how many sides or faces, and whether it rolls. Ask 'Which shape has no corners? Which solid has six square faces?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 and 3",
+     "mins": 12,
+     "do": "Finish Worksheet 2 (stretch) and do Worksheet 3 (challenge), one question at a time. Ask for reasons.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "talk",
+     "title": "Kolam and a mathematician",
+     "mins": 5,
+     "do": "Read Voice v1 aloud in your own words (it is about women who draw kolam and a mathematician who studied it) and ask the question at the end. Listen to your child without correcting.",
+     "ref": "v1"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy: 'What is a square? What is a cube? What is a line of symmetry?' Then ask 'Is a square a flat shape or a solid?' and 'Where in your life did you see symmetry today?' Listen."
+    }
+   ],
+   "need": [
+    "a soft toy",
+    "the shapes, solids and paper",
+    "pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Flat shapes",
+   "day": 3,
+   "sections": [
+    [
+     "A. Naming shapes",
+     [
+      {
+       "t": "mcq",
+       "p": "Which flat shape has no corners?",
+       "opts": [
+        "triangle",
+        "circle",
+        "square",
+        "rectangle"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "How many sides has a triangle?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A square has ____ corners.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the thing to its shape.",
+       "pairs": [
+        [
+         "a plate",
+         "circle"
+        ],
+        [
+         "a slice of pizza",
+         "triangle"
+        ],
+        [
+         "a window pane",
+         "rectangle"
+        ],
+        [
+         "a chess board square",
+         "square"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Sort and think",
+     [
+      {
+       "t": "sort",
+       "p": "Sort into 'has corners' and 'no corners'.",
+       "items": [
+        "circle",
+        "triangle",
+        "square",
+        "rectangle",
+        "ring"
+       ],
+       "cats": [
+        "has corners",
+        "no corners"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A big square and a small square are:",
+       "opts": [
+        "the same shape",
+        "different shapes"
+       ],
+       "a": 0
+      },
+      {
+       "t": "draw",
+       "p": "Draw a house using a square and a triangle."
+      },
+      {
+       "t": "write",
+       "p": "Say how a rectangle and a square are alike.",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Solid shapes and patterns",
+   "day": 8,
+   "sections": [
+    [
+     "A. Solids",
+     [
+      {
+       "t": "mcq",
+       "p": "Which solid rolls in every direction?",
+       "opts": [
+        "cube",
+        "sphere",
+        "cuboid",
+        "pyramid"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A dice is a:",
+       "opts": [
+        "sphere",
+        "cube",
+        "cone",
+        "cylinder"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A cube has ____ faces.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the real thing to its solid.",
+       "pairs": [
+        [
+         "a ball",
+         "sphere"
+        ],
+        [
+         "a tin of tomatoes",
+         "cylinder"
+        ],
+        [
+         "a dice",
+         "cube"
+        ],
+        [
+         "a matchbox",
+         "cuboid"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Patterns",
+     [
+      {
+       "t": "fill",
+       "p": "Red, blue, red, blue, red, ____",
+       "a": [
+        "blue"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "What comes next? circle, square, square, circle, square, square, circle, ...",
+       "opts": [
+        "circle",
+        "square",
+        "triangle"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which solid stacks well and also rolls?",
+       "opts": [
+        "sphere",
+        "cylinder",
+        "cube"
+       ],
+       "a": 1
+      },
+      {
+       "t": "draw",
+       "p": "Draw a pattern of three shapes that repeats twice."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Symmetry",
+   "day": 8,
+   "sections": [
+    [
+     "A. Symmetry",
+     [
+      {
+       "t": "mcq",
+       "p": "A line of symmetry:",
+       "opts": [
+        "splits a shape into two halves that match",
+        "is the longest side",
+        "is a curved line"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Which can be folded so both halves match? Sort.",
+       "items": [
+        "butterfly",
+        "the letter A",
+        "a hand",
+        "the letter F"
+       ],
+       "cats": [
+        "can fold to match",
+        "cannot"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A square can be folded in ____ ways so both halves match (the straight ones along the middle and on the diagonals).",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A circle can be folded in how many ways to match?",
+       "opts": [
+        "1",
+        "2",
+        "4",
+        "as many as you like"
+       ],
+       "a": 3
+      }
+     ]
+    ],
+    [
+     "B. Think",
+     [
+      {
+       "t": "write",
+       "p": "Why do you think a butterfly's two wings look alike?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw half a butterfly on one side of a line. Fold the paper to copy the other half."
+      },
+      {
+       "t": "write",
+       "p": "Why are boxes better than balls for building a house?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Roll, slide or stack?",
+   "day": 4,
+   "question": "Which solids roll, which slide, and which stack well?",
+   "need": [
+    "a ball",
+    "a tin",
+    "a box",
+    "a dice",
+    "a tray or board for a ramp"
+   ],
+   "steps": [
+    "Make a slope by leaning a tray on a book.",
+    "Place each solid at the top and let go. Does it roll, slide or stay?",
+    "Stack each solid on top of itself, then on another. Does the tower stay?",
+    "Write what each did."
+   ],
+   "predict": "Ask: 'Which one will roll? Which will stack best?'",
+   "observe": "The ball rolls away and cannot stack. The tin rolls on its curved side and stacks on its flat end. The box and the dice slide or stay and stack well.",
+   "why": "Round surfaces roll; flat faces stay put and let things stack. This is why a house is made of boxes and a wheel is round.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Butterfly paint",
+   "day": 6,
+   "question": "What happens when we press paint on one side of a folded paper?",
+   "need": [
+    "paper",
+    "paint or ink",
+    "a spoon"
+   ],
+   "steps": [
+    "Fold paper in half and open it.",
+    "Put a blob of paint beside the fold on one side.",
+    "Fold again, press gently and open.",
+    "Look at the picture and find the fold."
+   ],
+   "predict": "Ask: 'What will the picture look like?'",
+   "observe": "Both sides look the same, like a butterfly: the fold is the line of symmetry.",
+   "why": "The paper is a mirror: each blob has a matching one on the other side. The fold line is where both sides meet. This is one kind of symmetry.",
+   "safety": "",
+   "time": "10 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Shape hunt at home",
+   "day": 1,
+   "mins": 8,
+   "need": [
+    "paper and pencil"
+   ],
+   "steps": [
+    "Find a round thing, a thing with three sides, a thing with four sides.",
+    "Draw each one and write its shape name."
+   ],
+   "outcome": "A short list or drawing of shapes found at home."
+  },
+  {
+   "id": "a2",
+   "title": "Shape pictures",
+   "day": 3,
+   "mins": 12,
+   "need": [
+    "coloured paper",
+    "scissors",
+    "glue"
+   ],
+   "steps": [
+    "Cut triangles, squares, rectangles and circles.",
+    "Make a picture of a house or an auto.",
+    "Count how many of each shape you used."
+   ],
+   "outcome": "A shape picture with counts."
+  },
+  {
+   "id": "a3",
+   "title": "Build with solids",
+   "day": 5,
+   "mins": 10,
+   "need": [
+    "boxes",
+    "tins",
+    "balls",
+    "small cubes"
+   ],
+   "steps": [
+    "Choose solids and build a tower.",
+    "Try to put a ball at the bottom. What happens?",
+    "Try a tin on its side and on its end."
+   ],
+   "outcome": "A tower and the idea that flat faces stack."
+  },
+  {
+   "id": "a4",
+   "title": "Everyone does maths: symmetry in living things",
+   "day": 6,
+   "mins": 12,
+   "need": [
+    "leaf or pictures",
+    "mirror"
+   ],
+   "steps": [
+    "Put a mirror along the middle of a leaf picture.",
+    "Do both halves match? Try a butterfly, a flower and a face.",
+    "Look at a bee picture and a snail shell. Which has symmetry like a butterfly?",
+    "Draw one living thing with a line of symmetry."
+   ],
+   "outcome": "A drawing of a living thing with its line."
+  },
+  {
+   "id": "a5",
+   "title": "Maths in life: dots and kolam",
+   "day": 7,
+   "mins": 12,
+   "need": [
+    "paper and pencil",
+    "a mirror"
+   ],
+   "steps": [
+    "Draw 3 rows of 3 dots.",
+    "Draw a looping line round the dots like a kolam.",
+    "Fold the paper through the middle. Do the sides match?",
+    "Try 5 dots in a row of 1, 3, 1 or a bigger grid."
+   ],
+   "outcome": "A small kolam and a child who sees symmetry in it."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Women who draw kolam, and Gift Siromoney (1932 to 1988), India",
+   "idea": "Every morning many women in Tamil Nadu draw kolam outside their homes, patterns of dots joined by a line. Gift Siromoney, a mathematician at Madras Christian College, and his colleagues studied kolam in the 1970s, to find the mathematical rules behind the patterns.",
+   "then": "The women had learnt kolam from their mothers and grandmothers by drawing, not from a book. Mathematicians then looked closely at the same patterns.",
+   "now": "The rules of kolam are now studied in mathematics and computer science. The kolam makers' own knowledge of the patterns came first.",
+   "status": "accepted",
+   "ask": "Who knew these patterns first? Is a kolam maths even if the person drawing it never says so?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "How many sides has a triangle?",
+   "a": "Three."
+  },
+  {
+   "q": "Which flat shape has no corners?",
+   "a": "A circle."
+  },
+  {
+   "q": "Which solid rolls in every direction?",
+   "a": "A sphere (a ball)."
+  },
+  {
+   "q": "How many faces has a cube?",
+   "a": "Six."
+  },
+  {
+   "q": "What is a line of symmetry?",
+   "a": "A line where you fold or put a mirror and both halves match."
+  },
+  {
+   "q": "What comes next: red, blue, red, blue, red?",
+   "a": "Blue."
+  },
+  {
+   "q": "Name something in nature with symmetry.",
+   "a": "A butterfly, a leaf or a flower, for example."
+  }
+ ]
+}

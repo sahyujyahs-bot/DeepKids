@@ -96,6 +96,12 @@ const { chromium } = require("playwright");
     fake(only);
     const solo = await rfBuild(today);
     out.solo = solo?.slots.length;
+    // the family's chosen days: no refresher on a day left out, one on a day kept
+    S.rfp = {};
+    S.rfs = { days: [parse(today).getDay()] };
+    out.dayOn = !!rfPlan(today);
+    S.rfs = { days: [(parse(today).getDay() + 1) % 7] };
+    out.dayOff = !!rfPlan(today);
     return out;
   });
   const t = [];
@@ -114,6 +120,7 @@ const { chromium } = require("playwright");
     r.tomorrowFirst === "open" && r.secondQueuedOpen && r.firstGone,
   );
   check(`one completed unit still gives at least 5 questions (${r.solo})`, r.solo >= 5);
+  check("the refresher shows only on the days the family chose", r.dayOn && !r.dayOff);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;

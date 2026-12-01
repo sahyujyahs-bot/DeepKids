@@ -1,0 +1,690 @@
+{
+  "key": "nios|math|3|4",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 4,
+  "title": "Division",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 4 (pages 65 to 76)",
+  "summary": "Your child shares things equally and discovers that division is repeated taking away and the opposite of multiplication. They divide two- and three-digit numbers by a single digit, name the parts of a division, work out what is left over, and see why dividing by zero cannot be done. They meet an Indian mathematician who wrote about zero and monkeys who seem to care about fairness.",
+  "goals": [
+    "By the end your child can share a number of things equally and write it as a division.",
+    "By the end your child can say that division is repeated subtraction and the opposite of multiplication, and check a division by multiplying.",
+    "By the end your child can divide a two- or three-digit number by a one-digit number.",
+    "By the end your child can name the dividend, divisor, quotient and remainder.",
+    "By the end your child can say what happens when we divide 0 by a number and why a number cannot be divided by 0.",
+    "By the end your child can solve everyday sharing and grouping problems, including ones with a remainder."
+  ],
+  "words": [
+    [
+      "divide",
+      "share equally or group equally; the sign is ÷"
+    ],
+    [
+      "dividend",
+      "the number being divided"
+    ],
+    [
+      "divisor",
+      "the number we divide by"
+    ],
+    [
+      "quotient",
+      "the answer to a division"
+    ],
+    [
+      "remainder",
+      "what is left over when things do not share out exactly"
+    ],
+    [
+      "equal",
+      "the same amount"
+    ],
+    [
+      "fact family",
+      "a set of related multiplication and division facts, like 3 × 4 = 12 and 12 ÷ 3 = 4"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Sharing equally",
+      "goal": "Share things fairly and see that equal sharing is what division means (pages 65 and 66).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fair share (Activity a1)",
+          "mins": 12,
+          "do": "Do Activity a1. Bring 12 small things to share, such as 12 biscuits or 12 pieces of fruit. Ask your child to share them among 4 people (for example family members or soft toys), so that everyone gets the same. Watch how they do it. Good ways: dealing one at a time like cards, or making groups. Ask 'How do you know it is fair?' Listen for 'everyone has the same amount'. Say 'Today is Lesson 4 of the NIOS book. It is about sharing equally, which is called division.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Twelve mangoes among four children (pages 65 and 66)",
+          "mins": 10,
+          "do": "Read section 4.1 on page 65 aloud: sharing 12 mangoes among 4 children, one mango to each at a time. Do it with 12 beans and four katoris. Give one to each katori, then another, then another. Say each time how many are left: 12, 8, 4, 0. Look at the table on page 66: each child got 3. Ask 'How many times did we give one to each child?' (3 rounds.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Who shares, and who is fair?",
+          "mins": 8,
+          "do": "Ask 'When have you shared something with someone? Was it equal? Did anyone feel it was not fair?' Listen. Say 'People do not always share equally; sometimes the one who is hungrier gets more. Today we learn how to share equally, because that is what division does. Fair is not always equal, but equal is where we start.'"
+        },
+        {
+          "kind": "do",
+          "title": "Share more things",
+          "mins": 10,
+          "do": "Give your child 20 beans and ask them to share them among 5 katoris, then among 4, then among 2. Each time, ask 'How many in each? How many left over?' (4 each; 5 each; 10 each; none left.) Then 20 beans among 3 katoris: 6 each and 2 left over. Ask 'Can we share the 2 left over equally?' Listen. Say 'Sometimes things do not share out exactly. The left-over is called the remainder. We will use it again.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 65 and 66",
+        "12 biscuits or fruits, soft toys or family members",
+        "20 beans, 5 small katoris"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Division is taking away again and again",
+      "goal": "See division as repeated taking away and as the opposite of multiplication, and learn its sign (pages 66 and 67).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Repeated subtraction (page 66)",
+          "mins": 10,
+          "do": "Take 12 beans. Take away 4 and say '12 take away 4 is 8.' Take away 4 again: 4. Take away 4 again: 0. Ask 'How many times did I take 4 away?' (3.) Write 12 ÷ 4 = 3. Say 'Repeated adding is multiplication. Repeated taking away is division. They are opposites.' Read the Remember box on page 66. Ask 'How can multiplication check this?' (3 × 4 = 12.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Two kinds of sharing (Experiment e1)",
+          "mins": 12,
+          "do": "Do Experiment e1. First share 12 beans among 3 katoris to find how many each. Then take 12 beans and make groups of 3 to find how many groups. Both give 4. Ask 'Are they the same question?' (No: one asks how many in each, the other how many groups.) Say 'Both are division, and both are written 12 ÷ 3.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "How to write division (page 67)",
+          "mins": 10,
+          "do": "Read section 4.2 on page 67. Write 12 ÷ 4 on paper. Then find the answer from the table of 4: 4 × 3 = 12. Subtract 12 from 12 to leave 0. Ask 'Which table helps us divide by 4?' (The table of 4.) Do 'Let us see what you have learnt 4.1' (i) on page 67, six questions, using tables: 12 ÷ 2, 15 ÷ 5, 30 ÷ 6, 18 ÷ 3, 25 ÷ 5. Check each with multiplication."
+        },
+        {
+          "kind": "talk",
+          "title": "Families of facts",
+          "mins": 8,
+          "do": "Write 3 × 4 = 12. Ask 'What other facts do you know from this?' (4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3.) Make a family of four for 5 × 6 = 30. Say 'These four facts are one family. If you know one, you know all four.' Ask 'What if I give you three of the numbers?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 66 and 67",
+        "20 beans, 4 katoris",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Special facts, and dividing two-digit numbers",
+      "goal": "Find what happens when we divide by 1, by itself or by zero, and divide a two-digit number by a one-digit number (pages 68 and 69).",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Divide by 1, by itself, and zero (page 68)",
+          "mins": 12,
+          "do": "Read the 'Let's know this also' box on page 68. Ask 'What is 8 ÷ 8? 8 ÷ 1? 0 ÷ 6?' (1, 8, 0.) Ask 'Why is 0 ÷ 6 = 0?' (Share nothing among 6: each gets nothing.) Then ask 'What is 6 ÷ 0?' Let them try with beans: 'Share 6 among zero katoris.' It cannot be done; there is nobody to give to. Say 'Mathematicians say that dividing by zero is not possible. See Voice v1 for what an Indian mathematician said about it.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Divide 42 by 2 and by 3 (page 68)",
+          "mins": 12,
+          "do": "Read section 4.3 on page 68. Show 42 as 4 bundles of ten and 2 ones. Share among 2: each gets 2 tens and 1 one, so 21. Then 42 ÷ 3: share the 4 tens among 3, each gets 1 ten and 1 ten is left. Break the left-over ten into 10 ones: now 12 ones. Share 12 among 3: 4 each. Answer 14 (one ten and four ones). Ask 'Why did we break a ten?' (To share it.) Do 27 ÷ 3 = 9 on page 69 and ask 'What do we write in the tens place?' (0, since 2 tens cannot be shared among 3 as tens.)"
+        },
+        {
+          "kind": "do",
+          "title": "Divisor, dividend, quotient, remainder (page 68)",
+          "mins": 6,
+          "do": "Write 42 ÷ 3 = 14 and name the parts: dividend 42 (what we divide), divisor 3 (what we divide by), quotient 14 (the answer), remainder 0 (nothing left over). Ask your child to point to each part. Ask 'What is the quotient of 18 ÷ 3?' (6.) Say 'Quotient is an old word that means how many times.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use beans and katoris. For item 8, ask 'Can I share 6 among zero people?' before they answer.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 68 and 69",
+        "beans, bundles of ten sticks, katoris",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Dividing three-digit numbers",
+      "goal": "Divide three-digit numbers by a one-digit number, hundreds first (page 69).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hundreds, tens and ones",
+          "mins": 8,
+          "do": "Show 448 with beans or place-value sticks: 4 hundreds, 4 tens and 8 ones. Ask 'If I share this among 2 children, who gets how much?' Let them try. Good ideas: share the hundreds first, then the tens, then the ones. Say 'It is the same idea as before, starting with the biggest place.'"
+        },
+        {
+          "kind": "do",
+          "title": "448 divided by 2 (page 69)",
+          "mins": 12,
+          "do": "Read section 4.4 on page 69. Divide 448 by 2 with beans and bowls. Hundreds: 4 ÷ 2 = 2, so 2 hundreds each. Tens: 4 ÷ 2 = 2, 2 tens each. Ones: 8 ÷ 2 = 4. Answer 224. Ask 'How can you check?' (224 × 2 = 448.) Do 402 ÷ 3: 4 hundreds shared by 3, 1 each with 1 hundred left; break it into 10 tens; 10 tens + 0 tens = 10 tens, 3 each with 1 left; break into 10 ones: 12 ones, 4 each. Answer 134. If stuck, use bowls and beans."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 4.2 (page 69)",
+          "mins": 12,
+          "do": "Do 'Let us see what you have learnt 4.2' (i) to (vii) on page 69 together. For each, ask your child to guess about how big the answer is. 832 ÷ 8 is about 100. Then work it out. Check each with multiplication. If one is wrong, ask 'Show me with bowls.'"
+        },
+        {
+          "kind": "talk",
+          "title": "A division that goes wrong",
+          "mins": 8,
+          "do": "Write 'A friend says 63 ÷ 9 = 8. Is that right?' Let your child check by 8 × 9 = 72 (no), 7 × 9 = 63 (yes). Say 'Multiplication is our checker. Never trust a division until you have multiplied back.' Ask 'What if the answer is 7 and one is left over?'"
+        }
+      ],
+      "need": [
+        "Textbook page 69",
+        "beans, bowls, place-value sticks",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Division in daily life, and what is left over",
+      "goal": "Solve division stories, including ones with a remainder, and meet monkeys that care about fairness (pages 69 to 71).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Three examples (pages 69 and 70)",
+          "mins": 8,
+          "do": "Read section 4.5 and the three examples on pages 69 and 70: 50 copies among 10 children, 267 books in groups of 7, a train covering 560 km in 7 hours. For the books, read slowly: 267 ÷ 7 = 38 with 1 left over. Ask 'Why can only 38 groups be made?' (38 × 7 = 266, one book left.) Ask 'What does the left-over mean in the story?' (One book does not make a group.) Ask 'What would 560 ÷ 7 tell us?' (How far in one hour: 80 km.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: packets and rows (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2. Give your child 30 beans and ask 'Make packets of 4 beans. How many packets? How many left?' (7 packets, 2 left.) Do 25 beans in packets of 6, and 40 in packets of 8. Say 'Seed packets, rows of plants, tickets on a bus are all division stories.' Ask 'Which stories had a left-over?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 4.3 (page 70)",
+          "mins": 6,
+          "do": "Do 'Let us see what you have learnt 4.3' (i) and (ii) on page 70: 804 kurtas at 6 a day (134 days) and 357 children at 7 to a bench (51 benches). Ask your child to write the division, find it, and check by multiplication. Ask 'Is 134 a good answer?' (About 800 ÷ 6 is a bit more than 130.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: monkeys and fairness (Activity a3)",
+          "mins": 8,
+          "do": "Do Activity a3. Tell the story of the capuchin monkeys: when two monkeys were given a reward for the same task and one got a grape and the other a piece of cucumber, the monkey with the cucumber often refused to take it. Scientists disagree about what this shows. Ask 'Do you think the monkey was upset about being treated differently? What else could it be?' Say honestly that nobody can ask the monkey.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 8,
+          "do": "Do section A of Worksheet 2 (stretch) with your child, using beans for the left-over question. Do section B on Day 6 before Worksheet 3 if you run out of time. Ask them to say the answer to each in a full sentence with the unit.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 69 to 71",
+        "30 beans, katoris",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Review, and teach it back",
+      "goal": "Revise division, finish Worksheet 2, and teach it back (pages 71 to 76).",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Let us Revise (page 71)",
+          "mins": 8,
+          "do": "Read 'Let us Revise' on page 71 aloud. For each point, ask your child for an example with beans. For 'division by zero', say 'The book says it is not possible. Why?' (Because there is nothing to share it among.) Ask them to name the parts of 42 ÷ 3 = 14: dividend, divisor, quotient."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge) and rest of Worksheet 2",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Before it, finish section B of Worksheet 2 if you left it. Ask your child to explain every written answer aloud first. For the question about a remainder, ask 'Can the remainder ever be as big as the divisor?' Let them try 25 ÷ 6.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child use beans. If an answer is wrong, ask 'Show me with beans.' You can use questions 1 to 5 of the Exercise on pages 71 and 72 or Assessment Sheet 2 on pages 73 and 74 for extra practice."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person how to share 96 laddus among 3 plates, hundreds, tens and ones if needed, and then check by multiplying. Ask the big question: 'Why do we say 6 ÷ 0 cannot be done, when we can do 6 ÷ 1?' Listen. Say 'The answer to 6 ÷ 0 would have to be a number that gives 6 when multiplied by 0, and there is no such number. That is not a rule we chose; it follows from the other rules.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 71 to 74",
+        "beans and katoris",
+        "a soft toy",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Sharing and dividing",
+      "day": 3,
+      "sections": [
+        [
+          "A. Facts",
+          [
+            {
+              "t": "fill",
+              "p": "12 ÷ 2 = ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "15 ÷ 5 = ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 ÷ 6 = ____",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "18 ÷ 3 = ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "25 ÷ 5 = ____",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "42 ÷ 3 = ____",
+              "a": [
+                "14"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Special facts",
+          [
+            {
+              "t": "mcq",
+              "p": "What is 8 ÷ 8?",
+              "opts": [
+                "0",
+                "1",
+                "8",
+                "16"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "What is 0 ÷ 9?",
+              "opts": [
+                "0",
+                "1",
+                "9",
+                "It cannot be done"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "What is 6 ÷ 0?",
+              "opts": [
+                "0",
+                "6",
+                "1",
+                "It cannot be done"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "12 sweets are shared equally among 4 children. Each gets ____ sweets.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Bigger divisions and left-overs",
+      "day": 5,
+      "sections": [
+        [
+          "A. Work it out",
+          [
+            {
+              "t": "fill",
+              "p": "735 ÷ 7 = ____",
+              "a": [
+                "105"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "648 ÷ 8 = ____",
+              "a": [
+                "81"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "912 ÷ 3 = ____",
+              "a": [
+                "304"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "930 ÷ 5 = ____",
+              "a": [
+                "186"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "408 ÷ 4 = ____",
+              "a": [
+                "102"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "267 ÷ 7 = ____ with ____ left over",
+              "a": [
+                "38",
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Stories and left-overs",
+          [
+            {
+              "t": "fill",
+              "p": "A tailor sews 6 kurtas a day. To sew 804 kurtas he needs ____ days.",
+              "a": [
+                "134"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 children sit on one bench. 357 children need ____ benches.",
+              "a": [
+                "51"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which of these divisions leave nothing over?",
+              "items": [
+                "24 ÷ 6",
+                "25 ÷ 6",
+                "30 ÷ 5",
+                "31 ÷ 5",
+                "100 ÷ 4",
+                "100 ÷ 3"
+              ],
+              "cats": [
+                "Nothing left over",
+                "Something left over"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How do you check that 63 ÷ 9 = 7?",
+              "opts": [
+                "7 × 9 = 63",
+                "7 + 9 = 63",
+                "9 - 7 = 63",
+                "63 × 9 = 7"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 6,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "____ ÷ 7 = 9",
+              "a": [
+                "63"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A train goes 560 km in 7 hours. It goes ____ km in one hour.",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 children make groups of 4. There are ____ full groups and ____ children left.",
+              "a": [
+                "7",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger, 36 ÷ 4 or 36 ÷ 6?",
+              "opts": [
+                "36 ÷ 4",
+                "36 ÷ 6",
+                "They are equal"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which fact is in the same family as 5 × 6 = 30?",
+              "opts": [
+                "30 ÷ 6 = 5",
+                "30 ÷ 6 = 6",
+                "30 - 6 = 5",
+                "5 ÷ 6 = 30"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Why can the remainder never be as big as the number you divide by? Try 25 ÷ 6 and explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why is it impossible to do 6 ÷ 0? Use sharing and katoris in your answer.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The monkey with the cucumber refused it when the other had a grape. Scientists disagree what this means. What do you think? What would you need to find out?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw 15 dots and circle groups of 4. Write how many groups and how many are left over."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Two kinds of sharing",
+      "day": 2,
+      "question": "Is 'how many each?' the same question as 'how many groups?'",
+      "need": [
+        "12 beans",
+        "4 small katoris"
+      ],
+      "steps": [
+        "Share the 12 beans equally among 3 katoris. How many in each?",
+        "Put all 12 beans back. Now make groups of 3 beans. How many groups?",
+        "Compare the two answers.",
+        "Now try 12 beans: share among 4 katoris, then make groups of 4.",
+        "Try 12 beans with 12 ÷ 5. What do you see?"
+      ],
+      "predict": "Ask: 'Will the answers be the same?' Write the guess.",
+      "observe": "Both ways give 4 for 12 ÷ 3 and 3 for 12 ÷ 4. For 12 ÷ 5, both ways give 2 with 2 left over.",
+      "why": "Sharing and grouping ask different questions: one is 'how many in each group' and the other is 'how many groups'. They give the same number because both come from the same multiplication fact (3 × 4 = 12).",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: fair share",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "12 biscuits or fruits",
+        "4 plates",
+        "family members or soft toys"
+      ],
+      "steps": [
+        "Put 4 plates on the table, one for each person.",
+        "Share the 12 things so that everyone gets the same.",
+        "Say how many each person has. Say how you know it is fair.",
+        "Try again with 8 things and 4 plates, and then 13 things and 4 plates. What do you notice?",
+        "Ask: is it always possible to share fairly? What can you do with a left-over?"
+      ],
+      "outcome": "A first experience of division as fair sharing, and of the idea of a left-over."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: packets and rows",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "30 beans",
+        "small bowls",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put 30 beans on the table.",
+        "Make packets of 4 beans each. Count the packets and the left-over beans.",
+        "Do it again with 25 beans in packets of 6, and 40 in packets of 8.",
+        "Write each as a division: 30 ÷ 4 = 7 with 2 left over.",
+        "Think of real packets: seeds, tickets, bangles. Which would have left-overs?"
+      ],
+      "outcome": "A feel for division as grouping, and for remainders."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: monkeys and fairness",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "paper and pencil",
+        "a friend or family member"
+      ],
+      "steps": [
+        "Read the story: scientists Sarah Brosnan and Frans de Waal gave pairs of capuchin monkeys a small task, then a reward. When one got a cucumber and the monkey next to them got a grape for the same task, the monkey with the cucumber often refused to take it or threw it back.",
+        "Talk: what might the monkey have been thinking or feeling?",
+        "Scientists disagree: some say the monkeys notice fairness; others say they only want the grape they can see.",
+        "Role play: two people do the same chore and one gets a sweet and the other nothing. How does it feel?",
+        "Ask: what would a fair way to share the sweets be?"
+      ],
+      "outcome": "A talk about fair sharing, the way animals may care about it, and how scientists disagree about what the monkeys feel."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskara II (1114 to about 1185 CE), India, who worked in Ujjain",
+      "idea": "In his books on arithmetic and algebra, Bhaskara II wrote about dividing a number by zero. He said the result is a quantity he called khahara, which stays the same however much is added to or taken from it, like the infinite. Earlier, Brahmagupta had suggested that 0 ÷ 0 is 0.",
+      "then": "Other Indian and later mathematicians used these ideas, though not everyone agreed on what dividing by zero meant.",
+      "now": "Today most mathematicians say that dividing by zero has no answer in ordinary arithmetic: no number multiplied by 0 gives 6. In some places in higher maths, such as limits, a number divided by something very close to zero is very large, so Bhaskara's idea of infinity has a place there.",
+      "status": "minority",
+      "ask": "Ask your child: if 6 ÷ 2 = 3 because 3 × 2 = 6, what would 6 ÷ 0 have to be? Why can there be no such number?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "Share 12 mangoes among 4 children. How many does each get? How do you check?",
+      "a": "3 each. Check: 4 × 3 = 12."
+    },
+    {
+      "q": "What is 42 ÷ 3? Name the dividend, divisor and quotient.",
+      "a": "14. Dividend 42, divisor 3, quotient 14."
+    },
+    {
+      "q": "What is 448 ÷ 2? How do you check?",
+      "a": "224. Check: 224 × 2 = 448."
+    },
+    {
+      "q": "What is 0 ÷ 6? What about 6 ÷ 0?",
+      "a": "0 ÷ 6 = 0. 6 ÷ 0 cannot be done: no number multiplied by 0 gives 6."
+    },
+    {
+      "q": "267 books are put in groups of 7. How many groups and how many are left over?",
+      "a": "38 groups with 1 book left over."
+    },
+    {
+      "q": "A train goes 560 km in 7 hours. How far in one hour?",
+      "a": "80 km."
+    },
+    {
+      "q": "Why is division called repeated subtraction?",
+      "a": "Taking the same number away again and again until nothing is left counts how many times it fits."
+    }
+  ]
+}

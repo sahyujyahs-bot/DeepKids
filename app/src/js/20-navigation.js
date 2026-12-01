@@ -118,6 +118,11 @@ function navBack() {
   navRestoring = false;
   updBack();
 }
+// the browser's Back button: during a new family's set-up it offers the way back to the welcome screen
+function onPopState() {
+  if (!ob || S.setup) return navBack();
+  if (!obLeave()) history.pushState({ dk: "ob" }, "");
+}
 function goBack() {
   if (!navHist.length) {
     if (sheet.open) sheet.close();
@@ -141,11 +146,23 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
+// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
+const SGLAZY = {};
+function sgroupOpen(e) {
+  const d = e.target;
+  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
+  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
+  d.dataset.done = 1;
+  setSheetTitle("App settings"); // building a group can name the sheet after itself
+}
 function settingsView() {
-  const grp = (id, t, sub, body, open) =>
-    `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+  const grp = (id, t, sub, body, open) => {
+    const now = open || ui.sopen === id || typeof body !== "function";
+    if (!now) SGLAZY[id] = body;
+    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
+  };
   const R = S.rem || {},
-    out = `${accountCard()}
+    out = `${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -163,7 +180,7 @@ function settingsView() {
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", remView())}
+  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
   ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
   ${grp(
     "delete",
@@ -241,6 +258,7 @@ function renderSheetBody(top) {
     qgame: qgameView,
     puzzle: puzzleView,
     moment: momentView,
+    interest: interestView,
     lifeadd: lifeAddView,
     qadd: qaddView,
     track: trackView,
@@ -249,6 +267,7 @@ function renderSheetBody(top) {
     prep: prepView,
     games: gamesView,
     settings: settingsView,
+    billing: billingView,
     night: nightView,
     parent: parentView,
     swap: swapView,
@@ -280,6 +299,8 @@ function render() {
 }
 function drawAll() {
   sciMerge();
+  subjTrim();
+  intSync();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
@@ -397,9 +418,7 @@ function fxWay() {
   if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
 }
 const fxHome = () => {
-  if (ob) {
-    if (!confirm("Leave setup? Your answers so far are kept.")) return;
-  }
+  if (ob && (!obLeave() || !S.setup)) return;
   if (sheet.open) sheet.close();
   fxClose();
   ui.tday = null;

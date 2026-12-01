@@ -128,7 +128,7 @@ function doneItems() {
     .forEach((l) => {
       const u = unitBy(l.key);
       if (!u) return;
-      const t = `Part ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
+      const t = `${pw(u)} ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
       if (seen.has(t + "|" + u.k)) return;
       seen.add(t + "|" + u.k);
       out.push({ ty: "les", u, title: t, date: l.date, open: `data-act="chapter" data-k="${u.k}"` });
@@ -223,7 +223,8 @@ function onTrackView() {
   const rows = S.subjects
     .map((s) => {
       const all = plannedUnits(s),
-        U = all.filter((u) => u.level === S.levels[s] && (S.board !== "combined" || fxReq(u)));
+        mine = new Set((S.extra || {})[s] || []), // topics the family added themselves are extras, never part of the class's total
+        U = all.filter((u) => u.level === S.levels[s] && (S.board !== "combined" || fxReq(u)) && !mine.has(u.k));
       if (!U.length) return "";
       const isDone = (u) => rank[statusOf(u.k)] >= 2,
         done = U.filter(isDone).length,
@@ -248,6 +249,7 @@ function onTrackView() {
           `<div class="trkline ${cls}"><span class="xs">${label}</span><div class="trkbar"><i style="width:${Math.max(pc(n), n ? 3 : 0)}%"></i></div><b class="sm">${n} of ${U.length}</b></div>`;
       return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · Class ${DATA.levels[S.levels[s]].cls}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
        ${bar("done", `${esc(S.child || "Your child")} has done`, done)}${bar("school", "A school would have done by now", exp)}
+       <p class="xs muted">The total is the ${U.length} topics of this class's syllabus. Topics you add yourself are extras: they are counted below and never change this total.</p>
        ${catchUp.length ? `<details><summary class="sm">To catch up: ${catchUp.length} topic${catchUp.length > 1 ? "s" : ""}</summary>${catchUp.map((u) => `<div class="row catchrow"><button class="plain ylrow" data-act="chapter" data-k="${u.k}">${esc(chT(u))}</button><button class="btn xs soft" data-act="catchup" data-s="${s}" data-ks="${u.k}">Do next</button></div>`).join("")}<button class="btn sm" data-act="catchup" data-s="${s}" data-ks="${esc(catchUp.map((u) => u.k).join("~"))}">Put all ${catchUp.length} at the front of the queue</button></details>` : ""}
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
@@ -1252,6 +1254,7 @@ const GRADE = (p) =>
                 ? "D"
                 : "E";
 const BOARDN = {
+  unit: "DeepKids unit",
   combined: "DeepKids track",
   ncert: "NCERT / CBSE",
   cambridge: "Cambridge Primary",
@@ -1271,9 +1274,15 @@ const lvN = (b, l) =>
 function chScore(u) {
   const k = u.k,
     P = u.c?.p,
-    cov = Math.min(1, done(k) / sessionsFor(u));
+    cov = u.board === "unit" ? fxCover(u) : Math.min(1, done(k) / sessionsFor(u));
   let r = 0,
     n = 0;
+  if (u.board === "unit") {
+    // a DeepKids unit keeps its answers with its own progress
+    const sc = fxSt().score[u.c.unit];
+    n = sc ? sc.r + sc.w : 0;
+    r = sc ? sc.r : 0;
+  }
   const sets = [
     ...(u.c?.x?.wsd ? [[k, u.c.x.wsd]] : []),
     ...(P?.worksheets || []).map((w) => [k + "#" + w.id, w.sections]),
@@ -1349,10 +1358,24 @@ function chScore(u) {
   };
 }
 function schoolData() {
-  const studied = Object.keys(S.progress || {})
-      .filter((k) => done(k) > 0)
-      .map(unitByK)
-      .filter((u) => u && u.board !== "gen"),
+  // chapters with sessions logged, and DeepKids units a family has started (those keep their progress in S.fx)
+  const fxStarted = [
+      ...new Set([
+        ...Object.keys(fxSt().done || {}),
+        ...S.log
+          .map((l) => l.key)
+          .filter((k) => k.startsWith("unit|"))
+          .map((k) => k.slice(5)),
+      ]),
+    ]
+      .filter((id) => DATA.units?.[id] && fxUnitSt("unit|" + id) !== "none")
+      .map((id) => unitBy("unit|" + id)),
+    studied = [
+      ...Object.keys(S.progress || {})
+        .filter((k) => done(k) > 0)
+        .map(unitByK),
+      ...fxStarted,
+    ].filter((u) => u && u.board !== "gen"),
     sc = studied.map(chScore),
     T = trackData(),
     ds = Object.keys(T)

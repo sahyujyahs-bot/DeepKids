@@ -1,0 +1,769 @@
+{
+  "key": "ncert|math|1|3",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 3,
+  "title": "Mango Treat",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 3 (pages 18–32)",
+  "summary": "Your child counts 1 to 9 through a story in which one more bird or animal joins a mango feast each time. They match numbers to fingers and dots, compare groups as more, less or equal, write the numerals 1 to 9, put numbers in order, fill in missing numbers and make their own number cards. The big idea: a number tells how many, whatever the things are, and we decide what we count as one.",
+  "goals": [
+    "By the end your child can count objects up to 9 and say the total.",
+    "By the end your child can say what one more than any number up to 8 is.",
+    "By the end your child can match a number of objects to fingers, dots and numerals.",
+    "By the end your child can say which of two groups is more, less or the same.",
+    "By the end your child can write numerals 1 to 9, put them in order and fill in missing ones."
+  ],
+  "words": [
+    [
+      "number",
+      "a word or sign that tells how many"
+    ],
+    [
+      "count",
+      "to say the numbers in order, once for each thing"
+    ],
+    [
+      "one more",
+      "the next number when we count, like 5 is one more than 4"
+    ],
+    [
+      "more",
+      "a bigger number of things"
+    ],
+    [
+      "less",
+      "a smaller number of things"
+    ],
+    [
+      "same",
+      "equal in number"
+    ],
+    [
+      "order",
+      "the way numbers go one after the other"
+    ],
+    [
+      "biggest",
+      "the number that comes last when we count"
+    ],
+    [
+      "smallest",
+      "the number that comes first when we count"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "One more joins the mango",
+      "goal": "Hear the mango story on pages 18 and 19 and count 1 to 9 as each bird joins.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many fingers?",
+          "mins": 4,
+          "do": "Show one finger and ask 'How many?' Add another and ask again. Keep adding one at a time up to five, then use both hands up to nine. Let your child copy you and say the number every time. If they skip a number, go back and do it more slowly."
+        },
+        {
+          "kind": "read",
+          "title": "The mango story (pages 18–19)",
+          "mins": 10,
+          "do": "Open pages 18 and 19. Look at the picture first and ask: 'Who is eating the mango at the start? Which birds can you name?' Then read the story aloud slowly. Each time 'one more bird joins', pause and ask your child to say how many are eating now, before you read the number. Touch each bird in the picture as you count. If they say a wrong number, count all the birds together again, touching each one once."
+        },
+        {
+          "kind": "act",
+          "title": "Act out the mango story",
+          "mins": 10,
+          "do": "Do Activity a1. One person is the squirrel and eats a pretend mango. One by one, others join as birds or animals and make their sound. At every new joiner, everybody says the new total aloud: 'Two are eating!' Do it up to nine if you have enough people or soft toys. Ask the Let us Talk questions on page 19 afterwards: how many at the start (1), how many more each time (1), how many at the end (9).",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "What is one more?",
+          "mins": 6,
+          "do": "Say 'One more than 1 is…?' and let your child answer. Go through 1 to 8. The answers are 2, 3, 4, 5, 6, 7, 8, 9. Ask 'What would be one more than 9?' (10.) Tell them we will meet 10 in the next chapter. Ask: 'When you take a bite of a mango, does the number of mangoes change? When does one mango become two?' Listen. We decide what counts as one: one whole mango, or one slice."
+        }
+      ],
+      "need": [
+        "Textbook pages 18–19",
+        "soft toys or family members",
+        "a mango or a picture of one"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Birds and fingers",
+      "goal": "Match numbers of birds to fingers (page 20), dots to fingers (page 21), and find all the ways to show 4.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Match birds and fingers (page 20)",
+          "mins": 8,
+          "do": "Open page 20. Each group of birds has to be matched to the picture of the same number of fingers. Ask your child to count the birds aloud, touching each one, then show that many fingers on their own hand, then find the matching picture. Check by holding your hand beside the picture. If they match by looking at the size of the group and not by counting, ask them to count to be sure."
+        },
+        {
+          "kind": "do",
+          "title": "Fingers and dots (page 21)",
+          "mins": 8,
+          "do": "Do the second task on page 21: match the fingers with the right number of dots (one is already done). Ask your child to count dots by touching each one with a finger, and not to count a dot twice. After each match, ask 'How do you know?'"
+        },
+        {
+          "kind": "exp",
+          "title": "How many ways to show 4?",
+          "mins": 10,
+          "do": "Do Experiment e1. The page asks 'What are the different ways of showing 4 fingers using one hand?' Your child shows 4 fingers on one hand in as many different ways as they can find. Write down each way by drawing the hand. Answer for the parent: there are 5 ways (any one of the five fingers can be the folded one). Do the same game with 3 fingers if they want more: there are 10 ways.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Different but the same",
+          "mins": 4,
+          "do": "Ask: 'Is the number the same when we show four with a different finger folded? Is it still four?' (Yes.) Say plainly: four does not depend on which fingers you use, only on how many. That is why numbers are useful: they tell us 'how many' and nothing else."
+        }
+      ],
+      "need": [
+        "Textbook pages 20–21",
+        "paper and pencil to draw hands"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "More, less or equal",
+      "goal": "Compare groups using more, less and equal (pages 23–24) and play the finger game.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Who has more?",
+          "mins": 5,
+          "do": "Put 6 beans in one bowl and 4 in another. Ask 'Which has more? Which has less?' Let your child say how they know. They may count, or match one bean to one bean and see which has left-over beans. Praise the matching: it is a very clever way."
+        },
+        {
+          "kind": "read",
+          "title": "Drawing day (page 23)",
+          "mins": 10,
+          "do": "Open page 23. The children are getting objects for a drawing day. Read the story. Ask your child to join each child to one object with a line, and see whether there are enough. Do the table: for each object tick more than, less than, or same as the number of children. Say 'If every child has one crayon and one crayon is left over, are there more crayons or more children?' (More crayons.) Read the note about sharing: ask 'What would you do if there were more children than crayons?'"
+        },
+        {
+          "kind": "do",
+          "title": "Tick more or less (page 24)",
+          "mins": 8,
+          "do": "Do tasks A, B and C on page 24: tick the group that has more, the group that has less. Ask your child to say how they decided, by counting or by matching. Both ways are right. Ask them to try both ways on one picture and see if they agree."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: counting 1 to 9",
+          "mins": 7,
+          "do": "Do Worksheet 1 (core). Read each item aloud and let your child tap or write the answer. For mcq items, ask them to count on fingers before answering.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 23–24",
+        "10 beans and 2 bowls",
+        "crayons or pencils"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Writing the numbers 1 to 5",
+      "goal": "Count groups of 1 to 5 in the picture on pages 25 and 26, write each number, and write numbers in sand.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Numbers 1, 2, 3… Go! (pages 25–26)",
+          "mins": 10,
+          "do": "Open page 25. Look at the big picture and ask 'What can you find? Can you find one thing, two things, three things?' Do task A to F: draw a ring around the groups with 1, 2, 3, 4, 5, 6 objects and write the number below. Let your child count aloud and touch each object. If there are several groups of the same number, find them all."
+        },
+        {
+          "kind": "act",
+          "title": "Write a number in the sand",
+          "mins": 8,
+          "do": "Spread a layer of salt, rice or sand on a tray. Your child writes the number with a finger: 1, 2, 3, 4, 5. Say the number first, then they write. Then play the page 27 game: write a number on your child's back with your finger and let them guess it. Swap. If they find a number hard to write, trace it in the air with their hand over yours."
+        },
+        {
+          "kind": "do",
+          "title": "Count and match (page 28)",
+          "mins": 8,
+          "do": "Do the 'Count and Match' on page 28. Ask your child to count each group aloud, then draw a line to the right numeral. For 'Count and Colour', ask them to colour exactly the number asked and then count the coloured ones again."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we write numbers?",
+          "mins": 4,
+          "do": "Ask 'Why do you think people made signs for numbers?' Listen. Say: 'So we can keep the count without having the things in front of us, and so we can tell someone far away.' Ask: 'What would you use to remember seven if you had no paper?' (Stones, knots in a string, scratches.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 25–26, 28",
+        "a tray and a handful of salt, rice or sand",
+        "pencil, crayons"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Numbers 6 to 9 and the seven stars",
+      "goal": "Finish writing numbers up to 9 on page 27, learn the Saptarshi, and meet a bee that can count.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Six, seven, eight, nine (pages 26–27)",
+          "mins": 9,
+          "do": "Open page 26 and 27. Do tasks F, G, H and I: ring groups of 6, 7, 8 and 9 objects and write the number. Count each group twice: once in a line, once in a circle, and see whether the count is the same. (It should be: the number does not depend on the way you count.)"
+        },
+        {
+          "kind": "talk",
+          "title": "The seven stars (page 27)",
+          "mins": 8,
+          "do": "Read the note at the bottom of page 27: Saptarshi or the Big Dipper, seven stars seen in the night sky. If it is a clear evening, go outside and look for them in the north. Ask 'How many stars do you see in the shape?' (7.) Say that in the Indian tradition the seven stars are named after seven sages, and that the star at the bend of the handle is two close stars called Vasistha and Arundhati: people with sharp eyes can see both. So even counting depends on how carefully we look."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: can a bee count?",
+          "mins": 7,
+          "do": "Do Activity a3. Tell your child: 'People have tested honeybees with pictures of dots. Bees seem able to tell groups of 1, 2, 3 and about 4 apart, and they pick the right one to get a sweet drop. Nobody asked the bee to say a number, so scientists say they can tell how many, not that bees count like us.' Ask your child to show 3 with fingers and say how a bee might tell 3 from 2 without words.",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Voices: the Ishango bone",
+          "mins": 6,
+          "do": "Read Voice v1 to your child in your own words. Ask the ask-question at the end.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 26–27",
+        "a clear sky in the evening (optional)",
+        "paper"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Join the numbers in order",
+      "goal": "Put numbers in order and find missing numbers (pages 29 and 30), and count at the market.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Join the numbers 1 to 9 (page 29)",
+          "mins": 8,
+          "do": "Open page 29. Do task A: draw a path from 1 to 9 in order, with lines that do not cross. Your child says each number as they find it. Then do B: the naughty monkey shuffled the cards. Cut out or write 9 cards, shuffle them, and let your child line them up from smallest to largest. Ask 'Which number is smallest? Which is biggest? How do you know?' (The smallest is the one we say first when we count.)"
+        },
+        {
+          "kind": "do",
+          "title": "Missing numbers (page 30)",
+          "mins": 8,
+          "do": "Do task C on page 30: the cat has walked on the worksheet and rubbed out numbers. Say the sequence aloud with the gaps ('three, four, ___, six') and let your child say what fits. Then do 'Colour the biggest number': ask your child to say how they know it is the biggest."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: count the mangoes at the market",
+          "mins": 8,
+          "do": "Do Activity a2. At a shop, market or at home with a basket of fruit or vegetables, ask your child to count out 5 mangoes (or lemons) for you and put them in a bag. Then 7. Say 'Give me one more.' Let them count again. Ask how many are in the bag after each request. This is what a shopkeeper does hundreds of times a day.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: numbers in order",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch) together. Read each item aloud. For the gap items, say the whole counting line out loud with a hum in the gap, and let your child fill it.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 29–30",
+        "9 small cards or paper slips",
+        "a basket of mangoes, lemons or any fruit",
+        "a cloth bag"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Counting everything",
+      "goal": "Finish the counting tasks on pages 31 and 32, and make your own number cards.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Count and write (page 31)",
+          "mins": 8,
+          "do": "Open page 31. Do tasks A, B and C: count the yellow boxes, the jamuns and the sheep, and write each number. Teach your child a counting trick: put a small tick on each thing when you count it, so that you do not count it twice."
+        },
+        {
+          "kind": "do",
+          "title": "Groups together (page 32)",
+          "mins": 8,
+          "do": "Do tasks D to G on page 32: draw any 4 fruits; find which two groups together have 8 fruits; which two groups together have 7 umbrellas; which is less, cups or spoons. For the 'two groups together' tasks, let your child try pairs until the total is right. This is the idea of adding without the word: two groups joined make a bigger group."
+        },
+        {
+          "kind": "act",
+          "title": "Make your own number cards (page 32 project)",
+          "mins": 10,
+          "do": "Do Activity a4. Cut 9 cards. On each card write one numeral 1 to 9 and stick or draw the same number of objects (seeds, dots, stars). Use them to play: pick a card and show the matching number of fingers; pick two cards and say which is more. Keep the set: you will use it again in Chapter 4.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "How many is one?",
+          "mins": 4,
+          "do": "Ask: 'How many slippers in a pair? Is a pair one or two?' Ask 'How many bangles in a dozen?' Say 'We decide what counts as one: one pair, one dozen, one bunch. Different people can count the same things as one or as many.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 31–32",
+        "paper or card, scissors",
+        "stickers, seeds or crayons",
+        "pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review numbers 1 to 9 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Count it",
+          "mins": 6,
+          "do": "Without the book, ask: 'Count up to 9. Now count back from 9 to 1.' Show cards from the number cards in random order and let your child say the number."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud. If your child struggles on a number, count together using objects."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy about the mango story: 'How many were eating? What happened next? What is one more than 5?' Then ask the big question: 'Was the mango still one mango when the birds were eating it? What counts as one?' This is a question without one answer. Let them think. Say 'You can decide what you count as one, and then you can count it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 18–32",
+        "number cards from Day 7",
+        "soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Counting 1 to 9",
+      "day": 3,
+      "sections": [
+        [
+          "A. One more",
+          [
+            {
+              "t": "mcq",
+              "p": "One more than 4 is",
+              "opts": [
+                "3",
+                "5",
+                "6",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "One more than 8 is",
+              "opts": [
+                "7",
+                "9",
+                "10",
+                "8"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "One more than 6 is ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One more than 2 is ____.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. More, less, equal",
+          [
+            {
+              "t": "mcq",
+              "p": "There are 5 mangoes and 3 children, one mango for each child. Are there more mangoes or more children?",
+              "opts": [
+                "More mangoes",
+                "More children",
+                "The same",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A shelf has 4 cups and 4 plates. We say cups are ____ plates.",
+              "opts": [
+                "more than",
+                "less than",
+                "the same as",
+                "bigger than"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match each number with the same number of dots.",
+              "pairs": [
+                [
+                  "2",
+                  "••"
+                ],
+                [
+                  "3",
+                  "•••"
+                ],
+                [
+                  "4",
+                  "••••"
+                ],
+                [
+                  "5",
+                  "•••••"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Show a number with your fingers. Write the number you showed.",
+              "lines": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Numbers in order",
+      "day": 6,
+      "sections": [
+        [
+          "A. Fill the gaps",
+          [
+            {
+              "t": "fill",
+              "p": "1, 2, 3, ____, 5, 6",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3, 4, ____, 6, 7",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9, 8, 7, ____, 5",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2, ____, ____, 5",
+              "a": [
+                "3",
+                "4"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Biggest and smallest",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the biggest number?",
+              "opts": [
+                "3",
+                "8",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the smallest number?",
+              "opts": [
+                "7",
+                "9",
+                "2",
+                "5"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Put each number in the group: is it more than 5, or 5 or less?",
+              "items": [
+                "2",
+                "9",
+                "5",
+                "7",
+                "3",
+                "8"
+              ],
+              "cats": [
+                "More than 5",
+                "5 or less"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two groups together have 8 fruits. One group has 5. How many does the other have?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "8"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Think about numbers",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Rani has 7 bangles. Meena has one more than Rani. How many has Meena?",
+              "opts": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "There are 9 birds on a wire. One flies away. How many are left?",
+              "opts": [
+                "8",
+                "9",
+                "10",
+                "7"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The number just before 7 is ____ and just after 7 is ____.",
+              "a": [
+                "6",
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair of groups together make 7?",
+              "opts": [
+                "3 and 4",
+                "2 and 4",
+                "5 and 5",
+                "1 and 2"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. What counts as one?",
+          [
+            {
+              "t": "write",
+              "p": "A pair of slippers is one pair and also two slippers. How many pairs and how many slippers are in your house? Write what you found.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why can the number 4 be shown with different fingers? Is it still 4?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a group of 6 things in two different arrangements. Write the number below."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many ways to show 4 with one hand?",
+      "day": 2,
+      "question": "In how many different ways can we show 4 with the fingers of one hand?",
+      "need": [
+        "your own hand",
+        "paper and a pencil"
+      ],
+      "steps": [
+        "Hold up your right hand with all five fingers out.",
+        "Fold one finger down. This shows 4. Draw your hand.",
+        "Now fold a different finger down. It is still 4. Draw it.",
+        "Keep going until you cannot find a new way. Count the drawings.",
+        "Do the same for 3 fingers if you wish."
+      ],
+      "predict": "Ask: 'How many different ways do you think there are?' Write the guess.",
+      "observe": "Count the drawings. Check that no two are the same and that each shows 4. Did you find all five?",
+      "why": "The number 4 tells only how many, not which. Each choice of the finger to fold gives a different picture of the same number. With five fingers there are exactly 5 choices of which finger to fold, so there are 5 ways to show 4. Showing 3 fingers can be done in 10 ways.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Act out the mango story",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "soft toys or family members",
+        "a pretend or real mango"
+      ],
+      "steps": [
+        "Choose who is the squirrel.",
+        "The squirrel starts eating the mango.",
+        "One by one, another joins, makes its sound, and everyone says the new total.",
+        "Go up to nine joiners if you can.",
+        "Count again, backwards, as they leave one by one."
+      ],
+      "outcome": "A counting story that the child has lived, with a number at every step."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: count the mangoes at the market",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "a basket of mangoes, lemons or other fruit",
+        "a bag"
+      ],
+      "steps": [
+        "Ask your child to put exactly 5 into the bag.",
+        "Then ask for one more. How many now?",
+        "Take them out and put in 7. Take out two. How many?",
+        "Say: 'Count the way the shopkeeper does.'"
+      ],
+      "outcome": "A child who has counted real things for a real purpose."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: can a bee tell how many?",
+      "day": 5,
+      "mins": 7,
+      "need": [
+        "paper",
+        "pencil"
+      ],
+      "steps": [
+        "Tell your child about the bee experiments: bees chose between pictures with different numbers of dots and learned which one gave a sweet drop.",
+        "Draw 2 dots, 3 dots and 4 dots.",
+        "Ask: 'How could a bee tell which has more? By counting or by looking?'",
+        "Say it is not known exactly how a bee does it."
+      ],
+      "outcome": "A talk about how other living beings tell how many."
+    },
+    {
+      "id": "a4",
+      "title": "Number cards 1 to 9 (page 32 project)",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "9 pieces of card or paper",
+        "crayons, seeds or stickers",
+        "scissors"
+      ],
+      "steps": [
+        "Cut nine cards of equal size.",
+        "On each, write one number from 1 to 9.",
+        "Draw or stick that many things on the card.",
+        "Shuffle and put in order.",
+        "Play: pick a card and show the number with fingers."
+      ],
+      "outcome": "A set of number cards that will be used again in later chapters."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Ishango bone, Congo, about 20,000 years ago",
+      "idea": "In 1950 the Belgian geologist Jean de Heinzelin found a bone with rows of notches in the Ishango area of today's Democratic Republic of the Congo. It is about 20,000 years old. The notches are cut in groups along three sides.",
+      "then": "People have disagreed about what the notches mean ever since it was found. It may be a tally, a counting tool, a record of the Moon's phases, or just decoration.",
+      "now": "The bone is accepted as very old, and as a sign that people kept notches in groups, but nobody knows for sure what it was for. One suggestion, from the maths historian Claudia Zaslavsky, is that it may have been a record of the Moon kept by a woman.",
+      "status": "debated",
+      "ask": "If you had no numbers and no paper, how would you remember how many days or how many goats? What would you cut or tie to keep a count? Could someone else read your record?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is one more than 6?",
+      "a": "7."
+    },
+    {
+      "q": "Count backwards from 9 to 1.",
+      "a": "9, 8, 7, 6, 5, 4, 3, 2, 1."
+    },
+    {
+      "q": "Which is more, 4 or 7? How do you know?",
+      "a": "7, because it comes later when we count and it has more things."
+    },
+    {
+      "q": "How many fingers do you show for the number 5?",
+      "a": "Five fingers on one hand."
+    },
+    {
+      "q": "Show 3 in two different ways.",
+      "a": "Any two ways of showing three fingers or three things."
+    },
+    {
+      "q": "What is the number before 8 and the number after 8?",
+      "a": "7 before, 9 after."
+    },
+    {
+      "q": "Is a pair of slippers one or two? Both can be right. Say why.",
+      "a": "One pair, or two slippers; it depends on what we decide to count."
+    }
+  ]
+}

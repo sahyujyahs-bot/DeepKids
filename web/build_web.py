@@ -52,6 +52,7 @@ shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html')
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
 shutil.copy(os.path.join(WEB, 'src/llms.txt'), os.path.join(PUB, 'llms.txt'))  # a plain summary of the site for AI tools
 shutil.copy(os.path.join(WEB, 'src/privacy.html'), os.path.join(PUB, 'privacy.html'))  # linked from Google sign-in's consent screen
+shutil.copy(os.path.join(WEB, 'src/terms.html'), os.path.join(PUB, 'terms.html'))  # the rules for using the app, linked beside the privacy page
 # lesson media (explainer videos) are served as files next to the app
 MED = os.path.join(os.path.dirname(WEB), 'app', 'content', 'media')
 # The site host allows 20,000 files, and the unit pictures are over 21,000. So the pictures (media/img/<unit>/<name>) are

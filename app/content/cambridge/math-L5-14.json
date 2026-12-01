@@ -1,0 +1,889 @@
+{
+ "key": "cambridge|math|5|14",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 14,
+ "title": "Area and perimeter",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 14 'Area and perimeter' (pages 154-163 and Project 5 (164-165))",
+ "summary": "Your child learns what area and perimeter are, how to estimate and measure them, and how to find a missing side. They split shapes into two rectangles to find the area, work out the cost of covering a floor, and carry out two investigations: why a leaf's edge has no single length, and what happens to area when the perimeter is fixed at 16 cm. The unit ends with the picture frames project. The big ideas: measures can behave in surprising ways, and the unit you choose changes the numbers but not the shape.",
+ "goals": [
+  "By the end your child can say the difference between area and perimeter and use the right unit for each.",
+  "By the end your child can estimate and measure the perimeter and area of 2D shapes, including triangles.",
+  "By the end your child can find a missing side of a shape with right angles and work out its perimeter.",
+  "By the end your child can find the area of a shape made of two rectangles by splitting it, in more than one way.",
+  "By the end your child can work out the cost of covering a floor from its area and a price.",
+  "By the end your child can explain that shapes with the same perimeter can have different areas."
+ ],
+ "words": [
+  [
+   "perimeter",
+   "the distance all the way round the edge of a shape"
+  ],
+  [
+   "area",
+   "the amount of flat space inside a shape, counted in squares"
+  ],
+  [
+   "square centimetre (cm squared)",
+   "the area of a square 1 cm by 1 cm"
+  ],
+  [
+   "estimate",
+   "a careful guess that is close to the answer"
+  ],
+  [
+   "rectangle",
+   "a shape with four straight sides and four right angles"
+  ],
+  [
+   "polygon",
+   "a flat shape with straight sides"
+  ],
+  [
+   "missing side",
+   "a length not marked, found from the other sides"
+  ],
+  [
+   "split",
+   "to cut a shape into smaller parts, such as two rectangles"
+  ],
+  [
+   "hexagon",
+   "a shape with six straight sides"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "How much carpet, how much fence?",
+   "goal": "Meet area and perimeter in your own home, and start estimating before measuring.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Round the edge and over the floor",
+     "mins": 8,
+     "do": "Choose a rectangular mat or table. Ask your child 'If an ant walked all the way around the edge, how far would it walk? If we wanted to cover the whole top with paper, how much paper?' Let them show with a finger: the first is the perimeter (the path around), the second is the area (the flat space inside). Write both words on paper. Say 'Perimeter is a length, so it is in cm or m. Area is how many squares fit, so it is in cm squared or m squared.'"
+    },
+    {
+     "kind": "read",
+     "title": "Getting started, page 154",
+     "mins": 12,
+     "do": "Open page 154. Question 1 asks for the area of a lake drawn on a grid of 1 km squares. Let your child count whole squares first and then pair up the part squares, as a good estimate. Question 2 shows a rectangle of 7 cm by 4 cm: perimeter 22 cm (7 + 4 + 7 + 4), area 28 cm squared (7 times 4). Question 3 is a shape that can be split into rectangles. If stuck, draw it on squared paper and count squares."
+    },
+    {
+     "kind": "talk",
+     "title": "Carpets and fences (page 155)",
+     "mins": 12,
+     "do": "Read the top of page 155 and look at the carpets priced per square metre. The book prices are in dollars, so read them as rupees. Ask 'How could we estimate the carpet for our room?' Good ideas: measure length and width, multiply to get the area, multiply by the price. Then look at the fence question on page 156: 'How many fence panels go round this garden?' Say 'To fence we need the perimeter. To carpet we need the area. Different questions, different measures.'"
+    },
+    {
+     "kind": "do",
+     "title": "Count the squares of your hand",
+     "mins": 13,
+     "do": "On squared paper (1 cm squares), let your child trace round one hand with fingers together. Count the whole squares inside, then count the part squares and halve that number, and add. Write 'about ... cm squared'. Then lay a piece of thread round the outline and measure it with a ruler for the perimeter. Say 'The area is an estimate. Why would two people get slightly different answers?' Listen for 'part squares are guesses'."
+    }
+   ],
+   "need": [
+    "Textbook pages 154-156",
+    "squared paper (1 cm), pencil",
+    "thread and a ruler",
+    "tape measure"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Triangles, and why an outline gets longer",
+   "goal": "Measure the perimeter and estimate the area of triangles, and discover that a wiggly outline has no single length.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Words and units (Tip box on page 156)",
+     "mins": 5,
+     "do": "Read the Tip box on page 156 aloud. Ask your child to say which units go with area and which with perimeter (area: cm squared, m squared; perimeter: cm, m). Ask for one real thing you would measure in each."
+    },
+    {
+     "kind": "do",
+     "title": "Two triangles (Exercise 14.1, question 1, page 156)",
+     "mins": 15,
+     "do": "The page shows a blue triangle and a red triangle. Let your child measure each triangle's three sides to find the perimeter and count squares to estimate the area, as parts a to d ask. Then they complete the sentence about 'the same ... but different ...'. If you wish, draw your own pair on squared paper: a triangle with sides 3, 4 and 5 cm (perimeter 12 cm, area 6 cm squared) and a triangle with sides 5, 5 and 2 cm (perimeter 12 cm, area about 4.9 cm squared). Both have a perimeter of 12 cm and different areas. Ask for a rectangle with the same perimeter, and one with the same area."
+    },
+    {
+     "kind": "exp",
+     "title": "How long is a leaf's edge? (Experiment e1)",
+     "mins": 15,
+     "do": "Do Experiment e1. Trace a leaf and measure its outline three ways: with 5 cm steps of a ruler, with 2 cm steps and with a thread. Record the three answers. Ask them to guess first whether they will be the same. Listen for 'it is the same leaf, so the same' and then let the numbers show the surprise.",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "How long is a coastline? (Voice v2)",
+     "mins": 10,
+     "do": "Read Voice v2 in your own words. Ask 'Which of the three leaf numbers is the true perimeter?' Say honestly that for a rough outline there is no single answer: it depends on the size of your ruler. Ask the Ask question at the end.",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Textbook page 156",
+    "squared paper",
+    "a leaf (neem, banyan or mango)",
+    "thread, ruler"
+   ],
+   "prep": [
+    {
+     "task": "Pick a leaf from the garden or street and press it flat",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Same perimeter, different areas",
+   "goal": "Investigate polygons with a perimeter of 16 cm and find the smallest and largest area.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Measure and estimate (Exercise 14.1, question 2)",
+     "mins": 5,
+     "do": "On page 157 question 2 shows a shape. Ask your child to estimate its perimeter by eye, then measure it with a ruler or thread and compare. Ask 'How close was your estimate?'"
+    },
+    {
+     "kind": "exp",
+     "title": "Perimeter 16: smallest and largest area (Experiment e2)",
+     "mins": 25,
+     "do": "Do Experiment e2, the investigation on page 157. Draw polygons on 1 cm squared paper with sides along the grid lines and a perimeter of 16 cm, and label each with its area. Start with a 4 by 4 square (area 16), a 3 by 5 rectangle (area 15) and a 1 by 7 strip (area 7). Ask 'Which is the smallest area you can find? The largest?' Do not tell them the answer. Let them try bent shapes, like an L or a staircase.",
+     "ref": "e2"
+    },
+    {
+     "kind": "talk",
+     "title": "Altars with the same area (Voice v1)",
+     "mins": 15,
+     "do": "Read Voice v1 about the Sulba Sutras. Ask your child: 'In your investigation the perimeter stayed the same and the area changed. In the altar builders' work the area stayed the same and the shape changed. Which is harder to do?' Then write on paper: 'Same perimeter, different areas. Same area, different perimeters.' Ask them to give an example of each from today.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook page 157",
+    "1 cm squared paper (3 sheets)",
+    "ruler, pencil, thread"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Missing sides",
+   "goal": "Find a missing side by adding the sides that match, and add all sides to find a perimeter.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "An L on squared paper",
+     "mins": 7,
+     "do": "Draw this L-shape on squared paper: start at a corner, go 6 cm right, 3 cm up, 3 cm left, 2 cm up, 3 cm left and 5 cm down back to the start. Ask your child to count the sides and find the perimeter by adding them (22 cm). Ask 'Is there a quicker way?' Listen, and keep the idea for day 5."
+    },
+    {
+     "kind": "read",
+     "title": "Worked example 1 (page 158)",
+     "mins": 13,
+     "do": "Read Worked example 1 on page 158 aloud. The shape has right-angled corners and one unlabelled side. The book finds it by seeing that it must equal the sum of two other sides (2 cm + 1 cm = 3 cm), then adds all the sides: 4 + 2 + 3 + 1 + 1 + 3 = 14 cm. Ask your child to cover the page and do it again with their own drawing. Listen for 'the missing side is the whole side minus the parts' or 'is the same as the pieces that sit opposite it'."
+    },
+    {
+     "kind": "do",
+     "title": "Question 3: find the missing length (page 159)",
+     "mins": 15,
+     "do": "Work through the first three shapes of question 3 on page 159. For each, ask 'Which sides are opposite each other? What do the pieces on one side add up to?' Let your child mark the missing side on the picture, then find it. If stuck, put a finger on the top edge and a finger on the bottom edge and ask 'How long is each in total?'"
+    },
+    {
+     "kind": "do",
+     "title": "Draw a plan of your verandah or room",
+     "mins": 10,
+     "do": "Ask your child to draw a simple plan of a room or verandah with a corner cut away (like an L), write the length of each side and hide one side. Swap with you: you solve it. Then you hide a side and they solve. Say 'A good puzzle gives just enough numbers.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 158-159",
+    "squared paper",
+    "ruler, pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Perimeters of shapes with right angles",
+   "goal": "Find the perimeter of many shapes, and find a shortcut for shapes with a corner cut away.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Walk the perimeter",
+     "mins": 8,
+     "do": "Chalk an L-shape on the floor or lay down string, about 3 steps by 2 steps. Ask your child to walk around it counting the steps. Compare it with the rectangle that just fits around the L (its bounding rectangle). Ask 'What do you notice?'"
+    },
+    {
+     "kind": "do",
+     "title": "Questions 4 and 5 (pages 159-160)",
+     "mins": 17,
+     "do": "Question 4 asks for the perimeters of the shapes from question 3, and question 5 gives four more shapes to find. Let your child write every side on the picture and add. Ask 'Did you check by going round the shape again?' Many answers will be the same as the perimeter of the rectangle that fits round the shape. If so, ask why."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 12,
+     "do": "Give your child Worksheet 1. Let them draw a sketch for each question, whether or not there is a picture.",
+     "ref": "ws1"
+    },
+    {
+     "kind": "think",
+     "title": "A shortcut and where it fails",
+     "mins": 8,
+     "do": "Say: 'If a corner is cut away from a rectangle, the perimeter stays the same as the rectangle's.' Test with an L (a corner cut out). Then cut a notch out of the middle of one side, like a U. Ask 'Is the perimeter still the same?' Listen. It is longer: the notch adds two extra sides. Say 'A rule that works in some cases can break in others. Always ask where it stops working.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 159-160",
+    "chalk or string",
+    "squared paper",
+    "ruler"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Building shapes from two rectangles",
+   "goal": "Make shapes by joining two rectangles and see what happens to the perimeter.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Two rectangles, one shape",
+     "mins": 7,
+     "do": "Cut two rectangles from squared paper: one 3 cm by 2 cm and one 4 cm by 2 cm. Ask your child to join them edge to edge in as many ways as possible and draw each result. Ask 'Which gives the longest perimeter? Which the shortest?'"
+    },
+    {
+     "kind": "do",
+     "title": "Question 6: choose two rectangles (pages 160-161)",
+     "mins": 25,
+     "do": "Question 6 shows rectangles A to F and three target shapes a, b and c. Ask your child to cut out the six rectangles on squared paper using the sizes on page 160 and find which two fit together to make each target, with no gaps and no overlaps. Let them try and fail. Praise the trying. After each success ask 'How do you know there is no gap?' (the edges that meet are the same length)."
+    },
+    {
+     "kind": "talk",
+     "title": "The shared edge",
+     "mins": 13,
+     "do": "Take one joined shape from the warm-up. Ask your child to find its perimeter, then add the perimeters of the two rectangles. Ask 'Why is the shape's perimeter smaller?' Good answer: 'the shared edge is hidden inside, so it is taken away twice (once from each rectangle)'. Write: perimeter of the shape = perimeter 1 + perimeter 2 minus 2 times the shared edge."
+    }
+   ],
+   "need": [
+    "Textbook pages 160-161",
+    "squared paper",
+    "scissors, ruler, pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Area by splitting, and the honeybee's rooms",
+   "goal": "Find the area of a shape by splitting it into two rectangles, in more than one way.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Units of area",
+     "mins": 5,
+     "do": "Ask 'A small shape is measured in cm squared. A room in m squared. What would you use for a district or a lake?' Listen for km squared. Say one square kilometre has a million square metres, so it is huge: 1 000 m by 1 000 m."
+    },
+    {
+     "kind": "do",
+     "title": "Question 7: split into two rectangles (page 161)",
+     "mins": 17,
+     "do": "Question 7 gives three shapes (a, b and c) to sketch, split into two rectangles and find the total area. Before they start, use the L-shape from day 4 as a model: split it by a horizontal cut (6 by 3 and 3 by 2: 18 + 6 = 24) and by a vertical cut (3 by 5 and 3 by 3: 15 + 9 = 24). Ask 'Why are the totals the same?' Then let them do question 7, splitting each shape in two different ways to check."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 12,
+     "do": "Give your child Worksheet 2. When they finish, ask for the reason behind two answers.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the honeybee's rooms (Activity a2)",
+     "mins": 11,
+     "do": "Do Activity a2. Ask your child to compare how much 'wall' is needed to hold the same amount of honey in cells shaped like squares and like hexagons. Say honestly that mathematicians proved it in 1999 and that nobody knows exactly how bees get there.",
+     "ref": "a2"
+    }
+   ],
+   "need": [
+    "Textbook page 161",
+    "squared paper",
+    "a picture of a honeycomb",
+    "ruler, pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Carpets, tiles and the cost of a floor",
+   "goal": "Use area to work out how much a floor costs.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Grounds and cents",
+     "mins": 7,
+     "do": "Say 'In Chennai, land is often sold in grounds (a ground is 2 400 square feet), and in Kerala in cents (a cent is about 435.6 square feet). A square metre is about 10.8 square feet. Ask 'Why do we have different units for area?' Listen. Say 'Units are choices people made. A square metre, a ground and a cent all measure the same thing, the amount of flat space.'"
+    },
+    {
+     "kind": "do",
+     "title": "Question 8: the carpet bill (page 162)",
+     "mins": 18,
+     "do": "On page 162 an L-shaped room has its measurements marked and six carpets are priced per square metre. Ask your child to split the room into two rectangles, find the area of each and add. Then work out the cost for each carpet price (area times price) and find the cheapest and the dearest. The prices are in dollars; read them as rupees. Ask 'Does the cheapest carpet cost the least for every room?' (Yes for the same room: same area, lower price per square metre.)"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: how much to cover our floor (Activity a1)",
+     "mins": 20,
+     "do": "Do Activity a1: measure a real room, find its area, and work out the cost of covering it with tiles or a mat at a price you choose. Ask 'Should we buy exactly the area, or a little more?' Listen for 'some tiles break or must be cut'. Say that tilers often add about 5 to 10 percent.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "Textbook page 162",
+    "a tape measure",
+    "paper and pencil",
+    "a calculator (for checking)"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Check your progress, and the picture frames begin",
+   "goal": "Check what you know, then start Project 5.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Check your progress (page 163)",
+     "mins": 12,
+     "do": "Go through page 163 together. Question 1: estimate the perimeter by eye, then measure. Question 2: find missing sides. Question 3: area and perimeter of three shapes, one with squares of 1 km. Question 4: draw two rectangles with the same area and different perimeters. A good answer: 1 by 12 (area 12, perimeter 26) and 3 by 4 (area 12, perimeter 14). Let your child check each other's work, then yours."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 12,
+     "do": "Give your child Worksheet 3. Say that one question has no single right answer and the reason matters more than the number.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "act",
+     "title": "Project 5: Picture frames, questions 1 to 4 (pages 164-165)",
+     "mins": 21,
+     "do": "Look at the six picture frames on the grid on page 164. Ask your child to guess, without counting, which frames have the same area and which have the same perimeter. Write the guesses. Then let them find a way to check, such as counting squares or taking each frame apart. Say 'Decide first whether the perimeter means the outside edge only or the inside edge as well. Count the same way for every frame and say how you counted.' Note the surprises."
+    }
+   ],
+   "need": [
+    "Textbook pages 163-165",
+    "squared paper",
+    "coloured pencils, scissors"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Frames, review and teach it back",
+   "goal": "Finish the picture frames project, review, and teach it back.",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Project 5, questions 5 to 7 (page 165)",
+     "mins": 15,
+     "do": "Work out the perimeter and area of each frame in whole centimetres, using the same way of counting as on day 9. Then try question 7: imagine each frame cut apart at the corners into four parts, and all the parts put together into one big frame. Ask 'What is the area of the new frame? How could we make the frame with the smallest area, and the one with the largest?' Let your child cut paper strips to test. Say 'The area of the new frame is the total of all the areas of the parts.'"
+    },
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 5,
+     "do": "Ask: 'What is perimeter? What is area? Which has squares in its unit? What is the area of a 5 by 3 rectangle? Its perimeter?' (15 and 16). 'Can two shapes have the same perimeter and different areas?'"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child sketch to answer. If an answer is wrong, ask 'Draw it and count.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach a soft toy or another person: what is area, what is perimeter, how to find a missing side, how to split a shape into two rectangles. Then ask the big question: 'We said a leaf has no single perimeter, but a rectangle does. Why? What is different about the leaf?' Listen. Say 'A rectangle has straight sides, so a ruler fits it exactly. A leaf has small bends all the way down, and the more closely we look the more bends we find. Mathematicians study this in a subject called fractals.'"
+    }
+   ],
+   "need": [
+    "Textbook page 165",
+    "squared paper, scissors",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Area, perimeter and missing sides",
+   "day": 5,
+   "sections": [
+    [
+     "A. Which measure?",
+     [
+      {
+       "t": "mcq",
+       "p": "Which unit is used for area?",
+       "opts": [
+        "cm",
+        "cm squared",
+        "m",
+        "km"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A rectangle is 7 cm long and 4 cm wide. Its perimeter is:",
+       "opts": [
+        "11 cm",
+        "22 cm",
+        "28 cm",
+        "18 cm"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "The area of the same rectangle is ____ cm squared.",
+       "a": [
+        "28"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A fence goes round a rectangular garden 10 m long and 6 m wide. How long is the fence?",
+       "opts": [
+        "16 m",
+        "32 m",
+        "60 m",
+        "26 m"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Is each job about area or perimeter?",
+       "items": [
+        "Painting a wall",
+        "Putting a border of ribbon round a rangoli",
+        "Tiling a floor",
+        "Fencing a field",
+        "Covering a notebook with paper"
+       ],
+       "cats": [
+        "Area",
+        "Perimeter"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Right-angled shapes",
+     [
+      {
+       "t": "fill",
+       "p": "An L-shaped patio: the bottom is 8 m, the right side is 3 m, then 3 m left, then 4 m up, then 5 m left, then 7 m down. The perimeter is ____ m.",
+       "a": [
+        "30"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The area of the same patio is ____ m squared (split it into two rectangles).",
+       "a": [
+        "44"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A 12 m by 8 m hall has a 4 m by 3 m corner cut away. Its perimeter is ____ m.",
+       "a": [
+        "40"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Two rectangles, 4 cm by 3 cm and 4 cm by 5 cm, are joined along their 4 cm sides. The area of the new rectangle is:",
+       "opts": [
+        "32 cm squared",
+        "24 cm squared",
+        "40 cm squared",
+        "16 cm squared"
+       ],
+       "a": 0
+      },
+      {
+       "t": "draw",
+       "p": "Draw two different rectangles that each have a perimeter of 12 cm. Label the area of each."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Splitting, cutting out and costs",
+   "day": 7,
+   "sections": [
+    [
+     "A. Splitting shapes",
+     [
+      {
+       "t": "fill",
+       "p": "An L-shape: a bottom rectangle 6 cm by 3 cm and a top rectangle 3 cm by 2 cm. The total area is ____ cm squared.",
+       "a": [
+        "24"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Split the same L with an upright cut instead: left 3 cm by 5 cm and right 3 cm by 3 cm. The total area is ____ cm squared.",
+       "a": [
+        "24"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Why are the two totals the same?",
+       "opts": [
+        "Both cover exactly the same shape",
+        "It is luck",
+        "The two cuts are the same",
+        "Because perimeter is the same"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A 9 m by 4 m rectangle has a 3 m by 2 m rectangle cut out of one corner. The area left is:",
+       "opts": [
+        "30 m squared",
+        "34 m squared",
+        "6 m squared",
+        "42 m squared"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "The perimeter of that shape with the corner cut out is ____ m.",
+       "a": [
+        "26"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Rectangles with area 24 cm squared and whole-number sides. Fill in the perimeter.",
+       "cols": [
+        "Sides (cm)",
+        "Perimeter (cm)"
+       ],
+       "rows": 4,
+       "prefill": [
+        "1 and 24",
+        "2 and 12",
+        "3 and 8",
+        "4 and 6"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Costs and reasons",
+     [
+      {
+       "t": "mcq",
+       "p": "A room is 5 m by 4 m. Carpet costs 300 rupees per square metre. The cost is:",
+       "opts": [
+        "2 700 rupees",
+        "6 000 rupees",
+        "1 200 rupees",
+        "9 000 rupees"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A kitchen floor is 3 m by 2 m. Tiles cost 800 rupees per square metre. The cost is ____ rupees.",
+       "a": [
+        "4800"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Two shapes have the same perimeter. Which must be true?",
+       "opts": [
+        "They have the same area",
+        "They might have different areas",
+        "They have the same shape",
+        "The bigger one has more corners"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Mina says: 'If I cut a piece off a shape, its perimeter and area both get smaller.' Try an example. Is she right?",
+       "lines": 3
+      },
+      {
+       "t": "fill",
+       "p": "A frame is 8 cm by 8 cm on the outside, with a 4 cm by 4 cm hole in the middle. The area of the frame is ____ cm squared.",
+       "a": [
+        "48"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and reasons",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "On a square grid, a polygon with sides along the grid lines has a perimeter of 16 cm. The smallest area it can have, in whole cm squared, is:",
+       "opts": [
+        "4",
+        "7",
+        "8",
+        "9"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "The largest area is:",
+       "opts": [
+        "12",
+        "15",
+        "16",
+        "20"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A rectangle has area 36 cm squared and perimeter 30 cm. Its sides are (smaller first) ____ cm and ____ cm.",
+       "a": [
+        "3",
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A square has the same perimeter as a rectangle 11 cm by 5 cm. Its side is ____ cm.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The area of that square compared with the rectangle's 55 cm squared is:",
+       "opts": [
+        "bigger",
+        "smaller",
+        "the same",
+        "impossible to tell"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Which rectangles with whole-number sides have a perimeter of 20 cm?",
+       "items": [
+        "1 by 9",
+        "2 by 8",
+        "3 by 7",
+        "4 by 5",
+        "5 by 5",
+        "6 by 5"
+       ],
+       "cats": [
+        "Perimeter 20 cm",
+        "Not 20 cm"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Reason it out",
+     [
+      {
+       "t": "write",
+       "p": "A 1 by 12 rectangle and a 3 by 4 rectangle have the same area. Which needs the longer fence? Which would a farmer prefer, and why?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A leaf's edge is measured with a short ruler and then a long ruler. Why does the short ruler give the longer answer?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Is it always true that the shape with the longer perimeter has the larger area? Give an example that shows it.",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a shape made of 8 squares on a cm grid that has a perimeter of 16 cm."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "How long is a leaf's edge?",
+   "day": 2,
+   "question": "Does a leaf have one perimeter, or does it depend on how we measure?",
+   "need": [
+    "a leaf",
+    "thread",
+    "a ruler",
+    "paper, pencil"
+   ],
+   "steps": [
+    "Lay the leaf on paper and trace its outline with a pencil.",
+    "Set a ruler's 5 cm length as a step. Walk it round the outline, marking each step, and count the steps. Multiply by 5.",
+    "Do it again with a 2 cm step (a bit of card cut to 2 cm).",
+    "Lay thread along the outline, following every bend. Straighten it and measure it.",
+    "Write the three answers in a table."
+   ],
+   "predict": "Ask: 'Will the three answers be the same, or not? Which will be biggest?'",
+   "observe": "The 5 cm steps give the smallest number, the 2 cm steps a larger one and the thread the largest. The exact numbers depend on the leaf, but the order is the same: the shorter the ruler, the longer the answer.",
+   "why": "A long ruler jumps across small bends. A shorter one follows more of them. A thread follows nearly all. A smooth shape such as a rectangle gives nearly the same answer however you measure. A rough outline, such as a leaf or a coast, keeps getting longer as the ruler gets shorter. It is a finite outline, but the number depends on the ruler. This was noticed by Lewis Fry Richardson and described by Benoit Mandelbrot as part of fractals.",
+   "safety": "Use blunt scissors if cutting card.",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Perimeter 16: smallest and largest area",
+   "day": 3,
+   "question": "If the perimeter stays 16 cm, how small and how large can the area be?",
+   "need": [
+    "1 cm squared paper",
+    "pencil and ruler",
+    "coloured pencils"
+   ],
+   "steps": [
+    "Draw a 4 by 4 square. Check its perimeter is 16 cm. Write its area.",
+    "Draw a 3 by 5 rectangle, a 2 by 6 and a 1 by 7. Check each perimeter and write each area.",
+    "Draw shapes that are not rectangles, such as an L or a staircase, whose sides follow the lines and whose perimeter is 16 cm. Write each area.",
+    "Make a list of all the areas you found, from smallest to largest.",
+    "Say which is the smallest and which is the largest."
+   ],
+   "predict": "Ask: 'Which do you think is the largest area for a perimeter of 16 cm: a long thin shape or a square-like one?'",
+   "observe": "The areas of the rectangles are 16, 15, 12 and 7. The square is the largest, 16. The smallest whole-number area is 7: a strip of 7 squares, which can also be bent. Areas such as 8, 9, 10, 11, 13 and 14 can be made with bent shapes.",
+   "why": "Each square added to a shape can add at most 2 to the perimeter (it starts at 4, and the most that each further square adds is 2). A shape of n squares therefore has a perimeter of at most 2n + 2. For a perimeter of 16, n must be at least 7. A square uses the perimeter best: for a rectangle, as it gets closer to a square, the area grows. This is true only for sides along the grid lines. If slanted sides are allowed, rounder shapes enclose even more area, and a circle gives the most for any perimeter.",
+   "safety": "",
+   "time": "25 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: how much to cover our floor",
+   "day": 8,
+   "mins": 20,
+   "need": [
+    "a tape measure",
+    "paper and pencil",
+    "a calculator"
+   ],
+   "steps": [
+    "Choose a room or a verandah. Draw a plan and label the sides in metres.",
+    "Split the plan into rectangles, if needed. Find the area of each and add.",
+    "Choose a price: for example, 60 rupees per square foot, or 650 rupees per square metre. (1 square metre is about 10.8 square feet.)",
+    "Work out the cost: area times price. Then add 10 percent more for cutting and breakage.",
+    "Compare: how much would a plain mat of the same size cost? Who would you ask to check your answer, and why?"
+   ],
+   "outcome": "A plan of a real room with its area and an honest cost with some extra for waste."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: the honeybee's rooms",
+   "day": 7,
+   "mins": 11,
+   "need": [
+    "squared paper",
+    "ruler",
+    "a picture of a honeycomb"
+   ],
+   "steps": [
+    "Look at the picture. Count the sides of one cell and how many cells touch it.",
+    "Draw 3 by 3 squares, each 2 cm by 2 cm. Find the total length of all the walls (count each shared wall once). Compare it with the area, 36 cm squared.",
+    "Read: for a given area of each cell, a six-sided cell needs less wall than a square or triangle cell. A hexagon with the area of a 6 cm by 6 cm square has a perimeter of about 22 cm, while the square's is 24 cm.",
+    "Say what the bees save, wax, and why that might matter for a hive.",
+    "Say what is not known: whether bees plan the hexagons or the warm wax settles into them, as scientists still debate."
+   ],
+   "outcome": "A drawing, a count of walls, and the idea that a shape can save material for the same area. In 1999 the mathematician Thomas Hales proved that no way of dividing a flat space into equal areas has less total wall than hexagons."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "The authors of the Sulba Sutras, such as Baudhayana, India (texts placed roughly between 800 and 500 BCE; exact dates are not known)",
+   "idea": "The Sulba Sutras are manuals for building fire altars with ropes and pegs. They give ways to make a square, to change a rectangle into a square of equal area, and to build an altar of a required area in different shapes, such as the outline of a falcon with wings spread.",
+   "then": "These rules were used by builders and priests and passed on for centuries. They show that careful work with area did not begin in Greece.",
+   "now": "Historians read these texts as an early form of geometry. They still disagree about how much proof the authors had in mind, and the exact dates are uncertain.",
+   "status": "accepted",
+   "ask": "The altar builders had to keep the area the same while changing the shape. In your investigation the perimeter stayed the same while the area changed. Which is harder, and why do you think so?",
+   "day": 3
+  },
+  {
+   "id": "v2",
+   "who": "Lewis Fry Richardson (1881 to 1953), England, and Benoit Mandelbrot (1924 to 2010), Poland, France and the United States",
+   "idea": "Richardson measured the lengths of borders and coastlines on maps with rulers of different sizes and found that the shorter the ruler, the longer the measured border. After his death his work was published, and in 1967 Mandelbrot used it in a paper asking how long the coast of Britain is.",
+   "then": "Many mapmakers treated every border as having one fixed length. Richardson's finding was not widely known until Mandelbrot used it.",
+   "now": "It is accepted that for rough outlines the measured length depends on the ruler. The idea became part of fractals, shapes that show more detail the closer you look.",
+   "status": "accepted",
+   "ask": "Which of your three leaf measurements is the true perimeter? Is there one? Does that mean maths can be wrong, or that the question needs a clearer rule?",
+   "day": 2
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the difference between area and perimeter?",
+   "a": "Perimeter is the distance round the edge, measured in cm or m. Area is the flat space inside, measured in square units such as cm squared."
+  },
+  {
+   "q": "A rectangle is 9 cm by 4 cm. Find the perimeter and the area.",
+   "a": "Perimeter 26 cm; area 36 cm squared."
+  },
+  {
+   "q": "An L-shape has sides 6, 3, 3, 2, 3 and 5 cm. What is its perimeter and how can you check it?",
+   "a": "22 cm. It equals the perimeter of the 6 by 5 rectangle that fits round it."
+  },
+  {
+   "q": "How do you find the area of a shape made of two rectangles?",
+   "a": "Split it into two rectangles, find the area of each, and add them. Splitting a different way gives the same total."
+  },
+  {
+   "q": "Can two shapes have the same perimeter and different areas? Give an example.",
+   "a": "Yes. A 4 by 4 square and a 1 by 7 rectangle both have a perimeter of 16 cm; their areas are 16 and 7 cm squared."
+  },
+  {
+   "q": "A hall is 12 m by 8 m. Tiles cost 500 rupees per square metre. What is the cost?",
+   "a": "12 times 8 is 96 square metres, and 96 times 500 is 48 000 rupees."
+  },
+  {
+   "q": "Why does a leaf's edge get longer when you measure it with a shorter ruler?",
+   "a": "A short ruler follows the small bends that a long ruler jumps across."
+  },
+  {
+   "q": "Why might bees make hexagonal cells?",
+   "a": "Hexagons fill the flat space with no gaps and use less wall than squares or triangles for the same area. Scientists debate whether bees plan it or the wax settles that way."
+  }
+ ]
+}

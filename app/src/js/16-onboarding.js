@@ -35,8 +35,8 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along.</p></section>`;
+    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
+   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -65,7 +65,7 @@ function startOnboarding() {
         age: S.age,
         board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
         plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => !["eng", "hin"].includes(x)), // new families start with the subjects that have full content
+        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
         levels: S.levels,
         // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
         picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
@@ -74,7 +74,20 @@ function startOnboarding() {
       }),
     ),
   };
+  // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
+  if (!S.setup && history.state?.dk !== "ob")
+    try {
+      history.pushState({ dk: "ob" }, "");
+    } catch (e) {}
   render();
+}
+// Leaving set-up: a family changing its set-up goes back to its plan as it was; a new family has no plan yet,
+// so it goes back to the welcome screen. Returns false when the parent chose to stay.
+function obLeave() {
+  if (!confirm(S.setup ? "Leave setup? Your plan stays as it was." : "Go back to the welcome screen?")) return false;
+  ob = null;
+  if (!S.setup) logOutNow();
+  return true;
 }
 const obCls = (d) => d.cls || Math.min(5, Math.max(1, d.age - 5));
 // which account the family is signed in with on the website, and a way to switch (each account has its own plan)
@@ -97,6 +110,14 @@ const TRACK_SAY = {
   board: "Follows your textbook chapter by chapter, with the DeepKids add-ons alongside.",
   waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
 };
+// what a board with age bands means for the family's classes
+const bandNote = (boards) =>
+  boards
+    .filter((b) => BOARD_BANDS[b])
+    .map((b) => `<p class="xs muted">${BOARD_BANDS[b].note}</p>`)
+    .join("");
+// a board track starts with the usual four subjects, less the ones its boards have no books for
+const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s));
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = isB ? "board" : d.board,
@@ -119,7 +140,7 @@ const obTrack = (d) => {
               ([k, n]) =>
                 `<button type="button" class="chip" aria-pressed="${d.boards.includes(k)}" data-obb="${k}">${d.boards.includes(k) ? (d.boards.indexOf(k) === 0 ? "1st · " : "✓ ") : ""}${n}</button>`,
             )
-            .join("")}</div></div>`
+            .join("")}</div>${bandNote(d.boards)}</div>`
         : ""
     }`;
 };
@@ -127,10 +148,11 @@ const obTrack = (d) => {
 const obSubjClass = (d) =>
   `<section class="obcard"><h2 class="obct">Subjects and classes</h2><p class="sm">We chose these for age ${d.age || 8}. Change anything that does not fit ${esc(d.child || "your child")}: tap a class, or untick a subject. Not sure of a class? Take the quiz.</p>
    <div class="lvlist">${visSubj(d.board)
-     .filter((x) => !(d.board === "combined" && ["eng", "hin"].includes(x)))
      .map((x) => {
-       const on = d.subjects.includes(x);
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}" data-s="${x}">${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">Left out</span>`}${SUBJ_STATE[x] && d.board !== "waldorf" ? `<span class="substate ${SUBJ_STATE[x][1]}">${SUBJ_STATE[x][0]}</span>` : ""}</div>`;
+       const on = d.subjects.includes(x),
+         open = subjOpen(d.board, d.boards, x),
+         st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join(
        "",
@@ -155,7 +177,7 @@ function obNext() {
   if (!d.board || d.board === "none") return no("Pick how you want to learn");
   if (["ncert", "cambridge", "nios"].includes(d.board) && !d.boards.length) return no("Pick at least one board");
   if (d.board === "combined" || d.board === "waldorf") d.boards = [];
-  if (d.board === "combined") d.subjects = d.subjects.filter((x) => !["eng", "hin"].includes(x));
+  d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
   // a subject whose level was not chosen starts at the class that suits the age
@@ -163,6 +185,17 @@ function obNext() {
     if (!d.picked[x]) d.levels[x] = obCls(d);
     d.picked[x] = 1;
   });
+  // a board may start a subject later than the class chosen (NCERT Science starts at Class 3): start where the board does
+  const moved = [];
+  if (["ncert", "cambridge", "nios"].includes(d.board))
+    d.subjects.forEach((x) => {
+      const L = boardClasses(d.boards, x);
+      if (L.length && !L.includes(d.levels[x])) {
+        const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
+        moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);
+        d.levels[x] = to;
+      }
+    });
   if (d.board === "none") d.mode = "plus";
   d.mode = d.mode || "booksplus";
   d.plus = d.mode !== "books";
@@ -177,14 +210,15 @@ function obNext() {
     setTimeout(
       () =>
         toast(
-          `⏰ Your plan needs about ${hmTxt(f.need)} on a lesson day, but your day is ${hmTxt(f.have)}. Change the times in Plan → Plan settings.`,
+          `⏰ Your plan has about ${hmTxt(f.need)} of study on a lesson day, but your day has room for ${hmTxt(Math.max(0, f.have))} once breaks and lunch are taken out. Change the times in Plan → Plan settings.`,
           8000,
         ),
       1200,
     );
+  if (moved.length) setTimeout(() => toast(moved.join(" "), 8000), 600);
   if (window.DK_PLATFORM?.guest)
     setTimeout(
-      () => toast("Your plan is saved on this phone only. Sign in any time from App settings to keep it safe.", 7000),
+      () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
 }

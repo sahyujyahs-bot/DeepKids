@@ -1,0 +1,249 @@
+{
+  "1": [
+    {"code": "1A", "pages": "4-36", "activities": [
+      "1.1 Recognising and saying numbers up to ten",
+      "1.2 Counting to ten",
+      "2.1 Make ten",
+      "2.2 Ten take away",
+      "2.3 Doubles",
+      "4.1 Number pairs less than ten",
+      "4.2 Ten and a bit more",
+      "5.1 Estimating",
+      "5.2 More estimating",
+      "7.1 Number pairs to ten",
+      "7.2 Beyond 20",
+      "11.1 Pairs – even numbers",
+      "11.2 Odd numbers",
+      "12.1 Numbers in order",
+      "12.2 Between"
+    ]},
+    {"code": "1B", "pages": "16-20", "activities": [
+      "6.1 Identifying and sorting 2D shapes",
+      "6.2 3D solids",
+      "6.3 Symmetry and patterns"
+    ]},
+    {"code": "1C", "pages": "10-31", "activities": [
+      "3.1 Measuring length",
+      "8.1 Measuring capacity",
+      "8.2 Estimating capacity",
+      "9.1 Welcome to the class café",
+      "9.2 Money",
+      "9.3 Telling the time (1)",
+      "9.4 Telling the time (2)",
+      "10.1 Direct comparison",
+      "10.2 Using a bucket balance"
+    ]},
+    {"code": "2A", "pages": "37-44", "activities": [
+      "13.1 Ten number pairs plus ...",
+      "13.2 Addition as combining",
+      "13.3 Subtraction as take away",
+      "13.4 Number line (1) finding the difference",
+      "13.5 Number line (2) adding and subtracting two",
+      "14.1 Ordering numbers",
+      "14.2 Combinations"
+    ]},
+    {"code": "2B", "pages": "56-61", "activities": [
+      "19.1 Sorting into groups",
+      "19.2 Pictograms and block graphs",
+      "19.3 Venn Diagrams"
+    ]},
+    {"code": "2C", "pages": "45-55", "activities": [
+      "15.1 What is money?",
+      "15.2 A class shop",
+      "16.1 Length (1)",
+      "16.2 Ordering weight",
+      "17.1 Capacity",
+      "17.2 Non-standard measures of capacity",
+      "18.1 Minutes",
+      "18.2 Days of the week",
+      "18.3 Months of the year (1)"
+    ]},
+    {"code": "3A", "pages": "62-76", "activities": [
+      "20.1 Counting in tens",
+      "20.2 Ten more and ten less",
+      "20.3 Tens and ones",
+      "21.1 Addition on a number line",
+      "21.2 Adding by counting on",
+      "21.3 Subtraction by counting back",
+      "21.4 Equality",
+      "22.1 Doubles and near doubles",
+      "22.2 Halves of numbers",
+      "22.3 Halves of shapes",
+      "22.4 Sharing",
+      "23.1 Near tens",
+      "23.2 Check subtraction",
+      "23.3 What's missing?"
+    ]},
+    {"code": "3B", "pages": "88-90", "activities": [
+      "28.1 Counting and presenting data",
+      "28.2 Carroll diagrams",
+      "28.3 Sorting data"
+    ]},
+    {"code": "3C", "pages": "77-87", "activities": [
+      "24.1 How much is money worth?",
+      "24.2 Enough money?",
+      "25.1 Comparing lengths",
+      "25.2 Solving weight problems",
+      "25.3 Comparison and ordering",
+      "26.1 Measuring capacity",
+      "26.2 Solving capacity problems",
+      "27.1 Telling the time (3)",
+      "27.2 Telling the time (4)",
+      "27.3 Months of the year (2)"
+    ]}
+  ],
+  "3": [
+    {"code": "1A", "pages": "8-23", "activities": [
+      "1.3 Place value",
+      "2.1 10 less and 10 more",
+      "3.1 Adding several small numbers",
+      "4.1 Doubling and halving",
+      "5.1 Fact families",
+      "5.2 Calculation strips",
+      "6.1 Sorting multiples",
+      "6.2 Multiple fact families",
+      "6.3 Muliple patterns"
+    ]},
+    {"code": "1B", "pages": "24-33", "activities": [
+      "7.1 2D shapes",
+      "7.2 3D shapes",
+      "7.3 Nets of 3D shapes",
+      "8.1 Symmetry",
+      "8.2 Maze routes"
+    ]},
+    {"code": "1C", "pages": "34-43", "activities": [
+      "9.1 Dollars and cents",
+      "10.1 Clock times",
+      "10.2 Time to grow",
+      "11.1 Growing things",
+      "11.2 Growth and harvest"
+    ]},
+    {"code": "2A", "pages": "44-65", "activities": [
+      "12.1 Three-digit numbers",
+      "12.2 Comparing numbers",
+      "12.3 Multiplying by 10",
+      "13.1 Rounding the nearest 10 and 100",
+      "13.2 Estimating",
+      "14.1 Doubling and halving",
+      "15.1 Investigating addition",
+      "15.2 Investigating subtraction",
+      "15.3 Adding and subtracting with three-digit numbers",
+      "16.1 Multiples of 5 and 10",
+      "16.2 Multiples of 2 and 4",
+      "16.3 Multiples of 3, 6 and 9"
+    ]},
+    {"code": "2B", "pages": "66-79", "activities": [
+      "17.1 Digital clocks",
+      "17.2 Time intervals",
+      "17.3 The calendar",
+      "18.1 Estimating",
+      "18.2 Measuring",
+      "19.1 Calculating with money",
+      "19.2 More calculations with money (1)",
+      "19.3 More calculations with money (2)"
+    ]},
+    {"code": "2C", "pages": "80-87", "activities": [
+      "20.1 Venn diagrams",
+      "20.2 Tallying",
+      "20.3 Pictograms and bar charts"
+    ]},
+    {"code": "3A", "pages": "88-109", "activities": [
+      "21.1 Comparing, ordering and rounding",
+      "21.2 Multiplying by 10",
+      "22.1 Fractions are numbers too",
+      "22.2 Fractions and division",
+      "22.3 More fractions",
+      "23.1 More doubles and halves",
+      "24.1 Complements to 100",
+      "24.2 Assorted addition and subtraction",
+      "24.3 Sums and differences",
+      "25.1 Multiplication with open arrays",
+      "25.2 Division with open arrays",
+      "25.3 Division stories"
+    ]},
+    {"code": "3B", "pages": "110-119", "activities": [
+      "26.1 Finding and drawing right angles",
+      "27.1 Lines of symmetry",
+      "27.2 Identifying symmetrical shapes",
+      "28.1 Moving and turning",
+      "28.2 Coordinates"
+    ]},
+    {"code": "3C", "pages": "120-138", "activities": [
+      "29.1 Journey times",
+      "29.2 Time puzzles",
+      "30.1 Adding and subtracting money",
+      "30.2 Double your money",
+      "31.1 Capacity",
+      "31.2 Measuring length",
+      "31.3 More length measuring",
+      "32.1 Units of weight",
+      "32.2 Using weight"
+    ]}
+  ],
+  "4": [
+    {"code": "1A", "pages": "6-23", "activities": [
+      "1.3 Multiplying and dividing by 10 and 100",
+      "2.1 Addition (1)",
+      "2.2 Subtraction (1)",
+      "2.3 Partitioning to add and subtract",
+      "3.1 Learning and using multiplication facts",
+      "3.2 Using doubles",
+      "3.3 Multiplying a two-digit number by a single digit"
+    ]},
+    {"code": "1B", "pages": "24-33", "activities": [
+      "4.1 Measuring weight",
+      "5.1 Telling the time (1)",
+      "5.2 Using timetables",
+      "6.1 Area (1)",
+      "6.2 Perimeter(1)"
+    ]},
+    {"code": "1C", "pages": "34-41", "activities": [
+      "7.1 Tally charts and bar charts",
+      "7.2 Pictograms",
+      "8.1 Carroll diagrams (1)",
+      "8.2 Venn diagrams (1)"
+    ]},
+    {"code": "2A", "pages": "42-57", "activities": [
+      "9.1 Decimals in context",
+      "9.2 Positive and negative numbers",
+      "9.3 Odd and even numbers",
+      "10.1 Adding and subtracting near multiples of 10",
+      "10.2 Choosing the most efficient subtraction strategy",
+      "11.1 More multiplication",
+      "11.2 Dividing two-digit numbers by single-digit numbers"
+    ]},
+    {"code": "2B", "pages": "58-71", "activities": [
+      "12.1 Angles and turning",
+      "12.2 Position and direction",
+      "13.1 Shapes and symmetry",
+      "14.1 2D shapes",
+      "14.2 3D shapes"
+    ]},
+    {"code": "2C", "pages": "72-81", "activities": [
+      "15.1 Measuring length",
+      "16.1 Telling the time (2)",
+      "16.2 Using calendars",
+      "17.1 Area (2)",
+      "17.2 Perimeter (2)"
+    ]},
+    {"code": "3A", "pages": "82-91", "activities": [
+      "18.1 Special numbers",
+      "19.1 Exploring fractions",
+      "19.2 Fractions, decimals and mixed numbers",
+      "19.3 Fractions and division",
+      "20.1 Radio and proportion"
+    ]},
+    {"code": "3B", "pages": "92-101", "activities": [
+      "21.1 Measuring capacity",
+      "22.1 Measuring time",
+      "22.2 Calculating time",
+      "23.1 Area and perimeter"
+    ]},
+    {"code": "3C", "pages": "102-109", "activities": [
+      "24.1 Tables and bar charts",
+      "24.2 Frequency tables and tree diagrams",
+      "25.1 Carroll diagrams (2)",
+      "25.2 Venn diagrams (2)"
+    ]}
+  ]
+}

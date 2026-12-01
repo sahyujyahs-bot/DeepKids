@@ -1,0 +1,849 @@
+{
+  "key": "ncert|math|4|2",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 2,
+  "title": "Hide and Seek",
+  "source": "NCERT Maths Mela, Class 4, Chapter 2 (pages 24–33)",
+  "summary": "Your child plays hide and seek and learns that what you see depends on where you stand. They draw objects from the top, front and side, build matchbox buildings, and name places by row and column on a grid. They then take steps on a treasure-hunt grid, count shortest routes, and read and draw sight maps. The big ideas: one view never shows the whole thing, and a place needs two numbers to find it.",
+  "goals": [
+    "By the end your child can say why drawings of one object from different places can all be right.",
+    "By the end your child can name and draw the top, front and side view of a simple object.",
+    "By the end your child can name a place on a grid by its row and column.",
+    "By the end your child can give and follow directions in steps (left, right, up, down).",
+    "By the end your child can trace and compare routes on a map and say which is shortest.",
+    "By the end your child can draw a simple sight map of a route they know."
+  ],
+  "words": [
+    [
+      "top view",
+      "how a thing looks from directly above"
+    ],
+    [
+      "front view",
+      "how a thing looks from the front"
+    ],
+    [
+      "side view",
+      "how a thing looks from one side"
+    ],
+    [
+      "row",
+      "a line of places going across, from left to right"
+    ],
+    [
+      "column",
+      "a line of places going up and down"
+    ],
+    [
+      "grid",
+      "rows and columns of squares or dots"
+    ],
+    [
+      "route",
+      "a way from one place to another"
+    ],
+    [
+      "map",
+      "a drawing of a place seen from above"
+    ],
+    [
+      "start",
+      "the place where you begin counting steps"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Where are you hiding?",
+      "goal": "Play hide and seek and notice that what you see depends on where you stand (pages 24 and 25).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A game of hide and seek",
+          "mins": 12,
+          "do": "Play Activity a5 first, before opening the book. One person counts to 20 with eyes shut while the child hides in the room. When found, ask 'From where did I see you first? From the door, from above, from the side?' Then swap. Next, stand on a chair or a stool (safely) and look down at the same room. Ask 'What can I see from up here that I could not see from the door?' Good answers: the whole floor, who is hiding behind the sofa, the tops of things. Say 'Where you stand decides what you see.'",
+          "ref": "a5"
+        },
+        {
+          "kind": "read",
+          "title": "Scenes 1 to 4 (page 24)",
+          "mins": 12,
+          "do": "Open page 24 and read the four scenes of the game with Mini, Bholu, Jagat and Rani. Ask your child to look at each scene and say who can see whom. Do Let Us Do 1: (a) the game is hide and seek, (b) the one looking from the top is Mini (point to the picture to check), (c) in scene 1, if Rani faces the hut, she can see those hiding in front of the hut, but not those hiding behind it. Ask 'In scene 4, can Mini see all the children? Why or why not?' Listen for 'she is high up, so she can see over the tree and the hut'."
+        },
+        {
+          "kind": "talk",
+          "title": "The tree from the top and the front (page 25)",
+          "mins": 11,
+          "do": "Look at the tree pictures at the top of page 25: Bholu sees it from the top and Jagat photographs it from the front. Ask 'What does the tree look like from above? From the front?' Good answers: from above, a round blob of green; from the front, a trunk with a crown. Say 'Both pictures are of the same tree and both are true. They look nothing alike.' Ask 'If someone saw only one picture, could they know the tree?' (Not fully.)"
+        },
+        {
+          "kind": "do",
+          "title": "Draw it from two places",
+          "mins": 10,
+          "do": "Choose a steel tumbler or a katori. Ask your child to draw it from the front, then from above. Do not help. Ask 'Does the top drawing look like the front one?' (The tumbler: a rectangle from the front, a circle from above.) Ask 'If I showed you only the circle, could you tell it was a tumbler? What else could it be?' (A plate, a coin, a ball, a lid.) Say 'One view is never the whole story.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 24–25",
+        "a steel tumbler or katori",
+        "a stool or chair for standing safely",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Three drawings of one brick",
+      "goal": "Find out why three drawings of one brick can all be right, and name the top, front and side view (pages 25 and 26).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Draw a brick from three places (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1 with a real brick, a matchbox or a small box. Place it on the table and sit at the side. Draw the box as you see it from above, from the front and from one side. Compare with the three drawings of Mini, Bholu and Rani on page 25. Say that each drawing is correct, but each shows a different view.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Whose drawing is it? (page 25)",
+          "mins": 10,
+          "do": "Look at the three brick drawings on page 25 and match each view to its name in the table: top view, front view, side view. Ask your child to say how they know: 'Which drawing shows the long face? Which shows only the narrow end?' Let them turn your matchbox to check, and use the real box as the answer key."
+        },
+        {
+          "kind": "do",
+          "title": "Name the object and the view (page 26)",
+          "mins": 12,
+          "do": "Do question 3 on page 26. For each picture, name the object and say whether it is a top, front or side view. Ask 'How did you decide?' Listen for clues such as 'I see the handle and the spout, so it is from the side' or 'I see only a circle with a hole, so it is from above'. If your child is stuck, hold a real object similar to the one in the picture and turn it until it matches."
+        },
+        {
+          "kind": "talk",
+          "title": "Views and the truth",
+          "mins": 8,
+          "do": "Ask 'If three children draw the same brick and all three drawings are different, are the children wrong?' Listen for 'no, they looked from different places'. Say 'In maths, drawing a solid from a top, front and side view is how builders and engineers show a design on paper. A house plan is a top view. Nobody can build the house from only one of them.' Ask 'Why would a builder want all three?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 25–26",
+        "a brick or a matchbox",
+        "a steel tumbler, spoon and a katori",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Match the views, build with matchboxes",
+      "goal": "Match top, front and side views to objects, and build buildings from matchboxes (page 27).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Match the views (page 27)",
+          "mins": 12,
+          "do": "Do question 4 on page 27. Jagat and Rani have drawn different views of the same objects. Match each drawing to the object and say whether it shows a side, front or top view. Let your child take the objects from the list (a chair, a pencil, a bottle, a table) and hold each one at the angle of the drawing. Ask 'Which view tells you the most about this object?'"
+        },
+        {
+          "kind": "act",
+          "title": "Boxy buildings from matchboxes (Activity a3)",
+          "mins": 18,
+          "do": "Do Activity a3 and the 'Boxy Buildings' task on page 27. Stack 4 to 6 empty matchboxes into a building. Your child draws the front view, back view and top view. Then they challenge you: you look at their three drawings and try to rebuild the building from the drawings alone. Ask 'Was it easy? What did you need that the drawings did not show?' Say plainly that different buildings can sometimes have the same front view.",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Same front, different building?",
+          "mins": 5,
+          "do": "Build two buildings from three boxes that have the same front view but a different top view (for example, three boxes in a row, and an L-shape of three). Ask 'Which view tells them apart?' (The top view.) Say 'This is why builders draw at least two views.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Read each item aloud. For the views, let your child hold the object. For the grid questions that follow on later days, only do those that your child feels ready for today.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 27",
+        "6 to 8 empty matchboxes",
+        "paper and pencil",
+        "a chair, pencil and bottle"
+      ],
+      "prep": [
+        {
+          "task": "Collect 8 empty matchboxes",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Cat finds Jagat: rows and desks",
+      "goal": "Say exactly where something is by its row and desk (page 28), and map your own room.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The cat on the window (page 28)",
+          "mins": 10,
+          "do": "Read the story on page 28: Jagat's cat follows him to school and sits on the window. Look at the picture of the classroom from above. Do Let Us Do 1 to 5 together: mark Jagat's position (third desk of the first row), describe the blue bag's position, say what is on the middle desk of the second row, decide whether the notebook is on the first desk of the second row or the middle desk of the third row, and draw an apple on the third desk of the second row. Ask 'Which word helped you most: row, desk, first, third?'"
+        },
+        {
+          "kind": "act",
+          "title": "A class of cushions",
+          "mins": 20,
+          "do": "Do Activity a4 (first part). Set out 9 cushions or plates in 3 rows of 3 on the floor. Put a small object on each: a spoon, a pencil, a ball, and so on. Say where one is hidden: 'It is on the second cushion of the first row.' Your child finds it. Then your child hides an object and gives you the clues. Ask 'What do we need to say to be sure? Which row? Which cushion in the row?' Say 'Row and place together name one spot.'",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Which row is first?",
+          "mins": 8,
+          "do": "Ask 'In the classroom picture, which row did the book call the first? The one near the cat or the one far away?' Ask 'Does it have to be that way? Who decides what row is first?' Say 'People choose where to start counting. In a school the first row may be near the board. Next you will see the book start counting from the bottom of a grid. Either way works, if everyone agrees.'"
+        },
+        {
+          "kind": "do",
+          "title": "Draw your room from above",
+          "mins": 7,
+          "do": "Ask your child to draw a plan (top view) of their bedroom or the kitchen on a sheet of paper, with the bed, the door and the window as boxes. Ask 'Where is the door? How would you tell me in rows and places?' Good answers use words such as 'the second box from the wall' or 'the corner by the window'."
+        }
+      ],
+      "need": [
+        "Textbook page 28",
+        "9 cushions or plates, 9 small objects",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The grid game",
+      "goal": "Name a place by row and column, and fill a 3 by 3 grid from clues (page 29).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Bholu's grid (page 29)",
+          "mins": 10,
+          "do": "Read page 29 with your child. Rani gives clues to Bholu: ball at the bottom left corner, which is row 1 and column 1, then the eraser at the top right, the pencil at the top left, the apple in the middle (row 2, column 2), the water bottle in row 3, column 2 (the top row, in the middle). Fill the grid by following the clues. Say 'Look: rows are counted from the bottom here. Columns are counted from the left.' Ask 'Why does it help to name a spot with two numbers?' (One number is not enough: row 2 has three places.)"
+        },
+        {
+          "kind": "act",
+          "title": "Play the grid game (Activity a4, second part)",
+          "mins": 20,
+          "do": "Do Activity a4 again with a 3 by 3 grid chalked on the floor or drawn on a big sheet. Place real small objects (ball, pencil, apple, eraser, bottle) and take turns giving clues for the other to place one more. Use words such as 'bottom row', 'middle column'. Then make it harder: 'The object is in the middle of the top row.' Then 'two steps from the bottom right corner.' Ask 'How did you decide the starting corner?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "A place needs two numbers",
+          "mins": 8,
+          "do": "Ask 'If I tell you only the row, can you find it?' (No.) 'If I tell you only the column?' (No.) 'Both?' (Yes.) Say 'This is how your phone map finds you: two numbers called latitude and longitude, and how a spreadsheet finds a box: a letter and a number. Rows and columns are among the oldest maths tools.' Ask 'Where have you seen rows and columns? A cinema seat? A chessboard?'"
+        },
+        {
+          "kind": "do",
+          "title": "Fill the grid yourself",
+          "mins": 7,
+          "do": "Draw a 3 by 3 grid on paper. Give your child five clues of your own, for example 'a star in the bottom row, middle column; a moon above it; a sun in the top left corner'. Let them draw the picture. Then swap: your child writes clues for you. Check each other's grid against the clues."
+        }
+      ],
+      "need": [
+        "Textbook page 29",
+        "chalk or paper for a 3 by 3 grid",
+        "5 small objects",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Treasure hunt and the honeybee",
+      "goal": "Take steps on a grid to reach a treasure, find the shortest way, and meet a bee that gives directions (pages 30 and 31).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Treasure hunt rules (page 30)",
+          "mins": 10,
+          "do": "Read page 30. Objects are in a 4 by 4 grid. One player thinks of an object and gives clues in steps: 'four steps right from the start', 'two steps left and one step up'. No sideways moves across the corners: only up, down, left and right. Do the questions on the page: where does Mini reach, and what object did Jagat think of? Ask 'Why can we not go diagonally?' (The rules of the game say so; a bird could fly straight, but we agreed to move in squares.)"
+        },
+        {
+          "kind": "exp",
+          "title": "How many shortest paths? (Experiment e2)",
+          "mins": 15,
+          "do": "Do Experiment e2 and page 31's questions: trace paths from START to the flower and count the steps in each. Ask 'Which is shorter, the path to the mango or to the orange?' Then draw a small grid on paper and count how many different shortest routes there are to a corner 1 right and 1 up (2), to a corner 2 right and 1 up (3), and to 2 right and 2 up (6). Ask 'What do you notice about the number of steps in each shortest route?' (Always the same: right steps plus up steps.)",
+          "ref": "e2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bee that gives directions (Activity a2)",
+          "mins": 13,
+          "do": "Do Activity a2. Tell your child: when a honeybee finds flowers, it returns to the dark hive and dances on the honeycomb. The angle of the straight run in its dance, measured from straight up, tells other bees the direction relative to the sun; how long the run lasts tells how far. This was worked out by Karl von Frisch, who won a Nobel Prize in 1973. Ask 'What two things does the bee tell the others?' (Direction and distance.) Say 'You also need both: how many steps, and which way.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 7,
+          "do": "Do Worksheet 2 (stretch). Let your child use paper to draw a small grid for any item they find hard. For the shortest-route items, ask them to count steps right and steps up separately.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 30–31",
+        "paper, ruler, pencil",
+        "a 4 by 4 dot grid drawn on paper",
+        "a small object as the treasure"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Drone view and sight maps",
+      "goal": "Read a sight map made from above and trace the routes (pages 31 to 33), and make a map of your own way to school or the market.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Gyan's drone (page 31)",
+          "mins": 8,
+          "do": "Read the drone story on page 31. Look at the picture of the school from above. Circle the things you can see and write their names, as the book asks. Ask 'What can a drone see that a person on the ground cannot?' (The shape of the whole school, the roofs, the playground.) 'What can it not see?' (Inside the rooms, people's faces.) Say 'A drone picture is the top view of a whole place.'"
+        },
+        {
+          "kind": "do",
+          "title": "Routes on the sight map (page 32)",
+          "mins": 15,
+          "do": "Look at the sight map of the school on page 32. Trace the path from the Grade 4 classroom to the stage with a pencil. Ask 'How many routes did you find? Which is shortest, and how do you know?' (Counting the number of rooms passed, or measuring with a thread.) Do the other questions: help the water delivery man reach the kitchen from the entrance by saying 'turn left, go straight', choose the best way to the medical room, and compare the paths of Bholu and Rani. Listen for directions in words: left, right, straight, past, near."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: draw the way to the market (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1 and the Project Work on page 33. Your child draws a sight map from your front door to a shop, temple or park nearby, with the lanes as lines and landmarks as little pictures. Walk the route first if possible, counting steps between turns. Ask 'What do you leave out? Why?' (A map keeps what helps and drops what does not.) Mark 'start' and 'end' and one different route.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Give directions to a stranger",
+          "mins": 7,
+          "do": "Pretend that you are a visitor from another town and your child must give directions from the front door to the kitchen using only 'steps', 'turn left' and 'turn right'. Then your child tries the same route with their eyes shut while you guide. Ask 'Which words were the most important? Did it matter if left and right swapped?' Say 'Left and right depend on the way you face. A map takes the facing away.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 31–33",
+        "paper and pencils, a ruler",
+        "thread for measuring routes",
+        "a nearby place to walk to (optional)"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review views, positions, grids and maps, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Hold up a matchbox and ask 'Show me its top view, its front view.' Give a grid position: 'Row 2, column 3.' Ask: 'How many steps from START to the point 2 right and 3 up?' (5.) 'Which way is the shortest to a flower 3 right, 4 up?' (Any route with 7 steps.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud before writing. For the question about two views of the same tree, say there is no single right answer; what matters is the reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child answer with objects and a drawn grid. If an answer is wrong, do not correct at once: ask 'Show me on the grid.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach a soft toy: 'What is a top view? What are rows and columns? How do we reach a place in steps?' Then ask the big question: 'Two people see the same brick. One draws a rectangle, the other a square. Both are right. Does that mean there is no truth, or that truth has many sides?' Listen. Say 'People who look from different places see different parts. Maths gives us a way to put the parts together: top, front and side views of the same thing.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 24–33",
+        "a matchbox, paper and pencil",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Views and positions",
+      "day": 3,
+      "sections": [
+        [
+          "A. Views",
+          [
+            {
+              "t": "mcq",
+              "p": "A picture taken from directly above a house shows its:",
+              "opts": [
+                "top view",
+                "front view",
+                "side view",
+                "inside view"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A tin of oil standing on a table looks like a ____ from the top.",
+              "opts": [
+                "rectangle",
+                "circle",
+                "triangle",
+                "square"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "The same tin seen from the front looks like a:",
+              "opts": [
+                "circle",
+                "triangle",
+                "rectangle",
+                "dot"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match the object to its view from above.",
+              "pairs": [
+                [
+                  "A ball",
+                  "A circle"
+                ],
+                [
+                  "A matchbox lying flat",
+                  "A rectangle"
+                ],
+                [
+                  "A tin standing up",
+                  "A circle"
+                ],
+                [
+                  "A square box",
+                  "A square"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Three children draw the same brick and the drawings are different. Why?",
+              "opts": [
+                "They looked from different places",
+                "The brick changed shape",
+                "Two of them drew it wrongly",
+                "They used different pencils"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Rows and columns",
+          [
+            {
+              "t": "mcq",
+              "p": "In the grid game, the ball goes at the bottom left corner. Which row and column is that?",
+              "opts": [
+                "Row 1, column 1",
+                "Row 3, column 1",
+                "Row 1, column 3",
+                "Row 3, column 3"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The pencil is in the top left corner of a 3 by 3 grid. Counting rows from the bottom, it is in row ____ and column ____.",
+              "a": [
+                "3",
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The eraser is in the top right corner. It is in row ____ and column ____.",
+              "a": [
+                "3",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The apple is in the middle of the grid, in row ____ and column ____.",
+              "a": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Steps on a grid",
+      "day": 6,
+      "sections": [
+        [
+          "A. Counting steps",
+          [
+            {
+              "t": "fill",
+              "p": "From START, you go 4 steps right and 3 steps up. You have moved ____ steps in all.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You start at START and want to reach a point 3 steps right and 2 steps up. Which route is not a shortest route?",
+              "opts": [
+                "3 right, then 2 up",
+                "2 up, then 3 right",
+                "4 right, 2 up, then 1 left",
+                "1 right, 1 up, 2 right, 1 up"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "From START go 4 steps right, then 2 steps left, then 1 step up. You are now ____ steps right and ____ step up.",
+              "a": [
+                "2",
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Moving only up, down, left and right, what is the smallest number of steps from START to a flower that is 3 steps right and 4 steps up?",
+              "opts": [
+                "4",
+                "7",
+                "12",
+                "3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "From START, you go 3 steps right, 2 steps up, 3 steps left and 2 steps down. Where are you?",
+              "opts": [
+                "At START",
+                "3 steps right",
+                "2 steps up",
+                "5 steps up"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Different routes",
+          [
+            {
+              "t": "mcq",
+              "p": "How many different shortest routes go from START to the point 1 step right and 1 step up (moving only right or up)?",
+              "opts": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "How many different shortest routes go from START to the point 2 steps right and 1 step up?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Describe a route from your front door to the kitchen using only steps and 'turn left' or 'turn right'.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A honeybee tells other bees about flowers using direction and distance. Why does it need both? What would go wrong if it only told the direction?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Many views",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "A cylinder and a cone both stand on a table. From directly above, both look like a circle. What does this tell us?",
+              "opts": [
+                "One view may not be enough to know a shape",
+                "Both are the same solid",
+                "Views are useless",
+                "The circle is the top of the table"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A 4 by 4 grid has ____ squares in all.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Four cubes are in a row. From the top you see ____ squares.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A 2 by 2 square of 4 cubes lies on a table, one layer high. From the front, you see:",
+              "opts": [
+                "2 squares side by side",
+                "4 squares in a column",
+                "1 square",
+                "a circle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Why can two different buildings have the same front view?",
+              "opts": [
+                "The parts behind the front can differ",
+                "The front changes colour",
+                "One of them is not real",
+                "Front views always show the whole building"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Think and draw",
+          [
+            {
+              "t": "write",
+              "p": "Two friends look at the same tree. One sees it from the top and draws a green circle; the other sees it from the front and draws a trunk and a crown. Are both telling the truth? What can we do to know the tree better?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why does a house plan show the top view, but a photo shows the front? When would each be better?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a steel tumbler: its top view and its front view, side by side, and label each."
+            },
+            {
+              "t": "draw",
+              "p": "Draw a plan (top view) of your own room with the door, the window and one more thing. Add an arrow for each way to walk from the door to the window."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "One brick, three drawings",
+      "day": 2,
+      "question": "Does the same object always look the same, and what changes?",
+      "need": [
+        "a brick or an empty matchbox",
+        "paper and pencil",
+        "a table"
+      ],
+      "steps": [
+        "Place the box flat on the table, long side facing you.",
+        "Draw it as you see it from the front.",
+        "Stand up and look straight down on it. Draw the top view.",
+        "Sit at the end of the table and draw the side view.",
+        "Compare the three drawings. Compare with the three in the book on page 25."
+      ],
+      "predict": "Ask: 'Will your three drawings look the same? How many different shapes will you draw?' Write the guess.",
+      "observe": "The front view is a long rectangle, the top view is a rectangle of the same length but different width, the side view is a smaller rectangle. They are different drawings of one object.",
+      "why": "A solid has many faces and we see only some from one place. Top, front and side views together give nearly all the information a builder needs. This is the idea behind house plans and machine drawings.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How many shortest routes?",
+      "day": 6,
+      "question": "On a grid, how many different shortest routes lead to a spot, and is there a pattern?",
+      "need": [
+        "grid paper or a ruled sheet",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Draw a grid of dots, 4 dots by 4 dots. Mark START at the bottom left.",
+        "Choose the point 1 step right and 1 step up. Draw every route using only right and up steps. Count them.",
+        "Do the same for 2 right and 1 up. Then 2 right and 2 up.",
+        "Write the counts in a table: 1 right 1 up: 2; 2 right 1 up: 3; 2 right 2 up: 6.",
+        "Look for a pattern. Try 3 right and 1 up."
+      ],
+      "predict": "Ask: 'How many routes do you think there are to the top right corner of a 4 by 4 grid? Guess.'",
+      "observe": "To 1 right 1 up there are 2 routes; to 2 right 1 up, 3; to 2 right 2 up, 6; to 3 right 1 up, 4. Every shortest route to one spot has the same number of steps.",
+      "why": "Every shortest route uses the same number of right steps and up steps, only in a different order. Counting the different orders is a famous kind of counting problem. The numbers form a triangle pattern that Indian scholars described long ago: Pingala (around 200 BCE; the date is debated) in his book on verse rhythms, and Halayudha (10th century CE), who called it the Meru Prastara, the staircase of Mount Meru.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a sight map of the way to the market",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "paper",
+        "pencil",
+        "a nearby shop, temple or park"
+      ],
+      "steps": [
+        "Walk, or imagine walking, from your door to the place. Count your steps to the first turn.",
+        "Draw the start as a house and the end as a small picture.",
+        "Draw each lane as a line. Put landmarks as pictures.",
+        "Mark which way you turn at each corner.",
+        "Show the way to someone else and see if they can follow it."
+      ],
+      "outcome": "A sight map your child made, and a feeling for how maps keep what helps and leave out the rest."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the honeybee dance",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "paper",
+        "a torch or lamp as the 'sun'",
+        "a pencil"
+      ],
+      "steps": [
+        "Draw a vertical line on paper as the honeycomb wall. Straight up on the line means 'toward the sun'.",
+        "Put the torch on the table. Pretend flowers are in a direction to the right of the sun.",
+        "Draw the waggle dance run at an angle from the vertical line to the right.",
+        "A short run means near; a long run means far. Draw a short and a long run.",
+        "Swap: one of you 'dances' on paper, the other points where the flowers are."
+      ],
+      "outcome": "A paper dance that carries two pieces of information, direction and distance, the same two that your child needs on the grid."
+    },
+    {
+      "id": "a3",
+      "title": "Boxy buildings from matchboxes (page 27)",
+      "day": 3,
+      "mins": 18,
+      "need": [
+        "6 to 8 empty matchboxes",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Stack the boxes to make a building.",
+        "Draw its front view, back view and top view.",
+        "Hide the building. Give your three drawings to a friend.",
+        "The friend tries to rebuild it from the drawings.",
+        "Compare the two buildings."
+      ],
+      "outcome": "A set of three views of a building and a check of whether they are enough to rebuild it."
+    },
+    {
+      "id": "a4",
+      "title": "The grid game (pages 28 and 29)",
+      "day": 4,
+      "mins": 20,
+      "need": [
+        "9 cushions or plates",
+        "small objects",
+        "chalk or paper"
+      ],
+      "steps": [
+        "Set out 3 rows of 3 places.",
+        "Put one object on each place.",
+        "Say where one object is: 'second cushion of the bottom row'.",
+        "The other person finds it.",
+        "Swap roles. Make it harder with clues like 'one step right of the apple'."
+      ],
+      "outcome": "Practice in naming a place by row and column."
+    },
+    {
+      "id": "a5",
+      "title": "Hide and seek and the view from above",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "a room with some furniture",
+        "a stool"
+      ],
+      "steps": [
+        "One person closes their eyes and counts to 20.",
+        "The other hides.",
+        "After finding, talk about where you saw first.",
+        "Climb on a stool (carefully) and look down at the room.",
+        "Talk about what the view from above shows that the door view does not."
+      ],
+      "outcome": "A game, and the idea that what you see depends on where you stand."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "What is a top view? A front view?",
+      "a": "The top view is how a thing looks from directly above; the front view is how it looks from the front."
+    },
+    {
+      "q": "Three children draw the same brick and the drawings differ. Is one wrong?",
+      "a": "No. Each looked from a different place: top, front or side."
+    },
+    {
+      "q": "Why does a builder need more than one view?",
+      "a": "One view hides some parts; different buildings can share the same front view."
+    },
+    {
+      "q": "In the 3 by 3 grid game, where is row 1, column 1?",
+      "a": "The bottom left corner."
+    },
+    {
+      "q": "How many steps from START to a spot 3 right and 4 up?",
+      "a": "7 steps."
+    },
+    {
+      "q": "If you go 3 steps right, 2 up, 3 left, 2 down, where do you end up?",
+      "a": "Back at START."
+    },
+    {
+      "q": "What two things must a honeybee tell the others about flowers?",
+      "a": "The direction and the distance."
+    },
+    {
+      "q": "Why is it good to have rules like 'only up, down, left, right' in the treasure hunt?",
+      "a": "Everyone counts steps the same way, so the same clue means the same place."
+    }
+  ]
+}

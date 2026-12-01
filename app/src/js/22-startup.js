@@ -8,6 +8,8 @@ addEventListener("pagehide", () => {
     writeNow();
   }
 });
+window.addEventListener("dk-needs-credits", needsCredits);
+document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -204,7 +206,7 @@ document.addEventListener("change", (e) => {
     render();
   }
 });
-addEventListener("popstate", () => navBack());
+addEventListener("popstate", onPopState);
 document
   .querySelector("header.top .wrap")
   .insertAdjacentHTML(
@@ -815,7 +817,7 @@ document.addEventListener(
     if (fxAIOn()) return;
     // the buttons that open an AI feature open IAm's Plus page instead; the chat's own buttons are never blocked
     const b = e.target.closest('[data-fx="askcard"],[data-fx="thinkcard"],[data-fx="photo"],.fxfab');
-    if (!b) return;
+    if (!b || (b.id === "fxFab" && fabTap(e) !== "talk")) return; // tucking IAm away or bringing him back needs no AI
     e.preventDefault();
     e.stopPropagation();
     fxChat("");
@@ -843,6 +845,7 @@ document.addEventListener(
       e.stopPropagation();
       d.boards = d.boards?.length ? d.boards : ["ncert"];
       d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }
@@ -853,6 +856,7 @@ document.addEventListener(
       const k = bb.dataset.obb;
       d.boards = d.boards.includes(k) ? d.boards.filter((x) => x !== k) : [...d.boards, k];
       d.board = d.boards[0] || "ncert";
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }
@@ -949,6 +953,13 @@ document.addEventListener(
     }
     const b = e.target.closest("#backTop");
     if (!b) return;
+    if (document.getElementById("fxDlg")?.open) {
+      // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
+      e.preventDefault();
+      e.stopPropagation();
+      FXSI >= 0 ? fxMap() : fxClose(true);
+      return;
+    }
     if (ob?.quiz) {
       e.preventDefault();
       e.stopPropagation();

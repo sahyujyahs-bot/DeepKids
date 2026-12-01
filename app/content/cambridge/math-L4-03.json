@@ -1,0 +1,855 @@
+{
+  "key": "cambridge|math|4|3",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 3,
+  "title": "Unit 1C: Tally charts and bar charts, Pictograms, Carroll diagrams (1)",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 1C core activities 7.1 to 8.2 (pages 34-41). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child plans a survey, collects answers in a tally chart, and shows them in a bar chart and a pictogram, choosing scales and keys. They sort things in Carroll and Venn diagrams and learn to ask who is missing from a survey. The big ideas: the way we ask a question and draw a chart is a human choice that shapes what the data seems to say, and different diagrams suit different jobs.",
+  "goals": [
+    "By the end your child can plan a survey question with clear choices and collect the answers in a tally chart.",
+    "By the end your child can draw a bar chart with a title, labels and a sensible scale, and read it.",
+    "By the end your child can make and read a pictogram with a key where one symbol stands for more than one.",
+    "By the end your child can sort things into a Carroll diagram and a Venn diagram.",
+    "By the end your child can say how a question, a scale or a choice of people can change what a chart shows.",
+    "By the end your child can say who might be missing from a set of data."
+  ],
+  "words": [
+    [
+      "survey",
+      "asking many people the same question and recording the answers"
+    ],
+    [
+      "tally chart",
+      "a chart that records answers with tally marks"
+    ],
+    [
+      "frequency",
+      "how many times something happens"
+    ],
+    [
+      "scale",
+      "the numbers along the side of a bar chart"
+    ],
+    [
+      "key",
+      "the note that says what each symbol in a pictogram stands for"
+    ],
+    [
+      "Carroll diagram",
+      "a box divided into four parts to sort things by two yes-no rules"
+    ],
+    [
+      "Venn diagram",
+      "overlapping circles that sort things by two rules"
+    ],
+    [
+      "data",
+      "the facts and numbers we collect"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "title": "Asking a question and tallying",
+      "goal": "Plan a survey, collect answers in a tally chart and total them (core activity 7.1, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Question or muddle?",
+          "mins": 8,
+          "do": "Say: 'Ask five people what they like to eat.' Ask your child 'Is that a good survey question? What would you get?' (Many different answers, hard to count.) Then say 'Which of these four snacks do you like best?' Ask 'Why is that easier to count?' (A fixed list of choices.) Say 'A good survey question has choices that are easy to tally.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: what our family eats",
+          "mins": 14,
+          "do": "Do Activity a1. For one week, tally what the family has for breakfast (idli, dosa, upma, bread, other) on a chart stuck on the fridge. Your child makes the chart with a title, the choices in a column and a space for tallies. Start today with the day's breakfast.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 7.1 Tally charts and bar charts (tally part)",
+          "mins": 14,
+          "do": "Open the book at the start of the unit (page 34) at 'Core activity 7.1 Tally charts and bar charts' and follow the book's pages on tally charts. Ask 'What does each column hold: the choice, the tally, the total?' Ask your child to write tallies for 7, 13 and 24, and count them back in fives. Ask 'What is the frequency?' (The number of times each choice was picked; at this stage, the total in the last column.)"
+        },
+        {
+          "kind": "do",
+          "title": "Class survey",
+          "mins": 9,
+          "do": "Ask your child to ask eight people (family, neighbours, a video call) 'Which of these snacks do you like best: sundal, banana chips, murukku, peanuts?' and tally each answer. Count each total and check the totals add up to the number of people asked."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a chart stuck on the fridge",
+        "book (core activity 7.1)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Bar charts",
+      "goal": "Turn a tally chart into a bar chart with a scale (core activity 7.1, part 2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Bar charts in the book",
+          "mins": 14,
+          "do": "Return to 'Core activity 7.1' and follow the book's pages on bar charts. Point to the title, the axis labels, the scale and the bars. Ask 'What does one gridline stand for? Does the scale go up in ones, twos or fives?' Ask 'How do you read the height of a bar that stops between two lines?' (Halfway between 6 and 8 is 7.)"
+        },
+        {
+          "kind": "do",
+          "title": "Draw the snack bar chart",
+          "mins": 16,
+          "do": "Use the snack survey. Choose a scale that fits the largest number (for example up in 2s to 10). Draw the axes on squared paper, label them, and draw bars of the same width with equal gaps. Give the chart a title. Ask 'Why did you choose that scale? What would happen if the scale went up in 100s?' (All the bars would be tiny.)"
+        },
+        {
+          "kind": "do",
+          "title": "Read it back",
+          "mins": 15,
+          "do": "Ask questions of the chart: 'Which snack is most popular? Which is least? How many more chose the most than the least? How many people altogether?' Let your child say how they found each answer. Then ask 'Which question could the chart not answer?' (Why they chose them.)"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "ruler and coloured pencils",
+        "the snack survey tallies",
+        "book (core activity 7.1)"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Bar charts and the lady with the lamp",
+      "goal": "Choose a scale, spot misleading charts, and meet Florence Nightingale (core activity 7.1, part 3).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Choose the scale",
+          "mins": 12,
+          "do": "Give data: 20, 35, 40, 55. Ask 'What scale would you choose: up in 1s, 5s or 100s?' (5s or 10s.) Then show data of 4, 6, 8, 5 and ask 'Now?' (Up in 1s or 2s.) Say 'The scale is a choice. A good scale makes the chart easy to read.'"
+        },
+        {
+          "kind": "talk",
+          "title": "A chart that starts at 20",
+          "mins": 10,
+          "do": "Draw two bar charts of the same data (A = 22, B = 24). On the first, the scale starts at 0 and the bars look nearly equal. On the second, the scale starts at 20 so B looks twice as tall as A. Ask 'Which chart is more honest? Who would want to draw the second?' Say 'Always check where the scale starts.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Florence Nightingale and her charts",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Ask the ask-question and listen for the idea that a picture of numbers can persuade people who will not read a report.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: tally and bar charts",
+          "mins": 13,
+          "do": "Do Worksheet 1 (core). Read each item aloud. Let your child draw the bars if it helps. For the last item, ask 'Who might want to mislead us, and why?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "coloured pencils",
+        "book (core activity 7.1)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Pictograms",
+      "goal": "Read and make a pictogram with a key (core activity 7.2, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "One picture, many",
+          "mins": 8,
+          "do": "Draw 6 small flowers and ask 'If each flower stands for 5 children, how many children?' (30.) 'If each stands for 10?' (60.) Ask 'Same drawing, different numbers: how do we know?' (The key.) Count in fives and tens along the row."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 7.2 Pictograms",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 7.2 Pictograms' and follow the book's pages. Find the key in each pictogram. Ask 'How many does one symbol stand for? What does half a symbol stand for?' (Half of the key.) Practise: if 1 symbol is 4 children and a row has 2 and a half symbols, the row shows 10."
+        },
+        {
+          "kind": "do",
+          "title": "Snack pictogram",
+          "mins": 14,
+          "do": "Use the snack survey. Choose a key (1 symbol = 2, or = 5). Draw each row with the right number of symbols and half symbols. Write the key and a title. Ask 'Which key made it easier to draw? Which was easier to read?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Bar chart or pictogram?",
+          "mins": 9,
+          "do": "Put the bar chart and pictogram of the same data side by side. Ask 'Which shows the exact number better? Which is quicker to draw? Which is more fun to look at?' Say 'Different charts suit different jobs. A person chooses.'"
+        }
+      ],
+      "need": [
+        "the snack survey data",
+        "paper or squared paper",
+        "coloured pencils",
+        "book (core activity 7.2)"
+      ],
+      "n": 4
+    },
+    {
+      "title": "Surveys: who is asked, how is it asked?",
+      "goal": "Do a survey and think about how the question and the people asked change the answer (core activity 7.2, part 2).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Ask it two ways",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child asks eight people the same question in two different ways and compares the results.",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: a swarm votes",
+          "mins": 14,
+          "do": "Do Activity a2. Tell your child that when a honeybee colony outgrows its hive, a swarm hangs on a branch while scouts look for a new home. Each scout who finds a good hole dances to the others, the better the site the longer she dances. More bees visit the sites with more dancers. When enough scouts agree on one site (a quorum), the whole swarm flies there. The biologist Thomas Seeley studied this. Ask 'How is this like a tally? How is it different from a survey?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Finish the survey charts",
+          "mins": 16,
+          "do": "Finish the survey about the best snack or the family breakfast: make a bar chart and a pictogram for the best of the data, with titles and a key. Ask 'Who was not asked? Would a younger or older group answer differently?'"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "coloured pencils",
+        "squared paper"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Carroll diagrams (1)",
+      "goal": "Sort things by two yes/no rules in a Carroll diagram (core activity 8.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Four boxes",
+          "mins": 8,
+          "do": "Draw a big box on paper divided in four. Write 'Even' and 'Odd' down the side, and 'Multiple of 3' and 'Not a multiple of 3' across the top. Ask 'Where would 6 go? Where would 7 go?' (6: even and multiple of 3; 7: odd and not a multiple.) Say 'This is a Carroll diagram.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 8.1 Carroll diagrams (1)",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 8.1 Carroll diagrams (1)' and follow the book's pages. Read the labels on the rows and columns. Ask 'What does the top left box hold? Which box holds things that fit neither rule?' (The bottom right.) Ask 'Can a number be in two boxes? Why not?' (Each thing fits exactly one box.)"
+        },
+        {
+          "kind": "act",
+          "title": "Floor Carroll diagram",
+          "mins": 14,
+          "do": "Do Activity a3. Make a Carroll diagram on the floor with tape or string. Choose objects from the house and two yes/no rules (for example 'made of steel / not steel', 'round / not round'). Place each object. Ask 'Where does a steel tumbler go? A wooden spoon?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Lewis Carroll",
+          "mins": 11,
+          "do": "Read Voice v2 in your own words. Ask the ask-question. Say 'The man who wrote Alice in Wonderland also taught maths and made up puzzles.'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "tape or string",
+        "household objects",
+        "paper and pencil",
+        "book (core activity 8.1)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Venn diagrams (1)",
+      "goal": "Sort things in a Venn diagram and compare it with a Carroll diagram (core activity 8.2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 8.2 Venn diagrams (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 8.2 Venn diagrams (1)' and follow the book's pages. Ask 'What is in the overlap? What is outside both circles but in the box?' Say the circles are 'sets', and that the overlap holds things in both sets."
+        },
+        {
+          "kind": "act",
+          "title": "Numbers 1 to 12",
+          "mins": 14,
+          "do": "Do Activity a4. Draw a Venn diagram with two circles: 'Even' and 'Multiple of 3'. Write each of the numbers 1 to 12 on a small paper and place them. (Overlap: 6, 12; even only: 2, 4, 8, 10; multiple of 3 only: 3, 9; outside: 1, 5, 7, 11.) Ask 'Why are 6 and 12 in both?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Carroll or Venn?",
+          "mins": 8,
+          "do": "Sort the same numbers 1 to 12 in a Carroll diagram. Ask 'What is the same? What is different?' (Same: the same four groups. The Venn shows the overlap; the Carroll shows the 'not' boxes clearly.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: pictograms, Carroll and Venn",
+          "mins": 9,
+          "do": "Do Worksheet 2 (stretch). Read each item aloud. For the Carroll and Venn items, let your child draw the diagram first.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "small papers numbered 1 to 12",
+        "paper and pencil",
+        "ropes or paper for circles",
+        "book (core activity 8.2)"
+      ],
+      "n": 7
+    },
+    {
+      "title": "Review and check",
+      "goal": "Review charts, Carroll and Venn diagrams, and check.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: data puzzles",
+          "mins": 17,
+          "do": "Do Worksheet 3 (challenge). Read each item aloud. Let your child draw the diagrams. For the two writing questions, ask 'Who is missing from this data?' and 'How is this like what we counted?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you how to choose a scale for a bar chart, or how a Carroll diagram differs from a Venn diagram, with an example they made up. Listen for the reasons."
+        },
+        {
+          "kind": "talk",
+          "title": "Who counts, and who is counted?",
+          "mins": 5,
+          "do": "Ask 'Who decides what to count? Who decides how to draw the chart? Who gets left out?' Say 'Numbers can look like facts that no one made, but every chart was made by a person who chose the question, the people and the picture.'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud one at a time. Note which ideas need more practice and revisit them over the next days."
+        }
+      ],
+      "need": [
+        "worksheets",
+        "check questions"
+      ],
+      "n": 8
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tally charts and bar charts",
+      "day": 3,
+      "sections": [
+        [
+          "A. Tally chart: favourite snack of 24 children (sundal 卌 ||, banana chips 卌, murukku 卌 |||, peanuts ||||)",
+          [
+            {
+              "t": "fill",
+              "p": "The tally 卌 || is the number ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children were asked altogether?",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more children chose murukku than peanuts?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which snack was chosen by the fewest children?",
+              "opts": [
+                "sundal",
+                "banana chips",
+                "murukku",
+                "peanuts"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match each tally to its number.",
+              "pairs": [
+                [
+                  "卌 卌 |||",
+                  "13"
+                ],
+                [
+                  "卌 |",
+                  "6"
+                ],
+                [
+                  "||||",
+                  "4"
+                ],
+                [
+                  "卌 卌 卌",
+                  "15"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Bar charts",
+          [
+            {
+              "t": "mcq",
+              "p": "The scale goes up in 2s. A bar stops halfway between 6 and 8. It shows ____.",
+              "opts": [
+                "6",
+                "7",
+                "8",
+                "14"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The scale goes up in 2s. The bar for murukku (8 children) is ____ gridlines tall.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The scale goes up in 5s. A bar for 35 is ____ gridlines tall.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which scale suits the data 20, 35, 40, 55?",
+              "opts": [
+                "steps of 1",
+                "steps of 5",
+                "steps of 100",
+                "steps of 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Does a bar chart need it?",
+              "items": [
+                "a title",
+                "labels on the bars",
+                "a scale",
+                "bars of different widths",
+                "a key with symbols"
+              ],
+              "cats": [
+                "Needed",
+                "Not needed"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A friend draws a bar chart whose scale starts at 20, not 0. How could this mislead someone?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Pictograms, Carroll and Venn",
+      "day": 7,
+      "sections": [
+        [
+          "A. Pictograms",
+          [
+            {
+              "t": "fill",
+              "p": "A symbol stands for 5 children. A row has 6 symbols. That is ____ children.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A symbol stands for 5. A row shows 25 children. It has ____ symbols.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A symbol stands for 10. A row has 3 whole symbols and half a symbol. That is ____.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A symbol stands for 4. A row has 2 and a half symbols. That is ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which key would suit the data 15, 20, 35, 10?",
+              "opts": [
+                "1 symbol = 1",
+                "1 symbol = 5",
+                "1 symbol = 7",
+                "1 symbol = 100"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Carroll diagram: numbers 1 to 12, even or odd, multiple of 3 or not",
+          [
+            {
+              "t": "fill",
+              "p": "How many numbers from 1 to 12 are even and a multiple of 3?",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many are odd and not a multiple of 3?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Where does each number go?",
+              "items": [
+                "6",
+                "9",
+                "10",
+                "7",
+                "12",
+                "3"
+              ],
+              "cats": [
+                "Even and multiple of 3",
+                "Even, not a multiple of 3",
+                "Odd and multiple of 3",
+                "Odd, not a multiple of 3"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Venn diagram: the same numbers",
+          [
+            {
+              "t": "fill",
+              "p": "The overlap of 'even' and 'multiple of 3' holds ____ numbers.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ numbers are outside both circles.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where does 9 go?",
+              "opts": [
+                "Only in 'multiple of 3'",
+                "Only in 'even'",
+                "In the overlap",
+                "Outside both"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "What is different about a Carroll diagram and a Venn diagram? When might you choose each?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Data puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Charts",
+          [
+            {
+              "t": "fill",
+              "p": "A tally has 3 groups of five and 2 more. The total is ____.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bar chart shows books read: Asha 12, Ben 8, Chitra 15, Dev 5. Chitra read ____ more than Dev.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The total number of books read is ____.",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Dev would need ____ more books to match Ben.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bar chart's bars for 12 and 8 on a scale in 4s are ____ and ____ gridlines tall.",
+              "opts": [
+                "3 and 2",
+                "12 and 8",
+                "4 and 8",
+                "6 and 4"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Venn and Carroll: 30 children, 18 play cricket, 14 play kho-kho, 6 play both",
+          [
+            {
+              "t": "fill",
+              "p": "____ play only cricket.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ play only kho-kho.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ play neither.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many play at least one of the two games?",
+              "opts": [
+                "26",
+                "32",
+                "20",
+                "30"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Thinking",
+          [
+            {
+              "t": "write",
+              "p": "A chart says 'Most children in India love cricket' after asking 10 children at one school. What is wrong with it? Who is missing?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Honeybee scouts dance for possible nests: the more bees dance for a site, the more bees go to see it. How is this like a tally? How is it different from a survey?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "Ask it two ways",
+      "day": 5,
+      "question": "Does the way we ask a question change the answers we get?",
+      "need": [
+        "paper and pencil",
+        "eight people to ask (family, neighbours)"
+      ],
+      "steps": [
+        "Write two versions of a question about food: Version A: 'Do you like dosa?' (yes or no). Version B: 'Which do you like better, dosa or idli?'",
+        "Ask four people version A and four people version B. Tally each.",
+        "Make one chart for each. Count the answers.",
+        "Compare: did the same kinds of people give the same kinds of answers? Did anyone say 'both'?",
+        "Write a better question that would let people say 'both' or 'neither'."
+      ],
+      "predict": "Ask 'Will both questions give the same answer? Why or why not?'",
+      "observe": "Whether version B forced a choice, and whether the totals for 'dosa' were different in A and B.",
+      "why": "The way a question is worded and which choices are given shapes the answers. A question that forces a choice can hide 'both' or 'neither', so the data may not show what people really think.",
+      "safety": "",
+      "time": "20 minutes",
+      "id": "e1"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Maths in life: what our family eats",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "a large sheet of paper",
+        "pencil",
+        "tape"
+      ],
+      "steps": [
+        "Make a chart: choices in a column, a space for tallies, a total column.",
+        "Stick it on the fridge.",
+        "Each morning make a tally for the breakfast the family had.",
+        "At the end of the week count and draw a bar chart."
+      ],
+      "outcome": "A week-long tally chart and a bar chart of the family's food.",
+      "id": "a1"
+    },
+    {
+      "title": "Everyone does maths: a swarm votes",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "paper",
+        "pencil",
+        "five small cups or bowls"
+      ],
+      "steps": [
+        "Label five bowls as five nest sites.",
+        "Everyone is a scout. Give each scout one pebble to place in a bowl for a favourite.",
+        "Each round, count the pebbles. A site is chosen when one bowl has at least 5 pebbles more than the others.",
+        "Then play again with scouts who only change their mind if they see a better site.",
+        "Compare with a real swarm: how do bees avoid fights?"
+      ],
+      "outcome": "A feel for how a group decides by counting.",
+      "id": "a2"
+    },
+    {
+      "title": "Carroll diagram on the floor",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "tape or string",
+        "household objects"
+      ],
+      "steps": [
+        "Make a big cross on the floor with tape to form 4 boxes.",
+        "Choose two rules, for example 'steel / not steel' and 'round / not round'.",
+        "Place each object in a box.",
+        "Find a thing that fits the box 'steel and round' and a thing that fits 'neither'."
+      ],
+      "outcome": "A floor Carroll diagram with sorted household things.",
+      "id": "a3"
+    },
+    {
+      "title": "Venn diagram of numbers 1 to 12",
+      "day": 7,
+      "mins": 14,
+      "need": [
+        "small papers with the numbers 1 to 12",
+        "two ropes or paper circles"
+      ],
+      "steps": [
+        "Make two overlapping circles 'even' and 'multiple of 3'.",
+        "Place each number.",
+        "Check which numbers are in the overlap and which are outside.",
+        "Try 'multiple of 2' and 'multiple of 5' with the numbers 1 to 20."
+      ],
+      "outcome": "A Venn diagram of numbers sorted by two rules.",
+      "id": "a4"
+    }
+  ],
+  "voices": [
+    {
+      "who": "Florence Nightingale (1820–1910), England",
+      "idea": "Nightingale led a team of nurses to care for British soldiers in the Crimean War (1854–1856). She was also a gifted statistician. She collected the numbers of deaths and found that many more soldiers died of disease in dirty hospitals than of wounds. In 1858 she used a circular chart, a rose or polar-area diagram, to show this clearly to officials and politicians who did not want to read long tables.",
+      "then": "Officials and some doctors resisted her case. William Farr, a statistician, helped her with data. In 1858 she became the first woman elected to the Statistical Society of London (now the Royal Statistical Society).",
+      "now": "Historians agree she was a pioneer in using charts to persuade. They still discuss how much of the fall in deaths came from her work and how much from the government's own Sanitary Commission, which was also at work then.",
+      "status": "accepted",
+      "ask": "Why might a chart persuade people better than a table of numbers? Who might not have wanted the data to be shown?",
+      "day": 3,
+      "id": "v1"
+    },
+    {
+      "who": "Lewis Carroll (Charles Dodgson, 1832–1898), England",
+      "idea": "Dodgson taught maths at Oxford and wrote the Alice books under the pen name Lewis Carroll. In 1896 he published a book on logic, Symbolic Logic, with a way of drawing a square split into boxes to sort things by yes-no rules. Today these are called Carroll diagrams.",
+      "then": "His puzzles and games were popular in his lifetime, but his maths books were less widely read than the Alice stories.",
+      "now": "Carroll diagrams are taught in many schools today for sorting. The Alice stories are better known, but the logic puzzles are real maths.",
+      "status": "accepted",
+      "ask": "Why might someone who loves puzzles also love stories where things are not what they seem? Can you make a Carroll puzzle about your own family?",
+      "day": 6,
+      "id": "v2"
+    }
+  ],
+  "check": [
+    {
+      "q": "What does a tally of 卌 卌 || stand for?",
+      "a": "12."
+    },
+    {
+      "q": "What are the parts of a bar chart?",
+      "a": "A title, labelled bars of equal width, and a scale."
+    },
+    {
+      "q": "Why must we check where the scale of a bar chart starts?",
+      "a": "A scale that does not start at 0 can make a small difference look big."
+    },
+    {
+      "q": "A symbol stands for 10 children and a row has 3 and a half symbols. How many children?",
+      "a": "35."
+    },
+    {
+      "q": "What is a Carroll diagram?",
+      "a": "A square split into boxes to sort things by two yes-no rules."
+    },
+    {
+      "q": "Where does 9 go in a Venn diagram of 'even' and 'multiple of 3'?",
+      "a": "Only in the 'multiple of 3' circle."
+    },
+    {
+      "q": "Why can the wording of a survey question change the answers?",
+      "a": "The choices and words push people towards certain answers and can hide 'both' or 'neither'."
+    },
+    {
+      "q": "Name a group a survey might leave out.",
+      "a": "Anyone who was not asked, such as children from another town."
+    }
+  ]
+}

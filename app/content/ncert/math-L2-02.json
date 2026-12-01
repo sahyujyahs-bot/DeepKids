@@ -1,0 +1,837 @@
+{
+  "key": "ncert|math|2|2",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 2,
+  "title": "Shapes Around Us",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 2 (pages 16–22)",
+  "summary": "Your child holds, rolls and sorts everyday objects, and finds the solid shapes inside musical instruments and kitchen things: cube, cuboid, cylinder, cone and sphere. They count flat faces, edges and corners by decorating a real box, play touch-and-tell, and meet honeybees that build six-sided tubes. The big ideas: we pick clean shapes to describe messy things, and names and counting rules are chosen by people (here, a curved side is not counted as a flat face).",
+  "goals": [
+    "By the end your child can name a cube, cuboid, cylinder, cone and sphere in everyday objects.",
+    "By the end your child can say which solids roll, slide or stack, and why.",
+    "By the end your child can count the flat faces, edges and corners of a cube and a cuboid.",
+    "By the end your child can say how many corners a cone, a cylinder and a sphere have.",
+    "By the end your child can say that a real thing, like a matka, is only close to a clean shape.",
+    "By the end your child can give a clue about a solid for someone to guess by touch."
+  ],
+  "words": [
+    [
+      "solid shape",
+      "a shape that fills space and can be held, such as a ball or a box"
+    ],
+    [
+      "cube",
+      "a solid with 6 equal square faces"
+    ],
+    [
+      "cuboid",
+      "a solid shaped like a box, with 6 flat faces"
+    ],
+    [
+      "cylinder",
+      "a solid with two flat round faces and a curved side"
+    ],
+    [
+      "cone",
+      "a solid with one flat round face and a point"
+    ],
+    [
+      "sphere",
+      "a round solid like a ball, with no flat face"
+    ],
+    [
+      "face",
+      "a flat side of a solid"
+    ],
+    [
+      "edge",
+      "where two faces meet"
+    ],
+    [
+      "corner",
+      "where edges meet at a point"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Round, flat, pointed: shapes in our hands",
+      "goal": "Meet solid shapes by holding, rolling and stacking things from the kitchen (page 16).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Roll, slide or stack?",
+          "mins": 10,
+          "do": "Collect 8 things from the kitchen: a ball or lemon, a steel tin, a dice or sugar cube, a matchbox, an ice-cream cone or paper cone, a steel glass, a rolling pin (belan), a small box. Put them on the floor. Ask your child to pick one and say what it can do: roll, slide, stack or stand. Let them try each on a slightly slanted tray. Ask 'Which things roll? Which stay put? Which can you stack?' Good answers: 'the ball rolls every way, the box stays, the tin stacks and rolls'."
+        },
+        {
+          "kind": "read",
+          "title": "Look at the chapter picture (page 16)",
+          "mins": 8,
+          "do": "Open page 16, 'Shapes Around Us'. Look at the picture together for a minute. Ask 'What shapes do you see in this picture?' Accept any words such as round, long, square. Say 'We will give some of these shapes their real names: cube, cuboid, cylinder, cone and sphere.' Show the five names written on separate paper slips, one by one, with a matching object from Day 1."
+        },
+        {
+          "kind": "act",
+          "title": "Sort the objects",
+          "mins": 10,
+          "do": "Ask your child to sort the kitchen objects into groups in any way they like, and say the rule. Then ask them to sort again using a different rule (for example: things that can roll, and things that cannot). Ask 'Which rule did you like better? Is there only one right way to sort?' Say: 'No. We choose the rule. In maths, we choose what to call the same.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why do things have these shapes?",
+          "mins": 7,
+          "do": "Ask: 'Why is a ball round and a brick like a box?' Listen. Good answers: 'a ball rolls, bricks stack, a box fits in a bag'. Ask 'Why do we not make wheels square?' (They would not roll.) Say 'Shapes help things do jobs.'"
+        }
+      ],
+      "need": [
+        "Textbook page 16",
+        "8 kitchen objects: ball or lemon, steel tin, dice, matchbox, paper cone, steel glass, belan, small box",
+        "a tray",
+        "paper slips and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Collect 8 different objects from the kitchen and room",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Shapes of musical instruments",
+      "goal": "Find the shapes hidden in drums, pots and shehnais (page 17), and make a drum.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Instruments and their shapes (page 17, A)",
+          "mins": 10,
+          "do": "Open page 17 and look at the picture of instruments. Do task A: circle those similar in shape to a drum, tick the ones like a matka, tick the shape like a shehnai, and say how the shape of a harmonium differs from a drum. Ask 'Is the harmonium like a drum or like a box?' (A box: it has flat faces and corners, the drum has round flat faces and a curved side.) If stuck, say 'Is it round all the way around, or does it have square corners?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Share and odd one out (page 17, B and C)",
+          "mins": 8,
+          "do": "Do tasks B and C. Ask whether your child has seen or played any of these: tabla, dholak, mridangam, veena, flute, nadaswaram, harmonium. Ask them to cross the odd one out and say why. Then read the grown-up note: some instruments are beaten (drum, tabla), some plucked (sitar, guitar), some blown (shehnai, flute). Ask the child to hum or tap one."
+        },
+        {
+          "kind": "act",
+          "title": "Make a drum and a shaker",
+          "mins": 12,
+          "do": "Do Activity a1. Use an empty tin or steel dabba as a drum, and a closed small bottle with rice as a shaker. Tap, and listen. Ask 'Which one is a cylinder? Which is the bottle's shape?' Try the same tin with the lid on, and with a balloon skin if you have one. Listen: a bigger, deeper tin often gives a lower sound. Let your child test with a small and a big tin.",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "What if instruments had other shapes?",
+          "mins": 5,
+          "do": "Ask: 'Could a drum be shaped like a cone? What about a cube?' Let your child say what they think and test with whatever you have. Real drums come in many shapes: the Indian damaru is shaped like two cones joined at the point, like an hourglass. Say that people tried different shapes, and the sound changed."
+        }
+      ],
+      "need": [
+        "Textbook page 17",
+        "an empty tin or steel dabba",
+        "a small bottle with rice or dal",
+        "a spoon or stick",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Wash and dry an empty tin and a small bottle",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Naming solid shapes",
+      "goal": "Match everyday objects to cube, cuboid, cylinder, cone and sphere (page 18) and test which roll.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Match objects and solid shapes (page 18)",
+          "mins": 10,
+          "do": "Do the matching on page 18: join each instrument and object to its solid shape. One is done as an example. For each, ask 'Why do you think this is a cone?' and listen for 'it has a point and one flat round face'. Say 'Close to a shape is good enough: a matka is not a perfect sphere, but it is nearly one.' This is an important idea: in maths we use clean shapes to describe messy real things."
+        },
+        {
+          "kind": "exp",
+          "title": "Roll or slide?",
+          "mins": 12,
+          "do": "Do Experiment e1. Put a tray at a slight slope. Place the cube, cuboid, cylinder, cone and sphere (or objects close to them) at the top, and note which roll, which slide, which tumble. Fill in the table of predictions and results.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Name them on paper",
+          "mins": 5,
+          "do": "Show five paper slips with the names cube, cuboid, cylinder, cone and sphere. Ask your child to place each slip next to an object. Add the Hindi names if your family speaks Hindi: ghan, ghanabh, belan, shanku, gola (check with your family and your child's school)."
+        },
+        {
+          "kind": "talk",
+          "title": "Who decides the names?",
+          "mins": 8,
+          "do": "Ask: 'Who decided to call this a cone?' Say 'People did. Different languages use different names, but the shape is the same.' Ask 'What do you call it in your home language?' Write the home-language names beside the English ones. Say 'The shape stays the same; the names are our choice.'"
+        }
+      ],
+      "need": [
+        "Textbook page 18",
+        "a tray and a book to slope it",
+        "cube, cuboid, cylinder, cone, sphere objects (dice, chalk box, tin, paper cone, ball)",
+        "paper slips and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Faces, edges and corners: decorating a gift box",
+      "goal": "Count the faces, edges and corners of a box (pages 19 to 20).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Heena and Atif's gift box (page 19)",
+          "mins": 8,
+          "do": "Read the story on page 19: Heena and Atif decorate a gift box with stars, ribbons and pompom balls. Ask your child to say what goes where: one star on each face, a ribbon along each edge, a pompom ball on each corner. Ask 'How many faces does the box have?' (6.) 'How many ribbons?' (12.) Do not give the answers first. Read the grown-up note and let your child touch the surfaces, edges and corners of a chalk box or duster."
+        },
+        {
+          "kind": "act",
+          "title": "Decorate a real box",
+          "mins": 15,
+          "do": "Do Activity a3. Take a cuboid box. Stick a paper star on each flat face and count. Run a strip of paper or thread along each edge and count. Put a small paper dot or pompom at each corner and count. Write 6 faces, 12 edges, 8 corners. Ask 'Where did you start so that you do not count twice?' Suggest marking each one as it is done. Then ask: 'Does a cube have the same numbers?' (Yes: 6, 12, 8.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Count for other shapes (page 20)",
+          "mins": 8,
+          "do": "Do 'Let us Do' on page 20: the table of stars, ribbons and pompoms for each object. Start with the cube and cuboid, then the cylinder, cone and sphere. Say: 'This part is tricky: the curved side of a cylinder is not flat. Count only the flat faces for stars. We call the curved side a curved surface.' This is a simplified rule used at this level; other books count the curved surface as a face."
+        },
+        {
+          "kind": "talk",
+          "title": "Which one needs no pompoms?",
+          "mins": 4,
+          "do": "Ask: 'Which solid needs no pompoms at all?' (The sphere, and also the cylinder, as there are no pointed corners.) 'Which needs only one?' (The cone.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 19–20",
+        "a cuboid box (chalk box or small gift box)",
+        "paper stars, string or paper strips, small paper dots or pompoms",
+        "glue or tape",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find a cuboid box and cut 20 small paper stars and 20 dots",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The faces, edges and corners table",
+      "goal": "Fill in the table of solids on page 21 and spot the patterns.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Look at the objects (page 21)",
+          "mins": 10,
+          "do": "Open page 21, 'Let us Think'. For each object in the picture, your child writes which solid it looks like, and the number of faces, edges and corners. Use the real objects from Day 1 to touch each. Keep this rule: count only flat faces as faces; a curved surface gets a separate note. Ask 'Which ones have the same numbers?' (Cube and cuboid.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Spot the pattern",
+          "mins": 8,
+          "do": "Ask your child to make a bigger table on paper for the five solids, and to colour in red the ones with corners, blue the ones that roll. Ask 'Which solids have both: corners and roll?' (Cone.) 'Which roll but have no corners?' (Sphere and cylinder.) Say 'This is how mathematicians organise: a table shows patterns that stories hide.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the honeybee's six-sided tubes",
+          "mins": 8,
+          "do": "Do Activity a5. Look at a picture of a honeycomb (or a real piece if you have it). Tell your child that honeybees make wax tubes with six flat sides, called hexagonal prisms. Ask 'Why six sides and not round?' Try packing 7 coins or bangles tightly and look at the gaps. Say plainly that scientists are still discussing exactly how bees get six sides: the bees may build circles that the warm wax softens into hexagons, or they may build the six sides carefully.",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: solids and their parts",
+          "mins": 9,
+          "do": "Do Worksheet 1 (core). Read each item aloud. Use real objects to answer the table. If your child counts the faces of a cube wrongly, say 'Put a dot on each face as you count.'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 21",
+        "objects from Day 1",
+        "coins or bangles",
+        "a picture of a honeycomb (optional)",
+        "pencil and crayons"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Touch and tell",
+      "goal": "Play the touch-and-tell game and sort objects by number of corners (page 22).",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Touch and tell: who am I? (page 22)",
+          "mins": 12,
+          "do": "Do Activity a4. Put a few objects in a bag or under a cloth. Give clues: 'I have no corners and I roll all ways', 'I have one corner', 'I have eight corners'. Your child feels, and names the solid. Then swap: your child gives the clues and you guess.",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Name objects by corners (page 22)",
+          "mins": 10,
+          "do": "Do 'Let us Do' on page 22: name objects with no corners, one corner, three corners and some other number. If your child cannot think of three corners, say 'A triangle has three corners. Think of a flat triangle shape, such as a cut piece of sandwich, a triangular flag, a dosa folded in a triangle.' Ask 'Is the folded dosa a solid or a flat shape?' Say plainly that this chapter's solids and flat shapes are different; the flat ones come next in Chapter 4."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: decorating and guessing",
+          "mins": 13,
+          "do": "Do Worksheet 2 (stretch). Read the clues aloud. Let your child hold a real object to check each answer. Ask for the reason, not just the answer.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 22",
+        "a cloth or bag",
+        "objects from Day 1",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review, project and teach it back",
+      "goal": "Make a shape from cardboard, review, and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Project: make a solid (page 22)",
+          "mins": 10,
+          "do": "Do the project on page 22: with cardboard, try to make an object with four faces (a triangular pyramid: four triangles joined, called a tetrahedron) and one with one face (a ball of clay or dough has one curved surface, no flat face). Help cut four equal triangles and tape them. Ask 'How many corners does your four-face solid have?' (4.) 'How many edges?' (6.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). For the writing items, ask your child to say the answer aloud first. There is no single right answer for 'is the curved side a face?': the book you are using counts only flat faces, some other books count it. Accept reasons.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 7,
+          "do": "Ask the check questions aloud. Let your child hold a real solid and answer."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy: 'What is a cube? How is a cylinder different from a cone? Why can a ball roll anywhere?' Then ask the big question: 'Is a matka really a sphere?' Listen. Say 'In maths, we use a clean shape to describe a real, messy thing. A matka is nearly a sphere.'"
+        }
+      ],
+      "need": [
+        "Textbook page 22",
+        "thin cardboard, scissors, tape",
+        "clay or dough",
+        "a soft toy"
+      ],
+      "prep": [
+        {
+          "task": "Collect thin cardboard (cereal box) and a ball of dough or clay",
+          "when": "night before"
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Solids and their parts",
+      "day": 5,
+      "sections": [
+        [
+          "A. Name the solid",
+          [
+            {
+              "t": "mcq",
+              "p": "A drum is closest to a",
+              "opts": [
+                "cylinder",
+                "cube",
+                "cone",
+                "sphere"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A cricket ball is closest to a",
+              "opts": [
+                "sphere",
+                "cube",
+                "cuboid",
+                "cone"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A birthday party cap is closest to a",
+              "opts": [
+                "cone",
+                "cylinder",
+                "cube",
+                "sphere"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the object to its solid shape.",
+              "pairs": [
+                [
+                  "Dice",
+                  "cube"
+                ],
+                [
+                  "Chalk box",
+                  "cuboid"
+                ],
+                [
+                  "Ice-cream cone",
+                  "cone"
+                ],
+                [
+                  "Steel tin",
+                  "cylinder"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Faces, edges and corners",
+          [
+            {
+              "t": "fill",
+              "p": "A cube has ____ faces.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube has ____ corners.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cuboid has ____ edges.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Fill in the table for each solid (count only flat faces).",
+              "cols": [
+                "Solid",
+                "Flat faces",
+                "Edges",
+                "Corners"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Cube",
+                "Cuboid",
+                "Cylinder",
+                "Sphere"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which solid has no corner?",
+              "opts": [
+                "Sphere",
+                "Cube",
+                "Cone",
+                "Cuboid"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which solids stack well, one on top of another?",
+              "items": [
+                "Cube",
+                "Sphere",
+                "Cylinder",
+                "Cuboid",
+                "Cone"
+              ],
+              "cats": [
+                "Stacks well",
+                "Does not stack well"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Decorating and guessing",
+      "day": 6,
+      "sections": [
+        [
+          "A. Decorate the gift box",
+          [
+            {
+              "t": "fill",
+              "p": "A cuboid gift box gets one star on each face, one ribbon on each edge and one pompom on each corner. Stars: ____, ribbons: ____, pompoms: ____.",
+              "a": [
+                "6",
+                "12",
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube-shaped box needs ____ stars.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many pompoms for the corners of a cylinder?",
+              "opts": [
+                "0",
+                "1",
+                "2",
+                "8"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many corners does a cone have?",
+              "opts": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A ball (sphere) has ____ corners and ____ edges.",
+              "a": [
+                "0",
+                "0"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Touch and tell",
+          [
+            {
+              "t": "mcq",
+              "p": "I roll in every direction and I have no flat face. Who am I?",
+              "opts": [
+                "Sphere",
+                "Cube",
+                "Cuboid",
+                "Cylinder"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "I have 2 flat round faces, one curved side and no corners. Who am I?",
+              "opts": [
+                "Cylinder",
+                "Cone",
+                "Cube",
+                "Sphere"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "I have 1 flat round face, 1 corner and I roll in a circle. Who am I?",
+              "opts": [
+                "Cone",
+                "Cylinder",
+                "Cuboid",
+                "Sphere"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "How is each instrument played?",
+              "items": [
+                "Drum",
+                "Tabla",
+                "Sitar",
+                "Guitar",
+                "Shehnai",
+                "Flute"
+              ],
+              "cats": [
+                "Beaten",
+                "Plucked",
+                "Blown"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why can a ball roll in every direction but a dice cannot?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a cuboid box. Put a dot on each corner and write how many dots."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking about solids",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "I have 6 flat faces, all the same square. I am a",
+              "opts": [
+                "cube",
+                "cuboid",
+                "cylinder",
+                "cone"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many corners do a cube and a cylinder have altogether?",
+              "opts": [
+                "8",
+                "10",
+                "6",
+                "14"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The 12 edges of a cuboid come in 3 groups of equal edges (length, width, height). Each group has ____ edges.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the odd one out?",
+              "opts": [
+                "Dice",
+                "Sugar cube",
+                "Rubik's cube",
+                "Football"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "Which solids have corners?",
+              "items": [
+                "Cube",
+                "Ball",
+                "Cone",
+                "Cylinder",
+                "Cuboid"
+              ],
+              "cats": [
+                "Has corners",
+                "No corners"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Does the curved side of a cylinder count as a face? Some books say yes, some say no. What do you think and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A matka is not a perfect sphere. Why do we still say it is like a sphere?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You want to carry 6 tins in a bag so they do not roll away. Would you lay them flat or stand them up? Why?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Design an instrument using two solid shapes. Name the shapes and say how it is played."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Roll or slide?",
+      "day": 3,
+      "question": "Which solid shapes roll, which slide, and why?",
+      "need": [
+        "a tray and a book to make a slope",
+        "a cube (dice), cuboid (matchbox), cylinder (tin), cone (paper cone), sphere (ball)",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a slope by lifting one end of the tray on a book.",
+        "Before you try, write roll, slide or both for each shape.",
+        "Put one shape at a time at the top and let go.",
+        "Write what happened. Try the cylinder lying down and standing up.",
+        "Try the cone on its side. Where does it roll?"
+      ],
+      "predict": "Ask: 'Which shape will roll the fastest? Which will not roll at all?'",
+      "observe": "The sphere rolls straight in any direction; the cylinder rolls when lying down but not standing; the cone rolls in a curve, around its point; the cube and cuboid slide or tumble, as they have flat faces and corners.",
+      "why": "A shape rolls smoothly if the surface touching the floor is curved all around. A flat face stays still. A cone rolls in a circle because one end is narrow and the other is wide, so the two ends travel different distances. This is why wheels are cylinders, and why balls roll true.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: make a drum (page 17)",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "an empty tin or steel dabba",
+        "a small bottle with rice or dal and a lid",
+        "a spoon or stick"
+      ],
+      "steps": [
+        "Wash and dry the tin. Turn it upside down: this is your drum.",
+        "Tap the top with a spoon. Tap the side. Is the sound the same?",
+        "Fill the bottle with rice, close the lid, and shake it.",
+        "Name the solid shape of each instrument.",
+        "Find a smaller tin and a bigger tin. Which one sounds deeper? Compare."
+      ],
+      "outcome": "A homemade drum and shaker, and the idea that shape and size change the sound."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: decorate a gift box (pages 19–20)",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "a cuboid box",
+        "paper stars (about 10)",
+        "thread or paper strips",
+        "paper dots or pompoms (about 10)",
+        "glue or tape"
+      ],
+      "steps": [
+        "Look at the box. Count its flat faces by touching each one.",
+        "Stick a star on each face and count the stars.",
+        "Run a strip along each edge and count them.",
+        "Put a dot at each corner and count them.",
+        "Write the three numbers. Try on a cube-shaped box."
+      ],
+      "outcome": "A decorated box and the numbers 6, 12 and 8 found by counting."
+    },
+    {
+      "id": "a4",
+      "title": "Touch and tell: who am I? (page 22)",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "a cloth bag",
+        "6 or more objects of different shapes",
+        "paper"
+      ],
+      "steps": [
+        "Hide an object in the bag.",
+        "Give a clue: 'I have no corners and I roll'.",
+        "Your child feels and names the shape.",
+        "Swap roles: your child gives the clue.",
+        "Count how many clues were needed."
+      ],
+      "outcome": "A child who can name solids by touch alone."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: honeybees and six-sided tubes",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "a picture of a honeycomb",
+        "7 coins or bangles of the same size",
+        "paper"
+      ],
+      "steps": [
+        "Look at the honeycomb picture. Count the sides of one cell.",
+        "Press 7 coins tightly together. Look at the gaps.",
+        "Ask: 'Which shape leaves no gaps: circles or six-sided shapes?'",
+        "Tell your child that bees use wax tubes with six flat sides, which fit with no gaps.",
+        "Say honestly that scientists still discuss how bees get the six sides."
+      ],
+      "outcome": "A talk on how a bee, without a school or a ruler, uses a shape that wastes no space."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "Name the solid: a dice.",
+      "a": "A cube."
+    },
+    {
+      "q": "How many faces, edges and corners does a cube have?",
+      "a": "6 faces, 12 edges and 8 corners."
+    },
+    {
+      "q": "Which solid has no corner and rolls in every direction?",
+      "a": "A sphere (a ball)."
+    },
+    {
+      "q": "How is a cone different from a cylinder?",
+      "a": "A cone has one flat round face and one corner; a cylinder has two flat round faces and no corner."
+    },
+    {
+      "q": "Is a matka exactly a sphere?",
+      "a": "No, it is nearly a sphere. In maths we use a clean shape to describe a real thing."
+    },
+    {
+      "q": "Which instruments are beaten, plucked or blown?",
+      "a": "Beaten: drum or tabla. Plucked: sitar or guitar. Blown: shehnai or flute."
+    },
+    {
+      "q": "Why do bees make six-sided tubes?",
+      "a": "Six-sided shapes fit together with no gaps. Scientists are still discussing exactly how the bees do it."
+    }
+  ]
+}

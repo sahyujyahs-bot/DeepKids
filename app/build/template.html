@@ -930,6 +930,11 @@ dialog.sheet::backdrop {
   text-decoration: line-through;
   color: var(--muted);
 }
+.taskacts {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
 .taskrow .meta {
   display: flex;
   gap: 8px;
@@ -3326,7 +3331,9 @@ a.btn {
   #main.enter > *,
   .nudge-card,
   .nudge-card .nb,
-  .tr.done .ck {
+  .tr.done .ck,
+  .lifethink i,
+  .lifethink .bob {
     animation: none !important;
   }
 }
@@ -4480,6 +4487,29 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
+/* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
+.fxfab.min .iam {
+  width: 46px;
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--lift);
+}
+.iamx {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--lift);
+  font: 700 var(--fs-4) / 1 var(--body);
+  cursor: pointer;
+}
 .fxfab.lift .iam {
   transform: translateY(-6px) scale(1.12) rotate(var(--tilt, 0deg));
 }
@@ -5321,6 +5351,13 @@ strong {
   background: 0 0 !important;
   color: var(--muted);
 }
+/* the track switch sits in a narrow panel: its two choices wrap rather than clip */
+.pick.t .seg {
+  flex-wrap: wrap;
+}
+.pick.t .seg button {
+  padding: 0 10px;
+}
 .seg button[aria-pressed="true"] {
   background: var(--surface) !important;
   color: var(--ink) !important;
@@ -6018,6 +6055,27 @@ header.top #backTop {
 }
 
 /* learning from life: the topics a moment links to */
+.lifethink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+.lifethink i {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dkdot 1s infinite;
+}
+.lifethink i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.lifethink i:nth-child(3) {
+  animation-delay: 0.3s;
+}
 .lifelinks {
   gap: 0;
 }
@@ -6037,6 +6095,9 @@ header.top #backTop {
 }
 .lifelink p {
   margin: 4px 0 0;
+}
+.lifeexplain h3 {
+  margin: 14px 0 4px;
 }
 .lifeskill {
   padding: 8px 12px;
@@ -7228,8 +7289,9 @@ header.top #backTop {
     font-size: var(--fs-3) !important;
   }
 }
-@media (min-width: 1300px) {
+@media (min-width: 900px) {
   .segmain {
+    flex-wrap: wrap;
     padding-right: 4px;
     mask-image: none;
   }
@@ -7365,6 +7427,7 @@ header.top #backTop {
   flex: none;
   border-radius: 12px;
   object-fit: contain;
+  background: var(--track); /* a soft tint shows while the picture loads */
 }
 .hrow img {
   width: 56px;
@@ -7528,7 +7591,7 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 64px minmax(0, 1fr);
+  grid-template-columns: 28px 104px minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   padding: 8px 0;
@@ -7574,12 +7637,16 @@ select.inp {
   background: var(--forest);
   border-color: var(--forest);
 }
+.chip.locked {
+  opacity: 0.55;
+}
 .lvrow.off b {
   color: var(--muted);
 }
 .lvname {
   display: grid;
   justify-items: start;
+  overflow-wrap: anywhere;
 }
 .lvrow .substate {
   grid-column: 2 / -1;
@@ -7721,12 +7788,60 @@ select.inp {
 /* Content and fixed tables: DATA (filled in by the build), subjects, boards, defaults */
 const DATA = /*DATA*/ null;
 // the build puts all content here (app/build/data.json)
-// how complete each board subject is, shown beside it when a family picks subjects: Science has full lessons, the rest are growing
-const SUBJ_STATE = {
-  sci: ["Full lessons", "full"],
-  math: ["More being written", "part"],
-  eng: ["Guides coming soon", "soon"],
-  hin: ["Guides coming soon", "soon"],
+// a track teaches only the subjects it has units for: the DeepKids track is written one subject at a time, and a board
+// only the subjects it has books for (boards is the list the family picked; the plan follows the first)
+const DK_OPEN = ["sci"];
+const BOARD_CODES = ["ncert", "cambridge", "nios"];
+const subjOpen = (board, boards, s) =>
+  board === "combined"
+    ? DK_OPEN.includes(s)
+    : BOARD_CODES.includes(board)
+      ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.c?.p))
+      : true;
+// boards that teach by age band, not class: each band serves these classes (our levels) with the lessons kept at `item`
+const BOARD_BANDS = {
+  nios: {
+    bands: [
+      { from: 1, to: 3, item: 3 },
+      { from: 4, to: 5, item: 5 },
+    ],
+    note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
+  },
+};
+// what a board has for a subject: its chapters, and how many have a full day plan or a DeepKids lesson to teach from
+const boardSay = (xs) => {
+  const plans = xs.filter((i) => i.c?.p).length,
+    units = xs.filter((i) => i.c?.units?.length).length;
+  return (
+    `${xs.length} chapters` +
+    (plans === xs.length
+      ? ", each with a full plan"
+      : plans
+        ? ` · ${plans} with full plans`
+        : units
+          ? ` · ${units} with DeepKids lessons`
+          : " · lesson plans coming soon")
+  );
+};
+// the words beside a subject: how much there is to teach from, or that this track has none yet
+const subjState = (board, boards, s) => {
+  const bs = boards?.length ? boards : [board],
+    units = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
+  if (subjOpen(board, boards, s))
+    return [
+      board === "combined"
+        ? `${units} in-depth units across levels`
+        : boardSay(DATA.items.filter((i) => i.subj === s && bs.includes(i.board))),
+      "full",
+    ];
+  if (board !== "combined")
+    return [
+      DATA.items.some((i) => bs.includes(i.board) && i.subj === s)
+        ? "Chapter list only · lesson plans coming soon"
+        : `${bs.map((b) => CBN[b]).join(" and ")} has none yet`,
+      "soon",
+    ];
+  return [units ? `${units} in-depth units · opening soon` : "Opening soon", "soon"];
 };
 const SUBJ = { ...DATA.subjects, sci: "Science", wml: "Main lesson", wart: "Arts & handwork" },
   SUBJ_KEYS = Object.keys(SUBJ),
@@ -7812,7 +7927,8 @@ const addDays = (s, n) => {
   d.setDate(d.getDate() + n);
   return iso(d);
 };
-const shortDate = () => new Date().toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
+const shortDate = (d) =>
+  (d ? parse(d) : new Date()).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
 const nowMin = () => {
   const d = new Date();
   return d.getHours() * 60 + d.getMinutes();
@@ -8067,6 +8183,7 @@ const ICONS = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
+  again: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4.5H9"/>',
   next: '<path d="M9 6l6 6-6 6"/>',
   back: '<path d="M15 6l-6 6 6 6"/>',
   sound: '<path d="M4 9.5v5h3.5L13 19V5L7.5 9.5zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
@@ -8609,6 +8726,14 @@ const commit = () => {
   save();
   render();
 };
+/* A family keeps only the subjects its track or boards have units for; progress in the others is kept */
+function subjTrim() {
+  if (!S?.setup || S.board === "waldorf" || S.board === "none") return;
+  const keep = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
+  if (keep.length === S.subjects.length) return;
+  S.subjects = keep.length ? keep : [...DK_OPEN];
+  save();
+}
 /* Science is one subject again: a family's old "DeepKids Science" subject (dks) moves into Science, once */
 function sciMerge() {
   if (!S || !S.setup || S.sciMerged) return;
@@ -8635,7 +8760,7 @@ function sciMerge() {
 }
 function dataBox() {
   const P = ui.dx;
-  return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website.</p>
+  return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website. <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="/terms.html" target="_blank" rel="noopener">Terms</a></p>
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
 }
 async function dataExport() {
@@ -8807,20 +8932,28 @@ function genUnits(subj, lvl) {
     )
     .map(genUnit);
 }
+// the lessons a board keeps for a class: a board with age bands (NIOS Level A, Level B) gives its band's lessons to each class in it
+const bandItem = (board, lvl) =>
+  BOARD_CODES.includes(S.board)
+    ? (BOARD_BANDS[board]?.bands.find((b) => lvl >= b.from && lvl <= b.to)?.item ?? lvl)
+    : lvl;
+// the classes a family's boards have lessons for in a subject
+const boardClasses = (boards, s) =>
+  [1, 2, 3, 4, 5].filter((l) =>
+    boards.some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.level === bandItem(b, l))),
+  );
+// only a Waldorf family, whose subjects the boards do not write, borrows another board's lessons where its own has none
+const BORROW = () => (S.board === "waldorf" ? BOARD_CODES : []);
 function collateAt(subj, lvl) {
   const bo = [...boardsOn()];
-  if (
-    S.board !== "waldorf" &&
-    S.board !== "none" &&
-    !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board))
-  )
-    for (const f of ["ncert", "cambridge", "nios"])
+  if (S.board === "waldorf" && !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)))
+    for (const f of BORROW())
       if (DATA.items.some((i) => i.subj === subj && i.level === lvl && i.board === f)) {
         bo.push(f);
         break;
       }
   return {
-    board: DATA.items.filter((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)),
+    board: DATA.items.filter((i) => i.subj === subj && bo.includes(i.board) && i.level === bandItem(i.board, lvl)),
     gen: genUnits(subj, lvl),
     ex: addedUnits(subj, lvl),
   };
@@ -8850,12 +8983,20 @@ function plannedAt(s, l) {
         }
       }),
     );
-    return orderUnits(s, fxExpand(base), [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
+    // a class's own units first; the earlier-class units of its topics follow, so the plan starts at the class they chose
+    const all = fxExpand(base),
+      early = (u) => u.board === "unit" && u.level < l;
+    return orderUnits(
+      s,
+      [...all.filter((u) => !early(u)), ...all.filter(early)],
+      [...c.ex, ...c.gen],
+      m === "plus" ? 1 : 2,
+    );
   }
   const c = collateAt(s, l),
     m = modeOf();
   let base = [];
-  for (const b of [...boardsOn(), "ncert", "cambridge", "nios"]) {
+  for (const b of [...boardsOn(), ...BORROW()]) {
     const u = c.board.filter((i) => i.board === b);
     if (u.length) {
       base = u;
@@ -8958,6 +9099,8 @@ const estHours = (u) =>
           ? u.c.x.hours.reduce((a, h) => a + h[1], 0)
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
+// what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
+const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
 const sessionsFor = (u) =>
   u.board === "unit"
     ? fxLogged(u.c.unit) + fxDays(u).length
@@ -9392,11 +9535,8 @@ function prepBlock(date, when) {
   });
   return items;
 }
-const prepMins = (its) =>
-  Math.max(
-    10,
-    its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 6), 0),
-  );
+// gathering a thing takes about a minute; a lesson's brief takes three to read
+const prepMins = (its) => Math.max(5, Math.ceil(its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 1), 0) / 5) * 5);
 function lessonsOn(date) {
   const L = [];
   S.subjects.forEach((s) => {
@@ -9499,7 +9639,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -9545,7 +9686,7 @@ function buildDayPlan(date) {
         title: "Daily check-ins",
         sub:
           open
-            .map((e) => e.name || e.title)
+            .map((e) => (e.fx ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
             .slice(0, 2)
             .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
         done: isT && open.every((e) => e.checks.includes(today)),
@@ -9607,7 +9748,7 @@ function buildDayPlan(date) {
       sub: l.done
         ? "Done ✓"
         : (late ? `Doesn't fit before your day ends at ${d.endAt || "18:30"} · do it any time, or move it · ` : "") +
-          `Part ${l.n} of ${l.tot}` +
+          `${pw(l.u)} ${l.n} of ${l.tot}` +
           (l.u.c?.x
             ? ` · ${daySteps(l.u, l.n, l.tot)
                 .map((z) => z.label)
@@ -9647,7 +9788,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -10982,30 +11124,129 @@ function preppedTasks() {
     })
     .filter(Boolean);
 }
+// where in the house a thing is usually found, so one round of the house gets everything for the day
+const PLACES = [
+  ["buy", "To buy", null],
+  [
+    "kitchen",
+    "From the kitchen",
+    /\b(spoons?|plates?|tumblers?|glass|glasses|cups?|bowls?|steel|vessels?|pans?|pots?|jugs?|bottles?|lids?|rice|dal|lentils?|chana|rajma|atta|flour|salt|sugar|jaggery|oil|ghee|milk|curd|buttermilk|tea|lemons?|vinegar|tomato(es)?|onions?|potato(es)?|bananas?|apples?|mangoes|mango|fruits?|vegetables?|idli|roti|chapati|bread|biscuits?|eggs?|water|ice|freezer|fridge|kitchen|masala|turmeric|spices?|foil|tissue|knife|tongs|sieve|strainer|funnel)\b/i,
+  ],
+  [
+    "craft",
+    "Paper, pens and craft",
+    /\b(paper|pencils?|pens?|crayons?|colou?rs?|chart|markers?|scissors|glue|tape|rulers?|notebooks?|diary|cards?|cardboard|string|thread|rubber bands?|clips?|clay|chalk|stickers?|envelopes?|sheets?|board)\b/i,
+  ],
+  [
+    "outside",
+    "From outside",
+    /\b(leaf|leaves|soil|mud|sand|stones?|pebbles?|flowers?|plants?|seeds?|twigs?|sticks?|feathers?|grass|trees?|garden|balcony|terrace|window|outdoors?|outside|shells?|bark)\b/i,
+  ],
+  ["wash", "Bathroom and washing", /\b(buckets?|towels?|soap|basin|mugs?|bath|sponges?|cloth|detergent|brush)\b/i],
+  ["other", "Around the house", null],
+];
+const placeOf = (name, buy) => (buy ? "buy" : (PLACES.find(([, , re]) => re?.test(name)) || PLACES.at(-1))[0]);
+// a thing's name as the parent reads it: no "Gather:", and a quantity of one left out
+const prepName = (task) =>
+  task
+    .replace(/^(Gather|Get):? /, "")
+    .replace(/ \(1\)$/, "")
+    .replace(/ \((\d+)\)$/, " ×$1");
+// a long item says what it is first; the rest (which ones, how many) goes under it
+const prepSplit = (name) => {
+  const at = [": ", " such as ", " (", ", "]
+    .map((m) => [name.indexOf(m, 8), m.length])
+    .filter(([i]) => i > 0)
+    .sort((x, y) => x[0] - y[0])[0];
+  return at && name.length > 40
+    ? [name.slice(0, at[0]), name.slice(at[0] + (name[at[0]] === " " ? 1 : at[1])).replace(/^such as /, "such as ")]
+    : [name, ""];
+};
+// what and for which lesson, in a couple of words: "Science · Mirror teeth"
+const prepFor2 = (p) => {
+  const t = (String(p.where || "").match(/“(.+)”/)?.[1] || p.x.u.title).split(/[:—–(]/)[0].trim();
+  return `${SUBJ[p.x.subj]} · ${t.length <= 34 ? t : t.split(/\s+/).slice(0, 5).join(" ") + "…"}`;
+};
+// a lesson's brief for the day, from what the lesson holds: how to start, what today holds, what the child will be able to do
+const PREPBRIEF = {};
+async function prepBriefHtml(u, n, tot) {
+  const steps = daySteps(u, n, tot),
+    line = (k, v) => (v ? `<p class="sm"><b>${k}</b> ${esc(v)}</p>` : "");
+  let ask = "",
+    can = "";
+  if (u.board === "unit") {
+    try {
+      const d = await fxLoad(u.c.unit);
+      ask = d.intro?.hook || d.warmup?.[0]?.q || "";
+      can = (d.outcomes?.[0] || "").replace(/^By the end,? /i, "").replace(/^I can /i, ""); // written as "I can ...": said of the child
+    } catch (e) {}
+  } else ask = u.c?.x?.guide || "";
+  const today = steps
+    .slice(0, 4)
+    .map(
+      (x) =>
+        `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
+    )
+    .join(" · ");
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${pw(u)} ${n} of ${tot}</span></div><b class="h5">${esc(chT(u))}</b>
+    ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
+}
+function prepFillBriefs() {
+  document.querySelectorAll("#sheet .prepbrief:not([data-done])").forEach(async (el) => {
+    const u = unitBy(el.dataset.k),
+      key = el.dataset.k + "|" + el.dataset.n;
+    if (!u) return;
+    PREPBRIEF[key] = PREPBRIEF[key] || (await prepBriefHtml(u, +el.dataset.n, +el.dataset.t));
+    if (el.isConnected) {
+      el.innerHTML = PREPBRIEF[key];
+      el.dataset.done = 1;
+    }
+  });
+}
 function prepView() {
   const { date, when } = ui.sheet,
-    its = prepBlock(date, when);
+    its = prepBlock(date, when),
+    lessons = dayPlan(date).filter((i) => i.kind === "lesson" && !i.done);
   setSheetTitle((when === "am" ? "Morning prep" : "Prep for tomorrow") + " · " + fmt(date));
-  if (!its.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
-  const dn = its.filter((p) => S.prep[p.id]).length;
-  const groups = [];
+  if (!its.length && !lessons.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
+  // one line for each thing, however many lessons need it
+  const G = new Map();
   its.forEach((p) => {
-    let g = groups.find((g) => g.x === p.x);
-    if (!g) groups.push((g = { x: p.x, items: [] }));
-    g.items.push(p);
+    const name = prepName(shopName(p.task)),
+      key = shopKey(p.task.replace(/^(Gather|Get):? /, "")) || name.toLowerCase(),
+      g = G.get(key) || { name, ids: [], uses: new Set(), url: p.url, buy: false };
+    g.ids.push(p.id);
+    g.buy = g.buy || p.kind === "buy";
+    g.uses.add(prepFor2(p) + (p.early ? ` (for ${fmt(p.x.date)})` : ""));
+    G.set(key, g);
   });
+  const list = [...G.values()].map((g) => ({
+      ...g,
+      got: g.ids.every((id) => S.prep[id]),
+      place: placeOf(g.name, g.buy),
+    })),
+    dn = list.filter((g) => g.got).length,
+    row = (g) =>
+      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(prepSplit(g.name)[0])}</b>${prepSplit(g.name)[1] ? `<p class="xs">${esc(prepSplit(g.name)[1])}</p>` : ""}<p class="xs muted">${esc([...g.uses].slice(0, 2).join(", "))}${g.uses.size > 2 ? ` and ${g.uses.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`;
+  const places = PLACES.map(([k, label]) => [label, list.filter((g) => g.place === k)]).filter(([, L]) => L.length);
+  const briefs = lessons.map((l) => {
+    const key = l.u.k + "|" + l.n;
+    return `<div class="prepbrief" data-k="${esc(l.u.k)}" data-n="${l.n}" data-t="${l.tot}">${PREPBRIEF[key] || `<p class="xs muted">Getting the brief for ${esc(chT(l.u))}…</p>`}</div>`;
+  });
+  setTimeout(prepFillBriefs, 0);
   return (
-    `<section class="card r-you"><div class="sech"><h3>${dn} of ${its.length} ready</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / its.length) * 100}%;background:var(--sun)"></span></div><p class="xs muted">Set a daily phone alarm for ${clock(toMins(dayDefaults()[when === "am" ? "prepAt" : "eveAt"]))}. The app can't send reminders itself.</p></section>` +
-    groups
-      .map(({ x, items }) => {
-        const u = x.u,
-          g = u.c?.p?.summary || u.c?.x?.guide || DATA.prepgen.guide[u.subj];
-        return `<section class="card ${subjClass(x.subj)}" style="gap:0"><div class="row" style="gap:8px;margin-bottom:4px"><span class="dotc"></span><span class="eyebrow">${SUBJ[x.subj]} · ${fmt(x.date)} · Part ${x.n} of ${x.tot}</span></div><h3 style="font-size:var(--fs-5);margin-bottom:8px">${esc(u.title)}</h3>
-   ${g ? `<details style="margin-bottom:6px" ${items.some((p) => p.kind === "guide") ? "open" : ""}><summary class="pointer">Parent guide</summary><p class="sm mt6">${esc(g)}</p></details>` : ""}
-   ${items.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:500">${esc(p.task)}</b>${p.early ? ` <span class="pill learning">start early for ${fmt(x.date)}</span>` : ""}<p class="xs muted" style="margin-top:3px">From: ${esc(p.where)}</p></div></div>`).join("")}
-   <div class="row mt8">${u.c?.x ? `<button class="btn xs soft" data-act="chapter" data-k="${u.k}" data-t="questions">Big questions</button><button class="btn xs soft" data-act="ws" data-k="${u.k}">Worksheet</button>` : ""}<button class="btn xs soft" data-act="chapter" data-k="${u.k}">Chapter</button></div></section>`;
-      })
-      .join("")
+    (list.length
+      ? `<section class="card r-you"><div class="sech"><h3>${dn} of ${list.length} gathered</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / list.length) * 100}%"></span></div><p class="xs muted">Everything for ${when === "am" ? "today" : "tomorrow"} in one list, by where to find it. Tick as you collect.</p></section>` +
+        places
+          .map(
+            ([label, L]) =>
+              `<section class="card" style="gap:0"><div class="sech"><h3 class="fs5">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
+          )
+          .join("")
+      : `<section class="card r-you"><p class="sm">Nothing to gather for ${when === "am" ? "today" : "tomorrow"}.</p></section>`) +
+    (briefs.length
+      ? `<section class="sec"><div class="sech"><h3>Know before you start</h3><span class="xs muted">${lessons.length} lesson${lessons.length > 1 ? "s" : ""}</span></div>${briefs.join("")}</section>`
+      : "")
   );
 }
 const FXWT0 = { 0: "free", 1: "full", 2: "full", 3: "full", 4: "full", 5: "full", 6: "full" };
@@ -11016,8 +11257,11 @@ function fxWeekRow() {
     L = { full: "Lessons", free: "Free" };
   return `<div class="field"><label>Your week (tap a day to change it)</label><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip fxwt-${fxWT(d)}" data-fxwt="${d}">${N[d]} · ${L[fxWT(d)]}</button>`).join("")}</div><p class="xs muted">Free: no lessons that day.</p></div>`;
 }
+// on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
-  `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked until you top up"}</button><p class="xs muted">Top-ups are not open yet. For testing you can unlock here.</p></div>`;
+  window.DK_PLATFORM
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></div>`
+    : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
@@ -11234,7 +11478,7 @@ function nextMsg(s, k) {
     u = unitBy(k);
   if (sc && sc.u.k === k)
     return sc.date === today
-      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, Part ${sc.n} of ${sc.tot}.`
+      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${pw(sc.u)} ${sc.n} of ${sc.tot}.`
       : `Done. ${chT(sc.u)} is your next ${SUBJ[s]} lesson, on ${fmt(sc.date)}.`;
   return `Done. ${chT(u)} is now first in the ${SUBJ[s]} queue.`;
 }
@@ -11863,7 +12107,7 @@ function playerView() {
   if (!it.u) return "";
   const st = stepState(it),
     pct = Math.min(100, (st.filter((x) => x.ok).length / st.length) * 100);
-  setSheetTitle(`${chT(it.u)} · Part ${P.n} of ${P.tot}`);
+  setSheetTitle(`${chT(it.u)} · ${pw(it.u)} ${P.n} of ${P.tot}`);
   let h = `<div class="ptrack"><span style="width:${pct}%"></span>${sblob(P.s, "happy", "rider", `style="left:${Math.max(5, pct)}%"`)}</div>`;
   h += secBar(st, P.i);
   if (P.i >= st.length) {
@@ -12023,9 +12267,14 @@ function chapterView() {
   if (u?.live) return liveView(u.live);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
-    more = M.length ? moreFromOtherSites(M) : "";
+    V = u?.c?.vids || [],
+    T = u?.c?.tvids || [],
+    more =
+      (V.length ? chapterVideos(V) : "") +
+      (T.length ? topicVideos(T, !!V.length) : "") +
+      (M.length ? moreFromOtherSites(M) : "");
   const unwritten =
-    u && u.board !== "combined" && !U.length && ["eng", "hin", "math"].includes(u.subj)
+    u && u.board !== "combined" && !U.length && !u.c?.p && ["eng", "hin", "math"].includes(u.subj)
       ? `<section class="card fxnew"><span class="eyebrow">Guide being written</span><p class="sm">We're still writing the guide for this chapter. For now: read it together, talk about it, and let ${esc(S.child || "your child")} retell it in their own words.</p></section>`
       : "";
   if (!U.length) return unwritten + chapterPage() + more;
@@ -12039,13 +12288,24 @@ function chapterView() {
   return (
     `<section class="card fxnew"><span class="eyebrow">How this topic works</span><p class="sm"><b>1. The topic lesson</b>${n ? ` (${n} short parts)` : ""}: ${own ? "our own lesson that covers the whole topic" : "follows the book's chapter"}. Start here.</p><p class="sm"><b>2. Units</b> (${U.length}): each one goes deep into a single idea from this topic. Do them after the lesson, or whenever you want more.</p></section>` +
     chapterPage() +
-    `<section class="card fxnew"><span class="eyebrow">2 · Units: go deeper</span>${fxUnitBtns(U)}</section>` +
+    `<section class="card fxnew"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` +
     more
   );
 }
 // free sheets made by others for this chapter, as links to their own sites (content/curriculum/free_worksheets.json)
+// videos made for this chapter's book and class, opening on YouTube
+const videoLinks = (V) =>
+  V.map(
+    (v) =>
+      `<a class="res" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><b>${esc(v.title)}</b><br><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""}</span></a>`,
+  ).join("");
+const chapterVideos = (V) =>
+  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. They open on YouTube.</p>${videoLinks(V)}</section>`;
+// videos about the same topic, by other makers: said plainly not to be made for this book
+const topicVideos = (V, also) =>
+  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. They open on YouTube.</p>${videoLinks(V)}</section>`;
 const moreFromOtherSites = (M) =>
-  `<section class="card"><span class="eyebrow">More from other sites</span><p class="xs muted">Free sheets made by others for this chapter. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
+  `<section class="card"><span class="eyebrow">Worksheets, games and activities from other sites</span><p class="xs muted">Made by others for this topic, not always for this exact book. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.kind ? " · " + esc(w.kind) : ""}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
@@ -13672,7 +13932,7 @@ function wsView() {
   const k = ui.sheet.w ? ui.sheet.k + "#" + ui.sheet.w : "";
   if (!k) return h;
   const st = ui.aiws?.k === k ? ui.aiws : null;
-  const box = `<section class="card"><span class="eyebrow">Did it on paper?</span><p class="sm">Take a photo of the printed sheet and DeepKids AI will check it against our answers, question by question. ${SAMPLE ? "" : "(Needs DeepKids Plus.)"}</p>${SAMPLE ? `<label class="btn sm soft self-start">📷 Check a photo of the paper sheet (uses AI)<input type="file" accept="image/*" capture="environment" multiple id="wsPhoto" data-k="${k}" hidden></label>` : ""}
+  const box = `<section class="card"><span class="eyebrow">Did it on paper?</span><p class="sm">Take a photo of the printed sheet and DeepKids AI will check it against our answers, question by question. ${SAMPLE ? "" : "(Needs AI credits.)"}</p>${SAMPLE ? `<label class="btn sm soft self-start">📷 Check a photo of the paper sheet (uses AI)<input type="file" accept="image/*" capture="environment" multiple id="wsPhoto" data-k="${k}" hidden></label>` : ""}
    ${st?.busy ? `<p class="sm">Checking…</p>` : ""}${st?.err ? `<p class="sm note">${esc(st.err)}</p>` : ""}
    ${st?.res ? `<div class="col" style="gap:4px">${(st.res.results || []).map((r) => `<div class="sm">${r.verdict === "right" ? "✓" : r.verdict === "partly" ? "◐" : r.verdict === "not yet" ? "✕" : "?"} <b>Q${r.n}</b> ${esc(r.note || "")}</div>`).join("")}<p class="sm"><b>${esc(st.res.summary || "")}</b></p><p class="xs muted">Checked by AI: it can misread handwriting, so look over anything surprising.</p></div>` : ""}</section>`;
   return h + box;
@@ -14202,7 +14462,7 @@ async function rfBuild(date) {
 function rfPlan(date) {
   const p = S.rfp?.[date];
   if (p?.built) return p;
-  if (date < today) return null;
+  if (date < today || !RFS().days.includes(parse(date).getDay())) return null; // only on the days the family chose
   const picks = rfPick(date);
   if (!picks.length) return null;
   const n = Math.min(RF_MAX, picks.length * RF_PER);
@@ -14279,7 +14539,7 @@ function quizzView() {
     <span class="eyebrow">Which questions</span>${seg("focus", ["mix", "not", "even"], (v) => ({ mix: "Weak spots first", not: "Only not grasped", even: "Everything" })[v])}
     <button class="btn accent" data-act="qzstart" ${cnt(Z.s) ? "" : "disabled"}>Start the quiz</button>
     ${!U.length ? `<p class="xs muted">Do a lesson or two first. Questions come from lessons you've done.</p>` : !cnt(Z.s) ? `<p class="xs muted">No questions yet for this choice.</p>` : ""}</section>${!U.length ? lvqOffer() : ""}
-   ${noBank.length ? `<section class="card"><b>${noBank.map((s) => SUBJ[s]).join(", ")}: no questions yet</b><p class="xs muted">These chapters don't have quiz questions in DeepKids yet.</p>${SAMPLE ? `<button class="btn soft sm" data-act="qgen" ${ui.qgen ? "disabled" : ""}>${ui.qgen ? "Writing questions…" : "Write questions with Claude"}</button>` : `<p class="xs muted">With DeepKids Plus, Claude writes questions for them.</p>`}</section>` : ""}
+   ${noBank.length ? `<section class="card"><b>${noBank.map((s) => SUBJ[s]).join(", ")}: no questions yet</b><p class="xs muted">These chapters don't have quiz questions in DeepKids yet.</p>${SAMPLE ? `<button class="btn soft sm" data-act="qgen" ${ui.qgen ? "disabled" : ""}>${ui.qgen ? "Writing questions…" : "Write questions with Claude"}</button>` : `<p class="xs muted">With AI credits, Claude writes questions for them.</p>`}</section>` : ""}
    <section class="card"><div class="sech"><b class="h5">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div></section>
    ${
      (S.qzr || []).length
@@ -14853,6 +15113,8 @@ const fxSt = () => {
   return S.fx;
 };
 let FXCUR = 0,
+  FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
   FXCARDS = [],
@@ -15151,7 +15413,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose();
+  FXSI >= 0 ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -15159,6 +15421,7 @@ function fxShow(html) {
   d.innerHTML = html;
   if (d.open) return d;
   if (matchMedia("(min-width: 900px)").matches) {
+    FXSHEET = sheet.open ? ui.sheet : null;
     if (sheet.open) sheet.close();
     d.show();
   } else d.showModal();
@@ -15214,6 +15477,7 @@ function fxFlowCards(u, kind, x) {
     C.push({
       key: "pieces." + x.id,
       kind,
+      // the pieces' kind is a class: cards, board (styled "board") or tokens (styled "tokens")
       html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${p.kind.replace(/\W/g, "")}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
     });
   x.flow.forEach((s, i) => {
@@ -15249,13 +15513,19 @@ function fxMcq(u, key, q, opts, a, why, it) {
 }
 function fxItem(u, key, it, i, n) {
   const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
-    opts = it.opts || it.options;
+    opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
+    // an odd-one-out gives its answer as a place in the list or as the words themselves
+    at =
+      typeof it.a === "number"
+        ? it.a
+        : (opts || []).findIndex((x) => String(x).toLowerCase() === String(it.a).toLowerCase());
   if (it.t === "mcq") return head + fxMcq(u, key, it.p, opts, it.a, it.why, it);
+  if (it.t === "odd" && opts && at >= 0) return head + fxMcq(u, key, it.p, opts, at, it.why, it);
   if (it.t === "truefalse") return head + fxMcq(u, key, it.p, ["True", "False"], it.a ? 0 : 1, it.why, it);
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p><input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}<input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
     );
   const lines = (L, ordered) =>
       `<${ordered ? "ol" : "ul"} class="fxlist">${L.map((x) => `<li>${x}</li>`).join("")}</${ordered ? "ol" : "ul"}>`,
@@ -15292,7 +15562,9 @@ function fxItem(u, key, it, i, n) {
             ? `<p class="fxsm">Draw an arrow for each:</p>${lines(it.options.map(esc))}`
             : it.t === "perspective"
               ? `<div class="fxviews">${views}</div><p class="fxsm">${esc(it.ask)}</p>`
-              : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
+              : it.t === "label" && (it.labels || it.items)
+                ? `<p class="fxsm">Put these on the picture:</p>${lines((it.labels || it.items).map(esc))}`
+                : `<p class="fxsm">${it.t === "draw" ? "Draw it on paper." : "Say it out loud or write it on paper."}</p>`;
   const q = it.t === "sort" ? it.p.replace(/^Sort (these|them|each one)\.\s*/i, "") : it.p;
   return (
     head +
@@ -15854,7 +16126,7 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn) {
+async function fxOpen(id, straightIn, from) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
@@ -15866,6 +16138,7 @@ async function fxOpen(id, straightIn) {
     return toast("Couldn't open this unit just now. Check your connection and try again.");
   }
   FXU = u;
+  FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
   FXSI = -1;
@@ -16013,7 +16286,7 @@ function fxDraw(open, cards) {
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
@@ -16025,7 +16298,7 @@ function fxDraw(open, cards) {
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
-      .join("")}</div>
+      .join("")}${fxUnitLinks(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;
@@ -16062,6 +16335,8 @@ function fxMap() {
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
 // things to do with your hands are done when the family says so, not when the page has been scrolled to the end
 const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
+// parts whose work is the answers: answering what they ask is as good as reading to the end
+const FXANS = ["quiz", "worksheets"];
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),
@@ -16074,7 +16349,7 @@ function fxShowSection(si, ci) {
   const body = FXALL.filter((c) => c.sec === s.id);
   const end = {
     key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">↻ Do it again</button></div></div>`,
+    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
   };
   FXCARDS = [...body, end];
   const last = FXCARDS.length - 1,
@@ -16128,6 +16403,9 @@ function fxShowSection(si, ci) {
   FXOBS = [reading, ending];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
+  // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
+  const low = li.getBoundingClientRect().top - page.getBoundingClientRect().top;
+  if (ci === 0 && low > page.clientHeight * 0.55) page.scrollBy({ top: low - 16, behavior: "smooth" });
 }
 function fxGo(si, ci) {
   const r = fxShowSection(si, ci),
@@ -16148,13 +16426,24 @@ function fxGo(si, ci) {
   }
   return r;
 }
-function fxClose() {
+// back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+function fxClose(back) {
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
   fxUnwatch();
   const d = document.getElementById("fxDlg");
-  if (d?.open) d.close();
+  if (d?.open) {
+    d.close();
+    render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
+    if (back && FXSHEET) {
+      ui.sheet = FXSHEET;
+      sheet.showModal();
+      renderSheet(true);
+      updBack();
+    }
+  }
+  FXSHEET = null;
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -16196,7 +16485,7 @@ function fxRecordAnswer(u, key, ok, q) {
                 ? it.a
                   ? "True"
                   : "False"
-                : it.t === "mcq"
+                : o && typeof it.a === "number"
                   ? o[it.a]
                   : Array.isArray(it.a)
                     ? it.a[0]
@@ -16276,7 +16565,7 @@ async function fxPractise(ids) {
   items.push(...spare.slice(0, Math.max(0, 5 - items.length)));
   FXSI = -3;
   fxSolo(
-    "↻ Refresher",
+    `${icon("again")} Refresher`,
     `${items.map(({ u: x, r, it, wrong }, i) => `<section class="fxc" data-i="${i}" data-key="rf" data-uid="${esc(x.id)}">${units.length > 1 ? `<div class="fxch"><span class="fxmeta">${esc(x.title)}</span></div>` : ""}<div class="fxtxt">${fxItem(x, "rf." + Date.now() + "~" + r.k, it, i, items.length).replace(/Question \d+ of \d+/, wrong ? "Let's try this one again" : "$&")}</div></section>`).join("")}<section class="fxc"><div class="fxtxt fxlead"><div class="fxbige">🌱</div><h2>Practice done</h2><p class="fxsm">Right answers have left your refresher list. The rest stay for next time.</p><button class="fxb" data-fx="close">Close</button></div></section>`,
   );
 }
@@ -16433,11 +16722,56 @@ function fxNote(q, ok, key) {
   n.innerHTML = key.startsWith("rf.")
     ? ok
       ? "🌱 Got it. It has left your refresher list."
-      : "↻ Still on your refresher list. Read the explanation and try again later."
+      : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : "↻ Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.";
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
+}
+// under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
+function fxBuildsOn(u) {
+  if (FXFROM && DATA.units?.[FXFROM])
+    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+  const id = fxEarlier(u),
+    e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
+  return e
+    ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
+    : "";
+}
+// under every unit: what it builds on in earlier classes, where it goes further in later ones, and its neighbours in the topic
+function fxUnitLinks(u) {
+  const line = (id) => id.replace(/\.L\d+$/, ""),
+    lv = (id) => +id.split(".L")[1],
+    topic = u.id.split(".")[1],
+    all = Object.keys(DATA.units || {}),
+    same = all.filter((id) => line(id) === line(u.id) && id !== u.id).sort((a, b) => lv(a) - lv(b)),
+    near = all.filter((id) => id.split(".")[1] === topic && line(id) !== line(u.id) && lv(id) === lv(u.id)).slice(0, 6),
+    row = (id, tag) =>
+      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span>${icon("next")}</button>`,
+    sec = (h, ids, tag) =>
+      ids.length
+        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${ids.map((id) => row(id, tag)).join("")}</div></section>`
+        : "";
+  return (
+    sec(
+      "Before this",
+      same.filter((id) => lv(id) < lv(u.id)),
+      "Builds on",
+    ) +
+    sec(
+      "Going further",
+      same.filter((id) => lv(id) > lv(u.id)),
+      "Later class",
+    ) +
+    sec("Related units", near, "Same topic")
+  );
+}
+// the same unit in an earlier class: what this one builds on
+function fxEarlier(u) {
+  const line = u.id.replace(/\.L\d+$/, "");
+  return Object.keys(DATA.units || {})
+    .filter((id) => id.replace(/\.L\d+$/, "") === line && DATA.units[id] && +id.split(".L")[1] < +u.id.split(".L")[1])
+    .sort((a, b) => +b.split(".L")[1] - +a.split(".L")[1])[0];
 }
 function fxClick(e) {
   const b = e.target.closest("[data-fx]");
@@ -16447,7 +16781,10 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose();
+  if (a === "close") return fxClose(true);
+  // a link to another unit opens it; its Back button returns here
+  if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
+  if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
     const D = (F.done[u.id] = F.done[u.id] || {});
     if (D["unit:man"]) delete D["unit:man"];
@@ -16571,6 +16908,22 @@ function fxPack(u, L) {
   }
   if (cur.length) D.push(cur);
   return D;
+}
+// how much of a unit's main parts are done, 0 to 1
+function fxCover(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    core = fxCoreOf(P);
+  return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
+}
+// "Session 2 of 6" for a unit, counted from its parts and not from the days logged: the unit's sessions are fixed (its
+// main parts packed into days), and the session now is the first one with a part still to do.
+function fxSessionNo(u) {
+  const X = fxStates(u.c.unit),
+    P = fxParts(u),
+    G = fxPack(u, fxCoreOf(P)),
+    i = G.findIndex((g) => g.some((p) => X[P.indexOf(p)] !== "done"));
+  return { n: i < 0 ? G.length : i + 1, tot: Math.max(1, G.length) };
 }
 // The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
 // time; whatever is still pending when the day ends moves up into the next session.
@@ -16731,8 +17084,8 @@ function fxPS(id, p) {
   if (D["man:" + p[0]]) return "done";
   let a = 0;
   if (p[6]) for (const k in D) if (k.startsWith("q:" + p[6])) a++;
-  const reached = !!D["sec:" + p[0]],
-    ok = a >= (p[4] || 0);
+  const ok = a >= (p[4] || 0),
+    reached = !!D["sec:" + p[0]] || (FXANS.includes(p[2]) && p[4] > 0 && ok);
   if (reached && ok) {
     if ((p[5] || 1) > 1) {
       const s0 = D["start:" + p[0]];
@@ -16881,6 +17234,8 @@ function fxOngoing(date) {
         title: `${p[1]} · day ${day} of ${p[5]}` + (t ? ": " + t[2] : ""),
         name: p[1],
         day,
+        of: p[5],
+        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
@@ -16949,7 +17304,7 @@ function fxPrep(u, n) {
         id: `p|${u.k}|${p[0]}|${i}`,
         kind: url ? "buy" : "act",
         lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q ? ` (${q})` : ""),
+        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
         where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
         url,
       });
@@ -17224,7 +17579,7 @@ function combinedCard(e) {
 }
 // DeepKids track in the Library: per subject, the written units and topic ladder
 function dkTrackBrowse() {
-  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k)),
+  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k) && (S.board !== "combined" || DK_OPEN.includes(k))),
     sj = subjs.includes(ui.bs) ? ui.bs : "sci",
     chips = pickRow(
       "s",
@@ -17435,7 +17790,7 @@ function invCard() {
   return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="fs5">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
    <textarea class="inp" id="invText" placeholder="Ruskin Bond's The Blue Umbrella, a magnifying glass, Ludo, Snakes and Ladders, a globe, Tinkle comics, a kids' microscope, 2 bar magnets">${esc(D_.text || "")}</textarea>
    <div class="row">${IMGOK ? `<label class="btn soft sm pointer">${icon("plus")}Photos<input type="file" id="invImg" accept="image/*" multiple hidden></label>` : lockBtn("shelf", "btn soft sm", "📷 Photos")}<span class="xs muted">${D_.files?.length ? D_.files.length + " photo" + (D_.files.length > 1 ? "s" : "") + " added" : ""}</span><button class="btn sm" data-act="isort" style="margin-left:auto" ${D_.busy ? "disabled" : ""}>${D_.busy ? "Sorting…" : "Sort it in"}</button></div>
-   ${SAMPLE ? "" : `<p class="xs muted">A typed list is sorted on this phone. Reading photos is part of DeepKids Plus.</p>`}${D_.err ? `<p class="sm err">${esc(D_.err)}</p>` : ""}
+   ${SAMPLE ? "" : `<p class="xs muted">A typed list is sorted on this phone. Reading photos uses AI credits.</p>`}${D_.err ? `<p class="sm err">${esc(D_.err)}</p>` : ""}
    ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="h4">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
 }
 // the lessons planned for this year and after, in order, so each thing owned is matched to the lesson it will be used in
@@ -17499,7 +17854,7 @@ async function runInvSort() {
     return render();
   }
   if (!SAMPLE) {
-    D_.err = "Reading a photo is part of DeepKids Plus. Type the names instead and they're added right away.";
+    D_.err = "Reading a photo uses AI credits. Type the names instead and they're added right away.";
     return render();
   }
   if (!text && !D_.files?.length) {
@@ -18036,7 +18391,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · Part ${done(u.k)} of ${sessionsFor(u)}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${pw(u)} ${done(u.k)} of ${sessionsFor(u)}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -19434,13 +19789,15 @@ function ioptsView() {
   const a = (act, label, sub, cls = "line", extra = "") =>
     `<button class="iopt ${cls}" data-act="${act}" data-id="${it.id}" data-date="${date}" ${extra}><b>${label}</b>${sub ? `<span>${sub}</span>` : ""}</button>`;
   const started = L && stepState(it).some((x) => x.ok);
-  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · Part ${it.n} of ${it.tot}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
+  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · ${pw(it.u)} ${sessionOf(it).n} of ${sessionOf(it).tot}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
+  if (L && foundation(it.u))
+    h += `<p class="xs muted">This is a Class ${foundation(it.u)} foundation unit, added so there are no gaps in the ideas. If ${esc(S.child || "your child")} already knows it, choose “Not today” and the plan moves on.</p>`;
   if (L) {
     h +=
       (date === today
         ? a("play", started ? "Keep going" : "Start the lesson", "Opens the step-by-step lesson", "green")
         : "") +
-      a("iofin", "We already did it", `Marks Part ${it.n} done${date === today ? " now" : ""}`) +
+      a("iofin", "We already did it", `Marks ${pw(it.u)} ${it.n} done${date === today ? " now" : ""}`) +
       (date === today ? a("iosnz", "Later today", "Moves it out of the way for an hour") : "") +
       a(
         "skip",
@@ -19452,7 +19809,9 @@ function ioptsView() {
       a(
         "ioskip",
         "Skip this part",
-        `We move on to Part ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
+        it.u.board === "unit"
+          ? "It comes back on the next lesson day, and shows as skipped in the history"
+          : `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
         "line warn",
       );
   } else {
@@ -19588,7 +19947,7 @@ function itemAction(it, a) {
       exps: [`data-act="tlcheck" ${a}`, "Checked them all"],
       refresh: [`data-act="refresh" data-date="${today}"`, "Play it"],
       finish: [`data-act="tofinish"`, "Open the list"],
-      project: [it.pj?.open || "", "Start the project"],
+      project: [it.pj?.open || "", it.pj?.state === "going" ? "Continue the project" : "Start the project"],
       mynote: [`data-act="chapter" data-k="${it.mk}"`, "Open your notes"],
     }[it.kind] || [`data-act="tlcheck" ${a}`, "Done"]
   );
@@ -19601,7 +19960,12 @@ function itemDetail(it, date, upNext) {
   if (it.kind === "plan")
     return `<p class="sm" style="font-weight:700">${esc(it.sub)}</p><div class="row"><button class="btn sm" data-act="quickplan">Open the Planner</button></div>`;
   if (it.kind === "lesson") {
-    const prep = prepFor(it.u, it.n, it.tot).filter((p) => p.lead === 0);
+    // the same thing needed by two parts of the lesson is listed once
+    const seen = new Set(),
+      prep = prepFor(it.u, it.n, it.tot).filter((p) => {
+        const k = shopKey(p.task.replace(/^(Gather|Get):? /, ""));
+        return p.lead === 0 && !seen.has(k) && seen.add(k);
+      });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
     ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
@@ -19624,7 +19988,7 @@ function itemDetail(it, date, upNext) {
     return `${j ? `<div class="ask"><span class="eyebrow">Joke 1</span>${esc(j[0])} <i>${esc(j[1])}</i></div>` : ""}<div class="row"><button class="btn" data-act="games">Jokes and games</button></div>`;
   }
   if (it.kind === "exps")
-    return `<div class="col" style="gap:12px">${[
+    return `<div class="col" style="gap:16px">${[
       ...S.exps.filter((e) => !e.closed && e.start <= date),
       ...fxOngoing(date),
     ]
@@ -19632,7 +19996,7 @@ function itemDetail(it, date, upNext) {
         const day = e.day || Math.round((parse(date) - parse(e.start)) / 864e5) + 1,
           did = e.checks.includes(today),
           look = e.look || "Look at it, then draw or write down what has changed since yesterday.";
-        return `<div class="row between nowrap"><span style="min-width:0"><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}</span><br><span class="sm">Check: ${esc(look)}</span></span><button class="btn xs ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "Checked"}</button></div>`;
+        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.fx ? `<button class="btn line sm" data-act="fxpart" data-u="${esc(e.fx)}" data-p="${esc(e.part)}">Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
       })
       .join("")}</div>`;
   if (it.kind === "event") {
@@ -19672,6 +20036,10 @@ function dayPic(it) {
   if (DAYPIC[it.kind]) return img(`media/ui/day-${DAYPIC[it.kind]}.webp`, "draw");
   return `<span class="ic">${icon(DAYICON[it.kind] || "spark")}</span>`;
 }
+// a unit from an earlier class than the one the family chose: the plan adds it so there are no gaps in the ideas
+const foundation = (u) => (u?.level && S.levels?.[u.subj] && u.level < S.levels[u.subj] ? u.level : 0);
+// a lesson's place in its unit: a DeepKids unit counts from its parts done; a chapter from the sessions logged
+const sessionOf = (it) => (it.u?.board === "unit" && !it.done ? fxSessionNo(it.u) : { n: it.n, tot: it.tot });
 // a lesson's last finished part and its next one, for its row on the day
 function lessonLines(it) {
   if (it.u.board === "unit") {
@@ -19714,11 +20082,11 @@ function tRow(it, date, focus) {
   const drag = date === today && !it.done && !it.anytime && DAYMOVE.has(it.kind),
     L = it.kind === "lesson" ? lessonLines(it) : null,
     mid = L
-      ? `<div class="lmid"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">Session ${it.n}${it.tot ? ` of ${it.tot}` : ""}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">Session ${sessionOf(it).n}${sessionOf(it).tot ? ` of ${sessionOf(it).tot}` : ""}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${it.n}${it.tot ? " of " + it.tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${sessionOf(it).n}${sessionOf(it).tot ? " of " + sessionOf(it).tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -19873,8 +20241,9 @@ function quickSave(root) {
     no = (m) => (sfx("no"), toast(m));
   if (!t) return no("Write what it is first");
   if (kd === "interest") {
-    addInterest(t);
-    toast(`${t} saved as an interest. See it in Progress → Skills and life.`);
+    const x = addInterest(t);
+    if (x) openSheet({ mode: "interest", id: x.id });
+    else toast(`${t} is already one of the interests`);
   } else if (kd === "have") {
     const L = invLocal(t);
     S.inv = [
@@ -19961,7 +20330,7 @@ function offers() {
 function offerList() {
   const L = offers();
   return L.length
-    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · Part ${nx.n} of ${nx.tot}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
+    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${pw(nx.u)} ${nx.n} of ${nx.tot}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
     : `<p class="sm muted">Everything planned is done. Explore anything you like.</p>`;
 }
 /* The first week: one small thing a day, so a new family meets the app a piece at a time.
@@ -20043,12 +20412,12 @@ function wk1Experiment() {
   ui.lt = "topics";
   render();
 }
-// Day 1 starts a lesson from the card: a finished science unit, or today's first lesson, or the next one
+// Day 1 starts a lesson from the card: a DeepKids unit (named by its subject), or today's first lesson, or the next one
 function wk1Lesson(d0) {
   const U = wk1Unit();
   if (U)
     return [
-      `Start with a science unit together: “${chT(U)}”. It opens right here.`,
+      `Start with ${/^[aeiou]/i.test(SUBJ[U.subj]) ? "an" : "a"} ${SUBJ[U.subj].toLowerCase()} unit together: “${chT(U)}”. It opens right here.`,
       `<button class="btn sm" data-act="wk1unit">${icon("play")}Start the unit</button>`,
     ];
   const L = dayPlan(today).find((i) => i.kind === "lesson" && !i.done),
@@ -20094,14 +20463,21 @@ function findBar() {
 function viewToday() {
   const items = dayPlan(today),
     real = items.filter(isTask),
-    dn = real.filter((i) => i.done).length,
     f = focusOf(items, today);
   const lessons = real.filter((i) => i.kind === "lesson"),
     lessonsDone = lessons.length > 0 && lessons.every((i) => i.done);
+  // the greeting says what day is on screen: today, or the day being looked at (its date, and what is planned or done)
+  const other = ui.tday && ui.tday !== today ? ui.tday : null,
+    shown = other ? dayPlan(other).filter(isTask) : real,
+    shownDone = shown.filter((i) => i.done).length;
   let h = todayHero([
     ...(S.child ? [esc(S.child) + "'s day"] : []),
-    shortDate(),
-    real.length ? `${dn} of ${real.length} done` : "nothing planned",
+    shortDate(other),
+    shown.length
+      ? other > today
+        ? `${shown.length} planned`
+        : `${shownDone} of ${shown.length} done`
+      : "nothing planned",
   ]);
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
@@ -20565,24 +20941,24 @@ const DTF = [
   ["endAt", "Learning ends by", "time"],
   ["eveAt", "Evening prep", "time"],
 ];
-// does the busiest day fit? subject time, breaks, lunch, warm-up, refresher and finishing, against start to end
+// does the busiest day fit? Its study time (the lessons and the 15-minute warm-up) against the day, once lunch and a break after
+// each subject are taken out. The refresher has no planned time, so it is not counted.
 function dayFit() {
   const d = dayDefaults(),
-    have = toMins(d.endAt) - toMins(d.start),
     worst = [0, 1, 2, 3, 4, 5, 6]
       .map((w) => {
         const L = S.subjects.filter((s) => (daysOf(s) || []).includes(w)),
           lesson = L.reduce((a, s) => a + hpdOf(s) * 60, 0);
-        return { w, n: L.length, need: lesson + L.length * +d.brk + +d.lunchMin + 15 + RFS().mins + 45 };
+        return { w, n: L.length, need: lesson + 15 };
       })
       .sort((a, b) => b.need - a.need)[0];
-  return { have, ...worst };
+  return { have: toMins(d.endAt) - toMins(d.start) - +d.lunchMin - (worst?.n || 0) * +d.brk, ...worst };
 }
 const hmTxt = (m) => (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : m + " min");
 function dayFitNote() {
   const f = dayFit();
   if (!f.n || f.need <= f.have) return "";
-  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} with breaks, lunch, the warm-up, the refresher and finishing time need about ${hmTxt(f.need)}, but your day runs ${dayDefaults().start} to ${dayDefaults().endAt}, which is ${hmTxt(f.have)}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
+  return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
 function dayTimesCard() {
   const sc = ui.dts || "all",
@@ -20713,7 +21089,7 @@ function trackCard() {
           .map((x) => BOARDN[x])
           .filter(Boolean)
           .join(", ") || BOARDN[b])
-  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p><button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -20721,7 +21097,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}" aria-pressed="${S.subjects.includes(k)}" data-act="subtog" data-s="${k}">${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${SUBJ_STATE[k][0]}</small>`}</button>`,
+        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -20752,7 +21128,7 @@ function todoTab() {
     got = P.filter((p) => S.prep[p.id]);
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d)),
     tdRow = (t) =>
-      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p></div>${t.done ? "" : `<button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button>`}</div>`;
+      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
   const byDay = {};
   open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
   let h = `<section class="sec"><div class="sech"><h3>Your to-dos</h3><span class="pill">${T.length}</span></div>${T.length || D.length ? `<div class="col" style="gap:8px">${[...T, ...D].map(tdRow).join("")}</div>` : `<p class="note">Nothing on your list. Things you add without a time land here, like “buy chart paper” or “call the swimming coach”.</p>`}</section>`;
@@ -21051,15 +21427,47 @@ function setOrder(ty, s, refs) {
 /* add to the front or the end of a line-up; returns its place */
 // topics linked from something the family did go to the front of their subject's queue, so they come up on the next
 // lesson day; the message says which day
-function qLinked(units) {
-  [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "first"));
+// topics linked to something the child did or read come right after whatever is already started, so nothing begun is pushed back
+// topics through a subject's Up next one at a time, after what is started, with the usual topics between them (a family's
+// interests); lead is how many usual topics come first, gap how many sit between one and the next
+function qSpread(units, lead = 2, gap = 3) {
+  const by = {};
+  units.filter((u) => S.subjects.includes(u.subj)).forEach((u) => (by[u.subj] = by[u.subj] || []).push(u));
+  Object.entries(by).forEach(([s, us]) => {
+    us.forEach((u) => planLesson(s, u.k));
+    const mine = new Set(us.map((u) => u.k)),
+      all = [
+        ...new Set([
+          ...((S.next || {})[s] || []),
+          ...plannedAt(s, S.levels[s])
+            .filter((z) => rank[statusOf(z.k)] < 2)
+            .map((z) => z.k),
+        ]),
+      ].filter((k) => !mine.has(k)),
+      begun = all.filter((k) => statusOf(k) === "learning"),
+      rest = all.filter((k) => !begun.includes(k)),
+      out = [...begun, ...rest.slice(0, lead)];
+    let i = Math.min(lead, rest.length);
+    us.forEach((u) => {
+      out.push(u.k, ...rest.slice(i, i + gap));
+      i += gap;
+    });
+    out.push(...rest.slice(i));
+    S.next = { ...(S.next || {}), [s]: out };
+    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((k) => !mine.has(k)) };
+  });
+}
+// a number for lead spreads them through Up next (an interest); without one they come right after what is started
+function qLinked(units, lead) {
+  if (lead !== undefined) qSpread(units, lead);
+  else [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "soon"));
   _sess = null;
   const days = units
     .map((u) => schedule(u.subj, 60).find((x) => x.u.k === u.k)?.date)
     .filter(Boolean)
     .sort();
   const first = days[0];
-  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
+  return `${units.length === 1 ? "Added to the queue" : `${units.length} topics added to the queue`}, after anything already started${first ? `. First lesson: ${first === today ? "today" : fmt(first)}` : ""}`;
 }
 // a lesson the family chose is part of their plan: its subject comes into the plan if it was not there, and the lesson is
 // added if it was not already planned
@@ -21081,7 +21489,18 @@ function qPut(ty, s, r, where) {
       cur = plannedAt(s, S.levels[s])
         .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
         .map((z) => z.k);
-    S.next = { ...(S.next || {}), [s]: where === "first" ? [k, ...nx] : [...new Set([...nx, ...cur]), k] };
+    // "soon": right after whatever is already started, ahead of everything not begun; "last": after all of this class's topics
+    const all = [...new Set([...nx, ...cur])],
+      begun = all.filter((x) => statusOf(x) === "learning");
+    S.next = {
+      ...(S.next || {}),
+      [s]:
+        where === "first"
+          ? [k, ...nx]
+          : where === "soon"
+            ? [...begun, k, ...all.filter((x) => !begun.includes(x))]
+            : [...all, k],
+    };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     commit();
     return qPos(u);
@@ -21796,7 +22215,7 @@ function askAnswer(id, kind) {
 function dumpCard() {
   const D_ = ui.dump || {};
   if (!fxAIOn())
-    return `<button class="dumpline" data-act="plus" data-r="chat">${iamFace("mini")}<span class="dlt">Add by chatting with IAm</span><span class="dlplus">🔒 Plus</span></button>`;
+    return `<button class="dumpline" data-act="plus" data-r="chat">${iamFace("mini")}<span class="dlt">Add by chatting with IAm</span><span class="dlplus">🔒 AI</span></button>`;
   return `<div class="dump"><p class="xs muted">Type or speak your plans, or send a photo of a timetable. DeepKids adds them to your plan.</p>
    ${D_.chat?.length || D_.items ? `<div class="chat">${D_.text ? `<div class="bub me">${esc(D_.text.split("\n")[0].slice(0, 200))}${D_.text.includes("\n") ? "…" : ""}</div>` : ""}</div>` : ""}
    ${D_.items ? `<div class="col" style="gap:8px"><span class="xs muted">Here's what we found. Untick anything that's wrong.</span>${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="dkeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div><input class="ptitle" data-pi="${i}" value="${esc(it.title)}" maxlength="80" aria-label="Name (tap to change)"><p class="xs muted">${esc(parsedLine(it))}</p></div><button class="pill" data-act="dwho" data-i="${i}">${it.type === "have" ? "We have it" : it.type === "interest" ? "Interest" : ROLE[it.who] || "For you"}</button></div>`).join("")}${dumpChat(D_)}<div class="row"><button class="btn green" data-act="dadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length} to my plan</button><button class="btn line sm" data-act="dclear">Clear</button></div></div>` : dumpChat(D_)}
@@ -21805,7 +22224,7 @@ function dumpCard() {
    ${D_.files?.length ? `<div class="row" style="gap:6px"><span class="chip" style="pointer-events:none">${icon("plus")}${D_.files.length} photo${D_.files.length > 1 ? "s" : ""} attached</span><button class="link xs" data-act="dnofiles">Remove</button></div>` : ""}
    <div class="composer tall ${D_.busy ? "busy" : ""}">${IMGOK && SAMPLE ? `<label class="cbtn" aria-label="Add a photo or screenshot">📷<input type="file" id="dumpImg" accept="image/*" multiple hidden></label>` : lockBtn("photo", "cbtn", "📷")}<textarea class="inp" id="dumpText" rows="3" placeholder="${D_.items || D_.chat?.length ? "Add more…" : "Swimming every Tue and Thu, 5 to 6 pm"}">${esc(D_.items ? "" : D_.text || "")}</textarea><button class="send" data-act="dump" aria-label="Sort it into my plan" ${D_.busy ? "disabled" : ""}>${D_.busy ? `<span class="dots"><i></i><i></i><i></i></span>` : icon("next")}</button></div>
    ${D_.busy ? `<p class="xs muted">Reading it and putting it on your plan…</p>` : ""}
-   ${SAMPLE ? "" : `<p class="xs muted">Read on this phone, however long: classes, trips, times, days, dates, rest, to-dos and things you own. Reading a photo 📷 is part of DeepKids Plus.</p>`}
+   ${SAMPLE ? "" : `<p class="xs muted">Read on this phone, however long: classes, trips, times, days, dates, rest, to-dos and things you own. Reading a photo 📷 uses AI credits.</p>`}
 </div>`;
 }
 // a found item's name can be changed before it goes in
@@ -21894,8 +22313,15 @@ const SHOPR = {
   month: ["This month", 31],
   year: ["This year", 366],
 };
-// steps rather than things: no shop button for these
-const SHOPNOT = /^(keep|read|find|ask|write|clear|charge|choose|plan|check|watch|look|make|set|put|cut|draw|fill)\b/i;
+// "paper and a pencil, for the table" and "a sheet of paper and a pencil, for the mat" are one line: what is needed, not what for
+const shopName = (name) => name.replace(/(\s*,\s+(to|so that|for (the|a)) |\s+for (the|a) ).*$/i, ""); // what it is for is left off
+const shopKey = (name) =>
+  shopName(name)
+    .toLowerCase()
+    .replace(/\(.*?\)/g, "")
+    .replace(/\b(a|an|the|some|sheets? of)\b/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
 function shopItems(r) {
   const [, days] = SHOPR[r],
     from = r === "tomorrow" ? addDays(today, 1) : today,
@@ -21906,12 +22332,13 @@ function shopItems(r) {
       if (x.date < from || x.date > to) return;
       prepFor(x.u, x.n, x.tot).forEach((p) => {
         if (LEARNK.has(p.kind) || p.kind === "print") return;
-        const name = p.task.replace(/^(Get|Gather):? /, ""),
-          g = G.get(name.toLowerCase()) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+        const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
+          key = shopKey(name) || name.toLowerCase(),
+          g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
         g.ids.push(p.id);
         g.buy = g.buy || p.kind === "buy";
         g.lessons.add(chT(x.u));
-        G.set(name.toLowerCase(), g);
+        G.set(key, g);
       });
     }),
   );
@@ -21921,7 +22348,7 @@ function shopView() {
   const r = SHOPR[ui.shopr] ? ui.shopr : "week",
     L = shopItems(r),
     row = (g) =>
-      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy || !SHOPNOT.test(g.name) ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
+      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
     left = L.filter((g) => !g.got);
@@ -22470,6 +22897,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
+    if (!subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");
@@ -22607,10 +23035,44 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
   if (!t || intSt().some((x) => x.t.toLowerCase() === t.toLowerCase())) return;
-  intSt().push({ id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] });
+  const x = { id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] };
+  intSt().push(x);
+  intQueue(x);
+  return x;
+}
+// the interest's topics not yet in Up next go in, spread out; lead 0 puts newly written ones in the first slot
+function intQueue(x, lead = 2) {
+  const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
+    msg = qLinked(
+      L.map((l) => lifeTarget(l.k).u),
+      lead,
+    );
+  x.queued = [...x.queued, ...L.map((l) => l.k)];
+  return L.length ? msg : "";
+}
+// a unit written after an interest was added joins it, and goes into Up next ahead of the usual spread. The first time, only
+// interests the family already queued are filled in
+function intSync() {
+  const stamp = Object.keys(DATA.units || {}).length + ":" + DATA.items.length;
+  if (!S?.setup || S.intStamp === stamp) return;
+  const had = !!S.intStamp,
+    fresh = [];
+  S.intStamp = stamp;
+  intSt().forEach((x) => {
+    const more = lifeGuess(x.t).links.filter((l) => !x.links.some((y) => y.k === l.k));
+    if (!more.length) return;
+    x.links = [...x.links, ...more];
+    if (had || x.queued.length) {
+      intQueue(x, 0);
+      fresh.push(x.t);
+    }
+  });
+  save();
+  if (fresh.length) toast(`New topics for ${fresh.join(", ")} are in Up next`, 5000);
 }
 const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 // the topics a moment can link to: every DeepKids unit, and the maths, English, Hindi and social topic tags
@@ -22636,11 +23098,54 @@ const lifeSubj = (k) => {
   const x = lifeTarget(k);
   return SUBJ[x.u?.subj || x.tag?.subj] || (x.tag?.subj === "social" ? "Social studies" : "");
 };
+// only what happened: "Did not cook dosa; we watched a movie instead" keeps the movie, "space but not dinosaurs"
+// keeps space. A clause that says it didn't happen is dropped.
+const LIFE_NOT = /\b(not|never|no|nothing|without|skipped|didn'?t|couldn'?t|wasn'?t|weren'?t|won'?t|cannot)\b/;
+const lifeHappened = (text) =>
+  text
+    .split(/[;.,\n]|\bbut\b|\bexcept\b|\binstead\b/i)
+    .filter((c) => !LIFE_NOT.test(c.toLowerCase()))
+    .join(". ");
+// the units and tags whose title, topic or summary share the most words with these (skipping keys already chosen);
+// with topics named, only units in those topics, so "pressure" in a cooker never lands on blood pressure
+function lifeUnitsFor(words, chosen, n, topics) {
+  const W = [...words].filter((w) => !SHELF_SKIP.has(w));
+  if (!W.length) return [];
+  return lifePool()
+    .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
+    .map((p) => {
+      const x = DATA.units?.[p.k.slice(5)],
+        head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
+        about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
+      return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
+    })
+    .filter((p) => p.n && !chosen.some((l) => l.k === p.k))
+    .sort((a, b) => b.n - a.n)
+    .slice(0, n)
+    .map((p) => p.k);
+}
+// one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
+const lifeNear = (a, b) => {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  return (
+    a.slice(i + 1) === b.slice(i + 1) ||
+    a.slice(i + 1) === b.slice(i) ||
+    a.slice(i) === b.slice(i + 1) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2))
+  );
+};
 // the library first (activities parents write about, each with its topics), then the parent's words against what
 // each unit and tag is about
 function lifeGuess(text) {
+  text = lifeHappened(text);
+  if (!text.trim()) return { skill: null, cat: null, links: [], known: true };
   const t = text.toLowerCase(),
-    has = (w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t),
+    words = t.match(/[a-z]{7,}/g) || [],
+    has = (w) =>
+      new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t) ||
+      (w.length >= 7 && !w.includes(" ") && words.some((x) => lifeNear(x, w))),
     A = (DATA.life?.acts || [])
       .map((a) => ({
         a,
@@ -22656,20 +23161,8 @@ function lifeGuess(text) {
       .map((x) => x.a),
     links = [];
   A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
-  const W = [...shelfWords(text)].filter((w) => !SHELF_SKIP.has(w));
-  if (W.length && links.length < 3)
-    lifePool()
-      .map((p) => {
-        const x = DATA.units?.[p.k.slice(5)],
-          about = shelfWords(
-            [p.t, x?.topic, x?.subtopic, x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "),
-          );
-        return { k: p.k, n: W.filter((w) => about.has(w)).length };
-      })
-      .filter((p) => p.n && !links.some((l) => l.k === p.k))
-      .sort((a, b) => b.n - a.n)
-      .slice(0, 3 - links.length)
-      .forEach((p) => links.push({ k: p.k, why: "" }));
+  if (links.length < 3)
+    lifeUnitsFor(shelfWords(text), links, 3 - links.length).forEach((k) => links.push({ k, why: "" }));
   return {
     skill: A.find((a) => a.skill)?.skill || null,
     cat: A.find((a) => a.skillcat)?.skillcat || null,
@@ -22677,36 +23170,50 @@ function lifeGuess(text) {
     known: A.length > 0,
   };
 }
-// links from AI when it's on (it can see how badminton teaches geometry or music teaches fractions), otherwise the map
+// the library's topics first; with AI on, DeepKids also explains what they did, and the units whose ideas it names follow
 async function lifeLink(m) {
   const given = m.links || [],
     g = lifeGuess(m.title + " " + (m.text || ""));
   m.cat = m.cat || g.cat;
   if (m.kind === "class" || m.kind === "did") m.skill = m.skill || g.skill;
   m.links = g.links;
-  // AI only for what the library doesn't know
-  if (!g.known) await lifeAsk(m);
+  await lifeAsk(m);
   // a link the caller already knew (a photo filed under a chapter) stays first
   m.links = [...given, ...m.links.filter((l) => !given.some((x) => x.k === l.k))].slice(0, 6);
 }
+// AI explains what they did (how the pressure cooker works, why unsoaked dal takes longer) and names the ideas in it;
+// the app, not the AI, finds the units that teach those ideas
 async function lifeAsk(m) {
-  if (!SAMPLE) return;
-  const P = lifePool(),
-    prompt = `A parent home-schooling a child aged ${S.age || "6 to 10"} in India told us about this:
+  delete m.noExplain;
+  if (!SAMPLE || !fxAIOn()) {
+    m.noExplain = "plus";
+    return;
+  }
+  const prompt = `A parent home-schooling a child aged ${S.age || "6 to 10"} in India told us about this:
 Kind: ${LIFEK[m.kind][1]}. Title: ${m.title}. Details: ${m.text || "(none)"}. Time: ${m.mins || 0} minutes.
-Think like a great teacher: which of the topics below does this really teach, or open a door to? Look past the obvious: badminton teaches forces, materials (the shuttle's feathers), angles and the body; music teaches sound, counting beats and history; cooking teaches measuring, heat, materials and where food comes from. Pick 2 to 6 topics, the strongest first, each with one plain sentence a parent can say to the child, linking what they did to the topic.
+Explain the actual thing they did, as a great teacher would to the parent and child together. Use only what really happened: if they say something did not happen, or was only talked about, leave it out. If it was rest or sleep, explain why the body needs it.
+Write 3 to 5 short parts. Each has a plain heading that is a question or a name for the idea (for example "How does a pressure cooker cook faster?" or "Why does dal that was not soaked take longer than rice?") and 2 to 4 plain sentences that really explain it, with the true reason, using what is in their kitchen, home or street. Go specific to this activity, not general facts about the topic.
+Rules: no baby talk and no false simplifying; say "we think" or "some people say" where people disagree; credit Indian knowledge and the people who did the work where it fits; any living being, and cells, germs and other life, is "who" or "she/he/they", never "it".
+Then list 3 to 6 science or maths ideas the explanation used, each in one to three plain words ("pressure", "boiling point", "fermentation"), and name the 1 to 3 subjects below that teach them, copied exactly: ${[...new Set(Object.values(DATA.units || {}).map((x) => x.topic))].join("; ")}.
 If this is a skill the child is building (a sport, instrument, art, dance, language, a game like chess, cooking), name the skill in one or two words ("Badminton", "Carnatic singing") and pick its kind: sport, movement, music, art, language, mind, life or other. Otherwise the skill is null.
-Topics (key | subject | title):
-${P.map((p) => `${p.k} | ${SUBJ[p.s] || p.s} | ${p.t}`).join("\n")}
-Reply with only JSON: {"skill":null,"cat":null,"links":[{"k":"<key from the list>","why":"<one sentence>"}]}`;
+Reply with only JSON: {"explain":[{"h":"<heading>","p":"<text>"}],"concepts":["<idea>"],"topics":["<subject>"],"skill":null,"cat":null}`;
   try {
-    const r = await SAMPLE.json(prompt, { modelTier: "quick", cache: false }),
-      keys = new Set(P.map((p) => p.k)),
-      L = (r?.links || []).filter((l) => l && keys.has(l.k)).slice(0, 6);
-    if (L.length) m.links = L.map((l) => ({ k: l.k, why: String(l.why || "").slice(0, 200) }));
+    const r = await SAMPLE.json(prompt, { modelTier: "default", cache: false }),
+      E = (r?.explain || []).filter((x) => x?.h && x?.p).slice(0, 5);
+    if (E.length) m.explain = E.map((x) => ({ h: String(x.h).slice(0, 120), p: String(x.p).slice(0, 700) }));
+    const U = lifeUnitsFor(
+      shelfWords((r?.concepts || []).slice(0, 6).join(" ")),
+      m.links,
+      6,
+      r?.topics?.length ? r.topics : null,
+    );
+    // the units for this activity's ideas come before the library's wider guesses
+    m.links = [...U.map((k) => ({ k, why: "" })), ...m.links].slice(0, 6);
     if (r?.skill && !m.skill) m.skill = String(r.skill).slice(0, 40);
     if (r?.cat && SKILLCAT[r.cat]) m.cat = r.cat;
-  } catch (e) {}
+  } catch (e) {
+    m.noExplain = aiError(e);
+  }
 }
 // a class or practice builds a skill named after it; tuition in a school subject doesn't
 const lifeSkillOf = (title) =>
@@ -22750,22 +23257,56 @@ function lifeSkills() {
   });
   return Object.values(K).sort((a, b) => b.mins - a.mins);
 }
+// a topic's name opens its lesson (Back returns to the list)
+const lifeOpen = (x) =>
+  x.u
+    ? `<button class="plain lifeopen" data-act="chapter" data-k="${esc(x.u.k)}" aria-label="Open ${esc(x.name)}"><b>${esc(x.name)}</b> ${icon("next")}</button>`
+    : `<b>${esc(x.name)}</b>`;
+// is the topic's lesson already somewhere in the plan?
+const lifeInPlan = (k) => {
+  const u = lifeTarget(k).u;
+  return !!u && plannedUnits(u.subj).some((z) => z.k === u.k);
+};
+// the topics a moment links to that are not yet in the plan or the queue
+const lifeToAdd = (m) => m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u && !lifeInPlan(l.k));
 function lifeLinkRow(m, l, i) {
   const x = lifeTarget(l.k);
   if (!x.name) return "";
-  const q = m.queued.includes(l.k);
-  return `<div class="lifelink"><div><b>${esc(x.name)}</b> <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In the queue</span>` : `<button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
+  const q = m.queued.includes(l.k),
+    plan = !q && lifeInPlan(l.k);
+  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In Up next</span>` : `<span class="xs muted">${plan ? "Later in your plan" : x.u ? "Not in your plan yet" : ""}</span><button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
 }
 function momentView() {
   const m = lifeBy(ui.sheet.id);
   setSheetTitle("What this taught");
   if (!m) return "";
   const sk = m.skill && lifeSkills().find((x) => x.name.toLowerCase() === m.skill.toLowerCase()),
-    left = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+    left = lifeToAdd(m),
+    linked = m.links.some((l) => lifeTarget(l.k).u);
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
-   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<p class="sm muted">Finding the learning in this…</p>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to the queue</button><p class="xs muted">They go to the end of each subject's queue, so the next lessons build on what they did.</p>` : ""}</section>`;
+   ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
+   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
+   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : "these " + left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
+}
+// what an interest taught the app: its topics, each with the day its lesson comes up
+function interestView() {
+  const x = intSt().find((y) => y.id === ui.sheet.id);
+  setSheetTitle("Topics for this interest");
+  if (!x) return "";
+  const T = x.links.map((l) => ({ l, ...lifeTarget(l.k) })).filter((t) => t.name);
+  return `<section class="sec"><span class="eyebrow">💡 Interest</span><h2>${esc(x.t)}</h2>
+   ${
+     T.length
+       ? `<p class="sm">${x.queued.length ? "These are in Up next, spread through the plan so the usual lessons carry on between them." : "These topics follow from it."}</p><div class="card lifelinks">${T.map(
+           (t) => {
+             const d = t.u && x.queued.includes(t.l.k) ? schedule(t.u.subj, 90).find((z) => z.u.k === t.u.k)?.date : "";
+             return `<div class="lifelink"><div>${lifeOpen(t)} <span class="xs muted">${esc(lifeSubj(t.l.k))}${d ? " · " + (d === today ? "today" : esc(fmt(d))) : ""}</span>${t.l.why ? `<p class="sm">${esc(t.l.why)}</p>` : ""}</div></div>`;
+           },
+         ).join("")}</div>`
+       : `<p class="sm muted">We have no topic for this yet. It is kept, and when we write one, it goes into Up next on its own.</p>`
+   }
+   ${T.some((t) => t.u && !x.queued.includes(t.l.k)) ? `<button class="btn" data-act="intq" data-id="${x.id}">Add the rest to Up next</button>` : ""}</section>`;
 }
 function lifeAddView() {
   const F = (ui.lf = ui.lf || { kind: "did" });
@@ -22800,9 +23341,10 @@ function lifeSave() {
 function lifeQueue(id) {
   const m = lifeBy(id);
   if (!m) return;
-  const L = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+  const L = lifeToAdd(m);
   const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
   m.queued = [...m.queued, ...L.map((l) => l.k)];
+  ui.qs = L[0] && lifeTarget(L[0].k).u?.subj; // Up next opens on the subject the topic went into, with it at the top
   celebrate();
   toast(msg, 4500);
   commit();
@@ -22897,13 +23439,11 @@ Object.assign(ACT, {
     openSheet({ mode: "moment", id: b.dataset.id });
   },
   intq(b, e, a, k) {
-    const x = intSt().find((y) => y.id === b.dataset.id),
-      L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-    const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
-    x.queued = [...x.queued, ...L.map((l) => l.k)];
+    const msg = intQueue(intSt().find((y) => y.id === b.dataset.id));
     sfx("ok");
-    toast(msg, 4500);
+    if (msg) toast(msg, 4500);
     commit();
+    if (ui.sheet?.mode === "interest") renderSheet();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
@@ -23054,7 +23594,7 @@ function doneItems() {
     .forEach((l) => {
       const u = unitBy(l.key);
       if (!u) return;
-      const t = `Part ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
+      const t = `${pw(u)} ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
       if (seen.has(t + "|" + u.k)) return;
       seen.add(t + "|" + u.k);
       out.push({ ty: "les", u, title: t, date: l.date, open: `data-act="chapter" data-k="${u.k}"` });
@@ -23149,7 +23689,8 @@ function onTrackView() {
   const rows = S.subjects
     .map((s) => {
       const all = plannedUnits(s),
-        U = all.filter((u) => u.level === S.levels[s] && (S.board !== "combined" || fxReq(u)));
+        mine = new Set((S.extra || {})[s] || []), // topics the family added themselves are extras, never part of the class's total
+        U = all.filter((u) => u.level === S.levels[s] && (S.board !== "combined" || fxReq(u)) && !mine.has(u.k));
       if (!U.length) return "";
       const isDone = (u) => rank[statusOf(u.k)] >= 2,
         done = U.filter(isDone).length,
@@ -23174,6 +23715,7 @@ function onTrackView() {
           `<div class="trkline ${cls}"><span class="xs">${label}</span><div class="trkbar"><i style="width:${Math.max(pc(n), n ? 3 : 0)}%"></i></div><b class="sm">${n} of ${U.length}</b></div>`;
       return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · Class ${DATA.levels[S.levels[s]].cls}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
        ${bar("done", `${esc(S.child || "Your child")} has done`, done)}${bar("school", "A school would have done by now", exp)}
+       <p class="xs muted">The total is the ${U.length} topics of this class's syllabus. Topics you add yourself are extras: they are counted below and never change this total.</p>
        ${catchUp.length ? `<details><summary class="sm">To catch up: ${catchUp.length} topic${catchUp.length > 1 ? "s" : ""}</summary>${catchUp.map((u) => `<div class="row catchrow"><button class="plain ylrow" data-act="chapter" data-k="${u.k}">${esc(chT(u))}</button><button class="btn xs soft" data-act="catchup" data-s="${s}" data-ks="${u.k}">Do next</button></div>`).join("")}<button class="btn sm" data-act="catchup" data-s="${s}" data-ks="${esc(catchUp.map((u) => u.k).join("~"))}">Put all ${catchUp.length} at the front of the queue</button></details>` : ""}
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
@@ -24178,6 +24720,7 @@ const GRADE = (p) =>
                 ? "D"
                 : "E";
 const BOARDN = {
+  unit: "DeepKids unit",
   combined: "DeepKids track",
   ncert: "NCERT / CBSE",
   cambridge: "Cambridge Primary",
@@ -24197,9 +24740,15 @@ const lvN = (b, l) =>
 function chScore(u) {
   const k = u.k,
     P = u.c?.p,
-    cov = Math.min(1, done(k) / sessionsFor(u));
+    cov = u.board === "unit" ? fxCover(u) : Math.min(1, done(k) / sessionsFor(u));
   let r = 0,
     n = 0;
+  if (u.board === "unit") {
+    // a DeepKids unit keeps its answers with its own progress
+    const sc = fxSt().score[u.c.unit];
+    n = sc ? sc.r + sc.w : 0;
+    r = sc ? sc.r : 0;
+  }
   const sets = [
     ...(u.c?.x?.wsd ? [[k, u.c.x.wsd]] : []),
     ...(P?.worksheets || []).map((w) => [k + "#" + w.id, w.sections]),
@@ -24275,10 +24824,24 @@ function chScore(u) {
   };
 }
 function schoolData() {
-  const studied = Object.keys(S.progress || {})
-      .filter((k) => done(k) > 0)
-      .map(unitByK)
-      .filter((u) => u && u.board !== "gen"),
+  // chapters with sessions logged, and DeepKids units a family has started (those keep their progress in S.fx)
+  const fxStarted = [
+      ...new Set([
+        ...Object.keys(fxSt().done || {}),
+        ...S.log
+          .map((l) => l.key)
+          .filter((k) => k.startsWith("unit|"))
+          .map((k) => k.slice(5)),
+      ]),
+    ]
+      .filter((id) => DATA.units?.[id] && fxUnitSt("unit|" + id) !== "none")
+      .map((id) => unitBy("unit|" + id)),
+    studied = [
+      ...Object.keys(S.progress || {})
+        .filter((k) => done(k) > 0)
+        .map(unitByK),
+      ...fxStarted,
+    ].filter((u) => u && u.board !== "gen"),
     sc = studied.map(chScore),
     T = trackData(),
     ds = Object.keys(T)
@@ -25095,8 +25658,8 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this phone only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this phone is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along.</p></section>`;
+    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
+   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
   return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -25125,7 +25688,7 @@ function startOnboarding() {
         age: S.age,
         board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
         plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => !["eng", "hin"].includes(x)), // new families start with the subjects that have full content
+        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
         levels: S.levels,
         // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
         picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
@@ -25134,7 +25697,20 @@ function startOnboarding() {
       }),
     ),
   };
+  // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
+  if (!S.setup && history.state?.dk !== "ob")
+    try {
+      history.pushState({ dk: "ob" }, "");
+    } catch (e) {}
   render();
+}
+// Leaving set-up: a family changing its set-up goes back to its plan as it was; a new family has no plan yet,
+// so it goes back to the welcome screen. Returns false when the parent chose to stay.
+function obLeave() {
+  if (!confirm(S.setup ? "Leave setup? Your plan stays as it was." : "Go back to the welcome screen?")) return false;
+  ob = null;
+  if (!S.setup) logOutNow();
+  return true;
 }
 const obCls = (d) => d.cls || Math.min(5, Math.max(1, d.age - 5));
 // which account the family is signed in with on the website, and a way to switch (each account has its own plan)
@@ -25157,6 +25733,14 @@ const TRACK_SAY = {
   board: "Follows your textbook chapter by chapter, with the DeepKids add-ons alongside.",
   waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
 };
+// what a board with age bands means for the family's classes
+const bandNote = (boards) =>
+  boards
+    .filter((b) => BOARD_BANDS[b])
+    .map((b) => `<p class="xs muted">${BOARD_BANDS[b].note}</p>`)
+    .join("");
+// a board track starts with the usual four subjects, less the ones its boards have no books for
+const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s));
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = isB ? "board" : d.board,
@@ -25179,7 +25763,7 @@ const obTrack = (d) => {
               ([k, n]) =>
                 `<button type="button" class="chip" aria-pressed="${d.boards.includes(k)}" data-obb="${k}">${d.boards.includes(k) ? (d.boards.indexOf(k) === 0 ? "1st · " : "✓ ") : ""}${n}</button>`,
             )
-            .join("")}</div></div>`
+            .join("")}</div>${bandNote(d.boards)}</div>`
         : ""
     }`;
 };
@@ -25187,10 +25771,11 @@ const obTrack = (d) => {
 const obSubjClass = (d) =>
   `<section class="obcard"><h2 class="obct">Subjects and classes</h2><p class="sm">We chose these for age ${d.age || 8}. Change anything that does not fit ${esc(d.child || "your child")}: tap a class, or untick a subject. Not sure of a class? Take the quiz.</p>
    <div class="lvlist">${visSubj(d.board)
-     .filter((x) => !(d.board === "combined" && ["eng", "hin"].includes(x)))
      .map((x) => {
-       const on = d.subjects.includes(x);
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}" data-s="${x}">${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">Left out</span>`}${SUBJ_STATE[x] && d.board !== "waldorf" ? `<span class="substate ${SUBJ_STATE[x][1]}">${SUBJ_STATE[x][0]}</span>` : ""}</div>`;
+       const on = d.subjects.includes(x),
+         open = subjOpen(d.board, d.boards, x),
+         st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join(
        "",
@@ -25215,7 +25800,7 @@ function obNext() {
   if (!d.board || d.board === "none") return no("Pick how you want to learn");
   if (["ncert", "cambridge", "nios"].includes(d.board) && !d.boards.length) return no("Pick at least one board");
   if (d.board === "combined" || d.board === "waldorf") d.boards = [];
-  if (d.board === "combined") d.subjects = d.subjects.filter((x) => !["eng", "hin"].includes(x));
+  d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
   // a subject whose level was not chosen starts at the class that suits the age
@@ -25223,6 +25808,17 @@ function obNext() {
     if (!d.picked[x]) d.levels[x] = obCls(d);
     d.picked[x] = 1;
   });
+  // a board may start a subject later than the class chosen (NCERT Science starts at Class 3): start where the board does
+  const moved = [];
+  if (["ncert", "cambridge", "nios"].includes(d.board))
+    d.subjects.forEach((x) => {
+      const L = boardClasses(d.boards, x);
+      if (L.length && !L.includes(d.levels[x])) {
+        const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
+        moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);
+        d.levels[x] = to;
+      }
+    });
   if (d.board === "none") d.mode = "plus";
   d.mode = d.mode || "booksplus";
   d.plus = d.mode !== "books";
@@ -25237,14 +25833,15 @@ function obNext() {
     setTimeout(
       () =>
         toast(
-          `⏰ Your plan needs about ${hmTxt(f.need)} on a lesson day, but your day is ${hmTxt(f.have)}. Change the times in Plan → Plan settings.`,
+          `⏰ Your plan has about ${hmTxt(f.need)} of study on a lesson day, but your day has room for ${hmTxt(Math.max(0, f.have))} once breaks and lunch are taken out. Change the times in Plan → Plan settings.`,
           8000,
         ),
       1200,
     );
+  if (moved.length) setTimeout(() => toast(moved.join(" "), 8000), 600);
   if (window.DK_PLATFORM?.guest)
     setTimeout(
-      () => toast("Your plan is saved on this phone only. Sign in any time from App settings to keep it safe.", 7000),
+      () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
 }
@@ -25427,8 +26024,78 @@ const aiError = (e, hint = "") =>
     image_rejected: "That photo couldn't be read. Try a different one.",
     invalid_json: "We couldn't read the answer. Try again.",
     images_unavailable: "Photos can't be sent from this view. Type it instead.",
+    needs_plan: "You're out of AI credits. Top up to keep going.",
   })[e?.code] || "Something went wrong. Try again.";
-/* DeepKids Plus and the features that use AI */
+/* Membership (a free week, then a subscription that renews by itself, like Netflix) and the AI credits that the features using
+   AI spend. Settings → Plan and subscription is where a family sees its plan, pays, cancels and reads its payments. */
+const rupees = (paise) => "₹" + (paise / 100).toLocaleString("en-IN");
+const dayOf = (t) => fmt(iso(new Date(t)));
+// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+function planSay(P) {
+  const sub = P.subscription,
+    now = Date.now(),
+    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+  if (live && sub.cancel_at_period_end)
+    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active")
+    return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : ""}`;
+  if (live && days > 0)
+    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
+  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
+}
+// the first card in Settings: the plan in a line, and the way into the whole page
+function billingCard() {
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return "";
+  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
+}
+function billingView() {
+  setSheetTitle("Plan and subscription");
+  const P = window.DK_PLATFORM?.plus?.();
+  if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
+  const sub = P.subscription,
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    ending = live && sub.cancel_at_period_end,
+    busy = ui.bill?.busy,
+    plans = P.prices
+      .map(
+        (p) =>
+          `<div class="row" style="justify-content:space-between"><span class="sm"><b>${p.months === 1 ? "Monthly" : p.months === 12 ? "Yearly" : p.months + " months"}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="subscribe" data-m="${p.months}" ${busy ? "disabled" : ""}>${ending ? "Resume" : "Subscribe"}</button></div>`,
+      )
+      .join("");
+  const hist = (P.history || [])
+    .map(
+      (h) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+    )
+    .join("");
+  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
+    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
+    ${live && !ending ? "" : `<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time. In the free week you are charged only when it ends."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+async function billingDo(fn) {
+  ui.bill = { busy: true };
+  renderSheet();
+  let ok = false;
+  try {
+    ok = await fn();
+  } catch (e) {
+    ok = false;
+  }
+  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
+  if (ok) sfx("win");
+  render();
+  if (ui.sheet) renderSheet();
+}
+// a call to AI that finds no credits left opens the top-up, so a parent is never left at a dead end
+function needsCredits() {
+  if (!ui.sheet || ui.sheet.mode !== "plus") openSheet({ mode: "plus", r: "chat" });
+}
 async function aiCheckPhoto(k, files) {
   if (!SAMPLE || !files.length) return;
   const [uk, wid] = k.split("#"),
@@ -25496,28 +26163,29 @@ const PLUS_FEATS = [
 ];
 const plusList = () => `<ul class="pluslist">${PLUS_FEATS.map((f) => `<li>${f}</li>`).join("")}</ul>`;
 const lockBtn = (r, cls, label) =>
-  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: part of DeepKids Plus">${label}<span class="lk">🔒</span></button>`;
+  `<button class="${cls} locked" data-act="plus" data-r="${r}" aria-label="${esc(PLUSR[r])}: needs AI credits">${label}<span class="lk">🔒</span></button>`;
 function plusView() {
   const r = ui.sheet?.r,
     pend = S.pendAI;
-  setSheetTitle("DeepKids Plus");
-  const waiting = !!S.plusWait;
-  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids Plus</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> is part of Plus.</p>` : ""}</div>
+  setSheetTitle("AI credits");
+  const waiting = !!S.plusWait,
+    left = window.DK_PLATFORM?.plus?.()?.credits;
+  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
-  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as Plus is on, DeepKids reads it. No need to type it again.</span></div>` : ""}
-  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Upgrade to Plus"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
-  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to use Plus." : "Plus opens soon. We'll let you know here as soon as it does."}</p>` : ""}`;
+  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
+  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
+  ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to top up AI credits." : "AI credits open soon. We'll let you know here as soon as they do."}</p>` : ""}`;
 }
 async function plusGo() {
   const P = window.DK_PLATFORM;
   if (P?.guest) {
-    toast("Sign in with Google first, then you can upgrade to Plus.");
+    toast("Sign in with Google first, then you can top up AI credits.");
     return;
   }
   if (P?.upgrade) {
     let ok = false;
     try {
-      ok = await P.upgrade({ reason: ui.sheet?.r || "" });
+      ok = await P.upgrade({ kind: "ai" });
     } catch (e) {}
     if (ok) {
       await afterUpgrade();
@@ -25539,7 +26207,7 @@ async function afterUpgrade() {
   } catch (e) {}
   sfx("win");
   confetti();
-  toast("Welcome to DeepKids Plus!");
+  toast("AI credits added. Thank you!");
   if (document.getElementById("fxChat")?.open) fxChat("");
   if (ui.sheet) goBack();
   if (S.pendAI && SAMPLE) {
@@ -25728,7 +26396,7 @@ function localDump(text) {
 }
 const needAICard = (D_) =>
   D_.needAI && !SAMPLE
-    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. DeepKids Plus reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
+    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. AI reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
     : "";
 function dumpChat(D_) {
   const Q = D_.questions || [],
@@ -25828,8 +26496,8 @@ function fxChat(about, photo, at = null, think = "") {
     });
   }
   if (!fxAIOn()) {
-    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Part of DeepKids Plus</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once DeepKids Plus is on. Here is everything it opens up:</p>${plusList()}
+    d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Uses AI credits</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
+      <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once you have AI credits. Here is everything they open up:</p>${plusList()}
       <button class="btn accent" data-cx="plus">Get DeepKids Plus</button><button class="btn line sm" data-cx="x">Not now</button></div></div>`;
     if (!d.open) d.showModal();
     return;
@@ -25925,15 +26593,37 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   box.scrollTop = 1e9;
 }
+// IAm can be tucked away into a small round badge in the corner, and the badge brings him back
+function fxFabMin(b, min) {
+  S.iamMin = min ? 1 : 0;
+  save();
+  b.classList.toggle("min", min);
+  b.innerHTML = min
+    ? iamFace("mini")
+    : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
+  b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
+  iamPlace(b);
+}
+// what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
+// pointer, so the tap is found by where it landed.
+function fabTap(e) {
+  const b = document.getElementById("fxFab"),
+    x = b.querySelector(".iamx")?.getBoundingClientRect();
+  if (b.classList.contains("min")) return "restore";
+  return x && e.clientX >= x.left && e.clientX <= x.right && e.clientY >= x.top && e.clientY <= x.bottom
+    ? "tuck"
+    : "talk";
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
   b.id = "fxFab";
   b.className = "fxfab";
-  b.innerHTML = `${iamFace()}<span class="iamtag">Ask me</span>`;
-  b.setAttribute("aria-label", "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  b.onclick = () => {
+  fxFabMin(b, !!S.iamMin);
+  b.onclick = (e) => {
     if (b.dataset.dragged) return delete b.dataset.dragged;
+    const tap = fabTap(e);
+    if (tap !== "talk") return fxFabMin(b, tap === "tuck");
     iamLook();
     const at = iamWhere();
     fxChat(at.about, false, at);
@@ -25943,8 +26633,8 @@ function fxFab() {
   iamPlace(b);
   iamFollow();
 }
-// AI is on for families with DeepKids Plus (on the website), or when switched on for testing
-const fxAIOn = () => S.aiPlan === "on" || !!window.DK_PLATFORM?.plus?.()?.on;
+// AI is on while a family has AI credits (on the website); outside the website it is switched on by hand, for testing
+const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S.aiPlan === "on");
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
@@ -25957,6 +26647,16 @@ Object.assign(ACT, {
   },
   plusgo(b, e, a, k) {
     plusGo();
+  },
+  billing(b, e, a, k) {
+    openSheet({ mode: "billing" });
+  },
+  subscribe(b, e, a, k) {
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+  },
+  cancelsub(b, e, a, k) {
+    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });
 
@@ -25986,7 +26686,7 @@ const IAM_IDLE = [
 let iamStep = 0,
   iamTimer = 0;
 function iamPose(p) {
-  const f = document.querySelector("#fxFab .iam");
+  const f = document.querySelector("#fxFab .iam:not(.mini)");
   if (f) f.dataset.pose = p;
 }
 function iamIdle() {
@@ -26701,6 +27401,7 @@ function guideStart(key = guideScreen(), manual = true) {
   ui.guide = { key, i: 0 };
   guideShow();
 }
+let GUIDERO = null;
 function guideShow() {
   const g = ui.guide,
     L = guideSteps(g.key),
@@ -26719,6 +27420,11 @@ function guideShow() {
     <span class="eyebrow">${g.i + 1} of ${L.length}</span><b>${esc(st[1])}</b><p>${esc(st[2])}</p>
     <div class="gbtns"><button class="link sm" data-g="off">Turn off walkthrough</button><span class="row">${g.i ? `<button class="btn soft sm" data-g="back">Back</button>` : ""}<button class="btn sm" data-g="next">${g.i === L.length - 1 ? "Got it" : "Next"}</button></span></div></div>`;
   guidePlace(t);
+  // pictures and cards that settle after the screen is drawn move things: keep the highlight on its part
+  if (!GUIDERO) {
+    GUIDERO = new ResizeObserver(() => ui.guide && guideResize());
+    GUIDERO.observe(document.body);
+  }
   // a finger shows the move: it presses the dots, drags down and lets go, again and again
   if (st[3] === "drag")
     requestAnimationFrame(() => {
@@ -26776,6 +27482,8 @@ function guideClick(e) {
   guideShow();
 }
 function guideEnd() {
+  GUIDERO?.disconnect();
+  GUIDERO = null;
   const key = ui.guide?.key;
   document.getElementById("guide")?.remove();
   ui.guide = null;
@@ -26915,6 +27623,11 @@ function navBack() {
   navRestoring = false;
   updBack();
 }
+// the browser's Back button: during a new family's set-up it offers the way back to the welcome screen
+function onPopState() {
+  if (!ob || S.setup) return navBack();
+  if (!obLeave()) history.pushState({ dk: "ob" }, "");
+}
 function goBack() {
   if (!navHist.length) {
     if (sheet.open) sheet.close();
@@ -26938,11 +27651,23 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
+// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
+const SGLAZY = {};
+function sgroupOpen(e) {
+  const d = e.target;
+  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
+  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
+  d.dataset.done = 1;
+  setSheetTitle("App settings"); // building a group can name the sheet after itself
+}
 function settingsView() {
-  const grp = (id, t, sub, body, open) =>
-    `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+  const grp = (id, t, sub, body, open) => {
+    const now = open || ui.sopen === id || typeof body !== "function";
+    if (!now) SGLAZY[id] = body;
+    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
+  };
   const R = S.rem || {},
-    out = `${accountCard()}
+    out = `${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -26960,7 +27685,7 @@ function settingsView() {
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", remView())}
+  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
   ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
   ${grp(
     "delete",
@@ -27038,6 +27763,7 @@ function renderSheetBody(top) {
     qgame: qgameView,
     puzzle: puzzleView,
     moment: momentView,
+    interest: interestView,
     lifeadd: lifeAddView,
     qadd: qaddView,
     track: trackView,
@@ -27046,6 +27772,7 @@ function renderSheetBody(top) {
     prep: prepView,
     games: gamesView,
     settings: settingsView,
+    billing: billingView,
     night: nightView,
     parent: parentView,
     swap: swapView,
@@ -27077,6 +27804,8 @@ function render() {
 }
 function drawAll() {
   sciMerge();
+  subjTrim();
+  intSync();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
@@ -27194,9 +27923,7 @@ function fxWay() {
   if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
 }
 const fxHome = () => {
-  if (ob) {
-    if (!confirm("Leave setup? Your answers so far are kept.")) return;
-  }
+  if (ob && (!obLeave() || !S.setup)) return;
   if (sheet.open) sheet.close();
   fxClose();
   ui.tday = null;
@@ -27313,9 +28040,11 @@ function onAct(e) {
         d.subjects = ["math", "eng", "hin", "sci"];
         d.mode = "booksplus";
       } else d.subjects = d.subjects.filter((s) => !WFS.includes(s));
+      // the DeepKids track teaches only the subjects written for it
+      if (d.board === "combined") d.subjects = [...DK_OPEN];
     }
     if (t.dataset.mode) d.mode = t.dataset.mode;
-    if (t.dataset.s) {
+    if (t.dataset.s && subjOpen(d.board, d.boards, t.dataset.s)) {
       const s = t.dataset.s;
       d.subjects = d.subjects.includes(s)
         ? d.subjects.filter((x) => x !== s)
@@ -27351,11 +28080,11 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`Part ${it.n} marked done`);
+      toast(`${pw(it.u)} ${it.n} marked done`);
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
-      toast(`Skipped Part ${it.n}`);
+      toast(`Skipped ${pw(it.u)} ${it.n}`);
     } else if (act === "iosnz") {
       S.snz = { ...(S.snz || {}), [key]: nowMin() + 60 };
       sfx("flip");
@@ -27408,6 +28137,8 @@ addEventListener("pagehide", () => {
     writeNow();
   }
 });
+window.addEventListener("dk-needs-credits", needsCredits);
+document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -27604,7 +28335,7 @@ document.addEventListener("change", (e) => {
     render();
   }
 });
-addEventListener("popstate", () => navBack());
+addEventListener("popstate", onPopState);
 document
   .querySelector("header.top .wrap")
   .insertAdjacentHTML(
@@ -28215,7 +28946,7 @@ document.addEventListener(
     if (fxAIOn()) return;
     // the buttons that open an AI feature open IAm's Plus page instead; the chat's own buttons are never blocked
     const b = e.target.closest('[data-fx="askcard"],[data-fx="thinkcard"],[data-fx="photo"],.fxfab');
-    if (!b) return;
+    if (!b || (b.id === "fxFab" && fabTap(e) !== "talk")) return; // tucking IAm away or bringing him back needs no AI
     e.preventDefault();
     e.stopPropagation();
     fxChat("");
@@ -28243,6 +28974,7 @@ document.addEventListener(
       e.stopPropagation();
       d.boards = d.boards?.length ? d.boards : ["ncert"];
       d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }
@@ -28253,6 +28985,7 @@ document.addEventListener(
       const k = bb.dataset.obb;
       d.boards = d.boards.includes(k) ? d.boards.filter((x) => x !== k) : [...d.boards, k];
       d.board = d.boards[0] || "ncert";
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }
@@ -28349,6 +29082,13 @@ document.addEventListener(
     }
     const b = e.target.closest("#backTop");
     if (!b) return;
+    if (document.getElementById("fxDlg")?.open) {
+      // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
+      e.preventDefault();
+      e.stopPropagation();
+      FXSI >= 0 ? fxMap() : fxClose(true);
+      return;
+    }
     if (ob?.quiz) {
       e.preventDefault();
       e.stopPropagation();

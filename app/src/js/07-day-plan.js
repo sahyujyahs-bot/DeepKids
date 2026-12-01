@@ -247,11 +247,8 @@ function prepBlock(date, when) {
   });
   return items;
 }
-const prepMins = (its) =>
-  Math.max(
-    10,
-    its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 6), 0),
-  );
+// gathering a thing takes about a minute; a lesson's brief takes three to read
+const prepMins = (its) => Math.max(5, Math.ceil(its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 1), 0) / 5) * 5);
 function lessonsOn(date) {
   const L = [];
   S.subjects.forEach((s) => {
@@ -354,7 +351,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -400,7 +398,7 @@ function buildDayPlan(date) {
         title: "Daily check-ins",
         sub:
           open
-            .map((e) => e.name || e.title)
+            .map((e) => (e.fx ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
             .slice(0, 2)
             .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
         done: isT && open.every((e) => e.checks.includes(today)),
@@ -462,7 +460,7 @@ function buildDayPlan(date) {
       sub: l.done
         ? "Done ✓"
         : (late ? `Doesn't fit before your day ends at ${d.endAt || "18:30"} · do it any time, or move it · ` : "") +
-          `Part ${l.n} of ${l.tot}` +
+          `${pw(l.u)} ${l.n} of ${l.tot}` +
           (l.u.c?.x
             ? ` · ${daySteps(l.u, l.n, l.tot)
                 .map((z) => z.label)
@@ -502,7 +500,8 @@ function buildDayPlan(date) {
     if (rf)
       items.push({
         id: "refresh",
-        at: place(rf.mins),
+        at: 24 * 60 - 1, // no planned time: do it whenever, or not
+        anytime: true,
         dur: rf.mins,
         who: "both",
         kind: "refresh",
@@ -1837,30 +1836,129 @@ function preppedTasks() {
     })
     .filter(Boolean);
 }
+// where in the house a thing is usually found, so one round of the house gets everything for the day
+const PLACES = [
+  ["buy", "To buy", null],
+  [
+    "kitchen",
+    "From the kitchen",
+    /\b(spoons?|plates?|tumblers?|glass|glasses|cups?|bowls?|steel|vessels?|pans?|pots?|jugs?|bottles?|lids?|rice|dal|lentils?|chana|rajma|atta|flour|salt|sugar|jaggery|oil|ghee|milk|curd|buttermilk|tea|lemons?|vinegar|tomato(es)?|onions?|potato(es)?|bananas?|apples?|mangoes|mango|fruits?|vegetables?|idli|roti|chapati|bread|biscuits?|eggs?|water|ice|freezer|fridge|kitchen|masala|turmeric|spices?|foil|tissue|knife|tongs|sieve|strainer|funnel)\b/i,
+  ],
+  [
+    "craft",
+    "Paper, pens and craft",
+    /\b(paper|pencils?|pens?|crayons?|colou?rs?|chart|markers?|scissors|glue|tape|rulers?|notebooks?|diary|cards?|cardboard|string|thread|rubber bands?|clips?|clay|chalk|stickers?|envelopes?|sheets?|board)\b/i,
+  ],
+  [
+    "outside",
+    "From outside",
+    /\b(leaf|leaves|soil|mud|sand|stones?|pebbles?|flowers?|plants?|seeds?|twigs?|sticks?|feathers?|grass|trees?|garden|balcony|terrace|window|outdoors?|outside|shells?|bark)\b/i,
+  ],
+  ["wash", "Bathroom and washing", /\b(buckets?|towels?|soap|basin|mugs?|bath|sponges?|cloth|detergent|brush)\b/i],
+  ["other", "Around the house", null],
+];
+const placeOf = (name, buy) => (buy ? "buy" : (PLACES.find(([, , re]) => re?.test(name)) || PLACES.at(-1))[0]);
+// a thing's name as the parent reads it: no "Gather:", and a quantity of one left out
+const prepName = (task) =>
+  task
+    .replace(/^(Gather|Get):? /, "")
+    .replace(/ \(1\)$/, "")
+    .replace(/ \((\d+)\)$/, " ×$1");
+// a long item says what it is first; the rest (which ones, how many) goes under it
+const prepSplit = (name) => {
+  const at = [": ", " such as ", " (", ", "]
+    .map((m) => [name.indexOf(m, 8), m.length])
+    .filter(([i]) => i > 0)
+    .sort((x, y) => x[0] - y[0])[0];
+  return at && name.length > 40
+    ? [name.slice(0, at[0]), name.slice(at[0] + (name[at[0]] === " " ? 1 : at[1])).replace(/^such as /, "such as ")]
+    : [name, ""];
+};
+// what and for which lesson, in a couple of words: "Science · Mirror teeth"
+const prepFor2 = (p) => {
+  const t = (String(p.where || "").match(/“(.+)”/)?.[1] || p.x.u.title).split(/[:—–(]/)[0].trim();
+  return `${SUBJ[p.x.subj]} · ${t.length <= 34 ? t : t.split(/\s+/).slice(0, 5).join(" ") + "…"}`;
+};
+// a lesson's brief for the day, from what the lesson holds: how to start, what today holds, what the child will be able to do
+const PREPBRIEF = {};
+async function prepBriefHtml(u, n, tot) {
+  const steps = daySteps(u, n, tot),
+    line = (k, v) => (v ? `<p class="sm"><b>${k}</b> ${esc(v)}</p>` : "");
+  let ask = "",
+    can = "";
+  if (u.board === "unit") {
+    try {
+      const d = await fxLoad(u.c.unit);
+      ask = d.intro?.hook || d.warmup?.[0]?.q || "";
+      can = (d.outcomes?.[0] || "").replace(/^By the end,? /i, "").replace(/^I can /i, ""); // written as "I can ...": said of the child
+    } catch (e) {}
+  } else ask = u.c?.x?.guide || "";
+  const today = steps
+    .slice(0, 4)
+    .map(
+      (x) =>
+        `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
+    )
+    .join(" · ");
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${pw(u)} ${n} of ${tot}</span></div><b class="h5">${esc(chT(u))}</b>
+    ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
+}
+function prepFillBriefs() {
+  document.querySelectorAll("#sheet .prepbrief:not([data-done])").forEach(async (el) => {
+    const u = unitBy(el.dataset.k),
+      key = el.dataset.k + "|" + el.dataset.n;
+    if (!u) return;
+    PREPBRIEF[key] = PREPBRIEF[key] || (await prepBriefHtml(u, +el.dataset.n, +el.dataset.t));
+    if (el.isConnected) {
+      el.innerHTML = PREPBRIEF[key];
+      el.dataset.done = 1;
+    }
+  });
+}
 function prepView() {
   const { date, when } = ui.sheet,
-    its = prepBlock(date, when);
+    its = prepBlock(date, when),
+    lessons = dayPlan(date).filter((i) => i.kind === "lesson" && !i.done);
   setSheetTitle((when === "am" ? "Morning prep" : "Prep for tomorrow") + " · " + fmt(date));
-  if (!its.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
-  const dn = its.filter((p) => S.prep[p.id]).length;
-  const groups = [];
+  if (!its.length && !lessons.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
+  // one line for each thing, however many lessons need it
+  const G = new Map();
   its.forEach((p) => {
-    let g = groups.find((g) => g.x === p.x);
-    if (!g) groups.push((g = { x: p.x, items: [] }));
-    g.items.push(p);
+    const name = prepName(shopName(p.task)),
+      key = shopKey(p.task.replace(/^(Gather|Get):? /, "")) || name.toLowerCase(),
+      g = G.get(key) || { name, ids: [], uses: new Set(), url: p.url, buy: false };
+    g.ids.push(p.id);
+    g.buy = g.buy || p.kind === "buy";
+    g.uses.add(prepFor2(p) + (p.early ? ` (for ${fmt(p.x.date)})` : ""));
+    G.set(key, g);
   });
+  const list = [...G.values()].map((g) => ({
+      ...g,
+      got: g.ids.every((id) => S.prep[id]),
+      place: placeOf(g.name, g.buy),
+    })),
+    dn = list.filter((g) => g.got).length,
+    row = (g) =>
+      `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(prepSplit(g.name)[0])}</b>${prepSplit(g.name)[1] ? `<p class="xs">${esc(prepSplit(g.name)[1])}</p>` : ""}<p class="xs muted">${esc([...g.uses].slice(0, 2).join(", "))}${g.uses.size > 2 ? ` and ${g.uses.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`;
+  const places = PLACES.map(([k, label]) => [label, list.filter((g) => g.place === k)]).filter(([, L]) => L.length);
+  const briefs = lessons.map((l) => {
+    const key = l.u.k + "|" + l.n;
+    return `<div class="prepbrief" data-k="${esc(l.u.k)}" data-n="${l.n}" data-t="${l.tot}">${PREPBRIEF[key] || `<p class="xs muted">Getting the brief for ${esc(chT(l.u))}…</p>`}</div>`;
+  });
+  setTimeout(prepFillBriefs, 0);
   return (
-    `<section class="card r-you"><div class="sech"><h3>${dn} of ${its.length} ready</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / its.length) * 100}%;background:var(--sun)"></span></div><p class="xs muted">Set a daily phone alarm for ${clock(toMins(dayDefaults()[when === "am" ? "prepAt" : "eveAt"]))}. The app can't send reminders itself.</p></section>` +
-    groups
-      .map(({ x, items }) => {
-        const u = x.u,
-          g = u.c?.p?.summary || u.c?.x?.guide || DATA.prepgen.guide[u.subj];
-        return `<section class="card ${subjClass(x.subj)}" style="gap:0"><div class="row" style="gap:8px;margin-bottom:4px"><span class="dotc"></span><span class="eyebrow">${SUBJ[x.subj]} · ${fmt(x.date)} · Part ${x.n} of ${x.tot}</span></div><h3 style="font-size:var(--fs-5);margin-bottom:8px">${esc(u.title)}</h3>
-   ${g ? `<details style="margin-bottom:6px" ${items.some((p) => p.kind === "guide") ? "open" : ""}><summary class="pointer">Parent guide</summary><p class="sm mt6">${esc(g)}</p></details>` : ""}
-   ${items.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:500">${esc(p.task)}</b>${p.early ? ` <span class="pill learning">start early for ${fmt(x.date)}</span>` : ""}<p class="xs muted" style="margin-top:3px">From: ${esc(p.where)}</p></div></div>`).join("")}
-   <div class="row mt8">${u.c?.x ? `<button class="btn xs soft" data-act="chapter" data-k="${u.k}" data-t="questions">Big questions</button><button class="btn xs soft" data-act="ws" data-k="${u.k}">Worksheet</button>` : ""}<button class="btn xs soft" data-act="chapter" data-k="${u.k}">Chapter</button></div></section>`;
-      })
-      .join("")
+    (list.length
+      ? `<section class="card r-you"><div class="sech"><h3>${dn} of ${list.length} gathered</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / list.length) * 100}%"></span></div><p class="xs muted">Everything for ${when === "am" ? "today" : "tomorrow"} in one list, by where to find it. Tick as you collect.</p></section>` +
+        places
+          .map(
+            ([label, L]) =>
+              `<section class="card" style="gap:0"><div class="sech"><h3 class="fs5">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
+          )
+          .join("")
+      : `<section class="card r-you"><p class="sm">Nothing to gather for ${when === "am" ? "today" : "tomorrow"}.</p></section>`) +
+    (briefs.length
+      ? `<section class="sec"><div class="sech"><h3>Know before you start</h3><span class="xs muted">${lessons.length} lesson${lessons.length > 1 ? "s" : ""}</span></div>${briefs.join("")}</section>`
+      : "")
   );
 }
 const FXWT0 = { 0: "free", 1: "full", 2: "full", 3: "full", 4: "full", 5: "full", 6: "full" };
@@ -1871,8 +1969,11 @@ function fxWeekRow() {
     L = { full: "Lessons", free: "Free" };
   return `<div class="field"><label>Your week (tap a day to change it)</label><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip fxwt-${fxWT(d)}" data-fxwt="${d}">${N[d]} · ${L[fxWT(d)]}</button>`).join("")}</div><p class="xs muted">Free: no lessons that day.</p></div>`;
 }
+// on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
-  `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked until you top up"}</button><p class="xs muted">Top-ups are not open yet. For testing you can unlock here.</p></div>`;
+  window.DK_PLATFORM
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></div>`
+    : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {

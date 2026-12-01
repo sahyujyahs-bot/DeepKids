@@ -1,0 +1,697 @@
+{
+  "key": "ncert|math|1|2",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 2,
+  "title": "What is Long?",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 2 (pages 10–17)",
+  "summary": "Your child sorts the world into long things and round things, finds things with the same shape, and discovers which shapes roll and which slide. They build with boxes, tins and glasses, hear why the dholak rolled in a story, and test which shapes make the tallest tower. The big idea is that shape decides what a thing can do, and that people choose words for shapes by comparing.",
+  "goals": [
+    "By the end your child can sort things into long and round, and say that some things fit both.",
+    "By the end your child can match things that have the same shape, such as a ball and a coconut.",
+    "By the end your child can say which things roll and which slide, and give a reason.",
+    "By the end your child can build a model from boxes, tins and glasses and say why they chose each shape.",
+    "By the end your child can say that people may disagree about words like long and round, and can give a reason."
+  ],
+  "words": [
+    [
+      "long",
+      "going far in one direction, like a rope or a pencil"
+    ],
+    [
+      "round",
+      "curved all the way around, like a ball or a coin"
+    ],
+    [
+      "shape",
+      "the form or outline of a thing"
+    ],
+    [
+      "roll",
+      "to turn over and over as it moves"
+    ],
+    [
+      "slide",
+      "to move along a surface without turning over"
+    ],
+    [
+      "same",
+      "just like another one, in the way we are looking"
+    ],
+    [
+      "tower",
+      "a tall pile of things placed one on top of another"
+    ],
+    [
+      "stack",
+      "to put one thing on top of another"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Long things and round things",
+      "goal": "Go on a hunt around the home for long things and round things, and play the circle game on page 10.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Long or round hunt",
+          "mins": 8,
+          "do": "Say: 'Find me something long!' Give your child one minute to bring one thing (a spoon, a pencil, a rolling pin, a dupatta). Then 'Find me something round!' (a plate, a ball, a bangle, a coin). Each time ask 'Why is it long?' or 'Why is it round?' Listen for reasons such as 'it goes on and on' or 'it goes all the way around'. If they bring a thing that is both, such as a steel glass, keep it for later."
+        },
+        {
+          "kind": "read",
+          "title": "The circle game (page 10)",
+          "mins": 10,
+          "do": "Open page 10. Look at Vidya didi and the children sitting in a circle. Read what the children say. Play the same game with your family or soft toys sitting in a circle: go round, each person names one long thing and one round thing, and nobody can repeat a thing already said. Count how many things you collected. Read the box at the bottom of page 10: it says one person may call a tumbler long and another may call it round. Ask your child: 'Is a tumbler long or round?' Accept both answers if they give a reason, such as 'long, because it is tall' or 'round, because the top is a circle'."
+        },
+        {
+          "kind": "talk",
+          "title": "Our bodies",
+          "mins": 6,
+          "do": "Ask: 'What part of your body is long? What part is round?' (Arms, legs, fingers are long. Head, belly, eyes, knuckles are round-ish.) Point out that the page says 'my legs are long and my face is round'. Ask 'Is your belly round? Is the Sun round? Is the Moon round?' Explain that the Sun, the Moon and the Earth are all roughly round, which is a very big thing to find in the sky."
+        },
+        {
+          "kind": "think",
+          "title": "What would a worm say?",
+          "mins": 6,
+          "do": "Ask: 'A worm crawls on the ground. A butterfly flies. What would a worm call long? What would an elephant call long?' Listen for the idea that 'long' depends on who is looking. Say plainly: people choose what to call long and what to call short by comparing. A thing is long compared to something else."
+        }
+      ],
+      "need": [
+        "Textbook page 10",
+        "a pencil, spoon, plate, bangle, coin, steel glass",
+        "family or soft toys to sit in a circle"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Draw and match shapes",
+      "goal": "Draw round and long objects (page 11) and match things with the same shape (page 12).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Round or long? Show me",
+          "mins": 4,
+          "do": "Hold up objects one at a time and let your child show 'round' with a circle of both hands or 'long' with arms stretched apart. Give a few that are both or neither so that they have to think."
+        },
+        {
+          "kind": "do",
+          "title": "Draw round and long things (page 11)",
+          "mins": 10,
+          "do": "Open page 11 and read the instructions: draw round objects in one box and long objects in the other. Ask your child to look around the room and draw real things, not just balls: a clock, a roti, a pencil, a broom. Ask 'Which one was hardest to decide?' Good answers: 'the glass', 'the bottle'. Say 'That is a good thing to be unsure about. Mathematicians also argue about where to draw lines.'"
+        },
+        {
+          "kind": "do",
+          "title": "Match the shapes (page 12)",
+          "mins": 8,
+          "do": "Do tasks B and C on page 12. For B, ask your child to say aloud why two pictures are alike: 'both are round', 'both have flat tops'. For C, ask them to tick the shape that is like a ball and to say what shape the ball is. (A ball is a round shape that is round from every side: a sphere, a word for later.) Do not rush: let your child touch each picture with a finger and trace around it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: long and round",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core) together. Read each item aloud. For the sort item, ask your child to say one reason for each choice.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 11–12",
+        "crayons or pencil",
+        "a ball, a pencil, a roti or plate"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Shapes of cap, glass and matchbox",
+      "goal": "Meet the shapes that look like a cone, a cylinder and a box, and build something from them.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Feel and guess",
+          "mins": 5,
+          "do": "Put a ball, a matchbox, a glass and a paper cone (cap) in a cloth bag. Let your child reach in, feel one and describe it without looking: 'It is flat on the top and bottom. It rolls on its side.' Then guess and pull it out. Ask 'How did you know?'"
+        },
+        {
+          "kind": "do",
+          "title": "Tick the shape (page 13)",
+          "mins": 8,
+          "do": "Open page 13 and do tasks D, E and F. The shape that looks like a cap is pointy at one end and flat and round at the other (a cone). The shape like a glass has two flat round ends and goes straight up (a cylinder). The shape like a matchbox has six flat faces (a cuboid). You may tell your child these names once, but they do not need to remember them yet: the job is to see which things look alike."
+        },
+        {
+          "kind": "act",
+          "title": "Build something (page 13)",
+          "mins": 12,
+          "do": "Do Activity a1: the 'let us do' building task on page 13. Collect cartons, boxes, bottles, tins and glasses. Your child builds a house, a bus, a robot or a tower and says which object they used for each part and why. Ask 'Why did you use the box for the body?' (A box has flat sides, so things can sit on it.) 'Why a tin for the wheel?' (It is round.) Take a photo or draw the model.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which shape is easiest to stack?",
+          "mins": 5,
+          "do": "Ask: 'Which shape stays on top of another best: ball, tin or box?' Let your child try each on top of a book. Say 'We will test this properly on Day 6.'"
+        }
+      ],
+      "need": [
+        "Textbook page 13",
+        "a ball, a matchbox, a steel glass, a paper cone or a party cap",
+        "cloth bag",
+        "cartons, boxes, tins, bottles for building"
+      ],
+      "prep": [
+        {
+          "task": "Collect empty boxes, tins and bottles for building (clean and dry)",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The wise grandmother and the dholak",
+      "goal": "Understand why round things roll, with the story on pages 14 and 15 and a ramp test.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Wise Grandmother (pages 14–15)",
+          "mins": 9,
+          "do": "Read the story on pages 14 and 15 aloud, with voices. Look at the pictures as you read. Stop at the point where the grandmother puts the lamb into the dholak and ask: 'What do you think will happen when she pushes it?' Then read on. After the story ask: 'Why did the dholak roll?' Good answers: 'it is round', 'the ground was sloping'. Ask: 'Would the lamb have got home if she were inside a box?' (No, a box does not roll easily.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Ramp test: what rolls?",
+          "mins": 14,
+          "do": "Do Experiment e1. Lean a book or thick tray against a stack of books to make a ramp. Let your child pick 6 things (ball, tin, steel glass, matchbox, eraser, bangle). First guess for each: 'will it roll or slide down?' Then test. Record roll or slide in a table. Ask what the things that roll have in common. This is the same idea as the dholak on a slope.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "What if the road is flat?",
+          "mins": 7,
+          "do": "Ask 'If the jungle path were flat, would the dholak roll fast? Why did it speed up?' (On a slope it keeps going down, so it speeds up; on a flat floor it slows down and stops. You may say that gravity pulls things downhill, and that rolling is much easier than dragging.) Ask your child to push a ball and a box on the floor and tell you which goes farther."
+        }
+      ],
+      "need": [
+        "Textbook pages 14–15",
+        "a stack of books and a flat tray or thick book",
+        "6 things to test: ball, tin, steel glass, matchbox, eraser, bangle",
+        "paper to record"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Roll or slide? The carrom striker",
+      "goal": "Sort things that roll and things that slide, and find things that do both (pages 16 and 17).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Let us slide (page 16)",
+          "mins": 8,
+          "do": "Open page 16. Read the carrom story: one child's striker (gotti) rolled instead of sliding. If you have a carrom board, play a few strikes and watch: does the striker slide or roll? Do task A: write R for rolling or S for sliding next to the pictures. Ask 'Why can a coin slide and roll?' (A coin is round and flat: it slides on its flat side and rolls on its edge.)"
+        },
+        {
+          "kind": "do",
+          "title": "Roll, slide or both (page 17)",
+          "mins": 8,
+          "do": "Do the table on page 17. Say each object aloud and let your child test it on the floor or table: push it flat and push it on its edge. Tick Rolls, Slides, or Both. A good surprise: a steel glass slides when it stands on its base and rolls when it lies on its side. A matchbox slides, and does not roll. A pencil rolls and slides."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: rolling the chapati",
+          "mins": 8,
+          "do": "Do Activity a2. Watch or help with rolling a chapati, poori or dosa. The belan (rolling pin) is long and round. The dough becomes a round, flat disc. Ask: 'Which part is long? Which is round? Why does the belan roll and not slide?' Point out that a round stick rolls easily, which is why the belan flattens the dough.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: roll and slide",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch) together. Read each question aloud and let your child answer by tapping. For the table item, let them test each thing they list on the floor before writing.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 16–17",
+        "carrom board and striker (optional)",
+        "coin, steel glass, matchbox, pencil, ball",
+        "dough or atta, belan (with an adult)"
+      ],
+      "prep": [
+        {
+          "task": "Ask a family member to make chapati or poori that you can watch",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Towers: which shapes stand tall?",
+      "goal": "Test which shapes make the tallest and steadiest towers, and meet a beetle that rolls.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Tower test (page 17 project B)",
+          "mins": 14,
+          "do": "Do Experiment e2. Give your child 4 objects of each shape (boxes, tins, balls) and ask them to build a tower with each shape. Predict first: 'Which will stand tallest?' Build and measure by counting how many things it took before the tower fell. Record the results. Ask why balls cannot stack and boxes can (flat faces).",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "The dung beetle",
+          "mins": 8,
+          "do": "Do Activity a3 together by talking. Tell your child: 'There is a beetle that makes a ball out of dung (cow poo), rolls it in a straight line, and buries it for food. It lives in India and other places.' Ask: 'Why does it make a round ball and not a box?' (It rolls.) Add: 'Scientists found that some of these beetles steer by the light of the Moon, and a night kind uses the band of stars called the Milky Way, so that they roll in a straight line.' Tell them scientists tested this by fitting small card hats on the beetles so they could not see the sky, and then the beetles rolled less straight.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Make a clay shape (page 17 project C)",
+          "mins": 8,
+          "do": "Give your child clay or atta dough. Ask them to make a round ball, a long snake, and then a ball turned into a long snake. Ask 'Is it the same dough? Is it more now, or the same?' The amount is the same. Say it clearly."
+        }
+      ],
+      "need": [
+        "Textbook page 17",
+        "12 objects: 4 small boxes, 4 tins or cups, 4 balls",
+        "clay or atta dough",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review long, round, rolling and sliding, then check and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Round or long: quick fire",
+          "mins": 5,
+          "do": "Without the book, point at things in the room and ask 'long, round, or both?' Ask 'Does it roll or slide?' Let your child test the ones they are not sure of."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer. Where there is no single right answer, ask for a reason and accept any that make sense.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud. Let your child show with objects if they cannot say the words."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 9,
+          "do": "Ask your child to teach a soft toy: 'Teach the toy what rolls, what slides, and why.' Prompts: 'Show a thing that rolls. Show a thing that slides. Show a thing that does both.' Then ask: 'Could a square wheel work? What would happen to a cart?' Let them think. (It would bump. A round wheel keeps the cart level.) Say that people chose the round wheel because it works, and it is one of the oldest ideas people had for moving heavy things."
+        }
+      ],
+      "need": [
+        "Textbook pages 10–17",
+        "a soft toy",
+        "ball, box, glass, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Long and round",
+      "day": 2,
+      "sections": [
+        [
+          "A. Which one?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into round things and long things. Some may fit both; choose what you think and say why.",
+              "items": [
+                "Football",
+                "Pencil",
+                "Rolling pin",
+                "Roti",
+                "Bangle",
+                "Broom",
+                "Clock face",
+                "Bamboo stick"
+              ],
+              "cats": [
+                "Round",
+                "Long"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these looks like a ball?",
+              "opts": [
+                "A coconut",
+                "A matchbox",
+                "A pencil",
+                "A book"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is long?",
+              "opts": [
+                "A coin",
+                "A bindi",
+                "A rope",
+                "A bubble"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A ball is the same shape from every ____. (side or corner)",
+              "a": [
+                "side"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Same shape",
+          [
+            {
+              "t": "match",
+              "p": "Match things with the same shape.",
+              "pairs": [
+                [
+                  "Ball",
+                  "Orange"
+                ],
+                [
+                  "Matchbox",
+                  "Brick"
+                ],
+                [
+                  "Steel glass",
+                  "Tin of ghee"
+                ],
+                [
+                  "Birthday cap",
+                  "Ice-cream cone"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Say one thing at home that is long and round at the same time.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Roll or slide",
+      "day": 5,
+      "sections": [
+        [
+          "A. Does it roll or slide?",
+          [
+            {
+              "t": "sort",
+              "p": "Put each thing where it belongs when pushed on its flat bottom or its side.",
+              "items": [
+                "Marble",
+                "Matchbox",
+                "Tin lying on its side",
+                "Brick",
+                "Football",
+                "Book"
+              ],
+              "cats": [
+                "Rolls",
+                "Slides"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does a ball roll easily?",
+              "opts": [
+                "It is round all over",
+                "It is heavy",
+                "It is red",
+                "It has corners"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A coin can do both. When does it roll?",
+              "opts": [
+                "When standing on its edge",
+                "When lying flat",
+                "Never",
+                "Only in water"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A box does not roll because it has flat sides and ____. (corners or colours)",
+              "a": [
+                "corners"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "table",
+              "p": "Choose 3 things from your home. Write what they are and whether they roll, slide or both.",
+              "cols": [
+                "Thing",
+                "Rolls?",
+                "Slides?"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "A cart has round wheels. Why do you think the wheels are round and not square?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Which and why?",
+      "day": 7,
+      "sections": [
+        [
+          "A. Stack it",
+          [
+            {
+              "t": "mcq",
+              "p": "You want to build the tallest tower. Which three do you pick?",
+              "opts": [
+                "Boxes",
+                "Balls",
+                "Marbles",
+                "Bangles"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A steel glass is tall and round. What do you call it?",
+              "opts": [
+                "Only long",
+                "Only round",
+                "Both long and round, depending on how you look",
+                "A ball"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A tower of balls falls because balls ____. (roll or stay)",
+              "a": [
+                "roll"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Argue it",
+          [
+            {
+              "t": "write",
+              "p": "A friend says a tumbler is long. Another says it is round. Can both be right? Say why.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What would you change on a bullock cart if the road were very steep?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw an animal that is long, one that is round, and one that is both."
+            },
+            {
+              "t": "mcq",
+              "p": "The Moon is roughly round. Which is the best way to say it?",
+              "opts": [
+                "The Moon is round like a ball",
+                "The Moon is flat like a roti",
+                "The Moon is a long stick",
+                "We cannot say"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Ramp test: what rolls?",
+      "day": 4,
+      "question": "Which things roll down a slope, and what do they have in common?",
+      "need": [
+        "a stack of books",
+        "a flat tray or thick book for the ramp",
+        "ball, tin, steel glass, matchbox, eraser, bangle",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a ramp with the tray resting on the stack of books.",
+        "Take the first object and ask your child to guess: roll or slide?",
+        "Place it at the top, let go, and watch. Do not push.",
+        "Write R, S or both in the table.",
+        "Repeat for all six things. Try the glass standing and then lying down."
+      ],
+      "predict": "Ask: 'Which things do you think will roll?' Write the guesses first.",
+      "observe": "Which things rolled, which slid, which did not move. Which went farthest? Did the glass behave the same standing and lying down?",
+      "why": "Round things such as balls and tins roll because a round edge touches the ground at only one small place at a time and keeps turning. Flat things with corners slide or stay. Gravity pulls things downhill. This is simplified: whether something rolls depends also on how rough the surface is.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Which shapes make the tallest tower?",
+      "day": 6,
+      "question": "Which shapes can we stack to make a tall and steady tower?",
+      "need": [
+        "4 small boxes",
+        "4 tins or cups",
+        "4 balls",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take one shape at a time.",
+        "Build a tower by putting one on top of another as high as you can.",
+        "Count how many you stacked before it fell.",
+        "Write the count. Do the same for boxes and tins.",
+        "Try the tins first standing and then one lying down."
+      ],
+      "predict": "Ask: 'Which shape will make the tallest tower?'",
+      "observe": "Count the stack before it fell for each shape. Did tins stack standing? What happened with the balls?",
+      "why": "Shapes with flat faces can sit on each other because flat faces touch over a large area, and the tower stays balanced. Balls touch at one small place, so they roll away. A tower is stable when each piece sits on a flat face directly under it.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Build with boxes, tins and glasses (page 13)",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "boxes, tins, bottles, cups",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pick a thing to build: house, bus, robot, tower or temple.",
+        "Choose shapes and say why each part uses that shape.",
+        "Build it.",
+        "Draw it or take a photo.",
+        "Tell the story of your model to a family member."
+      ],
+      "outcome": "A model made of long and round shapes, with reasons for each shape."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: rolling a chapati",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "atta dough",
+        "a belan (rolling pin)",
+        "a plate",
+        "an adult to help"
+      ],
+      "steps": [
+        "Take a ball of dough. Is it round? Is it long?",
+        "Roll it flat with the belan. What shape does it become?",
+        "Notice how the belan is long and round.",
+        "Ask: why can the belan roll and the dough ball not roll flat? (It squashes.)",
+        "Say: round, long and flat are all words for shapes in the kitchen."
+      ],
+      "outcome": "A real task in which a long and round tool turns a ball into a flat circle."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the dung beetle's ball",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "no things needed",
+        "paper and pencil if you want to draw"
+      ],
+      "steps": [
+        "Tell the story of the beetle that makes a ball of dung.",
+        "Ask: why a ball and not a box?",
+        "Say: the ball rolls, and the beetle rolls it in a straight line.",
+        "Add: scientists found a night beetle that steers by the Milky Way. With a tiny hat over its eyes it could not see the sky and rolled less straight.",
+        "Draw the beetle and its ball."
+      ],
+      "outcome": "A picture of a beetle with a round ball, and the idea that other beings use shapes that roll."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "Name two long things and two round things.",
+      "a": "Any sensible pairs, for example pencil and rope; ball and coin."
+    },
+    {
+      "q": "Can a tumbler be both long and round? Why?",
+      "a": "Yes. It is tall (long) and its top is a circle (round)."
+    },
+    {
+      "q": "Which rolls: a ball or a box? Why?",
+      "a": "A ball, because it is round all over."
+    },
+    {
+      "q": "Which shape makes the best tower, a box or a ball? Why?",
+      "a": "A box, because it has flat sides."
+    },
+    {
+      "q": "Name something that can both roll and slide.",
+      "a": "A coin, a steel glass or a pencil."
+    },
+    {
+      "q": "Why did the dholak roll down the slope?",
+      "a": "It is round, and the ground was sloping."
+    }
+  ]
+}

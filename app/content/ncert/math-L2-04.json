@@ -1,0 +1,1005 @@
+{
+  "key": "ncert|math|2|4",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 4,
+  "title": "Shadow Story",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 4 (pages 32–43)",
+  "summary": "Your child plays with shadows from a torch and the sun, sees how their length and size change with the light and the time of day, traces the flat faces of everyday objects, and learns the names of flat shapes with their corners and sides. They fold a paper dog from a square, make patterns by stamping, mehandi and leaf printing, and extend shape and number patterns. The big ideas: a shadow keeps part of a thing (its outline), what counts as the 'same' shape depends on where you look from, and bees use the sun's direction as a compass.",
+  "goals": [
+    "By the end your child can say when a shadow forms, and that it is longest in the early morning and late afternoon and shortest around noon.",
+    "By the end your child can say how a shadow changes when the torch or the object moves.",
+    "By the end your child can trace the flat face of an object and name the shape: circle, square, rectangle or triangle.",
+    "By the end your child can count the corners and sides of a square, rectangle, triangle and circle.",
+    "By the end your child can say whether an edge is straight or curved.",
+    "By the end your child can say the rule of a shape or number pattern and extend it."
+  ],
+  "words": [
+    [
+      "shadow",
+      "a dark shape made when an object blocks light"
+    ],
+    [
+      "trace",
+      "to draw around the outline of an object"
+    ],
+    [
+      "circle",
+      "a round shape with no corners"
+    ],
+    [
+      "square",
+      "a shape with 4 equal sides and 4 corners"
+    ],
+    [
+      "rectangle",
+      "a shape with 4 sides and 4 corners, with opposite sides equal"
+    ],
+    [
+      "triangle",
+      "a shape with 3 sides and 3 corners"
+    ],
+    [
+      "corner",
+      "where two sides of a shape meet"
+    ],
+    [
+      "pattern",
+      "something that repeats by a rule"
+    ],
+    [
+      "curved",
+      "bending smoothly, not straight"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Shadow play and animal shadows",
+      "goal": "Meet the shadow puppets of Togalu Gombeyaata and make animal shadows with hands (pages 32 to 33).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Where is my shadow?",
+          "mins": 6,
+          "do": "In a dim room, shine a torch (or phone light) on a wall. Ask your child to stand in front of the light and say what they see on the wall. Ask 'Where is the dark shape? Does it move when you move?' Let them wave, jump and shrink. Ask 'Where must the light be for the shadow to fall on the wall?' (Behind you, so you stand between the light and the wall.)"
+        },
+        {
+          "kind": "read",
+          "title": "Togalu Gombeyaata (page 32)",
+          "mins": 9,
+          "do": "Open page 32. Read how Nakul and his friends saw a shadow play at a village fair. Tell your child that Togalu Gombeyaata is a puppet art of Karnataka. Its puppets are made of leather and shown against a lit cloth screen, and tell scenes from the Ramayana and Mahabharata. Ask 'How are the shadows forming?' (The puppet blocks the light.) Read the grown-up note, and ask about any puppet show your family has seen."
+        },
+        {
+          "kind": "act",
+          "title": "Shadow puppets and animals (page 33)",
+          "mins": 14,
+          "do": "Do Activity a1 together: do the role-play at the top of page 33 by making animal shadows on the wall with your hands: a bird (cross your thumbs), a rabbit, a dog. Make the animal sounds, too. Then cut two simple puppets from card (a bird, a tree) tied to a stick, and tell a 1-minute story. Ask 'Which shapes did you use for the bird's body?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Let us Talk (page 33)",
+          "mins": 6,
+          "do": "Ask the three questions: A. Have you seen your shadow or a shadow of a tree, dog or cow? B. When do we see a shadow? (When something blocks light.) C. When does a shadow vanish? (When the light is gone: in the dark, or when light comes from all sides on a cloudy day.) Ask 'Can you have a shadow at night?' (Yes, from a streetlight or a lamp.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 32–33",
+        "a torch or phone light",
+        "a plain wall",
+        "thin card, scissors, ice-cream sticks and tape"
+      ],
+      "prep": [
+        {
+          "task": "Cut a few thin cards and sticks for puppets",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Fun with shadows: the torch and the object",
+      "goal": "Change the torch and the object and watch how the shadow changes (page 33).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Torch near, torch far",
+          "mins": 14,
+          "do": "Do Experiment e1. Place a small toy or hand 30 cm from a wall. Hold a torch close to the toy and look at the shadow; move the torch far back and look again. Draw both shadows. Then raise and lower the torch, and move it sideways. This answers question A of 'Fun with Shadows' on page 33: will the size of shadows change when the position of the torch changes?",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why is a shadow big or small?",
+          "mins": 8,
+          "do": "Ask: 'When was the shadow big? When was it small?' (Big when the torch is close to the toy, small when it is far.) Ask 'When the torch is low, where does the shadow go?' (Longer, stretched along the wall.) Say 'Light travels in straight lines. The toy blocks some of those lines, and the dark patch behind it is the shadow.'"
+        },
+        {
+          "kind": "do",
+          "title": "Shape of a shadow",
+          "mins": 8,
+          "do": "Hold a plate or a coin in front of the torch with its flat face toward the wall. Ask 'What is the shape of the shadow?' (A circle.) Now tilt the plate slowly and look. The shadow becomes an oval. Ask 'Is it still the same plate?' (Yes.) Say 'The shadow's shape depends on how we look at the thing. So 'same' depends on where we are looking from.' Ask 'What would a cuboid box's shadow be if you shone light from the top? From the side?'"
+        },
+        {
+          "kind": "do",
+          "title": "Guess the shadow",
+          "mins": 5,
+          "do": "Hold up three objects (a spoon, a comb, a leaf). Cover your child's eyes while you project one on the wall. Ask 'What is it?' Swap places and let your child hold the object. Say 'We can know a thing from its shadow, even without seeing it.'"
+        }
+      ],
+      "need": [
+        "Textbook page 33",
+        "a torch",
+        "a plate, a coin, a spoon, a comb, a leaf",
+        "a small toy",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Shadows through the day",
+      "goal": "Measure your shadow or a stick's shadow in the morning, noon and evening (page 33).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Shadow of a stick through the day",
+          "mins": 12,
+          "do": "Do Experiment e2 (page 33 questions B and C). Stand a stick in a lump of clay on level ground in the sun. At about 9 am, 12 noon and 4 pm, mark the tip of the shadow with a stone and measure its length with a piece of string or a hand span. Do this in three short visits spread over the day (about 4 minutes each). Fill the table. If it is cloudy, repeat on a sunny day.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "When is the shadow longest and shortest?",
+          "mins": 8,
+          "do": "After you have the three measurements, ask 'At what time was the shadow longest? Shortest?' (Longest in the early morning and late afternoon, shortest around noon.) Ask 'Where was the sun at noon?' (High in the sky.) Say 'When the sun is low, the shadow stretches long; when the sun is high, the shadow is short.' Read the grown-up note on page 33 together."
+        },
+        {
+          "kind": "talk",
+          "title": "Jai Singh's giant sundial",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Show a photo of the Samrat Yantra at Jantar Mantar in Jaipur if you can find one in a book or on a phone. Say 'This giant shadow-clock uses the same idea as your stick.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees and the sun",
+          "mins": 7,
+          "do": "Do Activity a6. Tell your child that honeybees use the sun like a compass to find their way to flowers and back, and that a bee can tell its hive mates the direction of food by dancing, with an angle to the sun. The scientist Karl von Frisch won a Nobel Prize in 1973 for studying this. Ask 'How can a bee use the sun to know which way to fly?' Say 'Scientists are still finding out how bees do it, even on cloudy days.'",
+          "ref": "a6"
+        }
+      ],
+      "need": [
+        "Textbook page 33",
+        "a stick or pencil, clay",
+        "string or a ruler",
+        "small stones",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny open patch of ground and a stick",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Tracing shapes and hide and seek",
+      "goal": "Trace flat faces of objects and find which flat shape they match (pages 34 to 37).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Let us Trace (page 34)",
+          "mins": 10,
+          "do": "Do Let us Trace on page 34. Your child traces the bottom of a bottle cap, an eraser, a leaf, a matchbox, a sharpener and a pencil colour box. Press the object flat and draw round it. Draw the shapes after tracing. Ask 'Which traces are the same?' Then do Let us Think: write the names of objects that have the same trace as a bottle cap (coin, bangle, glass bottom) and as an eraser (matchbox face, book)."
+        },
+        {
+          "kind": "read",
+          "title": "Hide and seek (pages 35–36)",
+          "mins": 9,
+          "do": "Read the story of Circle, Rectangle, Triangle and Square playing hide and seek. Ask 'Where did the Rectangle hide?' (Behind a shoe box, as it looks like the face of the box.) Ask 'Where would the Circle hide?' (Behind a clock.) Say 'Each shape hides where it matches.'"
+        },
+        {
+          "kind": "act",
+          "title": "Find the shape hiders (page 37)",
+          "mins": 9,
+          "do": "Do Activity a2. Walk around the home and find places where each shape can hide: a circle (clock, plate), a rectangle (door, book), a square (tile, handkerchief), a triangle (set square, sandwich cut into triangles, a roof end). Then do A to C on page 37: write two places for each shape. Colour the carpet: triangles red, circles green, rectangles yellow, squares blue.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: shadows and shapes",
+          "mins": 7,
+          "do": "Do Worksheet 1 (core). Read each item aloud. For the match item, let your child put the object on the table and trace it.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 34–37",
+        "bottle cap, eraser, leaf, matchbox, coin, sharpener",
+        "pencil and crayons: red, green, yellow, blue",
+        "a set square (optional)"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Catch the corner",
+      "goal": "Find corners and edges: straight and curved (pages 38 to 39).",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Catch the corner! (page 38)",
+          "mins": 12,
+          "do": "Do Activity a3. Play the game from page 38 with a table or a rectangular mat. The leader faces the wall and claps, the others walk along the edge of the table. When the clapping stops, everybody freezes. Anyone not at a corner is out. Then answer A to F on page 38: name the children near the corners, who will clap next, where Wasim stands, and whether it can be played at a round table. (No, because a round table has no corners.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Straight and curved edges (page 38, E and F)",
+          "mins": 10,
+          "do": "Walk around the home. List objects with straight edges (book, window, door) and objects with curved edges (plate, ball, bangle, coin). Ask 'Which objects have both?' (A cup with a handle, a half-moon biscuit, a semicircular tray.) Read Let us Think on page 39: A. How many corners do objects with curved edges have? (A circle has none. An object may have curved edges with a corner where they meet, like a half-circle.) B. Name objects with both straight and curved edges."
+        },
+        {
+          "kind": "act",
+          "title": "Count corners and sides",
+          "mins": 8,
+          "do": "Ask your child to pick 5 flat objects: a square tile, a book, a cut triangle of paper, a coin, a leaf. Count the corners and sides of each and write them in a table. Ask 'Which has corners but no curved edge? Which has neither?' Say 'A corner is where two sides meet.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why corners?",
+          "mins": 5,
+          "do": "Ask: 'Why do tables have corners? Why do wheels not?' (A wheel with corners would bump.) Ask 'Why are the corners of a school desk rounded?' (So we do not get hurt.) Say 'People choose edges and corners to suit the job.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 38–39",
+        "a rectangular table or mat",
+        "paper and pencil",
+        "a few flat objects"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Origami: a square turns into a dog",
+      "goal": "Fold a square sheet and count corners and edges as the shape changes (page 39).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Fold a paper dog (page 39)",
+          "mins": 16,
+          "do": "Do Activity a4. Take a square sheet of paper; if it is rectangular, fold one corner to the opposite edge and cut the extra strip. Count the corners and edges of the square (4 and 4). Fold it in half corner to corner to make a triangle. Tick the right picture. Count again (3 corners, 3 edges). Fold the triangle in half again and unfold it. Fold the two side corners to make the ears. Fold the third corner up to make a nose, and draw the eyes. Count the corners now. Your paper dog is ready.",
+          "ref": "a4"
+        },
+        {
+          "kind": "think",
+          "title": "How many sides now?",
+          "mins": 8,
+          "do": "Ask: 'Can you fold the square sheet to get a shape with 4 sides?' (Yes: fold it in half by joining two opposite edges to get a rectangle, which also has 4 sides and 4 corners. A rectangle is not the same size as the square.) Ask 'How many corners does it have?' (4.) 'What happens to the area?' Do not worry if the child does not say 'half'; say 'It is smaller: it is half the size.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why does folding make shapes?",
+          "mins": 6,
+          "do": "Ask: 'What shape do we get when we fold a square corner to corner? Why does it have 3 corners?' Let your child hold up the shapes and count. Say 'The fold is a straight line. Straight lines make the sides of the triangle. In Chapter 5 we will look at lines.'"
+        },
+        {
+          "kind": "do",
+          "title": "Edges, corners, sides: a table",
+          "mins": 5,
+          "do": "Ask your child to fill in a table for square, triangle, rectangle and circle: sides, corners. Square 4 and 4, rectangle 4 and 4, triangle 3 and 3, circle 0 sides in the usual sense (one curved edge) and 0 corners."
+        }
+      ],
+      "need": [
+        "Textbook page 39",
+        "square sheets of paper (cut from A4 if needed)",
+        "scissors, crayons"
+      ],
+      "prep": [
+        {
+          "task": "Cut four squares from old paper",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Patterns and stamps",
+      "goal": "Make patterns by stamping, hand tracing and printing leaves (pages 40 to 41).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Stamp patterns (page 40, A)",
+          "mins": 10,
+          "do": "Do Activity a5, part 1. Dip a bottle cap, an eraser end, a coin and a pencil end in colour (or ink pad) and stamp a row on paper to make a repeating pattern, such as circle, square, circle, square. Ask 'What comes next? What is the rule?' Make a second pattern with three stamps repeating.",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Mehandi hand patterns (page 40, B)",
+          "mins": 10,
+          "do": "Ask your child to trace their hand and fill the shape with a mehandi-style design: dots, curved lines, little leaves, a repeating border. Say 'Women in many parts of India have made mehandi patterns for centuries; patterns repeat and often have the same design on the left and on the right.' Ask 'Where does your design repeat?'"
+        },
+        {
+          "kind": "act",
+          "title": "Leaf prints and the wall hanging (page 41)",
+          "mins": 8,
+          "do": "Paint one side of a leaf and press it on paper (Nitya's pattern on page 41). Repeat to make a pattern. Then begin the project: cut shapes from old card or paper (circles, triangles, squares) and string them to make a wall hanging. Finish at home tomorrow if time is short."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: corners, folds and patterns",
+          "mins": 7,
+          "do": "Do Worksheet 2 (stretch). Read each item aloud and ask your child to use the objects or the folded paper when stuck.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 40–41",
+        "bottle cap, eraser, coin, ink pad or poster colour",
+        "leaves",
+        "old card, scissors, string",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Extending patterns and Kikku's jumps",
+      "goal": "Extend shape patterns (page 42) and number patterns with Kikku the rabbit (page 43).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Extend the shape patterns (page 42)",
+          "mins": 10,
+          "do": "Do A to I on page 42. For each, ask your child to say the repeating part before drawing the next shapes, like 'circle, triangle, circle, triangle'. For G (AB, BC, CD ...) say 'The pair moves forward one letter each time: next DE.' For H (AA BB CC DD ...) the next is EE. Ask 'How do you know?'"
+        },
+        {
+          "kind": "do",
+          "title": "Kikku the rabbit (page 43)",
+          "mins": 12,
+          "do": "Do the tile jumps on page 43. Kikku jumps on 1, 4, then circle the next tiles: 7, 10, 13, 16, 19, 22. Ask 'How many tiles does he skip each time?' (2: he moves 3 tiles.) His mother jumps on 1, 6, 11: put × on 16, 21, 26. Ask 'Which tile did both land on after tile 1?' (16.) 'Why?' If the child has done skip counting from Chapter 3, say 'Jumps of 3 and of 5.'"
+        },
+        {
+          "kind": "do",
+          "title": "Let us Do: number patterns (page 43)",
+          "mins": 8,
+          "do": "Extend A 5, 10, 15, ... (20, 25, 30, 35, 40); B 7, 14, 21, ... (28, 35, 42, 49, 56); C 1, 7, 13, ... (19, 25, 31, 37, 43). Ask 'What did you add each time?' (5, 7, 6.) Ask your child to make their own pattern and ask you to extend it."
+        },
+        {
+          "kind": "talk",
+          "title": "Everything has a rule",
+          "mins": 5,
+          "do": "Ask: 'Where do patterns repeat in our home? In a saree border, a rangoli, a drum beat, the days of the week.' Say 'A pattern is a rule that repeats. Once you know the rule, you can say what comes a hundred steps later.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 42–43",
+        "a number line on paper",
+        "pencil, crayons"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review shadows, shapes, corners and patterns, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick fire",
+          "mins": 7,
+          "do": "Ask: 'When is your shadow shortest? What shape is a coin's trace? How many corners does a triangle have? A circle? Continue the pattern: red, red, blue, red, red, blue...?' Let your child show with objects."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the writing items, let your child talk first. Praise reasons, not only answers.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child use a torch or paper shapes to show answers."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to be the teacher for a toy: 'Why do shadows change length in a day? How do we trace a shape? What is a corner?' Then ask the big question: 'Is the shadow of a thing the same as the thing?' Listen. Say 'A shadow tells part of the story: its shape, but not its colour. Maths often looks at just one part of a thing.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 32–43",
+        "a torch",
+        "paper shapes",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Shadows and shapes",
+      "day": 4,
+      "sections": [
+        [
+          "A. Shadows",
+          [
+            {
+              "t": "mcq",
+              "p": "A shadow forms when",
+              "opts": [
+                "an object blocks light",
+                "an object makes light",
+                "a light is switched on"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "When is your shadow longest?",
+              "opts": [
+                "Early morning or late afternoon",
+                "At noon",
+                "At midnight"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "When is your shadow shortest?",
+              "opts": [
+                "Around noon",
+                "Early morning",
+                "In the evening"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A torch is moved closer to a toy. The shadow on the wall becomes",
+              "opts": [
+                "bigger",
+                "smaller",
+                "the same size"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The shadow falls on the side ____ from the light. (Write opposite.)",
+              "a": [
+                "opposite",
+                "away"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Shapes",
+          [
+            {
+              "t": "match",
+              "p": "Match the object's flat face to the shape you get by tracing it.",
+              "pairs": [
+                [
+                  "Bottle cap",
+                  "circle"
+                ],
+                [
+                  "Eraser",
+                  "rectangle"
+                ],
+                [
+                  "Set square",
+                  "triangle"
+                ],
+                [
+                  "Floor tile",
+                  "square"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Tracing the bottom of a steel glass gives a",
+              "opts": [
+                "circle",
+                "triangle",
+                "square",
+                "rectangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A square has ____ corners and ____ sides.",
+              "a": [
+                "4",
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A triangle has ____ corners.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which shape has no corners?",
+              "opts": [
+                "Circle",
+                "Square",
+                "Triangle",
+                "Rectangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which shapes have corners?",
+              "items": [
+                "Circle",
+                "Square",
+                "Triangle",
+                "Rectangle",
+                "Oval (egg shape)"
+              ],
+              "cats": [
+                "Has corners",
+                "No corners"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Corners, folds and patterns",
+      "day": 7,
+      "sections": [
+        [
+          "A. Edges and corners",
+          [
+            {
+              "t": "fill",
+              "p": "A square paper has ____ corners and ____ edges.",
+              "a": [
+                "4",
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Fold a square paper corner to corner. You get a",
+              "opts": [
+                "triangle",
+                "circle",
+                "star",
+                "rectangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many corners does that triangle have?",
+              "opts": [
+                "3",
+                "4",
+                "2",
+                "0"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Fold a square paper in half by joining two opposite edges. You get a",
+              "opts": [
+                "rectangle",
+                "triangle",
+                "circle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A round table has ____ corners.",
+              "opts": [
+                "0",
+                "4",
+                "2",
+                "1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Does the edge look straight or curved?",
+              "items": [
+                "Window pane",
+                "Ball",
+                "Clock face",
+                "Book",
+                "Plate",
+                "Slate"
+              ],
+              "cats": [
+                "Straight edges",
+                "Curved edges"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tracing and patterns",
+          [
+            {
+              "t": "mcq",
+              "p": "You trace a coin, a bangle and a bottle cap. All three traces are",
+              "opts": [
+                "circles",
+                "squares",
+                "triangles",
+                "rectangles"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which object gives a rectangle when you trace its big flat face?",
+              "opts": [
+                "Matchbox",
+                "Coin",
+                "Bangle",
+                "Ball"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Pattern: circle, square, circle, square, circle, ____",
+              "a": [
+                "square"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Pattern: red, red, blue, red, red, blue, red, ____",
+              "a": [
+                "red"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Hold a plate in front of a torch and tilt it. Why does its shadow change from a circle to an oval?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Trace your hand and make a mehandi design inside it. Where does your design repeat?"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Patterns and puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Number and shape patterns",
+          [
+            {
+              "t": "fill",
+              "p": "5, 10, 15, 20, ____",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7, 14, 21, 28, ____",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1, 7, 13, 19, ____",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1, 4, 7, 10, ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Pattern: triangle, square, square, triangle, square, square, triangle. What comes next?",
+              "opts": [
+                "square, square",
+                "triangle, square",
+                "square, triangle",
+                "triangle, triangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Pattern: AB, BC, CD, ... What comes next?",
+              "opts": [
+                "DE",
+                "DD",
+                "EF",
+                "CE"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Kikku and the shadow",
+          [
+            {
+              "t": "mcq",
+              "p": "Kikku jumps on tiles 1, 4, 7, 10, ... up to tile 30. Will he land on tile 30?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Kikku's mother jumps on 1, 6, 11, ... Will she land on tile 26?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Kikku and his mother both land on tile 1. The next tile that both land on is ____.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Make your own pattern with shapes or colours. Say the rule that repeats.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Give two reasons why the shadow of the same stick can be different on different days or at different times.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Torch near, torch far",
+      "day": 2,
+      "question": "How does the size and shape of a shadow change when the torch moves?",
+      "need": [
+        "a torch",
+        "a small toy or your hand",
+        "a plain wall",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Hold the toy 30 cm from the wall.",
+        "Hold the torch close to the toy. Look at the shadow on the wall and draw its size.",
+        "Move the torch far back and look again. Draw the new shadow.",
+        "Lower the torch toward the floor. Raise it high. Notice the shadow's length.",
+        "Move the torch to the left, then to the right. Notice where the shadow goes."
+      ],
+      "predict": "Ask: 'Will the shadow be bigger when the torch is close or far?' Write the prediction.",
+      "observe": "A close torch gives a bigger shadow; a far torch gives a smaller one. A low torch makes a long shadow; a high torch makes a short one. The shadow always falls on the side opposite the torch.",
+      "why": "Light travels in straight lines. The toy blocks the lines that hit it. The dark patch behind is the shadow. A closer torch spreads the blocked lines out more widely, and a lower torch makes them slant more. This is the same reason shadows get longer when the sun is low.",
+      "safety": "Do not shine the torch in anyone's eyes.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Shadow of a stick through the day",
+      "day": 3,
+      "question": "How does the length of a shadow change from morning to evening?",
+      "need": [
+        "a stick or pencil in a lump of clay",
+        "a sunny open patch of level ground",
+        "string or ruler",
+        "small stones",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Fix the stick upright in the clay on level ground. Do not move it all day.",
+        "At about 9 am, mark the tip of the shadow with a stone and measure the shadow with string.",
+        "Repeat at about 12 noon.",
+        "Repeat at about 4 pm.",
+        "Draw the three shadows from the stick, and write their lengths."
+      ],
+      "predict": "Ask: 'At what time will the shadow be the shortest?' Write the prediction.",
+      "observe": "The shadow is longest in the morning and late afternoon, and shortest around noon. It also lies on opposite sides of the stick in the morning and in the afternoon.",
+      "why": "When the sun is low in the sky, the light slants a lot and makes long shadows. At noon the sun is highest and the shadow is shortest. The Earth is turning, so the sun seems to move across the sky and the shadow turns and changes length. People have used this to tell the time with a sundial.",
+      "safety": "Never look straight at the sun.",
+      "time": "3 short visits of 4 minutes each, spread over a sunny day"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: shadow puppets (pages 32–33)",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "a torch or phone light",
+        "a wall",
+        "thin card, scissors, sticks, tape"
+      ],
+      "steps": [
+        "Dim the room and light the wall.",
+        "Make animal shadows with your hands: a bird, a rabbit, a dog. Make their sounds.",
+        "Cut a bird and a tree from card and tape them to sticks.",
+        "Tell a one-minute story with the puppets.",
+        "Move the puppet closer and farther from the light to make it grow and shrink."
+      ],
+      "outcome": "A small shadow play and a feeling for how a shadow grows and shrinks."
+    },
+    {
+      "id": "a2",
+      "title": "Hide and seek with shapes (page 37)",
+      "day": 4,
+      "mins": 9,
+      "need": [
+        "paper and pencil",
+        "crayons: red, green, yellow, blue"
+      ],
+      "steps": [
+        "Walk around the house and find a place where a circle can hide, and write it.",
+        "Find places for a rectangle, a square and a triangle.",
+        "Write two places for each shape.",
+        "Colour the carpet on page 37 with the colours given.",
+        "Make your own design with all four shapes."
+      ],
+      "outcome": "A list of shapes found in the home and a coloured carpet."
+    },
+    {
+      "id": "a3",
+      "title": "Catch the corner! (page 38)",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "a rectangular table or mat",
+        "2 or more players"
+      ],
+      "steps": [
+        "One player faces the wall and claps.",
+        "The others walk along the edge of the table.",
+        "The clapper stops clapping. Everyone freezes.",
+        "Anyone not at a corner is out.",
+        "The next clapper is the one who is out. Play again."
+      ],
+      "outcome": "A game that makes corners something the body knows."
+    },
+    {
+      "id": "a4",
+      "title": "Fold a paper dog (page 39)",
+      "day": 6,
+      "mins": 16,
+      "need": [
+        "a square sheet of paper",
+        "crayons",
+        "scissors"
+      ],
+      "steps": [
+        "Make the paper a square. Count its corners and edges.",
+        "Fold it in half corner to corner. What shape is it now?",
+        "Fold the triangle again and unfold it.",
+        "Fold the two corners down for ears.",
+        "Fold the third corner up for a nose. Draw the eyes."
+      ],
+      "outcome": "A paper dog, and counts of corners that change as the shape is folded."
+    },
+    {
+      "id": "a5",
+      "title": "Maths in life: stamps, mehandi and leaves (pages 40–41)",
+      "day": 7,
+      "mins": 18,
+      "need": [
+        "bottle cap, eraser, coin",
+        "ink pad or poster colour",
+        "leaves",
+        "paper"
+      ],
+      "steps": [
+        "Dip objects in colour and stamp a row to make a pattern.",
+        "Say the rule of the pattern aloud.",
+        "Trace your hand and fill it with a mehandi design.",
+        "Paint one side of a leaf and press it on paper. Repeat to make a leaf pattern.",
+        "Ask: where did your pattern repeat?"
+      ],
+      "outcome": "Three patterns made by stamping, drawing and printing."
+    },
+    {
+      "id": "a6",
+      "title": "Everyone does maths: bees and the sun",
+      "day": 3,
+      "mins": 7,
+      "need": [
+        "a torch or the sun",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Tell your child that bees use the sun like a compass.",
+        "Stand outside and point toward the sun, then turn your back to it.",
+        "Ask: 'If I tell you to fly at a right angle to the sun, which way is that?'",
+        "Draw a bee, the sun and the way to the flowers.",
+        "Say plainly: scientists are still finding out how bees do this on cloudy days."
+      ],
+      "outcome": "A talk about how a bee can find its way by using the sun's direction."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Maharaja Sawai Jai Singh II (1688–1743), Jaipur, India",
+      "idea": "Jai Singh II was a ruler and a keen astronomer. In the 1720s and 1730s he built large stone observatories called Jantar Mantar in Delhi, Jaipur, Ujjain, Varanasi and Mathura. The tallest instrument at Jaipur, the Samrat Yantra, is a huge sundial: the shadow of a tall slanting wall falls on curved scales, and the position of the shadow tells the time.",
+      "then": "Astronomers elsewhere were using smaller brass instruments and telescopes. Jai Singh chose very large stone instruments, so that readings could be made more finely. He also brought together astronomers and builders from many places. The craftspeople and the astronomers who worked for him are mostly not remembered by name, though the maharaja is.",
+      "now": "The Jaipur observatory is a World Heritage Site and the Samrat Yantra still shows the time by shadow, though the time it shows is local sun time and not the same as our clocks.",
+      "status": "accepted",
+      "ask": "The maharaja's name is remembered, but the builders and astronomers who made the instruments mostly are not. Who else made something that you use, but whose name you do not know? How could we remember them?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "What do we need to see a shadow?",
+      "a": "A light, an object that blocks it, and a surface where the shadow falls."
+    },
+    {
+      "q": "At what time of day is your shadow longest and shortest?",
+      "a": "Longest in the early morning and late afternoon, shortest around noon."
+    },
+    {
+      "q": "What happens to a shadow when the torch moves closer to the object?",
+      "a": "The shadow gets bigger."
+    },
+    {
+      "q": "What shape do we get by tracing the bottom of a bottle cap?",
+      "a": "A circle."
+    },
+    {
+      "q": "How many corners and sides does a triangle have?",
+      "a": "3 corners and 3 sides."
+    },
+    {
+      "q": "Why does a round table have no corners?",
+      "a": "Its edge is curved all the way around, and a corner needs two straight sides to meet."
+    },
+    {
+      "q": "Continue: 5, 10, 15, 20, ...",
+      "a": "25, 30, 35: we add 5 each time."
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "key": "ncert|math|3|14",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 14,
+  "title": "The Surajkund Fair",
+  "source": "NCERT Maths Mela, Class 3, Chapter 14 (pages 177–191)",
+  "summary": "Your child looks for things that look the same on both sides at a fair, makes symmetrical malas, traces and folds rangolis, makes masks, plays the mirror game, tiles a path with no gaps and reads a map of the fair. The big ideas: symmetry means one half is the mirror of the other; patterns of kolam and rangoli carry real mathematics; and many living things are nearly symmetrical too.",
+  "goals": [
+    "By the end your child can say that a shape is symmetrical when one half is the mirror image of the other.",
+    "By the end your child can test a shape for a line of symmetry by folding or with a mirror.",
+    "By the end your child can make and complete symmetrical malas, rangolis and masks.",
+    "By the end your child can place counters as a mirror image about a line.",
+    "By the end your child can say which shapes fill a path without gaps or overlaps.",
+    "By the end your child can read a simple map and give directions with left, right and steps."
+  ],
+  "words": [
+    [
+      "symmetry",
+      "a shape has symmetry when its two halves are mirror images of each other"
+    ],
+    [
+      "line of symmetry",
+      "the fold line that makes one half lie exactly on the other"
+    ],
+    [
+      "mirror image",
+      "the picture you see in a mirror; same shape, flipped"
+    ],
+    [
+      "mala",
+      "a string of beads"
+    ],
+    [
+      "rangoli",
+      "a pattern drawn on the floor with powder or flowers"
+    ],
+    [
+      "kolam",
+      "a rangoli drawn in Tamil Nadu and other southern states, often with rice flour"
+    ],
+    [
+      "tile",
+      "a flat shape used to cover a floor or path"
+    ],
+    [
+      "map",
+      "a drawing of a place with signs"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Left and right the same",
+      "goal": "Open with the fair picture on page 177 and look for things that look the same on both sides.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fold a face",
+          "mins": 8,
+          "do": "Take a sheet of paper and draw half a butterfly on one side of a fold. Cut it out through both layers and open it. Ask 'Why do the two wings match?' Say 'The fold line is like a mirror. What is on one side is copied exactly on the other.'"
+        },
+        {
+          "kind": "read",
+          "title": "Soni and Avi at Surajkund (page 177)",
+          "mins": 12,
+          "do": "Open page 177 and read the introduction: Soni and Avi go with their grandparents to the Surajkund fair in Faridabad district of Haryana. Look at the picture together and do the two 'Let us Discuss' questions: 'What do you see?' and 'Spot things that look the same from the left and right side.' Good answers: the decorated stalls, the gate, the pots, the tile floor. If your child is stuck, ask about the tent roof or an arch: 'If I draw a line down the middle, are the two sides alike?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Our own mela",
+          "mins": 10,
+          "do": "Ask about any fair, festival or temple visit your child has been to. Ask 'What did you see that looked the same on both sides?' (Gopuram, wedding stage, a door, a pot.) Read the teacher's note on page 177 in your own words: look at the patterns, like the tiling on the floor, and the symmetry in objects and shapes. Say 'The word for this is symmetry. We will learn it by doing.'"
+        },
+        {
+          "kind": "do",
+          "title": "Symmetry walk at home",
+          "mins": 10,
+          "do": "Walk through the house and find 6 things that look the same on both sides: a door, a plate, a leaf, a window, a rangoli, a face. Ask for each 'If I put a mirror down the middle, would it look the same?' Also find 2 things that do not: a hand, a cycle seat, the letter F. Record in a list."
+        }
+      ],
+      "need": [
+        "Textbook page 177",
+        "paper, scissors",
+        "a small mirror",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Symmetrical malas",
+      "goal": "Make malas of 8 beads and find which are symmetrical (pages 178 and 179).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The mala stall (page 178)",
+          "mins": 8,
+          "do": "Read page 178: Soni and Avi reach a stall where a man and a woman make malas with beads, and the children want to make malas with 8 beads, 4 of one colour and 4 of another. Say what 'mala' is: a string of beads, worn as a garland or a necklace. Ask 'How many different malas could we make?'"
+        },
+        {
+          "kind": "do",
+          "title": "Colour the malas (page 178)",
+          "mins": 10,
+          "do": "Do page 178 task 1: colour the beads in the strings with two colours to show the malas you have made. Use 8 real beads, or small bits of two colours of paper, and a string. Say each one as colours in order, such as red-red-blue-blue-blue-blue-red-red. Ask 'Which of yours look the same from the left end and the right end?'"
+        },
+        {
+          "kind": "exp",
+          "title": "How many symmetrical malas?",
+          "mins": 14,
+          "do": "Do Experiment e1. Using the page 179 idea: a mala is symmetrical when its two halves are exactly alike, with one half the mirror of the other. Check the malas you made (task 2), and then work out how many symmetrical malas with 4 of each colour can be made (task 3). Then try 6 beads of one colour and 2 of another (task 3b).",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why only some?",
+          "mins": 8,
+          "do": "Ask: 'Why can we not make a symmetrical mala with 3 red and 5 blue?' (In a symmetrical string the beads match in pairs, 2 red, 2 blue or 4 of one colour; with an odd number of one colour and an even number of beads, they cannot pair.) Say 'Maths helps us see what cannot be done.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 178–179",
+        "8 beads in two colours, or paper bits",
+        "string or pipe cleaner",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Kolam and rangoli",
+      "goal": "Look at the symmetry in kolam and rangoli (pages 180 and 181).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Vanakkam! Rangolis all around! (page 180)",
+          "mins": 10,
+          "do": "Read page 180: Soni and Avi arrive at the stall of Tamil Nadu, where Amma draws a kolam in front of the hut, with steps to follow. Ask 'Have you seen a kolam outside a house in the morning? Who draws it?' Many are drawn by women, early in the day, with rice flour, and the skill is passed down in the family. Then read Voice v1 in your own words and ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold test on a tracing",
+          "mins": 12,
+          "do": "Do Experiment e2. On page 180, trace a rangoli onto tracing paper (or thin paper held to the light). Fold the paper so that one half lies exactly on the other. If the lines match, the rangoli is symmetrical. Then draw the line of symmetry. Ask 'Are all rangolis symmetrical? Which are not?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Complete the rangolis (page 181)",
+          "mins": 8,
+          "do": "Do page 181: draw and complete the symmetrical Pookalam from Kerala and the Aipan from Uttarakhand, and then draw some of your own in the notebook. Say 'Half is drawn, so draw the other half as if there is a mirror on the dotted line.' Ask 'What strategies did you use?' (The teacher's note on page 181 asks about this.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: a pulli kolam",
+          "mins": 10,
+          "do": "Do Activity a1 with the dot grid from the back of the book. Draw a pulli kolam: a grid of dots with a looping line around the dots, like the one in the book. Make it symmetrical. Ask 'Where is the line of symmetry? Can you find another?'",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 180–181",
+        "tracing paper or thin paper",
+        "the dot grid from the back of the book",
+        "coloured pencils or rice flour (optional)"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Masks and the painter's trick",
+      "goal": "Make a symmetrical mask (page 182) and read the painter's story (page 183).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Make masks (page 182)",
+          "mins": 8,
+          "do": "Read page 182: Soni and Avi make a cat mask. Fold the paper along the middle, draw a cat on one side, cut the eyes, nose and mouth through both layers, open it and tie a band on the back. Soni's mask is symmetrical; Avi's is not, and he can see with only one eye. Ask 'Why can Avi see only with one eye?'"
+        },
+        {
+          "kind": "act",
+          "title": "Make your own masks",
+          "mins": 14,
+          "do": "Do Activity a2. Make two masks: one folded and cut through both layers (symmetrical), and one made by cutting the eyes on one side only (not symmetrical). Put both on and look through. Ask 'Which one is symmetrical? How do you know?' Say 'The fold line is the line of symmetry. One half lies exactly on the other.' Read the teacher's note on page 182 in your own words.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Tit for tat (page 183)",
+          "mins": 10,
+          "do": "Read the painter story on page 183: Soni asks a painter for her portrait and he draws half and says the other half is just the mirror; Soni says 'then the money is also half, put a mirror next to the note'. Ask 'Why is Soni's answer funny and clever?' Then do page 183 Let us Think question 1: find things for the painter to draw where a mirror cannot give the other half. Good answers: a face with a mole, a clock showing a time, a word, a person writing."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core). Let your child use a mirror or fold paper to test.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 182–183",
+        "paper, scissors, string or elastic",
+        "a small mirror"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The mirror game",
+      "goal": "Play the mirror game and solve the mirror puzzles (pages 184 and 185).",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "The mirror game (page 184)",
+          "mins": 16,
+          "do": "Do Activity a3. Draw a line on a sheet. Soni's side: place four counters. Avi's side: place counters to make the mirror image. Check it by standing a mirror on the line. Swap roles. Then try with more counters and two colours (page 184 teacher's note). Say 'Each counter on one side has a partner on the other, the same distance from the line.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Odd one out and red-blue boxes (page 185)",
+          "mins": 14,
+          "do": "Do page 185 questions 1 to 3. The odd-one-out puzzles ask for a reason; accept any logical reason, there can be more than one. For question 2, try this in your own notebook: 7 boxes in a row, 4 red and 3 blue, with the pattern a mirror image. The middle box must be blue, and one pair of boxes is blue, so there are 3 ways. Ask 'Why must the middle box be blue?' (4 red can be paired, 3 blue cannot.)"
+        },
+        {
+          "kind": "do",
+          "title": "Move three balls (page 185 question 3)",
+          "mins": 6,
+          "do": "Do question 3: make Micy's side the same as Catty's by moving only three balls. Say 'Count the balls on each side first. Which ones are in the wrong place?' Use counters if needed."
+        },
+        {
+          "kind": "talk",
+          "title": "Words in a mirror",
+          "mins": 4,
+          "do": "Write your child's name on paper and hold it up to a mirror. Ask 'What do you see? Which letters look the same, and which look turned round?' Say 'A mirror image is the same shape flipped. Letters like A and H look just the same; letters like F and R do not.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 184–185",
+        "counters in 2 colours",
+        "a mirror",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Tiling the paths",
+      "goal": "Fit shapes with no gaps and make your own tiles (pages 185 to 187) and find symmetry in living things.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Dada ji's foot (page 186)",
+          "mins": 6,
+          "do": "Read page 186: Dada ji's foot gets stuck in a gap between the tiles on a path. Soni and Avi ask 'Hope you did not hurt yourself?' Ask 'Why should tiles on a path have no gaps and no overlaps?' Good answers: so feet do not get caught, and the path is flat."
+        },
+        {
+          "kind": "do",
+          "title": "Fill the shapes with tiles (page 186)",
+          "mins": 12,
+          "do": "Do the Let us Do on page 186 (and page 185 question 4): use the shapes from the book (rangometry shapes) or cut-out paper to fill the outlined shapes without gaps and without overlaps. Say what each tile is. Ask 'Which shapes fit together with no gaps?' (Squares, rectangles, triangles, hexagons.) Look at a real tiled floor at home."
+        },
+        {
+          "kind": "exp",
+          "title": "Which shapes tile?",
+          "mins": 12,
+          "do": "Do Experiment e3. Cut out many copies of a square, a triangle (same size sides), a hexagon and a circle. Try to cover a sheet of paper with each shape without gaps or overlaps. Record which work. Read the page 187 idea: join two or more shapes to make your own tile, and trace it again and again to make a path.",
+          "ref": "e3"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: symmetry in living things",
+          "mins": 10,
+          "do": "Do Activity a4. Collect a leaf, a flower and a picture of a butterfly. Fold the leaf along the middle vein and look at both sides: are they exactly alike? Say that many leaves and butterflies are close to symmetrical but never exact, and that a starfish or flower can be symmetrical in 5 or 6 ways. Say honestly that biologists are still asking why so many living things are nearly symmetrical.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook pages 185–187",
+        "paper shapes cut out, scissors",
+        "leaf or flower",
+        "a butterfly picture"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Giant wheel and guessing games",
+      "goal": "Give clues about places and play a guessing game (page 188).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Giant wheel (page 188)",
+          "mins": 8,
+          "do": "Read page 188: Soni and Avi talk about a stall they can both see. One says 'a stall near a kulfi cart', then 'the second stall from there', then 'in front of the yellow roofed stall' and 'where the puppets are kept in a basket'. Ask 'How did they work it out?' Good answer: each clue narrows down the places. Mark the stall on the page."
+        },
+        {
+          "kind": "game",
+          "title": "Which stall am I thinking of?",
+          "mins": 16,
+          "do": "Do Activity a5, the 'Let us Play' on page 188. One person thinks of a stall (or a place in the house), and the other asks only yes or no questions. Count the questions. Ask 'Which question was best?' (One that cuts the possibilities in half, such as 'Is it on the left half?'). Say 'With 16 places, 4 well-chosen yes-or-no questions are enough, because each halves the choices.'",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Position words",
+          "mins": 8,
+          "do": "Ask your child to place objects on a table, and then say where each is: left, right, in front of, behind, near, between. Hide a coin and give directions with the words 'take 2 steps to your right, then 1 step forward' as the teacher's note on page 189 suggests. Ask your child to give directions to you."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch). Let your child draw the answers for the mirror and tile items if stuck.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 188",
+        "counters or a coin",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Map of the fair and the maze",
+      "goal": "Read the map on pages 189 and 190 and find the way out (page 191).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Search for Dada and Dadi (page 189)",
+          "mins": 8,
+          "do": "Read page 189: Dada and Dadi are waiting in the chaupal (meeting place), and the children search using the map: parking, ATM, restaurant, shops, the giant wheel, the pond, the play area, the chaupal, with an entrance and exits. Ask 'What do the small pictures stand for?' Say that a map uses signs so that everyone can read it."
+        },
+        {
+          "kind": "do",
+          "title": "Read the map (page 190)",
+          "mins": 12,
+          "do": "Do page 190: tell what place each sign shows, circle the picture that shows the play area and count the exit routes. Then follow the path: walk on the blue lane, turn right on the green lane, pass the restaurant on your right, take the first left to the golden lane, pass the stalls to find the chaupal. Ask 'Where did you end up?' Then do task 3: tell an uncle the way from the chaupal to the ATM, using left, right and the lanes."
+        },
+        {
+          "kind": "do",
+          "title": "The maze (page 191)",
+          "mins": 10,
+          "do": "Do page 191: there are two ways out of the fair, a maze and a straight way. Follow the maze with a pencil, then write the things found on the way. Ask 'Which way is shorter? Which is more fun?' Say 'A maze is a path with turns; to find the way, we remember the turns.'"
+        },
+        {
+          "kind": "act",
+          "title": "Draw a map of our home",
+          "mins": 10,
+          "do": "Draw a map of your home or street: the gate, the rooms, shops nearby. Use signs. Then give directions from the gate to your kitchen using 'turn left', 'turn right' and 'take 5 steps'. Let a family member follow your directions with their eyes closed, with you guiding for safety."
+        }
+      ],
+      "need": [
+        "Textbook pages 189–191",
+        "pencil and paper",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review symmetry, mirror images, tiles and maps, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'What does symmetrical mean? How do you test it? Can a shape have more than one line of symmetry? What shapes fill a floor with no gaps?' Let your child show with paper folding and a mirror."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the written items listen for the words 'fold', 'mirror', 'the same distance from the line'.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child answer by folding or drawing."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy or a sibling how to make a symmetrical mala or rangoli, and how to test whether a shape is symmetrical. Then ask the big question: 'Is a rangoli with a small mistake in it less beautiful? Is everything beautiful symmetrical?' Listen. Say 'There are many views on this. Many people feel a small difference makes a hand-made thing special.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 177–191",
+        "paper and a mirror",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Symmetry",
+      "day": 4,
+      "sections": [
+        [
+          "A. What is symmetry?",
+          [
+            {
+              "t": "mcq",
+              "p": "A shape is symmetrical if",
+              "opts": [
+                "one half fits exactly on the other half when folded",
+                "it is round",
+                "it has colours",
+                "it is big"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which capital letter has a line of symmetry?",
+              "opts": [
+                "A",
+                "F",
+                "G",
+                "R"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort these as 'has a line of symmetry' or 'has no line of symmetry'.",
+              "items": [
+                "Letter H",
+                "Letter F",
+                "A round roti",
+                "A left shoe"
+              ],
+              "cats": [
+                "has a line of symmetry",
+                "has no line of symmetry"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A square has how many lines of symmetry?",
+              "opts": [
+                "1",
+                "2",
+                "4",
+                "8"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Malas",
+          [
+            {
+              "t": "mcq",
+              "p": "A mala of 8 beads reads red, red, blue, blue, blue, blue, red, red. Is it symmetrical?",
+              "opts": [
+                "Yes",
+                "No",
+                "Only if turned over",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A mala reads red, blue, red, blue, red, blue, red, blue. Is it symmetrical (read left to right)?",
+              "opts": [
+                "Yes",
+                "No",
+                "Only half",
+                "Cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The first half of a mala is RBRB. For the mala to be symmetrical, the second half must be ____ (use R and B).",
+              "a": [
+                "BRBR"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Meena makes a mala of 8 beads with 3 red and 5 blue. Can she make it symmetrical? Why or why not?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Mirrors, tiles and maps",
+      "day": 7,
+      "sections": [
+        [
+          "A. Mirror and counting",
+          [
+            {
+              "t": "fill",
+              "p": "In a row of 7 boxes with 4 red and 3 blue, arranged as a mirror image, the middle box is ____ (red or blue).",
+              "a": [
+                "blue"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In how many ways can the 4 red and 3 blue boxes be coloured as a mirror image?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A counter is 2 boxes to the left of the mirror line. Its mirror image is",
+              "opts": [
+                "2 boxes to the right",
+                "3 boxes to the right",
+                "on the line",
+                "2 boxes to the left"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many yes or no questions are enough to find one stall among 16 stalls, if each question halves the choices?",
+              "opts": [
+                "2",
+                "4",
+                "8",
+                "16"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Tiles and directions",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these shapes as 'tiles a floor with no gaps' or 'leaves gaps'.",
+              "items": [
+                "Squares",
+                "Triangles with equal sides",
+                "Regular hexagons",
+                "Circles"
+              ],
+              "cats": [
+                "tiles a floor with no gaps",
+                "leaves gaps"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each direction word to what it means.",
+              "pairs": [
+                [
+                  "Left",
+                  "the side of your left hand"
+                ],
+                [
+                  "Right",
+                  "the side of your right hand"
+                ],
+                [
+                  "Forward",
+                  "the way you face"
+                ],
+                [
+                  "Behind",
+                  "at your back"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why are tiles on a path laid with no gaps and no overlaps?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a rangoli half with a line of symmetry and complete the other half."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Counting symmetries and thinking",
+      "day": 9,
+      "sections": [
+        [
+          "A. Count and reason",
+          [
+            {
+              "t": "fill",
+              "p": "How many symmetrical malas can be made with 8 beads, 4 red and 4 blue, read left to right?",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many symmetrical malas can be made with 8 beads, 6 red and 2 blue?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why can we not make a symmetrical mala of 8 beads with 3 red and 5 blue?",
+              "opts": [
+                "Beads match in pairs, so each colour must have an even number",
+                "Red is a bad colour",
+                "8 is too big",
+                "We have too few beads"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The number of lines of symmetry of a square is ____.",
+              "a": [
+                "4"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Soni's painter drew half a face and said 'put a mirror to see the other half'. What could you draw so that the trick fails? Explain.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Are all symmetrical things beautiful? Are all beautiful things symmetrical? Think of a rangoli drawn by hand, a tree and a leaf.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Fold a real leaf along the middle. Are the two sides exactly alike? What do you see?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a tile of your own with two shapes joined, and show how it repeats along a path."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many symmetrical malas?",
+      "day": 2,
+      "question": "How many different symmetrical malas can be made with 8 beads, 4 of one colour and 4 of another?",
+      "need": [
+        "8 beads or paper bits in two colours",
+        "string",
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "steps": [
+        "A mala is symmetrical if its second half is the first half read backwards. Fix the first 4 beads.",
+        "Choose the colours of the first 4 beads. Then place the other 4 as a mirror image. Count the red and blue: the total must be 4 and 4.",
+        "So the first half must have exactly 2 red and 2 blue. List every way: RRBB, RBRB, RBBR, BRRB, BRBR, BBRR.",
+        "Write the full mala for each (such as RRBB BBRR) and check each by folding.",
+        "Now try 6 red and 2 blue: the first half must have 3 red and 1 blue. List the ways."
+      ],
+      "predict": "Ask: 'How many symmetrical malas do you think there are with 4 and 4?' Write the guess.",
+      "observe": "There are 6 symmetrical malas with 4 red and 4 blue, and 4 with 6 red and 2 blue (counting each string as read from the left, so a mala and its reverse are the same).",
+      "why": "The two halves are mirror images, so each colour must appear an even number of times. Only the first half is free to choose: 4 beads with 2 of each colour gives 6 ways; with 1 of the second colour gives 4 ways. For the parent: this assumes the mala is a straight string; a closed ring has different counts.",
+      "safety": "",
+      "time": "25 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "The fold test",
+      "day": 3,
+      "question": "How can we tell if a rangoli is symmetrical, and where is its line?",
+      "need": [
+        "tracing paper or thin paper",
+        "pencil",
+        "a kolam or rangoli picture"
+      ],
+      "steps": [
+        "Trace the rangoli on the paper.",
+        "Fold the paper so that one half lies on the other half.",
+        "Hold it up to the light. Do the lines match everywhere?",
+        "If yes, unfold, draw along the fold: that is the line of symmetry.",
+        "If not, try folding another way. Some designs have more than one line."
+      ],
+      "predict": "Ask: 'Which of these rangolis do you think will match on folding?' Write the guess.",
+      "observe": "Some designs match along one line, some along two or more, and some do not match along any line.",
+      "why": "A fold that makes the two halves lie exactly on each other shows a line of symmetry. For the parent: many kolams are also alike when turned (rotational symmetry), which comes later; here we look only at lines.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Which shapes tile the floor?",
+      "day": 6,
+      "question": "Which shapes cover a surface with no gaps and no overlaps?",
+      "need": [
+        "paper cut-outs: 12 squares, 12 triangles, 6 hexagons, 12 circles",
+        "a large sheet of paper"
+      ],
+      "steps": [
+        "Choose one shape. Lay copies on the sheet, edge to edge, with no gaps.",
+        "Do the same with the other shapes.",
+        "Mark which shapes leave gaps.",
+        "Try mixing two shapes, such as squares and triangles.",
+        "Draw the pattern that worked best."
+      ],
+      "predict": "Ask: 'Which shape will leave gaps?' Write the guess.",
+      "observe": "Squares, equal-sided triangles and regular hexagons cover the sheet with no gaps. Circles always leave gaps.",
+      "why": "Around a point, the corners of the tiles must add to a full turn. Squares fit 4 corners, triangles 6 and hexagons 3, and these fill exactly. Circles have no corners and leave curved gaps. For the parent: this is simplified, and the full result needs the sizes of the corners.",
+      "safety": "",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a symmetrical pulli kolam",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "the dot grid from the back of the book",
+        "pencil",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Draw a grid of dots, 5 rows of 5.",
+        "Draw a looping line around the dots.",
+        "Check for a line of symmetry by folding the page or using a mirror.",
+        "Colour it."
+      ],
+      "outcome": "A pulli kolam with at least one line of symmetry, and the idea that many everyday designs rest on maths."
+    },
+    {
+      "id": "a2",
+      "title": "Two masks",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "paper",
+        "scissors",
+        "elastic or string",
+        "a small mirror"
+      ],
+      "steps": [
+        "Fold a sheet in half. Draw half a face on the fold.",
+        "Cut through both layers, including the eyes.",
+        "Open: this mask is symmetrical.",
+        "Make another cutting the eyes only on one side. Compare."
+      ],
+      "outcome": "A symmetrical and a not symmetrical mask, and a clear sense of why one is easy to see through."
+    },
+    {
+      "id": "a3",
+      "title": "The mirror game",
+      "day": 5,
+      "mins": 16,
+      "need": [
+        "counters in two colours",
+        "paper",
+        "a small mirror"
+      ],
+      "steps": [
+        "Draw a line down a sheet of paper.",
+        "One player places 4 counters on their side.",
+        "The other places counters on the other side as the mirror image.",
+        "Check with a mirror on the line. Swap roles."
+      ],
+      "outcome": "A game that shows mirror images are the same distance from the line on the opposite side."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: symmetry in living things",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "a leaf",
+        "a flower",
+        "a butterfly picture",
+        "a small mirror"
+      ],
+      "steps": [
+        "Fold a leaf along its middle vein and compare both sides.",
+        "Look at a flower: count the petals. Are they all alike?",
+        "Look at the butterfly's two wings.",
+        "Say honestly: most are nearly, not exactly, symmetrical."
+      ],
+      "outcome": "An observation that many living things are almost symmetrical, with the honest note that biologists still ask why."
+    },
+    {
+      "id": "a5",
+      "title": "Which stall am I thinking of?",
+      "day": 7,
+      "mins": 16,
+      "need": [
+        "paper",
+        "pencil"
+      ],
+      "steps": [
+        "Draw 16 stalls in a 4 by 4 grid and number them.",
+        "One person chooses a stall secretly.",
+        "The guesser asks yes or no questions such as 'Is it in the left half?'",
+        "Count the questions. Try to find it in 4."
+      ],
+      "outcome": "A guessing game that shows that yes or no questions that halve the choices find the answer fast."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Gift Siromoney and Rani Siromoney, India",
+      "idea": "Gift Siromoney taught at Madras Christian College in Chennai, and with Rani Siromoney and colleagues in the 1970s, studied kolam designs using mathematics and computer science. They worked out rules to describe kolam patterns, so that a computer could draw them.",
+      "then": "Kolam is drawn by women every day, and these women had known the rules for centuries without writing them down. Many people did not think that everyday art had anything to do with mathematics.",
+      "now": "Their work is accepted as a real contribution to the maths of patterns. The kolam is an example of mathematics that lived in homes long before it was written in books.",
+      "status": "accepted",
+      "ask": "Who were the first mathematicians of the kolam? Why were their names not written in books?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "What does symmetrical mean?",
+      "a": "One half fits exactly on the other when folded; the two halves are mirror images."
+    },
+    {
+      "q": "How can you test if a shape is symmetrical?",
+      "a": "Fold it, or put a mirror on the line, and see if the halves match."
+    },
+    {
+      "q": "How many lines of symmetry does a square have?",
+      "a": "4."
+    },
+    {
+      "q": "Why must the middle box be blue in a row of 7 boxes with 4 red and 3 blue, as a mirror image?",
+      "a": "The beads in a mirror image match in pairs; only the middle one has no partner, and blue is the colour with an odd number."
+    },
+    {
+      "q": "Which shapes tile a floor with no gaps?",
+      "a": "Squares, equal-sided triangles and regular hexagons; circles leave gaps."
+    },
+    {
+      "q": "How do you tell someone the way on a map?",
+      "a": "Use signs and words such as left, right, forward and the number of steps."
+    },
+    {
+      "q": "Is everything beautiful symmetrical?",
+      "a": "No; many people find hand-made small differences beautiful too."
+    }
+  ]
+}

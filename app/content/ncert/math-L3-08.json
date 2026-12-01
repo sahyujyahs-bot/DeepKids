@@ -1,0 +1,818 @@
+{
+  "key": "ncert|math|3|8",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 8,
+  "title": "Fair Share",
+  "source": "NCERT Maths Mela, Class 3, Chapter 8 (pages 107–116)",
+  "summary": "Your child folds paper, chapati and chikki to find halves and quarters and learns the test of equal: put one on top of the other. They explore half and double with marbles, and ask whether sharing equally is always fair, through the story of Amit and Bala. The big ideas: equal means the same size, not the same shape; four quarters make a whole; and fair is a question people must decide.",
+  "goals": [
+    "By the end your child can check whether two parts are equal by folding or stacking.",
+    "By the end your child can say that two halves make one whole and four quarters make one whole.",
+    "By the end your child can find half and double of numbers up to 20.",
+    "By the end your child can show halves and quarters of shapes in more than one way.",
+    "By the end your child can say why equal sharing is not always the same as fair sharing."
+  ],
+  "words": [
+    [
+      "equal",
+      "exactly the same size; one fits exactly on top of the other"
+    ],
+    [
+      "half",
+      "one of two equal parts of a whole"
+    ],
+    [
+      "quarter",
+      "one of four equal parts of a whole"
+    ],
+    [
+      "whole",
+      "the complete thing, with nothing missing"
+    ],
+    [
+      "double",
+      "two times as many"
+    ],
+    [
+      "fair",
+      "what people agree is right and just; it may or may not mean equal"
+    ],
+    [
+      "fold",
+      "to bend a paper so one part lies on the other"
+    ],
+    [
+      "share",
+      "to divide something so that each gets a part"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Sharing a paratha",
+      "goal": "Meet the question of the chapter on page 107: how do we know two shares are equal?",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Who gets the bigger piece?",
+          "mins": 8,
+          "do": "Ask: 'When we share one roti, one dosa or one chocolate bar with a brother, sister or friend, how do you make sure it is fair?' Listen. Common answers: 'one cuts, the other chooses', 'fold it', 'measure it'. Say 'Fair sharing is the oldest maths there is. People did it long before they wrote numbers.'"
+        },
+        {
+          "kind": "read",
+          "title": "Shabnam and Mukta (page 107)",
+          "mins": 12,
+          "do": "Open page 107 and read the picture story aloud: Shabnam and Mukta are sharing a chocolate and a paratha at lunch. Ask the two 'Let us Discuss' questions on page 107 to 108: 'How do you share objects equally?' and 'Why is Shabnam folding the paratha over itself?' Good answers: the two halves lie exactly on top of each other, so you can see nothing sticks out. If your child is stuck, fold a real chapati or a paper circle and let them see the edges meet."
+        },
+        {
+          "kind": "do",
+          "title": "Fold and check",
+          "mins": 12,
+          "do": "Give your child a paper circle (trace a plate) and a paper rectangle. Ask them to cut each into two pieces any way they like, then put one piece on the other. Ask 'Are they exactly equal? How do you know?' Do it three times, once with a wobbly cut. Say 'The test is: put one on top of the other. If they match everywhere, they are equal.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Equal is a choice we make",
+          "mins": 8,
+          "do": "Ask: 'Mukta got a bigger part. Is it fair? Is it always unfair?' Listen. Say plainly that 'equal' is a rule people agree on: same size, so they match when stacked. Ask 'Would the baby of the house and the father get equal parts of the rice?' Let them argue. There is no single answer: fair can mean equal, or it can mean what each one needs."
+        }
+      ],
+      "need": [
+        "Textbook pages 107–108",
+        "a chapati or paper",
+        "scissors",
+        "a plate to trace"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Half of a whole",
+      "goal": "Learn that sharing a whole equally between two makes halves (page 108), and practise on page 108 to 109.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fold, cut, check",
+          "mins": 6,
+          "do": "Give your child 4 paper circles. Ask them to fold one so it makes two equal parts. Open it and ask 'How many parts? Are they equal?' Keep this folded circle: it is the first half."
+        },
+        {
+          "kind": "read",
+          "title": "The word half (page 108)",
+          "mins": 10,
+          "do": "Open page 108. Do the tick-the-paratha task: four parathas, only some cut into two equal pieces. Ask your child to tick the ones cut equally and tell you how they know. Then read the box that says each share is called a half. Ask 'How many halves make one whole?' Check with two paper halves. Say 'one half', not '1 out of 2' (the teacher's note on page 110 asks for this)."
+        },
+        {
+          "kind": "do",
+          "title": "Shaded halves (page 109, tasks 1 and 2)",
+          "mins": 12,
+          "do": "Do 'Let us Do' tasks 1 and 2: circle the shapes where exactly half is shaded, then draw a line to show one half of the shape. If a shape has 4 or 6 equal boxes, ask your child to count the boxes shaded and the boxes not shaded: equal numbers means a half. If a shape is split into unequal parts, say 'These parts are not equal, so none of them is a half.' Common mistake: a shape in two parts is not always halves."
+        },
+        {
+          "kind": "act",
+          "title": "Halves of things at home",
+          "mins": 12,
+          "do": "Do Activity a1 (halves hunt). Your child finds a thing in the kitchen to divide into two halves: a banana, an idli (cut along the edge), a sheet of paper, a glass of water poured into two glasses. For each, they show you the two halves and say how they proved they were equal.",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 108–109",
+        "4 paper circles",
+        "paper and scissors",
+        "a banana or idli, a knife (you cut)"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Chikki and the many ways to make a half",
+      "goal": "Solve the chikki puzzles on page 109 and explore folding paper into halves in many ways (page 110).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Less than, more than or half (page 109, task 3)",
+          "mins": 10,
+          "do": "Do task 3. Shabnam has eaten chikki from three sides: is what is left less than half, more than half or half? Make a chikki from a square of paper. Cut a strip off three sides and compare with a fold-in-half of the original. Ask 'How can we know without guessing?' Good answer: put the left-over on top of half of the whole. The answer depends on how much was eaten in the picture, so use the stacking test on the page's own drawing rather than guessing by eye."
+        },
+        {
+          "kind": "do",
+          "title": "Colour half, draw other half (page 109 tasks 4 to 6)",
+          "mins": 10,
+          "do": "Do tasks 4 to 6: colour half a chikki that has been eaten from 2 sides, draw lines for different ways of making a half, and complete a whole picture by drawing the other half. For task 5, ask 'Can you find another line that still cuts it into two equal parts?' Say 'The two halves can look different, as long as they are the same size.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold a rectangle and a square into halves",
+          "mins": 14,
+          "do": "Do Experiment e1, the 'Let us Explore' on page 110. Fold a rectangle of paper in half as many different ways as you can, and then a square. Each time open it and check by stacking. Record each way by drawing the fold line.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Many halves, one idea",
+          "mins": 6,
+          "do": "Ask: 'How many different folds did you find? Is there a last one?' Say 'Any straight cut that goes through the middle point of a square gives two equal halves, so there are endlessly many ways. Only some of them fold flat so one half lands on the other. They are all halves because they are equal in size, even when they do not look alike.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 109–110",
+        "several rectangle and square sheets of paper",
+        "coloured pencils",
+        "scissors"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Is this sharing fair?",
+      "goal": "Think about fairness in the story of Amit and Bala (page 110) and share mangoes equally.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Amit and Bala (page 110)",
+          "mins": 10,
+          "do": "Read aloud the story on page 110: an old man leaves his two sons a mango tree, a solar lamp and a woollen blanket. Amit proposes: 'I keep the fruits and you keep the tree; I keep the lamp at night and you in the day; I keep the blanket for half the year (winter) and you for half the year (summer).' Ask 'Is this fair? Who gets the better deal?' Listen. Good thinking: the fruits are the thing of value and the tree gives only shade; a lamp in the daytime is useless; a blanket in winter is useful. The halves are equal in time but not equal in use."
+        },
+        {
+          "kind": "talk",
+          "title": "Another way to share",
+          "mins": 8,
+          "do": "Ask: 'How could Amit and Bala share these things fairly?' Let your child suggest a plan: swap the lamp each week, share the fruit, keep the blanket in turns each winter. Say 'There is more than one fair plan. Fair does not always mean the same size.' Ask: 'What did Bala do wrong when he agreed?'"
+        },
+        {
+          "kind": "do",
+          "title": "Share the mangoes (page 110, Let us Do)",
+          "mins": 8,
+          "do": "Do the 'Let us Do' on page 110: share the drawn mangoes equally between the two children. Then do it with real objects: 8 beans, then 7 beans. Ask 'What happens with 7?' (3 each and 1 left over: it cannot be shared equally by 2 without cutting.) Cut one bean-sized piece of clay in two to share the last one."
+        },
+        {
+          "kind": "act",
+          "title": "Fair or not? Role play",
+          "mins": 14,
+          "do": "Do Activity a2. Give your child a small problem to solve fairly with a family member: one pizza (or a plate of idlis) shared among 3, or the last laddoo. Ask them to plan the share and say why it is fair. Then say 'Some animals care about fairness too' and read the story of the capuchin monkeys: in 2003, researchers Sarah Brosnan and Frans de Waal found that monkeys paid with cucumber were upset when a partner was given a grape for the same task. Ask: 'Why do you think the monkey was upset?' Say honestly that scientists argue about what this shows.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook page 110",
+        "8 beans or seeds",
+        "a plate of idlis, chapatis or laddoos",
+        "clay"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Half and double",
+      "goal": "Learn that half and double go together, with the marbles on page 111 to 112.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half and double chant",
+          "mins": 6,
+          "do": "Say a number and ask for its double, then its half. Start: 'double of 2? Half of 8?' Use marbles or beans to show: put 3 beans in a row, then 6 under them. 'Three is half of six; six is double of three.' Say it three times."
+        },
+        {
+          "kind": "read",
+          "title": "Half and double with marbles (page 111)",
+          "mins": 12,
+          "do": "Open page 111. Read the speech bubbles: one child has half the number of marbles that the other has, and the other has double. Do the fill-in with double or half, using the number line at the bottom of the page. Let your child draw jumps on the number line to show 3 to 6 (a jump of 3, 3 more) and 6 back to 3. Ask 'How far is a number from its double?' Good answer: as far as the number itself."
+        },
+        {
+          "kind": "do",
+          "title": "Guess who am I? (page 112)",
+          "mins": 10,
+          "do": "Do the 'Guess who am I?' puzzles at the top of page 112. For puzzle 1, 'less than double of 3 marbles and more than half of 8 marbles', model: double of 3 is 6, so less than 6; half of 8 is 4, so more than 4; the answer must be between 4 and 6, so 5. Ask your child to do puzzle 2 on their own and say how they ruled the others out. Make your own riddle with beans."
+        },
+        {
+          "kind": "game",
+          "title": "Marble game",
+          "mins": 12,
+          "do": "Play Activity a3, the 'half and double' game. Each person takes a handful of up to 10 beans. Say 'I have half of what you have' or 'I have double'. The other person must show how many they have. Swap roles after 5 rounds. Check by laying the beans in two rows, one under the other, and matching.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 111–112",
+        "20 beans or marbles",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Quarters",
+      "goal": "Learn that four equal parts make quarters, with the chikki on page 112 to 113.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half of a half",
+          "mins": 6,
+          "do": "Give your child a paper circle. Fold it in half, then in half again, and open it. Ask 'How many equal parts? What do you think each is called?' Say 'A quarter. It is half of a half.' (Other correct phrases are 'one fourth'; page 112 teacher's note says to accept such ways of saying it and ask for precise words.)"
+        },
+        {
+          "kind": "read",
+          "title": "Quarters (pages 112 to 113)",
+          "mins": 10,
+          "do": "Open page 112 to read the chikki shared among four. Ask the two questions: 'What part did each get? How many quarters make a whole?' (one quarter each; 4 quarters = 1 whole.) Do page 113 tasks 1 to 4: tick the objects showing quarters, draw lines to make quarters, draw the remaining quarters to complete the whole. Always ask 'Are all four parts equal?'"
+        },
+        {
+          "kind": "do",
+          "title": "Half or quarter? (page 114)",
+          "mins": 12,
+          "do": "Do the 'Half or quarter?' tasks on page 114: the coloured birds, and Lakshanya and Peehu with 16 flowers each. Ask 'If half of the 16 flowers are tied, how many?' (8.) 'If a quarter?' (4.) 'Which is double the other?' (8 is double 4: half is double a quarter.) Use 16 beans: split into 2 equal rows, then each row into 2."
+        },
+        {
+          "kind": "act",
+          "title": "Four equal quarters",
+          "mins": 12,
+          "do": "Do Activity a4. Cut an idli, dosa, chapati or a sheet of paper into 4 equal quarters by folding in half twice. Then make 4 different-looking quarters from a square (4 squares, or 4 strips, or 4 triangles from the two diagonals). Ask 'Do all quarters have to look the same?' Say 'They must have the same size. The shape may change.' Count the quarters you ate.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook pages 112–114",
+        "paper circles and squares",
+        "16 beans",
+        "an idli or chapati, a knife (you cut)"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Quarters and the whole",
+      "goal": "See how 1, 2, 3 and 4 quarters sit together on page 114 to 116, and build a whole from puzzle pieces.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "One, two, three, four quarters (page 114)",
+          "mins": 8,
+          "do": "Look at the strip on page 114: 1 quarter, 2 quarters (a half), 3 quarters, 4 quarters (the complete whole). Fold a circle in quarters and colour them one at a time. Ask 'When I colour 2 quarters, what other name is there for that?' (A half.) 'What is left when 3 quarters are coloured?' (1 quarter.)"
+        },
+        {
+          "kind": "do",
+          "title": "Shade the shapes (pages 115 to 116)",
+          "mins": 14,
+          "do": "Do page 115 tasks 1 and 2 (tick shapes with three-quarters; colour 2, 1, 3 and 4 quarters). Then do page 116 task 3: draw lines and colour the shapes as shown, and tasks 4 and 5: a rectangle showing quarters, then halves and quarters in a grid. For the grid, ask 'Is there more than one way?' (There is: rows, columns, or an L-shape, so long as the parts are equal.)"
+        },
+        {
+          "kind": "act",
+          "title": "Fraction puzzle pieces (page 116, task 6)",
+          "mins": 12,
+          "do": "Do Activity a5. Cut out the fraction puzzle pieces from the sheet at the back of the book (the teacher's note on page 116 says to use them). Make one whole using as few pieces as you can, then using many. Place one piece on top of another to show they are exactly the same size. Ask 'How many quarter pieces cover one half piece?' (2.)",
+          "ref": "a5"
+        },
+        {
+          "kind": "talk",
+          "title": "How Indians speak of parts",
+          "mins": 6,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say 'People in many Indian languages say aadha for half, paun for a quarter less, sava for a quarter more. These are old ways of speaking about parts that are not simply one, two, three.'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 114–116",
+        "fraction puzzle pieces from the back of the book",
+        "scissors and glue",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Practice with paper",
+      "goal": "Practise halves, quarters, double and fair sharing with two worksheets.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask aloud: 'How many halves in a whole? How many quarters? Is a quarter more or less than a half? Half of 12? Double of 7?' Let your child use a folded paper to check each answer. Ask 'How do you know two parts are equal?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Read each item aloud. Let your child use paper circles to test any they are unsure of. After each answer ask 'How do you know?'",
+          "ref": "ws1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 14,
+          "do": "Do Worksheet 2 (stretch). In section B ask your child to lay out beans to share 12 among 2, 3, 4 and 6 children before choosing the answer. For the two written items, listen for 'put one on the other' and 'one would be left over'.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "What was tricky?",
+          "mins": 6,
+          "do": "Ask your child to choose the item they found hardest and explain it to you. If they got it wrong, say 'Let us find out why', and use paper to check."
+        }
+      ],
+      "need": [
+        "Textbook pages 107–116",
+        "paper circles",
+        "12 beans",
+        "pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Look at halves, quarters, double and fair sharing again and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Fold review",
+          "mins": 8,
+          "do": "Give your child a paper square. Ask them to fold it to show a half, then a quarter, then three quarters, then a different half. Ask 'How do you know each part is equal?' Say the words one half and one quarter."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). Let your child take their time. For the written items there is no single right answer; listen for a reason that uses 'equal', 'same size' or 'fair'.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child answer by showing with paper or beans."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy, a sibling or you how to share one chapati equally among two people and then among four, and how to be sure the parts are equal. Then ask the big question: 'Is equal the same as fair?' Listen. Say 'People still talk about this one.' Praise the thinking, not the answer."
+        }
+      ],
+      "need": [
+        "Textbook pages 107–116",
+        "paper circles",
+        "a soft toy",
+        "a pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Halves and quarters",
+      "day": 8,
+      "sections": [
+        [
+          "A. Equal parts",
+          [
+            {
+              "t": "mcq",
+              "p": "A roti is cut into two pieces. Which tells you the pieces are halves?",
+              "opts": [
+                "One piece is bigger",
+                "The two pieces are exactly the same size",
+                "They are different shapes",
+                "One piece is torn"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "How many halves make one whole?",
+              "opts": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A whole shared equally between 2 people gives each person one ____.",
+              "a": [
+                "half"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT a way to check if two pieces are equal?",
+              "opts": [
+                "Put one on top of the other",
+                "Fold so the edges meet",
+                "Choose the piece that looks bigger",
+                "Match them edge to edge"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Quarters",
+          [
+            {
+              "t": "fill",
+              "p": "How many quarters make one whole?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two quarters together make",
+              "opts": [
+                "a quarter",
+                "a half",
+                "three quarters",
+                "two wholes"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A chikki is cut into 4 equal parts. One part is",
+              "opts": [
+                "a half",
+                "a quarter",
+                "a whole",
+                "a third"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Half of 10 is ____.",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Using halves, doubles and quarters",
+      "day": 8,
+      "sections": [
+        [
+          "A. Half and double",
+          [
+            {
+              "t": "fill",
+              "p": "Double of 6 is ____.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of 14 is ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Meena has 9 beads. Her sister has double. How many does her sister have?",
+              "opts": [
+                "4",
+                "18",
+                "11",
+                "12"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Ravi has 8 marbles. Kavya has half of Ravi's marbles. Kavya has",
+              "opts": [
+                "16",
+                "4",
+                "2",
+                "6"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Share it",
+          [
+            {
+              "t": "match",
+              "p": "Match each amount to what you get when you share 12 laddoos equally.",
+              "pairs": [
+                [
+                  "Between 2 children",
+                  "6 each"
+                ],
+                [
+                  "Between 3 children",
+                  "4 each"
+                ],
+                [
+                  "Between 4 children",
+                  "3 each"
+                ],
+                [
+                  "Between 6 children",
+                  "2 each"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these numbers into 'half of 8' and 'a quarter of 8'.",
+              "items": [
+                "4",
+                "2"
+              ],
+              "cats": [
+                "half of 8",
+                "a quarter of 8"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Meena cut a square of paper into two pieces by drawing a line from one corner to the opposite corner. Are the pieces halves? How do you know?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why can 7 beans not be shared equally between 2 people without cutting one?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Fair, equal and puzzling",
+      "day": 9,
+      "sections": [
+        [
+          "A. Clues",
+          [
+            {
+              "t": "mcq",
+              "p": "I have more than half of 8 marbles and less than double of 3 marbles. How many marbles do I have?",
+              "opts": [
+                "5",
+                "6",
+                "3",
+                "4"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "I have a number that is double of 5 and half of 20. What is my number?",
+              "opts": [
+                "10",
+                "5",
+                "20",
+                "15"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Half of a half of 16 is ____.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two quarters and one half together make ____ whole(s).",
+              "a": [
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "write",
+              "p": "Rani says: '3 parts out of 4 is more than a half.' Is she right? Use a drawing or paper to show why.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Two shapes are each cut into 4 equal parts, but one shape's parts look like squares and the other's like strips. Can both be called quarters? Why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A chapati is shared between 2 people. One is hungry and one has already eaten. Is cutting it into two equal halves the fairest way? Give your view.",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a rectangle and show three different ways to cut it into 4 equal quarters."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Many ways to fold a half",
+      "day": 3,
+      "question": "How many different ways can a rectangle and a square be folded into two equal halves?",
+      "need": [
+        "2 rectangles and 2 squares of paper",
+        "pencil",
+        "coloured pencil"
+      ],
+      "steps": [
+        "Fold a rectangle so the long edges meet. Open it, draw the fold line and check the halves by stacking.",
+        "Fold it so the short edges meet. Draw the fold line.",
+        "Try folding corner to corner (diagonal) on the rectangle. Do the halves lie exactly on top of each other? (They do not. Cut along the diagonal and turn one triangle round: now it fits, so the halves are equal in size but not matching by folding.)",
+        "Do the same with a square. Count the folds where the two halves match exactly. Draw each fold on a new copy."
+      ],
+      "predict": "Ask: 'How many ways do you think there are for a rectangle? For a square?' Write the guess.",
+      "observe": "The straight folds through the middle point all make two halves. A rectangle folds into matching halves in 2 ways (the two middle lines). A square folds into matching halves in 4 ways (two middle lines and two diagonals). Any straight cut through the middle point of a rectangle or square makes two equal pieces, though they may need to be turned round to fit. A cut that misses the middle makes unequal parts.",
+      "why": "Every straight cut through the middle point of a rectangle or a square gives two pieces of equal size, so there are endlessly many ways to make a half. Only a few of them are folds where one half lands exactly on the other (these are lines of symmetry, which come in Chapter 14). Halves are equal in size, not always in look. A cut off the middle makes parts of different size.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: halves in the kitchen",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "a banana or idli or chapati",
+        "a knife (an adult cuts)",
+        "a glass of water and two glasses"
+      ],
+      "steps": [
+        "Pick one thing to share between two people.",
+        "Divide it into two parts and show how you tested that they are equal.",
+        "For water, pour into two same glasses and look at the levels.",
+        "Say aloud: 'One whole is two halves.'"
+      ],
+      "outcome": "A child who has shown halves of a solid, a flat shape and a liquid, and can say how they know the parts are equal."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: fairness among monkeys, and a family fairness job",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "a plate of snacks",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Plan how to share one snack among 3 family members. Draw the plan.",
+        "Share it, then ask each person 'Was this fair?'",
+        "Read: in 2003 Sarah Brosnan and Frans de Waal studied brown capuchin monkeys. A monkey that got a cucumber slice for a task was upset when its neighbour got a grape for the same task.",
+        "Ask your child: 'Why would a monkey notice the difference?' and write the answer."
+      ],
+      "outcome": "A plan for fair sharing and a talk about why even other animals seem to care about equal shares. Scientists still debate how much monkeys understand about fairness."
+    },
+    {
+      "id": "a3",
+      "title": "Half and double game",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "20 beans or marbles",
+        "paper"
+      ],
+      "steps": [
+        "Each player takes up to 10 beans without showing.",
+        "Player A says 'I have half of what you have'. Player B shows how many they have.",
+        "Check by laying the beans in two rows to see if one row is half the other.",
+        "Swap roles and play 10 rounds."
+      ],
+      "outcome": "Fluency with half and double of numbers up to 20."
+    },
+    {
+      "id": "a4",
+      "title": "Four quarters, four shapes",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "paper squares",
+        "scissors",
+        "colours"
+      ],
+      "steps": [
+        "Fold a square in half twice and cut along the folds. Four equal squares.",
+        "Make four equal strips from another square.",
+        "Make four equal triangles by cutting along both diagonals.",
+        "Lay one set on top of another to test that they are equal."
+      ],
+      "outcome": "Three sets of four equal quarters that look different but have the same size."
+    },
+    {
+      "id": "a5",
+      "title": "Fraction puzzle pieces",
+      "day": 7,
+      "mins": 12,
+      "need": [
+        "fraction puzzle pieces from the back of the book",
+        "scissors"
+      ],
+      "steps": [
+        "Cut out all the pieces.",
+        "Make one whole using the half piece and two quarter pieces.",
+        "Make one whole using four quarters.",
+        "Stack pieces to prove they are exactly alike."
+      ],
+      "outcome": "A built whole from halves and quarters, and a stack that proves the pieces are equal."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian traditions of naming parts, many languages and regions",
+      "idea": "In many Indian languages people use their own words for parts: aadha for a half, paun or pauna for a quarter less (as in paune teen, three less a quarter), sava for a quarter more, derh for one and a half, dhai for two and a half. They were everyday words in the market and at home.",
+      "then": "These words were spoken, not written, and were learned from family and market. Older Indian money was split into annas, 16 to the rupee, so a quarter rupee was four annas, until India changed to a decimal system in the 1950s.",
+      "now": "Many families still use these words. They show that people in different places chose different ways of naming parts, and the maths underneath is the same.",
+      "status": "accepted",
+      "ask": "Which words does your family use for a half or a quarter? Why might different languages have different words for the same part?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "How do you check that two pieces are equal?",
+      "a": "Put one on top of the other or fold so they match exactly."
+    },
+    {
+      "q": "How many halves make a whole?",
+      "a": "2."
+    },
+    {
+      "q": "How many quarters make a whole?",
+      "a": "4."
+    },
+    {
+      "q": "Half of 12 is what? Double of 6?",
+      "a": "6; 12."
+    },
+    {
+      "q": "Is a quarter bigger or smaller than a half?",
+      "a": "Smaller; two quarters make a half."
+    },
+    {
+      "q": "Can two halves look different?",
+      "a": "Yes, if they are the same size, such as two triangles from cutting a rectangle along its diagonal, or two rectangles."
+    },
+    {
+      "q": "Amit and Bala shared by time and parts. Why might that still not be fair?",
+      "a": "A half of the time is equal in length but not equal in use (a lamp is only useful at night, fruit is more useful than shade). Fair can mean more than equal size."
+    }
+  ]
+}
