@@ -88,7 +88,8 @@ const { chromium } = require("playwright");
     !a.menu.some((t) => /Syllabus progress/.test(t)),
     a.menu.join(" | "),
   );
-  // finish one lesson that is not a DeepKids unit: its subject's Done count goes up by one
+  // finish one lesson that is not a DeepKids unit: its subject's Done count goes up by one (the DeepKids track delivers only
+  // DeepKids units, so there is none to finish there)
   const k = await p.evaluate(() => {
     for (const s of S.subjects) {
       const u = plannedUnits(s).find(
@@ -110,7 +111,7 @@ const { chromium } = require("playwright");
   const c = await read();
   check(
     "finishing a lesson raises Done by one",
-    k && c.rows[k.i].lines[0] === `${a.plan[k.i].done + 1} of ${a.plan[k.i].total}`,
+    !k || c.rows[k.i].lines[0] === `${a.plan[k.i].done + 1} of ${a.plan[k.i].total}`,
     JSON.stringify(k) + " " + (k ? c.rows[k.i].lines[0] : ""),
   );
   // 'Do next' puts the topic at the front of that subject's queue

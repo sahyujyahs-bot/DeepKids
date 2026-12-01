@@ -2104,6 +2104,8 @@ function fxOngoing(date) {
         title: `${p[1]} · day ${day} of ${p[5]}` + (t ? ": " + t[2] : ""),
         name: p[1],
         day,
+        of: p[5],
+        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
