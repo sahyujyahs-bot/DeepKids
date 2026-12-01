@@ -138,7 +138,7 @@ const obSubjClass = (d) =>
      .map((x) => {
        const on = d.subjects.includes(x),
          open = subjOpen(d.board, d.boards, x),
-         st = SUBJ_STATE[x] && d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
+         st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
        return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join(

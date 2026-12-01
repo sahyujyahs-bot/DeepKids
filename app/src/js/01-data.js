@@ -1,13 +1,6 @@
 /* Content and fixed tables: DATA (filled in by the build), subjects, boards, defaults */
 const DATA = /*DATA*/ null;
 // the build puts all content here (app/build/data.json)
-// how complete each board subject is, shown beside it when a family picks subjects: Science has full lessons, the rest are growing
-const SUBJ_STATE = {
-  sci: ["Full lessons", "full"],
-  math: ["More being written", "part"],
-  eng: ["Guides coming soon", "soon"],
-  hin: ["Guides coming soon", "soon"],
-};
 // a track teaches only the subjects it has units for: the DeepKids track is written one subject at a time, and a board
 // only the subjects it has books for (boards is the list the family picked; the plan follows the first)
 const DK_OPEN = ["sci"];
@@ -28,13 +21,19 @@ const BOARD_BANDS = {
     note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
   },
 };
-// the words beside a subject: what is not open yet says how much is written, or that the board has none
+// the words beside a subject: how much there is to teach from, or that this track has none yet
 const subjState = (board, boards, s) => {
-  if (subjOpen(board, boards, s)) return SUBJ_STATE[s];
-  if (board !== "combined")
-    return [`${(boards?.length ? boards : [board]).map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
-  const n = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
-  return [n ? `${n} units written · opening soon` : "Opening soon", "soon"];
+  const bs = boards?.length ? boards : [board],
+    units = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
+  if (subjOpen(board, boards, s))
+    return [
+      board === "combined"
+        ? `${units} in-depth units across levels`
+        : `${DATA.items.filter((i) => i.subj === s && bs.includes(i.board)).length} chapters across classes`,
+      "full",
+    ];
+  if (board !== "combined") return [`${bs.map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
+  return [units ? `${units} in-depth units · opening soon` : "Opening soon", "soon"];
 };
 const SUBJ = { ...DATA.subjects, sci: "Science", wml: "Main lesson", wart: "Arts & handwork" },
   SUBJ_KEYS = Object.keys(SUBJ),
