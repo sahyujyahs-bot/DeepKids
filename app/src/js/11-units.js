@@ -44,6 +44,7 @@ const fxSt = () => {
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
   FXCARDS = [],
@@ -342,7 +343,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose();
+  FXSI >= 0 ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -350,6 +351,7 @@ function fxShow(html) {
   d.innerHTML = html;
   if (d.open) return d;
   if (matchMedia("(min-width: 900px)").matches) {
+    FXSHEET = sheet.open ? ui.sheet : null;
     if (sheet.open) sheet.close();
     d.show();
   } else d.showModal();
@@ -1354,7 +1356,8 @@ function fxGo(si, ci) {
   }
   return r;
 }
-function fxClose() {
+// back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+function fxClose(back) {
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -1363,7 +1366,14 @@ function fxClose() {
   if (d?.open) {
     d.close();
     render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
+    if (back && FXSHEET) {
+      ui.sheet = FXSHEET;
+      sheet.showModal();
+      renderSheet(true);
+      updBack();
+    }
   }
+  FXSHEET = null;
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -1701,7 +1711,7 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose();
+  if (a === "close") return fxClose(true);
   // a link to another unit opens it; its Back button returns here
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   if (a === "backunit") return fxOpen(b.dataset.u);

@@ -953,6 +953,13 @@ document.addEventListener(
     }
     const b = e.target.closest("#backTop");
     if (!b) return;
+    if (document.getElementById("fxDlg")?.open) {
+      // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
+      e.preventDefault();
+      e.stopPropagation();
+      FXSI >= 0 ? fxMap() : fxClose(true);
+      return;
+    }
     if (ob?.quiz) {
       e.preventDefault();
       e.stopPropagation();
