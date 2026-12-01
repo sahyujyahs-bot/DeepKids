@@ -1,0 +1,692 @@
+{
+ "id": "sci.waste.reduce-reuse-recycle.L4",
+ "title": "The 5Rs: refuse, reduce, reuse, repurpose, recycle, and why the order matters",
+ "level": 4,
+ "summary": {
+  "text": "A sheet of paper marked 'recyclable' goes into the dry waste bin. Does the same sheet come back? In this lesson you learn the 5Rs of waste management: Refuse, Reduce, Reuse, Repurpose and Recycle. You sort everyday actions into them and make a 5R plan for paper. You turn a used sheet into a new one with your own hands and test how strong it is. And you meet the people who do most of India's recycling, and find out what recycling can and cannot do.",
+  "art": "A used notebook page beside a rough, greyish handmade sheet drying on a cloth, with five small labelled boxes in a row: Refuse, Reduce, Reuse, Repurpose, Recycle."
+ },
+ "intro": {
+  "hook": "Take one sheet of paper that is used on one side. Before it goes in the bin, how many different things could still happen to that sheet? Count them on your fingers.",
+  "text": "You might write on the back. You might fold the sheet into an envelope or a boat. You might send it to be made into new paper. Or you might ask why it was printed at all. Each of those is a different step, and each has a name. Together they are the 5Rs. Today you will learn to tell them apart, and you will find out why they are always listed in one order.",
+  "art": "A child holding up a one-side-used sheet, with five thought bubbles showing: a hand saying no to a pamphlet, writing on the back, a rough pad, a paper boat, and a pile of paper going to a scrap shop."
+ },
+ "outcomes": [
+  "I can name the 5Rs in order: Refuse, Reduce, Reuse, Repurpose and Recycle, and say what each means.",
+  "I can sort everyday actions, such as using a cloth bag or painting an old bottle, into the 5Rs.",
+  "I can explain why the earlier Rs save more than the later ones.",
+  "I can turn used paper into something new, such as a toy, a card, a mask or a decoration.",
+  "I can make a 5R plan for paper at home and at school, with one step for each R.",
+  "I can explain why paper cannot be recycled for ever and why most plastic is not recycled.",
+  "I can describe the work of waste pickers and scrap dealers, and say why their work deserves respect and safety.",
+  "I can give more than one view on who is responsible for waste."
+ ],
+ "explanations": [
+  {
+   "concept": "The 5Rs are five steps to cut down waste, and they come in an order",
+   "status": "defined",
+   "definition": "The 5Rs of waste management are Refuse, Reduce, Reuse, Repurpose and Recycle. Each is a step that cuts down waste. They are listed from the step that saves the most to the step that saves the least.",
+   "description": "Waste is whatever we have finished with and put in a bin. Every thing in the bin was once made, from materials that were dug, grown or pumped, using energy and water. The 5Rs are five chances to keep a thing out of the bin. Refuse comes first: the thing is never made for you. Reduce: fewer things are made. Reuse: the thing is used again as it is. Repurpose: the thing gets a new job. Recycle: the thing is broken down into material for something new. Each step down the list keeps less of the work that went into the thing. So we try the steps in order.",
+   "examples": [
+    "A shop offers a thin plastic bag for one pencil. Saying 'no, thank you' is Refuse. Nothing more needs to happen.",
+    "If you took the bag, you could carry things in it ten more times, which is Reuse. Sending it for recycling comes last.",
+    "The three chasing arrows of the recycling sign were drawn in 1970 by Gary Anderson, a student in the United States, for a design contest."
+   ],
+   "perspectives": [
+    {
+     "who": "The NCERT Class 4 textbook",
+     "explanation": "Five Rs: Refuse, Reduce, Reuse, Repurpose, Recycle. Repurpose is kept apart from Reuse, because giving a thing a new job is a different skill from using it again."
+    },
+    {
+     "who": "The '3Rs' taught worldwide since the 1970s",
+     "explanation": "Three Rs: Reduce, Reuse, Recycle. Refusing counts as reducing, and repurposing counts as reusing. The shorter list is easier to remember."
+    },
+    {
+     "who": "Bea Johnson, in her 2013 book 'Zero Waste Home'",
+     "explanation": "Five Rs with a different fifth: Refuse, Reduce, Reuse, Recycle, Rot. Rot means composting food and garden waste. Other lists add Repair and Rethink."
+    },
+    {
+     "who": "Wangari Maathai of Kenya, who won the Nobel Peace Prize in 2004",
+     "explanation": "She added the Japanese word mottainai to the three Rs. It expresses regret when something useful is wasted, and respect for the thing and for those who made it."
+    }
+   ],
+   "art": "A staircase of five steps labelled from top to bottom Refuse, Reduce, Reuse, Repurpose, Recycle, with a bin at the very bottom and a child pointing to the top step.",
+   "context": "This card names the 5Rs, says why they are in order, and shows that other lists exist."
+  },
+  {
+   "concept": "Refuse: say no to what you do not need, so that it never becomes waste",
+   "status": "defined",
+   "definition": "To refuse is to not accept a thing you do not need. It is the first of the 5Rs.",
+   "description": "Many things reach us without our asking. A straw arrives in the drink. A pamphlet is pushed into a hand. A parcel comes wrapped in three layers. Each will be waste within minutes. Refusing happens before the thing is yours. It needs no bin, no sorting, no lorry and no factory. It also sends a message back along the chain. A shopkeeper who hears 'no bag, please' fifty times a day orders fewer bags, and the factory makes fewer. Refusing is only for what you truly do not need. Nobody should refuse a medicine or a thing that keeps food safe.",
+   "examples": [
+    "Saying 'no straw, please' when ordering tender coconut water or a juice, if you can drink without one.",
+    "Carrying your own steel tumbler to a function and refusing the throw-away cup.",
+    "Asking for the bill by message and refusing the printed slip."
+   ],
+   "perspectives": [],
+   "one_view": "This is the plain meaning of the first R in the board's list. Whether refusing by single buyers changes much is argued in the card on who is responsible.",
+   "art": "A child at a juice stall holding up a palm politely to a straw, with a steel tumbler in the other hand.",
+   "context": "This card explains the first R, which stops waste before it exists."
+  },
+  {
+   "concept": "Reduce: use less of the things you do need",
+   "status": "defined",
+   "definition": "To reduce is to use a smaller amount of something you need, so that less is made and less is thrown away. It is the second of the 5Rs.",
+   "description": "Some things we cannot refuse, because we need them. We can often need less of them. Reducing is done with small habits and with sums. A sheet of paper has two sides. Writing on both sides halves the paper used. One big packet has less wrapping than ten small sachets holding the same amount. Reducing also means buying a thing that lasts. A steel lunch box used for ten years replaces hundreds of throw-away boxes. Reducing is about use, not about going without. A family that has little is already reducing, and has no reason to feel they should use still less.",
+   "examples": [
+    "A 100-sheet notebook has 200 pages. A child who skips the backs gets through two notebooks for the work of one.",
+    "Taking only as much rice as you will eat, and going back for more if still hungry.",
+    "One 1 kilogram packet of washing powder has much less wrapping than a hundred 10 gram sachets."
+   ],
+   "perspectives": [],
+   "one_view": "This is the plain meaning of the second R. Honest limits of reducing are taken up in the cards on who makes waste.",
+   "art": "Two piles of notebooks for the same schoolwork: a tall pile written on one side only, and a pile half as tall written on both sides.",
+   "context": "This card explains the second R with sums a child can check."
+  },
+  {
+   "concept": "Reuse: use the same thing again for the same job",
+   "status": "defined",
+   "definition": "To reuse is to use a thing again, as it is, for the purpose it was made for. It is the third of the 5Rs.",
+   "description": "A reused thing stays whole and keeps its job. A cloth bag carries vegetables this week and next week. A glass bottle goes back to the shop, is washed and is filled again. A school uniform or a textbook passes from one child to the next. Reuse keeps nearly all the work that went into making the thing. The only new cost is a wash or a small repair. Reuse is an old habit in India. It depends on things being made strong enough to last and easy to mend.",
+   "examples": [
+    "The steel tiffin carrier, the cloth shopping bag and the refilled water bottle are reused hundreds of times.",
+    "Goli soda in Tamil Nadu comes in a thick glass bottle sealed by a marble. The same bottles are washed and refilled for years.",
+    "A cobbler who stitches a chappal strap, and a tailor who lets down a hem, each give a thing more rounds of use."
+   ],
+   "perspectives": [],
+   "one_view": "This is the plain meaning of the third R. The next card tests it with numbers.",
+   "art": "A cloth bag shown on a hook with tally marks beside it for each trip to the market, and a row of glass bottles being returned in a crate.",
+   "context": "This card explains the third R, in which a thing stays whole and keeps its job."
+  },
+  {
+   "concept": "A reusable thing helps only if it really is reused, many times",
+   "status": "defined",
+   "definition": "A reusable thing usually takes more material and energy to make than a throw-away one. It becomes the better choice only after it has replaced enough throw-away ones.",
+   "description": "A cotton bag is much thicker than a thin plastic bag. Growing the cotton takes land, water and fertiliser, and weaving it takes energy. So one cotton bag costs the Earth far more to make than one thin plastic bag. The cotton bag wins by lasting. A study for the Environment Agency of the United Kingdom, published in 2011, did the sums for climate harm. A cotton bag had to be used about 130 times to beat a thin plastic bag used once. That is about two and a half years of weekly shopping. A cloth bag kept for ten years wins easily. Ten cloth bags lying in a cupboard do not.",
+   "examples": [
+    "The best bag is usually one you already own. A bag stitched from an old sari or bedsheet needs no new cotton at all.",
+    "A steel bottle carried every school day for five years replaces more than a thousand throw-away bottles.",
+    "The 2011 study counted climate harm only. A plastic bag that escapes can also choke a drain or be eaten by a cow, which that sum leaves out."
+   ],
+   "perspectives": [
+    {
+     "who": "The Environment Agency study of 2011, by Chris Edwards and Jonna Meyhoff Fry",
+     "explanation": "Count everything that goes into making and moving each bag. On that count, thin plastic does less climate harm per bag, and cotton must be reused many times."
+    },
+    {
+     "who": "Groups that work on litter and on harm to animals",
+     "explanation": "Climate is one measure among several. Thin plastic bags blow away, block drains, and are swallowed by cattle and sea animals. A cloth bag does none of this."
+    }
+   ],
+   "art": "A balance with one cotton bag on one side and a heap of about 130 thin plastic bags on the other, level.",
+   "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object."
+  },
+  {
+   "concept": "Repurpose: give a thing a new job",
+   "status": "defined",
+   "definition": "To repurpose is to use a thing, still whole or nearly whole, for a purpose different from the one it was made for. It is the fourth of the 5Rs.",
+   "description": "When a thing can no longer do its first job, it may be able to do another. An old bottle, painted, becomes a flower vase. A cracked bucket becomes a plant pot. Worn saris, layered and stitched, become a quilt. The thing is not broken down into raw material, so most of the work that made it is kept. What changes is its use. Repurposing needs imagination. You look at a thing and ask what else its shape, strength or colour is good for. People with little money have always been the most skilled at this.",
+   "examples": [
+    "Painting old bottles, and making paper envelopes from used sheets, are both repurposing.",
+    "Kantha quilts of Bengal, godhadi of Maharashtra and kaudi of Karnataka are stitched from layers of old cotton cloth.",
+    "A coconut shell becomes a ladle, and an old tyre becomes a swing."
+   ],
+   "perspectives": [],
+   "one_view": "This is the plain meaning of the fourth R. Lists that fold it into Reuse are given in the first card.",
+   "art": "Three before-and-after pairs: a plain bottle and a painted vase with flowers, a pile of old saris and a stitched quilt, a cracked bucket and a tulsi plant growing in it.",
+   "context": "This card explains the fourth R, in which a thing stays whole and changes its job."
+  },
+  {
+   "concept": "Recycle: break a thing down into material and make something new",
+   "status": "defined",
+   "definition": "To recycle is to collect used things, break them down into their material, and make new things from that material. It is the fifth of the 5Rs.",
+   "description": "Recycling begins where the other Rs end. The thing itself is given up, and only its material is saved. Used paper is soaked and beaten back into a soup of fibres. Glass and metal are melted. Plastic is washed, shredded and melted. Each of these needs collecting, sorting, transport, water and energy. So recycling saves the material and loses the making. It is still far better than dumping or burning. Digging ore or cutting trees for new material usually costs much more. Recycling is the last R because it keeps the least, and it works only for waste that is clean and sorted.",
+   "examples": [
+    "A bundle of old newspapers sold to the scrap dealer goes to a paper mill and comes back as cardboard boxes or newsprint.",
+    "A steel vessel too dented to use is melted with other scrap and rolled into new steel.",
+    "Paper soaked in oil or sambar cannot be recycled, because oil will not wash out of the fibres."
+   ],
+   "perspectives": [],
+   "one_view": "This is the agreed meaning of recycling. How well it works for each material comes in later cards.",
+   "art": "A flow picture: a stack of newspapers, a truck, a vat of grey pulp at a mill, a roll of new paper and a cardboard box.",
+   "context": "This card explains the fifth R and why it comes last."
+  },
+  {
+   "concept": "To name the R, ask two questions: is the thing still whole, and is its job the same?",
+   "status": "defined",
+   "definition": "An action is Reuse if the thing stays whole and keeps its job, Repurpose if the thing stays whole and gets a new job, and Recycle if the thing is broken down into material. Refuse and Reduce happen before the thing is used at all.",
+   "description": "Everyday actions can be sorted with two questions. First: did we avoid the thing, or use less of it? Then it is Refuse or Reduce. If the thing has already been used, ask: is it still whole? If it is whole and doing the same job, that is Reuse. If it is whole and doing a new job, that is Repurpose. If it has been broken down into material, that is Recycle. Some actions fit two Rs at once, and that is fine. Carrying a cloth bag is Reuse of the cloth bag, and it is also Refuse of the plastic bag.",
+   "examples": [
+    "Using a cloth bag every week: Reuse. Painting an old bottle as a vase: Repurpose.",
+    "Folding a used sheet into an envelope: Repurpose, because the sheet stays whole. Soaking the sheet to pulp and making a new sheet: Recycle.",
+    "Passing on a school bag to a younger child: Reuse. Cutting an old school bag into a pencil pouch: Repurpose.",
+    "Buying one large packet in place of ten sachets: Reduce."
+   ],
+   "perspectives": [],
+   "one_view": "The sorting follows from the definitions. Where an action fits two Rs, both answers are right.",
+   "art": "A simple branching chart with two questions in boxes, leading to the five Rs, with a cloth bag, a painted bottle, an envelope and a pulp sheet placed at their ends.",
+   "context": "This card gives a quick way to sort any everyday action into the 5Rs."
+  },
+  {
+   "concept": "Paper is a mat of plant fibres, and the fibres get shorter each time it is recycled",
+   "status": "defined",
+   "definition": "Paper is a thin sheet of tangled plant fibres. The fibres are made mostly of cellulose, the material of plant cell walls. Recycling paper means untangling the fibres in water and laying them down again.",
+   "description": "Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After about five to seven rounds they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.",
+   "examples": [
+    "White writing paper can become newsprint, then grey cardboard, then an egg tray. Each step uses weaker fibre than the one before.",
+    "Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu makes paper mainly from bagasse.",
+    "Tissue paper and paper napkins are near the end of the line. Their fibres are already short, and they are not recycled again."
+   ],
+   "perspectives": [],
+   "one_view": "Fibre length after each round of recycling has been measured in paper laboratories, and the limit is agreed to be a handful of rounds.",
+   "art": "A magnified view of a torn paper edge with long tangled fibres, beside a second view of recycled paper with shorter fibres and tiny specks of ink.",
+   "context": "This card shows what paper is made of, which explains why recycling it has a limit."
+  },
+  {
+   "concept": "Used paper can become toys, masks, cards and decorations",
+   "status": "defined",
+   "definition": "Creative reuse is making something useful or beautiful from a used thing, by folding, cutting, pasting or shaping it.",
+   "description": "Paper is easy to fold, cut, roll, paste and paint, so used paper is the simplest material to repurpose. Folded, a sheet becomes a boat, a cap or a jumping frog. Cut and pasted, old wedding cards become greeting cards and bookmarks. Strips of newspaper pasted in layers over a balloon or a bowl dry into a hard shell. This is papier-mâché, and it makes masks, bowls and puppets. Strips of magazine pages rolled tight become beads. Chains of coloured strips become festival decorations. Each of these gives a sheet another life before recycling. The sheet can usually still be recycled afterwards, if little glue and paint were used.",
+   "examples": [
+    "Arvind Gupta, a toy maker and science teacher trained as an engineer, has shown lakhs of children how to make working toys from used paper, straws and bottles.",
+    "The masks for Chhau dance made at Charida village in Purulia, West Bengal, are built up from paper, cloth and clay.",
+    "Kashmir is known for painted papier-mâché boxes, a craft several hundred years old."
+   ],
+   "perspectives": [],
+   "one_view": "These are things people make, and anyone can make them. There is no dispute to report.",
+   "art": "A table with a paper boat, a jumping frog, a papier-mâché mask drying on a balloon, a greeting card made from an old wedding card and a paper chain.",
+   "context": "This card shows creative reuse of paper, with crafts from across India."
+  },
+  {
+   "concept": "A 5R plan for paper has one step for each R",
+   "status": "defined",
+   "definition": "A 5R plan is a short written list, for one kind of waste in one place, that gives at least one action for each of Refuse, Reduce, Reuse, Repurpose and Recycle, in that order.",
+   "description": "A plan works when it is about one material and one place. Take paper at home and at school. Refuse: say no to pamphlets, and to printouts that could be read on a screen. Reduce: write on both sides and finish a notebook before starting the next. Reuse: clip sheets that are used on one side into a rough pad, and pass textbooks on. Repurpose: turn old calendars into book covers, and used sheets into envelopes, cards and masks. Recycle: keep the remaining paper clean, dry and flat, and give it to the scrap dealer or the dry waste collector. Before you begin, weigh or count one week's waste paper. Check again after a month.",
+   "examples": [
+    "Suppose a class counts 140 sheets in the waste basket in one week. After a month of a 5R plan they count about 60. The plan has more than halved the waste.",
+    "One rule at the top of the plan helps most: try each R in order, and move down only when the one above cannot be done.",
+    "Wet and oily paper, such as a used paper plate, cannot be recycled. It can go with wet waste for composting."
+   ],
+   "perspectives": [],
+   "one_view": "The plan follows from the definitions of the 5Rs. Each family and school will fill it in differently.",
+   "art": "A hand-written chart on a wall with five rows, one for each R, a small drawing beside each row, and a column of weekly counts going down.",
+   "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result."
+  },
+  {
+   "concept": "Metal and glass can be recycled again and again, and that saves a great deal of energy",
+   "status": "defined",
+   "definition": "Metals such as aluminium and steel, and glass, can be melted and reshaped many times without the material becoming weaker.",
+   "description": "Different materials behave differently when recycled. Paper weakens each round. Aluminium does not. An aluminium can or foil is melted and becomes clean aluminium, as good as new. Making aluminium from its ore takes a very large amount of electrical energy. Melting used aluminium needs only about one-twentieth as much. Steel and glass also go round many times. This is why scrap dealers pay well for metal, and why very little metal is left lying in the street. Scientists can count energy exactly, down to the last unit. Yet science has no final answer to what energy is.",
+   "examples": [
+    "Recycling aluminium saves about 95 parts in 100 of the energy needed to make it from ore.",
+    "The aluminium industry estimates that about three-quarters of all the aluminium ever made is still in use.",
+    "A brass lamp or a steel vessel sold as scrap may already have been several other things before it was a lamp or a vessel."
+   ],
+   "perspectives": [],
+   "one_view": "The energy figures for metals are measured by the industries that pay the electricity bills, and are agreed.",
+   "art": "A loop showing a drinks can, a bale of crushed cans, glowing liquid metal and a new can, with a small energy meter showing a short bar beside a tall bar for making metal from ore.",
+   "context": "This card shows that recycling works very well for some materials."
+  },
+  {
+   "concept": "Most plastic is never recycled, and recycled plastic usually becomes something lesser",
+   "status": "defined",
+   "definition": "Downcycling is recycling in which the new material is of lower quality than the old, so that it can be used only for a less demanding purpose.",
+   "description": "Plastic is where recycling does worst. In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes. Only about 9 parts in 100 of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open. Why so little? Heat damages plastic a little each time it is melted. Colours and food stains cannot be taken out. So a clear bottle rarely becomes a bottle again. It becomes fibre for a jacket or stuffing for a pillow, and that is seldom recycled a second time.",
+   "examples": [
+    "A shiny snack packet is several thin layers of different plastics and metal pressed together. They cannot be pulled apart cheaply, so almost no scrap dealer will buy them.",
+    "A clear water bottle is among the plastics most often recycled. A black plastic food tray is among the least.",
+    "The chasing-arrows sign with a number on a plastic thing tells you the kind of plastic. It does not promise that the thing will be recycled."
+   ],
+   "perspectives": [],
+   "one_view": "The world figures come from one careful published count that other scientists accept. Exact shares for India are less certain and are listed in the open questions.",
+   "art": "A bar divided into 100 small squares: 9 coloured green for recycled, 12 orange for burned and 79 grey for dumped, with a bottle turning into a fleece jacket beside the green part.",
+   "context": "This card is honest about what recycling cannot do for plastic, with the numbers."
+  },
+  {
+   "concept": "In India most recycling is done by waste pickers and scrap dealers, and their work is skilled",
+   "status": "defined",
+   "definition": "A waste picker is a person who earns a living by collecting, sorting and selling things that can be recycled. The informal recycling sector is the whole chain of waste pickers, scrap dealers and small workshops that is not run by governments or large companies.",
+   "description": "When dry waste leaves your home, people sort it by hand. A skilled waste picker can tell many kinds of plastic apart by look, by feel and by the sound a piece makes when it is bent. She knows which paper, metal and glass each buyer wants. Nobody has counted India's waste pickers exactly. Estimates run from about 15 lakh to 40 lakh people. They save cities money and keep a huge amount of material out of dumps. The work is hard and can be unsafe. For generations, much of this work was forced onto Dalit communities, which was and is unjust. Respect here means safe gloves, fair pay, identity cards, and waste handed over clean and sorted.",
+   "examples": [
+    "In Pune, a cooperative of waste pickers called SWaCH, most of them women, collects waste from the doorsteps of lakhs of homes under an agreement with the city.",
+    "In Bengaluru, the group Hasiru Dala, co-founded by Nalini Shekar, has helped thousands of waste pickers get city identity cards and run dry waste centres.",
+    "India's Solid Waste Management Rules of 2016 tell cities to recognise waste pickers and include them in the waste system.",
+    "A home can help directly: rinse and dry what can be recycled, keep it apart from wet waste, and never put broken glass or blades in loose."
+   ],
+   "perspectives": [
+    {
+     "who": "Waste pickers' unions such as Kagad Kach Patra Kashtakari Panchayat in Pune, founded in 1993",
+     "explanation": "Waste picking is real work that serves the city and the environment. Waste pickers should have first right to recyclable waste, with safety, fair pay and schooling for their children."
+    },
+    {
+     "who": "Some city planners and private waste companies",
+     "explanation": "Machines and large sorting plants are faster and keep people away from dirty, risky work. Hand sorting should give way to them over time."
+    },
+    {
+     "who": "Researchers who have compared the two, such as Poornima Chikarmane",
+     "explanation": "Where waste pickers are part of the official system, more material is recovered at lower cost, and their incomes and safety improve. Plants that replace them often recover less and leave them with no work."
+    }
+   ],
+   "art": "A woman in gloves and a marked jacket at a dry waste centre, sorting bottles, paper and metal into separate sacks, with an identity card on a lanyard.",
+   "context": "This card introduces the people who do most of India's recycling and what respect for their work means in practice."
+  },
+  {
+   "concept": "Richer homes and richer countries make the most waste",
+   "status": "defined",
+   "definition": "Waste per person is the amount of waste a place produces in a day, divided by the number of people living there.",
+   "description": "It is easy to look at a littered lane beside poor homes and blame the people living there. The numbers point the other way. The more money a household has, the more it buys, and the more it throws away. Families with little money buy less, mend more, pass things on and sell every scrap of paper and metal. Their lanes often look worse because the collection lorry comes less often to their side of town. Seeing litter tells you where the service is poor. It tells you nothing about who made the most waste.",
+   "examples": [
+    "A person in an Indian city throws away about half a kilogram of waste a day, or less. A person in the United States throws away about 2 kilograms a day.",
+    "Within one Indian city, surveys find that well-off neighbourhoods produce more waste per person than poorer ones.",
+    "India's cities together produce about 1.6 lakh tonnes of solid waste every day. About half of it is wet waste that could become compost."
+   ],
+   "perspectives": [],
+   "one_view": "Waste surveys in India and worldwide agree that waste per person rises with income.",
+   "art": "Two bins side by side for one day: a small one labelled 'one person, an Indian city, about half a kilogram' and one four times as large labelled 'one person, United States, about 2 kilograms'.",
+   "context": "This card uses numbers to show who makes the most waste, so that poor families are not blamed for it."
+  },
+  {
+   "concept": "Who should deal with a packet after use: the buyer or the maker?",
+   "status": "debated",
+   "definition": "Extended producer responsibility is a rule that makes the company which sold a product pay for collecting and recycling its packaging after use.",
+   "description": "For fifty years the main message about waste was aimed at the buyer: do not litter, and sort your waste. That message is right as far as it goes. But a buyer cannot recycle a packet that was designed in a way no factory can recycle. The choice of material was made by the company, long before the shop. So many countries now have rules that put part of the duty on the maker. India's plastic waste rules have included this since 2016, with stricter targets from 2022. People still disagree on how the duty should be shared. What do you think is fair?",
+   "examples": [
+    "The 'Keep America Beautiful' campaign against litter began in 1953. Companies that made drink cans and bottles helped to start and fund it.",
+    "From 1 July 2022, India banned a list of throw-away plastic things, such as plastic straws, plastic cutlery and thin plastic sticks for balloons and ear buds.",
+    "In Germany a deposit is added to the price of a drink bottle and paid back when the bottle is returned. About 98 bottles in 100 come back."
+   ],
+   "perspectives": [
+    {
+     "who": "Campaigns aimed at households, such as anti-litter drives",
+     "explanation": "Waste is made one choice at a time. If every person refuses, reduces and sorts, the problem shrinks. Habits are where change must start."
+    },
+    {
+     "who": "Groups such as Break Free From Plastic, and many waste pickers' unions",
+     "explanation": "A few large companies choose the packaging for crores of buyers. They should pay for collecting it and should stop making packets that nobody can recycle. Asking only buyers to change lets the designers off."
+    },
+    {
+     "who": "Many economists and government rule-makers",
+     "explanation": "Both are needed. Makers should pay and redesign, cities should collect well, and households should sort. Deposit schemes work because they join all three."
+    }
+   ],
+   "art": "A snack packet in the middle of a tug-of-war rope, with a family holding one end, a factory holding the other and a city collection lorry beside the rope.",
+   "context": "This card gives a live disagreement about who is responsible for waste."
+  },
+  {
+   "concept": "Can a recycling bin make people use more?",
+   "status": "debated",
+   "definition": "A rebound is what happens when a step that should cut waste makes people feel free to use more, so that part of the saving is lost.",
+   "description": "In 2013 Jesse Catlin and Yitong Wang reported two tests. In the first, people were asked to try out scissors by cutting up paper. Some had only a dustbin beside them. Others had a recycling bin too. Those with the recycling bin used more paper. In the second test, a recycling bin for paper towels was placed in a university washroom. The number of towels used per person went up. The researchers suggested that people feel less guilty about using something when they believe it will be recycled. If that is right, a recycling bin can work against the first two Rs. What test would you run at home to check?",
+   "examples": [
+    "A child who would write on both sides of a sheet may stop bothering once there is a 'paper recycling' box in the room.",
+    "'Wishcycling' is putting something in the recycling bin in the hope that it can be recycled. A greasy pizza box or a snack packet can spoil a whole sack of clean paper."
+   ],
+   "perspectives": [
+    {
+     "who": "Jesse Catlin and Yitong Wang, in the Journal of Consumer Psychology, 2013",
+     "explanation": "The option to recycle raised how much people used in both tests. Messages about recycling should always be joined to messages about using less."
+    },
+    {
+     "who": "Recycling programme managers",
+     "explanation": "Two small tests in one country do not show that recycling raises waste overall. Without recycling bins, far more would go to dumps. The bin is still worth having."
+    }
+   ],
+   "art": "Two desks with the same pile of paper and scissors, one with a dustbin and one with a dustbin and a recycling bin, and a taller heap of cut paper on the second desk.",
+   "context": "This card shows a surprising research result about recycling, and the disagreement over what it means."
+  },
+  {
+   "concept": "Engineers can design things so that the earlier Rs are easy",
+   "status": "defined",
+   "definition": "Designing for reuse and repair means making a product so that it lasts, can be opened and mended, can be refilled, or can be taken apart into single materials.",
+   "description": "Much waste is decided at the drawing board. A torch glued shut must be thrown away when one part fails. The same torch held by screws can be opened and mended. Engineers who think about waste ask questions early. Can this be refilled? Can one material be used in place of three? Will a scrap dealer want it afterwards? Some engineers find a use for waste that nobody wants. Rajagopalan Vasudevan, a chemistry professor in Madurai, worked out how to shred waste plastic and coat hot stone chips with it before mixing in bitumen, the black binder of roads. Since about 2002, many thousands of kilometres of road in India have been laid this way.",
+   "examples": [
+    "A returnable glass bottle with a deposit is designed for Reuse. A refill pouch for soap is designed for Reduce.",
+    "A notebook bound with thread and a plain card cover is easier to recycle than one with a plastic cover and a metal spiral.",
+    "Repair cafés, where neighbours mend things together for free, were started by Martine Postma in Amsterdam in 2009 and have spread to many countries."
+   ],
+   "perspectives": [
+    {
+     "who": "Rajagopalan Vasudevan and road engineers who use his method",
+     "explanation": "Roads with plastic in them use waste that would otherwise be dumped or burned, need less bitumen and stand up well to rain."
+    },
+    {
+     "who": "Scientists who study plastic pollution",
+     "explanation": "A plastic road is downcycling: the plastic gets one more use and can never be recovered. As the road wears, tiny bits of plastic may be shed. This has not yet been measured well. The method should not become a reason to keep making throw-away plastic."
+    }
+   ],
+   "art": "Two torches side by side, one glued shut with a 'cannot open' cross and one with visible screws and a spare bulb, and behind them a road roller on a new road.",
+   "context": "This card shows how design decides waste, with an Indian invention and an honest doubt about it."
+  },
+  {
+   "concept": "Other living beings reuse and repurpose, and in a forest nothing stays waste",
+   "status": "defined",
+   "definition": "A decomposer is a living being, such as a fungus or a bacterium, who feeds on dead plants, dead animals and dung, and turns them back into simple materials that plants can take in.",
+   "description": "People did not invent the Rs. A hermit crab has a soft body and lives inside the empty shell of a sea snail who has died. As the crab grows, they look for a larger shell. Sometimes crabs line up by size beside a big empty shell. When the largest crab moves in, each of the others moves up into the shell just left empty. In a forest, a fallen leaf is food for fungi, bacteria, termites and earthworms. A dung beetle rolls away dung and buries it, and the young beetles feed on it. What one being leaves is what another needs. The forest's loops are kept turning by a steady supply of energy from sunlight.",
+   "examples": [
+    "A baya weaver bird weaves a hanging nest from strips of grass and palm leaf. Other small birds and mice sometimes move into old weaver nests.",
+    "Many birds line their nests with fallen feathers, hair and dry grass.",
+    "Leaf plates stitched from sal or banana leaves return to the soil within weeks, where decomposers take them apart."
+   ],
+   "perspectives": [
+    {
+     "who": "Ecologists, who study how living beings and their surroundings fit together",
+     "explanation": "Materials go round in loops in every living community. Dead things and dung are a food supply, and 'waste' does not really exist there."
+    },
+    {
+     "who": "Industrial ecologists and writers on the 'circular economy', such as Walter Stahel since the 1970s",
+     "explanation": "Factories and cities should copy these loops, so that every used thing becomes the input for something else. Critics answer that no human loop can be perfect, because every round loses some material and needs energy."
+    }
+   ],
+   "art": "A row of hermit crabs of different sizes lined up beside a large empty shell on a beach, and a forest floor with a fallen leaf, a mushroom and a dung beetle.",
+   "context": "This card looks at reuse from the side of crabs, birds and fungi."
+  },
+  {
+   "concept": "Nothing is thrown 'away', because the atoms always go somewhere",
+   "status": "defined",
+   "definition": "Atoms are the tiny building blocks that all materials are made of. In burning, rotting, melting and recycling, atoms are rearranged and moved. They are not destroyed.",
+   "description": "When a bin is emptied, the waste leaves our sight. The atoms in it do not leave the Earth. A sheet of paper that rots is eaten by decomposers. Its carbon atoms go into their bodies, into the soil and into the air as a gas called carbon dioxide. A sheet that is burned turns mostly into carbon dioxide and water vapour, with a little ash. A plastic bag in a dump slowly breaks into smaller and smaller pieces of plastic. Each ending is a move to a new place and a new form. So 'away' is always a real place: a dump, a river, the sea, the air or someone's workplace.",
+   "examples": [
+    "Weigh a sheet of paper, burn it and weigh the ash: the ash is far lighter. The missing weight has gone into the air as gases. This is a test for a laboratory, where the gases can be caught and weighed too.",
+    "Tiny pieces of plastic, called microplastics, have been found in sea salt, in rain and on high mountains.",
+    "The carbon atoms in a paper sheet were taken from the air by a growing plant."
+   ],
+   "perspectives": [],
+   "one_view": "That atoms are kept in every chemical change has been tested by weighing since Antoine Lavoisier and Marie-Anne Paulze Lavoisier in the 1780s, and is agreed.",
+   "art": "A bin with dotted arrows leading out to five places: a dump, a river, the sea, a chimney's smoke and a sorting centre with a person at work.",
+   "context": "This card shows that waste is moved and changed, never removed."
+  },
+  {
+   "concept": "What counts as 'waste'? There is no final definition",
+   "status": "idea",
+   "definition": "Waste has no fixed scientific definition. A thing is called waste when its holder has no further use for it. The same thing may be a useful material to someone else.",
+   "description": "Try to say exactly what waste is. Is a banana peel waste? To the person who ate the banana, yes. To a cow, an earthworm or a compost heap, a peel is food. Is an old newspaper waste? The scrap dealer pays for it. So 'waste' is a word for how a thing stands to its holder. No material is waste in itself. Laws need a definition, and they usually say that waste is whatever its holder throws away or means to throw away. That makes waste depend on a person's decision. Old teachings went further and asked how much a person should take to begin with. What would your definition be?",
+   "examples": [
+    "A cracked pot is waste in the kitchen and a bird bath on the balcony.",
+    "Sugarcane waste was once burned at mills. Now paper is made from it.",
+    "Kintsugi is a Japanese craft of mending a broken bowl with lacquer and gold dust, so that the mended bowl is valued more than before."
+   ],
+   "perspectives": [
+    {
+     "who": "Environmental law, in India and in the European Union",
+     "explanation": "Waste is any thing that its holder discards, intends to discard or is required to discard. The law needs a clear line so that it can say who must deal with the thing."
+    },
+    {
+     "who": "A waste picker or a scrap dealer",
+     "explanation": "What reaches the bin is material with a price: white paper, brown card, clear bottles, coloured bottles, steel, aluminium. Only what nobody will buy is truly waste."
+    },
+    {
+     "who": "The Jain teaching of aparigraha, one of the five great vows, set out in the Tattvartha Sutra, chapter 7",
+     "explanation": "Aparigraha means not holding on to more than one needs. On this view the question starts before the bin. Waste begins with wanting and taking too much."
+    },
+    {
+     "who": "Many economists",
+     "explanation": "Buying and making things gives people work and lifts them out of poverty. The aim should be less harm from each thing made, and it should not be less making."
+    }
+   ],
+   "art": "One banana peel in the middle with four arrows to four viewers: a child with a bin, a cow, an earthworm in compost and a question mark.",
+   "context": "This card asks what waste is, and shows that the answer depends on who is looking."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Paper was made from used things from the very start.",
+   "evidence": "Chinese records credit the court official Cai Lun with reporting a method of papermaking in 105 CE that used tree bark, hemp, old rags and worn fishing nets. Older scraps of paper found in China show the craft began even earlier. In India, the Kagzi papermakers of Sanganer near Jaipur have long made paper from waste cotton rags."
+  },
+  {
+   "text": "Millions of tonnes of plastic enter the sea from land every year.",
+   "evidence": "In 2015 Jenna Jambeck and her colleagues combined waste records from 192 coastal countries and estimated that between about 5 and 13 million tonnes of plastic reached the oceans in the year 2010."
+  },
+  {
+   "text": "Plastic in the sea does not vanish. It breaks into tiny pieces.",
+   "evidence": "In 2004 Richard Thompson and colleagues in the United Kingdom reported tiny plastic fragments in beach sand and in stored plankton samples going back decades, and named them microplastics. They have since been found in every ocean that has been sampled."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Recycling is the best thing a family can do about waste.",
+   "who": "Many school posters and advertisements",
+   "for": "Recycling keeps material out of dumps and saves energy, especially for metals. It is an easy habit to start.",
+   "against": "Recycling is the last of the 5Rs. Paper fibres wear out, and only about 9 parts in 100 of the world's plastic waste has been recycled. Refusing, reducing and reusing save far more.",
+   "status": "rejected",
+   "context": "Recycling is worth doing. The claim that it is the best step is what the evidence rejects."
+  },
+  {
+   "claim": "Putting waste plastic into roads is a good answer to plastic waste.",
+   "who": "Rajagopalan Vasudevan of Thiagarajar College of Engineering, Madurai, and several state road departments",
+   "for": "It uses mixed plastic that no scrap dealer will buy, saves bitumen and has given long-lasting roads in tests.",
+   "against": "The plastic can never be recovered from the road, and it may be shed as microplastics as the road wears. Some scientists worry that it makes throw-away plastic seem harmless.",
+   "status": "debated",
+   "context": "This is an Indian invention with real benefits and open questions. Both are stated so the child can weigh them."
+  },
+  {
+   "claim": "Hand sorting by waste pickers should be replaced by machines.",
+   "who": "Some city planners and waste companies",
+   "for": "Machines keep people away from dirty and risky work and can handle very large amounts.",
+   "against": "Studies in Pune and other cities found that systems which include waste pickers recover more material at lower cost. Replacing them removes the income of lakhs of families. Unions ask for safer conditions, with the work kept.",
+   "status": "debated",
+   "context": "Both sides say they want safer lives for waste pickers. They disagree on whether the work should be improved or ended."
+  },
+  {
+   "claim": "People waste more when they are told their waste will be recycled.",
+   "who": "Jesse Catlin and Yitong Wang, 2013",
+   "for": "In two tests, people used more paper when a recycling bin was present.",
+   "against": "The tests were small and done in one country. Nobody has shown that recycling programmes raise total waste in a whole city.",
+   "status": "minority",
+   "context": "This finding is not widely tested yet. It is here because it questions a habit most of us think is purely good."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your recycled sheet came out weaker than the sheet you began with. Is anything ever recycled back to exactly what it was?",
+   "kind": "deep",
+   "hint": "Compare paper with aluminium. Then think about the energy and water each round needs."
+  },
+  {
+   "q": "A banana peel is waste to you and food to an earthworm. So is 'waste' a kind of thing, or a way of looking at a thing?",
+   "kind": "deep",
+   "hint": "Try to find one thing that would be waste to every living being."
+  },
+  {
+   "q": "When you throw something 'away', where exactly is away?",
+   "kind": "deep",
+   "hint": "Follow one snack packet in your mind from the bin, step by step, and name each place and each person who meets it."
+  },
+  {
+   "q": "A company designs a packet that cannot be recycled, and you buy it. Whose waste is it?",
+   "kind": "big",
+   "hint": "Ask who had the most choice at each step, and who has the most power to change it."
+  },
+  {
+   "q": "A waste picker keeps a city clean and saves materials. Why do you think this work has been respected so little, and what would real respect look like?",
+   "kind": "big",
+   "hint": "Think about what you would want if it were your work: safety, pay, a name, a thank you."
+  },
+  {
+   "q": "Refusing means not having something. How do you tell the difference between a thing you need and a thing you only want?",
+   "kind": "big",
+   "hint": "Think of one thing you wanted badly last year. Where is it now?"
+  },
+  {
+   "q": "A forest has no dustbin. Could a city ever work like a forest?",
+   "kind": "big",
+   "hint": "List what a forest has that keeps its loops turning. Then ask which of those a city has or lacks."
+  },
+  {
+   "q": "If a recycling bin can make people use more, can doing a good thing sometimes make us careless about a better thing?",
+   "kind": "big",
+   "hint": "Look for another example in your own day, such as feeling free to waste water because the tap has a filter."
+  }
+ ],
+ "story": {
+  "title": "The Woman Who Could Hear Plastic",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a dry waste collection centre in Bengaluru. The people are imagined. What is real: Bengaluru has dry waste collection centres, many of them run by waste pickers who hold city identity cards. Skilled sorters do tell plastics apart by look, feel and sound. Clean white paper and clear bottles sell for more than mixed or coloured ones. Shiny snack packets made of several layers usually find no buyer. Oily cardboard cannot be recycled as paper.",
+  "text": [
+   "Kabir, who was nine, carried the blue sack down the lane as if it were a trophy. For two weeks he had put every recyclable thing into it. He had read the little arrows on each one. Today the sack was full, and he wanted to hand it over himself.",
+   "The dry waste centre was a tin-roofed shed behind the bus depot. Inside, a woman in a green jacket sat on a low stool among six open sacks. A card with her photograph hung round her neck. It said LAKSHMAMMA, and under it, the city's stamp.",
+   "'For recycling,' said Kabir, and held out his sack.",
+   "'We will see,' said Lakshmamma. She tipped it out on the mat.",
+   "Her hands moved faster than Kabir could follow. A clear bottle went into the first sack. A milk packet went into the second. She picked up a shampoo bottle, bent it near her ear and listened. It gave a dull creak. Third sack. She flicked a plastic box with her fingernail. It gave a sharp tick. Fourth sack.",
+   "'You are listening to them,' said Kabir.",
+   "'Each kind has a voice,' said Lakshmamma. 'This one crackles. This one is quiet and bends. This one snaps. If I mix them, the factory pays nothing, because mixed plastic melts into rubbish. I have sorted for twenty-two years. I taught the boy who drives the lorry, and he studied in a college.'",
+   "Then her hands stopped. She held up a shiny chips packet. Then a pizza box with a dark stain. Then a juice carton with the straw still in it. She set them in a small heap by themselves.",
+   "'Those have the arrows on them,' said Kabir. 'I checked.'",
+   "'Arrows are printed by the company,' said Lakshmamma. 'I go by the buyer. This packet is plastic and metal pressed together. Nobody can pull them apart, so nobody buys it. This box is good card, but the oil has gone into it. Oil does not wash out of paper.' She looked at the heap. 'This much of your sack goes to the dump today. It is not your fault. Somebody made them this way.'",
+   "Kabir looked at his trophy. Almost a third of it lay in the small heap.",
+   "A man in a white shirt came in with a notebook. He was Mr Fernandes, the buyer from the paper mill. He lifted a bundle of Kabir's school worksheets and rubbed a sheet between two fingers.",
+   "'White, clean, dry. Good,' he said. 'But do not think it comes back as this, young man. It will be grey board for shoe boxes. The fibre gets shorter each time. Next time, an egg tray. After that, nothing.'",
+   "'So recycling is a staircase going down,' said Kabir slowly.",
+   "'A slow one,' said Mr Fernandes. 'Better than a cliff.'",
+   "Lakshmamma had turned over one of the worksheets. The back was blank. She turned over another. Blank. She did not say anything. She only held the two sheets up, blank sides towards Kabir, and raised her eyebrows.",
+   "Kabir's ears went hot. 'I could have written on those.'",
+   "'You asked me to give them a second life,' said Lakshmamma. 'You had not finished giving them the first.'",
+   "On the tin roof, a crow landed with a loud scrape. She hopped down to the doorway, took a long strand of white thread from the floor and flew off towards the rain tree with it trailing behind.",
+   "'She is the only one here who takes without paying,' said Lakshmamma. 'She is building. To her this shed is a shop for nests.'",
+   "Kabir watched the crow go. 'I thought the bin was the end,' he said. 'I thought I put things in and they were finished.'",
+   "'The bin is where you stop looking,' said Lakshmamma. 'I start looking there. After me, the mill. After the mill, somebody's shoe box. Nothing you gave me is finished. It has only changed hands.' She weighed the good sacks on her hanging scale and wrote the weights in her book. 'Come again in two weeks. Bring me a smaller sack. That will be the better trophy.'"
+  ],
+  "epiphany": "A bin is a place where a thing is handed from one person to the next. What happens after depends on how the thing was made, how it was kept, and on skilled people whom most of us never see. The sack worth being proud of is the smaller one.",
+  "ask": [
+   "Kabir, Lakshmamma, Mr Fernandes and the crow each saw the heap on the mat differently. What was it to each of them?",
+   "Lakshmamma said, 'It is not your fault. Somebody made them this way.' Who do you think she meant, and do you agree?",
+   "Why would a smaller sack be a better trophy than a full one?"
+  ],
+  "art": [
+   "A woman in a green jacket with an identity card, bending a plastic bottle near her ear to listen, among six sorting sacks in a tin-roofed shed.",
+   "A boy looking at two worksheets held up with their blank sides towards him, while a crow flies out of the doorway trailing a white thread."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "When plastics became common in the 1950s and 1960s, most people assumed that waste simply went away. The sea and the land seemed far too big to fill, and once recycling began, people trusted that it dealt with the rest. It was a reasonable belief, because a bin emptied each morning looks like a solved problem. In 1997 Charles Moore, sailing home across the Pacific Ocean, found himself among floating plastic scraps for days, far from any land. He went back with nets and measured the scraps. In 2004 Richard Thompson and his colleagues showed that plastic in the sea breaks into tiny pieces and named them microplastics. In 2015 Jenna Jambeck led the first careful estimate of how much plastic enters the oceans from land each year. In 2017 she, Roland Geyer and Kara Lavender Law counted all the plastic ever made, and found that only about 9 parts in 100 of the waste had been recycled. Meanwhile, in Indian cities, waste pickers' groups in Pune and Bengaluru were keeping records that showed how much of the real recycling they were doing by hand. Both kinds of counting pointed the same way. The surest fix lies at the start, before a thing is made.",
+  "who": "Charles Moore, Richard Thompson, Jenna Jambeck, Roland Geyer, Kara Lavender Law, and the waste pickers' organisations of Pune and Bengaluru",
+  "when": "1997 to 2017",
+  "wrong_idea": "Waste goes away once it is collected, and recycling takes care of what is left. It was believable because nobody saw where the waste went. It was shown wrong when people measured the plastic in the sea and counted how little had ever been recycled."
+ },
+ "roots": {
+  "context": "We have been learning the 5Rs and what happens to things after the bin. Now we ask what our used things tell us about how we are joined to forests, to the sea and to people we never meet.",
+  "deep_truth": {
+   "truth": "In the Paper's Second Life test, your new sheet came out greyer, thicker and weaker than the sheet you tore up. The soaking and mashing broke some fibres, and the ink stayed in. Every round of recycling spends some of the material and needs water and work. A sheet you never took spends nothing. So the 5Rs are listed in order of how little each one loses.",
+   "habit": "We read the word 'recyclable' on a thing as if it meant 'harmless', and we treat the bin as the place where our part ends. That label lets us feel that using and throwing make a closed circle with nothing lost. The test shows that each round loses something.",
+   "evidence": "In the strip test, the strip cut from the child's recycled sheet tore under fewer coins than a strip of the same width cut from the original paper."
+  },
+  "three": {
+   "who_am_i": "The atoms in your body were in food, and before that in soil, air and water. You are made of material that has been used many times before. Understanding the 5Rs, you can see yourself as one stop on a long journey of materials.",
+   "what_is_life": "A hermit crab moves into an emptied shell, and a fungus feeds on a fallen leaf. Living beings stay alive by taking up what others have finished with. Life as a whole wastes nothing, because every leaving is someone's arriving.",
+   "what_is_this_world": "Nothing on Earth is thrown away, because 'away' is always a real place with someone living or working in it. The paper, the tree, the mill, the waste picker and you are parts of one loop."
+  },
+  "thread": "A sheet of paper cannot be understood alone. Behind it stand a plant, sunlight, water and a mill. After it come a sorter's hands, a buyer and another product, or a dump. The 5Rs are a way of acting on that knowledge, by keeping the chain in mind each time we take something. Consciousness is the ground from which the tree, the paper and the hands that sort it all arise. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, verse 1",
+    "teaching": "All this, whatever moves in this moving world, is filled by the One. Enjoy by letting go. Do not covet what belongs to anyone.",
+    "link": "The verse joins enjoying with letting go. Refuse and Reduce, the first two Rs, are small daily forms of that: use what is needed and leave the rest unmade."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988, the passages on the sheet of paper and on roses and garbage",
+    "teaching": "If you look deeply into a sheet of paper, you see the cloud, the rain, the tree and the logger in it. A rose is on its way to becoming garbage, and garbage is on its way to becoming a rose. He calls this interbeing.",
+    "link": "The lesson traced the same chain with fibres and atoms. Paper comes from plants, and rotted paper returns its carbon to soil and air, where plants take it up again."
+   },
+   {
+    "source": "The Jain vow of aparigraha, in the Tattvartha Sutra, chapter 7, by Umasvati",
+    "teaching": "Aparigraha is the vow of not grasping and not piling up possessions. Jain teachers explain that holding more than one needs harms other beings and binds the holder.",
+    "link": "The lesson's numbers show the harm plainly. Waste per person rises with what a person buys, and the earlier Rs work by taking less."
+   }
+  ],
+  "science": [
+   {
+    "text": "Atoms are conserved in every chemical change. The carbon in a sheet of paper came from the air through a plant, and returns to air or soil when the paper burns or rots.",
+    "status": "settled"
+   },
+   {
+    "text": "Nearly all the atoms heavier than hydrogen and helium in paper, plastic and our bodies were made inside stars, as Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed in 1957.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Many economists and physicalist scientists",
+   "view": "Paper and plastic are useful materials and nothing more. Waste is a practical problem of cost, design and collection, and it will be solved by better technology and rules. Seeing a spiritual unity in a sheet of paper adds nothing to that work. On this view there is matter and energy, and minds are what brains do."
+  },
+  "practice": {
+   "title": "Where did this come from, where will it go?",
+   "mins": 3,
+   "say": "Pick up one small thing you are about to throw away. Hold it in both hands and take three slow breaths. Look at it closely. Ask silently: what was this before it was this? Go back one step, then another, as far as you can. A tree? Oil from under the ground? Now ask: where will it be in one year? Follow it forward, step by step. Take three more breaths. Then decide what to do with it.",
+   "kid": "Hold one thing you were going to throw away. Breathe slowly three times. Ask: what was this before? Go back step by step. Then ask: where will it be in a year? Breathe three more times. Now decide what to do with it."
+  },
+  "ask": [
+   "Your recycled sheet was weaker than the first. What does that tell you about the word 'recyclable'?",
+   "If 'away' is always a real place, who lives or works in the place where your waste goes?",
+   "You are made of atoms that were used before. Does that change how you see a used thing?"
+  ],
+  "art": "A loop drawn as a circle of small pictures: a growing plant, a paper mill, a child writing, a waste picker sorting, a compost heap and the plant again."
+ },
+ "open_questions": [
+  {
+   "q": "How much of India's plastic waste is really recycled?",
+   "why_open": "Much of the collecting and sorting is done by waste pickers and small scrap shops that keep no public records. Official figures and industry figures differ widely, and nobody has a full count."
+  },
+  {
+   "q": "What do microplastics do inside the bodies of people and other animals?",
+   "why_open": "Tiny plastic pieces have been found in blood, in fish and in seabirds. Studies of harm are recent, use different methods and do not yet agree."
+  },
+  {
+   "q": "Can any plastic be recycled again and again without losing quality?",
+   "why_open": "Chemists are testing ways to break plastics back into their starting molecules. These methods work in laboratories. Their cost, energy use and pollution at full scale are still argued over."
+  },
+  {
+   "q": "Can a whole city run with almost no waste?",
+   "why_open": "A few towns have cut their dumped waste by more than three-quarters. Nobody knows how far a large city can go, because so much depends on how products are designed elsewhere."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, no age-gating, and saying where science runs out"
+  ],
+  "science": [
+   "NCERT Class 4 environmental studies chapter on waste and the 5Rs",
+   "R. Geyer, J. R. Jambeck and K. L. Law, 'Production, use, and fate of all plastics ever made', Science Advances, 2017",
+   "J. R. Jambeck and colleagues, 'Plastic waste inputs from land into the ocean', Science, 2015",
+   "R. C. Thompson and colleagues, 'Lost at sea: where is all the plastic?', Science, 2004",
+   "C. Edwards and J. Meyhoff Fry, 'Life cycle assessment of supermarket carrier bags', Environment Agency (United Kingdom), 2011",
+   "J. R. Catlin and Y. Wang, 'Recycling gone bad: when the option to recycle increases resource consumption', Journal of Consumer Psychology, 2013",
+   "Government of India, Solid Waste Management Rules, 2016, and Plastic Waste Management Rules, 2016, as amended",
+   "Central Pollution Control Board, annual reports on solid waste management",
+   "P. Chikarmane, 'Integrating waste pickers into municipal solid waste management in Pune, India', WIEGO Policy Brief, 2012",
+   "SWaCH Pune and Hasiru Dala, Bengaluru: published reports of the organisations",
+   "International Aluminium Institute: figures on aluminium recycling"
+  ]
+ },
+ "playtest": {
+  "note": "The 5Rs are given in the board's exact wording and order: Refuse, Reduce, Reuse, Repurpose, Recycle. The main investigation uses only hands, water, cloth and used paper. It needs no mixer, no heat and no mains electricity. Drying takes one to two days in dry weather and up to three or four in the monsoon, so the plan must show that lead time. The backup is to press the sheet between dry towels and newspaper and change them twice a day. Waste pickers and scrap dealers are written about as skilled workers, and no sentence blames poor families for waste. The limits of recycling are stated with numbers. A parent should know that the story's sorting by sound is real practice, but which sound belongs to which plastic is not something the lesson asks a child to learn.",
+  "main_investigation": "Paper's Second Life: make a new sheet from a used one and test its strength. Day 1: the child tears two used sheets of plain paper into pieces the size of a thumbnail, soaks them in a bowl of water for 30 minutes, and mashes them by hand into pulp. The pulp is spread thin and even on a cotton cloth laid over a flat steel plate, pressed with a second cloth to squeeze out water, and left to dry in an airy place. The child predicts: will the new sheet be stronger, weaker or the same? Result day (day 2 to day 4, when fully dry): the child cuts a strip 2 centimetres wide from the new sheet and one from an unused part of the original paper. Each strip is clipped at the top and loaded with coins in a small bag clipped to the bottom, one coin at a time, until the strip tears. Three strips of each are tested, because one try can be a fluke.",
+  "verify": [
+   "The exact wording and order of the 5Rs in the NCERT Class 4 textbook: Refuse, Reduce, Reuse, Repurpose, Recycle.",
+   "Whether the NCERT textbook classes 'making paper envelopes' under Repurpose or under another R. The card says Repurpose.",
+   "Environment Agency (United Kingdom) 2011 study: a cotton bag needs about 130 uses to match a thin plastic bag used once.",
+   "Geyer, Jambeck and Law 2017: about 8,300 million tonnes made, about 9 parts in 100 recycled, about 12 burned.",
+   "Jambeck 2015: between about 5 and 13 million tonnes entering the oceans in 2010, from 192 coastal countries.",
+   "Paper fibres last about five to seven rounds of recycling.",
+   "Aluminium recycling saves about 95 parts in 100 of the energy. About three-quarters of all aluminium ever made is still in use (industry estimate).",
+   "Waste pickers in India: estimates from about 15 lakh to 40 lakh.",
+   "SWaCH Pune: cooperative of waste pickers, most of them women, serving lakhs of homes. Kagad Kach Patra Kashtakari Panchayat founded in 1993. Poornima Chikarmane's research.",
+   "Hasiru Dala co-founded by Nalini Shekar, identity cards for waste pickers in Bengaluru, and dry waste collection centres.",
+   "Waste per person: about half a kilogram a day or less in Indian cities, about 2 kilograms in the United States. India's cities: about 1.6 lakh tonnes a day, about half of it wet waste.",
+   "India's ban on listed throw-away plastic items from 1 July 2022, and producer responsibility in the plastic waste rules since 2016 with targets from 2022.",
+   "Keep America Beautiful founded in 1953 with support from can and bottle makers.",
+   "Germany's bottle deposit return rate of about 98 in 100.",
+   "Catlin and Wang 2013: both tests and their results.",
+   "Rajagopalan Vasudevan, Thiagarajar College of Engineering, Madurai, plastic in roads since about 2002, many thousands of kilometres laid.",
+   "Gary Anderson designed the recycling sign in 1970. Bea Johnson's five Rs, 2013. Wangari Maathai and mottainai. Martine Postma and repair cafés, 2009. Walter Stahel.",
+   "Cai Lun, 105 CE, and the materials he used. Kagzi papermakers of Sanganer using cotton rags.",
+   "The paper mill at Karur making paper mainly from bagasse.",
+   "Chhau masks of Charida, Purulia, made from paper, cloth and clay. Kashmir papier-mâché. Kantha, godhadi and kaudi quilts.",
+   "Hermit crabs lining up by size to exchange shells. Other birds and mice using old baya weaver nests.",
+   "Isha Upanishad verse 1, the Tattvartha Sutra chapter 7 on the vows, and Thich Nhat Hanh's 'The Heart of Understanding' (1988): check the paraphrases.",
+   "Lavoisier and Marie-Anne Paulze Lavoisier, 1780s, on weighing in chemical changes.",
+   "The class example of 140 sheets falling to about 60 is an illustration, not a reported study."
+  ],
+  "flashcard_words": [
+   "waste", "the 5Rs", "refuse", "reduce", "reuse", "repurpose", "recycle", "material", "energy", "fibre", "cellulose", "pulp", "bagasse", "papier-mâché", "sachet", "scrap dealer", "waste picker", "informal sector", "cooperative", "dry waste", "wet waste", "compost", "ore", "aluminium", "melt", "downcycling", "landfill", "dump", "microplastics", "deposit", "producer responsibility", "rebound", "design", "repair", "bitumen", "decomposer", "fungus", "hermit crab", "atom", "carbon dioxide", "dignity"
+  ]
+ }
+}
