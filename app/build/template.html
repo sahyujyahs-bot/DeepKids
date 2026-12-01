@@ -4480,13 +4480,7 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
-/* tucked away: a small round badge above the tab bar; the little − on him puts him there, the badge brings him back */
-.fxfab.min {
-  left: auto !important;
-  top: auto !important;
-  right: 12px !important;
-  bottom: calc(env(safe-area-inset-bottom, 0) + 84px) !important;
-}
+/* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
 .fxfab.min .iam {
   width: 46px;
   padding: 3px;
@@ -26287,7 +26281,7 @@ function fxFabMin(b, min) {
     ? iamFace("mini")
     : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
   b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  if (!min) iamPlace(b);
+  iamPlace(b);
 }
 // what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
 // pointer, so the tap is found by where it landed.
@@ -26371,7 +26365,7 @@ const IAM_IDLE = [
 let iamStep = 0,
   iamTimer = 0;
 function iamPose(p) {
-  const f = document.querySelector("#fxFab .iam");
+  const f = document.querySelector("#fxFab .iam:not(.mini)");
   if (f) f.dataset.pose = p;
 }
 function iamIdle() {

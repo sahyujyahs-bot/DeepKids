@@ -584,7 +584,7 @@ function fxFabMin(b, min) {
     ? iamFace("mini")
     : `${iamFace()}<span class="iamtag">Ask me</span><span class="iamx" role="button" aria-label="Tuck IAm away">−</span>`;
   b.setAttribute("aria-label", min ? "Bring IAm back" : "Talk to IAm, the DeepKids Guru (AI). Drag to move him.");
-  if (!min) iamPlace(b);
+  iamPlace(b);
 }
 // what a tap on IAm means: bring him back (the badge), tuck him away (the little −), or talk to him. The drag handling captures the
 // pointer, so the tap is found by where it landed.

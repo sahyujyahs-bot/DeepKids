@@ -4474,13 +4474,7 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
-/* tucked away: a small round badge above the tab bar; the little − on him puts him there, the badge brings him back */
-.fxfab.min {
-  left: auto !important;
-  top: auto !important;
-  right: 12px !important;
-  bottom: calc(env(safe-area-inset-bottom, 0) + 84px) !important;
-}
+/* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
 .fxfab.min .iam {
   width: 46px;
   padding: 3px;

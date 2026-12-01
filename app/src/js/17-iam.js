@@ -24,7 +24,7 @@ const IAM_IDLE = [
 let iamStep = 0,
   iamTimer = 0;
 function iamPose(p) {
-  const f = document.querySelector("#fxFab .iam");
+  const f = document.querySelector("#fxFab .iam:not(.mini)");
   if (f) f.dataset.pose = p;
 }
 function iamIdle() {
