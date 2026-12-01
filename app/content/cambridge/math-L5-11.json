@@ -316,7 +316,7 @@
      "kind": "warmup",
      "title": "Quick tests",
      "mins": 7,
-     "do": "Call out numbers: 124, 130, 300, 512, 1000. For each, your child says whether it is divisible by 4 and by 8. Answers: 124 yes and no (24 ÷ 8 = 3, but last three digits 124 ÷ 8 = 15.5, no); 130 no and no; 300 yes and no; 512 yes and yes; 1000 yes and yes."
+     "do": "Call out numbers: 124, 130, 300, 512, 1000. For each, your child says whether it is divisible by 4 and by 8. Answers: 124 yes for 4 and no for 8 (124 ÷ 8 = 15.5); 130 no and no; 300 yes and no; 512 yes and yes; 1000 yes and yes."
     },
     {
      "kind": "do",
