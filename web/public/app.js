@@ -7328,6 +7328,7 @@ const fxSt = () => {
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
   FXCARDS = [],
@@ -7626,7 +7627,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose();
+  FXSI >= 0 ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -7634,6 +7635,7 @@ function fxShow(html) {
   d.innerHTML = html;
   if (d.open) return d;
   if (matchMedia("(min-width: 900px)").matches) {
+    FXSHEET = sheet.open ? ui.sheet : null;
     if (sheet.open) sheet.close();
     d.show();
   } else d.showModal();
@@ -8638,7 +8640,8 @@ function fxGo(si, ci) {
   }
   return r;
 }
-function fxClose() {
+// back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+function fxClose(back) {
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -8647,7 +8650,14 @@ function fxClose() {
   if (d?.open) {
     d.close();
     render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
+    if (back && FXSHEET) {
+      ui.sheet = FXSHEET;
+      sheet.showModal();
+      renderSheet(true);
+      updBack();
+    }
   }
+  FXSHEET = null;
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -8985,7 +8995,7 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose();
+  if (a === "close") return fxClose(true);
   // a link to another unit opens it; its Back button returns here
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   if (a === "backunit") return fxOpen(b.dataset.u);
@@ -13332,7 +13342,7 @@ function todoTab() {
     got = P.filter((p) => S.prep[p.id]);
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d)),
     tdRow = (t) =>
-      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p></div>${t.done ? "" : `<button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button>`}</div>`;
+      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
   const byDay = {};
   open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
   let h = `<section class="sec"><div class="sech"><h3>Your to-dos</h3><span class="pill">${T.length}</span></div>${T.length || D.length ? `<div class="col" style="gap:8px">${[...T, ...D].map(tdRow).join("")}</div>` : `<p class="note">Nothing on your list. Things you add without a time land here, like “buy chart paper” or “call the swimming coach”.</p>`}</section>`;
@@ -15478,7 +15488,7 @@ function lifeLinkRow(m, l, i) {
   if (!x.name) return "";
   const q = m.queued.includes(l.k),
     plan = !q && lifeInPlan(l.k);
-  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In Up next</span>` : `${plan ? `<span class="xs muted">Later in your plan</span>` : ""}<button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
+  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In Up next</span>` : `<span class="xs muted">${plan ? "Later in your plan" : x.u ? "Not in your plan yet" : ""}</span><button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
 }
 function momentView() {
   const m = lifeBy(ui.sheet.id);
@@ -15491,7 +15501,7 @@ function momentView() {
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
+   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : "these " + left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
 }
 // what an interest taught the app: its topics, each with the day its lesson comes up
 function interestView() {
@@ -15548,6 +15558,7 @@ function lifeQueue(id) {
   const L = lifeToAdd(m);
   const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
   m.queued = [...m.queued, ...L.map((l) => l.k)];
+  ui.qs = L[0] && lifeTarget(L[0].k).u?.subj; // Up next opens on the subject the topic went into, with it at the top
   celebrate();
   toast(msg, 4500);
   commit();
@@ -21285,6 +21296,13 @@ document.addEventListener(
     }
     const b = e.target.closest("#backTop");
     if (!b) return;
+    if (document.getElementById("fxDlg")?.open) {
+      // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
+      e.preventDefault();
+      e.stopPropagation();
+      FXSI >= 0 ? fxMap() : fxClose(true);
+      return;
+    }
     if (ob?.quiz) {
       e.preventDefault();
       e.stopPropagation();

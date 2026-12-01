@@ -924,6 +924,11 @@ dialog.sheet::backdrop {
   text-decoration: line-through;
   color: var(--muted);
 }
+.taskacts {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
 .taskrow .meta {
   display: flex;
   gap: 8px;
