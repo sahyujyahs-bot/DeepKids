@@ -43,9 +43,13 @@ for i, (n, t, cov) in enumerate(NIOS_A, 1):  # NIOS Level A is equivalent to Cla
     add(k=f"nios|sci|3|{i}", board="nios", subj="sci", level=3, book="Environmental Studies (A 102) · Level A", n=n, title=t, dk=[], c={"covers": cov})
 for i, (n, t, cov) in enumerate(NIOS_B, 1):  # NIOS Level B is equivalent to Class 5
     add(k=f"nios|sci|5|{i}", board="nios", subj="sci", level=5, book="Environmental Studies · Level B", n=n, title=t, dk=[], c={"covers": cov})
-for it in items:  # attach chapter packs
+# videos made for a chapter: id, title, channel, minutes and why it matches (content/curriculum/chapter_videos.json)
+VF = os.path.join(HERE, "..", "content", "curriculum", "chapter_videos.json")
+VIDS = json.load(open(VF)) if os.path.exists(VF) else {}
+for it in items:  # attach chapter packs and videos
     pk = it["k"].replace("cam|", "cambridge|", 1)
     if pk in PACKS: it["c"] = {**(it.get("c") or {}), "p": PACKS[pk]}
+    if VIDS.get(pk): it["c"] = {**(it.get("c") or {}), "vids": VIDS[pk]}
 
 # what each chapter covers, from the board syllabus files (app/content/boards)
 BOARD_SUBJ = {"math": "maths", "eng": "english", "hin": "hindi"}

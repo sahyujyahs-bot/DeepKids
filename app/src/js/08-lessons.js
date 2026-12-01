@@ -892,7 +892,8 @@ function chapterView() {
   if (u?.live) return liveView(u.live);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
-    more = M.length ? moreFromOtherSites(M) : "";
+    V = u?.c?.vids || [],
+    more = (V.length ? chapterVideos(V) : "") + (M.length ? moreFromOtherSites(M) : "");
   const unwritten =
     u && u.board !== "combined" && !U.length && !u.c?.p && ["eng", "hin", "math"].includes(u.subj)
       ? `<section class="card fxnew"><span class="eyebrow">Guide being written</span><p class="sm">We're still writing the guide for this chapter. For now: read it together, talk about it, and let ${esc(S.child || "your child")} retell it in their own words.</p></section>`
@@ -913,6 +914,9 @@ function chapterView() {
   );
 }
 // free sheets made by others for this chapter, as links to their own sites (content/curriculum/free_worksheets.json)
+// videos made for this chapter's book and class, opening on YouTube
+const chapterVideos = (V) =>
+  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. They open on YouTube.</p>${V.map((v) => `<a class="res" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><b>${esc(v.title)}</b><br><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""}</span></a>`).join("")}</section>`;
 const moreFromOtherSites = (M) =>
   `<section class="card"><span class="eyebrow">More from other sites</span><p class="xs muted">Free sheets made by others for this chapter. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
 
