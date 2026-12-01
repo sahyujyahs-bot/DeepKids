@@ -227,7 +227,8 @@
     }
    ],
    "art": "A close-up of one burr showing its curved hooks caught in the loops of a sock, with a dog in the background covered in burrs.",
-   "context": "This card shows how hooked fruits travel on fur and clothes, and how a burr led to a human invention."
+   "context": "This card shows how hooked fruits travel on fur and clothes, and how a burr led to a human invention.",
+   "one_view": "Only one account exists of how burrs work, and anyone can test it with a hook-and-loop strip. The story of the Swiss engineer is a plain record of copying nature."
   },
   {
    "concept": "Ants carry seeds that come with a food parcel",
@@ -736,6 +737,2367 @@
    "embryo",
    "mutualism",
    "life"
+  ]
+ },
+ "cards_mins": 15,
+ "terms": [
+  {
+   "term": "Seed",
+   "meaning": "A seed is a small package that holds a baby plant and some food for the baby. Given damp soil, a seed can grow into a new plant.",
+   "example": "A moong seed in damp soil sends up a small plant.",
+   "art": "A cut moong seed showing a tiny plant inside."
+  },
+  {
+   "term": "Seed dispersal",
+   "meaning": "Seed dispersal is the way seeds travel away from the plant that made them.",
+   "example": "A burr sticks to a goat's fur and falls off far away. That is seed dispersal.",
+   "art": "A seed floating on the wind away from a tree."
+  },
+  {
+   "term": "Disperse",
+   "meaning": "To disperse is to spread out in many directions.",
+   "example": "When the pod bursts, the seeds disperse across the ground.",
+   "art": "Seeds flying out of a burst pod in all directions."
+  },
+  {
+   "term": "Parent plant",
+   "meaning": "The parent plant is the plant that made the seed.",
+   "example": "A mango tree is the parent of the mango seedlings that grow from her stones.",
+   "art": "A big mango tree with small seedlings at some distance."
+  },
+  {
+   "term": "Seedling",
+   "meaning": "A seedling is a very young plant that has just come up from a seed.",
+   "example": "A moong seedling has two small leaves and a thin stem.",
+   "art": "A tiny green seedling with two leaves coming out of soil."
+  },
+  {
+   "term": "Compete",
+   "meaning": "To compete is to try to get the same thing as someone else, when there is not enough for all.",
+   "example": "Seedlings in a crowded cup compete for light, water and room.",
+   "art": "Many thin seedlings leaning towards a window."
+  },
+  {
+   "term": "Thinning",
+   "meaning": "Thinning means pulling out some seedlings from a crowded row so that the others have room to grow strong.",
+   "example": "A farmer thins a row of young radish plants.",
+   "art": "Hands pulling out a few seedlings from a crowded row."
+  },
+  {
+   "term": "Fungi",
+   "meaning": "Fungi are living beings such as moulds and mushrooms. Some live on and in the soil, and some harm plants.",
+   "example": "White fuzz on old bread is a kind of fungus.",
+   "art": "A mushroom and a patch of white mould on bread."
+  },
+  {
+   "term": "Fruit",
+   "meaning": "In science, a fruit is any part that grows from a flower and holds seeds. Sweet is not a rule.",
+   "example": "A pea pod, a drumstick and a tomato are all fruits.",
+   "art": "A split pea pod, a drumstick and a tomato side by side."
+  },
+  {
+   "term": "Pod",
+   "meaning": "A pod is a dry fruit that holds a row of seeds and splits open when ripe.",
+   "example": "A bean pod splits along its seam and shows the beans inside.",
+   "art": "An open pea pod showing a row of peas."
+  },
+  {
+   "term": "Parachute of a seed",
+   "meaning": "A seed's parachute is a tuft of silky hairs that slows the fall, so a breeze has time to carry the seed.",
+   "example": "An erukku seed floats away on a white silk tuft.",
+   "art": "A seed hanging under a round tuft of white hairs."
+  },
+  {
+   "term": "Wing of a seed",
+   "meaning": "A seed's wing is a thin flat part that makes the seed spin or glide as it falls.",
+   "example": "A drumstick seed has papery wings. A sal fruit spins as it falls.",
+   "art": "A winged seed spinning in the air."
+  },
+  {
+   "term": "Husk",
+   "meaning": "A husk is a tough outer layer of a fruit or a grain.",
+   "example": "A coconut has a thick husk of brown fibres, full of air.",
+   "art": "A coconut with the husk cut open, showing brown fibres."
+  },
+  {
+   "term": "Coir",
+   "meaning": "Coir is the rope and mat material made from coconut husk fibres.",
+   "example": "Alappuzha in Kerala is known for its coir ropes.",
+   "art": "A coil of rough brown coir rope."
+  },
+  {
+   "term": "Float",
+   "meaning": "To float is to stay on top of water without sinking.",
+   "example": "A dry piece of coconut husk floats. A moong seed sinks.",
+   "art": "A coconut husk bobbing on water beside a sinking moong."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A mangrove is a tree that grows in salty mud beside the sea. Some mangroves drop seedlings that have already sprouted.",
+   "example": "Pichavaram in Tamil Nadu and the Sundarbans in West Bengal have mangrove forests.",
+   "art": "Mangrove trees standing in muddy water with long green seedlings hanging."
+  },
+  {
+   "term": "DNA",
+   "meaning": "DNA is the long molecule inside every cell that carries the instructions for building a living being.",
+   "example": "A coconut's DNA tells scientists which coconuts are related.",
+   "art": "A twisted ladder shape glowing inside a small cell."
+  },
+  {
+   "term": "Juicy fruit",
+   "meaning": "A juicy fruit has soft, sweet flesh around its seeds, so that animals will eat it.",
+   "example": "A ber and a mango are juicy fruits.",
+   "art": "A cut mango showing flesh and a stone."
+  },
+  {
+   "term": "Stone of a fruit",
+   "meaning": "The stone of a fruit is the hard centre that holds the seed. Animals do not digest it.",
+   "example": "A ber has one hard stone inside its sweet flesh.",
+   "art": "A ber cut open showing a hard stone."
+  },
+  {
+   "term": "Droppings",
+   "meaning": "Droppings are the waste an animal leaves after she has eaten and digested food. Seeds that are not digested come out in droppings.",
+   "example": "A bird perches on a wall and her droppings fall with a tiny peepal seed in them.",
+   "art": "A bird on a wall with a small seed falling from below her."
+  },
+  {
+   "term": "Ripe",
+   "meaning": "Ripe means ready. A ripe fruit has seeds that are ready to travel.",
+   "example": "A ripe ber is soft, sweet and red-brown.",
+   "art": "A red-brown ber and a green ber side by side."
+  },
+  {
+   "term": "Ripening",
+   "meaning": "Ripening is the change in a fruit from hard, green and sour to soft, coloured and sweet.",
+   "example": "A green banana ripens on a shelf over a few days.",
+   "art": "A banana shown green, yellow-green and yellow in three stages."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A signal is a sign that tells another living being something. A fruit's colour is a signal.",
+   "example": "A red fruit among green leaves is a signal that says 'I am ready'.",
+   "art": "A red fruit among green leaves with a bird looking at it."
+  },
+  {
+   "term": "Carrier",
+   "meaning": "A carrier is the wind, the water or the animal who carries a seed to a new place.",
+   "example": "A bulbul who eats a fig is the carrier of the seeds.",
+   "art": "A bulbul on a branch with a fig in her beak."
+  },
+  {
+   "term": "Burr",
+   "meaning": "A burr is a fruit covered in tiny hooks that catch on fur and clothes.",
+   "example": "A burr sticks to a goat's coat and falls off far away.",
+   "art": "A spiky burr stuck in a goat's fur."
+  },
+  {
+   "term": "Hook",
+   "meaning": "A hook is a small curved part that catches on things, like a fishing hook.",
+   "example": "Each hook on a burr is curved like a tiny fishing hook.",
+   "art": "A magnified burr with curved hooks."
+  },
+  {
+   "term": "Bursting pod",
+   "meaning": "A bursting pod is a ripe pod that snaps open and throws its seeds out.",
+   "example": "A balsam pod pops when touched and throws its seeds.",
+   "art": "A balsam pod splitting and flicking out small seeds."
+  },
+  {
+   "term": "Sense",
+   "meaning": "To sense is to notice what is around you. Plants sense light, water and touch.",
+   "example": "A plant senses when her seeds are ready and when the air is dry.",
+   "art": "A plant with small arrows pointing from the Sun and the rain towards her."
+  },
+  {
+   "term": "Introduced plant",
+   "meaning": "An introduced plant is one that people brought from another place.",
+   "example": "Chilli and tomato came to India from the Americas.",
+   "art": "A map with an arrow from the Americas to India and a chilli."
+  },
+  {
+   "term": "Weed",
+   "meaning": "A weed is a plant that people do not want growing in a place. People do not always agree on which plants are weeds.",
+   "example": "Some call parthenium a weed. Others call lantana a useful craft plant.",
+   "art": "Two groups of people pointing at the same plant with different faces."
+  },
+  {
+   "term": "Volcano",
+   "meaning": "A volcano is a mountain that can throw out hot ash and melted rock.",
+   "example": "In 1883 the volcano on Krakatau in Indonesia blew apart.",
+   "art": "A volcano with smoke rising from its top."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A spore is a tiny package that ferns and fungi use to spread. Spores are much smaller than seeds.",
+   "example": "A fern leaf has brown dots underneath, full of spores.",
+   "art": "The back of a fern leaf with brown dots."
+  },
+  {
+   "term": "Biomimicry",
+   "meaning": "Biomimicry means copying a solution from living beings to solve a human problem.",
+   "example": "The hook-and-loop strip on shoes copies the hooks of a burr.",
+   "art": "A burr and a hook-and-loop strip side by side."
+  },
+  {
+   "term": "Glider",
+   "meaning": "A glider is a flying thing without an engine. It glides on moving air.",
+   "example": "An alsomitra seed glides in wide circles like a tiny glider.",
+   "art": "A winged seed gliding through a forest."
+  },
+  {
+   "term": "Seed ball",
+   "meaning": "A seed ball is a small ball of clay and compost with seeds inside, thrown onto bare land before the rains.",
+   "example": "Children and farmers throw seed balls onto bare ground.",
+   "art": "A child tossing a handful of small clay balls."
+  },
+  {
+   "term": "Embryo",
+   "meaning": "An embryo is the tiny young plant inside a seed.",
+   "example": "Soak a chana and cut it in half. The embryo is the small shape at one end.",
+   "art": "A cut chana with a tiny shape at one end."
+  },
+  {
+   "term": "Mutualism",
+   "meaning": "Mutualism is when two kinds of living beings help each other. A tree feeds a bird with fruit, and the bird carries the tree's seeds.",
+   "example": "A barbet eats a peepal fig and carries the seeds to new places.",
+   "art": "A barbet with a fig and a peepal tree, joined by two arrows."
+  },
+  {
+   "term": "Life",
+   "meaning": "Scientists have no final, agreed definition of life. We say a being is alive when she grows, takes in food and makes new beings like her. The edges, such as viruses, are still argued about.",
+   "example": "A seed looks still, yet she has a tiny plant inside who can wake up and grow.",
+   "art": "A dry seed on a palm and a green seedling beside it."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "How Does It Travel? A seed journey card game",
+   "mins": 15,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a sorting game about how seeds travel. You put each fruit or seed on the mat for its way of travelling: wind, water, animals, bursting or people. You will find out how a fruit's shape tells you its journey.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 cards to cut out",
+     "items": [
+      {
+       "f": "A drumstick seed with papery wings",
+       "b": "Wind. The wings catch the air when the dry pod splits."
+      },
+      {
+       "f": "Erukku seeds on white silk",
+       "b": "Wind. The silk tuft is a parachute that slows the fall."
+      },
+      {
+       "f": "A sal fruit with five wings that spin as it falls",
+       "b": "Wind. The spin makes the fruit fall slowly, so a breeze can carry it."
+      },
+      {
+       "f": "A coconut with a thick husk full of air",
+       "b": "Water. The air makes the coconut float on the sea."
+      },
+      {
+       "f": "A mangrove seedling that drops from the branch into the water",
+       "b": "Water. The seedling floats and roots in mud somewhere else."
+      },
+      {
+       "f": "A ber with sweet flesh around a hard stone",
+       "b": "Animals. A bird or a monkey eats the flesh, and the stone is dropped far away."
+      },
+      {
+       "f": "A burr covered in tiny hooks",
+       "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else."
+      },
+      {
+       "f": "A small peepal fig full of tiny seeds",
+       "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall."
+      },
+      {
+       "f": "A balsam pod, tight and swollen",
+       "b": "Bursting. At a touch the pod walls curl in and throw the seeds."
+      },
+      {
+       "f": "A castor fruit that cracks open and throws its seeds",
+       "b": "Bursting first. Ants may carry the seed a second time, so Animals is also a good answer. Keep the card on either mat, if you can say why."
+      },
+      {
+       "f": "A chilli that sailors carried across the ocean",
+       "b": "People. People have carried seeds of food plants across oceans."
+      },
+      {
+       "f": "Clay seed balls thrown onto bare land before the rains",
+       "b": "People. Children and farmers carry and throw the seeds themselves."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "5 mats to draw on paper",
+     "items": [
+      "Wind (draw a swirl)",
+      "Water (draw waves)",
+      "Animals (draw a bird)",
+      "Bursting (draw a pod with lines flying out)",
+      "People (draw a hand)"
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the five mats on paper and put them on the floor.",
+    "Mix the cards and share them out face down. With 2 players each gets 6, with 3 players each gets 4, with 4 players each gets 3. A player alone keeps all 12.",
+    "Take turns. Turn over one of your cards, and read it aloud.",
+    "Put the card on the mat you think is right, and say why. Look at the shape of the fruit for clues.",
+    "Turn the card over and read the back. If you were right, keep the card. If you were wrong, put it on the tricky pile. The castor card is right on two mats.",
+    "When every card is used, play the tricky pile together. Everyone talks, and then you put each card on its right mat.",
+    "Count your cards. The most cards wins. A tie is fine. If you play alone, try to keep all 12."
+   ],
+   "setup": [
+    {
+     "art": "Five paper mats on a floor, labelled wind, water, animals, bursting and people.",
+     "caption": "1. Lay out the five mats."
+    },
+    {
+     "art": "A child holding a card that says 'A ber with sweet flesh around a hard stone' over the animals mat.",
+     "caption": "2. Read a card and choose a mat. Say why."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Draw the five mats. Cut out the cards. Read the names of the mats aloud.",
+     "say": "Seeds travel in five main ways. Look at the shape of each fruit. The shape tells you the journey.",
+     "kid": "Look at the five mats. Which one is your guess for a hooked burr?"
+    },
+    {
+     "id": "s2",
+     "mins": 9,
+     "do": "Play the game. Read each card aloud. Ask why before the child turns it over.",
+     "say": "Where does this card go? What in its shape tells you? Turn it over and check.",
+     "kid": "Pick a card. Where does it go? Say why.",
+     "ask": [
+      {
+       "q": "Where does the coconut card go? Why?",
+       "good": [
+        "Water, because the husk is full of air."
+       ]
+      }
+     ],
+     "parent": "Praise a good reason even if the mat is wrong. A seed often uses more than one way. The castor card is a good one to argue about."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Read the cards on the animals mat together.",
+     "say": "Some of these ride inside an animal, and some ride on the outside. Which are which?",
+     "kid": "Look at the animals cards. Which ride inside, and which ride outside?",
+     "check": {
+      "t": "mcq",
+      "q": "A burr has tiny hooks. How does it travel?",
+      "options": [
+       "It sticks to fur or clothes on the outside of an animal",
+       "A bird eats it and drops it",
+       "It floats on a river"
+      ],
+      "a": 0,
+      "why": "A burr offers no food. Its hooks catch on fur or clothes, and it falls off somewhere else. A juicy fruit is eaten, and its seed rides inside an animal."
+     }
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Ripe Fruit Hunt: which fruit colours does an eye find first?",
+   "mins": 45,
+   "days": 2,
+   "context": "In this hunt you cut 80 paper dots that stand for fruits: 20 red, 20 yellow, 20 green and 20 brown. A helper scatters them on a green cloth. You pick up as many as you can in 10 seconds and count each colour. You will find out which 'fruits' an eye finds first among leaves.",
+   "question": "Among green leaves, which colour of fruit does an eye find first: red, yellow, green or brown?",
+   "predict": "Guess first. Which colour will you pick up most easily on the green cloth, and which least? Say why you think so.",
+   "fair_test": "The same 80 dots and the same green cloth are used every time. The helper scatters the dots in the same way. You pick up one dot at a time for 10 seconds, counted aloud. One try can be a fluke, so you hunt three times on the green cloth. Then you hunt once on a brown cloth. Only the cloth changes in the last hunt.",
+   "results_table": [
+    "Hunt",
+    "Red picked",
+    "Yellow picked",
+    "Green picked",
+    "Brown picked",
+    "Total picked"
+   ],
+   "materials": [
+    {
+     "item": "red, yellow, green and brown paper, or white paper coloured with crayons, to cut 20 dots of each colour",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up, or a hole punch",
+     "qty": 1
+    },
+    {
+     "item": "a green cloth, such as a green towel, dupatta or bedsheet",
+     "qty": 1
+    },
+    {
+     "item": "a brown cloth or a brown doormat or sheet of brown paper",
+     "qty": 1
+    },
+    {
+     "item": "a clock with a second hand, or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil, for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the dots with scissors, or a child uses blunt scissors with a grown-up beside them. Keep the small paper dots away from children under five.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Cut 20 small dots or squares, about 1 centimetre wide, of each of the four colours. Put them in four piles."
+    },
+    {
+     "day": 2,
+     "mins": 30,
+     "what": "Guess first. Hunt three times on the green cloth, then once on the brown cloth, counting each colour. Compare the counts."
+    }
+   ],
+   "record": "The results table with four rows. Say which colour was found most and which least, and what changed on the brown cloth.",
+   "setup": [
+    {
+     "art": "Four piles of small paper dots: red, yellow, green and brown, twenty in each.",
+     "caption": "1. Cut 20 dots of each colour."
+    },
+    {
+     "art": "A grown-up dropping 80 mixed dots from a hand-span above a green cloth.",
+     "caption": "2. A helper scatters all 80 dots on the cloth."
+    },
+    {
+     "art": "A child picking up dots one at a time with one hand while a grown-up counts out loud.",
+     "caption": "3. Pick up dots for 10 seconds and count each colour."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 15,
+     "do": "Day 1. Cut 20 dots of each colour, about 1 centimetre wide. If you have no coloured paper, colour white paper with crayons first. A hole punch makes dots in seconds. Put them in four piles and count each pile.",
+     "say": "Each little dot is a pretend fruit. You will make 80 of them: 20 red, 20 yellow, 20 green and 20 brown.",
+     "kid": "Cut or punch small dots. Make four piles of 20.",
+     "parent": "Tomorrow is the hunt. If the dots are cut ahead of time, a child who likes cutting can still help. Keep the piles in four small bowls so that none get lost."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Day 2. Spread the green cloth on a table or the floor. Mix all 80 dots in your hands. Scatter them by dropping them from a hand-span above the cloth. Draw the results table. Ask for a guess.",
+     "say": "Look at the green cloth. These dots are pretend fruits among leaves. Which colour do you think your eyes will find first? Which last? Why?",
+     "kid": "Guess which colour you will find first. Say why.",
+     "ask": [
+      {
+       "q": "Which colour will you find first? Why?",
+       "good": [
+        "Red, because it stands out.",
+        "Green, because there are lots of green leaves."
+       ]
+      }
+     ],
+     "parent": "Write the guess down and do not say what will happen. A child who sees some colours differently may find the green dots as easily as the red ones. That is a real and interesting result, so write it down and talk about how different eyes see fruit."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Hunt 1. Your child kneels by the cloth and picks up one dot at a time with one hand. You count aloud from 1 to 10 at a steady pace and then say 'stop'. Your child sorts and counts their dots by colour. Write the counts. Put every dot back, scatter again, and do hunts 2 and 3.",
+     "say": "Ready? Pick up as many dots as you can. Go! One, two, three… ten. Stop! Now sort your dots by colour and count each pile.",
+     "kid": "Pick up dots one at a time until you hear 'stop'. Then sort and count.",
+     "ask": [
+      {
+       "q": "Which colour did you pick most? Which least?",
+       "good": [
+        "Red and yellow most. Green least."
+       ]
+      }
+     ],
+     "parent": "Always pick one dot at a time and with the same hand. Always scatter the same way. If your child is much faster in hunt 3 than in hunt 1, that is practice, which is why we do three hunts."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Hunt 4. Put the dots back and spread the brown cloth instead. Scatter all 80 dots the same way and run one more 10 second hunt. Write the counts.",
+     "say": "This time the cloth is brown. Everything else is the same. Which colour will be hardest now? Why?",
+     "kid": "Hunt once on the brown cloth. Count each colour.",
+     "ask": [
+      {
+       "q": "What changed on the brown cloth?",
+       "good": [
+        "The brown dots were hard to find.",
+        "The green dots were easier."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Look at the table together. Add up each colour over the three green-cloth hunts. Compare it with the brown-cloth hunt.",
+     "say": "Which colour did we find most on the green cloth? Which least? What changed on the brown cloth? Was your guess right?",
+     "kid": "Look at the table. Which colour was easiest on green? On brown?",
+     "ask": [
+      {
+       "q": "Why might a fruit that is easy to see be good for the tree?",
+       "good": [
+        "A bird can find it and carry the seed.",
+        "It tells animals that it is ready."
+       ]
+      }
+     ],
+     "parent": "What this test cannot tell: paper dots are not real fruits, and we have not tested a bird. A jackal at night may not see red at all. Ask your child what else they would test, such as dots in dim light.",
+     "check": {
+      "t": "mcq",
+      "q": "Red and yellow dots were found most often on the green cloth. What does this suggest about ripe fruits?",
+      "options": [
+       "Their colours help animals with good eyes to spot them among leaves",
+       "Red fruits taste better than green ones",
+       "Green fruits cannot be seen by any animal"
+      ],
+      "a": 0,
+      "why": "A ripe fruit that stands out is easy to find, so animals eat it and carry its seeds. Our paper dots are pretend, and a bird's eyes differ from ours, so this test cannot show what birds really see."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Sink or Float? Which seeds could travel on water?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this experiment you drop ten each of several seeds and a piece of coconut husk into water, and see which float. You will find out why a fruit with air inside can travel on water.",
+   "question": "Which of these seeds and fruit parts float on water?",
+   "predict": "Guess first. Which will float, and which will sink? Say why you think so.",
+   "fair_test": "The same amount of water is used in the same bowl. Ten of each seed are dropped in the same way, one kind at a time, and left for one minute. Only the kind of seed changes. A light tap with a spoon checks that none are stuck.",
+   "results_table": [
+    "What I dropped",
+    "My guess: float or sink",
+    "How many floated out of 10",
+    "How many sank out of 10"
+   ],
+   "materials": [
+    {
+     "item": "a clear tumbler or a steel bowl, filled with water to about 3 fingers deep",
+     "qty": 1
+    },
+    {
+     "item": "10 each of whole coriander (dhania) seeds, moong, mustard seeds and rice grains from the kitchen",
+     "qty": 1
+    },
+    {
+     "item": "a small piece of dry coconut husk or a short piece of coir rope",
+     "qty": 1
+    },
+    {
+     "item": "a dry leaf or a small dry twig",
+     "qty": 1
+    },
+    {
+     "item": "a spoon, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not taste any seed. Wash your hands with soap after you finish. Pour the water on a plant pot. Dry and keep the seeds for another day.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Guess first. Test each seed in water for one minute and count how many float. Test the husk and leaf. Compare the table."
+    }
+   ],
+   "record": "The results table. Say which floated, which sank and why you think so.",
+   "setup": [
+    {
+     "art": "Ten coriander seeds floating on the top of water in a clear tumbler.",
+     "caption": "1. Drop ten of one kind into the water."
+    },
+    {
+     "art": "A spoon gently tapping the floating seeds while a child counts them.",
+     "caption": "2. Wait one minute, tap lightly and count."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Set out the seeds and the husk on a plate. Draw the table. Ask your child to guess and give a reason for each.",
+     "say": "Which of these do you think will float on water? Why? Which will sink?",
+     "kid": "Guess which will float and which will sink. Say why.",
+     "ask": [
+      {
+       "q": "What do you think will float? Why?",
+       "good": [
+        "The husk, because it looks light.",
+        "None of the seeds, because they are heavy."
+       ]
+      }
+     ],
+     "parent": "Write each guess down. A seed's age and dryness change how it behaves, so what you see may differ from another family's, and that is fine."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Drop ten coriander seeds into the water. Wait one minute by the clock. Tap lightly with a spoon. Count how many float and how many sink. Write both numbers. Do the same with moong, mustard, rice, the piece of husk and the leaf.",
+     "say": "Drop them in one kind at a time. Wait one minute. Tap lightly. How many float? How many sink?",
+     "kid": "Drop in one kind. Wait one minute. Count what floats.",
+     "ask": [
+      {
+       "q": "What did the husk do?",
+       "good": [
+        "It floated."
+       ]
+      }
+     ],
+     "parent": "Pour out the water and refill before the next kind, or lift the old seeds out with a spoon. If everything sinks, press the dry husk down and let go. It should pop up and float. That shows what 'floating' looks like."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Compare the table with the guesses. Cut or break a piece of husk if you can, and look at the air holes.",
+     "say": "Which floated? Why might a fruit with air inside float? Was any guess a surprise?",
+     "kid": "Which floated? Which sank? Was any guess a surprise?",
+     "parent": "What this test cannot tell: floating for one minute is not the same as floating on the sea for months, and floating is not enough to sprout. Scientists argue about how much of the coconut's journey around the world was by sea and how much was by boat.",
+     "check": {
+      "t": "mcq",
+      "q": "A piece of coconut husk floats. What is the best reason?",
+      "options": [
+       "It is full of air, which makes it light for its size",
+       "It is made of a special water-loving plastic",
+       "It is heavier than water"
+      ],
+      "a": 0,
+      "why": "A coconut's husk is a thick layer of brown fibres with air in it. Air makes the husk float, so a coconut can ride the sea."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Slow Fallers: which seed stays in the air longer?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you drop a heavy seed and a tuft of cotton wool at the same moment from the same height. Then you drop a flat paper strip and a paper ball. You will find out which fall slowly, and why a slow faller can be carried far by a breeze.",
+   "materials": [
+    {
+     "item": "a pinch of cotton wool, or a thin tuft of tissue paper",
+     "qty": 1
+    },
+    {
+     "item": "a mustard seed or a moong seed",
+     "qty": 1
+    },
+    {
+     "item": "a strip of paper about 10 centimetres long and 2 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "a small ball of the same size of paper, scrunched tight",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Drop each pair from the same height, three times. Write which lands first each time."
+    }
+   ],
+   "record": "A table with two pairs and three tries each. Say which fell slowly, and why.",
+   "setup": [
+    {
+     "art": "A child holding a seed in one hand and a tuft of cotton wool in the other at shoulder height.",
+     "caption": "1. Hold both at the same height."
+    },
+    {
+     "art": "A strip of paper with one end folded, falling slowly beside a scrunched paper ball.",
+     "caption": "2. Let go at the same moment and watch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Show the two pairs. Draw the table with two pairs and three tries. Ask for a guess.",
+     "say": "You will drop a seed and a tuft of cotton wool together. Then a paper strip and a paper ball. Which of each pair will fall slowly? Why?",
+     "kid": "Guess which one in each pair falls slowly. Say why.",
+     "ask": [
+      {
+       "q": "Which will fall more slowly? Why?",
+       "good": [
+        "The cotton wool, because it is fluffy.",
+        "The strip, because it is flat."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Stand on the floor. Hold the first pair at shoulder height, one in each hand. Let go at the same moment. Watch which lands first. Do it three times, then do the second pair.",
+     "say": "Hold both at the same height. Say 'three, two, one, drop'. Which lands first? Do it three times.",
+     "kid": "Hold both at the same height. Let go together. Watch which lands first.",
+     "parent": "Hold both at exactly the same height. Do not toss them. Fold one end of the strip a little so that it turns as it falls. The cotton wool and the strip should land later than the seed and the ball each time. If the drops look the same, go a little higher and try again."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Look at the table. Ask your child why a slow faller can travel far in a breeze.",
+     "say": "A breeze pushes sideways while the seed is falling. Which seed has more time for the breeze to push it?",
+     "kid": "Which one stays in the air longer? How could that help a seed?",
+     "check": {
+      "t": "mcq",
+      "q": "A seed falls slowly. Why does that help it travel far?",
+      "options": [
+       "The wind has more time to push it sideways",
+       "Slow falling makes seeds heavier",
+       "The ground pulls slow seeds harder"
+      ],
+      "a": 0,
+      "why": "While the seed is in the air, any breeze carries it along. The longer the seed stays in the air, the farther it can go."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Hooks and Burrs: how does a hook catch?",
+   "mins": 12,
+   "days": 1,
+   "context": "In this activity you look closely at a hook-and-loop strip from a shoe or school bag, which copies a burr. You press it onto a woollen sock. You will find out how tiny hooks catch on fur, and why a burr can ride on a goat.",
+   "materials": [
+    {
+     "item": "a hook-and-loop strip from a shoe, school bag or a pack of fastener tape",
+     "qty": 1
+    },
+    {
+     "item": "a woollen or fluffy sock or cloth",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not taste seeds or burrs. If you pick a real burr in a park or garden, hold it by the stem and wash your hands after. Look and do not eat any seed, fruit or plant you find outside.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Press the strip onto the sock and pull it away. Look closely at the hooks. Draw a burr that you invent."
+    }
+   ],
+   "record": "Your drawing of the hooks and the burr you invented, with labels.",
+   "setup": [
+    {
+     "art": "A hand pressing a hook-and-loop strip onto a fluffy sock.",
+     "caption": "1. Press the strip onto the sock."
+    },
+    {
+     "art": "A magnified picture of tiny curved hooks on a fastener strip.",
+     "caption": "2. Look closely at the hooks."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Give your child the hook-and-loop strip and the sock. Ask them to press the strip onto the sock and pull it away. Do it three times.",
+     "say": "Press the strip on the sock. Pull it away. What do you feel and hear? What is catching?",
+     "kid": "Press the strip onto the sock. Pull it away. What do you feel?",
+     "ask": [
+      {
+       "q": "What catches on the sock?",
+       "good": [
+        "Tiny hooks.",
+        "Loops catching hooks."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Look at the hook side with the magnifying glass. Then draw the hooks and the sock threads.",
+     "say": "Look closely at the rough side. What do you see? How is it like a burr on a goat?",
+     "kid": "Look at the hooks. Draw what you see.",
+     "parent": "If you have a real burr from a walk, look at it too. The hooks of a burr are curved like fishing hooks. The strip on the shoe was designed after a burr by a Swiss engineer in 1941, after he found burrs on his dog."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask your child to draw a burr they invent, with hooks to catch on a goat's fur.",
+     "say": "Invent your own burr. How will the hooks be shaped? What animal will it ride on?",
+     "kid": "Draw a burr you invent. Add hooks.",
+     "think": "Why do burrs not offer any food to the animals they ride on?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Fruit Colours: raw and ripe, side by side",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you look at a raw fruit and a ripe fruit of the same kind, at a fruit shop, a market or a bowl at home. You compare colour, firmness and smell. You will find out what a fruit tells animals when it is ready.",
+   "materials": [
+    {
+     "item": "one raw fruit and one ripe fruit of the same kind, such as a banana, tomato, guava or papaya, from the market or at home",
+     "qty": 1
+    },
+    {
+     "item": "paper and crayons",
+     "qty": 1
+    }
+   ],
+   "safety": "Taste only fruit that a grown-up has bought or given you. Never taste wild fruit, seeds or plants, because some are poisonous. Wash your hands afterwards.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Look at a raw fruit and a ripe one. Compare colour, firmness and smell. Draw both and write one difference."
+    }
+   ],
+   "record": "A drawing of the raw and the ripe fruit with three differences written below.",
+   "setup": [
+    {
+     "art": "A green banana and a yellow banana side by side on a plate.",
+     "caption": "1. Set the raw fruit beside the ripe one."
+    },
+    {
+     "art": "A child pressing a fruit gently with a finger and smelling it.",
+     "caption": "2. Look, feel gently and smell."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "At a fruit shop, a market stall or the kitchen, pick a raw and a ripe fruit of the same kind. A fruit seller can show you. Ask your child to look at them side by side.",
+     "say": "Here is the same fruit, raw and ripe. How do they look different? Which would an animal choose?",
+     "kid": "Look at the raw and the ripe fruit. Say two differences.",
+     "ask": [
+      {
+       "q": "What is different about the colour?",
+       "good": [
+        "The ripe one is yellow or red. The raw one is green."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 7,
+     "do": "Gently press each fruit with a finger. Smell each one. Draw both fruits and write the differences: colour, firmness and smell.",
+     "say": "Press gently. Smell. Which is softer? Which smells stronger? Write what you notice.",
+     "kid": "Press gently. Smell. Draw both fruits.",
+     "parent": "If you only have a ripe fruit, compare it with a photograph of the raw fruit or a raw one at a shop. A green banana put on a shelf at home turns yellow in a few days, so you can look again."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Ask the question and listen.",
+     "say": "A raw fruit is green and hard, so it hides among leaves. A ripe fruit stands out. Who is the colour for?",
+     "kid": "Who is a ripe fruit's colour for?",
+     "check": {
+      "t": "mcq",
+      "q": "Why is an unripe fruit often green and sour?",
+      "options": [
+       "Its seeds are not ready to travel, so green hides it and sour keeps mouths away",
+       "It tastes bad because it is old",
+       "Animals cannot see green fruits at all"
+      ],
+      "a": 0,
+      "why": "A green, sour fruit is not ready. When the seeds are ready, the colour and sweetness change, and the fruit calls to the animals who will carry them."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Plant a Seed: the last carrier",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you plant seeds in a pot or a cut bottle at the right depth. You will find out how to look after a seedling, and you will be the last carrier of the seed.",
+   "materials": [
+    {
+     "item": "a small pot, a katori or a plastic bottle cut in half, with a hole made in the bottom by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a handful of soil from a plant pot or a bag of potting soil",
+     "qty": 1
+    },
+    {
+     "item": "5 or 6 methi, mustard or moong seeds from the kitchen",
+     "qty": 1
+    },
+    {
+     "item": "a spoon of water",
+     "qty": 1
+    },
+    {
+     "item": "a label made from paper",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up makes the hole in the bottom of the pot or bottle. Wash your hands with soap after touching soil and seeds. Do not taste seeds, and use only seeds from the kitchen.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Fill the pot with soil. Plant the seeds at the right depth. Water gently and put the pot where light falls."
+    }
+   ],
+   "record": "Your labelled pot. Check it each day for a week, and draw what you see.",
+   "setup": [
+    {
+     "art": "A cut bottle with a hole in the bottom, filled with soil.",
+     "caption": "1. Fill the pot with soil."
+    },
+    {
+     "art": "A finger making a small dip and a methi seed dropped into it.",
+     "caption": "2. Make a dip about as deep as two seeds."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "A grown-up makes a hole in the bottom of the pot or bottle. Fill it with soil to about two fingers from the top. Press the soil gently.",
+     "say": "A hole in the bottom lets extra water drain out. Why do you think the soil should not sit in puddles?",
+     "kid": "Fill the pot with soil. Press it gently.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why is there a hole in the bottom?",
+       "good": [
+        "So extra water can drain out."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Make a small dip about as deep as two seeds stacked up. Drop in the seeds. Cover them lightly with soil. Water gently with a spoon.",
+     "say": "A seed planted too deep runs out of stored food before she reaches the light. Make the dip about as deep as two seeds stacked up.",
+     "kid": "Make a small dip. Drop in your seeds. Cover them lightly.",
+     "parent": "Seeds from the kitchen, such as methi, moong or mustard, sprout in a few days in warm weather and about a week in cool weather. A washed mango stone or a ber stone may take some weeks. Keep the soil as damp as a wrung-out cloth."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Put the pot where light falls for part of the day, such as a windowsill or a balcony. Make a label with the date. Wash your hands.",
+     "say": "Where does light fall for part of the day? Put the pot there. Check it every morning.",
+     "kid": "Put your pot in the light. Wash your hands with soap.",
+     "parent": "A big tree needs open ground and lots of room. If you plant a mango stone, ask where the tree could live for many years before you plant it out.",
+     "check": {
+      "t": "mcq",
+      "q": "Why do we plant a seed only about two seeds deep?",
+      "options": [
+       "She would use up her small food store before reaching the light",
+       "Seeds like to be buried deep",
+       "Deep seeds grow faster"
+      ],
+      "a": 0,
+      "why": "A seed has only a small store of food. If she is too deep, she uses it up before her shoot can reach the light. Too shallow and she dries out."
+     }
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Crowded Cup, Roomy Cup: two weeks of moong",
+   "days": 14,
+   "mins": 50,
+   "context": "In this project you grow 20 moong seeds in one small cup and 3 in another cup, with the same soil, water and light. You watch for two weeks. You will find out how crowding changes the way seedlings grow. Start this early, because it takes two weeks.",
+   "materials": [
+    {
+     "item": "23 moong seeds from the kitchen, soaked in water overnight",
+     "qty": 1
+    },
+    {
+     "item": "two small cups or katoris of the same size, with a small hole in the bottom of each",
+     "qty": 1
+    },
+    {
+     "item": "soil, enough to fill both cups",
+     "qty": 1
+    },
+    {
+     "item": "water, a spoon and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "two paper labels: 'crowded' and 'roomy'",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up makes the hole in the bottom of each cup. Wash your hands with soap every time you handle the soil or the seeds. Do not taste the seeds.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 5,
+     "what": "In the evening, soak 23 moong seeds in water."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Fill both cups with soil. Plant 20 seeds in the crowded cup and 3 seeds in the roomy cup. Water both and put them side by side in the light."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Check that both are damp. Count how many seedlings have come up in each cup."
+    },
+    {
+     "day": 7,
+     "mins": 8,
+     "what": "Measure the tallest seedling in each cup. Draw both cups."
+    },
+    {
+     "day": 10,
+     "mins": 5,
+     "what": "Look and draw again. Water if the soil is dry."
+    },
+    {
+     "day": 14,
+     "mins": 12,
+     "what": "Measure and count in both cups. Compare the seedlings: thickness, height, leaning and colour."
+    }
+   ],
+   "record": "Drawings and measurements on days 4, 7, 10 and 14, and one line comparing the cups.",
+   "setup": [
+    {
+     "art": "Two small cups side by side, one packed with seedlings and one with three.",
+     "caption": "1. One crowded cup and one roomy cup."
+    },
+    {
+     "art": "A ruler beside the tallest seedling in the crowded cup.",
+     "caption": "2. Measure the tallest seedling in each cup."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Day 1 evening. Put 23 moong seeds in a bowl of water and leave them overnight.",
+     "say": "Soaking tells the seeds to wake up. Tomorrow we will plant them in two cups.",
+     "kid": "Soak 23 moong seeds in water overnight.",
+     "wait": "Leave them overnight"
+    },
+    {
+     "id": "s2",
+     "mins": 15,
+     "do": "Day 2. Fill both cups with soil. In the crowded cup plant 20 seeds, spaced as best you can, about as deep as two seeds stacked. In the roomy cup plant 3 seeds, well apart. Water both gently. Put them side by side in the same light.",
+     "say": "Same soil, same water, same light. Only the number of seeds is different. What do you think will happen to the crowded seedlings?",
+     "kid": "Plant 20 seeds in one cup and 3 in the other. Water gently.",
+     "ask": [
+      {
+       "q": "What will happen in each cup? Why?",
+       "good": [
+        "The crowded one will have thin seedlings.",
+        "All will grow because they all have water."
+       ]
+      }
+     ],
+     "parent": "Moong sprouts in 2 to 3 days in warm weather and about 4 in cool weather. If fewer than half have come up by day 5, soak another 23 seeds and start again in new cups.",
+     "wait": "Wait two days"
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Day 4. Check that the soil in both cups is damp but not wet. Count the seedlings that have come up in each cup. Write the numbers.",
+     "say": "How many seedlings are up in each cup? Is the soil damp?",
+     "kid": "Count the seedlings in each cup.",
+     "wait": "Wait three days"
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Day 7. Measure the tallest seedling in each cup with the ruler. Draw both cups side by side.",
+     "say": "Which cup has the taller seedlings? Which has thicker ones? Do they lean?",
+     "kid": "Measure the tallest seedling in each cup. Draw both cups.",
+     "ask": [
+      {
+       "q": "What do you notice about the crowded seedlings?",
+       "good": [
+        "They are thin and lean towards the light.",
+        "They are tangled."
+       ]
+      }
+     ],
+     "wait": "Wait three days"
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Day 10. Look and draw both cups again. Water if the soil is dry.",
+     "say": "What has changed since day 7? Which cup looks healthier?",
+     "kid": "Look and draw again. Water if the soil is dry.",
+     "wait": "Wait four days"
+    },
+    {
+     "id": "s6",
+     "mins": 12,
+     "do": "Day 14. Measure and count. Compare the two cups: height, thickness, leaning and colour. Write what you found.",
+     "say": "Now compare the two cups. What was the same? What was different? Why do you think it happened?",
+     "kid": "Compare the two cups. What was different? Why?",
+     "ask": [
+      {
+       "q": "Why might a seedling who lands far from her parent do better?",
+       "good": [
+        "She would have more room and light.",
+        "She would not be crowded."
+       ]
+      }
+     ],
+     "parent": "Differences are clearest after day 10. If the two cups look the same, the weather may have helped them all. That is also a result. This test cannot tell if seedlings under a real tree behave the same way, or how enemies of the parent matter. Pull out some of the crowded seedlings, which gardeners call thinning, and see if the rest grow stronger.",
+     "check": {
+      "t": "mcq",
+      "q": "The crowded cup had thin, leaning seedlings. What is the best reason?",
+      "options": [
+       "The seedlings competed for light, water and room",
+       "Moong seeds do not like each other",
+       "The crowded cup got less water from the sky"
+      ],
+      "a": 0,
+      "why": "Seedlings in a crowded cup compete. They stretch towards the light and grow thin. The roomy cup's seedlings each had their own share."
+     }
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "The Longest-Flying Seed: design a seed that stays in the air",
+   "mins": 25,
+   "context": "This is a design challenge. You make a seed out of a paper clip and design a parachute or a wing for it, so that it falls as slowly as possible. You test your design against others. You will find out which shapes slow a fall.",
+   "problem": "A paper clip is your 'seed'. Design a parachute or a wing for it so that it falls slowly from shoulder height, so a breeze would have a long time to carry it.",
+   "constraints": [
+    "The 'seed' is always one paper clip, so every design carries the same weight.",
+    "Use only paper, tissue paper, thread, tape and cotton wool.",
+    "Drop from shoulder height while standing on the floor.",
+    "The design must be done in the time given, and tested at least three times."
+   ],
+   "materials": [
+    "one paper clip per design",
+    "a sheet of paper",
+    "tissue paper or a thin cloth",
+    "thread, tape and scissors, used by a grown-up",
+    "a clock or phone with a stopwatch, or just count 'one, two' slowly"
+   ],
+   "general": [
+    "A parachute: a square of tissue paper with four threads tied to the paper clip.",
+    "A wing: a strip of paper folded at one end, with the clip fixed to the other end, which spins as it falls."
+   ],
+   "creative": [
+    "A tuft of cotton wool with the clip hanging underneath.",
+    "A paper spinner with two wings that turn like a sal fruit.",
+    "A cone of paper shaped like an open umbrella.",
+    "Something nobody has tried, such as a flat paper circle with a clip in the middle."
+   ],
+   "your_turn": "Now invent your own design. Test it three times against your best design so far, dropping both at the same moment. Which stays in the air longer? Why do you think so?",
+   "setup": [
+    {
+     "art": "A paper clip tied under a small tissue paper parachute with four threads.",
+     "caption": "1. Make a seed with a parachute or a wing."
+    },
+    {
+     "art": "A child holding two different seed designs at shoulder height, ready to drop.",
+     "caption": "2. Drop two designs at the same moment."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Read the problem. Give your child a paper clip and ask for a plan before they build.",
+     "say": "Your paper clip is a seed. How can you make it fall slowly? What would you add to it?",
+     "kid": "Think of a way to slow the paper clip's fall.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What could slow the fall?",
+       "good": [
+        "A big flat sheet that catches air.",
+        "Lots of fluffy cotton."
+       ]
+      }
+     ],
+     "parent": "A grown-up cuts and ties if the child needs help."
+    },
+    {
+     "id": "s2",
+     "mins": 14,
+     "do": "Your child builds one design and drops it from shoulder height three times. Then they build a second design. Drop both together, three times, and note which lands later each time.",
+     "say": "Build your first seed. Drop it three times. Now build a second kind. Drop both at the same moment. Which stays in the air longer?",
+     "kid": "Build a seed. Drop it three times. Then build a second kind.",
+     "parent": "Drop the two designs at exactly the same height at the same moment. A design that spins may drift sideways. Note that too, since a breeze would carry it far."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Compare the designs. Ask which was best and why.",
+     "say": "Which design stayed in the air longest? What shape was it? Did it spin, drift or float straight down?",
+     "kid": "Which design stayed in the air longest?",
+     "think": "If you were a plant, which design would you choose for a windy hilltop? What would change for a seed that lands in a river?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A seedling grows right under her parent tree. Why might she struggle?",
+   "opts": [
+    "The parent tree is angry with her",
+    "She has to share light, water and room with the big tree",
+    "Seedlings cannot grow in soil"
+   ],
+   "a": 1,
+   "why": "The parent's leaves take much of the light and the roots take much of the water. A seedling who lands farther off meets less crowding.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A tomato plant comes up in a flowerpot where nobody sowed tomatoes. What is the likeliest reason?",
+   "opts": [
+    "A tomato plant walked there",
+    "The pot made the seed out of soil",
+    "A seed travelled there, in soil or in droppings"
+   ],
+   "a": 2,
+   "why": "A plant cannot walk. A seed is the one part that can travel, and many travel by a carrier such as a bird or in soil.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a fruit in science?",
+   "opts": [
+    "A bhindi",
+    "A carrot",
+    "A spinach leaf"
+   ],
+   "a": 0,
+   "why": "A fruit is the part that grows from a flower and holds seeds. A bhindi has seeds inside. A carrot is a root and a spinach leaf is a leaf.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a pea pod, which part is the seed?",
+   "opts": [
+    "The pod, with the peas as the fruit",
+    "Each pea, with the pod as the fruit around them",
+    "The thin stem that holds the pod"
+   ],
+   "a": 1,
+   "why": "The fruit is the whole container that grew from the flower. The seeds are the peas inside it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A fruit is covered in tiny hooks and has no sweet flesh. How does it most likely travel?",
+   "opts": [
+    "A bird swallows it whole",
+    "It floats down a river",
+    "It sticks to the fur or clothes of a passing animal"
+   ],
+   "a": 2,
+   "why": "Hooks catch in fur and socks, and the fruit falls off far away. A fruit that is swallowed is sweet and juicy.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which seed is most likely carried by wind?",
+   "opts": [
+    "A tiny seed with a tuft of silky hairs",
+    "A heavy round seed with a smooth shell",
+    "A seed with a hook"
+   ],
+   "a": 0,
+   "why": "Silky hairs slow the fall, so a breeze has time to carry the seed. A hook is for fur, and a heavy smooth seed drops straight down.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A fruit has a thick, waterproof husk full of air. Which journey does it suit?",
+   "opts": [
+    "Being thrown by a pod",
+    "Floating on water",
+    "Sticking to a goat"
+   ],
+   "a": 1,
+   "why": "Air inside makes the husk float, like a coconut. A fruit that floats can be lifted by a tide and travel on the sea.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A fruit has sweet flesh around one hard stone. Who carries the seed?",
+   "opts": [
+    "The wind, which blows the flesh away",
+    "A river, which dissolves the flesh",
+    "An animal who eats the flesh and drops the stone"
+   ],
+   "a": 2,
+   "why": "The flesh is a payment for the ride. The stone is too hard to digest, so it is spat out or comes out in droppings far away.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A raw ber is green and sour. When ripe, she is red-brown and sweet. Why does she change?",
+   "opts": [
+    "Colour and sweetness call carriers once the seed is ready",
+    "The tree is tired of the fruit",
+    "Ripe fruit changes colour only from the Sun"
+   ],
+   "a": 0,
+   "why": "Green hides the fruit and sour keeps mouths away until the seed is ready. Then the colour and the sweetness invite a bird to eat the fruit and carry the stone.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Some fruits are eaten by animals at night. Which kind is likely?",
+   "opts": [
+    "Bright red with no smell",
+    "Dull in colour with a strong smell",
+    "Hard and green with no smell"
+   ],
+   "a": 1,
+   "why": "In the dark, colour does not help. A nose can find a strong smell. Fruits for day-time animals are often bright.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair matches a plant to the way her seeds travel?",
+   "opts": [
+    "Coconut, wind",
+    "Burr, water",
+    "Balsam, bursting pod"
+   ],
+   "a": 2,
+   "why": "A balsam pod snaps open and throws seeds. A coconut floats on water, and a burr sticks to fur.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A plant from far away is spreading into a forest. Why do people argue about calling her a weed?",
+   "opts": [
+    "They judge her by different effects, such as crowding or crafts",
+    "Scientists agree that every introduced plant is a weed",
+    "A plant can never be a weed"
+   ],
+   "a": 0,
+   "why": "People look at different things. Some see plants crowded out. Others see butterflies, food or craft. So there is no single answer.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "You plant a methi seed. Which depth is best?",
+   "opts": [
+    "On top of the soil",
+    "About as deep as two seeds stacked up",
+    "As deep as a finger"
+   ],
+   "a": 1,
+   "why": "Too deep and the seed runs out of stored food before she reaches the light. On top she may dry out.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a pot for a seedling need a hole in the bottom?",
+   "opts": [
+    "Air can escape",
+    "The roots need to escape",
+    "Extra water can drain out"
+   ],
+   "a": 2,
+   "why": "A seedling in soaking soil can rot. The hole lets extra water drain away.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "How seeds travel (core)",
+   "tier": "core",
+   "mins": 25,
+   "items": [
+    {
+     "t": "sort",
+     "p": "Which way does each one travel? Put each one in a box.",
+     "cats": [
+      "Wind",
+      "Water",
+      "Animals",
+      "Bursting"
+     ],
+     "items": [
+      [
+       "a seed with a papery wing",
+       "Wind"
+      ],
+      [
+       "a fruit with a floating, air-filled husk",
+       "Water"
+      ],
+      [
+       "a burr that sticks to a goat",
+       "Animals"
+      ],
+      [
+       "a pod that pops when it is ripe",
+       "Bursting"
+      ],
+      [
+       "a ber eaten by a bird",
+       "Animals"
+      ]
+     ],
+     "a": "as given",
+     "why": "A fruit's shape tells its journey: wings and hairs for wind, air inside for water, hooks or juicy flesh for animals, tight walls for bursting."
+    },
+    {
+     "t": "mcq",
+     "p": "What is seed dispersal?",
+     "opts": [
+      "A seed growing roots",
+      "A seed splitting in two",
+      "A seed moving away from the parent plant"
+     ],
+     "a": 2,
+     "why": "Dispersal means spreading out. It is how seeds travel away from the plant that made them."
+    },
+    {
+     "t": "truefalse",
+     "p": "A mango tree can walk to a better spot.",
+     "a": false,
+     "why": "False. Roots hold a tree in one place for life. The seed is the one part that can travel."
+    },
+    {
+     "t": "fill",
+     "p": "A seedling under the parent has to share light, water and ____ .",
+     "a": [
+      "room",
+      "space"
+     ],
+     "why": "A crowded seedling competes for light, water and room. A seedling who lands farther off meets less crowding."
+    },
+    {
+     "t": "match",
+     "p": "Match each plant to how her seeds travel.",
+     "pairs": [
+      [
+       "Drumstick",
+       "winged seeds blown by wind"
+      ],
+      [
+       "Coconut",
+       "floats on the sea"
+      ],
+      [
+       "Ber",
+       "eaten by a bird or a monkey"
+      ],
+      [
+       "Balsam",
+       "pod bursts and throws seeds"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "A plant's fruit is built for one main journey. Each of these plants is a good example of a different way."
+    },
+    {
+     "t": "order",
+     "p": "Put these in order: how a ber seed travels.",
+     "items": [
+      "A bird eats the sweet flesh",
+      "The hard stone is dropped far from the tree",
+      "The stone lands in damp soil",
+      "A new ber plant can sprout"
+     ],
+     "a": [
+      "A bird eats the sweet flesh",
+      "The hard stone is dropped far from the tree",
+      "The stone lands in damp soil",
+      "A new ber plant can sprout"
+     ],
+     "why": "The bird gets food. The seed gets a ride. Each step needs the step before it."
+    },
+    {
+     "t": "write",
+     "p": "What does a plant get from paying a bird with sweet fruit?",
+     "lines": 2,
+     "a": "The bird carries the seed away from the parent, so the seedling has more room and a chance to grow.",
+     "why": "Sweet flesh is a payment for a ride. The bird gets food, and the plant gets her seeds carried."
+    },
+    {
+     "t": "draw",
+     "p": "Draw a fruit that wind could carry. Add the parts that help it fly.",
+     "a": "A fruit with a tuft of hairs or a thin wing.",
+     "why": "Hairs act like a parachute and wings make a seed spin or glide. Both slow the fall so the wind can carry the seed.",
+     "art": "A blank box with a small seed drawn in the middle."
+    },
+    {
+     "t": "perspective",
+     "p": "Did coconuts cross the oceans by floating, or did people carry them?",
+     "views": [
+      {
+       "who": "Botanists who tested floating in the 1900s",
+       "says": "Coconuts float for a long time and still sprout, so the sea could carry them."
+      },
+      {
+       "who": "Bee Gunn and other scientists who compared coconut DNA in 2011",
+       "says": "The pattern of mixing follows old sailing routes, so people carried them too."
+      }
+     ],
+     "ask": "What other evidence would you want before deciding?",
+     "a": "For example: old records of ships carrying coconuts, or the DNA of coconuts on islands with no sailors. Both views are partly right, and scientists still argue.",
+     "why": "Both sea and boats may have carried coconuts. A good answer names a test, such as comparing the DNA of coconuts on different shores."
+    },
+    {
+     "t": "mcq",
+     "p": "Why are seedlings in a crowded cup tall and thin?",
+     "opts": [
+      "They stretch towards the light because they compete",
+      "They are the oldest seedlings",
+      "They get more water than the rest"
+     ],
+     "a": 0,
+     "why": "In a crowd, each seedling is shaded by the others. They stretch up for light and grow thin."
+    },
+    {
+     "t": "label",
+     "p": "Draw arrows to show how a ber seed gets from the tree to the far place.",
+     "a": "An arrow from the tree to the bird, and a second arrow from the bird to the far place.",
+     "why": "A bird eats the fruit and flies off. The stone is dropped far from the tree.",
+     "art": "A ber tree on the left, a bird on a branch, and an empty patch of ground far on the right."
+    },
+    {
+     "t": "truefalse",
+     "p": "A fruit is only something sweet that we eat.",
+     "a": false,
+     "why": "False. In science a fruit is any part that grows from a flower and holds seeds. A drumstick and a bhindi are fruits."
+    },
+    {
+     "t": "count",
+     "p": "A tree drops 40 seeds. 25 land under the tree and 10 land a few steps away. How many land farther?",
+     "a": "5",
+     "why": "25 + 10 = 35 land close. 40 - 35 = 5 land farther. The few that go far can start new plants."
+    },
+    {
+     "t": "odd",
+     "p": "Which one is the odd one out?",
+     "opts": [
+      "Drumstick seed with wings",
+      "Cotton seed with hairs",
+      "Sal fruit that spins",
+      "Burr with hooks"
+     ],
+     "a": 3,
+     "why": "The first three use wind. The burr has hooks and rides on an animal."
+    },
+    {
+     "t": "write",
+     "p": "Say to a grown-up: what should you do after touching soil and seeds, and why?",
+     "lines": 2,
+     "a": "Wash my hands with soap, because soil carries germs. Never taste wild seeds or fruits because some are poisonous.",
+     "why": "Some seeds, such as castor, are poisonous if chewed, and soil can carry germs. So we wash our hands and never taste wild seeds or fruit."
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Crowds, colours and carriers (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why might a seedling under a thick mango tree grow badly?",
+     "opts": [
+      "The mango tree sends the seedling away",
+      "The parent's leaves and roots take most of the light and water",
+      "Mango soil has no water"
+     ],
+     "a": 1,
+     "why": "Under a thick tree the ground is often bare, because little light gets through and the roots take the water."
+    },
+    {
+     "t": "truefalse",
+     "p": "A coconut floats because its husk is full of air.",
+     "a": true,
+     "why": "True. The husk is a thick layer of brown fibres with air in it, so the coconut floats on the sea."
+    },
+    {
+     "t": "sort",
+     "p": "Does the seed ride inside an animal or outside? Put each one in a box.",
+     "cats": [
+      "Inside an animal",
+      "Outside an animal"
+     ],
+     "items": [
+      [
+       "a ber stone eaten by a bird",
+       "Inside an animal"
+      ],
+      [
+       "a burr in a goat's fur",
+       "Outside an animal"
+      ],
+      [
+       "a peepal fig swallowed by a barbet",
+       "Inside an animal"
+      ],
+      [
+       "spear grass seeds in a sock",
+       "Outside an animal"
+      ],
+      [
+       "a mango stone dropped by a fruit bat",
+       "Inside an animal"
+      ]
+     ],
+     "a": "as given",
+     "why": "A fruit with food is eaten and the seed rides inside. A fruit with hooks sticks on the outside and offers no food."
+    },
+    {
+     "t": "fill",
+     "p": "A seed's tuft of hairs slows the fall, so even a light ____ has time to push it far.",
+     "a": [
+      "breeze",
+      "wind"
+     ],
+     "why": "A slow faller stays in the air longer. A light breeze can push it a long way sideways."
+    },
+    {
+     "t": "match",
+     "p": "Match each plant to a feature of her fruit.",
+     "pairs": [
+      [
+       "Cotton",
+       "long white hairs on the seeds"
+      ],
+      [
+       "Coconut",
+       "a husk full of air"
+      ],
+      [
+       "A burr plant",
+       "tiny hooks"
+      ],
+      [
+       "Balsam",
+       "pod walls stretched tight"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Each feature is a clue to the journey: hairs for wind, air for water, hooks for fur, tight walls for bursting."
+    },
+    {
+     "t": "order",
+     "p": "Put these in order: how a balsam pod throws her seeds.",
+     "items": [
+      "The pod swells and its walls stretch tight",
+      "A touch breaks the seams",
+      "The walls curl in a snap",
+      "The seeds are thrown out"
+     ],
+     "a": [
+      "The pod swells and its walls stretch tight",
+      "A touch breaks the seams",
+      "The walls curl in a snap",
+      "The seeds are thrown out"
+     ],
+     "why": "Like a bent ruler that is let go, the stretched walls snap back when the seams give way."
+    },
+    {
+     "t": "write",
+     "p": "Most seeds land near the tree. Why can the few who travel far matter so much?",
+     "lines": 3,
+     "a": "They can start new plants in places that have none, such as islands, roofs or land that was cleared by a volcano.",
+     "why": "After a volcano on Krakatau blew apart, new forest grew from rare long trips of seeds and spores. A few long journeys can change the map."
+    },
+    {
+     "t": "draw",
+     "p": "Draw a seed with a parachute and a seed with a wing, side by side.",
+     "a": "One seed under a round tuft of hairs, and one seed with a flat wing.",
+     "why": "A parachute makes a seed float down slowly. A wing makes it spin or glide. Both give the wind more time to carry the seed.",
+     "art": "Two blank boxes labelled 'parachute' and 'wing', each with a small seed in the middle."
+    },
+    {
+     "t": "perspective",
+     "p": "Parthenium and lantana now grow along many Indian roads.",
+     "views": [
+      {
+       "who": "Many forest officers and ecologists in India",
+       "says": "They crowd out other plants, so they should be removed from forests."
+      },
+      {
+       "who": "The Soliga people of the BR Hills in Karnataka, and scientists such as Mark Davis",
+       "says": "Judge a plant by what she does. Lantana feeds butterflies and gives craft material."
+      }
+     ],
+     "ask": "What would you want to know before deciding to remove lantana from a place?",
+     "a": "What other plants and animals depend on her, who uses her, and whether she is crowding out others there. Both views have a point.",
+     "why": "People disagree about weeds. A good answer asks about the effects in one place, not only where the plant came from."
+    },
+    {
+     "t": "mcq",
+     "p": "A ripe ber looks red to a bird and may look grey-brown to a jackal at night. What can we say?",
+     "opts": [
+      "The fruit has only one true colour",
+      "Jackals are colour blind in every way",
+      "Colour depends on the eyes that see it"
+     ],
+     "a": 2,
+     "why": "Different eyes see different colours. A fruit's colour suits the animal whose eyes it needs to catch."
+    },
+    {
+     "t": "label",
+     "p": "Draw the hole in the pot and an arrow for the water that drains out.",
+     "a": "A hole in the bottom of the pot, a small dip at the top, and an arrow out of the hole.",
+     "why": "The hole lets extra water out. The dip is about two seeds deep. The arrow shows the water draining.",
+     "art": "An outline of a small pot with a soil line near the top."
+    },
+    {
+     "t": "truefalse",
+     "p": "Elephants and hornbills can carry big seeds far, so forests need them.",
+     "a": true,
+     "why": "True. A sparrow cannot swallow a big seed, but a hornbill can, and an elephant walks kilometres. If they vanish, big-seeded trees lose their carriers."
+    },
+    {
+     "t": "count",
+     "p": "One cup has 20 moong seeds and another has 3. How many more seeds are in the crowded cup?",
+     "a": "17",
+     "why": "20 - 3 = 17. The crowded cup has 17 more seeds sharing the same light, water and room."
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out?",
+     "opts": [
+      "Peepal",
+      "Banyan",
+      "Ber",
+      "Drumstick"
+     ],
+     "a": 3,
+     "why": "Peepal, banyan and ber seeds are carried by birds and other animals who eat the fruit. The drumstick's seeds have wings and travel on wind."
+    },
+    {
+     "t": "write",
+     "p": "Two friends drop a paper wing from a chair and cotton wool from the floor. What is unfair about the test?",
+     "lines": 3,
+     "a": "The two start from different heights. They should drop both from the same height at the same moment, and repeat three times.",
+     "why": "A fair test changes only one thing. Here height changes too. Repeating three times reduces the chance of a fluke."
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, arguments and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Seedlings near a parent tree die more often than far ones. Which idea does this support?",
+     "opts": [
+      "The parent's enemies gather near the parent",
+      "Seeds like crowds",
+      "Seedlings near the parent get more light"
+     ],
+     "a": 0,
+     "why": "Insects and fungi who eat one kind of tree settle near her. A seed who lands far away meets fewer of them."
+    },
+    {
+     "t": "truefalse",
+     "p": "An introduced plant is always harmful.",
+     "a": false,
+     "why": "False. Chilli and tomato were also introduced, and nobody calls them weeds. What a plant does in a place matters more than where she came from."
+    },
+    {
+     "t": "write",
+     "p": "If the hornbills of a forest vanish, why might some big-seeded trees lose their young?",
+     "lines": 3,
+     "a": "Only big birds can swallow and carry the big seeds far. Without them the seeds fall under the parent, where seedlings compete and meet the parent's enemies.",
+     "why": "Large animals carry large seeds far. If they disappear, those trees lose their carriers."
+    },
+    {
+     "t": "perspective",
+     "p": "Do plants choose when to release their seeds?",
+     "views": [
+      {
+       "who": "Researchers who say plants decide",
+       "says": "A plant senses her seeds and the weather, and decides when to act."
+      },
+      {
+       "who": "Researchers who say it is automatic",
+       "says": "It is an automatic response, like a thermostat, and not a choice."
+      }
+     ],
+     "ask": "What test could help you tell the two ideas apart?",
+     "a": "For example: see if the plant changes her timing in new, never-met weather, which an automatic switch might not do.",
+     "why": "Scientists still argue about this. A good answer says what to change and what to watch, and does not mark either view as right."
+    },
+    {
+     "t": "mcq",
+     "p": "Which one is NOT copied from a travelling seed?",
+     "opts": [
+      "A hook-and-loop strip on a shoe",
+      "A glider wing shaped like a gliding seed",
+      "A steel spoon"
+     ],
+     "a": 2,
+     "why": "The strip copies burr hooks, and a glider wing was shaped like a gliding seed. A steel spoon is not."
+    },
+    {
+     "t": "mcq",
+     "p": "Why is it unfair to call lantana a weed only because she came from far away?",
+     "opts": [
+      "Because she is pretty",
+      "Because no plant ever travels",
+      "Chilli came from far away too, and is not called a weed"
+     ],
+     "a": 2,
+     "why": "The place a plant came from does not settle if she is harmful. What she does in a place does."
+    },
+    {
+     "t": "match",
+     "p": "Match each seed to her carriers, first and next.",
+     "pairs": [
+      [
+       "Castor seed",
+       "thrown by the pod, then carried by ants"
+      ],
+      [
+       "Coconut",
+       "floats on the sea, and rides in boats"
+      ],
+      [
+       "Ber stone",
+       "passes through a jackal, then washed by rain"
+      ],
+      [
+       "Cotton seed",
+       "caught by wind, floats on water, tangles in fur"
+      ]
+     ],
+     "a": "pairs as given",
+     "why": "Real seeds do not stay in one box. A good question is: what could carry her first, and what next?"
+    },
+    {
+     "t": "fill",
+     "p": "A seed is the only part of a plant's life when she can ____ .",
+     "a": [
+      "travel",
+      "move"
+     ],
+     "why": "A plant's roots hold her in one place for life. The seed is the traveller."
+    },
+    {
+     "t": "draw",
+     "p": "Draw a seed you invent for a windy rooftop. Show how she flies.",
+     "a": "A seed with wings or hairs and an arrow showing wind.",
+     "why": "A good design slows the fall so the wind has more time to carry the seed. There is more than one good answer.",
+     "art": "A blank box with a rooftop line at the bottom and wind lines at the top."
+    },
+    {
+     "t": "write",
+     "p": "An ant carries a seed away and eats her. Did that seed fail? Say why or why not.",
+     "lines": 3,
+     "a": "For the seed, yes, because she will not grow. For the ants, no, because the seed fed them. Most seeds never become plants, and that is part of how living beings feed each other.",
+     "why": "There is more than one view. A strong answer says what happened for the seed and for the ants."
+    },
+    {
+     "t": "mcq",
+     "p": "A crowded cup and a roomy cup of moong are compared. What makes it a fair test?",
+     "opts": [
+      "Different soil in each cup",
+      "Same soil, water and light, and only the number of seeds changes",
+      "A bigger cup for the crowded seeds"
+     ],
+     "a": 1,
+     "why": "A fair test changes one thing. Here it is the number of seeds, and everything else is the same."
+    },
+    {
+     "t": "truefalse",
+     "p": "Science has a final, agreed definition of life that decides exactly what is alive.",
+     "a": false,
+     "why": "False. Scientists use working definitions. The edges, such as viruses, are still argued about, and what a seed's life is remains an open question."
+    },
+    {
+     "t": "write",
+     "p": "Write a question about seeds that nobody can answer yet. How could someone find out?",
+     "lines": 3,
+     "a": "For example: what are the long hairs on a wild cotton seed for? Someone could watch many seeds in wind, water and fur.",
+     "why": "Scientists still do not know many things about seeds, such as how far the rarest journeys go. A good answer asks a real question and names one way to look."
+    },
+    {
+     "t": "count",
+     "p": "A child picked 12 red, 10 yellow, 3 green and 5 brown dots. How many in all?",
+     "a": "30",
+     "why": "12 + 10 + 3 + 5 = 30. Green was picked least, which suggests it is hard to see among green leaves.",
+     "how": "e1"
+    },
+    {
+     "t": "perspective",
+     "p": "As the air gets hotter, some trees may need to grow in cooler places.",
+     "views": [
+      {
+       "who": "Some ecologists",
+       "says": "People should carry tree seeds to cooler places, because the trees cannot move fast enough alone."
+      },
+      {
+       "who": "Other ecologists",
+       "says": "New plants in a place can become invaders, so people should be careful."
+      }
+     ],
+     "ask": "What would you want to know before carrying seeds to a new place?",
+     "a": "Which plants and animals already live there, and whether the new tree could crowd them out. Both views want trees and forests to do well.",
+     "why": "This is still argued about. A good answer asks about the effects on the place that gets the seeds."
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "The hook-and-loop fastener on shoes and school bags copies the hooks of a burr, and was invented after a Swiss engineer looked at burrs on his dog.",
+  "Seed balls, made of clay and compost with seeds inside, are thrown onto bare land before the rains to start new plants.",
+  "Farmers and gardeners thin crowded seedlings, as in a paddy nursery, so that the rest have room to grow strong.",
+  "Forest workers and scientists in Arunachal Pradesh follow hornbills, and Nyishi villagers near Pakke guard hornbill nests, because the birds carry the seeds of many forest trees.",
+  "Engineers study gliding and spinning seeds to design wings and tiny flying devices that spread out from a point.",
+  "People who run plant nurseries soak seeds, plant them about two seeds deep and keep the soil damp, as in the activity Plant a Seed."
+ ],
+ "spotted": [
+  {
+   "text": "A small peepal plant growing in a crack of a wall or a drain.",
+   "art": "A small peepal seedling with heart-shaped leaves growing from a crack in a wall."
+  },
+  {
+   "text": "White silk seed tufts floating from an erukku plant by the roadside.",
+   "art": "White silky seeds drifting from a dry erukku pod beside a road."
+  },
+  {
+   "text": "Drumstick pods hanging from the tree or lying at a vegetable shop.",
+   "art": "Long green drumstick pods on a vegetable cart."
+  },
+  {
+   "text": "A coconut seller's heap of coconuts, with brown husks on some.",
+   "art": "A coconut seller's cart with green and brown coconuts."
+  },
+  {
+   "text": "Burrs on your socks or a dog's fur after a walk in a park.",
+   "art": "Small burrs stuck to a child's sock and a dog's fur."
+  },
+  {
+   "text": "A balsam plant's pods in a monsoon garden, and the pop of a seed when you touch one.",
+   "art": "A balsam plant with fat green pods beside pink flowers."
+  }
+ ],
+ "ask_kids": [
+  "Where could you find a plant growing where nobody planted it?",
+  "Which seed in the kitchen could float on water?",
+  "How do you think the seeds of a ber travel?",
+  "Why might a ripe fruit be red?",
+  "Which seed would you like to plant, and where?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the coconut say to the sea?",
+   "a": "Thanks for the lift!"
+  },
+  {
+   "j": "Why did the burr like the dog?",
+   "a": "He was great at hanging out!"
+  },
+  {
+   "j": "What did the drumstick seed say to the wind?",
+   "a": "Let's wing it!"
+  },
+  {
+   "j": "Why was the balsam pod invited to every party?",
+   "a": "She knew how to pop in!"
+  },
+  {
+   "j": "Why did the peepal seedling move into the wall?",
+   "a": "Cheap rent and a great view!"
+  },
+  {
+   "j": "Why was the barbet a good delivery bird?",
+   "a": "She dropped the seeds off for free!"
+  },
+  {
+   "j": "Why did the cotton seed love the wind?",
+   "a": "Nothing like a lift for your hairdo!"
+  },
+  {
+   "j": "How does a seed say goodbye?",
+   "a": "See you later, I'm taking off!"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A cup of soil has 60 square centimetres of ground. In the crowded cup, 20 seeds share it. In the roomy cup, 3 seeds share it. How much ground does each seed get in each cup? About how many times more does a roomy seed get?",
+   "answer": "3 square centimetres in the crowded cup and 20 in the roomy cup. About 7 times more.",
+   "explain": "60 ÷ 20 = 3. 60 ÷ 3 = 20. 20 ÷ 3 is about 7.",
+   "math_unit": "math.multiplication-division.meaning.L3",
+   "how": "p1",
+   "context": "This is about Crowded Cup, Roomy Cup, where you grew 20 and 3 moong seeds in cups of the same size.",
+   "why_maths": "Dividing the ground by the number of seeds shows how much room each seed gets, and why crowding matters."
+  },
+  {
+   "problem": "A pretend cotton seed falls 2 metres in 8 seconds. A pretend mustard seed falls 2 metres in 1 second. A breeze pushes both sideways at 3 metres each second as they fall. How far sideways does each travel?",
+   "answer": "The cotton seed travels 24 metres sideways. The mustard seed travels 3 metres.",
+   "explain": "Sideways distance is breeze speed times time in the air. 3 × 8 = 24. 3 × 1 = 3.",
+   "math_unit": "math.multiplication-division.meaning.L3",
+   "how": "a1",
+   "context": "This is about Slow Fallers, where a tuft falls more slowly than a seed.",
+   "why_maths": "Multiplying the breeze by the time in the air shows why a slow faller can travel much farther."
+  },
+  {
+   "problem": "In the Ripe Fruit Hunt a child picked 14 red dots out of 20 red dots on the cloth. What fraction of the red dots did she pick? What is that as a number out of 10?",
+   "answer": "14 out of 20. That is 7 out of 10.",
+   "explain": "14 out of 20 can be halved to 7 out of 10, because 14 ÷ 2 = 7 and 20 ÷ 2 = 10.",
+   "math_unit": "math.fractions.equivalent.L3",
+   "how": "e1",
+   "context": "This is about the Ripe Fruit Hunt, where you counted the dots of each colour.",
+   "why_maths": "Writing the count as a fraction lets you compare colours that had the same number of dots, and compare hunts."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.seeds-and-life-cycles.L3",
+  "title": "Seed to Seed Again",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Five ways a seed can travel, with real fruits",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "Shows the five main ways seeds travel, with real fruits.",
+   "check": "Search for a short children's film on seed dispersal. A parent may preview it."
+  },
+  {
+   "title": "How a seed sprouts, step by step",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "Shows a seed taking in water, splitting and sending out roots and a shoot, to go with planting your own.",
+   "check": "Search for a short film on germination in time-lapse. A parent may preview it."
+  },
+  {
+   "title": "Seeds that glide, spin and parachute",
+   "channel": "To be chosen",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 3,
+   "why": "Shows winged and parachute seeds slowly falling, like the ones you tested.",
+   "check": "Search for a slow-motion film of maple, dandelion or sal seeds falling. A parent may preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-printing",
+   "item": "Printed pages for the game cards and the worksheets",
+   "kind": "material",
+   "why": "The game cards and worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine, or draw by hand.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-paper",
+   "item": "Red, yellow, green and brown paper, or crayons",
+   "kind": "material",
+   "why": "For the Ripe Fruit Hunt dots. Coloured sheets cost about ₹3 to ₹5 each at a stationery shop, or colour white paper with crayons (₹40 to ₹100 a box).",
+   "url": "",
+   "used_in": [
+    "e1",
+    "c1"
+   ],
+   "plan": "Buy or find them before the day-1 cutting."
+  },
+  {
+   "id": "b-punch",
+   "item": "A paper hole punch (optional)",
+   "kind": "material",
+   "why": "It makes 80 dots in minutes. About ₹60 to ₹150 at a stationery shop. Without it, a grown-up cuts small squares with scissors.",
+   "url": "",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Have it ready on day 1."
+  },
+  {
+   "id": "b-cloth",
+   "item": "A green cloth and a brown cloth",
+   "kind": "household",
+   "why": "A green towel, dupatta or bedsheet, and a brown doormat or sheet, serve for the hunt. If you have none, colour a big sheet of newspaper with a green crayon.",
+   "url": "",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Find them on day 1."
+  },
+  {
+   "id": "b-seeds",
+   "item": "Moong, methi, mustard and coriander seeds",
+   "kind": "material",
+   "why": "For planting and the float test. About ₹20 to ₹50 for a packet of each in any grocery shop. Use seeds from the kitchen.",
+   "url": "",
+   "used_in": [
+    "e2",
+    "a1",
+    "a4",
+    "p1"
+   ],
+   "plan": "Buy a small packet of each before the first session."
+  },
+  {
+   "id": "b-pots",
+   "item": "Small cups or katoris, a bag of potting soil",
+   "kind": "material",
+   "why": "For planting and the two-week project. Cups are about ₹5 each, soil about ₹30 to ₹60 a bag at a plant shop. A cut plastic bottle and soil from a plant pot also work.",
+   "url": "",
+   "used_in": [
+    "a4",
+    "p1"
+   ],
+   "plan": "Have two cups and soil ready on day 2 of the project."
+  },
+  {
+   "id": "b-lens",
+   "item": "A magnifying glass (optional), cotton wool, tissue paper and paper clips",
+   "kind": "material",
+   "why": "For hooks and parachutes. A magnifying glass costs about ₹30 to ₹100, cotton wool about ₹10, tissue paper about ₹10 a sheet and paper clips about ₹10 a box.",
+   "url": "",
+   "used_in": [
+    "a1",
+    "a2",
+    "c1"
+   ],
+   "plan": "Keep them ready before the first session."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Why do seeds need to move away from the parent plant?",
+   "a": "So the seedling does not have to share light, water and room with a big plant."
+  },
+  {
+   "q": "What is a fruit in science?",
+   "a": "The part that grows from a flower and holds seeds."
+  },
+  {
+   "q": "Which fruit features suit wind, water, animals and bursting?",
+   "a": "Hairs or wings for wind, air inside for water, hooks or juicy flesh for animals, tight walls for bursting."
+  },
+  {
+   "q": "What does a ripe fruit's colour tell an animal?",
+   "a": "That the seeds are ready and the fruit is ready to be eaten."
+  },
+  {
+   "q": "Can you taste wild fruits and seeds you find outside?",
+   "a": "No. Some are poisonous."
+  },
+  {
+   "q": "How deep do you plant a small seed?",
+   "a": "About as deep as two seeds stacked up."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "intro",
+   "a1",
+   "e1",
+   "story",
+   "g1",
+   "cards"
+  ],
+  "default_order": [
+   "intro",
+   "a1",
+   "summary",
+   "terms",
+   "e1",
+   "p1",
+   "explanations",
+   "story",
+   "g1",
+   "a3",
+   "ws-core",
+   "e2",
+   "a2",
+   "a4",
+   "c1",
+   "ws-stretch",
+   "agreed",
+   "challenging",
+   "big_questions",
+   "videos",
+   "open_questions",
+   "roots",
+   "ws-challenge",
+   "quiz"
+  ],
+  "core": [
+   "a1",
+   "e1",
+   "g1",
+   "ws-core"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "warm": {
+  "words": [
+   "SEEDS",
+   "WINGS",
+   "BURST",
+   "FLOAT",
+   "BIRDS"
+  ],
+  "quiz": [
+   [
+    "A plant stays in one place, so her seeds do the travelling.",
+    true,
+    "The seed is the one time in a plant's life when she can move."
+   ],
+   [
+    "A fruit is always sweet.",
+    false,
+    "A fruit is any part that grows from a flower and holds seeds, such as a bhindi."
+   ],
+   [
+    "A parachute of silky hairs slows a seed's fall.",
+    true,
+    "A slow fall gives the wind more time to carry the seed."
+   ],
+   [
+    "A ripe ber is green and sour.",
+    false,
+    "A ripe ber is red-brown and sweet. The raw one is green and sour."
+   ],
+   [
+    "You may taste wild seeds and fruits you find outside.",
+    false,
+    "Some are poisonous, so we never taste wild fruits, seeds or plants."
+   ],
+   [
+    "A coconut floats because its husk holds air.",
+    true,
+    "The air in the thick husk makes the coconut light for its size."
+   ],
+   [
+    "Seeds that land under the parent have more room.",
+    false,
+    "They have to share light, water and room with the parent."
+   ],
+   [
+    "Burrs stick to animals with tiny hooks.",
+    true,
+    "The hooks catch in fur or clothes, and the burr falls off somewhere else."
+   ],
+   [
+    "You should wash your hands after planting seeds.",
+    true,
+    "Soil can carry germs, and some seeds are poisonous."
+   ],
+   [
+    "A seed planted far too deep runs out of food before she reaches the light.",
+    true,
+    "A seed has only a small store of food."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Wind",
+     "Water",
+     "Birds",
+     "Hard stone"
+    ],
+    "Hard stone",
+    "Wind, water and birds are carriers. A hard stone is part of a fruit."
+   ],
+   [
+    [
+     "Wing",
+     "Hairs",
+     "Hook",
+     "Husk of air"
+    ],
+    "Hook",
+    "Wings, hairs and an air-filled husk are for wind or water. A hook is for fur."
+   ],
+   [
+    [
+     "Ber",
+     "Mango",
+     "Peepal fig",
+     "Burr"
+    ],
+    "Burr",
+    "Ber, mango and peepal fig are eaten. A burr is not food and sticks on the outside."
+   ],
+   [
+    [
+     "Methi",
+     "Moong",
+     "Mustard",
+     "Pebble"
+    ],
+    "Pebble",
+    "Methi, moong and mustard are seeds that can sprout. A pebble cannot."
+   ],
+   [
+    [
+     "Drumstick",
+     "Sal",
+     "Erukku",
+     "Coconut"
+    ],
+    "Coconut",
+    "The first three travel mainly on wind. A coconut travels on water."
+   ]
   ]
  }
 }

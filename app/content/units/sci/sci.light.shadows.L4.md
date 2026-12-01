@@ -1,7 +1,7 @@
 # Shadows: why they grow and shrink through the day, and what a shadow can tell you
 `sci.light.shadows.L4`
 
-**Summary.** A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil and find the rule that joins the height of a light to the length of a shadow. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide.
+**Summary.** A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil. You find the rule that joins the height of a light to the length of a shadow. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide.
 
 **Intro.** *Stand a pencil upright on a table in a dim room. Shine a phone torch on it from high above. Now bring the torch down low, near the table. The pencil did not grow. So why did its shadow?* A shadow has no height of its own. Its length is set by where the light comes from. That is why a shadow can be read like a message. People have used shadows to tell the time, to find north, to measure trees and even to measure the Earth. Today you will learn to read that message yourself. One rule for the whole lesson: never look at the Sun, not even for a moment. We look only at shadows.
 
@@ -46,6 +46,17 @@
 - **Vibration**: A quick back-and-forth shaking of something. *e.g.* A phone torch shakes in a wobbly hand, and the shadow's tip shakes too. A torch resting on books gives a steady shadow.
 - **Puppet**: A figure that a person moves to tell a story. *e.g.* In Tholpavakoothu in Kerala, leather puppets cast shadows on a cloth screen.
 - **Chajja**: A ledge that sticks out above a window or door to throw a shadow on it. *e.g.* Many old houses in India have a chajja over each window to keep out the high Sun of the hot months.
+- **Jaali**: A stone, wood or brick screen full of small holes. It lets air and some light through. *e.g.* Old houses and palaces in Rajasthan have jaali windows that keep the rooms cooler.
+- **Scatter**: To scatter is to send in many directions. Air scatters sunlight, so light reaches places the Sun cannot see directly. *e.g.* The shade under a tree is bright enough to read in, because air scatters sunlight everywhere.
+- **Season**: A season is a part of the year with its own usual weather and its own height of the midday Sun. *e.g.* The midday Sun is lower in the cold season than in the hot season.
+- **X-ray**: An X-ray is a kind of light that our eyes cannot see. It goes through skin and muscle but is stopped by bone. *e.g.* A doctor's X-ray picture shows a broken bone as a pale shape.
+- **Planet**: A planet is a large round world that goes round a star. The Earth is a planet that goes round the Sun. *e.g.* Jupiter and Venus are planets that go round our Sun.
+- **Barnacle**: A barnacle is a small sea animal who lives fixed to a rock and catches food with feathery legs. *e.g.* On a rocky shore, a barnacle pulls in her legs when a shadow passes.
+- **Far-red light**: Far-red light is a deep red light that our eyes can hardly see. Leaves soak up ordinary red light and let far-red light pass. *e.g.* A seedling under a leaf gets more far-red light than a seedling in open sun.
+- **Sphere**: A sphere is a perfectly round ball shape. Every point on its surface is the same distance from its middle. *e.g.* A cricket ball is nearly a sphere. The Earth is very nearly a sphere too.
+- **Indian Standard Time**: Indian Standard Time is the one clock time used across all of India. It is set for a line near Mirzapur in Uttar Pradesh. *e.g.* A school bell that rings at 9:00 in Dibrugarh and in Dwarka follows Indian Standard Time.
+- **Pole Star**: The Pole Star is a bright star that stays almost still in the northern sky while the other stars seem to turn round it. *e.g.* On a clear night in India, the Pole Star shows the way north.
+- **Lakh and crore**: A lakh is 1,00,000, which is one hundred thousand. A crore is 1,00,00,000, which is ten million. *e.g.* 15 crore kilometres is the same as 150 million kilometres.
 
 ## Explanations
 ### A shadow is the place that light could not reach, because light travels in straight lines · *defined*
@@ -56,7 +67,7 @@ Light leaves a lamp in straight lines. When an object that light cannot pass thr
 - e.g. Blow a little talcum powder into a torch beam in a dark room. You can see the dark space behind your hand, not only the patch on the wall.
 - e.g. A steel tumbler makes a round shadow or a rectangle shadow, depending on which side faces the lamp. The shadow shows the outline the lamp 'sees'.
 ### A low light makes a long shadow, and a high light makes a short one · *defined*
-**Definition:** The length of a shadow on the ground depends on the height of the object and on how high the light is above the ground, measured as an angle.
+**Definition:** The length of a shadow on the ground depends on two things. One is the height of the object. The other is how high the light is above the ground, measured as an angle.
 
 Stand a 10 centimetre pencil upright. Hold a torch far to one side and change only how high it is. When the light comes down steeply, the line past the pencil's tip hits the table close by. When the light comes in low, the same line runs a long way before it touches the table. We measure how high a light is as an angle. Zero degrees means level with the table. Ninety degrees means straight overhead. At 45 degrees, halfway up, the shadow is exactly as long as the pencil is tall.
 - e.g. Light at 60 degrees: the 10 centimetre pencil has a shadow of about 6 centimetres.
@@ -64,7 +75,7 @@ Stand a 10 centimetre pencil upright. Hold a torch far to one side and change on
 - e.g. Light at 30 degrees: the shadow is about 17 centimetres.
 - e.g. Light at 15 degrees: the shadow is about 37 centimetres. Halving the angle more than doubled the shadow.
 ### Shadows are long and point west in the morning, short at midday, and long and point east in the evening · *defined*
-**Definition:** Because the Sun appears low in the east in the morning, highest around midday and low in the west in the evening, outdoor shadows shrink through the morning, grow through the afternoon and swing from the west side to the east side.
+**Definition:** Outdoors, the Sun is low in the east in the morning, highest around midday and low in the west in the evening. So shadows shrink through the morning, grow through the afternoon and swing from the west side to the east side.
 
 The Sun is the torch for every shadow outdoors. In the early morning the Sun is low in the east. Its light comes in at a low angle, so shadows are long. A shadow always points away from its light, so morning shadows point towards the west. As the Sun climbs, shadows shrink. Around midday the Sun is at its highest and shadows are at their shortest. In the afternoon the Sun goes down towards the west. Shadows grow again and now point towards the east. So morning and evening shadows point in opposite directions.
 - e.g. At about 7 in the morning in Coimbatore, a child 120 centimetres tall can have a shadow longer than a car.
@@ -82,12 +93,12 @@ Mark the tip of a stick's shadow every 15 minutes around midday. The marks come 
 - **Railway and clock time, used across India since the early 1900s:** One clock time for the whole country keeps trains, schools and phone calls simple. Noon is 12:00 because we agreed on it.
 - **Sun time, used by farmers, sundial makers and astronomers:** Noon is when the Sun is highest where you stand. It is a fact about your place and cannot be set by agreement.
 ### Two shadows of equal length, one before noon and one after, point out true east and west · *defined*
-**Definition:** If you mark where a stick's shadow tip touches a circle drawn round the stick, once in the morning and once in the afternoon, the line joining the two marks runs east-west.
+**Definition:** Draw a circle on the ground round a stick. Mark where the shadow tip touches the circle once in the morning and once in the afternoon. The line joining the two marks runs east-west.
 
 The Sun's path in the sky is the same shape on both sides of local noon. So a morning shadow and an afternoon shadow of the same length lean by the same amount, on opposite sides of north. Draw a circle on the ground with the stick at the centre. In the morning the shadow tip is outside the circle. As the shadow shrinks, the tip crosses the circle. Mark that spot. In the afternoon the growing shadow crosses the circle again. Mark that too. Join the two marks, and you have an east-west line with no compass. A line across it through the stick is north-south.
 - e.g. The Katyayana Shulba Sutra, an old Indian text on measuring and building, describes this circle method for laying out an altar that faces true east.
 - e.g. A magnetic compass in India can point a little away from true north. The shadow method does not have that error.
-- e.g. Builders of many old temples and of the pyramids of Egypt lined their walls up with north, south, east and west, long before magnetic compasses were used for building.
+- e.g. Builders of many old temples and of the pyramids of Egypt lined their walls up with north, south, east and west. They did this long before magnetic compasses were used for building.
 ### The midday shadow changes with the season, and in South India it even changes sides · *defined*
 **Definition:** The height of the midday Sun changes through the year, so the length of the midday shadow changes too. It is longest in December and shortest near the months when the Sun passes overhead.
 
@@ -96,24 +107,24 @@ The Earth's axis, the line it spins round, is tilted. Because of the tilt, the m
 - e.g. Delhi, the same day: the same stick has a shadow of about 1.3 metres.
 - e.g. Chennai, midday in late June: the shadow is only about 18 centimetres, and it points south.
 ### On two days a year, in places between the tropics, an upright stick has no shadow at local noon · *defined*
-**Definition:** A zero shadow day is a day when the Sun passes exactly overhead at local noon, so the shadow of an upright object falls straight under it.
+**Definition:** A zero shadow day is a day when the Sun passes exactly overhead at local noon. The shadow of an upright object then falls straight under it.
 
-When the light is at 90 degrees, straight overhead, the shadow rule gives a length of zero. The Sun can be straight overhead only in a belt round the middle of the Earth, between two lines called the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram. Every place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one. The shadow is still there on that day. It is hidden under the object.
+When the light is at 90 degrees, straight overhead, the shadow rule gives a length of zero. The Sun can be straight overhead only in a belt round the middle of the Earth. The belt lies between two lines, the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram. Every place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one. The shadow is still there on that day. It is hidden under the object.
 - e.g. Bengaluru and Chennai have their zero shadow days close to 24 April and 18 August.
 - e.g. Mumbai has them about the middle of May and late in July.
 - e.g. On that day, an upturned steel tumbler on the ground shows no shadow round it for a few minutes near local noon.
 ### With a nearby lamp, moving the object towards the lamp makes its shadow bigger · *defined*
-**Definition:** With a small, nearby light, the size of a shadow on a wall depends on how far the object is from the lamp compared with how far the wall is from the lamp.
+**Definition:** With a small, nearby light, the size of a shadow on a wall depends on two distances. One is how far the object is from the lamp. The other is how far the wall is from the lamp.
 
 Light from a torch spreads out as it travels. An object close to the torch blocks a wide share of that spreading light, so its shadow on the wall is large. Move the object towards the wall and it blocks a smaller share, so the shadow shrinks. There is a sum for it. Divide the distance from torch to wall by the distance from torch to object. The shadow is that many times as big as the object. Moving the torch works the same way, because what matters is the two distances. A puppeteer uses this rule all evening.
 - e.g. Torch 100 centimetres from the wall, a 10 centimetre paper bird 50 centimetres from the torch: the shadow is 20 centimetres.
 - e.g. The same bird 25 centimetres from the torch: the shadow is 40 centimetres.
 - e.g. The same bird 90 centimetres from the torch, nearly touching the wall: the shadow is about 11 centimetres.
-- e.g. In Tholpavakoothu, the shadow puppet theatre of Kerala, and in Tholu Bommalata of Andhra Pradesh, a leather puppet held near the lamp becomes a giant on the cloth screen.
+- e.g. In Tholpavakoothu, the shadow puppet theatre of Kerala, a leather puppet held near the lamp becomes a giant on the cloth screen. Tholu Bommalata in Andhra Pradesh uses the same trick.
 ### Sunlight arrives almost parallel, so a shadow made by the Sun keeps the size of the object · *defined*
-**Definition:** Rays from a very distant source are nearly parallel to each other, so the width of a shadow they make does not grow as the object moves away from the ground.
+**Definition:** Rays from a very distant source are nearly parallel. So the width of a shadow they make does not grow as the object moves away from the ground.
 
-Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it. The difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum for shadow size. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1. From that far away, the rays that reach your terrace are spreading so little that we can treat them as parallel, like the bars of a window grille.
+Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it. The difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum for shadow size. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1. From that far away, the rays spread very little by the time they reach your terrace. We can treat them as parallel, like the bars of a window grille.
 - e.g. A kite's shadow on a field is about as wide as the kite, at any height.
 - e.g. The shadow of an aeroplane on the ground is about as wide as the aeroplane, though the edges are very blurred.
 - e.g. A torch 2 metres away is far too near for this. Move the torch to the far end of a long corridor and the shadow of your hand changes size much less.
@@ -142,24 +153,24 @@ Until now we started with the lamp and predicted the shadow. A shadow detective 
 ### A stick and its shadow can measure the height of a tree or a building · *defined*
 **Definition:** At the same place and moment, every upright object has the same ratio of height to shadow length. So one known height gives all the others.
 
-Sunlight comes in at one angle for everything in your street at one moment. So if a 1 metre stick has a shadow half as long as itself, every upright thing nearby has a shadow half as long as itself. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb. The method needs flat ground, and the two measurements must be made within a few minutes of each other, because the Sun keeps moving.
+Sunlight comes in at one angle for everything in your street at one moment. So if a 1 metre stick has a shadow half its height, every upright thing nearby has a shadow half its height. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb. The method needs flat ground, and the two measurements must be made within a few minutes of each other, because the Sun keeps moving.
 - e.g. A 1 metre stick has a 50 centimetre shadow. A neem tree's shadow is 6 metres. The tree is about 12 metres tall.
 - e.g. A child 120 centimetres tall has a shadow of 240 centimetres. A lamp post's shadow is 10 metres. The post is about 5 metres tall.
 - e.g. Later Greek writers say that Thales of Miletus, about 600 BCE, measured a pyramid in Egypt by its shadow. No writing by Thales himself survives, so we cannot be sure how he did it.
 ### A sundial uses a moving shadow as a clock · *defined*
 **Definition:** A sundial is an instrument that tells the time from the position of a shadow thrown by a fixed pointer, called a gnomon.
 
-The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon so that it points at the spot in the sky near the Pole Star, which the whole sky seems to turn round. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.
+The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon to point at the spot in the sky that the whole sky seems to turn round. The Pole Star sits close to that spot. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.
 - e.g. The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a stone sundial about 27 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude.
 - e.g. Its shadow moves about the width of a hand each minute, so time can be read to within a few seconds.
 - e.g. Sawai Jai Singh the Second had five such observatories built, at Delhi, Jaipur, Ujjain, Varanasi and Mathura.
 - **Sundial users, from ancient Egypt and India to Jaipur:** The day itself is the clock. Noon is when the Sun is highest here, and the hours are shares of the Sun's journey.
 - **Makers of atomic clocks, since the 1950s:** The Earth's turning is slightly uneven, so the Sun is not a perfect clock. A second is now defined by the steady vibration of caesium atoms, and the Sun's day is measured against that.
 ### Two sticks in two towns have different shadows at the same moment, and that measured the Earth · *defined*
-**Definition:** Because the Earth's surface is curved, upright sticks in different places lean at different angles to the Sun's rays, and the difference in their shadows gives the size of the Earth.
+**Definition:** The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays, and the difference in their shadows gives the size of the Earth.
 
 About 240 BCE, Eratosthenes was the chief librarian at Alexandria in Egypt. He had heard that at midday in midsummer the Sun shone to the bottom of a well at Syene, a town to the south. A stick there had no shadow. At the same moment in Alexandria, a stick had a short shadow. The Sun's rays met it at about 7 degrees from upright. Seven degrees is about one-fiftieth of a full circle. So, he reasoned, the distance between the towns is one-fiftieth of the way round the Earth. He multiplied that distance by fifty.
-- e.g. His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 parts in 100 of today's 40,000 kilometres.
+- e.g. His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 per cent of today's 40,000 kilometres.
 - e.g. On a zero shadow day in Bengaluru, a 1 metre stick in Bhopal still has a midday shadow of about 18 centimetres. Schools in different towns can repeat his sum together.
 - **Eratosthenes of Cyrene, about 240 BCE, as reported later by Cleomedes:** The Sun is so far away that its rays are parallel. So the shadows can differ only if the ground itself curves. The difference in angle gives the size of the globe.
 - **The Zhoubi Suanjing, a Chinese text on astronomy put together about 2,000 years ago:** The Earth is flat and the Sun is near. Shadows differ from place to place because each stick sees the nearby Sun from a different side. From the same kind of shadow data, the text worked out a height for the Sun.
@@ -177,7 +188,7 @@ The Earth is an object in sunlight, so it has a shadow too. The dark middle of t
 ### A solar eclipse is the Moon's shadow crossing the Earth, and it must be watched only through proper filters · *defined*
 **Definition:** A solar eclipse happens when the Moon passes between the Sun and the Earth, so that the Moon's shadow falls on part of the Earth.
 
-The Sun is about 400 times as wide as the Moon. The Sun is also about 400 times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun. The dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour. People in the much wider penumbra see a partial eclipse, with a bite out of the Sun.
+The Sun is about four hundred times as wide as the Moon. The Sun is also about four hundred times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun. The dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour. People in the much wider penumbra see a partial eclipse, with a bite out of the Sun.
 - e.g. The Sun can burn the back of the eye in seconds, and the eye feels no pain while it happens. This is true on every day, with or without an eclipse.
 - e.g. A solar eclipse is watched only through proper solar filters made and tested for looking at the Sun. Sunglasses, X-ray film, smoked glass and a bowl of water are not safe.
 - e.g. The safest way needs no filter. Stand with your back to the Sun and let sunlight pass through a pinhole in a card onto a second card. Watch the small picture of the Sun there.
@@ -192,18 +203,18 @@ X-rays are a kind of light our eyes cannot see. They pass through skin and muscl
 **Definition:** Shading design means shaping a building or placing objects so that shadows fall where they are wanted at the hours and seasons they are wanted.
 
 The Sun's height at each hour and season is known for every town. So an engineer can draw tomorrow's shadows today. A chajja is the ledge that sticks out above a window in many Indian houses. A ledge of the right depth blocks the high Sun of the hot months. The low Sun of the cold months passes under it and comes into the room. A jaali is a stone or brick screen full of holes. It breaks sunlight into many small patches, which brings in less heat and still lets air through. People who lay out solar panels do the opposite. They space the rows so that no row shades the next, even in December.
-- e.g. A window facing south in Delhi with a ledge about half as deep as the window is tall is shaded at midday in June and sunlit at midday in December.
+- e.g. A south window in Delhi has a ledge about half as deep as the window is tall. At midday in June the ledge shades the whole window. At midday in December most of the window is sunlit.
 - e.g. Thick-walled houses round a courtyard in Chettinad in Tamil Nadu keep one side of the courtyard in shade at every hour.
 - e.g. Shade from street trees can make a pavement many degrees cooler to the touch than the same pavement in the sun.
 ### Other living beings sense shadows and act on them · *defined*
-**Definition:** Many living beings have sensors that detect a drop in light or a change in its colour, and they change what they do when a shadow falls on them.
+**Definition:** Many living beings have sensors that detect a drop in light or a change in its colour. They change what they do when a shadow falls on them.
 
 A shadow is news for many beings. A barnacle is a small sea animal who lives fixed to a rock and sweeps the water for food with feathery legs. When a shadow passes over, the barnacle pulls the legs in at once. The shadow may be a hungry fish. A plant senses the shade of other plants in a finer way. Leaves soak up red light and let a deeper red, called far-red, pass through. A seedling senses that mixture and can tell leaf shade from the shade of a wall. Under leaf shade many seedlings decide to grow taller and reach for open light.
 - e.g. A garden lizard moves between sun and shade through the day and keeps their body near the temperature at which they work best.
 - e.g. On a hot afternoon, cows, dogs and crows gather in the shade of a banyan tree, and shift as the shade shifts.
 - e.g. Houseflies take off when a hand's shadow sweeps over them, before the hand arrives.
 - **Plant scientists who study light sensing, since Harry Smith's work in the 1970s:** Plants measure the balance of red and far-red light with a pigment called phytochrome, and change their growth in response. Many of these scientists describe this as a built-in response and avoid the word 'decide'.
-- **Scientists of plant behaviour, such as Monica Gagliano and Anthony Trewavas:** A plant gathers information, weighs it against other needs such as water, and acts differently in different conditions. That fits what we mean by deciding.
+- **Scientists of plant behaviour, such as Monica Gagliano and Anthony Trewavas:** Plants gather information, weigh what they find against other needs such as water, and act differently in different conditions. That fits what we mean by deciding.
 ### Is a shadow a thing? Thinkers have not agreed · *idea*
 **Definition:** A shadow has a shape, a size, a place and a speed, yet it is made of no material and carries no energy. People disagree about whether to count it as a thing or as a lack of a thing.
 
@@ -217,12 +228,12 @@ You can point at a shadow, measure it and watch it move. But you cannot pick it 
 - **Most physicists today:** Only the light and the object need to go into the equations. 'Shadow' is a useful name for a pattern in where the light is.
 
 ## Mostly agreed
-- The hottest part of a sunny day comes two or three hours after the shortest shadow. *How we know:* Weather stations across India record the day's highest air temperature in mid-afternoon, not at local noon. The ground goes on taking in more heat than it gives out for some hours after the Sun is highest, and the ground heats the air.
+- The hottest part of a sunny day comes two or three hours after the shortest shadow. *How we know:* Weather stations across India record the day's highest air temperature in mid-afternoon, not at local noon. The ground goes on taking in more heat than it gives out for some hours after the Sun is highest. The ground then heats the air.
 - The patches of light under a leafy tree are small pictures of the Sun. *How we know:* Each gap between leaves works like a pinhole. On ordinary days the patches are round, whatever the shape of the gaps. During a partial solar eclipse, people in many countries have photographed the same patches as hundreds of crescents.
-- Shadows on the Moon are not completely black, even though the Moon has no air. *How we know:* Photographs taken by the Apollo astronauts between 1969 and 1972 show details of their spacesuits and landers inside shadows. The sunlit ground bounced light into the shaded places.
+- A sundial and an accurate clock can differ by up to about a quarter of an hour, and the gap changes through the year. *How we know:* People who compare sundial readings with clocks across a year find that the Sun's noon can come as much as about 16 minutes earlier or about 14 minutes later than the clock's noon for the same place. The Earth's path round the Sun is slightly oval and its axis is tilted, so the Sun's apparent speed across the sky is not quite even.
 
 ## How we found out
-**The authors of the Shulba Sutras, Aristotle, Eratosthenes, Aryabhata, Varahamihira, From before 350 BCE to the 6th century CE.** For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a stick and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon, and he gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it.  
+**The authors of the Shulba Sutras, Aristotle, Eratosthenes, Aryabhata, Varahamihira, From before 350 BCE to the 6th century CE.** For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a stick and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon. He gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it.  
 *What people believed before:* An eclipse happens when a being swallows the Sun or the Moon. It fitted what people saw, because the light vanished from one side as if bitten. It was given up because shadow geometry could predict eclipses to the hour and the story could not.
 
 ## Challenging perspectives
@@ -256,7 +267,7 @@ A shadow cannot be found in the object, in the lamp or in the floor. It appears 
 - **Katha Upanishad 2.2.15 (also numbered 5.15):** There the Sun does not shine, nor the Moon and stars, nor lightning, and much less this fire. When That shines, everything shines after it. By its light all this is lit. (The sage speaks of the ground of all things and not of sunlight. The lesson gives a small picture with the same shape. The Moon, the sky and the shade under a tree are all lit by one Sun, at first hand or second hand.)
 - **Plato, The Republic, book 7, the story of the cave, about 375 BCE:** People chained in a cave see only shadows on a wall and take them for the whole world. One who is freed turns round, sees the fire and the objects, and understands what the shadows were. (Plato used shadows as a picture of knowing little. This lesson adds something he left out. A careful reader of shadows can work out the fire, its height and its distance without turning round.)
 - Science (settled): Astronomers have found thousands of planets round other stars only from the starlight those planets block. Nobody has seen most of these planets directly.
-- Science (open): Whether a shadow should be counted as a thing that exists, or only as a way of speaking about light, is a question physics does not need to answer and philosophy has not settled.
+- Science (open): Whether a shadow counts as a thing that exists, or only as a way of speaking about light, is a question physics does not need to answer. Philosophy has not settled it.
 - Other view, Physicalist scientists and philosophers: A shadow is simply less light in one region, and it joins nothing to anything. The knowledge we get from a shadow comes from our brains doing geometry. On this view there is no deeper ground behind the light, the object and the viewer. There is matter and energy, and minds are what brains do.
 - Practice, Stand in the line (3 min): Stand with your back to the Sun, or to a lamp. Do not turn to look at the Sun. Look at your shadow on the ground. Breathe in slowly and out slowly, three times. Now picture one straight line. It starts at the light behind you, passes through the top of your head and ends at the top of your shadow. Lift one arm slowly and watch the line for your fingertips move. Stay still for five more breaths. You are standing between a light and a dark place, and you are what joins them.
 - Ask: Your shadow needs you, a light and a surface. Is there anything about you that needs nothing else at all?
@@ -269,7 +280,7 @@ A shadow cannot be found in the object, in the lamp or in the floor. It appears 
 - *deep:* A shadow can cross a wall faster than the hand that makes it. Is the shadow that arrives the same shadow that left? (hint: Compare it with a wave of people standing up in turn in a stadium. What travels?)
 - *deep:* Every night you are inside the Earth's shadow. Why does it not look like a shadow to you? (hint: Think about what an ant inside the shadow of a tumbler can and cannot see of that shadow's edge.)
 - *big:* Two shadows fitted both a round Earth and a flat one. How many measurements do we need before we may say we know something? (hint: Ask what a third stick, or a fourth, could show that two could not.)
-- *big:* A seedling and a barnacle both act on a shadow. Do they know something about the world when they do? (hint: Ask what you mean by 'know' when you duck from a ball you only half saw.)
+- *big:* A seedling and a barnacle both act on a shadow. Do they know a true fact about the world when they do? (hint: Ask what you mean by 'know' when you duck from a ball you only half saw.)
 - *big:* If the clock says 12 and your shadow says noon is still 40 minutes away, which one is telling the truth about time? (hint: Ask what each one is measuring, and who agreed to it.)
 - *big:* We learn about bones and far planets from light that never arrived. What else do you know only from something that is missing? (hint: Think about a silent classroom, an empty chappal stand, or a gap in a row of teeth.)
 
@@ -326,8 +337,8 @@ The calf got up, took two steps, and lay down.
 
 ## Games
 ### g1 · Shadow Detective: a card game of reading shadows (25 min)
-- **rules:** Shuffle the 24 cards and put them in a face-down draw pile.; On your turn, take the top card and read the front aloud. Say your answer and your reason.; Turn the card over and check. If your answer matches the back, or you give a reasoned answer that agrees with it in meaning, you keep the card and score 2 points.; If the answer is wrong, put the card on the tricky pile face up. Everyone reads the back.; Some cards have two answers worth arguing, such as the card about two shadows pointing different ways. The group decides by the best reason.; When the draw pile is empty, shuffle the tricky pile and play it once more. A correct answer now scores 1 point. A wrong answer is put out of the game.; The game ends when the tricky pile has been played once. With 2, 3 or 4 players the 24 cards divide equally into 12, 8 or 6 cards each. If you play with 5 or other numbers, the last cards are answered by everyone together.; Each player adds up their points. The player with most points wins. As a team, try to reach 30 points together. Playing alone, try to reach 30 points against the cards.
-- **Printable cards: 24 two-sided clue cards: the clue on the front and the answer on the back:** A stick's shadow is as long as the stick is tall. About how high is the light? (back: About halfway up the sky, at 45 degrees. A shadow equal to the height means the light is at 45 degrees.); A photo shows long shadows pointing west. Is it morning or evening? (back: Morning. Shadows point away from the light, and the morning Sun is low in the east.); In Chennai in July, a stick's shadow at midday points south. Is that strange? (back: No. From late April to mid-August the midday Sun is a little north of overhead there, so the shadow points south.); A footballer has four shadows in the stadium at night. How many lights are on? (back: About four. Each light makes its own shadow, so four floodlights mean four shadows.); The edge of a shadow is very soft and pale. What kind of light made it? (back: A wide light, such as a cloudy sky or a tube light, or the object is far above the ground.); A 1 metre stick has a 50 centimetre shadow. A tree's shadow is 6 metres. How tall is the tree? (back: 12 metres. The shadow is half the height, so the tree is twice its shadow.); A stick has no shadow at local noon. Where in India could you be? (back: South of the Tropic of Cancer, for example Bengaluru. Delhi never has this.); The shortest mark of a stick's shadow is at 12:40 by the clock. What moment is it? (back: Local noon, when the Sun is highest at your place.); Two equal shadows of one stick, one in the morning and one in the afternoon. Which way does the line joining their tips run? (back: East to west. The Sun's path is the same shape on both sides of noon.); A 10 centimetre puppet is 25 centimetres from a lamp and the wall is 100 centimetres away. How big is its shadow? (back: 40 centimetres. 100 divided by 25 is 4, and 4 times 10 is 40.); You move the puppet nearer the wall. Does its shadow grow or shrink? (back: It shrinks, because the puppet blocks a smaller share of the spreading light.); Why is the edge of the Earth's shadow on the Moon always curved? (back: Only a ball throws a round shadow from every side, so the Earth must be round.); A seedling sits in the shade of leaves. What does the seedling do? (back: Many seedlings grow taller towards the open light.); There are no clear shadows all afternoon. What is the sky probably like? (back: Thick cloud. The light comes evenly from the whole sky.); In a photograph, two people have shadows pointing different ways. Is that a clue to something? (back: Yes. There may be two lights, or two pictures were joined. A closer look is needed.); In December, whose midday shadow is longer: Delhi's or Chennai's? (back: Delhi's. Delhi is farther north, so the midday Sun is lower.); When is a sunny day hottest: at the shortest shadow or later? (back: Later, two or three hours after. The ground keeps taking in heat for some hours.); A ledge over a south window in Delhi: does it shade in June or December? (back: In June, when the Sun is high. The low Sun of December comes in under it.); A shadow is longer than the object is tall. Is the light higher or lower than 45 degrees? (back: Lower. A longer shadow means a lower light.); A barnacle pulls in her legs when a shadow passes. Why? (back: The shadow may be a hungry fish. Many living beings act on a sudden shadow.); A shadow crosses a far wall faster than your hand moves. Is that against a physics rule? (back: No. Nothing travels along with the shadow. Each patch of the wall just goes dark in turn.); A child is 120 centimetres tall and her shadow is 30 centimetres long. Is the light high or low? (back: High, about 76 degrees. The shadow is only a quarter of her height.); How can you watch a solar eclipse safely? (back: Use a proper solar filter, or use a pinhole with your back to the Sun. Never look at the Sun directly.); Hold your hand near a torch and it casts a huge shadow. In sunlight it stays hand-sized. Why? (back: The Sun is so far away that its rays are almost parallel, so the shadow does not grow.)
+- **rules:** Shuffle the 24 cards and put them in a face-down draw pile.; On your turn, take the top card and read the front aloud. Say your answer and your reason.; Turn the card over and check. If your answer and reason agree with the back, you keep the card and score 2 points.; If the answer is wrong, put the card on the tricky pile face up. Everyone reads the back.; Some cards have two answers worth arguing, such as the card about two shadows pointing different ways. The group decides by the best reason.; When the draw pile is empty, shuffle the tricky pile and play it once more. A correct answer now scores 1 point. A wrong answer is put out of the game.; The game ends when the tricky pile has been played once. With 2, 3 or 4 players the 24 cards divide equally into 12, 8 or 6 cards each. If you play with 5 or other numbers, the last cards are answered by everyone together.; Each player adds up their points. The player with most points wins. As a team, try to reach 30 points together. Playing alone, try to reach 30 points against the cards.
+- **Printable cards: 24 two-sided clue cards: the clue on the front and the answer on the back:** A stick's shadow is as long as the stick is tall. About how high is the light? (back: About halfway up the sky, at 45 degrees. A shadow equal to the height means the light is at 45 degrees.); A photo shows long shadows pointing west. Is it morning or evening? (back: Morning. Shadows point away from the light, and the morning Sun is low in the east.); In Chennai in July, a stick's shadow at midday points south. Is that strange? (back: No. From late April to mid-August the midday Sun is a little north of overhead there, so the shadow points south.); A footballer has four shadows in the stadium at night. How many lights are on? (back: About four. Each light makes its own shadow, so four floodlights mean four shadows.); The edge of a shadow is very soft and pale. What kind of light made it? (back: A wide light, such as a cloudy sky or a tube light, or the object is far above the ground.); A 1 metre stick has a 50 centimetre shadow. A tree's shadow is 6 metres. How tall is the tree? (back: 12 metres. The shadow is half the height, so the height is twice the shadow length.); A stick has no shadow at local noon. Where in India could you be? (back: South of the Tropic of Cancer, for example Bengaluru. Delhi never has this.); The shortest mark of a stick's shadow is at 12:40 by the clock. What moment is it? (back: Local noon, when the Sun is highest at your place.); Two equal shadows of one stick, one in the morning and one in the afternoon. Which way does the line joining their tips run? (back: East to west. The Sun climbs and sinks along matching paths, so equal shadows lean equally far from north.); A 10 centimetre puppet is 25 centimetres from a lamp and the wall is 100 centimetres away. How big is its shadow? (back: 40 centimetres. 100 divided by 25 is 4, and 4 times 10 is 40.); You move the puppet nearer the wall. Does its shadow grow or shrink? (back: It shrinks, because the puppet blocks a smaller share of the spreading light.); Why is the edge of the Earth's shadow on the Moon always curved? (back: Only a ball throws a round shadow from every side, so the Earth must be round.); A seedling sits in the shade of leaves. What does the seedling do? (back: Many seedlings grow taller towards the open light.); There are no clear shadows all afternoon. What is the sky probably like? (back: Thick cloud. Light reaches the ground from all over the sky, not from one spot.); In a photograph, two people have shadows pointing different ways. Is that a clue to something? (back: Yes. There may be two lights, or two pictures were joined. A closer look is needed.); In December, whose midday shadow is longer: Delhi's or Chennai's? (back: Delhi's. Delhi is farther north, so the midday Sun is lower.); When is a sunny day hottest: at the shortest shadow or later? (back: Later, two or three hours after. The ground keeps taking in heat for some hours.); A ledge over a south window in Delhi: does it shade in June or December? (back: In June, when the Sun is high. The low Sun of December comes in under it.); A shadow is longer than the object is tall. Is the light higher or lower than 45 degrees? (back: Lower. A longer shadow means a lower light.); A barnacle pulls in her legs when a shadow passes. Why? (back: The shadow may be a hungry fish. Many living beings act on a sudden shadow.); A shadow crosses a far wall faster than your hand moves. Is that against a physics rule? (back: No. Nothing travels along with the shadow. Each patch of the wall just goes dark in turn.); A child is 120 centimetres tall and her shadow is 30 centimetres long. Is the light high or low? (back: High, about 76 degrees. The shadow is only a quarter of her height.); How can you watch a solar eclipse safely? (back: Use a proper solar filter, or use a pinhole with your back to the Sun. Never look at the Sun directly.); Hold your hand near a torch and it casts a huge shadow. In sunlight it stays hand-sized. Why? (back: The Sun is so far away that its rays are almost parallel, so the shadow does not grow.)
 - **Printable sheet: 1 score sheet:** Player name. Points from the draw pile (2 points a card). Points from the second chance round (1 point a card). Total. Team target: 30 points.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards from the printed sheet and shuffle them. Read the rules aloud. Ask a child to be the keeper of the answer side.  
@@ -356,7 +367,7 @@ The calf got up, took two steps, and lay down.
 - **predict:** Guess what happens to the length of the pencil's shadow as the torch is lowered. Say why you think so.
 - **fair test:** Only the height of the torch changes. The pencil is always 10 centimetres tall. The torch is always 10 centimetres from the pencil along the table. The same torch and the same paper are used each time. Each height is tried three times and the middle value is used, because one try can be a fluke.
 - **safety:** Do not shine the torch into anyone's eyes. A phone torch is bright.
-- **record:** Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then write the length the shadow would have if the torch were at 20 centimetres and the pencil were 20 centimetres tall.
+- **record:** Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then write the shadow length you would expect if every size were doubled: a 20 centimetre pencil, a torch 40 centimetres up and 20 centimetres away.
 - **results table:** Torch height above the table (cm) | Try 1 shadow (cm) | Try 2 shadow (cm) | Try 3 shadow (cm) | Middle value (cm)
 - **s1 (6 min)**  
   *Parent does:* Tape two sheets of white paper end to end on a table. Press a lump of atta dough near one end. Stand a pencil in it so that exactly 10 centimetres shows above the dough. Draw the curtains to dim the room.  
@@ -403,7 +414,7 @@ The calf got up, took two steps, and lay down.
 ### e2 · Two sticks, one lamp: why shadows differ on a round ball (25 min)
 - **question:** Two short sticks stand in the same light. When are their shadows different?
 - **predict:** Guess whether two sticks on a flat dough slab, and two sticks on an orange, will have equal shadows. Say why you think so.
-- **fair test:** The same torch, the same distance from the sticks and the same stick length each time. Only the surface changes, from flat to round. Two tries on each surface.
+- **fair test:** The same torch, the same distance (2 metres) and height (about 50 centimetres) from the sticks, and the same stick length each time. Only the surface changes, from flat to round. Two tries on each surface.
 - **safety:** A grown-up pushes the toothpicks in. Their ends are pointed. Throw broken ones away.
 - **record:** Fill in the table in words. Write whether the orange gave the same pair of shadows as the flat slab. Then draw the orange from above with the torch's light and the two sticks.
 - **results table:** Surface | Stick A shadow | Stick B shadow | Same or different?
@@ -418,14 +429,14 @@ The calf got up, took two steps, and lay down.
   *Child mode:* Guess first. Are the two shadows equal on the flat slab? Are they equal on the orange?
   - Note: Do not say the answer. Write the guess down.
 - **s3 (5 min)**  
-  *Parent does:* Put a torch 2 metres from the slab, at the same height as the sticks, in a dim room. Look at the two shadows. Write what you see in the table.  
-  *Parent says:* Put a torch 2 metres from the slab, at the same height as the sticks, in a dim room. Look at the two shadows. Write what you see in the table.  
+  *Parent does:* Put a torch 2 metres from the slab and about 50 centimetres above the table, in a dim room. Rest it on books. Look at the two shadows. Write what you see in the table.  
+  *Parent says:* Put a torch 2 metres from the slab and about 50 centimetres above the table, in a dim room. Rest it on books. Look at the two shadows. Write what you see in the table.  
   *Child mode:* Shine the torch from far away on the flat slab. Compare the two shadows.
   - Ask: Are the two shadows the same? (good: Nearly the same length)
   - Note: The torch is far, so its rays reach both sticks at nearly the same angle. You should see two shadows of nearly equal length.
 - **s4 (5 min) · grown-up needed**  
-  *Parent does:* Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from 2 metres.  
-  *Parent says:* Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from 2 metres.  
+  *Parent does:* Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from the same place as before, 2 metres away and 50 centimetres up.  
+  *Parent says:* Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from the same place as before, 2 metres away and 50 centimetres up.  
   *Child mode:* Now the round orange. One stick faces the torch. One is round the side.
   - Ask: What is different about the shadows now? (good: One has no shadow; They are different lengths)
   - Note: The stick facing the torch has almost no shadow. The one round the side has a long shadow on the orange. The sticks and the light are the same as before, but the surface curves.
@@ -513,14 +524,14 @@ The calf got up, took two steps, and lay down.
 
 ## Projects
 ### p1 · Window shadow clock: mark a pencil's shadow through a sunny day (50 min, 2 days)
-- **safety:** Never look at the Sun, not even for a moment. Look only at the shadow on the paper.
+- **safety:** Look only at the shadow on the paper, and never at the Sun itself, even through window glass.
 - **record:** Make a table with the clock time and the shadow length. Mark the shortest one. Write the clock time of local noon.
 - **schedule:** day 1: Set up on a windowsill that gets sun for most of the day. Mark the shadow tip every hour and write the time. (30 min); day 2: Find the shortest shadow and local noon, then read the time from the shadow. If day 1 was cloudy, repeat day 1. (20 min)
 - **p1s1 (8 min)**  
   *Parent does:* Choose a windowsill that gets sun for most of the day. Tape a sheet of paper on it. Press dough on the paper, stand a pencil in it and draw round the dough so you can put it back.  
   *Parent says:* Choose a windowsill that gets sun for most of the day. Tape a sheet of paper on it. Press dough on the paper, stand a pencil in it and draw round the dough so you can put it back.  
   *Child mode:* Tape the paper on a sunny sill. Stand the pencil in dough. Draw round the dough.
-  - Note: East, south or west windows all work. If the sill is in shade for part of the day, mark as many hours as you get. Do not move the paper or the dough.
+  - Note: East, south or west windows all work. If the sill has a grille or mesh, its bars can throw shadows on your paper, so choose a clear spot. With no sunny sill, use a sunny balcony or terrace floor. If the sill is in shade for part of the day, mark as many hours as you get. Do not move the paper or the dough.
   - Wait: Come back every hour
 - **p1s2 (14 min)**  
   *Parent does:* Every hour from about 9 in the morning until about 4, mark the shadow's tip with a dot and write the time. Each visit takes about 2 minutes. Do not look at the Sun.  
@@ -566,7 +577,7 @@ The calf got up, took two steps, and lay down.
   *Parent does:* Change the ledge depth to 5 centimetres, then to 7 centimetres. Test each with both torch heights and fill in your table.  
   *Parent says:* Change the ledge depth to 5 centimetres, then to 7 centimetres. Test each with both torch heights and fill in your table.  
   *Child mode:* Try ledges of 5 and 7 centimetres. Test them both ways.
-  - Note: A depth of about 5 to 6 centimetres should work: fully shaded with the high torch and about 5 to 6 centimetres of the window lit with the low torch. Torches vary a little, so test and decide.
+  - Note: A depth of about 5 to 6 centimetres should work. The window is fully shaded with the high torch, and about 5 to 6 centimetres of it is lit with the low torch. Torches vary a little, so test and decide.
 - **ch1s4 (6 min)**  
   *Parent does:* Pick your best ledge and tell your family why it works, using the light's height and the shadow rule.  
   *Parent says:* Pick your best ledge and tell your family why it works, using the light's height and the shadow rule.  
@@ -596,16 +607,16 @@ The calf got up, took two steps, and lay down.
    **Answer:** ['Long, pointing west', 'Shorter, still pointing west', 'Shortest, along the north-south line', 'Long, pointing east']. *Why:* The Sun climbs, so the shadow shrinks, then the Sun sinks and the shadow grows again on the other side.
 7. (match) Match each change to what it does to a shadow on a wall.  
    **Answer:** Move the object towards the lamp → The shadow gets bigger; Move the object until it touches the wall → The shadow is about the object's size; Move the object far from the lamp → The shadow gets smaller. *Why:* A shadow's size depends on how the object's distance from the lamp compares with the distance of the wall.
-8. (write) You want a giant shadow of a paper bird on the wall for a play. Where do you put the lamp and the bird? Say why.  
+8. (write) You want a giant shadow of a paper bird. Where do you put the lamp and the bird? Say why.  
    **Answer:** Put the lamp close to the bird and the wall far from the bird. A bird near the lamp blocks a wide share of the spreading light, so the shadow is large.. *Why:* A strong answer says the bird is near the lamp and gives the reason about spreading light.
-9. (draw) Draw a torch, a pencil and the pencil's shadow, with a ray touching the pencil's tip. Show it once with a low torch and once with a high torch.  
+9. (draw) Draw a pencil, its shadow and the ray past its tip, for a low torch and a high torch.  
    **Answer:** Two drawings. The low torch makes a long shadow and the high torch makes a short one. The ray touches the tip of the pencil and ends at the tip of the shadow.. *Why:* The ray from the light past the top of the object lands at the tip of the shadow. A lower light makes that ray travel farther.
 10. (perspective) Is a shadow a thing, or only the place where light is missing?  
-   **Answer:** Answers vary. A strong answer picks one view and gives a reason, such as a shadow cannot be picked up, or it has a size and a place.. *Why:* Both views fit what we see. People who study the question still disagree.
+   **Answer:** Answers vary. A strong answer picks one view and gives a reason. For example, a shadow cannot be picked up, or it has a size and a place.. *Why:* Both views fit what we see. People who study the question still disagree.
 11. (mcq) A photo shows a long shadow of a boy pointing left. Where is the light?  
    Options: High overhead / Low on the left / Low on the right  
    **Answer:** Low on the right. *Why:* A shadow points away from the light and is long when the light is low. A long shadow pointing left means the light is low on the right.
-12. (fill) A 1 metre stick has a 2 metre shadow. A pole beside it has a 10 metre shadow. The pole is ____ metres tall.  
+12. (fill) A 1 metre stick has a 2 metre shadow. A pole nearby has a 10 metre shadow. Pole height: ____ metres.  
    **Answer:** ['5']. *Why:* The shadow is twice the height, so the pole is 10 ÷ 2 = 5 metres tall.
 13. (mcq) Which eclipse is safe to watch with bare eyes?  
    Options: A total solar eclipse / A lunar eclipse / Both are safe  
@@ -618,7 +629,7 @@ The calf got up, took two steps, and lay down.
 1. (mcq) A 15 degree light gives a 37 centimetre shadow of a 10 centimetre pencil. At 30 degrees, the shadow is closest to:  
    Options: 17 centimetres / 74 centimetres / 37 centimetres  
    **Answer:** 17 centimetres. *Why:* Doubling the angle more than halves the shadow. At 30 degrees the shadow is about 17 centimetres.
-2. (fill) A torch is 50 cm from a wall. An 8 cm cut-out is 20 cm from the torch. Its shadow is ____ cm tall.  
+2. (fill) A torch is 50 cm from a wall. An 8 cm cut-out stands 20 cm from the torch. Shadow height: ____ cm.  
    **Answer:** ['20']. *Why:* 50 ÷ 20 = 2.5 and 2.5 × 8 = 20 centimetres.
 3. (truefalse) In Chennai in June, the midday shadow of a stick can point south.  
    **Answer:** True. *Why:* From late April to mid-August the midday Sun is a little north of overhead in Chennai, so the shadow falls to the south.
@@ -631,23 +642,23 @@ The calf got up, took two steps, and lay down.
    **Answer:** Bengaluru → Can have one; Srinagar → Never has one; Madurai → Can have one; Delhi → Never has one; Mumbai → Can have one. *Why:* The Sun can be overhead only south of the Tropic of Cancer. Places south of it have two zero shadow days a year.
 7. (order) Put the steps for measuring a tree with a stick in order.  
    **Answer:** ['Stand a stick upright on flat ground', "Measure the stick's shadow", "Measure the tree's shadow soon after", "Use the same ratio to find the tree's height"]. *Why:* Both shadows must be measured nearly together, then the stick's ratio is used for the tree.
-8. (write) A flagpole's shadow is 8 metres. At the same time a 1.5 metre stick has a 2 metre shadow. Find the flagpole's height and show your working.  
+8. (write) A flagpole's shadow is 8 m. A 1.5 m stick's shadow is 2 m then. How tall is the flagpole? Show your working.  
    **Answer:** 6 metres. The stick's shadow is 2 metres for a height of 1.5 metres, so the height is 0.75 of the shadow. 8 × 0.75 = 6.. *Why:* A strong answer finds the ratio first and then uses it. A guess of 12 comes from doubling the stick.
-9. (draw) Draw the Sun, the Moon and the Earth in a row for a total solar eclipse. Mark the small dark spot on the Earth.  
+9. (draw) Draw the Sun, Moon and Earth in a row for a total solar eclipse. Mark the dark spot.  
    **Answer:** The Sun on one side, the Moon in the middle and the Earth on the other. A shadow cone from the Moon reaches a small spot on the Earth.. *Why:* The Moon's shadow falls on a small spot of the Earth, so only people in that spot see a total eclipse.
 10. (perspective) A sundial and a clock give different times. Which should a town follow?  
    **Answer:** Answers vary. A strong answer gives a real use for each time: a sundial for the Sun in this place and one clock for travel and timetables.. *Why:* Both are good choices for different jobs. Sun time is right for the place, and clock time is useful to everyone together.
-11. (mcq) A 10 centimetre puppet is 30 cm from a torch and the wall is 90 cm from the torch. How tall is its shadow?  
+11. (mcq) A 10 cm puppet is 30 cm from a torch. The wall is 90 cm away. How tall is its shadow?  
    Options: 20 centimetres / 60 centimetres / 30 centimetres  
    **Answer:** 30 centimetres. *Why:* 90 ÷ 30 = 3, and 3 × 10 = 30 centimetres.
-12. (fill) A 120 cm child's shadow is 60 cm. A neem tree's shadow is 7 m at the same moment. The tree is ____ m tall.  
+12. (fill) A 120 cm child's shadow is 60 cm. A neem tree's shadow is 7 m then. The tree is ____ m tall.  
    **Answer:** ['14']. *Why:* The child is twice as tall as the shadow, so the tree is 7 × 2 = 14 metres.
 13. (mcq) In Dwarka the shortest shadow comes at about 12:55 on the clock, and in Dibrugarh at about 11:10. Why?  
    Options: Dwarka is nearer the Sun / India uses one clock, and the Sun reaches the east first / The clocks in Assam run fast  
    **Answer:** India uses one clock, and the Sun reaches the east first. *Why:* The clock is set for one place in the middle of India. The Sun reaches places in the east earlier than places in the west.
 14. (truefalse) A lunar eclipse can be seen from anywhere on the night side of the Earth.  
    **Answer:** True. *Why:* The Moon is in the Earth's shadow, so everyone who can see the Moon sees the eclipse.
-15. (write) Look at a photo of a street. Name two clues in the shadows that tell you if it was taken in the early morning.  
+15. (write) A photo of a street was taken in the early morning. Name two shadow clues that show this.  
    **Answer:** Long shadows, and shadows pointing west. Both mean the Sun is low and in the east.. *Why:* A strong answer uses length and direction and says how each shows the Sun's place.
 ### Faulty reasoning and open questions (challenge) (challenge, 15 questions)
 1. (mcq) Hari says, 'The Sun is higher in December, so shadows are shorter then.' What is wrong?  
@@ -655,18 +666,18 @@ The calf got up, took two steps, and lay down.
    **Answer:** In December the midday Sun is lower, so shadows are longer. *Why:* In December the midday Sun over India is at its lowest, so shadows are at their longest. Hari has the height of the Sun the wrong way round.
 2. (truefalse) On a zero shadow day, the shadow is gone from the world.  
    **Answer:** False. *Why:* The shadow is still there under the object. The light is straight overhead, so the shadow cannot be seen on the ground.
-3. (fill) A torch is 20 cm from a 6 cm bird. The wall is 60 cm from the torch. The shadow is ____ cm tall.  
+3. (fill) A 6 cm bird is 20 cm from a torch. The wall is 60 cm from the torch. Shadow height: ____ cm.  
    **Answer:** ['18']. *Why:* 60 ÷ 20 = 3 and 3 × 6 = 18 centimetres.
 4. (mcq) Ria measured a tree's shadow at 9 in the morning and the stick's shadow at 11. What will the ratio method give?  
    Options: A wrong height, because the Sun moved / The right height / A height that is too small and too big at the same time  
    **Answer:** A wrong height, because the Sun moved. *Why:* The ratio of height to shadow changes as the Sun moves. Both shadows must be measured within a few minutes.
 5. (write) A photo shows the shadows of three bikes pointing straight at the camera. Where is the Sun?  
-   **Answer:** The Sun is behind the bikes, on the far side from the camera. Shadows point away from the Sun, so shadows that point towards the camera mean the Sun is in front of the camera, behind the bikes.. *Why:* A strong answer says shadows point away from the light, so the light is on the opposite side, behind the bikes.
+   **Answer:** The Sun is behind the bikes, on the side away from the camera. Shadows point away from the Sun, so shadows that point towards the camera mean the Sun is behind the bikes.. *Why:* A strong answer says shadows point away from the light, so the light is on the opposite side, behind the bikes.
 6. (order) Put these in order from the shadow that falls on the smallest area to the largest.  
    **Answer:** ["A pencil's shadow under a high torch", "A child's shadow at local noon", "A tree's shadow at 5 in the evening", "The Moon's shadow at a total solar eclipse"]. *Why:* The pencil is smallest. Next the child, then the tree. The Moon's shadow on Earth is a spot many kilometres wide.
 7. (match) Match each event to the shadow that causes it.  
    **Answer:** The Moon moves into the Earth's shadow → A lunar eclipse; The Moon's shadow falls on a spot of the Earth → A solar eclipse; The Earth's shadow on the sky at dusk → A blue-grey band in the east. *Why:* An eclipse is a shadow in space. Each is the same rule as a pencil's shadow, on a huge scale.
-8. (mcq) The Moon's dark shadow reaches the Earth as a spot a few hundred kilometres wide. Why do only some people see a total eclipse?  
+8. (mcq) The Moon's dark shadow is a spot a few hundred kilometres wide. Why do only some people see a total eclipse?  
    Options: The Moon is bigger than the Sun / Only people in that spot are in the full shadow / The Moon turns off the Sun  
    **Answer:** Only people in that spot are in the full shadow. *Why:* The Sun and Moon look nearly the same size, so the Moon's dark middle shadow is only a small spot on Earth.
 9. (odd) Which is the odd one out? A sundial, a chajja, a planet crossing a star, a torch beam in fog.  
@@ -678,8 +689,8 @@ The calf got up, took two steps, and lay down.
    **Answer:** Yes, if she moves the puppet and keeps the same distance from the lamp and the screen. If the distance changes, the shadow changes size.. *Why:* A strong answer says the shadow size depends on the two distances, so she keeps both the same.
 12. (draw) Draw two shadows on a wall made by one pencil and two torches. Show where each torch must be.  
    **Answer:** Two torches on either side of the pencil, each with a ray past its tip, and two shadows pointing away from each torch.. *Why:* Each light makes its own shadow, and each shadow points away from its own light.
-13. (count) A stick's shadow differs by 7.2 degrees between two towns that are 800 km apart. 360 ÷ 7.2 = 50. How many kilometres is the way round the Earth?  
-   **Answer:** 40000. *Why:* 7.2 degrees is one fiftieth of a full turn, so the Earth's circumference is 50 × 800 = 40,000 kilometres.
+13. (count) Two towns are 1,100 km apart. Their sticks' shadows differ by 10 degrees. How far is it round the Earth, in km?  
+   **Answer:** 39600. *Why:* 10 degrees is one thirty-sixth of 360 degrees, so the way round is 36 × 1,100 = 39,600 kilometres.
 14. (mcq) A shadow can cross the Moon faster than light travels. Why does this not break a rule of nature?  
    Options: Nothing is carried along with the shadow / The shadow is made of light / The shadow is heavier than light  
    **Answer:** Nothing is carried along with the shadow. *Why:* A shadow is where light is missing. Each place just goes dark in turn. Nothing moves from one place to the next.
@@ -692,7 +703,7 @@ The calf got up, took two steps, and lay down.
 - **How to watch a solar eclipse safely** (to be found, 5 min) id `to find`: To see proper filters and a pinhole viewer, and why looking at the Sun is never safe. *Check:* Not yet found. Check that it names solar filters and never sunglasses.
 
 ## Quiz
-1. (mcq) A bottle's shadow on the floor is 30 centimetres long under a low lamp. The lamp is lifted high. What happens to the shadow?  
+1. (mcq) A bottle's shadow is 30 cm long under a low lamp. The lamp is lifted high. What happens to the shadow?  
    Options: It gets shorter / It gets longer / It stays the same  
    **Answer:** It gets shorter. *Why:* A higher light means the shadow ray lands closer to the bottle. The bottle did not change, only where the light is. Choosing 'longer' mixes up high and low.
 2. (mcq) A post's shadow is exactly as long as the post is tall. Where is the light?  
@@ -716,7 +727,7 @@ The calf got up, took two steps, and lay down.
 8. (mcq) An upright stick's shortest shadow of the day lies along which line?  
    Options: The east-west line / A different line each day / The north-south line  
    **Answer:** The north-south line. *Why:* At local noon the Sun is due south or north of the stick, so the shadow lies along the north-south line.
-9. (mcq) A 2 metre pole has a 3 metre shadow. A lamp post nearby has a 9 metre shadow at the same moment. How tall is the post?  
+9. (mcq) A 2 metre pole has a 3 metre shadow. A lamp post's shadow is 9 metres then. How tall is the post?  
    Options: 4.5 metres / 6 metres / 27 metres  
    **Answer:** 6 metres. *Why:* The shadow is one and a half times the height, so divide: 9 ÷ 1.5 = 6. Multiplying 9 by 3 gives 27, which is a mix-up of the ratio.
 10. (mcq) Why must you measure the stick's shadow and the tree's shadow within a few minutes?  
@@ -735,7 +746,7 @@ The calf got up, took two steps, and lay down.
    Options: It is red / It is nearer to the Moon / Its shadow on the Moon is always curved  
    **Answer:** Its shadow on the Moon is always curved. *Why:* Only a ball throws a round shadow from every side. The red colour is from sunlight bent through the Earth's air and does not show the shape.
 15. (truefalse) Everyone who studies shadows agrees that a shadow is a thing.  
-   **Answer:** False. *Why:* Philosophers still argue. Some say a shadow is only a place where light is missing, and others say it is a real thing you can point at and measure.
+   **Answer:** False. *Why:* Philosophers still argue. Some say a shadow is only a place where light is missing. Others say it is a real thing you can point at and measure.
 
 ## Applications
 - Window ledges (chajja) and stone screens with holes (jaali) in old houses in Rajasthan, Gujarat and Tamil Nadu are designed from the Sun's height. A deep ledge shades the wall in the hot months and lets the winter Sun in. Look at one near you and ask how deep it is compared with the window.
