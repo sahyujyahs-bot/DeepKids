@@ -8,6 +8,15 @@ const SUBJ_STATE = {
   eng: ["Guides coming soon", "soon"],
   hin: ["Guides coming soon", "soon"],
 };
+// the DeepKids track is written one subject at a time: only these have units to teach from, so only these are delivered
+const DK_OPEN = ["sci"];
+const dkOpen = (board, s) => board !== "combined" || DK_OPEN.includes(s);
+// the words beside a subject: on the DeepKids track, what is not open yet says how much is written
+const subjState = (board, s) => {
+  if (dkOpen(board, s)) return SUBJ_STATE[s];
+  const n = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
+  return [n ? `${n} units written · opening soon` : "Opening soon", "soon"];
+};
 const SUBJ = { ...DATA.subjects, sci: "Science", wml: "Main lesson", wart: "Arts & handwork" },
   SUBJ_KEYS = Object.keys(SUBJ),
   UNIT_SUBJ = [...new Set(Object.keys(DATA.units || {}).map((id) => id.split(".")[0]))]; // subjects that have DeepKids units

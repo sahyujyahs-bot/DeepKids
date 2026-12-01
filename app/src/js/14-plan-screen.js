@@ -165,7 +165,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}" aria-pressed="${S.subjects.includes(k)}" data-act="subtog" data-s="${k}">${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${SUBJ_STATE[k][0]}</small>`}</button>`,
+        `<button class="chip ${subjClass(k)}${dkOpen(S.board, k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${dkOpen(S.board, k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -1934,6 +1934,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
+    if (!dkOpen(S.board, s)) return toast(`${SUBJ[s]} is not open on the DeepKids track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");

@@ -7557,7 +7557,7 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 64px minmax(0, 1fr);
+  grid-template-columns: 28px 104px minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   padding: 8px 0;
@@ -7603,12 +7603,16 @@ select.inp {
   background: var(--forest);
   border-color: var(--forest);
 }
+.chip.locked {
+  opacity: 0.55;
+}
 .lvrow.off b {
   color: var(--muted);
 }
 .lvname {
   display: grid;
   justify-items: start;
+  overflow-wrap: anywhere;
 }
 .lvrow .substate {
   grid-column: 2 / -1;

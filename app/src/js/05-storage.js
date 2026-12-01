@@ -306,6 +306,14 @@ const commit = () => {
   save();
   render();
 };
+/* A family already on the DeepKids track keeps only the subjects written for it; progress in the others is kept */
+function dkTrim() {
+  if (!S?.setup || S.board !== "combined") return;
+  const keep = S.subjects.filter((s) => dkOpen("combined", s));
+  if (keep.length === S.subjects.length) return;
+  S.subjects = keep.length ? keep : [...DK_OPEN];
+  save();
+}
 /* Science is one subject again: a family's old "DeepKids Science" subject (dks) moves into Science, once */
 function sciMerge() {
   if (!S || !S.setup || S.sciMerged) return;
