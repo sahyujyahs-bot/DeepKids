@@ -719,9 +719,9 @@ Nilofer closed her hand around the grain. 'Then when did my lunch begin?'
    **Answer:** False. *Why:* False. White rice from a shop lost the embryo in the mill, and a seed without an embryo cannot sprout.
 
 ## Videos
-- **A short film of rice farming in India, from nursery to harvest** (to be chosen, 8 min) id `to find`: To see transplanting, weeding, cutting and threshing as workers do them, so that the steps in the lesson become real. *Check:* Not yet chosen. Look for a short film that shows women and men at work in the field, and preview it before showing.
-- **A short film of a rice mill and a godown at work** (to be chosen, 6 min) id `to find`: To see how paddy turns into rice and how sacks are stacked and kept dry. *Check:* Not yet chosen. Preview for speed and noise, and check it does not give figures that the lesson lists as to be verified.
-- **A short film about seed keepers in India and the seeds they save** (to be chosen, 7 min) id `to find`: To meet the farmers who keep old rice kinds alive and hear why they do it. *Check:* Not yet chosen. Look for a film that names the farmers and shows their seeds, and preview it first.
+- **How Rice Is Produced and Harvested | Explained for Kids** (Whimsy Wonders, 5 min) id `T1JVFZRat7M`: To see the steps from sowing to harvest of rice, in simple words a child can follow. *Check:* 
+- **3D Paddy Processing Animation | Parboiling of Paddy | Rice Milling Process** (EFFE Animation, 5 min) id `HQhbZPzkGFc`: To see how paddy becomes rice in a mill, shown as a clear animation. *Check:* 
+- **Saving India's traditional rice varieties** (BBC News, 3 min) id `GqKTealvO24`: To meet the people who keep old kinds of rice alive by saving their seeds. *Check:* 
 
 ## Quiz
 1. (mcq) A farmer wants to keep paddy for months. What must she do right after cutting and threshing?  

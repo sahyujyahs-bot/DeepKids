@@ -799,9 +799,9 @@ The two girls walked back down the dry channel together. They were not friends a
    **Answer:** Answers vary. Many cities put hospitals and drinking water first, then food, with gardens last, because lives and health come first. A strong answer gives a reason and says what could go wrong.. *Why:* A strong answer gives a reason and looks at who loses.
 
 ## Videos
-- **A short film about a stepwell, how it works and how it was built** (to be chosen, 6 min) id `to find`: To see the stairs, the shaft and the water level of a real stepwell in Gujarat or Rajasthan. *Check:* Not yet chosen. Look for a film that explains how the stairs reach the water, and preview it first.
+- **Indian Stepwell: Why Carve 3,500 Steps Down to the Water?** (WhyLab 3D, 2 min) id `SMU5vTRoUZU`: To see how the stairs of a stepwell follow the water down as the dry season goes on. *Check:* 
 - **A short film about village tanks and the people who look after them in South India** (to be chosen, 7 min) id `to find`: To see an eri or a kere with its bund, sluice and fields below, and how a village shares the water. *Check:* Not yet chosen. Look for a film that names the people and the place, and preview it first.
-- **A short film on rainwater harvesting from a roof into a tank or a pit** (to be chosen, 5 min) id `to find`: To see a roof, a pipe, a filter and a recharge pit working in a real building in an Indian city. *Check:* Not yet chosen. Look for a film that shows the whole path of the water, and preview it first.
+- **Rooftop Rainwater Harvesting (English)** (Pranis Creations, 5 min) id `8Ls0rM2j8iQ`: To see how rain from a roof is piped into a tank or a pit that refills the ground. *Check:* 
 
 ## Quiz
 1. (mcq) A tap drips 12 times in 10 seconds. About how many drops fall in one hour?  

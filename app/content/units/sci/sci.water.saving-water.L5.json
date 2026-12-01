@@ -3446,13 +3446,11 @@
  "links": [],
  "videos": [
   {
-   "title": "A short film about a stepwell, how it works and how it was built",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the stairs, the shaft and the water level of a real stepwell in Gujarat or Rajasthan.",
-   "check": "Not yet chosen. Look for a film that explains how the stairs reach the water, and preview it first."
+   "title": "Indian Stepwell: Why Carve 3,500 Steps Down to the Water?",
+   "channel": "WhyLab 3D",
+   "mins": 2,
+   "youtube": "SMU5vTRoUZU",
+   "why": "To see how the stairs of a stepwell follow the water down as the dry season goes on."
   },
   {
    "title": "A short film about village tanks and the people who look after them in South India",
@@ -3464,13 +3462,11 @@
    "check": "Not yet chosen. Look for a film that names the people and the place, and preview it first."
   },
   {
-   "title": "A short film on rainwater harvesting from a roof into a tank or a pit",
-   "channel": "to be chosen",
+   "title": "Rooftop Rainwater Harvesting (English)",
+   "channel": "Pranis Creations",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a roof, a pipe, a filter and a recharge pit working in a real building in an Indian city.",
-   "check": "Not yet chosen. Look for a film that shows the whole path of the water, and preview it first."
+   "youtube": "8Ls0rM2j8iQ",
+   "why": "To see how rain from a roof is piped into a tank or a pit that refills the ground."
   }
  ],
  "buy": [

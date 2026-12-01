@@ -733,9 +733,9 @@ Lavanya climbed onto the landing. The bank under her sandals was soft and dark. 
    **Answer:** Humus, because the other three are sizes of rock grains, and humus is rotted plant and animal matter.. *Why:* Sand, silt and clay are named by the size of their grains. Humus is dark, crumbly matter from living beings.
 
 ## Videos
-- **A short film about how farmers across India read their soil and choose crops** (to be chosen, 8 min) id `to find`: To see farmers squeezing soil, ploughing and sowing across the three crop seasons. *Check:* Not yet chosen. Look for a short film that shows several regions and names the farmers, and preview it first.
-- **A short film about terraces and stone walls that hold soil in the hills** (to be chosen, 6 min) id `to find`: To see how steps and walls keep soil on a slope, in places such as Sikkim, Uttarakhand or Nagaland. *Check:* Not yet chosen. Look for a film that shows real terraces, and preview it first.
-- **A short film about how rain washes soil from bare land, with a model** (to be chosen, 5 min) id `to find`: To watch a simple model of rain on bare and covered soil, like the bottle test. *Check:* Not yet chosen. Check that the film uses plain words and a fair test, and preview it first.
+- **Soils of India Explained | Types, Features & Crops** (learning_lane, 4 min) id `fc2xKphpYCM`: To see the main kinds of soil across India and which crops grow well in each. *Check:* 
+- **Methods of Soil Conservation (Terrace Farming and Contour Ploughing)** (Rituparna's Class, 9 min) id `LpaPU-STAsY`: To see how terraces and ploughing along the slope keep soil from washing away. *Check:* 
+- **What Is Soil Erosion & Conservation? | The Dr. Binocs Show** (Peekaboo Kidz, 6 min) id `uo_ntewAemw`: To see how rain and wind carry soil away, and how we can keep it in place. *Check:* 
 
 ## Quiz
 1. (mcq) A potter wants soil that slides and holds a shape when wet. Which grains should it have most of?  

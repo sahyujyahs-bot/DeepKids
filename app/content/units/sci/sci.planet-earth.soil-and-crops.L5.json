@@ -3268,31 +3268,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A short film about how farmers across India read their soil and choose crops",
-   "channel": "to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see farmers squeezing soil, ploughing and sowing across the three crop seasons.",
-   "check": "Not yet chosen. Look for a short film that shows several regions and names the farmers, and preview it first."
+   "title": "Soils of India Explained | Types, Features & Crops",
+   "channel": "learning_lane",
+   "mins": 4,
+   "youtube": "fc2xKphpYCM",
+   "why": "To see the main kinds of soil across India and which crops grow well in each."
   },
   {
-   "title": "A short film about terraces and stone walls that hold soil in the hills",
-   "channel": "to be chosen",
+   "title": "Methods of Soil Conservation (Terrace Farming and Contour Ploughing)",
+   "channel": "Rituparna's Class",
+   "mins": 9,
+   "youtube": "LpaPU-STAsY",
+   "why": "To see how terraces and ploughing along the slope keep soil from washing away."
+  },
+  {
+   "title": "What Is Soil Erosion & Conservation? | The Dr. Binocs Show",
+   "channel": "Peekaboo Kidz",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how steps and walls keep soil on a slope, in places such as Sikkim, Uttarakhand or Nagaland.",
-   "check": "Not yet chosen. Look for a film that shows real terraces, and preview it first."
-  },
-  {
-   "title": "A short film about how rain washes soil from bare land, with a model",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a simple model of rain on bare and covered soil, like the bottle test.",
-   "check": "Not yet chosen. Check that the film uses plain words and a fair test, and preview it first."
+   "youtube": "uo_ntewAemw",
+   "why": "To see how rain and wind carry soil away, and how we can keep it in place."
   }
  ],
  "buy": [
