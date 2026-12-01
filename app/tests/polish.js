@@ -248,6 +248,42 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     df.need === 195,
   );
   check("the day's room for study has lunch and breaks taken out (" + df.have + ")", df.have === 540 - 45 - 3 * 15);
+  // 10. skipping a lesson brings it back; picking another unit first lets it come back when that one is done
+  const sk = await p.evaluate(() => {
+    const s = "math",
+      first = () => schedule(s, 8)[0],
+      reset = () => {
+        S.skips = {};
+        S.next = { ...(S.next || {}), [s]: [] };
+        _sess = null;
+        _planMemo = null;
+      };
+    reset();
+    const k1 = first().u.k;
+    S.skips[today + "|" + s] = true;
+    _sess = null;
+    const r = {
+      notToday:
+        !dayPlan(today).some((i) => i.kind === "lesson" && i.s === s) &&
+        first().u.k === k1 &&
+        first().n === 1 &&
+        first().date > today,
+    };
+    reset();
+    const u2 = plannedUnits(s).filter((u) => u.board === "unit" && u.k !== k1 && rank[statusOf(u.k)] < 2)[1];
+    S.next[s] = [u2.k];
+    _sess = null;
+    r.pickedFirst = first().u.k === u2.k;
+    fxSt().done[u2.k.replace("unit|", "")] = { "unit:man": today };
+    _sess = null;
+    r.backAfter = first().u.k === k1;
+    delete fxSt().done[u2.k.replace("unit|", "")];
+    reset();
+    return r;
+  });
+  check("'Not today' moves the same lesson to the next lesson day", sk.notToday);
+  check("a unit picked instead goes first", sk.pickedFirst);
+  check("the skipped unit is back as soon as the picked one is done", sk.backAfter);
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const bad = t.filter((x) => x.startsWith("FAIL")).length;

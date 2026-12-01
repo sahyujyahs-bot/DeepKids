@@ -11873,7 +11873,9 @@ function ioptsView() {
       a(
         "ioskip",
         "Skip this part",
-        `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
+        it.u.board === "unit"
+          ? "It comes back on the next lesson day, and shows as skipped in the history"
+          : `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
         "line warn",
       );
   } else {
@@ -15094,9 +15096,19 @@ const lifeSubj = (k) => {
   const x = lifeTarget(k);
   return SUBJ[x.u?.subj || x.tag?.subj] || (x.tag?.subj === "social" ? "Social studies" : "");
 };
+// only what happened: "Did not cook dosa; we watched a movie instead" keeps the movie, "space but not dinosaurs"
+// keeps space. A clause that says it didn't happen is dropped.
+const LIFE_NOT = /\b(not|never|no|nothing|without|skipped|didn'?t|couldn'?t|wasn'?t|weren'?t|won'?t|cannot)\b/;
+const lifeHappened = (text) =>
+  text
+    .split(/[;.,\n]|\bbut\b|\bexcept\b|\binstead\b/i)
+    .filter((c) => !LIFE_NOT.test(c.toLowerCase()))
+    .join(". ");
 // the library first (activities parents write about, each with its topics), then the parent's words against what
 // each unit and tag is about
 function lifeGuess(text) {
+  text = lifeHappened(text);
+  if (!text.trim()) return { skill: null, cat: null, links: [], known: true };
   const t = text.toLowerCase(),
     has = (w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t),
     A = (DATA.life?.acts || [])

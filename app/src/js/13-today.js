@@ -38,7 +38,9 @@ function ioptsView() {
       a(
         "ioskip",
         "Skip this part",
-        `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
+        it.u.board === "unit"
+          ? "It comes back on the next lesson day, and shows as skipped in the history"
+          : `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
         "line warn",
       );
   } else {
