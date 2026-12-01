@@ -681,9 +681,9 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
    **Answer:** Answers vary. For example, how much stronger will storms be in fifty years? A good answer names a first step, such as keeping records of storms and sea heat.. *Why:* A strong answer is a real open question and gives a first step.
 
 ## Videos
-- **How a cyclone forms and why it spins** (to be found, 5 min) id `to find`: To see the warm sea, the rising air and the spin, and the calm eye at the centre. *Check:* Not yet found. Check that it says a cyclone gets energy from warm sea water at about 26.5 degrees Celsius or more.
-- **How India's weather warnings and cyclone shelters work** (to be found, 5 min) id `to find`: To see the colour warnings, the volunteers and the shelters used in Odisha. *Check:* Not yet found. Check that it uses accurate numbers for the Odisha cyclones of 1999 and 2013.
-- **What makes a hillside slip in heavy rain** (to be found, 5 min) id `to find`: To see how water adds weight and loosens the grip between grains in a model slope. *Check:* Not yet found. Check that it shows the warning signs on a real slope.
+- **Formation Of A Tropical Cyclone** (ClickView, 4 min) id `UKL9NIxLIIE`: To see how warm sea water and rising air start a cyclone, and why it spins and has a calm eye. *Check:* 
+- **Explainer: How India Drastically Cut Storm Fatalities | From 1999 Odisha Super Cyclone To 2026** (India Today, 4 min) id `s7VrRBzbgaw`: To see how warnings, early moves to shelters and planning cut the death toll in Odisha over the years. *Check:* 
+- **Landslides: How Gravity Moves Earth and Rock Down Slopes** (Lumina Learning, 2 min) id `ZU6QsMvMWrs`: To see how gravity pulls soil and rock down a slope, and how rain can make the slope give way. *Check:* 
 
 ## Quiz
 1. (mcq) A strong cyclone hits two villages. One had a warning and a shelter. The other had neither. What mostly decides the harm?  

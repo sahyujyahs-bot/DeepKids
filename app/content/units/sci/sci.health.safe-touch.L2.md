@@ -535,7 +535,7 @@ That evening she sat on her step. Minnu came by. Tara held out her hand and wait
    **Answer:** For example: why do people laugh when tickled, even if they dislike it? Scientists could test it by timing tickles and watching the brain.. *Why:* Scientists do not yet know why we laugh when tickled, or what touch feels like to a cat or a fish. A good answer asks a real question and names one way to look.
 
 ## Videos
-- **How your skin feels touch** (To be chosen, 4 min) id `to find`: Shows touch sensors in the skin and why fingertips feel more than the back. *Check:* Search for a short children's film on how skin feels touch. A parent may preview it.
+- **The Sense of Touch - Senses for Kids** (Smile and Learn - English, 4 min) id `mWeTqNdSQlE`: To see how the skin feels touch, and why some parts of the body feel it more than others. *Check:* 
 - **A calm body-safety lesson for young children** (To be chosen, 5 min) id `to find`: Shows No, Go, Tell and telling more than one trusted grown-up, in a calm way. *Check:* Search for a short, calm body-safety film for young children, ideally from an Indian child-protection group. A parent should watch it first.
 - **How cats and dogs say no with their bodies** (To be chosen, 3 min) id `to find`: Shows the head turn, the flat ears and the swishing tail that mean 'no'. *Check:* Search for a short film on dog and cat body language. A parent may preview it.
 

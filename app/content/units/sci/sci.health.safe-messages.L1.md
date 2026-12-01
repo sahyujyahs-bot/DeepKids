@@ -477,9 +477,9 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
    **Answer:** For example: how does a young child decide whom to trust? One could watch how children act after different people are right or wrong.. *Why:* Scientists do not yet know how a young child decides whom to trust. A good answer asks a real question and names one way to look for the answer.
 
 ## Videos
-- **How honeybees tell each other where the flowers are** (To be chosen, 4 min) id `to find`: Shows the honeybee's dance, a message from one being to another. *Check:* Search for a short film about the honeybee waggle dance. A parent may preview it.
-- **How a letter travels through India Post** (To be chosen, 4 min) id `to find`: Shows how a written message travels from a sender to a receiver, and what a postmark is. *Check:* Search for a short film on how the post works in India. A parent may preview it.
-- **Indian Sign Language for children** (To be chosen, 3 min) id `to find`: Shows that hand signs are a full language, another way messages travel. *Check:* Search for a short children's introduction to Indian Sign Language. A parent may preview it.
+- **The Waggle Dance** (BBC Earth, 3 min) id `12Q8FfyLLso`: To see how a honeybee sends a message to its friends by dancing, a calm way to watch a message travel. *Check:* 
+- **Post Office - How does Postal Service work? for kids learning Journey of a Letter** (RoshRon Rockzz, 2 min) id `oBQsykVoi8I`: To follow a letter from the sender to the receiver, and see what happens to it on the way. *Check:* 
+- **0 - Indian Sign Language 101- Introduction** (Pragya Gupta, 2 min) id `JPV-vboWfhY`: To see that hand signs are a full language, one more way a message can travel. *Check:* 
 
 ## Quiz
 1. (mcq) Which of these is a message on paper?  

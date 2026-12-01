@@ -2796,31 +2796,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Five ways a seed can travel, with real fruits",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 4,
-   "why": "Shows the five main ways seeds travel, with real fruits.",
-   "check": "Search for a short children's film on seed dispersal. A parent may preview it."
+   "title": "How Do Plant Seeds Travel?",
+   "channel": "SciShow Kids",
+   "mins": 6,
+   "youtube": "WqgVks9NViQ",
+   "why": "To see the main ways seeds travel, by wind, water, animals and bursting pods, with real fruits."
   },
   {
-   "title": "How a seed sprouts, step by step",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
+   "title": "How Does A Seed Become A Plant?",
+   "channel": "SciShow Kids",
    "mins": 4,
-   "why": "Shows a seed taking in water, splitting and sending out roots and a shoot, to go with planting your own.",
-   "check": "Search for a short film on germination in time-lapse. A parent may preview it."
+   "youtube": "tkFPyue5X3Q",
+   "why": "To see a seed take in water, split open and send out a root and a shoot, to go with the seeds you plant."
   },
   {
-   "title": "Seeds that glide, spin and parachute",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 3,
-   "why": "Shows winged and parachute seeds slowly falling, like the ones you tested.",
-   "check": "Search for a slow-motion film of maple, dandelion or sal seeds falling. A parent may preview it."
+   "title": "How a Vortex Helps Dandelions Fly",
+   "channel": "ScienceTake (The New York Times)",
+   "mins": 2,
+   "youtube": "clKEdi-nXVw",
+   "why": "To see how a dandelion's seed head uses moving air to stay in the air and drift away."
   }
  ],
  "buy": [

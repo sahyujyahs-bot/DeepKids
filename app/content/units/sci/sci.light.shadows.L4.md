@@ -698,9 +698,9 @@ The calf got up, took two steps, and lay down.
    **Answer:** Answers vary. One example is why the Sun and Moon look the same size in our sky. A good answer names a first step, such as comparing other moons.. *Why:* A strong answer is a real open question and says one first step toward an answer.
 
 ## Videos
-- **How a sundial tells the time** (to be found, 5 min) id `to find`: To see how the gnomon's shadow moves round a dial and why the gnomon is tilted at the latitude. *Check:* Not yet found. Check that it says the gnomon points at the Pole Star's place in the sky.
-- **Eratosthenes measures the Earth with two sticks** (to be found, 5 min) id `to find`: To see the two sticks and the 7.2 degree angle that gave about 40,000 kilometres. *Check:* Not yet found. Check the angle and the 50 times sum.
-- **How to watch a solar eclipse safely** (to be found, 5 min) id `to find`: To see proper filters and a pinhole viewer, and why looking at the Sun is never safe. *Check:* Not yet found. Check that it names solar filters and never sunglasses.
+- **Make Your Own Sundial!** (SciShow Kids, 4 min) id `SeSexM-wVzA`: To see how a shadow moving round a flat dial tells the time, and how you can make one yourself. *Check:* 
+- **Carl Sagan explains how Eratosthenes calculated circumference of the Earth** (furdong (clip of Carl Sagan's explanation), 2 min) id `f-ppBtuc_wQ`: To hear how two sticks in two towns, and their shadows, were used to measure the size of the Earth. *Check:* 
+- **How to Safely Watch a Solar Eclipse** (AAS Press Office, 4 min) id `hTCkC5ANlJg`: To learn the proper eclipse glasses and filters for watching the Sun, and why looking at it directly is never safe. *Check:* 
 
 ## Quiz
 1. (mcq) A bottle's shadow is 30 cm long under a low lamp. The lamp is lifted high. What happens to the shadow?  

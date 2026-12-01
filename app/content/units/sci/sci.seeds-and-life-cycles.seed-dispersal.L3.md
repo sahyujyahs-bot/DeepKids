@@ -669,9 +669,9 @@ That night Kayal counted on her fingers. The temple tree. The fig. The barbet. T
    **Answer:** Which plants and animals already live there, and whether the new tree could crowd them out. Both views want trees and forests to do well.. *Why:* This is still argued about. A good answer asks about the effects on the place that gets the seeds.
 
 ## Videos
-- **Five ways a seed can travel, with real fruits** (To be chosen, 4 min) id `to find`: Shows the five main ways seeds travel, with real fruits. *Check:* Search for a short children's film on seed dispersal. A parent may preview it.
-- **How a seed sprouts, step by step** (To be chosen, 4 min) id `to find`: Shows a seed taking in water, splitting and sending out roots and a shoot, to go with planting your own. *Check:* Search for a short film on germination in time-lapse. A parent may preview it.
-- **Seeds that glide, spin and parachute** (To be chosen, 3 min) id `to find`: Shows winged and parachute seeds slowly falling, like the ones you tested. *Check:* Search for a slow-motion film of maple, dandelion or sal seeds falling. A parent may preview it.
+- **How Do Plant Seeds Travel?** (SciShow Kids, 6 min) id `WqgVks9NViQ`: To see the main ways seeds travel, by wind, water, animals and bursting pods, with real fruits. *Check:* 
+- **How Does A Seed Become A Plant?** (SciShow Kids, 4 min) id `tkFPyue5X3Q`: To see a seed take in water, split open and send out a root and a shoot, to go with the seeds you plant. *Check:* 
+- **How a Vortex Helps Dandelions Fly** (ScienceTake (The New York Times), 2 min) id `clKEdi-nXVw`: To see how a dandelion's seed head uses moving air to stay in the air and drift away. *Check:* 
 
 ## Quiz
 1. (mcq) A seedling grows right under her parent tree. Why might she struggle?  

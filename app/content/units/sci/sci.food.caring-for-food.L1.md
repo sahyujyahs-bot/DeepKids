@@ -498,9 +498,9 @@ Who else was in there, she wondered, that she had not met yet?
    **Answer:** Any two lines whose last words sound alike, for example about taking a little and asking for more.. *Why:* A rhyme uses words that end with the same sound. Any rhyme that fits food and care is a good answer.
 
 ## Videos
-- **A short film about how rice gets from a paddy field to a plate** (To be chosen, 4 min) id `to find`: Shows the farmer, the mill, the lorry and the cook, so you can see the helpers you drew. *Check:* Search for a short rice or paddy field to plate film for children. A parent may preview it.
-- **How a compost pot turns peels into soil** (To be chosen, 4 min) id `to find`: Shows worms and tiny living beings turning peels and scraps into soil. *Check:* Search for a short children's film on home composting. A parent may preview it.
-- **Food riddles and rhymes for children** (To be chosen, 3 min) id `to find`: Gives more riddles and rhymes about food to guess and clap along with. *Check:* Search for a short food riddle or rhyme video for young children. A parent may preview it.
+- **How Rice Reaches your plate? | Do not Waste Food** (Online Granny, 3 min) id `ZBEzJHQWTYg`: To see how rice travels from the field to your plate, and why none of it should be thrown away. *Check:* 
+- **Make the Most of Compost!** (SciShow Kids, 5 min) id `Q5s4n9r-JGU`: To see how peels and scraps can be used to make soil instead of being thrown away. *Check:* 
+- **Food Riddle Song + Unscramble the Food Game** (Early Start Play & Learn, 4 min) id `neKODP02VxU`: To guess food riddles and sing along to a food song, a fun way to make your own rhymes. *Check:* 
 
 ## Quiz
 1. (mcq) Aarav pours half a glass of clean milk down the sink. Is that wasted food?  

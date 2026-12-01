@@ -2797,31 +2797,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a sundial tells the time",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 5,
-   "youtube": "",
-   "why": "To see how the gnomon's shadow moves round a dial and why the gnomon is tilted at the latitude.",
-   "check": "Not yet found. Check that it says the gnomon points at the Pole Star's place in the sky."
+   "title": "Make Your Own Sundial!",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "SeSexM-wVzA",
+   "why": "To see how a shadow moving round a flat dial tells the time, and how you can make one yourself."
   },
   {
-   "title": "Eratosthenes measures the Earth with two sticks",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 5,
-   "youtube": "",
-   "why": "To see the two sticks and the 7.2 degree angle that gave about 40,000 kilometres.",
-   "check": "Not yet found. Check the angle and the 50 times sum."
+   "title": "Carl Sagan explains how Eratosthenes calculated circumference of the Earth",
+   "channel": "furdong (clip of Carl Sagan's explanation)",
+   "mins": 2,
+   "youtube": "f-ppBtuc_wQ",
+   "why": "To hear how two sticks in two towns, and their shadows, were used to measure the size of the Earth."
   },
   {
-   "title": "How to watch a solar eclipse safely",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 5,
-   "youtube": "",
-   "why": "To see proper filters and a pinhole viewer, and why looking at the Sun is never safe.",
-   "check": "Not yet found. Check that it names solar filters and never sunglasses."
+   "title": "How to Safely Watch a Solar Eclipse",
+   "channel": "AAS Press Office",
+   "mins": 4,
+   "youtube": "hTCkC5ANlJg",
+   "why": "To learn the proper eclipse glasses and filters for watching the Sun, and why looking at it directly is never safe."
   }
  ],
  "buy": [

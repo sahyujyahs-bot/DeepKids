@@ -688,9 +688,9 @@ Kabir watched the crow go. 'I thought the bin was the end,' he said. 'I thought 
    **Answer:** Answers vary. For example, waste is whatever its holder has finished with. A banana peel is waste to the eater and food to a cow or a compost heap.. *Why:* A strong answer gives a meaning and an example that shows the meaning depends on the holder.
 
 ## Videos
-- **How paper is recycled in a mill** (to be found, 5 min) id `to find`: To see used paper soaked, cleaned and made into new sheets, and why new fibre must be added. *Check:* Not yet found. Check that it says the fibres get shorter each round.
-- **Waste pickers and the work of recycling in an Indian city** (to be found, 5 min) id `to find`: To see how dry waste is sorted by hand and how workers and cooperatives take part. *Check:* Not yet found. Check that it treats the workers with respect and shows safe practice.
-- **How aluminium is recycled** (to be found, 5 min) id `to find`: To see used cans melted into clean aluminium, using far less energy than making it from rock. *Check:* Not yet found. Check the energy saving figure against a trusted source.
+- **Snodland Paper Recycling Mill** (Kent County Council, 4 min) id `ssUYcXqjKQU`: To see used paper pulped, cleaned and made into new sheets at a real mill. *Check:* 
+- **Informal Waste Pickers Keep Cities Clean but Face Discrimination** (VideoVolunteers, 4 min) id `DtfciwxKIEE`: To see how waste pickers sort dry waste by hand and keep cities clean, and why they deserve respect and fair treatment. *Check:* 
+- **How Are Aluminium Cans Recycled? | How Do They Do It?** (DCODE by Discovery, 6 min) id `KmMP67eC2tg`: To see used cans melted down and made into new aluminium, which takes far less energy than making it from rock. *Check:* 
 
 ## Quiz
 1. (mcq) Which list gives the 5Rs in the board's order?  

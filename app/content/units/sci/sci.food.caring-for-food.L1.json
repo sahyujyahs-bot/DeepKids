@@ -2106,31 +2106,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A short film about how rice gets from a paddy field to a plate",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 4,
-   "why": "Shows the farmer, the mill, the lorry and the cook, so you can see the helpers you drew.",
-   "check": "Search for a short rice or paddy field to plate film for children. A parent may preview it."
-  },
-  {
-   "title": "How a compost pot turns peels into soil",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 4,
-   "why": "Shows worms and tiny living beings turning peels and scraps into soil.",
-   "check": "Search for a short children's film on home composting. A parent may preview it."
-  },
-  {
-   "title": "Food riddles and rhymes for children",
-   "channel": "To be chosen",
-   "youtube": "",
-   "status": "find-id",
+   "title": "How Rice Reaches your plate? | Do not Waste Food",
+   "channel": "Online Granny",
    "mins": 3,
-   "why": "Gives more riddles and rhymes about food to guess and clap along with.",
-   "check": "Search for a short food riddle or rhyme video for young children. A parent may preview it."
+   "youtube": "ZBEzJHQWTYg",
+   "why": "To see how rice travels from the field to your plate, and why none of it should be thrown away."
+  },
+  {
+   "title": "Make the Most of Compost!",
+   "channel": "SciShow Kids",
+   "mins": 5,
+   "youtube": "Q5s4n9r-JGU",
+   "why": "To see how peels and scraps can be used to make soil instead of being thrown away."
+  },
+  {
+   "title": "Food Riddle Song + Unscramble the Food Game",
+   "channel": "Early Start Play & Learn",
+   "mins": 4,
+   "youtube": "neKODP02VxU",
+   "why": "To guess food riddles and sing along to a food song, a fun way to make your own rhymes."
   }
  ],
  "buy": [
