@@ -1,0 +1,548 @@
+{
+ "id": "sci.health.safe-touch.L2",
+ "title": "My body is mine: safe touch and who to tell",
+ "level": 2,
+ "summary": {
+  "text": "Two pencil ends touch your fingertip, and you feel two. The same two touch your back, and you feel one. Why? In this lesson you test how your skin feels touch, and find that only you can feel a touch from the inside. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.",
+  "art": "A child with eyes closed holding out a hand, while a grown-up gently touches the fingertip with the blunt ends of two pencils."
+ },
+ "intro": {
+  "hook": "Close your eyes. Stroke the back of your own hand with one finger, very lightly. Now ask your grown-up, 'May you do the same?' If you say yes, let them. Did the two strokes feel the same?",
+  "text": "Your skin felt both strokes. Yet your own touch and another person's touch feel different. Today you will test your skin and find out why. Then you will learn the rules of touch that keep every child safe, and what to do if a touch ever feels wrong. The first rule is one you just used: we ask before we touch.",
+  "art": "A child stroking the back of their own hand, and beside it a grown-up's finger waiting above the child's hand with a small question mark."
+ },
+ "outcomes": [
+  "I can say that my skin has tiny sensors, and that some parts of my skin have more than others.",
+  "I can say that my body belongs to me, and that I may say no to a touch I do not want.",
+  "I can tell safe touch from unsafe touch, and say what a confusing touch is.",
+  "I can use No, Go, Tell: say no, move away to other people, and tell a trusted grown-up.",
+  "I can choose my trusted grown-ups, and keep telling until someone helps.",
+  "I can say that a secret about touch is always told, and that it is never the child's fault.",
+  "I can say that I do not go with anyone I do not know unless a trusted grown-up is with me.",
+  "I can say the numbers 112 and 1098, and I ask before I touch others."
+ ],
+ "explanations": [
+  {
+   "concept": "Your skin feels touch with tiny sensors, and some parts have many more than others",
+   "status": "defined",
+   "definition": "A touch sensor is a tiny ending of a nerve in the skin. It sends a signal to the brain when the skin is pressed, stroked, heated, cooled or hurt.",
+   "description": "Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be about 4 centimetres apart before you feel two.",
+   "examples": [
+    "You can find a single grain of sugar with a fingertip, and not with your elbow.",
+    "A mosquito landing on your arm bends one tiny hair, and you feel it.",
+    "People who read Braille feel raised dots with their fingertips, where the sensors are most crowded."
+   ],
+   "perspectives": [
+    {
+     "who": "The Charaka Samhita, an old Indian book of medicine",
+     "explanation": "It teaches that touch runs through the whole body and lies under all the other senses. The skin covers every part, so touch is the widest sense."
+    },
+    {
+     "who": "Scientists who study nerves today",
+     "explanation": "They find not one sense of touch but many kinds of sensors, each for a different thing: pressure, stretch, heat, cold and pain. The body has thousands of kinds of sensors in all, and touch is a group of them."
+    }
+   ],
+   "art": "A zoomed-in drawing of a fingertip crowded with small dots for sensors, beside a patch of skin from the back with the dots far apart.",
+   "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does."
+  },
+  {
+   "concept": "Your brain can tell your own touch from someone else's touch",
+   "status": "defined",
+   "definition": "When you touch yourself, your brain knows the touch is coming and turns the feeling down. Another person's touch is not known in advance, so you feel it more.",
+   "description": "Try to tickle your own ribs. It hardly works. Now think of someone else tickling you. That feels much stronger. Your brain sent the order to your own fingers. So your brain already knows where and when that touch will land, and makes it feel smaller. A touch from someone else comes as news. This means your body always marks a line between 'I am touching me' and 'someone is touching me'.",
+   "examples": [
+    "Scratching your own arm feels mild. The same scratch from someone else can make you jump.",
+    "You can wash your own face without thinking. Someone else washing your face feels very different."
+   ],
+   "perspectives": [
+    {
+     "who": "Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in 1998",
+     "explanation": "They built a machine that let people tickle their own hand with a soft pad. When the machine added a small delay, the touch felt more ticklish. The brain could no longer predict it."
+    }
+   ],
+   "art": "A child trying to tickle their own ribs with a bored face, beside the same child laughing as a feather held by another hand comes near.",
+   "context": "This card shows that the body itself tells apart its own touch and another person's touch."
+  },
+  {
+   "concept": "My body belongs to me, every part of it",
+   "status": "defined",
+   "definition": "Your body is yours. You have a say in who touches you, and how.",
+   "description": "Your hands, your hair, your cheeks and every other part are yours. Nobody else lives in your body or feels what you feel. So you have a say. A person who loves you may still ask, 'May I hug you?' You may say yes. You may say 'No, thank you.' That is not rude. You can greet in another way: a wave, a namaste, a vanakkam, a high five or a smile.",
+   "examples": [
+    "A visitor wants to pinch your cheek. You can step back and say 'Namaste' with joined hands.",
+    "A friend wants to hold hands and you do not. You can say 'Not now.'",
+    "You wanted a hug yesterday and do not want one today. You can change your mind."
+   ],
+   "perspectives": [
+    {
+     "who": "Many families in India",
+     "explanation": "They teach children to touch an elder's feet or accept a hug as a sign of respect. They worry that a child who refuses will seem rude to the elder."
+    },
+    {
+     "who": "Teachers of child safety",
+     "explanation": "They say respect can be shown without touch. A child who is used to choosing their own greeting finds it easier to say no when a touch is truly wrong."
+    }
+   ],
+   "art": "A child greeting four different visitors in four ways: a wave, a namaste, a high five and a hug.",
+   "context": "This card says that the child's body is their own, and that there are many ways to greet without touching."
+  },
+  {
+   "concept": "Safe touch keeps you cared for, and nobody needs to hide it",
+   "status": "defined",
+   "definition": "A safe touch is one that helps you or shows care, that you are comfortable with, and that could happen in front of anyone.",
+   "description": "Most touch in your day is safe touch. A hand holds yours to cross the road. A friend gives you a hug you wanted. A grown-up you trust helps you wash when you are ill. A doctor or nurse may need to check your body. Then a grown-up you trust stays with you, and the doctor says what they are doing and why. Safe touch is never a secret.",
+   "examples": [
+    "A pat on the back after a race.",
+    "Someone ties your shoelace or combs your hair because you asked.",
+    "A nurse gives an injection. It hurts for a moment, and it is still safe touch, because it keeps you well and nobody hides it."
+   ],
+   "perspectives": [],
+   "one_view": "Doctors, teachers and child-safety workers agree on what makes a touch safe. The three signs are care, comfort and no secrecy.",
+   "art": "Three small scenes: a grown-up and child holding hands at a zebra crossing, two friends hugging, and a nurse with a child whose trusted grown-up sits beside them.",
+   "context": "This card says what safe touch is, with examples from an ordinary day."
+  },
+  {
+   "concept": "Unsafe touch hurts, or touches private parts, or has to be kept secret",
+   "status": "defined",
+   "definition": "An unsafe touch is a touch that hurts you, a touch to your private parts that is not for keeping you clean or well, or any touch that someone asks you to keep secret.",
+   "description": "Hitting, kicking and pinching are unsafe touch. Your private parts are the parts that underwear covers. Nobody touches them, except to keep you clean or well, and then it is never a secret. Nobody should ask you to touch their private parts, or show you pictures of private parts. A touch that goes on after you say 'stop' is unsafe too. If any of these happen, it is never your fault. The person who broke the rule is the one who did wrong.",
+   "examples": [
+    "Someone squeezes your arm hard when they are angry.",
+    "Someone touches you and says, 'Do not tell anyone about this.'",
+    "A friend keeps pulling your hair after you said stop."
+   ],
+   "perspectives": [],
+   "one_view": "The law in India and people who protect children everywhere agree on this rule, so there is one view here.",
+   "art": "A simple outline of a child in a vest and shorts, with the covered areas shaded gently, and a raised hand beside it that means 'stop'.",
+   "context": "This card says plainly what unsafe touch is, and that it is never the child's fault."
+  },
+  {
+   "concept": "Some touches are confusing, and an odd feeling is reason enough to tell",
+   "status": "debated",
+   "definition": "A confusing touch is one you are not sure about. It may start out fine and then feel wrong, or come from someone you like.",
+   "description": "Not every touch fits neatly into safe or unsafe. Tickling may start as fun and go on too long. A hug may be too tight. A person you like may touch you in a way that feels odd. You do not have to work out which kind it was. The odd feeling is enough. Tell a grown-up you trust, and let them help you think about it.",
+   "examples": [
+    "A cousin wrestles with you, and it stops being fun. You say stop, and you tell if they go on.",
+    "Someone always wants you to sit on their lap, and you do not like it.",
+    "You are not sure if you are making a fuss about nothing. You tell anyway."
+   ],
+   "perspectives": [
+    {
+     "who": "School programmes that teach 'good touch and bad touch'",
+     "explanation": "These two words are easy to remember, and many schools in India use them. A child learns fast that some touches are not allowed."
+    },
+    {
+     "who": "Many teachers of child safety today",
+     "explanation": "They prefer 'safe' and 'unsafe'. An unsafe touch may not hurt, and may even feel nice, so 'bad' can mislead. A child may also think 'bad touch' means the child was bad, and that is never true."
+    }
+   ],
+   "art": "A child with a puzzled face and a small swirl over the tummy, walking toward a listening grown-up.",
+   "context": "This card names the touches that are hard to sort, and says the child does not have to sort them alone."
+  },
+  {
+   "concept": "Your body has an alarm, and freezing is one of the things it does",
+   "status": "defined",
+   "definition": "The body's alarm is a quick change that gets you ready for danger: a faster heart, a tight tummy, and an urge to push away, to run or to stay very still.",
+   "description": "When something feels wrong, your body acts before you think. Your heart beats faster. Your tummy feels tight. You may want to push away or run. Or you may go stiff and silent, as if you were stuck. This is called freezing. Many animals do it. A young deer lies still when danger is near. Freezing is something the body does by itself. So if you could not say no or move, you did nothing wrong.",
+   "examples": [
+    "Your legs feel heavy and your voice will not come out.",
+    "You laugh while being tickled though you want it to stop. Laughing is something the body does, and it does not mean yes.",
+    "Later, when you feel safe, the words come back. You can tell then."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study the body under fear",
+     "explanation": "They describe three quick reactions shared by many animals: fighting, running and freezing. Which one happens is not chosen by the person. The body picks in less than a second."
+    }
+   ],
+   "art": "A child standing stiff with a fast-beating heart drawn on the chest, and beside the child a small spotted fawn lying still in grass.",
+   "context": "This card explains the body's alarm and why a child who froze is never to blame."
+  },
+  {
+   "concept": "No, Go, Tell: three things you can do",
+   "status": "defined",
+   "definition": "No, Go, Tell means: say 'no' or 'stop' in a strong voice, go to where other people are, and tell a grown-up you trust.",
+   "description": "If a touch feels wrong, you can do three things. Say 'No!' or 'Stop!' in a loud, strong voice. You may be loud with any person, grown-ups too. Go: move away to a place where there are other people. Tell: find a grown-up you trust and say what happened. You may not manage all three. If you only manage to tell, later, that is enough. It is never too late to tell.",
+   "examples": [
+    "Practise a strong 'No!' with your grown-up, standing tall with a hand held out.",
+    "'Go' can mean walking back into the room where everyone is sitting.",
+    "'Tell' can be said, written or drawn."
+   ],
+   "perspectives": [],
+   "one_view": "This three-step rule is taught in much the same words by child-safety programmes in India and many other countries.",
+   "art": "Three panels: a child with a hand held out saying 'No', the child walking toward a group of people, and the child speaking to a grown-up who is kneeling to listen.",
+   "context": "This card gives the three actions a child can take when a touch feels wrong."
+  },
+  {
+   "concept": "Tell more than one trusted grown-up, until someone helps",
+   "status": "defined",
+   "definition": "A trusted grown-up is any grown-up you trust: someone who listens, keeps you safe and does not ask you to keep secrets. You choose several.",
+   "description": "A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick five, one for each finger of a hand. Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong. Go to the next one, and the next. Keep telling until someone helps.",
+   "examples": [
+    "'Not now, I am busy.' You tell another grown-up on your hand.",
+    "'Oh, they were only playing.' You tell someone else what you felt.",
+    "A trusted grown-up says, 'Thank you for telling me. I believe you. It is not your fault.'"
+   ],
+   "perspectives": [],
+   "one_view": "People who protect children agree that a child should have several trusted adults, that these need not be family, and that the child should tell again if the first does not act.",
+   "art": "A child's open hand with a different grown-up's face above each finger, and a footpath leading from one face to the next.",
+   "context": "This card helps a child choose trusted grown-ups and says to keep telling until one helps."
+  },
+  {
+   "concept": "A secret about touch is always told",
+   "status": "defined",
+   "definition": "A surprise is a happy thing that everyone will soon know. A secret about touch, or any secret that feels odd, is told to a trusted grown-up.",
+   "description": "A birthday gift is a surprise. It is kept for a short time, and then everyone is glad. A secret about touch is different. Someone may say, 'This is our little secret.' They may give you a gift to keep quiet. They may say you will be in trouble, or that someone will be upset. None of that changes the rule. You tell. You may tell even if you promised. A promise to keep an unsafe secret does not count.",
+   "examples": [
+    "'I will give you a chocolate if you do not tell.' You tell.",
+    "'Nobody will believe you.' You tell, and you keep telling.",
+    "It happened long ago. You can still tell today."
+   ],
+   "perspectives": [],
+   "one_view": "No one who works for children's safety argues that a child should keep a secret about touch.",
+   "art": "A wrapped gift with a ribbon labelled 'surprise', and beside it a closed box labelled 'secret' being carried by a child to a grown-up.",
+   "context": "This card tells surprises from secrets, and says that secrets about touch are always told."
+  },
+  {
+   "concept": "The rule is about what a person does, and not about who the person is",
+   "status": "defined",
+   "definition": "Body rules are the same for every person: someone you know, someone you like and someone you have never met.",
+   "description": "Most grown-ups and older children care about children and keep the body rules. A few people break them. You cannot tell who by looking. Such a person may be a stranger. Such a person may also be someone you know, or someone other people like. So you do not judge the person. You notice what they do. If someone breaks a body rule, you use No, Go, Tell, whoever they are.",
+   "examples": [
+    "A friendly, funny visitor does not stop when you say stop. The rule is the same for him.",
+    "An older child at school asks you to keep a touch secret. You tell.",
+    "A person you know well makes you feel odd. Your feeling counts."
+   ],
+   "perspectives": [],
+   "one_view": "Studies in many countries agree that a child is more often harmed by someone known than by a stranger. That is why the rule is about actions.",
+   "art": "A row of very different-looking people, all smiling, and above them a sign that reads 'Look at what a person does'.",
+   "context": "This card says the body rules hold for everyone, including people the child knows and likes."
+  },
+  {
+   "concept": "I do not go with anyone I do not know, unless a trusted grown-up is with me",
+   "status": "defined",
+   "definition": "A stranger is a person you do not know. Most strangers are kind, but you cannot tell by looking, so you check with a trusted grown-up first.",
+   "description": "You meet strangers every day: on the bus, in shops, on the road. Most are kind. Some may not be safe, and their faces do not tell you which. So the rule is simple. You do not go anywhere with a person you do not know. You do not take a ride, a gift or food from them. The only time is when a trusted grown-up is with you, or has told you so themselves. If you are ever lost, stay where you are. Ask a worker at a shop counter, a police officer or a grown-up with children.",
+   "examples": [
+    "'Your grown-up sent me to fetch you.' You do not go. You go back inside and check.",
+    "'Come and see the puppies in my car.' You say no, move away and tell.",
+    "A stranger asks you the way. You can answer from a distance, or fetch a grown-up."
+   ],
+   "perspectives": [
+    {
+     "who": "Safety lessons that teach 'never talk to strangers'",
+     "explanation": "The rule is short and easy for a child to hold on to. It guards against people the family knows nothing about."
+    },
+    {
+     "who": "Many teachers of child safety today",
+     "explanation": "They say a lost child may need a stranger's help, so 'never talk' goes too far. They teach 'never go with', and they teach children which strangers to ask."
+    }
+   ],
+   "art": "A child at a school gate turning back toward the school building while a person beside a parked car beckons.",
+   "context": "This card gives the rule about people the child does not know, and what to do if lost."
+  },
+  {
+   "concept": "The same rules hold for me: I ask before I touch, and I stop when asked",
+   "status": "defined",
+   "definition": "Consent means saying yes freely. Before you touch someone, you ask, and you accept the answer.",
+   "description": "Every other body belongs to its owner too. So you ask before you hug, tickle or climb on a friend. If they say stop, you stop at once. Other animals also say yes and no, without words. A dog who turns her head away, licks her lips or tucks her tail is saying no. A cat with flat ears and a swishing tail is saying no. A touch-me-not plant folds their leaves when touched.",
+   "examples": [
+    "'Can I hug you?' 'Not today.' 'Okay.'",
+    "Before stroking a dog, ask the person with the dog. Then hold out your hand and let the dog come to you.",
+    "A baby who turns away and cries is saying no to being held by that person."
+   ],
+   "perspectives": [
+    {
+     "who": "The Tolkappiyam, the oldest Tamil book of grammar, in its section called Marabiyal",
+     "explanation": "It sorts living beings by how many senses they have. It says every living being, plants too, has the sense of touch. Touch is the one sense all life shares."
+    },
+    {
+     "who": "Scientists who study plants",
+     "explanation": "They have measured electrical signals running through a touch-me-not when a leaf is touched. Plants feel and respond to touch. Some scientists call this an automatic response."
+    }
+   ],
+   "art": "A child holding out a hand to a dog who is sniffing it, a cat with flat ears walking away, and a touch-me-not plant with folded leaves.",
+   "context": "This card turns the rule round: the child also asks before touching people and other animals."
+  },
+  {
+   "concept": "112 and 1098 are numbers that bring help",
+   "status": "defined",
+   "definition": "112 is India's emergency number. Childline 1098 is a free phone line for children. Both are free to call, at any hour.",
+   "description": "Usually you tell a trusted grown-up. If you are in danger and no trusted grown-up is near, call 112. It is free from any phone. Say your name, where you are and what is wrong. There is also Childline, on 1098. It is a free number for any child who needs help or wants to talk about something that happened. A person whose job is to help children will listen.",
+   "examples": [
+    "Practise: 'My name is … I am at … I need help because …'",
+    "Learn the name of your street and one well-known place near your home.",
+    "Write 112 and 1098 on a card and keep it where everyone at home can see it."
+   ],
+   "perspectives": [],
+   "one_view": "These numbers are set by the Government of India, so there is one answer here.",
+   "art": "A card pinned beside a door that reads '112' in large numbers and '1098' below it, with a phone next to it.",
+   "context": "This card teaches the two helpline numbers and what to say when calling."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The skin has special nerve fibres for slow, gentle stroking, separate from the ones that sense pressing.",
+   "evidence": "In 2002 Håkan Olausson and his team in Sweden studied a woman who had lost the nerve fibres that sense pressing. She could still feel a soft brush stroke on her arm as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it."
+  },
+  {
+   "text": "Caring touch helps very small babies to live and grow.",
+   "evidence": "Since 1978, when doctors Edgar Rey Sanabria and Héctor Martínez in Bogotá, Colombia, began it, tiny babies have been held skin to skin against a carer's chest. A large study in five countries, including India, reported in 2021 that babies held this way from birth died about a quarter less often."
+  },
+  {
+   "text": "Children who are taught body-safety rules know more about how to protect themselves, and the lessons do not make them more fearful.",
+   "evidence": "In 2015 Kerryann Walsh and her team put together 24 studies of school lessons with about 5,800 children. Taught children knew more and were more likely to say what they would do. The studies found no rise in worry or fear."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The words 'good touch' and 'bad touch' are the best way to teach body safety.",
+   "who": "Many school programmes in India and elsewhere",
+   "for": "The words are short and a small child remembers them. Many children have told a grown-up about a wrong touch after such lessons.",
+   "against": "An unsafe touch does not always hurt or feel bad. A child may also hear 'bad touch' as 'I was bad'. Many trainers now use 'safe' and 'unsafe', and add 'confusing'.",
+   "status": "debated",
+   "context": "Teachers disagree about the words, not about the rule. This lesson uses 'safe' and 'unsafe', and mentions the other words because many schools use them."
+  },
+  {
+   "claim": "Children should always accept hugs and kisses from relatives, out of respect.",
+   "who": "Many elders, in India and in other countries",
+   "for": "Touch is how many families show love. A child who refuses can hurt an elder's feelings, and children should learn to respect elders.",
+   "against": "Child-safety teachers say a child who must accept every hug learns that their 'no' does not count with grown-ups. Respect can be shown with a namaste, a wave or kind words.",
+   "status": "debated",
+   "context": "Families really differ on this. The lesson shows both views and leaves each family to talk about it."
+  },
+  {
+   "claim": "The main danger to children is from strangers.",
+   "who": "Many older safety lessons and films",
+   "for": "A stranger is unknown to the family, so nobody can check on them. Cases involving strangers are widely reported in the news.",
+   "against": "Counts by police and researchers in many countries find that most harm to children comes from people they already know. Lessons that speak only of strangers leave that out.",
+   "status": "rejected",
+   "context": "This older idea is still common. It is here so families know why the lesson talks about what a person does, and not only about strangers."
+  },
+  {
+   "claim": "Teaching young children about unsafe touch frightens them and should wait.",
+   "who": "Some parents and some school leaders",
+   "for": "They want childhood to be free of worry, and fear that the topic will make children anxious or distrustful of loving adults.",
+   "against": "Studies of such lessons have not found a rise in fear. Children who do not know the rules cannot use them, and unsafe touch does not wait for a child to be older.",
+   "status": "minority",
+   "context": "This worry is honest and common. The evidence so far does not support it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Nobody else can feel what a touch feels like to you. So how can anyone else decide if a touch was all right?",
+   "kind": "deep",
+   "hint": "Think about what you had to do in the test so that the grown-up knew what you felt."
+  },
+  {
+   "q": "You cannot tickle yourself, but someone else can tickle you. Where does 'me' end and 'not me' begin?",
+   "kind": "deep",
+   "hint": "Think about your skin, your clothes, your hair and your shadow."
+  },
+  {
+   "q": "A cat walks away when she has had enough, and people accept it. Why is it sometimes harder for people to accept a child's 'no'?",
+   "kind": "big",
+   "hint": "Think about what grown-ups expect from a cat and from a child."
+  },
+  {
+   "q": "Is it ever right to touch someone who says no? What about a doctor, or pulling a friend back from a road?",
+   "kind": "big",
+   "hint": "Ask what the touch is for, who it helps, and whether it would be hidden."
+  },
+  {
+   "q": "Your body froze before you chose anything. Who decided: you, or your body? Are those two different?",
+   "kind": "deep",
+   "hint": "Notice other things your body does without asking you, such as blinking."
+  },
+  {
+   "q": "Why might a kind grown-up not believe a child the first time?",
+   "kind": "big",
+   "hint": "Think about what the grown-up already believes about the other person."
+  }
+ ],
+ "story": {
+  "title": "Minnu Says No With Her Tail",
+  "mins": 6,
+  "read_aloud": true,
+  "note": "A made-up story set in a lane in Mysuru, Karnataka. The people and the cat are imagined. What is real: a cat swishes her tail and walks away when she has had enough, and laughing when tickled is something bodies do even when the person wants it to stop.",
+  "text": [
+   "Tara, who was seven, lived in a lane in Mysuru. A grey cat called Minnu lived in the lane too. Minnu belonged to nobody and visited everybody.",
+   "Minnu liked a stroke on the head. She did not like her tummy touched. When a hand came near her tummy, her tail went swish, swish. If the hand stayed, she got up and walked away. Nobody in the lane called Minnu rude. They said, 'Minnu has had enough.'",
+   "One Sunday the whole lane ate lunch together under a shamiana. A visitor came, a friend of a neighbour. Everyone called him Suresh uncle. He was loud and jolly, and people laughed at his jokes. He pinched the children's cheeks and tickled them.",
+   "When he tickled Tara, she laughed at first. Then she said, 'Stop.' He did not stop. 'See, she is laughing! She loves it!' he said. Tara's tummy went tight. She wriggled away and stood by the wall.",
+   "She went to Geetha aunty, who was serving payasam. 'Aunty, I said stop, and he did not stop.'",
+   "Geetha aunty smiled. 'He is only being friendly, putta. Go and play.'",
+   "Tara stood very still. Everybody liked Suresh uncle. Was her feeling silly?",
+   "Under a chair, Minnu was washing a paw. A small boy reached for her tummy. Swish, swish. The hand stayed. Minnu got up and walked off with her tail high. 'Minnu has had enough,' said someone, and moved the boy's hand away.",
+   "Tara watched. Everyone listened to Minnu's tail. And I used a real word, she thought.",
+   "She walked across to Shanta miss, her dance teacher, who lived at the end of the lane. 'Miss, I said stop, and he tickled more. Geetha aunty says he is only friendly. But it felt bad here.' She touched her tummy.",
+   "Shanta miss put down her plate and bent to Tara's height. 'Thank you for telling me. Only you can feel a touch from the inside. If you said stop, it should have stopped.'",
+   "'But I laughed,' said Tara.",
+   "'Bodies laugh when they are tickled,' said Shanta miss. 'A laugh is not a yes. You did nothing wrong.'",
+   "Then Shanta miss went and spoke quietly to Suresh uncle and to Geetha aunty. Tara could not hear the words. She saw Suresh uncle's face grow serious. After a while he came over and stayed an arm's length away. 'Tara, you said stop and I did not listen. I am sorry. I will ask first.'",
+   "Geetha aunty came too. 'I should have listened the first time,' she said.",
+   "Tara nodded. She did not have to say anything, so she did not.",
+   "That evening she sat on her step. Minnu came by. Tara held out her hand and waited. Minnu pushed her head into it.",
+   "'Minnu cannot say one word,' Tara said to the lane, 'and everybody understands her. I said it in plain Kannada, and I had to say it twice. Why is a cat's no easier to hear than a child's?'"
+  ],
+  "epiphany": "From the outside, the tickling looked like fun, because Tara was laughing. From the inside, it had stopped being fun. Only the one who is touched can report the inside, so their word is the evidence.",
+  "ask": [
+   "Why is a cat's no sometimes easier to hear than a child's?",
+   "Geetha aunty and Shanta miss heard the same words from Tara. Why did they answer differently?",
+   "Tara laughed and also wanted it to stop. Can both be true at once?"
+  ],
+  "art": [
+   "A grey cat under a chair with her tail swishing as a small hand reaches toward her tummy.",
+   "A girl standing by a wall under a shamiana with a hand on her tummy, while a lunch goes on behind her.",
+   "A woman bending down to a girl's height to listen, a plate set down beside her.",
+   "A girl on a step in the evening holding out her hand, and a grey cat pushing her head into it."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, people thought the skin felt touch equally well all over, and that touch was one single sense. It seemed so, because a touch anywhere on the body is felt. In 1834, in Leipzig in Germany, Ernst Heinrich Weber tested this. He opened the two points of a drawing compass a little, touched them to a person's skin, and asked, 'One point or two?' He tried the fingertips, the lips, the arm and the back, on himself and on helpers. On the fingertip, people felt two points when they were only a few millimetres apart. On the back, they felt one point until the gap was several centimetres. Weber drew the first map of how finely each part of the skin feels. Later scientists looked at skin under microscopes and found several kinds of tiny sensors. In 2010 Ardem Patapoutian and Bertrand Coste, working in California, found the molecule in a sensor that opens when the skin is pressed. Patapoutian shared a Nobel Prize for it in 2021.",
+  "who": "Ernst Heinrich Weber, Ardem Patapoutian, Bertrand Coste",
+  "when": "1834 to 2021",
+  "wrong_idea": "People believed the skin feels touch in the same way everywhere, as one simple sense. It was believable because every part of the skin feels something. Weber's two-point test showed large differences from one part of the body to another."
+ },
+ "roots": {
+  "context": "We have been learning how skin feels touch and how to keep our bodies safe. Now we ask what touch tells us about who we are.",
+  "deep_truth": {
+   "truth": "In the Two Points Test, your fingertip felt two points and your back felt only one. The grown-up could see two pencils each time. They could not see what you felt. They had to ask you, and wait for your answer. A touch has an outside that anyone can see and an inside that only one person can feel. So your own word is the only report there is of how a touch feels to you.",
+   "habit": "Grown-ups often say 'it was only a hug' or 'he was only playing', as if a touch were fully known by watching it. That makes the watcher's view count for more than the feeler's. The test shows that the watcher is missing half of what happened.",
+   "evidence": "With eyes closed, the child said 'one' on the back and upper arm while the grown-up was holding two points on the skin, and 'two' on the fingertip with the same gap."
+  },
+  "three": {
+   "who_am_i": "You are the only one who feels your body from the inside. Nobody else has that view, and nobody can take it from you. Knowing this, you can trust what you feel and say it aloud.",
+   "what_is_life": "Every living being has an inside. A cat feels the hand on her fur, and a touch-me-not senses a finger. Living things are not only looked at. Each one is also a someone who feels.",
+   "what_is_this_world": "The world is full of beings who each feel from the inside, and none can step into another's skin. So we come to know each other by asking and by listening. Care begins there."
+  },
+  "thread": "Your skin is where you meet everything else. A touch always involves two: the one who touches and the one who is touched. Science can measure the press on the skin and the signal in the nerve. It cannot yet show the feeling itself to anyone but the one who has it. So respect for another being starts from a plain fact: they feel, and only they know how. Consciousness is the ground that every feeling being arises from, and in that ground the toucher and the touched are not strangers. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Thirukkural, verse 316, by Thiruvalluvar",
+    "teaching": "What you have felt to be painful for yourself, take care not to do to another.",
+    "link": "The verse starts from your own inside feeling and reasons outward to others. The lesson does the same: you know a touch from the inside, so you can understand that others do too."
+   },
+   {
+    "source": "Acharanga Sutra, book 1, lecture 4, lesson 1 (a Jain text)",
+    "teaching": "All breathing, living, feeling beings should not be hurt, forced or driven away. The text calls this the pure and lasting teaching.",
+    "link": "The Jain teachers gave the rule of not harming to every being who feels. The lesson's rule of asking before touching a person, a dog or a cat is one small form of it."
+   },
+   {
+    "source": "Thomas Nagel, 'What Is It Like to Be a Bat?' (1974)",
+    "teaching": "This philosopher argued that there is something it is like to be a bat, which the bat has and we do not. However much we learn about a bat's body from outside, we do not get the bat's own view.",
+    "link": "The test showed a small case of the same gap. The grown-up saw two pencils and still did not know what the child felt until the child said so."
+   }
+  ],
+  "science": [
+   {
+    "text": "Touch sensors, their nerve fibres and the signals they send to the brain have been mapped in detail.",
+    "status": "settled"
+   },
+   {
+    "text": "Why those signals come with an inner feeling at all, and whether it can ever be measured from outside, is not known. This is called the hard problem of consciousness, a name given by David Chalmers in 1995.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Many neuroscientists, and the philosopher Daniel Dennett",
+   "view": "They hold that a feeling is what the brain's activity is, and nothing extra. On this view, better and better measurements of nerves and brain may one day tell an outsider what a touch feels like to someone. The inside view would then be hard to reach, but not closed."
+  },
+  "practice": {
+   "title": "My skin, my word",
+   "mins": 3,
+   "say": "Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes and say one thing you felt that nobody else could know.",
+   "kid": "Close your eyes and rest one hand on your other arm. Feel the touch from both sides. Take three slow breaths and say, 'This body is mine.' Then tell someone one thing you felt."
+  },
+  "ask": [
+   "When your hand rests on your arm, which one is touching and which one is being touched?",
+   "How do you find out what another person feels, if you cannot feel it yourself?",
+   "A plant folds their leaves when touched. What might a touch be like for a plant?"
+  ],
+  "art": "A child sitting with eyes closed and one hand resting on the other arm, with a soft glow where the hand meets the arm."
+ },
+ "open_questions": [
+  {
+   "q": "Why does a touch come with a feeling at all?",
+   "why_open": "Scientists can follow the signal from skin to brain. Nobody can yet explain why that signal is felt, instead of simply being processed with no feeling."
+  },
+  {
+   "q": "Why do people laugh when tickled, even when they dislike it?",
+   "why_open": "The laugh seems to be an automatic reaction, and other apes show it too. What it is for is still argued: a play signal, a way of learning to protect soft parts, or something else."
+  },
+  {
+   "q": "What does a touch feel like to a cat, a fish or a plant?",
+   "why_open": "We can measure their responses, and they clearly sense touch. We have no way yet to learn what their inside view is like."
+  },
+  {
+   "q": "Which way of teaching body safety helps children most?",
+   "why_open": "Studies show that lessons raise what children know. Few studies have followed children for years to see which words and methods keep them safest in real life."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules and stance on oneness, living beings and plain writing (RULES_COMBINED.md)",
+   "Batch packet 3A: what this lesson covers, the ICSE Class 2 point on good touch and bad touch, and the NCERT Class 3 point on not going with unknown people",
+   "Child-safety care points for this lesson: calm, never frightening, never shaming or blaming, the child is never at fault, a trusted adult may be any grown-up the child trusts, tell more than one, no graphic detail, 112 first"
+  ],
+  "science": [
+   "Weber, E. H. (1834), 'De Tactu' (the two-point threshold)",
+   "Blakemore, S.-J., Wolpert, D. and Frith, C. (1998), 'Central cancellation of self-produced tickle sensation', Nature Neuroscience",
+   "Coste, B. and others (2010), 'Piezo1 and Piezo2 are essential components of distinct mechanically activated cation channels', Science. Nobel Prize in Physiology or Medicine 2021",
+   "Olausson, H. and others (2002), 'Unmyelinated tactile afferents signal touch and project to insular cortex', Nature Neuroscience",
+   "WHO Immediate KMC Study Group (2021), 'Immediate kangaroo mother care and survival of infants with low birth weight', New England Journal of Medicine",
+   "Walsh, K. and others (2015), 'School-based education programmes for the prevention of child sexual abuse', Cochrane Database of Systematic Reviews",
+   "Protection of Children from Sexual Offences Act, 2012 (India). Emergency Response Support System (112 India). Childline 1098",
+   "Thirukkural 316. Acharanga Sutra 1.4.1. Tolkappiyam, Porulathikaram, Marabiyal. Nagel, T. (1974), 'What Is It Like to Be a Bat?'"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. Checked for: a calm tone, no graphic detail, no shaming or blaming of any child, 'never your fault' stated for freezing, laughing, promising and telling late, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed. In the test the grown-up asks 'May I touch your arm?' before every touch and stops the moment the child says stop, so the test itself practises asking. Use blunt ends only, never pencil points. Before teaching, a grown-up should check that the helpline numbers below still work in their state. If a child tells about an unsafe touch during this lesson, the grown-up stays calm, says 'Thank you for telling me, I believe you, it is not your fault', and calls 1098 or 112 for guidance.",
+  "main_investigation": "The Two Points Test. The grown-up holds the blunt ends of two pencils about 1 centimetre apart (or uses a bent hairpin). The child closes their eyes. Asking first each time, the grown-up touches the fingertip, the palm, the forearm, the upper arm and the upper back, sometimes with one end and sometimes with two, three tries at each place. The child says 'one' or 'two'. The child predicts first where they will feel best. The family records how many answers were right at each place.",
+  "verify": [
+   "Helpline: 112 is India's single emergency number, free from any phone. Check it works in the family's state.",
+   "Helpline: Childline 1098 is a free, day-and-night number for children. In many states it is now run together with 112. Check the current arrangement.",
+   "Two-point thresholds: about 2 to 3 mm on the fingertip and about 4 cm on the back.",
+   "Ernst Heinrich Weber's two-point tests, published in 1834 in Leipzig.",
+   "Blakemore, Wolpert and Frith 1998: the self-tickle study with a delay.",
+   "Ardem Patapoutian and Bertrand Coste found Piezo channels in 2010. Nobel Prize 2021.",
+   "Olausson and others 2002: slow fibres for gentle stroking in hairy skin.",
+   "Skin-to-skin care begun by Edgar Rey Sanabria and Héctor Martínez in Bogotá in 1978. WHO five-country study 2021: about 25% fewer deaths.",
+   "Walsh and others 2015 Cochrane review: 24 studies, about 5,800 children, no rise in fear found.",
+   "Most harm to children comes from people known to them (police and research counts).",
+   "Charaka Samhita on touch pervading the other senses (no verse number is given in the text).",
+   "Tolkappiyam, Marabiyal: beings sorted by number of senses, with touch shared by all, plants included.",
+   "Thirukkural 316. Acharanga Sutra 1.4.1.",
+   "Dog and cat signals for 'no' (turning the head, lip licking, tucked tail, flat ears, swishing tail).",
+   "Electrical signals measured in the touch-me-not plant.",
+   "Young deer freeze when danger is near."
+  ],
+  "flashcard_words": [
+   "skin",
+   "sensor",
+   "nerve",
+   "signal",
+   "fingertip",
+   "tickle",
+   "my body",
+   "safe touch",
+   "unsafe touch",
+   "private parts",
+   "confusing touch",
+   "alarm (the body's alarm)",
+   "freeze",
+   "No, Go, Tell",
+   "trusted grown-up",
+   "secret",
+   "surprise",
+   "fault",
+   "stranger",
+   "lost",
+   "consent",
+   "ask first",
+   "emergency",
+   "112",
+   "Childline 1098"
+  ]
+ }
+}

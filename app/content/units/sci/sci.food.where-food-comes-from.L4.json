@@ -1,0 +1,718 @@
+{
+ "id": "sci.food.where-food-comes-from.L4",
+ "title": "From field to plate: the journey of one grain, and everyone who carries it",
+ "level": 4,
+ "summary": {
+  "text": "A spoonful of rice is left on a plate. How long did that spoonful take to get there, and how many people handled it? In this lesson you follow one grain of rice and one grain of wheat from sowing to cooking, and you meet the people and other living beings who do each job. You keep a food record for seven days and measure what is left over in your own home. Then you ask what the word 'waste' really means.",
+  "art": "A single grain of rice in the middle, with a ring of small pictures around it: a seedling in mud, a sickle, a sack, a lorry, a shop scale, a steel pot and a plate."
+ },
+ "intro": {
+  "hook": "Put ten grains of raw rice on your palm. Look at one of them closely. Is this grain a thing, or is this grain someone?",
+  "text": "Each grain of rice is a seed. If the husk were still on and the grain were sown in wet soil, a rice plant could grow from that seed. Somebody sowed the parent plant, somebody cut the stalk, and somebody carried the sack. Today you begin to count those people. You also begin a seven-day record of the food in your own home, so that you find out what really happens to it.",
+  "art": "A child's open palm holding ten rice grains, with one grain drawn large beside it to show its shape."
+ },
+ "outcomes": [
+  "I can tell the journey of a rice grain in order: sowing, growing, harvesting, milling, storing, transport, selling and cooking.",
+  "I can say how a wheat grain's journey is like the rice grain's and how it differs.",
+  "I can name at least eight kinds of workers, and three kinds of other living beings, who help bring a grain to my plate.",
+  "I can explain the difference between food that is lost before it reaches a home and food that is wasted in a home.",
+  "I can keep a food record for a week, measure what is left over, and name one change that reduces waste.",
+  "I can give more than one view about what respecting food means, and say what I think.",
+  "I can explain why farmers save seeds, and what was gained and lost when new high-yield seeds arrived."
+ ],
+ "explanations": [
+  {
+   "concept": "A grain of rice or wheat is a seed: a young plant asleep, with food packed beside them",
+   "status": "defined",
+   "definition": "A grain is the seed of a grass plant. Inside are a tiny young plant, called the embryo, and a store of starch for that young plant to use when they sprout.",
+   "description": "Rice and wheat are grasses. Each grain they make is a seed. At one end of the seed sits the embryo, the young plant. The rest of the seed is mostly starch, which is the food the parent plant packed for the embryo. When we eat rice or roti, we eat that packed food. A grain with the husk on, kept dry, can wait for a year or more. Give them water and the right temperature, and the embryo wakes and grows a root and a shoot. The rice in your kitchen has been milled, so most of these grains have lost their embryo and will not sprout.",
+   "examples": [
+    "Look at a grain of raw rice. One end often has a small dent. That is where the embryo sat before milling.",
+    "Whole green gram and whole wheat still have their embryos, which is why they sprout when you soak them and white rice does not.",
+    "A farmer keeps part of each harvest unmilled as seed for the next sowing."
+   ],
+   "perspectives": [
+    {
+     "who": "Botanists, who study plants",
+     "explanation": "A seed is a living young plant in a resting state. The starch around the embryo is the parent plant's gift to the next generation."
+    },
+    {
+     "who": "A cook in any kitchen",
+     "explanation": "A grain is food: the part that swells, softens and fills a stomach. Both descriptions are true of the same grain."
+    }
+   ],
+   "art": "A cut-open grain of paddy drawn large: the husk outside, the bran layer, the white starch, and the small embryo at one end, each labelled.",
+   "context": "This card says what a grain is before we follow the grain's journey."
+  },
+  {
+   "concept": "Rice and wheat were once wild grasses, and farmers changed them over thousands of years",
+   "status": "defined",
+   "definition": "Domestication is the slow change of a wild plant or animal into a farmed one, as people sow, choose and sow again over many generations.",
+   "description": "Wild rice and wild wheat drop their ripe grains on the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain. Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 3,000 years ago.",
+   "examples": [
+    "At Mehrgarh, in present-day Pakistan, people were growing wheat and barley by about 7000 BCE.",
+    "Wild rice still grows at the edges of ponds and fields in parts of eastern India, and the grains fall as soon as they ripen.",
+    "Maize was domesticated in Mexico from a wild grass called teosinte, by the first farmers of the Americas."
+   ],
+   "perspectives": [
+    {
+     "who": "Archaeobotanists such as Dorian Fuller, who study old plant remains",
+     "explanation": "They look at the tiny scar where a grain joined the stalk. A smooth scar means the grain fell by itself. A torn scar means a person had to thresh it. Counting scars in old village sites shows the change took one or two thousand years."
+    },
+    {
+     "who": "Some plant scientists, looking from the grass's side",
+     "explanation": "Rice and wheat also gained. People now sow them, water them and guard them across the world. Each side changed the other."
+    }
+   ],
+   "art": "Two rice stalks side by side: a wild one with grains falling to the ground, and a farmed one holding a full heavy head of grain.",
+   "context": "This card explains how the grasses we eat came to be farm crops, before we look at the work of growing them."
+  },
+  {
+   "concept": "Step 1, sowing: paddy seeds start in a small nursery and are moved to the field by hand",
+   "status": "defined",
+   "definition": "Sowing is putting seeds into soil so that they can grow. Transplanting is moving young plants, called seedlings, from a nursery bed to the main field.",
+   "description": "Rice still in the husk is called paddy. In much of India, the farmer first soaks paddy seeds and sows them close together in a small wet bed, the nursery. After about three to four weeks, the seedlings are as long as your hand. Workers pull them up in bunches and push them into the soft mud of the flooded field, a few at a time, in rows. In many places most of this bending work is done by women. A team may plant many thousands of seedlings in a day. The sowing is timed to the rain, because young rice needs standing water.",
+   "examples": [
+    "In the Kaveri delta of Tamil Nadu, the long samba crop is planted when the rains and the river water arrive, and harvested around January.",
+    "In Kuttanad in Kerala, farmers grow paddy on land that lies below the level of the sea, behind mud walls.",
+    "In Assam and West Bengal, transplanting songs are sung in the fields to keep the rows moving together."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers who transplant",
+     "explanation": "Transplanted seedlings get a head start over other plants in the field, and the rows make weeding easier."
+    },
+    {
+     "who": "Farmers who sow straight into the field, called direct seeding",
+     "explanation": "This skips the nursery and saves many days of hard labour and some water. The crop then needs more care against other plants that come up with the rice."
+    },
+    {
+     "who": "Henri de Laulanié, who worked with farmers in Madagascar in the 1980s, and farmers in Tamil Nadu and Tripura who use his method",
+     "explanation": "Plant very young seedlings one at a time, wide apart, and keep the soil moist but not flooded. Many farmers report more grain with less seed and water. Some scientists say the gains depend on the field and the care given."
+    }
+   ],
+   "art": "A row of women bending in a flooded field, each pushing small green seedlings into the mud in a straight line, with bundles of seedlings waiting behind them.",
+   "context": "This card is the first step of the grain's journey: how paddy is sown."
+  },
+  {
+   "concept": "Step 2, growing: for about four months the plant turns sunlight, air and water into grain",
+   "status": "defined",
+   "definition": "A rice crop takes about 3 to 5 months from sowing to harvest, depending on the variety. In that time one seed can return a few hundred grains.",
+   "description": "After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head holds about 100 to 200 grains. So a single seed may give back a few hundred seeds. This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop. If the rain fails or comes at the wrong time, the work of the whole season can be lost.",
+   "examples": [
+    "A short variety may be ready in about 100 days. A tall traditional samba variety may take 150 days or more.",
+    "Rice flowers are small and green, and each flower mostly pollinates itself before a breeze can carry the pollen away.",
+    "When the grain is filling, flocks of munias and parakeets visit the field, and farmers take turns to keep watch."
+   ],
+   "perspectives": [],
+   "one_view": "The length of the crop and the number of grains are counted and measured in fields, so there is one honest account. The numbers change with the variety and the season.",
+   "art": "One rice plant drawn in four stages across the page: seedling, plant with many tillers, green flowering heads, and bent golden heads full of grain.",
+   "context": "This card is the second step: what happens in the field between sowing and harvest."
+  },
+  {
+   "concept": "Step 3, harvesting: the stalks are cut, the grain is beaten free and dried",
+   "status": "defined",
+   "definition": "Harvesting is cutting the ripe crop. Threshing is separating the grain from the stalk. Winnowing is using moving air to carry away the light husk and dust.",
+   "description": "When the heads turn golden and bend, the crop is cut. On small fields, workers cut the stalks with sickles and tie them in bundles. On large fields, a machine called a combine harvester cuts and threshes in one pass. Threshing knocks the grain off the stalk. Winnowing lets the wind blow away the light bits while the heavy grain falls straight down. Then the grain is spread in the sun to dry. Dry grain keeps for months. Damp grain grows mould within days. The stalks left behind are straw, which feeds cattle and covers roofs.",
+   "examples": [
+    "At Pongal in Tamil Nadu, the first new rice of the harvest is cooked in a pot until it boils over.",
+    "In many villages, paddy is dried on a clean patch of road or on a threshing floor plastered with mud and dung.",
+    "A woman winnowing with a flat cane tray, called a muram in Tamil and a soop in Hindi, tosses the grain so that the breeze takes the chaff."
+   ],
+   "perspectives": [
+    {
+     "who": "Farm workers who harvest by hand",
+     "explanation": "Hand harvest gives weeks of paid work to many families, and the long straw is kept whole for cattle."
+    },
+    {
+     "who": "Farmers who hire a combine harvester",
+     "explanation": "The machine finishes in hours, which matters when rain is coming and workers are hard to find. It leaves short stubble, and it replaces many people's wages."
+    }
+   ],
+   "art": "Three small scenes in a row: cutting stalks with a sickle, beating a bundle on a board to knock off grain, and tossing grain from a flat tray so the wind takes the chaff.",
+   "context": "This card is the third step: how the crop leaves the field."
+  },
+  {
+   "concept": "Step 4, milling: a mill takes off the husk and the bran to turn paddy into rice",
+   "status": "defined",
+   "definition": "Milling is removing the outer layers of a grain. Taking off the hard husk gives brown rice. Rubbing off the brown bran layer gives white rice.",
+   "description": "Nobody can eat the husk of paddy. A rice mill rubs the husk off. What is left is brown rice, covered by a thin layer called bran. Most mills then polish off the bran too, and the embryo goes with it. That leaves white rice. From 100 kilograms of paddy, a mill gets about 65 to 70 kilograms of white rice. In South and East India, much paddy is first soaked, steamed and dried before milling. This is called parboiling, and the rice is sold as boiled rice. The steaming pushes some vitamins from the bran into the grain.",
+   "examples": [
+    "The husk is burnt as fuel in the mill's own boiler, and the ash is used in bricks.",
+    "Rice bran is pressed to make rice bran oil.",
+    "Idli rice is a parboiled rice. That is one reason idli batter behaves differently from batter made with raw rice."
+   ],
+   "perspectives": [
+    {
+     "who": "Nutrition scientists at the National Institute of Nutrition, Hyderabad",
+     "explanation": "The bran and the embryo hold much of the grain's fibre, B vitamins and minerals. Polishing removes them, so brown, hand-pounded or parboiled rice gives more than highly polished white rice."
+    },
+    {
+     "who": "Millers and shopkeepers",
+     "explanation": "White rice keeps longer, because the oil in bran turns stale. White rice also cooks faster, and many buyers prefer its look and taste."
+    }
+   ],
+   "art": "A grain shown three times with arrows between: paddy in a golden husk, brown rice with the bran on, and white polished rice, with small piles of husk and bran below.",
+   "context": "This card is the fourth step: what a rice mill does to the grain."
+  },
+  {
+   "concept": "A wheat grain makes the same journey in a different season and ends as flour",
+   "status": "defined",
+   "definition": "Wheat is a grass grown in the cool season. The whole grain is ground into flour called atta. Flour with the bran sieved out is called maida.",
+   "description": "Wheat goes through the same steps as rice, and three things differ. First, the season. In North India wheat is sown as the cool weather begins, about October to December, and harvested about March and April. Second, the field. Wheat is sown as dry seed in rows and never stands in water. Third, the mill. Wheat is not eaten as whole boiled grains very often. A flour mill, called a chakki, grinds the whole grain into atta. So a roti holds thousands of grains that you cannot see any more.",
+   "examples": [
+    "Baisakhi in Punjab, in the middle of April, comes at the wheat harvest.",
+    "Rava, also called sooji, is wheat broken into coarse bits and not ground fine.",
+    "Ragi and jowar are millets. They follow the same steps and need much less water than rice."
+   ],
+   "perspectives": [],
+   "one_view": "The seasons and steps of the wheat crop are plain facts of farming, seen in every wheat-growing district.",
+   "art": "A wheat stalk with a bearded head, beside a stone chakki with whole grains going in at the top and atta coming out at the side.",
+   "context": "This card compares wheat with rice, so the journey is not thought to belong to rice alone."
+  },
+  {
+   "concept": "Step 5, storing and transport: sacks, godowns, lorries and trains carry grain across India",
+   "status": "defined",
+   "definition": "A godown is a large building for storing sacks of grain. Transport is the moving of goods from one place to another.",
+   "description": "A harvest comes once or twice a year, and people eat every day. So grain must be stored. It is filled into sacks, usually of 50 kilograms, and stacked in godowns that keep out rain, rats and insects. Loaders carry each sack on their backs or heads. Lorries and goods trains then move the sacks, often for hundreds of kilometres. Rice from Punjab, Andhra Pradesh and Chhattisgarh is eaten in many other states. Grain travels well because it is dry. That is the reason grains, more than fruit or leaves, became the main food of large cities.",
+   "examples": [
+    "The Food Corporation of India, set up in 1965, buys grain from farmers and stores it in godowns across the country.",
+    "A goods train can carry more than 2,000 tonnes of grain in one trip.",
+    "In Tamil Nadu, homes once stored paddy in tall mud bins called kulukkai. In Kerala, a wooden grain store built into the house is called a pathayam."
+   ],
+   "perspectives": [],
+   "one_view": "How grain is stored and moved can be seen at any godown or railway goods yard, so there is one honest account here.",
+   "art": "A cutaway godown with stacked sacks, a loader carrying a sack up a plank into a lorry, and a goods train passing behind.",
+   "context": "This card is the fifth step: how grain waits and travels between the mill and the shop."
+  },
+  {
+   "concept": "Step 6, selling: the grain is sold several times, and each seller keeps a part of the price",
+   "status": "defined",
+   "definition": "A mandi is a market where farmers sell their crop in bulk. A ration shop is a shop where the government sells grain at a low price to families who hold a ration card.",
+   "description": "A farmer usually sells paddy at a mandi or to a government buying centre. The government announces a lowest price for some crops, including paddy and wheat, and buys part of the harvest at that price. Traders buy the rest. From the miller the rice goes to a wholesaler, who sells by the sack, and then to a shop near you, which sells by the kilogram. Each person in this chain adds their costs and takes a share. So the farmer receives only a part of the money you pay at the shop.",
+   "examples": [
+    "Ration shops across India give or sell rice and wheat cheaply to crores of families.",
+    "A weekly market, called a santhe in Karnataka and a haat in the East and North, lets some farmers sell straight to the people who eat the food.",
+    "Many schools cook a midday meal from grain supplied by the government."
+   ],
+   "perspectives": [
+    {
+     "who": "Many farmers' unions",
+     "explanation": "A promised lowest price protects farmers when the market price falls below what the crop cost to grow."
+    },
+    {
+     "who": "Many economists who study markets",
+     "explanation": "A fixed price for rice and wheat pushes farmers to keep growing those two crops, even where water is short. They suggest paying farmers in other ways. This debate is not settled."
+    }
+   ],
+   "art": "A chain of five figures passing a sack along: a farmer, a mandi trader, a miller, a wholesaler and a shopkeeper with a weighing scale, each holding a few coins.",
+   "context": "This card is the sixth step: how grain changes hands for money before it reaches a home."
+  },
+  {
+   "concept": "Step 7, cooking: water and heat swell the starch so that a body can use it",
+   "status": "defined",
+   "definition": "Cooking uses heat, and usually water, to change food so that it is softer, safer and easier to digest.",
+   "description": "Raw rice is hard, and a human stomach gets little from it. In boiling water, each grain soaks up water. The heat makes the tightly packed starch inside swell and loosen. The grain grows to about three times its raw weight and turns soft. Now the juices in your mouth and gut can break the starch into sugar. Cooking is the last job in the journey, and somebody does it every day. Cooking is also the step with fire and boiling water, so a grown-up handles the stove and the hot pot.",
+   "examples": [
+    "One tumbler of raw rice gives about three tumblers of cooked rice.",
+    "Atta is mixed with water, rolled and cooked on a hot tava to make a roti or chapati.",
+    "Rice and urad dal are soaked, ground and left overnight. Microbes in the batter make the gas that makes an idli soft."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Wrangham, a scientist who studies human origins, in 2009",
+     "explanation": "He argues that cooking, begun by our ancestors long before farming, gave people more energy from the same food and shaped the human body. Other scientists think regular cooking began much later. The evidence of very old fires is thin."
+    }
+   ],
+   "art": "A cutaway steel pot on a stove showing small hard grains at the bottom of one half and fat swollen grains in the other half, with a grown-up's hand on the ladle.",
+   "context": "This card is the last step of the journey: what cooking does to the grain."
+  },
+  {
+   "concept": "Count the people: a plate of rice has passed through at least a dozen kinds of work",
+   "status": "defined",
+   "definition": "A supply chain is the line of people and jobs that brings a thing from where it is made to where it is used.",
+   "description": "Follow the grain once more and count the workers. The seed keeper. The person who ploughs. The women and men who transplant, weed and harvest. The thresher. The lorry driver. The miller. The loader. The godown keeper. The wholesaler. The shopkeeper. The cook. That is eleven kinds of work, and the list leaves out those who made the sickle, the sack and the stove. Most of these people will never meet the person who eats the rice. In India, women do a large part of the field work, and their names are seldom on the land papers.",
+   "examples": [
+    "A katori of cooked rice holds a few thousand grains. Each one was sown, cut, milled and carried.",
+    "The salt in the same meal was raked by salt workers on the coast of Gujarat or Tamil Nadu.",
+    "Mumbai's dabbawalas add one more link, carrying cooked lunches from homes to offices."
+   ],
+   "perspectives": [
+    {
+     "who": "Tiruvalluvar, in the Tirukkural, kural 1033, written in Tamil about 2,000 years ago",
+     "explanation": "He wrote that those who live by the plough truly live, and that everyone else follows behind them and eats what they grow."
+    },
+    {
+     "who": "Bina Agarwal, an economist who has studied women farmers in India since the 1980s",
+     "explanation": "She showed that women do much of India's farm work but own little of the land. She argues that farms and families do better when women hold land in their own names."
+    }
+   ],
+   "art": "A plate of rice in the centre with eleven small figures standing in a circle around it, each holding the tool of their job.",
+   "context": "This card adds up the people in the journey, so that 'many people' becomes a number you can count."
+  },
+  {
+   "concept": "Count the other beings: soil life, cattle, insects and the weather do work no person can do",
+   "status": "defined",
+   "definition": "An ecosystem is a community of living beings together with the soil, water, air and sunlight they share.",
+   "description": "People are only some of the workers. Earthworms and soil microbes break dead plants into the minerals a rice root takes in. In a flooded paddy field, tiny blue-green bacteria take nitrogen from the air and leave it in the water for the crop. Spiders, dragonflies and frogs eat many of the insects who feed on rice. Bullocks and buffaloes still pull ploughs on many small farms, and their dung feeds the soil. Bees carry pollen for the vegetables, mustard and fruit that sit beside the rice on a plate. Above them all, the monsoon decides how much water there is.",
+   "examples": [
+    "A small water fern called azolla, grown in paddy fields in South India, China and Vietnam, shelters bacteria who feed the crop with nitrogen.",
+    "At Mattu Pongal in Tamil Nadu, cattle are washed, decorated and thanked for their work.",
+    "The Apatani people of Arunachal Pradesh raise fish in their rice fields. The fish eat insects, and their droppings feed the rice."
+   ],
+   "perspectives": [
+    {
+     "who": "Ecologists, who study how living beings depend on each other",
+     "explanation": "A crop is the product of a whole community. Count only the human work, and you miss most of what happened in the field."
+    },
+    {
+     "who": "A farmer keeping accounts",
+     "explanation": "The work of worms and rain does not appear in any bill. Some economists now try to put a value on it. Others say that pricing it misses the point."
+    }
+   ],
+   "art": "A cross-section of a paddy field: rice plants above, a frog, a dragonfly and a spider among the stalks, small fish in the water, and earthworms and tiny dots of microbes in the mud.",
+   "context": "This card widens the count from people to the other living beings who help grow food."
+  },
+  {
+   "concept": "What one kilogram of rice holds: months of time, a patch of land and thousands of litres of water",
+   "status": "defined",
+   "definition": "The water footprint of a food is the total water used to grow and prepare it.",
+   "description": "A kilogram of rice costs some rupees at the shop. The price does not show what went in. Growing that kilogram took a patch of field about as big as a small room for four months. By common estimates, the crop used a few thousand litres of water, counting the rain. The number is far lower in some places and higher in others. It also took seed, manure or fertiliser, diesel for the pump and the lorry, and many hours of people's work. When food is thrown away, all of these are thrown away with it.",
+   "examples": [
+    "A few thousand litres is more than a hundred buckets, for one kilogram of rice.",
+    "Millets such as ragi and bajra give a kilogram of grain with much less water than rice.",
+    "A flooded paddy field also gives off methane, a gas that heats the air, made by microbes living in the mud."
+   ],
+   "perspectives": [
+    {
+     "who": "Arjen Hoekstra, the Dutch scientist who introduced the water footprint in 2002",
+     "explanation": "Adding up all the water behind a food shows people the hidden cost of what they eat and waste."
+    },
+    {
+     "who": "Water scientists who question the single number",
+     "explanation": "Rain that falls on a field would have fallen anyway. Water pumped from a sinking well is a different matter. One total hides that difference, so the place matters more than the number."
+    }
+   ],
+   "art": "A one-kilogram bag of rice on one pan of a balance, and on the other pan a row of buckets, a small square of field, a calendar showing four months and a pair of working hands.",
+   "context": "This card shows what is used up to make food, before we look at what happens when food is not eaten."
+  },
+  {
+   "concept": "Food is lost at every step before it reaches a home, and wasted after it arrives",
+   "status": "defined",
+   "definition": "Food loss is food that spoils or spills between the field and the shop. Food waste is food thrown away in shops, eating places and homes.",
+   "description": "Not every grain finishes the journey. Some falls in the field at harvest. Some is eaten by rats and insects in store. Some gets wet and grows mould. Some spills from torn sacks. The United Nations estimates that about 13 out of every 100 kilograms of the world's food are lost this way before reaching a shop. Then, of the food that does reach shops and homes, about 19 out of every 100 kilograms are thrown away. More than half of that is thrown away in homes. At the same time, hundreds of millions of people do not get enough to eat.",
+   "examples": [
+    "Tomatoes and leafy vegetables are lost far more easily than dry grain, because they are full of water and bruise in transport.",
+    "A wedding feast or a hotel buffet often cooks for more guests than come.",
+    "In a home, the usual losses are small: a spoon on each plate, a forgotten vegetable, a packet past its date."
+   ],
+   "perspectives": [
+    {
+     "who": "The United Nations Environment Programme, in its Food Waste Index Report of 2024",
+     "explanation": "Homes in poorer and richer countries throw away similar amounts per person. So food waste is not only a habit of the rich."
+    },
+    {
+     "who": "Researchers who doubt the home figures",
+     "explanation": "Few countries have weighed household waste carefully, and the reports count peels and bones together with food that could have been eaten. So the true amount of eatable food wasted is still uncertain."
+    }
+   ],
+   "art": "A long sack with small holes along its length, grains dropping out at the field, the godown, the lorry, the shop and the kitchen, with the sack thinner at the end.",
+   "context": "This card gives the words 'loss' and 'waste' and the best numbers we have for each."
+  },
+  {
+   "concept": "A week's food record shows where the waste in one home really comes from",
+   "status": "defined",
+   "definition": "A food record is a daily note of what food was cooked or bought, and how much was left uneaten and thrown away.",
+   "description": "People guess badly about their own waste. A record replaces the guess with a count. For seven days, after each meal, measure what is thrown away in level tablespoons and write down the food and the reason. Leave out peels, seeds and bones, because nobody could have eaten those. At the end, add up the spoons for each reason. Usually one or two reasons explain most of the waste. No home has a zero. The record is there to find a pattern and never to blame anyone, because a cook who feeds a family every day is already doing a hard job.",
+   "examples": [
+    "Reason 'too much served': the fix is a smaller first helping and a second one if wanted.",
+    "Reason 'too much cooked': the fix is to measure raw rice by the tumbler for the number of people eating.",
+    "Reason 'forgotten': the fix is to put older vegetables at the front of the shelf or basket."
+   ],
+   "perspectives": [],
+   "one_view": "Measuring before deciding is the ordinary method of science, and the record applies it to a kitchen. The different views about what to do with the result come in the next card.",
+   "art": "A hand-drawn chart with seven day columns and rows for 'served too much', 'cooked too much', 'forgotten' and 'did not like it', with tally marks and a tablespoon beside it.",
+   "context": "This card explains the seven-day food record, the main investigation of this lesson."
+  },
+  {
+   "concept": "Respecting food has meant different things: finishing, sharing, giving back, and taking only what you need",
+   "status": "defined",
+   "definition": "To respect food is to treat it as valuable because of the lives and work inside it.",
+   "description": "Across India, people show care for food in many ways, and the ways do not always agree. Many families teach children to finish every grain on the plate. Many also teach that food must be shared before it is eaten. In a gurdwara, the langar kitchen feeds anyone who walks in, all seated together on the floor. Many temples, dargahs and churches also give free meals. In many homes, the first handful goes to a crow or a cow. Yesterday's rice becomes today's breakfast. A grown-up decides which leftover food is still safe to eat.",
+   "examples": [
+    "Rice soaked overnight in water is eaten the next morning as pazhaya soru in Tamil Nadu, pakhala in Odisha, panta bhat in Bengal and poita bhat in Assam.",
+    "Leftover rice becomes lemon rice, curd rice or phodnicha bhat. Leftover roti becomes a crumbled sweet or a spiced snack.",
+    "Vegetable peels and tea leaves go into a compost pot and become food for soil life."
+   ],
+   "perspectives": [
+    {
+     "who": "The Taittiriya Upanishad, part 3, sections 7 to 10",
+     "explanation": "The student is given vows: do not speak ill of food, do not throw food away, grow plenty of food, and do not turn away anyone who comes hungry."
+    },
+    {
+     "who": "Guru Nanak, who began the langar in Punjab in about 1500 CE",
+     "explanation": "Food is honoured by sharing it. Everyone sits in one row and eats the same meal, whoever they are."
+    },
+    {
+     "who": "Child-feeding specialists such as Ellyn Satter, since the 1980s",
+     "explanation": "Pressing a child to finish the plate teaches the child to ignore the feeling of being full. Serve a small amount, and let the child ask for more. Less is wasted, and the body is respected too."
+    },
+    {
+     "who": "Jain teachers",
+     "explanation": "Every meal costs other beings something. So the deepest respect is restraint: take only what you need, and eat with attention."
+    }
+   ],
+   "art": "Four small scenes: a child with a clean plate, a long row of people eating in a langar, a hand placing rice on a wall for a crow, and a pot of rice soaking in water overnight.",
+   "context": "This card gives several views on what it means to respect food, including views that disagree."
+  },
+  {
+   "concept": "Farmers are seed keepers: each saved seed holds what a community learnt over centuries",
+   "status": "defined",
+   "definition": "A variety is one kind of a crop, with its own height, taste, season and strengths. A landrace is a variety shaped by farmers in one region over many generations.",
+   "description": "After each harvest, farmers choose grain from the best plants and keep it for sowing. Over centuries this choosing made thousands of kinds of rice in India. Some stand in deep flood water. Some grow in salty soil near the sea. Some ripen with little rain. Some are scented, red or black. This knowledge lives with farmers, and much of it with women and with Adivasi communities. In the 1970s the rice scientist R. H. Richharia collected many thousands of kinds from farmers in central India. A seed kept in a jar soon stops being able to sprout. To keep a variety, somebody has to grow it.",
+   "examples": [
+    "Kamala Pujari, a farmer of the Paraja community in Koraput, Odisha, saved many local kinds of paddy and received the Padma Shri in 2019.",
+    "Rahibai Popere, of the Mahadev Koli community in Maharashtra, keeps a bank of local seeds and is called the Seed Mother. She received the Padma Shri in 2020.",
+    "Nel Jayaraman of Tamil Nadu collected more than a hundred traditional paddy kinds and gave seed to farmers at a yearly seed festival.",
+    "Debal Deb grows more than a thousand folk rice kinds each year on a small farm in Odisha, so that the seeds stay alive."
+   ],
+   "perspectives": [
+    {
+     "who": "Seed keepers such as Rahibai Popere",
+     "explanation": "A seed belongs in the field and with the community that shaped it. Seeds shared freely stay alive and keep changing with the weather."
+    },
+    {
+     "who": "Scientists at seed banks, such as India's National Gene Bank in New Delhi",
+     "explanation": "Cold stores keep lakhs of seed samples safe from floods, wars and neglect. Banks and farmers' fields are both needed, because each protects against a different danger."
+    }
+   ],
+   "art": "A woman farmer seated before rows of clay pots, each holding a different coloured paddy: gold, red, black and brown, with labels tied to the pots.",
+   "context": "This card credits the farmers who made and keep the many kinds of grain."
+  },
+  {
+   "concept": "New high-yield seeds grew far more grain, and people still argue about the cost",
+   "status": "debated",
+   "definition": "The Green Revolution was the change in farming from the 1960s, when new seed varieties, fertiliser and irrigation greatly raised harvests of wheat and rice.",
+   "description": "In the 1960s, India did not grow enough grain and depended on shiploads from other countries. Plant breeders made short, strong wheat and rice plants that could carry heavy heads of grain when given fertiliser and plenty of water. Norman Borlaug bred such wheat in Mexico. M. S. Swaminathan, born in Kumbakonam in 1925, led the work with farmers and scientists in India. Within a few years, wheat harvests in Punjab and Haryana rose steeply. India began to grow enough grain for itself. The new seeds also changed farming in ways people did not plan for.",
+   "examples": [
+    "A rice named IR8, released in 1966, gave several times the grain of older kinds when well fed and watered.",
+    "In many districts, a few new kinds replaced hundreds of local ones.",
+    "Wells in parts of Punjab now have to be dug much deeper than fifty years ago."
+   ],
+   "perspectives": [
+    {
+     "who": "M. S. Swaminathan and many agricultural scientists",
+     "explanation": "The new seeds prevented hunger for crores of people and saved forests from being cleared for fields. Swaminathan himself warned in 1968 that careless use of fertiliser, pesticide and groundwater would harm the land, and later asked for an 'evergreen revolution' that does no such harm."
+    },
+    {
+     "who": "Vandana Shiva and many farmers' groups",
+     "explanation": "The gains went with heavy costs: falling groundwater, tired and salty soils, debt for seed and chemicals, and the loss of local varieties and millets. They argue that mixed farming with local seeds can feed people at lower cost to the land."
+    },
+    {
+     "who": "Historians of farming such as Glenn Davis Stone",
+     "explanation": "They ask how much of the rise came from the seeds, and how much from new canals, tube wells, prices and good monsoons. The credit is harder to divide than the usual story says."
+    }
+   ],
+   "art": "Two fields side by side: one of tall mixed traditional plants of different colours, one of short even rows heavy with grain, a pump pouring water between them.",
+   "context": "This card presents a real debate among scientists and farmers about how food should be grown."
+  },
+  {
+   "concept": "Is a dry seed alive? Science has no final definition of life",
+   "status": "idea",
+   "definition": "Dormancy is the resting state of a seed, in which growth stops and the seed can wait for water.",
+   "description": "A dry grain does not grow, move or feed. Careful measurements find almost no breathing in a very dry seed. Yet after months or years, water wakes the seed. So was the seed alive while waiting? Biologists use the word 'life' every day, and they have no agreed definition of it. One working definition says a living thing takes in energy, keeps itself going and makes more of its kind. A dormant seed is doing none of these at the moment, and can do all of them later. What do you think a seed is doing while they wait? How would you test your idea?",
+   "examples": [
+    "In 2005, a date palm seed about 2,000 years old, found at Masada in Israel, was sprouted by the scientists Sarah Sallon and Elaine Solowey.",
+    "Lotus seeds about 1,300 years old from a dry lake bed in China sprouted for the botanist Jane Shen-Miller in the 1990s.",
+    "Most rice seed kept in an ordinary room loses the power to sprout within a few years."
+   ],
+   "perspectives": [
+    {
+     "who": "Most seed biologists",
+     "explanation": "A dormant seed is alive, with living kept at a very low level. The proof is that some seeds in a batch die in storage and others do not."
+    },
+    {
+     "who": "Scientists who study life's definition, such as Carol Cleland",
+     "explanation": "We know only one family of life, the kind on Earth. Until we understand life more generally, any definition is a guess, and cases at the edge, such as dormant seeds and viruses, will not fit neatly."
+    },
+    {
+     "who": "The Chandogya Upanishad, 6.12",
+     "explanation": "A teacher asks his son to break open a banyan seed and say what he sees inside. The son sees nothing. The teacher says that from this unseen fineness the whole great tree arises."
+    }
+   ],
+   "art": "A dry seed drawn with a small question mark inside, and beside it the same seed with a root and shoot breaking out after a drop of water.",
+   "context": "This card says honestly that the word 'life' is not settled, using the grain in your hand as the test case."
+  },
+  {
+   "concept": "Engineers and farmers keep grain safe by controlling water, air and heat",
+   "status": "defined",
+   "definition": "Grain storage is any method that keeps grain dry, cool and away from insects, rats and mould until it is needed.",
+   "description": "Mould and insects need water and air. So every good store works by taking one of these away. Sun-drying takes the water out of the grain. Farmers test dryness by biting a grain: a dry one cracks. A mud bin with thick walls keeps the grain cool and the damp out. Dried neem leaves mixed into the grain keep many insects away. A newer method is a thick airtight bag. The insects sealed inside use up the oxygen and stop breeding, with no chemical added. For fruit, milk and vegetables, cold stores and cooled lorries slow the microbes down.",
+   "examples": [
+    "A steel drum with a tight lid in a kitchen is a small grain store. A bay leaf or dried neem leaves are often put inside.",
+    "Airtight grain bags were developed with farmers in West Africa for cowpeas, and are now used for grain in India too.",
+    "Solar dryers, which are boxes with a clear cover, dry chillies and fish faster and cleaner than open ground."
+   ],
+   "perspectives": [],
+   "one_view": "These methods work for reasons that are measured and agreed: mould and insects cannot multiply without water and air.",
+   "art": "Three stores side by side: a tall mud bin with a small opening near the bottom, a steel drum with neem leaves inside, and a sealed three-layer bag.",
+   "context": "This card shows how understanding spoilage becomes engineering that saves food."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "All the many thousands of kinds of Asian rice, from basmati to black rice, belong to one species.",
+   "evidence": "Any two kinds can be crossed to give seed that grows, and their DNA has been read and compared. In 2018 an international team published the DNA of about 3,000 kinds of rice from 89 countries and found them to be branches of the same species, Oryza sativa."
+  },
+  {
+   "text": "Parboiled rice keeps more vitamin B1 than raw rice polished to the same whiteness.",
+   "evidence": "In the early 1900s, doctors in Asia noticed that people who ate parboiled rice rarely got beriberi, an illness of the nerves, while people who ate highly polished raw rice often did. Later the missing substance was found to be vitamin B1, which lies mostly in the bran and moves inward during steaming."
+  },
+  {
+   "text": "People who go hungry are most often short of money or land, even when there is food in the market.",
+   "evidence": "The economist Amartya Sen studied several famines, including the Bengal famine of 1943, and published his findings in 1981. He found that food was being grown and sold while many people could not afford it. Most researchers now accept that hunger depends on who can reach food, and not only on how much is grown."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Rice was domesticated only once, in China, and reached India as an already farmed crop.",
+   "who": "Bin Han's team in China, in a DNA study of 2012",
+   "for": "The genes that keep grain on the stalk are the same in the main kinds of rice. That suggests the change happened once and was passed on.",
+   "against": "Peter Civáň and Terence Brown argued in 2015 that the DNA fits three separate beginnings, one of them in India. Rakesh Tewari and other Indian archaeologists have found very old rice at Lahuradewa in Uttar Pradesh. Dorian Fuller suggests people in the Ganga plain were already tending local rice, which later mixed with farmed rice from China.",
+   "status": "debated",
+   "context": "Scientists agree rice was domesticated in Asia. They disagree on whether it happened once or several times, and what part early farmers in India played."
+  },
+  {
+   "claim": "Food grown near you is always kinder to the Earth than food brought from far away.",
+   "who": "Many local-food groups, since the 1990s",
+   "for": "Lorries, ships and planes burn fuel. Food from nearby also supports farmers you can meet, and arrives fresher.",
+   "against": "In 2008 Christopher Weber and Scott Matthews added up the gases released for food eaten in the United States. Transport was a small part. How the food was grown, and what kind of food it was, mattered much more. No one has done as full a count for India.",
+   "status": "debated",
+   "context": "This claim sounds obvious, and the measurements complicate it. It shows that even kind ideas need checking."
+  },
+  {
+   "claim": "Farming with local seeds and no factory chemicals could feed all of India.",
+   "who": "Natural-farming groups, including followers of Subhash Palekar",
+   "for": "Many farmers report lower costs, healthier soil and steady harvests. Less money is borrowed, so a bad year does less harm.",
+   "against": "India's National Academy of Agricultural Sciences said in 2019 that there was not enough tested evidence, and warned that harvests could fall if the whole country changed at once. Field trials are still going on.",
+   "status": "minority",
+   "context": "A smaller group of farmers and scientists holds this view. It is here because the question of how to grow food is still open."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A rice seed can be sown or eaten, but never both. Who decides which grains become food and which become next year's field, and what happens if nobody decides?",
+   "kind": "deep",
+   "hint": "Think about what a farmer must keep back after harvest, even in a hungry year."
+  },
+  {
+   "q": "Early farmers chose rice plants that held their grain. Rice now grows wherever people plant it. Did people change rice, or did rice change people?",
+   "kind": "deep",
+   "hint": "List what each side gained and what each side had to give up or do differently."
+  },
+  {
+   "q": "If a crow eats the rice you left on your plate, was that rice wasted?",
+   "kind": "deep",
+   "hint": "Decide first what you think 'wasted' means. Then see if your meaning still works for the crow."
+  },
+  {
+   "q": "The people who do the heaviest work in a grain's journey are often paid the least. What would a fair share look like, and who should decide it?",
+   "kind": "big",
+   "hint": "Try dividing ten rupees among the workers on your list, and notice which choices are hard."
+  },
+  {
+   "q": "Is it more respectful to finish everything on your plate, or to stop when your body says it has had enough?",
+   "kind": "big",
+   "hint": "Ask what is being respected in each case, and whether a third choice exists before the food reaches the plate."
+  },
+  {
+   "q": "A new seed gives twice the grain but must be bought each year. An old seed gives less and can be saved for ever. Which would you sow, and what else would you need to know first?",
+   "kind": "big",
+   "hint": "Think about water, money, a bad monsoon, and what your neighbours are sowing."
+  },
+  {
+   "q": "You can thank the cook at home. How could a person thank someone they will never meet, such as the worker who transplanted the rice?",
+   "kind": "big",
+   "hint": "Consider whether thanks must be words, or whether a way of acting can also be thanks."
+  },
+  {
+   "q": "A dry grain does nothing for a whole year and then sprouts. Was the grain alive during that year, and how could you tell?",
+   "kind": "deep",
+   "hint": "Think about what you would measure, and what result would change your mind."
+  }
+ ],
+ "story": {
+  "title": "How Old Is Your Lunch?",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set in Kochi, Kerala. The people are imagined. What is real: paddy in Kuttanad is grown below sea level, a rice crop takes some months, grain is stored for weeks or months before it is sold, and every farmed rice seed comes from a parent plant in a line that goes back to wild grasses about 9,000 years ago.",
+  "text": [
+   "Lunch was ten minutes late, and Nilofer, who was nine, had said so three times.",
+   "Ammini chechi lived in the next flat and had come to return a steel dabba. She had grown up in Kuttanad, where the paddy fields lie lower than the sea, and now she kept the accounts at a rice shop in Mattancherry. She heard the third complaint and laughed.",
+   "'Ten minutes late? This lunch has been on its way since last June.'",
+   "Nilofer frowned. 'Uncle started cooking at twelve. I saw him wash the rice.'",
+   "'That is when the cooking began,' said Ammini chechi. 'I asked about the lunch. Come, we will walk it backwards.' She took a pinch of raw rice from the tin and put one grain on Nilofer's palm.",
+   "'This tin was filled from a sack that your uncle bought nine days ago. So your lunch is at least nine days old.'",
+   "'From your shop?'",
+   "'From ours. The sack stood in our back room for three weeks. Before that, a lorry brought it from a mill near Palakkad. The driver, Biju, does not think of rice as food at all. To him it is eleven tonnes that must not get wet.'",
+   "Nilofer counted on her fingers. 'Nine days, and three weeks. One month.'",
+   "'At the mill, the paddy waited in a godown for about two months. The miller, Saramma, does not see food either. She sees a number. She pushes a metal spike into each sack to read how damp the grain is. Too damp, and the whole sack moulds.'",
+   "'Three months,' said Nilofer.",
+   "'Before the mill, there was the field. The crop was cut in October. I know, because my cousin Thankamma cut some of it. For her, this grain was a weight on her back and a day's wages. For the munias on the bund, the same grain was a feast, and they did not ask anybody.' She tapped the grain. 'And the crop stood growing for four months before it was cut. It was transplanted in June, with the first heavy rain.'",
+   "Nilofer went quiet. Last June she had been in Class 3. She had been shorter. She had not yet learnt to ride a cycle.",
+   "'So my lunch is older than my cycle,' she said. 'It started eight months ago.'",
+   "'Did it?' said Ammini chechi. 'Where did the seed come from, the one Thankamma's neighbour sowed in June?'",
+   "'From a shop?'",
+   "'From the harvest before. A farmer kept back the best of last year's paddy. And that paddy grew from a seed kept the year before that. And that one from a seed before.'",
+   "Nilofer saw where this was going, and it made her a little dizzy. 'And before that, and before that. Does it ever stop?'",
+   "'Not once,' said Ammini chechi. 'If a single year had been skipped, there would be no grain on your hand. Somebody sowed this grain's ancestor when my grandmother's grandmother was a baby. Somebody sowed them a thousand years ago. Go back about nine thousand years and you reach a wild grass by a marsh, and a person who decided to keep some seeds, and not eat them all.'",
+   "Nilofer looked at the grain. It weighed nothing. 'So who made my lunch? Uncle, or Thankamma, or the person by the marsh?'",
+   "'Biju would say he brought it. Saramma would say she made it fit to eat. Thankamma would say she grew it. The rice plant, if you could ask, might say she made that seed for her own children, and that the rest of us have been borrowing ever since.'",
+   "From the kitchen came the sound of a lid being lifted. Steam and the smell of cooked rice came down the passage.",
+   "Nilofer closed her hand around the grain. 'Then when did my lunch begin?'",
+   "'I have kept rice accounts for twenty-two years,' said Ammini chechi, picking up her dabba. 'I can tell you the day a sack came in and the day it went out. I have never found the page where a grain begins.'"
+  ],
+  "epiphany": "A meal looks like something made today. Each grain in it is months old and comes from an unbroken line of sown seeds thousands of years long. Every person along the way sees a different thing in the same grain.",
+  "ask": [
+   "Ammini chechi could not find where a grain begins. Where would you say Nilofer's lunch began, and why there?",
+   "The driver saw tonnes, the miller saw dampness, the worker saw wages and the munias saw a feast. What do you see when you look at a grain?",
+   "The rice plant made her seeds for her own children. What do you think about eating them?"
+  ],
+  "art": [
+   "A girl at a table holding one grain of rice on her open palm, with a woman beside her holding a steel dabba.",
+   "A line of small scenes running backwards across the page: a kitchen tin, a shop sack, a lorry, a mill, a harvested field, a flooded field with seedlings.",
+   "A long row of rice plants fading into the distance, each one growing from a seed dropped by the one behind, ending in a wild grass at the edge of a marsh."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many people held that wheat, rice and other crops had always been as they are, given to people ready-made. This fitted what they saw, because nobody had watched a crop change in one lifetime. In the 1880s CE the Swiss botanist Alphonse de Candolle argued that each crop must have a wild ancestor and a home region, and he used plants, old writings and languages to search for them. From 1916 the Russian scientist Nikolai Vavilov travelled to dozens of countries collecting seeds from farmers. In 1926 he showed that each crop has a region where it has the most kinds, and proposed that crops began there. India was one of his centres. From the 1960s, archaeologists began washing soil from old village sites through fine sieves to catch burnt grains. These grains showed the slow change from wild to farmed. Many researchers think the first people to sow seeds were often women, who did much of the plant gathering, though this is hard to prove.",
+  "who": "Alphonse de Candolle, Nikolai Vavilov, farmers in many countries who gave him seeds, and later archaeobotanists",
+  "when": "The 1880s to today",
+  "wrong_idea": "People once thought crops had always existed in their present form. It was believable because a crop changes too slowly for one person to see. Collections of living seeds, and burnt grains from old villages, showed that farmers shaped crops from wild grasses over thousands of years."
+ },
+ "roots": {
+  "context": "You have followed a grain from the field to your plate and measured what is left over at home. Now we ask what this journey tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In your food record, the rice you scraped off a plate was the same rice you had been eating a minute earlier. Nothing in those grains had changed. A crow, a cow or the microbes in a compost pot would still take them as food. So 'waste' is not something found inside the rice. The word marks the moment when food stops moving towards someone who can eat it.",
+   "habit": "We speak of 'waste' as if it were a kind of stuff, different from food, that belongs in a bin. The label hides the fact that the food itself has not changed, and that only its path has been cut.",
+   "evidence": "In the seven-day record, each spoon counted as waste was made of the same grains, cooked in the same pot, as the spoons that were eaten. The reasons column listed things that happened around the food, such as too much served or a forgotten dish, and never a change in the food."
+  },
+  "three": {
+   "who_am_i": "Your body today is built from grains, dal and vegetables you ate in the past months. Those were grown, carried and cooked by people you have not met. So when you ask who you are, part of the honest answer is a long list of other people and other beings.",
+   "what_is_life": "A rice plant makes seeds for her own young. A sparrow, a rat, a weevil and a child all live on those seeds. Each life here is kept going by other lives, and feeds others in turn. Following one grain shows that no living being feeds itself alone.",
+   "what_is_this_world": "The grain's journey joins a monsoon cloud, a patch of mud, a lorry on a highway and your kitchen. These look like separate things in separate places. The grain passes through all of them without a break. The world is joined up in ways a shop shelf does not show."
+  },
+  "thread": "You counted eleven kinds of human work behind one plate, and then the worms, microbes, cattle and rain. You found that food does not turn into waste by itself. It becomes waste when the chain of passing-on stops. The same chain, followed forward, passes through you, because what you eat becomes your body and your actions. So you are one link in the journey you were studying. Consciousness is the ground from which the grain, the grower and the eater all arise, and in a meal that one ground feeds itself. Many scientists would stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad, part 3, section 10",
+    "teaching": "At the end of the teaching on food, the student sings: I am food, I am the eater of food. The one who is fed and the one who feeds are spoken of as the same.",
+    "link": "The lesson's science shows a small part of this. The starch a rice plant stored becomes a child's muscle, and a child's leftover becomes food for soil life that feeds the next plant. Eater and eaten keep changing places. The sage goes further and speaks of one self in both, which science does not test."
+   },
+   {
+    "source": "Tirukkural, kural 322",
+    "teaching": "Tiruvalluvar says that to share your food and care for many kinds of living beings is the chief of all the virtues that the wise have gathered.",
+    "link": "The food record measures how much food stops at one plate. Valluvar points the other way: food honoured by being passed on, to people and to other beings."
+   },
+   {
+    "source": "Thich Nhat Hanh, the first of the Five Contemplations said before meals in Plum Village",
+    "teaching": "This food is the gift of the whole universe: the earth, the sky, numerous living beings, and much hard and loving work.",
+    "link": "This is the list you made in this lesson, said in one sentence: soil, rain, other beings and people's labour, all present in one mouthful."
+   }
+  ],
+  "science": [
+   {
+    "text": "The atoms in a grain of rice came from air, water and soil, and after the grain is eaten they become part of an animal's body for a time before returning to air, water and soil. Matter is passed on and is not used up.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the many living beings of a field form one larger living whole, or are separate beings who happen to live together, is a question biologists still discuss.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many economists, and the ancient Indian Charvaka school",
+   "view": "Food is a material good. People grow and carry it to earn a living, and the price paid is their thanks. On this view a meal has no meaning beyond feeding a body, and wasting food is a matter of cost, to be reduced where it is cheap to do so. The Charvakas taught that only what the senses show is real, and they would see no hidden unity in a plate of rice."
+  },
+  "practice": {
+   "title": "One grain, one minute",
+   "mins": 3,
+   "say": "Before the next meal, pick up one grain of cooked rice or one small piece of roti. Hold it and look for a slow count of twenty. In your mind, go back along the journey: the pot, the shop, the lorry, the mill, the field, the rain. Now name three people or beings on that path, quietly. Then eat that one piece slowly and notice the taste before you eat the rest.",
+   "kid": "Hold one grain of cooked rice. Look at it while you count to twenty. Think of the pot, the shop, the lorry, the field and the rain. Name three helpers in your mind. Now eat the grain slowly."
+  },
+  "ask": [
+   "The grains you counted as waste were the same as the grains you ate. So what exactly changed?",
+   "What you eat this week becomes part of your body. Where does the grain's journey end?",
+   "If no living being feeds itself alone, what does it mean to say 'my food'?"
+  ],
+  "art": "A plate of rice seen from above, with faint lines running out from each grain to a field, a cloud, a worm, a lorry and many small hands."
+ },
+ "open_questions": [
+  {
+   "q": "Was rice domesticated once, or several times in different places?",
+   "why_open": "DNA studies give different answers depending on which genes are compared. Very old rice grains found in India and China are hard to date and hard to sort into wild or farmed."
+  },
+  {
+   "q": "How long can a seed stay alive, and what is going on inside while they wait?",
+   "why_open": "A few seeds have sprouted after about 2,000 years, yet most die within years. Scientists can measure the slow damage inside a dry seed, but cannot yet say exactly what separates a seed who will wake from one who will not."
+  },
+  {
+   "q": "How can the world grow enough food for everyone without using up soil, water and wild land?",
+   "why_open": "Higher harvests, less waste, different foods and fairer sharing each help, and experts disagree about how much each can do. No country has yet solved all of them together."
+  },
+  {
+   "q": "How much eatable food do Indian homes really throw away?",
+   "why_open": "Very few Indian studies have weighed household food waste and separated eatable food from peels and bones. The figures in world reports are estimates built from a small number of local studies."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "NCERT, Class 4 and Class 5 Environmental Studies and 'Our Wondrous World' chapters on food, farmers and the journey of grain.",
+   "United Nations Environment Programme, Food Waste Index Report 2024, for food waste in homes, shops and eating places.",
+   "Food and Agriculture Organization, The State of Food and Agriculture 2019, for food lost between harvest and retail.",
+   "D. Q. Fuller and others, 'The domestication process and domestication rate in rice', Science, 2009.",
+   "X. Huang and others, 'A map of rice genome variation reveals the origin of cultivated rice', Nature, 2012. P. Civáň and others, Nature Plants, 2015.",
+   "W. Wang and others, 'Genomic variation in 3,010 diverse accessions of Asian cultivated rice', Nature, 2018.",
+   "Amartya Sen, Poverty and Famines, 1981.",
+   "Bina Agarwal, A Field of One's Own: Gender and Land Rights in South Asia, 1994.",
+   "C. L. Weber and H. S. Matthews, 'Food-miles and the relative climate impacts of food choices in the United States', Environmental Science and Technology, 2008.",
+   "S. Sallon and others, 'Germination, genetics, and growth of an ancient date seed', Science, 2008.",
+   "N. I. Vavilov, Studies on the Origin of Cultivated Plants, 1926.",
+   "Taittiriya Upanishad, part 3. Tirukkural, kurals 322 and 1033. Chandogya Upanishad 6.12."
+  ]
+ },
+ "playtest": {
+  "note": "Written from reading and reasoning, not yet tried at home. The main investigation needs seven days in a row, a tablespoon and a sheet of paper, and works in any home and any season. Peels, seeds and bones are left out of the count. The record must never be used to blame the cook or the child: the helper who writes the steps should repeat this. A home that often has too little food may find the record painful, so the steps should offer a second version that records where each food on the plate came from. Cooking steps, stoves and hot pots are for a grown-up. No card gives food-safety rules for leftovers, beyond saying a grown-up decides.",
+  "main_investigation": "The Seven-Day Spoon Count: for seven days, measure in level tablespoons the eatable food thrown away after each meal, write the food and the reason, then add up the spoons by reason to find the main cause in your home. A short side count on day one: count the grains in one level teaspoon of raw rice.",
+  "verify": [
+   "Rice domestication about 9,000 years ago in China, wheat about 10,000 years ago in West Asia, African rice about 3,000 years ago, wheat and barley at Mehrgarh by about 7000 BCE.",
+   "Paddy seedlings transplanted at about three to four weeks. Crop length about 3 to 5 months. About 100 to 200 grains on one head.",
+   "100 kilograms of paddy gives about 65 to 70 kilograms of white rice.",
+   "Wheat sown about October to December and harvested about March and April in North India. Samba harvested around January.",
+   "Food Corporation of India set up in 1965. A goods train carries more than 2,000 tonnes of grain.",
+   "Names of traditional grain stores: kulukkai in Tamil Nadu and pathayam in Kerala.",
+   "Water for one kilogram of rice: 'a few thousand litres' by common estimates. Arjen Hoekstra introduced the water footprint in 2002.",
+   "FAO figure of about 13% of food lost before retail, and UNEP 2024 figure of about 19% wasted, with more than half of that in homes.",
+   "Tirukkural kural numbers 1033 and 322, and the paraphrases given.",
+   "Taittiriya Upanishad part 3, sections 7 to 10, for the vows on food, and section 10 for 'I am food, I am the eater of food'.",
+   "Guru Nanak and the start of langar at about 1500 CE.",
+   "Ellyn Satter as a source for not pressing children to finish the plate.",
+   "Kamala Pujari, Paraja community, Padma Shri 2019. Rahibai Popere, Mahadev Koli community, Padma Shri 2020. Nel Jayaraman's count of varieties. Debal Deb's count of varieties and the place of his farm. R. H. Richharia's collection in the 1970s.",
+   "M. S. Swaminathan born in Kumbakonam in 1925, and his 1968 warning. IR8 released in 1966. Glenn Davis Stone as a historian questioning the usual account.",
+   "Henri de Laulanié and the System of Rice Intensification in Madagascar in the 1980s, and its use in Tamil Nadu and Tripura.",
+   "Richard Wrangham's cooking hypothesis, 2009.",
+   "The date seed about 2,000 years old sprouted in 2005 by Sarah Sallon and Elaine Solowey. Lotus seeds about 1,300 years old sprouted by Jane Shen-Miller.",
+   "The 3,000 rice genomes study of 2018 and '89 countries'.",
+   "Beriberi and parboiled rice observations in the early 1900s.",
+   "Bin Han's team 2012, Civáň and Brown 2015, Rakesh Tewari and Lahuradewa, for the rice-origin debate.",
+   "National Academy of Agricultural Sciences statement of 2019 on natural farming.",
+   "Alphonse de Candolle's work in the 1880s, and Vavilov's travels from 1916 and his 1926 work.",
+   "The wording of Thich Nhat Hanh's first contemplation.",
+   "Azolla use in South India, China and Vietnam. Apatani rice and fish farming. Airtight grain bags first developed for cowpeas in West Africa."
+  ],
+  "flashcard_words": [
+   "grain", "seed", "embryo", "starch", "grass", "domestication", "paddy", "husk", "bran", "nursery", "seedling", "transplanting", "tiller", "harvest", "threshing", "winnowing", "straw", "milling", "parboiling", "atta", "godown", "transport", "mandi", "ration shop", "wholesaler", "supply chain", "ecosystem", "microbe", "nitrogen", "water footprint", "methane", "food loss", "food waste", "food record", "langar", "compost", "variety", "landrace", "seed bank", "Green Revolution", "fertiliser", "dormancy", "life", "mould"
+  ]
+ }
+}

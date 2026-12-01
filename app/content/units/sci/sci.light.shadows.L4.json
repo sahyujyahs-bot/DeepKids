@@ -1,0 +1,665 @@
+{
+ "id": "sci.light.shadows.L4",
+ "title": "Shadows: why they grow and shrink through the day, and what a shadow can tell you",
+ "level": 4,
+ "summary": {
+  "text": "A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil and find the rule that joins the height of a light to the length of a shadow. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide.",
+  "art": "A pencil standing in a lump of atta dough on white paper, a torch held low on one side and a long shadow marked with a ruler."
+ },
+ "intro": {
+  "hook": "Stand a pencil upright on a table in a dim room. Shine a phone torch on it from high above. Now bring the torch down low, near the table. The pencil did not grow. So why did its shadow?",
+  "text": "A shadow has no height of its own. Its length is set by where the light comes from. That is why a shadow can be read like a message. People have used shadows to tell the time, to find north, to measure trees and even to measure the Earth. Today you will learn to read that message yourself. One rule for the whole lesson: never look at the Sun, not even for a moment. We look only at shadows.",
+  "art": "A child's hand holding a phone torch low beside a pencil, with the pencil's long shadow stretching across the table."
+ },
+ "outcomes": [
+  "I can explain why a low light makes a long shadow and a high light makes a short shadow.",
+  "I can say how shadows change from morning to noon to evening, and which way they point.",
+  "I can change the size of a shadow by moving the object or the lamp, and predict what will happen first.",
+  "I can read a shadow to work out where the light is, roughly what time it is and which way north is.",
+  "I can use a stick's shadow to measure the height of something tall.",
+  "I can explain why noon shadows change with the season and why some places have a day with no shadow.",
+  "I can explain an eclipse as a shadow, and say how to watch one safely.",
+  "I can give two different views on what a shadow is."
+ ],
+ "explanations": [
+  {
+   "concept": "A shadow is the place that light could not reach, because light travels in straight lines",
+   "status": "defined",
+   "definition": "A shadow is a region that gets less light than the places around it, because an object stands between it and the light source.",
+   "description": "Light leaves a lamp in straight lines. When an object that light cannot pass through stands in the way, the light stops there. It does not bend round to fill the space behind. That unlit space is the shadow. The patch you see on the floor is only the end of the shadow. The whole shadow is the dark space between the object and the floor. Wave your hand through it and your hand goes dark. Draw a straight line from the lamp past the top of the object, and it lands on the tip of the shadow. Every other idea in this lesson comes from that one line.",
+   "examples": [
+    "Hold a ruler from a torch bulb to the tip of a pencil's shadow. The ruler touches the top of the pencil on the way.",
+    "Blow a little talcum powder into a torch beam in a dark room. You can see the dark space behind your hand, not only the patch on the wall.",
+    "A steel tumbler makes a round shadow or a rectangle shadow, depending on which side faces the lamp. The shadow shows the outline the lamp 'sees'."
+   ],
+   "perspectives": [],
+   "one_view": "That light travels in straight lines through air, and that a shadow is the space an object blocks, is measured and agreed. Views on what kind of thing a shadow is come in the last card.",
+   "art": "A side view of a lamp, a pencil and a floor, with straight dotted rays and the whole dark wedge behind the pencil shaded, not only the patch on the floor.",
+   "context": "This card says what a shadow is and gives the one straight line that the rest of the lesson uses."
+  },
+  {
+   "concept": "A low light makes a long shadow, and a high light makes a short one",
+   "status": "defined",
+   "definition": "The length of a shadow on the ground depends on the height of the object and on how high the light is above the ground, measured as an angle.",
+   "description": "Stand a 10 centimetre pencil upright. Hold a torch far to one side and change only how high it is. When the light comes down steeply, the line past the pencil's tip hits the table close by. When the light comes in low, the same line runs a long way before it touches the table. We measure how high a light is as an angle. Zero degrees means level with the table. Ninety degrees means straight overhead. At 45 degrees, halfway up, the shadow is exactly as long as the pencil is tall.",
+   "examples": [
+    "Light at 60 degrees: the 10 centimetre pencil has a shadow of about 6 centimetres.",
+    "Light at 45 degrees: the shadow is 10 centimetres, the same as the pencil.",
+    "Light at 30 degrees: the shadow is about 17 centimetres.",
+    "Light at 15 degrees: the shadow is about 37 centimetres. Halving the angle more than doubled the shadow."
+   ],
+   "perspectives": [],
+   "one_view": "This is geometry that anyone can check with a ruler and a torch, and the numbers come out the same in every home.",
+   "art": "Four small drawings of the same pencil with a torch at 60, 45, 30 and 15 degrees, each shadow drawn to scale with its length written beside it.",
+   "context": "This card gives the main rule of the lesson, with real lengths for a 10 centimetre pencil."
+  },
+  {
+   "concept": "Shadows are long and point west in the morning, short at midday, and long and point east in the evening",
+   "status": "defined",
+   "definition": "Because the Sun appears low in the east in the morning, highest around midday and low in the west in the evening, outdoor shadows shrink through the morning, grow through the afternoon and swing from the west side to the east side.",
+   "description": "The Sun is the torch for every shadow outdoors. In the early morning the Sun is low in the east. Its light comes in at a low angle, so shadows are long. A shadow always points away from its light, so morning shadows point towards the west. As the Sun climbs, shadows shrink. Around midday the Sun is at its highest and shadows are at their shortest. In the afternoon the Sun goes down towards the west. Shadows grow again and now point towards the east. So morning and evening shadows point in opposite directions.",
+   "examples": [
+    "At about 7 in the morning in Coimbatore, a child 120 centimetres tall can have a shadow longer than a car.",
+    "A coconut tree's shadow falls across the lane on one side at breakfast time and on the other side at tea time.",
+    "Cricketers at a ground in Kochi have long shadows towards the east in the last hour of play."
+   ],
+   "perspectives": [
+    {
+     "who": "Someone standing on the ground, as people have described it for thousands of years",
+     "explanation": "The Sun rises, climbs across the sky and sets. This is what we see, and it predicts every shadow correctly."
+    },
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Gola section, verse 9, written in 499 CE",
+     "explanation": "The Sun does not go round us each day. The Earth turns, and carries us and our sticks round with it. The shadow swings because the ground under the stick is turning. Most astronomers of his time disagreed with him. Today's measurements agree with him."
+    }
+   ],
+   "art": "One stick shown three times along a strip of ground, with a low Sun in the east, a high Sun and a low Sun in the west, and the three shadows drawn with compass letters E and W.",
+   "context": "This card applies the low-light rule to the Sun, and gives the daily pattern of length and direction."
+  },
+  {
+   "concept": "The shortest shadow of the day marks the Sun's own noon, which is rarely 12 on the clock",
+   "status": "defined",
+   "definition": "Local noon is the moment the Sun is highest in the sky at your place. The shadow of an upright stick is shortest then, and it lies along the north-south line.",
+   "description": "Mark the tip of a stick's shadow every 15 minutes around midday. The marks come closer to the stick, then move away again. The closest mark is local noon, the Sun's own midday at your place. Your clock will probably not say 12:00. All of India uses one clock time, set for a line on the map that runs near Mirzapur in Uttar Pradesh. But the Sun reaches places in the east first. So local noon comes early in the east of India and late in the west. At that moment the shortest shadow lies exactly north-south.",
+   "examples": [
+    "In Dibrugarh in Assam, the shortest shadow comes at about 11:10 on the clock, on average.",
+    "In Dwarka in Gujarat, it comes at about 12:55 on average. That is about an hour and three-quarters after Dibrugarh.",
+    "In Chennai it comes within about 20 minutes of 12 o'clock. The exact minute shifts through the year."
+   ],
+   "perspectives": [
+    {
+     "who": "Railway and clock time, used across India since the early 1900s",
+     "explanation": "One clock time for the whole country keeps trains, schools and phone calls simple. Noon is 12:00 because we agreed on it."
+    },
+    {
+     "who": "Sun time, used by farmers, sundial makers and astronomers",
+     "explanation": "Noon is when the Sun is highest where you stand. It is a fact about your place and cannot be set by agreement."
+    }
+   ],
+   "art": "A stick on a terrace with a curve of chalk dots made by the shadow tip, the nearest dot circled and labelled 'shortest: local noon', and a small clock showing 12:09.",
+   "context": "This card shows how to find the Sun's own midday with a stick, and why the clock disagrees with it."
+  },
+  {
+   "concept": "Two shadows of equal length, one before noon and one after, point out true east and west",
+   "status": "defined",
+   "definition": "If you mark where a stick's shadow tip touches a circle drawn round the stick, once in the morning and once in the afternoon, the line joining the two marks runs east-west.",
+   "description": "The Sun's path in the sky is the same shape on both sides of local noon. So a morning shadow and an afternoon shadow of the same length lean by the same amount, on opposite sides of north. Draw a circle on the ground with the stick at the centre. In the morning the shadow tip is outside the circle. As the shadow shrinks, the tip crosses the circle. Mark that spot. In the afternoon the growing shadow crosses the circle again. Mark that too. Join the two marks, and you have an east-west line with no compass. A line across it through the stick is north-south.",
+   "examples": [
+    "The Katyayana Shulba Sutra, an old Indian text on measuring and building, describes this circle method for laying out an altar that faces true east.",
+    "A magnetic compass in India can point a little away from true north. The shadow method does not have that error.",
+    "Builders of many old temples and of the pyramids of Egypt lined their walls up with north, south, east and west, long before magnetic compasses were used for building."
+   ],
+   "perspectives": [],
+   "one_view": "The method follows from the even shape of the Sun's daily path, and anyone can check it against a map.",
+   "art": "A top view of a stick in the centre of a chalk circle, with a morning shadow and an afternoon shadow touching the circle, the two touching points joined by a line labelled W and E.",
+   "context": "This card turns a shadow into a compass, using a method written down in ancient India."
+  },
+  {
+   "concept": "The midday shadow changes with the season, and in South India it even changes sides",
+   "status": "defined",
+   "definition": "The height of the midday Sun changes through the year, so the length of the midday shadow changes too. It is longest in December and shortest near the months when the Sun passes overhead.",
+   "description": "The Earth's axis, the line it spins round, is tilted. Because of the tilt, the midday Sun is higher in some months and lower in others. In December the midday Sun over India is at its lowest, so midday shadows are at their longest. Delhi's are longer than Chennai's, because Delhi is farther north. From about late April to the middle of August, the midday Sun over Chennai is a little to the north of straight overhead. In those months the midday shadow in Chennai points south. For the rest of the year it points north. In Delhi the midday shadow points north on every day of the year.",
+   "examples": [
+    "Chennai, midday in late December: a 1 metre stick has a shadow of about 74 centimetres.",
+    "Delhi, the same day: the same stick has a shadow of about 1.3 metres.",
+    "Chennai, midday in late June: the shadow is only about 18 centimetres, and it points south."
+   ],
+   "perspectives": [],
+   "one_view": "These lengths follow from the measured tilt of the Earth, about 23.4 degrees, and from each city's place on the globe.",
+   "art": "Two sticks side by side labelled Chennai and Delhi, each with a long December shadow and a short June shadow, Chennai's June shadow drawn on the opposite side.",
+   "context": "This card adds the year to the day: the same stick at the same hour has different shadows in different months."
+  },
+  {
+   "concept": "On two days a year, in places between the tropics, an upright stick has no shadow at local noon",
+   "status": "defined",
+   "definition": "A zero shadow day is a day when the Sun passes exactly overhead at local noon, so the shadow of an upright object falls straight under it.",
+   "description": "When the light is at 90 degrees, straight overhead, the shadow rule gives a length of zero. The Sun can be straight overhead only in a belt round the middle of the Earth, between two lines called the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram. Every place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one. The shadow is still there on that day. It is hidden under the object.",
+   "examples": [
+    "Bengaluru and Chennai have their zero shadow days close to 24 April and 18 August.",
+    "Mumbai has them about the middle of May and late in July.",
+    "On that day, an upturned steel tumbler on the ground shows no shadow round it for a few minutes near local noon."
+   ],
+   "perspectives": [],
+   "one_view": "The dates are worked out from the Earth's tilt and each town's latitude, and crowds of schoolchildren check them every year.",
+   "art": "A girl standing on a terrace at noon with her shadow as a small dark patch directly under her feet, and an upturned tumbler beside her with no shadow showing.",
+   "context": "This card takes the high-light rule to its end: a light straight overhead gives a shadow of no length."
+  },
+  {
+   "concept": "With a nearby lamp, moving the object towards the lamp makes its shadow bigger",
+   "status": "defined",
+   "definition": "With a small, nearby light, the size of a shadow on a wall depends on how far the object is from the lamp compared with how far the wall is from the lamp.",
+   "description": "Light from a torch spreads out as it travels. An object close to the torch blocks a wide share of that spreading light, so its shadow on the wall is large. Move the object towards the wall and it blocks a smaller share, so the shadow shrinks. There is a sum for it. Divide the distance from torch to wall by the distance from torch to object. The shadow is that many times as big as the object. Moving the torch works the same way, because what matters is the two distances. A puppeteer uses this rule all evening.",
+   "examples": [
+    "Torch 100 centimetres from the wall, a 10 centimetre paper bird 50 centimetres from the torch: the shadow is 20 centimetres.",
+    "The same bird 25 centimetres from the torch: the shadow is 40 centimetres.",
+    "The same bird 90 centimetres from the torch, nearly touching the wall: the shadow is about 11 centimetres.",
+    "In Tholpavakoothu, the shadow puppet theatre of Kerala, and in Tholu Bommalata of Andhra Pradesh, a leather puppet held near the lamp becomes a giant on the cloth screen."
+   ],
+   "perspectives": [],
+   "one_view": "The sum comes from straight lines of light and matches a ruler every time, as long as the torch's bulb is small.",
+   "art": "A torch, a paper bird at three positions and a wall, with spreading rays showing a large, medium and small shadow.",
+   "context": "This card shows how the position of an object and a lamp change the size of a shadow, with a sum to predict it."
+  },
+  {
+   "concept": "Sunlight arrives almost parallel, so a shadow made by the Sun keeps the size of the object",
+   "status": "defined",
+   "definition": "Rays from a very distant source are nearly parallel to each other, so the width of a shadow they make does not grow as the object moves away from the ground.",
+   "description": "Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it. The difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum for shadow size. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1. From that far away, the rays that reach your terrace are spreading so little that we can treat them as parallel, like the bars of a window grille.",
+   "examples": [
+    "A kite's shadow on a field is about as wide as the kite, at any height.",
+    "The shadow of an aeroplane on the ground is about as wide as the aeroplane, though the edges are very blurred.",
+    "A torch 2 metres away is far too near for this. Move the torch to the far end of a long corridor and the shadow of your hand changes size much less."
+   ],
+   "perspectives": [],
+   "one_view": "The distance to the Sun has been measured in several separate ways, and the size rule follows from it.",
+   "art": "On the left a torch with spreading rays and a hand making a giant shadow, on the right parallel sun rays and a hand making a hand-sized shadow.",
+   "context": "This card explains why the nearby-lamp rule does not make giant shadows outdoors."
+  },
+  {
+   "concept": "A wide light makes a shadow with a dark middle and a fuzzy edge",
+   "status": "defined",
+   "definition": "The umbra is the part of a shadow that no part of the light source can reach. The penumbra is the paler rim that only part of the light source can reach.",
+   "description": "A real lamp is not a single point. A tube light is long, and the Sun is a disc. Think of an ant walking out of a shadow. In the dark middle, the object hides the whole lamp from the ant. Scientists call this part the umbra. At the rim, the ant can see a slice of the lamp past the object, so some light arrives. This paler rim is the penumbra. The farther the object is from the surface, the wider the fuzzy rim grows. For shadows made by the Sun, the rim widens by about 1 centimetre for every metre between the object and the ground.",
+   "examples": [
+    "Hold a pencil 1 centimetre above paper in sunlight: a crisp shadow. Lift it to 50 centimetres: a soft grey smudge.",
+    "Your feet have a sharp shadow and your head has a blurred one, because your head is farther from the ground.",
+    "Under a tube light your hand has a sharp shadow along one direction and a blurred shadow along the other."
+   ],
+   "perspectives": [],
+   "one_view": "Umbra and penumbra follow from straight-line light and the measured width of the lamp or the Sun.",
+   "art": "A wide lamp above a ball, with rays from the lamp's two edges crossing to make a dark central shadow and a paler rim, both labelled.",
+   "context": "This card explains why some shadows are sharp and others are blurred, and names the two parts of a shadow."
+  },
+  {
+   "concept": "A shadow is not black, because other light fills it in",
+   "status": "defined",
+   "definition": "An object blocks only the light coming straight from one source. Light from other sources, and light bounced off the sky, walls and ground, still reaches the shadow.",
+   "description": "You can read a book in the shade of a tree. So light must be reaching the page. The tree blocks the direct light of the Sun. The whole sky is still shining on you, because air scatters sunlight in all directions. Walls and the ground bounce light in too. That is why shade is dimmer but not dark. Each lamp makes its own shadow of an object. With two lamps you get two shadows, and each one is lit by the other lamp. If the two lamps have different colours, the shadows are coloured.",
+   "examples": [
+    "On a clear day, a shadow on white paper looks slightly blue beside the sunlit part, because it is lit by the blue sky.",
+    "Shine a red torch and a green torch at a pencil. One shadow is green and the other is red.",
+    "On the Moon there is no air to scatter light, so the sky is black. Shadows there are much darker, though sunlight bounced off the ground still lights them a little."
+   ],
+   "perspectives": [],
+   "one_view": "Light meters and photographs confirm how much light reaches shaded places and where it comes from.",
+   "art": "A pencil lit by a red torch from the left and a green torch from the right, throwing a green shadow and a red shadow on white paper.",
+   "context": "This card corrects the idea that a shadow has no light in it."
+  },
+  {
+   "concept": "A shadow can be read backwards to find the light that made it",
+   "status": "defined",
+   "definition": "To infer is to work out something you did not see from the evidence you can see. From a shadow's direction, length, sharpness and number, you can infer where the light is, how high it is and how many lights there are.",
+   "description": "Until now we started with the lamp and predicted the shadow. A shadow detective starts with the shadow. The shadow points away from the light, so the light is on the opposite side. A shadow as long as the object is tall means the light is 45 degrees up. A shadow twice as long means about 27 degrees. Two shadows mean two lamps. A sharp edge means a small or distant lamp, and a soft edge means a wide lamp or a cloudy sky. Outdoors, direction and length together tell you roughly the time of day.",
+   "examples": [
+    "In a photograph, long shadows pointing towards the west mean it was taken in the early morning.",
+    "Footballers under four floodlight towers each have four shadows, like the arms of a plus sign.",
+    "No shadows at all outdoors usually means thick cloud. The light is coming evenly from the whole sky.",
+    "People who check photographs for fakes compare the shadows. Shadows that point to two different Suns show that two pictures were joined."
+   ],
+   "perspectives": [],
+   "one_view": "Each inference is the shadow rules run in reverse, and it can be checked by looking for the light.",
+   "art": "A photograph-style drawing of a street with long shadows, and a detective's notebook listing: direction of light, height of light, number of lights.",
+   "context": "This card teaches the child to infer the conditions from a shadow, using the earlier rules in reverse."
+  },
+  {
+   "concept": "A stick and its shadow can measure the height of a tree or a building",
+   "status": "defined",
+   "definition": "At the same place and moment, every upright object has the same ratio of height to shadow length. So one known height gives all the others.",
+   "description": "Sunlight comes in at one angle for everything in your street at one moment. So if a 1 metre stick has a shadow half as long as itself, every upright thing nearby has a shadow half as long as itself. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb. The method needs flat ground, and the two measurements must be made within a few minutes of each other, because the Sun keeps moving.",
+   "examples": [
+    "A 1 metre stick has a 50 centimetre shadow. A neem tree's shadow is 6 metres. The tree is about 12 metres tall.",
+    "A child 120 centimetres tall has a shadow of 240 centimetres. A lamp post's shadow is 10 metres. The post is about 5 metres tall.",
+    "Later Greek writers say that Thales of Miletus, about 600 BCE, measured a pyramid in Egypt by its shadow. No writing by Thales himself survives, so we cannot be sure how he did it."
+   ],
+   "perspectives": [],
+   "one_view": "The ratio follows from parallel sunlight, and a tape measure up the side of a building confirms it.",
+   "art": "A small stick and a tall tree side by side with their shadows, and the two matching triangles drawn in dotted lines.",
+   "context": "This card uses the parallel-sunlight rule to measure something too tall to reach."
+  },
+  {
+   "concept": "A sundial uses a moving shadow as a clock",
+   "status": "defined",
+   "definition": "A sundial is an instrument that tells the time from the position of a shadow thrown by a fixed pointer, called a gnomon.",
+   "description": "The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon so that it points at the spot in the sky near the Pole Star, which the whole sky seems to turn round. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.",
+   "examples": [
+    "The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a stone sundial about 27 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude.",
+    "Its shadow moves about the width of a hand each minute, so time can be read to within a few seconds.",
+    "Sawai Jai Singh the Second had five such observatories built, at Delhi, Jaipur, Ujjain, Varanasi and Mathura."
+   ],
+   "perspectives": [
+    {
+     "who": "Sundial users, from ancient Egypt and India to Jaipur",
+     "explanation": "The day itself is the clock. Noon is when the Sun is highest here, and the hours are shares of the Sun's journey."
+    },
+    {
+     "who": "Makers of atomic clocks, since the 1950s",
+     "explanation": "The Earth's turning is slightly uneven, so the Sun is not a perfect clock. A second is now defined by the steady vibration of caesium atoms, and the Sun's day is measured against that."
+    }
+   ],
+   "art": "The great sloping triangle of the Samrat Yantra with its curved stone scales, and the edge of the shadow falling on a marked hour line.",
+   "context": "This card shows how a shadow became a clock, and names the largest stone sundial in the world."
+  },
+  {
+   "concept": "Two sticks in two towns have different shadows at the same moment, and that measured the Earth",
+   "status": "defined",
+   "definition": "Because the Earth's surface is curved, upright sticks in different places lean at different angles to the Sun's rays, and the difference in their shadows gives the size of the Earth.",
+   "description": "About 240 BCE, Eratosthenes was the chief librarian at Alexandria in Egypt. He had heard that at midday in midsummer the Sun shone to the bottom of a well at Syene, a town to the south. A stick there had no shadow. At the same moment in Alexandria, a stick had a short shadow. The Sun's rays met it at about 7 degrees from upright. Seven degrees is about one-fiftieth of a full circle. So, he reasoned, the distance between the towns is one-fiftieth of the way round the Earth. He multiplied that distance by fifty.",
+   "examples": [
+    "His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 parts in 100 of today's 40,000 kilometres.",
+    "On a zero shadow day in Bengaluru, a 1 metre stick in Bhopal still has a midday shadow of about 18 centimetres. Schools in different towns can repeat his sum together."
+   ],
+   "perspectives": [
+    {
+     "who": "Eratosthenes of Cyrene, about 240 BCE, as reported later by Cleomedes",
+     "explanation": "The Sun is so far away that its rays are parallel. So the shadows can differ only if the ground itself curves. The difference in angle gives the size of the globe."
+    },
+    {
+     "who": "The Zhoubi Suanjing, a Chinese text on astronomy put together about 2,000 years ago",
+     "explanation": "The Earth is flat and the Sun is near. Shadows differ from place to place because each stick sees the nearby Sun from a different side. From the same kind of shadow data, the text worked out a height for the Sun."
+    },
+    {
+     "who": "Later astronomers in Greece, India, the Arab world and China",
+     "explanation": "Two sticks cannot choose between these two pictures. Three or more sticks can. The shadow angles along a long north-south line change evenly, which fits a ball and does not fit a flat ground with a near Sun. Ships, eclipses and photographs from space agree."
+    }
+   ],
+   "art": "A curved slice of the Earth with two sticks, parallel sun rays, no shadow at one stick and a short shadow at the other, and the 7 degree angle marked at the Earth's centre.",
+   "context": "This card tells how a difference between two shadows gave the size of the Earth, and why the data once fitted a flat Earth too."
+  },
+  {
+   "concept": "Night is the Earth's own shadow, and a lunar eclipse shows that shadow's round edge",
+   "status": "defined",
+   "definition": "A lunar eclipse happens when the Moon passes through the Earth's shadow, so that sunlight no longer reaches the Moon directly.",
+   "description": "The Earth is an object in sunlight, so it has a shadow too. The dark middle of that shadow stretches about 14 lakh kilometres into space. Every evening the turning Earth carries you into this shadow. That is night. Usually you cannot see the shadow, because it falls on empty space. A few times in most years the full Moon passes through it. This is a lunar eclipse, and it is safe to watch with bare eyes. The edge of the Earth's shadow on the Moon is always a curve. Only a ball throws a round shadow from every side.",
+   "examples": [
+    "At the Moon's distance, the dark part of the Earth's shadow is about 9,000 kilometres wide. The Moon is about 3,500 kilometres wide, so the whole Moon fits inside.",
+    "The eclipsed Moon turns a dull red. Sunlight bent through the Earth's air, from all the sunrises and sunsets round the Earth at that moment, falls on the Moon.",
+    "Just after sunset on a clear evening, a dark blue-grey band rises in the east. That band is the Earth's shadow on the air."
+   ],
+   "perspectives": [
+    {
+     "who": "The story of Rahu, told in the Puranas and across South and South-East Asia",
+     "explanation": "A being called Rahu swallows the Moon or the Sun, which soon comes out again. The story gave people a way to speak about a frightening sight and to remember when eclipses come."
+    },
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Gola section, verse 37, written in 499 CE",
+     "explanation": "The Moon covers the Sun, and the great shadow of the Earth covers the Moon. With this he could calculate when an eclipse would begin and how long it would last."
+    },
+    {
+     "who": "Aristotle, in 'On the Heavens', about 350 BCE",
+     "explanation": "The edge of the shadow on the Moon is curved in every eclipse. So the Earth, which makes the shadow, must be a sphere."
+    }
+   ],
+   "art": "The Sun, the Earth with a long cone of shadow behind it, and the Moon half inside the cone with a curved shadow edge across its face.",
+   "context": "This card shows that night and lunar eclipses are both the Earth's shadow, and what that shadow told people about the Earth's shape."
+  },
+  {
+   "concept": "A solar eclipse is the Moon's shadow crossing the Earth, and it must be watched only through proper filters",
+   "status": "defined",
+   "definition": "A solar eclipse happens when the Moon passes between the Sun and the Earth, so that the Moon's shadow falls on part of the Earth.",
+   "description": "The Sun is about 400 times as wide as the Moon. The Sun is also about 400 times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun. The dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour. People in the much wider penumbra see a partial eclipse, with a bite out of the Sun.",
+   "examples": [
+    "The Sun can burn the back of the eye in seconds, and the eye feels no pain while it happens. This is true on every day, with or without an eclipse.",
+    "A solar eclipse is watched only through proper solar filters made and tested for looking at the Sun. Sunglasses, X-ray film, smoked glass and a bowl of water are not safe.",
+    "The safest way needs no filter. Stand with your back to the Sun and let sunlight pass through a pinhole in a card onto a second card. Watch the small picture of the Sun there."
+   ],
+   "perspectives": [],
+   "one_view": "The cause of solar eclipses is agreed and they are predicted to the second, many years ahead. Older stories about eclipses are given in the card on lunar eclipses.",
+   "art": "The Sun, the Moon and the Earth in a line, with a narrow dark cone touching the Earth at a small spot and a wide pale cone round it, and a child with her back to the Sun holding two cards.",
+   "context": "This card explains a solar eclipse as a shadow and gives the only safe ways to watch one."
+  },
+  {
+   "concept": "Shadows make pictures of things we cannot see directly, from bones to far planets",
+   "status": "defined",
+   "definition": "A shadow picture records where rays were blocked. It can be made with any rays that travel in straight lines and are stopped by some materials more than others.",
+   "description": "X-rays are a kind of light our eyes cannot see. They pass through skin and muscle easily. Bone blocks more of them. Put a hand between an X-ray lamp and a plate that X-rays darken, and the bones leave a pale shadow on the plate. An X-ray picture is a shadow. Astronomers use shadows too. A planet going round a distant star is far too small and dim to see. When the planet crosses in front of the star, the planet blocks a little of the starlight that reaches us. The star dims slightly, on a regular beat.",
+   "examples": [
+    "In December 1895 Wilhelm Röntgen made an X-ray shadow of the hand of his wife, Anna Bertha Röntgen. Her bones and her ring showed clearly.",
+    "A planet the size of Jupiter dims a star like our Sun by about 1 part in 100. A planet the size of the Earth dims it by less than 1 part in 10,000.",
+    "The Kepler space telescope found more than 2,600 planets this way, by their shadows alone."
+   ],
+   "perspectives": [],
+   "one_view": "Both methods are in daily use and their results have been confirmed by other methods.",
+   "art": "On the left an X-ray lamp, a hand and a plate showing pale bones, on the right a star with a small dark dot crossing it and a graph of brightness with a dip.",
+   "context": "This card shows two ways that a missing bit of light gives knowledge that direct looking cannot."
+  },
+  {
+   "concept": "Builders and engineers plan where shadows will fall",
+   "status": "defined",
+   "definition": "Shading design means shaping a building or placing objects so that shadows fall where they are wanted at the hours and seasons they are wanted.",
+   "description": "The Sun's height at each hour and season is known for every town. So an engineer can draw tomorrow's shadows today. A chajja is the ledge that sticks out above a window in many Indian houses. A ledge of the right depth blocks the high Sun of the hot months. The low Sun of the cold months passes under it and comes into the room. A jaali is a stone or brick screen full of holes. It breaks sunlight into many small patches, which brings in less heat and still lets air through. People who lay out solar panels do the opposite. They space the rows so that no row shades the next, even in December.",
+   "examples": [
+    "A window facing south in Delhi with a ledge about half as deep as the window is tall is shaded at midday in June and sunlit at midday in December.",
+    "Thick-walled houses round a courtyard in Chettinad in Tamil Nadu keep one side of the courtyard in shade at every hour.",
+    "Shade from street trees can make a pavement many degrees cooler to the touch than the same pavement in the sun."
+   ],
+   "perspectives": [],
+   "one_view": "Shading is worked out from the same sun angles as the earlier cards, and thermometers confirm the result.",
+   "art": "A window with a chajja shown twice: a steep summer ray stopped by the ledge, and a low winter ray passing under it into the room.",
+   "context": "This card shows the shadow rules in use in houses and solar farms."
+  },
+  {
+   "concept": "Other living beings sense shadows and act on them",
+   "status": "defined",
+   "definition": "Many living beings have sensors that detect a drop in light or a change in its colour, and they change what they do when a shadow falls on them.",
+   "description": "A shadow is news for many beings. A barnacle is a small sea animal who lives fixed to a rock and sweeps the water for food with feathery legs. When a shadow passes over, the barnacle pulls the legs in at once. The shadow may be a hungry fish. A plant senses the shade of other plants in a finer way. Leaves soak up red light and let a deeper red, called far-red, pass through. A seedling senses that mixture and can tell leaf shade from the shade of a wall. Under leaf shade many seedlings decide to grow taller and reach for open light.",
+   "examples": [
+    "A garden lizard moves between sun and shade through the day and keeps their body near the temperature at which they work best.",
+    "On a hot afternoon, cows, dogs and crows gather in the shade of a banyan tree, and shift as the shade shifts.",
+    "Houseflies take off when a hand's shadow sweeps over them, before the hand arrives."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists who study light sensing, since Harry Smith's work in the 1970s",
+     "explanation": "Plants measure the balance of red and far-red light with a pigment called phytochrome, and change their growth in response. Many of these scientists describe this as a built-in response and avoid the word 'decide'."
+    },
+    {
+     "who": "Scientists of plant behaviour, such as Monica Gagliano and Anthony Trewavas",
+     "explanation": "A plant gathers information, weighs it against other needs such as water, and acts differently in different conditions. That fits what we mean by deciding."
+    }
+   ],
+   "art": "A seashore rock with barnacles, one with feathery legs out in the light and one closed under the shadow of a passing fish, and beside it a seedling leaning out from under a larger leaf.",
+   "context": "This card looks at shadows from the side of barnacles, plants and lizards, who use them as information."
+  },
+  {
+   "concept": "Is a shadow a thing? Thinkers have not agreed",
+   "status": "idea",
+   "definition": "A shadow has a shape, a size, a place and a speed, yet it is made of no material and carries no energy. People disagree about whether to count it as a thing or as a lack of a thing.",
+   "description": "You can point at a shadow, measure it and watch it move. But you cannot pick it up, and it weighs nothing. Here is a test of how strange a shadow is. Sweep a torch beam quickly across a far wall, with your hand in the beam. The shadow of your hand crosses the wall much faster than your hand moves. Across a far enough surface, such as the Moon, a shadow could cross faster than light travels. This breaks no law of physics. Nothing travels along with the shadow. Each part of the wall simply goes dark in turn. So what is the shadow? What do you think, and how would you argue it?",
+   "examples": [
+    "A shadow can pass straight through another shadow, and neither is changed.",
+    "A shadow cannot push a feather, though the light beside it can warm your hand.",
+    "We still say 'my shadow', as if it belonged to us and not to the Sun or the ground."
+   ],
+   "perspectives": [
+    {
+     "who": "Vaisheshika philosophers of ancient India",
+     "explanation": "Darkness is the absence of light. It is not a substance. When we say a shadow moves, the light is being blocked in a new place."
+    },
+    {
+     "who": "Bhatta Mimamsa philosophers, following Kumarila, about the 7th century CE",
+     "explanation": "Darkness is a real substance. We see it directly, it has a colour, which is black, and it appears to move. Something with colour and movement cannot be a mere absence."
+    },
+    {
+     "who": "Roy Sorensen, a philosopher, in 'Seeing Dark Things', 2008",
+     "explanation": "A shadow is an absence, and yet we truly see it. So we can see things that are not made of anything, by the light they keep away."
+    },
+    {
+     "who": "Most physicists today",
+     "explanation": "Only the light and the object need to go into the equations. 'Shadow' is a useful name for a pattern in where the light is."
+    }
+   ],
+   "art": "A child holding up a hand in a torch beam, with a thought bubble holding two pictures: a shadow drawn as a solid dark sheet, and the same shape drawn as a hole in a field of light.",
+   "context": "This card asks what kind of thing a shadow is, and gives four answers from India and elsewhere."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The hottest part of a sunny day comes two or three hours after the shortest shadow.",
+   "evidence": "Weather stations across India record the day's highest air temperature in mid-afternoon, not at local noon. The ground goes on taking in more heat than it gives out for some hours after the Sun is highest, and the ground heats the air."
+  },
+  {
+   "text": "The patches of light under a leafy tree are small pictures of the Sun.",
+   "evidence": "Each gap between leaves works like a pinhole. On ordinary days the patches are round, whatever the shape of the gaps. During a partial solar eclipse, people in many countries have photographed the same patches as hundreds of crescents."
+  },
+  {
+   "text": "Shadows on the Moon are not completely black, even though the Moon has no air.",
+   "evidence": "Photographs taken by the Apollo astronauts between 1969 and 1972 show details of their spacesuits and landers inside shadows. The sunlit ground bounced light into the shaded places."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The shadows of two sticks prove that the Earth is a ball.",
+   "who": "Many school books, retelling Eratosthenes",
+   "for": "The two shadows differed, and a curved Earth under parallel rays explains the difference and gives a size close to the true one.",
+   "against": "A flat Earth with a nearby Sun explains two shadows equally well, as the Zhoubi Suanjing did. The proof needs three or more places, or other evidence such as the round shadow in lunar eclipses.",
+   "status": "debated",
+   "context": "The Earth is a ball. What is questioned here is whether this one test is enough to show it."
+  },
+  {
+   "claim": "India should have two clock times, because the Sun's noon in the east and the west is so far apart.",
+   "who": "Researchers at the CSIR National Physical Laboratory, New Delhi, in 2018, and many people in the North-East before them",
+   "for": "In Assam and Arunachal Pradesh the Sun rises and sets very early by the clock. Daylight is wasted in the morning and lamps are lit early in the evening. Tea gardens in Assam have long kept their own 'garden time', one hour ahead.",
+   "against": "Two times could confuse railway timetables and divide the country's working day. The Government of India has so far kept one time.",
+   "status": "debated",
+   "context": "This is a living argument that comes straight from the fact that shadows are shortest at different clock times across India."
+  },
+  {
+   "claim": "A shadow is a real thing that we see, not only a place where we fail to see light.",
+   "who": "Roy Sorensen, and long before him the Bhatta Mimamsa philosophers",
+   "for": "We can point to a shadow, count shadows, and tell one from another. Animals react to them. In daily life they behave like things.",
+   "against": "A shadow has no material and no energy, and it can 'move' faster than light. Physics needs only light and objects to explain everything a shadow does.",
+   "status": "debated",
+   "context": "This argument is about how we use the word 'thing'. No experiment has settled it."
+  },
+  {
+   "claim": "A being called Rahu causes eclipses by swallowing the Sun or the Moon.",
+   "who": "A story told in the Puranas and in many parts of Asia",
+   "for": "It was a memorable way to pass on the knowledge that eclipses return in a pattern.",
+   "against": "Aryabhata in 499 CE and Varahamihira in the Brihat Samhita, in the 6th century CE, explained eclipses by shadows. Shadow geometry predicts the minute an eclipse starts and its shape. The Rahu story predicts neither.",
+   "status": "rejected",
+   "context": "This is here to show how an old explanation was replaced, in India, by Indian astronomers, with a better test."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "On a zero shadow day, has your shadow gone, or is it still there where you cannot see it?",
+   "kind": "deep",
+   "hint": "Think about the dark space under your feet and under your hat. Then ask what you count as 'the shadow'."
+  },
+  {
+   "q": "Who does your shadow belong to: you, the Sun or the ground?",
+   "kind": "deep",
+   "hint": "Take each one away in your mind and see what is left of the shadow."
+  },
+  {
+   "q": "A shadow can cross a wall faster than the hand that makes it. Is the shadow that arrives the same shadow that left?",
+   "kind": "deep",
+   "hint": "Compare it with a wave of people standing up in turn in a stadium. What travels?"
+  },
+  {
+   "q": "Every night you are inside the Earth's shadow. Why does it not look like a shadow to you?",
+   "kind": "deep",
+   "hint": "Think about what an ant inside the shadow of a tumbler can and cannot see of that shadow's edge."
+  },
+  {
+   "q": "Two shadows fitted both a round Earth and a flat one. How many measurements do we need before we may say we know something?",
+   "kind": "big",
+   "hint": "Ask what a third stick, or a fourth, could show that two could not."
+  },
+  {
+   "q": "A seedling and a barnacle both act on a shadow. Do they know something about the world when they do?",
+   "kind": "big",
+   "hint": "Ask what you mean by 'know' when you duck from a ball you only half saw."
+  },
+  {
+   "q": "If the clock says 12 and your shadow says noon is still 40 minutes away, which one is telling the truth about time?",
+   "kind": "big",
+   "hint": "Ask what each one is measuring, and who agreed to it."
+  },
+  {
+   "q": "We learn about bones and far planets from light that never arrived. What else do you know only from something that is missing?",
+   "kind": "big",
+   "hint": "Think about a silent classroom, an empty chappal stand, or a gap in a row of teeth."
+  }
+ ],
+ "story": {
+  "title": "The Noon the Shadows Went Home",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mysuru, Karnataka. The people, the lane and the calf are imagined. What is real: Mysuru has two days a year when the midday Sun is straight overhead, and one of them falls in April. On such a day an upright post has no shadow to the side for a few minutes near local noon, which in Mysuru comes some minutes after 12 on the clock. The Sun's light takes a little over 8 minutes to reach us.",
+  "text": [
+   "The flower lane behind Devaraja Market in Mysuru was already hot at half past eleven. Chinmayi, who was nine, had pushed a broomstick upright into a pot of sand. Round it, on a sheet of old calendar paper, ran a line of pencil dots.",
+   "Mr Devaraj, the watchman of the cloth shop, came across the lane. 'What are you guarding, little officer?'",
+   "'A shadow,' said Chinmayi. 'I mark its tip every ten minutes. Today it is going to vanish.'",
+   "Mr Devaraj laughed. 'A shadow cannot vanish. In my village they said a shadow is stitched to you from birth. You must not step on an elder's shadow. If a man has no shadow, he is not a man.'",
+   "'Then at about half past twelve, nobody in this lane will be a man,' said Chinmayi. 'Or a woman. Or a lamp post.'",
+   "Zubeida aunty, who sold jasmine under a big black umbrella, did not look up from her threading. 'I do not care where the shadow goes, as long as it stays on my flowers,' she said. 'Every hour I must turn this umbrella. Jasmine in the sun is brown by evening. To me a shadow is a cool room that walks.'",
+   "Under the neem tree a calf lay chewing. As the patch of shade crept, the calf got up, took two steps and lay down again inside it. Nobody had told the calf any rule about shadows. The calf simply kept the Sun off their back.",
+   "'See?' said Zubeida aunty. 'That one agrees with me.'",
+   "At twelve by the market clock, the broomstick's shadow was as short as Chinmayi's little finger. Mr Devaraj tapped his watch. 'Twelve. Noon. And your shadow is still here. You have lost, officer.'",
+   "'The clock's noon is for the whole of India,' said Chinmayi. 'The Sun's noon is for this pot. Wait.'",
+   "They waited. The dots on the paper had come closer and closer to the stick, like ants walking home. Chinmayi made another dot, and another. Mr Devaraj crouched beside her, and his knees cracked.",
+   "At about twenty-five past twelve there was nowhere left to put a dot. The broomstick stood in the sand with no shadow on any side. Mr Devaraj looked down at his own feet. A small dark puddle lay exactly under him, no bigger than his chappals. He lifted one foot and the dark was under it.",
+   "'It has not gone,' he said slowly. 'It has gone under.'",
+   "'It was never stitched to you,' said Chinmayi. 'Look at the dots. All morning the shadow pointed away from the Sun. When the Sun was low over there, the shadow lay long over here. It is like the end of a line. The line starts at the Sun, passes through the top of the stick, and stops on the ground.' She put one finger on the broomstick's tip. 'Now the line comes straight down. So where does it go, if you keep drawing it?'",
+   "Mr Devaraj thought. 'Into the pot. Into the ground.'",
+   "'To the middle of the Earth, very nearly,' said Chinmayi. 'Just now the Sun, the top of your head and the middle of the Earth are on one line. You are standing on it.'",
+   "Mr Devaraj stood very still, as if the line might break.",
+   "'And the light that is not reaching the ground under your chappals left the Sun eight minutes ago,' Chinmayi added. 'It came fifteen crore kilometres, and your cap stopped it.'",
+   "Zubeida aunty finally looked up. 'So the shadow is his, because his cap made it? Or the Sun's, because the Sun aimed it? I say it is the lane's. The lane is where it falls, and I am the one who uses it.'",
+   "Nobody answered. Three minutes later a thin dark edge showed on the other side of the broomstick, the side where no dot had been all morning. Chinmayi marked it. The shadow had turned round and was setting out again, towards the east.",
+   "The calf got up, took two steps, and lay down."
+  ],
+  "epiphany": "A shadow is the far end of a straight line that begins at the Sun and passes through you. All day it shows exactly where the Sun is, and for a few minutes on one day that line runs on through you towards the middle of the Earth.",
+  "ask": [
+   "Mr Devaraj, Zubeida aunty, the calf and Chinmayi each treated the shadow differently. What was a shadow to each of them?",
+   "Zubeida aunty asked who the shadow belongs to. What would you say to her, and why?",
+   "When the shadow went 'under', what had changed: the stick, the Sun, or the line between them?"
+  ],
+  "art": [
+   "A broomstick standing in a pot of sand on a sheet of calendar paper, with a trail of pencil dots leading in towards the stick.",
+   "A watchman looking down at a small dark patch exactly under his feet, in a flower lane at midday, with a calf lying in neem shade behind him."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a stick and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon, and he gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it.",
+  "who": "The authors of the Shulba Sutras, Aristotle, Eratosthenes, Aryabhata, Varahamihira",
+  "when": "From before 350 BCE to the 6th century CE",
+  "wrong_idea": "An eclipse happens when a being swallows the Sun or the Moon. It fitted what people saw, because the light vanished from one side as if bitten. It was given up because shadow geometry could predict eclipses to the hour and the story could not."
+ },
+ "roots": {
+  "context": "We have been learning how a shadow's length and direction come from the light that makes it. Now we ask what a shadow, which is made of nothing, tells us about how we know anything, and about where we stand.",
+  "deep_truth": {
+   "truth": "In the torch and pencil test, your partner hid the torch and showed you only the traced shadow. From that dark shape you worked out which side the torch was on and how high it was held. The shadow is a place where light did not arrive. Eratosthenes measured the Earth from such places, and doctors see bones by them. So a place where something is missing can carry as much knowledge as the thing itself.",
+   "habit": "We count only what is present as real and useful, and we treat a gap, a silence or a dark patch as 'nothing there'. That habit makes us look at objects one by one and miss what lies between them. A shadow is a gap that joins three things: a light, an object and a surface.",
+   "evidence": "In the Shadow Detective round of the investigation, the child found the hidden torch's side and its height from the traced shadow alone. A shadow as long as the pencil meant the torch was halfway up, at 45 degrees."
+  },
+  "three": {
+   "who_am_i": "Your shadow is drawn by your body and the Sun together, on ground you share with everyone. You cannot make it alone. Seeing that, you can ask what else about you is made together with the things around you.",
+   "what_is_life": "A barnacle, a seedling and a calf all read shadows and act on them. Living beings do not only take in what arrives. They also notice what has stopped arriving, and that noticing keeps them alive.",
+   "what_is_this_world": "The Earth, the Moon and you all throw shadows by one rule. Night is a shadow and an eclipse is a shadow. The same straight lines of light join a pencil on a table to the Sun, and the Sun to the Moon."
+  },
+  "thread": "A shadow cannot be found in the object, in the lamp or in the floor. It appears only when the three are in line. Change any one, and the shadow changes. So this small dark patch is a picture of how the things of the world depend on each other. Consciousness is the ground from which the light, the object and the one who sees the shadow all arise. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes meet at the hub of a wheel, and the empty hole in the middle is what makes the wheel useful. Clay is shaped into a pot, and the empty space inside is what holds the water. We gain from what is there, and we use what is not there.",
+    "link": "The lesson found the same in light. The blocked part of a beam told the time, pointed north and measured the Earth."
+   },
+   {
+    "source": "Katha Upanishad 2.2.15 (also numbered 5.15)",
+    "teaching": "There the Sun does not shine, nor the Moon and stars, nor lightning, and much less this fire. When That shines, everything shines after it. By its light all this is lit.",
+    "link": "The sage speaks of the ground of all things and not of sunlight. The lesson gives a small picture with the same shape. The Moon, the sky and the shade under a tree are all lit by one Sun, at first hand or second hand."
+   },
+   {
+    "source": "Plato, The Republic, book 7, the story of the cave, about 375 BCE",
+    "teaching": "People chained in a cave see only shadows on a wall and take them for the whole world. One who is freed turns round, sees the fire and the objects, and understands what the shadows were.",
+    "link": "Plato used shadows as a picture of knowing little. This lesson adds something he left out. A careful reader of shadows can work out the fire, its height and its distance without turning round."
+   }
+  ],
+  "science": [
+   {
+    "text": "Astronomers have found thousands of planets round other stars only from the starlight those planets block. Nobody has seen most of these planets directly.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether a shadow should be counted as a thing that exists, or only as a way of speaking about light, is a question physics does not need to answer and philosophy has not settled.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers",
+   "view": "A shadow is simply less light in one region, and it joins nothing to anything. The knowledge we get from a shadow comes from our brains doing geometry. On this view there is no deeper ground behind the light, the object and the viewer. There is matter and energy, and minds are what brains do."
+  },
+  "practice": {
+   "title": "Stand in the line",
+   "mins": 3,
+   "say": "Stand with your back to the Sun, or to a lamp. Do not turn to look at the Sun. Look at your shadow on the ground. Breathe in slowly and out slowly, three times. Now picture one straight line. It starts at the light behind you, passes through the top of your head and ends at the top of your shadow. Lift one arm slowly and watch the line for your fingertips move. Stay still for five more breaths. You are standing between a light and a dark place, and you are what joins them.",
+   "kid": "Stand with your back to the Sun or a lamp. Never look at the Sun. Look at your shadow and breathe slowly three times. Picture a straight line from the light, through the top of your head, to your shadow's head. Lift an arm slowly and watch. Stand still for five breaths."
+  },
+  "ask": [
+   "Your shadow needs you, a light and a surface. Is there anything about you that needs nothing else at all?",
+   "You found a hidden torch from its shadow. What in your life do you know only from its effects, and never see directly?",
+   "If a missing thing can teach, is 'nothing' ever really nothing?"
+  ],
+  "art": "A child standing with her back to a low Sun, a dotted straight line running from the Sun through the top of her head to the tip of her long shadow."
+ },
+ "open_questions": [
+  {
+   "q": "Is a shadow a thing that exists, or only a name for where light is missing?",
+   "why_open": "Physics can predict everything a shadow does without deciding. Philosophers in India argued about this more than a thousand years ago, and philosophers today still give different answers."
+  },
+  {
+   "q": "Do plants and small animals who act on a shadow experience anything when the shadow falls?",
+   "why_open": "Their sensors and responses can be measured. Nobody has a test for inner experience in another being, and scientists disagree about how far it reaches."
+  },
+  {
+   "q": "Why are the Sun and the Moon almost exactly the same size in our sky, so that total solar eclipses are possible?",
+   "why_open": "Most astronomers call it a coincidence. The Moon is slowly moving away from the Earth, so the match holds only for one stretch of the Earth's history. Nobody has shown a deeper reason, and nobody has ruled one out."
+  },
+  {
+   "q": "What is time, which sundials and clocks both measure?",
+   "why_open": "Science has no agreed definition. Clocks compare one movement with another. Some physicists think time is a basic part of the world, and others think it comes from something deeper."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, no age-gating, and saying where science runs out"
+  ],
+  "science": [
+   "NCERT Class 4 environmental studies and Class 6 science chapters on light and shadows",
+   "Cambridge Primary Science Stage 3: light and shadows",
+   "Aryabhata, Aryabhatiya, Gola section (499 CE), translated by Walter Eugene Clark, 1930",
+   "Cleomedes, On the Circular Motions of the Celestial Bodies, for Eratosthenes' measurement",
+   "Christopher Cullen, Astronomy and Mathematics in Ancient China: the Zhou Bi Suan Jing, 1996",
+   "Astronomical Society of India, Zero Shadow Day pages, for dates by town",
+   "UNESCO World Heritage listing for the Jantar Mantar, Jaipur (2010)",
+   "Roy Sorensen, Seeing Dark Things: The Philosophy of Shadows, Oxford University Press, 2008",
+   "NASA eclipse safety pages and NASA Exoplanet Archive"
+  ]
+ },
+ "playtest": {
+  "note": "Every length in the cards was worked out from the angle of the light and checked for a 10 centimetre pencil and a 1 metre stick. The main investigation is done indoors with a torch, so it works in any season and in a flat with no sunny window. Outdoor shadow marking is an extra for a sunny day and must carry the line 'never look at the Sun'. No step uses mains electricity. The eclipse card says that eclipses are watched only through proper solar filters or by pinhole projection. A parent should know that the torch should be a phone torch or a small single-bulb torch, because a wide torch gives blurred shadows that are hard to measure.",
+  "main_investigation": "Low Torch, High Torch: the Pencil Shadow Test. A 10 centimetre pencil stands in a lump of atta dough on white paper in a dim room. A phone torch is held at arm's length at five heights, set with a paper quarter-circle marked at 15, 30, 45, 60 and 75 degrees. The child predicts, then measures the shadow each time, three tries each. A second part moves a paper cut-out between the torch and a wall and measures the shadow's size at three distances. The last part is Shadow Detective: one person traces a shadow with the torch hidden from the other, who must work out the torch's side and height from the tracing alone.",
+  "verify": [
+   "Aryabhatiya Gola verse 9 (boat comparison) and Gola verse 37 (Moon covers the Sun, Earth's shadow covers the Moon): check verse numbers against Clark's translation.",
+   "Katyayana Shulba Sutra describes the gnomon and circle method for the east-west line: check the text and wording.",
+   "Zero shadow day dates: Bengaluru and Chennai close to 24 April and 18 August, Mumbai about mid-May and late July.",
+   "Local noon by the clock: Dibrugarh about 11:10 and Dwarka about 12:55 on average, Chennai within about 20 minutes of 12:00.",
+   "Samrat Yantra, Jaipur: about 27 metres tall, finished about 1734, tilted at about 27 degrees, read to within a few seconds, and Jai Singh's five observatories.",
+   "Zhoubi Suanjing: flat Earth with a near Sun, and a height for the Sun worked out from shadow lengths. Check the date of compilation.",
+   "Eratosthenes: about 240 BCE, about 7 degrees or one-fiftieth of a circle, 250,000 stadia, reported by Cleomedes.",
+   "Vaisheshika view of darkness as absence, and the Bhatta Mimamsa view of darkness as a substance, with Kumarila's date.",
+   "Varahamihira's Brihat Samhita argues against the Rahu explanation of eclipses.",
+   "Earth's umbra about 14 lakh kilometres long and about 9,000 kilometres wide at the Moon's distance.",
+   "Kepler space telescope: more than 2,600 confirmed planets by the transit method.",
+   "CSIR National Physical Laboratory proposal for two Indian time zones, 2018, and 'garden time' in Assam tea gardens.",
+   "Tropic of Cancer passes through eight Indian states.",
+   "Bhopal midday shadow of about 18 centimetres for a 1 metre stick on Bengaluru's zero shadow day.",
+   "Harry Smith's work on red and far-red light sensing in plants in the 1970s."
+  ],
+  "flashcard_words": [
+   "shadow", "light source", "straight line", "opaque", "angle", "degree", "local noon", "Indian Standard Time", "north-south line", "axis", "tilt", "season", "latitude", "Tropic of Cancer", "zero shadow day", "ratio", "parallel rays", "umbra", "penumbra", "scatter", "infer", "gnomon", "sundial", "observatory", "eclipse", "lunar eclipse", "solar eclipse", "solar filter", "pinhole", "X-ray", "planet", "chajja", "jaali", "solar panel", "barnacle", "far-red light", "sphere", "absence", "time"
+  ]
+ }
+}
