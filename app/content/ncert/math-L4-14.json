@@ -664,7 +664,7 @@
     "Say which fruit is the 'favourite' from each count. Are they the same?"
    ],
    "predict": "Ask: 'Will the two questions give the same number of answers? Will they give the same favourite fruit?'",
-   "observe": "With Question 1 a person can name several fruits, so the total answers may be more than the number of people, and the winner is the fruit that was named by most people, perhaps because it is liked by everyone but not loved. With Question 2 each person gives one answer, so the total equals the number of people. The favourite may differ between the two questions.",
+   "observe": "With Question 1 a person can name several fruits, so the total answers may be more than the number of people, and the winner is the fruit named by the most people. With Question 2 each person gives one answer, so the total equals the number of people. The favourite may differ between the two questions.",
    "why": "The question decides what we can learn from the answers. 'What do you like?' counts how many people like a fruit at all. 'What do you like the most?' counts first choices. Both are fair, but they answer different questions. Reading data means asking what question was asked.",
    "safety": "",
    "time": "20 minutes"
