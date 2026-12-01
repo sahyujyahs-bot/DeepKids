@@ -1,0 +1,850 @@
+{
+  "key": "nios|math|3|6",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 6,
+  "title": "Measurement",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 6 (pages 85 to 104)",
+  "summary": "Your child measures a table with spans and feet, sees why people agreed on the metre, and learns centimetres, metres and kilometres, grams, kilograms and quintals, and millilitres and litres. They change one unit into another, write measures with a dot, add and subtract them, weigh things in the kitchen, find out whether a litre of oil weighs the same as a litre of water, and talk about fair measures. They meet bees that tell each other how far and the weight-makers of the Indus cities.",
+  "goals": [
+    "By the end your child can say why people use standard units.",
+    "By the end your child can change metres to centimetres and kilometres to metres, and back.",
+    "By the end your child can write a length or weight with a dot, such as 5.250 km or 3.450 L.",
+    "By the end your child can add and subtract lengths, weights and liquids with carrying.",
+    "By the end your child can choose the right unit for a given thing.",
+    "By the end your child can say that a litre measures space and a kilogram measures weight, and that they are not the same."
+  ],
+  "words": [
+    [
+      "metre (m)",
+      "a standard length; about the distance from a child's chin to the fingertips of the other hand"
+    ],
+    [
+      "centimetre (cm)",
+      "one hundredth of a metre"
+    ],
+    [
+      "kilometre (km)",
+      "1000 metres; used for long distances"
+    ],
+    [
+      "gram (g)",
+      "a small weight; 1000 grams make a kilogram"
+    ],
+    [
+      "kilogram (kg)",
+      "a standard weight; 1000 grams"
+    ],
+    [
+      "quintal",
+      "100 kilograms"
+    ],
+    [
+      "litre (L)",
+      "a standard measure of liquid"
+    ],
+    [
+      "millilitre (mL)",
+      "one thousandth of a litre"
+    ],
+    [
+      "capacity",
+      "how much liquid a vessel can hold"
+    ],
+    [
+      "standard unit",
+      "a size that everybody agrees on"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Why we measure the same way",
+      "goal": "Measure with hand spans and feet, see that answers differ, and see why people agreed on standard units (page 85).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How wide is the table? (Experiment e1)",
+          "mins": 14,
+          "do": "Do Experiment e1. Ask your child to measure the table with their hand span (thumb to little finger spread out), counting spans. Then you measure the same table with your span. Write both numbers. Ask 'Why are they different?' (Your hand is bigger, so fewer spans fit.) Ask 'If you sold cloth by the span, who would be happy?' Listen. Say 'Today is Lesson 6 of the NIOS book, measurement.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Why measurement matters (page 85)",
+          "mins": 10,
+          "do": "Read section 6.1 on page 85: people measure fields with feet or paces, cloth with hand spans, and kitchen things with cups and glasses. But this is not the same for everyone, so we use standard units: metre, kilogram, litre. Ask 'Where have you seen someone measure at home or in the market?' Good answers: tailor with a tape, vendor with scales, milkman with a steel measure. Say 'A standard unit means everybody agrees on the same size.'"
+        },
+        {
+          "kind": "do",
+          "title": "Measure with your feet (Activity a1)",
+          "mins": 10,
+          "do": "Do Activity a1. Ask your child to walk heel to toe along the verandah or room and count their feet. Then measure the same distance with your feet. Ask 'Is it the same number?' Then measure it with a metre stick or tape. Ask 'Now will you and I get the same number?' (Yes: the tape does not change.) Write the three answers.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Old measures (page 85)",
+          "mins": 6,
+          "do": "Read the note on page 85: in old times long distances were measured in miles and kos, and now in kilometres. Ask 'Has anyone in your family heard of a kos, or a gaj, a hand, a cubit?' Say 'Many places had their own measures, and they were not equal. That made trade hard, so people agreed on common units.'"
+        }
+      ],
+      "need": [
+        "Textbook page 85",
+        "a metre stick or measuring tape",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Metres and centimetres",
+      "goal": "Measure with a ruler and a tape, and change centimetres into metres and back (pages 85 to 87).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Metre and centimetre (pages 85 and 86)",
+          "mins": 10,
+          "do": "Read pages 85 and 86 about the metre rod and the tape. Show a real metre stick or tape. Find 100 cm on it. Ask 'How many centimetres make a metre?' (100.) Measure a book, a table, a door and your child's height, in cm. Write the numbers. Ask 'Which things are shorter than a metre? Longer?' Say 'We use cm for small things and m for bigger things.'"
+        },
+        {
+          "kind": "do",
+          "title": "Centimetres into metres (pages 86 and 87)",
+          "mins": 10,
+          "do": "Read 6.3 on page 86: to change centimetres into metres, divide by 100. 400 cm = 4 m. Show 400 cm as 4 lengths of 1 m with string. Do 'Let us see what you have learnt 6.1' on page 87, six questions. Ask 'What happens to 350 cm?' (3 m and 50 cm.) Say 'We still say metres and centimetres together when it is not a whole number of metres.'"
+        },
+        {
+          "kind": "do",
+          "title": "Metres into centimetres (page 87)",
+          "mins": 10,
+          "do": "Read 6.4 on page 87: to change metres into centimetres, multiply by 100. 3 m = 300 cm. Do 'Let us see what you have learnt 6.2' on page 87. For the parts with metres and centimetres, such as 5 m 50 cm = 550 cm, build it with a string: 5 m of string and 50 cm. Ask 'Why do we multiply?' (Each metre has 100 cm.) Ask 'What is 1 m 90 cm in cm?' (190.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Half and a quarter of a metre (page 89)",
+          "mins": 10,
+          "do": "Look at the 'Let's know about measure of centimeter' box on page 89: half a metre is 50 cm, a quarter is 25 cm, three-quarters is 75 cm. Fold a metre string in half and in half again to check. Ask 'How long is one and a half metres?' (150 cm.) Say 'You used halves and quarters in the fractions lesson; they appear here too.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 85 to 89",
+        "a metre stick or tape, a metre of string",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Kilometres, and bees that measure distance",
+      "goal": "Learn the kilometre, change metres and kilometres, and meet bees that tell each other how far (pages 87 and 88).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Kilometres (page 87)",
+          "mins": 10,
+          "do": "Read 6.5 and 6.6 on pages 87 and 88: 1000 metres = 1 kilometre, and to change metres into kilometres we divide by 1000. Look at the signboard on page 85: Rampur 60 km, Dholpur 10 km. Ask 'What is a place in your town that is about 1 km from home?' If you do not know, look it up on a map or phone. Say '1 km is 1000 big steps for a child, a little less for a tall person.'"
+        },
+        {
+          "kind": "do",
+          "title": "Change metres and kilometres (page 88)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 6.3' on page 88 and 6.4A (I). Ask 'How many metres in 3 km?' (3000.) Then read 6.7: 5250 m = 5 km 250 m = 5.250 km. Say 'The dot is just a way of writing. After the dot come the metres.' Ask 'What is 4 km 800 m written with a dot?' (4.800 km, or 4.8 km, which is the same distance.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees and distance (Activity a2)",
+          "mins": 12,
+          "do": "Do Activity a2. Tell the story: when a honeybee finds flowers far from the hive, she comes back and dances on the comb in a figure of eight with a waggle in the middle. The longer the waggle, the farther the flowers. Karl von Frisch, an Austrian scientist, worked this out and shared a Nobel Prize in 1973. Act it: your child waggles for 1 second to show 'near' and 5 seconds to show 'far'. Say 'The bees seem to be measuring distance, in a way that is their own, not in metres.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Estimate a kilometre",
+          "mins": 8,
+          "do": "Ask your child to guess how many steps are in 100 metres. Walk 100 steps and see how far you went using a tape or pacing. Ask 'About how many hundreds of steps are in 1 km?' (About 10 times, if 100 steps were 100 m.) Ask 'Is this a measure or an estimate?' (An estimate, good enough to plan a walk.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 85, 87 and 88",
+        "a tape or long string",
+        "a map or phone"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Writing metres with a dot, and adding lengths",
+      "goal": "Write lengths with a dot, add and subtract metres and centimetres (pages 88 to 91).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Metres and centimetres with a dot (page 89)",
+          "mins": 10,
+          "do": "Read 6.8 on page 89: 510 cm = 5 m 10 cm = 5.10 m, and 8 m 25 cm = 8.25 m = 825 cm. Say 'Put the dot two places from the right: left of it are metres, right of it are centimetres.' Do 'Let us see what you have learnt 6.5'. Ask 'What is 4.75 m in centimetres?' (475.) Say 'Careful: 5.10 m and 5.1 m are the same, but 5.01 m is 5 m and 1 cm, which is different.'"
+        },
+        {
+          "kind": "do",
+          "title": "Add lengths (page 90)",
+          "mins": 10,
+          "do": "Read 6.9 on page 90. Add 15 m 45 cm and 14 m 20 cm: centimetres first (65), then metres (29). Answer 29 m 65 cm. Then try 23 m 35 cm + 44 m 55 cm: 67 m 90 cm. Then a carry: 45 m 56 cm + 66 m 25 cm: centimetres 81, metres 111. Ask 'When do we carry?' (When the centimetres are 100 or more.) Ask 'Why 100, not 10?' (100 cm make a metre.)"
+        },
+        {
+          "kind": "do",
+          "title": "Subtract lengths (page 90)",
+          "mins": 8,
+          "do": "Subtract 75 m 65 cm - 25 m 23 cm = 50 m 42 cm, centimetres first. Then 42 m 85 cm - 27 m 47 cm = 15 m 38 cm. Do 'Let us see what you have learnt 6.6' on pages 90 and 91, parts (i) to (iii). Ask 'Which unit would you pick for the length of your pencil? The breadth of a park?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use the tape and string. For the unit questions, ask them to say the reason aloud: 'a pencil is small, so cm'.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 89 to 91",
+        "a tape or metre stick, string",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Weight: grams, kilograms and quintals",
+      "goal": "Learn grams, kilograms and quintals and weigh things in the kitchen (pages 91 and 92).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Kilograms and grams (page 91)",
+          "mins": 8,
+          "do": "Read section 6.10 on page 91. Ask 'When you buy onions, what do you say?' (Two kilos, five kilos.) The book says to say kilogram. Say 'It is the same word, short and long.' Read the Note: 1000 grams = 1 kilogram, 100 kilograms = 1 quintal. Ask 'What is something very light, measured in grams?' (A pinch of cardamom, a rupee coin.) 'Very heavy, in quintals?' (A sack of rice.)"
+        },
+        {
+          "kind": "act",
+          "title": "Weigh at home (Activity a3)",
+          "mins": 14,
+          "do": "Do Activity a3. Use a kitchen scale that reads in grams if you have one, or a spring scale. Weigh 5 things at home: a rupee coin, an apple, a bag of rice, a cooking oil bottle, a school bag. Write the weight in grams and kilograms. Ask 'Which weighs the most? How many of the lightest do you need to equal 1 kg?' Say 'A 1-rupee coin weighs about 4 grams, so about 250 coins make a kilogram.' If you have no scale, borrow one at a shop or use a pan balance with known weights.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Conversions (page 92)",
+          "mins": 10,
+          "do": "Read 6.11 on page 92: 1 kg 500 g = 1.500 kg; 370 kg = 3 quintal 70 kg = 3.70 quintals; 1560 g = 1 kg 560 g = 1.560 kg. Do 'Let us see what you have learnt 6.7'. Ask 'What is half a kilogram in grams? Three-quarters?' (500 and 750.) Ask 'What is 3.250 kg in grams?' (3250.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Weights of the Indus cities (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that the book also mentions pav, ser and mun as old Indian weights that were not the same everywhere.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 91 and 92",
+        "a kitchen scale",
+        "5 things to weigh",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Adding and taking away weights",
+      "goal": "Add and subtract kilograms and grams and quintals and kilograms (pages 93 and 94).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Add weights (page 93)",
+          "mins": 10,
+          "do": "Read 6.12 on page 93. Add 25 kg 150 g and 45 kg 450 g: grams first, 600; then kilograms, 70. Answer 70 kg 600 g. Then with a carry: 37 kg 350 g + 42 kg 275 g = 79 kg 625 g. Ask 'When do we carry?' (When grams reach 1000.) Ask 'Why 1000?' (1000 g make a kilogram.)"
+        },
+        {
+          "kind": "do",
+          "title": "Subtract weights (page 93)",
+          "mins": 10,
+          "do": "Subtract 50 kg 650 g - 30 kg 220 g = 20 kg 430 g. Then 45 kg 220 g - 27 kg 150 g = 18 kg 70 g. Notice: 70 g is written as 070 in the grams part. Ask 'Why 070?' (So it is not mistaken for 700.) Show it as 18.070 kg."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 6.8 (pages 93 and 94)",
+          "mins": 8,
+          "do": "Do 'Let us see what you have learnt 6.8' on pages 93 and 94, a few at a time. For (ii) and (iii), go slowly. Let your child choose: write a sum with kg and g columns. Check each with the opposite operation."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Do Worksheet 2 (stretch). Let your child use the kitchen scale and some weights for the weight questions. For the question about a quarter kilogram, ask 'How can you check that with the scale?'",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 93 and 94",
+        "a kitchen scale",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Liquids: litres and millilitres",
+      "goal": "Measure liquids in litres and millilitres and find if a litre weighs a kilogram (pages 94 to 96).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Measuring liquids (pages 94 and 95)",
+          "mins": 10,
+          "do": "Read section 6.13 on page 94: liquids are measured in litres and millilitres, not in kilograms and grams. Look at the vessels on page 95: 1 L, 5 L, 10 L, 20 L, a 100 mL measuring cylinder, a 20 mL dropper. Ask 'Where have you seen litres? Where millilitres?' Good answers: milk packets, petrol, medicine dropper. Ask 'What does a measuring cup in your kitchen say on its side?'"
+        },
+        {
+          "kind": "do",
+          "title": "How many tumblers make a litre?",
+          "mins": 10,
+          "do": "Fill a 1-litre bottle with water. Pour it into steel tumblers or katoris and count how many it fills. Ask 'Will another family's tumbler be the same?' (Not necessarily.) Say 'Capacity is how much a vessel can hold. A litre is always the same amount, wherever you are.' Read the capacity box on page 96: 1000 mL = 1 L."
+        },
+        {
+          "kind": "exp",
+          "title": "Does a litre weigh a kilogram? (Experiment e2)",
+          "mins": 12,
+          "do": "Do Experiment e2 if you have a kitchen scale. Weigh an empty 1-litre bottle, fill it with water, weigh again, and subtract. Then do the same with cooking oil. Compare. Ask 'Which is heavier, a litre of water or a litre of oil?' Say 'A litre measures how much space, a kilogram measures how heavy. They are different questions.'",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Convert millilitres and litres (page 96)",
+          "mins": 8,
+          "do": "Read 6.14 on page 96: 1300 mL = 1 L 300 mL = 1.300 L. Do 'Let us see what you have learnt 6.9'. Ask 'What is half a litre in mL? A quarter?' (500 and 250.) Ask 'What is 3.450 L in L and mL?' (3 L 450 mL.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 94 to 96",
+        "a 1-litre bottle, steel tumblers, cooking oil, a kitchen scale",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Adding and taking away litres, and being a careful buyer",
+      "goal": "Add and subtract litres and millilitres, and talk about fair measures (pages 96 to 98).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Add litres (page 96)",
+          "mins": 8,
+          "do": "Read 6.15 on page 96. Add 45 L 250 mL and 22 L 125 mL: millilitres first, 375; litres, 67. Answer 67 L 375 mL. Then with a carry: 47 L 475 mL + 37 L 290 mL = 84 L 765 mL. Ask 'When do we carry?' (When millilitres reach 1000.)"
+        },
+        {
+          "kind": "do",
+          "title": "Subtract litres and do the exercise (pages 97 and 98)",
+          "mins": 12,
+          "do": "Read the subtraction note on page 97: 45 L 755 mL - 23 L 225 mL = 22 L 530 mL. Do 'Let us see what you have learnt 6.10' on pages 97 and 98: (i) A and B convert, (ii) add, (ii) subtract. Check each by the opposite operation. If wrong, ask 'Show me with the bottle.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Watch the measure (page 98)",
+          "mins": 10,
+          "do": "Read the Note on page 98 aloud: some shopkeepers may measure less than they claim, by stretching cloth, using a faulty balance or unmarked vessels. Ask 'What can a buyer do?' Good answers: check the weights, ask for a stamped measure, watch the scale. Say 'Honest measure is fair for everyone. Being able to check a measure is a power you get from this lesson.' Ask 'Who protects the buyers?' Mention that in India, weights and measures are checked by government offices."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: fair measure (Activity a4)",
+          "mins": 10,
+          "do": "Do Activity a4. Set up a pretend shop with a scale and some weights. One person plays a buyer and one a shopkeeper. The buyer asks for 500 g of dal, and checks the pan balance. The shopkeeper then tries leaving out a small weight and the buyer has to catch it. Swap. Say 'We are practising checking, not cheating.'",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook pages 96 to 98",
+        "a 1-litre bottle, katoris",
+        "a pan balance or kitchen scale, some weights",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review, and teach it back",
+      "goal": "Revise all the units and teach it back (pages 99 to 104).",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Let us Revise (page 99)",
+          "mins": 8,
+          "do": "Read 'Let us Revise' on page 99 aloud. After each point ask your child for an example from home. Write on a chart: 1 km = 1000 m; 1 m = 100 cm; 1 quintal = 100 kg; 1 kg = 1000 g; 1 L = 1000 mL. Say 'Notice that litres and kilograms and metres all use 1000 for the big step, and the quintal and the metre use 100.' The book's Revise also mentions kilolitres: 1000 L = 1 kilolitre."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the question about a litre of oil and a litre of water, ask them what they found in the experiment.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child have the tape, bottle and scale. If an answer is wrong, ask 'Show me with the tape.' You can also use the Exercise on pages 100 to 102 or Assessment Sheet 3 (Lessons 5 to 7) for extra practice."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person how to change 3 m 50 cm into centimetres, 2.500 kg into grams, and 4 L 300 mL into litres. Then ask the big question: 'Who decided how long a metre is?' Listen. Say 'People agreed. The kilogram and the metre are agreements, so that everyone gets the same answer. Without agreement, a measure is just a guess.' For you: the metre was first defined in France in the 1790s from the size of the Earth, and since 1983 it is defined as the distance light travels in a tiny fraction of a second (1/299,792,458 of a second)."
+        }
+      ],
+      "need": [
+        "Textbook pages 99 to 104",
+        "tape, bottle, kitchen scale",
+        "a soft toy",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Length",
+      "day": 4,
+      "sections": [
+        [
+          "A. Change units",
+          [
+            {
+              "t": "fill",
+              "p": "500 cm = ____ m",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 m = ____ cm",
+              "a": [
+                "700"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4000 m = ____ km",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 km = ____ m",
+              "a": [
+                "3000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 m 50 cm = ____ cm",
+              "a": [
+                "550"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8.25 m = ____ m ____ cm",
+              "a": [
+                "8",
+                "25"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Units and sums",
+          [
+            {
+              "t": "mcq",
+              "p": "Which unit is best for the length of a pencil?",
+              "opts": [
+                "kilometre",
+                "metre",
+                "centimetre"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which unit is best for the distance between two cities?",
+              "opts": [
+                "kilometre",
+                "metre",
+                "centimetre"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "15 m 45 cm + 14 m 20 cm = ____ m ____ cm",
+              "a": [
+                "29",
+                "65"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "75 m 65 cm - 25 m 23 cm = ____ m ____ cm",
+              "a": [
+                "50",
+                "42"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Weight",
+      "day": 6,
+      "sections": [
+        [
+          "A. Change units",
+          [
+            {
+              "t": "fill",
+              "p": "1 kg = ____ g",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 kg 250 g = ____ g",
+              "a": [
+                "3250"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5.250 kg = ____ g",
+              "a": [
+                "5250"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1/2 kg = ____ g",
+              "a": [
+                "500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "350 kg = ____ quintal ____ kg",
+              "a": [
+                "3",
+                "50"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sums and thinking",
+          [
+            {
+              "t": "fill",
+              "p": "25 kg 150 g + 45 kg 450 g = ____ kg ____ g",
+              "a": [
+                "70",
+                "600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "50 kg 650 g - 30 kg 220 g = ____ kg ____ g",
+              "a": [
+                "20",
+                "430"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the thing to a good unit.",
+              "pairs": [
+                [
+                  "A pinch of cardamom",
+                  "grams"
+                ],
+                [
+                  "A bag of onions",
+                  "kilograms"
+                ],
+                [
+                  "A sack of wheat for a mill",
+                  "quintals"
+                ],
+                [
+                  "A lorry's load",
+                  "quintals"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we need grams as well as kilograms? Give two things you would weigh in grams.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Liquids and reasons",
+      "day": 9,
+      "sections": [
+        [
+          "A. Litres",
+          [
+            {
+              "t": "fill",
+              "p": "4 L 650 mL = ____ L",
+              "a": [
+                "4.650"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3.750 L = ____ mL",
+              "a": [
+                "3750"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7540 mL = ____ L",
+              "a": [
+                "7.540"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "47 L 250 mL + 25 L 275 mL = ____ L ____ mL",
+              "a": [
+                "72",
+                "525"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "65 L 425 mL - 27 L 270 mL = ____ L ____ mL",
+              "a": [
+                "38",
+                "155"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many half-litre bottles can be filled from a can of 2 L 500 mL? ____",
+              "a": [
+                "5"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Is a litre of oil as heavy as a litre of water? What did you find? Why do you think this happens?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why is it important for everyone to use the same metre, kilogram and litre? Tell a story of what could go wrong.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "How can a buyer check that a shopkeeper's measure is fair?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a 1-metre ribbon and mark 25 cm, 50 cm, 75 cm and 100 cm along it."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How wide is the table? Whose span?",
+      "day": 1,
+      "question": "Does everyone get the same number when they measure with their own hands or feet?",
+      "need": [
+        "a table",
+        "a metre stick or tape",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure the table's length with your hand span. Count and write the number.",
+        "Ask a family member to measure with their span. Write their number.",
+        "Measure the same table with a metre stick. Write the number.",
+        "Ask another family member to measure with the metre stick. Compare.",
+        "Talk: which number is the same for everybody?"
+      ],
+      "predict": "Ask: 'Will you and I get the same number when we measure with spans? With the metre stick?' Write the guess.",
+      "observe": "The span numbers are different for different people, and the metre stick numbers are the same.",
+      "why": "A span depends on the person's hand, so different people get different counts for the same table. A metre stick is the same length for everyone, so the number is the same. That is why we use standard units: everyone agrees on the size.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Does a litre weigh a kilogram?",
+      "day": 7,
+      "question": "Is a litre of oil as heavy as a litre of water?",
+      "need": [
+        "a 1-litre bottle",
+        "water",
+        "cooking oil",
+        "a kitchen scale that reads in grams"
+      ],
+      "steps": [
+        "Weigh the empty bottle. Write the weight in grams.",
+        "Fill it to the 1-litre mark with water. Weigh it. Subtract the weight of the bottle.",
+        "Empty and dry the bottle. Fill it to the same mark with cooking oil and weigh again. Subtract the bottle.",
+        "Compare the weight of the water and the oil.",
+        "Write what you find."
+      ],
+      "predict": "Ask: 'Which will be heavier, a litre of water or a litre of oil?' Write the guess.",
+      "observe": "A litre of water weighs about 1 kilogram (1000 g). A litre of cooking oil weighs a little less, about 900 g.",
+      "why": "A litre measures how much space a liquid takes up. A kilogram measures how much matter, or how heavy. Water is heavier for the same space than oil, so a litre of oil weighs less. Water was used when the kilogram was first defined, which is why a litre of water is about a kilogram.",
+      "safety": "Wipe up spills so that nobody slips.",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Measure with your feet",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "a room or verandah",
+        "a metre stick or tape",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Walk heel to toe along the verandah and count your feet.",
+        "Ask a grown-up to do the same distance. Count their feet.",
+        "Measure the same distance with the tape or metre stick.",
+        "Write all three numbers. Which two are different? Which is the same for everybody?",
+        "Say why people agreed on the metre."
+      ],
+      "outcome": "A feel for why standard units are useful, and a measurement of a real distance."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: bees and distance",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "a clear space on the floor",
+        "a watch with seconds, or a phone timer"
+      ],
+      "steps": [
+        "Read: when honeybees find flowers far from the hive, a bee comes back and dances in a figure of eight with a waggle in the middle. The longer the waggle, the farther the flowers.",
+        "One person is the bee. Dance the waggle for 1 second ('near') and for 5 seconds ('far').",
+        "The other person guesses how far the flowers are.",
+        "Talk: the bees do not use metres. What do they use? (Time, and how hard they waggle.)",
+        "Ask: can you think of a way you tell someone how far, without numbers? (A long way, a short walk.)"
+      ],
+      "outcome": "An act-out of how bees tell distance, and a question about how measures can be different yet useful."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: weigh at home",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "a kitchen scale that reads in grams",
+        "5 things to weigh",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose five things at home: a coin, an apple, a bag of rice, a bottle of oil, a school bag.",
+        "Guess each weight, then weigh it.",
+        "Write the weight in grams and in kilograms, for example 1250 g = 1.250 kg.",
+        "Put the things in order from the lightest to the heaviest.",
+        "Which guess was closest?"
+      ],
+      "outcome": "A table of home weights and practice in changing grams into kilograms."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: fair measure",
+      "day": 8,
+      "mins": 10,
+      "need": [
+        "a pan balance or kitchen scale",
+        "weights",
+        "dal or rice",
+        "paper"
+      ],
+      "steps": [
+        "One person is the shopkeeper and the other is the buyer.",
+        "The buyer asks for 500 g of dal. The shopkeeper weighs it.",
+        "The buyer checks that the scale is level and the weights are right.",
+        "Now the shopkeeper tries to cheat by a little and the buyer has to catch it.",
+        "Swap roles. Talk: what can a buyer do to be sure?"
+      ],
+      "outcome": "Practice in checking weights, and a talk about fair measures."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The weight makers of the Indus cities (Harappa and Mohenjo-daro), about 2600 to 1900 BCE",
+      "idea": "Archaeologists found small stone cubes used as weights in many Indus cities. Their sizes follow a pattern: each is a multiple of a small unit, doubling at first (1, 2, 4, 8, 16, 32, 64 times the smallest), then in larger steps. The same pattern is found in cities far apart, so traders seem to have agreed on a standard.",
+      "then": "Nobody has yet read the Indus script, so we do not have the words of the traders themselves. Scholars have worked out the weights from the objects.",
+      "now": "Historians agree that the Indus cities used standard weights, though experts still debate the exact unit and what the weights were used for. This shows that people in India were agreeing on standard measures about 4000 years ago.",
+      "status": "accepted",
+      "ask": "Why would traders in two different cities want to use the same weights? What would happen to trade if each city had its own?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "Why do we use a metre stick and not a hand span to measure cloth?",
+      "a": "Hand spans differ from person to person; a metre is the same for everyone."
+    },
+    {
+      "q": "Change 450 cm into metres and centimetres. Change 3 m 25 cm into centimetres.",
+      "a": "4 m 50 cm (4.50 m). 325 cm."
+    },
+    {
+      "q": "How many metres are in 3 km? Write 5 km 250 m with a dot.",
+      "a": "3000 m. 5.250 km."
+    },
+    {
+      "q": "Add 25 kg 150 g and 45 kg 450 g.",
+      "a": "70 kg 600 g."
+    },
+    {
+      "q": "What is half a kilogram in grams? Three-quarters?",
+      "a": "500 g and 750 g."
+    },
+    {
+      "q": "Which is the right unit for a bottle of milk, a pencil, a sack of rice?",
+      "a": "Litre or millilitre, centimetre, kilogram or quintal."
+    },
+    {
+      "q": "Subtract 45 L 755 mL - 23 L 225 mL.",
+      "a": "22 L 530 mL."
+    },
+    {
+      "q": "A litre of water weighs about 1 kg. Does a litre of oil weigh the same?",
+      "a": "No. A litre of oil weighs a little less, about 900 g, because oil is lighter than water for the same space."
+    }
+  ]
+}

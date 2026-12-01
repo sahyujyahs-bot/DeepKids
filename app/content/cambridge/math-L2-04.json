@@ -1,0 +1,693 @@
+{
+  "key": "cambridge|math|2|4",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 4,
+  "title": "Statistics",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 4 'Statistics' (pages 68-78). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child asks a question, collects votes, records them in tally charts and reads the answers. They sort things with a Carroll diagram, using a rule and its opposite, and ask who might be missing from any survey. They meet honeybee votes and Florence Nightingale's pictures. The big ideas: the rule you sort by changes what you see, and numbers can be used to persuade.",
+  "goals": [
+    "By the end your child can collect data with a tally chart and count in fives.",
+    "By the end your child can answer questions about the most, the fewest and how many more.",
+    "By the end your child can sort things into a Carroll diagram with a rule.",
+    "By the end your child can say that a survey shows only who was counted."
+  ],
+  "words": [
+    [
+      "survey",
+      "asking many people the same question"
+    ],
+    [
+      "data",
+      "the information we collect"
+    ],
+    [
+      "tally",
+      "a mark for each thing counted, in groups of five"
+    ],
+    [
+      "tally chart",
+      "a table that records data with tally marks"
+    ],
+    [
+      "Carroll diagram",
+      "a table that sorts things by a rule and its opposite"
+    ],
+    [
+      "most",
+      "the biggest number"
+    ],
+    [
+      "fewest",
+      "the smallest number"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Asking and counting votes",
+      "goal": "Ask a question, collect answers and count them with tally marks.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Our family vote",
+          "mins": 8,
+          "do": "Ask 'Which fruit shall we eat after dinner: mango, banana, guava or papaya?' Ask each family member (and the neighbour if you like) to vote by naming one. Let your child put a mark on paper for each vote. Ask 'Who got the most?' Say 'Collecting answers like this is called a survey, and what we collect is called data.'"
+        },
+        {
+          "kind": "do",
+          "title": "Tally marks",
+          "mins": 10,
+          "do": "Show how tally marks work: draw a stroke for each vote, and for the fifth, draw a line across the four. Ask 'Why do we group them in fives?' (Easy to count: 5, 10, 15 by fives.) Practise: say numbers 3, 7, 12 and 20 and let your child draw tallies. Ask them to count a tally you draw. If stuck, circle each gate and count in fives."
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 68)",
+          "mins": 10,
+          "do": "Open the book at the start of Unit 4 (page 68) and look at the pictures together. Read aloud any 'Let's talk' box and let your child answer by talking. Follow the pages from 68 in order today. If the book shows a tally chart, ask 'What question was asked? What is the most popular? How do you know?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we count?",
+          "mins": 7,
+          "do": "Ask 'Why would someone want to know the favourite fruit of a class? Who might use it?' (A shop, a canteen, a school planning lunch.) Say 'Data helps people decide, but it only tells what people said that day.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 68–69",
+        "paper and pencil",
+        "family members to ask"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Maths in life: tally the traffic",
+      "goal": "Do a real survey outdoors and record it in a tally chart.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Predict",
+          "mins": 5,
+          "do": "Sit at a window or gate that looks onto a road. Ask 'In ten minutes, what will pass most: cars, autos, cycles or buses? Which least?' Write guesses."
+        },
+        {
+          "kind": "outdoor",
+          "title": "Tally the traffic (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1. Draw a chart with four rows: car, auto, cycle, bus. Watch for ten minutes. For every vehicle that passes, make a tally mark in the right row. Count in fives with the gates. Afterwards write the total for each. Ask 'Was your guess close?' If something is a different vehicle, make a row 'other'.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Tally chart pages (book from page 70)",
+          "mins": 7,
+          "do": "Follow the book from page 70 in order. Ask your child to do the book's own tally chart. Let them explain how they counted."
+        },
+        {
+          "kind": "talk",
+          "title": "Count again?",
+          "mins": 5,
+          "do": "Ask 'If we counted at 8 at night, would the answer be the same? What if it rained?' Say 'A survey tells you about that time and that place only. This is why people repeat surveys.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 70–71",
+        "paper, pencil, ruler",
+        "a clock or phone for timing",
+        "a window or gate with a view of the road"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Reading tally charts",
+      "goal": "Answer questions from a tally chart and practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the gates",
+          "mins": 7,
+          "do": "Draw tallies for 8, 13, 20 and 27 and ask your child to say the numbers by counting in fives. Ask 'How many gates are 20?' (4.) Draw 'wrong' ones to spot: a tally with 6 strokes but no gate."
+        },
+        {
+          "kind": "do",
+          "title": "Questions from the chart",
+          "mins": 13,
+          "do": "Use yesterday's traffic chart. Ask: 'Which got the most? The fewest? How many more cars than buses? How many in all? Which two together are more than 20?' Write each answer and how you know. If stuck, put your finger on the row and count by fives, then add the singles."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 72)",
+          "mins": 5,
+          "do": "Follow the book from page 72 on reading charts, in order. Read the questions aloud and let your child answer by talking."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Tally charts (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Let your child use their own gate marks to check. Ask 'Which one needed adding?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 72–73",
+        "traffic chart from Day 2",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Carroll diagrams: sorting with a rule",
+      "goal": "Sort things into a Carroll diagram by a yes or no rule.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Yes or no?",
+          "mins": 6,
+          "do": "Say 'Stand up if you are wearing something blue.' Show that people are either 'blue' or 'not blue'. Ask 'Can someone be neither?' (No: each is in one group.) Say 'A Carroll diagram has a box for yes and a box for not.'"
+        },
+        {
+          "kind": "act",
+          "title": "Floor Carroll diagram (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2. Use string or chalk to make two big boxes on the floor: 'Has a handle' and 'Does not have a handle'. Collect 12 things: a cup, spoon, ball, bag, bucket, pencil, jug, book, ladle, tin, kettle, key. Let your child place each in a box. Ask 'Which was tricky?' (A spoon: its handle is its whole body.) Say 'Sometimes we have to decide the rule carefully.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Carroll diagram pages (from page 74)",
+          "mins": 8,
+          "do": "Open the book at page 74 and follow the Carroll diagram pages in order. Ask your child to say the rule for each box before they sort."
+        },
+        {
+          "kind": "talk",
+          "title": "Who chooses the rule?",
+          "mins": 6,
+          "do": "Ask 'If I sort the same things by 'is made of metal', do the boxes change?' (Yes.) Say 'The rule decides the sorting, and people choose the rule. Different rules show different things.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 74–75",
+        "string or chalk",
+        "12 household things",
+        "paper"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Two rules at once",
+      "goal": "Use two rules in a Carroll diagram and practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Number sort",
+          "mins": 6,
+          "do": "Write numbers 3, 8, 12, 15, 20, 21 on cards. Ask your child to place them in two groups: 'even' and 'not even'. Ask 'How do you know 15 is not even?' (It leaves one over in pairs.)"
+        },
+        {
+          "kind": "do",
+          "title": "A diagram with four boxes",
+          "mins": 14,
+          "do": "Draw a grid with columns 'wears glasses' and 'no glasses', and rows 'adult' and 'child'. Ask your child to place family members, neighbours or characters from a story. Ask 'Which box is empty? Why?' Then make a different grid with the numbers: 'even' or 'not even' across, 'more than 10' or 'not more than 10' down. If stuck, say the two rules one after the other."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 76)",
+          "mins": 5,
+          "do": "Follow the book from page 76 in order, with the two-rule Carroll diagrams. Do the 'work in pairs' items with you."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Carroll diagrams (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Ask your child to say the rule out loud before each sort.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 76–77",
+        "cards with numbers",
+        "paper and pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Bees vote and a picture that saved lives",
+      "goal": "See that bees tally too, and meet Florence Nightingale's picture of data.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pick a snack",
+          "mins": 5,
+          "do": "Ask three people to vote for one of three snacks. Tally. Ask 'Does the winner mean everyone likes it?' (No: only most people.)"
+        },
+        {
+          "kind": "act",
+          "title": "Bee vote (Activity a3)",
+          "mins": 13,
+          "do": "Do Activity a3. Put three coloured papers, 'flowers', in different corners. Your child is a scout bee: they go to a flower, put a bean in a cup there, and others (toys or family) do the same. When one flower's cup has 5 beans, that flower wins. Tell them honeybee swarms choose a new home this way: scouts visit possible places and the swarm decides when enough scouts agree on one.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Florence Nightingale (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud. Ask the question at the end. Say 'A picture of numbers can be easier to see than a list.' Show her idea with a bar of 10 and a bar of 3 drawn side by side: which is bigger at a glance?",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Data puzzles (challenge)",
+          "mins": 7,
+          "do": "Start Worksheet 3. Do the first section now and the written questions tomorrow if time is short. Ask your child to say how they know each answer.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook page 78",
+        "3 coloured papers",
+        "beans, 3 cups",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 4 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: what is a survey? How many is a gate of tally marks? Draw the tally for 13. What does a Carroll diagram's 'not' box hold? Sort 8, 11, 14, 17 into even and not even."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back (book page 78)",
+          "mins": 10,
+          "do": "Look at the end-of-unit page in the book (page 78) together. Ask your child to teach you, a toy or a younger person how to make a tally chart for favourite colours and how to answer 'which is the favourite?' Ask 'What would you do first and what second?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Who is missing?",
+          "mins": 5,
+          "do": "Ask 'Who could be left out of our traffic survey? Who might not be counted in any survey?' Say 'Good mathematicians ask: who is counted, and who is missing?'"
+        }
+      ],
+      "need": [
+        "Textbook page 78",
+        "Check questions"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tally charts",
+      "day": 3,
+      "sections": [
+        [
+          "A. Tally marks",
+          [
+            {
+              "t": "mcq",
+              "p": "A gate of five tally marks and 3 more lines show:",
+              "opts": [
+                "5",
+                "6",
+                "8",
+                "10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Two gates of five and 4 more lines show ____.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Four gates of five show ____.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw tally marks for 13."
+            }
+          ]
+        ],
+        [
+          "B. Fruit votes: Mango 12, Banana 7, Guava 9, Orange 5",
+          [
+            {
+              "t": "mcq",
+              "p": "Which fruit got the most votes?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Guava",
+                "Orange"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which fruit got the fewest votes?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Guava",
+                "Orange"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "How many more votes did Mango get than Banana?",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many votes were there in all?",
+              "a": [
+                "33"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Guava and Orange together got ____ votes.",
+              "a": [
+                "14"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Carroll diagrams",
+      "day": 5,
+      "sections": [
+        [
+          "A. Sorting by a rule",
+          [
+            {
+              "t": "sort",
+              "p": "Sort the numbers.",
+              "items": [
+                "4",
+                "7",
+                "10",
+                "13",
+                "16",
+                "21"
+              ],
+              "cats": [
+                "Even",
+                "Not even"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the animals.",
+              "items": [
+                "Cow",
+                "Hen",
+                "Dog",
+                "Fish",
+                "Goat",
+                "Crow"
+              ],
+              "cats": [
+                "Has 4 legs",
+                "Does not have 4 legs"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the flat shapes.",
+              "items": [
+                "Circle",
+                "Triangle",
+                "Rectangle",
+                "Oval"
+              ],
+              "cats": [
+                "Has a curved side",
+                "No curved side"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a diagram for 'is a fruit' and 'is not a fruit', where does a carrot go?",
+              "opts": [
+                "Is a fruit",
+                "Is not a fruit"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "In a class of 20 children, 12 have a pet. ____ do not have a pet.",
+              "a": [
+                "8"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "table",
+              "p": "Fill in a Carroll diagram for your family.",
+              "cols": [
+                "",
+                "Wears glasses",
+                "No glasses"
+              ],
+              "rows": 2,
+              "prefill": [
+                "Adult",
+                "Child"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which question can a Carroll diagram answer?",
+              "opts": [
+                "Is it red or not?",
+                "What is your name?",
+                "How tall are you in cm?",
+                "Who is the best?"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Why does a Carroll diagram have a box for 'not'?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A tomato is a fruit to a botanist but cooked as a vegetable. Two people sort it differently. Is one of them wrong?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Data puzzles",
+      "day": 6,
+      "sections": [
+        [
+          "A. Traffic: Cars 14, Autos 9, Bikes 11, Buses 3",
+          [
+            {
+              "t": "mcq",
+              "p": "How many vehicles in all?",
+              "opts": [
+                "35",
+                "37",
+                "39",
+                "41"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many more cars than buses?",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Cars and autos together make ____.",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which two groups together make exactly 20?",
+              "opts": [
+                "Cars and buses",
+                "Autos and bikes",
+                "Cars and autos",
+                "Bikes and buses"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If 6 more buses pass, there are ____ buses.",
+              "a": [
+                "9"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "The survey was done at 8 in the morning. What would be different at 11 at night? What does that tell us about data?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Florence Nightingale used a picture to show leaders that more soldiers died of disease than of wounds. Why is a picture sometimes better than a list?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Who might be left out of a survey of your street done only on weekdays at noon?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: tally the traffic",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "paper and pencil",
+        "a clock or phone for timing",
+        "a window or gate with a view of the road"
+      ],
+      "steps": [
+        "Make a chart with rows: car, auto, cycle, bus, other.",
+        "Watch for ten minutes. Make a tally mark for each vehicle.",
+        "Draw a gate on every fifth mark.",
+        "Count each row and write the total. Compare with your guess."
+      ],
+      "outcome": "A tally chart of real traffic and a sense that a survey shows one place and one time."
+    },
+    {
+      "id": "a2",
+      "title": "Floor Carroll diagram",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "string or chalk",
+        "12 household things",
+        "paper"
+      ],
+      "steps": [
+        "Make two boxes on the floor and label them 'Has a handle' and 'Does not have a handle'.",
+        "Place each thing in a box.",
+        "Write the rule on paper and count how many are in each box.",
+        "Choose a new rule such as 'made of metal' and sort again."
+      ],
+      "outcome": "A sorted floor diagram and the idea that the rule decides the sorting."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: bee vote",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "3 coloured papers",
+        "beans",
+        "3 cups"
+      ],
+      "steps": [
+        "Put the three papers in different corners.",
+        "Each scout bee visits a flower and puts a bean in its cup.",
+        "When a cup has 5 beans, that flower wins.",
+        "Talk about how the real swarm decides."
+      ],
+      "outcome": "A game that shows how a group can choose by counting."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820 to 1910), England",
+      "idea": "Nightingale nursed soldiers in the Crimean War and used careful counting to show that most deaths were from disease caused by dirty, crowded hospitals, not from wounds. In 1858 she published coloured circular diagrams so that people who did not read tables could see the numbers at a glance. She was among the first women chosen as a member of the Royal Statistical Society.",
+      "then": "Some officers and officials did not want to hear that bad hospitals killed soldiers. Her pictures helped to make the case.",
+      "now": "Her diagrams are still taught. Historians argue about exactly how much her work changed death rates compared with other reformers, but nobody doubts she showed the value of counting and clear pictures.",
+      "status": "accepted",
+      "ask": "Why would a picture of numbers persuade someone more than a list? Who might not want to see the numbers?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a survey?",
+      "a": "Asking people a question and recording the answers."
+    },
+    {
+      "q": "How do tally marks work?",
+      "a": "One stroke for each, with a line across every four to make a gate of five."
+    },
+    {
+      "q": "How many are two gates and 3 more lines?",
+      "a": "13."
+    },
+    {
+      "q": "What goes in the 'not' box of a Carroll diagram?",
+      "a": "Everything that does not follow the rule."
+    },
+    {
+      "q": "Why can a survey be wrong for another day?",
+      "a": "It only shows who was counted at that time and place."
+    },
+    {
+      "q": "Who was Florence Nightingale and how did she use numbers?",
+      "a": "A nurse who counted deaths and drew diagrams to show disease was the main cause."
+    },
+    {
+      "q": "How do honeybee scouts choose a home?",
+      "a": "Scouts visit places and the swarm decides when enough scouts agree on one."
+    }
+  ]
+}

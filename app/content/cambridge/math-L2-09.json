@@ -1,0 +1,855 @@
+{
+ "key": "cambridge|math|2|9",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 2,
+ "n": 9,
+ "title": "Statistics (2)",
+ "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 9 'Statistics (2)' (pages 128–145). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (128–145) alongside it.",
+ "summary": "Your child asks real questions about people and things at home, collects answers with tally marks, and shows them in lists, tables and Venn diagrams, then in pictograms and block graphs. The big ideas: we choose the groups, one thing can belong to two groups, and a graph can be honest or tricky depending on how it is drawn.",
+ "goals": [
+  "By the end your child can collect data with tally marks and put it in a table.",
+  "By the end your child can sort things into a two-hoop Venn diagram and say what the middle means.",
+  "By the end your child can read and draw a pictogram with a key and a block graph.",
+  "By the end your child can answer 'how many more' and 'how many in all' questions from a graph.",
+  "By the end your child can say why pictures in a pictogram must be equal in size and who might be missing from a survey."
+ ],
+ "words": [
+  [
+   "data",
+   "the answers or counts we collect"
+  ],
+  [
+   "tally",
+   "a mark for each one counted; the fifth crosses four"
+  ],
+  [
+   "table",
+   "rows and columns that keep counts tidy"
+  ],
+  [
+   "Venn diagram",
+   "two overlapping rings that show things in one group, in both, or in neither"
+  ],
+  [
+   "pictogram",
+   "a graph in which pictures stand for things"
+  ],
+  [
+   "key",
+   "the note that says what one picture is worth"
+  ],
+  [
+   "block graph",
+   "a graph made of equal squares in columns"
+  ],
+  [
+   "title",
+   "the words that say what a graph is about"
+  ]
+ ],
+ "day_mins": 35,
+ "days": [
+  {
+   "n": 1,
+   "title": "What shall we count?",
+   "goal": "Open the unit with a real question from your own home, collect answers with tally marks, and notice that we choose how to sort.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Who wants what?",
+     "mins": 8,
+     "do": "Ask your child: 'Tomorrow's tiffin: idli, dosa or upma? I need to cook the right amount, how can I find out?' Let them suggest asking everyone. Ask each person in the house (or ring a relative) and let your child keep the answers in their head first. Then ask 'Is it easy to remember? What if fifteen people answer?' Listen for 'write it down'. Say 'People who work with numbers call this collecting data. Data is just the answers we collect.'"
+    },
+    {
+     "kind": "read",
+     "title": "Open the unit (start at page 128)",
+     "mins": 8,
+     "do": "The pages of this unit are a scan, so look at the first pages of the unit (from page 128) together and let your child say what they see: what is being sorted, counted or drawn. Ask 'What question do you think this page is asking? What would you count?' Good answers name things on the picture, such as animals, fruit or children. If your child is unsure, point at one picture and ask 'How many of these? How could we keep count without losing track?'. Then read the instructions of the first activity aloud, but only follow it on Day 2."
+    },
+    {
+     "kind": "do",
+     "title": "Tally the family's snack choices",
+     "mins": 12,
+     "do": "Give your child a sheet and ask them to make a tally chart with three columns: the snack, tally marks, total. Ask 5 to 10 people (family, neighbours, friends by phone) 'Murukku, banana chips or fruit?'. For each answer your child draws one stroke. Teach the gate: four strokes and the fifth crosses them, so groups of 5 can be counted by fives (5, 10, 15). Then ask: 'Which snack won? How many people did we ask in all? How many more chose murukku than fruit?' Good answers use the totals: 'murukku 5, fruit 2, so 3 more'. If stuck, count the gates first, then the strokes left over."
+    },
+    {
+     "kind": "think",
+     "title": "Who decides the groups?",
+     "mins": 7,
+     "do": "Ask 'We sorted by snack. Could we have sorted these same people another way?' Let your child try: grown-ups and children, people who live here and people who do not, people taller than the door handle. Say 'We chose the groups. Another person would choose differently, and the numbers would change. Whenever you see a table or a graph, ask who chose the groups.' This is the first idea of the unit: counting is true, but what we decide to count is a choice."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "paper and pencil",
+    "a few people to ask (in person or by phone)"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Lists and tables",
+   "goal": "Turn a messy list of answers into a table, and answer questions from it.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count by tens and fives",
+     "mins": 5,
+     "do": "Count together forwards and backwards by 5s and by 10s up to 50 (5, 10, 15 ...). Ask 'Which counts faster, fives or ones?' Say 'We will use this when we count tally marks.'"
+    },
+    {
+     "kind": "read",
+     "title": "Lists and tables in the book",
+     "mins": 10,
+     "do": "Find the book's pages on lists and tables (the unit runs from page 128 to 145; page numbers are not read here, so find them by the pictures) and read them with your child, following the book's own examples. For each one ask: 'What is this table about? What does each row tell us? What does each column tell us?' Good answers: 'the title says what it is about', 'rows are the things, columns are the counts'. Ask two questions from the page and let your child point to the answer with a finger, then say the answer in a full sentence."
+    },
+    {
+     "kind": "act",
+     "title": "The vegetable seller's list (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1 now: your child makes a table from a list of vegetables bought at the market, then answers questions from it. Do not give answers; ask 'Which is the most? Which is the fewest? How many vegetables in all?' and let them add on paper. If they get a different total, ask 'Where might a count have slipped? Count again in fives.'",
+     "ref": "a1"
+    },
+    {
+     "kind": "review",
+     "title": "Same data, two forms",
+     "mins": 5,
+     "do": "Show the first list (raw, in the order the seller said it) next to the table. Ask 'Which is easier to read? Why?' Listen for 'the table puts same things together'. Say 'A table keeps things tidy so our eyes can find the answer quickly.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "paper and pencil",
+    "a pencil box of 10 pencils or a pile of 20 beans for counting",
+    "Activity a1 materials (a few vegetables or pictures)"
+   ],
+   "prep": [
+    {
+     "task": "Ask the shopkeeper or look at the vegetables in your kitchen so you can name 4 kinds and how many of each",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Venn diagrams: two hoops",
+   "goal": "Meet a Venn diagram and discover that one thing can belong in two groups at once.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Which group?",
+     "mins": 5,
+     "do": "Say 'I am thinking of a group: yellow things. Name things in the room that are yellow.' Then ask for 'things that are round'. Ask 'Is there something yellow and round?' (a lemon, a katori in some homes, a ball). Say 'That thing belongs to both groups. Today we draw a picture for that.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Two hoops (Experiment e1)",
+     "mins": 18,
+     "do": "Do Experiment e1: two loops of string or skipping ropes on the floor, with about a dozen household objects. Make the loops overlap in the middle. Your child sorts the things into 'Made of steel' and 'Used at mealtime'. Let them place things before you say anything about the overlap; wait for them to find that a steel tumbler fits both and needs the middle part. Ask 'Why does the middle exist? What would happen if the hoops did not overlap?'",
+     "ref": "e1"
+    },
+    {
+     "kind": "read",
+     "title": "Look at a Venn diagram in the book",
+     "mins": 8,
+     "do": "Open the pages where the book first shows a Venn diagram (within pages 128 to 145). Ask 'Where is the overlap? What is outside both hoops? What does it mean for a thing to be outside?' Good answers: 'the middle is both', 'outside is neither'. Let your child draw the hoops from the floor onto paper."
+    },
+    {
+     "kind": "talk",
+     "title": "What does the Venn diagram not say?",
+     "mins": 4,
+     "do": "Ask 'The diagram shows tumbler in the middle. Does it say which is the better group?' Say 'It only says who is in what. We choose the hoops, and different hoops make a different picture.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "2 string loops or skipping ropes",
+    "12 household things such as a steel tumbler, steel katori, steel key, scissors, pencil, comb, banana-leaf plate, spoon",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Venn diagrams with numbers and people",
+   "goal": "Use a Venn diagram to sort numbers and a group of people, and answer questions about it.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Even or more than 10",
+     "mins": 6,
+     "do": "Write the numbers 3, 6, 8, 11, 14, 17, 20, 25 on small papers. Ask 'Which are even? Which are bigger than 10?' Say that an even number can be shared between two with none left over, and that we will use both groups at once."
+    },
+    {
+     "kind": "do",
+     "title": "Sort numbers into two hoops",
+     "mins": 12,
+     "do": "Draw two overlapping circles on paper. Label one 'even numbers' and one 'more than 10'. Your child places the number papers. Ask 'Where does 14 go? Where does 8? Where does 11? Where does 3?' Good answers: '14 is even and more than 10, so the middle; 8 is even only; 11 is more than 10 only; 3 is outside both'. If stuck, make them say two checks aloud for each number: 'Is it even? Is it more than 10?'"
+    },
+    {
+     "kind": "read",
+     "title": "Venn diagram problems in the book",
+     "mins": 9,
+     "do": "Follow the book's Venn diagram questions (within pages 128 to 145). For each, ask the child to tell you what the two hoops are before reading numbers. Ask 'How many are in the middle? How many in this hoop altogether, including the middle?' Remind them that the middle counts in both hoops."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 8,
+     "do": "Start Worksheet 1 (core): do section A (tables) now and finish section B tomorrow if needed. Let your child say each answer aloud before ticking it. For the hoop questions, ask 'Show me where on the Venn diagram.'",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "small papers with numbers",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Venn diagram of our family",
+   "goal": "Make a Venn diagram of real people and read it.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Quick mental sum",
+     "mins": 5,
+     "do": "Ask: 'There are 6 children in the hoop for idli only, 4 in the middle for both, and 5 in the hoop for dosa only. How many like idli?' Your child answers 10 (6 plus the 4 in the middle). Ask how many like dosa (9). Say 'The middle counts twice, once in each hoop's story.'"
+    },
+    {
+     "kind": "do",
+     "title": "Our own Venn diagram",
+     "mins": 14,
+     "do": "Ask your child to choose two questions about people they know, for example 'plays cricket' and 'likes mango', and ask at least 8 people (family, cousins by phone, friends). Draw two hoops on a big sheet and write each person's name in the correct place, including the middle and outside. Ask 'Who is outside both hoops? Is anyone in the middle? Which hoop has more?' Do not accept 'I do not know': ask them to point."
+    },
+    {
+     "kind": "ws",
+     "title": "Finish Worksheet 1 (core)",
+     "mins": 12,
+     "do": "Finish Worksheet 1 (core), section B. Ask your child to explain in their own words why a thing can be in two hoops. If an answer is wrong, ask 'Show me on a Venn diagram.' Mark together, and count how many they got right.",
+     "ref": "ws1"
+    },
+    {
+     "kind": "think",
+     "title": "Who is not in the picture?",
+     "mins": 4,
+     "do": "Ask 'Our diagram only counted people we asked. Who is not in it? Does that change the answer?' Listen. Say 'Real data always leaves someone out. A good counter says who was asked.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "big sheet of paper",
+    "pencil, colours"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Pictograms",
+   "goal": "Read and draw a pictogram where each picture stands for one thing.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Picture or number?",
+     "mins": 5,
+     "do": "Show a row of 5 coins drawn as little circles. Ask 'How many?' Then draw 3 circles under them and ask 'How many in the second row?' Say 'When pictures stand for things, we can compare rows by looking, without counting numbers. That is a pictogram.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pictograms in the book",
+     "mins": 10,
+     "do": "Look at the book's first pictograms together. For each, ask 'What is the title? What does one picture stand for? Which row is longest? What does that mean?' Good answers say 'longest row means most'. If your child counts wrongly, ask them to put a finger on each picture."
+    },
+    {
+     "kind": "do",
+     "title": "Draw a pictogram of the kitchen",
+     "mins": 15,
+     "do": "Choose 4 kinds of things in the kitchen (for example spoons, katoris, tumblers, plates) and count each. On paper, draw a row for each with one small picture per item, all the same size, lined up under each other with the title 'What is in our kitchen'. Ask 'Which row is longest? How many more tumblers than plates? How many in all?' Praise a neat, equally sized picture. If the pictures wander, rule faint lines for the rows."
+    },
+    {
+     "kind": "think",
+     "title": "A good title",
+     "mins": 5,
+     "do": "Ask 'If a stranger looked at your pictogram without you there, would they know what it shows?' Let your child add or fix the title. Say 'A title is the first answer on the page.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "paper, ruler, pencil, colours",
+    "a few things in the kitchen to count"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Pictograms with a key, and can pictures trick us?",
+   "goal": "Read pictograms where one picture is worth 2, and see why pictures must be the same size.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count by twos",
+     "mins": 5,
+     "do": "Count by 2s together up to 30, then ask 'If 5 pictures each stand for 2, how many things?' Let your child say 10. Ask 'What if the picture stands for 5?' (25). Say 'The little box that says how much one picture is worth is called the key.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Does a big picture mean more? (Experiment e2)",
+     "mins": 15,
+     "do": "Do Experiment e2. Your child draws the same data twice: first with equal pictures, then with one picture drawn twice as wide and twice as tall. Ask 'Which looks like more? Is it more?' Let them find that the count has not changed but the big picture tricks the eye.",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Pictograms with a key in the book",
+     "mins": 10,
+     "do": "Read the book's pictograms with a key. For each, first ask 'What does one picture stand for?' before any question. Then ask the book's questions and add one yourself: 'What does half a picture mean?' (half of the key amount). Good answers always use the key."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch), part 1",
+     "mins": 5,
+     "do": "Start Worksheet 2 (stretch): section A only, the pictogram questions. Let your child answer aloud, then write.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "paper, ruler, pencil, colours"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Block graphs",
+   "goal": "Build block graphs with real cubes and then draw them.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Build it",
+     "mins": 5,
+     "do": "Pile up 4 cubes (or 4 pieces of rangoli stones, bottle caps) in a column. Ask 'If this column is 4, how tall is a column of 7?' Let your child build one. Say 'When each thing is one block of the same size, we get a block graph.'"
+    },
+    {
+     "kind": "do",
+     "title": "Block graph with bottle caps",
+     "mins": 15,
+     "do": "Ask your child to sort 20 or more bottle caps, buttons or beads by colour. They make a column for each colour, one block per item, on a gridded or ruled paper. Colour the squares. Ask 'What colour has most? How many more of red than blue? How many in all?' Then ask 'What question could you ask your cousin about this graph?'"
+    },
+    {
+     "kind": "read",
+     "title": "Block graphs in the book",
+     "mins": 8,
+     "do": "Look at the book's block graphs. Ask 'Where is the title? How do we read how many?' Good answers: 'count the squares in a column' or 'look at the number on the side'. Let your child answer two of the book's questions by pointing, then in a sentence."
+    },
+    {
+     "kind": "talk",
+     "title": "Pictogram or block graph?",
+     "mins": 7,
+     "do": "Place your pictogram and your block graph side by side. Ask 'How are they the same? How are they different?' Good answers: 'both show how many', 'pictogram uses pictures, block graph uses squares of the same size'. Ask which one is faster to draw for 30 things. Say 'Both are honest if the blocks or pictures are equal.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "20 or more bottle caps or buttons in 3 or 4 colours",
+    "squared or ruled paper, colours"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Count the birds, tell the story",
+   "goal": "Count wild creatures for ten minutes, graph the counts, and learn who first used pictures of numbers to change minds.",
+   "steps": [
+    {
+     "kind": "outdoor",
+     "title": "Bird or ant count (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2 together: sit for ten minutes at a window, balcony or park bench, and make a tally of every bird (or ants on a trail) that comes by, sorted by kind or colour. Your child makes the graph afterwards. Ask 'Which do we see most? Is that the same each day?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Florence Nightingale and the picture that spoke (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 aloud, then ask the question at the end. Ask 'Why might a picture have worked better than a long table of numbers on someone busy?' Listen. Say 'A good graph can help people who hold power see something they did not want to see.'",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch), part 2",
+     "mins": 8,
+     "do": "Finish Worksheet 2 (stretch): sections B and C, block graph and word questions. Let your child explain the answers aloud.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "think",
+     "title": "Make your own question",
+     "mins": 4,
+     "do": "Say 'Choose one thing you would like to know about people at home. How would you ask? How will you show the answers?' Let them plan the survey for tomorrow's review."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "paper, pencil",
+    "a place with birds or ants to watch",
+    "a clock or phone timer"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Review and teach it back",
+   "goal": "Bring lists, tables, Venn diagrams, pictograms and block graphs together, then teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask rapid questions: 'What is the middle part of a Venn diagram? What is a key? What do we call a graph of squares? What goes on the top of every graph?' Your child can point at their own work from this unit. Good answers: 'the middle is both', 'the key says what one picture is worth', 'block graph', 'the title'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud before writing. For the last two questions say there is no single right answer; what matters is the reason.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. Accept answers shown with a drawing. If an answer is wrong, do not correct at once: ask 'Show me on a table or graph.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy or another person how to find out what the whole family wants for dinner and show the answers in a picture. Then ask 'Is a graph the truth, or only a picture of what we asked?' Listen. Say 'Both. It is true about the people we asked, and it shows only what we chose to count.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 128–145",
+    "all the child's graphs from the unit",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Tables and Venn diagrams",
+   "day": 4,
+   "sections": [
+    [
+     "A. Reading a table",
+     [
+      {
+       "t": "mcq",
+       "p": "Fruit eaten in one week: mango 5, banana 8, guava 3, apple 6. Which was eaten most?",
+       "opts": [
+        "Mango",
+        "Banana",
+        "Guava",
+        "Apple"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "How many fruits were eaten in all? 5 + 8 + 3 + 6 = ____",
+       "a": [
+        "22"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many more bananas than guavas? ____",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Copy the fruit data into a table of fruit and number, then add a total row.",
+       "cols": [
+        "Fruit",
+        "Number"
+       ],
+       "rows": 5,
+       "prefill": [
+        "Mango",
+        "Banana",
+        "Guava",
+        "Apple",
+        "Total"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Venn diagrams",
+     [
+      {
+       "t": "mcq",
+       "p": "In a Venn diagram of children who like idli and children who like dosa, where does a child who likes both go?",
+       "opts": [
+        "In the idli hoop only",
+        "In the dosa hoop only",
+        "In the middle, where the hoops overlap",
+        "Outside both hoops"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Where does a child who likes neither idli nor dosa go?",
+       "opts": [
+        "In the middle",
+        "Inside the idli hoop",
+        "Outside both hoops",
+        "Inside the dosa hoop"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "6 children like idli only, 4 like both and 5 like dosa only. How many like idli in all? ____",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In the same diagram, how many children like dosa in all? ____",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort these numbers: is each one even or odd?",
+       "items": [
+        "2",
+        "7",
+        "10",
+        "13",
+        "16",
+        "21"
+       ],
+       "cats": [
+        "Even",
+        "Odd"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Pictograms and block graphs",
+   "day": 7,
+   "sections": [
+    [
+     "A. Pictograms",
+     [
+      {
+       "t": "fill",
+       "p": "In a pictogram one cup picture stands for 2 cups of chai. Monday has 4 pictures. That is ____ cups.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Tuesday has 6 pictures. That is ____ cups.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Wednesday has 5 pictures and the key says one picture is 2. How many cups?",
+       "opts": [
+        "5",
+        "7",
+        "10",
+        "25"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "With the key one picture is 2, what does half a picture mean?",
+       "opts": [
+        "0",
+        "1",
+        "2",
+        "4"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Block graphs",
+     [
+      {
+       "t": "mcq",
+       "p": "A block graph shows pets: dog 4, cat 6, fish 3, bird 2. Which pet has the most?",
+       "opts": [
+        "Dog",
+        "Cat",
+        "Fish",
+        "Bird"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "How many pets in all? 4 + 6 + 3 + 2 = ____",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many more cats than dogs? ____",
+       "a": [
+        "2"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Words for graphs",
+     [
+      {
+       "t": "match",
+       "p": "Match each word to what it tells us.",
+       "pairs": [
+        [
+         "Title",
+         "tells what the graph is about"
+        ],
+        [
+         "Key",
+         "tells how much one picture is worth"
+        ],
+        [
+         "Tally mark",
+         "a line drawn for each one counted"
+        ],
+        [
+         "Block graph",
+         "a graph made of equal squares in columns"
+        ]
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why must every pictogram have a key? Think of a pictogram with no key.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles with data",
+   "day": 9,
+   "sections": [
+    [
+     "A. Numbers puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "In a pictogram one coconut picture stands for 5 coconuts. A row has 6 pictures. That is ____ coconuts.",
+       "a": [
+        "30"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A block graph shows 7 blocks for mangoes and 4 for oranges. How many blocks must be added to oranges to make them equal? ____",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Of 20 children, 12 play kho-kho, 9 play kabaddi, and 3 play both. How many play kho-kho only? ____",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In the same group, how many play kabaddi only? ____",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In the same group, how many play neither game? ____",
+       "a": [
+        "2"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Thinking about graphs",
+     [
+      {
+       "t": "mcq",
+       "p": "A pictogram shows 3 mangoes with a small picture and 6 mangoes with a big picture twice as wide and twice as tall. Why is it unfair?",
+       "opts": [
+        "The big picture looks more than double, but it is only double",
+        "The small picture is wrong",
+        "The numbers are wrong",
+        "There is nothing unfair"
+       ],
+       "a": 0
+      },
+      {
+       "t": "write",
+       "p": "A survey asks 'What is your favourite sweet?' only of children in your building. Who is missing? How could that change the answer?",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "Choose a question you would like to ask 10 people. Say what the groups are, and say whether you would use a table, a Venn diagram, a pictogram or a block graph, and why.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Two hoops: one thing in two groups",
+   "day": 3,
+   "question": "Can one thing belong to two groups at the same time?",
+   "need": [
+    "2 string loops or skipping ropes",
+    "about 12 household things (steel tumbler, steel katori, steel key, scissors, pencil, comb, banana-leaf plate, wooden spoon)"
+   ],
+   "steps": [
+    "Lay the two loops on the floor so they overlap in the middle. Label one 'made of steel' and one 'used at mealtime' on bits of paper.",
+    "Pick up each object. Ask 'Steel? Mealtime? Both? Neither?'",
+    "Place it in the right part of the floor: left only, middle, right only, or outside both loops.",
+    "Count the things in each of the four parts and write the numbers.",
+    "Change one hoop to 'round' and sort the same things again."
+   ],
+   "predict": "Ask your child to guess 'which part will have the most things' and 'will there be anything in the middle?' and write the guess.",
+   "observe": "Steel tumblers and katoris sit in the middle; the key and scissors only in the steel hoop; the banana-leaf plate and wooden spoon only in the mealtime hoop; the pencil and comb outside both. Counts differ when the second hoop changes.",
+   "why": "The middle part is the things that are in both groups. The groups are chosen by people: a different choice of hoops gives a different picture of the very same things. A Venn diagram is a way to show that groups can overlap.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Does a bigger picture mean more?",
+   "day": 6,
+   "question": "If we draw bigger pictures, does the number change?",
+   "need": [
+    "paper, ruler, pencil, colours"
+   ],
+   "steps": [
+    "Choose two numbers, say 3 cats and 6 cats seen in the lane. Draw 3 equal small pictures in one row and 6 equal small pictures in another.",
+    "Now draw the same data again, but draw the '6' as one picture twice as wide and twice as tall as the '3'.",
+    "Look at both drawings from across the room.",
+    "Ask a family member which shows more and by how much.",
+    "Count how many small squares would fit in each of the big and small pictures."
+   ],
+   "predict": "Ask: 'Which drawing will make 6 look much more than double 3?' and write the guess.",
+   "observe": "In the second drawing the big picture looks about four times the small one, though 6 is only twice 3. Equal pictures keep the comparison honest.",
+   "why": "Making a picture twice as wide and twice as tall makes its area four times as big (2 times 2), so our eyes see four times as much though the number is twice. This is why pictograms keep every picture the same size.",
+   "safety": "",
+   "time": "15 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the vegetable seller's list",
+   "day": 2,
+   "mins": 15,
+   "need": [
+    "4 kinds of vegetable or small things, 3 to 8 of each",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Imagine you are the vegetable seller. Count 4 kinds of vegetable (or draw them).",
+    "Write them as a messy list: 'tomato, onion, tomato, brinjal...' in the order they come.",
+    "Make a table with columns 'vegetable' and 'tally' and 'total', and fill it in.",
+    "Ask: which is the most, which is fewest, how many in all?",
+    "Say how the table helps the seller know what to order."
+   ],
+   "outcome": "A tally table that answers questions the seller needs, and a feel for why shops keep lists."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: counting birds or ants",
+   "day": 8,
+   "mins": 15,
+   "need": [
+    "paper, pencil, a timer",
+    "a place with birds or ants to watch"
+   ],
+   "steps": [
+    "Choose a spot at a window, balcony, garden or park.",
+    "Set a timer for 10 minutes. Make a tally mark each time a bird (or an ant on a trail) of a kind passes.",
+    "Sort the tally by kind or colour (crow, sparrow, myna, other).",
+    "Draw a block graph of your count.",
+    "Ask: if we counted again tomorrow, would we get the same? What does the count tell us about who lives here?"
+   ],
+   "outcome": "A block graph of real visitors and the idea that people who study birds count in just this way."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Florence Nightingale (1820–1910), England",
+   "idea": "Nightingale is remembered as a nurse, but she was also a statistician. After the Crimean War (1853 to 1856) she made a drawing, a kind of circular graph, to show that far more soldiers died from disease in the hospitals than from wounds in battle. She argued that cleaner hospitals would save lives. In 1858 she became the first woman member of the Royal Statistical Society.",
+   "then": "Officials had many tables of numbers, but busy people often did not read them. A picture of the numbers was harder to ignore. How much her graphs alone changed army hospitals is still discussed, but historians agree her use of data helped.",
+   "now": "Pictures of numbers are now used everywhere, from newspapers to hospitals. A graph can show a truth quickly, and it can also be made to mislead, so we still need to ask who made it.",
+   "status": "accepted",
+   "ask": "Why might a picture of numbers be harder to ignore than a table? Could a graph ever hide something? What would you ask the maker?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the middle part of a Venn diagram?",
+   "a": "The things that are in both groups."
+  },
+  {
+   "q": "In a pictogram, one picture stands for 2 and a row has 5 pictures. How many?",
+   "a": "10."
+  },
+  {
+   "q": "What is a key on a pictogram for?",
+   "a": "It tells how much one picture is worth."
+  },
+  {
+   "q": "Why must every picture in a pictogram be the same size?",
+   "a": "A bigger picture looks like more even if the number is the same."
+  },
+  {
+   "q": "A block graph shows red 7, blue 4. How many more red than blue?",
+   "a": "3."
+  },
+  {
+   "q": "What goes at the top of every graph and table?",
+   "a": "A title that says what it is about."
+  },
+  {
+   "q": "Our graph shows what we asked. What might it leave out?",
+   "a": "The people we did not ask, and the things we did not choose to count."
+  }
+ ]
+}

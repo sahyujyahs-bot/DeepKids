@@ -1,0 +1,884 @@
+{
+ "key": "nios|math|5|1",
+ "board": "nios",
+ "subj": "math",
+ "level": 5,
+ "n": 1,
+ "title": "Numbers",
+ "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 1 Numbers (pages 1 to 22)",
+ "summary": "Your child counts past 999 and finds out why a new place appears, then reads, writes, compares and orders numbers from four digits up to one crore. They learn what each digit is worth, break numbers into their place values, and make the greatest and smallest numbers from given digits, including numbers with zeros. The big ideas: zero is a number and not only a gap, and the commas, the names (lakh, million) and the bundling in tens are choices people made.",
+ "goals": [
+  "By the end your child can read and write numbers up to one crore in digits and in words, with Indian commas.",
+  "By the end your child can say the place value of any digit and write a number in expanded form.",
+  "By the end your child can compare numbers using the signs > and < and put a list in ascending or descending order.",
+  "By the end your child can form the greatest and the smallest number from given digits, including digits with zeros.",
+  "By the end your child can say why zero matters and why lakh and million name the same amounts differently."
+ ],
+ "words": [
+  [
+   "digit",
+   "one of the ten signs 0 to 9 we use to write numbers"
+  ],
+  [
+   "place value",
+   "what a digit is worth because of where it stands in a number"
+  ],
+  [
+   "lakh",
+   "one hundred thousand, written 1,00,000"
+  ],
+  [
+   "crore",
+   "one hundred lakh, ten million, written 1,00,00,000"
+  ],
+  [
+   "expanded form",
+   "a number written as the sum of its place values, like 400 + 60 + 5"
+  ],
+  [
+   "ascending order",
+   "from the smallest number to the greatest"
+  ],
+  [
+   "descending order",
+   "from the greatest number to the smallest"
+  ],
+  [
+   "compare",
+   "to say which of two numbers is greater, smaller or the same"
+  ],
+  [
+   "zero",
+   "the digit for none; it holds an empty place and is also a number"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "From 999 to 1,000: one more bean",
+   "goal": "Open Lesson 1 by feeling why the number after 999 needs a new place, then read pages 1 to 2.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How many beans?",
+     "mins": 7,
+     "do": "Pour a big handful of dry beans or rice on a plate. Ask 'How many do you think there are? More than 50 or less than 50? More than 500?' Let your child guess first and write the guess down. Then ask 'How could we count without losing our place?' Listen for 'in tens' or 'in small piles'. Say 'Today we will see why people invented a way of grouping, so that no number is too big to write.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 1 to 2: 999 + 1",
+     "mins": 10,
+     "do": "Open page 1. Read aloud the lines 9 + 1 = 10, 99 + 1 = 100, 999 + 1 = 1000 and the little table for smallest and greatest one-, two- and three-digit numbers. Ask 'What happens to the nines when you add one?' Good answer: 'They all turn into zeros and a new 1 appears on the left.' Ask 'Why does a new place appear?' If stuck, hold up 9 beans and add one: 'You can't write ten in the ones place, so we put one bundle in the next place.' Then look at page 2, the counting from 1001 to 1100, and let your child read a row of it aloud, skipping the number-names they already know."
+    },
+    {
+     "kind": "act",
+     "title": "Bundles to a thousand (Activity a1)",
+     "mins": 20,
+     "do": "Do Activity a1 now. Your child makes tens, hundreds and a thousand from beans in small bowls and cups, and builds numbers on a place-value mat. Say little. Ask only 'How many tens are in this cup? What happens if I add one more bean here?'",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Who decided that ten is a bundle?",
+     "mins": 8,
+     "do": "Ask 'We bundle in tens. Why ten? What if we bundled in fives or twelves?' Listen for 'because we have ten fingers' or 'that's how everyone does it'. Say 'People once counted in other ways too: some used twelve, counting finger joints, and some used twenty. Ten is a choice that stuck, and it is the choice every number in this book uses.' Do not hurry; there is no wrong answer here."
+    }
+   ],
+   "need": [
+    "Textbook pages 1 to 2",
+    "a big handful of dry beans or rice",
+    "10 small bowls or cups",
+    "paper, pencil, thick pen for labels"
+   ],
+   "prep": [
+    {
+     "task": "Find 11 small bowls or cups and a big bowl of dry beans or rice",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Four-digit numbers",
+   "goal": "Read, write and say numbers from 1,000 to 9,999, including numbers with a zero inside.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count up fast",
+     "mins": 5,
+     "do": "Count aloud together: 100, 200, 300 and on to 1,000, then 1,000, 2,000, 3,000 to 9,000, then 9,999. Ask 'What is the very next number after 9,999?' Listen for 'ten thousand'. If your child is not sure, say 'We will find out on Day 3.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 2 to 3: names of numbers",
+     "mins": 10,
+     "do": "Read pages 2 and 3 with your child. Point at 2,918 on page 3, which the book writes as Two Thousand Nine Hundred Eighteen. Ask your child to say it first from the digits, then to write 4,507 in words. Say 'We say each place's value and then move on. We never say the word zero.' Ask 'How do we say 4,026?' Good answer: 'Four Thousand Twenty Six'. Ask 'Where did the hundreds go?' Good answer: 'There are no hundreds, so we skip them.'"
+    },
+    {
+     "kind": "do",
+     "title": "Book exercise 1.1 (pages 3 to 4)",
+     "mins": 15,
+     "do": "Do questions 1 to 3 of 'Let us see what you have learnt 1.1' on pages 3 and 4 aloud. Let your child say the answers and write only a few of them in a notebook. For each number in words, ask them to point at the thousands, hundreds, tens and ones digit. If a zero confuses them, write 9,007 and 9,070 side by side and ask 'Which is bigger? Say both aloud.' Answers: Q1(ii) Five Thousand Two Hundred Seventy Four; (v) Nine Thousand Nine; Q2 are 5342, 6735, 4026, 9007; Q3 are 1200, 6710, 8100, 6000, 9000, 6100, 9999, 1000, 9999."
+    },
+    {
+     "kind": "game",
+     "title": "Number story cards",
+     "mins": 15,
+     "do": "Write five four-digit numbers on slips of paper (1,005 / 3,420 / 6,099 / 8,008 / 9,999). Your child picks a slip and says it in words; you write the words on the back. Then switch: you say a number in words, and your child writes it in digits. Ask 'What is in this number that is not said aloud?' Listen for 'the zeros are written but not read'. Add one slip with 5,555 to show five-fives."
+    }
+   ],
+   "need": [
+    "Textbook pages 2 to 4",
+    "10 small slips of paper, pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Beyond 9,999: ten thousand, lakh and crore",
+   "goal": "Meet five-digit to eight-digit numbers, and find numbers in our own home.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Finish the jump",
+     "mins": 5,
+     "do": "Say '9,999 plus 1'. Let your child answer (ten thousand, 10,000). Ask 'What changed in the number? How many digits now?' Good answer: 'It went from four digits to five.' Say 'This always happens: the greatest number of any size plus one is the smallest of the next size.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 4 to 6: lakh and crore",
+     "mins": 15,
+     "do": "Read pages 4 to 6 with your child. Point at the four lines on page 5: 9,999 + 1, 99,999 + 1, 9,99,999 + 1, 99,99,999 + 1. Fill the 'Remember' table on page 5 aloud: four-digit 1,000 to 9,999, five-digit 10,000 to 99,999, six-digit one lakh to 9,99,999, seven-digit ten lakh to 99,99,999, and one crore as the smallest eight-digit number. Ask 'Which comma do we place first from the right? Which next?' Good answer: 'After three digits, then after every two.' Write 1,00,00,000 on paper and say 'one crore'. Note for you: the book's page 17 summary says the smallest five-digit number is 1,00,000 by mistake; it is 10,000. Tell your child that books can slip and spotting one is real maths."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: numbers in our home (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2: your child hunts for five big numbers around the house (electricity meter, price tag, newspaper, a bank or phone bill) and writes each in words and with commas the Indian way. Ask 'Which is the biggest number you found? How many digits? Which place is the first digit in?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "do",
+     "title": "Book exercise 1.2 (page 6) aloud",
+     "mins": 10,
+     "do": "Do questions 1 and 2 of 1.2 on page 6 aloud. Your child reads each number, then writes only two of them in the notebook. Answers: 70,400 is Seventy Thousand Four Hundred; 98,990 is Ninety Eight Thousand Nine Hundred Ninety; 1,00,976 is One Lakh Nine Hundred Seventy Six; digits for Seven Lakh Six Thousand Six Hundred Ninety is 7,06,690. If stuck, say 'Say the lakh part, then the thousand part, then the rest, and write each as you say it.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 4 to 6",
+    "a household electricity bill or meter reading, a price tag or newspaper",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Keep the electricity bill, a shop receipt and a newspaper page on the table",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Place value and expanded form",
+   "goal": "Say what each digit is worth and break any number into its place values.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "What is this 5 worth?",
+     "mins": 6,
+     "do": "Write 5,964 and ask 'What is the 9 worth?' Let your child guess. Say 'It is 9 hundreds, or 900.' Then ask 'What if I change the 9 to a 0, 5,064? How much did the number lose?' Good answer: 'It lost 900.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 7 to 8: place value and expanded form",
+     "mins": 12,
+     "do": "Read pages 7 and 8. Look at the table for 18,342 on page 7 and the expansion 75,406 = 70,000 + 5,000 + 400 + 0 + 6 on page 8. Ask your child to put a finger on each digit and say its value aloud. Ask 'Why is the place value of zero always zero?' Good answer: 'Zero of any place is nothing.' Ask 'Then why do we write it?' Good answer: 'It keeps the other digits in their right places.' If stuck, write 506 and 56 side by side."
+    },
+    {
+     "kind": "do",
+     "title": "Book exercise 1.3 (page 9)",
+     "mins": 12,
+     "do": "Do questions 1 and 2 of 'Let us see what you have learnt 1.3' on page 9 aloud, with the answers in the notebook. Ask for the reason each time: 'How do you know the 9 is worth 90,00,000 in 9265437?' Good answer: 'It is in the ten-lakh place and it has six digits to its right.' Check the answers yourself: Q1 are 9,000; 90,00,000; 400; 0; 7; 800. The book's key shows this correctly."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 15,
+     "do": "Give your child Worksheet 1. Let them do it alone first, then go through it together. For each wrong answer, ask 'Show me the place-value mat' and use the beans from Day 1 or write the digits in a table. Praise the method, not the person: 'I like how you checked the place of the zero.'",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 7 to 9",
+    "Worksheet 1",
+    "pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Comparing numbers, and where zero came from",
+   "goal": "Compare numbers by looking at the digits from the left, and hear how zero became a number.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Who has more?",
+     "mins": 5,
+     "do": "Say 'Hari Ram's trolley carries 2,290 bricks and a truck carries 3,100. Which carries more?' Let your child answer and explain. Good answer: 'The truck, 3,100 has three thousand and 2,290 has only two thousand.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 9 to 11: comparing",
+     "mins": 15,
+     "do": "Read pages 9 to 11. Show the rule: more digits means a bigger number; with the same number of digits, compare from the left. Write 586 and 576 one under the other on paper and ask 'Which digit decides?' Good answer: 'The tens, 8 against 7.' Then write 970 and 976 and ask again; the answer is the ones digit. Teach the sign: the open side faces the bigger number, like a crocodile mouth that always eats the larger one. Ask 'Compare 8,00,901 and 80,901. How do you know without counting?' Good answer: 'The first has seven digits, the second only five.'"
+    },
+    {
+     "kind": "do",
+     "title": "Book exercise 1.4 (pages 11 to 12)",
+     "mins": 10,
+     "do": "Do items (iii) to (viii) of 1.4 on pages 11 and 12 aloud. Ask your child to say each number in words before comparing. If the commas confuse them, say 'Count the digits first.' Answers to check: (iii) 90,54,179 < 96,45,179; (iv) 89,63,056 > 8,96,305; (v) 75,694 < 7,56,940; (vii) 7,50,908 > 7,05,908; (viii) 8,00,901 > 80,901. The book's answer list has a slip in exercise Q7(iii): 99,876 is greater than 98,768, not equal."
+    },
+    {
+     "kind": "talk",
+     "title": "Zero's journey (Voice v1)",
+     "mins": 15,
+     "do": "Read the Voice v1 card aloud: Brahmagupta and the Bakhshali manuscript. Ask 'Why would it help to have a mark for an empty place? What would 4,026 look like without a zero?' Let your child try writing '4 26' and see how it is mistaken for 426 or 4,26. Say 'Several peoples had a mark for an empty place; the Indian step was to treat zero as a number you can add and subtract.' Discuss the question on the card.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook pages 9 to 12",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Ascending and descending order",
+   "goal": "Put any list of numbers in order, and ask whether bees count.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Line up by height",
+     "mins": 5,
+     "do": "Ask three family members (or three toys) to line up from shortest to tallest, then the other way. Say 'Shortest to tallest is ascending, like climbing up stairs. Tallest to shortest is descending, like coming down.' Ask your child to say the two words back to you."
+    },
+    {
+     "kind": "read",
+     "title": "Pages 12 to 13: putting numbers in order",
+     "mins": 12,
+     "do": "Read pages 12 and 13. Look at the example 1789 < 2543 < 2913 < 5496 on page 12. Ask 'Which number do I pick first when going ascending? And how do we choose between 2543 and 2913?' Good answer: 'The smallest first; if the thousands are the same, look at hundreds.' Write four numbers of your own on slips (6,741 / 6,714 / 9,028 / 990) and have your child sort them both ways on the table."
+    },
+    {
+     "kind": "do",
+     "title": "Book 1.5 questions 3 and 4 (page 14)",
+     "mins": 10,
+     "do": "Ask your child to do question 3 (i) and (ii) and question 4 (i) and (ii) from pages 13 and 14 on the table with slips. Answers: ascending 4576, 4659, 4695, 4965; and 48570, 48754, 75874, 78445; descending 59647, 58692, 56497, 54976; and 2946, 2694, 2649, 2469. Note: in Q2(iii) the book's key prints 4847; the smallest is 1478."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: do bees count? (Activity a3)",
+     "mins": 10,
+     "do": "Do Activity a3, the third-cup game. After it, tell your child that scientists trained honeybees and found they can learn to count up to about four landmarks, and that in 2018 a team reported bees could learn that zero is less than one. Say 'Nobody knows exactly how a bee does this with a brain the size of a sesame seed.'",
+     "ref": "a3"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 8,
+     "do": "Start Worksheet 2 and do sections A and B now; finish the rest tomorrow. Ask your child to explain two answers aloud.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 12 to 14",
+    "5 identical steel cups, a raisin or peanut",
+    "slips of paper",
+    "Worksheet 2"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Smallest and greatest from given digits",
+   "goal": "Make the greatest and smallest numbers from any set of digits, including zeros.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Cards in your hand",
+     "mins": 5,
+     "do": "Give your child three digit cards or slips: 1, 3, 5. Ask 'How many different numbers can you make using each digit once?' Let them make them all (135, 153, 315, 351, 513, 531). Ask 'Which is greatest? How did you know?' Good answer: 'The biggest digit goes first.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 14 to 16: with zeros",
+     "mins": 12,
+     "do": "Read pages 14 to 16. Point at the rule: greatest means largest digit first and smallest last; smallest means smallest digit first but not zero, then the zeros, then the rest. Use digits 7, 0, 4, 9, 5. Ask 'Why can't 04579 be our five-digit number?' Good answer: 'A zero at the front does nothing; it is really a four-digit number 4,579.' The smallest five-digit number is therefore 40,579."
+    },
+    {
+     "kind": "game",
+     "title": "Greatest number game",
+     "mins": 12,
+     "do": "Play this: take a pile of cards 0 to 9, mixed. Draw one card at a time and place it in one of four boxes (Th, H, T, O) on paper before you see the next. After four cards, whoever has the greater four-digit number wins. Ask 'Where would you put a 9? Where would you put a 0?' Play five rounds."
+    },
+    {
+     "kind": "do",
+     "title": "Book 1.6 (page 16) and the exercise (page 19)",
+     "mins": 16,
+     "do": "Do question 1 (i) and (iv) of 1.6 on page 16, then questions 8, 9 and 10 of the Exercise on page 19. Let your child explain each answer aloud. Check: 4,5,6,9,2 gives 96542 and 24569; 4,0,0,3,2,1 gives 432100 and 100234; Q10(a) 9,8,0,7,1,3 gives 987310 and 103789. The book's key slips for 1.6 (ii): the digits 8,7,6,4,2,5,0 give 8765420 and 2045678, and for (iii) the greatest is 986520."
+    }
+   ],
+   "need": [
+    "Textbook pages 14 to 19",
+    "10 slips with digits 0 to 9",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and teach it back",
+   "goal": "Review the whole lesson and show you can teach it.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask rapid questions: 'Smallest four-digit number? Greatest six-digit number? What is 99,99,999 plus 1? Place value of 9 in 5,964?' Praise any method. If a number is wrong, ask 'Can you show me with the place-value mat?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3. For the written items there is no single right answer; what matters is the reason. Let your child explain each aloud before writing.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child use paper and the bean mat. If an answer is wrong, do not correct at once; ask 'Show me.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach a soft toy or a family member: 'How do we read 4,026? What is a lakh, and what is a crore? How do we put numbers in order? How do we make the smallest five-digit number from 7, 0, 4, 9, 5?' Then ask the big question: 'We write numbers in tens and read them in lakhs. A person in another country says million. Who decided? Would the numbers change if they had chosen differently?' Listen. Say 'The numbers are the same; the names and the commas are choices people made.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 1 to 22",
+    "paper and pencil",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Reading, place value and order",
+   "day": 4,
+   "sections": [
+    [
+     "A. Read and write",
+     [
+      {
+       "t": "mcq",
+       "p": "Which is the smallest four-digit number?",
+       "opts": [
+        "999",
+        "1,000",
+        "1,001",
+        "9,999"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "9,999 + 1 = ____",
+       "a": [
+        "10,000",
+        "10000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Write in digits: Six Thousand Forty Two",
+       "a": [
+        "6042",
+        "6,042"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How is 7,059 read?",
+       "opts": [
+        "Seven Thousand Fifty Nine",
+        "Seven Thousand Five Hundred Nine",
+        "Seventy Thousand Fifty Nine",
+        "Seven Hundred Fifty Nine"
+       ],
+       "a": 0
+      },
+      {
+       "t": "match",
+       "p": "Match each number to its name.",
+       "pairs": [
+        [
+         "1,000",
+         "One Thousand"
+        ],
+        [
+         "10,000",
+         "Ten Thousand"
+        ],
+        [
+         "1,00,000",
+         "One Lakh"
+        ],
+        [
+         "1,00,00,000",
+         "One Crore"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Place value and expanded form",
+     [
+      {
+       "t": "fill",
+       "p": "In 5,964 the place value of 9 is ____",
+       "a": [
+        "900"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "In 80,76,954 the place value of 0 is ____",
+       "a": [
+        "0"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "87,965 = 80,000 + 7,000 + ____ + 60 + 5",
+       "a": [
+        "900"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "In 3,95,432 the digit 9 is worth:",
+       "opts": [
+        "9,000",
+        "90,000",
+        "9,00,000",
+        "900"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "C. Compare and order",
+     [
+      {
+       "t": "mcq",
+       "p": "Which number is the greatest?",
+       "opts": [
+        "7,865",
+        "8,765",
+        "5,678",
+        "6,789"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort each number.",
+       "items": [
+        "4,999",
+        "5,001",
+        "4,500",
+        "6,000",
+        "9,999",
+        "1,000"
+       ],
+       "cats": [
+        "Greater than 5,000",
+        "Less than 5,000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Write in ascending order: 4965, 4695, 4576, 4659 → ____, ____, ____, ____",
+       "a": [
+        "4576",
+        "4659",
+        "4695",
+        "4965"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Lakh, crore and forming numbers",
+   "day": 6,
+   "sections": [
+    [
+     "A. Lakh and crore",
+     [
+      {
+       "t": "fill",
+       "p": "99,99,999 + 1 = ____",
+       "a": [
+        "1,00,00,000",
+        "10000000",
+        "10,000,000"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many digits does one crore have?",
+       "opts": [
+        "7",
+        "8",
+        "9",
+        "6"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "One crore written the international way, with commas every three digits, is ____",
+       "a": [
+        "10,000,000"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Fill the table: write each number in words.",
+       "cols": [
+        "Number",
+        "In words"
+       ],
+       "rows": 3,
+       "prefill": [
+        "1,00,000",
+        "10,00,000",
+        "1,00,00,000"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is greater?",
+       "opts": [
+        "9,86,54,321",
+        "81,59,632",
+        "They are equal",
+        "Cannot tell"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "In 1,00,27,300 the digit 1 on the left is worth ____",
+       "a": [
+        "1,00,00,000",
+        "10000000",
+        "10,000,000"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Forming numbers",
+     [
+      {
+       "t": "fill",
+       "p": "The greatest number using the digits 4, 0, 0, 3, 2, 1 is ____",
+       "a": [
+        "432100",
+        "4,32,100"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The smallest number using the digits 4, 0, 0, 3, 2, 1 is ____",
+       "a": [
+        "100234",
+        "1,00,234"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The smallest five-digit number using 7, 0, 4, 9, 5 is:",
+       "opts": [
+        "04579",
+        "40579",
+        "40597",
+        "45790"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "The number after 99,99,997 is 99,99,998. Then comes ____",
+       "a": [
+        "99,99,999",
+        "9999999"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Think",
+     [
+      {
+       "t": "match",
+       "p": "Match each expanded form to its number.",
+       "pairs": [
+        [
+         "60,000 + 4,000 + 50 + 3",
+         "64,053"
+        ],
+        [
+         "6,00,000 + 40,000 + 5",
+         "6,40,005"
+        ],
+        [
+         "60,000 + 4,000 + 500 + 3",
+         "64,503"
+        ],
+        [
+         "6,00,000 + 4,000 + 50",
+         "6,04,050"
+        ]
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why is 04579 not a five-digit number? Explain in your own words.",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and spot the mistake",
+   "day": 8,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "Use each digit of 3, 0, 8, 0, 5 once. The greatest number is ____",
+       "a": [
+        "85300",
+        "85,300"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Use each digit of 3, 0, 8, 0, 5 once. The smallest five-digit number is ____",
+       "a": [
+        "30058",
+        "30,058"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many different three-digit numbers can you make with the digits 1, 3, 5, using each once?",
+       "opts": [
+        "3",
+        "4",
+        "6",
+        "9"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "One more than the greatest seven-digit number is ____",
+       "a": [
+        "1,00,00,000",
+        "10000000",
+        "10,000,000"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Which numbers have seven digits or more?",
+       "items": [
+        "99,99,999",
+        "10,00,000",
+        "9,99,999",
+        "1,00,00,000",
+        "99,999"
+       ],
+       "cats": [
+        "Fewer than 7 digits",
+        "7 digits or more"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Reason",
+     [
+      {
+       "t": "write",
+       "p": "A shopkeeper in Madurai says 'ten lakh rupees' and a visitor says 'one million rupees'. Are they the same amount? Say why, with the numbers written both ways.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A child writes Four Thousand Twenty Six as 4,260. What went wrong and how would you fix it?",
+       "lines": 2
+      },
+      {
+       "t": "write",
+       "p": "Why would people need a mark for 'nothing' to write 4,026? What happens to the number without it?",
+       "lines": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which statement is true?",
+       "opts": [
+        "The place value of 0 is sometimes 10",
+        "A six-digit number is always greater than a five-digit number",
+        "Adding 1 to 99,999 gives 99,9999",
+        "A zero at the front of a number adds to its value"
+       ],
+       "a": 1
+      },
+      {
+       "t": "table",
+       "p": "Make the greatest and the smallest number from each set, using every digit once.",
+       "cols": [
+        "Digits",
+        "Greatest",
+        "Smallest"
+       ],
+       "rows": 3,
+       "prefill": [
+        "2, 0, 6, 5",
+        "8, 0, 0, 3, 1",
+        "9, 0, 7"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Bundles to a thousand",
+   "day": 1,
+   "mins": 20,
+   "need": [
+    "a big bowl of dry beans",
+    "11 small bowls or cups",
+    "paper mat with four columns: Th, H, T, O",
+    "sticky labels or slips"
+   ],
+   "steps": [
+    "Count out 10 beans into a small bowl. Say 'This bowl is one ten.' Make 9 more tens (100 beans). Pour the 10 tens into a big cup and label it 'one hundred'.",
+    "Do not count to 1,000. Ask 'How many hundred-cups make a thousand?' Write '1,000' on a slip and say 'This slip means ten hundred-cups. We agreed it does.'",
+    "Place-value mat: build 1,246 with one thousand slip, two hundred-cups, four ten-bowls and six loose beans. Let your child read it aloud.",
+    "Add 1 bean. Ask what changes. Build 1,299 and add one more bean; watch it carry into the next place: 1,300.",
+    "Ask 'What happens if we add one more bean to 999?' Show that ten hundred-cups need a new place: the thousands."
+   ],
+   "outcome": "A place-value mat and a feel for why a new place appears after 9 in any place."
+  },
+  {
+   "id": "a2",
+   "title": "Maths in life: numbers in our home",
+   "day": 3,
+   "mins": 15,
+   "need": [
+    "electricity bill or meter reading",
+    "a price tag (scooter, cooker, phone)",
+    "newspaper page",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Find five big numbers in the house: for example the meter reading, a price, the population of a city in the newspaper, the distance between two cities, the year a temple was built.",
+    "Write each number with Indian commas, like 4,56,000, and read it aloud in words.",
+    "Write the same number the international way, with commas every three digits: 456,000. Ask 'What changed? What stayed the same?' (Only the commas moved; the digits and the value are the same.)",
+    "Find a number that is not really a quantity: a phone number or a bus number. Ask 'Can we say it is greater than another phone number? Does comparing mean anything?'",
+    "Sort the numbers from the smallest to the greatest on the table."
+   ],
+   "outcome": "A page of five real big numbers, written three ways, and the idea that a number can be a count or just a name."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: the third-cup game",
+   "day": 6,
+   "mins": 10,
+   "need": [
+    "5 identical steel cups",
+    "a raisin or peanut",
+    "a table"
+   ],
+   "steps": [
+    "Line up five steel cups in a row on the table, spaced evenly. Show the child a raisin and hide it under the third cup from the left. Cover with the cups so they all look alike. Let the child find it.",
+    "Now spread the cups at uneven distances but keep the same order. Hide a raisin again under the third cup. Does the child choose by counting the cups or by guessing the distance?",
+    "Talk: 'This is like what honeybees do, scientists say: they learn to count landmarks, such as the third tree or the second building, on the way to a flower patch.'",
+    "Ask 'If a bee counts and has no words for numbers, is it doing maths? What do you think counting is?'"
+   ],
+   "outcome": "A game that shows counting is more than naming numbers, and the idea that other beings count too."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Brahmagupta (born 598 CE, died about 668 CE), India, and the unknown scribes of the Bakhshali manuscript",
+   "idea": "Indian scholars made zero into a number you can calculate with, and not only a mark for an empty place. The Bakhshali manuscript, pages of birch bark found in 1881 in a village near Peshawar (now in Pakistan), uses a dot for zero. In 628 CE Brahmagupta wrote rules for zero in sums, such as 'a number added to zero is that number'.",
+   "then": "Other peoples had a mark for an empty place, for example the Babylonians and the Maya. What Indian mathematicians added was zero as a number with rules. Brahmagupta also gave a rule for dividing by zero that we do not accept today.",
+   "now": "Radiocarbon tests at Oxford in 2017 dated pages of the Bakhshali manuscript to different centuries, the oldest to about the 3rd or 4th century CE; scholars still discuss what the dating tells us about when the text was written. Today we say you cannot divide a number by zero, and every computer uses the Indian-Arabic digits and zero.",
+   "status": "accepted",
+   "ask": "Try writing 4,026 without a zero, as 4 26. What goes wrong? Why might it have taken so many people so long to give 'nothing' its own sign?",
+   "day": 5
+  }
+ ],
+ "check": [
+  {
+   "q": "How do you read 4,026 in words?",
+   "a": "Four Thousand Twenty Six. We skip the hundreds because there are none; the zero is written but not read."
+  },
+  {
+   "q": "What is 99,99,999 plus 1, and what does it show?",
+   "a": "One crore, 1,00,00,000. The greatest number of any size plus one is the smallest of the next size."
+  },
+  {
+   "q": "What is the place value of 9 in 5,964, and how did you find it?",
+   "a": "900. It is in the hundreds place, so it is 9 hundreds."
+  },
+  {
+   "q": "Write 75,406 in expanded form.",
+   "a": "70,000 + 5,000 + 400 + 0 + 6."
+  },
+  {
+   "q": "How do you compare 586 and 576?",
+   "a": "Same number of digits, so compare from the left: 5 and 5 are equal, then 8 is more than 7, so 586 is greater."
+  },
+  {
+   "q": "Make the greatest and the smallest five-digit number from 7, 0, 4, 9, 5.",
+   "a": "Greatest 97,540 and smallest 40,579. The smallest cannot start with 0."
+  },
+  {
+   "q": "Ten lakh and one million: are they different amounts?",
+   "a": "No, they are the same amount, 10,00,000 in Indian grouping and 1,000,000 in international grouping. Only the names and commas differ."
+  }
+ ]
+}

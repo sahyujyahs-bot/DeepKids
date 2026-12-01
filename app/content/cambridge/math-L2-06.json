@@ -1,0 +1,694 @@
+{
+  "key": "cambridge|math|2|6",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 6,
+  "title": "Money",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 6 'Money' (pages 102-108). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child learns why people made money by trying to swap, then uses rupee coins and notes to make totals, pay exactly, run a pretend shop and find change by counting up. They meet punch-marked coins and cleaner fish. The big ideas: money works because people agree on its value, and animals also trade without it.",
+  "goals": [
+    "By the end your child can name rupee coins and notes and say their values.",
+    "By the end your child can make an amount in more than one way.",
+    "By the end your child can add prices to find a total.",
+    "By the end your child can find change by counting up.",
+    "By the end your child can say that money value is an agreement."
+  ],
+  "words": [
+    [
+      "rupee",
+      "the money used in India; the sign is ₹"
+    ],
+    [
+      "coin",
+      "a small round piece of metal money"
+    ],
+    [
+      "note",
+      "a paper or plastic piece of money"
+    ],
+    [
+      "price",
+      "how much something costs"
+    ],
+    [
+      "total",
+      "how much altogether"
+    ],
+    [
+      "change",
+      "money given back when you pay more than the price"
+    ],
+    [
+      "barter",
+      "swapping goods without money"
+    ],
+    [
+      "save",
+      "keep money to use later"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Swapping and why we use money",
+      "goal": "Find by swapping things why people agreed on money.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What could you swap?",
+          "mins": 6,
+          "do": "Ask 'If we had no money, how could I get a notebook from the shop?' Listen. Say 'People swapped things like grain for cloth. That is called barter.'"
+        },
+        {
+          "kind": "act",
+          "title": "The swapping game (Activity a1)",
+          "mins": 16,
+          "do": "Do Activity a1. Give your child 5 small things (a pencil, a sticker, a biscuit, a button, a marble) and take 5 yourself. Try to swap fairly. Ask 'What if you want my pencil but I do not want your sticker?' (No deal.) Ask 'What would make swapping easier?' Good answer: 'Something everyone wants and accepts, like coins.' Say that is how money began.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 102)",
+          "mins": 8,
+          "do": "Open the book at the start of Unit 6 (page 102) and look at the pictures of coins and notes together. Follow the pages from 102 in order. Read aloud any 'Let's talk' box and let your child answer by talking. Show real coins at the same time."
+        },
+        {
+          "kind": "talk",
+          "title": "Money is an agreement",
+          "mins": 5,
+          "do": "Hold a ₹10 note and ask 'It is just paper. Why will a shopkeeper give you sweets for it?' Listen. Say 'People agree the paper is worth ten rupees. That agreement is what makes money work, and it is a human choice.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 102–103",
+        "5 small things for swapping, two sets",
+        "real coins and notes"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Coins and notes",
+      "goal": "Know the rupee coins and notes and add them to make amounts.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Feel the coins",
+          "mins": 7,
+          "do": "Put out real coins: ₹1, ₹2, ₹5, ₹10, and notes ₹10, ₹20, ₹50, ₹100. Ask 'What is printed on each? What is its size and colour? Which is worth the most?' Let your child sort them into coins and notes. Say 'Bigger or thicker does not mean worth more.' (Do not let your child put the coins in their mouth.)"
+        },
+        {
+          "kind": "do",
+          "title": "Make amounts",
+          "mins": 14,
+          "do": "Ask your child to make ₹7 using coins: ₹5 + ₹2, ₹2 + ₹2 + ₹2 + ₹1... Make ₹15, ₹20, ₹26. Ask 'What is the fewest coins for ₹12?' (₹10 and ₹2.) If stuck, start with the biggest coin that fits, then the next. Write each total as a sum: 5 + 5 + 2 = 12."
+        },
+        {
+          "kind": "read",
+          "title": "Counting money (book from page 104)",
+          "mins": 9,
+          "do": "Follow the book from page 104 on counting coins and notes, in order. Let your child hold real coins next to each picture."
+        },
+        {
+          "kind": "talk",
+          "title": "Which is more?",
+          "mins": 5,
+          "do": "Ask 'Which is more: one ₹10 note or three ₹2 coins?' (₹10.) Ask 'Which is heavier?' Say 'Money value is not weight or size.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 104–105",
+        "real coins and notes (or paper copies)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Different ways to make the same amount",
+      "goal": "Make an amount in many ways. Practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Ten ways",
+          "mins": 6,
+          "do": "Ask 'How can I pay ₹10 with coins?' List: one ₹10 coin, two ₹5, five ₹2, ten ₹1, ₹5+₹2+₹2+₹1. Ask 'How many ways can you find?' Say 'There are many ways to make the same amount.'"
+        },
+        {
+          "kind": "do",
+          "title": "Pay exactly",
+          "mins": 12,
+          "do": "Call out amounts 9, 14, 18, 25. Your child counts out the exact money. Ask for two different ways for ₹14. Ask 'Which uses fewer coins? Which would a shopkeeper like?' Swap places and let the child be the shopkeeper who checks you."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 106)",
+          "mins": 7,
+          "do": "Follow the book from page 106 on totals, in order. Ask your child to say each total aloud as they count."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Coins and totals (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Let your child use real coins to check each answer. Ask 'Which question needed a trick?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 106–107",
+        "real coins or paper money",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Maths in life: set up a shop",
+      "goal": "Run a pretend shop with real prices and add the cost of what you buy.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Price tags",
+          "mins": 6,
+          "do": "Write price tags for ten items at home: banana ₹6, biscuit ₹10, pencil ₹5, eraser ₹3, notebook ₹20, and so on. Say 'The price tells how much money for one item.'"
+        },
+        {
+          "kind": "act",
+          "title": "Shop game (Activity a2)",
+          "mins": 18,
+          "do": "Do Activity a2. Your child is the shopkeeper; you are the customer with ₹50 in coins and notes. Buy two items and let the child work out the total, take the money and give back change by counting up. Swap roles. Ask 'How much did I spend in all? Do I have enough for a third item?' If stuck, add the two prices by tens and ones.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (page 108)",
+          "mins": 6,
+          "do": "Look at the last page of the unit (page 108) with your child, and read aloud any investigation. Let your child answer by talking."
+        },
+        {
+          "kind": "talk",
+          "title": "Who sets prices?",
+          "mins": 5,
+          "do": "Ask 'Who decides a price? Why does a mango cost more in winter than in summer?' Say 'Prices change with how many mangoes are around and how many people want them. People decide, and prices can be fair or unfair.'"
+        }
+      ],
+      "need": [
+        "Textbook page 108",
+        "10 household items with price tags",
+        "real coins and notes",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Giving change",
+      "goal": "Find change by counting up from the price. Practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much is left?",
+          "mins": 6,
+          "do": "Ask 'You have ₹20 and spend ₹6. How much is left?' (₹14.) Do two more such questions. Say 'What is left is the change if you paid with a note and the shop took the price.'"
+        },
+        {
+          "kind": "do",
+          "title": "Counting up",
+          "mins": 14,
+          "do": "Teach counting up: a pencil costs ₹37 and you pay ₹50. Say aloud '37, then 3 more makes 40, then 10 more makes 50, so change is 13.' Let your child give you change with real coins by saying this aloud. Practise ₹6 from ₹10, ₹18 from ₹20, ₹45 from ₹100. Ask 'Why start from the price and go up to what you paid?' (It uses the same steps shopkeepers do.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Why change?",
+          "mins": 5,
+          "do": "Ask 'What if the shopkeeper had no coins to give back?' Say 'Shopkeepers need small coins. This is why people in markets ask for exact money.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Change (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Ask your child to say the counting up aloud for two items.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Worksheet 2",
+        "real coins and notes",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Old coins, fish markets and puzzles",
+      "goal": "Meet the oldest coins of India, and see how fish trade, and try Worksheet 3.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Saving",
+          "mins": 6,
+          "do": "Ask 'If you save ₹5 every week, how much after 4 weeks?' (₹20.) Ask 'After 10 weeks?' (₹50.) Say 'Saving is adding the same number again and again.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Punch-marked coins (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 aloud and show the page's picture if you have one. Ask the 'ask' question. Say 'Coins were made for people to use, but who made them, and who decided what they were worth, was always someone with power.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Cleaner fish (Activity a3)",
+          "mins": 8,
+          "do": "Do Activity a3. Tell your child that on coral reefs, small cleaner fish eat the pests off bigger fish, and the bigger fish let them. Scientists who study this describe it as a kind of market, because each side seems to choose a partner, and sometimes a bigger fish chooses another cleaner if one bites. Act it out with two toys and a few beans. Ask 'Is this like buying and selling? Where is the money?' (There is none; the food is the payment.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Money puzzles (challenge)",
+          "mins": 13,
+          "do": "Give Worksheet 3. Ask your child to say their plan aloud before answering each puzzle. For the written questions, let them talk first.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "a picture of a punch-marked coin if you can find one",
+        "2 toys and some beans"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 6 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: how many ₹2 make ₹10? ₹5 + ₹5 + ₹2? Make ₹17 with fewest coins. You pay ₹20 for a ₹13 book; change? What did people do before money?"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to be the shopkeeper and teach you, a toy or a younger person how to find change by counting up. Ask 'What do you say first?'"
+        },
+        {
+          "kind": "talk",
+          "title": "What is value?",
+          "mins": 5,
+          "do": "Ask 'What is precious but has no price? Does anything have a price that should not?' Let your child think. Say 'People disagree. A good question is better than a quick answer.'"
+        }
+      ],
+      "need": [
+        "Check questions",
+        "real coins"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Coins and totals",
+      "day": 3,
+      "sections": [
+        [
+          "A. Coins and notes",
+          [
+            {
+              "t": "fill",
+              "p": "₹5 + ₹5 + ₹2 = ₹____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ coins of ₹2 make ₹10.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is worth the most?",
+              "opts": [
+                "Three ₹5 coins",
+                "A ₹10 note",
+                "Four ₹2 coins",
+                "A ₹10 coin and a ₹2 coin"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which makes exactly ₹20?",
+              "opts": [
+                "₹10 + ₹5 + ₹2",
+                "₹10 + ₹5 + ₹5",
+                "₹10 + ₹2 + ₹2",
+                "₹5 + ₹5 + ₹5 + ₹2"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "₹1",
+                "₹2",
+                "₹5",
+                "₹50",
+                "₹100",
+                "₹500"
+              ],
+              "cats": [
+                "Usually a coin",
+                "A note"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Totals",
+          [
+            {
+              "t": "fill",
+              "p": "A pencil costs ₹5 and a rubber ₹3. Together they cost ₹____.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A banana costs ₹6 and a guava ₹9. Together ₹____.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Amma has ₹20 and buys a notebook for ₹12. Can she also buy a ₹10 pen?",
+              "opts": [
+                "Yes",
+                "No, she has ₹8 left"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "₹15 is a ₹10 coin and a ₹____ coin.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw the fewest coins to show ₹17."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Change and best buys",
+      "day": 5,
+      "sections": [
+        [
+          "A. Change",
+          [
+            {
+              "t": "fill",
+              "p": "You pay ₹10 for a ₹7 packet. Change: ₹____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You pay ₹50 for a ₹38 notebook. Change: ₹____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You pay ₹100 for a ₹65 bag. Change: ₹____",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You pay ₹60 for something costing ₹43. The change is:",
+              "opts": [
+                "₹7",
+                "₹10",
+                "₹17",
+                "₹27"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match the sum to its answer.",
+              "pairs": [
+                [
+                  "₹20 − ₹14",
+                  "₹6"
+                ],
+                [
+                  "₹50 − ₹25",
+                  "₹25"
+                ],
+                [
+                  "₹100 − ₹90",
+                  "₹10"
+                ],
+                [
+                  "₹30 − ₹18",
+                  "₹12"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the better buy?",
+              "opts": [
+                "2 pens for ₹12",
+                "1 pen for ₹7",
+                "They cost the same per pen",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "3 mangoes cost ₹10 each. Together ₹____.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Ravi has ₹45. He buys a toy for ₹29. He has ₹____ left.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do shopkeepers give change? What would happen if they could not?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A friend says a ₹5 coin is worth more than a ₹10 note because it is thicker. What do you say?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Money puzzles",
+      "day": 6,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "In how many different ways can ₹5 be made using only ₹1 and ₹2 coins?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "What is the fewest number of coins (₹1, ₹2, ₹5) to make ₹9?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Asha saves ₹5 every week. After 8 weeks she has ₹____.",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Karan saves ₹10 a week. He needs ₹60 for a kite. How many weeks?",
+              "opts": [
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Two notes make ₹70. One is ₹50. The other is ₹____.",
+              "a": [
+                "20"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Before money, people swapped things. What goes wrong when you try to swap a goat for a bag of rice?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A ₹10 note is just paper. Why do people accept it as worth ₹10?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Cleaner fish clean bigger fish and get food. How is this like shopping, and how is it different?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "The swapping game",
+      "day": 1,
+      "mins": 16,
+      "need": [
+        "5 small things for you and 5 for your child"
+      ],
+      "steps": [
+        "Give each person 5 things of their own.",
+        "Try to swap one thing for another that you both agree is fair.",
+        "Notice when a swap fails because the other person does not want what you have.",
+        "Talk about what would make swapping easier."
+      ],
+      "outcome": "A feel for why people made money."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: a pretend shop",
+      "day": 4,
+      "mins": 18,
+      "need": [
+        "10 household items with price tags",
+        "real coins and notes",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Price ten items between ₹3 and ₹30.",
+        "The customer buys two items; the shopkeeper adds the prices.",
+        "The customer pays; the shopkeeper counts up to give change.",
+        "Swap roles."
+      ],
+      "outcome": "Practice with totals and change using real money."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the cleaner fish market",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "2 toys",
+        "a few beans"
+      ],
+      "steps": [
+        "One toy is a big fish, the other a cleaner fish.",
+        "The cleaner fish 'eats pests' and gets a bean as food.",
+        "The big fish may swim away to another cleaner if it is bitten.",
+        "Talk about how each fish chooses."
+      ],
+      "outcome": "An idea of how animals trade services with no money."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The makers of punch-marked coins, India, from about the 6th century BCE",
+      "idea": "Some of the oldest coins in India are small silver pieces stamped with symbols such as suns, animals and plants, punched into the metal. They were used across the Ganges plain and parts of the south from around the 6th to 4th centuries BCE. Nobody knows the names of the people who made them.",
+      "then": "Coins like these let traders pay without swapping goods, and rulers and merchants could stamp their own marks.",
+      "now": "Historians agree punch-marked coins are among the earliest Indian coins but debate their exact dates and who issued each kind, because the coins carry no writing.",
+      "status": "debated",
+      "ask": "Why do you think a coin was stamped with a mark? Who would need to trust it?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is barter, and why did people start to use money?",
+      "a": "Swapping things; money makes swaps easier because everyone accepts it."
+    },
+    {
+      "q": "Which coin or note is worth more: ₹10 note or three ₹2 coins?",
+      "a": "The ₹10 note."
+    },
+    {
+      "q": "How can you make ₹14 with coins?",
+      "a": "For example ₹10 + ₹2 + ₹2, or ₹5 + ₹5 + ₹2 + ₹2."
+    },
+    {
+      "q": "What is the total of ₹6 and ₹9?",
+      "a": "₹15."
+    },
+    {
+      "q": "You pay ₹20 for a ₹13 book. What is your change?",
+      "a": "₹7."
+    },
+    {
+      "q": "How can you find change by counting up?",
+      "a": "Start at the price and count up to the money you paid."
+    },
+    {
+      "q": "Why do people accept paper notes as worth something?",
+      "a": "Because people agree they are, and trust the agreement."
+    }
+  ]
+}

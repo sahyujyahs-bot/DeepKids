@@ -1,0 +1,850 @@
+{
+  "key": "nios|math|3|1",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 1,
+  "title": "Reading, Understanding, Forming and Writing Numbers",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 1 (pages 1 to 30)",
+  "summary": "Your child counts and writes numbers from 1 to 1000 in digits and words, finds out why ten ones make a ten and ten tens make a hundred, and learns that the place of a digit decides its worth. They compare numbers with the signs for greater than, less than and equal to, find the numbers before and after, and put numbers in order. Along the way they meet ants that count steps, the Indian zero, and a number system built on twenty.",
+  "goals": [
+    "By the end your child can read and write numbers from 1 to 1000 in digits and in words.",
+    "By the end your child can say the place value of each digit of a two-digit or three-digit number.",
+    "By the end your child can write a number in expanded form, like 248 = 200 + 40 + 8.",
+    "By the end your child can compare two numbers using the signs >, < and =.",
+    "By the end your child can say the number before and the number after, and write numbers in ascending and descending order.",
+    "By the end your child can say why zero is needed to hold a place."
+  ],
+  "words": [
+    [
+      "digit",
+      "one of the signs 0 to 9 used to write numbers"
+    ],
+    [
+      "ones",
+      "the place on the right of a number; how many single things"
+    ],
+    [
+      "tens",
+      "the second place from the right; how many bundles of ten"
+    ],
+    [
+      "hundreds",
+      "the third place from the right; how many bundles of a hundred"
+    ],
+    [
+      "thousand",
+      "one thousand is ten hundreds; the first four-digit number is 1000"
+    ],
+    [
+      "place value",
+      "what a digit is worth because of where it sits in the number"
+    ],
+    [
+      "expanded form",
+      "a number broken into its parts, like 248 = 200 + 40 + 8"
+    ],
+    [
+      "greater than (>)",
+      "the sign that opens towards the bigger number"
+    ],
+    [
+      "less than (<)",
+      "the sign that points to the smaller number"
+    ],
+    [
+      "ascending",
+      "going up in order, small to big"
+    ],
+    [
+      "descending",
+      "going down in order, big to small"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Numbers are everywhere",
+      "goal": "Find numbers in your own home and learn to read and write 1 to 9 in digits and in words (pages 1 to 3).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many of us?",
+          "mins": 8,
+          "do": "Before opening the book, ask your child to find out three things: how many people live in your home, how many steel plates are on the shelf, how many windows there are. Let them count aloud while touching each one. Ask 'What did you do to get the answer?' Listen for 'I said one, two, three and pointed.' Say 'Counting is the oldest maths there is. Today we start Lesson 1 of the NIOS book and learn to read, write and understand numbers.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why we keep numbers (page 1)",
+          "mins": 10,
+          "do": "Read section 1.1 on page 1 aloud: shops, homes and offices keep their records in numbers. Ask 'Where do you see numbers at the shop, on a bus, on a calendar?' Good answers: price tags, bus number, date. Then ask your child to say 1 to 5 in the home language (for example Tamil ondru, irandu, moondru, naangu, aindhu; Hindi ek, do, teen, chaar, paanch). Say 'The names are different but the amount is the same. The signs 1, 2, 3 are also something people agreed on, and we agreed on the same ones almost everywhere.'"
+        },
+        {
+          "kind": "do",
+          "title": "Read 1 to 9 in digits and words (pages 2 and 3)",
+          "mins": 12,
+          "do": "Look at the table on page 2. Put out 1 bean, then 2, then 3 and so on up to 9, in a row on the floor. For each group your child says the number, writes the digit, then copies the word from the book. Then read the Remember box on page 3: one-digit numbers are called ones or units; 1 is the least and 9 is the greatest. Ask 'Why can 9 not be bigger than 9 in this group?' Listen for 'because 10 has two digits.' If stuck, hold up 10 beans and ask 'How many digits do we need to write this?' Then do 'Let us see what you have learnt 1.1' on page 3 together."
+        },
+        {
+          "kind": "act",
+          "title": "Count it at home (Activity a1)",
+          "mins": 10,
+          "do": "Do Activity a1 now. Your child chooses three kinds of things in the home, counts each, and writes the number in digits and in words in the notebook. Do not correct spelling yet; ask 'How do you know you counted every one and none twice?' Good answer: 'I moved each one to a new pile as I counted.' Say 'Careful counting is a skill, not a trick.'",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 1 to 3",
+        "beans, matchsticks or small stones (about 50)",
+        "notebook and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ten, and the numbers to twenty",
+      "goal": "Find out that one more than 9 is 10, a group of one ten, and read and write 10 to 20 (pages 4 to 8).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Nine mangoes and one more (page 4)",
+          "mins": 8,
+          "do": "Count out 9 beans (or 9 mangoes if you have them). Ask 'What if I add one more?' Let your child say ten. Read the top of page 4: 9 + 1 = 10. Show the + sign and the = sign and say 'plus' and 'equals'. Ask 'How many digits does 10 have?' (Two.) Point to the 1 and say 'This 1 is a group of ten.' Point to the 0 and say 'and no ones left over.'"
+        },
+        {
+          "kind": "do",
+          "title": "Bundle ten sticks (page 5)",
+          "mins": 10,
+          "do": "Give your child 20 matchsticks or ice-cream sticks and two rubber bands. Say 'Make a bundle of exactly ten.' Check by counting. Now lay one bundle and 3 loose sticks and ask 'What number is this?' (13.) Do the same for 11, 15, 18. Then read the table on page 5: each line adds 1 to the number before. Ask 'Why does 19 + 1 make a new bundle?' Listen for 'ten ones make one ten.' If stuck, add loose sticks one at a time to the bundle of nine."
+        },
+        {
+          "kind": "talk",
+          "title": "Odd names: eleven and twelve (pages 5 and 6)",
+          "mins": 8,
+          "do": "Say the names aloud together, eleven to twenty. Ask 'Which names sound like they come from the digits, and which do not?' Thirteen to nineteen end in teen and mean three-and-ten and so on; eleven and twelve are old English words that do not follow the pattern. Say 'In Hindi and Tamil the number names have their own oddities too. Names are what people said long ago, but the amount is always one bundle and some loose ones.' Read the Remember box on page 6: 10 is the least two-digit number."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 1.2 (pages 6 to 8)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 1.2' (i) to (vii) on pages 6 to 8 together, one at a time. Let your child write answers with the sticks in view. For (iv), join digits to words, let them read each word aloud first. For (vii), ask them to say the answer in words before writing. If one is wrong, say 'Show me with the sticks' instead of correcting."
+        },
+        {
+          "kind": "talk",
+          "title": "Counting in twenties (Voice v2)",
+          "mins": 6,
+          "do": "Read Voice v2 in your own words: the Maya counted in twenties. Hold up all your fingers and toes with your child and count to 20. Ask the question at the end of the voice and listen. Say 'Ten is the number we chose to start a new bundle, maybe because of our fingers. It is a choice, and the maths still works.'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 4 to 8",
+        "20 matchsticks or ice-cream sticks and 2 rubber bands",
+        "pencil and notebook"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "21 to 99 and the hundred chart",
+      "goal": "Read and write 21 to 99, find patterns on a hundred chart, and meet the ants that count their steps (pages 8 to 10).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make a hundred chart",
+          "mins": 12,
+          "do": "Draw a grid of 10 rows and 10 columns on a big sheet. Write 1 to 100 in order, row by row. Then read page 9 (51 to 99 table) as you fill. Ask 'What do you notice going down a column?' Good answers: 'the last digit stays the same', 'the tens digit goes up by one'. Colour every number that ends in 0 yellow. Say 'The pattern is here for everyone, in any language.'"
+        },
+        {
+          "kind": "do",
+          "title": "Names and digits (pages 8 and 9)",
+          "mins": 10,
+          "do": "Read the number names from 21 to 50 on page 8 aloud together. Ask your child to pick any number on the chart and say its name; you say a name and they find the number. Ask 'Which is easier, 47 as digits or as words, forty-seven?' Say 'The digits work like a machine: 4 in the tens place, 7 in the ones place. Names are the same idea in words: forty and seven.' Do 'Let us see what you have learnt 1.3 (i)' on pages 12 and 13 later, not today."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: ants that count steps (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2. Read the steps aloud: your child counts steps from your door to the gate, then walks back counting backwards. Then tell the story of the Cataglyphis desert ants: scientists found that these ants seem to keep count of their steps to find home across sand with no landmarks. Say 'Nobody has asked the ants, so we say seem. But the experiment is very clever.' Ask 'What would happen if an ant had longer legs?' Let them guess.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "The last two-digit number (page 10)",
+          "mins": 8,
+          "do": "Read the Remember box on page 10: 99 is the greatest two-digit number. Ask 'What is one more than 99?' Let them guess and say 'Tomorrow we find out what happens to our two digits.' Ask 'Where have you seen numbers that are bigger than 99?' (Price of a bag of rice, bus fare to a faraway city, the number of steps up the temple.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 8 to 10",
+        "big sheet of paper, ruler, pencil, colours",
+        "a few beans for the ant activity (optional)"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "One hundred and one thousand",
+      "goal": "See that 99 + 1 is 100, that 999 + 1 is 1000, and name the least and greatest numbers of each size (pages 10 to 13).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Ten tens make a hundred (Activity a3)",
+          "mins": 14,
+          "do": "Do Activity a3. Give your child 100 dry beans or chickpeas and ten small bowls or katoris. Ask them to make piles of ten and put each pile in a bowl. Then ask 'How many bowls full? How many beans in all?' (10 bowls, 100 beans.) Add one more bean in front: 101. Say 'The new digit is a hundred. Ten tens make one hundred.' Read page 10 (1.5) and the table 101 to 110.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "999 + 1 = 1000 (pages 11 and 12)",
+          "mins": 8,
+          "do": "Read section 1.6 on page 11. Write 999 and ask 'What is one more?' Let them guess. Show the Remember box: 999 is the greatest three-digit number and 1000 is the least four-digit number. On page 12 look at the list 199 + 1 = 200, 299 + 1 = 300 and so on. Ask 'What do you notice?' (The hundreds digit goes up by one and the others become 0.) If stuck, count with beans: 9 hundreds and 9 tens and 9 ones, then add one."
+        },
+        {
+          "kind": "do",
+          "title": "Least and greatest (page 12)",
+          "mins": 8,
+          "do": "Ask these quick questions and write the answers: least one-digit number (1), greatest one-digit number (9), least two-digit (10), greatest two-digit (99), least three-digit (100), greatest three-digit (999), least four-digit (1000). Say 'Notice 0 is left out of the one-digit list on this page because we are counting things; later you will see zero is a very special number.' Then do 'Let us see what you have learnt 1.3' (ii) to (iv) on pages 12 and 13."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core) together. Let your child read each item aloud before answering. For the place-value questions, put out the bean bowls to check.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 10 to 13",
+        "100 dry beans or chickpeas, ten small bowls",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Place value: where a digit sits",
+      "goal": "Learn that the same digit is worth different amounts in different places, and that zero keeps a place (pages 13 to 15).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Same digit, different worth",
+          "mins": 7,
+          "do": "Write 33 on paper. Ask 'Are both 3s the same?' Let them think. Put 3 loose beans and then a bundle of 3 tens (30 beans). Say 'The first 3 is worth 3. The second 3 is worth 30. Where the digit sits decides its worth.' Say that this is called place value."
+        },
+        {
+          "kind": "read",
+          "title": "Tens and ones (pages 13 and 14)",
+          "mins": 10,
+          "do": "Read sections 1.7 and 1.8 on pages 13 and 14 aloud. Look at 18: 8 ones and one ten. Draw a place-value mat on paper with two columns, Tens and Ones, and show 25 with 2 bundles and 5 sticks. Ask 'What is the value of 2 in 25? Of 5?' Listen for 20 and 5. Write 25 = 2 tens + 5 ones = 20 + 5."
+        },
+        {
+          "kind": "do",
+          "title": "Three digits: hundreds, tens, ones (page 14)",
+          "mins": 10,
+          "do": "Read section 1.9: the number 325 has 3 hundreds, 2 tens and 5 ones. Make it with beans and bowls from yesterday, or draw it on a three-column mat (Hundreds, Tens, Ones). Ask 'What is the value of each digit?' (300, 20, 5.) Now show 405 and ask 'What goes in the tens column?' Read the Remember box on page 15: the place value of zero is always zero, but the zero keeps the other digits in their places. Ask 'What would 45 be if we left out the zero in 405?' (A different number.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Zero and the Indian place-value system (Voice v1)",
+          "mins": 13,
+          "do": "Read Voice v1 in your own words. Ask the question at the end and listen. Say that place value with a zero is one of the great ideas of the world, and that it did not come from one person: different peoples found different ways to show 'nothing here'.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 13 to 15",
+        "beans, bowls, paper, pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Expanded form",
+      "goal": "Break a number into hundreds, tens and ones and write it in expanded form (pages 15 to 17).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Break the number apart (page 15)",
+          "mins": 10,
+          "do": "Read section 1.10 on page 15: 65 = 60 + 5 and 248 = 200 + 40 + 8. Write 7 two-digit numbers on cards (for example 34, 58, 72, 90, 15, 83, 49). Your child picks a card, builds it with bundles and sticks, then writes it in expanded form. Ask 'Why do we write + 0 for 40?' (Because the ones place has nothing; both ways are right.) Read the Note on the page: count the digits to the right of a digit and write that many zeros after it."
+        },
+        {
+          "kind": "act",
+          "title": "Digit-card game (Activity a4)",
+          "mins": 12,
+          "do": "Do Activity a4: your child makes three-digit numbers from digit cards and writes them in expanded form. Play two rounds. In round one you draw the cards; in round two your child draws. Check each with the Note on page 15. Say 'The biggest number you can make from 3, 0 and 5 is 530 and the smallest (without starting with zero) is 305.' Ask them to check this.",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 1.4 (pages 16 and 17)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 1.4' (i) to (vi) on pages 16 and 17 with your child, taking one a day if they tire. For (iii), say each place aloud: 'the 6 in 65 is in the tens place'. For (iv) and (v), let them say the expanded form aloud first. If stuck, show the number with sticks."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch) now. For the written question about zero, let your child explain aloud first, then write one sentence.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 15 to 17",
+        "digit cards 0 to 9 (make from paper)",
+        "beans or sticks",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Bigger, smaller, equal",
+      "goal": "Compare numbers with the symbols for greater than, less than and equal to, and find the number before and after (pages 17 to 21).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Who has more?",
+          "mins": 6,
+          "do": "Say 'Meena has 45 rupees and Ravi has 54 rupees. Who has more?' Let your child answer and explain. Good reasoning: 'Look at the tens first, 5 tens is more than 4 tens.' Say 'We will learn the signs maths people use to write this.'"
+        },
+        {
+          "kind": "read",
+          "title": "The symbols = < > (pages 17 to 19)",
+          "mins": 12,
+          "do": "Read section 1.11 on pages 17 and 18. Draw two big arrows > and <. Say 'The open mouth faces the bigger number.' Write 6 < 9 and 7 > 5 and 6 = 6 and have your child read each aloud. Read page 19: compare tens first, then ones; for three digits, compare hundreds, then tens, then ones. Try 385 and 428 together. Ask 'How can you tell without counting?' (The hundreds digit.)"
+        },
+        {
+          "kind": "act",
+          "title": "Higher number wins (Activity a5)",
+          "mins": 10,
+          "do": "Do Activity a5, a two-player card game. Each player turns over two digit cards and makes a two-digit number; whoever's number is bigger says it with the symbol aloud ('forty-seven is greater than thirty-nine'). Play ten rounds, then three-digit numbers. Say 'Ties are fine. Equal numbers have a symbol too.'",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Before and after (pages 20 and 21)",
+          "mins": 12,
+          "do": "Read section 1.13.1 on page 20: to find the number before, subtract 1; to find the number after, add 1. Do the table on pages 20 and 21 with your child. Do 'Let us see what you have learnt 1.5' on page 20 and 1.6 on page 21. Ask 'What is the number before 100? After 999?' (99, 1000.) If stuck, count on the hundred chart."
+        }
+      ],
+      "need": [
+        "Textbook pages 17 to 21",
+        "digit cards 0 to 9",
+        "pencil and notebook"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Counting up and down; review and teach it back",
+      "goal": "Write numbers in ascending and descending order, and show everything learnt in the lesson (pages 21 to 25).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Up and down (pages 21 and 22)",
+          "mins": 10,
+          "do": "Read section 1.13.2 on pages 21 and 22: add 1 each time to go up (ascending), subtract 1 each time to go down (descending). Do 'Let us see what you have learnt 1.7' on page 22. Then climb the stairs of your home counting up from 1, and come back down counting down. Ask 'Which direction is ascending?' (Up, like climbing.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Let your child talk through the written questions before writing. For the question 'Is a number with more digits always bigger?', ask them to try 99 and 100, and then 5 and 12.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Use beans and bowls where your child needs them. If an answer is wrong, say 'Show me with the beans' instead of telling them. Also look at 'Let us Revise' on page 23 and do two or three questions from the Exercise on pages 24 and 25 for revision."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or a family member: how to read 407 and write it in words, what each digit is worth, and how to compare 407 and 470. Then ask the big question: 'Is zero a number, or is it just a way to hold a place?' Listen. Say 'Both are true: zero holds a place, and mathematicians also treat it as a number you can add and subtract. People took a long time to agree on that.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 21 to 25",
+        "beans and bowls",
+        "a soft toy",
+        "pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Numbers to 1000",
+      "day": 4,
+      "sections": [
+        [
+          "A. Reading numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "What is one more than 19?",
+              "opts": [
+                "18",
+                "20",
+                "29",
+                "100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "99 + 1 = ____",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each number to its name.",
+              "pairs": [
+                [
+                  "3",
+                  "Three"
+                ],
+                [
+                  "12",
+                  "Twelve"
+                ],
+                [
+                  "19",
+                  "Nineteen"
+                ],
+                [
+                  "40",
+                  "Forty"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the greatest two-digit number?",
+              "opts": [
+                "10",
+                "90",
+                "99",
+                "100"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The least three-digit number is ____.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many digits does 1000 have?",
+              "opts": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Place value",
+          [
+            {
+              "t": "mcq",
+              "p": "In 325, what is the 2 worth?",
+              "opts": [
+                "2",
+                "20",
+                "200",
+                "300"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "In 537, the 5 is worth ____.",
+              "a": [
+                "500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In 407, the digit in the tens place is ____.",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the value of the 0 in 805?",
+              "opts": [
+                "0",
+                "5",
+                "80",
+                "800"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Place value and expanded form",
+      "day": 6,
+      "sections": [
+        [
+          "A. Expanded form",
+          [
+            {
+              "t": "fill",
+              "p": "492 = ____ + 90 + 2",
+              "a": [
+                "400"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "609 = 600 + ____ + 9",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 hundreds + 0 tens + 4 ones = ____",
+              "a": [
+                "704"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "56 = 50 + ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is 300 + 60 + 8?",
+              "opts": [
+                "368",
+                "386",
+                "3068",
+                "638"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Sizes of numbers",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these numbers by how many digits they have.",
+              "items": [
+                "87",
+                "305",
+                "1000",
+                "99",
+                "100",
+                "999"
+              ],
+              "cats": [
+                "Two digits",
+                "Three digits",
+                "Four digits"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number has 4 in the hundreds place?",
+              "opts": [
+                "45",
+                "405",
+                "504",
+                "540"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Write each number in a Hundreds, Tens, Ones table.",
+              "cols": [
+                "Hundreds",
+                "Tens",
+                "Ones"
+              ],
+              "rows": 3,
+              "prefill": [
+                "237",
+                "450",
+                "906"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we need the zero in 405? What would happen if we wrote 45?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Compare and order",
+      "day": 8,
+      "sections": [
+        [
+          "A. Symbols and order",
+          [
+            {
+              "t": "mcq",
+              "p": "Which sign goes in 442 __ 565?",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which sign goes in 968 __ 968?",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which sign goes in 695 __ 691?",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Write from smallest to biggest: 305, 53, 350, 35. ____, ____, ____, ____",
+              "a": [
+                "35",
+                "53",
+                "305",
+                "350"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number before 700 is ____ and the number after is ____.",
+              "a": [
+                "699",
+                "701"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Counting down from 603: 603, 602, 601, ____, ____",
+              "a": [
+                "600",
+                "599"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think about it",
+          [
+            {
+              "t": "fill",
+              "p": "How many different three-digit numbers can you make from the digits 3, 0 and 5, using each once and not starting with 0? ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair is in descending order?",
+              "opts": [
+                "46, 47, 48",
+                "52, 51, 50",
+                "30, 40, 20",
+                "99, 100, 101"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Is a number with more digits always bigger? Test it with 99 and 100, and with 5 and 12, and explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Meena has 99 rupees and Ravi has 101 rupees. Who has more? How do you know without counting the notes?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: counting at home",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "notebook",
+        "pencil"
+      ],
+      "steps": [
+        "Choose three kinds of things at home: for example plates, cups, windows.",
+        "Count each kind, touching or moving each one only once.",
+        "Write the number in digits and then in words in your notebook.",
+        "Ask a family member to count the same things. Do you get the same answers?",
+        "Say which thing there is the most of."
+      ],
+      "outcome": "A short list of home counts, in digits and words, and the habit of counting once and only once."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: ants that count their steps",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "a pencil",
+        "a notebook",
+        "a few friends or family members"
+      ],
+      "steps": [
+        "Count your steps from the door to the gate. Write the number.",
+        "Walk back to the door, counting down from that number to 0.",
+        "Now take very small steps and count again. Is the number bigger or smaller?",
+        "Talk: desert ants (Cataglyphis) seem to keep count of their steps to find their way back to the nest. Scientists made some ants walk on tiny stilts and some on shortened legs. What do you think happened?",
+        "Answer: the stilted ants walked too far and the short-legged ants stopped too soon. Say why this fits a step-counting story."
+      ],
+      "outcome": "A count of your own steps, and a first meeting with an animal that seems to count."
+    },
+    {
+      "id": "a3",
+      "title": "Ten tens make a hundred",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "100 dry beans or chickpeas",
+        "10 small bowls or katoris"
+      ],
+      "steps": [
+        "Pick up the beans and put them in piles of exactly 10.",
+        "Put each pile in a bowl. Count the bowls.",
+        "Now put one more bean in front of the bowls. What number is it?",
+        "Take two beans away. What number now?",
+        "Take one whole bowl away. What number now?"
+      ],
+      "outcome": "A hands-on feel for one hundred as ten tens."
+    },
+    {
+      "id": "a4",
+      "title": "Digit-card game",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "10 paper cards numbered 0 to 9",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Shuffle the cards face down.",
+        "Turn over three cards and make a three-digit number with them.",
+        "Write the number and its expanded form, for example 538 = 500 + 30 + 8.",
+        "Rearrange the same cards to make the biggest and the smallest number you can.",
+        "Swap with another player and check each other."
+      ],
+      "outcome": "Practice in place value and expanded form, and a first look at largest and smallest numbers from the same digits."
+    },
+    {
+      "id": "a5",
+      "title": "Higher number wins",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "digit cards 0 to 9",
+        "pencil"
+      ],
+      "steps": [
+        "Each player turns over two cards and makes the biggest two-digit number they can.",
+        "Say the two numbers aloud with the sign: for example 'fifty-four is greater than forty-five'.",
+        "The player with the greater number takes a point.",
+        "Play ten rounds, then play with three cards for three-digit numbers.",
+        "Count the points, in digits and in words."
+      ],
+      "outcome": "Fast, friendly practice in comparing numbers and reading the signs."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Brahmagupta (about 598 to about 668 CE), India, who worked in Bhinmal in Rajasthan",
+      "idea": "In his book Brahmasphutasiddhanta (628 CE), Brahmagupta wrote rules for working with zero as a number, such as what happens when you add a number and zero. The Indian way of writing numbers with place value and a zero is much older than his book; the oldest known written zero in India, a dot, is in the Bakhshali manuscript.",
+      "then": "Zero as a number was new to many peoples. Some of Brahmagupta's rules were later changed: he tried to say what zero divided by zero is, and mathematicians today say that cannot be given a single answer.",
+      "now": "The Indian numerals with zero travelled to the Arab world, where al-Khwarizmi (about 780 to 850 CE) wrote about them, and to Europe, where Fibonacci's book Liber Abaci (1202) helped to spread them. The age of the Bakhshali manuscript is still discussed by historians: radiocarbon tests in 2017 gave a date for parts of about the 3rd or 4th century CE, and some historians question what that means.",
+      "status": "accepted",
+      "ask": "Without zero we could not tell 45 from 405. Ask your child: what else in the world holds a place and has nothing in it? (An empty seat on a bus. A blank on a form.)",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "The Maya of Mexico and Central America, about 2000 years ago",
+      "idea": "The Maya counted in twenties, not tens: dots stood for one, bars for five, and a shell shape stood for zero, which held an empty place, as the zero does in our 405. They wrote numbers up the page, with the biggest place at the top.",
+      "then": "After the Spanish arrived, most Maya books were burned or lost, and only a very few survive.",
+      "now": "Scholars have read the surviving books and carved stones and understand the Maya numbers well. They show that there is more than one way to build a number system.",
+      "status": "accepted",
+      "ask": "We count in tens, maybe because we have ten fingers. If we had counted fingers and toes, would 20 be the number that starts a new bundle? What would 100 look like then?",
+      "day": 2
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the greatest two-digit number? What is one more than it?",
+      "a": "99. One more is 100, the least three-digit number."
+    },
+    {
+      "q": "Write 305 in expanded form. What does the 0 do?",
+      "a": "300 + 0 + 5. The zero holds the tens place, so the 3 stays worth 300 and the 5 worth 5."
+    },
+    {
+      "q": "What is the 7 worth in 472? In 724?",
+      "a": "70 in 472 and 700 in 724."
+    },
+    {
+      "q": "Which is greater, 465 or 483? How do you know?",
+      "a": "483. The hundreds digits are equal; compare the tens: 8 is more than 6."
+    },
+    {
+      "q": "Write the numbers from 997 to 1000 in order and say which is the first four-digit number.",
+      "a": "997, 998, 999, 1000. 1000 is the first four-digit number."
+    },
+    {
+      "q": "What are the numbers before and after 600?",
+      "a": "599 and 601."
+    },
+    {
+      "q": "What does ascending mean? What does descending mean?",
+      "a": "Ascending is going up (adding 1 each time); descending is going down (taking 1 each time)."
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "key": "nios|math|3|7",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 7,
+  "title": "Geometrical Figures",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 7 (pages 105 to 115; Assessment Sheet 3 pages 116 to 120 and the model paper pages 121 to 125 are for practice)",
+  "summary": "Your child goes on a shape hunt, learns what geometry means, and meets points, line segments, open and closed figures, triangles, quadrilaterals, rectangles, squares and circles. They find that the straight path is the shortest, draw shapes with ropes, pegs and rulers, name the cuboid, cube, cylinder, cone and sphere, and make designs. They meet spider webs, rope rules from ancient India, and the women who draw kolam.",
+  "goals": [
+    "By the end your child can say what geometry is about and find shapes in the home.",
+    "By the end your child can say what a point and a line segment are, and that a straight line segment is the shortest way between two points.",
+    "By the end your child can tell open figures from closed figures.",
+    "By the end your child can name and describe a triangle, quadrilateral, rectangle, square and circle.",
+    "By the end your child can name a cuboid, cube, cylinder, cone and sphere and say how many faces a cube has.",
+    "By the end your child can say that rules for shapes, such as whether a square is a rectangle, are agreed by people."
+  ],
+  "words": [
+    [
+      "geometry",
+      "the study of shapes and how to draw and measure them"
+    ],
+    [
+      "point",
+      "a place with no size; we show it with a dot"
+    ],
+    [
+      "line segment",
+      "a straight path between two points, the shortest way between them"
+    ],
+    [
+      "closed figure",
+      "a figure shut all the way round"
+    ],
+    [
+      "open figure",
+      "a figure with a gap"
+    ],
+    [
+      "triangle",
+      "a closed figure with 3 straight sides"
+    ],
+    [
+      "quadrilateral",
+      "a closed figure with 4 straight sides"
+    ],
+    [
+      "rectangle",
+      "a quadrilateral with opposite sides equal and square corners"
+    ],
+    [
+      "square",
+      "a quadrilateral with all sides equal and square corners"
+    ],
+    [
+      "circle",
+      "all the points at the same distance from a centre"
+    ],
+    [
+      "solid",
+      "a shape with length, breadth and height that takes up space"
+    ],
+    [
+      "face",
+      "a flat side of a solid"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Shapes all around us",
+      "goal": "Go on a shape hunt and learn what the word geometry means (pages 105 and 106).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Shape hunt (Activity a1)",
+          "mins": 12,
+          "do": "Do Activity a1. Walk through the home or kitchen with your child and find five things that look like a rectangle, a square, a triangle, a circle and a box. Good finds: a door (rectangle), a rumal or tile (square), a folded samosa or a roof end (triangle), a steel plate or chapati (circle), a matchbox (box). Ask 'What is the same about all rectangles you found?' Listen for 'four corners' or 'opposite sides the same'. Say 'Today is Lesson 7 of the NIOS book, shapes, which is called geometry.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "What is geometry? (page 105)",
+          "mins": 10,
+          "do": "Read section 7.1 on page 105: geometry is about drawing and measuring shapes, and it helps us build houses, roads, gardens, tables and almirahs. The word comes from two old Greek words: geo, earth or land, and metron, measure. Say 'Land measurement. That is where the word began. People in Egypt, India and elsewhere needed to mark fields again after floods and for building, so they learnt to draw and measure shapes carefully.' Ask 'Who in your town measures land or builds with shapes?' (A mason, a tailor, a carpenter.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Look at the pictures (page 106)",
+          "mins": 10,
+          "do": "Look at the pictures of buildings and objects on pages 105 and 106. Ask your child to name the shape of each part: roof, door, pillar, ball, cup, cone. Ask 'Which shapes are flat, like a drawing? Which shapes are solid, like a box you can hold?' Say 'Flat shapes have length and breadth. Solid shapes also have height: they take up space.' Sort the things from the hunt into flat and solid on a mat."
+        },
+        {
+          "kind": "do",
+          "title": "Draw what you saw",
+          "mins": 8,
+          "do": "Ask your child to draw five shapes from the shape hunt in a notebook and write the name under each. Ask 'Which was the hardest to draw? Why?' Good answers: the circle, because it must be round all the way. Say 'Tomorrow we start with the smallest piece of geometry, a point.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 105 and 106",
+        "notebook and pencil",
+        "things from around the home"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Points and line segments",
+      "goal": "Learn what a point is, join points to make line segments, and find the shortest way between two points (page 107).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "A point and a line segment (page 107)",
+          "mins": 10,
+          "do": "Read section 7.2 on page 107. Make a dot with a pencil. Say 'A point has no length, breadth or height; the dot on paper is only a picture of a point.' Make two dots and join them with a ruler. Say 'A line segment is made by joining two points.' Note that the book allows a line segment to be straight or curved. Say 'Mathematicians now use the word line segment only for the straight one and call a bendy one a curve. The book uses an older, wider meaning, and both are fine if we say which we mean.'"
+        },
+        {
+          "kind": "exp",
+          "title": "The shortest way (Experiment e1)",
+          "mins": 12,
+          "do": "Do Experiment e1. Mark two pegs or fingers on the floor. Join them with a string pulled tight, and then with a wavy string. Measure both strings. Ask 'Which is shorter?' (The straight one.) Say 'The straight line segment is the shortest way between two points. The book says that too, on page 107.' Ask 'Why do you walk straight to the gate when you are late?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Figures from straight and curved lines (page 107)",
+          "mins": 10,
+          "do": "Look at the examples on page 107: figures made of only straight line segments, only curved, and both. Ask your child to draw one of each: a triangle (straight), a circle or a loop (curved), and a letter D or a semicircle (both). Ask 'Can you make a shape with only one line segment? With two?' (A closed shape needs at least three straight sides.) If stuck, use the ruler."
+        },
+        {
+          "kind": "talk",
+          "title": "A point and nothing",
+          "mins": 8,
+          "do": "Ask 'Can you draw a point so small that it has no size?' Let them try. Say 'You cannot. Every dot has a size. A point is an idea in the mind. Maths is full of ideas like that, and we draw pictures to think with them.' Say 'This is one reason maths is a human choice: we agree on a rule, such as a point has no size, and then see what follows.'"
+        }
+      ],
+      "need": [
+        "Textbook page 107",
+        "ruler, pencil, paper",
+        "string, two pegs or sticks"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Open and closed figures, and spiders' webs",
+      "goal": "Tell open figures from closed ones and look at how spiders build webs (pages 108 and 109).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Open and closed (page 108)",
+          "mins": 10,
+          "do": "Read section 7.3 on page 108. Draw a circle and a letter C. Ask 'Which one is closed all round? Which one has a gap?' Read the Note: when we draw a closed figure we start at a point and come back to the same point; when we draw an open one we end at another point. Ask your child to trace a bangle (closed) and a horseshoe (open) with a finger. Ask 'Can an open figure hold water? A closed one?' (A closed figure shuts something in; an open one lets it out.)"
+        },
+        {
+          "kind": "do",
+          "title": "Sort open and closed",
+          "mins": 12,
+          "do": "Cut or draw 12 shapes and lines on cards: a triangle, a square, a circle, a letter C, a wavy line, a straight line, a heart, the number 8, a horseshoe, a ring and so on. Ask your child to sort them into open and closed. Ask 'Where does the 8 belong?' (Closed: it has two closed parts.) Say that a closed figure is shut all the way round and can have no gaps, however small."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: spiders and their webs (Activity a2)",
+          "mins": 12,
+          "do": "Do Activity a2. Look for a spider's web outside or look at a picture. Ask 'What shapes can you see?' Good answers: a circle in the middle, straight lines like spokes of a wheel, lines that go round and round. Say 'Many garden spiders build a frame, then straight threads from the centre like the spokes of a bicycle wheel, then a spiral.' Then draw it together: 8 straight lines from a point, then join them around with straight segments to make a web.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Does a spider know geometry?",
+          "mins": 6,
+          "do": "Ask 'Does the spider measure with a ruler?' Say 'No. Scientists study how spiders build webs and think the spider's body and its habits make the shapes, as it walks and pulls its thread. How much the spider plans is still studied.' Ask 'Do you need to know the word triangle to see that a roof is strong?'"
+        }
+      ],
+      "need": [
+        "Textbook page 108",
+        "paper, pencil, ruler",
+        "cards",
+        "a web picture or a real spider's web outdoors"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Triangles, quadrilaterals, rectangles, squares and circles",
+      "goal": "Count sides and corners, tell a rectangle from a square, and draw a circle with a string (page 108).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Names and rules (page 108)",
+          "mins": 10,
+          "do": "Read section 7.4 on page 108 with the picture table. Say each rule: a triangle is closed with 3 straight sides; a quadrilateral is closed with 4 straight sides; a rectangle is a quadrilateral with opposite sides equal and all corners square; a square is a quadrilateral with all sides equal and all corners square; a circle is made by a point going round at the same distance from one fixed point. Say 'Where the book says vertical it means square corner, a right angle.' Ask 'Is a square also a rectangle?' (By the book's rule, yes: opposite sides equal and square corners.)"
+        },
+        {
+          "kind": "act",
+          "title": "Rope and string shapes (Activity a3)",
+          "mins": 14,
+          "do": "Do Activity a3. Make a rectangle on the ground with a 12-step string or rope: put 3 pegs, and make the sides 3 and 4 stretches with square corners that you check against a book corner. Make a circle: tie a string to a peg, hold a chalk or stick at the other end and walk round with the string tight. Say 'Builders in India have used ropes and pegs to make squares for thousands of years.' Then do Voice v2.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Baudhayana and the rope (Voice v2)",
+          "mins": 6,
+          "do": "Read Voice v2 in your own words. Ask the question at the end. Say that these rope rules were written down in Sanskrit and used to build altars, and that mathematicians still read them.",
+          "ref": "v2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child have their drawings and string shapes to hand. For the sorting item, ask them to say 'open' or 'closed' with a reason.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 108",
+        "string or rope about 12 steps long, 3 pegs or sticks",
+        "chalk or a stick",
+        "a book (to check square corners)"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Solid shapes, and designs",
+      "goal": "Meet the cuboid, cube, cylinder, cone and sphere, and make designs and models (pages 109 and 110).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Five solids (page 109)",
+          "mins": 10,
+          "do": "Read section 7.5 on page 109 and look at the pictures. Collect five household things: a matchbox (cuboid), a dice or sugar cube (cube), a steel tumbler (cylinder), a paper cone or ice-cream cone (cone), a marble or a ball (sphere). Ask 'Which can roll? Which can stand on a flat surface? Which can do both?' Say 'The cube and cuboid have six flat faces. The cylinder has two flat faces and a curved face. The cone has one flat face and a curved face. The sphere has only a curved face.'"
+        },
+        {
+          "kind": "do",
+          "title": "Build a model with matchboxes (page 109 and 110)",
+          "mins": 12,
+          "do": "Use empty matchboxes (or any boxes) to make a model such as a house, a bus or a bullock cart, as the picture on page 109 suggests. Ask 'Which part is a cuboid? Which solid would you use for a wheel? For a roof?' Draw the model afterwards and name each shape. Ask 'Which solid can you not build with boxes?' (A sphere or a cone.)"
+        },
+        {
+          "kind": "act",
+          "title": "Designs from shapes (Activity a4)",
+          "mins": 10,
+          "do": "Do Activity a4. Look at page 110, designs from shapes on cloth and in decoration. Draw a border of squares and triangles on paper, or a design of circles. Ask 'Which shapes repeat? Which are the same size?' Say 'Designs on cloth, tiles and floors are made from shapes that repeat.' Then talk about kolam.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Kolam and the women who draw it (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Say that kolam, rangoli and similar designs are made every day by many women in India, and that the patterns have attracted the interest of mathematicians. If a family member draws kolam, ask to see them draw one.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 109 and 110",
+        "matchboxes or small boxes, a dice, a tumbler, a paper cone, a ball",
+        "paper, pencil, rice flour or chalk",
+        "ruler"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Review, and teach it back",
+      "goal": "Draw shapes with a ruler, revise, and teach it back (pages 110 to 115).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Figures with straight lines (page 110)",
+          "mins": 6,
+          "do": "Read 7.7 on page 110. Use a ruler to draw figures with 3 straight line segments, then with 4, then with 5 or more. Ask 'What is the figure with 3 called? With 4? With 5?' (Triangle, quadrilateral, pentagon.) Say 'Pentagon is a word from Greek: pente means five.' Ask 'How many corners does each have?' (The same as the number of sides.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch) if you have not done it. Let your child use the household solids to check each answer. Ask for the reason for every sorting answer.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the question 'Is a square a rectangle?', ask them to read the book's rule on page 108 and check the square against it.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child use the household solids and their drawings. If an answer is wrong, ask 'Show me with the shape.' You can use the Let us see what you have learnt questions 1 to 14 on pages 111 and 112, and Exercise 1 to 4 on pages 113 and 114. The book's own answers are printed on pages 114 and 115."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person the difference between open and closed figures, between a rectangle and a square, and between a cube and a sphere, using objects. Then ask the big question: 'Is a square a different shape from a rectangle, or a special kind of rectangle?' Listen. Say 'It depends on the rule we choose. The book's rule makes a square a rectangle. Mathematicians choose rules that are useful. Some people choose the other way, and that is something to talk about, not fight about.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 110 to 115",
+        "ruler, pencil, paper",
+        "household solids",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Flat shapes",
+      "day": 4,
+      "sections": [
+        [
+          "A. Flat shapes",
+          [
+            {
+              "t": "fill",
+              "p": "A triangle has ____ sides.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quadrilateral has ____ sides.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which shape has all sides equal and all corners square?",
+              "opts": [
+                "Rectangle that is long and thin",
+                "Square",
+                "Triangle",
+                "Circle"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is made by a point going round at the same distance from a fixed point?",
+              "opts": [
+                "Square",
+                "Triangle",
+                "Circle",
+                "Rectangle"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match the shape to something at home.",
+              "pairs": [
+                [
+                  "Rectangle",
+                  "a door"
+                ],
+                [
+                  "Circle",
+                  "a steel plate"
+                ],
+                [
+                  "Triangle",
+                  "a folded samosa"
+                ],
+                [
+                  "Square",
+                  "a ludo board"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Open and closed",
+          [
+            {
+              "t": "sort",
+              "p": "Are these open or closed?",
+              "items": [
+                "A bangle",
+                "A horseshoe",
+                "A plate rim",
+                "The letter C",
+                "The letter O",
+                "A hair clip that is not joined"
+              ],
+              "cats": [
+                "Open",
+                "Closed"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "To draw a closed figure we start at a point and end at the ____ point.",
+              "a": [
+                "same"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the shortest way between two points?",
+              "opts": [
+                "A wavy line",
+                "A straight line segment",
+                "A circle",
+                "A zigzag"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Solids",
+      "day": 5,
+      "sections": [
+        [
+          "A. Solids",
+          [
+            {
+              "t": "match",
+              "p": "Match the solid to something at home.",
+              "pairs": [
+                [
+                  "Cuboid",
+                  "a matchbox"
+                ],
+                [
+                  "Cube",
+                  "a dice"
+                ],
+                [
+                  "Cylinder",
+                  "a steel tumbler"
+                ],
+                [
+                  "Cone",
+                  "an ice-cream cone"
+                ],
+                [
+                  "Sphere",
+                  "a marble"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube has ____ faces.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cylinder has ____ flat faces.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which solid has only one face, and it is curved?",
+              "opts": [
+                "Cube",
+                "Cone",
+                "Sphere",
+                "Cylinder"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Which solids can roll?",
+              "items": [
+                "Sphere",
+                "Cylinder",
+                "Cone",
+                "Cube",
+                "Cuboid"
+              ],
+              "cats": [
+                "Can roll",
+                "Cannot roll"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Shapes and rules",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle has ____ corners.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A square is a rectangle by the rule: a quadrilateral with opposite sides equal and square corners. Is this true?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which solid is like a ball?",
+              "opts": [
+                "Cube",
+                "Sphere",
+                "Cone",
+                "Cuboid"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do wheels roll better than boxes? Think of what is round about a wheel.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 6,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A triangle has ____ corners.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Four equal straight sides and four square corners make a ____.",
+              "a": [
+                "square"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which figures are made only of straight line segments?",
+              "items": [
+                "Triangle",
+                "Circle",
+                "Rectangle",
+                "Half-moon (a straight edge and a curved edge)",
+                "Square",
+                "Pentagon"
+              ],
+              "cats": [
+                "Straight only",
+                "Has a curve"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many line segments make a triangle?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A solid with two flat faces and one curved face is a",
+              "opts": [
+                "cone",
+                "cylinder",
+                "cuboid",
+                "sphere"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Is a square a rectangle? Read the rule for a rectangle in the book and check the square against it. Then say who decided the rule.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The book says a line segment can be straight or curved. Many mathematicians now say only the straight one is a line segment. Is it a problem if people use a word in two ways? What should we do about it?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why do builders use triangles and rectangles more than other shapes in houses and roofs? Think about corners and stacking.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a kolam or a design with at least three different shapes in it. Name the shapes."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The shortest way",
+      "day": 2,
+      "question": "What is the shortest way to go from one point to another?",
+      "need": [
+        "a ball of string",
+        "two pegs or sticks",
+        "ruler or tape",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put two pegs on the floor about 1 metre apart.",
+        "Tie a string from one peg to the other and pull it tight. Measure the string.",
+        "Now tie a string between the same two pegs but let it curve around a bowl. Measure it.",
+        "Try a zigzag. Measure that too.",
+        "Compare the three lengths."
+      ],
+      "predict": "Ask: 'Which string will be the shortest?' Write the guess.",
+      "observe": "The tight string is shortest. The curved string and zigzag are longer, however you arrange them.",
+      "why": "A straight line segment is the shortest path between two points. A curved or zigzag path has to cover extra distance. This is true on a flat floor; on a curved surface such as a ball, the shortest path is different, but we only use flat surfaces here.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: shape hunt",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "notebook and pencil",
+        "a home or kitchen to walk through"
+      ],
+      "steps": [
+        "Walk through your home looking for shapes.",
+        "Find at least one rectangle, one square, one triangle, one circle and one box shape.",
+        "Write each thing and the shape beside it.",
+        "Say which things are flat and which are solid.",
+        "Find one shape that is hard to name. Talk about why."
+      ],
+      "outcome": "A shape hunt list and a first sorting of flat and solid shapes."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the spider's web",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "paper and pencil",
+        "ruler",
+        "a spider's web (a picture, or a real one outdoors)"
+      ],
+      "steps": [
+        "Look at a web. Find the centre, the straight threads from the centre, and the sticky thread that goes round.",
+        "Draw the centre as a point.",
+        "Draw 8 straight line segments from the point, like spokes of a wheel.",
+        "Join the spokes with straight segments, going round and round like a spiral.",
+        "Say which parts are straight and which seem curved. Say what shape the whole web seems to be."
+      ],
+      "outcome": "A drawing of a web and a talk about how spiders make lines and spirals."
+    },
+    {
+      "id": "a3",
+      "title": "Rope and peg shapes",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "a string or rope about 12 steps long",
+        "3 pegs or sticks",
+        "chalk or a stick for drawing a circle",
+        "a book to check square corners"
+      ],
+      "steps": [
+        "Make a rectangle on the ground with pegs and string. Check each corner against a book corner.",
+        "Stretch the string to make sides of 3 and 4 lengths with a diagonal of 5. Do the corners become square?",
+        "Make a circle: tie the string to a peg, hold the chalk at the other end and walk round.",
+        "Measure how far the chalk is from the peg all the way round.",
+        "Say why a circle has the same distance all the way round."
+      ],
+      "outcome": "A rectangle and a circle drawn the way builders do it, with ropes and pegs."
+    },
+    {
+      "id": "a4",
+      "title": "Designs from shapes",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "paper and ruler",
+        "colour pencils",
+        "rice flour or chalk (optional)"
+      ],
+      "steps": [
+        "Look at designs on cloth, tiles or floors at home.",
+        "Draw a border with a square, a triangle and a circle that repeat.",
+        "Colour the shapes in a pattern.",
+        "Draw a small kolam on a grid of dots, joining the dots with straight and curved lines.",
+        "Name each shape you used."
+      ],
+      "outcome": "A design drawn from shapes and a feel for how shapes repeat to make patterns."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The women who draw kolam in Tamil Nadu, and the mathematicians who studied them",
+      "idea": "Kolam, drawn each morning with rice flour at the doorstep, often on a grid of dots and with lines that go around the dots, has been drawn for generations, mostly by women, who pass the patterns on by hand and memory. In the 1970s the mathematicians Gift Siromoney (1932 to 1988) and Rani Siromoney at Madras Christian College in Chennai were among those who described kolam patterns with computer and maths ideas.",
+      "then": "The patterns were made and kept by hand and memory, with no need of computers. The mathematicians' work was to describe, in the language of maths, patterns that already existed.",
+      "now": "The maths of kolam is still studied, and the women who made and kept the tradition are widely credited as its makers.",
+      "status": "accepted",
+      "ask": "Many kolam are drawn as one long line that winds around the dots. Ask: who first worked out how to do this? Is it fair to say the maths was invented by the person who wrote it down, or by the person who drew it first?",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "Baudhayana, India (exact dates are not known; his text is placed between about 800 and 500 BCE)",
+      "idea": "Baudhayana is the name given to the author of one of the Sulba Sutras, rules for building fire altars with ropes and pegs. They tell how to make a square or a rectangle, and how to make a right angle with a rope, using sets of numbers such as 3, 4 and 5.",
+      "then": "Builders used these ropes long before the rules were written. The Babylonians also knew sets of numbers like these around 1800 BCE, so no single people owns the idea.",
+      "now": "The rope methods are accepted as a real part of ancient Indian geometry. Historians still discuss how much proof the Sulba Sutras gave, but not whether the rules were known.",
+      "status": "accepted",
+      "ask": "A rope and a few pegs are enough to make a square corner. Why is a rope better than guessing by eye? What do builders still use today to check a corner?",
+      "day": 4
+    }
+  ],
+  "check": [
+    {
+      "q": "What does the word geometry mean?",
+      "a": "Measuring land: geo means earth or land, and metron means measure."
+    },
+    {
+      "q": "What is a point? What is a line segment?",
+      "a": "A point has no length, breadth or height; a line segment is made by joining two points."
+    },
+    {
+      "q": "What is the shortest way between two points?",
+      "a": "A straight line segment."
+    },
+    {
+      "q": "What is the difference between an open and a closed figure? Give one example of each.",
+      "a": "A closed figure is shut all the way round, like a circle; an open figure has a gap, like the letter C."
+    },
+    {
+      "q": "How many sides does a triangle have? A quadrilateral? Is a square also a rectangle by the book's rule?",
+      "a": "3, 4. Yes, a square has opposite sides equal and square corners, so by the book's rule it is a rectangle."
+    },
+    {
+      "q": "Name the solid: a matchbox, a dice, a steel tumbler, an ice-cream cone, a marble.",
+      "a": "Cuboid, cube, cylinder, cone, sphere."
+    },
+    {
+      "q": "How many faces does a cube have? Which solid has only one face, and it is curved?",
+      "a": "6 faces. The sphere."
+    },
+    {
+      "q": "Name one thing that spiders or women who draw kolam show about shapes.",
+      "a": "Webs show straight lines and spirals; kolam patterns show repeating shapes and symmetry that people made by hand."
+    }
+  ]
+}
