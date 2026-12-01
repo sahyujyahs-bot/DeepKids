@@ -147,7 +147,8 @@
    "subtopic_levels": [
     "sci.food.healthy-food.L1",
     "sci.food.where-food-comes-from.L1",
-    "sci.food.food-through-life.L1"
+    "sci.food.food-through-life.L1",
+    "sci.food.caring-for-food.L1"
    ],
    "chapters": [
     "C1-1.4"
@@ -221,7 +222,8 @@
     "sci.health.hygiene.L1",
     "sci.health.feelings-and-wellbeing.L1",
     "sci.health.safe-touch.L1",
-    "sci.health.breathe-and-stretch.L1"
+    "sci.health.breathe-and-stretch.L1",
+    "sci.health.safe-messages.L1"
    ],
    "chapters": []
   },
@@ -738,7 +740,8 @@
    "subtopic_levels": [
     "sci.health.exercise-and-rest.L2",
     "sci.health.sleep.L2",
-    "sci.health.safe-at-home.L2"
+    "sci.health.safe-at-home.L2",
+    "sci.health.safe-touch.L2"
    ],
    "chapters": [
     "C2-4.4"
@@ -1774,7 +1777,8 @@
    ],
    "subtopic_levels": [
     "sci.seeds-and-life-cycles.seeds-and-germination.L3",
-    "sci.seeds-and-life-cycles.plant-life-cycle.L3"
+    "sci.seeds-and-life-cycles.plant-life-cycle.L3",
+    "sci.seeds-and-life-cycles.seed-dispersal.L3"
    ],
    "chapters": []
   },
@@ -34591,6 +34595,90 @@
     5
    ],
    "covers": "Why a room needs fresh air; how windows, ventilators and fans move air; warm air rises (why ventilators sit high); smoke, dust and cooking fumes indoors and chulhas; how traditional houses in India (courtyards, jaalis, wind catchers) keep air moving.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.food.caring-for-food.L1",
+   "subject": "sci",
+   "topic": "food",
+   "topic_name": "Food and nutrition",
+   "strand": "Body and health",
+   "topic_level": "sci.food.L1",
+   "subtopic": "caring-for-food",
+   "name": "Caring for food: not wasting it",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Why food should not be wasted and how to show respect for it; who grew, carried and cooked it; taking only what we can eat; sharing leftovers safely, feeding animals and compost; riddles, rhymes and songs about food.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.health.safe-messages.L1",
+   "subject": "sci",
+   "topic": "health",
+   "topic_name": "Health and well-being",
+   "strand": "Body and health",
+   "topic_level": "sci.health.L1",
+   "subtopic": "safe-messages",
+   "name": "Safe messages: who can I trust?",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Messages come by phone, post, in person and on screens; telling a trusted grown-up about any message that feels odd or scary; messages can be false or unkind; never going anywhere or sharing secrets because of a message; picking trusted people and knowing 112.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.health.safe-touch.L2",
+   "subject": "sci",
+   "topic": "health",
+   "topic_name": "Health and well-being",
+   "strand": "Body and health",
+   "topic_level": "sci.health.L2",
+   "subtopic": "safe-touch",
+   "name": "My body is mine: safe touch and who to tell",
+   "level": 2,
+   "classes": [
+    2
+   ],
+   "covers": "Good, safe and unsafe touch; the body belongs to the child; saying no and leaving; telling more than one trusted grown-up until someone helps; not going with unknown people unless a trusted adult is present; secrets that should be told; Childline 1098 and 112.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.seeds-and-life-cycles.seed-dispersal.L3",
+   "subject": "sci",
+   "topic": "seeds-and-life-cycles",
+   "topic_name": "Seeds, growth and life cycles of plants",
+   "strand": "Life",
+   "topic_level": "sci.seeds-and-life-cycles.L3",
+   "subtopic": "seed-dispersal",
+   "name": "How seeds travel",
+   "level": 3,
+   "classes": [
+    3
+   ],
+   "covers": "How seeds and fruits travel by wind, water, animals, bursting pods and people; fruit shapes that help (parachutes, wings, hooks, floats, juicy fruits); coconut, drumstick, sal, cotton, balsam, burrs, mango, ber; why plants need seeds to move away; planting a seed.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
