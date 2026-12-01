@@ -251,7 +251,7 @@ async function rfBuild(date) {
 function rfPlan(date) {
   const p = S.rfp?.[date];
   if (p?.built) return p;
-  if (date < today) return null;
+  if (date < today || !RFS().days.includes(parse(date).getDay())) return null; // only on the days the family chose
   const picks = rfPick(date);
   if (!picks.length) return null;
   const n = Math.min(RF_MAX, picks.length * RF_PER);
