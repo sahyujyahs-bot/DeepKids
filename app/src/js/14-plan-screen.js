@@ -496,8 +496,39 @@ function setOrder(ty, s, refs) {
 // topics linked from something the family did go to the front of their subject's queue, so they come up on the next
 // lesson day; the message says which day
 // topics linked to something the child did or read come right after whatever is already started, so nothing begun is pushed back
-function qLinked(units) {
-  [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "soon"));
+// topics through a subject's Up next one at a time, after what is started, with the usual topics between them (a family's
+// interests); lead is how many usual topics come first, gap how many sit between one and the next
+function qSpread(units, lead = 2, gap = 3) {
+  const by = {};
+  units.filter((u) => S.subjects.includes(u.subj)).forEach((u) => (by[u.subj] = by[u.subj] || []).push(u));
+  Object.entries(by).forEach(([s, us]) => {
+    us.forEach((u) => planLesson(s, u.k));
+    const mine = new Set(us.map((u) => u.k)),
+      all = [
+        ...new Set([
+          ...((S.next || {})[s] || []),
+          ...plannedAt(s, S.levels[s])
+            .filter((z) => rank[statusOf(z.k)] < 2)
+            .map((z) => z.k),
+        ]),
+      ].filter((k) => !mine.has(k)),
+      begun = all.filter((k) => statusOf(k) === "learning"),
+      rest = all.filter((k) => !begun.includes(k)),
+      out = [...begun, ...rest.slice(0, lead)];
+    let i = Math.min(lead, rest.length);
+    us.forEach((u) => {
+      out.push(u.k, ...rest.slice(i, i + gap));
+      i += gap;
+    });
+    out.push(...rest.slice(i));
+    S.next = { ...(S.next || {}), [s]: out };
+    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((k) => !mine.has(k)) };
+  });
+}
+// a number for lead spreads them through Up next (an interest); without one they come right after what is started
+function qLinked(units, lead) {
+  if (lead !== undefined) qSpread(units, lead);
+  else [...units].reverse().forEach((u) => qPut("les", u.subj, "les:" + u.k, "soon"));
   _sess = null;
   const days = units
     .map((u) => schedule(u.subj, 60).find((x) => x.u.k === u.k)?.date)

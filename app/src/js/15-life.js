@@ -20,10 +20,44 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
   if (!t || intSt().some((x) => x.t.toLowerCase() === t.toLowerCase())) return;
-  intSt().push({ id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] });
+  const x = { id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] };
+  intSt().push(x);
+  intQueue(x);
+  return x;
+}
+// the interest's topics not yet in Up next go in, spread out; lead 0 puts newly written ones in the first slot
+function intQueue(x, lead = 2) {
+  const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
+    msg = qLinked(
+      L.map((l) => lifeTarget(l.k).u),
+      lead,
+    );
+  x.queued = [...x.queued, ...L.map((l) => l.k)];
+  return L.length ? msg : "";
+}
+// a unit written after an interest was added joins it, and goes into Up next ahead of the usual spread. The first time, only
+// interests the family already queued are filled in
+function intSync() {
+  const stamp = Object.keys(DATA.units || {}).length + ":" + DATA.items.length;
+  if (!S?.setup || S.intStamp === stamp) return;
+  const had = !!S.intStamp,
+    fresh = [];
+  S.intStamp = stamp;
+  intSt().forEach((x) => {
+    const more = lifeGuess(x.t).links.filter((l) => !x.links.some((y) => y.k === l.k));
+    if (!more.length) return;
+    x.links = [...x.links, ...more];
+    if (had || x.queued.length) {
+      intQueue(x, 0);
+      fresh.push(x.t);
+    }
+  });
+  save();
+  if (fresh.length) toast(`New topics for ${fresh.join(", ")} are in Up next`, 5000);
 }
 const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 // the topics a moment can link to: every DeepKids unit, and the maths, English, Hindi and social topic tags
@@ -75,13 +109,28 @@ function lifeUnitsFor(words, chosen, n, topics) {
     .slice(0, n)
     .map((p) => p.k);
 }
+// one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
+const lifeNear = (a, b) => {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  return (
+    a.slice(i + 1) === b.slice(i + 1) ||
+    a.slice(i + 1) === b.slice(i) ||
+    a.slice(i) === b.slice(i + 1) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2))
+  );
+};
 // the library first (activities parents write about, each with its topics), then the parent's words against what
 // each unit and tag is about
 function lifeGuess(text) {
   text = lifeHappened(text);
   if (!text.trim()) return { skill: null, cat: null, links: [], known: true };
   const t = text.toLowerCase(),
-    has = (w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t),
+    words = t.match(/[a-z]{7,}/g) || [],
+    has = (w) =>
+      new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(t) ||
+      (w.length >= 7 && !w.includes(" ") && words.some((x) => lifeNear(x, w))),
     A = (DATA.life?.acts || [])
       .map((a) => ({
         a,
@@ -187,23 +236,56 @@ function lifeSkills() {
   });
   return Object.values(K).sort((a, b) => b.mins - a.mins);
 }
+// a topic's name opens its lesson (Back returns to the list)
+const lifeOpen = (x) =>
+  x.u
+    ? `<button class="plain lifeopen" data-act="chapter" data-k="${esc(x.u.k)}" aria-label="Open ${esc(x.name)}"><b>${esc(x.name)}</b> ${icon("next")}</button>`
+    : `<b>${esc(x.name)}</b>`;
+// is the topic's lesson already somewhere in the plan?
+const lifeInPlan = (k) => {
+  const u = lifeTarget(k).u;
+  return !!u && plannedUnits(u.subj).some((z) => z.k === u.k);
+};
+// the topics a moment links to that are not yet in the plan or the queue
+const lifeToAdd = (m) => m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u && !lifeInPlan(l.k));
 function lifeLinkRow(m, l, i) {
   const x = lifeTarget(l.k);
   if (!x.name) return "";
-  const q = m.queued.includes(l.k);
-  return `<div class="lifelink"><div><b>${esc(x.name)}</b> <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In the queue</span>` : `<button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
+  const q = m.queued.includes(l.k),
+    plan = !q && lifeInPlan(l.k);
+  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In the queue</span>` : `${plan ? `<span class="xs muted">In your plan</span>` : ""}<button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
 }
 function momentView() {
   const m = lifeBy(ui.sheet.id);
   setSheetTitle("What this taught");
   if (!m) return "";
   const sk = m.skill && lifeSkills().find((x) => x.name.toLowerCase() === m.skill.toLowerCase()),
-    left = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+    left = lifeToAdd(m),
+    linked = m.links.some((l) => lifeTarget(l.k).u);
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<p class="sm muted">Finding the learning in this…</p>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to the queue</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : ""}</section>`;
+   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to the queue</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or the queue. Tap one to open it.</p>` : ""}</section>`;
+}
+// what an interest taught the app: its topics, each with the day its lesson comes up
+function interestView() {
+  const x = intSt().find((y) => y.id === ui.sheet.id);
+  setSheetTitle("Topics for this interest");
+  if (!x) return "";
+  const T = x.links.map((l) => ({ l, ...lifeTarget(l.k) })).filter((t) => t.name);
+  return `<section class="sec"><span class="eyebrow">💡 Interest</span><h2>${esc(x.t)}</h2>
+   ${
+     T.length
+       ? `<p class="sm">${x.queued.length ? "These are in Up next, spread through the plan so the usual lessons carry on between them." : "These topics follow from it."}</p><div class="card lifelinks">${T.map(
+           (t) => {
+             const d = t.u && x.queued.includes(t.l.k) ? schedule(t.u.subj, 90).find((z) => z.u.k === t.u.k)?.date : "";
+             return `<div class="lifelink"><div>${lifeOpen(t)} <span class="xs muted">${esc(lifeSubj(t.l.k))}${d ? " · " + (d === today ? "today" : esc(fmt(d))) : ""}</span>${t.l.why ? `<p class="sm">${esc(t.l.why)}</p>` : ""}</div></div>`;
+           },
+         ).join("")}</div>`
+       : `<p class="sm muted">We have no topic for this yet. It is kept, and when we write one, it goes into Up next on its own.</p>`
+   }
+   ${T.some((t) => t.u && !x.queued.includes(t.l.k)) ? `<button class="btn" data-act="intq" data-id="${x.id}">Add the rest to Up next</button>` : ""}</section>`;
 }
 function lifeAddView() {
   const F = (ui.lf = ui.lf || { kind: "did" });
@@ -238,7 +320,7 @@ function lifeSave() {
 function lifeQueue(id) {
   const m = lifeBy(id);
   if (!m) return;
-  const L = m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u);
+  const L = lifeToAdd(m);
   const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
   m.queued = [...m.queued, ...L.map((l) => l.k)];
   celebrate();
@@ -335,13 +417,11 @@ Object.assign(ACT, {
     openSheet({ mode: "moment", id: b.dataset.id });
   },
   intq(b, e, a, k) {
-    const x = intSt().find((y) => y.id === b.dataset.id),
-      L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-    const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
-    x.queued = [...x.queued, ...L.map((l) => l.k)];
+    const msg = intQueue(intSt().find((y) => y.id === b.dataset.id));
     sfx("ok");
-    toast(msg, 4500);
+    if (msg) toast(msg, 4500);
     commit();
+    if (ui.sheet?.mode === "interest") renderSheet();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

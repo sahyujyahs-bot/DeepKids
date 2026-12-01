@@ -253,6 +253,7 @@ function renderSheetBody(top) {
     qgame: qgameView,
     puzzle: puzzleView,
     moment: momentView,
+    interest: interestView,
     lifeadd: lifeAddView,
     qadd: qaddView,
     track: trackView,
@@ -294,6 +295,7 @@ function render() {
 function drawAll() {
   sciMerge();
   subjTrim();
+  intSync();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();

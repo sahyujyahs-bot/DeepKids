@@ -4504,13 +4504,7 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
-/* tucked away: a small round badge above the tab bar; the little − on him puts him there, the badge brings him back */
-.fxfab.min {
-  left: auto !important;
-  top: auto !important;
-  right: 12px !important;
-  bottom: calc(env(safe-area-inset-bottom, 0) + 84px) !important;
-}
+/* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
 .fxfab.min .iam {
   width: 46px;
   padding: 3px;
@@ -6098,6 +6092,9 @@ header.top #backTop {
 .lifelink p {
   margin: 4px 0 0;
 }
+.lifeexplain h3 {
+  margin: 14px 0 4px;
+}
 .lifeskill {
   padding: 8px 12px;
   border-radius: 12px;
@@ -7590,7 +7587,7 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 64px minmax(0, 1fr);
+  grid-template-columns: 28px 104px minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   padding: 8px 0;
@@ -7636,12 +7633,16 @@ select.inp {
   background: var(--forest);
   border-color: var(--forest);
 }
+.chip.locked {
+  opacity: 0.55;
+}
 .lvrow.off b {
   color: var(--muted);
 }
 .lvname {
   display: grid;
   justify-items: start;
+  overflow-wrap: anywhere;
 }
 .lvrow .substate {
   grid-column: 2 / -1;
@@ -7785,9 +7786,9 @@ select.inp {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="3217f85218bc6a5381";window.DK_APPV="3217f85218";window.DK_DATAV="bc6a569685"</script>
-<script src="/config.js?v=3217f85218bc6a5381"></script>
+<script>window.DK_BUILD="7b83ecc264bc6a5381";window.DK_APPV="7b83ecc264";window.DK_DATAV="bc6a569685"</script>
+<script src="/config.js?v=7b83ecc264bc6a5381"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=3217f85218bc6a5381"></script>
+<script src="/platform.js?v=7b83ecc264bc6a5381"></script>
 </body>
 </html>

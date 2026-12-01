@@ -470,8 +470,9 @@ function quickSave(root) {
     no = (m) => (sfx("no"), toast(m));
   if (!t) return no("Write what it is first");
   if (kd === "interest") {
-    addInterest(t);
-    toast(`${t} saved as an interest. See it in Progress → Skills and life.`);
+    const x = addInterest(t);
+    if (x) openSheet({ mode: "interest", id: x.id });
+    else toast(`${t} is already one of the interests`);
   } else if (kd === "have") {
     const L = invLocal(t);
     S.inv = [
