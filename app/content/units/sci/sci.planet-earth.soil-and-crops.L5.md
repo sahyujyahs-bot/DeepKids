@@ -1,7 +1,7 @@
 # Soil and crops: India's soils and seasons, the farming year, and how soil is kept in place
 `sci.planet-earth.soil-and-crops.L5`
 
-**Summary.** A farmer picks up a lump of her field, squeezes it and decides whether to plough today. What can a hand learn from a lump of soil? In this lesson you learn how India's soils differ and why each crop has her own soil and season. You also learn the jobs of the farming year, in order. You pour the same rain on bare soil and on covered soil, measure how much soil each loses, and ask whether the ground under you is as fixed as it looks.
+**Summary.** A farmer picks up a lump of her field, squeezes it and decides whether to plough today. What can a hand learn from a lump of soil? In this lesson you learn how India's soils differ and why each crop has her own soil and season. You also learn the jobs of the farming year, in order. You pour the same rain on bare and covered soil, measure the soil each loses, and ask whether the ground is as fixed as it looks.
 
 **Intro.** *After heavy rain, the water running down a road or a field is brown. Where did the brown come from, and where is it going?* The brown in the water is soil that was part of the ground a few minutes ago. Farmers have known this for thousands of years, and much of farming is the skill of growing a crop while keeping the soil at home. Today you learn how that skill works, from choosing the crop for the soil and the season to the last job of the harvest. You also test, with your own hands, what makes soil leave and what makes it stay.
 

@@ -479,11 +479,11 @@
  "agreed": [
   {
    "text": "The ground under north-west India has been losing water, and the loss can be measured from space.",
-   "evidence": "A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported a result. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost groundwater worth roughly 109 cubic kilometres."
+   "evidence": "Two satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009, Matthew Rodell, Isabella Velicogna and James Famiglietti used these data. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost roughly 109 cubic kilometres of groundwater."
   },
   {
    "text": "Some of the water pumped from deep aquifers fell as rain many thousands of years ago.",
-   "evidence": "Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years and more. Such water is not being replaced at the rate it is pumped, so it can be used only once."
+   "evidence": "Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years or more. Such water is not being replaced at the rate it is pumped, so it can be used only once."
   },
   {
    "text": "Taking the salt out of sea water works, and it needs a great deal of energy.",
@@ -3069,7 +3069,7 @@
     },
     {
      "t": "count",
-     "p": "A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres are kept?",
+     "p": "A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres stay?",
      "a": "29700",
      "why": "12 × 5 = 60 square metres. 500 − 5 = 495 millimetres are kept. 60 × 495 = 29,700 litres.",
      "outcome": 2
@@ -3541,7 +3541,7 @@
   },
   {
    "id": "b-cloth",
-   "item": "An old thin cotton cloth, washed, about 30 centimetres square",
+   "item": "A piece of old thin cotton, washed and cut to about 30 centimetres square",
    "kind": "material",
    "why": "For the folded cloth filter. Old washed cotton works better than new cloth. Free from an old sari or dupatta.",
    "url": "",
@@ -3596,7 +3596,7 @@
     "g1",
     "a4"
    ],
-   "plan": "Use paper squares. Keep small beans away from children under 5."
+   "plan": "Use paper squares. Small beans must stay out of reach of children under 5."
   }
  ],
  "warmup": [

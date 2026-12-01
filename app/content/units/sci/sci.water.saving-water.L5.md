@@ -271,8 +271,8 @@ Every drop you measured today is very old. But scientists do not agree on how wa
 - **The Rig Veda, book 10, hymn 129, the Nasadiya hymn:** The poet pictures the beginning as darkness and unbroken water, and then asks who truly knows how it all arose. He ends without an answer.
 
 ## Mostly agreed
-- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* A pair of satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti reported a result. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost groundwater worth roughly 109 cubic kilometres.
-- Some of the water pumped from deep aquifers fell as rain many thousands of years ago. *How we know:* Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years and more. Such water is not being replaced at the rate it is pumped, so it can be used only once.
+- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* Two satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009, Matthew Rodell, Isabella Velicogna and James Famiglietti used these data. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost roughly 109 cubic kilometres of groundwater.
+- Some of the water pumped from deep aquifers fell as rain many thousands of years ago. *How we know:* Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years or more. Such water is not being replaced at the rate it is pumped, so it can be used only once.
 - Taking the salt out of sea water works, and it needs a great deal of energy. *How we know:* Modern plants push sea water through very fine sheets at high pressure. Measured across many plants, this takes about 3 to 4 units of electricity for every 1,000 litres, several times more than cleaning river or lake water. The salty water left over must also be returned to the sea with care.
 
 ## How we found out
@@ -778,7 +778,7 @@ The two girls walked back down the dry channel together. They were not friends a
    **Answer:** Answers vary. A government rule may be ignored or unfair. A price may leave poor families without water. User agreements may leave out people who are not at the meeting.. *Why:* A strong answer names a real risk of the chosen answer and does not say it is the only answer.
 6. (match) Match each water problem with what removes it.  
    **Answer:** mud in a pond → standing still, then a folded cloth; microbes → a rolling boil by a grown-up, or chlorine in a plant; too much fluoride → a special filter; dissolved salt → a plant that pushes water through a fine sheet. *Why:* No single home method removes all three kinds of problem, and clear water is not always safe water.
-7. (count) A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres are kept?  
+7. (count) A 12 m by 5 m roof gets 500 mm of rain. The first 5 mm run away. How many litres stay?  
    **Answer:** 29700. *Why:* 12 × 5 = 60 square metres. 500 − 5 = 495 millimetres are kept. 60 × 495 = 29,700 litres.
 8. (mcq) Water is pumped from an aquifer faster than rain refills it. What happens to the wells?  
    Options: Wells fill faster / The water table falls and shallow wells go dry first / Nothing changes  
@@ -908,11 +908,11 @@ Every Drop Goes Somewhere (sci.water.L5): Topic-level song
 - [A watch or a phone timer that shows seconds]() (tool): To count drops and time the catch. Most homes have a phone or a watch. Used in e1, a1, e3. Count 'one Mississippi' aloud, or clap, for a rough minute.
 - [Clear plastic cups, a pack of 10](https://www.amazon.in/s?k=clear+plastic+cups+pack) (material): To see mud, colour and clearing in the water test. About ₹30 to ₹50. Used in e3, ch1, p1. Cut the bottom off used plastic bottles. Never use glass.
 - [Food colour, one small bottle](https://www.amazon.in/s?k=food+colour+liquid) (material): To show dissolved colour passing through a cloth, and to find a toilet cistern leak. About ₹20 to ₹40. Used in e3, a5. Use a pinch of turmeric for the leak check. It stains less and washes off, but it is not fully dissolved.
-- [An old thin cotton cloth, washed, about 30 centimetres square]() (material): For the folded cloth filter. Old washed cotton works better than new cloth. Free from an old sari or dupatta. Used in e3, ch1. Use a clean cotton handkerchief.
+- [A piece of old thin cotton, washed and cut to about 30 centimetres square]() (material): For the folded cloth filter. Old washed cotton works better than new cloth. Free from an old sari or dupatta. Used in e3, ch1. Use a clean cotton handkerchief.
 - [A plastic tub or a big steel vessel, and 5 or 6 small books or blocks]() (material): For the stepwell in a tub. Most homes have a tub and books. Used in a3, e2. Use a large bucket with stacked cups for steps.
 - [Plastic bottles of 1 litre, and one small bottle for rain, plus a pin and tape]() (material): For the model tank and the rain bottle. A grown-up cuts and pierces them. Used bottles are free. Used in ch1, e1. Use a plastic jug with a spout instead of a cut bottle.
 - [Printing: 3 pages for the Tank Chain cards and mats]() (print): The game has 4 mats, 16 weather cards, 12 event cards and a score sheet. Printing at a shop costs about ₹3 to ₹10 a page. Used in g1. Write the cards by hand on paper slips from the lesson's list.
-- [Dried beans or small stones for tokens, about 30](https://www.amazon.in/s?k=dried+rajma+beans) (material): As water tokens in the game and as buckets in the river parliament. A few rupees, or free from the kitchen. Used in g1, a4. Use paper squares. Keep small beans away from children under 5.
+- [Dried beans or small stones for tokens, about 30](https://www.amazon.in/s?k=dried+rajma+beans) (material): As water tokens in the game and as buckets in the river parliament. A few rupees, or free from the kitchen. Used in g1, a4. Use paper squares. Small beans must stay out of reach of children under 5.
 
 ## Warm-up
 - How many millilitres are in a level tablespoon? → About 15.
