@@ -1,0 +1,907 @@
+{
+ "key": "ncert|math|2|10",
+ "n": 10,
+ "title": "Fun at the Fair",
+ "source": "NCERT Joyful Mathematics, Class 2, Chapter 10 (pages 113–122)",
+ "summary": "Your child follows Rupal and her ₹50 at the fair, adds the cost of rides, takes away to find money left, and checks a take-away by adding back. They find the cost of tickets, meet the notes of ₹100, ₹200 and ₹500 and the old paise coins, add three balloon prizes, pay the same amount in different ways, and solve money stories. The big ideas: adding and taking away are opposites that check each other, 100 paise make a rupee, and money works because people agree on what it is worth.",
+ "goals": [
+  "By the end your child can add the prices of things to find the total spent.",
+  "By the end your child can subtract to find money left, and check it by adding back.",
+  "By the end your child can find the cost of 2 or 3 tickets of the same price.",
+  "By the end your child can name the ₹100, ₹200 and ₹500 notes and say how many of one make another.",
+  "By the end your child can say that 100 paise make ₹1 and how many 50, 25 and 20 paise coins make ₹1.",
+  "By the end your child can say that money is a human agreement."
+ ],
+ "words": [
+  [
+   "rupee",
+   "the money used in India, written ₹"
+  ],
+  [
+   "paise",
+   "small money; 100 paise make 1 rupee"
+  ],
+  [
+   "note",
+   "paper money, such as ₹100, ₹200 or ₹500"
+  ],
+  [
+   "coin",
+   "a small round piece of metal money"
+  ],
+  [
+   "spent",
+   "money that has gone out"
+  ],
+  [
+   "left",
+   "what remains after spending"
+  ],
+  [
+   "change",
+   "the money given back to you when you pay more than the price"
+  ],
+  [
+   "total",
+   "how much in all"
+  ],
+  [
+   "ticket",
+   "a small paper or card that lets you ride or enter"
+  ]
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": "A day at the fair",
+   "goal": "Start from the child's own memory of a mela or market, meet Rupal and her ₹50, and set up a pretend fair.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Our fair",
+     "mins": 6,
+     "do": "Ask your child: 'Have you been to a mela, jatre, festival or fair? What did you see, eat or ride? Who went with you? Did anybody give you money to spend?' Listen and write down two things they bought. Ask: 'Did you spend it all? How did you know how much was left?' The page tells us to talk about what children enjoy at fairs, so let your child take their time."
+    },
+    {
+     "kind": "read",
+     "title": "Rupal goes to the fair (page 113)",
+     "mins": 8,
+     "do": "Read page 113 aloud. Rupal visits the local fair with friends, and her mother gives her ₹50. Ask: 'How much did she begin with?' (₹50.) 'Did she spend all of it? How do you know?' The text says most of it went on rides. Say that today we will play the fair; tomorrow we will find out how to count what she spent and what is left."
+    },
+    {
+     "kind": "act",
+     "title": "Our pretend fair",
+     "mins": 15,
+     "do": "Do Activity a1. Set up three or four 'stalls' at home with price tags: a ride, a snack, a toy, a sweet. Make play money from paper circles marked 1, 2, 5 and 10 and paper strips marked 20 and 50. Do not copy real notes. Give your child ₹50 in play money. Let them choose what to buy, pay and keep a list of how much they spent. Be the shopkeeper and give back change where needed.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "How much is left?",
+     "mins": 6,
+     "do": "Ask your child: 'You had ₹50. Look at what you spent. How can you know what is left without counting the money again?' Listen. If they say they count again, say that is a good way. Tell them the next days will show another way: take away from 50."
+    }
+   ],
+   "need": [
+    "Textbook page 113",
+    "paper circles and strips for play money",
+    "pens for price tags",
+    "small things for a pretend stall"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "How much did I spend?",
+   "goal": "Add the cost of rides, take away to find what is left, and check a subtraction by adding back.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "How much I spent? (page 114)",
+     "mins": 10,
+     "do": "Open page 114. The picture shows Rupal's rides with a price on each; the page asks for the total spent on rides and then for the money left: money given by mother, minus money spent, equals money left. Let your child add the prices one at a time (use tens and ones) and then take away from ₹50. Ask: 'How did you add? How did you take away?' If stuck, use your play money and count out the amount."
+    },
+    {
+     "kind": "exp",
+     "title": "Check by adding back",
+     "mins": 12,
+     "do": "Do Experiment e1. Your child begins with ₹50 in play money, spends some, and finds what is left by taking away. Then they check by adding the amount left to the amount spent. If the answer is ₹50 again, the work is right. Do this three times with different amounts.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "The friend's way (page 114)",
+     "mins": 8,
+     "do": "Read the friend's way on page 114. A friend has ₹8 left from ₹50. She adds: ₹8 and ₹20 for the rides make ₹28, then ₹20 on snacks makes ₹48, then ₹2 on candies makes ₹50, so she spent ₹42. Ask your child to say how she counted on from 8 up to 50. Then ask the question at the end of the page: if you had ₹3 left from ₹40, how much did you spend? (₹37.) Ask them to check by adding back."
+    },
+    {
+     "kind": "talk",
+     "title": "Two ways to the same answer",
+     "mins": 5,
+     "do": "Ask: 'Which way do you like: taking away or counting on from what is left?' Listen. Say both are right and give the same answer. Say that mathematicians love checking one way with another."
+    }
+   ],
+   "need": [
+    "Textbook page 114",
+    "play money from Day 1",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tickets and prices",
+   "goal": "Find the cost of more than one ticket by adding the same price, link to the times sign, and do Worksheet 1.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Add the same price",
+     "mins": 5,
+     "do": "Ask: 'One ticket costs ₹5. How much do 2 tickets cost? 3? 4?' Let your child use fingers or coins. Write 5, 10, 15, 20. Ask: 'What kind of counting is this?' (Counting in 5s.) Say it is like the tables in Chapter 8."
+    },
+    {
+     "kind": "do",
+     "title": "Tickets for rides (page 115)",
+     "mins": 10,
+     "do": "Open page 115. The page shows rides with different prices and a table: ride, number of tickets, money. For example two tickets of ₹20 each: 20 + 20 = 40. Let your child write each in words and then as a sum. Ask them to fill in the missing price when the total is given (for example 3 tickets cost ₹30, so each costs ₹10). Ask: 'Which ride is the cheapest for one ticket? Which is the most expensive for 3?'"
+    },
+    {
+     "kind": "act",
+     "title": "Ticket counter",
+     "mins": 8,
+     "do": "Do Activity a2. Make a pretend ticket counter. Each ride has a ticket price: ₹10, ₹15 and ₹20. Your child is the customer and you are the seller. Ask: 'How much for 2 tickets of the ₹15 ride? For 3 tickets of the ₹10 ride?' Let the customer pay with play money. Swap roles.",
+     "ref": "a2"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 12,
+     "do": "Do Worksheet 1. Read each question aloud. Where a question needs a check, ask your child to add back. Do not tell them an answer; ask 'How could you check?'",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook page 115",
+    "play money",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Notes of 100, 200 and 500",
+   "goal": "Meet the larger notes, look at what is printed on them and count by hundreds.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Count by hundreds",
+     "mins": 5,
+     "do": "Count together: 100, 200, 300, 400, 500. Ask: 'How many hundreds in 500?' (5.) Ask: 'How many tens in 100?' (10.) Use fingers or paper cards marked 10 and 100."
+    },
+    {
+     "kind": "act",
+     "title": "Look at real notes",
+     "mins": 15,
+     "do": "Do Activity a3. With an adult's permission, look at real ₹100, ₹200 and ₹500 notes, or good pictures. Ask your child to notice the colour, the number, the person and the monument on the back. The ₹500 note shows the Red Fort in Delhi, the ₹200 note shows the Sanchi Stupa and the new ₹100 note shows the Rani ki Vav, a stepwell in Gujarat. Do the page 116 questions: how many times ₹500 is written in words and how many times in numbers, by looking at the note. Let your child count. Do not draw or copy notes.",
+     "ref": "a3"
+    },
+    {
+     "kind": "do",
+     "title": "Different notes, same value (pages 115–116)",
+     "mins": 8,
+     "do": "Ask: 'How many ₹100 notes make ₹500?' (5.) 'How many ₹200 notes make ₹400?' (2.) 'How many ₹50 notes make ₹100?' (2.) Use paper cards. Say that the lines on the borders and the marks on a note help people who cannot see to tell one note from another, as the page says. Ask: 'How can your fingers tell a note without eyes?'"
+    },
+    {
+     "kind": "talk",
+     "title": "What is money for?",
+     "mins": 7,
+     "do": "Ask: 'Why do we use money? What did people do before there was money?' Listen. Say they swapped one thing for another (a bag of rice for a pot, for example). Ask: 'What is hard about swapping?' Listen for: you must find someone who wants what you have."
+    }
+   ],
+   "need": [
+    "Textbook pages 115–116",
+    "real notes (with an adult) or pictures",
+    "paper cards marked 10, 50 and 100"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Paise and old coins",
+   "goal": "Learn that 100 paise make 1 rupee and meet the story of the coins in India.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Tejal's grandmother's coins (page 117)",
+     "mins": 10,
+     "do": "Open page 117. Tejal's grandmother shows her old coins of 25, 50, 10 and 20 paise. She used to pay with 2 coins of 50 paise for 1 rupee. The page says 100 paise is 1 rupee. Ask: 'How many 50 paise make ₹1?' (2.) Then do part A: how many 25 paise make ₹1? (4.) Part B: how many 20 paise make ₹1? (5.) Let your child draw the coins in the box."
+    },
+    {
+     "kind": "exp",
+     "title": "How many coins make a rupee?",
+     "mins": 12,
+     "do": "Do Experiment e2. Cut paper discs and mark them 50, 25, 20 and 10. Your child counts how many of each make 100. Write each answer and see the pattern: the smaller the coin, the more of them you need. Ask: 'Can you use some of each? For example 50 + 25 + 25.'",
+     "ref": "e2"
+    },
+    {
+     "kind": "think",
+     "title": "The first coins",
+     "mins": 8,
+     "do": "Read Voice v1 to your child in your own words. Ask the question at the end.",
+     "ref": "v1"
+    },
+    {
+     "kind": "talk",
+     "title": "Do you see paise today?",
+     "mins": 5,
+     "do": "Ask: 'Have you ever seen a paise coin at home? What does a shopkeeper do with small change?' Say that prices today are mostly in whole rupees. Say that paise coins are rarely seen now; ask grandparents what they bought for 25 paise."
+    }
+   ],
+   "need": [
+    "Textbook page 117",
+    "paper discs",
+    "a pen",
+    "old coins (if any)"
+   ],
+   "prep": [
+    {
+     "task": "Ask a grandparent what they bought for 25 or 50 paise",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Pop the balloon",
+   "goal": "Add three amounts and choose the best three, then do Worksheet 2.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Pop the balloon (pages 118–119)",
+     "mins": 10,
+     "do": "Open page 118. Matru plays a game where he has 3 chances for ₹10 and balloons of different colours each show an amount he wins. Ask your child to add the amounts of the balloons that Matru popped (the page asks for the total). On page 119 your child draws and colours balloons to win a given amount (₹17, ₹22, ₹31). Let them try one at a time; there can be more than one way. Then ask them to choose three balloons for the highest win and, with four chances, the four highest."
+    },
+    {
+     "kind": "act",
+     "title": "Make our own balloon game",
+     "mins": 10,
+     "do": "Do Activity a4. Draw 8 paper balloons and write an amount on each (for example 3, 5, 7, 9, 10, 12, 15, 20). Hide them face down. Pick 3 and add. Ask: 'Which three would you want to pick if you could see them?' Play five rounds and keep a score.",
+     "ref": "a4"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 12,
+     "do": "Do Worksheet 2. Ask your child to say each sum aloud and to check by adding back where there is subtraction.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "review",
+     "title": "Pay ₹10 for three chances",
+     "mins": 3,
+     "do": "Ask: 'Matru pays ₹10 and wins ₹21. Did he win more than he paid? How much more?' (₹11.) Say that fairs make money from the games."
+    }
+   ],
+   "need": [
+    "Textbook pages 118–119",
+    "paper, colours",
+    "pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Ways to pay",
+   "goal": "Pay the same amount in different ways, and go shopping with change.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Pay ₹66 different ways (page 120)",
+     "mins": 12,
+     "do": "Open page 120. The page asks your child to show an amount using coins and notes of ₹1, ₹2, ₹5, ₹10, ₹20 and ₹50, and fills in one row as an example. Check the example adds up to the amount. Then ask your child to find two or three ways to pay ₹54 and ₹85. Make each with play money. Ask: 'Which uses the fewest notes and coins?' If it is hard, start with the biggest note that fits."
+    },
+    {
+     "kind": "act",
+     "title": "Market day with change",
+     "mins": 13,
+     "do": "Do Activity a5. Set up a small shop with five items marked with prices from ₹5 to ₹60. Your child buys two things and pays with play money. You give change. Write each shopping as a sum and a subtraction, for example: spent ₹25 + ₹30 = ₹55, paid ₹100, change ₹45. Check by adding back: ₹55 + ₹45 = ₹100.",
+     "ref": "a5"
+    },
+    {
+     "kind": "do",
+     "title": "Let us buy (page 121)",
+     "mins": 10,
+     "do": "Open page 121. The page shows items with prices and a table: money needed to buy these items, money you have and money left or more needed. Let your child choose items and fill in the table. Ask: 'If you have ₹20 and want something that costs ₹28, how much more do you need?' (₹8.) If stuck, count up from 20 to 28."
+    }
+   ],
+   "need": [
+    "Textbook pages 120–121",
+    "play money",
+    "price tags",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Money stories and saving",
+   "goal": "Solve money stories with adding and taking away, and talk about saving.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Adding sums (page 122)",
+     "mins": 8,
+     "do": "Open page 122. The page begins with sums to add: 18 + 32, 15 + 27, 47 + 50, 22 + 35. The answers are 50, 42, 97 and 57. Ask your child to add the ones and tens separately, or count on from the bigger number. Ask: 'Is there a quick way to know the answer is near 50?'"
+    },
+    {
+     "kind": "do",
+     "title": "Four money stories (page 122)",
+     "mins": 10,
+     "do": "Read each story and let your child say whether to add or take away. Jayant spent ₹25 and ₹40 (add: ₹65). Meera has ₹43 and Kanika has ₹14 more (add: ₹57). Bread costs ₹30 and chocolate ₹60 (add: ₹90). Ajay has ₹58 and spent ₹48 (take away: ₹10 left). Ask: 'How do you know it is adding or taking away?' Listen for words like in all, more, left."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: saving for later",
+     "mins": 7,
+     "do": "Do Activity a6. Read how crows, jays and squirrels hide food to eat later. Ask your child to think about saving: 'When do you save something for later? Why?' Say that we do not know whether animals count what they have hidden, but scientists have found that some birds remember where and when they hid it.",
+     "ref": "a6"
+    },
+    {
+     "kind": "think",
+     "title": "The women's bank",
+     "mins": 10,
+     "do": "Read Voice v2 to your child in your own words. Ask the question at the end. Then read the Project Work and plan to write down what you buy on the next shopping trip and the total spent. Talk about saving: 'What would you like to save for?'",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Textbook page 122",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Review money, work through the last worksheet, and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask: 'How many paise make ₹1? How many ₹100 notes make ₹500? You had ₹50 and spent ₹35. How much is left? How do you check?' Ask for two ways to pay ₹30."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 12,
+     "do": "Do Worksheet 3. Let your child give a reason for each answer. For the write items accept any answer that has a reason. If a sum is wrong, ask your child to check it by adding back.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. Let your child answer with play money. Note which are hard and practise them tomorrow."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy: 'How do you find money left? How do you check? How many paise make a rupee?' Then ask the big question: 'Is money real, or is it something people agreed on?' Listen. Say: 'A note is only paper; it works because we all agree it is worth something. People chose that.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 113–122",
+    "play money",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Spending, money left and notes",
+   "day": 3,
+   "sections": [
+    [
+     "A. Add and take away",
+     [
+      {
+       "t": "fill",
+       "p": "Rupal spent ₹15 on one ride and ₹20 on another. She spent ₹____ in all.",
+       "a": [
+        "35"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Rupal had ₹50 and spent ₹35. She has ₹____ left.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Asha has ₹8 left out of ₹50. She spent ₹____.",
+       "a": [
+        "42"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "To check 50 − 35 = 15, you add 15 + 35. What do you get?",
+       "opts": [
+        "15",
+        "35",
+        "50",
+        "65"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "One ticket costs ₹20. 2 tickets cost ₹____.",
+       "a": [
+        "40"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One ticket costs ₹15. 2 tickets cost ₹____.",
+       "a": [
+        "30"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Notes",
+     [
+      {
+       "t": "sort",
+       "p": "Which notes are ₹100 or more?",
+       "items": [
+        "₹10",
+        "₹100",
+        "₹20",
+        "₹200",
+        "₹500",
+        "₹50"
+       ],
+       "cats": [
+        "₹100 or more",
+        "Less than ₹100"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many ₹100 notes make ₹500?",
+       "opts": [
+        "2",
+        "4",
+        "5",
+        "10"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "2 notes of ₹200 make ₹____.",
+       "a": [
+        "400"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Notes have lines on the border that you can feel. Why do you think that is?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Paise, balloons and ways to pay",
+   "day": 6,
+   "sections": [
+    [
+     "A. Paise and rupees",
+     [
+      {
+       "t": "fill",
+       "p": "100 paise = ₹____",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "2 coins of 50 paise make ₹____.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "4 coins of 25 paise make ₹____.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "5 coins of 20 paise make ₹____.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is more?",
+       "opts": [
+        "50 paise",
+        "₹1",
+        "They are equal",
+        "Cannot say"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Balloons and paying",
+     [
+      {
+       "t": "fill",
+       "p": "Three balloons give ₹6, ₹9 and ₹5. The total is ₹____.",
+       "a": [
+        "20"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which three balloons give the most?",
+       "opts": [
+        "4, 6, 9",
+        "4, 9, 11",
+        "6, 9, 11",
+        "4, 6, 11"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "2 notes of ₹20 and 1 note of ₹10 make ₹50. To make ₹54 you need ₹____ more.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which way pays exactly ₹66?",
+       "opts": [
+        "3 notes of ₹20, a ₹5 coin and a ₹1 coin",
+        "₹50 note and ₹10 note",
+        "2 notes of ₹20, 2 of ₹10 and a ₹5 coin",
+        "₹50, ₹10, ₹5 and ₹2"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "Meera has ₹43. Kanika has ₹14 more. Kanika has ₹____.",
+       "a": [
+        "57"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why do you think the 50 paise coin once paid for half a rupee, and what do you see in the shops today?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking with money",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "Anu had ₹100. She spent ₹45 at the fair and ₹30 on bangles. She has ₹____ left.",
+       "a": [
+        "25"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Prem had ₹60. After spending, he has ₹17. He spent ₹____.",
+       "a": [
+        "43"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A ticket costs ₹25. Can ₹60 buy 3 tickets?",
+       "opts": [
+        "Yes, with ₹15 left",
+        "No, 3 tickets cost ₹75",
+        "No, 3 tickets cost ₹50",
+        "Yes, exactly"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "Two friends have ₹37 and ₹45. Together they have ₹____.",
+       "a": [
+        "82"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Jaya has ₹50 more than Dev. Dev has ₹18. Jaya has ₹____.",
+       "a": [
+        "68"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which pays ₹70 with the fewest notes, using ₹10, ₹20 and ₹50 notes?",
+       "opts": [
+        "₹50 and ₹20",
+        "₹20, ₹20, ₹20 and ₹10",
+        "Seven ₹10 notes",
+        "₹50, ₹10 and ₹10"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "4 coins of 25 paise and 2 coins of 50 paise make ₹____ in all.",
+       "a": [
+        "2"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Think about it",
+     [
+      {
+       "t": "write",
+       "p": "Is having more money always better? Name two things that money cannot buy.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Aarti says: 'I had ₹40 and I have ₹3 left, so I spent ₹43.' Is she right? Fix it and say how to check.",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Show a way to pay ₹45 using notes and coins."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Check by adding back",
+   "day": 2,
+   "question": "How can we know a take-away is right?",
+   "need": [
+    "play money (₹1, ₹5, ₹10, ₹20 and ₹50 paper tokens)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Take ₹50 in play money.",
+    "Choose something to 'buy' for ₹35 and count out the money that is left. Write the number.",
+    "Now add the money you spent and the money left: 35 + 15.",
+    "If the answer is 50, the take-away is right.",
+    "Do it three times with different amounts, such as ₹28, ₹41 and ₹19."
+   ],
+   "predict": "Ask: 'If I spend 35 and have 15 left, what do I get when I put them together again?'",
+   "observe": "Spent plus left is always the starting money: 35 + 15 = 50, 28 + 22 = 50, 41 + 9 = 50, 19 + 31 = 50.",
+   "why": "Adding and taking away are opposites. If you take a part away from a whole, the part you took and the part left make the whole again.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "How many coins make a rupee?",
+   "day": 5,
+   "question": "How many coins of each kind make 100 paise?",
+   "need": [
+    "paper discs (about 20)",
+    "a pen",
+    "scissors"
+   ],
+   "steps": [
+    "Cut 10 paper discs and write 50 on two of them, 25 on four, 20 on five.",
+    "Take the 50s: how many to make 100? (2)",
+    "Take the 25s: how many? (4)",
+    "Take the 20s: how many? (5)",
+    "Now mix them: 50 + 25 + 25. Write three more ways of your own."
+   ],
+   "predict": "Ask: 'Will more coins of 20 or more coins of 25 make a rupee?'",
+   "observe": "2 of 50, 4 of 25, 5 of 20 and 10 of 10 each make 100 paise. The smaller the coin, the more we need.",
+   "why": "100 paise make 1 rupee. When each coin is smaller, you need more coins to reach the same total. This is like measuring the same length with a smaller unit.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: our pretend fair",
+   "day": 1,
+   "mins": 15,
+   "need": [
+    "paper discs and strips for play money (marked 1, 2, 5, 10, 20, 50)",
+    "price tags",
+    "a few small things"
+   ],
+   "steps": [
+    "Make play money. Do not copy real notes; write the numbers by hand.",
+    "Set up four stalls: ride, snack, toy, sweet. Put a price on each.",
+    "Give your child ₹50 and let them buy.",
+    "Write down each price and the total spent.",
+    "Work out the money left."
+   ],
+   "outcome": "A pretend fair and a record of money spent and left."
+  },
+  {
+   "id": "a2",
+   "title": "Ticket counter",
+   "day": 3,
+   "mins": 8,
+   "need": [
+    "play money",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose three rides with tickets of ₹10, ₹15 and ₹20.",
+    "The seller says how much for 2 or 3 tickets.",
+    "The customer adds the price and pays.",
+    "Swap roles.",
+    "Write each answer as a sum."
+   ],
+   "outcome": "Practice adding the same price again and again."
+  },
+  {
+   "id": "a3",
+   "title": "Look at real notes",
+   "day": 4,
+   "mins": 15,
+   "need": [
+    "a ₹100, ₹200 and ₹500 note (with an adult), or pictures",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Look at each note carefully. Say what colour it is.",
+    "Find the number and the words for the amount.",
+    "Count how many times ₹500 is printed on the ₹500 note, in words and in numbers.",
+    "Look for the lines on the border and feel them.",
+    "Find the monument on the back. Do not copy or draw a note."
+   ],
+   "outcome": "A close look at the large notes and their features."
+  },
+  {
+   "id": "a4",
+   "title": "Our balloon game",
+   "day": 6,
+   "mins": 10,
+   "need": [
+    "paper",
+    "colours",
+    "pencil"
+   ],
+   "steps": [
+    "Draw 8 balloons and write an amount on each.",
+    "Turn them face down and mix them.",
+    "Pick 3 and add the amounts.",
+    "Play five rounds and keep a score.",
+    "Which numbers did you hope to pick?"
+   ],
+   "outcome": "A balloon game and practice in adding three numbers."
+  },
+  {
+   "id": "a5",
+   "title": "Maths in life: market day with change",
+   "day": 7,
+   "mins": 13,
+   "need": [
+    "play money",
+    "five items with price tags",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Set out five items marked from ₹5 to ₹60.",
+    "The customer picks two items and adds their prices.",
+    "The customer pays with play money that is more than the total.",
+    "The shopkeeper gives change.",
+    "Check by adding the change to the total."
+   ],
+   "outcome": "A record of shopping, payment and change, each checked by adding back."
+  },
+  {
+   "id": "a6",
+   "title": "Everyone does maths: saving for later",
+   "day": 8,
+   "mins": 7,
+   "need": [
+    "paper and pencil"
+   ],
+   "steps": [
+    "Read: crows, jays and squirrels hide food and come back for it later. Some birds remember where and even when they hid it.",
+    "Ask your child: 'When do you save something for later?'",
+    "Ask: 'Do animals know how much they have hidden? We do not know whether they count.'",
+    "Draw a squirrel and some nuts. Write how many are saved."
+   ],
+   "outcome": "A talk on saving that includes other animals."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "The first coins of India and the word 'rupee'",
+   "idea": "Before coins, people swapped goods. In India, silver coins marked with punched shapes were used from about 2,500 years ago. The word rupee comes from the Sanskrit rupya, which means silver that has been shaped or stamped. Sher Shah Suri (who ruled from 1540 to 1545) had a silver coin made called the rupiya, and later rulers kept the name.",
+   "then": "Traders found coins easier than swapping goods, because everyone agreed what a coin was worth.",
+   "now": "We still use rupees and paise, and also mobile payments where nothing is handed over. Historians still debate exactly when and where the first coins were made.",
+   "status": "accepted",
+   "ask": "Why did people begin to use coins? What would be hard about swapping a bag of rice for a pair of slippers?",
+   "day": 5
+  },
+  {
+   "id": "v2",
+   "who": "Ela Bhatt (1933–2022) and the women of SEWA, India",
+   "idea": "In 1972 Ela Bhatt started SEWA, the Self Employed Women's Association, in Ahmedabad. In 1974 thousands of women who sold vegetables or worked at home, many poor, set up their own bank because ordinary banks would not give them loans.",
+   "then": "Many people did not think poor women could manage money or repay loans.",
+   "now": "The SEWA Bank is still working, and the women's savings and repayments showed that small savings add up. Different people judge the success of such banks in different ways.",
+   "status": "accepted",
+   "ask": "Why do you think a bank turned the women away? What could a group of women do together with small savings?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "Rupal had ₹50 and spent ₹35 on rides. How much is left?",
+   "a": "₹15."
+  },
+  {
+   "q": "How do you check that 50 − 35 = 15 is right?",
+   "a": "Add back: 15 + 35 = 50."
+  },
+  {
+   "q": "A ticket costs ₹15. How much do 2 tickets cost?",
+   "a": "₹30."
+  },
+  {
+   "q": "How many ₹100 notes make ₹500?",
+   "a": "5."
+  },
+  {
+   "q": "How many paise make ₹1?",
+   "a": "100 paise."
+  },
+  {
+   "q": "How many coins of 25 paise make ₹1?",
+   "a": "4."
+  },
+  {
+   "q": "Ajay has ₹58 and spends ₹48. How much is left?",
+   "a": "₹10."
+  }
+ ],
+ "board": "ncert",
+ "subj": "math",
+ "level": 2,
+ "day_mins": 35
+}

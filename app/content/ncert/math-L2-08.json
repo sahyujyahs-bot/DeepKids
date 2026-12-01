@@ -1,0 +1,951 @@
+{
+ "key": "ncert|math|2|8",
+ "n": 8,
+ "title": "Grouping and Sharing",
+ "source": "NCERT Joyful Mathematics, Class 2, Chapter 8 (pages 83–97)",
+ "summary": "Your child counts wheels, wings and legs in equal groups, writes repeated adding as a times sentence, builds the tables of 2, 3, 5 and 10, makes new tables from old ones, and finds that 3 × 4 and 4 × 3 give the same total. Then they share things equally and find how many equal groups can be made. The big ideas: times is a short way to say 'groups of', turning a grid around keeps the total, and sharing and grouping go together.",
+ "goals": [
+  "By the end your child can write repeated adding as a times sentence, such as 2 + 2 + 2 as 3 × 2.",
+  "By the end your child can say the tables of 2, 3, 5 and 10 and find any fact by counting in jumps.",
+  "By the end your child can say that 3 × 4 and 4 × 3 give the same total and show it with a grid.",
+  "By the end your child can build the tables of 4, 6, 7 and 8 from tables they already know.",
+  "By the end your child can share a number of things equally and find how many equal groups can be made.",
+  "By the end your child can say that times and adding are two ways to write the same thing."
+ ],
+ "words": [
+  [
+   "group",
+   "a set of things that belong together"
+  ],
+  [
+   "times (×)",
+   "a sign that means 'groups of'; 4 × 2 is 4 groups of 2"
+  ],
+  [
+   "total",
+   "how many in all"
+  ],
+  [
+   "table",
+   "a list of the numbers we get when we count in equal jumps, such as 2, 4, 6, 8"
+  ],
+  [
+   "array",
+   "things placed in equal rows and columns"
+  ],
+  [
+   "equal",
+   "the same amount"
+  ],
+  [
+   "share",
+   "to divide so that everyone gets the same"
+  ],
+  [
+   "repeated adding",
+   "adding the same number again and again"
+  ]
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": "Counting wheels",
+   "goal": "Notice equal groups in the street and begin counting wheels by adding the same number again and again.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Wheels on the road",
+     "mins": 6,
+     "do": "Ask your child to look out of the window or think of the road outside. Ask: 'How many wheels does a bicycle have? An autorickshaw? A car? A bullock cart?' Write down the answers (2, 3, 4, 2). Then ask: 'If three bicycles stand here, how many wheels in all?' Let your child say 2 and 2 and 2, or count on fingers. Listen for adding the same number again and again."
+    },
+    {
+     "kind": "read",
+     "title": "Counting wheels (pages 83–84)",
+     "mins": 10,
+     "do": "Read page 83 aloud. A child counts the wheels of autos and bicycles by adding, and misses the cars. Ramya shows that 7 cars with 4 wheels each make 7 times 4, which is 28. Ask: 'How would you count 7 cars? Can you do it faster than adding seven fours?' It is fine if they say they cannot yet. On page 84, read the example of 4 bicycles with 2 wheels each: 2 + 2 + 2 + 2 = 8, so 4 times 2 is 8. Show the times sign × and say it means 'groups of'. Do the autorickshaw example (2 autos with 3 wheels: 3 + 3 = 6) then fill in the car example."
+    },
+    {
+     "kind": "act",
+     "title": "Wheels hunt",
+     "mins": 12,
+     "do": "Do Activity a1. Use toy vehicles, pictures or a safe look from the window to find groups of wheels. Make a list: how many of each vehicle, how many wheels each, and the total as an adding sentence and as a times sentence. Say that the page also asks you to talk about traffic rules; ask: 'Why do we stop at a red light?' Listen for staying safe together.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "What does times mean?",
+     "mins": 7,
+     "do": "Ask: 'What does 4 × 2 mean?' Good answer: 4 groups with 2 in each group, or 2 added 4 times. Ask: 'Can you show me 3 × 4 with 12 beans?' If your child is stuck, say 'groups of' and lay out 3 plates with 4 beans each. Say that people chose the sign × and the word 'times', and that other ways to write it exist."
+    }
+   ],
+   "need": [
+    "Textbook pages 83–84",
+    "toy vehicles or pictures",
+    "paper and pencil",
+    "about 12 beans and 3 plates"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Groups of equal size",
+   "goal": "Write repeated adding as a times sentence for butterflies, octopuses and soldiers.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Plates of puris",
+     "mins": 5,
+     "do": "Put 3 plates on the table. Ask your child to put 2 puris, or any small things, on each plate. Ask: 'How many in all?' Then 4 plates with 2 each. Say the adding sentence and the times sentence together: 2 + 2 + 2 + 2 = 8 and 4 × 2 = 8."
+    },
+    {
+     "kind": "read",
+     "title": "Butterflies, octopuses and soldiers (page 85)",
+     "mins": 12,
+     "do": "Open page 85. Each question gives a picture and asks how many groups, how many in each group and the total. Let your child fill in each box and say the sentence aloud, for example '3 groups of 2 is 6'. Note: the page counts 2 wings on each butterfly. Look at your child's picture. Real butterflies have 4 wings (two on each side), so you can make a new problem: 3 butterflies with 4 wings each. Ask: '3 × 4 is?' (12.) For octopus, the page counts 8 legs; scientists call them arms. 2 octopuses have 16. Then 4 lines of 10 soldiers is 40."
+    },
+    {
+     "kind": "act",
+     "title": "Draw and write",
+     "mins": 10,
+     "do": "Do Activity a2. Choose three things from home that come in equal groups (chappals, fingers on a hand, wheels of a bicycle). Draw each group and write the adding sentence and the times sentence. Ask your child to say what the sentence tells us.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Which is easier?",
+     "mins": 8,
+     "do": "Ask: 'Which is faster: 8 + 8 + 8 + 8 + 8 or 5 × 8?' Let them try. Listen for: both give 40, times is shorter to write. Ask: 'What if there were 50 groups?' Say that times is a short way to write repeated adding, and the tables we learn this week will help us do it faster."
+    }
+   ],
+   "need": [
+    "Textbook page 85",
+    "paper and pencil",
+    "small things to count"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tables and matching",
+   "goal": "Complete the table of groups, match adding to times, and show your skills on Worksheet 1.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Skip counting",
+     "mins": 5,
+     "do": "Count by 2s up to 20 together, clapping on each number. Then count by 5s to 50 and by 10s to 100. Ask: 'Which was easiest and why?' Listen for 10 because we say the same word with 'ty' on the end."
+    },
+    {
+     "kind": "do",
+     "title": "Complete the table (page 86)",
+     "mins": 10,
+     "do": "Open page 86. The table has pictures of stars, fingers, bananas, oranges, pencils and balls. For each row the child writes the adding sentence, the times sentence and the multiplication sentence, as the first row shows (3+3+3+3, 4 times 3, 4 × 3 = 12). Let your child do one row alone and then check it with you. Ask: 'How do you know it is right?' Listen for counting the picture."
+    },
+    {
+     "kind": "do",
+     "title": "Match the following (page 86)",
+     "mins": 8,
+     "do": "On page 86 the second box asks the child to draw lines from adding sentences such as 9+9+9 to the right words and number. Let your child try one at a time. Ask: 'How did you choose?' If stuck, ask them to count how many numbers are being added and what the number is."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 12,
+     "do": "Do Worksheet 1. Read each question aloud if needed. Ask your child to say how many groups and how many in each group before they write the total.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook page 86",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Tables of 2 and 3",
+   "goal": "Build the tables of 2 and 3, and notice who else is multiplying: animals with equal numbers of legs.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Table of 2 and table of 3 (page 87)",
+     "mins": 12,
+     "do": "Open page 87. The table of 2 shows 2 ones are 2, 2 twos are 4, 2 threes are 6 and so on. Ask your child to fill in the rest by adding 2 each time, using fingers or beads. Do the same for the table of 3. Ask: 'What do you notice about the table of 2? Are the numbers odd or even?' Listen for: all even, they go up by 2. Then ask the same of the table of 3: it goes up by 3 each time."
+    },
+    {
+     "kind": "act",
+     "title": "Chant the tables",
+     "mins": 8,
+     "do": "Do the tables aloud with a clap or a drum. Do the table of 2 slowly, then the table of 3. Try saying it in your own language too. Ask: 'Can you say the table of 3 without looking?' Tell your child it is okay to count on fingers."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: legs",
+     "mins": 10,
+     "do": "Do Activity a3. Read the short list of animals and the number of legs. Ask your child to find the total legs for 3 ants, 4 spiders and 5 hens. Ask: 'Did the insect or the spider have more legs?' (Spider has 8, an insect has 6.) Say that animals are not choosing to multiply but their bodies come in equal groups.",
+     "ref": "a3"
+    },
+    {
+     "kind": "talk",
+     "title": "What did you notice?",
+     "mins": 5,
+     "do": "Ask: 'In the table of 2, what number comes after 8?' (10.) 'What is 2 × 6?' (12.) 'And 3 × 6?' (18.) Ask: 'Is the table of 3 always bigger than the table of 2? Why?' (Each group is bigger.)"
+    }
+   ],
+   "need": [
+    "Textbook page 87",
+    "beads or buttons",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Tables of 5 and 10",
+   "goal": "Build the tables of 5 and 10 from fingers and coins, and use them in a market game.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Fingers and hands",
+     "mins": 6,
+     "do": "Ask your child to hold up one hand and say 5. Then two hands: 10. Then ask them to count the fingers on the hands of 3 people by 5s: 5, 10, 15. Ask: 'How many fingers in 4 hands?' Say it as 4 × 5 = 20."
+    },
+    {
+     "kind": "do",
+     "title": "Table of 5 and table of 10 (page 88)",
+     "mins": 10,
+     "do": "Open page 88. The table of 5 starts with 5 ones are 5 and 5 twos are 10. Let your child finish it to 10 fives by adding 5 each time. Ask: 'What do you notice about the last digit?' (It is 5 or 0.) Then the table of 10 starts with 10 ones are 10. Ask what pattern they see (just add a 0 at the end). Check by counting on fingers."
+    },
+    {
+     "kind": "act",
+     "title": "Rupees in rows",
+     "mins": 12,
+     "do": "Do Activity a4. Lay out ₹5 coins or paper circles marked 5 in rows. Ask: 'How much money is in 3 coins of 5? In 6 coins? In 10 coins?' Do the same with ₹10 notes or paper. Ask: 'What if I want ₹35? How many fives?' (7.) If stuck, count by 5s on the fingers. Link to the idea that 5 and 10 are common coin sizes.",
+     "ref": "a4"
+    },
+    {
+     "kind": "talk",
+     "title": "Which table is easiest?",
+     "mins": 7,
+     "do": "Ask: 'Which table did you like best so far, 2, 3, 5 or 10? Why?' Listen. Then ask a mixed question: 'Tell me 5 × 7, then 10 × 4, then 2 × 9.' Say that tables are made by people to save time. You can always make them again by adding."
+    }
+   ],
+   "need": [
+    "Textbook page 88",
+    "coins or paper circles marked 5 and 10",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Turn it around",
+   "goal": "Find that 4 groups of 3 and 3 groups of 4 give the same total, and meet an old Indian arithmetic book.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "How many? (pages 89–90)",
+     "mins": 10,
+     "do": "Open page 89. Ram has 4 bouquets of 3 flowers, Gopal has 3 bouquets of 4 flowers. Ask your child to work out each as an adding sentence and a times sentence. Ask: 'Did you observe something?' Listen for the same total, 12. Say the page invites us to test with other examples; on pages 89–90 try 4 groups of 5 and 5 groups of 4 (20 each), and 6 groups of 4 and 4 groups of 6 (24 each)."
+    },
+    {
+     "kind": "exp",
+     "title": "Turn the array around",
+     "mins": 12,
+     "do": "Do Experiment e1. Lay 12 buttons in 3 rows of 4. Write 3 × 4. Turn the page a quarter turn and you see 4 rows of 3. Write 4 × 3. Ask: 'Did the number of buttons change?' Do the same with 15 buttons (3 × 5, 5 × 3) and 20 buttons. Ask your child to say what always happens. Say that this is true for all numbers and it is a good shortcut.",
+     "ref": "e1"
+    },
+    {
+     "kind": "think",
+     "title": "Lilavati of Bhaskaracharya",
+     "mins": 8,
+     "do": "Read Voice v1 to your child in your own words. Ask the question at the end. Say that a number story from long ago can still be solved today.",
+     "ref": "v1"
+    },
+    {
+     "kind": "do",
+     "title": "Arrays on paper",
+     "mins": 5,
+     "do": "Ask your child to draw dots in 2 rows of 6 and 6 rows of 2. Ask: 'Which is the same as which?' (They match.) Write both times sentences."
+    }
+   ],
+   "need": [
+    "Textbook pages 89–90",
+    "12, 15 and 20 buttons",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Word problems with times",
+   "goal": "Use groups in shopping and travel stories and show it in a worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Gulab jamun trays",
+     "mins": 5,
+     "do": "Ask: 'If a sweet shop puts 5 gulab jamuns in a box, how many in 4 boxes?' Let your child think. Say the times sentence 4 × 5 = 20. Then ask: 'What if the boxes held 4 each and there were 5 boxes?' (Also 20.)"
+    },
+    {
+     "kind": "do",
+     "title": "Story problems (pages 90–91)",
+     "mins": 12,
+     "do": "Open pages 90 and 91. The page has four stories about packets of bindis, buttons on shirts, pencils and cars. For each, your child finds the number of groups, the size of each group and the total. The answers are: 8 packets of 5 make 40, 7 shirts of 4 buttons make 28, 6 pencils of ₹4 cost ₹24 and 8 cars of 5 people hold 40. Ask them to say each as a times sentence. If stuck, draw the groups."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 12,
+     "do": "Do Worksheet 2. Ask your child to say the times sentence out loud before writing each answer.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "act",
+     "title": "Make your own story",
+     "mins": 6,
+     "do": "Ask your child to make up a story problem about their own life, such as 6 packets of 3 stickers. Write it and solve it. Then swap and let you solve one."
+    }
+   ],
+   "need": [
+    "Textbook pages 90–91",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Making new tables",
+   "goal": "Build the tables of 4, 6, 7 and 8 from tables the child already knows, and collect arrays.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Table of 4 from table of 2 (page 91)",
+     "mins": 8,
+     "do": "Read page 91. Rudra makes the table of 4 by adding the table of 2 to itself. Write 2, 4, 6, 8, 10 and under it the same numbers, and add them place by place: 4, 8, 12, 16, 20. Ask: 'Why does this work?' Listen for: 4 groups is two groups of 2 and another two groups of 2. Do the table of 6 from the table of 3 in the same way."
+    },
+    {
+     "kind": "exp",
+     "title": "Table of 7 from 3 and 4 (page 92)",
+     "mins": 12,
+     "do": "Do Experiment e2. Write the table of 3 and the table of 4 one under the other. Add them in pairs to get 7, 14, 21, 28 and so on. Then do the same for the table of 8 from 2 and 6. Ask: 'How do you know 7 × 5 is 35?' Listen for: 3 × 5 and 4 × 5 are 15 and 20, which makes 35.",
+     "ref": "e2"
+    },
+    {
+     "kind": "act",
+     "title": "24 buttons, many arrays (page 92)",
+     "mins": 12,
+     "do": "Do Activity a5. Collect 24 small things. Lay them in different rows of equal size: 2 rows of 12, 3 rows of 8, 4 rows of 6 and so on. Write each fact and its turned-around partner. Count how many different facts you can find. Ask: 'Could we do 5 rows?' (No; 24 does not split in 5 equal rows.)",
+     "ref": "a5"
+    },
+    {
+     "kind": "talk",
+     "title": "Which was easiest?",
+     "mins": 3,
+     "do": "Ask: 'Which new table did you like making? Which made you stop and think?' Listen."
+    }
+   ],
+   "need": [
+    "Textbook pages 91–92",
+    "24 buttons or pebbles",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Sharing equally",
+   "goal": "Share things so each gets the same, and find how many equal groups can be made.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Let us share (pages 93–94)",
+     "mins": 10,
+     "do": "Read page 93. Two children share gulab jamuns one at a time until each has the same, 4 each. Ask: 'Did they share equally? How can you tell?' Listen for: each has the same number. On page 94 your child draws bindis equally on 2 ice cream cones, and divides laddoos from 2 plates into 3 plates. Let your child draw."
+    },
+    {
+     "kind": "act",
+     "title": "Share the sweets",
+     "mins": 12,
+     "do": "Do Activity a6. Share 12 pieces of fruit or sweets among 2, then 3, then 4 people, giving out one at a time. Ask: 'How many does each get?' (6, 4, 3.) Ask: 'Is it always fair if everyone gets the same? What if one person is hungrier or has not eaten all day?' Listen. There is no one right answer; fair can mean different things.",
+     "ref": "a6"
+    },
+    {
+     "kind": "read",
+     "title": "How many groups? (pages 95–97)",
+     "mins": 10,
+     "do": "Read page 95. Garima has 20 beads and makes bracelets of 5 beads each. After 3 bracelets, 5 are left, then there are 4 bracelets. Ask: 'How many bracelets did she make in all?' (4.) Try the page 96–97 problems: 21 beads with 7 on each string (3 strings), 25 roses with 5 in each vase (5 vases) and 27 candles shared among 3 boxes (9 each). Use objects."
+    },
+    {
+     "kind": "talk",
+     "title": "Share or group?",
+     "mins": 3,
+     "do": "Ask: 'In sharing, we know the number of groups and find how many in each. In grouping, we know how many in each group and find the number of groups. Which was which today?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 93–97",
+    "12 small sweets or fruits",
+    "20 beads or buttons",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Review and teach it back",
+   "goal": "Review times, tables and sharing, work through the final worksheet and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask: 'What does 4 × 3 mean?' 'What is 5 × 6?' 'Tell me the table of 2 up to 10.' Ask for 3 × 4 and 4 × 3: what do they notice? Ask: 'Share 12 laddoos among 3. How many each?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 12,
+     "do": "Do Worksheet 3. Let your child say why for each answer. If they get one wrong, ask them to show it with objects before telling the answer.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. Let your child answer by showing with objects. Note which one is hardest."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy: 'What does times mean? Why is 3 × 4 the same as 4 × 3? What is sharing equally?' Then ask the big question: 'Is multiplying faster than adding? When would adding be better?' Listen. Say: 'They are the same thing written two ways. Times is quicker when the groups are all the same.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 83–97",
+    "buttons",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Equal groups and times",
+   "day": 3,
+   "sections": [
+    [
+     "A. Groups of the same size",
+     [
+      {
+       "t": "fill",
+       "p": "5 bicycles each have 2 wheels. 2 + 2 + 2 + 2 + 2 = ____.",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3 groups of 4 is ____.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the same as 4 × 3?",
+       "opts": [
+        "3 + 3 + 3 + 3",
+        "4 + 4 + 4 + 4",
+        "4 + 3",
+        "3 × 3"
+       ],
+       "a": 0
+      },
+      {
+       "t": "match",
+       "p": "Match the adding sentence to the times sentence.",
+       "pairs": [
+        [
+         "5 + 5 + 5",
+         "3 × 5"
+        ],
+        [
+         "2 + 2 + 2 + 2",
+         "4 × 2"
+        ],
+        [
+         "10 + 10",
+         "2 × 10"
+        ],
+        [
+         "3+3+3+3+3+3",
+         "6 × 3"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "6 autorickshaws have 3 wheels each, so ____ wheels in all.",
+       "a": [
+        "18"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Tables",
+     [
+      {
+       "t": "fill",
+       "p": "2 × 4 = ____",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3 × 3 = ____",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "5 × 2 = ____",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "10 × 3 = ____",
+       "a": [
+        "30"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Which of these numbers are in the table of 5?",
+       "items": [
+        "10",
+        "12",
+        "15",
+        "20",
+        "22",
+        "25"
+       ],
+       "cats": [
+        "In the table of 5",
+        "Not in the table of 5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "7 cars each have 4 wheels. How many wheels in all?",
+       "opts": [
+        "11",
+        "24",
+        "28",
+        "32"
+       ],
+       "a": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw 4 bunches of 3 flowers. Write the adding sentence and the times sentence."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Turn it around, and story problems",
+   "day": 7,
+   "sections": [
+    [
+     "A. Turn it around",
+     [
+      {
+       "t": "fill",
+       "p": "4 × 5 = ____",
+       "a": [
+        "20"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "5 × 4 = ____",
+       "a": [
+        "20"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which has the same total as 6 groups of 4?",
+       "opts": [
+        "4 groups of 6",
+        "6 groups of 6",
+        "4 groups of 4",
+        "6 + 4"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "There are 3 rows of 7 bindis on a card. How many bindis?",
+       "opts": [
+        "10",
+        "18",
+        "21",
+        "24"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "An idli plate has 5 rows of 6 idlis. How many idlis in all? ____",
+       "a": [
+        "30"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Stories",
+     [
+      {
+       "t": "fill",
+       "p": "Ravi buys 6 pencils at ₹5 each. He pays ₹____.",
+       "a": [
+        "30"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A tailor sews 4 buttons on each of 8 shirts. That is ____ buttons.",
+       "a": [
+        "32"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "9 packets each have 3 biscuits. How many biscuits?",
+       "opts": [
+        "12",
+        "18",
+        "27",
+        "30"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "Divya has 20 beads. She makes bracelets of 5 beads each. She can make ____ bracelets.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "18 laddoos are shared equally among 3 children. Each gets ____.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why is 6 × 4 the same as 4 × 6? You can draw or explain.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking with groups",
+   "day": 10,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "The 4th number in the table of 2 is 8. The 4th number in the table of 4 is double that: ____.",
+       "a": [
+        "16"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3 × 7 = 3 × 3 + 3 × 4 = 9 + ____ = 21",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which number is in the table of 3 and also in the table of 5?",
+       "opts": [
+        "6",
+        "10",
+        "15",
+        "20"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A spider has 8 legs. 3 spiders have ____ legs.",
+       "a": [
+        "24"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is NOT a way to put 12 buttons in equal rows?",
+       "opts": [
+        "3 rows of 4",
+        "2 rows of 6",
+        "5 rows of 3",
+        "4 rows of 3"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "27 candles are shared equally into 3 boxes. How many in each box?",
+       "opts": [
+        "7",
+        "8",
+        "9",
+        "10"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "B. Think about it",
+     [
+      {
+       "t": "write",
+       "p": "Is 3 × 4 the same as 4 × 3? How can you tell without counting?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Why is the table of 10 easy to learn? What do you see in its numbers?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Make up a story problem for 5 × 6 about something at your home.",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw 12 dots in three different equal arrangements, such as rows."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Turn the array around",
+   "day": 6,
+   "question": "Does the total change when we turn the groups around?",
+   "need": [
+    "12, 15 and 20 buttons or pebbles",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Lay 12 buttons in 3 rows of 4 and write 3 × 4.",
+    "Turn the paper a quarter turn. Now there are 4 rows of 3. Write 4 × 3.",
+    "Count the buttons again.",
+    "Do the same with 15 buttons (3 × 5) and 20 buttons (4 × 5).",
+    "Write what you notice."
+   ],
+   "predict": "Ask: 'If 3 rows of 4 make 12, will 4 rows of 3 make more, less or the same?'",
+   "observe": "The total is the same each time: 12, 15, 20. The rows become columns and the columns become rows.",
+   "why": "An array is a grid of equal rows. Turning it around changes the number of rows and the number in each row, but not the number of items. So a × b = b × a for all whole numbers.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Make the table of 7 from two tables",
+   "day": 8,
+   "question": "Can we make a new table by adding two tables we already know?",
+   "need": [
+    "paper and pencil",
+    "coloured pencils"
+   ],
+   "steps": [
+    "Write the table of 3 in a row: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+    "Write the table of 4 under it.",
+    "Add each pair of numbers, place by place: 3 + 4, 6 + 8, 9 + 12 and so on.",
+    "Write the answers in a third row and read it aloud.",
+    "Check some numbers by counting groups of 7."
+   ],
+   "predict": "Ask: 'Do you think the sum row will be the table of 7?'",
+   "observe": "The third row reads 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, the table of 7.",
+   "why": "7 groups are 3 groups plus 4 groups. So 7 × n = 3 × n + 4 × n for any n. We can break a hard fact into two easy ones.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: wheels hunt",
+   "day": 1,
+   "mins": 12,
+   "need": [
+    "toy vehicles or pictures",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose three kinds of vehicles: bicycle, auto, car.",
+    "Put 3 of each on the table.",
+    "For each, write the wheels in each and the total as an adding sentence and a times sentence.",
+    "Which kind has the most wheels in all?",
+    "Talk about why we need traffic rules."
+   ],
+   "outcome": "A list of wheel counts with adding and times sentences."
+  },
+  {
+   "id": "a2",
+   "title": "Equal groups at home",
+   "day": 2,
+   "mins": 10,
+   "need": [
+    "small things at home",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose three things that come in equal groups: chappals, fingers on a hand, bangles on two arms.",
+    "Draw each group.",
+    "Write the adding sentence and the times sentence.",
+    "Ask what each sentence tells us."
+   ],
+   "outcome": "Three drawings with adding and times sentences."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: legs",
+   "day": 4,
+   "mins": 10,
+   "need": [
+    "paper and pencil",
+    "a picture of animals (optional)"
+   ],
+   "steps": [
+    "List: a hen has 2 legs, a cow 4, an ant 6 (all insects have 6), a spider 8.",
+    "Work out the legs of 3 ants (18), 4 spiders (32) and 5 hens (10).",
+    "Who has more legs in all?",
+    "Note: animals do not choose to multiply, but their bodies come in equal groups. Ask your child what other living things come in equal groups, such as petals on a flower."
+   ],
+   "outcome": "A table of legs and totals, and a look at equal groups in living things."
+  },
+  {
+   "id": "a4",
+   "title": "Maths in life: rupees in rows",
+   "day": 5,
+   "mins": 12,
+   "need": [
+    "paper circles marked ₹5 and ₹10, or real coins",
+    "paper"
+   ],
+   "steps": [
+    "Lay 3 coins of ₹5 in a row.",
+    "Say how much: 5, 10, 15.",
+    "Do it for 6 coins and 10 coins.",
+    "Do the same for ₹10.",
+    "Ask how many fives make ₹35."
+   ],
+   "outcome": "The tables of 5 and 10 seen with money."
+  },
+  {
+   "id": "a5",
+   "title": "24 buttons, many arrays",
+   "day": 8,
+   "mins": 12,
+   "need": [
+    "24 buttons or pebbles",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Make 2 rows of 12 and write 2 × 12.",
+    "Try 3 rows of 8, 4 rows of 6, 6 rows of 4, 8 rows of 3, 12 rows of 2.",
+    "For each, write the times sentence.",
+    "How many different arrays did you find?",
+    "Try 5 rows. Why does it not work?"
+   ],
+   "outcome": "A list of the arrays of 24 and the idea that not every number splits in every way."
+  },
+  {
+   "id": "a6",
+   "title": "Maths in life: share the sweets",
+   "day": 9,
+   "mins": 12,
+   "need": [
+    "12 small sweets or pieces of fruit",
+    "plates"
+   ],
+   "steps": [
+    "Give out the 12 pieces among 2 people one at a time. How many each?",
+    "Do it for 3 people and 4 people.",
+    "Write each as a sentence.",
+    "Ask: 'Is giving everyone the same always fair?'"
+   ],
+   "outcome": "A set of equal shares and a talk about fair sharing."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Bhaskaracharya (1114 – about 1185), India",
+   "idea": "Bhaskaracharya, also called Bhaskara II, wrote a famous arithmetic book called Lilavati, with problems and rules for adding, multiplying and sharing, many written in verse.",
+   "then": "Learners in India used it for centuries. A popular story says he named the book after his daughter; historians cannot confirm it.",
+   "now": "The book is accepted as a real, important text and its methods are still taught in simple forms. The story about the daughter is a legend we cannot check.",
+   "status": "accepted",
+   "ask": "Why do you think people wrote number problems as songs or verses? Can you make a short rhyme for the table of 5?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "What does 4 × 3 mean?",
+   "a": "4 groups of 3, or 3 added 4 times. It is 12."
+  },
+  {
+   "q": "Write 5 + 5 + 5 as a times sentence.",
+   "a": "3 × 5 = 15."
+  },
+  {
+   "q": "What is 2 × 6? What is 5 × 4?",
+   "a": "12 and 20."
+  },
+  {
+   "q": "Is 3 × 4 the same as 4 × 3? How do you know?",
+   "a": "Yes, both are 12. A grid of 3 rows of 4 turned around is 4 rows of 3."
+  },
+  {
+   "q": "How can you make the table of 4 from the table of 2?",
+   "a": "Double each number in the table of 2, or add the table of 2 to itself."
+  },
+  {
+   "q": "Share 15 sweets equally among 3 children. How many each?",
+   "a": "5 each."
+  },
+  {
+   "q": "A packet has 5 bindis. How many bindis in 6 packets?",
+   "a": "30."
+  }
+ ],
+ "board": "ncert",
+ "subj": "math",
+ "level": 2,
+ "day_mins": 35
+}

@@ -1,0 +1,947 @@
+{
+  "key": "ncert|math|2|1",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 1,
+  "title": "A Day at the Beach",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 1 (pages 1–15)",
+  "summary": "Your child counts the things in a seashore picture by making groups instead of one by one, and learns that ten ones make a ten strip and ten tens make a hundred. They write numbers as tens and ones, compare numbers by looking at the tens first, make the largest and smallest numbers from digit cards, and use first, second and third in a boat race and a calendar. The big ideas: grouping in tens is a choice people made, place decides the value of a digit, and animals also tell more from less.",
+  "goals": [
+    "By the end your child can count a heap by making groups of ten and the ones left over.",
+    "By the end your child can say how many tens and ones are in any number up to 99, and write it as 40 + 3.",
+    "By the end your child can say that ten tens make a hundred, and show it with ten strips.",
+    "By the end your child can compare two-digit numbers and say which is more or less and why.",
+    "By the end your child can make the largest and the smallest number from two digit cards.",
+    "By the end your child can say that we chose to count in tens, and that other groupings are possible."
+  ],
+  "words": [
+    [
+      "group",
+      "a number of things counted together, such as ten"
+    ],
+    [
+      "ten",
+      "one group of ten ones"
+    ],
+    [
+      "ones",
+      "the loose things left over after making tens"
+    ],
+    [
+      "place value",
+      "a digit's place tells how much it is worth"
+    ],
+    [
+      "more",
+      "a greater number"
+    ],
+    [
+      "less",
+      "a smaller number"
+    ],
+    [
+      "hundred",
+      "ten tens"
+    ],
+    [
+      "first, second, third",
+      "words that tell the order, not how many"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Counting in bunches",
+      "goal": "Count a crowd of things in groups instead of one by one, using the seashore picture on pages 1 to 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many beans?",
+          "mins": 6,
+          "do": "Pour about 40 dried beans, lentils or tamarind seeds on a plate. Ask: 'How many do you think there are?' Write the guess. Then ask your child to count them any way they like. Watch what they do: some count one by one, some push them into small heaps. Do not correct the method. Ask 'Was that quick? Was it easy to lose count?' Good answers: 'I forgot where I was', 'it took long'."
+        },
+        {
+          "kind": "read",
+          "title": "The seashore picture (page 1)",
+          "mins": 10,
+          "do": "Open page 1. Look at the picture together for a minute. Ask your child to count the coconuts, boats, children and oranges and write each number in the book. Then read the question at the bottom: 'one by one, or in bunches?'. Ask 'Which things were easy to count in bunches?' (the bunches of bananas, the necklaces, the oranges in baskets). If stuck, say 'Look for things that are already tied or packed together, and count the bunches first.' Read the grown-up note aloud and talk about any seashore or riverside your family has seen."
+        },
+        {
+          "kind": "do",
+          "title": "Shell necklaces and balloons (page 2)",
+          "mins": 12,
+          "do": "Do task A on page 2. Fill in the blanks about the necklaces of shells with 10 shells each, the groups of balloons and the bunches of bananas. Ask your child to touch each group once and say 'ten, twenty, thirty'. Then do tasks B, C and D: Surbhi's and her mother's groups of shells for bracelets and necklaces. If your child counts 1, 2, 3 one by one, say 'Now try touching each necklace and counting only the necklaces.' Listen for 'There are 3 groups of 10, so 30'."
+        },
+        {
+          "kind": "talk",
+          "title": "Why do we count in groups?",
+          "mins": 7,
+          "do": "Ask: 'Who else counts a lot of things? A shopkeeper, a bus conductor, a farmer?' Listen. Ask: 'How does a banana seller count 100 bananas?' (In bunches, or in dozens.) Read the tongue twister on page 2 together, 'She sells seashells at the seashore', three times fast, and laugh. Say: 'Counting in groups saves time and mistakes. Today we count in groups of ten.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 1–2",
+        "40 dried beans, lentils or tamarind seeds",
+        "a plate",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Packs of ten and the chikoo trays",
+      "goal": "Find things that come in tens, and put chikoos in trays of ten (page 3).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Things that come in ten",
+          "mins": 5,
+          "do": "Ask: 'What do you know that comes in a pack of ten?' Give hints if needed: a strip of 10 tablets, a bundle of 10 bangles, a packet of 10 pencils, our ten fingers. Look at 'Let us Think' on page 3 and write three of them in the blanks A, B and C."
+        },
+        {
+          "kind": "read",
+          "title": "Manoj and the chikoos (page 3)",
+          "mins": 8,
+          "do": "Read the story of Manoj helping his father to sell chikoos in trays. Ask your child to find how many chikoos are in one tray and how many chikoos in all, from the picture. Say 'Chikoo is the brown fruit, also called sapota. In Karnataka and Tamil Nadu many farms grow it.' Let your child write the answers in the blanks."
+        },
+        {
+          "kind": "act",
+          "title": "Pack the chikoos",
+          "mins": 14,
+          "do": "Do Activity a1. Use beans or pebbles as chikoos and an egg tray or paper cups as trays of ten. Do the four tasks A to D on page 3: 25, 43, 35 and 58 chikoos. For each, your child packs full trays of ten first, and counts what is left over, then writes '2 trays of ten and 5 chikoos'. Ask 'Is there a way to know the number of trays without packing them?' A good answer: 'Look at the first digit.' If not, say 'Look at 43. Which digit tells the trays?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "Tens first, then ones",
+          "mins": 8,
+          "do": "Ask: 'If I have 9 chikoos, can I fill a tray?' (No, 9 are loose.) 'And with 10?' (Yes, one tray, none left.) 'With 11?' (One tray and one loose.) Say 'Whenever we reach ten loose ones, we make a new tray. That is the whole secret of our number system.'"
+        }
+      ],
+      "need": [
+        "Textbook page 3",
+        "60 beans, pebbles or seeds",
+        "an egg tray or 6 small cups",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Collect 60 beans, pebbles or seeds, and an egg tray or paper cups",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Blocks, sticks and ten strips",
+      "goal": "Meet the block stick and the ten strip, and break numbers into tens and ones (pages 4 to 5).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Match the trays (page 4)",
+          "mins": 8,
+          "do": "Do 'Let us Match' on page 4: join each number of chikoos (80, 72, 56, 28) to the picture of trays and loose fruit. Ask your child to read the trays first, then the loose ones. Ask 'How can you tell 80 without counting every chikoo?' (8 full trays, none loose.)"
+        },
+        {
+          "kind": "read",
+          "title": "Block stick and ten strip (pages 4–5)",
+          "mins": 7,
+          "do": "Read 'Fun with Blocks and Strips'. Ask: 'How many blocks are in one block stick?' (10.) 'How many units in one ten strip?' (10.) Write both in the blanks. Say 'A ten strip is just ten ones joined, like a necklace of 10 shells.' Then do the first part of 'Let us Do' on page 5: 3 block sticks and 4 blocks make 34."
+        },
+        {
+          "kind": "exp",
+          "title": "Guess the heap, then group it",
+          "mins": 12,
+          "do": "Do Experiment e1. Take a small heap of lentils (between 30 and 60), guess, then group in tens on a plate and count. Record the guess and the real number. Do it twice and see if the second guess gets closer.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table (page 5)",
+          "mins": 8,
+          "do": "Complete the table on page 5: totals 24, 36, 72, 69, 46 into ten strips and units. The first row, 24 = 2 ten strips and 4 units, is done for you. Ask your child to draw the ten strips as long rectangles and the units as little squares in the margin. Ask 'Is 36 the same as 3 ten strips and 6 units?' Yes. If stuck, make 36 with real beans."
+        }
+      ],
+      "need": [
+        "Textbook pages 4–5",
+        "a bowl of lentils or beans",
+        "a plate",
+        "graph paper or squared notebook (to draw strips)",
+        "pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Let us make 100",
+      "goal": "See that 10 tens make 100, and play the banker game (pages 6 to 7).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Hundred grids (page 6)",
+          "mins": 10,
+          "do": "Open page 6. A 100-unit grid is made of 10 ten strips. Do the 'Let us Make 100' tasks: the grid is part yellow, part red. Your child writes how many ten strips and how many units are yellow and red, like '70 yellow units and 30 red units'. Ask 'If 7 strips are yellow, how many are red to make 100?' (3.) Ask your child to find another way that two colours can make 100 (4 and 6, 5 and 5), as the book asks."
+        },
+        {
+          "kind": "game",
+          "title": "The banker game (page 7)",
+          "mins": 15,
+          "do": "Do Activity a2. Two or three players and one banker (you). Each player rolls two dice, adds the dots, and takes that many units (beans) from the bank. Whenever a player has 10 or more units, they exchange ten units for one ten strip (a bundle of 10 sticks or a strip of paper). First to collect ten strips, which fill a 100-grid, wins. Ask during play: 'You have 13 units. What can you swap?' (10 for a strip, leaving 3.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Why swap ten for one?",
+          "mins": 10,
+          "do": "Ask: 'Why do we swap ten units for one strip?' Good answers: 'It is shorter to carry', 'easier to count'. Ask 'What is ten ten-strips?' (100, a hundred.) Say 'We agreed that ten tens is a new group called a hundred. Other peoples agreed on other groups, but we all use ten now.' Optionally ask: 'Why is it not ten strips of nine?' and listen."
+        }
+      ],
+      "need": [
+        "Textbook pages 6–7",
+        "2 dice",
+        "about 60 beans or rajma as units",
+        "20 popsicle sticks or paper strips",
+        "rubber bands or thread to bundle tens"
+      ],
+      "prep": [
+        {
+          "task": "Cut 10 paper strips or bundle sticks in tens",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Tens cards and ones cards",
+      "goal": "Write numbers as tens and ones, and make numbers with cards (pages 7 to 9).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Counting through cards (page 7)",
+          "mins": 6,
+          "do": "Read the shell story on page 7: the child keeps forgetting the count and then learns the card trick: a card for a group of ten shells and a card for one shell. Ask 'What does the new way of counting do for her?' (She counts the groups of ten, then the extra ones.)"
+        },
+        {
+          "kind": "do",
+          "title": "T and O (page 8)",
+          "mins": 10,
+          "do": "Do 'Let us Think' on page 8. Explain: T stands for tens and O stands for ones. 31 is 3 tens and 1 one, or 30 + 1. Do the blanks for the other pictures. Then draw tens and ones cards for 93, 75 and 29 on the page. If your child writes the digits the wrong way round (for example 13 for 31), say 'Which digit tells the tens?' and look at the T O columns."
+        },
+        {
+          "kind": "act",
+          "title": "Human number cards (page 9)",
+          "mins": 10,
+          "do": "Do Activity a5. Make tens cards (10, 20, 30 up to 90) and ones cards (1 to 9) from paper. You call a number, say 52. Your child finds 50 and 2, and holds them together to make 52. Then 27 (20 and 7). Slide the ones card over the zero of the tens card to show how 50 and 2 become 52. Take turns calling numbers.",
+          "ref": "a5"
+        },
+        {
+          "kind": "talk",
+          "title": "Who gave us these numbers?",
+          "mins": 9,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that the page 15 grown-up note tells us that the ten digits we write today began in India. Say plainly that we do not know the names of most people who made this idea, and that this is true of many great ideas.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 7–9",
+        "paper cut into cards",
+        "pencil and crayons"
+      ],
+      "prep": [
+        {
+          "task": "Cut small paper cards: tens cards 10 to 90 and ones cards 1 to 9",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Trays of oranges: more or less",
+      "goal": "Compare numbers by looking at tens first (pages 9 to 11).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Suraj and the oranges (pages 9–10)",
+          "mins": 8,
+          "do": "Read pages 9 and 10: 43 oranges need 4 trays and 3 left. Ask 'Which is more, 43 oranges or 34 oranges?' Let your child decide before reading the answer. Listen for 'because 43 has 4 tens, and 34 has only 3 tens'. Ask the question on the page: 'Which is less, 27 or 72? Why?'"
+        },
+        {
+          "kind": "do",
+          "title": "More or less (page 11)",
+          "mins": 8,
+          "do": "Do the 'more or less' blanks at the top of page 11: 67 and 76 chikoos, 53 and 35 shells. Then read the talk about 43 and 47: both have 4 tens, so look at the ones. Do 'Let us Do' A to H. For each, many answers are right, so ask your child to say why theirs works. Example: 'ten is less than 41.' Any number below 41 is correct."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: fish choose the bigger group",
+          "mins": 8,
+          "do": "Do Activity a3. Tell your child that scientists let small fish called mosquitofish choose between two groups of fish and the fish often joined the bigger one. Ask 'How could a fish tell which group has more?' Say clearly that scientists are still studying how animals tell more from less, and that nobody knows exactly how the fish do it.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: tens, ones, more and less",
+          "mins": 11,
+          "do": "Do Worksheet 1 (core). Read each item aloud. For the fill items give your child beans or a tens-and-ones drawing if they want it. Ask them to say why for the 'more' items, not just the answer.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 9–11",
+        "a few beans or paper strips",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Flash cards and number puzzles",
+      "goal": "Make and compare numbers with digit cards, and solve 'Who am I?' (pages 12 to 13).",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Flash card game (page 12)",
+          "mins": 10,
+          "do": "Make flash cards for 0 to 9. Do part A: make a number greater than 50, one less than 30, one between 47 and 59. Then ask for the smallest and the largest two-digit number your child can make from the cards, and why the largest is largest (the biggest digit goes in the tens place). Ask 'Can 0 be the tens digit? Is 07 a two-digit number?' (No, it is just 7.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Swap the digits",
+          "mins": 9,
+          "do": "Do Experiment e2 on page 12, part B. Take two cards, make a number, swap the cards, and write which is bigger. Try five pairs and find the rule for the largest number.",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Path of decreasing numbers (page 13)",
+          "mins": 6,
+          "do": "Do 'Mark by Passing the Path': start from the largest number in the picture, and reach the smallest, passing through every number at least once in decreasing order. Let your child use a finger or a coloured pencil. If stuck: 'Find the biggest one first. What is the next biggest?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 and Who am I? (page 13)",
+          "mins": 10,
+          "do": "Do 'Who am I?' A to F on page 13 first (answers: 99, 98, 10, 11, 30, 92). Then ask your child to write two of their own riddles in the lines. Then do Worksheet 2 (stretch) aloud, with your child answering and giving a reason.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 12–13",
+        "digit cards 0 to 9 (paper)",
+        "pencil and crayons"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Vallam kali, the calendar and numbers as names",
+      "goal": "Use position words (first, second, third) and read a calendar (pages 14 to 15).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Vallam kali, the Onam boat race (page 14)",
+          "mins": 10,
+          "do": "Read the passage about the vallam kali snake boat race in Kerala. Look at the picture and answer A to D: which colour boat is first, which will probably be third, the positions of blue and green, pink and orange. Say 'First, second and third tell the order, not how many.' Ask 'If four boats are in the race, how many boats are ahead of the third boat?' (2.)"
+        },
+        {
+          "kind": "do",
+          "title": "Read the August calendar (pages 14–15)",
+          "mins": 8,
+          "do": "Look at the August calendar. Do the questions on page 15: the date of Onam, Independence Day, and the weekday of Raksha Bandhan. Ask your child to say what weekday the 1st is, and count seven days on to find the next Tuesday. Ask them to find their friends' birthdays and mark them."
+        },
+        {
+          "kind": "act",
+          "title": "Numbers as names: the number hunt",
+          "mins": 10,
+          "do": "Do Activity a4. Look at page 15, 'Jersey Number 17'. Then go around the home or the street and list numbers that are names, not amounts: a house number, a bus route, a phone number, a jersey, a roll number. Ask 'Does bus number 17 mean 17 buses?' (No, it is a label.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Roots: why ten and why this way?",
+          "mins": 7,
+          "do": "Say: 'We write numbers with the ten digits 0 to 9, and the place tells the value. 31 and 13 use the same digits, but mean different amounts.' Ask: 'What if people had counted in groups of 5 or 12?' Say plainly that people did count in other ways, for example the Babylonians used groups of sixty (we still use it for minutes and seconds). We chose ten, probably because of our fingers. Ask your child what they would pick."
+        }
+      ],
+      "need": [
+        "Textbook pages 14–15",
+        "the school or home wall calendar",
+        "pencil",
+        "paper"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review tens and ones, comparing and order, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick fire",
+          "mins": 7,
+          "do": "Ask quickly: '4 tens and 6 ones?' (46.) 'Which is more, 58 or 85?' (85.) 'How many ten strips make 100?' (10.) 'What is the smallest two-digit number?' (10.) 'What is the largest?' (99.) Let your child use cards or beans if they want."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the writing items, let your child talk first and then write one or two lines. Praise the reasons, not only the answers.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child use beans or a drawing to show answers. Note any answer to revisit tomorrow."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy or grandparent how to count a big heap of beans quickly, using tens and ones. Then ask the big question: 'Is a tens-and-ones way the only way to count?' Listen. Say 'People have chosen other ways. We chose ten and it works for us.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 1–15",
+        "a heap of beans",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tens, ones, more and less",
+      "day": 6,
+      "sections": [
+        [
+          "A. Tens and ones",
+          [
+            {
+              "t": "fill",
+              "p": "43 is ____ tens and ____ ones.",
+              "a": [
+                "4",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 tens and 5 ones make ____.",
+              "a": [
+                "65"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A tray holds 10 chikoos. How many full trays and how many left over for 38 chikoos?",
+              "opts": [
+                "3 trays, 8 left",
+                "8 trays, 3 left",
+                "3 trays, 3 left",
+                "38 trays"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the sum to the number.",
+              "pairs": [
+                [
+                  "50 + 2",
+                  "52"
+                ],
+                [
+                  "70 + 3",
+                  "73"
+                ],
+                [
+                  "30 + 9",
+                  "39"
+                ],
+                [
+                  "90 + 1",
+                  "91"
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Fill in the tens and ones for each number.",
+              "cols": [
+                "Number",
+                "Tens",
+                "Ones"
+              ],
+              "rows": 4,
+              "prefill": [
+                "24",
+                "36",
+                "72",
+                "69"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. More or less",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is more: 43 oranges or 34 oranges?",
+              "opts": [
+                "43 oranges",
+                "34 oranges",
+                "They are the same"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "67 chikoos are ____ than 76 chikoos. Write more or less.",
+              "a": [
+                "less"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers are more than 40?",
+              "items": [
+                "12",
+                "47",
+                "29",
+                "61",
+                "85",
+                "33"
+              ],
+              "cats": [
+                "More than 40",
+                "40 or less"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why is 72 more than 27?",
+              "opts": [
+                "72 has 7 tens and 27 has only 2 tens",
+                "72 has more ones",
+                "72 is written first",
+                "27 is older"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Digit cards and ordering",
+      "day": 7,
+      "sections": [
+        [
+          "A. Making numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "Using the cards 3 and 8 once each, the largest number is",
+              "opts": [
+                "83",
+                "38",
+                "88",
+                "11"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Using the cards 3 and 8 once each, the smallest number is ____.",
+              "a": [
+                "38"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The smallest two-digit number is ____ and the largest two-digit number is ____.",
+              "a": [
+                "10",
+                "99"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The largest two-digit number with no repeated digit is ____.",
+              "a": [
+                "98"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The smallest two-digit number with 3 at the tens place is ____.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The largest two-digit number with 2 at the ones place is ____.",
+              "a": [
+                "92"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Compare and order",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the biggest: 58, 85, 49 or 94?",
+              "opts": [
+                "58",
+                "85",
+                "49",
+                "94"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers are more than 50?",
+              "items": [
+                "49",
+                "50",
+                "52",
+                "47",
+                "59",
+                "61"
+              ],
+              "cats": [
+                "More than 50",
+                "50 or less"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Put in order from the smallest: 65, 56, 61.",
+              "opts": [
+                "56, 61, 65",
+                "65, 61, 56",
+                "61, 56, 65",
+                "56, 65, 61"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the tens and ones to the number.",
+              "pairs": [
+                [
+                  "2 tens 7 ones",
+                  "27"
+                ],
+                [
+                  "7 tens 2 ones",
+                  "72"
+                ],
+                [
+                  "9 tens 0 ones",
+                  "90"
+                ],
+                [
+                  "5 tens 5 ones",
+                  "55"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Raj says 35 and 53 are the same because they use the same digits. What would you tell him?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking with tens",
+      "day": 9,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "I have 4 tens and 13 ones. How many am I?",
+              "opts": [
+                "53",
+                "413",
+                "43",
+                "17"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "52 mangoes are packed in boxes of 10. There are ____ full boxes and ____ left over.",
+              "a": [
+                "5",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bag holds 10 laddus. Meera has 3 full bags and 14 loose laddus. How many laddus does she have?",
+              "opts": [
+                "44",
+                "34",
+                "314",
+                "17"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "100 is ____ tens.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a boat race, Blue is first, Red is just behind Blue, and Green is just behind Red. Where is Green?",
+              "opts": [
+                "First",
+                "Second",
+                "Third",
+                "Fourth"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which number can NOT be made with the cards 4 and 7, using each card once?",
+              "opts": [
+                "47",
+                "74",
+                "77",
+                "All can be made"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Why do shops pack things in tens or dozens? What would change if they packed in groups of 7?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Zoya says 100 is the same as 10 ten strips. Is she right? Show how you know.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw trays of ten and loose chikoos to show 27 chikoos."
+            },
+            {
+              "t": "write",
+              "p": "A bus has the number 17. Does that mean 17 buses? What is the number for?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Guess the heap, then group it",
+      "day": 3,
+      "question": "Does grouping in tens make counting easier and more exact, and does our guessing get better?",
+      "need": [
+        "a bowl of lentils or beans",
+        "a plate",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take a small heap of 30 to 60 lentils without counting them and put it on the plate.",
+        "Ask your child to guess how many. Write the guess.",
+        "Push the lentils into heaps of ten, one heap at a time, and count the heaps.",
+        "Count the lentils left over.",
+        "Write the real number as tens and ones. Find how far the guess was. Do it again with a new heap."
+      ],
+      "predict": "Ask: 'Will your second guess be closer than your first?' Write the prediction.",
+      "observe": "The guess, the real number, and how far apart they were. Notice whether heaps of ten make it easy to lose count less often.",
+      "why": "Guessing how many is estimating. Counting in groups of ten makes the exact count quick and easy to check. A guess gets better as we see more heaps, because we learn what ten looks like.",
+      "safety": "Small seeds and beans can be choking hazards for little ones; keep them away from mouths.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Swap the digits",
+      "day": 7,
+      "question": "What happens to a two-digit number when we swap its two digits, and how do we make the largest number from two digits?",
+      "need": [
+        "digit cards 0 to 9",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pick two different cards, such as 3 and 5.",
+        "Make a number with 3 in the tens place (35).",
+        "Swap the cards to make 53.",
+        "Write both numbers and mark the bigger one.",
+        "Try five more pairs. Look for a rule."
+      ],
+      "predict": "Ask: 'Do you think a number stays the same when we swap its digits?'",
+      "observe": "The swapped number is different, and the larger digit in the tens place always makes the larger number (unless the digits are the same, like 44).",
+      "why": "In our number system the place decides the value. A digit in the tens place stands for tens, a digit in the ones place stands for ones. This is called place value. It is a clever agreement people made, and it is why we can write any number with just ten digits.",
+      "safety": "",
+      "time": "10 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: pack the chikoos (page 3)",
+      "day": 2,
+      "mins": 14,
+      "need": [
+        "60 beans, pebbles or seeds as chikoos",
+        "an egg tray or 6 paper cups",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pretend you are Manoj helping a fruit seller. Count out 25 beans as chikoos.",
+        "Put 10 in each cup. How many full cups? How many left?",
+        "Write 'trays of ten and left over'. Repeat for 43, 35 and 58.",
+        "Ask a family member to say any number up to 60. Pack it.",
+        "Ask: 'How would a fruit seller in the market do this faster?'"
+      ],
+      "outcome": "Four packing results written in the book, and a child who packs tens first and counts the leftover ones."
+    },
+    {
+      "id": "a2",
+      "title": "Banker game: make 100 (page 7)",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "2 dice",
+        "60 beans as units",
+        "10 paper strips or bundles of 10 sticks",
+        "paper and pencil"
+      ],
+      "steps": [
+        "One person is the banker with all the units.",
+        "Each player rolls two dice, adds the dots, and takes that many units from the bank.",
+        "When a player has 10 or more units, swap 10 units for one ten strip.",
+        "Say how many strips and units you have each turn.",
+        "The first player to collect ten strips wins; line up the ten strips to see 100."
+      ],
+      "outcome": "A hundred made by swapping tens, and a game your child can play again with grandparents."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: fish and the bigger group",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "two small bowls",
+        "10 beans",
+        "paper"
+      ],
+      "steps": [
+        "Put 3 beans in one bowl and 7 in the other. Say they are two fish shoals.",
+        "Ask: 'If you were a small fish, which group would you swim to for safety?'",
+        "Ask: 'How do you know which has more without counting?' Try 4 and 5 beans. Is it harder?",
+        "Tell your child scientists let small fish called mosquitofish choose between groups of fish, and the fish often joined the larger one.",
+        "Say plainly: scientists do not know how the fish tell. Draw a fish shoal with more fish on one side."
+      ],
+      "outcome": "A talk about how a being without words might tell more from less."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: numbers that are names (page 15)",
+      "day": 8,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Walk around the house or street with your child and a notebook.",
+        "Write down every number you see on a sign, door, bus, bill or shirt.",
+        "Sort the list into two: numbers that tell how many, and numbers that are names or labels.",
+        "Ask: 'Which could we add together? Which would be silly to add?'",
+        "Add one label number of your own, such as your child's roll number."
+      ],
+      "outcome": "Two lists, and an idea that a number can count, order or just name."
+    },
+    {
+      "id": "a5",
+      "title": "Make numbers with human cards (page 9)",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "paper cards: 10, 20 to 90, and 1 to 9",
+        "pencil"
+      ],
+      "steps": [
+        "Make tens cards 10 to 90 and ones cards 1 to 9.",
+        "Call a number such as 52. Your child holds 50 and 2.",
+        "Slide the 2 over the zero of 50 to make 52.",
+        "Try 27, 64, 38 and 90.",
+        "Swap roles: your child calls and you make the number."
+      ],
+      "outcome": "A set of place-value cards and a child who can split any two-digit number."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Indian number-makers, and al-Khwarizmi (about 780 to 850 CE), Baghdad",
+      "idea": "Scholars in India worked out how to write every number with just ten signs, 0 to 9, where the place of a sign decides its value. Around 825 CE the scholar al-Khwarizmi, working in Baghdad, wrote a book explaining the Indian way of counting and calculating. The book reached Europe in Latin translation, and the numbers became known as Hindu-Arabic numerals.",
+      "then": "For a long time, many in Europe kept using Roman numerals, which are hard to calculate with, and some people did not trust the new signs, especially the zero. Over centuries merchants and teachers found the Indian method much faster.",
+      "now": "The ten digits are used all over the world. We do not know the names of most of the people in India who built this system step by step, because the record kept few names of the makers.",
+      "status": "accepted",
+      "ask": "We cannot name most of the people who gave us our digits. Who else made something we use every day, but is not remembered? Why do you think their names were not kept?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "How many tens and ones are in 43?",
+      "a": "4 tens and 3 ones."
+    },
+    {
+      "q": "What number is 6 tens and 5 ones?",
+      "a": "65."
+    },
+    {
+      "q": "Which is more, 47 or 43? How do you know?",
+      "a": "47. Both have 4 tens, but 47 has 7 ones and 43 has only 3."
+    },
+    {
+      "q": "How many ten strips make 100?",
+      "a": "Ten."
+    },
+    {
+      "q": "What is the largest two-digit number? The smallest?",
+      "a": "99 and 10."
+    },
+    {
+      "q": "In a boat race, what does 'third' tell us?",
+      "a": "The place in order, not how many."
+    },
+    {
+      "q": "Why do we pack things in groups of ten?",
+      "a": "It is faster and easier to count, and ten is our agreed group; other peoples have used other groups."
+    }
+  ]
+}

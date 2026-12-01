@@ -1,0 +1,855 @@
+{
+  "key": "ncert|math|3|11",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 11,
+  "title": "Filling and Lifting",
+  "source": "NCERT Maths Mela, Class 3, Chapter 11 (pages 139–149)",
+  "summary": "Your child pours water to compare how much glasses and bowls hold, meets the litre, half litre and quarter litre, then feels weights, builds a pan balance and meets the kilogram. They solve two balance puzzles. The big ideas: to compare fairly we pour into the same vessel or use the same unit; a bigger vessel needs fewer fills; and shared measures make trade fair.",
+  "goals": [
+    "By the end your child can compare how much two vessels hold by pouring.",
+    "By the end your child can say that a bigger vessel needs fewer fills of a small one.",
+    "By the end your child can say whether a vessel holds more or less than a litre, and name the half litre and quarter litre.",
+    "By the end your child can compare weights by feel and with a pan balance.",
+    "By the end your child can say that 2 half kilograms or 4 quarter kilograms make a kilogram.",
+    "By the end your child can find the heavy ball among three using a balance."
+  ],
+  "words": [
+    [
+      "capacity",
+      "how much a vessel can hold"
+    ],
+    [
+      "litre",
+      "a standard measure of how much liquid a vessel holds"
+    ],
+    [
+      "half litre",
+      "half of a litre; two make a litre"
+    ],
+    [
+      "quarter litre",
+      "a quarter of a litre; four make a litre"
+    ],
+    [
+      "weight",
+      "how heavy something is"
+    ],
+    [
+      "kilogram",
+      "a standard measure of how heavy something is; written kg"
+    ],
+    [
+      "pan balance",
+      "a balance with two pans; the heavier side goes down"
+    ],
+    [
+      "measuring cup",
+      "a cup with a fixed size for measuring liquids"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "The juice challenge",
+      "goal": "Open with the juice poster on page 139: how much can one drink?",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which holds more?",
+          "mins": 8,
+          "do": "Put a small cup and a big glass on the table. Ask 'If I fill each to the top, which holds more water? How do you know?' Let your child say 'bigger' and then ask 'How could we prove it, without just looking?' Good answer: pour one into the other."
+        },
+        {
+          "kind": "read",
+          "title": "How much can you drink? (page 139)",
+          "mins": 12,
+          "do": "Open page 139. Read the poster aloud: it offers a prize to anyone who can drink 6 bigger glasses of juice, and Chintu says he can drink 6 smaller ones but Shambhu replies that the challenge is for the bigger glasses. Ask 'Why does Chintu not take the challenge?' and 'Could you take it?' Good answer: 6 big glasses hold much more than 6 small glasses. If your child is stuck, line up 6 small cups and 6 big cups and compare how much water fills each row."
+        },
+        {
+          "kind": "do",
+          "title": "6 small, 6 big",
+          "mins": 12,
+          "do": "Fill 6 small cups of water into a clear jug and mark the level. Empty it. Fill 6 big glasses into the same jug and mark the level. Ask 'Is it the same? How many small cups does it take to match one big glass?' Say 'Same number of glasses does not mean same amount of juice. The size of the glass matters.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Is the poster fair?",
+          "mins": 8,
+          "do": "Read the teacher's note on page 139 in your own words: the bigger the glass, the fewer glasses we need. Ask 'Who benefits when the glass is not mentioned? Do shops sometimes show things in a way that is hard to compare?' Let your child answer; say 'Good question to ask, always: how much, and in what?'"
+        }
+      ],
+      "need": [
+        "Textbook page 139",
+        "a small cup, a big glass",
+        "a clear jug",
+        "water"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Whose glass holds more?",
+      "goal": "Compare glasses by pouring into same-sized glasses on page 140.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Nita, Monu and Ritu (page 140)",
+          "mins": 8,
+          "do": "Open page 140. Read the picture story: three children at Ritu's house get milk in three different glasses, and each says she drank more. Ritu's elder sister pours each into three same-sized glasses to find out. Ask 'What is the clever idea?' (Use the same container for all.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Pour to compare",
+          "mins": 14,
+          "do": "Do Experiment e1. Find three different glasses at home. Fill each to the top with water. Pour each into three identical glasses, one for each, and compare the water levels. Write which holds the most and which the least.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Fill in 'more' or 'less' (page 141)",
+          "mins": 8,
+          "do": "Do the fill-in sentences on page 141 about Nita's, Monu's and Ritu's glasses, and tick the right name for the glass with the most and the least. Ask your child to say each sentence aloud and give a reason, using their own pour test as a model."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: milk measure",
+          "mins": 10,
+          "do": "Do Activity a1. Ask your child to watch how milk is measured in your home or at a dairy: a ladle or a glass from the can. Ask 'Why does the milkman use a measure rather than a random cup?' Let them pour a fixed glass 4 times into a jug and count.",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 140–141",
+        "3 different glasses",
+        "3 identical glasses",
+        "water and a tray"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Bowls, glasses and bottles",
+      "goal": "Guess and check how many small vessels fill a bigger one (page 141) and notice cells of bees.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess first",
+          "mins": 6,
+          "do": "Show a small bowl and a glass. Ask 'How many bowls of water do you think fill the glass?' Write the guess. Say 'A good guess uses a reason: the glass looks about three times as tall, so I think 3 bowls.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Bowls to glass to bottle",
+          "mins": 16,
+          "do": "Do Experiment e2, the 'Let us Do' on page 141. Take a small bowl, a glass and a bottle. Guess how many bowls fill the glass and how many glasses fill the bottle, then pour and count. Fill in the table on the page and write 'the most' and 'the least' for the vessels. If the amounts do not come out in whole numbers, say 'a little more than 3' or 'almost 4'.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Vessels at home that hold more",
+          "mins": 8,
+          "do": "Ask the question on page 141: 'Name the vessels in your home that can hold more water than your bottle.' (A bucket, a drum, a pot, a kettle.) Ask 'Which is the biggest? How could we find out?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: honeybee cells",
+          "mins": 10,
+          "do": "Do Activity a2. Look at a picture of a honeycomb. Ask 'Are all cells the same shape? The same size?' Say that worker honeybees build thousands of six-sided cells of nearly the same size, so each cell holds about the same amount of honey. Say that people still talk about why six sides: one idea is that it saves wax, and a mathematician, Thomas Hales, proved in 1999 that six-sided cells give the least edge for equal-sized cells that fill a flat plane. Whether bees 'know' this is another question.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook page 141",
+        "a small bowl, a glass and a bottle",
+        "water and a tray",
+        "a picture of a honeycomb"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Lemonade for everyone",
+      "goal": "Use ladles, bowls and jugs to see that the same amount can be poured in many ways (page 142).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Ladles, jugs and glasses (page 142)",
+          "mins": 8,
+          "do": "Open page 142 and look at the lemonade picture: a jug, glasses, a ladle and a bowl. Read the questions aloud: how many ladles fill the bowl? how many glasses can the jug fill? what would you use to fill half a glass? which would you use to give out lemonade, and why?"
+        },
+        {
+          "kind": "do",
+          "title": "Lemonade station",
+          "mins": 16,
+          "do": "Do Activity a3. Make real lemonade (or plain water) at home. Use a ladle to fill a bowl and count the ladles; use the bowl to fill the jug and count; use a glass to fill a jug and count. Write each count on paper. Ask 'If the ladle is smaller, do we need more or fewer ladles?' (More.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Same amount, many ways",
+          "mins": 8,
+          "do": "Read the teacher's note on page 142 in your own words: small vessels can fill a larger one, and a larger vessel can fill many small ones, and the quantity stays the same. Ask 'If the jug has 4 glasses of lemonade, and I pour it into 8 smaller cups, is there more lemonade?' (No, the same.)"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 6 and 7 (page 142)",
+          "mins": 8,
+          "do": "Do the last questions on page 142: how many glasses can be filled with jugs of lemonade, and whether a ladle, bowl or glass can be used to find how much a jug holds. Ask 'Which would give the best answer? Why?' Good answer: a small vessel gives a more exact count, but it takes many pours."
+        }
+      ],
+      "need": [
+        "Textbook page 142",
+        "a jug, ladle, bowl and glasses",
+        "lemon, sugar and water (optional)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The litre",
+      "goal": "Meet the litre, the half litre and the quarter litre (pages 143 and 144).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The milkman's measure (page 143)",
+          "mins": 8,
+          "do": "Open page 143. Read the story of Nita seeing the milkman pour milk with a measuring cup every day. Ask 'Why do you think milkmen use measuring cups?' Discuss with grandparents or neighbours if possible. Good answer: so every customer gets the same amount."
+        },
+        {
+          "kind": "do",
+          "title": "Is it more or less than a litre? (pages 143 to 144)",
+          "mins": 14,
+          "do": "Use a 1-litre bottle (or a marked jug). Pour it into your jug, glass, bowl and ladle and decide: more than, less than or exactly a litre? Do the tick questions on page 143 and the tasks on page 144 about the mug, glass and bucket. Ask 'How can we know a vessel is exactly 1 litre?' (Fill the 1-litre bottle and pour: it fills exactly.)"
+        },
+        {
+          "kind": "act",
+          "title": "Half litre and quarter litre",
+          "mins": 8,
+          "do": "Show a half-litre mug and a quarter-litre glass. Pour 2 half-litre mugs into the 1-litre bottle and 4 quarter-litre glasses into it, as the teacher's note on page 144 asks. Ask 'How many half litres in a litre? How many quarters?' Say 'These are the halves and quarters from Fair Share.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use real vessels for the pouring questions.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 143–144",
+        "a 1-litre bottle",
+        "a half-litre mug and a quarter-litre glass",
+        "a jug and bowl",
+        "a bucket"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Heavy or light?",
+      "goal": "Feel and compare weights, then use a pan balance (pages 145 and 146).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Chintu holds the books (page 145)",
+          "mins": 8,
+          "do": "Open page 145 and read about Chintu holding three textbooks in one hand and a pencil box in the other for 30 seconds. Ask 'Why is one hand lower than the other?' Good answer: the books are heavier. Say that here 'weight' means how heavy something feels; later children learn that scientists separate mass and weight, and we leave that for later."
+        },
+        {
+          "kind": "do",
+          "title": "Compare in both hands (page 145)",
+          "mins": 8,
+          "do": "Let your child hold pairs in both hands, one in each: lunch box and pencil box; school bag and lunch bag; apple and watermelon; a balloon filled with air and a basketball. Fill the table on the page with 'My observation' and 'My friend's observation' (ask a family member). Do you agree? Say 'Some things are close and we may not agree. That is why we need a measure.'"
+        },
+        {
+          "kind": "exp",
+          "title": "A pan balance from a coat hanger",
+          "mins": 14,
+          "do": "Do Experiment e3 (page 146 'Let us Do'). Hang two small cups by strings from the ends of a coat hanger and hang it from a hook or doorknob. Use coins or erasers as weights. Find how many coins balance a pencil, a ping pong ball and other things. Fill the table on page 146, then try matchboxes filled with sand for heavier things, guessing the number first.",
+          "ref": "e3"
+        },
+        {
+          "kind": "do",
+          "title": "Lightest to heaviest",
+          "mins": 10,
+          "do": "Look at your table of things measured and write them in order from lightest to heaviest, as the page asks. Ask 'Which was heavier, a pencil box or a spoon? How do you know?' (More matchboxes needed to balance.) Say 'We measured weight with the thing we picked as our unit: coins or matchboxes. A different unit, a different number.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 145–146",
+        "a coat hanger, 2 cups, string",
+        "coins or erasers",
+        "matchboxes filled with sand",
+        "a pencil, spoon, ping pong ball, marbles"
+      ],
+      "prep": [
+        {
+          "task": "Fill matchboxes with sand and close them",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "The kilogram",
+      "goal": "Find a kilogram around the house and ask how it was chosen (pages 147 and 148).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Weight hunt (page 147)",
+          "mins": 10,
+          "do": "Do the weight hunt. In small groups (or with family), find a school bag or a family bag heavier than yours and one lighter. Count the books in each and ask 'Why is it heavier or lighter? Can we move a book to make the bags about equal?' Say the point: the weight is the sum of everything inside."
+        },
+        {
+          "kind": "do",
+          "title": "How much is 1 kilogram? (page 147)",
+          "mins": 12,
+          "do": "Find things at home with 'kg' or 'g' on the label. Hold a 1 kg packet of salt or sugar in one hand. Guess other things that are about 1 kg, and check against the label. Do the tick table: which objects are likely to be more or less than 1 kg? Use the salt packet as a measure and a pan balance."
+        },
+        {
+          "kind": "do",
+          "title": "Half and quarter kilogram (page 148)",
+          "mins": 8,
+          "do": "Look at the balance picture on page 148: each daal packet is a half kilogram, each tea packet a quarter. Do the two tick questions, and ask 'How many half-kg packets balance 1 kg? How many quarter-kg packets?' (2 and 4.) Find at home things that feel half a kilogram and a quarter kilogram."
+        },
+        {
+          "kind": "talk",
+          "title": "Old measures of weight",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that the stone weights of the Indus cities were often in ratios of doubles, like the half and double of Chapter 8.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 147–148",
+        "1 kg salt or sugar packet",
+        "packets with weights on the labels",
+        "a bag with books"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Tricky balls",
+      "goal": "Solve the pan-balance puzzles on page 149.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Which ball is heavy?",
+          "mins": 14,
+          "do": "Do the first puzzle on page 149. Take three balls (or three balls of clay of the same size, with one slightly heavier). Without any weights, find the heavy ball with a pan balance. Ask first 'How many times do you need to weigh?' Then 'Can you do it with one weighing?' Good answer: put one ball on each pan and keep one aside. If the pans balance, the one aside is heavy; if not, the lower pan holds the heavy ball. Hide one ball of a heavier mix of clay, and let your child find it."
+        },
+        {
+          "kind": "do",
+          "title": "Three balls of different weights (page 149)",
+          "mins": 12,
+          "do": "Do the second puzzle: three same-sized balls (red, orange, green) of different weights. Without weights, find the heaviest and the lightest. Let your child weigh pairs. Say 'You will need at most 3 weighings.' Let them write the order from lightest to heaviest."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Let your child use jugs and packets for the questions.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "How do we know?",
+          "mins": 4,
+          "do": "Ask: 'How did you know which was heaviest when you could not tell by holding?' Good answer: by comparing two at a time. Say 'That is how people check weights in the market.'"
+        }
+      ],
+      "need": [
+        "Textbook page 149",
+        "3 clay balls or 3 balls of about the same size",
+        "a pan balance",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review filling and lifting, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'How many half litres make one litre? How many quarter kilograms make a kilogram? If a glass is bigger, do we need more glasses or fewer to fill a jug? Which is heavier, a kilogram of cotton or a kilogram of rice?' (Same weight.) Let your child show with vessels or packets."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the written items, listen for reasons that name the unit or the size of the vessel.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child show with vessels."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy or a sibling how to find which of three glasses holds the most, and how to find the heaviest of three balls with a pan balance. Then ask the big question: 'Is a litre or a kilogram the same everywhere in the world? Who decided?' Listen. Say 'People agreed on them so that shops and homes everywhere could trade fairly.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 139–149",
+        "vessels and a litre bottle",
+        "a pan balance",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Pouring and the litre",
+      "day": 5,
+      "sections": [
+        [
+          "A. Filling and pouring",
+          [
+            {
+              "t": "mcq",
+              "p": "6 small glasses fill a jug. If you use a big glass to fill the same jug, you will need",
+              "opts": [
+                "more glasses",
+                "fewer glasses",
+                "the same number",
+                "cannot say"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A bowl is filled by 4 ladles. The ladle holds ____ than the bowl.",
+              "opts": [
+                "more",
+                "less",
+                "the same",
+                "double"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "To find whose glass holds the most, we can pour each into ____ glasses of the same size.",
+              "a": [
+                "identical",
+                "same",
+                "the same",
+                "equal"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which holds the most water?",
+              "opts": [
+                "a spoon",
+                "a cup",
+                "a bucket",
+                "a ladle"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Litre, half litre and quarter litre",
+          [
+            {
+              "t": "fill",
+              "p": "____ half-litre mugs make one litre.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ quarter-litre glasses make one litre.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each vessel to what it holds.",
+              "pairs": [
+                [
+                  "A tea cup",
+                  "less than a litre"
+                ],
+                [
+                  "A bucket at home",
+                  "more than a litre"
+                ],
+                [
+                  "A milk packet of 1 litre",
+                  "exactly a litre"
+                ],
+                [
+                  "A water drum",
+                  "more than a litre"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which holds more?",
+              "opts": [
+                "half a litre",
+                "a quarter litre",
+                "they are equal",
+                "cannot say"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Litres, kilograms and sorting",
+      "day": 8,
+      "sections": [
+        [
+          "A. Work it out",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is heavier: 1 kg of rice or 1 kg of cotton?",
+              "opts": [
+                "Rice",
+                "Cotton",
+                "They weigh the same",
+                "Cannot say"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Each daal packet weighs half a kilogram. 4 packets weigh",
+              "opts": [
+                "1 kg",
+                "2 kg",
+                "4 kg",
+                "half kg"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "4 quarter-kilogram packets of tea weigh ____ kg.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A jug holds 2 litres. A glass holds a quarter litre. ____ glasses fill the jug.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many half-litre mugs make 3 litres?",
+              "a": [
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sort and think",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these as 'more than 1 kg' or 'less than 1 kg'.",
+              "items": [
+                "A whole watermelon",
+                "A pencil",
+                "A tomato",
+                "A bucket full of water"
+              ],
+              "cats": [
+                "more than 1 kg",
+                "less than 1 kg"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A shop's poster offers a prize for drinking 6 glasses of juice, but does not say how big the glasses are. Why is that unfair? How could the shop fix it?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You have only a pan balance. You want to know which of two stones is heavier. How do you do it?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles about pouring and weighing",
+      "day": 9,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Three balls look alike. Two weigh the same and one is heavier. Can you find the heavy one with one weighing on a pan balance?",
+              "opts": [
+                "Yes",
+                "No",
+                "Only with weights",
+                "Only with two weighings"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A 1-litre bottle fills 4 glasses of the same size. Each glass holds ____ of a litre (half or quarter).",
+              "a": [
+                "quarter"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many quarter-litre glasses fill a 3 litre jug?",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A pencil box balances with 5 matchboxes, a spoon with 2. Which is heavier?",
+              "opts": [
+                "The pencil box",
+                "The spoon",
+                "They are equal",
+                "Cannot say"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "If a vessel is bigger, you need ____ pours of a small cup to fill it (more or fewer).",
+              "a": [
+                "more"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think and write",
+          [
+            {
+              "t": "write",
+              "p": "How can you find the heaviest and the lightest of three balls of different weights using only a pan balance? What is the most weighings you may need?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The same amount of lemonade is poured into 2 jugs, or into 8 small cups. Is the amount of lemonade the same? How do you know?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A shopkeeper may use different weights for different customers. How could this be unfair? How do shared measures help?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a pan balance with a heavy ball on one side and a light ball on the other."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Whose glass holds the most?",
+      "day": 2,
+      "question": "Which of three different glasses holds the most water, and how can we tell?",
+      "need": [
+        "3 different glasses",
+        "3 identical glasses",
+        "water and a tray"
+      ],
+      "steps": [
+        "Fill glass A to the top. Pour it into one identical glass and mark the level.",
+        "Do the same for glass B and glass C, one into each identical glass.",
+        "Put the three identical glasses side by side.",
+        "Compare the levels. The highest holds the most.",
+        "Say which holds most and which least."
+      ],
+      "predict": "Ask: 'Which glass do you think holds the most? Which the least?' Write the guesses.",
+      "observe": "The identical glass with the highest water level holds the most. Tall thin glasses can fool our eyes: the wide short one can hold as much.",
+      "why": "Water takes up the same space whatever glass holds it, so pouring into the same container lets us compare fairly. We compare by changing nothing except the amount.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Bowls fill the glass, glasses fill the bottle",
+      "day": 3,
+      "question": "How many bowls fill a glass, and how many glasses fill a bottle?",
+      "need": [
+        "a small bowl",
+        "a glass",
+        "a bottle",
+        "water and a tray",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Guess and write: how many bowls fill the glass?",
+        "Fill the bowl, pour into the glass, count until full.",
+        "Guess and write: how many glasses fill the bottle?",
+        "Pour glass by glass into the bottle. Count.",
+        "Write the results in the table on page 141."
+      ],
+      "predict": "Ask for a guess and a reason for each.",
+      "observe": "Counts such as 'about 3 bowls' or 'a little more than 4 glasses'. Different homes give different numbers, because the vessels differ.",
+      "why": "The count depends on the size of the small vessel. If the unit is smaller, the number is bigger. For the parent: if the last pour does not fill the vessel exactly, say 'a little more than' or 'almost', not an exact whole number.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "A pan balance from a coat hanger",
+      "day": 6,
+      "question": "How many coins or matchboxes balance different things, and which thing is heavier?",
+      "need": [
+        "a coat hanger",
+        "2 small cups or lids",
+        "string",
+        "coins or erasers",
+        "matchboxes filled with sand",
+        "a pencil, ping pong ball, spoon, 4 marbles"
+      ],
+      "steps": [
+        "Tie a cup to each end of the hanger with string of the same length. Hang the hanger from a hook.",
+        "Check it hangs level with nothing in the cups.",
+        "Put a pencil in one cup. Add coins to the other until the hanger is level. Count the coins.",
+        "Do the same for the other things. Use sand-filled matchboxes for heavier ones.",
+        "Write the numbers in the table and order the things from lightest to heaviest."
+      ],
+      "predict": "Ask: 'How many coins do you think balance the pencil?' Write the guess.",
+      "observe": "The side with more weight goes down. The number of coins differs for each thing. The ping pong ball is light; the spoon is heavier.",
+      "why": "Balancing compares two weights without any numbers. When the two sides match, the weights are equal. Counting coins gives a number in coin units.",
+      "safety": "The hanger should hang from a firm hook. Hold it over a table so nothing falls on feet.",
+      "time": "30 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: measuring milk",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "a jug",
+        "a glass",
+        "water or milk"
+      ],
+      "steps": [
+        "Watch how milk is measured at home or at a dairy.",
+        "Fill a glass and pour it into the jug. Count 4 glassfuls.",
+        "Say how many glasses of milk the family uses in a day."
+      ],
+      "outcome": "A real use of a fixed measure, and a count of how many times it is poured."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: honeybee cells",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "a picture or a real piece of honeycomb",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the cells of a honeycomb. Count the sides of one cell.",
+        "Compare the sizes of several cells. Are they about the same?",
+        "Draw 7 six-sided cells together without gaps.",
+        "Try drawing the same with circles. What do you notice?"
+      ],
+      "outcome": "A honeycomb drawing and the idea that bees build cells of almost the same size and shape. Scientists still discuss why bees use hexagons."
+    },
+    {
+      "id": "a3",
+      "title": "Lemonade station",
+      "day": 4,
+      "mins": 16,
+      "need": [
+        "a jug",
+        "a ladle",
+        "a bowl",
+        "glasses",
+        "water, lemon and sugar (optional)"
+      ],
+      "steps": [
+        "Fill the bowl using only the ladle; count ladles.",
+        "Fill the jug using the bowl; count bowls.",
+        "Fill the glasses from the jug; count glasses.",
+        "Write the three numbers and compare."
+      ],
+      "outcome": "Three counts that show how the same amount can be poured with different vessels."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The traders and makers of the Indus cities, and traditional Indian measures",
+      "idea": "In the Indus Valley cities, about 4500 years ago, traders used small cubical stone weights. These weights seem to follow a pattern: each is double the one before, such as 1, 2, 4, 8, 16, 32 and 64, and then they move to bigger steps. In Tamil Nadu and Kerala people have long measured grain with vessels such as the padi, marakkal, nazhi and para.",
+      "then": "These stones were found by archaeologists who dug up cities such as Mohenjo-daro and Harappa. We do not have the writing of the Indus people, so we do not know what they called their weights.",
+      "now": "Historians agree that the weights were very regular, which suggests a shared system. What it meant for the people who used it is still debated.",
+      "status": "accepted",
+      "ask": "Why do you think traders agreed on the same weights? What would happen in a market if every seller used a different stone?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "How can you find which of three glasses holds the most?",
+      "a": "Pour each into identical glasses and compare the levels."
+    },
+    {
+      "q": "If you use a bigger glass to fill a jug, do you need more glasses or fewer?",
+      "a": "Fewer."
+    },
+    {
+      "q": "How many half litres make a litre? How many quarter litres?",
+      "a": "2; 4."
+    },
+    {
+      "q": "How many quarter-kilograms make a kilogram?",
+      "a": "4."
+    },
+    {
+      "q": "Which is heavier: 1 kg of rice or 1 kg of cotton?",
+      "a": "They weigh the same."
+    },
+    {
+      "q": "How do you find the heavy ball of three using a pan balance once?",
+      "a": "Put one ball on each pan and keep one aside. If balanced, the one aside is heavy; if not, the lower pan holds the heavy ball."
+    },
+    {
+      "q": "Why do milkmen and shopkeepers use measuring cups and weights?",
+      "a": "So every customer gets the same, fair amount."
+    }
+  ]
+}

@@ -1,0 +1,891 @@
+{
+  "key": "ncert|math|3|9",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 9,
+  "title": "House of Hundreds – II",
+  "source": "NCERT Maths Mela, Class 3, Chapter 9 (pages 117–127)",
+  "summary": "Your child shows three-digit numbers with hundred, ten and one tiles, finds them on number lines, and counts on and back in jumps of 10, 15, 25 and 30. They play tambola, solve number riddles, hunt for patterns, and meet an Indian tradition of writing numbers in words. The big ideas: place value is a choice to group in tens and hundreds; an estimate needs a reason; and other beings, like crows, track numbers too.",
+  "goals": [
+    "By the end your child can show and read any number to 999 using hundreds, tens and ones.",
+    "By the end your child can place numbers between 500 and 900 on a number line and say which hundreds they lie between.",
+    "By the end your child can count on and back in jumps of 10, 15, 25 and 30.",
+    "By the end your child can write a number in more than one way, such as 368 as 3 hundreds, 6 tens and 8 ones, or 400 − 32.",
+    "By the end your child can make a sensible estimate of a large count and explain how to check it.",
+    "By the end your child can say that grouping in tens is a human choice and that other beings, like crows, track numbers too."
+  ],
+  "words": [
+    [
+      "hundred",
+      "ten tens; the number 100"
+    ],
+    [
+      "place value",
+      "the value of a digit comes from where it stands: 5 in 500 is 5 hundreds"
+    ],
+    [
+      "number line",
+      "a line on which numbers stand in order, each in its place"
+    ],
+    [
+      "estimate",
+      "a careful guess that is close, with a reason"
+    ],
+    [
+      "neighbouring",
+      "the nearest hundred, fifty or ten on each side of a number"
+    ],
+    [
+      "skip counting",
+      "counting by jumps of the same size, such as 10 or 25"
+    ],
+    [
+      "digit",
+      "one of the ten signs 0 to 9 used to write numbers"
+    ],
+    [
+      "tambola",
+      "a number game where you strike out the numbers called"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "How many crows?",
+      "goal": "Open with the crow-counting story on page 117 and the idea of estimating a big count.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess the jar",
+          "mins": 10,
+          "do": "Fill a bowl or jar with about 80 to 150 dry beans or peanuts. Ask your child to guess how many. Write the guess. Then ask 'How could we count them without losing count?' Good answers: in groups of ten, in rows. Do Activity a1: count in groups of 10, make piles, then count piles. Write the real count and the difference from the guess.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Akbar, Birbal and the crows (page 117)",
+          "mins": 10,
+          "do": "Read the story aloud: Akbar offers a prize to anyone who can say how many crows are in the city. Birbal says 'exactly 963' and, when asked what if there are fewer or more, says the others are on holiday or visiting. Ask 'Did Birbal really count? Can anyone show he was wrong?' Listen. Say honestly that this is a folk story about wit, not a recorded fact. Good thinking: a number that nobody can check is not an estimate, it is a claim."
+        },
+        {
+          "kind": "talk",
+          "title": "Estimate or exact?",
+          "mins": 8,
+          "do": "Ask: 'When do we need the exact number, and when is a good guess enough?' (Exact: money in a shop, the number of laddoos for guests. Guess: people at a big mela, stars, crows.) Note the teacher's note on page 118: guess the students in your class, the school or the neighbourhood, or peanuts in a cart. Ask your child to guess how many are in the next-door building's floors, windows or pots, and then check with a count."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: crows count",
+          "mins": 12,
+          "do": "Do Activity a4. Tell your child that researchers in Germany have shown that carrion crows can track small numbers, and can even make a chosen number of caws (up to about four) on cue. Ask 'Why would a crow need to count?' Say honestly that scientists agree the crows follow numbers but are still arguing about what this means and whether it is like our counting.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook page 117",
+        "a bowl of dry beans or peanuts",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Hundreds, tens and ones with tiles",
+      "goal": "Show a three-digit number with hundred, ten and one tiles, with the rice sacks on page 118.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make the tiles",
+          "mins": 10,
+          "do": "Cut 10 big squares (hundreds), 20 strips of 10 boxes (tens) and 20 small squares (ones) from paper or squared sheets. Count: ten ones make one ten, ten tens make one hundred. Ask 'How many ones in a hundred?' (100.)"
+        },
+        {
+          "kind": "do",
+          "title": "The rice-sack driver (page 118)",
+          "mins": 14,
+          "do": "Open page 118. Read the picture story: a lorry driver says he will show how many sacks of rice he has using tiles. Do tasks a to f: draw tiles for 832, 947, 726, 504, 620 and 700 in the notebook. First make each with the real paper tiles, then draw it. Ask 'How many tens in 504?' (zero.) 'Why do we still write 0 in the middle?' (so we do not mistake it for 54.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Why groups of ten?",
+          "mins": 8,
+          "do": "Ask: 'Why do we group in tens and hundreds, not nines or sevens?' Listen. Say 'People chose ten, perhaps because we have ten fingers. Others have chosen other ways, and the number system we write came from India and travelled across the world.' Show the way to write ten hundreds as one thousand, 1,000."
+        },
+        {
+          "kind": "act",
+          "title": "Tile numbers game",
+          "mins": 8,
+          "do": "Roll a dice three times to make three digits (first is hundreds, second tens, third ones). Make the number with tiles, write it and read it aloud. Play 5 rounds. Ask 'Which was the biggest number? Which digit mattered most?' (The hundreds digit.)"
+        }
+      ],
+      "need": [
+        "Textbook page 118",
+        "squared paper or card",
+        "scissors",
+        "a dice"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Finding numbers on a number line",
+      "goal": "Place numbers on the lines on page 118 and make a number line on the floor.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count in hundreds",
+          "mins": 6,
+          "do": "Count 100, 200, 300 up to 1000 with your child, one loud step each, then back down. Ask 'How many hundreds in 1000?' (10.) Show a string of 1000 beads, if you have a rosary or mala, and the hundreds on it (page 118's note about the 1000 ginladi, a bead string, and the hundreds after 500)."
+        },
+        {
+          "kind": "do",
+          "title": "Locate 530 to 590 and 628 to 696 (page 118)",
+          "mins": 12,
+          "do": "Open page 118. Read the number line from 500 to 700. First find what each mark stands for by counting the steps between two labels. Then do the first task: locate 530, 540, 628, 696 and 590. Ask 'Is 628 nearer to 600 or to 700?' Model one: find the label just before 530, count the marks to it, and say how many steps past the label it sits."
+        },
+        {
+          "kind": "do",
+          "title": "The second number line (page 118)",
+          "mins": 10,
+          "do": "Locate 703, 721, 759, 810, 855 and 887 on the second number line (it starts at 695). Ask 'Which of these is closest to 700? Which is closest to 900?' (703; 887.) If your child is stuck, find the nearest label first and then count up or down."
+        },
+        {
+          "kind": "act",
+          "title": "A floor number line",
+          "mins": 12,
+          "do": "Do Activity a2. Lay a string along the floor, tie ribbons at every 100 from 500 to 900 and mark every 50 with a peg. Give your child cards 530, 628, 701, 855 and ask them to stand at or peg each number. Ask them to find the spot that is exactly halfway between 600 and 700 (650).",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook page 118",
+        "a long string",
+        "ribbons or clothes-pegs",
+        "index cards with numbers"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Neighbours and cranes",
+      "goal": "Find the neighbouring hundreds, fifties and tens of a number and help the cranes reach food (page 119).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Neighbours of a number",
+          "mins": 6,
+          "do": "Say a number such as 468 and ask 'Which hundreds is it between?' (400 and 500.) 'Which fifties?' (450 and 500.) 'Which tens?' (460 and 470.) Show these three pairs on a string number line from 400 to 500. Ask 'Which pair is the closest on each side?' (the tens)."
+        },
+        {
+          "kind": "do",
+          "title": "Neighbouring numbers table (page 119, task 1)",
+          "mins": 10,
+          "do": "Do task 1: find the neighbouring hundreds, fifties and tens of 183, 345, 693, 734 and 899. Ask for the first as 'between which two hundreds, fifties and tens?' Check the pairs by counting. If your child finds 899 hard, ask 'What is one more than 899?' (900.)"
+        },
+        {
+          "kind": "do",
+          "title": "Cranes reach their food (page 119, task 2)",
+          "mins": 12,
+          "do": "Do task 2. A crane stands at 667: it must go back to 650 to reach the worm or forward to 700 to reach the fish. Ask 'How many steps back? How many forward?' Work it out with the number line: 667 down to 650 is 17 (e.g. 7 to 660, then 10 to 650); 667 up to 700 is 33 (3 to 670, then 30). Do the other cranes too. Accept different jump sizes, as the note on page 119 says."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use the paper tiles for section A and the string number line for section B. Ask 'How do you know?' after each answer.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 119",
+        "a string number line",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Tambola and ways to make a number",
+      "goal": "Play the number game on page 120 and write numbers in many ways.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tambola rules",
+          "mins": 6,
+          "do": "Remind your child of the tambola (housie) game. Each person has a grid of 12 numbers. A caller reads clues. Players strike out numbers that fit the clue. Write a short grid of numbers between 570 and 630 together."
+        },
+        {
+          "kind": "game",
+          "title": "Tambola (page 120, task 3)",
+          "mins": 14,
+          "do": "Do Activity a3, the tambola of page 120. Use the grid on the page or draw your own with numbers between 570 and 630 (the page gives clues such as 'a number with 4', 'numbers between 595 and 605', 'a number with 1 as the tens digit', 'two more than 610', '5 less than 625'). Read the clues aloud one at a time. Ask 'Why did you strike that number?' The one who has crossed the most is the winner. It is fine to strike out more than one number for a clue.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Many ways to make 368 (page 120)",
+          "mins": 12,
+          "do": "Look at the page: 3 hundreds, 6 tens and 8 ones; 68 more than 300; 32 less than 400 (400 minus 32). Check all three equal 368 with tiles. Now ask your child to find three ways to make 555 and 736. Examples for 555: 5 hundreds, 5 tens, 5 ones; 500 + 55; 600 − 45. Write them as number sentences."
+        },
+        {
+          "kind": "talk",
+          "title": "Which way is easier?",
+          "mins": 8,
+          "do": "Ask: 'Which way of writing 368 did you like best? Why?' Say 'All are true. The number is the same, however we get there. That is a nice idea: the same quantity can be written in many ways.'"
+        }
+      ],
+      "need": [
+        "Textbook page 120",
+        "paper and pencil",
+        "number cards 570 to 630"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Skip counting",
+      "goal": "Learn skip patterns on pages 121 and 122 and find out how many jumps make a thousand.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count by jumps",
+          "mins": 6,
+          "do": "Count 940, 941, 942 ... to 955 aloud (page 121's first pattern). Then count by 10s: 940, 950, 960. Ask 'What changes when we add 10? What stays the same?' (The tens digit goes up by one; the ones digit stays.)"
+        },
+        {
+          "kind": "do",
+          "title": "Skip and solve (page 121)",
+          "mins": 12,
+          "do": "Do the 'Skip and solve' puzzles on page 121. There are patterns of +10, +25, +30 and +15. Fill the empty boxes by adding the jump again and again, and use the teacher's note: the page gives a start and one or two filled boxes to help. Ask your child to say the pattern in words, for instance 'We add 25 each time: 750, 775, 800'."
+        },
+        {
+          "kind": "do",
+          "title": "Number sentences and puzzles (page 122)",
+          "mins": 10,
+          "do": "Do page 122 tasks 1 and 2: write number sentences for the numbers in the centre (the page shows 290 + 110 making 400 and 750 + 25 making 775) and write numbers that meet the conditions. Task 3 asks for numbers in circles to meet the conditions. Ask for a different sentence for the same number (400 = 390 + 10 = 500 − 100)."
+        },
+        {
+          "kind": "exp",
+          "title": "How many jumps to 1000?",
+          "mins": 12,
+          "do": "Do Experiment e1. Choose jump sizes (10, 25, 50, 100, 250 and 500) and find how many jumps it takes to go from 0 to 1000. Predict first, then check on a number line. Record in a table.",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook pages 121–122",
+        "a number line from 0 to 1000 drawn on a long paper",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "How many? Riddles and guesses",
+      "goal": "Match quantities with number ranges and solve the riddles on page 123.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess then check",
+          "mins": 6,
+          "do": "Ask 'How many people live in our street? How many steps from the door to the gate?' Write guesses, then check one by counting. Say that a good guess has a reason: 'I think about 20 houses, with 4 people each, so about 80.'"
+        },
+        {
+          "kind": "do",
+          "title": "Match quantities (page 123, task 5)",
+          "mins": 10,
+          "do": "Do task 5. The page lists things such as the number of children in your school, books in a classroom, people in a bus, pages in your maths book, steps you walk in a day, stars in the sky and flowers in a garland, with ranges of numbers to match. Teacher's note: more than one quantity can match a range. Ask your child to give a reason for each match, and then to think of a thing that fits each range. About stars: a person can see only a few thousand at one time on a dark night, but there are many more than that in the sky."
+        },
+        {
+          "kind": "do",
+          "title": "Riddle matching (page 123, task 6)",
+          "mins": 10,
+          "do": "Do task 6, the riddles. 'I have 2 zeroes as digits and am very close to 99' is 100. '3 hundreds, 6 tens and 7 ones' is 367. 'Zero tens and zero ones' fits both 100 and 400. 'Century plus half century' is 150. 'Between 400 and 450 with a 5 digit' is 425. Say each clue aloud and let your child eliminate wrong numbers. Then make one new riddle for the family."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 14,
+          "do": "Do Worksheet 2 (stretch). Use the number line for the jump items. For the last item, listen for 'it is quicker' and 'there are too many to count one by one'.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 123",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Number detective",
+      "goal": "Hunt for number patterns on pages 124 and 125 and play with paper slips.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The Number Detective (page 124)",
+          "mins": 10,
+          "do": "Read page 124 together. The detective looks for hundreds (100, 200, 300), numbers in a row such as 123 and 345 and 789 (counting up), 321 and 876 (counting down), twin digits (11, 22, 33), triplets (111, 222, 333), numbers that read the same both ways (353, 868) and numbers with zeros (210, 404, 800). Ask your child to find two more of each kind. Teacher's note: write them in an organised way."
+        },
+        {
+          "kind": "do",
+          "title": "How many of each?",
+          "mins": 8,
+          "do": "Ask: 'How many numbers of three digits read the same both ways?' Let your child list them with hundreds digit 1: 101, 111, 121 to 191, and then count (there are 10 for each of the nine starting digits, 90 in all). Do not worry if they do not reach 90; the point is to write them in order."
+        },
+        {
+          "kind": "exp",
+          "title": "Six paper slips (page 125)",
+          "mins": 16,
+          "do": "Do Experiment e2 on page 125. Make slips of 100, 10 and 1 and use exactly six of them to make numbers. For example, four 100s and two 10s make 420. Find the largest and smallest numbers you can make, and see if there are numbers that cannot be made.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "What cannot be made?",
+          "mins": 6,
+          "do": "Ask: 'Could we make 1000? Could we make 7?' (Not with six slips: 1000 needs more, and 7 needs seven 1-slips.) Say 'Maths often asks what cannot be done, as well as what can.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 124–125",
+        "18 paper slips cut from card",
+        "pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Digits 3 and 8, and words for numbers",
+      "goal": "Make numbers from two digits (page 126), then meet Indian word numerals on page 127.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "My numbers (page 126)",
+          "mins": 12,
+          "do": "Do the 'My numbers' task. Take the digits 3 and 8 and make all the two-digit and three-digit numbers, with digits allowed to repeat. Two-digit: 33, 38, 83, 88. Three-digit: 333, 338, 383, 388, 833, 838, 883, 888. Ask 'How many in each? Can you see why?' (Two choices for each place: 2 times 2 is 4 for two digits, 2 times 2 times 2 is 8 for three.) Then arrange the numbers smallest to largest."
+        },
+        {
+          "kind": "think",
+          "title": "What is Teji doing? (page 126)",
+          "mins": 8,
+          "do": "Look at the picture cards on page 126: Teji shows the blue cards and says 12, shows the yellow cards and says 14. Ask 'What could the words stand for?' Let your child guess a number for each picture (Moon is 1, twins is 2, and so on) and check against the page. Say the answer when they find that each picture stands for a digit, read in order."
+        },
+        {
+          "kind": "talk",
+          "title": "Bhutasankhya: word numerals (page 127)",
+          "mins": 12,
+          "do": "Read Voice v1 in your own words. Show the page 127 pictures: seven notes of music, moon, palm, past-present-future, directions, eyes. Ask 'Which number would you give a moon? Hands? The sun?' Make new cards for 15, 27 and 94 (the page asks for these) with words your family uses. Good ideas: 15 = moon (1) and a hand (5).",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Number card for a birth year",
+          "mins": 8,
+          "do": "Ask your child to make a number card for the year they were born, using pictures instead of digits. Tell the family to guess it."
+        }
+      ],
+      "need": [
+        "Textbook pages 126–127",
+        "paper and pencil",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review tiles, number lines, skip counting and number puzzles, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask aloud: 'Show 507 with tiles. Which two hundreds is 683 between? What comes after 899? Count by 25 from 750. Estimate: how many beans in a handful?' Let your child use the tiles and string number line to check."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For written items, listen for reasons such as 'it cannot be checked' for Birbal's crows.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud and let your child answer by showing with tiles or the number line."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy or a sibling how to make 648 with tiles and find it on a number line from 600 to 700. Then ask the big question: 'Is Birbal's number a good estimate, or just a trick?' Listen. Say 'An estimate should have a reason and a way to check it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 117–127",
+        "paper tiles",
+        "a string number line",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tiles and neighbours",
+      "day": 4,
+      "sections": [
+        [
+          "A. Tiles and place value",
+          [
+            {
+              "t": "mcq",
+              "p": "3 hundred tiles, 5 ten strips and 2 ones make",
+              "opts": [
+                "352",
+                "325",
+                "532",
+                "253"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which shows 507?",
+              "opts": [
+                "5 hundreds, 7 ones",
+                "5 hundreds, 7 tens",
+                "7 hundreds, 5 ones",
+                "5 tens, 7 ones"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The number 704 has ____ tens.",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "600 + 40 + 9 = ____",
+              "a": [
+                "649"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Number line and neighbours",
+          [
+            {
+              "t": "mcq",
+              "p": "On a number line from 500 to 700, 620 is closer to",
+              "opts": [
+                "600",
+                "700",
+                "500",
+                "650"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The neighbouring hundreds of 468 are ____ and ____.",
+              "a": [
+                "400",
+                "500"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each number to its neighbouring hundreds.",
+              "pairs": [
+                [
+                  "276",
+                  "200 and 300"
+                ],
+                [
+                  "541",
+                  "500 and 600"
+                ],
+                [
+                  "818",
+                  "800 and 900"
+                ],
+                [
+                  "905",
+                  "900 and 1000"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is between 695 and 705?",
+              "opts": [
+                "700",
+                "690",
+                "710",
+                "650"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Jumps and ways to make numbers",
+      "day": 7,
+      "sections": [
+        [
+          "A. Skip counting",
+          [
+            {
+              "t": "fill",
+              "p": "Count on by 10s: 340, 350, ____, 370.",
+              "a": [
+                "360"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Count on by 25s: 750, 775, ____, 825.",
+              "a": [
+                "800"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which jump makes 805, 830, 855, 880?",
+              "opts": [
+                "+10",
+                "+25",
+                "+30",
+                "+15"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A crane stands at 667. The fish is at 700. A jump of ____ gets there.",
+              "a": [
+                "33"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Many ways",
+          [
+            {
+              "t": "fill",
+              "p": "5 hundreds, 3 tens and 9 ones make ____.",
+              "a": [
+                "539"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "400 − 25 = ____",
+              "a": [
+                "375"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT a way to make 450?",
+              "opts": [
+                "400 + 50",
+                "500 − 50",
+                "300 + 140",
+                "460 − 10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into 'fewer than 100' and 'more than 100'.",
+              "items": [
+                "Days in a year",
+                "Minutes in an hour",
+                "Seconds in a minute",
+                "Hours in a week"
+              ],
+              "cats": [
+                "fewer than 100",
+                "more than 100"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we count by tens and hundreds when there are many things to count?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Number puzzles and crows",
+      "day": 10,
+      "sections": [
+        [
+          "A. Clues",
+          [
+            {
+              "t": "mcq",
+              "p": "I am a 3-digit number. All my digits are the same. I am more than 150 and less than 300. Who am I?",
+              "opts": [
+                "111",
+                "222",
+                "333",
+                "200"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which number reads the same forwards and backwards?",
+              "opts": [
+                "456",
+                "565",
+                "655",
+                "566"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "I am more than 399 and less than 401. I am ____.",
+              "a": [
+                "400"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Using exactly six slips of 100, 10 and 1, which number can you make?",
+              "opts": [
+                "420",
+                "100",
+                "7",
+                "1000"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The smallest and largest 3-digit numbers from the digits 3 and 8 (repeats allowed) are ____ and ____.",
+              "a": [
+                "333",
+                "888"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think and show",
+          [
+            {
+              "t": "fill",
+              "p": "How many different 2-digit numbers can be made from the digits 3 and 8 if digits may repeat?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Write each number as hundreds, tens and ones.",
+              "cols": [
+                "Number",
+                "Hundreds",
+                "Tens",
+                "Ones"
+              ],
+              "rows": 3,
+              "prefill": [
+                "408",
+                "560",
+                "999"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Birbal said there were exactly 963 crows. Why is it hard to prove him wrong?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Crows keep moving. What would you do to make a better estimate of how many there are in a city?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many jumps to reach 1000?",
+      "day": 6,
+      "question": "If we jump along a number line from 0 to 1000 with the same size jump each time, how does the jump size change the number of jumps?",
+      "need": [
+        "a long strip of paper marked 0 to 1000",
+        "coloured pencils",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a number line from 0 to 1000 (make it as long as the strip).",
+        "Pick a jump of 100. Mark the jumps and count them.",
+        "Predict, then do the same with jumps of 50, 25, 250, 500 and 10.",
+        "Write each jump size and the number of jumps in a table.",
+        "Look at the table. What do you see when the jump size doubles?"
+      ],
+      "predict": "Ask: 'If the jump is 100, how many jumps? If the jump is 50, will you need more or fewer?' Write the guesses.",
+      "observe": "100 takes 10 jumps; 50 takes 20; 25 takes 40; 250 takes 4; 500 takes 2; 10 takes 100. When the jump gets twice as big, you need half as many jumps.",
+      "why": "The jump size times the number of jumps always equals 1000. If one gets bigger, the other gets smaller. That is the idea behind half and double from the last chapter, and it works because the total stays the same.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Six slips",
+      "day": 8,
+      "question": "Using exactly six slips marked 100, 10 or 1, what numbers can we make and which cannot?",
+      "need": [
+        "18 paper slips (6 marked 100, 6 marked 10, 6 marked 1)",
+        "pencil and paper"
+      ],
+      "steps": [
+        "Pick six slips in any mix of 100, 10 and 1.",
+        "Add the values and write the number.",
+        "Try six hundreds, then five hundreds and one ten, and so on.",
+        "Find the largest and the smallest number.",
+        "Try to make 7, 100, 1000 and 15 and say which can and cannot."
+      ],
+      "predict": "Ask: 'What is the biggest number you can make? What is the smallest?' Write guesses.",
+      "observe": "The biggest is 600 (six 100-slips). The smallest is 6 (six 1-slips). 420 is made of four 100s and two 10s. 15 is one 10 and five 1s. 7, 100 and 1000 cannot be made with exactly six slips.",
+      "why": "Each number is the total of six slips. Six 1-slips make 6. Swapping a 1-slip for a 10-slip adds 9 to the total, and swapping for a 100-slip adds 99. So every possible total is 6 plus some 9s and 99s: 7 needs a total of 1 more, which no swap gives, and 100 would need 94 more, which 9s and 99s cannot make. For the parent: there are 28 different totals if you use all six slips.",
+      "safety": "",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: counting a handful in tens",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "a bowl of dry beans, peanuts or chickpeas",
+        "paper and pencil",
+        "a small cup"
+      ],
+      "steps": [
+        "Scoop one cup. Guess how many are in it.",
+        "Make piles of 10, line them up and count the piles.",
+        "Write the number of tens and ones.",
+        "Compare with the guess: how far off were you?",
+        "Try a second cup and make a better guess."
+      ],
+      "outcome": "A child who has used groups of ten to count a large collection, as shopkeepers and farmers do, and has made a guess with a reason."
+    },
+    {
+      "id": "a2",
+      "title": "Floor number line from 500 to 900",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "a long string or tape",
+        "ribbons or pegs",
+        "number cards"
+      ],
+      "steps": [
+        "Lay the string and tie ribbons at 500, 600, 700, 800 and 900.",
+        "Place a peg at 550, 650 and so on to mark every fifty.",
+        "Draw a card such as 628 and stand where it belongs.",
+        "Say which two hundreds it is between, and which one it is nearer."
+      ],
+      "outcome": "A number line on the floor that shows each number's place between its neighbouring hundreds."
+    },
+    {
+      "id": "a3",
+      "title": "Tambola with clues",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "paper",
+        "pencil",
+        "number cards 570 to 630"
+      ],
+      "steps": [
+        "Each player writes 12 numbers between 570 and 630 in a grid.",
+        "The caller reads a clue, such as 'two more than 610' or 'a number with 4'.",
+        "Players strike out numbers that fit; more than one may fit.",
+        "The player with the most strikes after ten clues is the winner."
+      ],
+      "outcome": "A tambola game that practises reading clues about place value, neighbours and 'more than' or 'less than'."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: crows",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "a pencil",
+        "paper"
+      ],
+      "steps": [
+        "Read the story of Akbar and Birbal.",
+        "Tell your child that researchers in Germany have shown that carrion crows can tell small numbers apart and can produce a set number of caws (up to about four) on cue.",
+        "Ask your child to clap 1, 2, 3 or 4 times, and have you copy the number.",
+        "Ask 'Why would a crow need numbers?' and write some ideas."
+      ],
+      "outcome": "An understanding that other beings track numbers, and that scientists are still working out how crows do it."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian tradition of word numerals (Bhutasankhya), India",
+      "idea": "Sanskrit scholars of mathematics and astronomy often wrote numbers using words from the world around them. Moon or earth stood for 1, eyes or wings for 2, the three times or fires for 3, the directions for 4, the senses for 5, notes of the scale for 7. A long number was written as a list of such words in a verse, and read from the ones place upward.",
+      "then": "The system helped scholars write numbers in verse so they could be remembered and fit the metre of a poem. Others could read the numbers only if they knew the words.",
+      "now": "It is a real tradition used in Indian mathematical and astronomical texts. It is not used for everyday arithmetic today, but it shows that people have written numbers in more than one way.",
+      "status": "accepted",
+      "ask": "If you had to write your birth year using things you can see in your house, which words would you pick? Would your friends guess them?",
+      "day": 9
+    }
+  ],
+  "check": [
+    {
+      "q": "What does the 5 in 563 stand for?",
+      "a": "5 hundreds, which is 500."
+    },
+    {
+      "q": "How many tens in 504?",
+      "a": "0 tens."
+    },
+    {
+      "q": "Which two hundreds is 683 between?",
+      "a": "600 and 700."
+    },
+    {
+      "q": "Count on by 25: 750, 775, ...",
+      "a": "800, 825, 850."
+    },
+    {
+      "q": "What is 100 more than 428?",
+      "a": "528."
+    },
+    {
+      "q": "Why did Birbal's 'exactly 963 crows' not tell Akbar anything?",
+      "a": "Nobody could check it, and any other count would be explained away; an estimate needs a reason and a way to check it."
+    },
+    {
+      "q": "Ten tens make what? Ten hundreds make what?",
+      "a": "Ten tens make a hundred; ten hundreds make a thousand."
+    }
+  ]
+}

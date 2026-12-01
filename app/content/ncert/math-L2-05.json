@@ -1,0 +1,871 @@
+{
+  "key": "ncert|math|2|5",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 5,
+  "title": "Playing with Lines",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 5 (pages 44–49)",
+  "summary": "Your child finds standing, sleeping, slanting and curved lines in yoga poses, in the home and in a picture, and checks a straight line with a tight thread, a plumb line and water. They make shapes on dots, draw a pulli kolam, design with two, three and all kinds of lines, and fold paper to count creases. The big ideas: a tight thread is a straight line and the shortest path, straight depends on the surface, and spiders and the women of Mithila both build wonderful things from lines.",
+  "goals": [
+    "By the end your child can name vertical, horizontal, slanting and curved lines and find each at home.",
+    "By the end your child can check whether a line is straight using a tight thread.",
+    "By the end your child can say that a straight line is the shortest way between two points.",
+    "By the end your child can make shapes on dots with straight and curved lines.",
+    "By the end your child can fold paper and count creases, and say the pattern 1, 3, 7, 15.",
+    "By the end your child can design a picture using chosen kinds of lines and count them."
+  ],
+  "words": [
+    [
+      "vertical line",
+      "a standing line that goes straight up and down"
+    ],
+    [
+      "horizontal line",
+      "a sleeping line that goes flat, side to side"
+    ],
+    [
+      "slanting line",
+      "a line that leans, neither standing nor sleeping"
+    ],
+    [
+      "curved line",
+      "a line that bends smoothly"
+    ],
+    [
+      "straight",
+      "not bending; a tight thread shows it"
+    ],
+    [
+      "crease",
+      "the mark left by a fold"
+    ],
+    [
+      "dots",
+      "small points used to guide drawing"
+    ],
+    [
+      "aasana",
+      "a yoga pose"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Lines in yoga poses",
+      "goal": "Find standing, sleeping, slanting and curved lines in yoga poses (page 44).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Be a line",
+          "mins": 7,
+          "do": "Ask your child to stand tall like a tree with arms down. Say 'This is a standing line.' Ask them to lie flat on the mat: 'a sleeping line.' Then lean to one side with one arm up: 'a slanting line.' Then bend like a bow or a rainbow: 'a curved line.' Take turns, and let your child call the shape for you to make. Ask 'Which one is easiest to hold?'"
+        },
+        {
+          "kind": "do",
+          "title": "Aasanas and lines (page 44, A to D)",
+          "mins": 12,
+          "do": "Open page 44. Do A to D: circle the aasanas with standing (vertical) lines, tick those with both vertical and slanting lines, cross those with curved lines, and put a star on those with sleeping (horizontal) lines. Let your child say a reason for each: 'the back is straight up, so it is standing'. If a pose has two kinds of lines, say that is fine: poses often hold several. Say 'We call standing lines vertical, sleeping lines horizontal.'"
+        },
+        {
+          "kind": "act",
+          "title": "Try the poses",
+          "mins": 10,
+          "do": "Do Activity a1, which is task E on page 44. Try 4 or 5 of the aasanas from the book, slowly and gently, with you showing first. Keep the back straight, curve the back, slant the arms and legs, as the grown-up note says. After each pose ask 'What lines did your body make?' Do not push into any pose that hurts. Hold each for three slow breaths.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Patanjali and the aasanas",
+          "mins": 6,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that the grown-up note on page 44 mentions Ashtanga Yoga from the Yoga Sutras of Patanjali.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 44",
+        "a mat or a clean sheet",
+        "loose clothes",
+        "pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "What is straight? Standing and sleeping lines",
+      "goal": "Hold a thread straight and not straight, and find vertical and horizontal lines with a plumb line and water (page 45).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Is the thread straight?",
+          "mins": 12,
+          "do": "Do Experiment e1 (page 45, 'What is Straight?'). Hold a piece of thread between your hands and pull it tight. Is it straight? Now bring your hands closer. Is it straight now? Hold it tight at different angles: standing, sleeping, slanting. Then hold two points on a table and compare a tight thread with a slack one: which is shorter?",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Masons and the plumb line",
+          "mins": 12,
+          "do": "Do Activity a2. Tie a small weight (a nut, a key or a stone) to a thread and hold the thread by the top. Let it hang still. Ask 'Which way does it point?' (Straight down.) 'Is it a standing line?' Yes: a vertical line. Compare it to a door frame or a wall: do they match? Then put water in a clear glass or a flat bowl. Look from the side at the water's surface. It is a sleeping line, a horizontal line. Tell your child that masons use a thread with a weight to check that a wall stands straight.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Roots: what is 'straight'?",
+          "mins": 7,
+          "do": "Ask: 'How do we know a line is straight?' Accept answers such as 'it does not bend'. Say 'A tight thread is straight. It also gives the shortest way from one point to another. People agreed to call this a straight line.' Say honestly: 'On a big round ball, like the Earth, a tight thread looks curved on a flat map. So 'straight' depends on the surface. We will keep it simple: on a flat page, straight is a tight thread.'"
+        },
+        {
+          "kind": "do",
+          "title": "Find lines at home",
+          "mins": 4,
+          "do": "Walk through one room. Ask your child to touch one standing line, one sleeping line and one slanting line. (Door frame, floor edge, a leaning broom.) Ask 'Which one was hardest to find?'"
+        }
+      ],
+      "need": [
+        "Textbook page 45",
+        "thread (about 1 metre)",
+        "a small weight (nut, key or stone)",
+        "a glass of water",
+        "a table"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Finding lines in a picture",
+      "goal": "Trace the missing lines and find lines of every kind around you (page 45).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Trace the missing lines (page 45)",
+          "mins": 12,
+          "do": "Do 'Let us Do' on page 45: trace the missing vertical, horizontal, slanting and curved lines in the picture. Let your child use four colours: one for each type of line (for example, blue vertical, red horizontal, green slanting, yellow curved). Ask 'Which colour did you use most? Which line is on the swing? The slide?' (The slide is slanting.)"
+        },
+        {
+          "kind": "outdoor",
+          "title": "Line hunt",
+          "mins": 12,
+          "do": "Go outdoors or by the window. Ask your child to find and tell you: three vertical lines (a pole, a tree trunk, a building edge), three horizontal lines (a roof, a footpath edge, the horizon), three slanting lines (a ladder, a roof slope, a staircase rail) and three curved lines (a coconut tree's top, a wheel, a rope hanging). Write them in a table: four columns for the four types."
+        },
+        {
+          "kind": "think",
+          "title": "Do we find straight lines in nature?",
+          "mins": 6,
+          "do": "Ask: 'Is a coconut tree trunk straight? Is a river?' Let your child think. Say 'A trunk is nearly straight, but never perfectly. Most lines in nature are only nearly straight. A sunbeam through a dusty room, a tight spider thread and a hanging thread are about as straight as nature gets.' Ask 'Where else is nature nearly straight?'"
+        },
+        {
+          "kind": "do",
+          "title": "Letters and lines",
+          "mins": 5,
+          "do": "Write the letters A, E, L, O, S, T, V on paper. Ask your child to sort them into those with only straight lines (A, E, L, T, V), those with only curved lines (O, S), and mixed. Ask 'Which letters have slanting lines?' (A, V.)"
+        }
+      ],
+      "need": [
+        "Textbook page 45",
+        "coloured pencils (4 colours)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Playing with dots",
+      "goal": "Make shapes with straight lines on dots, and draw a pulli kolam (pages 46 to 47).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Shapes on dots (page 46, A)",
+          "mins": 10,
+          "do": "Open page 46. Look at the dot grid. Draw new shapes using only straight lines: vertical, horizontal and slanting, joining dot to dot. Ask 'How many lines did you need for each shape?' Make a triangle (3 lines), a square (4), a house (5 or more), a star. Ask 'What is the fewest straight lines that make a closed shape?' (3: a triangle.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the pulli kolam",
+          "mins": 14,
+          "do": "Do Activity a3. Draw a grid of dots, 5 dots in the first row, 4 in the second, 3 in the third, 4, 5 (or a plain 5 by 5). Tell your child that in Tamil Nadu, the kolam begins with dots called pulli, and curved lines then loop around the dots without lifting the hand. Draw a kolam with curved lines around the dots. Ask 'Where are the curved lines? Where are the straight ones?' In some kolams, lines join dots straight, in others they curve around them.",
+          "ref": "a3"
+        },
+        {
+          "kind": "act",
+          "title": "Curved line pictures (page 47)",
+          "mins": 8,
+          "do": "Do page 47: draw clouds, a rainbow and other figures with only curved lines on the dots. Ask 'What can you draw with only curved lines? What can you not draw?' (Anything with corners.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Same dots, different shapes",
+          "mins": 3,
+          "do": "Ask: 'We started with the same dots. How many different shapes did we make?' Say 'Maths and art start from the same few rules and make endless shapes.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 46–47",
+        "a dot grid (draw on paper or use the book)",
+        "pencil and crayons",
+        "rice flour or chalk for a kolam (optional)"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Designs with lines",
+      "goal": "Draw designs with two, three and all kinds of lines, and meet the spider's web (pages 48 to 49).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Designs with two and three kinds of lines (page 48, A and B)",
+          "mins": 12,
+          "do": "Do A on page 48: draw a design using any two kinds of lines (for example, vertical and curved). Then B: use three kinds. Ask your child to tell you which kinds of lines they used, and count how many of each. Ask 'What did you make?' If stuck, say 'Start with a house: walls are vertical, floor is horizontal, roof is slanting. Add a curved sun.'"
+        },
+        {
+          "kind": "do",
+          "title": "A design with all the lines (page 49, C)",
+          "mins": 10,
+          "do": "Do C on page 49: a design with all four types of lines. Ask your child to label with a small V, H, S and C the lines in their design. Check that the labels are correct."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the spider's web",
+          "mins": 6,
+          "do": "Do Activity a4. Tell your child that many spiders build a round web: they first lay a frame, then straight spokes that go from the middle to the edge, then a spiral of sticky thread. Ask 'Which lines in a web are straight? Which are curved?' Say plainly that scientists are still studying how the spider decides where to put each thread.",
+          "ref": "a4"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: lines everywhere",
+          "mins": 7,
+          "do": "Do Worksheet 1 (core). Read each item aloud. Let your child use a thread or ruler to check straight lines.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 48–49",
+        "paper, pencil and crayons",
+        "a picture of a spider's web (optional)"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Fun with folding: creases and traditional art",
+      "goal": "Fold paper to make creases (page 49), and look at Madhubani, Warli and Kalamkari art.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "How many creases?",
+          "mins": 12,
+          "do": "Do the project on page 49 as Experiment e2. Fold a paper in half, open it, count the creases. Then fold again twice, three times. Do it with a friend or a sibling: who gets more creases? Trace the straight creases in red and slanting ones in blue (fold a corner to a corner to get a slanting crease). Try to make a curved line by folding a circular paper in a fan.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Art that is made of lines",
+          "mins": 10,
+          "do": "Read the grown-up note on page 49. Show pictures of Madhubani, Warli or Kalamkari art, from a book or phone. Ask 'Which lines do you see? Which are curved? Which are straight?' Warli paintings of Maharashtra build people from circles, triangles and short straight lines. Read Voice v2 in your own words, and ask the question at the end.",
+          "ref": "v2"
+        },
+        {
+          "kind": "act",
+          "title": "Draw a Warli figure",
+          "mins": 6,
+          "do": "Do Activity a5. Draw a Warli-style person with two triangles and a circle for the head and straight lines for arms and legs. Make three people holding hands in a ring, and a tree with lines. Ask 'How many straight lines are in your picture?'",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: folds, lines and designs",
+          "mins": 7,
+          "do": "Do Worksheet 2 (stretch). Read each item aloud. Use the folded paper from earlier to check the crease questions.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 49",
+        "6 sheets of paper",
+        "red and blue crayons",
+        "a picture of Madhubani, Warli or Kalamkari art"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review lines and designs, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick fire",
+          "mins": 7,
+          "do": "Ask: 'Show me a standing line with your arm. A sleeping line. A slanting line. A curved line. Which line is the shortest way between two points?' Ask for an example of each at home."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). For the writing items, let your child talk first. Praise reasons, not only answers.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child show with a thread or their body."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a toy: 'What are the four kinds of lines? How do we check a line is straight? Where do we see lines in a yoga pose?' Then ask the big question: 'Is there a perfectly straight line anywhere in the world?' Listen. Say 'We draw them on paper. In nature, lines are only nearly straight. That is why maths uses clean lines that we imagine.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 44–49",
+        "a thread",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Lines everywhere",
+      "day": 5,
+      "sections": [
+        [
+          "A. Kinds of lines",
+          [
+            {
+              "t": "match",
+              "p": "Match each thing to its kind of line.",
+              "pairs": [
+                [
+                  "A flagpole",
+                  "standing (vertical) line"
+                ],
+                [
+                  "A floor",
+                  "sleeping (horizontal) line"
+                ],
+                [
+                  "A ladder leaning on a wall",
+                  "slanting line"
+                ],
+                [
+                  "A rainbow",
+                  "curved line"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A thread hanging straight down with a weight at the bottom makes a",
+              "opts": [
+                "vertical line",
+                "horizontal line",
+                "curved line"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "The still surface of water in a glass is a",
+              "opts": [
+                "horizontal line",
+                "vertical line",
+                "slanting line"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A person standing tall with arms by the side makes a ____ line.",
+              "opts": [
+                "vertical",
+                "horizontal",
+                "curved"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort by the kind of line.",
+              "items": [
+                "Flagpole",
+                "Floor",
+                "Slide in a park",
+                "Side of a door",
+                "Ceiling",
+                "Ladder leaning on a wall"
+              ],
+              "cats": [
+                "Standing (vertical)",
+                "Sleeping (horizontal)",
+                "Slanting"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Straight or curved",
+          [
+            {
+              "t": "mcq",
+              "p": "A thread held tight between two hands is",
+              "opts": [
+                "straight",
+                "curved"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "When the hands come closer, the thread",
+              "opts": [
+                "bends and sags",
+                "stays straight",
+                "stands up"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the shortest way between two points?",
+              "opts": [
+                "A straight line",
+                "A curved line",
+                "A wavy line"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A straight line can be standing, sleeping or ____.",
+              "a": [
+                "slanting"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which letters have only straight lines?",
+              "opts": [
+                "L, T, E",
+                "S, C, O",
+                "B, P, R"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Folds, lines and designs",
+      "day": 6,
+      "sections": [
+        [
+          "A. Creases",
+          [
+            {
+              "t": "fill",
+              "p": "You fold a paper in half once and open it. It has ____ crease.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You fold a paper in half two times and open it. It has ____ creases.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You fold a paper in half three times and open it. It has ____ creases.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The creases after 1, 2, 3 folds are 1, 3, 7. After 4 folds, how many?",
+              "opts": [
+                "15",
+                "9",
+                "11",
+                "14"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A square paper folded from corner to corner and opened shows a",
+              "opts": [
+                "slanting line",
+                "curved line",
+                "dot"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Designs",
+          [
+            {
+              "t": "table",
+              "p": "Look at your own design from page 48 or 49 and count the lines of each kind.",
+              "cols": [
+                "Kind of line",
+                "How many"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Vertical",
+                "Horizontal",
+                "Slanting",
+                "Curved"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Warli painters make people from circles, triangles and lines. Which of these has no straight line?",
+              "opts": [
+                "Circle",
+                "Triangle",
+                "Square"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which letters have a curved line?",
+              "items": [
+                "O",
+                "L",
+                "S",
+                "T",
+                "C",
+                "E"
+              ],
+              "cats": [
+                "Has a curved line",
+                "Only straight lines"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The spokes of a spider's web are",
+              "opts": [
+                "straight lines",
+                "curved lines"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Look at a kolam. Which lines are straight and which are curved?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a house using only straight lines. Then draw a flower using only curved lines."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking with lines",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "How many straight lines do you need to draw a triangle?",
+              "opts": [
+                "3",
+                "2",
+                "4",
+                "1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many straight lines do you need to draw a square?",
+              "opts": [
+                "4",
+                "3",
+                "2",
+                "5"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which cannot be drawn using only straight lines?",
+              "opts": [
+                "Circle",
+                "Triangle",
+                "Square",
+                "Rectangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A ladder leaning on a wall makes a ____ line.",
+              "a": [
+                "slanting"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A paper is folded in half 4 times and opened. How many creases?",
+              "opts": [
+                "15",
+                "8",
+                "16",
+                "12"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A person lies flat on a mat. The body makes a ____ line.",
+              "opts": [
+                "horizontal",
+                "vertical"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The fewest straight lines that can make a closed shape is ____.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "A tight thread on a globe between two cities looks curved on a flat map. What does this tell us about what 'straight' means?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Can you find a perfectly straight line in nature? Where? Why is it hard?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Make a design with all four kinds of lines. Write how many of each you used."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Is the thread straight?",
+      "day": 2,
+      "question": "What makes a line straight, and is a straight line also the shortest way between two points?",
+      "need": [
+        "a thread about 1 metre long",
+        "two small stones or coins",
+        "a table",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Hold the thread tight between both hands. Look at it. Is it straight?",
+        "Bring your hands closer together. Is it straight now?",
+        "Pull it tight again: hold it standing, sleeping and slanting.",
+        "Put two coins 30 cm apart on the table. Lay the thread slack, in a curve, from one coin to the other. Mark where the thread reaches the second coin.",
+        "Pull the thread tight between the coins. Compare the lengths."
+      ],
+      "predict": "Ask: 'Which is longer: the slack thread or the tight one, between the same two coins?'",
+      "observe": "A tight thread is straight and shows a straight line. A slack thread curves. The curved thread needs more length to join the same two coins, so the straight way is the shortest.",
+      "why": "A straight line is the shortest path between two points on a flat surface. A curved path has to go sideways as well as forward, so it is longer. On the curved surface of the Earth, the shortest path is curved on a flat map.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How many creases?",
+      "day": 6,
+      "question": "How many creases do we get when we fold a paper in half again and again, and what is the pattern?",
+      "need": [
+        "6 sheets of paper",
+        "red and blue crayons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Fold a sheet in half once, open it, and count the creases (1).",
+        "Fold another sheet in half, fold it in half again, and open it. Count the creases.",
+        "Fold a third sheet in half three times, open it, and count the creases.",
+        "Write the counts in a table: number of folds and number of creases.",
+        "Look at the numbers. What is added each time? Predict how many for 4 folds, then try it."
+      ],
+      "predict": "Ask: 'How many creases will 3 folds make? Write your guess before you try.'",
+      "observe": "1 fold gives 1 crease, 2 folds give 3, 3 folds give 7, 4 folds give 15. Each time the new creases are double the number added last time (2, then 4, then 8).",
+      "why": "Each fold doubles the number of layers. When we open the paper, every layer has a new crease in the middle. So the number of creases added doubles each time: 1, then 2, then 4, then 8. An ordinary sheet is very hard to fold in half more than 6 or 7 times, as it gets too thick.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: lines in yoga poses (page 44)",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "a mat",
+        "loose clothes"
+      ],
+      "steps": [
+        "Look at the aasanas on page 44. Choose four: one standing, one sleeping, one with slanting lines, one with a curve.",
+        "Show each pose slowly. Your child copies.",
+        "Hold each for three slow breaths. Do not force any pose.",
+        "After each pose ask: which lines did your body make?",
+        "Take turns to guess each other's pose from the lines."
+      ],
+      "outcome": "A body memory of vertical, horizontal, slanting and curved lines."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: the mason's plumb line",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "thread",
+        "a nut, key or small stone",
+        "a clear glass of water",
+        "a door frame"
+      ],
+      "steps": [
+        "Tie the weight to one end of a thread.",
+        "Hold the other end and let it hang still. This is a vertical line.",
+        "Hold it next to a door frame. Does the door frame match?",
+        "Put water in the glass and look at its surface from the side. This is a horizontal line.",
+        "Tilt the glass slowly. What stays level?"
+      ],
+      "outcome": "Two lines found with a thread and water: vertical and horizontal."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: a pulli kolam (pages 46–47)",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "paper and pencil, or rice flour or chalk on the floor",
+        "dots drawn in a grid"
+      ],
+      "steps": [
+        "Draw a grid of dots 5 by 5, or a diamond (1, 3, 5, 3, 1).",
+        "Start at one dot and draw a curved line around the dots without lifting your hand.",
+        "Make the line come back to the start, so it is closed.",
+        "Count how many dots are inside each loop.",
+        "Make a new kolam with your own rule."
+      ],
+      "outcome": "A kolam, and the idea that curved and straight lines can be drawn around the same dots."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: the spider's web",
+      "day": 5,
+      "mins": 6,
+      "need": [
+        "a picture of a round spider web",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the picture. Find the straight spokes.",
+        "Find the spiral thread. Is it straight or curved?",
+        "Draw your own web: first the frame, then spokes, then the spiral.",
+        "Count your spokes.",
+        "Say plainly: scientists are still finding out how spiders decide where to put each thread."
+      ],
+      "outcome": "A web drawing with straight and curved lines, and a talk about a being with no ruler."
+    },
+    {
+      "id": "a5",
+      "title": "Draw a Warli figure",
+      "day": 6,
+      "mins": 6,
+      "need": [
+        "paper and pencil or white chalk on dark paper"
+      ],
+      "steps": [
+        "Draw two triangles, one above the other, touching at the point.",
+        "Draw a circle on top for the head.",
+        "Add straight lines for the arms and legs.",
+        "Draw three of these figures holding hands in a ring.",
+        "Count the straight lines and circles in your drawing."
+      ],
+      "outcome": "A Warli-style drawing made of circles, triangles and straight lines."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Patanjali, author of the Yoga Sutras, India (date uncertain: estimates range from about 200 BCE to 400 CE)",
+      "idea": "The Yoga Sutras describe yoga as eight parts, which is why it is called Ashtanga Yoga (ashta means eight). One of the parts is the posture, called asana. About posture, the Sutras say only that it should be steady and comfortable.",
+      "then": "For many centuries scholars wrote commentaries on the Sutras. The long lists of poses that we call aasanas today, like those in the textbook, come mostly from later books and teachers, and the postures have been added to and changed over time.",
+      "now": "Yoga is practised across the world, and 21 June is marked each year as the International Day of Yoga. Historians do not agree on exactly when Patanjali lived, or whether the Sutras were the work of one person.",
+      "status": "debated",
+      "ask": "Which of the poses felt steady and comfortable and which did not? What lines did your body make in the one that was most comfortable?",
+      "day": 1
+    },
+    {
+      "id": "v2",
+      "who": "The women painters of Mithila (Madhubani), Bihar, India",
+      "idea": "For many generations, women of the Mithila region painted the walls and floors of their homes for festivals and weddings, with lines, dots, fish, flowers and gods. Their art is built from lines: double-line borders, cross-hatching and flowing curves, filled in with natural colours.",
+      "then": "For a long time this was art made at home, by women, and did not have a name outside the region. Later, after a severe drought in the 1960s, women were encouraged to paint on paper so they could sell their work. Painters such as Sita Devi and Ganga Devi became well known.",
+      "now": "Madhubani painting is known across India and the world, and many women make their living by it. The art spread beyond its first makers, and who gets credit and who gets the money remains a question.",
+      "status": "accepted",
+      "ask": "The women painted their homes long before anybody asked for their names. Who makes something beautiful at your home or street that nobody writes a name beside? What lines do you see in it?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Name four kinds of lines.",
+      "a": "Standing (vertical), sleeping (horizontal), slanting and curved."
+    },
+    {
+      "q": "How do we check that a line is straight?",
+      "a": "Pull a thread tight between two points. A tight thread makes a straight line."
+    },
+    {
+      "q": "Which line shows the way a hanging thread with a weight points?",
+      "a": "A vertical (standing) line, straight down."
+    },
+    {
+      "q": "Which is the shortest way between two points?",
+      "a": "A straight line."
+    },
+    {
+      "q": "How many straight lines make a triangle? A square?",
+      "a": "3 and 4."
+    },
+    {
+      "q": "How many creases after folding a paper in half twice and opening it?",
+      "a": "3."
+    },
+    {
+      "q": "Which lines does a spider's web have?",
+      "a": "Straight spokes and a curved (spiral) thread."
+    }
+  ]
+}

@@ -1,0 +1,938 @@
+{
+ "key": "ncert|math|2|7",
+ "n": 7,
+ "title": "Rani's Gift",
+ "source": "NCERT Joyful Mathematics, Class 2, Chapter 7 (pages 71–82)",
+ "summary": "Your child finds out, through a story of a carpenter and a raja, why we need the same unit to measure. They estimate and measure with a textbook, compare paths with a thread, stack blocks to find height, compare weights with a home-made balance and see-saw, and compare how much bottles and glasses hold by making nimbu pani. The big ideas: a measure is a count of units, the unit is a human choice we agree on, and size alone does not tell weight.",
+ "goals": [
+  "By the end your child can say why different people get different numbers when they measure with their own hands.",
+  "By the end your child can estimate a length, measure it with a unit laid end to end and say how close the guess was.",
+  "By the end your child can find the longest and shortest path between two places and check with a thread.",
+  "By the end your child can say which of two things is heavier or lighter using a balance.",
+  "By the end your child can scale a recipe, for example 3 glasses need 3 times as much as 1.",
+  "By the end your child can say that people chose to agree on units."
+ ],
+ "words": [
+  [
+   "handspan",
+   "the length from the tip of the thumb to the tip of the little finger when the hand is spread"
+  ],
+  [
+   "unit",
+   "a fixed amount we measure with, such as a block or a ruler"
+  ],
+  [
+   "estimate",
+   "a careful guess before measuring"
+  ],
+  [
+   "path",
+   "a way to go from one place to another"
+  ],
+  [
+   "shortest",
+   "the path or thing with the least length"
+  ],
+  [
+   "longest",
+   "the one with the most length"
+  ],
+  [
+   "heavier",
+   "weighs more"
+  ],
+  [
+   "lighter",
+   "weighs less"
+  ],
+  [
+   "balance",
+   "a tool with two pans; the heavier side goes down"
+  ],
+  [
+   "holds",
+   "how much a bottle or glass can have inside it"
+  ]
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": "Whose hand is it?",
+   "goal": "Meet the problem of measuring with hands, and find out why different people get different numbers.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Measure the table with two hands",
+     "mins": 6,
+     "do": "Ask your child to measure the dining table or a mat by laying their hand flat again and again, marking the spot with a finger each time (a handspan is the stretch from thumb tip to little-finger tip). Count the handspans aloud. Now you do the same. Ask: 'Why did you get a different number from mine?' Listen for: 'my hand is smaller' or 'your hand is bigger'."
+    },
+    {
+     "kind": "read",
+     "title": "Rani's Gift (pages 71–72)",
+     "mins": 10,
+     "do": "Open the book at page 71 and read the story of Raja Jagdeep who asked for a bed 10 handspans long. Let your child look at the pictures and the numbers in the speech bubbles. Ask: 'The carpenter made it and the bed would not fit. Why?' Listen for: the carpenter and the raja had different sized hands. Do not say the answer for them. Turn to page 72 and read the question that asks you to talk about the Mantri's (minister's) solution. Ask: 'What would you have told the raja?' Save the answer for Day 2."
+    },
+    {
+     "kind": "act",
+     "title": "Handspan bed",
+     "mins": 12,
+     "do": "Do Activity a1. Mark a 'bed' on the floor with a dupatta or a rope. Your child measures it in their own handspans, and you measure it in yours. Write both numbers side by side and ask who got the bigger number and why. Say plainly: 'The bed did not change. The unit we measured with changed.' If your child is stuck, line the two hands up and compare them, one over the other.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Which number is right?",
+     "mins": 7,
+     "do": "Ask: 'You said 7 and I said 5. Is one of us wrong?' Listen for: both are right, but we used different handspans. Then ask: 'If you wanted me to make you a bed exactly your size, what would we have to agree on first?' A good answer is to use the same hand, or a ruler. Tell your child that people chose to measure with agreed units, and that it was a choice, not a law of nature."
+    }
+   ],
+   "need": [
+    "Textbook pages 71–72",
+    "a dupatta or rope",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The same measure for everybody",
+   "goal": "Agree that we must measure with one unit, and practise estimating and measuring with the textbook.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Whose handspan was bigger?",
+     "mins": 4,
+     "do": "Ask your child to remember yesterday: 'Who got the bigger number and why?' Then ask: 'If a bigger hand makes a smaller number, what happens when the unit is bigger?' Listen for: you need fewer of them. Show with a pencil: measure a notebook in paper clips and then in pencils. The longer unit gives the smaller count."
+    },
+    {
+     "kind": "talk",
+     "title": "The Mantri's solution (page 72)",
+     "mins": 8,
+     "do": "Read the question on page 72 again. Ask your child to say what the minister could have told the raja and the carpenter. Good answers: measure with one person's hand for both, or use a stick of the same length. If stuck, ask: 'What if both of them used the same piece of rope?' Tell your child that a ruler is a rope with marks that everyone agrees on."
+    },
+    {
+     "kind": "exp",
+     "title": "Estimate, then measure (page 72)",
+     "mins": 13,
+     "do": "Do Experiment e1. The book's table on page 72 asks for the estimated and actual length of a desk, a blackboard and a window, using a textbook as the unit. At home use a table, a door and a window. Your child guesses first and writes the guess, then lays the textbook end to end and counts. Ask: 'How close was your guess?' Help if the book ends up with gaps or overlaps: the next book must start exactly where the last one ends.",
+     "ref": "e1"
+    },
+    {
+     "kind": "think",
+     "title": "The Harappan rulers",
+     "mins": 10,
+     "do": "Read Voice v1 to your child in your own words. Ask the question at the end. Draw a straight line 10 hand-lengths long on paper and say: 'In a market, all the traders needed the same ruler.' Say that nobody can read their writing yet, so we do not know everything they said about it.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook",
+    "a table, a door and a window",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Longer and shorter paths",
+   "goal": "Compare paths and find the shortest and the longest between two places, and see that an ant does something like measuring too.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Kavita goes to school (page 73)",
+     "mins": 8,
+     "do": "Open page 73. Read about Kavita who is late for school. Ask your child to trace each path with a finger and say which looks shortest and why. Then do the second task: choose the longest path from A to B and draw the shortest. Ask: 'How can we check without guessing?' The book suggests a thread. Do not do the thread yet."
+    },
+    {
+     "kind": "act",
+     "title": "Check the paths with a thread",
+     "mins": 12,
+     "do": "Do Activity a2. Lay a thread along each path on the page, pull it straight and compare the lengths on the table. Ask your child to say which is longest and which is shortest, and to compare with what they guessed. If a path is curly, bend the thread slowly and pin it with fingers as you go.",
+     "ref": "a2"
+    },
+    {
+     "kind": "act",
+     "title": "Ants and their steps",
+     "mins": 8,
+     "do": "Do Activity a3. Read the short story of the desert ant and then play the game of counting steps from one room to the other with your eyes shut, holding the child's hand. Say clearly that scientists think the ant keeps a count of steps in some way, and that we do not know how it feels to be an ant.",
+     "ref": "a3"
+    },
+    {
+     "kind": "do",
+     "title": "How many blocks? (page 74)",
+     "mins": 7,
+     "do": "Open page 74. The page asks how tall the toys are in blocks. Let your child count blocks for each toy and fill in the blanks. Ask: 'How many blocks taller is the giraffe than the monkey?' If it is hard, put the number of blocks beside each other and match them one to one. At home, build two towers with the same blocks and compare."
+    }
+   ],
+   "need": [
+    "Textbook pages 73–74",
+    "a thread (30 cm or longer)",
+    "blocks or small boxes",
+    "a pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "My hand and other lengths",
+   "goal": "Trace a hand, measure things at home, and put it all into a worksheet.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Guess and snap",
+     "mins": 5,
+     "do": "Hold a pencil and ask your child to guess how many of their finger-widths long it is. Then check. Do it with an eraser, a spoon and a pen. Ask: 'Did your guesses get better?'"
+    },
+    {
+     "kind": "do",
+     "title": "Trace your hand (page 75)",
+     "mins": 10,
+     "do": "Open page 75 and ask your child to trace their hand in the space, then count the lines on the page that the hand covers (the page has lines to count). Compare with your own hand on the same page if there is space. Next, read the Project Work box and choose three things to measure at home: a wall of the room, the bed and a door. Let your child choose a unit (pencil, block, eraser) and record each measure."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: core",
+     "mins": 12,
+     "do": "Do Worksheet 1. Let your child read each question aloud. For the path items, spread a thread on the page. Say what you notice about wrong answers: ask 'Why did you choose that one?'",
+     "ref": "ws1"
+    },
+    {
+     "kind": "talk",
+     "title": "Which unit is best?",
+     "mins": 8,
+     "do": "Ask: 'Would you measure a road in handspans? A pencil in metres?' Listen for: very long things in big units, tiny things in small units. Tell your child that people use metres and centimetres so that everybody gets the same number. Do not teach the measures yet; this is for later."
+    }
+   ],
+   "need": [
+    "Textbook page 75",
+    "paper and pencil",
+    "an eraser, spoon and pen",
+    "a thread",
+    "answers to the home measures"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Heavier and lighter",
+   "goal": "Compare weights by feel and with a balance, and learn that size does not decide weight.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Pumpkin's chaupal (pages 76–77)",
+     "mins": 10,
+     "do": "Open page 76. Read the picture of vegetables on the chaupal (village meeting place) and the clues in the speech bubbles. Ask your child to say which vegetable is lighter and which is heavier. Then ask the page's question: 'Which is heavier, a pumpkin or a watermelon?' Say that we cannot know from the picture; the best way is to compare them. On page 77 your child sorts things from around the house from lightest to heaviest. Ask how they know."
+    },
+    {
+     "kind": "act",
+     "title": "Make your own balance (page 77)",
+     "mins": 12,
+     "do": "Do Activity a4. Make a balance with two paper cups, a thread and a hanger like the one shown on page 77. Compare pairs of small things: an eraser and a ball, a pencil and a bead. Ask your child to say which side goes down and what that tells us. Say: 'The heavier side goes down.'",
+     "ref": "a4"
+    },
+    {
+     "kind": "exp",
+     "title": "Same size, different weight",
+     "mins": 13,
+     "do": "Do Experiment e2 (page 79 asks to compare two paper bags, one with sand and one with dry leaves). First ask your child to guess which will be heavier. Then hold and compare. Ask: 'They look the same size. Why are they different?' Listen for: sand is more packed or has more stuff in it.",
+     "ref": "e2"
+    }
+   ],
+   "need": [
+    "Textbook pages 76–77, 79",
+    "two paper cups, thread, a hanger",
+    "two paper bags, sand and dry leaves",
+    "small things to weigh"
+   ],
+   "prep": [
+    {
+     "task": "Collect sand and dry leaves in two bags",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Balances and see-saws",
+   "goal": "Read balances of different kinds, think about equal weights, and use a see-saw story.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Which side goes down? (pages 78–79)",
+     "mins": 8,
+     "do": "Do the 'Circle the heaviest' and 'Circle the lightest' items on pages 77–78 and the 'Let us Think' on page 78 where the child marks heavy (H) or light (L) for vegetables and fruits that will make the balance go down. Read each aloud. Ask your child to give a reason each time. On page 79 look at the pictures of different balances. Ask which kinds they have seen: the vegetable seller's scale, a baby's weighing scale and so on."
+    },
+    {
+     "kind": "read",
+     "title": "Fruits in the park (page 80)",
+     "mins": 10,
+     "do": "Read page 80. The watermelon sits on a see-saw and cannot go up, so mangoes sit on the other side. Ask: 'How many mangoes will balance the watermelon?' Let your child look at the picture. Then ask the coconut question in part B with the pairs of equal weights. Use real things if you have them: put 2 small onions on one side and see what balances them."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: stretch",
+     "mins": 12,
+     "do": "Do Worksheet 2. Read the see-saw questions aloud and help your child draw them if needed. Tell them the answers come from adding equal weights.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "think",
+     "title": "Your family's weights (page 80)",
+     "mins": 5,
+     "do": "Read the Project Work box. Ask your child to name someone who weighs about the same as them, more and less. Ask: 'How do you know without a scale?' Listen for: lifting them, or asking. Say the page also asks where to check weight: a pharmacy or a shop scale."
+    }
+   ],
+   "need": [
+    "Textbook pages 77–80",
+    "paper and pencil",
+    "two small onions",
+    "a thread"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "How much will it hold?",
+   "goal": "Compare how much liquid things hold, using glasses, and scale a recipe.",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Nimbu pani (page 81)",
+     "mins": 8,
+     "do": "Read page 81 aloud. One glass of nimbu pani needs 1 glass of water, 1 spoon of sugar, 2 spoons of lemon juice and a pinch of salt. Ask: 'How much would you need for 3 glasses?' Listen for: three times as much of each. Write it in the table on the page. If your child is stuck, draw 3 glasses and fill each."
+    },
+    {
+     "kind": "act",
+     "title": "Make nimbu pani for the family",
+     "mins": 15,
+     "do": "Do Activity a5. Together make nimbu pani for the people at home. Let your child count how many glasses are needed and measure each ingredient by spoon and glass. Pour it into glasses and check that every glass has the same amount. Ask: 'If one more guest comes, what changes?' Wash up and drink it.",
+     "ref": "a5"
+    },
+    {
+     "kind": "do",
+     "title": "Bottles and glasses (page 82)",
+     "mins": 12,
+     "do": "Open page 82. Fill your child's bottle from a glass and count how many glasses it holds. Then compare with a second bottle or a bowl. Ask: 'Which holds more, which holds less? By how many glasses?' Fill in the page with your own numbers. If your child has a friend, ask them to try the same with their bottle."
+    }
+   ],
+   "need": [
+    "Textbook pages 81–82",
+    "water, lemons, sugar, salt",
+    "a spoon and glasses",
+    "a bottle",
+    "a bowl"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The sound of water",
+   "goal": "Use water in glasses to see that more and less water changes the sound, and talk about not wasting water.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Pour and guess",
+     "mins": 5,
+     "do": "Fill a glass with water and ask your child how many spoons fill it. Count as you go. Then do it with a smaller cup. Ask: 'Which took more spoons?'"
+    },
+    {
+     "kind": "exp",
+     "title": "Jal tarang (page 82)",
+     "mins": 15,
+     "do": "Do Experiment e3. Arrange 5 to 7 glasses or bowls with different amounts of water. Tap each gently with a spoon and listen. Ask: 'Which sounds lowest? Which highest?' Arrange them in order from least to most water and listen again. Tell your child that jal tarang is a real Indian instrument played with bowls of water.",
+     "ref": "e3"
+    },
+    {
+     "kind": "do",
+     "title": "Weights of things at home",
+     "mins": 10,
+     "do": "Using the balance made on Day 5, compare 4 things from the kitchen: a cup of rice, a cup of water, a spoon, a small bowl. Arrange them from lightest to heaviest. Write the order and let your child explain each step."
+    },
+    {
+     "kind": "talk",
+     "title": "Water in our lives (page 82)",
+     "mins": 5,
+     "do": "Ask: 'What do we use water for in a day?' List five uses. Ask: 'What happens when we waste water?' Say that many places in India run short of water in summer, and that careful use is a kind of maths: we keep count of what we have."
+    }
+   ],
+   "need": [
+    "Textbook page 82",
+    "5 to 7 glasses",
+    "water and a spoon",
+    "the balance from Day 5",
+    "rice and small things"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Review the whole chapter, finish with a worksheet and a check, and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 8,
+     "do": "Ask: 'What did the carpenter do wrong? What makes a unit fair? What goes down on a balance? How do we find the shortest path?' Hold up a pencil and ask how many erasers long it is. Ask your child to guess before checking."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: challenge",
+     "mins": 12,
+     "do": "Do Worksheet 3. Ask your child to say why for each answer. If they get one wrong, do not tell them the answer: ask them to show it with objects or a thread.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud one at a time. Let your child answer by showing with objects. Note which one they find hardest and repeat it tomorrow."
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy: 'Why do we need the same unit? How do we find which path is longest? How do we know which is heavier?' Then ask the big question: 'Is a handspan a good unit for a bed?' Listen. Say: 'It is good for you. It is not good for two people to agree on, because each has a different hand.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 71–82",
+    "a pencil and erasers",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Measuring with the same unit",
+   "day": 4,
+   "sections": [
+    [
+     "A. Same unit",
+     [
+      {
+       "t": "mcq",
+       "p": "Meena measures a table and gets 6 of her handspans. Her father measures the same table and gets 4 of his handspans. Whose handspan is bigger?",
+       "opts": [
+        "Meena's",
+        "Her father's",
+        "They are the same",
+        "We cannot say"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A strip is measured in small beads and then in big beads. In which will you need more?",
+       "opts": [
+        "Small beads",
+        "Big beads",
+        "The same",
+        "None"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "What is the best way to make sure two people get the same measure for a bed?",
+       "opts": [
+        "Each uses their own hand",
+        "Both use the same ruler or the same stick",
+        "Both guess",
+        "Ask the raja"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A desk is 4 notebooks long. A shelf is 9 notebooks long. The shelf is ____ notebooks longer.",
+       "a": [
+        "5"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Blocks and units",
+     [
+      {
+       "t": "fill",
+       "p": "A toy giraffe is 9 blocks tall and a toy monkey is 4 blocks tall. The giraffe is ____ blocks taller.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Tower A is 7 blocks, tower B is 5 blocks and tower C is 9 blocks. Which is the shortest?",
+       "opts": [
+        "A",
+        "B",
+        "C",
+        "They are equal"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Which is easier to measure with a handspan, and which with a finger-width?",
+       "items": [
+        "table top",
+        "pencil",
+        "bed",
+        "eraser",
+        "bench",
+        "button"
+       ],
+       "cats": [
+        "Handspans",
+        "Finger-widths"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Paths",
+     [
+      {
+       "t": "mcq",
+       "p": "On flat ground, which of these is always the shortest way from A to B?",
+       "opts": [
+        "A curvy path",
+        "A straight path",
+        "A path with many turns",
+        "A path that goes around"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Why does pulling a thread tight along a path help us see which path is longer?",
+       "lines": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw your home and your school. Draw two different paths between them and mark the shorter one."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Heavier, lighter and holds more",
+   "day": 6,
+   "sections": [
+    [
+     "A. Heavy and light",
+     [
+      {
+       "t": "mcq",
+       "p": "A pumpkin is heavier than a lemon. A lemon is heavier than a chilli. Which is the lightest?",
+       "opts": [
+        "pumpkin",
+        "lemon",
+        "chilli",
+        "They are equal"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "On a balance, the side that goes down has the thing that is ____.",
+       "opts": [
+        "lighter",
+        "heavier",
+        "smaller",
+        "round"
+       ],
+       "a": 1
+      },
+      {
+       "t": "sort",
+       "p": "Is each thing heavier or lighter than a pencil?",
+       "items": [
+        "brick",
+        "feather",
+        "coconut",
+        "paper clip",
+        "school bag",
+        "leaf"
+       ],
+       "cats": [
+        "Heavier than a pencil",
+        "Lighter than a pencil"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One watermelon balances 5 mangoes on a see-saw. Two such watermelons balance ____ mangoes.",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One coconut weighs the same as 2 mangoes. 5 coconuts weigh the same as ____ mangoes.",
+       "a": [
+        "10"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. How much it holds",
+     [
+      {
+       "t": "fill",
+       "p": "One glass of nimbu pani needs 2 spoons of lemon juice. For 4 glasses you need ____ spoons.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One glass needs 1 spoon of sugar. For 5 glasses you need ____ spoons of sugar.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A bottle holds 4 glasses of water. A jug holds 7 glasses. Which holds more, and by how many glasses?",
+       "opts": [
+        "The bottle, by 3",
+        "The jug, by 3",
+        "The jug, by 11",
+        "They are equal"
+       ],
+       "a": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each pair to the right words.",
+       "pairs": [
+        [
+         "Bottle holds 5 glasses, jug holds 5 glasses",
+         "hold the same"
+        ],
+        [
+         "Bottle holds 6 glasses, pot holds 2 glasses",
+         "bottle holds more"
+        ],
+        [
+         "Cup holds 1 glass, tank holds 20 glasses",
+         "cup holds less"
+        ]
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Two paper bags are the same size. One has sand and one has dry leaves. Which is heavier? Why can two bags of the same size weigh different amounts?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking about measures",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "Rina's handspan is smaller than Dev's. They both measure the same bench. Who gets the bigger number?",
+       "opts": [
+        "Rina",
+        "Dev",
+        "Both get the same",
+        "We cannot say"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A pencil is 3 erasers long. A book is 2 pencils long. The book is ____ erasers long.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1 watermelon balances 4 mangoes. 1 mango balances 2 lemons. 1 watermelon balances ____ lemons.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Bag A is heavier than bag B. Bag B is heavier than bag C. What can we say for sure?",
+       "opts": [
+        "A is heavier than C",
+        "C is heavier than A",
+        "A and C are equal",
+        "We cannot say"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "Each glass of nimbu pani needs 2 spoons of lemon juice. For 6 glasses you need ____ spoons.",
+       "a": [
+        "12"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Why?",
+     [
+      {
+       "t": "write",
+       "p": "Why did people agree on one ruler? What could happen in a market if every shopkeeper used their own handspan?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Can two different units both be right for the same length? Say why.",
+       "lines": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which measure gives the same number for everybody?",
+       "opts": [
+        "A handspan",
+        "A ruler everyone agrees on",
+        "A step",
+        "A forearm"
+       ],
+       "a": 1
+      },
+      {
+       "t": "draw",
+       "p": "Draw a balance with one heavy thing and one light thing, and show which side goes down."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Estimate, then measure",
+   "day": 2,
+   "question": "How close can we guess a length before we measure it?",
+   "need": [
+    "a textbook",
+    "a table, a door and a window",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose a table, a door and a window.",
+    "Look at one and write down how many textbooks long you think it is.",
+    "Lay the textbook along it, end to end, with no gaps and no overlaps, and count.",
+    "Write the real number beside your guess.",
+    "Try the same on two more things. Do your guesses get closer?"
+   ],
+   "predict": "Ask: 'How many books long do you think the table is?' Write the guess before you measure.",
+   "observe": "How close each guess was, and the numbers for each object. Notice that the second and third guesses are often closer than the first.",
+   "why": "Measuring means counting how many times a unit fits. Guessing first helps us build a feel for the size of the unit. Gaps or overlaps give the wrong count, which is why units must be laid end to end.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Same size, different weight",
+   "day": 5,
+   "question": "Can two things that look the same size weigh different amounts?",
+   "need": [
+    "two paper bags of the same size",
+    "sand",
+    "dry leaves",
+    "a balance from Activity a4 (or a hand to hold each)"
+   ],
+   "steps": [
+    "Fill one bag with sand and one with dry leaves, to the same level.",
+    "Hold one in each hand with your eyes shut. Which feels heavier?",
+    "Put them on the balance, one in each cup, and see which side goes down.",
+    "Try a ball of paper and a ball of clay of the same size.",
+    "Write what you find."
+   ],
+   "predict": "Ask: 'Will the sand bag and the leaf bag weigh the same, since they are the same size?'",
+   "observe": "The sand bag pulls the balance down. The paper ball is lighter than the clay ball.",
+   "why": "How heavy something is depends on how much stuff is packed into it, not only on how big it looks. Sand is packed closely. Dry leaves have a lot of air between them. This is a simple way to say it; later you will learn the proper idea of mass.",
+   "safety": "",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e3",
+   "title": "Jal tarang: the sound of water",
+   "day": 8,
+   "question": "What happens to the sound when the glass has more water or less?",
+   "need": [
+    "5 to 7 similar glasses or steel bowls",
+    "water",
+    "a spoon",
+    "a jug"
+   ],
+   "steps": [
+    "Set the glasses in a row.",
+    "Fill them with different amounts of water: one nearly empty, one nearly full, others in between.",
+    "Tap each gently with the spoon and listen.",
+    "Arrange them in order from lowest sound to highest.",
+    "See if the order matches the amount of water."
+   ],
+   "predict": "Ask: 'Will the glass with more water sound higher or lower?' Write the guess.",
+   "observe": "The glass with more water gives a lower sound. The glass with less water gives a higher sound. A line of such glasses can play a tune.",
+   "why": "More water in the glass slows the shaking of the glass when we tap it, and a slower shake gives a lower note. This is the idea behind the Indian instrument jal tarang.",
+   "safety": "",
+   "time": "15 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Handspan bed",
+   "day": 1,
+   "mins": 12,
+   "need": [
+    "a dupatta or rope",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Lay the rope on the floor as a 'bed'.",
+    "Your child measures it by placing one handspan after another and counting.",
+    "Now you do the same with your hand.",
+    "Write both numbers side by side.",
+    "Ask why they are different and which hand is bigger."
+   ],
+   "outcome": "Two different numbers for the same bed, and an understanding that the unit makes the number."
+  },
+  {
+   "id": "a2",
+   "title": "Check the paths with a thread",
+   "day": 3,
+   "mins": 12,
+   "need": [
+    "a thread",
+    "the pictures on page 73"
+   ],
+   "steps": [
+    "Look at the paths on page 73.",
+    "Guess which is longest and which is shortest.",
+    "Lay the thread along one path, pin it with a finger at each bend.",
+    "Straighten the thread and mark its end on the table.",
+    "Do the same for each path and compare."
+   ],
+   "outcome": "A ranked list of paths from shortest to longest, checked with a thread."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: ants and their steps",
+   "day": 3,
+   "mins": 8,
+   "need": [
+    "a cloth to cover eyes (optional)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Read: in the Sahara desert there are ants called Cataglyphis that walk far from home to find food. Scientists in 2006 glued tiny stilts to some ants' legs. These ants walked past their home. Others had their legs shortened. They stopped short of home.",
+    "So the ants seem to keep a count of their steps to know how far they have come. We do not know what it feels like to be an ant.",
+    "Now play: shut your eyes and walk 10 steps with your child holding your hand, counting. Open your eyes. How far did you go? Do it again with bigger steps.",
+    "Ask: 'Do bigger steps make a bigger or smaller count for the same distance?'"
+   ],
+   "outcome": "A feel for how step size changes the count, as with handspans, and a view that ants also keep a kind of measure."
+  },
+  {
+   "id": "a4",
+   "title": "Make your own balance",
+   "day": 5,
+   "mins": 12,
+   "need": [
+    "2 paper cups",
+    "thread",
+    "a coat hanger",
+    "tape",
+    "small things to weigh"
+   ],
+   "steps": [
+    "Make 3 small holes in each cup near the rim and tie 3 threads to each.",
+    "Tie each cup to an end of the hanger.",
+    "Hang the hanger on a hook or a stick, so it swings freely.",
+    "Put an eraser in one cup and a bead in the other and see which goes down.",
+    "Compare more pairs and sort them."
+   ],
+   "outcome": "A working balance and a list of pairs sorted from lighter to heavier."
+  },
+  {
+   "id": "a5",
+   "title": "Maths in life: nimbu pani for the family",
+   "day": 7,
+   "mins": 15,
+   "need": [
+    "lemons",
+    "sugar",
+    "salt",
+    "a spoon",
+    "glasses",
+    "water"
+   ],
+   "steps": [
+    "Count how many people want a drink.",
+    "For each glass use 1 glass of water, 1 spoon of sugar, 2 spoons of lemon juice and a pinch of salt.",
+    "Work out how many of each for everyone and write the numbers.",
+    "Mix it all in a jug and pour equal amounts into the glasses.",
+    "Check that every glass is equally full."
+   ],
+   "outcome": "Nimbu pani for the family and a recipe that grows when more people come."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "The people of the Harappan cities (about 4,500 to 3,900 years ago), India and Pakistan today",
+   "idea": "Traders in the Harappan cities used rulers with marks at equal distances and stone weights that came in agreed sizes. Many weights were small cubes in a pattern of doubling, such as 1, 2, 4, 8 and so on.",
+   "then": "Archaeologists who dug up these objects were struck that weights found in towns far apart were so alike.",
+   "now": "Most researchers agree these were used for fair trade. The exact size of the Harappan length unit and many other details are still debated, and the Indus writing has not been read.",
+   "status": "accepted",
+   "ask": "If every town in India used its own handspan, what would happen in a market? What would you ask all the towns to agree on?",
+   "day": 2
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the bed come out different when the carpenter and the raja measured it?",
+   "a": "They used different hands. The bed did not change; the unit did."
+  },
+  {
+   "q": "If a big unit and a small unit measure the same table, which gives the bigger number?",
+   "a": "The small unit, because we need more of them."
+  },
+  {
+   "q": "A pencil is 5 erasers long. Which is longer, the pencil or the eraser?",
+   "a": "The pencil."
+  },
+  {
+   "q": "How do you check which of three curvy paths is the longest?",
+   "a": "Lay a thread along each path, straighten it and compare the lengths."
+  },
+  {
+   "q": "On a balance, which side goes down?",
+   "a": "The side with the heavier thing."
+  },
+  {
+   "q": "A pumpkin is heavier than a lemon, a lemon is heavier than a chilli. Which is the lightest?",
+   "a": "The chilli."
+  },
+  {
+   "q": "One glass of nimbu pani needs 2 spoons of lemon juice. How many spoons for 3 glasses?",
+   "a": "6."
+  }
+ ],
+ "board": "ncert",
+ "subj": "math",
+ "level": 2,
+ "day_mins": 35
+}

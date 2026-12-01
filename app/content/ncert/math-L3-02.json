@@ -1,0 +1,776 @@
+{
+ "key": "ncert|math|3|2",
+ "board": "ncert",
+ "subj": "math",
+ "level": 3,
+ "n": 2,
+ "title": "Toy Joy",
+ "source": "NCERT Maths Mela, Class 3, Chapter 2 (pages 9-15)",
+ "summary": "Your child names the solid shapes (cube, cuboid, cylinder, cone and sphere) in boxes, bottles and toys, counts and describes them, and finds which have flat faces and which have curved surfaces. They learn that a cube is a special cuboid, build a cube frame from sticks, join cubes and read arrangements in words. The big ideas: shapes are named by their parts and what they do, and flat faces stack while curved ones roll.",
+ "goals": [
+  "By the end your child can name a cube, cuboid, cylinder, cone and sphere and find them at home.",
+  "By the end your child can say which solids have flat faces and which have curved surfaces.",
+  "By the end your child can count the faces, edges and corners of a cube and cuboid.",
+  "By the end your child can say that a cube is a special cuboid.",
+  "By the end your child can describe how shapes are arranged, using words such as on top of, below and between.",
+  "By the end your child can say why some shapes roll and others stack."
+ ],
+ "words": [
+  [
+   "cube",
+   "a solid with 6 square faces, like a dice"
+  ],
+  [
+   "cuboid",
+   "a solid with 6 rectangle faces, like a matchbox"
+  ],
+  [
+   "cylinder",
+   "a solid with two flat round faces and a curved side, like a tumbler"
+  ],
+  [
+   "cone",
+   "a solid with one flat round face and a curved side that ends at a point"
+  ],
+  [
+   "sphere",
+   "a round solid like a ball, with no flat faces"
+  ],
+  [
+   "face",
+   "a flat side of a solid"
+  ],
+  [
+   "edge",
+   "the line where two faces meet"
+  ],
+  [
+   "corner",
+   "the point where edges meet"
+  ],
+  [
+   "curved surface",
+   "a side of a solid that is not flat"
+  ]
+ ],
+ "day_mins": 40,
+ "days": [
+  {
+   "n": 1,
+   "title": "Shapes in my kitchen",
+   "goal": "Find solid shapes at home, and make animal and bird faces on boxes and bottles (page 9).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Shape hunt in the kitchen",
+     "mins": 8,
+     "do": "Ask your child to bring 6 things from the kitchen or room that are not flat pictures: a steel tumbler, a matchbox, a ball, a dice, a funnel, a box of tea. Put them on the table. Ask 'Which of these will roll? Which will stay still when you put them down? Which can you stack?' Let your child test each one. Do not give shape names yet; just say 'You are already sorting by what the shape does.'"
+    },
+    {
+     "kind": "read",
+     "title": "Faces on boxes (page 9)",
+     "mins": 10,
+     "do": "Open page 9. Look at the children making animal and bird faces on old boxes, cans and paper. Ask 'What shape is the puppy's face on? The cat's? The bird's?' (The puppy's face is on a bottle that is a cylinder, the cat's on a cuboid, the pig's on a cube, the bird's on a cone. Let your child read the speech bubbles.) Then ask 'Why do you think a long box is good for a cat face, and a pointed cone good for a bird's beak?' Accept any reason that talks about the shape."
+    },
+    {
+     "kind": "act",
+     "title": "Make faces from boxes and bottles",
+     "mins": 14,
+     "do": "Do Activity a1. Collect old boxes (matchbox, tea box), bottles and caps. Your child draws a face on each with a marker or sticks on paper eyes and ears. Ask them to say the shape name for each as they work (cuboid, cube, cylinder). If they do not know the word, say it and let them repeat it: 'cuboid'. Ask 'Which one was hardest to draw on? Why?' (A round bottle is curved, so the paper does not lie flat.)",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Flat and curved",
+     "mins": 8,
+     "do": "Hold up a dice and a steel tumbler. Ask 'Where is it flat? Where is it curved?' Run a finger over the flat faces and the curve. Say 'A flat part is called a face. A cube has 6 flat faces. A tumbler has two flat faces and one curved part.' Ask 'Which of your things has no flat part at all?' (A ball.)"
+    }
+   ],
+   "need": [
+    "Textbook page 9",
+    "old boxes, bottles and caps",
+    "markers or paper to stick on",
+    "6 things from the kitchen"
+   ],
+   "prep": [
+    {
+     "task": "Keep old boxes, bottles and tins for craft work",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Building a rocket (pages 9-10)",
+   "goal": "Name and count the shapes in Jaya's rocket and Devika's engine, and learn that a cube is a special cuboid.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Jaya's rocket (page 9)",
+     "mins": 12,
+     "do": "Open page 9 and look at Jaya's rocket. Your child names the shapes she used and writes the count of each in the boxes: cube, cuboid, cone, cylinder. Ask them to touch each shape while counting so none is counted twice. Then ask the position questions: 'What shape is between the red and yellow cuboids? What is on top of the orange cylinder? What is under the pink cone?' If they are not sure of a word like 'between' or 'under', show it with two boxes."
+    },
+    {
+     "kind": "do",
+     "title": "Devika's toy engine (page 10)",
+     "mins": 10,
+     "do": "Do the engine task on page 10: count the red cylinders, the yellow cones, the grey cuboids and the blue cubes, and write the count for each. Then turn to 'Let us Discuss' and ask which shapes are used in each of the four toys. Ask 'How many shapes does the engine have in all?' and let your child add the four counts."
+    },
+    {
+     "kind": "act",
+     "title": "Build your own rocket",
+     "mins": 12,
+     "do": "Using the boxes, bottles and caps from yesterday, your child builds a rocket or a tower. Take a photograph or draw it. Then your child describes it to you in words only: 'A cylinder is on the cuboid, a cone is on top.' You close your eyes and build what they say. Ask 'Did I build it the same? What word should you have used?'"
+    },
+    {
+     "kind": "talk",
+     "title": "A cube is a special cuboid (page 10)",
+     "mins": 6,
+     "do": "Read the note at the end of page 10: a cube is a special type of cuboid. Take a matchbox (cuboid) and a dice (cube). Ask 'How are they alike?' (Six flat faces, all rectangles or squares, all corners square.) 'How is the dice different?' (All its faces are the same size and shape, squares.) Say 'A cube is a cuboid where every face is a square. So every cube is a cuboid, but not every cuboid is a cube.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 9-10",
+    "boxes, bottles and caps",
+    "pencil",
+    "a matchbox and a dice"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Roll, slide or stack?",
+   "goal": "Find out with your hands which solids roll and which stack, and play 'Construct and describe' (page 11).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Roll, slide or stack?",
+     "mins": 16,
+     "do": "Do Experiment e1. Your child tests each solid (cube, cuboid, cylinder, cone, sphere) on a slightly tilted tray: does it roll, slide or tip? Then they try stacking three of the same kind. Record the results in the table. Ask 'What makes a solid roll?' (A curved surface.) 'What makes it stack?' (Flat faces.)",
+     "ref": "e1"
+    },
+    {
+     "kind": "game",
+     "title": "Construct and describe (page 11)",
+     "mins": 14,
+     "do": "Play the game on page 11. One player puts three solid shapes together and keeps them hidden behind a book. The player describes how they are arranged: 'The cylinder is on top of the cuboid, and the cone is on top of the cylinder.' The other players build the same without seeing. Then show the original and compare. Ask 'Which words helped most? Which words confused you?' (On top, below, next to, between.) Swap roles two or three times."
+    },
+    {
+     "kind": "talk",
+     "title": "What would the shapes say?",
+     "mins": 10,
+     "do": "Ask 'If a sphere could talk, what would it say about stairs? If a cube could talk, what would it say about a slope?' Let your child be funny, then ask 'Why do bullock carts have round wheels, not square ones?' Good answers: round things roll smoothly. Ask 'Are there any places where we want something not to roll?' (Boxes in a lorry, bricks in a wall.)"
+    }
+   ],
+   "need": [
+    "Textbook page 11",
+    "a tray or plate to tilt",
+    "cube, cuboid, cylinder, cone, sphere (dice, matchbox, tumbler, funnel or paper cone, ball)",
+    "paper for the table"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Faces, edges and corners (pages 11-12)",
+   "goal": "Name the parts of solids and hunt for shapes in the room; do worksheet 1.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Shapes in our house (page 11)",
+     "mins": 12,
+     "do": "Do task 1 on page 11. Your child hunts in the room for each of the five shapes: cylinder, sphere, cube, cuboid and cone. They fill in the table with the names of things they find. Then they answer a, b and c: which shape do they find most? least? and which objects are made of more than one shape (a pressure cooker with its lid and handle, a bucket with a handle)? Ask 'Why is a cuboid easy to find?' (Rooms, boxes and books use them because they pack and stack without gaps.)"
+    },
+    {
+     "kind": "do",
+     "title": "Faces, edges and corners",
+     "mins": 10,
+     "do": "Hold up a dice. Say 'A flat side is a face. The line where two faces meet is an edge. The point where edges meet is a corner.' Let your child count: 6 faces, 12 edges, 8 corners. Then do the same for a matchbox (6, 12, 8). Now a tumbler: 2 flat faces and one curved surface; it has 2 curved edges and no corners. A cone: 1 flat face, 1 curved surface, 1 corner at the top. A ball: no flat faces, no edges, no corners. Note: this is a simple way of naming parts at this level. Some books do not call a curved line an edge; do not worry if your child asks."
+    },
+    {
+     "kind": "do",
+     "title": "Which shape? (page 12)",
+     "mins": 8,
+     "do": "Do tasks 2 and 3 on page 12. Your child circles the cubes, ticks the cones, crosses the cylinders and boxes the cuboids. Then they name the shape with no edges (sphere) and the ones with only flat faces (cube, cuboid) and only curved faces (sphere). If they hesitate on a question about 'both straight and curved edges', say that no one of these five solids has both, and ask them to explain why."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 10,
+     "do": "Do Worksheet 1. Read each question aloud. Give your child the real objects to hold for the face, edge and corner counts.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 11-12",
+    "a dice, a matchbox, a tumbler, a funnel or paper cone, a ball",
+    "pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Sticks, clay and dice (pages 13-14)",
+   "goal": "Build a cube from sticks and clay, play the shape game (page 13) and find the pattern on a dice (page 14).",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Cube frame from sticks and clay",
+     "mins": 15,
+     "do": "Do Activity a2. Make 12 sticks of equal length (earbuds, ice-cream sticks, straws or twigs) and 8 small balls of clay. Join them to make a cube frame: a ball at each corner and a stick for each edge. Ask 'How many sticks did you need? How many balls?' (12, 8.) Ask 'Can you see the faces? How many?' (6.) Then try a cuboid frame with 4 long, 4 medium and 4 short sticks. Say 'The sticks are edges, the balls are corners.'",
+     "ref": "a2"
+    },
+    {
+     "kind": "game",
+     "title": "Shape snakes and ladders (page 13)",
+     "mins": 10,
+     "do": "Open page 13. Read 'Let us Play': a game along the border of the page. Roll a die and move a counter to the next picture that shows the shape matching the pictures on the die. Look at the key together: cylinder, sphere, cone, cube, cuboid. Play two rounds. Ask 'Did you name each shape out loud before you moved?' If the book's game board is too small, draw your own with a pencil on paper."
+    },
+    {
+     "kind": "do",
+     "title": "Opposite faces on a dice (page 14)",
+     "mins": 8,
+     "do": "Do question 7 on page 14. Look at a real dice. Ask 'What number is opposite 1? Opposite 2? Opposite 3?' (6, 5, 4.) Ask 'What do you notice?' (Each pair adds up to 7.) Say that this is true for most dice; check yours. Ask 'How can you check it without counting the dots?'"
+    },
+    {
+     "kind": "do",
+     "title": "The same and different (page 14)",
+     "mins": 7,
+     "do": "Do question 6 and 8 on page 14. For 6, pick two solids, for example a cube and a sphere, and say two ways they are the same (both solid, both can be held) and two ways they differ (flat faces or curved surface). For 8, look at the picture and say in what order the model was built, bottom first, then the next, then the top."
+    }
+   ],
+   "need": [
+    "Textbook pages 13-14",
+    "12 sticks, straws or ice-cream sticks of equal length",
+    "8 balls of clay or dough",
+    "a dice",
+    "paper and pencil"
+   ],
+   "prep": [
+    {
+     "task": "Collect sticks and make small balls of clay or atta dough",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Joining cubes (page 15) and bees' six-sided rooms",
+   "goal": "Join cubes in different ways, read arrangements, and meet the bees' cells.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Three cubes (page 15)",
+     "mins": 8,
+     "do": "Do question 9 on page 15. Give your child 3 cubes (dice or sugar cubes, or cubes made from clay). Ask 'How many different shapes can you make by joining them face to face?' They will find two: a straight tower, and a bent one like an L. Say 'If you turn a shape around it is still the same shape.' Then ask 'What happens if you join two cubes? What shape do you get?' (A cuboid.)"
+    },
+    {
+     "kind": "do",
+     "title": "Name the shapes in the models (page 15)",
+     "mins": 6,
+     "do": "Do question 10 on page 15. For each model (a to d) your child names the shapes used and describes how they are arranged: 'a cube on a cuboid, then...'. Ask 'Which words help someone who cannot see the picture to build it?'"
+    },
+    {
+     "kind": "act",
+     "title": "Six dice (page 15)",
+     "mins": 6,
+     "do": "Do question 11. Use six dice (or six cubes). Make (a) a cuboid, (b) a tower, (c) any shape you like. Ask 'Is the tower a cuboid?' (Yes: six in a column is a very tall, thin cuboid.) Ask 'Can you make a cube from six dice?' (No: a cube needs 8, which is 2 by 2 by 2.) Let them try and see why."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the bees' rooms",
+     "mins": 10,
+     "do": "Do Activity a3. Tell your child that honeybees make a honeycomb from wax, with many rooms that look like tubes with six sides. Show a picture or a real piece of honeycomb if you can. Ask 'Why six? Why not round or square?' Say that six-sided rooms fit side by side with no gaps, and that mathematicians have shown that, among equal rooms that fit with no gaps, six-sided ones need the least wall (proved by Thomas Hales in 1999). Say that scientists still discuss exactly how the bees make them so regular.",
+     "ref": "a3"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 10,
+     "do": "Do Worksheet 2. Give your child dice and cubes to hold. For the written items, ask them to say the idea aloud first.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook page 15",
+    "6 dice or cubes",
+    "paper and pencil",
+    "a picture or piece of honeycomb (optional)"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Review and teach it back",
+   "goal": "Pull the chapter together, do worksheets 2 and 3, and teach it back.",
+   "steps": [
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 15,
+     "do": "Do Worksheet 3. For the 2 by 2 by 2 and 3 by 3 by 3 cubes, let your child build the cube with blocks or clay cubes if they are unsure.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Listen for the words face, edge, corner, curved. If an answer is weak, hold up the object and ask the question again."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 10,
+     "do": "Ask your child to teach someone at home about solid shapes using real objects: 'Show me a cube, a cuboid, a cylinder, a cone and a sphere. Which roll? Which stack? Tell me about faces, edges and corners.' Ask 'What did you find most surprising?' Do not correct small slips; ask 'Can you say that another way?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 9-15",
+    "dice, cubes or clay cubes",
+    "the five solid shapes (dice, matchbox, tumbler, funnel, ball)",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Solid shapes and their parts",
+   "day": 4,
+   "sections": [
+    [
+     "A. Names",
+     [
+      {
+       "t": "mcq",
+       "p": "Which solid shape is a ball?",
+       "opts": [
+        "cube",
+        "cone",
+        "sphere",
+        "cylinder"
+       ],
+       "a": 2
+      },
+      {
+       "t": "match",
+       "p": "Match each thing to its solid shape.",
+       "pairs": [
+        [
+         "Dice",
+         "cube"
+        ],
+        [
+         "Matchbox",
+         "cuboid"
+        ],
+        [
+         "Ghee tin",
+         "cylinder"
+        ],
+        [
+         "Ice-cream cone",
+         "cone"
+        ],
+        [
+         "Cricket ball",
+         "sphere"
+        ]
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A cube is a special cuboid because",
+       "opts": [
+        "all its faces are squares",
+        "it has fewer corners",
+        "it is round",
+        "it has curved faces"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Faces, edges and corners",
+     [
+      {
+       "t": "fill",
+       "p": "A cube has ____ flat faces.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A cube has ____ edges.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A cuboid has ____ corners.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which solid has no flat face at all?",
+       "opts": [
+        "sphere",
+        "cone",
+        "cylinder",
+        "cube"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Which solid has 2 flat faces and 1 curved surface?",
+       "opts": [
+        "cylinder",
+        "cone",
+        "cube",
+        "sphere"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "C. Sorting",
+     [
+      {
+       "t": "sort",
+       "p": "Sort the solids.",
+       "items": [
+        "cube",
+        "cuboid",
+        "cylinder",
+        "cone",
+        "sphere"
+       ],
+       "cats": [
+        "Has a curved surface",
+        "Only flat faces"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Dice, cubes and rolling",
+   "day": 6,
+   "sections": [
+    [
+     "A. Dice and cubes",
+     [
+      {
+       "t": "fill",
+       "p": "On a dice, the face opposite 1 shows ____.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "On a dice, the face opposite 2 shows ____.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "On a dice, the face opposite 3 shows ____.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Each pair of opposite faces on a dice adds up to",
+       "opts": [
+        "6",
+        "7",
+        "8",
+        "9"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "How many different shapes can you make by joining 3 cubes face to face, if turning a shape around does not make a new one?",
+       "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Building",
+     [
+      {
+       "t": "mcq",
+       "p": "Two cubes are joined face to face. The new shape is a",
+       "opts": [
+        "cuboid",
+        "cube",
+        "cylinder",
+        "sphere"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Six dice are stacked in one tall column. The tower is shaped like a",
+       "opts": [
+        "cuboid",
+        "cube",
+        "cone",
+        "cylinder"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A cuboid is 3 dice long, 2 dice wide and 1 dice high. It uses ____ dice.",
+       "a": [
+        "6"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Explain",
+     [
+      {
+       "t": "sort",
+       "p": "Which of these can roll?",
+       "items": [
+        "Cricket ball",
+        "Dice",
+        "Ghee tin lying on its side",
+        "Brick"
+       ],
+       "cats": [
+        "Rolls",
+        "Does not roll"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "How are a cube and a sphere the same? How are they different?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Why do shops stack tea packets as cuboids and not as balls?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Thinking about solids",
+   "day": 7,
+   "sections": [
+    [
+     "A. Counting",
+     [
+      {
+       "t": "fill",
+       "p": "Two cubes are joined face to face to make a cuboid. How many flat faces does this cuboid have?",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A toy rocket is made of 1 cone, 1 cylinder and 2 cuboids. How many solid shapes are used?",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these can NOT be made by joining cubes?",
+       "opts": [
+        "a tall tower",
+        "an L-shape",
+        "a big cube",
+        "a sphere"
+       ],
+       "a": 3
+      },
+      {
+       "t": "mcq",
+       "p": "How many small cubes make a big cube that is 2 cubes long, 2 wide and 2 high?",
+       "opts": [
+        "4",
+        "6",
+        "8",
+        "12"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "How many small cubes make a big cube that is 3 long, 3 wide and 3 high?",
+       "a": [
+        "27"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Reason",
+     [
+      {
+       "t": "write",
+       "p": "Is a cube a cuboid? Is a cuboid always a cube? Explain with a dice and a matchbox.",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "Name two things shaped like a cone. Where have you seen them?",
+       "lines": 2
+      },
+      {
+       "t": "write",
+       "p": "Why are pencils and water pipes cylinders, not cubes?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a house built from at least 3 different solid shapes. Write the name of each shape."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Roll, slide or stack?",
+   "day": 3,
+   "question": "Which solid shapes roll, which slide, and which can be stacked?",
+   "need": [
+    "a tray, plate or book tilted slightly",
+    "a cube (dice), cuboid (matchbox), cylinder (tumbler), cone (funnel or paper cone) and sphere (ball)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Draw a table with the five shapes down one side and three columns: rolls, slides, stacks.",
+    "Put each shape on the tilted tray and let go. Does it roll, slide or tip over? Tick the column.",
+    "Try the cylinder lying down and standing up. Try the cone on its flat face and on its side.",
+    "Try to stack three of the same shape on top of each other. Tick 'stacks' if the tower stays.",
+    "Look at your table. What do the shapes that roll have in common?"
+   ],
+   "predict": "Before you test, ask your child to guess which will roll and which will not. Write the guess and say why.",
+   "observe": "The sphere rolls in every direction. The cylinder rolls lying down but stays still standing up. The cone rolls round in a circle on its side. The cube and cuboid slide or stay put. Cubes, cuboids and cylinders (standing) stack well.",
+   "why": "A curved surface lets a shape turn smoothly, so it rolls. Flat faces let a shape sit still and take weight, so it stacks. A shape with both, like a cylinder, can do both depending on how you place it. This is why we have round wheels and square bricks.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: faces on boxes and bottles (page 9)",
+   "day": 1,
+   "mins": 14,
+   "need": [
+    "old boxes, bottles, caps",
+    "markers or paper to stick on",
+    "scissors (adult use)"
+   ],
+   "steps": [
+    "Choose a matchbox, a tea box, a bottle and a cone of paper.",
+    "Draw or stick a face on each.",
+    "Say the shape name of each.",
+    "Line them up in a row and say which is flat and which is curved.",
+    "Take a photograph or keep them for tomorrow."
+   ],
+   "outcome": "A family of box animals and a child who can name the five solid shapes."
+  },
+  {
+   "id": "a2",
+   "title": "Build a cube frame from sticks and clay (page 13)",
+   "day": 5,
+   "mins": 15,
+   "need": [
+    "12 equal sticks or straws",
+    "8 balls of clay or dough",
+    "paper"
+   ],
+   "steps": [
+    "Make 8 small clay balls.",
+    "Join 4 sticks with 4 balls to make a square.",
+    "Make a second square and join the two with 4 more sticks.",
+    "Count: sticks, balls, faces.",
+    "Try a cuboid with sticks of two different lengths."
+   ],
+   "outcome": "A cube frame. Counts of 12 edges, 8 corners and 6 faces that the child has built with their own hands."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: the bees' six-sided rooms",
+   "day": 6,
+   "mins": 12,
+   "need": [
+    "paper",
+    "pencil",
+    "a picture of a honeycomb (optional)"
+   ],
+   "steps": [
+    "Look at a picture or a piece of honeycomb. Each room has six sides.",
+    "Draw six circles close together and see the gaps between them.",
+    "Draw six-sided rooms fitting together with no gaps.",
+    "Say: bees build these from wax. The six-sided cells fit side by side with no gaps.",
+    "Ask: 'Would squares fit without gaps? Would triangles?' Try both."
+   ],
+   "outcome": "A drawing of six-sided rooms and the idea that some shapes fit together without gaps (and that six-sided ones use the least wall). Note that scientists still discuss whether the bees build the shape with care, or whether the warm wax flows into it by itself."
+  }
+ ],
+ "voices": [],
+ "check": [
+  {
+   "q": "Name the solid shapes of a dice, a matchbox, a tumbler, an ice-cream cone and a ball.",
+   "a": "Cube, cuboid, cylinder, cone, sphere."
+  },
+  {
+   "q": "How many faces, edges and corners does a cube have?",
+   "a": "6 faces, 12 edges, 8 corners."
+  },
+  {
+   "q": "Which solid shape has no flat face at all?",
+   "a": "The sphere."
+  },
+  {
+   "q": "Why can a cylinder roll and also stack?",
+   "a": "It has a curved surface, so it rolls lying down; it has flat faces, so it stacks standing up."
+  },
+  {
+   "q": "Is a cube a cuboid? Explain.",
+   "a": "Yes: a cube is a cuboid whose faces are all squares."
+  },
+  {
+   "q": "On a dice, what number is opposite 2, and what do opposite faces add to?",
+   "a": "5. Opposite faces add to 7."
+  },
+  {
+   "q": "How many different shapes can you make by joining 3 cubes face to face?",
+   "a": "Two: a straight tower and an L-shape."
+  }
+ ]
+}
