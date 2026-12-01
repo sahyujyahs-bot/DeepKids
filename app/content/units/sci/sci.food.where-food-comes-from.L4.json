@@ -566,7 +566,7 @@
    "'From the harvest before. A farmer kept back the best of last year's paddy. And that paddy grew from a seed kept the year before that. And that one from a seed before.'",
    "Nilofer saw where this was going, and it made her a little dizzy. 'And before that, and before that. Does it ever stop?'",
    "'Not once,' said Ammini chechi. 'If a single year had been skipped, there would be no grain on your hand. Somebody sowed this grain's ancestor when my grandmother's grandmother was a baby. Somebody sowed them a thousand years ago. Go back about nine thousand years and you reach a wild grass by a marsh, and a person who decided to keep some seeds, and not eat them all.'",
-   "Nilofer looked at the grain. It weighed nothing. 'So who made my lunch? Uncle, or Thankamma, or the person by the marsh?'",
+   "Nilofer looked at the grain, which weighed nothing at all. 'So who made my lunch? Uncle, or Thankamma, or the person by the marsh?'",
    "'Biju would say he brought it. Saramma would say she made it fit to eat. Thankamma would say she grew it. The rice plant, if you could ask, might say she made that seed for her own children, and that the rest of us have been borrowing ever since.'",
    "From the kitchen came the sound of a lid being lifted. Steam and the smell of cooked rice came down the passage.",
    "Nilofer closed her hand around the grain. 'Then when did my lunch begin?'",
@@ -637,8 +637,8 @@
   "practice": {
    "title": "One grain, one minute",
    "mins": 3,
-   "say": "Before the next meal, pick up one grain of cooked rice or one small piece of roti. Hold it and look for a slow count of twenty. In your mind, go back along the journey: the pot, the shop, the lorry, the mill, the field, the rain. Now name three people or beings on that path, quietly. Then eat that one piece slowly and notice the taste before you eat the rest.",
-   "kid": "Hold one grain of cooked rice. Look at it while you count to twenty. Think of the pot, the shop, the lorry, the field and the rain. Name three helpers in your mind. Now eat the grain slowly."
+   "say": "Before the next meal, pick up one grain of cooked rice or one small piece of roti. Hold this piece and look for a slow count of twenty. In your mind, go back along the journey: the pot, the shop, the lorry, the mill, the field, the rain. Now name three people or beings on that path, quietly. Then eat that one piece slowly and notice the taste before you eat the rest.",
+   "kid": "Hold one grain of cooked rice. Look at the grain while you count to twenty. Think of the pot, the shop, the lorry, the field and the rain. Name three helpers in your mind. Now eat the grain slowly."
   },
   "ask": [
    "The grains you counted as waste were the same as the grains you ate. So what exactly changed?",
