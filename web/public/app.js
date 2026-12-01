@@ -15295,7 +15295,11 @@ async function lifeLink(m) {
 // AI explains what they did (how the pressure cooker works, why unsoaked dal takes longer) and names the ideas in it;
 // the app, not the AI, finds the units that teach those ideas
 async function lifeAsk(m) {
-  if (!SAMPLE) return;
+  delete m.noExplain;
+  if (!SAMPLE || !fxAIOn()) {
+    m.noExplain = "plus";
+    return;
+  }
   const prompt = `A parent home-schooling a child aged ${S.age || "6 to 10"} in India told us about this:
 Kind: ${LIFEK[m.kind][1]}. Title: ${m.title}. Details: ${m.text || "(none)"}. Time: ${m.mins || 0} minutes.
 Explain the actual thing they did, as a great teacher would to the parent and child together. Use only what really happened: if they say something did not happen, or was only talked about, leave it out. If it was rest or sleep, explain why the body needs it.
@@ -15318,7 +15322,9 @@ Reply with only JSON: {"explain":[{"h":"<heading>","p":"<text>"}],"concepts":["<
     m.links = [...U.map((k) => ({ k, why: "" })), ...m.links].slice(0, 6);
     if (r?.skill && !m.skill) m.skill = String(r.skill).slice(0, 40);
     if (r?.cat && SKILLCAT[r.cat]) m.cat = r.cat;
-  } catch (e) {}
+  } catch (e) {
+    m.noExplain = aiError(e);
+  }
 }
 // a class or practice builds a skill named after it; tuition in a school subject doesn't
 const lifeSkillOf = (title) =>
@@ -15390,7 +15396,7 @@ function momentView() {
     linked = m.links.some((l) => lifeTarget(l.k).u);
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
-   ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : ""}
+   ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<p class="sm muted">Finding the learning in this…</p>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
    ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "this topic" : "these " + left.length + " topics"} to the queue</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or the queue. Tap one to open it.</p>` : ""}</section>`;
 }
