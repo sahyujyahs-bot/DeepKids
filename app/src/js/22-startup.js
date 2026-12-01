@@ -843,6 +843,8 @@ document.addEventListener(
     if (tr) {
       e.preventDefault();
       e.stopPropagation();
+      // coming from the DeepKids or Waldorf track, a board brings back the usual four subjects
+      if (!["ncert", "cambridge", "nios"].includes(d.board)) d.subjects = ["math", "eng", "hin", "sci"];
       d.boards = d.boards?.length ? d.boards : ["ncert"];
       d.board = d.boards[0];
       render();
