@@ -9,7 +9,7 @@ const subjOpen = (board, boards, s) =>
   board === "combined"
     ? DK_OPEN.includes(s)
     : BOARD_CODES.includes(board)
-      ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s))
+      ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.c?.p))
       : true;
 // boards that teach by age band, not class: each band serves these classes (our levels) with the lessons kept at `item`
 const BOARD_BANDS = {
@@ -47,7 +47,13 @@ const subjState = (board, boards, s) => {
         : boardSay(DATA.items.filter((i) => i.subj === s && bs.includes(i.board))),
       "full",
     ];
-  if (board !== "combined") return [`${bs.map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
+  if (board !== "combined")
+    return [
+      DATA.items.some((i) => bs.includes(i.board) && i.subj === s)
+        ? "Chapter list only · lesson plans coming soon"
+        : `${bs.map((b) => CBN[b]).join(" and ")} has none yet`,
+      "soon",
+    ];
   return [units ? `${units} in-depth units · opening soon` : "Opening soon", "soon"];
 };
 const SUBJ = { ...DATA.subjects, sci: "Science", wml: "Main lesson", wart: "Arts & handwork" },
