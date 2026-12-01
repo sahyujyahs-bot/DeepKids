@@ -1,0 +1,811 @@
+{
+ "key": "cambridge|math|5|6",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 6,
+ "title": "3D shapes",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 6 '3D shapes' (pages 67-73)",
+ "summary": "Your child opens real boxes into flat nets, then finds out by cutting and folding which arrangements of squares make a cube and which make an open box. They learn to draw a cube and other solids on isometric dot paper, and to say what they see from different positions. The big ideas: a solid can be unfolded into a flat plan and folded back, and drawing is a way of thinking that artists, builders and mathematicians all use.",
+ "goals": [
+  "By the end your child can say how many faces a cube, an open cube, a prism or a pyramid has and what shapes they are.",
+  "By the end your child can tell whether a drawn net folds into a cube or an open cube and draw a net of a cube.",
+  "By the end your child can find several different nets of a cube by cutting and folding paper.",
+  "By the end your child can draw a cube and simple blocks of cubes on isometric dot paper.",
+  "By the end your child can say what shape they see when they look at a 3D shape from different positions."
+ ],
+ "words": [
+  [
+   "net",
+   "a flat shape that can be folded into a solid"
+  ],
+  [
+   "cube",
+   "a solid with 6 equal square faces"
+  ],
+  [
+   "open cube",
+   "a cube with one face missing, like a box without a lid"
+  ],
+  [
+   "face",
+   "a flat side of a solid"
+  ],
+  [
+   "edge",
+   "the line where two faces meet"
+  ],
+  [
+   "vertex",
+   "a corner of a solid, where edges meet"
+  ],
+  [
+   "prism",
+   "a solid with two matching end faces joined by rectangles"
+  ],
+  [
+   "pyramid",
+   "a solid with one base and triangle faces that meet at a point"
+  ],
+  [
+   "isometric paper",
+   "dot or line paper made of triangles that helps you draw solids with equal lengths along three directions"
+  ],
+  [
+   "orientation",
+   "the way a shape is turned or placed"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Boxes, dice and the shapes inside them",
+   "goal": "Open a box and look at the flat plan hiding inside every solid (page 67).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Roll the dice",
+     "mins": 8,
+     "do": "Give your child a normal six-sided dice. Ask 'How many faces? What shape are they? Which number is on the opposite side of 1? Of 2?' Good answers: 'six squares'; 'opposite 1 is 6, opposite 2 is 5, opposite 3 is 4, so opposite faces add up to 7'. Ask 'Is that always so?' Say 'That is the common rule for dice. Dice could be made differently; it is a choice.'"
+    },
+    {
+     "kind": "do",
+     "title": "Getting started (page 67)",
+     "mins": 15,
+     "do": "Let your child try questions 1 to 3 on page 67 aloud. q1: use the words in the box (cuboid, triangular prism, square-based pyramid, cone, cylinder) to name the shape each net makes; hold up real boxes to compare. q2: a pentagonal prism has 7 faces; what shapes? (2 pentagons and 5 rectangles.) q3: how many faces has an octagon-based pyramid? (9: one octagon and 8 triangles.) Do not teach; note which parts need help."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: open the box (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1: open up two empty cardboard packets (a tea box and a sweet box) along the glued edges and lay them flat. Count the faces and sketch the net. Ask 'Where are the flaps? Why do they exist?' Say 'A factory cuts a flat sheet and folds it; the net is the plan for it.'",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Where are 3D shapes in art and design? (page 67)",
+     "mins": 7,
+     "do": "Read the bottom of page 67: drawing solids as flat pictures is a key skill in art, design and architecture. Ask 'What 2D and 3D shapes can you see in the picture? Which parts would a builder need to draw on paper first?' Ask your child to look at a house or a temple tower and name three solids."
+    }
+   ],
+   "need": [
+    "Textbook page 67",
+    "a dice",
+    "2 empty cardboard boxes (tea, sweets, medicine)",
+    "scissors, pencil, paper"
+   ],
+   "prep": [
+    {
+     "task": "Keep 2 empty cardboard packets and a tissue or biscuit box",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Nets of cubes and open cubes",
+   "goal": "Meet the cube and the open cube and try the first net questions (pages 68-70).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Cubes and open cubes (page 68)",
+     "mins": 8,
+     "do": "Read page 68: cubes and open cubes are used in design and technology. An open cube is a cube with one face missing, like a box without a lid. Ask 'Where have you seen cubes? Where have you seen open ones?' Good answers: 'dice, sugar cubes, a gift box, a tiffin box with a lid off, a tissue box'. Ask 'How many squares does an open cube need?' (5.)"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 6.1 questions 1 to 3 (page 70)",
+     "mins": 14,
+     "do": "q1: how many faces has a cube (6) and what shape (squares). q2: which 3D shape does the net on the page make? Fold a paper copy if you need. q3: which of the nets will NOT make an open cube? Cut a paper square, and test with 5 squares for each net. Say 'Use scissors if you like; seeing is more convincing than guessing.' If your child says a net works, ask 'Show me by folding.'"
+    },
+    {
+     "kind": "do",
+     "title": "Question 4: draw a net of a cube (page 70)",
+     "mins": 13,
+     "do": "Read q4: trace the square on the page and use it as a template for each face. Let your child draw one net of a cube. Then cut it out and fold it. Ask 'Did it work? If not, which two faces landed on top of each other?' Read the reflection box on page 70: 'How do you know if a net will make a cube? Do you count the faces, visualise folding, or compare it to nets you know?' Let your child choose and say why."
+    },
+    {
+     "kind": "do",
+     "title": "Make an open cube",
+     "mins": 10,
+     "do": "Cut a net of an open cube (5 squares in a plus shape) and fold it into a little box. Ask 'Where is the missing face?' Put a bean inside to prove it is open. Ask 'How many different nets do you think an open cube has?' Write the guess (the answer is on Day 3)."
+    }
+   ],
+   "need": [
+    "Textbook pages 68-70",
+    "squared paper, scissors, tape, ruler, pencil",
+    "6 paper squares of the same size per try"
+   ],
+   "prep": [
+    {
+     "task": "Cut 24 paper squares, 5 cm by 5 cm, and keep them in an envelope",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "How many nets does a cube have?",
+   "goal": "Find out by trying (page 72).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Experiment e1: find all the nets of a cube",
+     "mins": 25,
+     "do": "Do Experiment e1: join six paper squares edge to edge in different ways and test each one by folding. Predict how many different nets you will find. Remember that if one net can be turned or flipped to match another, they count as the same.",
+     "ref": "e1"
+    },
+    {
+     "kind": "think",
+     "title": "Think like a mathematician: two pieces (page 72)",
+     "mins": 15,
+     "do": "Read the problem on page 72: a net of a cube has been cut into two pieces; imagine the two pieces stuck with tape in different ways. Draw two sets: nets that fold into a cube and nets that do not. Ask your child to copy the pieces onto squared paper and try some joins. Ask 'Which joins always work? Which never?' Test each net by cutting and folding as the book says. Ask 'Are you specialising (choosing and testing) or classifying (putting into a set)?' The book names both."
+    },
+    {
+     "kind": "review",
+     "title": "Count the finds",
+     "mins": 5,
+     "do": "Ask 'How many different nets did you find? What do the ones that fold have in common?' Good answers: 'no more than four squares in a row, no 2 by 2 block of squares', 'they all have six squares'. Say 'There are exactly 11 different nets; did we find them all?'"
+    }
+   ],
+   "need": [
+    "Textbook page 72",
+    "paper squares, scissors, tape",
+    "squared paper",
+    "a pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Drawing a cube on isometric paper",
+   "goal": "Learn the five steps to draw a cube and try other shapes (pages 69, 71).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Worked example 1: the five steps (page 69)",
+     "mins": 15,
+     "do": "Read Worked example 1: place the isometric paper correctly (vertical lines up the page), draw a dot for one vertex, draw the three edges from that vertex, draw one face, then complete the other visible faces. Let your child draw a cube while you read each step. Ask 'Which lines are vertical? How many faces can you see at one time?' (Three.) If the drawing looks lopsided, say 'Check your paper is turned so dots form vertical columns.'"
+    },
+    {
+     "kind": "do",
+     "title": "Question 7: draw the models (page 71)",
+     "mins": 15,
+     "do": "Let your child draw the five models of q7 (a to e) on isometric paper, copying from the page. Say 'Count the cubes first, then build them from sugar cubes or blocks, then draw'. Ask 'How well have you drawn them? What could you improve?' (The book asks you to compare.) If they get lost, build the block first."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 15,
+     "do": "Do Worksheet 1 (core): nets and faces. Let your child use a real cube or a dice for the questions.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 69 and 71",
+    "isometric dot paper (print, or draw a grid of dots)",
+    "12 small cubes (sugar cubes or toy blocks)",
+    "Worksheet 1",
+    "pencil and ruler"
+   ],
+   "prep": [
+    {
+     "task": "Print or draw 6 sheets of isometric dot paper (dots in rows, each row shifted by half a gap)",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Seeing a solid from different places",
+   "goal": "Look at the same shape from different positions and meet the honeybee's prism (page 71).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Questions 5 and 6: what can you see? (page 71)",
+     "mins": 15,
+     "do": "q5: Sofia looks at two different 3D shapes and sees the same view on the page; say what two shapes they could be and how you know, and sketch each in another orientation. Ask 'Why can the same view come from two shapes?' (For example a square seen from above could be a cube or a square-based pyramid seen from the top.) q6: find a triangular prism, put it on a flat surface, look from one position and draw it. Count the triangles and rectangles you can see (it depends on where you stand: looking at it from a corner you can see 1 triangle and 2 rectangles; from other places you see fewer). Ask 'What changes when you walk round it?'"
+    },
+    {
+     "kind": "exp",
+     "title": "Experiment e2: three views of a model",
+     "mins": 15,
+     "do": "Do Experiment e2: build a small model from 4 or 5 cubes and draw it from the front, the top and the side. Predict, then compare your drawings with someone else's.",
+     "ref": "e2"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the honeycomb prism (Activity a2)",
+     "mins": 10,
+     "do": "Do Activity a2: look at a picture of a honeycomb, count the faces of one cell, and draw it as a hexagonal prism on isometric paper.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Voice: Dürer and the first printed nets",
+     "mins": 5,
+     "do": "Read Voice v1 aloud, the story of Albrecht Dürer and his folding plans. Ask the question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook page 71",
+    "a triangular prism (Toblerone or a pencil box)",
+    "12 small cubes",
+    "paper, pencil, isometric dot paper",
+    "a picture of a honeycomb"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Turn the cuboid and check your progress",
+   "goal": "Draw a cuboid in a new position and check what you can do (pages 72-73).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Question 8: turn the cuboid (page 72)",
+     "mins": 12,
+     "do": "q8: pick cuboid b, c or d from q7, make it with cubes, turn it so it sits on a different face, and draw it in its new position on isometric paper. Ask 'What changed in the picture? What did not change?' Good answer: 'the number of cubes and the faces stay the same; the picture looks different'. If the drawing looks wrong, build and rotate the model slowly."
+    },
+    {
+     "kind": "review",
+     "title": "Check your progress (page 73)",
+     "mins": 18,
+     "do": "Let your child do q1 to q4 on page 73 alone. q1: draw a net of an open cube (5 squares, for example a plus shape). q2: which of the three nets A, B and C will make a cube? Test with paper. q3: make a model cuboid that matches the drawing and say how many cubes you used. q4: draw the model on isometric paper. Ask them to explain how they checked each answer."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 10,
+     "do": "Do Worksheet 2. Allow a real dice and the cubes for the questions.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "talk",
+     "title": "Voice: Maryam Mirzakhani",
+     "mins": 5,
+     "do": "Read Voice v2 aloud, the story of the mathematician who drew while she thought. Ask the question at the end.",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Textbook pages 72-73",
+    "12 small cubes",
+    "isometric dot paper",
+    "Worksheet 2",
+    "pencil"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Review and teach it back",
+   "goal": "Bring it all together and teach it.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 7,
+     "do": "Ask rapidly, with a cube and a box in hand: 'How many faces has a cube? An open cube? How many squares does the net of a cube have? Name a net that will not fold into a cube. How many faces are on a triangular prism?' Let your child show with the cube."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 15,
+     "do": "Do Worksheet 3. The painted-cube questions are easier if your child builds a 3 by 3 by 3 cube from cubes (27 cubes) or draws it.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child answer with a cube, paper nets and drawings. If an answer is wrong ask 'Show me by folding.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 13,
+     "do": "Ask your child to teach a soft toy or another person: 'What is a net? How do you know if a net will make a cube? How do you draw a cube on isometric paper? What does a prism look like from the end?' Then ask the big question: 'We draw a 3D thing on a flat page. Is the drawing the thing? What did the drawing leave out?' Listen. Say 'A drawing keeps some true things (the shape, the proportions) and drops others (we cannot walk around it). Every map, picture or model does that. A good maths picture says which parts it is keeping.'"
+    }
+   ],
+   "need": [
+    "Worksheet 3",
+    "27 small cubes (optional)",
+    "a soft toy",
+    "paper"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Faces, nets and cubes",
+   "day": 4,
+   "sections": [
+    [
+     "A. Faces",
+     [
+      {
+       "t": "fill",
+       "p": "A cube has ____ faces.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Each face of a cube is a:",
+       "opts": [
+        "rectangle that is not a square",
+        "square",
+        "triangle",
+        "circle"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A pentagonal prism has ____ faces.",
+       "a": [
+        "7"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "An octagon-based pyramid has ____ faces.",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "An open cube, like a box with no lid, has ____ faces.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort each thing by its faces.",
+       "items": [
+        "Dice",
+        "Brick",
+        "Football",
+        "Cricket ball",
+        "Sugar cube",
+        "Matchbox",
+        "Tin can"
+       ],
+       "cats": [
+        "Only flat faces",
+        "Has a curved surface"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Nets",
+     [
+      {
+       "t": "mcq",
+       "p": "How many squares does a net of a cube need?",
+       "opts": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which arrangement of 5 squares folds into an open cube?",
+       "opts": [
+        "5 squares in a straight row",
+        "a plus sign: one in the middle and one on each of its four sides",
+        "a 2 by 2 block with one extra square",
+        "none of these"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A net made of 6 squares in one straight row will:",
+       "opts": [
+        "fold into a cube",
+        "not fold into a cube",
+        "fold into a cuboid",
+        "fold into an open cube"
+       ],
+       "a": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each solid to the faces in its net.",
+       "pairs": [
+        [
+         "Cuboid",
+         "6 rectangles"
+        ],
+        [
+         "Square-based pyramid",
+         "1 square and 4 triangles"
+        ],
+        [
+         "Triangular prism",
+         "2 triangles and 3 rectangles"
+        ]
+       ]
+      },
+      {
+       "t": "write",
+       "p": "How can you tell, without cutting, whether a drawn net will fold into a cube?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Dice, views and drawings",
+   "day": 6,
+   "sections": [
+    [
+     "A. Views and counting",
+     [
+      {
+       "t": "mcq",
+       "p": "On a usual dice, the face opposite 1 shows:",
+       "opts": [
+        "2",
+        "5",
+        "6",
+        "4"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "On a usual dice, the face opposite 5 shows ____.",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A cube sits on a table. At most, how many faces can you see at one time?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "6"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "You look straight down at a triangular prism lying on one of its rectangular faces. You see:",
+       "opts": [
+        "a triangle",
+        "a rectangle",
+        "a circle",
+        "a hexagon"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A cuboid is 3 cubes long, 2 wide and 2 high. It is made of ____ cubes.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A big cube is made from small cubes: 3 long, 3 wide, 3 high. It has ____ small cubes.",
+       "a": [
+        "27"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Drawing",
+     [
+      {
+       "t": "draw",
+       "p": "On isometric paper, draw a cuboid made of 4 cubes in a row."
+      },
+      {
+       "t": "write",
+       "p": "Why is isometric dot paper better than ordinary squared paper for drawing a cube?",
+       "lines": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each solid to its faces.",
+       "pairs": [
+        [
+         "Pentagonal prism",
+         "2 pentagons and 5 rectangles"
+        ],
+        [
+         "Triangular prism",
+         "2 triangles and 3 rectangles"
+        ],
+        [
+         "Square-based pyramid",
+         "1 square and 4 triangles"
+        ],
+        [
+         "Cuboid",
+         "6 rectangles"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Painted cubes and nets",
+   "day": 7,
+   "sections": [
+    [
+     "A. Painted cube puzzle",
+     [
+      {
+       "t": "fill",
+       "p": "A 3 by 3 by 3 cube is painted red on the outside and cut into 27 small cubes. ____ small cubes have no red face.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many small cubes have exactly 3 red faces?",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many small cubes have exactly 2 red faces?",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many small cubes have exactly 1 red face?",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Check your four answers: do they add up to 27? Explain where the cubes with 3 red faces, 2 red faces, 1 red face and no red faces sit.",
+       "lines": 4
+      }
+     ]
+    ],
+    [
+     "B. Nets",
+     [
+      {
+       "t": "fill",
+       "p": "If turning or flipping a net gives the same net, then a cube has ____ different nets.",
+       "a": [
+        "11"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are 12 different shapes made of 5 squares joined edge to edge. ____ of them fold into an open cube.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "In a net of a cube, what is the longest straight row of squares?",
+       "opts": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which has more faces: a pentagonal prism or a hexagon-based pyramid?",
+       "opts": [
+        "the prism",
+        "the pyramid",
+        "they have the same number"
+       ],
+       "a": 2
+      },
+      {
+       "t": "write",
+       "p": "A net made of six squares in a 2 by 3 block cannot fold into a cube. Convince me.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Bees make hexagonal prism cells, not cubes or cylinders. Give one reason that might explain it, and say whether anyone knows for sure.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Find all the nets of a cube",
+   "day": 3,
+   "question": "How many different flat shapes made of six squares fold into a cube?",
+   "need": [
+    "24 or more paper squares of equal size (5 cm)",
+    "tape",
+    "scissors",
+    "squared paper to record"
+   ],
+   "steps": [
+    "Join six squares edge to edge with tape on the back, in any way you like, so that they lie flat in one piece.",
+    "Before folding, predict: will it make a cube? Then fold it to check.",
+    "Draw each net you tried on squared paper and mark it with a tick (works) or a cross (does not).",
+    "Look at the crosses: what goes wrong? (Two squares end up on top of each other, or one face is missing.)",
+    "If turning or flipping one net makes it match another, they count as the same net. Keep trying new ones and see how many different nets you can find.",
+    "At the end, compare with another person or with the answer: there are exactly 11."
+   ],
+   "predict": "Ask: 'How many different nets do you think a cube has: 3, 11 or more than 30? Which kinds do you think will fold?' Write the guess and the reason.",
+   "observe": "There are 35 different shapes made of 6 squares joined edge to edge, and 11 of them fold into a cube. A net never has a straight row longer than 4, never has a 2 by 2 block of squares, and always has six squares.",
+   "why": "When you fold a net, each square must land on a different face. If two squares would land on the same face, the net fails. A 2 by 2 block fails because the four squares that meet at a point would have to meet around one corner of the cube, but a corner has only three faces. The number 11 was found by checking all 35 shapes, and today this can be done by a short computer program.",
+   "safety": "Use blunt scissors; do not cut towards your fingers.",
+   "time": "25 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Three views of a model",
+   "day": 5,
+   "question": "Does a 3D model look the same from the front, the top and the side?",
+   "need": [
+    "5 small cubes (sugar cubes or blocks)",
+    "paper and pencil",
+    "squared paper"
+   ],
+   "steps": [
+    "Build a model with 5 cubes: for example, 3 in a row and 2 stacked on top of the middle one. Do not tell anyone how.",
+    "Draw what you see from the front, from the top and from the left side on squared paper.",
+    "Swap your three drawings with another person. Can they build your model from the drawings alone?",
+    "Compare their model with yours. Are they the same? If not, what did your drawings leave out?",
+    "Try again with a different model."
+   ],
+   "predict": "Ask: 'Will the front and top views look the same? Which view will show the height?' Write the guess.",
+   "observe": "Front and side views show the height of each column; the top view shows how many columns and where. Two different models can have the same front view; with three views the model is usually, but not always, fixed.",
+   "why": "A drawing of a 3D shape is a flat picture that keeps some information and loses some. A builder or an engineer uses several views so that the shape can be rebuilt. This is why house plans show a view from the top (the floor plan), from the front and from the side.",
+   "safety": "",
+   "time": "15 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: open the box",
+   "day": 1,
+   "mins": 15,
+   "need": [
+    "2 empty cardboard packets (tea, sweets, medicine)",
+    "scissors",
+    "paper, pencil"
+   ],
+   "steps": [
+    "Look at one empty packet. Count its faces and say their shapes before you open it.",
+    "Carefully open the glued edges and lay the packet flat. This is its net.",
+    "Count the squares or rectangles. Find the flaps that were glued. Why are they needed?",
+    "Sketch the net on paper and mark which sides are the same length.",
+    "Refold the packet. Does it still fit? Try the second packet and compare nets."
+   ],
+   "outcome": "A real net, drawn and folded back, and the idea that every box has a flat plan."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: the honeycomb prism",
+   "day": 5,
+   "mins": 10,
+   "need": [
+    "a picture of a honeycomb (or a real one with permission)",
+    "isometric dot paper",
+    "pencil"
+   ],
+   "steps": [
+    "Look at the picture. Count the sides of one cell: it is a hexagon.",
+    "A cell is a tunnel with a hexagon opening. Imagine a prism: two hexagons joined by 6 rectangles.",
+    "Draw a hexagonal prism on isometric paper: draw a hexagon, then draw the same hexagon shifted along one direction, and join the corners.",
+    "Count its faces: 2 hexagons and 6 rectangles, which is 8 faces.",
+    "Read: in real honeycomb each cell has a closed end made of three flat faces, but we can treat it as a prism. Mathematician Thomas Hales proved in 1999 that hexagons are the best way to cover a flat surface with equal cells using the least wall. How bees make it, by plan or because the warm wax flows into hexagons, is still debated."
+   ],
+   "outcome": "A hexagonal prism drawn on isometric paper, and a living example of 3D shape."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Albrecht Dürer (1471 to 1528), Nuremberg, Germany",
+   "idea": "Dürer was famous as an artist, but he also wrote a book of geometry for craftsmen, Instruction in Measurement (1525), written in German, not Latin, so that painters, stonemasons and builders could read it. It is one of the first printed books to show nets: flat plans that fold into solids such as the cube and the pyramid.",
+   "then": "Scholars wrote in Latin for each other. Dürer wrote for workers who needed geometry for their trades, and many of them had never been to a university.",
+   "now": "Nets are now taught to children and used by packaging designers. Dürer's book is accepted as an important step in showing how solids can be drawn on a flat page.",
+   "status": "accepted",
+   "ask": "Dürer wrote for stonemasons and painters, not scholars. Who is maths written for today? Who is left out?",
+   "day": 5
+  },
+  {
+   "id": "v2",
+   "who": "Maryam Mirzakhani (1977 to 2017), born in Tehran, Iran; worked in the USA",
+   "idea": "Maryam Mirzakhani studied the shapes of curved surfaces, for example the surface of a ball or a doughnut, and how many ways one can go round them. In 2014 she became the first woman to receive the Fields Medal, the highest prize in mathematics. She said she thought best by drawing on large sheets of paper and doodling, and her daughter called it 'Mommy is painting'.",
+   "then": "While still at school she won gold medals at the International Mathematical Olympiad, in 1994 and 1995, for Iran.",
+   "now": "Her work is used in many parts of mathematics and physics. She died of cancer in 2017, aged 40. Many young people now see her as a model.",
+   "status": "accepted",
+   "ask": "Mirzakhani drew pictures to think. What do you think a picture can show that words and numbers cannot? What can it hide?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "How many faces, edges and vertices does a cube have?",
+   "a": "6 faces, 12 edges and 8 vertices."
+  },
+  {
+   "q": "How many squares are in a net of a cube? Of an open cube?",
+   "a": "6, and 5."
+  },
+  {
+   "q": "Will six squares in one straight row fold into a cube? Why not?",
+   "a": "No. Two of the squares would land on top of each other and some faces would be missing."
+  },
+  {
+   "q": "Name the faces of a pentagonal prism.",
+   "a": "2 pentagons and 5 rectangles, 7 faces in all."
+  },
+  {
+   "q": "How many different nets does a cube have?",
+   "a": "11, if turning or flipping a net counts as the same net."
+  },
+  {
+   "q": "Why do we use isometric paper to draw a cube?",
+   "a": "Its dots make lines in three directions of the same length, so the three visible faces look right."
+  },
+  {
+   "q": "A cuboid is 3 by 2 by 2 cubes. How many cubes does it have?",
+   "a": "12."
+  }
+ ]
+}
