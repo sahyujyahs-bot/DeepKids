@@ -118,6 +118,11 @@ function navBack() {
   navRestoring = false;
   updBack();
 }
+// the browser's Back button: during a new family's set-up it offers the way back to the welcome screen
+function onPopState() {
+  if (!ob || S.setup) return navBack();
+  if (!obLeave()) history.pushState({ dk: "ob" }, "");
+}
 function goBack() {
   if (!navHist.length) {
     if (sheet.open) sheet.close();
@@ -413,9 +418,7 @@ function fxWay() {
   if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
 }
 const fxHome = () => {
-  if (ob) {
-    if (!confirm("Leave setup? Your answers so far are kept.")) return;
-  }
+  if (ob && (!obLeave() || !S.setup)) return;
   if (sheet.open) sheet.close();
   fxClose();
   ui.tday = null;

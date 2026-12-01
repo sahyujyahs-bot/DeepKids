@@ -206,7 +206,7 @@ document.addEventListener("change", (e) => {
     render();
   }
 });
-addEventListener("popstate", () => navBack());
+addEventListener("popstate", onPopState);
 document
   .querySelector("header.top .wrap")
   .insertAdjacentHTML(
