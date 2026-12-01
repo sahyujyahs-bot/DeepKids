@@ -1,0 +1,593 @@
+{
+ "nios|math|3|1": {
+  "videos": [
+   {
+    "id": "qyzCRJSXafE",
+    "title": "Writing numbers in standard, expanded and word form",
+    "channel": "LaFountaine of Knowledge",
+    "mins": 5,
+    "why": "Writes the same number three ways, which is the core of this lesson."
+   },
+   {
+    "id": "28DA9mjb72g",
+    "title": "Reading and writing numbers up to 1000",
+    "channel": "Boddle Learning",
+    "mins": 5,
+    "why": "Reads and writes numbers up to 1000 with clear examples."
+   },
+   {
+    "id": "_KTBiLmVkXw",
+    "title": "Read & write 3-digit numbers",
+    "channel": "Allison Wahlberg",
+    "mins": 3,
+    "why": "Reads and writes 3-digit numbers in words."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value And Rounding worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/place-value-and-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Practise place value to read and write bigger numbers."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Count and order numbers, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|2": {
+  "videos": [
+   {
+    "id": "7J1OkxuyLD0",
+    "title": "Adding & Subtracting!",
+    "channel": "Scratch Garden",
+    "mins": 7,
+    "why": "Adding and subtracting in a short, playful movie."
+   },
+   {
+    "id": "rPVdItitgIU",
+    "title": "Addition and Subtraction",
+    "channel": "Jack Hartmann Kids Music Channel",
+    "mins": 4,
+    "why": "Addition and subtraction for young learners, sung and acted out."
+   },
+   {
+    "id": "obVQuFezDIE",
+    "title": "Understanding Math: Addition & Subtraction Explained",
+    "channel": "Tang Math Games",
+    "mins": 6,
+    "why": "Explains what addition and subtraction mean, step by step."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/addition",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Solve printable addition problems."
+   },
+   {
+    "title": "Subtraction worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Solve printable subtraction problems."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn to add and take away, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|3": {
+  "videos": [
+   {
+    "id": "eW2dRLyoyds",
+    "title": "Multiplication for Kids",
+    "channel": "Homeschool Pop",
+    "mins": 10,
+    "why": "Multiplication explained as a lesson for kids."
+   },
+   {
+    "id": "CFDCG1b4ahk",
+    "title": "Multiplication for Kids!",
+    "channel": "Learn and Play Online!",
+    "mins": 5,
+    "why": "A short, clear lesson on what multiplying means."
+   },
+   {
+    "id": "FJ5qLWP3Fqo",
+    "title": "Math Antics - Multi-Digit Multiplication Pt 1",
+    "channel": "mathantics",
+    "mins": 6,
+    "why": "Multiplying bigger numbers, step by step."
+   }
+  ],
+  "links": [
+   {
+    "title": "Multiplication worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/multiplication",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Solve printable multiplication problems."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn equal groups and times, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|4": {
+  "videos": [
+   {
+    "id": "rGMecZ_aERo",
+    "title": "Division for Kids",
+    "channel": "Homeschool Pop",
+    "mins": 8,
+    "why": "Division explained as a lesson for kids."
+   },
+   {
+    "id": "KGMf314LUc0",
+    "title": "Math Antics - Basic Division",
+    "channel": "mathantics",
+    "mins": 10,
+    "why": "Basic division, step by step."
+   },
+   {
+    "id": "OTTqk5VX3qI",
+    "title": "Division for Kids",
+    "channel": "Learn Bright",
+    "mins": 4,
+    "why": "An easy way to divide numbers."
+   }
+  ],
+  "links": [
+   {
+    "title": "Division worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/division",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Solve printable division problems."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn sharing and grouping, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|5": {
+  "videos": [
+   {
+    "id": "362JVVvgYPE",
+    "title": "Fractions!",
+    "channel": "Scratch Garden",
+    "mins": 7,
+    "why": "What fractions are, as parts of a whole."
+   },
+   {
+    "id": "5arM5wpCNUo",
+    "title": "Fractions for Kids – Full Lesson",
+    "channel": "Homeschool Pop",
+    "mins": 11,
+    "why": "Fractions as a full lesson."
+   },
+   {
+    "id": "6YGqtK6BN_Y",
+    "title": "Fractions are Parts of a Whole",
+    "channel": "Jack Hartmann Kids Music Channel",
+    "mins": 3,
+    "why": "Fractions are parts of a whole, sung and shown with pictures."
+   }
+  ],
+  "links": [
+   {
+    "title": "Fractions And Decimals worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/fractions-and-decimals",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Colour, name and compare fractions on printable sheets."
+   },
+   {
+    "title": "Fractions",
+    "url": "https://www.bbc.co.uk/bitesize/topics/z3rbg82",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn halves, quarters and parts of a whole, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|6": {
+  "videos": [
+   {
+    "id": "2wUsdsae0ro",
+    "title": "Measuring!",
+    "channel": "Scratch Garden",
+    "mins": 8,
+    "why": "Measuring length and more, in a short movie."
+   },
+   {
+    "id": "ZNX-a-5jGeM",
+    "title": "Math Antics - Intro to the Metric System",
+    "channel": "mathantics",
+    "mins": 11,
+    "why": "The metric system and its units."
+   },
+   {
+    "id": "i1sUWP80cmA",
+    "title": "Measurement/Length: mm cm m and km for Kids",
+    "channel": "Learn and Play Online!",
+    "mins": 8,
+    "why": "Millimetres, centimetres, metres and kilometres."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Measure and compare lengths, weights and capacity."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Measure length, weight and capacity, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|3|7": {
+  "videos": [
+   {
+    "id": "Ux_kLd7qAcY",
+    "title": "Shapes!",
+    "channel": "Scratch Garden",
+    "mins": 8,
+    "why": "Shapes and their names, in a short movie."
+   },
+   {
+    "id": "DUGkQMLowXA",
+    "title": "Polygons - Geometry for Kids",
+    "channel": "Smile and Learn - English",
+    "mins": 4,
+    "why": "Polygons: the many-sided shapes."
+   },
+   {
+    "id": "J-kLTQPNnPc",
+    "title": "Basic Figures Of Geometry",
+    "channel": "Periwinkle",
+    "mins": 8,
+    "why": "The basic figures of geometry."
+   }
+  ],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 3)",
+    "url": "https://www.k5learning.com/free-math-worksheets/third-grade-3/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 3",
+    "what": "Name and sort shapes on printable sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn the names and properties of shapes, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|1": {
+  "videos": [
+   {
+    "id": "mKSNQuQrsm0",
+    "title": "Counting!",
+    "channel": "Scratch Garden",
+    "mins": 6,
+    "why": "Counting, the base of all number work."
+   },
+   {
+    "id": "6g_fjnW77Fs",
+    "title": "Learn Numbers and Counting 1 to 10 Flashcards",
+    "channel": "Learning Step By Step",
+    "mins": 4,
+    "why": "Number names from 1 to 10, as a quick warm-up."
+   }
+  ],
+  "links": [
+   {
+    "title": "Place Value Rounding worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/place-value-rounding",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Read, write and round large numbers on printable sheets."
+   },
+   {
+    "title": "Counting and ordering",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zknsgk7",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Count and order numbers, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|2": {
+  "videos": [
+   {
+    "id": "HAhg0uXn9GA",
+    "title": "Whole Number Operations",
+    "channel": "Math with Mr. J",
+    "mins": 7,
+    "why": "All four operations on whole numbers, explained."
+   },
+   {
+    "id": "_ncvZWD6pxc",
+    "title": "Detailed Explanation of Basic Mathematical Operations Addition Subtraction Multiplication Division",
+    "channel": "MilkTeeth TV",
+    "mins": 6,
+    "why": "Addition, subtraction, multiplication and division explained."
+   },
+   {
+    "id": "7J1OkxuyLD0",
+    "title": "Adding & Subtracting!",
+    "channel": "Scratch Garden",
+    "mins": 7,
+    "why": "Adding and subtracting in a short, playful movie."
+   }
+  ],
+  "links": [
+   {
+    "title": "Addition Subtraction worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/addition-subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Practise the first two operations on printable sheets."
+   },
+   {
+    "title": "Multiplication Division worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/multiplication-division",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Practise multiplying and dividing on printable sheets."
+   },
+   {
+    "title": "Adding and subtracting",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zwv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Revise addition and subtraction, with games and quizzes."
+   },
+   {
+    "title": "Multiplying and dividing",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zqbg87h",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Revise multiplication and division, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|3": {
+  "videos": [
+   {
+    "id": "I1u3pM9g9o8",
+    "title": "What Are Fractions? - Math Antics",
+    "channel": "mathantics",
+    "mins": 12,
+    "why": "What fractions are, with clear pictures."
+   },
+   {
+    "id": "5juto2ze8Lg",
+    "title": "Math Antics - Adding and Subtracting Fractions",
+    "channel": "mathantics",
+    "mins": 4,
+    "why": "Adding and subtracting fractions."
+   },
+   {
+    "id": "5arM5wpCNUo",
+    "title": "Fractions for Kids – Full Lesson",
+    "channel": "Homeschool Pop",
+    "mins": 11,
+    "why": "Fractions as a full lesson."
+   }
+  ],
+  "links": [
+   {
+    "title": "Fractions Addition Subtraction worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/fractions-addition-subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Add and subtract fractions on printable sheets."
+   },
+   {
+    "title": "Fractions Multiplication Division worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/fractions-multiplication-division",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Multiply and divide fractions on printable sheets."
+   },
+   {
+    "title": "Fractions",
+    "url": "https://www.bbc.co.uk/bitesize/topics/z3rbg82",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Revise what fractions are, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|4": {
+  "videos": [
+   {
+    "id": "9frz4ODJUc0",
+    "title": "Decimals - Meaning",
+    "channel": "Periwinkle",
+    "mins": 5,
+    "why": "What decimals mean."
+   },
+   {
+    "id": "LFO07qWWtrs",
+    "title": "Decimals for Kids",
+    "channel": "Homeschool Pop",
+    "mins": 16,
+    "why": "Decimals explained as a full lesson."
+   },
+   {
+    "id": "mDh1M4bEIbA",
+    "title": "Linking Fractions and Decimals",
+    "channel": "EasyTeaching",
+    "mins": 6,
+    "why": "How fractions and decimals link to each other."
+   }
+  ],
+  "links": [
+   {
+    "title": "Decimals Addition Subtraction worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/decimals-addition-subtraction",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Add and subtract decimals on printable sheets."
+   },
+   {
+    "title": "Fractions Decimals worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/fractions-decimals",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Change between fractions and decimals on printable sheets."
+   }
+  ]
+ },
+ "nios|math|5|5": {
+  "videos": [
+   {
+    "id": "2UEUWC313QY",
+    "title": "Perimeter, Area, and Volume Explained",
+    "channel": "Math with Mr. J",
+    "mins": 10,
+    "why": "Perimeter, area and volume explained."
+   },
+   {
+    "id": "AAY1bsazcgM",
+    "title": "Math Antics - Perimeter",
+    "channel": "mathantics",
+    "mins": 7,
+    "why": "What perimeter is, and how to find it."
+   },
+   {
+    "id": "8cz_IB65pZM",
+    "title": "Area for Kids - Full Lesson Video",
+    "channel": "Homeschool Pop",
+    "mins": 9,
+    "why": "Area as a full lesson."
+   }
+  ],
+  "links": [
+   {
+    "title": "Measurement worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/measurement",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Work out perimeter and area from measurements."
+   },
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Work out sizes of shapes on printable sheets."
+   },
+   {
+    "title": "Measuring",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zt9k7ty",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Measure lengths and areas, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|6": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Geometry worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/geometry",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Name, sort and measure shapes on printable sheets."
+   },
+   {
+    "title": "2D and 3D shapes",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zjv39j6",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Learn the names and properties of 2D and 3D shapes, with games and quizzes."
+   }
+  ]
+ },
+ "nios|math|5|7": {
+  "videos": [],
+  "links": [
+   {
+    "title": "Data Graphing worksheets (Grade 5)",
+    "url": "https://www.k5learning.com/free-math-worksheets/fifth-grade-5/data-graphing",
+    "publisher": "K5 Learning",
+    "kind": "worksheets",
+    "age": "Grade 5",
+    "what": "Read and draw graphs from data on printable sheets."
+   },
+   {
+    "title": "Collecting data",
+    "url": "https://www.bbc.co.uk/bitesize/topics/zg6tyrd",
+    "publisher": "BBC Bitesize",
+    "kind": "lessons, games and quizzes",
+    "age": "ages 5-11",
+    "what": "Collect, sort and show data, with games and quizzes."
+   }
+  ]
+ }
+}
