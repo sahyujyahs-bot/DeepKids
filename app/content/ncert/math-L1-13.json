@@ -1,0 +1,892 @@
+{
+  "key": "ncert|math|1|13",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 13,
+  "title": "So Many Toys",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 13 (pages 120-128)",
+  "summary": "Your child counts toys and flowers in pictures, compares the counts with more than, less than and equal to, and finds the most and the least. They make a tally survey of names and then work through the book's puzzle pages: hidden numbers, grids, who-am-I clues, subtraction and number-chart puzzles. They also find that how we group things changes what the count shows.",
+  "goals": [
+    "By the end your child can count each kind of thing in a picture or a pile without missing or repeating any.",
+    "By the end your child can compare two counts using more than, less than and equal to, and say how many more.",
+    "By the end your child can find the most and the least in a set of counts.",
+    "By the end your child can make and read a simple tally chart from a survey.",
+    "By the end your child can work on puzzles with more than one way to think and say how they tried.",
+    "By the end your child can say that how we choose to group things affects what a count tells us."
+  ],
+  "words": [
+    [
+      "more than",
+      "has a greater number; 7 is more than 4"
+    ],
+    [
+      "less than",
+      "has a smaller number; 4 is less than 7"
+    ],
+    [
+      "equal to",
+      "the same number; 5 equals 5"
+    ],
+    [
+      "most",
+      "the greatest number in a group of counts"
+    ],
+    [
+      "least",
+      "the smallest number in a group of counts"
+    ],
+    [
+      "count",
+      "to say numbers in order, one for each thing"
+    ],
+    [
+      "tally",
+      "a mark for each thing counted; every fifth crosses the four before"
+    ],
+    [
+      "survey",
+      "asking many people the same question and counting the answers"
+    ],
+    [
+      "puzzle",
+      "a problem to think about for fun"
+    ],
+    [
+      "pair",
+      "two things matched one to one"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Toys of every kind",
+      "goal": "Start with your own toys: sort them into kinds, count each kind and say which has more and which has less.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Toy box tip-out",
+          "mins": 4,
+          "do": "Tip out a box of toys (or shoes, steel bowls or books if there are few toys) on the floor. Ask: 'How many toys do you think there are? Which kind do you think there are most of?' Let your child guess and write the guesses on a card. Do not count yet."
+        },
+        {
+          "kind": "read",
+          "title": "The toy picture (page 120)",
+          "mins": 8,
+          "do": "Open page 120. Read the heading and the instruction: look at the picture and find the number of different toys. Point to the four kinds: elephants, teddy bears, cars and dolls. Ask your child to say each name, then count each kind by touching and ticking so none is counted twice. Write the four numbers down next to the toy names. If the child counts a toy twice, say 'Let us cross out each one as we count it' and try again. Check your counts against theirs."
+        },
+        {
+          "kind": "act",
+          "title": "Sort and count our toys",
+          "mins": 12,
+          "do": "Do Activity a1. Sort the toys from the warmup into kinds (soft toys, cars or vehicles, balls, blocks, or any natural kinds). Your child puts each kind in a row and counts it. Write the number under each row. Ask: 'Which row is longest? Which is shortest? Is any row the same length as another?' Compare the guess with the real count and say how close it was.",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "More, less, or the same: who decides?",
+          "mins": 6,
+          "do": "Ask: 'We have 5 balls and 5 blocks. Are they equal?' Let your child answer. Say: 'Yes, in number. But a ball is not the same as a block. 'Equal' means the same number, and we chose to count things, not to look at size or colour. If we counted weight, the answer might be different.' Ask: 'When is it fair to say two things are equal?' (When we say what we are comparing.) Take any answer that names what is being compared."
+        }
+      ],
+      "need": [
+        "Textbook page 120",
+        "a box of toys or household things (20 to 30)",
+        "paper and pencil",
+        "cards"
+      ],
+      "prep": []
+    },
+    {
+      "n": 2,
+      "title": "More than, less than, equal to",
+      "goal": "Compare two groups using the words more than, less than and equal to, and prove it by pairing.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Pair them up",
+          "mins": 12,
+          "do": "Do Experiment e1. Make two piles of beans without telling your child how many are in each. Ask them to guess which has more. Then line them up in pairs, one bean from each pile side by side. See which pile has beans left over. Count both piles to check.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Complete the sentences A to D (page 120)",
+          "mins": 10,
+          "do": "Do A to D on page 120. Each sentence compares two kinds of toys: dolls and cars; elephants and dolls; teddy bears and elephants; cars and teddy bears. Use the counts you wrote on Day 1. For each pair, say: 'dolls are ... cars', and fill in more than, less than or equal to. To check, point at the toys in pairs: if one kind has toys left over, that kind is more. Let your child explain why in their own words."
+        },
+        {
+          "kind": "talk",
+          "title": "Beings that compare",
+          "mins": 8,
+          "do": "Say: 'Other beings compare numbers too. In experiments, small fish such as mosquitofish and guppies, given the choice, usually join the bigger group of fish, which is safer. And scientists in 2008 found that honeybees can learn to count up to about four landmarks on the way to food.' Ask: 'Why would it help a fish to pick the group with more?' (More eyes watching for danger.) Ask: 'Do you think a bee knows the word four?' (Probably not; it can tell the difference.) Say: 'Some things scientists are still finding out.'"
+        }
+      ],
+      "need": [
+        "Textbook page 120",
+        "30 beans or dry seeds",
+        "paper and pencil"
+      ],
+      "prep": []
+    },
+    {
+      "n": 3,
+      "title": "The garden of colours (page 121)",
+      "goal": "Count flowers by colour, find the most and the least, and decide true or false.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Colourful flowers (page 121)",
+          "mins": 8,
+          "do": "Look at page 121. First ask the opening question: 'Which colour of flower do you see most in a garden?' Let your child guess. Then look at the picture of flowers and count each colour: blue, orange, red and purple. Tick each flower as you count it. Write the number for each colour in the book. Ask: 'How did you count so you did not miss any?'"
+        },
+        {
+          "kind": "do",
+          "title": "Most, least and true or false",
+          "mins": 9,
+          "do": "Fill in A and B: the colour with the fewest flowers and the colour with the most. Then do True or False on page 121: A says the number of red flowers is more than the blue flowers; B says the number of orange flowers is less than the purple flowers. For each, look at your counts, say true or false, and read the reason: 'Red is 6 and blue is 4, so red is more.' (Use your own counts.) If false, ask them to say the true sentence."
+        },
+        {
+          "kind": "act",
+          "title": "Flower border card (Project Work A)",
+          "mins": 9,
+          "do": "Do Activity a2. Fold a card. Draw or paste a border of flowers. Ask your child to use a pattern: red, blue, red, blue, or red, red, orange. Count how many of each colour they used. Ask: 'Are there more red than blue? Equal?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "A tally is a quick count",
+          "mins": 4,
+          "do": "Show tally marks: draw a line for each flower, and every fifth line crosses the four before it. Say: 'Tally marks help count quickly, and the fives are easy to count.' Count a row of tallies together: 5, 10, 15."
+        }
+      ],
+      "need": [
+        "Textbook page 121",
+        "paper, crayons, card",
+        "pencil"
+      ],
+      "prep": []
+    },
+    {
+      "n": 4,
+      "title": "Name survey and Florence Nightingale",
+      "goal": "Ask friends and family a question, record answers with tallies and compare.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Name survey (Project Work B, page 121)",
+          "mins": 13,
+          "do": "Do Activity a3. Ask 10 or more people (family, neighbours, friends, classmates in a group) for their name or use names from a list, and tally: how many have 3 letters, 4 letters, and more than 4 letters. Write each name, count its letters on your fingers, and make a mark in the right column. Count the tallies and write the numbers. Ask: 'Which group is the most? Which is the least? Is any group equal?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "A nurse who drew a picture of counts",
+          "mins": 7,
+          "do": "Tell Voice v1 about Florence Nightingale. Show your child your tally chart. Ask the voice question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Core worksheet: Compare and count",
+          "mins": 10,
+          "do": "Do Worksheet ws1 (core). Read the shelf data aloud and let your child answer from the numbers. For the tally table, they fill it from today's survey. Mark together; for wrong answers, count the toys again with beans.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 121",
+        "paper and pencil for tallies",
+        "a list of 10 names",
+        "worksheet ws1"
+      ],
+      "prep": []
+    },
+    {
+      "n": 5,
+      "title": "Puzzle time A to F (pages 122-123)",
+      "goal": "Play with puzzles where there is more than one way to think.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Hidden numbers and logs (A and B, page 122)",
+          "mins": 9,
+          "do": "Do A on page 122: Anaya hides some numbers with bowls; your child works out each hidden number from what they can see. Play the same game with your own cards: hide one number card under a bowl and ask which it is. Then B: count the logs: is it 3 logs or 4? Look at the picture and let your child explain how they counted. If they see differently from you, talk about it: 'When a picture can be read two ways, how can we find out?' (Count again, point at each log, ask someone else.)"
+        },
+        {
+          "kind": "do",
+          "title": "Glasses, number words, balance (C, D, E)",
+          "mins": 11,
+          "do": "C: Zarina sets glasses in a pattern; your child extends it by drawing what comes next (same as the Utsav chapter). D: find the number words one to ten in the letter grid on page 123; cross each off a list as you find it. Words can run across, down or on a slant. E: put numbers 1 to 5 in the balls so the totals on both sides are equal. Use number cards so the child can move them around. Ask: 'Why is it okay to move them around and try again?' (That is how we find answers.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Gillu's number eight (F)",
+          "mins": 5,
+          "do": "Do F on page 123: Gillu likes the number 8; ask him questions whose answer is 8. Let your child make up five: '4 + 4', 'one more than 7', 'two less than 10', 'how many legs does a spider have?', 'how many fingers on two hands minus two?' If an answer is not 8, say 'Gillu is sad; try again'. Ask: 'How many different questions can you make?' (As many as you like.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Stretch worksheet",
+          "mins": 5,
+          "do": "Do the first sections of Worksheet ws2 (stretch). Read the data aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 122-123",
+        "number cards 1 to 10",
+        "bowls",
+        "worksheet ws2"
+      ],
+      "prep": []
+    },
+    {
+      "n": 6,
+      "title": "Puzzle time G to L (pages 124-125)",
+      "goal": "Fit shapes and objects in a grid, find mystery numbers and meet old Indian magic squares.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Rows and columns without repeats (G and H, page 124)",
+          "mins": 10,
+          "do": "Do G: fill three shapes in the boxes so that each shape appears once in every row and every column. Use paper shapes so your child can move them. Do H: use 4 different things, four of each (4 buttons, 4 pebbles, 4 seeds, 4 clay balls) and place them in a 4 by 4 grid so that every object appears once in each row and column. Ask: 'Can you fill it another way?' (Yes: there are many.) Do not rush; trying and moving is the lesson."
+        },
+        {
+          "kind": "do",
+          "title": "Who am I? (J, page 125)",
+          "mins": 9,
+          "do": "Do J on page 125. Read each clue aloud and let your child find the number. Answers: i: 6 (upside down it looks like 9, which is 3 more); ii: 11 (3 more than 8 and 3 less than 14); iii: 52 (after 50, before 54, digits 5+2=7); iv: 39; v: 19 (19+5=24); vi: 36; vii: 22 (22-8=14). Use number cards or a number line to check each. For I on page 124 (Who am I? A mirror can help you), hold the page up to a mirror and see how the numbers change."
+        },
+        {
+          "kind": "act",
+          "title": "Matchsticks and the missing piece (K and L)",
+          "mins": 5,
+          "do": "Do K and L on page 125 with ice-cream sticks or straws instead of matchsticks. K: six sticks make a zero. Move one stick to make another number. (If the zero looks like a digital clock zero, you can make 6 or 9.) L: look at the pot with a missing piece and find the piece that fits. Ask why it must have that shape.",
+          "ref": "a4"
+        },
+        {
+          "kind": "think",
+          "title": "Magic squares in old India",
+          "mins": 6,
+          "do": "Tell Voice v2 in your own words, then show a 3 by 3 grid with numbers 1 to 9, such as 2 7 6 / 9 5 1 / 4 3 8, where every row, column and long diagonal adds to 15. Ask your child to check the first row (2+7+6=15) and the first column (2+9+4=15). Ask the voice question.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 124-125",
+        "paper shapes, buttons, pebbles, seeds, clay balls",
+        "ice-cream sticks or straws",
+        "a mirror"
+      ],
+      "prep": []
+    },
+    {
+      "n": 7,
+      "title": "Puzzle time M to U (pages 126-128)",
+      "goal": "Explore subtraction and number-chart puzzles and find out how many ways there are.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Subtract five (M) and the shadows (O)",
+          "mins": 8,
+          "do": "M on page 126: how many times can you subtract 5 from 25? Use 25 beans: take away 5 at a time and count the turns: 25, 20, 15, 10, 5, 0. (5 times.) Ask: 'Is that the same as counting by fives up to 25?' O: look for the identical shadow picture among the choices. Ask: 'How do you know which shadow matches?' (Shape and size.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Seeds on the number chart (N)",
+          "mins": 12,
+          "do": "Do Experiment e2 (puzzle N on page 126). Ranu places 3 seeds on numbers in a chart of 16 numbers so that they add to 17. Draw the chart and let your child try. Write each way found. Then try with 2 seeds. Ask: 'How many different ways can you find?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Balls and coins (P to U, page 127-128)",
+          "mins": 10,
+          "do": "Choose two or three more from P to U. P: write the numbers 5 to 9 in the card so the row and column have the same total. Q: find the centre number by adding or subtracting. S: Sarita has four coins of different values and wants to spend exactly ₹49: find the fewest coins. U: choose 3 balls whose sum is 15. For each, let your child try with number cards or coins and explain what they tried. If an answer is not found, say 'There is no problem if we don't finish. Puzzles are for thinking.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 126-128",
+        "25 beans",
+        "number cards",
+        "coins or paper money"
+      ],
+      "prep": []
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Do the challenge sheet, check and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Challenge worksheet",
+          "mins": 10,
+          "do": "Do Worksheet ws3 (challenge). Let your child use number cards for the 'Who am I' clues. For the plus-shaped card, any of the middle numbers that works is correct. Praise trying.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Chapter check",
+          "mins": 8,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer without the book. Tick the ones answered well. For any missed answer, show with beans and ask again."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Your child teaches you: how to count a picture without missing any, what more than, less than and equal to mean, how to make a tally chart from a survey, and one puzzle they liked. Ask two student questions: 'If there are 5 red flowers and 7 blue, which is more, and how many more?' (Blue, 2 more.) and 'Why do we ask many people, not only our friends, in a survey?' End by asking what they want to count and compare next."
+        }
+      ],
+      "need": [
+        "worksheet ws3",
+        "number cards",
+        "beans"
+      ],
+      "prep": []
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Count and compare",
+      "day": 4,
+      "sections": [
+        [
+          "A. The toy shelf (5 dolls, 3 cars, 6 teddy bears, 2 elephants)",
+          [
+            {
+              "t": "mcq",
+              "p": "Which toy is there the most of?",
+              "opts": [
+                "Dolls",
+                "Cars",
+                "Teddy bears",
+                "Elephants"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which toy is there the least of?",
+              "opts": [
+                "Dolls",
+                "Cars",
+                "Teddy bears",
+                "Elephants"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "Dolls are ____ than cars. (more or less)",
+              "a": [
+                "more"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Elephants are ____ than dolls. (more or less)",
+              "a": [
+                "less"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. True or false?",
+          [
+            {
+              "t": "mcq",
+              "p": "True or false: There are 3 more teddy bears than cars.",
+              "opts": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "True or false: The number of dolls is equal to the number of teddy bears.",
+              "opts": [
+                "True",
+                "False"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many toys in all? 5 + 3 + 6 + 2 = ____",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A garden has 4 blue flowers and 7 red flowers. How many more red than blue? ____",
+              "a": [
+                "3",
+                "three"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Names",
+          [
+            {
+              "t": "match",
+              "p": "Match the name to the number of letters.",
+              "pairs": [
+                [
+                  "Ravi",
+                  "4"
+                ],
+                [
+                  "Om",
+                  "2"
+                ],
+                [
+                  "Anitha",
+                  "6"
+                ],
+                [
+                  "Meena",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Tally the names from your survey.",
+              "cols": [
+                "Name length",
+                "Tally",
+                "Count"
+              ],
+              "rows": 3,
+              "prefill": [
+                "3 letters",
+                "4 letters",
+                "More than 4 letters"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Bigger and smaller, and class votes",
+      "day": 5,
+      "sections": [
+        [
+          "A. Which is more?",
+          [
+            {
+              "t": "fill",
+              "p": "Which is more, 17 or 15? ____",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Which is less, 28 or 32? ____",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sentence is true?",
+              "opts": [
+                "8 is more than 12",
+                "15 is less than 20",
+                "7 is equal to 9",
+                "30 is less than 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5 more than 10 is ____",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Class vote (mango 7, banana 4, guava 3, apple 4)",
+          [
+            {
+              "t": "mcq",
+              "p": "Which fruit got the most votes?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Guava",
+                "Apple"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which two fruits got equal votes?",
+              "opts": [
+                "Banana and apple",
+                "Mango and guava",
+                "Mango and banana",
+                "Guava and apple"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many more children chose mango than guava? ____",
+              "a": [
+                "4",
+                "four"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children voted in all? ____",
+              "a": [
+                "18"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "sort",
+              "p": "Sort the questions by how we find the answer.",
+              "items": [
+                "How many windows are in our house?",
+                "Which flower is the prettiest?",
+                "How many letters are in your name?",
+                "What is your favourite toy?",
+                "How many chairs are in the room?"
+              ],
+              "cats": [
+                "Count to find out",
+                "Ask people's choices"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is it fairer to ask many children in a survey than only your best friends?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "We grouped names by 3 letters, 4 letters and more than 4 letters. Name another way to group names. Would it give a different picture?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and ways",
+      "day": 8,
+      "sections": [
+        [
+          "A. Who am I?",
+          [
+            {
+              "t": "fill",
+              "p": "I am between 5 and 10. I become three more when read upside down. I am ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am 3 more than 8 and 3 less than 14. I am ____",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am after 50 and before 54. My digits add to 7. I am ____",
+              "a": [
+                "52"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am just before 40. I am ____",
+              "a": [
+                "39"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Add 5 to me and you get 24. I am ____",
+              "a": [
+                "19"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am just after 35. I am ____",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Take 8 away from me and 14 is left. I am ____",
+              "a": [
+                "22"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Seeds and sums",
+          [
+            {
+              "t": "fill",
+              "p": "How many times can you subtract 5 from 25 before you reach zero? ____",
+              "a": [
+                "5",
+                "five"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair of numbers adds up to 17?",
+              "opts": [
+                "9 and 8",
+                "9 and 7",
+                "4 and 12",
+                "6 and 10"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which three numbers add up to 17?",
+              "opts": [
+                "4, 6 and 7",
+                "4, 6 and 6",
+                "5, 6 and 7",
+                "3, 6 and 7"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Put the numbers 5, 6, 7, 8 and 9 on a plus-shaped card (a row of 3 and a column of 3 sharing the middle box) so the row and column have the same total. One number that can go in the middle is ____",
+              "a": [
+                "5",
+                "7",
+                "9"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Why can there be many right answers to the seeds-and-17 puzzle but only one right answer to 'Who am I?'",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Which pile has more? Pair them up",
+      "day": 2,
+      "question": "Can we tell which pile has more without counting, just by pairing them?",
+      "need": [
+        "30 beans or seeds",
+        "two plates",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Secretly put different numbers of beans on two plates, for example 9 and 12.",
+        "Ask your child to look and guess which plate has more.",
+        "Take one bean from each plate and put them side by side. Do this again and again.",
+        "Stop when one plate is empty. The plate with beans left over has more.",
+        "Count the beans left over and say 'this many more'.",
+        "Count both plates to check, then try again with plates that are very close."
+      ],
+      "predict": "Ask your child to guess first: which plate has more? Do beans spread out wide look like more?",
+      "observe": "Record each guess, the number left over and the counts. Notice that spreading the beans out can fool our eyes, but pairing does not.",
+      "why": "Two groups are equal if every item in one can be paired with one in the other and nothing is left over. If something is left, that group has more. This idea works even for things we cannot count in one go, and it is how mathematicians first define 'the same number'. Our eyes can be tricked by spacing, but a pairing is a check we can trust.",
+      "safety": "Do not let small children put beans in the mouth or nose.",
+      "time": "12 min"
+    },
+    {
+      "id": "e2",
+      "title": "Three seeds that make seventeen (puzzle N)",
+      "day": 7,
+      "question": "How many different groups of 3 numbers from the chart add up to 17?",
+      "need": [
+        "paper and pencil",
+        "16 small paper squares (numbers below) or the page 126 chart",
+        "3 seeds"
+      ],
+      "steps": [
+        "Write the chart on paper: 4 9 6 7 / 16 0 8 5 / 15 13 1 2 / 17 10 3 12.",
+        "Put 3 seeds on three different numbers. Add them.",
+        "If the total is 17, write the three numbers.",
+        "Keep trying. Try to be organised: start with 4 and look for pairs that add to 13.",
+        "Count how many ways you found.",
+        "Now try with only 2 seeds."
+      ],
+      "predict": "Ask your child to guess first: will there be 2 ways, 10 ways, or more?",
+      "observe": "There are 19 different groups of three numbers that add to 17, for example 4+6+7, 9+6+2, 9+5+3, 16+0+1 and 2+3+12. With two seeds there are 7 ways: 4 and 13, 9 and 8, 7 and 10, 16 and 1, 0 and 17, 5 and 12, 15 and 2. Your child will probably find only a few; that is fine.",
+      "why": "Many different choices can give the same total, and the way to find all of them is to be systematic: fix one number and look for the rest. The 0 is a number too: putting a seed on 0 adds nothing but still counts as a seed. Mathematicians count solutions carefully and prove that they have all of them.",
+      "safety": "Do not let small children put seeds in the mouth or nose.",
+      "time": "12 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Sort and count our toys (page 120)",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "20 to 30 toys or household things",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Sort the toys into kinds.",
+        "Put each kind in a row.",
+        "Count each row and write the number.",
+        "Say which row has the most and which the least.",
+        "Check if any two rows are equal."
+      ],
+      "outcome": "A chart of our toys by kind, with the most and least found."
+    },
+    {
+      "id": "a2",
+      "title": "Flower border card (Project Work A, page 121)",
+      "day": 3,
+      "mins": 9,
+      "need": [
+        "a folded card or paper",
+        "crayons",
+        "a pencil"
+      ],
+      "steps": [
+        "Fold the card and draw a border.",
+        "Draw flowers around the border in a pattern.",
+        "Colour them in 3 colours.",
+        "Count how many of each colour.",
+        "Write the count beside the card and say which is the most."
+      ],
+      "outcome": "A flower-bordered card and the counts of each colour."
+    },
+    {
+      "id": "a3",
+      "title": "Name survey (Project Work B, page 121)",
+      "day": 4,
+      "mins": 13,
+      "need": [
+        "paper and pencil",
+        "a list of 10 or more names"
+      ],
+      "steps": [
+        "Make three columns: 3 letters, 4 letters, more than 4 letters.",
+        "Ask each person's name and count the letters on your fingers.",
+        "Make a tally mark in the right column.",
+        "Count the tallies and write the totals.",
+        "Say which group is most and which is least.",
+        "Ask: if we grouped differently, would the picture change?"
+      ],
+      "outcome": "A tally chart of names, and a talk about how the way we group changes what we see."
+    },
+    {
+      "id": "a4",
+      "title": "Matchstick puzzle with sticks (puzzle K)",
+      "day": 6,
+      "mins": 5,
+      "need": [
+        "6 ice-cream sticks or straws"
+      ],
+      "steps": [
+        "Make a zero with six sticks as in the book.",
+        "Move only one stick.",
+        "Say what number you made.",
+        "Try to find a second answer.",
+        "Draw both."
+      ],
+      "outcome": "A new number made by moving a single stick, and the idea that a small change can make a different answer."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820-1910), England",
+      "idea": "Florence Nightingale was a nurse who counted. In the 1850s, after the Crimean War, she showed that many more soldiers died from disease in dirty hospitals than from wounds. She drew coloured circle charts to show the counts at a glance, and in 1858 she became the first woman elected to the Royal Statistical Society. Her pictures helped persuade leaders to clean hospitals.",
+      "then": "Many powerful men did not want to listen to a woman nurse, and a list of numbers was easy to ignore. Her charts made the same counts impossible to miss.",
+      "now": "Her work is accepted: she is seen as a pioneer of using charts to show data and of nursing. Some historians point out that other people helped her, such as William Farr, a statistician.",
+      "status": "accepted",
+      "ask": "Why can a picture of counts persuade people more than a list of numbers? Whose counts are missing from the usual picture?",
+      "day": 4
+    },
+    {
+      "id": "v2",
+      "who": "The Chautisa Yantra of Khajuraho and Narayana Pandita (about 1356), India",
+      "idea": "A square of numbers where every row, column and diagonal gives the same total is called a magic square. A 4 by 4 magic square, in which each row, column and diagonal adds to 34, is carved at the Parshvanath Jain temple in Khajuraho, about a thousand years ago, and is called the Chautisa Yantra. In 1356 a mathematician named Narayana Pandita wrote a book called Ganita Kaumudi that explains how to make many kinds of magic squares.",
+      "then": "Magic squares were part of temple art and of mathematical teaching in India, and similar squares were also known in China and the Arab world.",
+      "now": "Historians accept the Khajuraho square and Narayana's book. Magic squares are still studied, and nobody knows how many different ones there are of large sizes.",
+      "status": "accepted",
+      "ask": "In the 3 by 3 square every line adds to 15. Why do you think people liked such squares? Can you make another square where the lines add to the same total?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What do more than, less than and equal to tell us?",
+      "a": "More than: one group has more items. Less than: one has fewer. Equal to: both have the same number."
+    },
+    {
+      "q": "There are 7 red flowers and 4 blue flowers. Which is more, and how many more?",
+      "a": "Red is more, by 3."
+    },
+    {
+      "q": "How can you tell which of two piles has more without counting?",
+      "a": "Pair them one to one; the pile with items left over has more."
+    },
+    {
+      "q": "What is a tally mark? How do we show five?",
+      "a": "One line for each thing counted; every fifth line crosses the four before it."
+    },
+    {
+      "q": "In a name survey, why must we ask many people and not only friends?",
+      "a": "So the picture is fair to everyone; asking only friends leaves others out."
+    },
+    {
+      "q": "Which number is just after 35, and which number do you add 5 to, to get 24?",
+      "a": "36 is just after 35. 19 plus 5 is 24."
+    },
+    {
+      "q": "How many times can you take 5 away from 25?",
+      "a": "5 times (25, 20, 15, 10, 5, 0)."
+    }
+  ]
+}

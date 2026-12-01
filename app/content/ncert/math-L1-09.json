@@ -1,0 +1,789 @@
+{
+  "key": "ncert|math|1|9",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 9,
+  "title": "Utsav",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 9 (pages 98-104)",
+  "summary": "Festivals bring colours, shapes and repeating decorations. Your child finds patterns in a festival picture, extends patterns of shapes, colours and numbers, makes patterns with real things, fingerprints and vegetable prints, and completes a kolam. They learn that a pattern needs a rule we can say, that there can be more than one rule that fits, and that bees and people both make patterns.",
+  "goals": [
+    "By the end your child can find and say the repeating part of a pattern of shapes, colours, sounds or numbers.",
+    "By the end your child can say what comes next and extend a pattern by drawing or colouring.",
+    "By the end your child can make patterns with real things and with movement and sound.",
+    "By the end your child can say that more than one rule can fit a few steps of a pattern, and give a reason for their rule.",
+    "By the end your child can say that people and other beings, such as honeybees, make patterns."
+  ],
+  "words": [
+    [
+      "pattern",
+      "something that repeats or changes by a rule, so we can say what comes next"
+    ],
+    [
+      "repeat",
+      "to happen again the same way"
+    ],
+    [
+      "extend",
+      "to add the next pieces of a pattern"
+    ],
+    [
+      "rule",
+      "what tells us how a pattern goes"
+    ],
+    [
+      "festival",
+      "a special day families celebrate with food, songs and decorations"
+    ],
+    [
+      "kolam",
+      "a pattern drawn with rice flour on dots at the door in southern India; also called rangoli, muggu or alpana in other places"
+    ],
+    [
+      "mirror line",
+      "a line down the middle of a picture where one side is a reflection of the other"
+    ],
+    [
+      "hexagon",
+      "a shape with six straight sides, like a honeybee's room"
+    ],
+    [
+      "beat",
+      "one count in a rhythm"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Festival patterns",
+      "goal": "Start from the festivals your family keeps, spot things that repeat, and learn that a pattern is something that repeats in a way we can predict.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Patterns on me and around me",
+          "mins": 5,
+          "do": "Ask your child to look at what they are wearing and the room around them: a printed kurta or frock, a floor tile, a saree border, a mat. Ask: 'Can you find something that repeats? Something that goes the same way again and again?' Good answers: stripes, tiles, a border of flowers. If they find nothing, point to a tile or bangle row and say: 'Two red, two green, two red, two green. That repeats.'"
+        },
+        {
+          "kind": "read",
+          "title": "Uttarayan and the harvest (pages 98-99)",
+          "mins": 9,
+          "do": "Read the note on page 98 aloud in your own words: festivals like Makar Sankranti, Pongal, Bihu and Lohri come when the days start to get longer and warmer, and they celebrate the new harvest. Ask: 'Which of these does our family keep? What do we make, eat or draw on that day?' (Pongal is rice cooked in a new pot; Bihu has dances; Lohri has a bonfire; Sankranti has kites and sweets.) Then look at the picture on page 99. Ask: 'What shapes can you see? What things repeat?' Look for kites, rows of flags, rangoli, drums, and ask your child to point at three that repeat."
+        },
+        {
+          "kind": "do",
+          "title": "Shape hunt on page 99",
+          "mins": 8,
+          "do": "Look again at page 99 with a finger and a pencil. Ask: 'How many circles can you find? How many triangles? Squares?' Make a small tally on paper: draw one mark for each. Ask: 'Which shape is the most?' This is not an exam: if they find different numbers from you, count again together. Tell them: 'Counting the same picture twice and getting two answers is a normal thing. Counting again and checking is what maths people do.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Same or different?",
+          "mins": 8,
+          "do": "Draw or lay out two rows of things: row 1: red bangle, green bangle, red bangle, green bangle; row 2: red, red, green, blue, green. Ask: 'Which row has a pattern? How do you know?' (Row 1: two colours take turns. Row 2: no clear repeat.) Ask: 'What is the part that repeats in row 1?' (Red, green.) Then ask: 'We decide what 'the same' means. Is a big red bangle the same as a small red bangle?' It depends on the rule we choose: colour only, or colour and size. People choose what to notice."
+        }
+      ],
+      "need": [
+        "Textbook pages 98-99",
+        "pencil and paper",
+        "coloured bangles or beads (about 8)"
+      ],
+      "prep": []
+    },
+    {
+      "n": 2,
+      "title": "Repeat, repeat, repeat",
+      "goal": "Make patterns with real things, say the repeating part, and extend patterns by drawing the next pieces.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Pattern with objects",
+          "mins": 10,
+          "do": "Do Activity a1 (the tip on page 100: use concrete objects). Make a pattern on the floor with 8 or 10 pebbles, beans and leaves: for example pebble, bean, pebble, bean. Ask your child to say it aloud, then to add the next three things. Swap: your child makes a pattern and you guess what comes next. Then try a longer repeating part: pebble, bean, leaf, pebble, bean, leaf.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Extend the patterns A to D (page 100)",
+          "mins": 10,
+          "do": "Open page 100. For A to D, point to the first row and say the pattern aloud: 'circle, square, circle, square.' Ask: 'What is the part that repeats?' and 'What comes next?' Let your child draw the next two or three shapes. If they get stuck, read the whole row aloud again, and cover the last picture with a finger and ask what it should be. Check by saying the full row from the start."
+        },
+        {
+          "kind": "do",
+          "title": "Extend E to H (page 100)",
+          "mins": 7,
+          "do": "Do E to H on page 100 the same way. Some of these may grow rather than repeat (a row that gets longer each time). Ask: 'Is this one repeating the same piece, or growing?' Say: 'Both are patterns because we can tell what comes next.' For H (two patterns side by side) ask: 'Is one pattern the same as the other?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Name the pattern",
+          "mins": 3,
+          "do": "Say 'AB' for a pattern like red, blue, red, blue. Say 'AAB' for red, red, blue. Ask your child to name the patterns of three things in the room using letters: for example the tiles ('AB'), a necklace ('AAB'). Say: 'Letters are a short way to write a pattern; it does not matter what colour or thing, only the repeat.'"
+        }
+      ],
+      "need": [
+        "Textbook page 100",
+        "8 to 10 pebbles, beans and leaves",
+        "pencil"
+      ],
+      "prep": []
+    },
+    {
+      "n": 3,
+      "title": "Finger prints and a cut-up bhindi",
+      "goal": "Make a pattern from the child's own fingerprints, and ask what colour comes after pink and why.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Munna's colours (page 101)",
+          "mins": 6,
+          "do": "Read page 101: Munna makes a pattern using the print of his thumb and fingers. Look at the picture. Ask your child to name the colours in order. Ask the book's question: 'What colour should come after pink, and why?' Let your child answer first. There may be more than one right answer: if they give a reason that matches the pattern they see, it is a good answer. Ask: 'Could someone give a different answer and still be right?' Say yes, if their rule is different."
+        },
+        {
+          "kind": "act",
+          "title": "Your own fingerprint pattern",
+          "mins": 10,
+          "do": "Do Activity a2. Make a finger-paint pad from a bit of watercolour or a wet ink pad. Your child presses their thumb and finger tips in the space on page 101 or on a sheet in the order of their choice: thumb, finger, thumb, finger, or thumb, thumb, finger. Ask: 'What is your rule? What comes next?' Each person has a different fingerprint, so no two prints are exactly the same. Look at a print closely: lines in loops and swirls.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone's pattern, honest",
+          "mins": 6,
+          "do": "Say: 'Someone might say red, pink, red, pink. Someone else says red, pink, white, red, pink, white. Both are right if their rule fits.' Ask your child to give two different ways to continue 'red, pink, red, pink, ___' (red; or maybe a new colour if the rule changes). Say that a pattern we are shown is only a few steps and that the next one is a guess based on a rule we choose. In maths we say the rule out loud so others can check."
+        },
+        {
+          "kind": "do",
+          "title": "Shapes of things we hold",
+          "mins": 8,
+          "do": "Take a cut bhindi (okra, cut across by an adult) and look at the cut end: it is a rounded star with several points. Count the ridges. Ask: 'Is it the same on every bhindi?' (Check two; they are close but not identical.) Then look at the flat bottom of a bottle cap, a coin and a bangle and ask what shape each end would print. Do not print yet: tomorrow you will test your guesses."
+        }
+      ],
+      "need": [
+        "Textbook page 101",
+        "paint or a washable ink pad",
+        "paper",
+        "a bhindi, a bottle cap, a coin and a bangle"
+      ],
+      "prep": [
+        {
+          "task": "Buy 2 bhindi (okra) and ask an adult to cut them across",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Colours and slices",
+      "goal": "Extend colour patterns, complete patterns, and make a vegetable-print pattern.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Extend and complete (page 102)",
+          "mins": 9,
+          "do": "Open page 102. For 'Look at the patterns and extend them by colouring', read each pattern aloud to your child ('red, yellow, red, yellow'), ask what comes next, and let them colour. Then do 'Complete the pattern': there are gaps. Ask: 'What goes in the empty place? How do you know?' Good answers use the repeat: 'the one before is yellow so now red'. If wrong, say the whole pattern aloud from the start and let them hear the break."
+        },
+        {
+          "kind": "exp",
+          "title": "Vegetable stamp patterns",
+          "mins": 14,
+          "do": "Do Experiment e1. Cut a bhindi, a potato and a lemon or an onion across (adults do the cutting). Dip each in paint and press on paper. Ask your child to predict what shape each will make, then print a pattern with their own rule: for example bhindi, potato, bhindi, potato, or bhindi, bhindi, onion.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Core worksheet: What comes next?",
+          "mins": 7,
+          "do": "Do Worksheet ws1 (core), sections A and B now and keep section C for tomorrow's number-pattern step. Read each pattern aloud before the child answers. For wrong answers, say the pattern again slowly while tapping each item, and have them hear what comes next.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 102",
+        "crayons",
+        "a bhindi, a potato, an onion or lemon, paint, a knife for an adult to cut",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Keep vegetables for printing (bhindi, potato, onion)",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Number patterns and body patterns",
+      "goal": "Find patterns in numbers (page 103) and in movement and sound.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Clap and stamp",
+          "mins": 5,
+          "do": "Clap, clap, stamp. Clap, clap, stamp. Ask: 'What is the next move?' Then change: clap, stamp, snap, clap, stamp, snap. Your child tells you the next three. Switch roles: they make a rhythm and you guess."
+        },
+        {
+          "kind": "do",
+          "title": "Number patterns on page 103",
+          "mins": 10,
+          "do": "Open page 103: 'Study the pattern and fill in the missing numbers.' For each row, read the numbers aloud and ask: 'How does it change? Does it go up by the same each time, or repeat?' (A row like 2, 4, 6, __ goes up by two; 1, 2, 1, 2 repeats.) Let your child find the rule from the first numbers, then fill the gaps. If a row is unclear, use beans to build the steps. Have them say the finished row aloud from the start."
+        },
+        {
+          "kind": "act",
+          "title": "A clap-and-stamp dance",
+          "mins": 8,
+          "do": "Do Activity a4, which is Project D on page 104. Make a short dance with three moves: clap, snap, stamp. Let your child put the moves in a pattern (clap, clap, stamp) and repeat it eight times. Mention that Indian dance and drum music are built from such repeating patterns of beats: a tala is a cycle of beats that repeats. Ask: 'Which part repeats? How many beats does it have?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "ws",
+          "title": "Stretch worksheet",
+          "mins": 7,
+          "do": "Do Worksheet ws2 (stretch). Read the 'Spot the mistake' items aloud and ask your child to find where the pattern goes wrong and how they know.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 103-104",
+        "worksheet ws2",
+        "beans for building steps"
+      ],
+      "prep": []
+    },
+    {
+      "n": 6,
+      "title": "Kolam, rangoli and the honeycomb",
+      "goal": "Complete the kolam, see how a pattern can be mirrored, and meet bees that make patterns.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tiles at home",
+          "mins": 4,
+          "do": "Look at the floor, a kitchen wall or a plate. Ask your child to find a repeating pattern and say what comes next. Then ask: 'Who made this pattern: a person or an animal?' Keep a note of the answer: you will come back to it in the bee step."
+        },
+        {
+          "kind": "act",
+          "title": "Complete the kolam (page 104)",
+          "mins": 12,
+          "do": "Do Activity a3. Read the first part of page 104 aloud: Murthy and Vani help their Amma with a kolam or rangoli; your child completes it. Kolam is drawn on a grid of dots, usually with rice flour, at the front door in Tamil Nadu and nearby, and has other names across India (rangoli, alpana, muggu). Ask your child to finish the one in the book, then draw one on a dot grid: 5 dots in the top row, 4 in the next, then 3, 2, 1 (15 dots in all). Fold the page down the middle: the two halves should match. Ask: 'Does the left side match the right side?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Kolam and computers",
+          "mins": 6,
+          "do": "Tell the story in Voice v1 about Gift Siromoney, Rani Siromoney and Kamala Krithivasan. Ask the voice question and let your child answer. Say: 'A pattern that looks like art can also be written as rules, and rules can be used to draw it again.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Bees build in six-sided rooms",
+          "mins": 8,
+          "do": "Say: 'Honeybees build a honeycomb out of wax with many small rooms. Each room has six sides: it is a hexagon. Bees do it without a teacher.' If you can, show a picture or a piece of comb. Say: 'In 1999 a mathematician, Thomas Hales, proved that six-sided rooms use the least wall for rooms of the same size. We cannot say the bees know that; they get the shape from their bodies and from the wax, but they do make a pattern that fits together without gaps.' Ask: 'Why do you think it matters that the rooms fit together with no gaps?' (Less wax and no wasted space.)"
+        }
+      ],
+      "need": [
+        "Textbook page 104",
+        "paper, pencil, rice flour or chalk",
+        "a picture of a honeycomb"
+      ],
+      "prep": []
+    },
+    {
+      "n": 7,
+      "title": "Patterns everywhere, review and teach it back",
+      "goal": "Look for patterns outside, finish the challenge worksheet and check what your child can do.",
+      "steps": [
+        {
+          "kind": "outdoor",
+          "title": "Pattern walk (Project B, page 104)",
+          "mins": 6,
+          "do": "Take a short walk inside or outside the house. Ask your child to find patterns in leaves, a butterfly picture, animal skins in pictures (zebra, tiger), a saree or dupatta, tiles, or a beehive. Ask: 'Which one repeats? Which is the same on two sides?' Count: ask them to find five."
+        },
+        {
+          "kind": "ws",
+          "title": "Challenge worksheet",
+          "mins": 8,
+          "do": "Do Worksheet ws3 (challenge). The open questions have more than one good answer; accept any with a rule your child can say aloud. For the kolam dots, let them draw if needed.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Chapter check",
+          "mins": 8,
+          "do": "Ask the check questions aloud, one at a time. Let your child answer without the book. Tick the ones answered well. For any missed answer, show the page and try again with a different example."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Your child teaches you a pattern game using beans or bangles: they make a pattern, say the repeating part, and ask you what comes next. Then they must make a pattern that grows. Ask: 'How can you tell if a pattern is a repeating one?' End by asking: 'Where will you look for a pattern tomorrow?'"
+        }
+      ],
+      "need": [
+        "Textbook page 104",
+        "worksheet ws3",
+        "beans or bangles"
+      ],
+      "prep": []
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "What comes next?",
+      "day": 4,
+      "sections": [
+        [
+          "A. Shapes and sounds",
+          [
+            {
+              "t": "mcq",
+              "p": "Circle, square, circle, square, circle, ___. What comes next?",
+              "opts": [
+                "Circle",
+                "Square",
+                "Triangle"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Dot, dot, star, dot, dot, star, dot, dot, ___. What comes next?",
+              "opts": [
+                "Dot",
+                "Star",
+                "Square"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Clap, snap, clap, snap, clap, ____",
+              "a": [
+                "snap"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Red, blue, red, blue, red, ____",
+              "a": [
+                "blue"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. The repeating part",
+          [
+            {
+              "t": "mcq",
+              "p": "In A B B A B B A B B, which part repeats, starting from the first letter?",
+              "opts": [
+                "A B B",
+                "B B A",
+                "A B",
+                "B A B"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Red, red, blue, red, red, blue, red, red, ____",
+              "a": [
+                "blue"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each pattern to what it does.",
+              "pairs": [
+                [
+                  "1, 2, 1, 2, 1, 2",
+                  "Two numbers take turns"
+                ],
+                [
+                  "2, 4, 6, 8",
+                  "Goes up by two each time"
+                ],
+                [
+                  "5, 4, 3, 2",
+                  "Goes down by one each time"
+                ],
+                [
+                  "Red, Blue, Red, Blue",
+                  "Two colours take turns"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Numbers and your own pattern",
+          [
+            {
+              "t": "fill",
+              "p": "2, 4, 6, 8, ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10, 20, 30, ____",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1, 2, 3, 1, 2, 3, 1, ____",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw your own pattern with two shapes. Colour it. Say the repeating part."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Rules and mistakes",
+      "day": 5,
+      "sections": [
+        [
+          "A. Find the rule",
+          [
+            {
+              "t": "mcq",
+              "p": "3, 6, 9, 12, ___. What comes next?",
+              "opts": [
+                "13",
+                "14",
+                "15",
+                "18"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "1, 3, 5, 7, ____",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20, 18, 16, 14, ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2, 4, 6, 8, 10, ____",
+              "a": [
+                "12"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Spot the mistake",
+          [
+            {
+              "t": "mcq",
+              "p": "Asha's pattern: triangle, circle, triangle, circle, triangle, triangle, circle. Where does it break the pattern?",
+              "opts": [
+                "The 5th shape",
+                "The 6th shape",
+                "The 7th shape",
+                "It does not break"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Red, yellow, yellow, red, yellow, yellow, red, ___. What comes next?",
+              "opts": [
+                "Yellow",
+                "Red",
+                "Blue"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many things are in one repeating part of: star, dot, dot, star, dot, dot, star, dot, dot? ____",
+              "a": [
+                "3",
+                "three"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the patterns by how many letters are in the repeating part.",
+              "items": [
+                "A B A B",
+                "A A B A A B",
+                "A B C A B C",
+                "A B B A B B"
+              ],
+              "cats": [
+                "2 in the repeating part",
+                "3 in the repeating part"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Munna's pattern ends with pink. Give two different colours that could come next, and a rule for each.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Name a pattern in your home or street, and say the part that repeats.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Kolam, bees and open patterns",
+      "day": 7,
+      "sections": [
+        [
+          "A. Kolam dots",
+          [
+            {
+              "t": "mcq",
+              "p": "A kolam is the same on both sides of a middle line (a mirror). If the left side has 3 dots in a row, how many does the right side have?",
+              "opts": [
+                "1",
+                "2",
+                "3",
+                "6"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A kolam has rows of 5, 4, 3, 2 and 1 dots. How many dots are there in the last two rows together? ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many dots in all in rows of 5, 4, 3, 2 and 1? ____",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Everyone makes patterns",
+          [
+            {
+              "t": "fill",
+              "p": "A honeybee's room in the comb has ____ sides.",
+              "a": [
+                "6",
+                "six"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do the bees' rooms fit together without gaps?",
+              "opts": [
+                "Because they are all six-sided and fit side by side",
+                "Because they are round",
+                "Because they are all red",
+                "Because the bees are big"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. More than one answer",
+          [
+            {
+              "t": "write",
+              "p": "1, 2, 4, ... What could come next? Give two answers, each with its own rule.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make a pattern with the numbers 1, 2 and 3 in which no number is next to itself. Write nine numbers.",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a clap and stamp pattern using symbols, and draw its next three moves."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Vegetable stamps: what shape am I?",
+      "day": 4,
+      "question": "What shape does each cut vegetable print, and can we make a pattern from them?",
+      "need": [
+        "a bhindi (okra), a potato, an onion or a lemon",
+        "paint on a plate",
+        "paper",
+        "a knife (adult use)"
+      ],
+      "steps": [
+        "An adult cuts each vegetable across and pats the cut end dry.",
+        "Before printing, your child draws what they think each print will look like.",
+        "Dip the cut end in paint and press on paper.",
+        "Compare the print with the drawing. Count points, ridges or rings.",
+        "Print a pattern of your own, for example bhindi, potato, bhindi, potato.",
+        "Say the repeating part aloud and print the next three."
+      ],
+      "predict": "Ask your child to guess first: what shape will the bhindi make? Will two bhindi make exactly the same print?",
+      "observe": "Look for a rounded star shape from the bhindi, a rounded blob from the potato, circles within circles from the onion. Count ridges on two bhindi to see if they match.",
+      "why": "A vegetable is a living thing that grew by itself, so its cut end is not exactly the same each time. The star shape of a bhindi comes from the way its seed rooms are arranged round the middle. A pattern in nature is similar every time but not identical. We make a pattern by choosing what to repeat; two prints are the same pattern if they follow our rule, even if they are not identical.",
+      "safety": "An adult should do all the cutting. Use washable paint.",
+      "time": "14 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Patterns with pebbles, beans and leaves (page 100 tip)",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "8 to 10 pebbles, beans and leaves"
+      ],
+      "steps": [
+        "Make a row: pebble, bean, pebble, bean.",
+        "Say the pattern aloud and add the next three.",
+        "Swap: your child makes a pattern, you add the next things.",
+        "Make a pattern with a repeating part of three things.",
+        "Make a growing pattern: one pebble, then two, then three.",
+        "Say whether each pattern repeats or grows."
+      ],
+      "outcome": "Patterns made from real things, said aloud, with the next pieces added."
+    },
+    {
+      "id": "a2",
+      "title": "Fingerprint pattern (page 101)",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "a washable ink pad or paint",
+        "paper",
+        "a damp cloth"
+      ],
+      "steps": [
+        "Press the thumb, then one finger, on the paper in a row.",
+        "Repeat in your own order.",
+        "Say the rule aloud and print the next three.",
+        "Look at one print with a magnifier or very close: find loops and swirls.",
+        "Compare your print with someone else's: are they the same?"
+      ],
+      "outcome": "A strip of fingerprints in a pattern, and a look at how each print is different."
+    },
+    {
+      "id": "a3",
+      "title": "Kolam on dots (page 104)",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "paper and pencil, or rice flour and a dark floor or slate",
+        "a grid of dots"
+      ],
+      "steps": [
+        "Make a dot grid: 5 dots in the first row, 4 in the next, 3, 2, 1.",
+        "Draw a curved line round the dots without lifting the pencil, if you can.",
+        "Fold the page down the middle to see whether both sides match.",
+        "Try a different dot grid, like 3 by 3.",
+        "Colour or powder the kolam, then say the pattern in words."
+      ],
+      "outcome": "A kolam or rangoli pattern that your child can describe, with the idea of a mirror line."
+    },
+    {
+      "id": "a4",
+      "title": "Clap, snap and stamp dance (Project D, page 104)",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "a clear space",
+        "an optional drum or steel plate"
+      ],
+      "steps": [
+        "Choose three moves: clap, snap, stamp.",
+        "Make a pattern: clap, clap, stamp.",
+        "Repeat it 8 times with a steady beat.",
+        "Make a second pattern with a different repeating part.",
+        "Try both patterns together with a partner."
+      ],
+      "outcome": "A short dance or rhythm built from a repeating pattern, and an idea of what a tala is."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Gift Siromoney (1932-1988), Rani Siromoney and Kamala Krithivasan, Madras Christian College, Chennai",
+      "idea": "In the early 1970s these Indian scientists studied kolam patterns, the designs women draw on dots at the door, as a way to think about how pictures can be made from rules. They wrote 'array grammars', a set of rules for building a pattern on a grid, and showed that kolam designs could be described this way. Their work is counted as a start of studying patterns in pictures by computer.",
+      "then": "Kolam was seen by most people as women's home art, not as maths. Other scientists took the idea and developed it in computer science.",
+      "now": "Their work on array grammars is accepted and still used in the study of how computers handle patterns. It shows that women's everyday art can hold real mathematics.",
+      "status": "accepted",
+      "ask": "Amma draws a kolam without a drawing. Is she doing maths? What rule is she following when she draws it?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a pattern?",
+      "a": "Something that repeats or changes in a way we can predict, so we can say what comes next."
+    },
+    {
+      "q": "Red, blue, blue, red, blue, blue, red, ___. What comes next?",
+      "a": "Blue."
+    },
+    {
+      "q": "What comes next: 10, 20, 30, ___?",
+      "a": "40."
+    },
+    {
+      "q": "How do you find the part that repeats in a pattern?",
+      "a": "Read the pattern aloud and look for the smallest piece that starts again the same way."
+    },
+    {
+      "q": "In Munna's pattern, what colour comes after pink, and why?",
+      "a": "Any colour is fine if the child gives a rule that fits the pattern, for example 'the colours take turns, so pink is followed by the one that came before pink'."
+    },
+    {
+      "q": "Name a pattern you found at home or outside, and say the repeating part.",
+      "a": "Any real pattern with a correct repeating part, such as tiles, a saree border or a kolam."
+    },
+    {
+      "q": "What shape are the rooms of a honeycomb, and why is that clever?",
+      "a": "Six-sided (hexagons). They fit together without gaps, using less wax; mathematicians proved six sides use the least wall for rooms of the same size."
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "key": "ncert|math|1|10",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 10,
+  "title": "How do I Spend my Day?",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 10 (pages 105-110)",
+  "summary": "Pihu tells her day from sunrise to night, and your child tells theirs in the same order. They learn the parts of the day, compare which things take longer, watch a shadow change length through the day, and name the seasons of the year. Along the way they learn that the words for time are choices people made, and that plants and animals keep their own time.",
+  "goals": [
+    "By the end your child can name the parts of the day in order and say what the sun or moon is doing in each.",
+    "By the end your child can tell their own daily routine in order, using first, then, before and after.",
+    "By the end your child can say which of two activities takes longer.",
+    "By the end your child can see that a shadow changes length as the sun moves, and say when it is shortest.",
+    "By the end your child can name the seasons in the book and say what each is like.",
+    "By the end your child can say that the way we divide time is something people agreed on."
+  ],
+  "words": [
+    [
+      "morning",
+      "the part of the day when the sun rises"
+    ],
+    [
+      "afternoon",
+      "the part of the day when the sun is high"
+    ],
+    [
+      "evening",
+      "the part of the day when the sun sets"
+    ],
+    [
+      "night",
+      "the part of the day when we see the moon and stars"
+    ],
+    [
+      "routine",
+      "the things we do in the same order each day"
+    ],
+    [
+      "season",
+      "one of the parts of the year with its own weather"
+    ],
+    [
+      "monsoon",
+      "the rainy season"
+    ],
+    [
+      "shadow",
+      "the dark shape made when something blocks the light"
+    ],
+    [
+      "longer",
+      "taking more time"
+    ],
+    [
+      "shorter",
+      "taking less time"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Pihu's day and mine",
+      "goal": "Start from your child's own day: say what happens, in order, from waking to sleeping.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Yesterday, in order",
+          "mins": 5,
+          "do": "Sit together and ask: 'What was the very first thing you did yesterday? And then? And then?' Count each thing on your fingers. Stop at five and ask: 'What came before lunch? What came after dinner?' Good answers use words like first, then, before and after. If your child jumps around, lay out three small cards (wake up, eat, sleep) and have them put the cards in order."
+        },
+        {
+          "kind": "read",
+          "title": "Meet Pihu (pages 105-106)",
+          "mins": 10,
+          "do": "Read pages 105 and 106 aloud together: Pihu, who is six, tells her day. On page 105 the sun is rising, so it is morning: she drinks warm water, does yoga, brushes her teeth, bathes, eats breakfast and goes to school. On page 106 the sun is high (afternoon, lunch), then the sun is setting (evening, play and study), then the moon and stars (night, dinner, story and sleep). After each part ask: 'Where is the sun now? What is Pihu doing?' Let your child point to the sun or moon in each picture."
+        },
+        {
+          "kind": "talk",
+          "title": "Let us Talk (page 107)",
+          "mins": 8,
+          "do": "Ask the three 'Let us Talk' questions on page 107: 'What is your daily routine? When do you brush your teeth? When do you take a bath?' Let your child answer in full, with the time of day. Listen for 'in the morning' or 'before bed'. Write their day as a list in the notebook: 1, 2, 3, 4, 5. Say: 'Pihu's day and yours are not the same. Both are fine.'"
+        },
+        {
+          "kind": "think",
+          "title": "Who decided the words?",
+          "mins": 7,
+          "do": "Ask: 'Who decided to call this part of the day morning?' Let your child guess. Then say: 'People decided the names together so we could all say the same thing. In many Indian traditions the day began at sunrise; in the clock calendar a new day starts at midnight when we are asleep. Neither is wrong. Both are choices.' Ask: 'When do you think a day really begins: when you wake up, or when the sun comes up?' Take any answer with a reason."
+        }
+      ],
+      "need": [
+        "Textbook pages 105-107",
+        "notebook, pencil",
+        "three small cards (wake up, eat, sleep)"
+      ],
+      "prep": []
+    },
+    {
+      "n": 2,
+      "title": "Sun, moon and a shadow stick",
+      "goal": "See that the sun moves across the sky and that a shadow changes with it.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Sun or moon?",
+          "mins": 4,
+          "do": "Say a time of day and let your child hold up a sun or a moon with their hands: 'Waking up.' (Sun.) 'Eating dinner.' (Moon.) 'Going to school.' (Sun.) 'Reading a story in bed.' (Moon.) 'Lunch.' (Sun.) Ask: 'Which activities are in the middle: sun and moon?' (Evening: playing as the sun goes down.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Set up the shadow stick",
+          "mins": 10,
+          "do": "Do Experiment e1. In a sunny open spot (a terrace, a balcony or a yard), stand a pencil or a stick in a lump of clay. Mark where the tip of its shadow lands with a stone or a chalk dot, and measure the shadow with a piece of string or a strip of paper. Label the strip 'morning'. Tell your child: 'We will do this again at midday and again before the sun sets, and compare.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "The day wheel",
+          "mins": 10,
+          "do": "Do Activity a1. Draw a big circle on a paper plate and divide it into four parts with two lines crossing in the middle. Label the four parts: morning, afternoon, evening, night. Your child draws a sun in the first part, a high sun in the second, a setting sun in the third and a moon and stars in the fourth. Then they stick small drawings of things they do in each part. Ask: 'How many parts is the day in this book?' (Four.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Check the shadow",
+          "mins": 6,
+          "do": "At midday (or when the sun is high), go back and measure the shadow again. Cut a second strip. Place the strips next to each other and ask: 'Which is longer?' Do it once more in the late afternoon and label the third strip. Keep all three in the notebook. If it is cloudy, try tomorrow.",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook page 106",
+        "a pencil or stick and clay",
+        "string or paper strips and scissors",
+        "a paper plate, crayons and glue"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny, open spot where the sun reaches all day",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "What do I do, and when?",
+      "goal": "Tick what happens in the morning, the day and the night, and guess the time of day from pictures.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Let us Do A to C (page 107)",
+          "mins": 9,
+          "do": "Open page 107. For each of A (morning), B (day) and C (night), read the pictures and let your child tick the ones that match. Ask for the reason: 'Why is this a morning thing?' If they tick brushing teeth for night too, say: 'Many of us brush teeth twice. Both are right.' Talk about what is different in your family from the book."
+        },
+        {
+          "kind": "do",
+          "title": "Guess the time of the day (page 108)",
+          "mins": 8,
+          "do": "Look at the top of page 108: guess the time of the day from each picture. For each, ask: 'Where is the sun or the moon? What are the people doing? Is it light or dark?' Then ask the page's question: 'What do you do at this time?' Let them tell you and act it out."
+        },
+        {
+          "kind": "act",
+          "title": "Day strip: my day in pictures",
+          "mins": 5,
+          "do": "Your child draws four small boxes in a row and draws one thing from their day in each part of the day. Number the boxes 1, 2, 3, 4. Say it aloud: 'First, then, next, last.' Put the strip on the wall."
+        },
+        {
+          "kind": "ws",
+          "title": "Core worksheet: Parts of the day",
+          "mins": 8,
+          "do": "Do Worksheet ws1 (core). Read each item aloud. For the sort item, let your child say where each thing goes before you check. For wrong answers, look at pages 105 and 106 together.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 107-108",
+        "crayons and paper",
+        "worksheet ws1"
+      ],
+      "prep": []
+    },
+    {
+      "n": 4,
+      "title": "Which takes longer?",
+      "goal": "Compare how long things take by counting steadily, and talk about the activities on page 108.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Colour the one that takes longer (page 108)",
+          "mins": 6,
+          "do": "Do the second box on page 108: colour the activity that usually takes longer. Look at each pair, say what the two things are, and ask: 'Which takes longer? How do you know?' If the child is unsure, act them out: eating a whole meal and drinking a sip of water. Say: 'Longer' means more time, and shorter means less time."
+        },
+        {
+          "kind": "exp",
+          "title": "Race the clock: which takes longer?",
+          "mins": 14,
+          "do": "Do Experiment e2. Choose five tasks (clap 10 times, hop 10 times, wash hands, brush teeth, put on shoes). Your child guesses which will take the longest. Then time each by counting seconds steadily or with a phone timer and write the number next to each. Rank them.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Short and long in the day",
+          "mins": 6,
+          "do": "Ask: 'What takes the longest in your day: school, sleep, play?' (Usually sleep, if they sleep about ten hours.) Ask: 'What takes the shortest?' (Waking up? Drinking water?) Draw a long line for sleep and a short line for brushing teeth and compare the lines."
+        },
+        {
+          "kind": "talk",
+          "title": "Plants that know the time",
+          "mins": 4,
+          "do": "Say: 'Some flowers tell the time too. The four o'clock plant, called gul-e-abbas, opens its flowers late in the afternoon. Parijat, the night jasmine, opens at night and its flowers drop by dawn.' Ask: 'Why might a flower open at night?' (Perhaps because moths, which fly at night, carry its pollen.) Do not claim it as sure: say 'scientists think...' In 1729 a French astronomer, Jean-Jacques d'Ortous de Mairan, noticed that a mimosa plant kept in a dark cupboard still opened and closed its leaves with the day. Plants and animals have their own body clocks. Say: 'Every being keeps time, and counting time is maths.'"
+        }
+      ],
+      "need": [
+        "Textbook page 108",
+        "a phone timer or steady counting",
+        "paper"
+      ],
+      "prep": []
+    },
+    {
+      "n": 5,
+      "title": "The four seasons (page 109)",
+      "goal": "Name the four seasons in the book and match objects with the season.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Summer, spring, monsoon, winter (page 109)",
+          "mins": 8,
+          "do": "Look at the four pictures on page 109. Read the names aloud: summer, spring, monsoon, winter. For each ask: 'What can you see? What is the weather? What are people wearing?' Listen for: sun, hat, ice cream (summer); flowers and new leaves (spring); rain and umbrellas (monsoon); sweaters and fog (winter). Say that India has many local seasons and the book picks four to start with; in some places people count six."
+        },
+        {
+          "kind": "do",
+          "title": "Match the objects (page 109)",
+          "mins": 7,
+          "do": "Do the matching on page 109: draw lines from objects to their seasons. For each answer ask: 'Why?' Good: 'You need an umbrella when it rains.' Accept any sensible reason. If they match a shawl to monsoon in a cold hill town, ask them to explain and praise the reasoning."
+        },
+        {
+          "kind": "talk",
+          "title": "Where do seasons come from?",
+          "mins": 8,
+          "do": "Say: 'The earth goes round the sun once a year, and it is tilted, so the sun's light falls more straight on one part, then on another. That changes the weather.' Move a ball (the earth) round a lamp (the sun) or a torch with the ball slightly tilted. Do not worry about the details; point out that a year has a repeating pattern: summer, monsoon, winter, spring, and then summer again. Say: 'A year is a cycle: it goes round and round.'"
+        },
+        {
+          "kind": "do",
+          "title": "Festivals in seasons",
+          "mins": 7,
+          "do": "Ask: 'What festival do you remember from each season?' (Pongal and Sankranti in winter, Holi near spring, Eid and Diwali in different times depending on the calendar, Onam or Ganesh Chaturthi near the monsoon.) Write the name of each festival under its season in the notebook. If unsure, say 'I'm not sure; let us ask someone.'"
+        }
+      ],
+      "need": [
+        "Textbook page 109",
+        "a ball and a lamp or torch",
+        "notebook"
+      ],
+      "prep": []
+    },
+    {
+      "n": 6,
+      "title": "Seasons and food, and the great sundial (page 110)",
+      "goal": "Talk about food and clothes in each season and meet the astronomer who built a giant sundial.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Let us Talk (page 110)",
+          "mins": 5,
+          "do": "Ask: 'What do you like to eat in summer?' (Mango, watermelon, curd rice.) 'What do you like to wear in winter?' (A sweater, a shawl, a monkey cap.) Ask for one more: 'What do you like to do in the rain?'"
+        },
+        {
+          "kind": "do",
+          "title": "Write the names of the seasons (page 110)",
+          "mins": 6,
+          "do": "Do the 'Let us Do' on page 110: your child writes the names of the seasons and matches them with the pictures. If writing is slow, they say each name aloud and you write while they copy."
+        },
+        {
+          "kind": "act",
+          "title": "Project Work: season food collage",
+          "mins": 10,
+          "do": "Do Activity a2 (the Project Work on page 110). Cut or draw a favourite food for each season from old magazines or from memory and stick it in four boxes. Add one festival to each season. Ask: 'Which food is only in one season? Which is all year round?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "think",
+          "title": "The astronomer's giant sundial",
+          "mins": 9,
+          "do": "Tell the story in Voice v1. Look at the shadow strips from Day 2. Ask: 'The big stone sundial works the same way as our stick.' Ask the voice question.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 110",
+        "old magazines, scissors, glue",
+        "the shadow strips from Day 2"
+      ],
+      "prep": []
+    },
+    {
+      "n": 7,
+      "title": "Review, check and teach it back",
+      "goal": "Check what your child can do and finish the challenge worksheet.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Stretch worksheet",
+          "mins": 8,
+          "do": "Do Worksheet ws2 (stretch): seasons first, then the sun and shadow items, then the two thinking questions. Read each item aloud. Mark together; for any wrong one, look at the page again.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Challenge worksheet",
+          "mins": 6,
+          "do": "Do Worksheet ws3 (challenge). The 'whose day' question has no single right answer. Praise a reason that uses what the creature needs (light, food, safety), and then ask your child to answer back as one of the others.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Chapter check",
+          "mins": 8,
+          "do": "Ask the check questions aloud, one at a time, and let your child answer without the book. Tick the ones answered well. For any missed answer, show the page and try again with a different example."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Your child teaches you, using the day wheel and the shadow strips: the four parts of the day in order, what the sun and moon are doing, and how the four seasons are different. Ask two 'student' questions: 'Is dinner morning or night?' and 'Why is the shadow longest in the morning?' (The sun is low.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 105-110",
+        "the day wheel, shadow strips, season collage",
+        "worksheets ws2 and ws3"
+      ],
+      "prep": []
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Parts of the day",
+      "day": 3,
+      "sections": [
+        [
+          "A. The parts of the day",
+          [
+            {
+              "t": "mcq",
+              "p": "The sun is rising. What part of the day is it?",
+              "opts": [
+                "Morning",
+                "Afternoon",
+                "Night"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match what you do to the part of the day.",
+              "pairs": [
+                [
+                  "Brushing teeth after waking up",
+                  "Morning"
+                ],
+                [
+                  "Eating lunch with friends",
+                  "Afternoon"
+                ],
+                [
+                  "Playing as the sun is setting",
+                  "Evening"
+                ],
+                [
+                  "Looking at the moon and stars",
+                  "Night"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into the part of the day when they usually happen.",
+              "items": [
+                "Waking up",
+                "Breakfast",
+                "Lunch",
+                "Playing as the sun sets",
+                "Dinner",
+                "Going to sleep"
+              ],
+              "cats": [
+                "Morning",
+                "Afternoon or evening",
+                "Night"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "After morning comes ____ .",
+              "a": [
+                "afternoon"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Before, after, longer",
+          [
+            {
+              "t": "mcq",
+              "p": "Which do you do first?",
+              "opts": [
+                "Go to school",
+                "Wake up",
+                "Go to sleep"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "You eat breakfast ____ you go to school. (before or after)",
+              "a": [
+                "before"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which takes longer?",
+              "opts": [
+                "Brushing teeth",
+                "A whole night's sleep"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write three things you do in the morning.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Seasons and shadows",
+      "day": 7,
+      "sections": [
+        [
+          "A. Seasons",
+          [
+            {
+              "t": "match",
+              "p": "Match the object to the season.",
+              "pairs": [
+                [
+                  "Umbrella and raincoat",
+                  "Monsoon"
+                ],
+                [
+                  "Sweater and shawl",
+                  "Winter"
+                ],
+                [
+                  "Thin cotton clothes and cool drinks",
+                  "Summer"
+                ],
+                [
+                  "New leaves and flowers opening",
+                  "Spring"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In which season do we use an umbrella the most?",
+              "opts": [
+                "Summer",
+                "Monsoon",
+                "Winter"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The coldest season in the book is ____ .",
+              "a": [
+                "winter"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many seasons are named in the book?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Sun and shadow",
+          [
+            {
+              "t": "mcq",
+              "p": "A stick's shadow is shortest around ____ .",
+              "opts": [
+                "midday",
+                "sunrise",
+                "night"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The moon and stars are seen at ____ .",
+              "a": [
+                "night"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Pihu says the sun is high in the sky. What part of the day is it?",
+              "opts": [
+                "Morning",
+                "Afternoon",
+                "Night"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Why do we sleep at night? Give one reason.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Tell about your favourite season: what you wear, eat and do.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Whose day is it?",
+      "day": 7,
+      "sections": [
+        [
+          "A. Time and order",
+          [
+            {
+              "t": "mcq",
+              "p": "Which takes the longest?",
+              "opts": [
+                "Washing hands",
+                "Brushing teeth",
+                "A night's sleep"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Put the sun's day in order.",
+              "pairs": [
+                [
+                  "First",
+                  "Sun rises"
+                ],
+                [
+                  "Second",
+                  "Sun is high in the sky"
+                ],
+                [
+                  "Third",
+                  "Sun sets"
+                ],
+                [
+                  "Last",
+                  "Moon and stars come out"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If it is night now, the next part of the day is ____ .",
+              "a": [
+                "morning"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Different beings, different days",
+          [
+            {
+              "t": "write",
+              "p": "A crow starts its day at first light. A fruit bat starts its day when the sun sets. A child starts the day when Amma wakes them. Whose day would you pick for the school bell, and why? Then answer back as one of the others.",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw your favourite part of the day. Write one sentence about why."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does a shadow change through the day?",
+      "day": 2,
+      "question": "How does the length of a stick's shadow change from morning to evening?",
+      "need": [
+        "a pencil or straight stick",
+        "a lump of clay",
+        "chalk or a stone",
+        "string or paper strips",
+        "scissors",
+        "a sunny open spot"
+      ],
+      "steps": [
+        "Stand the stick upright in the clay in a sunny spot where it will not be moved.",
+        "Mark the tip of the shadow with a chalk dot or stone.",
+        "Measure the shadow from the stick to the dot with a string or strip of paper. Cut it and label it 'morning'.",
+        "At midday, mark and measure again. Label it 'midday'.",
+        "In the late afternoon, mark and measure again. Label it 'afternoon'.",
+        "Lay the three strips side by side and compare."
+      ],
+      "predict": "Ask your child to guess first: will the shadow be the same length all day, or will it change? When will it be the longest?",
+      "observe": "Compare the strips. The shadow is usually longest early in the morning and late in the afternoon and shortest around midday. Notice also which way the shadow points in the morning and in the afternoon.",
+      "why": "A shadow is made when the stick blocks the sun's light. When the sun is low in the sky, the shadow is stretched long. When the sun is high, the shadow is short. The sun seems to move because the earth turns, and the shadow moves the opposite way to the sun. Long ago, people used shadows like this to tell the time of day, and a sundial is a shadow stick with marks.",
+      "safety": "Never look straight at the sun.",
+      "time": "10 min + 2 short checks through the day"
+    },
+    {
+      "id": "e2",
+      "title": "Race the clock: which takes longer?",
+      "day": 4,
+      "question": "Which of our everyday tasks takes the longest, and can we put them in order?",
+      "need": [
+        "a phone timer or steady counting",
+        "paper and pencil",
+        "5 simple tasks, such as clapping, hopping, washing hands, brushing teeth, putting on shoes"
+      ],
+      "steps": [
+        "Choose five tasks and write their names in a list.",
+        "Ask your child to guess which will take the longest and which the shortest.",
+        "Time each task by counting seconds aloud in a steady voice or using a phone timer.",
+        "Write the number of seconds beside each task.",
+        "Put the tasks in order from shortest to longest.",
+        "Compare with the guess."
+      ],
+      "predict": "Ask your child to guess first: which task will take the longest? Which the shortest?",
+      "observe": "Record each task and its seconds. Compare: was the guess right? Do it again and see if the times match.",
+      "why": "Measuring time is counting units that are always the same length. Counting steadily is a way to measure time, because each count takes about the same time. A second is a unit people agreed on, and clocks keep that count for us. The same task can take a different time each go, so scientists repeat and compare.",
+      "safety": "",
+      "time": "14 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "The day wheel",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "a paper plate",
+        "crayons",
+        "glue",
+        "small drawings or cut-outs"
+      ],
+      "steps": [
+        "Draw two lines across the plate to make four parts.",
+        "Label the parts: morning, afternoon, evening, night.",
+        "Draw the sun or moon in each part.",
+        "Add something you do in each part.",
+        "Turn the plate and tell your day, starting from morning."
+      ],
+      "outcome": "A wheel that shows the four parts of the day and your own routine."
+    },
+    {
+      "id": "a2",
+      "title": "Seasons and favourite foods (Project Work, page 110)",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "old magazines or paper",
+        "scissors",
+        "glue",
+        "a big sheet"
+      ],
+      "steps": [
+        "Fold the sheet into four boxes and label them summer, spring, monsoon, winter.",
+        "Draw or stick a favourite food in each box.",
+        "Add a festival for each season.",
+        "Add what you wear.",
+        "Show your family and tell them about each season."
+      ],
+      "outcome": "A season chart with foods, clothes and festivals."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Sawai Jai Singh II (1688-1743), Jaipur, and the astronomers who worked with him",
+      "idea": "Maharaja Jai Singh II of Jaipur built five stone observatories called Jantar Mantar, in Delhi, Jaipur, Ujjain, Varanasi and Mathura, in the 1700s. The great sundial at Jaipur, the Samrat Yantra, is about 27 metres tall, and its shadow moves across a marked curve to show the time of day. Scholars at his court, such as Pandit Jagannatha Samrat, also translated Euclid's book on geometry into Sanskrit.",
+      "then": "Astronomers in India had used instruments and calculation for centuries, and the old Indian tradition divided a day into 60 parts called ghatis, each about 24 minutes long. By the 1700s European telescopes were better for some jobs, but Jai Singh's large stone instruments were built to be steady and exact.",
+      "now": "The Jaipur Jantar Mantar is a World Heritage Site. It is accepted as a real working observatory. Some of the maths behind the instruments came from many astronomers whose names are not remembered as well as the king's.",
+      "status": "accepted",
+      "ask": "Our shadow stick and the giant sundial work in the same way. Why might someone build a huge one instead of a small one?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Name the four parts of the day in the book, in order.",
+      "a": "Morning, afternoon, evening, night."
+    },
+    {
+      "q": "What is the sun doing in the morning, and what do we see at night?",
+      "a": "In the morning the sun is rising; at night we see the moon and stars."
+    },
+    {
+      "q": "What did you notice about the shadow of the stick through the day?",
+      "a": "It was longest in the morning and the late afternoon and shortest around midday."
+    },
+    {
+      "q": "Name the four seasons in the book.",
+      "a": "Summer, spring, monsoon and winter."
+    },
+    {
+      "q": "Which takes longer: brushing teeth or a night's sleep?",
+      "a": "A night's sleep."
+    },
+    {
+      "q": "What do you do first in the morning, and what do you do last at night?",
+      "a": "Any true answer in order, such as waking up first and going to sleep last."
+    },
+    {
+      "q": "Is the start of a day the same for everyone? Why or why not?",
+      "a": "No. People chose when to start the day: sunrise in many old Indian traditions, midnight on a clock, and other beings, like bats, are active at other times."
+    }
+  ]
+}
