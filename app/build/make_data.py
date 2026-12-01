@@ -46,6 +46,11 @@ for i, (n, t, cov) in enumerate(NIOS_B, 1):  # NIOS Level B is equivalent to Cla
 # videos made for a chapter: id, title, channel, minutes and why it matches (content/curriculum/chapter_videos*.json)
 VIDS = {}
 for vf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "chapter_videos*.json"))): VIDS.update(json.load(open(vf)))
+# NIOS Open Basic Education Mathematics, Level A (= Class 3) and Level B (= Class 5): the lessons as printed in the books
+NIOS_MATH_A = ["Reading, Understanding, Forming and Writing Numbers", "Addition and Subtraction of Numbers", "Multiplication", "Division", "Fraction", "Measurement", "Geometrical Figures"]
+NIOS_MATH_B = ["Numbers", "Addition, Subtraction, Multiplication and Division", "Fractions", "Decimals", "Perimeter, Area and Volume", "Geometry", "Data Handling"]
+for lvl, bk, L in ((3, "Mathematics (A 103) · Level A", NIOS_MATH_A), (5, "Mathematics (B 103) · Level B", NIOS_MATH_B)):
+    for i, t in enumerate(L, 1): add(k=f"nios|math|{lvl}|{i}", board="nios", subj="math", level=lvl, book=bk, n=str(i), title=t, dk=[], c={"covers": t.lower()})
 for it in items:  # attach chapter packs and videos
     pk = it["k"].replace("cam|", "cambridge|", 1)
     if pk in PACKS: it["c"] = {**(it.get("c") or {}), "p": PACKS[pk]}
