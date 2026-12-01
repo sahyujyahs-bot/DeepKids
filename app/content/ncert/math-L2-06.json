@@ -1,0 +1,1094 @@
+{
+  "key": "ncert|math|2|6",
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "n": 6,
+  "title": "Decoration for Festival",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 6 (pages 50–70)",
+  "summary": "Your child adds and subtracts two-digit numbers with garlands of ten flowers, a bead frame, a number line and sticks tied in bundles. They add tens and ones, carry a ten when the ones make ten or more, take away with a ginladi and the number line, open a ten to subtract, give change by counting on, and use fact families to link addition and subtraction. The big ideas: we trade ten ones for one ten because we count in tens, there are many right ways to find an answer, and old Indian books such as the Lilavati taught arithmetic through puzzles.",
+  "goals": [
+    "By the end your child can add two numbers up to 99 by adding tens and ones, including when a ten must be carried.",
+    "By the end your child can take away two-digit numbers, including when a ten must be opened.",
+    "By the end your child can use a number line or a bead frame to add and subtract.",
+    "By the end your child can say that 22 − 22 is zero and that taking away nothing leaves the same number.",
+    "By the end your child can write and solve a story problem and check the answer by adding back.",
+    "By the end your child can say that we trade ten ones for one ten because we count in tens."
+  ],
+  "words": [
+    [
+      "add",
+      "to put together to find the total"
+    ],
+    [
+      "subtract",
+      "to take away and find what is left"
+    ],
+    [
+      "carry",
+      "trade ten ones for one ten when adding"
+    ],
+    [
+      "regroup",
+      "open a ten into ten ones, or tie ten ones into a ten"
+    ],
+    [
+      "total",
+      "the answer when numbers are added"
+    ],
+    [
+      "number line",
+      "a line with numbers in order, used to jump on"
+    ],
+    [
+      "fact family",
+      "three numbers that make two additions and two subtractions"
+    ],
+    [
+      "difference",
+      "how much more one number is than another"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Garlands: tens and ones",
+      "goal": "Make garlands of ten flowers and write numbers as tens plus ones (page 50).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the flowers",
+          "mins": 6,
+          "do": "Show a plate with about 25 flowers or paper flowers. Ask 'How many?' Let your child group them into tens and count the left over ones. Ask 'How did you count? What did you do first?' Good answer: 'made groups of ten, then counted the extras.' Say 'This is what the festival picture on page 50 does.'"
+        },
+        {
+          "kind": "read",
+          "title": "Decoration for celebration (page 50)",
+          "mins": 9,
+          "do": "Open page 50. Look at the picture of Rohan, Simran, Akash, Suwali, Javed and Zoha with their garlands. Read the question: each garland has 10 flowers. Look at the table together: Rohan has 1 garland and 2 loose flowers, so 10 + 2 = 12. Simran has 3 garlands and 7, so 30 + 7 = 37. Ask 'Where does the 30 come from?' (3 garlands of 10.) Fill in the rows for Suwali, Javed and Zoha by counting garlands in the picture, then the loose flowers."
+        },
+        {
+          "kind": "act",
+          "title": "Make garlands",
+          "mins": 14,
+          "do": "Do Activity a1. Make garlands of ten flowers: thread paper flowers, real flowers (marigold, jasmine) or beads on a string, ten to each garland. Make 4 garlands and 7 loose flowers. Ask 'How many flowers in all?' (47.) Write 40 + 7 = 47. Make other numbers: 25, 38, 60. Ask 'How many garlands and how many loose flowers for 53?' (5 and 3.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Flowers by the length",
+          "mins": 6,
+          "do": "Ask: 'How do flower sellers sell jasmine strings?' Tell your child that in many Tamil and Malayalam markets a string of jasmine is sold by the muzham, the length of a forearm from the elbow to the fingertip. Ask 'Is a muzham the same for everyone?' (No, it depends on the person's arm.) Say 'A garland of ten flowers is a better measure than a muzham, because everyone agrees on ten.'"
+        }
+      ],
+      "need": [
+        "Textbook page 50",
+        "about 60 flowers: paper flowers, marigold, jasmine or beads",
+        "thread and a needle (grown-up) or string",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut or collect about 60 paper or real flowers and thread",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Adding tens and ones",
+      "goal": "Add two numbers by adding the tens and the ones separately (pages 51 to 52).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Rohan and Suwali (page 51)",
+          "mins": 9,
+          "do": "Read page 51: How many flowers do Rohan and Suwali use together? Rohan has 12 (1 ten and 2 ones), Suwali has 53 (5 tens and 3 ones). Together: 6 tens and 5 ones, so 60 + 5 = 65. Ask your child to say each step: 'Tens: 1 + 5 = 6. Ones: 2 + 3 = 5. Together: 65.' Look at the column way of writing it, T for tens and O for ones. Ask 'Why do we keep the tens under the tens?'"
+        },
+        {
+          "kind": "do",
+          "title": "Zoha and Javed (page 52)",
+          "mins": 10,
+          "do": "Do the Zoha and Javed example on page 52: Zoha has 20, Javed has 43, together 63. Ask 'Zoha has 2 tens and 0 ones. What do we add?' (2 tens + 4 tens = 6 tens, 0 + 3 = 3.) Then do Zoha and Akash: Zoha brings 20, Akash brings 48. Let your child do this in the column way. Check by counting the garlands made (6 tens) and ones (8)."
+        },
+        {
+          "kind": "act",
+          "title": "Garlands again",
+          "mins": 10,
+          "do": "Use the garlands from Day 1. Ask your child to add two friends' flowers: 'Make 23 and 35. Put them together. How many garlands? How many loose? How many in all?' Do three more pairs, such as 41 + 27 and 52 + 14. Let your child write each as T and O. Ask 'Do we ever have to open a garland to add?' (Not yet, as long as the ones add up to less than 10.)"
+        },
+        {
+          "kind": "do",
+          "title": "Rohan and Simran (page 53, top)",
+          "mins": 6,
+          "do": "Do Rohan and Simran on page 53: 12 and 37 together. Fill the table: Rohan 12, Simran 37, together 49. Ask your child to say it in the column way and to check by counting on the garlands."
+        }
+      ],
+      "need": [
+        "Textbook pages 51–53",
+        "garlands from Day 1",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Adding on the ginladi and the number line",
+      "goal": "Add by counting ahead on a bead frame and by jumping on the number line (pages 53 to 55).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The ginladi sums (page 53)",
+          "mins": 10,
+          "do": "Look at page 53, 'Let us do it on Ginladi!' A. 25 + 12: count 12 ahead of 25 (37). B. 57 + 34: add the tens first: 57, 67, 77, 87, then add the 4 ones: 91. C. 24 + 43: 24 + 40 = 64, then 3 more = 67. Ask your child to use beads, beans or the paper ginladi from Chapter 3. Say 'We break the second number into tens and ones, and jump the tens first.'"
+        },
+        {
+          "kind": "do",
+          "title": "Number line jumps (page 54)",
+          "mins": 12,
+          "do": "Look at the number line on page 54. A. 23 + 14: jump +10 then +4 to reach 37. B. 24 + 16: +10 then +6 to reach 40. C. 11 + 22: +10, +10, +2 to reach 33. Draw each on paper. Then 'read the number line and fill the boxes': 22 + 16 = 38, 18 + 13 = 31, and C, where the jumps in the picture show you which sum to write. Ask 'Where do we put the +10 jumps?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Do it with sticks: carry a ten",
+          "mins": 10,
+          "do": "Do Experiment e1. Make 27 with sticks (2 bundles of ten and 7 loose) and 15 (1 bundle and 5 loose). Join them. Ask 'How many bundles? How many loose?' (3 bundles, 12 loose.) 'Can we make another bundle?' Yes: tie ten loose sticks into a bundle. Now 4 bundles and 2 loose: 42. Say 'That swap is called carrying a ten.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Add these numbers (page 55)",
+          "mins": 3,
+          "do": "Do the four sums on page 55: 44 + 23 = 67, 56 + 23 = 79, 60 + 25 = 85, 52 + 30 = 82. Let your child pick any method. Ask 'Which method did you use?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 53–55",
+        "a paper ginladi or beads",
+        "40 sticks and rubber bands",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Collect 40 earbuds, sticks or ice-cream sticks and rubber bands",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Playing with blocks: when the ones are more than ten",
+      "goal": "Add when the ones make more than 10, and 'shift the tens' (pages 55 to 57).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Mahi and Isha's blocks (page 55)",
+          "mins": 8,
+          "do": "Read page 55: Mahi has 2 tens 3 ones, Isha has 3 tens 8 ones. Together: 5 tens 11 ones. Ask 'Can we have 11 loose ones?' Yes, but we can make a ten from 10 of them. 5 tens 11 ones = 6 tens 1 one = 61. Draw this on paper with long rectangles for tens and small squares for ones."
+        },
+        {
+          "kind": "do",
+          "title": "Find the totals (page 56)",
+          "mins": 12,
+          "do": "Do the block pairs on page 56: 3 tens 6 ones + 4 tens 7 ones = 7 tens 13 ones = 8 tens 3 ones = 83. Then the rest of the pairs (4 tens 5 ones + 4 tens 9 ones; 5 tens 8 ones + 3 tens 2 ones; 8 tens + 1 ten 4 ones; 2 tens 6 ones + 4 tens 8 ones). Use sticks or drawings. Ask each time 'How many ones? Can we make a ten?'"
+        },
+        {
+          "kind": "do",
+          "title": "Adding without counting again (page 57)",
+          "mins": 8,
+          "do": "Read Isha's way on page 57: 36 + 47. Add ones: 6 + 7 = 13 = 1 ten and 3 ones. Write 3 below the ones and put the small 1 above the tens. Add tens: 3 + 4 + 1 = 8 tens. Answer: 83. Ask your child to say it in their own words. Say 'The small 1 is the ten we made from ten ones.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: adding",
+          "mins": 7,
+          "do": "Do Worksheet 1 (core) A (the first part) for 7 minutes; finish it on the next day. Let your child use sticks or drawings when stuck.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 55–57",
+        "sticks or paper strips for tens and ones",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Adding in stories",
+      "goal": "Add to solve problems about cricket runs, pencils, marbles, money and a bus (pages 57 to 58).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Shifting the tens (page 57, bottom)",
+          "mins": 8,
+          "do": "Add the five sums at the bottom of page 57: 46 + 39 = 85, 56 + 19 = 75, 36 + 8 = 44, 30 + 58 = 88, 45 + 35 = 80. For each, ask 'Do the ones make more than 10?' Where yes, show the small 1. For 36 + 8, say 'Put 8 in the ones place; the tens column has only the 3.'"
+        },
+        {
+          "kind": "do",
+          "title": "Let us Do (pages 57–58)",
+          "mins": 12,
+          "do": "Read each word problem aloud and let your child say what to do before writing: A. Rahim: 43 + 58 = 101 (more than 100: one hundred and one). B. Simarpreet: 12 + 36 = 48. C. Heena: 34 + 57 = 91. D. Sarika and Manish: ₹56 + ₹35 = ₹91. E. Bus: 36 + 47 = 83 people. Ask 'How did you know to add?' (Together, in all, total.) Check one by drawing."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the fair stall",
+          "mins": 9,
+          "do": "Do Activity a2. Play shop. Set prices for five things in rupees (a balloon ₹12, a toy ₹35, a lemon soda ₹18, a ball ₹26, a bangle set ₹47). Your child 'buys' two things at a time and says the total. Write each addition in the column way. Ask 'If I have ₹60, can I buy the toy and the bangles?' (35 + 47 = 82, no.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: finish",
+          "mins": 6,
+          "do": "Finish Worksheet 1 (core). Read items aloud. Ask your child to say why for the story items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 57–58",
+        "play money (paper notes) or coins",
+        "pencil and paper"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Taking away: counting the diyas",
+      "goal": "Take away by counting back, with the ginladi and drawing lines (pages 58 to 60).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Let us count diyas (pages 58–59)",
+          "mins": 8,
+          "do": "Read page 58: someone made 75 diyas in a day and sold 35. How many are left? Show three ways from page 59: draw 75 lines and cross out 35; start at 75 on the ginladi and move back 35 steps; use the 'taking away' idea: 75 − 35 = 40. Ask your child which they like. Say 'All the ways give 40.'"
+        },
+        {
+          "kind": "act",
+          "title": "Diya shop",
+          "mins": 10,
+          "do": "Do Activity a3. Use 32 small objects as diyas (cups, small stones, beans). Take away 12 as 'sold' and count what is left: 20, so 32 − 12 = 20. Then try 45 − 20, 28 − 14, 50 − 25. Ask 'Did you take away tens first or ones first?' Say that either is fine.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Take away on the ginladi (page 60)",
+          "mins": 9,
+          "do": "Do A to E on page 60: 18 − 9 = 9, 12 − 8 = 4, 30 − 18 = 12, 23 − 14 = 9, 26 − 17 = 9. Use the paper ginladi: count to the first number and move back the second. Ask 'Which one is the hardest? Why?' (The ones where you must go back over a ten, like 30 − 18.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees and taking away",
+          "mins": 8,
+          "do": "Do Activity a5. Tell your child that scientists in Australia and France trained honeybees to add one or take away one on small numbers of shapes, using colours as signs for plus and minus. Reported in 2022. Ask 'How could a bee know to add or take away?' Say plainly that some scientists want more tests before they agree on what the bees really do.",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "Textbook pages 58–60",
+        "32 small objects (stones, beans, cups)",
+        "a paper ginladi",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Subtraction on the number line",
+      "goal": "Jump back on the number line, and think about subtracting zero and the same number (pages 61 to 62).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Counting back (page 61)",
+          "mins": 8,
+          "do": "Read page 61: 19 − 15. Count to 19 on the number line, then move 15 steps back to reach 4. Then another way: jump back 10, then 5 more, landing on 4. Ask 'Which is faster: 15 small hops or one hop of 10 and one of 5?' Say 'Bigger jumps save time, just as in Chapter 3.'"
+        },
+        {
+          "kind": "do",
+          "title": "Practice on the line (page 62)",
+          "mins": 12,
+          "do": "Do A to G on page 62: read the number line in A and fill the boxes, 39 − 28 = 11, C (read the jumps in the picture and write the sum), 38 − 11 = 27, 22 − 22 = 0, 14 − 0 = 14, 35 − 12 = 23. Draw each as jumps back on a number line you make. For the one with two jumps (+10, +1 style), take the 10 first, then the 1."
+        },
+        {
+          "kind": "talk",
+          "title": "Take away all, take away none",
+          "mins": 8,
+          "do": "Read the grown-up note on page 62. Ask: 'You have ₹22 and you spend ₹22. How much is left? You have ₹14 and you spend nothing: how much?' (0 and 14.) Ask 'Why 0?' Say 'When you take away everything, none is left. That is zero.' Link to zero from Class 1 if your child remembers."
+        },
+        {
+          "kind": "exp",
+          "title": "Does the order matter?",
+          "mins": 7,
+          "do": "Do Experiment e2. Ask your child to find 12 + 7 and 7 + 12 with beans, and then 12 − 7 and 7 − 12. Which pairs give the same answer? (Adding does; subtraction does not.) Ask 'Why can we not do 7 − 12 yet?'",
+          "ref": "e2"
+        }
+      ],
+      "need": [
+        "Textbook pages 61–62",
+        "a number line to 40 (draw on paper)",
+        "beans",
+        "pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Subtracting tens and ones",
+      "goal": "Take tens from tens and ones from ones (page 63).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Playing with blocks (page 63)",
+          "mins": 9,
+          "do": "Read the page: 45 − 12. Cross out 1 ten and 2 ones from 4 tens 5 ones: 3 tens 3 ones, which is 33. Write it in the column way. Ask 'Which do we take away first, tens or ones?' (Either.) Then 37 − 24: 3 tens 7 ones take away 2 tens 4 ones = 1 ten 3 ones = 13."
+        },
+        {
+          "kind": "do",
+          "title": "Let us Do (page 63)",
+          "mins": 10,
+          "do": "Do the four subtractions: 24 − 13 = 11, 54 − 31 = 23, 32 − 12 = 20, 46 − 34 = 12. Then the two money problems: A. Shikha has ₹82, spends ₹22: ₹60 left. B. Ruby has ₹60, spends ₹20: ₹40 left. Ask 'How did you know how many are left?'"
+        },
+        {
+          "kind": "act",
+          "title": "Subtract with sticks",
+          "mins": 10,
+          "do": "Take 4 bundles and 6 sticks (46). Take away 1 bundle and 4 sticks. Write the result (32). Do three more, such as 58 − 23, 67 − 41, 79 − 36. Ask 'Did we ever have to open a bundle?' (No.) Say 'Tomorrow, we will meet the case where we must.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Does it make sense?",
+          "mins": 6,
+          "do": "Ask: 'If I take away 12 from 45, should the answer be more or less than 45?' (Less.) 'How about 20 less?' Teach the habit of checking if an answer is sensible. Say 'Good mathematicians ask: does my answer make sense?'"
+        }
+      ],
+      "need": [
+        "Textbook page 63",
+        "sticks and rubber bands",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Opening a garland: subtracting with regrouping",
+      "goal": "Open a ten when there are not enough ones (pages 64 to 66).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Jyoti and the garlands (pages 64–65)",
+          "mins": 10,
+          "do": "Read page 64: Jyoti has 4 garlands and 6 flowers (46) and gives 18 to her mother. She has only 6 loose flowers and needs to give 8. So she opens a garland: now 3 garlands and 16 flowers. 16 − 8 = 8, and 3 − 1 = 2. So 28 flowers are left. Draw this. Ask 'Why did she open a garland?' (She did not have enough ones.) Say 'Opening a ten is called regrouping.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Open a bundle",
+          "mins": 10,
+          "do": "Do Experiment e3. Use the stick bundles: show 54 and take away 28. Say: 4 loose sticks are not enough to take 8. Open one bundle: 4 bundles and 14 loose. Take away 2 bundles and 8: left 2 bundles and 6 = 26. Then 73 − 47: 7 bundles, 3 loose; open one: 6 bundles, 13 loose; take 4 bundles and 7: left 2 bundles and 6 = 26.",
+          "ref": "e3"
+        },
+        {
+          "kind": "do",
+          "title": "Jyoti's problems (page 66)",
+          "mins": 9,
+          "do": "Do 28 − 5 = 23 (no need to open). Then 54 − 28 = 26: show 5 tens 4 ones: open a ten to get 4 tens 14 ones; 14 − 8 = 6; 4 − 2 = 2. Then the table for 73 − 47: Jyoti has 7 garlands 3 flowers, gives 4 and 7, left with 2 and 6 = 26. Ask your child to explain it back to you in words."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: taking away",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch), section A (take away only). Do section B on Day 10.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 64–66",
+        "sticks and rubber bands",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Practice, skip the rope and word problems",
+      "goal": "Practise subtraction with regrouping, play skip the rope, and solve stories (pages 66 to 68).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Let us Do: five subtractions (page 67)",
+          "mins": 8,
+          "do": "Do 45 − 18 = 27, 84 − 37 = 47, 65 − 45 = 20, 27 − 27 = 0, 93 − 48 = 45. Ask your child to say which need opening a ten (45 − 18, 84 − 37, 93 − 48) and which do not. Check each by adding back: 27 + 18 = 45."
+        },
+        {
+          "kind": "game",
+          "title": "Skip the rope (page 67)",
+          "mins": 12,
+          "do": "Do Activity a4. Skip rope: each person needs 20 skips in two goes. Aman does 14: how many more? 20 − 14 = 6, or 14 + ? = 20. Avni does 12: 20 − 12 = 8. Play it yourself. Count skips with a tally. Ask 'Which way is easier: taking away 14 from 20 or counting on from 14 to 20?' Say 'Shopkeepers give change by counting on: if the price is ₹14 and you pay ₹20, they count 15, 16, 17, 18, 19, 20 and give ₹6.'",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Let us Do: word problems (page 68)",
+          "mins": 10,
+          "do": "Do A to F: A. 63 − 26 = 37 shells. B. 54 − 16 = 38 passengers. C. 40 − 13 = 27 balloons. D. 72 − 36 = 36 bangles. E. 56 and some more make 87: 87 − 56 = 31 birds. F. Arman has dribbled 18 of 35: 35 − 18 = 17 more. Say that E and F ask how many more, so we may take away or count on. Let your child pick any method: ginladi, number strip, blocks, bead string (moti mala)."
+        },
+        {
+          "kind": "talk",
+          "title": "Which method did you use?",
+          "mins": 5,
+          "do": "Ask your child to explain two different ways to find 63 − 26 (for example, counting back on the line and regrouping). Say 'There is not one right way. Your way is good if it gives the right answer and you can say why.' Then finish Worksheet 2, section B, together.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 66–68",
+        "a skipping rope",
+        "a tally sheet",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Fact families, pyramids and checking answers",
+      "goal": "Link addition and subtraction in fact families, build pyramids, and spot mistakes (pages 69 to 70).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fact families (page 69)",
+          "mins": 10,
+          "do": "Look at the first diagram on page 69: the three numbers 20, 30, 50 make a fact family: 20 + 30 = 50, 30 + 20 = 50, 50 − 20 = 30, 50 − 30 = 20. Fill in the missing numbers: 10, 20, 30 and 20, 80, 100. Ask 'If you know one sum, how many other facts do you know?' (Three more.) Say 'Addition and subtraction are two sides of the same fact.'"
+        },
+        {
+          "kind": "do",
+          "title": "Pyramids and diagrams (pages 69–70)",
+          "mins": 8,
+          "do": "Do the addition pyramid (top number is the sum of the two below it: 5 + 3 = 8) and the subtraction pyramid (the top is the difference of the two below). Then the diagrams on page 70 where numbers around a triangle sum with their neighbours. Ask 'How do you find the missing one?' Let your child try; if stuck, say 'Which two numbers do you know that make this one?'"
+        },
+        {
+          "kind": "do",
+          "title": "Hania and Mansi's gift (page 70)",
+          "mins": 8,
+          "do": "Read the story: they have ₹78, a gift wrapper costs ₹24 and ribbons ₹37. A. How much did they spend? 24 + 37 = ₹61. B. How much is left? 78 − 61 = ₹17. Ask 'How can you check?' (17 + 61 = 78.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: Lilavati and old problems",
+          "mins": 9,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say 'People in India have written puzzles about numbers for a very long time.'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 69–70",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Review, Daljeet's mistakes and teach it back",
+      "goal": "Find the mistakes in Daljeet's sums (page 70), review, and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Daljeet's mistakes (page 70, project)",
+          "mins": 10,
+          "do": "Look at Daljeet's five answers. Check each. 25 + 36 = 61 (not 511: he wrote the ones and tens separately without carrying). 37 + 58 = 95 (not 131). 35 − 17 = 18 (not 22: he took the smaller from the bigger in each column). 57 − 78: you cannot take 78 from 57; the answer 21 is 78 − 57, so he turned it round. 30 − 17 = 13 (not 27). Ask your child to correct each and say what went wrong."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 11,
+          "do": "Do Worksheet 3 (challenge). For the writing items, let your child talk first, then draw tens and ones to show.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 7,
+          "do": "Ask the check questions aloud. Let your child use sticks or a number line."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach a soft toy how to add 36 and 47 and how to take 18 from 46, using garlands. Then ask the big question: 'Why do we make a ten from ten ones, and not from nine ones?' Listen. Say 'It is because we count in tens, and that was a choice we made in Chapter 1. If we counted in eights, we would carry when we had eight.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 50–70",
+        "sticks",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding",
+      "day": 5,
+      "sections": [
+        [
+          "A. Add tens and ones",
+          [
+            {
+              "t": "fill",
+              "p": "Rohan has 1 garland of 10 and 2 flowers. He has ____ flowers.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20 + 43 = ____",
+              "a": [
+                "63"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12 + 37 = ____",
+              "a": [
+                "49"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "44 + 23 = ____",
+              "a": [
+                "67"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "36 + 47 = ____",
+              "a": [
+                "83"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "46 + 39 = ____",
+              "a": [
+                "85"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Add the ones first: 8 + 7 = 15. How do we write 15?",
+              "opts": [
+                "1 ten and 5 ones",
+                "15 tens",
+                "1 one and 5 tens",
+                "5 tens"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Stories and matching",
+          [
+            {
+              "t": "mcq",
+              "p": "Rahim made 43 runs in one match and 58 in another. How many runs in all?",
+              "opts": [
+                "101",
+                "91",
+                "81",
+                "111"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Simarpreet had 12 pencils. Her mother gave her 36 more. She has ____ pencils.",
+              "a": [
+                "48"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Sarika spent ₹56 and Manish spent ₹35. Together they spent ₹____.",
+              "a": [
+                "91"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the tens and ones to the number.",
+              "pairs": [
+                [
+                  "10 + 2",
+                  "12"
+                ],
+                [
+                  "30 + 7",
+                  "37"
+                ],
+                [
+                  "40 + 8",
+                  "48"
+                ],
+                [
+                  "50 + 3",
+                  "53"
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Add the tens, then the ones, then write the total.",
+              "cols": [
+                "Sum",
+                "Tens + tens",
+                "Ones + ones",
+                "Total"
+              ],
+              "rows": 3,
+              "prefill": [
+                "23 + 14",
+                "35 + 22",
+                "41 + 35"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Taking away",
+      "day": 9,
+      "sections": [
+        [
+          "A. Take away",
+          [
+            {
+              "t": "fill",
+              "p": "75 − 35 = ____",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "32 − 12 = ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "18 − 9 = ____",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "19 − 15 = ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "22 − 22 = ____",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "14 − 0 = ____",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You have ₹50 and you spend all of it. How much is left?",
+              "opts": [
+                "₹0",
+                "₹50",
+                "₹5",
+                "₹1"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Tens and ones",
+          [
+            {
+              "t": "fill",
+              "p": "45 − 12 = ____",
+              "a": [
+                "33"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "37 − 24 = ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "46 − 18 = ____",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "54 − 28 = ____",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In 46 − 18, you cannot take 8 ones from 6 ones. What do you do?",
+              "opts": [
+                "Open one ten to make 10 more ones (16 ones)",
+                "Take 6 from 8",
+                "Add 8 to 6",
+                "Stop; it cannot be done"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Ruby has ₹60 and buys a notebook for ₹20. How much is left? Show it with a drawing of notes or tens.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and mistakes",
+      "day": 12,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "Aman skipped 14 times out of 20. He must skip ____ more.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "56 birds sit on a tree. More come and now there are 87. ____ birds came.",
+              "a": [
+                "31"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Arman has dribbled 18 times and wants 35. He needs ____ more.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "25 + 36 = ?",
+              "opts": [
+                "61",
+                "511",
+                "51",
+                "60"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Daljeet wrote 37 + 58 = 131. The correct answer is",
+              "opts": [
+                "95",
+                "131",
+                "85",
+                "105"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Daljeet wrote 35 − 17 = 22. The correct answer is",
+              "opts": [
+                "18",
+                "22",
+                "28",
+                "52"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Daljeet wrote 30 − 17 = 27. The correct answer is",
+              "opts": [
+                "13",
+                "27",
+                "23",
+                "47"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Hania and Mansi spend ₹24 and ₹37, so they spend ₹____. They had ₹78, so ₹____ is left.",
+              "a": [
+                "61",
+                "17"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The numbers 20, 30 and 50 make a fact family. Which fact is NOT true?",
+              "opts": [
+                "50 − 20 = 20",
+                "20 + 30 = 50",
+                "50 − 30 = 20",
+                "30 + 20 = 50"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Daljeet wrote 57 − 78 = 21. What went wrong? Can we take 78 from 57 with the numbers we know?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Draw garlands or tens and ones to show why we open one ten in 54 − 28.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Tell two different ways to find 63 − 26.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Join and carry a ten",
+      "day": 3,
+      "question": "What happens when the ones add up to more than ten?",
+      "need": [
+        "40 sticks or ice-cream sticks",
+        "rubber bands",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 27: two bundles of ten and 7 loose sticks.",
+        "Make 15: one bundle of ten and 5 loose sticks.",
+        "Put the two together. Count the bundles (3) and loose sticks (12).",
+        "Count out ten loose sticks and tie them into a bundle. Count again (4 bundles and 2 loose).",
+        "Write 27 + 15 = 42. Repeat with 38 + 26 and 19 + 45."
+      ],
+      "predict": "Ask: 'How many bundles do you think we will have after joining? Will there be 12 loose sticks?'",
+      "observe": "When the loose sticks are ten or more, we can tie ten of them to make a new bundle. The number of loose sticks shrinks by ten and the bundles go up by one.",
+      "why": "We keep the number of ones below ten by trading ten ones for one ten. This trade is called carrying (or regrouping). It happens because we count in tens: ten ones are the same amount as one ten.",
+      "safety": "Keep rubber bands away from little ones' mouths and eyes.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Does the order matter?",
+      "day": 7,
+      "question": "Is 12 + 7 the same as 7 + 12, and is 12 − 7 the same as 7 − 12?",
+      "need": [
+        "20 beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count 12 beans in one heap and 7 in another. Put them together and count: write 12 + 7.",
+        "Put 7 beans first, then 12, and count the total: write 7 + 12.",
+        "Take 7 beans from the 12 and count what is left: write 12 − 7.",
+        "Try to take 12 beans from 7. What happens?",
+        "Do the same with 9 and 15 and write all four answers in a table."
+      ],
+      "predict": "Ask: 'Which of the four sums will give the same answer?'",
+      "observe": "12 + 7 and 7 + 12 both give 19. 12 − 7 gives 5, but 7 − 12 cannot be done with the beans because there are not enough.",
+      "why": "When we add, we can swap the order. When we take away, we cannot swap: the bigger number comes first. Later your child will meet numbers below zero, where 7 − 12 can be done. For now, with beans, it cannot.",
+      "safety": "",
+      "time": "10 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Open a bundle",
+      "day": 9,
+      "question": "What do we do when there are not enough ones to take away?",
+      "need": [
+        "80 sticks",
+        "rubber bands",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 54: 5 bundles of ten and 4 loose sticks.",
+        "Try to take away 28: 2 bundles and 8 sticks. There are only 4 loose sticks.",
+        "Untie one bundle: now there are 4 bundles and 14 loose sticks.",
+        "Take away 2 bundles and 8 loose sticks. Count what is left.",
+        "Write the sum 54 − 28 and the answer. Repeat with 73 − 47 and 62 − 35."
+      ],
+      "predict": "Ask: 'What do you think we will do when there are not enough loose sticks?'",
+      "observe": "After opening a bundle, there are enough loose sticks. The total number of sticks did not change: 5 tens 4 ones is the same as 4 tens 14 ones.",
+      "why": "One ten is the same as ten ones, so we can swap a ten for ten ones without changing how much we have. This is regrouping, and it is the reverse of carrying.",
+      "safety": "Keep rubber bands away from little ones' mouths and eyes.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: make garlands (page 50)",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "about 60 paper or real flowers or beads",
+        "thread or string",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Thread 10 flowers to make one garland. Make 4 garlands.",
+        "Keep 7 flowers loose.",
+        "Count the flowers: say 'forty and seven'. Write 40 + 7 = 47.",
+        "Make 25, 38 and 60 flowers using garlands and loose ones.",
+        "Ask: how many garlands and loose flowers for 53?"
+      ],
+      "outcome": "A set of garlands and loose flowers showing tens and ones."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: the fair stall (pages 57–58)",
+      "day": 5,
+      "mins": 9,
+      "need": [
+        "play money or coins",
+        "five items with prices in rupees",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Set up five prices: balloon ₹12, toy ₹35, lemon soda ₹18, ball ₹26, bangle set ₹47.",
+        "Your child chooses two things and finds the total.",
+        "Write the sum in the column way.",
+        "Ask: with ₹60, can I buy these two things?",
+        "Swap: your child is the shopkeeper."
+      ],
+      "outcome": "Sums done in rupees, and a feeling for what a total means when you buy."
+    },
+    {
+      "id": "a3",
+      "title": "Diya shop (pages 58–59)",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "32 small objects as diyas",
+        "a plate",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put 32 diyas on the plate.",
+        "Sell 12: take them away. Count what is left (20).",
+        "Write 32 − 12 = 20.",
+        "Try 45 − 20, 28 − 14 and 50 − 25 with the diyas.",
+        "Ask: did you take away tens first or ones first?"
+      ],
+      "outcome": "Subtractions done by taking away real objects."
+    },
+    {
+      "id": "a4",
+      "title": "Skip the rope (page 67)",
+      "day": 10,
+      "mins": 12,
+      "need": [
+        "a skipping rope",
+        "paper for a tally",
+        "pencil"
+      ],
+      "steps": [
+        "Each player has two goes to make 20 skips.",
+        "In the first go, count how many skips are done.",
+        "Work out how many more are needed: 20 minus the first count.",
+        "Check by counting on: first count plus the second equals 20.",
+        "Play again and try to beat your score."
+      ],
+      "outcome": "A game where taking away and adding on give the same answer."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: bees that add and take away",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "blue and yellow paper",
+        "beans",
+        "paper"
+      ],
+      "steps": [
+        "Say: blue means add one, yellow means take away one.",
+        "Show 3 beans and a blue card. Ask: how many now? (4)",
+        "Show 4 beans and a yellow card. Ask: how many now? (3)",
+        "Tell your child that scientists trained honeybees to do this with small numbers, using colours as signs.",
+        "Say honestly: other scientists want more tests before agreeing what the bees really do."
+      ],
+      "outcome": "A talk on whether small bees can add and take away without words."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskaracharya (Bhaskara II) (born 1114 CE), India",
+      "idea": "Bhaskara was a mathematician and astronomer who lived in the Deccan. In 1150 CE he wrote a big book, the Siddhanta Shiromani. Its first part, the Lilavati, teaches arithmetic with rules and puzzles written in verse, about everyday things such as bees, lotuses and peacocks.",
+      "then": "The Lilavati was copied and studied across India for centuries, and was used to teach calculation. A well-known story says that it was named after his daughter, but historians are not sure whether she existed or whether the story is true.",
+      "now": "The Lilavati is read as a famous old book of arithmetic, and the problems still feel familiar. The method of writing tens and ones in places is the same idea you are using this week.",
+      "status": "accepted",
+      "ask": "Bhaskara put his problems in verse about bees and flowers. What everyday thing would you pick to make a subtraction puzzle? Write one for someone at home.",
+      "day": 11
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 12 + 37, and how did you find it?",
+      "a": "49. Add the tens: 10 + 30 = 40. Add the ones: 2 + 7 = 9. Together 49."
+    },
+    {
+      "q": "What do we do when the ones add up to ten or more?",
+      "a": "Make a new ten from ten ones and carry it to the tens."
+    },
+    {
+      "q": "What is 36 + 47?",
+      "a": "83."
+    },
+    {
+      "q": "What is 75 − 35?",
+      "a": "40."
+    },
+    {
+      "q": "What do we do in 54 − 28 when we cannot take 8 ones from 4 ones?",
+      "a": "Open one ten to make 10 more ones: 4 tens and 14 ones. Then 14 − 8 = 6 and 4 − 2 = 2, so 26."
+    },
+    {
+      "q": "What are 22 − 22 and 14 − 0?",
+      "a": "0 and 14."
+    },
+    {
+      "q": "How can you check that 54 − 28 = 26?",
+      "a": "Add back: 26 + 28 = 54."
+    }
+  ]
+}

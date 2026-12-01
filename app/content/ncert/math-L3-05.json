@@ -1,0 +1,882 @@
+{
+ "key": "ncert|math|3|5",
+ "board": "ncert",
+ "subj": "math",
+ "level": 3,
+ "n": 5,
+ "title": "Fun with Shapes",
+ "source": "NCERT Maths Mela, Class 3, Chapter 5 (pages 44-63)",
+ "summary": "Your child makes a rangoli on dots and names the shapes in it, opens boxes to find their flat faces, and studies rectangles, squares, triangles and circles by building, tracing, folding and testing corners with paper. They find that a triangle holds its shape and a four-sided frame does not, and make borders and a tangram. The big ideas: shapes are known by their sides and corners, square corners can be tested, and a triangle makes a strong frame.",
+ "goals": [
+  "By the end your child can name a triangle, rectangle, square and circle, and say how many sides and corners each has.",
+  "By the end your child can say what is the same and what is different about a square and a rectangle.",
+  "By the end your child can test whether a corner is a square corner using a folded paper.",
+  "By the end your child can find the flat shapes in a box that is opened out.",
+  "By the end your child can fold a circle to find its centre.",
+  "By the end your child can say why a triangle frame is stronger than a four-sided frame."
+ ],
+ "words": [
+  [
+   "rectangle",
+   "a shape with 4 sides and 4 square corners, where opposite sides are equal"
+  ],
+  [
+   "square",
+   "a shape with 4 equal sides and 4 square corners"
+  ],
+  [
+   "triangle",
+   "a shape with 3 sides and 3 corners"
+  ],
+  [
+   "circle",
+   "a round shape with no corners; every point is the same distance from the centre"
+  ],
+  [
+   "side",
+   "a straight line that is part of a shape"
+  ],
+  [
+   "corner",
+   "a point where two sides meet"
+  ],
+  [
+   "square corner",
+   "a corner like the corner of a book, which a folded paper corner fits"
+  ],
+  [
+   "centre",
+   "the middle point of a circle"
+  ],
+  [
+   "rangoli or kolam",
+   "a pattern drawn on the ground at the door, often on dots"
+  ],
+  [
+   "tangram",
+   "a set of seven pieces that fit together to make shapes and pictures"
+  ]
+ ],
+ "day_mins": 40,
+ "days": [
+  {
+   "n": 1,
+   "title": "Kolam, rangoli and dots (pages 44-45)",
+   "goal": "Make Amma's rangoli on dots, name its shapes, and meet people who studied the kolam.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Shapes at the door",
+     "mins": 6,
+     "do": "Ask your child 'Think of the kolam or rangoli at the door, or the floor tiles at home. What shapes do you see?' Let them say: squares, circles, triangles, diamonds, lines. Ask 'Which lines are straight? Which are curved?' Point out that a pulli kolam is a design made from dots (pulli means dot in Tamil) with lines drawn around or between them."
+    },
+    {
+     "kind": "do",
+     "title": "Amma's rangoli (pages 44-45)",
+     "mins": 10,
+     "do": "Open page 44 and read what is happening: the children's rangoli is not like Amma's; she made one with dots and shapes. On page 45 your child joins the dots to make Amma's rangoli (question 1) and names the shapes in it (question 2). For question 3 they count how many shapes are made with curved lines and how many with straight lines. Ask 'Which shapes only have straight lines? Which have curved lines?'"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: a pulli kolam",
+     "mins": 14,
+     "do": "Do Activity a1. Draw dots in rows of 1, 3, 5, 3 and 1 (a diamond of 13 dots) with chalk or a pencil. Let your child draw a looping line around the dots without lifting the pencil, and without crossing the lines. Count the dots, then the loops. Ask 'What shapes did you make? Is the left side the same as the right?' Try a smaller version with 3 rows of 3 dots (9 dots).",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Who studied the kolam?",
+     "mins": 10,
+     "do": "Read Voice v1 in your own words. Ask the ask-question at the end. Say that the first makers of kolam were women, who passed the patterns from one generation to the next by hand, and that it took a long time before mathematicians looked at them with care.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook pages 44-45",
+    "chalk or paper and pencil",
+    "coloured pencils"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Boxes opened out (pages 46-48)",
+   "goal": "Open boxes to see their flat faces, make an envelope, and trace the faces of a cuboid.",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Open a box flat (page 46)",
+     "mins": 12,
+     "do": "Read the gift-box story on page 46. Collect some empty cardboard boxes (a medicine box, tea box, biscuit box). Open them carefully along their folds and lay them flat. Ask 'What shapes do you see? How many are there? Are some the same size?' Count the rectangles and squares in each flat box. Ask 'How is the flat box put together to make a box?'"
+    },
+    {
+     "kind": "act",
+     "title": "Make an envelope (page 46)",
+     "mins": 14,
+     "do": "Do Activity a2. Use a square sheet of paper (cut a rectangle from a notebook page into a square by folding one corner over to the opposite edge and cutting the extra strip). Fold it as the pictures on page 46 show: fold in the corners to the middle, then the bottom up, and the top down. Make a card for a grandparent and put it in the envelope. Ask 'Which shapes do you see in the folded envelope?'",
+     "ref": "a2"
+    },
+    {
+     "kind": "do",
+     "title": "Faces of the objects (page 47)",
+     "mins": 6,
+     "do": "Read page 47. Ask 'Look at the faces of the biscuit box, the matchbox and the book. What is common?' (Rectangles.) Ask 'Why did the two children get different shapes after tracing, one a square and a rectangle and the other three rectangles?' (Because the objects they traced had different faces.) Name three things with rectangular faces."
+    },
+    {
+     "kind": "do",
+     "title": "Trace the faces of a cuboid (page 48)",
+     "mins": 8,
+     "do": "Do the task on page 48. Choose a cuboid such as a sharpener or an eraser. Trace each of its faces on paper. Ask questions a to f: how many different faces, what shapes, did you get a square, can you get six different rectangles, can a cuboid have a triangle face, and what shapes are cuboid faces (rectangles or squares). Say: a cuboid's faces are rectangles; some may be squares."
+    }
+   ],
+   "need": [
+    "Textbook pages 46-48",
+    "empty cardboard boxes",
+    "a square sheet of paper",
+    "a sharpener or eraser",
+    "scissors (adult use)",
+    "pencil and paper"
+   ],
+   "prep": [
+    {
+     "task": "Collect empty cardboard boxes",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Rectangles (pages 49-50)",
+   "goal": "Build rectangles from sticks, draw them in different sizes, and find what makes a rectangle.",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Four sticks, one rectangle?",
+     "mins": 16,
+     "do": "Do Experiment e1. Use four sticks or straws and clay or sticky tape at the corners. Try to make a rectangle. Which sticks must be the same length? Make a second one with different sticks. Then press on one corner: does it stay a rectangle?",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Rectangles from given sides (page 49)",
+     "mins": 10,
+     "do": "Open page 49. Question 2 gives sides of several lengths: your child draws a rectangle with each given pair of lengths on the dots. Question 3: draw 3 bigger rectangles around the small one. Ask 'Are bigger rectangles still rectangles? What stayed the same?' (4 sides, 4 corners, opposite sides equal.) Read the teacher's note: ask your child to say what a rectangle is in their own words."
+    },
+    {
+     "kind": "do",
+     "title": "Count rectangles and describe (page 50)",
+     "mins": 8,
+     "do": "Do question 4: count the rectangles in the picture. Count them in a careful order: first the small ones, then those made of two small ones, and so on. Then question 5: answer (a) to (d): sides, corners, equal sides, and describe a rectangle in your own words. Good answer: four sides, four corners, opposite sides equal, all corners square."
+    },
+    {
+     "kind": "talk",
+     "title": "Square corners (a small word)",
+     "mins": 6,
+     "do": "Ask 'What is the same at every corner of a rectangle?' If they do not know, show a book: all four corners look the same, like the corner of a table. Say 'We call this a square corner (the maths word is right angle, but you do not need it yet). We will test it on page 54.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 49-50",
+    "4 straws or sticks of length pairs (two long, two short)",
+    "clay or sticky tape",
+    "paper and pencil",
+    "a ruler"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Squares (pages 51-53)",
+   "goal": "Find how squares and rectangles are alike and different, and join squares to make shapes.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Same to same (page 51)",
+     "mins": 10,
+     "do": "Read page 51 together: a board game and tiles that look like squares, and the question 'what is the difference between a square and a rectangle?' Read the answer: in a rectangle only opposite sides need to be equal; in a square all four sides must be equal. Complete the two sentences: both have 4 sides, both have 4 corners. Ask 'How many squares do you see in the drawing at the bottom?' and count carefully."
+    },
+    {
+     "kind": "do",
+     "title": "Bigger squares, matchstick squares (page 52)",
+     "mins": 10,
+     "do": "Do page 52. Question 1: draw two bigger squares around the given square. Question 2: use toothpicks or ice-cream sticks (not matches) to make a square with squares on all its sides; count how many squares in all. Question 3: complete squares from the given sides. Ask 'How can you check that all sides of your square are the same?' (Put a stick along each side.)"
+    },
+    {
+     "kind": "act",
+     "title": "Join the squares (page 53)",
+     "mins": 10,
+     "do": "Do question 4 with the square cutouts from the book, or cut your own from paper. Join 2 squares side by side: how many different shapes? (1.) Join 3 squares: how many different shapes? (2: a straight row, and an L.) Join 4 squares: how many different shapes? (5.) Draw each on a dot grid. Say 'If you turn a shape, it is the same shape.'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 10,
+     "do": "Do Worksheet 1. Let your child touch the sides and corners as they answer.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 51-53",
+    "toothpicks or ice-cream sticks",
+    "paper squares",
+    "a dot grid or dotted paper",
+    "pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Square corners (pages 54-56)",
+   "goal": "Test whether corners are square with a paper corner, and make squares with matchsticks.",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Make a square-corner checker",
+     "mins": 12,
+     "do": "Do Activity a3. Take a sheet of paper and fold it once. Fold it again, so the second fold lines up exactly with the first fold. Unfold: the folds meet at a square corner. Now test the corner of a book, the table and the blackboard or door. Ask 'Do they fit? Which fit exactly?' Then look at page 54: which tile fits the corner of the table and the corner of the book?",
+     "ref": "a3"
+    },
+    {
+     "kind": "do",
+     "title": "Square corners in shapes (pages 54-55)",
+     "mins": 12,
+     "do": "On page 54 answer the questions about the corners of squares and rectangles: pile squares over one another and see; pile rectangles. Are all their corners the same? Then on page 55 your child uses paper strips fixed at one end to show a corner less than a square corner, a square corner and more than a square corner. Mark the square corners in the shapes. Connect the dots to make squares."
+    },
+    {
+     "kind": "do",
+     "title": "Count and make (pages 55-56)",
+     "mins": 10,
+     "do": "Do questions 3 and 4 on page 56. Count the corners in the picture and circle the square ones. Then use two matchsticks (or sticks) to make one square corner, then 4 square corners, and draw them. Ask 'How can two sticks make one square corner?' (Put one across the other like an L.)"
+    },
+    {
+     "kind": "think",
+     "title": "Murugan's matchsticks (page 56)",
+     "mins": 6,
+     "do": "Read question 5: Murugan made three squares in a row with 10 matchsticks. Ask 'How many sticks would you need for 4 squares in a row?' (13: each new square adds 3.) Then ask 'With 12 sticks, what is the most squares you can make?' Let your child try. A 2 by 2 block uses 12 sticks and has 4 small squares, plus one big square around them."
+    }
+   ],
+   "need": [
+    "Textbook pages 54-56",
+    "a sheet of paper",
+    "paper strips and a pin or paper clip",
+    "toothpicks or ice-cream sticks",
+    "pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Triangles and circles (pages 57-58)",
+   "goal": "Find what makes a triangle strong, count triangles, and meet the circle, and the fish that draws one.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Triangles around us (page 57)",
+     "mins": 10,
+     "do": "Open page 57. Read: what is common in the triangular things? Complete 'Triangles have ___ sides. They have ___ corners.' Then your child draws and names some triangular objects (a samosa, a roof, a flag) in the notebook. Count the triangles in the two rangoli pictures. Question 3: how many different triangles can be made using the dots on the circle? Question 4: move two matchsticks to turn the one triangle into two."
+    },
+    {
+     "kind": "exp",
+     "title": "Which frame wobbles?",
+     "mins": 14,
+     "do": "Do Experiment e2. Make a triangle frame from three strips of card with paper fasteners at the corners, and a four-sided frame from four strips. Push on each. Which one keeps its shape? Ask 'Where do you see triangles in strong things?' (Roof frames, bridges, cycle frames, electricity pylons.)",
+     "ref": "e2"
+    },
+    {
+     "kind": "do",
+     "title": "Circus with circles (page 58)",
+     "mins": 6,
+     "do": "Read page 58. Ask the let us discuss questions: 'Have you been to a circus? What does a circle look like? How is a circle different from a rectangle?' Good answers: round, no corners, no straight sides. Your child draws circles by tracing bottle caps, bangles and rings, and names circle objects."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the pufferfish circle",
+     "mins": 10,
+     "do": "Do Activity a4. Tell your child about a small pufferfish of southern Japan. The male is only about 12 centimetres long, yet he makes a circle about 2 metres wide on the sandy sea floor, with ridges and valleys in the sand, working for days. Then your child draws a large circle with a stick in sand or on the ground, using a string.",
+     "ref": "a4"
+    }
+   ],
+   "need": [
+    "Textbook pages 57-58",
+    "strips of card or ice-cream sticks",
+    "paper fasteners or thread",
+    "bottle caps, bangles and rings",
+    "a string and a stick"
+   ],
+   "prep": [
+    {
+     "task": "Cut 7 card strips of equal length and make holes at the ends",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Circle folds and shape puzzles (pages 59-62)",
+   "goal": "Fold a paper circle to find its centre, compare shapes, and solve shape puzzles.",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Fold a paper plate (pages 59-60)",
+     "mins": 10,
+     "do": "Take a paper plate (or cut a circle from paper). Fold it in half, then open it: the fold is a straight line through the circle. Fold another half in a different place. Where do the two folds cross? Say that point is the centre of the circle. Read pages 59-60 together: the children make red and blue folds and see what happens. Ask 'How many different folds can you make? Do they all cross at one point?' (Yes: every fold in half passes through the centre.)"
+    },
+    {
+     "kind": "do",
+     "title": "Same and different (page 60)",
+     "mins": 6,
+     "do": "Do question 1: compare a square and a triangle. Both have straight sides. Tick the right words: are the corners the same, and is the number of sides the same? Then do question 3: choose any pair of shapes and share similarities and differences with a friend or a sibling."
+    },
+    {
+     "kind": "do",
+     "title": "Shape puzzles (pages 61-62)",
+     "mins": 14,
+     "do": "Do questions 4 to 11 in order, choosing the ones your child enjoys. Question 4: find the largest rectangle. Question 5: triangles in rows: how many in the second figure, and how many if one more row is made? Question 6: torn rectangles: how many squares have been torn off. Question 7: the odd one out: each shape can be the odd one. Question 8: tick the pieces that fill the gap. Questions 9 and 10: draw lines to split a shape into three triangles. Question 11: draw triangle, rectangle, circle in different sizes and turned in different ways in the notebook."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 10,
+     "do": "Do Worksheet 2. For the matchstick items let your child build the rows with sticks to check the pattern.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 59-62",
+    "a paper plate or a paper circle",
+    "toothpicks or ice-cream sticks",
+    "pencil and paper"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Borders, tangram, review (page 63)",
+   "goal": "Make a border from straight and curved lines, play with a tangram, and teach it back.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Doors, dots and lines (page 63)",
+     "mins": 8,
+     "do": "Open page 63. Look at the border on grandma's saree and the flower decoration: so many lines and curves. Your child makes their own border with both curved and straight lines and continues the line pattern on the page. Ask 'Where have you seen borders like this, on saris, on a lungi, on the edge of a rangoli?'"
+    },
+    {
+     "kind": "act",
+     "title": "Tangram (page 63)",
+     "mins": 10,
+     "do": "Do Activity a5. Use the tangram pieces from the end of the book. Make some of the shapes shown on the page. Ask 'How many pieces did you use? Which shapes do you see: triangles, a square, others?' If you have no tangram, cut a square into the pieces as shown at the end of the book.",
+     "ref": "a5"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 10,
+     "do": "Do Worksheet 3. For the written items ask your child to say the idea aloud first.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 6,
+     "do": "Ask the check questions aloud. If an answer is weak, ask your child to show the shape with sticks, or draw it."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 6,
+     "do": "Ask your child to teach someone at home about four shapes: triangle, square, rectangle and circle. Ask 'How many sides and corners? Where do you see each at home?' Ask 'Which shape is strongest and why?' Do not correct small slips; ask 'Can you say that another way?'"
+    }
+   ],
+   "need": [
+    "Textbook page 63",
+    "tangram pieces",
+    "pencil and coloured pencils"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Rectangles, squares and circles",
+   "day": 4,
+   "sections": [
+    [
+     "A. Rectangles and squares",
+     [
+      {
+       "t": "fill",
+       "p": "A rectangle has ____ sides.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A rectangle has ____ corners.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "In a rectangle, which sides are equal in length?",
+       "opts": [
+        "the opposite sides",
+        "all four sides",
+        "no sides",
+        "only two next to each other"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Which is true for a square?",
+       "opts": [
+        "All 4 sides are equal and it has 4 square corners",
+        "It has 3 sides",
+        "It has curved sides",
+        "Only 2 of its sides are equal"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Sort and match",
+     [
+      {
+       "t": "sort",
+       "p": "Which flat faces are round and which are square or rectangular?",
+       "items": [
+        "Dosa",
+        "Matchbox top",
+        "Chessboard",
+        "Bangle",
+        "Notebook cover",
+        "Papad"
+       ],
+       "cats": [
+        "Round (circle)",
+        "Square or rectangle"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the shape to what is true about it.",
+       "pairs": [
+        [
+         "Triangle",
+         "3 sides"
+        ],
+        [
+         "Rectangle",
+         "opposite sides equal"
+        ],
+        [
+         "Square",
+         "all 4 sides equal"
+        ],
+        [
+         "Circle",
+         "no straight sides"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "C. More shapes",
+     [
+      {
+       "t": "mcq",
+       "p": "Which shape is made only of a curved line?",
+       "opts": [
+        "circle",
+        "triangle",
+        "square",
+        "rectangle"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A kolam has dots in 3 rows of 3. There are ____ dots.",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A triangle has ____ corners.",
+       "a": [
+        "3"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Corners, matchsticks and circles",
+   "day": 7,
+   "sections": [
+    [
+     "A. Corners and counting",
+     [
+      {
+       "t": "mcq",
+       "p": "A paper corner fits exactly into the corner of a table. This corner is",
+       "opts": [
+        "a square corner",
+        "less than a square corner",
+        "more than a square corner"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Which corners are square corners?",
+       "items": [
+        "Corner of a page",
+        "Tip of a sharp pencil",
+        "Corner of a window",
+        "Corner of a chessboard",
+        "Tip of an arrowhead",
+        "Corner of a brick face"
+       ],
+       "cats": [
+        "Square corner",
+        "Smaller than a square corner"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "One square needs 4 matchsticks. Two squares in a row need 7. Three need 10. Four in a row need ____.",
+       "a": [
+        "13"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Five squares in a row need ____ matchsticks.",
+       "a": [
+        "16"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A strip of 4 triangles in a row, joined by sharing sides, needs ____ sticks (1 triangle needs 3, 2 need 5, 3 need 7).",
+       "a": [
+        "9"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Circles and thinking",
+     [
+      {
+       "t": "mcq",
+       "p": "When you fold a paper circle in half twice, the two folds cross at the",
+       "opts": [
+        "centre",
+        "edge",
+        "corner",
+        "side"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A circle has",
+       "opts": [
+        "no corners and no straight sides",
+        "3 corners",
+        "4 corners",
+        "2 corners"
+       ],
+       "a": 0
+      },
+      {
+       "t": "write",
+       "p": "Why are bangles, wheels and plates round and not square?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A square and a rectangle both have 4 sides and 4 corners. How are they different?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a rangoli border using both straight and curved lines."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Counting and thinking with shapes",
+   "day": 8,
+   "sections": [
+    [
+     "A. Count the shapes",
+     [
+      {
+       "t": "mcq",
+       "p": "A big square window is split into 4 small equal squares by two lines. How many squares can you count altogether, counting the big one too?",
+       "opts": [
+        "4",
+        "5",
+        "8",
+        "9"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A grid of 3 by 3 small squares: how many squares of all sizes can you count?",
+       "opts": [
+        "9",
+        "10",
+        "14",
+        "16"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A square is cut along its two diagonals. How many triangles do you get?",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "How many matchsticks make a 2 by 2 block of four small squares?",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which statement is true?",
+       "opts": [
+        "Every square is also a rectangle (it has four square corners and its opposite sides are equal)",
+        "Every rectangle is a square",
+        "A triangle can have 4 corners",
+        "A circle has 3 corners"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Think",
+     [
+      {
+       "t": "write",
+       "p": "Which is stronger for a bridge frame, a triangle or a rectangle? What did you see in the experiment?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Kolam patterns were made for generations by women, who taught them to their daughters. Why do you think we often do not know their names?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a shape that is not a triangle, a square, a rectangle or a circle. Describe it."
+      },
+      {
+       "t": "write",
+       "p": "Why is it useful that all squares have the same corner?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Four sticks, one rectangle?",
+   "day": 3,
+   "question": "What must be true of four sticks to make a rectangle, and does a rectangle stay a rectangle if we push it?",
+   "need": [
+    "4 straws or sticks: two of one length and two of another",
+    "clay or sticky tape for the corners",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Take two long sticks and two short sticks.",
+    "Join them at the ends with clay or tape to make a four-sided shape. Put the long sticks opposite each other.",
+    "Check the corners against a paper corner. Do they fit?",
+    "Push gently on one corner and look at the shape. Does it stay the same?",
+    "Try again with the long sticks next to each other. Does it still close and form a shape?"
+   ],
+   "predict": "Ask: 'Which sticks must match in length to make a rectangle?' Write the guess.",
+   "observe": "Opposite sides must be equal. But equal opposite sides alone do not make a rectangle: a frame with loose corners can be pushed into a slanted shape whose corners are not square. A rectangle needs its corners to be square too.",
+   "why": "A rectangle has four sides, four square corners and equal opposite sides. A frame of four sticks has no way of holding its corners square, so it can lean sideways. This is why a door frame needs a diagonal brace to stay square, and why we use triangles in strong frames.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Which frame wobbles?",
+   "day": 6,
+   "question": "Which shape keeps its form when you push it: a triangle frame or a four-sided frame?",
+   "need": [
+    "7 strips of card or ice-cream sticks of equal length with holes at the ends",
+    "paper fasteners or thread",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Join three strips at their ends with paper fasteners to make a triangle frame.",
+    "Join four strips the same way to make a four-sided frame.",
+    "Push gently on the corner of each frame and see what happens.",
+    "Add one more strip across the four-sided frame from one corner to the opposite corner. Push again.",
+    "Draw what you saw."
+   ],
+   "predict": "Ask: 'Which frame will keep its shape and which will squash over?' Write the guess and a reason.",
+   "observe": "The triangle frame does not change shape however you push (it may move as a whole, but its angles stay). The four-sided frame leans over and can become a slanted shape. Adding a strip across the middle makes it firm again.",
+   "why": "A triangle with its three side lengths fixed has only one possible shape, so it is rigid. A four-sided frame can lean because its corners can change while the side lengths stay the same. That is why roofs, bridges, cycle frames and electricity pylons use triangles.",
+   "safety": "Adults should make the holes in the card strips.",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: a pulli kolam (page 44)",
+   "day": 1,
+   "mins": 14,
+   "need": [
+    "chalk, rangoli powder, or paper and pencil"
+   ],
+   "steps": [
+    "Draw dots in a diamond: 1, 3, 5, 3, 1 in five rows.",
+    "Choose a start and draw a looping line round the dots, without lifting your hand.",
+    "Count the dots and the loops.",
+    "Check whether the left half matches the right half.",
+    "Try 3 rows of 3 dots, then a design of your own."
+   ],
+   "outcome": "A kolam drawn by your child, and the idea that straight and curved lines and repeated shapes make a pattern."
+  },
+  {
+   "id": "a2",
+   "title": "Make an envelope (page 46)",
+   "day": 2,
+   "mins": 14,
+   "need": [
+    "a square sheet of paper",
+    "scissors (adult use)"
+   ],
+   "steps": [
+    "Make a square from a sheet of paper by folding one corner to the opposite edge and cutting the extra.",
+    "Fold the left and right corners to the middle.",
+    "Fold the bottom corner up to the middle, then the top one down.",
+    "Tuck or tape the flaps.",
+    "Write a message and give it to a grandparent."
+   ],
+   "outcome": "A paper envelope made by folding a square, and the shapes seen while folding."
+  },
+  {
+   "id": "a3",
+   "title": "Make a square-corner checker (page 54)",
+   "day": 5,
+   "mins": 12,
+   "need": [
+    "a sheet of paper"
+   ],
+   "steps": [
+    "Fold the paper in half.",
+    "Fold it again, so the first fold lines up exactly with itself.",
+    "Open it out. The point where the folds cross has four equal corners. The fold corner is a square corner.",
+    "Test the corners of a book, a door, a table and a window.",
+    "Make a list: which are square, which are smaller, which are bigger."
+   ],
+   "outcome": "A paper tool for testing square corners, which children use to sort corners."
+  },
+  {
+   "id": "a4",
+   "title": "Everyone does maths: the pufferfish circle",
+   "day": 6,
+   "mins": 10,
+   "need": [
+    "a string about a metre long",
+    "a stick",
+    "an open sandy or muddy patch of ground"
+   ],
+   "steps": [
+    "Tell your child about the white-spotted pufferfish of southern Japan. The male is about 12 centimetres long. He makes a circle about 2 metres wide on the sandy sea floor, with ridges and valleys, and females come to look at it.",
+    "Tie the string to a stick. Hold the free end firmly in place and, keeping it tight, draw a circle with the second stick in the sand.",
+    "Ask: 'Why did your circle come out round? What did the string do?' (Every point is the same distance from the centre.)",
+    "Say plainly: scientists do not know exactly how the fish knows where to go or how he keeps the circle so even.",
+    "Try a square with the string. Why is it harder?"
+   ],
+   "outcome": "A circle drawn with a string, and a talk about what it takes to make a perfect circle."
+  },
+  {
+   "id": "a5",
+   "title": "Tangram and borders (page 63)",
+   "day": 8,
+   "mins": 10,
+   "need": [
+    "tangram pieces from the end of the book",
+    "paper, pencil"
+   ],
+   "steps": [
+    "Cut out the tangram pieces.",
+    "Make the shapes shown on page 63 using some or all pieces.",
+    "Make your own animal or house from the pieces.",
+    "Count: how many triangles, squares, and other shapes did you use?",
+    "Draw your border design on paper, using straight and curved lines."
+   ],
+   "outcome": "A shape picture made from tangram pieces, and a border of your own design."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Gift Siromoney (1932-1988), Rani Siromoney and Kamala Krithivasan, Chennai, India",
+   "idea": "The kolam is a design drawn each morning on the ground by women across south India, with rice flour, around a grid of dots (pulli). In the 1970s, a group of mathematicians in Chennai, led by Gift Siromoney at Madras Christian College with Rani Siromoney and Kamala Krithivasan, studied kolams as mathematics. They showed that the patterns can be described by rules, like a language of pictures, and that a computer could follow the same rules to draw them.",
+   "then": "The women who made kolams had been doing this by memory and by hand for generations. The mathematicians learned from them. The work became a part of a branch of computer science about pictures and patterns.",
+   "now": "Kolam ideas are used to study patterns and are taught in schools in many places. How kolams began, and how old the tradition is, is not settled.",
+   "status": "accepted",
+   "ask": "The women knew the rules without writing them down. The mathematicians wrote them down. Who knew more? What is the difference between making a pattern and describing it?",
+   "day": 1
+  }
+ ],
+ "check": [
+  {
+   "q": "How many sides and corners does a rectangle have, and what is true about its sides?",
+   "a": "4 sides, 4 corners, opposite sides equal."
+  },
+  {
+   "q": "How is a square different from a rectangle that is not a square?",
+   "a": "A square has all four sides equal; in other rectangles only opposite sides are equal."
+  },
+  {
+   "q": "What is a square corner and how can you test one?",
+   "a": "A corner like the corner of a book. Fold a paper twice and check if it fits."
+  },
+  {
+   "q": "How many sides and corners does a triangle have? Why are triangles used in bridges and roofs?",
+   "a": "3 and 3. A triangle holds its shape, so it makes a firm frame."
+  },
+  {
+   "q": "What is special about a circle?",
+   "a": "It has a curved line, no corners, no straight sides, and every point on it is the same distance from the centre."
+  },
+  {
+   "q": "How many different shapes can you make by joining 3 squares side by side?",
+   "a": "2: a straight row and an L."
+  },
+  {
+   "q": "Who made kolam patterns first, and who studied them as mathematics later?",
+   "a": "Women across south India made them for generations. Gift Siromoney, Rani Siromoney and Kamala Krithivasan studied them in the 1970s."
+  }
+ ]
+}
