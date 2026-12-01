@@ -1,0 +1,52 @@
+"""Code-drawn diagrams for sci.electricity.circuits.L4: python3 app/build/drawings_py/circuits_l4.py <out dir>"""
+import math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from insects_l3 import wrap, el, circ, dot, line, poly, text, g, arrow, INK
+from photosyn_l4 import path
+from fairtests_l4 import box
+from testing_l4 import nline
+RED, BLU, YEL, GRN = '#d7372b', '#2f6fb5', '#f2b01e', '#4fa84a'
+CU = '#c0763a'
+def cell(x, y, s=1, lab='', flip=False):
+    b = '<rect class="o" x="-60" y="-26" width="120" height="52" rx="6" fill="#4a90d9"/><rect class="o" x="60" y="-12" width="14" height="24" fill="#c9ced8"/><rect x="-60" y="-26" width="34" height="52" fill="#c9ced8" class="o"/>' + text(40, 8, '+', 't') + text(-43, 8, '−', 't')
+    return g(b, x, y, s, 180 if flip else 0)
+def bulb(x, y, glow=True, s=1, fil=None):
+    fc = fil or ('#e8731c' if glow else '#777')
+    b = (''.join(f'<line x1="0" y1="-52" x2="0" y2="-78" stroke="{YEL}" stroke-width="6" stroke-linecap="round" transform="rotate({a})"/>' for a in range(-80, 81, 40)) if glow else '') + circ(0, -10, 40, '#fff3a8' if glow else '#e6e9ee') + f'<path d="M-14,30 L-14,4 Q-8,-20 0,4 Q8,-20 14,4 L14,30" fill="none" stroke="{fc}" stroke-width="5"/>' + '<rect class="o" x="-20" y="30" width="40" height="30" rx="4" fill="#b9c3d0"/>'
+    return g(b, x, y, s)
+def bars(x, y, w, h, f): return f'<rect class="o" x="{x}" y="{y}" width="{w}" height="{h}" fill="{f}"/>'
+o = {}
+def basic(cells=1, glow=True, nb=1, flips=(), fil=None):
+    b = line([(140, 140), (140, 440), (660, 440), (660, 140), (140, 140)], 6, f'stroke="{CU}"') + f'<rect x="{400 - 40 * cells - 4}" y="110" width="{80 * cells + 8}" height="60" fill="#fff6e0"/>'
+    b += ''.join(cell(400 + (i - (cells - 1) / 2) * 76, 140, .62, flip=i in flips) for i in range(cells)) + '<rect x="320" y="410" width="160" height="60" fill="#fff6e0"/>' + ''.join(bulb(400 + (i - (nb - 1) / 2) * 110, 468, glow, .7, fil) for i in range(nb))
+    return b
+o['term.0'] = wrap(basic() + text(400, 570, 'A closed loop: cell, bulb and wires', 's') + text(400, 60, 'A circuit', 't'))
+o['expl.0'] = wrap(basic() + text(400, 80, 'One loop: the bulb glows', 't') + text(400, 220, 'cell', 's') + text(400, 360, 'wire', 's')[:0] + text(160, 300, 'wire', 's', 'start') + text(400, 580, 'bulb', 's'))
+o['term.2'] = wrap(cell(400, 300, 2) + text(540, 230, 'bump: +', 't') + text(250, 230, 'flat: −', 't') + text(400, 80, 'An AA cell', 't'))
+o['term.4'] = wrap(bulb(400, 300, False, 2.2) + text(400, 90, 'A torch bulb', 't') + text(620, 430, 'metal base', 's') + text(620, 300, 'metal tip', 's')[:0] + text(180, 440, 'glass', 's')[:0])
+o['term.5'] = wrap(bulb(400, 300, True, 3) + text(400, 100, 'The coiled filament glows', 't') + text(630, 330, 'filament', 's'))
+o['term.6'] = wrap(''.join(f'<ellipse class="o" cx="{200 + i * 50}" cy="300" rx="30" ry="80" fill="none" style="stroke:{CU};stroke-width:12"/>' for i in range(8)) + line([(550, 300), (700, 300)], 12, f'stroke="{CU}"') + text(400, 100, 'Copper wire coil', 't') + text(400, 480, 'Metal inside, plastic cover outside', 's'))
+o['term.10'] = wrap(cell(400, 300, 2) + text(400, 140, 'Plus at the bump, minus at the flat end', 't'))
+o['term.11'] = wrap(basic() + arrow(250, 112, 340, 112)[:0] + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 560, 140) + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 660, 300, 1, 90) + text(400, 60, 'The cell pushes round the loop', 't'))
+o['term.12'] = wrap(cell(400, 300, 2.2) + text(400, 400, '1.5 V', 't') + text(400, 120, 'Volts tell how hard a cell pushes', 't')[:0])
+o['term.13'] = wrap(line([(140, 140), (140, 440), (660, 440), (660, 140), (140, 140)], 6, f'stroke="{CU}"') + ''.join(circ(x, 140, 9, BLU) for x in range(180, 640, 60)) + ''.join(circ(660, y, 9, BLU) for y in range(180, 420, 60)) + ''.join(circ(x, 440, 9, BLU) for x in range(200, 640, 60)) + ''.join(circ(140, y, 9, BLU) for y in range(200, 420, 60)) + text(400, 300, 'Electrons on the move', 't'))
+o['term.15'] = wrap('<rect class="o" x="60" y="170" width="300" height="120" fill="#cfe9f7"/><rect class="o" x="60" y="380" width="300" height="40" fill="#cfe9f7"/><rect class="o" x="440" y="170" width="300" height="120" fill="#cfe9f7"/>'[:0] + '<rect class="o" x="60" y="200" width="320" height="140" fill="#cfe9f7"/><rect class="o" x="420" y="240" width="320" height="40" fill="#cfe9f7"/>' + arrow(90, 270, 350, 270) + arrow(450, 260, 710, 260) + text(220, 380, 'Wide pipe: easy flow', 's') + text(580, 330, 'Narrow pipe: hard flow', 's') + text(400, 100, 'Wide and narrow pipes', 't'))
+o['term.18'] = wrap(basic(3) + text(400, 580, 'Three cells end to end: bigger push', 's'))
+o['expl.2'] = wrap(''.join(cell(140 + 0, 150 + i * 150, .7) for i in range(1) ) + cell(200, 150, .8) + text(200, 200, '1.5 V', 't') + ''.join(cell(430 + k * 90, 150, .8) for k in range(2)) + text(475, 200, '3 V', 't') + ''.join(cell(160 + k * 90, 380, .8) for k in range(3)) + text(250, 430, '4.5 V', 't') + text(400, 70, 'More cells in the same direction add up', 't'))
+o['term.19'] = wrap(line([(140, 130), (140, 440), (660, 440), (660, 130), (140, 130)], 6, f'stroke="{CU}"') + line([(300, 130), (300, 440)], 6, f'stroke="{CU}"') + line([(480, 130), (480, 440)], 6, f'stroke="{CU}"')[:0] + '<rect x="320" y="100" width="100" height="60" fill="#fff6e0"/>' + cell(370, 130, .55) + '<rect x="190" y="400" width="80" height="60" fill="#fff6e0"/>' + bulb(230, 450, True, .6) + '<rect x="340" y="400" width="80" height="60" fill="#fff6e0"/>' + bulb(380, 450, True, .6)[:0] + text(400, 580, 'Two bulbs on separate branches', 's'))
+o['term.20'] = wrap(line([(140, 200), (140, 360), (660, 360), (660, 200), (140, 200)], 6, f'stroke="{RED}"') + '<rect x="320" y="175" width="160" height="60" fill="#fff6e0"/>' + cell(400, 205, .7) + ''.join(f'<path d="M{200 + i * 80},170 q-14,-20 0,-40 t0,-40" fill="none" stroke="{RED}" stroke-width="6" stroke-linecap="round"/>' for i in range(6)) + text(400, 460, 'A wire straight across: a short circuit, hot!', 's') + text(400, 70, 'Short circuit', 't'))
+o['expl.6'] = o['term.20']
+o['term.29'] = wrap(box(60, 240, 160, 110, 'Cell', '#cfe9f7') + arrow(222, 295, 340, 295) + box(340, 240, 160, 110, 'Bulb', '#fff3c2') + arrow(502, 270, 640, 200) + arrow(502, 320, 640, 400) + text(700, 195, 'light', 't') + text(700, 430, 'heat', 't') + text(400, 100, 'Energy goes from the cell to the bulb', 't'))
+o['term.44'] = wrap(basic() + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 560, 140) + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 660, 300, 1, 90) + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 540, 440, 1, 180) + g(poly([(-18, -14), (18, 0), (-18, 14)], RED), 140, 300, 1, 270) + text(400, 60, 'Arrow: from plus, round, back to minus', 't'))
+o['term.42'] = wrap('<polygon class="o" points="400,250 350,460 450,460" fill="#8b6a4a"/>' + g(line([(-250, 0), (250, 0)], 10) + '<path class="o" d="M-290,0 L-210,0 L-250,50 Z" fill="#b9c3d0"/><path class="o" d="M210,0 L290,0 L250,50 Z" fill="#b9c3d0"/>' + circ(-250, -26, 26, '#8f8f98') + el(250, -14, 40, 12, '#f2d23c', -10), 400, 250, 1, -8) + text(400, 80, 'Heavy and light', 't')[:0] + text(400, 80, 'A stone and a feather: different pushes', 't')[:0] + text(400, 90, 'Stone and feather on a balance', 't'))
+o['expl.1'] = wrap(cell(400, 280, 2.2) + text(400, 160, '1.5 V', 't') + text(400, 450, 'plus at the bump, minus at the flat end', 's'))
+o['expl.5'] = wrap(bulb(150, 300, True, 1.3, '#a05a1c') + bulb(400, 300, True, 1.3, '#f2b01e') + bulb(650, 300, True, 1.3, '#ffffff') + text(150, 470, 'Dull orange', 's') + text(400, 470, 'Bright yellow', 's') + text(650, 470, 'Dazzling white', 's') + text(400, 80, 'The hotter the filament, the brighter the light', 't'))
+o['expl.8'] = wrap(''.join(line([(60, 160 + i * 150 + 0), (60, 270 + i * 150), (740, 270 + i * 150), (740, 160 + i * 150), (60, 160 + i * 150)], 4, f'stroke="{CU}"')[:0] for i in range(0)) + ''.join(g(line([(-120, -50), (-120, 50), (120, 50), (120, -50), (-120, -50)], 5, f'stroke="{CU}"') + f'<rect x="-30" y="-75" width="60" height="50" fill="#fff6e0"/>' + cell(0, -50, .45) + ''.join(g(bulb(0, 0, True, .4 if n == 1 else .3, None).replace('#fff3a8', c), (k - (n - 1) / 2) * 70, 55) for k in range(n)) , x, 150, 1) for x, n, c in ((140, 1, '#fff3a8'), (400, 2, '#fbe9b8'), (660, 3, '#efe6d0')) ) + text(140, 270, 'One bulb: bright', 's') + text(400, 270, 'Two in a row: dimmer', 's') + text(660, 270, 'Three: dimmest', 's') + text(400, 70, 'More bulbs in a row, less light each', 't'))
+o['expl.13'] = wrap(bulb(200, 250, True, 1.3) + bulb(600, 250, True, 1.1) + bars(100, 400, 200, 40, RED) + bars(500, 400, 33, 40, GRN) + text(200, 480, 'Filament bulb: 60 W', 's') + text(600, 480, 'LED lamp: 9 W', 's') + text(400, 80, 'Same light, different watts', 't') + text(400, 560, 'Watts show how fast energy is used', 's'))
+o['summary'] = wrap(g('<rect class="o" x="-190" y="-40" width="300" height="80" rx="40" fill="#8f8f98"/>' + cell(-90, 0, .5) + cell(10, 0, .5, flip=True), 330, 250, 1) + bulb(640, 200, True, 1.0) + bulb(640, 420, False, 1.0) + text(330, 350, 'Torch with one cell turned round', 's') + text(640, 500, 'Dark bulb: the cells push against each other', 's')[:0] + text(400, 70, 'One cell the wrong way: the bulb stays dark', 't'))
+o['expl.3'] = wrap(cell(180, 170, .7) + cell(330, 170, .7, flip=True) + bulb(560, 170, False, .8) + text(250, 240, 'Pushing against each other', 's') + cell(130, 380, .6) + cell(250, 380, .6) + cell(370, 380, .6) + bulb(560, 380, True, .8) + text(250, 440, 'All the same way', 's') + text(400, 60, 'Cells must face the same way', 't'))
+o['expl.9'] = wrap(line([(60, 150), (60, 400), (740, 400), (740, 150), (60, 150)], 6, f'stroke="{CU}"') + '<rect x="340" y="120" width="120" height="60" fill="#fff6e0"/>' + cell(400, 150, .6) + bulb(220, 400, True, .7) + bulb(580, 400, True, .7) + ''.join(g(circ(0, 0, 34, '#fffdf5') + text(0, 8, '0.3', 's'), x, 275) for x in (60, 400, 740)) .replace('<g transform="translate(400 275)', '<g transform="translate(400 275)')[:0] + ''.join(f'<rect x="{x - 40}" y="{y - 30}" width="80" height="60" fill="#fff6e0"/>' + circ(x, y, 30, '#fffdf5') + text(x, y + 8, '0.3 A', 's') for x, y in ((60, 275), (740, 275), (400, 150 + 0))) .replace('(400, 150)', '') + text(400, 560, 'The same reading everywhere in one loop', 's'))
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in o.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(o), 'drawn')
