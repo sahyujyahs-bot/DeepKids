@@ -293,7 +293,7 @@ function render() {
 }
 function drawAll() {
   sciMerge();
-  dkTrim();
+  subjTrim();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();

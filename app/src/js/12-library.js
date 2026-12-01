@@ -53,7 +53,7 @@ function combinedCard(e) {
 }
 // DeepKids track in the Library: per subject, the written units and topic ladder
 function dkTrackBrowse() {
-  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k) && dkOpen(S.board, k)),
+  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k) && (S.board !== "combined" || DK_OPEN.includes(k))),
     sj = subjs.includes(ui.bs) ? ui.bs : "sci",
     chips = pickRow(
       "s",

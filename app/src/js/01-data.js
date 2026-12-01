@@ -8,12 +8,31 @@ const SUBJ_STATE = {
   eng: ["Guides coming soon", "soon"],
   hin: ["Guides coming soon", "soon"],
 };
-// the DeepKids track is written one subject at a time: only these have units to teach from, so only these are delivered
+// a track teaches only the subjects it has units for: the DeepKids track is written one subject at a time, and a board
+// only the subjects it has books for (boards is the list the family picked; the plan follows the first)
 const DK_OPEN = ["sci"];
-const dkOpen = (board, s) => board !== "combined" || DK_OPEN.includes(s);
-// the words beside a subject: on the DeepKids track, what is not open yet says how much is written
-const subjState = (board, s) => {
-  if (dkOpen(board, s)) return SUBJ_STATE[s];
+const BOARD_CODES = ["ncert", "cambridge", "nios"];
+const subjOpen = (board, boards, s) =>
+  board === "combined"
+    ? DK_OPEN.includes(s)
+    : BOARD_CODES.includes(board)
+      ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s))
+      : true;
+// boards that teach by age band, not class: each band serves these classes (our levels) with the lessons kept at `item`
+const BOARD_BANDS = {
+  nios: {
+    bands: [
+      { from: 1, to: 3, item: 3 },
+      { from: 4, to: 5, item: 5 },
+    ],
+    note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
+  },
+};
+// the words beside a subject: what is not open yet says how much is written, or that the board has none
+const subjState = (board, boards, s) => {
+  if (subjOpen(board, boards, s)) return SUBJ_STATE[s];
+  if (board !== "combined")
+    return [`${(boards?.length ? boards : [board]).map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
   const n = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
   return [n ? `${n} units written · opening soon` : "Opening soon", "soon"];
 };

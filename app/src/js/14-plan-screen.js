@@ -157,7 +157,7 @@ function trackCard() {
           .map((x) => BOARDN[x])
           .filter(Boolean)
           .join(", ") || BOARDN[b])
-  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p><button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -165,7 +165,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}${dkOpen(S.board, k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${dkOpen(S.board, k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, k)[0]}</small>`}</button>`,
+        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -1934,7 +1934,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
-    if (!dkOpen(S.board, s)) return toast(`${SUBJ[s]} is not open on the DeepKids track yet`);
+    if (!subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");

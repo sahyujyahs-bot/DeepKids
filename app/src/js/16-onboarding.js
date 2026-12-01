@@ -65,7 +65,7 @@ function startOnboarding() {
         age: S.age,
         board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
         plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => dkOpen("combined", x)), // new families start on the DeepKids track, with the subjects that are open
+        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
         levels: S.levels,
         // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
         picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
@@ -97,6 +97,14 @@ const TRACK_SAY = {
   board: "Follows your textbook chapter by chapter, with the DeepKids add-ons alongside.",
   waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
 };
+// what a board with age bands means for the family's classes
+const bandNote = (boards) =>
+  boards
+    .filter((b) => BOARD_BANDS[b])
+    .map((b) => `<p class="xs muted">${BOARD_BANDS[b].note}</p>`)
+    .join("");
+// a board track starts with the usual four subjects, less the ones its boards have no books for
+const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s));
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = isB ? "board" : d.board,
@@ -119,7 +127,7 @@ const obTrack = (d) => {
               ([k, n]) =>
                 `<button type="button" class="chip" aria-pressed="${d.boards.includes(k)}" data-obb="${k}">${d.boards.includes(k) ? (d.boards.indexOf(k) === 0 ? "1st · " : "✓ ") : ""}${n}</button>`,
             )
-            .join("")}</div></div>`
+            .join("")}</div>${bandNote(d.boards)}</div>`
         : ""
     }`;
 };
@@ -129,8 +137,8 @@ const obSubjClass = (d) =>
    <div class="lvlist">${visSubj(d.board)
      .map((x) => {
        const on = d.subjects.includes(x),
-         open = dkOpen(d.board, x),
-         st = SUBJ_STATE[x] && d.board !== "waldorf" ? subjState(d.board, x) : null;
+         open = subjOpen(d.board, d.boards, x),
+         st = SUBJ_STATE[x] && d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
        return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join(
@@ -156,7 +164,7 @@ function obNext() {
   if (!d.board || d.board === "none") return no("Pick how you want to learn");
   if (["ncert", "cambridge", "nios"].includes(d.board) && !d.boards.length) return no("Pick at least one board");
   if (d.board === "combined" || d.board === "waldorf") d.boards = [];
-  d.subjects = d.subjects.filter((x) => dkOpen(d.board, x));
+  d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
   // a subject whose level was not chosen starts at the class that suits the age
@@ -168,9 +176,7 @@ function obNext() {
   const moved = [];
   if (["ncert", "cambridge", "nios"].includes(d.board))
     d.subjects.forEach((x) => {
-      const L = [
-        ...new Set(DATA.items.filter((u) => d.boards.includes(u.board) && u.subj === x).map((u) => u.level)),
-      ].sort();
+      const L = boardClasses(d.boards, x);
       if (L.length && !L.includes(d.levels[x])) {
         const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
         moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);

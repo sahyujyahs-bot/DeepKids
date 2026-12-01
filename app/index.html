@@ -7767,12 +7767,31 @@ const SUBJ_STATE = {
   eng: ["Guides coming soon", "soon"],
   hin: ["Guides coming soon", "soon"],
 };
-// the DeepKids track is written one subject at a time: only these have units to teach from, so only these are delivered
+// a track teaches only the subjects it has units for: the DeepKids track is written one subject at a time, and a board
+// only the subjects it has books for (boards is the list the family picked; the plan follows the first)
 const DK_OPEN = ["sci"];
-const dkOpen = (board, s) => board !== "combined" || DK_OPEN.includes(s);
-// the words beside a subject: on the DeepKids track, what is not open yet says how much is written
-const subjState = (board, s) => {
-  if (dkOpen(board, s)) return SUBJ_STATE[s];
+const BOARD_CODES = ["ncert", "cambridge", "nios"];
+const subjOpen = (board, boards, s) =>
+  board === "combined"
+    ? DK_OPEN.includes(s)
+    : BOARD_CODES.includes(board)
+      ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s))
+      : true;
+// boards that teach by age band, not class: each band serves these classes (our levels) with the lessons kept at `item`
+const BOARD_BANDS = {
+  nios: {
+    bands: [
+      { from: 1, to: 3, item: 3 },
+      { from: 4, to: 5, item: 5 },
+    ],
+    note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
+  },
+};
+// the words beside a subject: what is not open yet says how much is written, or that the board has none
+const subjState = (board, boards, s) => {
+  if (subjOpen(board, boards, s)) return SUBJ_STATE[s];
+  if (board !== "combined")
+    return [`${(boards?.length ? boards : [board]).map((b) => CBN[b]).join(" and ")} has none yet`, "soon"];
   const n = Object.keys(DATA.units || {}).filter((id) => id.startsWith(s + ".")).length;
   return [n ? `${n} units written · opening soon` : "Opening soon", "soon"];
 };
@@ -8659,10 +8678,10 @@ const commit = () => {
   save();
   render();
 };
-/* A family already on the DeepKids track keeps only the subjects written for it; progress in the others is kept */
-function dkTrim() {
-  if (!S?.setup || S.board !== "combined") return;
-  const keep = S.subjects.filter((s) => dkOpen("combined", s));
+/* A family keeps only the subjects its track or boards have units for; progress in the others is kept */
+function subjTrim() {
+  if (!S?.setup || S.board === "waldorf" || S.board === "none") return;
+  const keep = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
   if (keep.length === S.subjects.length) return;
   S.subjects = keep.length ? keep : [...DK_OPEN];
   save();
@@ -8865,20 +8884,28 @@ function genUnits(subj, lvl) {
     )
     .map(genUnit);
 }
+// the lessons a board keeps for a class: a board with age bands (NIOS Level A, Level B) gives its band's lessons to each class in it
+const bandItem = (board, lvl) =>
+  BOARD_CODES.includes(S.board)
+    ? (BOARD_BANDS[board]?.bands.find((b) => lvl >= b.from && lvl <= b.to)?.item ?? lvl)
+    : lvl;
+// the classes a family's boards have lessons for in a subject
+const boardClasses = (boards, s) =>
+  [1, 2, 3, 4, 5].filter((l) =>
+    boards.some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.level === bandItem(b, l))),
+  );
+// only a Waldorf family, whose subjects the boards do not write, borrows another board's lessons where its own has none
+const BORROW = () => (S.board === "waldorf" ? BOARD_CODES : []);
 function collateAt(subj, lvl) {
   const bo = [...boardsOn()];
-  if (
-    S.board !== "waldorf" &&
-    S.board !== "none" &&
-    !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board))
-  )
-    for (const f of ["ncert", "cambridge", "nios"])
+  if (S.board === "waldorf" && !DATA.items.some((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)))
+    for (const f of BORROW())
       if (DATA.items.some((i) => i.subj === subj && i.level === lvl && i.board === f)) {
         bo.push(f);
         break;
       }
   return {
-    board: DATA.items.filter((i) => i.subj === subj && i.level === lvl && bo.includes(i.board)),
+    board: DATA.items.filter((i) => i.subj === subj && bo.includes(i.board) && i.level === bandItem(i.board, lvl)),
     gen: genUnits(subj, lvl),
     ex: addedUnits(subj, lvl),
   };
@@ -8913,7 +8940,7 @@ function plannedAt(s, l) {
   const c = collateAt(s, l),
     m = modeOf();
   let base = [];
-  for (const b of [...boardsOn(), "ncert", "cambridge", "nios"]) {
+  for (const b of [...boardsOn(), ...BORROW()]) {
     const u = c.board.filter((i) => i.board === b);
     if (u.length) {
       base = u;
@@ -17420,7 +17447,7 @@ function combinedCard(e) {
 }
 // DeepKids track in the Library: per subject, the written units and topic ladder
 function dkTrackBrowse() {
-  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k) && dkOpen(S.board, k)),
+  const subjs = SUBJ_KEYS.filter((k) => !WFS.includes(k) && (S.board !== "combined" || DK_OPEN.includes(k))),
     sj = subjs.includes(ui.bs) ? ui.bs : "sci",
     chips = pickRow(
       "s",
@@ -20930,7 +20957,7 @@ function trackCard() {
           .map((x) => BOARDN[x])
           .filter(Boolean)
           .join(", ") || BOARDN[b])
-  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p><button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  }</b><p class="xs muted">${TRACK_SAY[b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -20938,7 +20965,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}${dkOpen(S.board, k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${dkOpen(S.board, k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, k)[0]}</small>`}</button>`,
+        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -22707,7 +22734,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
-    if (!dkOpen(S.board, s)) return toast(`${SUBJ[s]} is not open on the DeepKids track yet`);
+    if (!subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");
@@ -25411,7 +25438,7 @@ function startOnboarding() {
         age: S.age,
         board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
         plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => dkOpen("combined", x)), // new families start on the DeepKids track, with the subjects that are open
+        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
         levels: S.levels,
         // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
         picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
@@ -25443,6 +25470,14 @@ const TRACK_SAY = {
   board: "Follows your textbook chapter by chapter, with the DeepKids add-ons alongside.",
   waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
 };
+// what a board with age bands means for the family's classes
+const bandNote = (boards) =>
+  boards
+    .filter((b) => BOARD_BANDS[b])
+    .map((b) => `<p class="xs muted">${BOARD_BANDS[b].note}</p>`)
+    .join("");
+// a board track starts with the usual four subjects, less the ones its boards have no books for
+const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s));
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = isB ? "board" : d.board,
@@ -25465,7 +25500,7 @@ const obTrack = (d) => {
               ([k, n]) =>
                 `<button type="button" class="chip" aria-pressed="${d.boards.includes(k)}" data-obb="${k}">${d.boards.includes(k) ? (d.boards.indexOf(k) === 0 ? "1st · " : "✓ ") : ""}${n}</button>`,
             )
-            .join("")}</div></div>`
+            .join("")}</div>${bandNote(d.boards)}</div>`
         : ""
     }`;
 };
@@ -25475,8 +25510,8 @@ const obSubjClass = (d) =>
    <div class="lvlist">${visSubj(d.board)
      .map((x) => {
        const on = d.subjects.includes(x),
-         open = dkOpen(d.board, x),
-         st = SUBJ_STATE[x] && d.board !== "waldorf" ? subjState(d.board, x) : null;
+         open = subjOpen(d.board, d.boards, x),
+         st = SUBJ_STATE[x] && d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
        return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${SUBJ[x]}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${SUBJ[x]}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join(
@@ -25502,7 +25537,7 @@ function obNext() {
   if (!d.board || d.board === "none") return no("Pick how you want to learn");
   if (["ncert", "cambridge", "nios"].includes(d.board) && !d.boards.length) return no("Pick at least one board");
   if (d.board === "combined" || d.board === "waldorf") d.boards = [];
-  d.subjects = d.subjects.filter((x) => dkOpen(d.board, x));
+  d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
   // a subject whose level was not chosen starts at the class that suits the age
@@ -25514,9 +25549,7 @@ function obNext() {
   const moved = [];
   if (["ncert", "cambridge", "nios"].includes(d.board))
     d.subjects.forEach((x) => {
-      const L = [
-        ...new Set(DATA.items.filter((u) => d.boards.includes(u.board) && u.subj === x).map((u) => u.level)),
-      ].sort();
+      const L = boardClasses(d.boards, x);
       if (L.length && !L.includes(d.levels[x])) {
         const to = L.find((l) => l > d.levels[x]) ?? L[L.length - 1];
         moved.push(`${SUBJ[x]} starts at Class ${to} in this board, so we began it there.`);
@@ -27502,7 +27535,7 @@ function render() {
 }
 function drawAll() {
   sciMerge();
-  dkTrim();
+  subjTrim();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
@@ -27739,12 +27772,11 @@ function onAct(e) {
         d.subjects = ["math", "eng", "hin", "sci"];
         d.mode = "booksplus";
       } else d.subjects = d.subjects.filter((s) => !WFS.includes(s));
-      // the DeepKids track teaches only the subjects written for it; a board brings the usual four back
+      // the DeepKids track teaches only the subjects written for it
       if (d.board === "combined") d.subjects = [...DK_OPEN];
-      else if (was === "combined") d.subjects = ["math", "eng", "hin", "sci"];
     }
     if (t.dataset.mode) d.mode = t.dataset.mode;
-    if (t.dataset.s && dkOpen(d.board, t.dataset.s)) {
+    if (t.dataset.s && subjOpen(d.board, d.boards, t.dataset.s)) {
       const s = t.dataset.s;
       d.subjects = d.subjects.includes(s)
         ? d.subjects.filter((x) => x !== s)
@@ -28672,10 +28704,9 @@ document.addEventListener(
     if (tr) {
       e.preventDefault();
       e.stopPropagation();
-      // coming from the DeepKids or Waldorf track, a board brings back the usual four subjects
-      if (!["ncert", "cambridge", "nios"].includes(d.board)) d.subjects = ["math", "eng", "hin", "sci"];
       d.boards = d.boards?.length ? d.boards : ["ncert"];
       d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }
@@ -28686,6 +28717,7 @@ document.addEventListener(
       const k = bb.dataset.obb;
       d.boards = d.boards.includes(k) ? d.boards.filter((x) => x !== k) : [...d.boards, k];
       d.board = d.boards[0] || "ncert";
+      d.subjects = obBoardSubjects(d);
       render();
       return;
     }

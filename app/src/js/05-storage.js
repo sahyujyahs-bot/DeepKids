@@ -306,10 +306,10 @@ const commit = () => {
   save();
   render();
 };
-/* A family already on the DeepKids track keeps only the subjects written for it; progress in the others is kept */
-function dkTrim() {
-  if (!S?.setup || S.board !== "combined") return;
-  const keep = S.subjects.filter((s) => dkOpen("combined", s));
+/* A family keeps only the subjects its track or boards have units for; progress in the others is kept */
+function subjTrim() {
+  if (!S?.setup || S.board === "waldorf" || S.board === "none") return;
+  const keep = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
   if (keep.length === S.subjects.length) return;
   S.subjects = keep.length ? keep : [...DK_OPEN];
   save();
