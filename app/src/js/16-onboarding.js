@@ -74,7 +74,20 @@ function startOnboarding() {
       }),
     ),
   };
+  // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
+  if (!S.setup && history.state?.dk !== "ob")
+    try {
+      history.pushState({ dk: "ob" }, "");
+    } catch (e) {}
   render();
+}
+// Leaving set-up: a family changing its set-up goes back to its plan as it was; a new family has no plan yet,
+// so it goes back to the welcome screen. Returns false when the parent chose to stay.
+function obLeave() {
+  if (!confirm(S.setup ? "Leave setup? Your plan stays as it was." : "Go back to the welcome screen?")) return false;
+  ob = null;
+  if (!S.setup) logOutNow();
+  return true;
 }
 const obCls = (d) => d.cls || Math.min(5, Math.max(1, d.age - 5));
 // which account the family is signed in with on the website, and a way to switch (each account has its own plan)
