@@ -689,6 +689,9 @@ function findBar() {
     q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + (hits.length || mine.length ? "" : liveCard(q)) : ""
   }</section>`;
 }
+// a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
+const paceNudgeDue = () =>
+  S.setup && !S.paceSeen && !!S.wk1?.start && Math.round((parse(today) - parse(S.wk1.start)) / 864e5) <= 14;
 function viewToday() {
   const items = dayPlan(today),
     real = items.filter(isTask),
@@ -710,6 +713,8 @@ function viewToday() {
   ]);
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
+  if (paceNudgeDue())
+    h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += findBar() + readyCard();
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
@@ -848,6 +853,11 @@ Object.assign(ACT, {
     toast("All set. Sleep well!");
     sheet.close();
     commit();
+  },
+  pacenudge(b, e, a, k) {
+    S.paceSeen = true;
+    commit();
+    ACT.pacego(b, e, a, k);
   },
   parent(b, e, a, k) {
     sfx("flip");
