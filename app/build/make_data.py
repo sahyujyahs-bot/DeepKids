@@ -68,7 +68,6 @@ for it in items:  # attach chapter packs and videos
     if VIDS.get(pk): it["c"] = {**(it.get("c") or {}), "vids": VIDS[pk]}
     r = RES.get(pk) or {}
     if r.get("videos"): it["c"] = {**(it.get("c") or {}), "tvids": r["videos"]}
-    if r.get("links"): it["c"] = {**(it.get("c") or {}), "more": [*((it.get("c") or {}).get("more") or []), *r["links"]]}
 
 # what each chapter covers, from the board syllabus files (app/content/boards)
 BOARD_SUBJ = {"math": "maths", "eng": "english", "hin": "hindi"}
