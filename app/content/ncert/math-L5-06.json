@@ -1,0 +1,938 @@
+{
+  "key": "ncert|math|5|6",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 6,
+  "title": "The Dairy Farm",
+  "source": "NCERT Maths Mela, Class 5, Chapter 6 (pages 70–91)",
+  "summary": "Your child solves multiplication puzzles, learns that the order of two numbers does not change the product, finds the patterns of zeros when multiplying by 10, 100 and 1,000, and meets many ways to multiply: halving and doubling, the nearest multiple, and splitting by place value like Nida, Kanti and John. They use these on the dairy, compost and farm problems, check other children's work, and see how doubling, tripling and multiplying by 5 grow. The big ideas: there are many right ways to multiply, estimating tells us if an answer is sensible, and numbers can be split by place value.",
+  "goals": [
+    "By the end your child can say that the order of two numbers does not change a product, and show it with an array.",
+    "By the end your child can multiply by 10, 100 and 1,000 and explain the zeros.",
+    "By the end your child can use halving and doubling and the nearest multiple to multiply.",
+    "By the end your child can multiply a 2-digit or 3-digit number by a 2-digit or 3-digit number by splitting into place value parts.",
+    "By the end your child can estimate a product and spot a mistake in someone else's working."
+  ],
+  "words": [
+    [
+      "product",
+      "the answer to a multiplication"
+    ],
+    [
+      "factor",
+      "a number we multiply to make a product"
+    ],
+    [
+      "multiple",
+      "a number you get by multiplying a number by 1, 2, 3 and so on"
+    ],
+    [
+      "array",
+      "objects arranged in equal rows and columns"
+    ],
+    [
+      "partial product",
+      "one of the smaller products we add to get the full product"
+    ],
+    [
+      "place value",
+      "the value of a digit because of where it sits in a number"
+    ],
+    [
+      "halving and doubling",
+      "halve one number and double the other to make a product easier"
+    ],
+    [
+      "nearest multiple",
+      "a friendly number close to the one you have, such as 20 for 19"
+    ],
+    [
+      "estimate",
+      "a close guess found by rounding"
+    ],
+    [
+      "compost",
+      "rotted plant waste that feeds soil"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Multiplication puzzles",
+      "goal": "Warm up with the puzzles on pages 70–71: hidden numbers, digits near 100, pouch arrangements, a clue puzzle and make-your-own numbers.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Facts you know",
+          "mins": 7,
+          "do": "Say multiplication facts quickly in any order: 6 × 7, 8 × 9, 12 × 5, 25 × 4. Ask: 'Which fact do you find hardest? How do you work it out when you forget?' Write the hard ones on a card. Say: 'This chapter is about many ways to multiply, and you will choose your favourite.'"
+        },
+        {
+          "kind": "do",
+          "title": "Hidden shapes and digits (page 70)",
+          "mins": 13,
+          "do": "Read Let Us Think 1 and 2 on page 70. For Q1, each shape stands for a number from 1 to 24, and the same shape means the same number in every problem. Start with the problem that has the fewest unknowns, find one number, then use it in the next. Ask: 'Which problem did you start with and why?' For Q2, place the digits 2, 5 and 3 in the boxes to make a product as close to 100 as you can. Try different arrangements and write each product. Ask: 'How can you tell a product will be too big or too small before multiplying?' Use the page to check what the boxes look like; if they make a 2-digit by 1-digit product, 53 × 2 = 106 is very close to 100."
+        },
+        {
+          "kind": "do",
+          "title": "Pouches and number clues (pages 70–71)",
+          "mins": 15,
+          "do": "Do Q3 with beans: the dairy packs 60 buttermilk pouches in rectangles (rows by columns). Make rectangles with 60 beans: 1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12 and 6 × 10. Say: 'These are all the pairs of factors of 60.' Ask: 'Which pairs did you find twice, with rows and columns swapped?' Then do Q4 'Which number am I?' on page 71 by crossing out numbers on the hundred chart as each clue is read. Look carefully at clue (d) 'odd' and clue (g) 'ones digit even': an odd number always has an odd ones digit, so these two clues cannot both be true. Say: 'Real mathematicians sometimes find a puzzle with a clash. What would you change?' Let your child rewrite clue (g) so there is exactly one answer."
+        },
+        {
+          "kind": "do",
+          "title": "Make your own numbers (page 71)",
+          "mins": 10,
+          "do": "Do Q5 on page 71. Choose two numbers from the grid and one operation (+, −, ×, ÷) to make each number from 0 to 20. For example, 2 = 4 − 2. Make a list. Ask: 'Which numbers could you make in more than one way? Which could you not make?' Say: 'Using three numbers or two operations helps for the missing ones.' Let your child keep going over the next days."
+        }
+      ],
+      "need": [
+        "Textbook pages 70–71",
+        "60 beans or buttons",
+        "a hundred chart",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Does the order matter?",
+      "goal": "Find that 3 × 2 and 2 × 3 give the same product, in arrays of butter packets (page 72).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Arrays of pouches",
+          "mins": 15,
+          "do": "Do Activity a1. Use 24 beans. Make an array (rows and columns) of 3 rows of 8. Count the beans. Turn the paper round: it is now 8 rows of 3. Count again. Write both facts: 3 × 8 and 8 × 3. Do the same for 4 × 6 and 6 × 4, and 5 × 10 and 10 × 5. Ask: 'Did the total change?' Ask: 'What changed?' (The number of groups and the size of each group.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Daljeet Kaur's butter packets (page 72)",
+          "mins": 10,
+          "do": "Read page 72 with your child. Daljeet Kaur arranges butter packets in groups and the pictures show 3 × 2 and 2 × 3, 8 × 5 and 5 × 8, and so on. Do the products on the page. Ask: 'What pattern do you see?' Listen for: the two products are always the same. Ask: 'Is it true for 9 × 0 and 0 × 9?' Say: 'Yes, zero groups of anything is nothing, and nine groups of nothing is also nothing.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Is it true for all numbers?",
+          "mins": 10,
+          "do": "Ask: 'Do you think it is true for any two numbers, even big ones like 125 × 8 and 8 × 125?' Draw a rectangle with 125 columns and 8 rows. Say: 'Turning the rectangle does not change how many squares are in it.' Say plainly: mathematicians have a proof that this is true for all whole numbers, and it has a name (commutative property); we can use it to make multiplying easier. Ask: 'Which is easier: 8 groups of 25, or 25 groups of 8?'"
+        },
+        {
+          "kind": "think",
+          "title": "Quick facts using order",
+          "mins": 10,
+          "do": "Ask: 'Which would you rather calculate: 5 × 18 or 18 × 5? 100 × 7 or 7 × 100?' Let your child choose. Write six facts and, for each, rewrite it the other way round to make it easier. Ask: 'Does it ever help to turn a fact the other way round?'"
+        }
+      ],
+      "need": [
+        "Textbook page 72",
+        "24 beans or buttons",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Multiplying by 10s, 100s and 1,000",
+      "goal": "See the patterns of zeros when multiplying by 10, 100 and 1,000 (pages 72–74).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Revise by 10s and 100s (page 72)",
+          "mins": 10,
+          "do": "Do 'Revise' on page 72: 4 × 10, 20 × 10, 10 × 40, 10 × 10, 20 × 50, 80 × 10, 3 × 100, 8 × 100, 10 × 100. Say each answer aloud. Ask: 'What happens to the digits when we multiply by 10?' Listen for: each digit moves one place to the left. Read the teacher's note: ×10 makes the number 10 times bigger, and ×100 moves each digit two places left."
+        },
+        {
+          "kind": "act",
+          "title": "Digit sliders",
+          "mins": 12,
+          "do": "Do Activity a2. Write the digits of 45 on two cards and put them under the headings Th, H, T, O on a paper place value chart. Multiply by 10: slide each card one column to the left and fill the gap with a 0 card. Do it again for 100. Do 63, 120 and 708. Ask: 'Why do we need the zero card?' (To keep the digits in the right column.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table (pages 73–74)",
+          "mins": 15,
+          "do": "Do the questions on page 73 and fill the table on page 74 for 100 × 90, 400 × 10, 60 × 50, 30 × 20, 700 × 4 and 10 × 45. Say: 'To work out 30 × 20, think 3 × 2 = 6, then put two zeros: 600.' Show it as (3 × 10) × (2 × 10) = 6 × 100. Ask: 'Why does the number of zeros add up?' Try 60 × 50: 6 × 5 = 30, with two zeros: 3,000. Ask: 'Why are there three zeros in 3,000 when we only added two?' (Because 6 × 5 = 30 already ends in a zero.)"
+        },
+        {
+          "kind": "do",
+          "title": "By 1,000 and the big table (pages 74–75)",
+          "mins": 8,
+          "do": "Read the 1,000 section at the bottom of page 74 and fill the table on page 75: 2 × 1,000 = 2,000; 3 × 5,000 = 15,000; 8 × 3,000 = 24,000; 60 × 300 = 18,000; 80 × 900 = 72,000. Ask: 'Which will have the most zeros?' Say: 'Count the zeros in the numbers you multiply and then see if there is an extra zero from the product of the nonzero digits, like 5 × 2 = 10.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 72–75",
+        "cards for digits and zero",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Many ways to multiply: halving and doubling",
+      "goal": "Meet the ways children find 18 × 5 (page 74), then halving and doubling (pages 75–76).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "18 × 5 in many ways (page 74)",
+          "mins": 12,
+          "do": "Read the children's ways of finding 18 × 5 at the bottom of page 74. One halves 18 to 9 and doubles the 5 to 10. One doubles twice and adds. One splits 18 into 8 and 10. One uses 20 × 5 and takes away 2 × 5. Ask your child to say each method in their own words and to check that each gives 90. Ask: 'Which would you use? Which is the quickest?' Say that there is no single best way."
+        },
+        {
+          "kind": "act",
+          "title": "Coins: five and ten",
+          "mins": 10,
+          "do": "Do Activity a3. Make 18 five-rupee coins (use paper discs marked ₹5). Ask: 'How much is this?' Swap them for ten-rupee coins: two ₹5 coins make one ₹10. So 18 fives become 9 tens: 90. Ask: 'Why does halving one number and doubling the other keep the answer the same?' (Two fives are one ten.) Try 24 × 5 and 16 × 25 (use ₹25: two make ₹50).",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Doubling and halving (pages 75–76)",
+          "mins": 15,
+          "do": "Do the tasks on page 75 and page 76. 3 × 18: double 3 to get 6, halve 18 to 9: 6 × 9 = 54. 22 × 5: halve 22 to 11, double 5 to 10: 110. Do 14 × 3 (7 × 6), 38 × 5 (19 × 10), 16 × 4 (8 × 8) and 35 × 14 (70 × 7). Ask: 'Why does it work well with 5 and 25?' (Doubling 5 gives 10; doubling 25 twice gives 100.) Do the six problems in (d) on page 76."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 and five of your own",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core). Then do (e) on page 76: ask your child to make one problem where halving and doubling helps and solve it: for example 15 × 22 = 30 × 11 = 330, or 25 × 12 = 100 × 3 = 300. Ask: 'What do these have in common?' (One number is even and the other is 5, 15, 25 or 50.) The other four problems can be done on another day.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 74–76",
+        "paper discs marked ₹5",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The nearest multiple",
+      "goal": "Use a friendly number close to the one you have (page 76) and solve problems flexibly (page 77).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Nearest multiple (page 76)",
+          "mins": 12,
+          "do": "Look at the picture and read the part on the 'nearest multiple'. 4 × 19 is 4 × 20 − 4 = 76 (4 groups of 19: each group is one less than 20, so take 4 away). 14 × 21 = 14 × 20 + 14 = 294. Draw a rectangle for each. Ask: 'Why do we take away in one and add in the other?' (19 is below 20, 21 is above.) Ask: 'How would you do 15 × 29?' (15 × 30 − 15 = 435.)"
+        },
+        {
+          "kind": "do",
+          "title": "Try it (page 76)",
+          "mins": 13,
+          "do": "Do the six problems in (d) on page 76: 7 × 52 (7 × 50 + 14 = 364), 12 × 28 (12 × 30 − 24 = 336), 75 × 31 (75 × 30 + 75 = 2,325), 99 × 15 (100 × 15 − 15 = 1,485), 8 × 25 (4 × 50 = 200), 22 × 42 (22 × 40 + 44 = 924). Ask your child to choose the nearest friendly number each time and say why. Then (c): write five of your own."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve (page 77)",
+          "mins": 15,
+          "do": "Do Let Us Solve 1 to 6 on page 77 using any strategy: the auditorium with 35 rows of 42 seats (35 × 42 = 1,470), Priya jogging 4 km for 31 days (124 km), 36 boxes of 48 books (1,728), 16 m of cloth for 4 kurtas and 8 kurtas (32 m), 29 cows with 5 litres each (145 litres) and 297 cows with 18 kg of fodder each (5,346 kg). Ask before each: 'Which way will you use? Is the answer about right?' Estimate first: 300 × 20 = 6,000 for the last."
+        },
+        {
+          "kind": "talk",
+          "title": "Which way was best?",
+          "mins": 5,
+          "do": "Ask: 'Which problems did halving and doubling help? Which did the nearest multiple help?' Say: 'The best strategy depends on the numbers. A good mathematician looks at the numbers first.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 76–77",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Waste, compost and three methods",
+      "goal": "Multiply two-digit numbers with the area ideas of Nida, Kanti and John (pages 77–78) and learn what our kitchen waste can become.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The waste problem (page 77)",
+          "mins": 10,
+          "do": "Read the problem on page 77: a family of 4 makes about 35 kg of kitchen waste a month. How much in a year? Ask: 'How can we find this?' (12 × 35.) Look at Nida's picture: tens and ones blocks, split into 30 + 5 and 10 + 2. Ask: 'What does each box in her table show?' (10 × 30 = 300, 10 × 5 = 50, 2 × 30 = 60, 2 × 5 = 10; total 420.) Read Kanti's and John's methods on page 78. Ask: 'How are all three the same? How are they different?' Listen for: all multiply the tens and ones parts and add; they only write them in a different order."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our kitchen waste",
+          "mins": 20,
+          "do": "Do Activity a4. Collect the vegetable and fruit waste from your kitchen for three days in a bucket. Weigh it if you can, or note how many bowls or handfuls. Divide by 3 for a day's waste. Then estimate a month (× 30) and a year (× 365 or × 12). Ask: 'If a family makes 35 kg in a month, how much does it make in a year? In a lifetime of 70 years?' Say: 'Kitchen waste can become compost: food for soil.' Ask: 'What do other living things do with leftovers?' (Worms, fungi and bacteria break them down, which is how the Earth recycles.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Compost savings (page 78)",
+          "mins": 15,
+          "do": "Read the compost problem on page 78: 150 kg of compost at ₹24 a kilo. Do 24 × 150 in two ways: split 24 into 20 + 4 and 150 into 100 + 50 and add the four parts (2,000 + 1,000 + 400 + 200 = 3,600), or multiply 24 by 150 directly in two lines. Ask: 'Which is quicker?' Say that composting saves money and gives soil good food. Ask: 'What do you do with your own waste?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 77–78",
+        "a bucket and a kitchen scale, if you have one",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Let us multiply: big numbers by parts",
+      "goal": "Practise Nida's, Kanti's and John's methods and solve real problems (pages 79–80).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Two worked examples (page 79)",
+          "mins": 12,
+          "do": "Work through 32 × 8 and 69 × 45 on page 79 with your child. 32 × 8: split 32 into 30 + 2; 8 × 30 = 240 and 8 × 2 = 16; 240 + 16 = 256. 69 × 45 splits both numbers: 60 × 40 = 2,400; 9 × 40 = 360; 60 × 5 = 300; 9 × 5 = 45; total 3,105. Ask your child to fill in the missing parts in the book. Ask: 'Which place does each part belong to?'"
+        },
+        {
+          "kind": "do",
+          "title": "Practice like Nida, Kanti and John (pages 79–80)",
+          "mins": 18,
+          "do": "Do tasks 1, 2 and 3 on pages 79 and 80: choose two from each. Task 1: use Nida's method (draw the box and the four parts) on 78 × 4, 67 × 28. Task 2: Kanti's method (write the parts under each other and add) on 94 × 5, 37 × 53. Task 3: John's method (two lines: multiply by the ones, then by the tens) on 86 × 3, 94 × 36. Check each by estimating: 94 × 36 is about 100 × 36 = 3,600. Ask: 'Is your answer a bit less than that?'"
+        },
+        {
+          "kind": "do",
+          "title": "Word problems (page 80)",
+          "mins": 15,
+          "do": "Do task 4 on page 80: the cinema with 8 rows of 12 seats, the cricket runs, Anjali's bulbs and tube lights, the rice bags and the library shelves. For the cricket problem, the 4s are 24 × 4 = 96 and the 6s are 18 × 6 = 108. Ask: 'What do we need to find first? What must we add or take away at the end?' Let your child decide the steps and write a number sentence for each step."
+        }
+      ],
+      "need": [
+        "Textbook pages 79–80",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "The dairy cooperative",
+      "goal": "Multiply 3-digit numbers by 1-digit and 2-digit numbers, and meet Mili's father's method (pages 81–82).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "268 villagers (page 81)",
+          "mins": 12,
+          "do": "Read page 81. A dairy cooperative gets milk from 268 villagers who each keep at least 4 milk cows. Find the minimum number of cows: 268 × 4 = 1,072. Show: 4 × 200 = 800, 4 × 60 = 240, 4 × 8 = 32. 800 + 240 + 32 = 1,072. Ask: 'Why 'at least' and 'minimum'?' (Some may have more than 4.) Then look at Mili's method: multiply the ones first and carry. Ask: 'What does the small carried number mean?' (30 carried from 32 goes with the tens.) Read the teacher's note: this last way is not required today."
+        },
+        {
+          "kind": "do",
+          "title": "453 Gir cows (page 82)",
+          "mins": 13,
+          "do": "Read page 82. 453 Gir cows give 13 litres each every day. Find 453 × 13 = 5,889 by parts: 453 × 3 = 1,359 and 453 × 10 = 4,530, then add. Ask: 'Why do we write a zero when we multiply by 10?' Check by estimating 450 × 13 is about 450 × 10 + 450 × 3 = 5,850. Gir is a cattle breed from Gujarat known for good milk. Ask: 'Which cows have you seen near you?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the family's milk",
+          "mins": 12,
+          "do": "Do Activity a5. Find out how much milk your family uses in one day (litres or packets). Multiply for a week, a month, a year. Find the price per litre and the cost for a month. Ask: 'How much is that? What else could that money buy?' Say: 'Many families buy from a local cooperative; farmers get a share of what we pay.'",
+          "ref": "a5"
+        },
+        {
+          "kind": "talk",
+          "title": "Farmers who made a dairy",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask: 'Why was it good for the farmers to join together? What would happen if each sold milk alone?' Say: 'The big idea: cooperation and sharing can make a small farmer strong.'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 81–82",
+        "a notebook to record milk",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Ghee, big products and practice",
+      "goal": "Multiply a 3-digit by a 3-digit number (pages 83–84) and practise.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Ghee for sale (page 83)",
+          "mins": 12,
+          "do": "Read page 83. The cooperative sells ghee at ₹574 a kilo and makes about 125 kg a month. Find 574 × 125 = 71,750. Show the parts: 5 × 574 = 2,870; 20 × 574 = 11,480; 100 × 574 = 57,400. Add. Ask: 'Which of these three is the biggest? Why?' (100 groups.) Ask: 'How can you check? 574 is about 600 and 125 is about 100, so about 60,000... is 71,750 sensible?'"
+        },
+        {
+          "kind": "do",
+          "title": "Like Nida: Let Us Solve 1 (page 83)",
+          "mins": 10,
+          "do": "Do Let Us Solve 1 on page 83 using Nida's box method: 548 × 6, 682 × 3, 324 × 18, 507 × 23 and 190 × 65. Say: 'Draw the box and write each part inside.' Ask: 'Which one is easy because of a zero in the number?' (507, 190.)"
+        },
+        {
+          "kind": "do",
+          "title": "Like John and Mili's father (pages 84)",
+          "mins": 13,
+          "do": "Do tasks 2 and 3 on page 84: choose three from each. Task 2 (John's way): 123 × 84, 368 × 32, 159 × 324, 239 × 401. Task 3 (Mili's father's way) for those who are ready: 807 × 5, 143 × 28, 309 × 9, 450 × 38. Ask: 'How can I check 239 × 401 quickly?' (239 × 400 + 239 = 95,600 + 239 = 95,839.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: multiplying bigger numbers",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Allow paper for working. Ask your child to show the parts for one problem.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 83–84",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Check, check! Easy ways",
+      "goal": "Find mistakes in other children's multiplication (page 85) and find easy ways without calculating (pages 86–87).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Check, Check! (page 85)",
+          "mins": 15,
+          "do": "Read the five solutions on page 85. For each, check if the working is correct. If correct, ask your child to explain why; if wrong, find the error and fix it. Hints: look at the place value of each partial product, for example 40 × 9 is 360, not 36; check each by estimating. Say: 'Finding mistakes is a great way to learn. Even experts make mistakes.' Ask: 'What kind of mistakes are the most common? (Wrong place value, missing a part, adding wrongly.)'"
+        },
+        {
+          "kind": "do",
+          "title": "Same answer without calculating (page 86)",
+          "mins": 12,
+          "do": "Do task 1 on page 86: identify the problems with the same answer without calculating. For example 26 × 11 = 26 × 10 + 26. Ask your child to say why before ticking. Then do task 2: easy ways for 16 × 25 (4 × 100 = 400), 12 × 125 (1,500), 36 × 25 (900), 300 × 15 (4,500), 199 × 63 (200 × 63 − 63 = 12,537). Ask: 'Which trick did you use for each?'"
+        },
+        {
+          "kind": "think",
+          "title": "Using what you know (page 87)",
+          "mins": 10,
+          "do": "Do task 4 on page 87: given 17 × 23 = 391, find 17 × 24, 17 × 22, 16 × 23 and 18 × 23 without multiplying again. For 17 × 24 you add one more 17 (408); for 18 × 23 you add one more 23 (414). Draw the rectangle from the book and show the extra strip. Ask: 'To find 17 × 24, do we add 17 or 23?' (17.)"
+        },
+        {
+          "kind": "think",
+          "title": "Make 5 easy problems",
+          "mins": 8,
+          "do": "Do task 3 on page 86: write 5 problems of your own with easy ways, and solve them. Trade with a family member and solve each other's. Ask: 'Which trick did you use the most?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 85–87",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 11,
+      "title": "The king's reward and growing patterns",
+      "goal": "Find which reward grows fastest (pages 88–89), and look at patterns in multiplication (pages 89–90).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The king's reward (pages 88–89)",
+          "mins": 12,
+          "do": "Read the story on pages 88 and 89. The king gives three ministers three choices of coins: start with 5 and double each day, start with 3 and triple, start with 1 and multiply by 5, each for 7 days. Ask your child to guess who will get the most before calculating. Say: 'Let day 1 be the starting number and each next day multiplies.' Ask: 'Who has the most after the first day? After three days?'"
+        },
+        {
+          "kind": "do",
+          "title": "Calculate each minister's coins",
+          "mins": 13,
+          "do": "Make a table with days 1 to 7 for the three ministers. Choice 1: 5, 10, 20, 40, 80, 160, 320. Choice 2: 3, 9, 27, 81, 243, 729, 2,187. Choice 3: 1, 5, 25, 125, 625, 3,125, 15,625. So on day 7 the third minister has the most, even though he started with the fewest. (If you count the multiplication seven times, the numbers are 640, 6,561 and 78,125; the order is the same.) Ask: 'Why does starting small win here?' Ask: 'On which day did the third minister pass the others?' (Day 4: 125 is more than 40 and 81.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: doubling growth",
+          "mins": 10,
+          "do": "Do Activity a6. Tell your child that a single bacterium can split into two, each of those into two more, and so on. In good conditions in a laboratory some bacteria, such as the gut bacterium E. coli, can double about every 20 minutes. Use counters to show 1, 2, 4, 8, 16, 32. Ask: 'How many after 2 hours (6 doublings)?' (64.) Say: 'Growth by doubling is surprisingly fast; in nature it is limited by food and space.' Say honestly that the bacteria are not calculating; they simply divide.",
+          "ref": "a6"
+        },
+        {
+          "kind": "do",
+          "title": "Multiplication patterns (pages 89–90)",
+          "mins": 10,
+          "do": "Do tasks 1 and 2 of Multiplication Patterns on pages 89 and 90. Say: 'Look at how the multiplier and multiplicand change, and predict the new product before calculating.' 16 × 44 = 704, so 8 × 88 is also 704 (halve, double), 8 × 22 = 176 (a quarter) and 32 × 44 = 1,408 (double). Ask: 'What happens when one number is halved? When both are halved?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 88–90",
+        "counters",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Number patterns, review and teach it back",
+      "goal": "Look at the squares and 11 patterns, solve the mixed problems, and let your child teach it back (pages 90–91).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Squares and number tricks (page 90)",
+          "mins": 10,
+          "do": "Look at the patterns on page 90. 5 × 5 = 25, 15 × 15 = 225, 25 × 25 = 625, 35 × 35 = 1,225. Ask: 'What do you notice in the numbers ending in 5?' (The number ends in 25; the front part is the tens digit times the next number: 3 × 4 = 12, so 1,225.) Predict 45 × 45 (2,025) and 55 × 55 (3,025). Then 11 × 54 = 594 and 11 × 82 = 902. Ask: 'Does the trick always work? What about 11 × 78?' (858 works but the middle number has a carry: 7 + 8 = 15.)"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve (page 91)",
+          "mins": 12,
+          "do": "Do tasks 1 to 6 on page 91. Do problem 1, the book exhibition (18 books at 3 for ₹150 is ₹900; she had ₹20 left, so ₹920). Do problem 2, the women's football tournament, for tickets and fees. Do problem 3, the Republic Day rows. For 5 and 6, use known facts: 67 × 68 = 4,489 + 67 = 4,556; 99 × 99 = 9,900 − 99 = 9,801. Ask: 'How did you use the first fact?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: patterns and puzzles",
+          "mins": 8,
+          "do": "Do Worksheet 3 (challenge). Allow rough paper. Ask your child to explain two answers aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud one at a time. Let your child answer first, using paper only if needed. For any wrong answer, go back to the page or day named."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to be the teacher. They teach you two ways to find 36 × 25, and how to check an answer by estimating. Ask one question as a student: 'Why did you split the number there?' Thank them. Say: 'Many ancient Indian books on arithmetic show several ways of multiplying; today you have used several too.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 90–91",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Order, zeros and clever ways",
+      "day": 4,
+      "sections": [
+        [
+          "A. Order and zeros",
+          [
+            {
+              "t": "mcq",
+              "p": "Which gives the same product as 12 × 9?",
+              "opts": [
+                "9 × 12",
+                "12 + 9",
+                "9 × 21",
+                "12 × 90"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "30 × 20 = ____",
+              "a": [
+                "600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "400 × 10 = ____",
+              "a": [
+                "4000",
+                "4,000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 × 3,000 = ____",
+              "a": [
+                "24000",
+                "24,000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "70 × 600 = ____",
+              "a": [
+                "42000",
+                "42,000"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Halving, doubling and the nearest multiple",
+          [
+            {
+              "t": "fill",
+              "p": "18 × 5 = 9 × ____ = ____",
+              "a": [
+                "10",
+                "90"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "22 × 5 = 11 × 10 = ____",
+              "a": [
+                "110"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 × 19 = 6 × 20 - 6 = ____",
+              "a": [
+                "114"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "15 × 21 = 15 × 20 + 15 = ____",
+              "a": [
+                "315"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which method makes 25 × 12 easy?",
+              "opts": [
+                "Halve 12 and double 25 to get 6 × 50 = 300",
+                "Add 25 twelve times",
+                "Multiply 25 by 2 and add 12",
+                "Subtract 12 from 25"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Multiplying bigger numbers",
+      "day": 9,
+      "sections": [
+        [
+          "A. Products",
+          [
+            {
+              "t": "fill",
+              "p": "32 × 8 = ____",
+              "a": [
+                "256"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "47 × 36 = ____",
+              "a": [
+                "1692",
+                "1,692"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "345 × 6 = ____",
+              "a": [
+                "2070",
+                "2,070"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "214 × 15 = ____",
+              "a": [
+                "3210",
+                "3,210"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Word problems",
+          [
+            {
+              "t": "fill",
+              "p": "A shop sells 36 bags of dal at ₹125 a bag. It earns ₹____.",
+              "a": [
+                "4500",
+                "4,500"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Anita buys 15 notebooks at ₹24 each and 12 pens at ₹18 each. How much does she pay?",
+              "opts": [
+                "₹540",
+                "₹576",
+                "₹600",
+                "₹396"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A dairy gets 12 litres from each of 150 families. The total is ____ litres.",
+              "a": [
+                "1800",
+                "1,800"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Show how you work out 47 × 36 using the parts 40 + 7 and 30 + 6. Write all four partial products.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Patterns and puzzles",
+      "day": 12,
+      "sections": [
+        [
+          "A. Patterns",
+          [
+            {
+              "t": "mcq",
+              "p": "16 × 44 = 704. So 8 × 88 is",
+              "opts": [
+                "352",
+                "704",
+                "1,408",
+                "176"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If 16 × 44 = 704, then 16 × 22 = ____.",
+              "a": [
+                "352"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If 16 × 44 = 704, then 32 × 44 = ____.",
+              "a": [
+                "1408",
+                "1,408"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "11 × 54 = ____",
+              "a": [
+                "594"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "65 × 65 = ____",
+              "a": [
+                "4225",
+                "4,225"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Check the method",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena says 46 × 59 = 46 × 60 - 46. What is the answer?",
+              "opts": [
+                "2,714",
+                "2,806",
+                "2,760",
+                "2,668"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "99 × 15 = 100 × 15 - ____ = 1,485",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which gives 101 × 42?",
+              "opts": [
+                "100 × 42 + 42",
+                "100 × 42 + 100",
+                "101 × 40",
+                "100 × 40 + 42"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Doubling and tripling",
+          [
+            {
+              "t": "fill",
+              "p": "You start with 2 coins and triple them each day. On day 4 you have ____ coins.",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "The king's three choices grow by doubling, tripling and multiplying by 5. Which would you choose and why? What did you learn about starting small?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Arrays of pouches (page 72)",
+      "day": 2,
+      "mins": 15,
+      "need": [
+        "24 beans or buttons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 3 rows of 8 beans.",
+        "Count the total.",
+        "Turn the paper round to see 8 rows of 3.",
+        "Write both facts.",
+        "Do the same for 4 × 6 and 5 × 10."
+      ],
+      "outcome": "A set of arrays showing that the order of two numbers does not change the product."
+    },
+    {
+      "id": "a2",
+      "title": "Digit sliders for ×10 and ×100 (page 72)",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "cards for digits 0 to 9 and zero",
+        "a place value chart on paper"
+      ],
+      "steps": [
+        "Put the digits of 45 under H, T and O.",
+        "Multiply by 10: slide each digit one column left.",
+        "Fill the gap with a zero card.",
+        "Multiply by 100: slide two columns.",
+        "Try 63, 120 and 708."
+      ],
+      "outcome": "A feel for how digits move when we multiply by 10 and 100."
+    },
+    {
+      "id": "a3",
+      "title": "Five-rupee and ten-rupee coins (page 74)",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "paper discs marked ₹5 and ₹10"
+      ],
+      "steps": [
+        "Make 18 discs marked ₹5.",
+        "Swap pairs of them for ₹10 discs.",
+        "Count the ₹10 discs.",
+        "Say why the total did not change.",
+        "Try 24 × 5."
+      ],
+      "outcome": "A picture of why halving one number and doubling the other keeps the product the same."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: our kitchen waste (page 77)",
+      "day": 6,
+      "mins": 20,
+      "need": [
+        "a bucket",
+        "a kitchen scale, if you have one",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Collect the vegetable and fruit waste for 3 days.",
+        "Weigh it or count bowlfuls.",
+        "Work out the waste for one day.",
+        "Estimate a month and a year.",
+        "Talk about what could be done with the waste."
+      ],
+      "outcome": "A real estimate of how much waste your kitchen makes in a year."
+    },
+    {
+      "id": "a5",
+      "title": "Maths in life: the family's milk (page 81)",
+      "day": 8,
+      "mins": 12,
+      "need": [
+        "a notebook",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Find how much milk the family uses in a day.",
+        "Multiply for a week and a month.",
+        "Find the price of a litre.",
+        "Work out the cost for a month.",
+        "Talk about where the milk comes from."
+      ],
+      "outcome": "A table of the family's milk use and cost."
+    },
+    {
+      "id": "a6",
+      "title": "Everyone does maths: doubling growth",
+      "day": 11,
+      "mins": 10,
+      "need": [
+        "counters"
+      ],
+      "steps": [
+        "Start with 1 counter.",
+        "Double it again and again, and write the numbers.",
+        "Stop after 6 doublings.",
+        "Say how many there are.",
+        "Talk about why growth by doubling slows down in nature."
+      ],
+      "outcome": "A table of doubling: 1, 2, 4, 8, 16, 32, 64."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The farmers of Kaira, Gujarat, and the Amul cooperative",
+      "idea": "In 1946, milk farmers in Kaira district of Gujarat, led by Tribhuvandas Patel with the support of Sardar Vallabhbhai Patel, formed a cooperative so they could sell milk themselves instead of selling cheaply to one buyer. The cooperative later became known as Amul. Dr Verghese Kurien joined and helped to build it. In India, women do a large part of the work of looking after milk animals.",
+      "then": "Many people did not think small farmers could run a big business. The farmers kept going, and the cooperative grew as more villages joined.",
+      "now": "The cooperative idea spread across India, and many women now run dairy cooperatives. Historians and economists still discuss the full picture, including who benefits most and how much women's work is recognised.",
+      "status": "accepted",
+      "ask": "If each farmer sold milk alone, what could go wrong? What do farmers gain from joining together? Who does the milk work in your area?",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 70 × 600? How many zeros are in the answer?",
+      "a": "42,000. Multiply 7 × 6 = 42 and add three zeros."
+    },
+    {
+      "q": "Find 6 × 19 using the nearest multiple.",
+      "a": "6 × 20 − 6 = 114."
+    },
+    {
+      "q": "Find 36 × 25 by halving and doubling.",
+      "a": "Halve 36 to 18 and double 25 to 50, then halve 18 to 9 and double 50 to 100: 9 × 100 = 900."
+    },
+    {
+      "q": "Find 47 × 23 by splitting.",
+      "a": "47 × 20 = 940 and 47 × 3 = 141; 940 + 141 = 1,081."
+    },
+    {
+      "q": "Find 325 × 12.",
+      "a": "325 × 10 = 3,250 and 325 × 2 = 650; 3,250 + 650 = 3,900."
+    },
+    {
+      "q": "Why is 8 × 125 the same as 125 × 8?",
+      "a": "Turn an array of 8 rows and 125 columns on its side; the number of squares does not change."
+    },
+    {
+      "q": "Find 99 × 99 using 99 × 100.",
+      "a": "99 × 100 = 9,900; subtract 99 to get 9,801."
+    },
+    {
+      "q": "Why does starting small win in the king's reward?",
+      "a": "Multiplying by 5 each day grows faster than doubling or tripling, so by day 7 the small start is far ahead."
+    }
+  ]
+}

@@ -1,0 +1,922 @@
+{
+ "key": "ncert|math|4|13",
+ "board": "ncert",
+ "subj": "math",
+ "level": 4,
+ "n": 13,
+ "title": "The Transport Museum",
+ "source": "NCERT Maths Mela, Class 4, Chapter 13 (pages 184–202)",
+ "summary": "Your child multiplies by 10 and 100 by thinking in tens and hundreds, builds the tables of 14 and 15 by splitting and doubling, and multiplies two 2-digit numbers by cutting a rectangle into four parts. They divide by taking away groups, find what dividing by 10 and 100 does, and solve problems from a transport museum, trains, boats, a brick kiln and a ticket counter. The big ideas: a multiplication is the area of a rectangle, and splitting numbers in different ways gives the same answer.",
+ "goals": [
+  "By the end your child can multiply a number by 10 and by 100 and say it as tens and hundreds.",
+  "By the end your child can build the times-14 and times-15 tables by splitting and doubling.",
+  "By the end your child can multiply two 2-digit numbers by splitting them into tens and ones.",
+  "By the end your child can divide by taking away groups and say what the remainder means in a story.",
+  "By the end your child can use halving and doubling to find a product and say why it works."
+ ],
+ "words": [
+  [
+   "product",
+   "the answer to a multiplication"
+  ],
+  [
+   "tens",
+   "groups of ten; 14 tens is 140"
+  ],
+  [
+   "hundreds",
+   "groups of one hundred; 12 hundreds is 1200"
+  ],
+  [
+   "split",
+   "to break a number into parts that are easier to use, such as 15 = 10 + 5"
+  ],
+  [
+   "double",
+   "two times a number"
+  ],
+  [
+   "halve",
+   "to share into two equal parts"
+  ],
+  [
+   "remainder",
+   "what is left after dividing into equal groups"
+  ],
+  [
+   "estimate",
+   "a close guess made with easy numbers"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Seats in rows and the mystery matrix",
+   "goal": "Open with rows of seats in a bus, solve the mystery matrix by times tables, and see ten times a number as tens (pages 184 and 185).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Seats in a bus",
+     "mins": 7,
+     "do": "Ask your child to picture a bus with 10 rows of seats and 4 seats in each row. Ask 'How many people can sit?' Let them draw it on paper as 10 rows of 4 dots and write 10 × 4 = 40. Ask 'If the bus had 4 rows of 10 seats, would the number be the same?' Let them check by turning the paper. Say 'Today's chapter is about a museum of vehicles, and we will multiply bigger numbers in clever ways.'"
+    },
+    {
+     "kind": "do",
+     "title": "Mystery matrix (page 184)",
+     "mins": 15,
+     "do": "Open page 184. The 'Mystery Matrix' is a puzzle: the yellow boxes need single-digit numbers, the white boxes hold products, and the orange and blue boxes give the products of the rows and columns. Ask your child to look for products they know from the tables: 56 is 7 × 8, 63 is 7 × 9, 54 is 6 × 9, 48 is 6 × 8, 45 is 5 × 9, 42 is 6 × 7, 32 is 4 × 8, 21 is 3 × 7. Let them guess a pair for one box, then test it against the other boxes in the same row and column. If the test fails, say 'Good. Now we know that was not it. Try another pair.' Finish whatever they can; leave the rest for tomorrow."
+    },
+    {
+     "kind": "do",
+     "title": "Times-10: tens blocks (page 185)",
+     "mins": 15,
+     "do": "Page 185, Times-10. Use ten-sticks (bundles of 10 matchsticks tied with a rubber band, or the tens blocks from the book's last pages). 2 × 10 is 2 tens, which is 20. 5 × 10 is 5 tens, which is 50. 8 × 10 is 80. Then 10 × 10: 10 tens make 1 hundred, 100. Ask 'What happens to the number when we multiply by 10?' Listen for 'it becomes tens' or 'a zero comes at the end'. Say the zero is a result of place value and not a trick: each ten is 10 ones, so 3 tens is 30."
+    },
+    {
+     "kind": "talk",
+     "title": "Why does the zero come?",
+     "mins": 8,
+     "do": "Ask 'Why does 7 × 10 end in 0?' (7 tens have no ones.) Ask 'What is 10 × 10?' (100, 10 tens make 1 hundred, the place value moves.) Say 'We write numbers with place value, and this is a human choice: the Romans wrote X for ten and C for a hundred, with no place value, so multiplying was harder for them.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 184–185",
+    "paper and pencil",
+    "bundles of 10 matchsticks or ice-cream sticks with rubber bands (or paper strips)",
+    "tens blocks if you have them"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Times-15: splitting an arrangement",
+   "goal": "Count a 5 by 15 arrangement by splitting it and build the table of 15 (pages 185 and 186).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "5 × 15 by splitting (page 185)",
+     "mins": 13,
+     "do": "Look at the arrangement of pebbles on page 185 with 5 rows of 15. Make the same with beans on the table: 5 rows of 15 beans, with a pencil line after the tenth bean in each row. Ask 'How many beans are on the left of the line? How many on the right?' (5 × 10 = 50, 5 × 5 = 25.) 'How many in all?' (75.) Write: 5 × 15 = 5 × 10 + 5 × 5 = 50 + 25 = 75. Ask 'Why does this work?' (Each row has 15 = 10 + 5.)"
+    },
+    {
+     "kind": "do",
+     "title": "Build the times-15 table (page 186)",
+     "mins": 14,
+     "do": "Page 186. Use the same split to fill 1 × 15 up to 10 × 15: 15, 30, 45, 60, 75, 90, 105, 120, 135, 150. Let your child do each by 'n tens plus n fives'; 4 × 15 = 40 + 20 = 60. Ask 'What patterns do you see?' (The answers go up by 15 each time; the ones digit goes 5, 0, 5, 0.) 'What times table is this the same as?' (Skip counting by 15.)"
+    },
+    {
+     "kind": "think",
+     "title": "Compare times-5 and times-15 (page 186)",
+     "mins": 10,
+     "do": "Write the times-5 and times-15 tables side by side: 5, 10, 15, 20... and 15, 30, 45, 60... Ask your child to subtract each pair: 15 − 5 = 10, 30 − 10 = 20, 45 − 15 = 30. Ask 'What do you notice?' (The gap is 10 each time, then 20, then 30: it is n tens.) Ask 'Why?' (15 is 10 + 5, so 15 × n = 10 × n + 5 × n.)"
+    },
+    {
+     "kind": "talk",
+     "title": "Which table would you like to build next?",
+     "mins": 8,
+     "do": "Page 187, question 3 suggests tables for 11 to 20. Ask your child to pick one (for example 12). Let them think how they would build it: 10 times n plus 2 times n. Write down the first three answers and keep them for day 3."
+    }
+   ],
+   "need": [
+    "Textbook pages 185–186",
+    "75 beans or buttons",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Splitting into equal groups and doubling",
+   "goal": "Make tables by splitting a number into two equal halves, and meet an arrangement in a maize cob (pages 187 and 188).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Tara's wheels (page 187)",
+     "mins": 12,
+     "do": "Open page 187. Tara arranges wheels in 3 rows of 14 and splits each row into two equal parts, 7 and 7. So 3 × 14 = double of 3 × 7 = double 21 = 42. For 6 × 14 she does double 6 × 7 = double 42 = 84. Ask 'Why does halving the row help?' (Seven is easier to multiply by than fourteen, and the two halves are equal, so we double.) Make the arrangement with beans: 3 rows of 14, a pencil line after 7 beans."
+    },
+    {
+     "kind": "do",
+     "title": "Times-14 table by doubling (page 188)",
+     "mins": 12,
+     "do": "Ask your child to write the times-7 table (7, 14, 21, 28, 35, 42, 49, 56, 63, 70) and double each to get the times-14 table: 14, 28, 42, 56, 70, 84, 98, 112, 126, 140. Ask 'Which other tables can we make by doubling? Which by halving?' Answers to listen for: 12 (double of 6), 16 (double of 8), 18 (double of 9), 20 (double of 10), 24 (double of 12)."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: rows in a maize cob",
+     "mins": 13,
+     "do": "Do Activity a2. Count the rows and the kernels in each row on a corn cob, and multiply.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Which method do you like?",
+     "mins": 8,
+     "do": "Ask 'We did 5 × 15 by tens and fives, and 3 × 14 by halves. Which do you like? Why?' Say that people have invented many ways to multiply, in different countries, and that more than one way is right. What matters is that the answer is the same."
+    }
+   ],
+   "need": [
+    "Textbook pages 187–188",
+    "an ear of maize (bhutta) or a picture of one; a hairpin or toothpick for marking rows",
+    "beans",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Tens of tens, and times-10 with bigger numbers",
+   "goal": "Multiply a number by 10 and by multiples of 10, thinking in tens (pages 188 to 190).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Tens of numbers (page 188)",
+     "mins": 12,
+     "do": "Open page 188. Read 14 × 10 = 14 tens = 10 tens + 4 tens = 100 + 40 = 140. Ask your child to do the four in the box: 15 × 10 = 150, 16 × 10 = 160, 19 × 10 = 190, 20 × 10 = 200. Say 'Say it as 15 tens, then say the number'. Page 189: 30 × 10 = 300, 40 × 10 = 400, 50 × 10 = 500, 60 × 10 = 600, 70 × 10 = 700, 80 × 10 = 800. A tempo traveller carries 10 people; 26 of them carry 260 people."
+    },
+    {
+     "kind": "do",
+     "title": "Multiplying by 20, 30, 40 (page 189)",
+     "mins": 14,
+     "do": "Page 189. Read the three ways to find 12 × 20: (1) 10 × 20 and 2 × 20 = 200 + 40 = 240; (2) 12 × 10 twice = 120 + 120 = 240; (3) 20 is 2 tens, so 12 × 2 tens = 24 tens = 240. Ask which way they like. Then page 190: 24 × 40 = 960, 13 × 30 = 390, 50 × 60 = 3000, 43 × 60 = 2580, 70 × 80 = 5600. Say 'First multiply the front numbers (24 × 4 = 96) and then think of the tens (96 tens = 960)'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: tens and tables (core)",
+     "mins": 14,
+     "do": "Do Worksheet 1. Let your child say each answer in tens first ('14 tens') and then as a number ('140').",
+     "ref": "ws1"
+    },
+    {
+     "kind": "talk",
+     "title": "Check a pattern",
+     "mins": 5,
+     "do": "Ask 'What is 3 × 4? 30 × 4? 30 × 40? 300 × 40?' Write 12, 120, 1200, 12000. Ask 'What changes each time?' (A zero, because we multiply by ten again.)"
+    }
+   ],
+   "need": [
+    "Textbook pages 188–190",
+    "paper and pencil",
+    "tens sticks if needed"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "A bigger multiplication: 15 × 14",
+   "goal": "Use a rectangle cut into four pieces to multiply two 2-digit numbers, and divide by taking away (pages 190 to 192).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "The toy train (page 190)",
+     "mins": 8,
+     "do": "Open page 190. The toy train has 15 coaches, each seating 14 children. How many can sit? We need 15 × 14. Say 'We split both numbers: 15 is 10 and 5; 14 is 10 and 4. The rectangle has four parts.' Show the rectangle on page 191: 10 × 10 = 100, 10 × 4 = 40, 5 × 10 = 50, 5 × 4 = 20. Add 100 + 40 + 50 + 20 = 210."
+    },
+    {
+     "kind": "exp",
+     "title": "Cut the grid",
+     "mins": 15,
+     "do": "Do Experiment e1. Draw a rectangle that is 15 squares long and 14 squares high on squared paper, cut it into four pieces and count each. This shows why splitting works.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "324 children: how many coaches? (page 191)",
+     "mins": 12,
+     "do": "Read the division on page 191. 324 children and 14 children in each coach. The book takes away groups: 140 (10 coaches), 140 (10 more coaches), 14 (1 coach), 28 (2 coaches). 10 + 10 + 1 + 2 = 23 coaches, with 2 children left over. Ask 'What do we do with the remaining 2 children?' Let your child decide: another coach is needed for them. So 24 coaches are needed. Say that the remainder is real: it is not just a number."
+    },
+    {
+     "kind": "do",
+     "title": "Let Us Solve (page 192)",
+     "mins": 10,
+     "do": "Do a) 25 × 34 = 850, b) 16 × 43 = 688, c) 68 × 12 = 816, d) 39 × 13 = 507. For the division, e) 125 ÷ 15 = 8 remainder 5, f) 94 ÷ 11 = 8 remainder 6, g) 440 ÷ 22 = 20, h) 508 ÷ 18 = 28 remainder 4. Ask them to check division by multiplying the answer and adding the remainder."
+    }
+   ],
+   "need": [
+    "Textbook pages 190–192",
+    "squared paper, scissors, coloured pencils",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Hundreds",
+   "goal": "Multiply by 100 and multiples of 100 and see how the numbers grow (pages 192 to 194).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Times 100 (page 192)",
+     "mins": 12,
+     "do": "Open page 192. 2 × 100 = 2 hundreds = 200; 5 × 100 = 500; 8 × 100 = 800. Ask 'What happens when we put 10 hundreds together?' (1000, one thousand.) 11 × 100 = 11 hundreds = 1000 + 100 = 1100; 12 × 100 = 1200; 15 × 100 = 1500; 20 × 100 = 2000; 27 × 100 = 2700; 70 × 100 = 7000. Let your child say each as 'n hundreds'."
+    },
+    {
+     "kind": "do",
+     "title": "30 × 100, 24 × 100 and 80 × 50 (page 193)",
+     "mins": 13,
+     "do": "Page 193. 30 × 100 = 3000; 40 × 100 = 4000; 50 × 100 = 5000; 24 × 100 = 2400; 53 × 100 = 5300; 19 × 100 = 1900. Then 'We know 80 × 100 = 8000. Find 80 × 50.' Ask 'Is 50 half of 100? So what is 80 × 50?' (Half of 8000, which is 4000.) Then 40 × 50 = 2000."
+    },
+    {
+     "kind": "do",
+     "title": "11 × 200 in three ways (page 194)",
+     "mins": 12,
+     "do": "Read the three ways to find 11 × 200: 10 × 200 and 1 × 200 = 2000 + 200 = 2200; or 11 × 100 twice = 1100 + 1100 = 2200; or 11 × 2 hundreds = 22 hundreds = 2200. Then 11 × 100 = 1100, 22 × 100 = 2200, 11 × 200 = 2200, 22 × 200 = 4400. Ask 'What do you notice?' (11 × 200 and 22 × 100 are the same: half and double.) Then 18 × 100 = 1800, 5 × 500 = 2500, 15 × 200 = 3000, 14 × 300 = 4200, 23 × 200 = 4600, 7 × 800 = 5600."
+    },
+    {
+     "kind": "think",
+     "title": "Half and double",
+     "mins": 8,
+     "do": "Ask 'If I halve one number and double the other, what happens to the answer?' Try: 11 × 200 = 22 × 100. 15 × 200 = 30 × 100. 7 × 800 = 14 × 400. Ask 'Why does it stay the same?' (We moved one factor of 2 from one side to the other.) Say that this idea is true for all numbers."
+    }
+   ],
+   "need": [
+    "Textbook pages 192–194",
+    "paper and pencil",
+    "hundreds blocks or paper squares (optional)"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Patterns and a very big multiplication",
+   "goal": "Look at number families and multiply 3-digit numbers (pages 195 and 196).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Sets A, B and C (page 195)",
+     "mins": 15,
+     "do": "Page 195. Set A: 14 × 100 = 1400, 14 × 10 = 140, 14 × 1 = 14; 14 × 500 = 7000, 14 × 50 = 700, 14 × 5 = 70; 7 × 500 = 3500, 7 × 50 = 350, 7 × 5 = 35; 7 × 250 = 1750, 7 × 25 = 175, 7 × 10 = 70. Ask 'What is the relationship between the numbers in each line?' (Each is ten times the next.) Then Set B using these ideas: 30 × 100 = 3000, 30 × 10 = 300, 30 × 1 = 30; 30 × 200 = 6000, 30 × 20 = 600, 30 × 2 = 60; 15 × 100 = 1500, 15 × 10 = 150, 15 × 1 = 15; 15 × 200 = 3000, 15 × 20 = 300, 15 × 2 = 30. Set C: 44 × 10 = 440, 22 × 20 = 440, 16 × 100 = 1600, 4 × 400 = 1600."
+    },
+    {
+     "kind": "read",
+     "title": "Vande Bharat Mission (page 195–196)",
+     "mins": 8,
+     "do": "Read the note on page 195 about Vande Bharat, the mission that brought home Indians who were stuck abroad in the COVID-19 pandemic; it began in May 2020. The book says that 64 flights carried 152 people each in the first week. Ask 'How can we work out the total?' We need 64 × 152. Say we have not met a 2-digit by 3-digit multiplication yet but we can split: 64 is 60 and 4; 152 is 100, 50 and 2."
+    },
+    {
+     "kind": "do",
+     "title": "64 × 152 on a grid (page 196)",
+     "mins": 15,
+     "do": "Draw the grid as in the book: rows 60 and 4, columns 100, 50 and 2. 60 × 100 = 6000, 60 × 50 = 3000, 60 × 2 = 120, 4 × 100 = 400, 4 × 50 = 200, 4 × 2 = 8. Add the row totals 9120 and 608: 9728. Ask your child to add all six numbers. Ask 'Is the answer sensible? 64 is about 60 and 152 is about 150: 60 × 150 = 9000.' Estimate first, then multiply."
+    },
+    {
+     "kind": "talk",
+     "title": "Snake boats",
+     "mins": 7,
+     "do": "Read the box about the snake boat (vallam kali) of Kerala, 30 to 35 metres long, with 64 to 128 people rowing; the book says that the boat-making technique is about 800 years old and the race is held in the monsoon, ending with Onam. Ask 'Who rows these boats? Who builds them?' Say that these boats are rowed by large teams in rhythm. Ask who teaches the rowing and the boat-building skills, and how they are passed on. Ask 'How many people can ride in 12 boats of 64? (768)'."
+    }
+   ],
+   "need": [
+    "Textbook pages 195–196",
+    "paper and pencil",
+    "squared paper (optional)"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Dividing big numbers and dividing by 10 and 100",
+   "goal": "Divide 960 by 64, and see what dividing by 10 and 100 does (pages 196 to 198).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Boats and volunteers (page 197)",
+     "mins": 12,
+     "do": "Open page 197. 960 volunteers, 64 in each boat. How many boats? Take away groups of 64: 10 boats use 640 people, 320 are left; 5 boats use 320; 0 left. So 10 + 5 = 15 boats. Ask 'Check by multiplying.' (15 × 64 = 960.) Then Let Us Solve: a) 237 × 28 = 6636, b) 140 × 16 = 2240, c) 389 × 57 = 22173; d) 807 ÷ 24 = 33 remainder 15, e) 692 ÷ 33 = 20 remainder 32, f) 996 ÷ 45 = 22 remainder 6. Choose three to do now."
+    },
+    {
+     "kind": "do",
+     "title": "Dividing by 10 and 100 (pages 197–198)",
+     "mins": 14,
+     "do": "A farmer packs rice in 10 kg sacks. 60 kg needs 6 sacks, 600 kg needs 60 sacks. If a sack held 100 kg, 600 kg would need 6 sacks. 60 ÷ 10 = 6; 600 ÷ 10 = 60; 600 ÷ 100 = 6; 40 ÷ 10 = 4; 400 ÷ 10 = 40; 400 ÷ 100 = 4. Then 4 ÷ 2 = 2, 40 ÷ 20 = 2, 400 ÷ 200 = 2. Ask 'What do you notice when you take a zero off both numbers?' (The answer stays the same.) Say why: 40 ÷ 20 asks how many 20s are in 40, the same as how many 2 tens are in 4 tens."
+    },
+    {
+     "kind": "do",
+     "title": "Bananas and Eid money (page 198)",
+     "mins": 8,
+     "do": "870 bananas in bunches of 10: 87 bunches. ₹1000 for 10 grandchildren: ₹100 each. Ask your child to write the division statement for each: 870 ÷ 10 = 87 and 1000 ÷ 10 = 100. Ask 'What does ₹100 look like? How many notes?'"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: split, multiply, divide (stretch)",
+     "mins": 11,
+     "do": "Do Worksheet 2. Let your child try each item without a calculator and write the splitting steps next to each answer.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 196–198",
+    "paper and pencil",
+    "play money (optional)"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "The museum and the market: real problems",
+   "goal": "Use multiplication and division on real prices, train coaches and coins (pages 198 to 201).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Punjab Mail (page 198)",
+     "mins": 9,
+     "do": "Read the box about the Punjab Mail: its first journey was on 12 October 1912 between Mumbai and Peshawar (the book says). The first train had 6 coaches: 3 carried 96 passengers and 3 carried goods, says the book. If the 96 were shared equally among 3 coaches, each carried 32. Today it runs from Mumbai to Ferozepur with 24 coaches; if each carries 72 people, 24 × 72 = 1728. Ask 'Check 24 × 72 by splitting: 24 × 70 = 1680, 24 × 2 = 48.'"
+    },
+    {
+     "kind": "do",
+     "title": "Goa bus, brick kiln and Chilika (pages 199)",
+     "mins": 14,
+     "do": "Page 199. Problem 2: Amala, her 35 classmates and 6 teachers go on a sightseeing bus with 25 seats, 2 people per seat. 36 children and 6 teachers: 42 people, so 21 seats. Enough seats: 25 × 2 = 50. Tickets: children ₹359 each (36 × 359 = 12,924), teachers ₹899 each (6 × 899 = 5,394). Problem 3: Kedar's kiln makes 125 bricks a day: in 30 days 3750 bricks; at ₹9 each that is ₹33,750. Problem 4: 8 people go to see dolphins at Chilika: bus ₹60 each and a boat ₹1200 for all: ₹60 × 8 + ₹1200 = ₹1680, so ₹210 each, if everyone pays their own bus ticket and shares the boat cost equally."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: plan a trip",
+     "mins": 12,
+     "do": "Do Activity a1. Plan a day trip for your family by bus or train, finding the fares from a ticket, a website or by asking, and work out the total cost.",
+     "ref": "a1"
+    },
+    {
+     "kind": "do",
+     "title": "Chinnu's coins (page 201)",
+     "mins": 10,
+     "do": "Ticket for the amusement park is ₹750. Bujji has ₹200 notes: needs 4 notes (₹800), gets ₹50 change. Munna has ₹50 notes: 15 notes, no change. Balu has ₹20 notes: needs 38 notes (₹760), gets ₹10 change. Chinnu has ₹5 coins: 150 coins, no change. Sansu has ₹2 coins: 375 coins, no change. Ask 'Who pays exactly? What do those amounts have in common?' (750 is a multiple of 50, 5 and 2.) 'How long would the cashier take to count Chinnu's 150 coins at one coin per second?' (150 seconds, 2 and a half minutes.)"
+    }
+   ],
+   "need": [
+    "Textbook pages 198–201",
+    "paper and pencil",
+    "a bus or train fare list, or an online fare page",
+    "a calculator for checking only (optional)"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Teens pattern, review and teach it back",
+   "goal": "Find a pattern in multiplying numbers from 11 to 19, review and teach it back (pages 201 and 202).",
+   "steps": [
+    {
+     "kind": "think",
+     "title": "The pattern in 12 × 13 (page 201)",
+     "mins": 10,
+     "do": "Page 201, question 2: 12 × 13 = 156, 11 × 14 = 154, 13 × 13 = 169, 11 × 12 = 132. Ask 'Look at the digits. What do you notice?' Clue: the last digit is the ones digits multiplied (2 × 3 = 6, 1 × 4 = 4, 3 × 3 = 9, 1 × 2 = 2), and the middle digit is the sum of the ones digits (2 + 3 = 5, 1 + 4 = 5, 3 + 3 = 6, 1 + 2 = 3) and the first digit is 1. For two numbers 1a and 1b: product = 100 + 10 × (a + b) + a × b. The formula always works; when the parts add to 10 or more, the digits carry. Try 14 × 16: 100 + 100 + 24 = 224."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: patterns and puzzles (challenge)",
+     "mins": 15,
+     "do": "Do Worksheet 3. Section A is on the teens pattern from the page. In section B about notes and coins, let your child use paper play money if they want.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud one at a time. If your child is unsure, ask them to show with a rectangle or tens blocks."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 10,
+     "do": "Ask your child to teach you how to find 15 × 14 with a rectangle, and why 5 × 15 can be found as 5 × 10 and 5 × 5. Listen for 'split' and 'add'. Then ask 'What is one place where you would use bigger multiplication, like counting seats on a train or money in a shop?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 201–202",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Tens, tables and splitting",
+   "day": 4,
+   "sections": [
+    [
+     "A. Times ten",
+     [
+      {
+       "t": "fill",
+       "p": "5 × 10 = ____",
+       "a": [
+        "50"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "14 × 10 = ____",
+       "a": [
+        "140"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "26 × 10 = ____",
+       "a": [
+        "260"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "30 × 10 = ____",
+       "a": [
+        "300"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "12 × 20 = ____",
+       "a": [
+        "240"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "16 × 10 is the same as",
+       "opts": [
+        "16 tens, or 160",
+        "16 ones, or 16",
+        "6 tens, or 60",
+        "160 tens"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Tables by splitting",
+     [
+      {
+       "t": "fill",
+       "p": "5 × 15 = 5 × 10 + 5 × 5 = 50 + ____ = ____",
+       "a": [
+        "25",
+        "75"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3 × 15 = ____",
+       "a": [
+        "45"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "10 × 15 = ____",
+       "a": [
+        "150"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "6 × 14 = double of 6 × 7 = double of 42 = ____",
+       "a": [
+        "84"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The numbers in the times-15 table end in",
+       "opts": [
+        "5 or 0",
+        "1 or 6",
+        "3 or 8",
+        "2 only"
+       ],
+       "a": 0
+      },
+      {
+       "t": "table",
+       "p": "Make the times-14 table by doubling the times-7 table.",
+       "cols": [
+        "n",
+        "n × 7",
+        "n × 14"
+       ],
+       "rows": 4,
+       "prefill": [
+        "2",
+        "4",
+        "5",
+        "8"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match each multiplication with its answer.",
+       "pairs": [
+        [
+         "2 × 10",
+         "20"
+        ],
+        [
+         "13 × 10",
+         "130"
+        ],
+        [
+         "40 × 10",
+         "400"
+        ],
+        [
+         "25 × 10",
+         "250"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Split, multiply, divide",
+   "day": 8,
+   "sections": [
+    [
+     "A. Multiplying",
+     [
+      {
+       "t": "fill",
+       "p": "15 × 14 = 100 + 40 + 50 + 20 = ____",
+       "a": [
+        "210"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "25 × 34 = ____",
+       "a": [
+        "850"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "16 × 43 = ____",
+       "a": [
+        "688"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "15 × 200 = ____",
+       "a": [
+        "3000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "7 × 250 = ____",
+       "a": [
+        "1750"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "If 80 × 100 = 8000, then 80 × 50 is",
+       "opts": [
+        "4000",
+        "400",
+        "40000",
+        "8050"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "22 × 20 gives the same as",
+       "opts": [
+        "44 × 10",
+        "44 × 20",
+        "11 × 20",
+        "22 × 2"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Dividing",
+     [
+      {
+       "t": "fill",
+       "p": "324 ÷ 14 = ____ remainder ____",
+       "a": [
+        "23",
+        "2"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "960 ÷ 64 = ____",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "125 ÷ 15 = ____ remainder ____",
+       "a": [
+        "8",
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "600 ÷ 100 = ____",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "870 bananas are in bunches of 10. There are ____ bunches.",
+       "a": [
+        "87"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "₹1000 is shared equally among 10 grandchildren. Each gets",
+       "opts": [
+        "₹10",
+        "₹100",
+        "₹1000",
+        "₹110"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "C. Explain",
+     [
+      {
+       "t": "write",
+       "p": "Show two different ways to find 12 × 20, and say which you like better.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Patterns and puzzles",
+   "day": 10,
+   "sections": [
+    [
+     "A. Teens times teens",
+     [
+      {
+       "t": "fill",
+       "p": "12 × 13 = ____",
+       "a": [
+        "156"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "11 × 14 = ____",
+       "a": [
+        "154"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "13 × 13 = ____",
+       "a": [
+        "169"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "For two numbers 1a and 1b between 11 and 19, the product is 100 + 10 × (a + b) + a × b. Use this for 14 × 16.",
+       "opts": [
+        "224",
+        "214",
+        "234",
+        "244"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "17 × 18 = ____",
+       "a": [
+        "306"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Money for the ticket",
+     [
+      {
+       "t": "fill",
+       "p": "A ticket costs ₹750. Munna pays with ₹50 notes. He gives ____ notes.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Chinnu pays with ₹5 coins. She gives ____ coins.",
+       "a": [
+        "150"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Balu pays with ₹20 notes. He needs ____ notes and gets some change.",
+       "a": [
+        "38"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which friends get no change when paying ₹750 with only ₹50 notes, ₹5 coins and ₹2 coins respectively?",
+       "opts": [
+        "Munna, Chinnu and Sansu",
+        "Bujji only",
+        "Balu only",
+        "Nobody"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "C. Big division and ideas",
+     [
+      {
+       "t": "fill",
+       "p": "440 ÷ 22 = ____",
+       "a": [
+        "20"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "774 ÷ 18 = ____",
+       "a": [
+        "43"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "16 × 25 = 8 × 50 = 4 × 100 = ____",
+       "a": [
+        "400"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Draw a rectangle for 15 × 14 and split it into 4 parts. Write the area of each part and the total.",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "Explain why halving one number and doubling the other keeps the product the same.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Cut the grid",
+   "day": 5,
+   "question": "Why does splitting 15 × 14 into four small multiplications give the right answer?",
+   "need": [
+    "squared paper",
+    "scissors",
+    "coloured pencils",
+    "pencil"
+   ],
+   "steps": [
+    "Draw a rectangle on squared paper that is 15 squares long and 14 squares high. Shade the whole rectangle lightly.",
+    "Draw a line to split the length into 10 and 5, and the height into 10 and 4. You now have four rectangles.",
+    "Count the squares in each: 10 by 10, 10 by 4, 5 by 10, 5 by 4. Write each number inside its rectangle.",
+    "Add the four numbers.",
+    "Cut the four rectangles out and put them back together to check they fill the big rectangle exactly.",
+    "Now try a different split, such as 15 as 7 and 8, and see if the total is the same."
+   ],
+   "predict": "Ask: 'How many small squares do you think are in the big rectangle? Will a different split change the total?'",
+   "observe": "The four pieces have 100, 40, 50 and 20 squares, and add to 210 squares. A different split, such as 7 + 8, gives pieces that add to 210 too. The total never changes, only the pieces.",
+   "why": "A multiplication of two numbers is the area of a rectangle. When we split each side into parts, the big rectangle is the sum of the smaller rectangles. So a × b can be found by splitting a or b in any way that is easy and adding the products. That is why splitting is true for all numbers.",
+   "safety": "Scissors: use with care.",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: plan a family trip",
+   "day": 9,
+   "mins": 12,
+   "need": [
+    "paper and pencil",
+    "fare information for a bus or train ride (from a ticket, a booking page or by asking)",
+    "a calculator to check only"
+   ],
+   "steps": [
+    "Choose a place your family could visit by bus or train. Find the fare for one adult and one child (ask a grown-up, look at a ticket, or look online).",
+    "Write how many of each are going. Multiply to get the total cost of the journey one way, and then both ways.",
+    "Add the cost of food for the day: guess a number per person and multiply.",
+    "Round each figure to the nearest 10 and make a quick estimate. Compare it with the exact total.",
+    "Ask 'What would change if two more people came? If we took an auto instead of the bus?'"
+   ],
+   "outcome": "A trip plan with a table of fares, the total cost, an estimate and an exact answer."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: rows in a maize cob",
+   "day": 3,
+   "mins": 13,
+   "need": [
+    "an ear of maize (bhutta) with the husk removed, or a picture of one",
+    "a hairpin or toothpick",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Hold the cob. Look at the rows of kernels running along its length. Mark the first row with a hairpin and count all the rows around the cob. Write the number.",
+    "Ask 'Is your number odd or even?' The number of rows on a maize cob is usually even, often 12, 14, 16 or 18, although the kind of maize matters.",
+    "Count the kernels in one row. Choose a row that goes from bottom to top, and mark every 10th kernel.",
+    "Multiply: the number of rows times the kernels in one row gives an estimate of all the kernels on the cob. Use splitting to multiply.",
+    "Ask 'The plant did not count. How does it make rows so neat?' Tell your child that each kernel comes from a tiny flower on the cob, and the flowers grow in pairs along the rows; scientists study how the plant's genes control the number of rows."
+   ],
+   "outcome": "A count of rows and kernels, an estimate of the total on the cob, and the idea that plants make rows and columns."
+  }
+ ],
+ "voices": [],
+ "check": [
+  {
+   "q": "What is 14 × 10? Say it in tens first.",
+   "a": "14 tens, which is 140."
+  },
+  {
+   "q": "Find 5 × 15 by splitting 15 into 10 and 5.",
+   "a": "5 × 10 = 50 and 5 × 5 = 25, so 75."
+  },
+  {
+   "q": "Find 15 × 14 with a rectangle.",
+   "a": "100 + 40 + 50 + 20 = 210."
+  },
+  {
+   "q": "If 80 × 100 = 8000, what is 80 × 50?",
+   "a": "4000, because 50 is half of 100."
+  },
+  {
+   "q": "324 children are going in coaches with 14 seats each. How many coaches are needed?",
+   "a": "324 ÷ 14 is 23 remainder 2; the remaining 2 children need another coach, so 24 coaches."
+  },
+  {
+   "q": "What is 600 ÷ 10? And 600 ÷ 100?",
+   "a": "60 and 6."
+  },
+  {
+   "q": "Is 12 × 20 the same as 24 × 10? Why?",
+   "a": "Yes, both are 240. Halving 20 to 10 and doubling 12 to 24 keeps the product the same."
+  }
+ ]
+}

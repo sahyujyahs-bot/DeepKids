@@ -1,0 +1,958 @@
+{
+  "key": "ncert|math|4|5",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 5,
+  "title": "Sharing and Measuring",
+  "source": "NCERT Maths Mela, Class 4, Chapter 5 (pages 62–79)",
+  "summary": "Your child shares paper, dhokla, dosas and diyas into equal parts and names the parts as halves, quarters, thirds, fifths and more. They find that more sharers means smaller pieces, name parts like two-fifths, find a fraction of a group, and see by folding that different fractions can name the same amount. The big ideas: parts must be equal in size, a fraction is always a fraction of some whole, and the same amount can have different names.",
+  "goals": [
+    "By the end your child can say what equal parts mean and check whether parts are equal.",
+    "By the end your child can name and write halves, quarters, thirds and fifths.",
+    "By the end your child can say that when a whole is cut into more equal parts, each part is smaller.",
+    "By the end your child can name a fraction such as 2/5 or 3/7 from a picture.",
+    "By the end your child can find a fraction of a group of objects, such as 1/4 of 8.",
+    "By the end your child can show with paper folding that fractions such as 1/2 and 2/4 are the same amount."
+  ],
+  "words": [
+    [
+      "whole",
+      "the full thing, before it is cut or shared"
+    ],
+    [
+      "half",
+      "one of two equal parts, written 1/2"
+    ],
+    [
+      "quarter",
+      "one of four equal parts, written 1/4"
+    ],
+    [
+      "third",
+      "one of three equal parts, written 1/3"
+    ],
+    [
+      "fifth",
+      "one of five equal parts, written 1/5"
+    ],
+    [
+      "fraction",
+      "a number that tells how many equal parts of a whole we have"
+    ],
+    [
+      "equal parts",
+      "parts that are the same size"
+    ],
+    [
+      "numerator",
+      "the top number: how many parts we take"
+    ],
+    [
+      "denominator",
+      "the bottom number: how many equal parts the whole is cut into"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Half or two quarters?",
+      "goal": "Settle Ikra and Samina's argument by folding paper, and learn what makes parts equal (pages 62 and 63).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share one chapati",
+          "mins": 8,
+          "do": "Give your child one chapati or a piece of paper and say 'Share this fairly between you and me.' Watch how they do it. Ask 'How do you know the pieces are equal?' Good answers: 'I folded it and the edges matched', 'I cut and put one on top of the other'. Say 'Fair sharing needs equal pieces. Today we begin to say how big each piece is.'"
+        },
+        {
+          "kind": "read",
+          "title": "Ikra and Samina (page 62)",
+          "mins": 10,
+          "do": "Read page 62: Ikra and her little sister Samina have one drawing sheet. Ikra suggests half of the paper or two quarters. Samina says two quarters sounds bigger and chooses them. Ask 'Who is right? Which would you have chosen? Why?' Listen without saying yes or no. Say 'We are going to test it with paper, not just guess.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold it and see (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1 and the Let Us Discuss questions on page 62. Take two sheets of the same size. Fold one into two equal parts and cut: halves. Fold the other into four equal parts and cut: quarters. Put one half on top of two quarters. Ask 'Do they match? Is Samina's share bigger?' (No: two quarters are the same as a half.) Ask 'Why did Samina think two quarters were more?' (Two is bigger than one, but she forgot the pieces are smaller.)",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Colour the correct halves (page 63)",
+          "mins": 12,
+          "do": "Do Let Us Do 1 and 2 on page 63. Look at the shapes divided into two parts. Colour the ones divided into halves and say how you know. Ask 'Are all the halves the same shape?' (They may have different shapes but must be the same size. A rectangle can be cut down the middle or along the diagonal and both give halves.) For question 2, draw a line to cut a shape in half and test by folding a paper copy. Read the box: when an object is divided into two equal parts, each part is a half, written 1/2."
+        }
+      ],
+      "need": [
+        "Textbook pages 62–63",
+        "two sheets of paper of the same size",
+        "scissors",
+        "a chapati (optional)"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Quarters, and many ways to make halves",
+      "goal": "Make quarters and find different ways to fold a rectangle into halves and quarters (pages 63 to 65).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Divide into quarters (page 64)",
+          "mins": 10,
+          "do": "Do Let Us Do 3 on page 64: divide shapes into 4 equal parts. Read the box: each part is a quarter, written 1/4. Ask 'Is a quarter bigger or smaller than a half?' (Smaller.) 'How many quarters make a whole?' (4.) Then read the Think question: 'How would we write the fraction for each part if we divided an object into 5 equal parts?' (1/5.) Listen. Say 'The number below tells how many equal parts.'"
+        },
+        {
+          "kind": "do",
+          "title": "Many ways to fold (pages 64 and 65)",
+          "mins": 15,
+          "do": "Do Let Us Try 1 and 2 on pages 64 and 65. Take a rectangular paper and fold it in two equal parts in as many ways as you can: down the middle, across, along the diagonal. Count the ways (there are many, including the diagonals). Then find 5 different ways to make four equal parts: four strips, a 2 by 2 grid, and so on. Ask 'The pieces look different. Are they equal? How can you check?' (Cut and place one on top of the other.) Say 'Equal means the same size, not the same shape.'"
+        },
+        {
+          "kind": "do",
+          "title": "Match parts to wholes (page 65)",
+          "mins": 10,
+          "do": "Do question 3 on page 65. Each small part says 'I am 1/2 of...' or 'I am 1/4 of...' and your child matches each part to the whole it belongs to. Ask 'How can a half be small in one picture and big in another?' (Half of a small chapati is smaller than half of a big one.) Say 'A fraction is always a fraction of something. The same fraction of a different whole is a different amount.'"
+        },
+        {
+          "kind": "act",
+          "title": "Fold the chapati",
+          "mins": 10,
+          "do": "Make a chapati or roti with your child (or use paper). Fold it in half, then in half again. Open it: four quarters. Ask 'How many quarters did you take? How many are left?' Share 3 quarters with your child and keep 1. Ask 'How much do I have? How much do you have?' (3/4 and 1/4.) Say 'We can name any piece by saying how many equal parts and how many we take.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 63–65",
+        "paper rectangles",
+        "scissors",
+        "a chapati (optional)"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The dhokla story",
+      "goal": "Follow the dhokla as more and more guests arrive, and see the share get smaller (pages 66 and 67).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Sumedha's dhokla (pages 66 and 67)",
+          "mins": 12,
+          "do": "Read pages 66 and 67 as a story. Sumedha's mother gives her one dhokla to share. First with Vinayak: half and half, so two halves make one whole. Then Kumar arrives and three share. Then Paridhi: four share, one quarter each. Then Idha: five share, one fifth each. Pause at each arrival and ask your child to say each person's share before you read it. Use a round paper for the dhokla and fold it as the story goes."
+        },
+        {
+          "kind": "act",
+          "title": "Act it out with a paper dhokla",
+          "mins": 15,
+          "do": "Cut a big paper circle for the dhokla. Act out the story: your child is Sumedha, you play the guests. Fold the circle into 2, then 3, then 4, then 5 equal parts as each guest arrives. Folding thirds and fifths is tricky: fold roughly and adjust, and say that it is hard. After each fold ask 'What is Sumedha's share now? Is it bigger or smaller?' Write 1/2, 1/3, 1/4, 1/5 in a row. Ask 'What do you notice as the number under the line gets bigger?' (The piece gets smaller.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Why smaller?",
+          "mins": 8,
+          "do": "Ask 'Sumedha's mother made one dhokla. Why does Sumedha get less each time a guest comes?' Good answer: the same dhokla is cut into more pieces. Say 'It is the same amount to share, so more people means smaller shares. This is why a lot of children sharing one sweet each get only a tiny bit.' Ask 'Is that fair? What does fair mean when the dhokla is small and the guests many?'"
+        },
+        {
+          "kind": "do",
+          "title": "Idha gives her share (page 68)",
+          "mins": 10,
+          "do": "Read page 68. Idha does not like dhokla and gives her share to Sumedha. Ask 'How much dhokla does Sumedha get now?' (2/5: her own 1/5 and Idha's 1/5.) Ask 'What if Idha and Vinayak both give their share to her?' (3/5.) Say 'Two pieces of 1/5 make 2/5. We count the pieces: how many, and what size.' Show it with folded paper: colour 2 of the 5 parts."
+        }
+      ],
+      "need": [
+        "Textbook pages 66–68",
+        "big paper circles (cut from newspaper), scissors",
+        "coloured pencils"
+      ],
+      "prep": [
+        {
+          "task": "Cut 3 large paper circles about a plate wide",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Making and using a fraction kit",
+      "goal": "Make a fraction kit and compare pieces to see which is bigger (pages 68 to 70).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Make a fraction kit (Activity a4)",
+          "mins": 18,
+          "do": "Do Activity a4. Cut strips of paper, all the same length (one whole). Leave one whole. Fold and cut the second into 2 equal parts, the third into 3, the fourth into 4, and so on to 10 pieces. Label each piece: 1/2, 1/3, 1/4 and so on. The book gives a kit at the end of the book; if you have it, use it with your own strips. Ask 'Which strip is the longest piece? Which is the shortest?' Stack the pieces to compare. Keep the kit safely for later days.",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Questions with the kit (pages 69 and 70)",
+          "mins": 12,
+          "do": "Do the Let Us Discuss questions on page 69 with your kit: Take two different pieces and compare. 'Which is smaller? Why?' Do Sumedha's claims: when a whole is cut into more parts, each part is smaller (agree). Join five 1/5 pieces: they make a whole. Then fill in page 70 comparisons: 1/5 is smaller than 1/4; 1/9 < 1/6; 1/6 > 1/8. Ask 'How can you tell which is bigger without the kit?' (The one with the smaller number below is cut into fewer parts so each part is bigger.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Half of what?",
+          "mins": 5,
+          "do": "Ask 'Which is bigger: half of a small roti or a quarter of a big paratha?' Listen. Say 'It depends on the size of the whole. A fraction only makes sense if you say what it is a fraction of.' Ask 'Can you give an example from home where a quarter of one thing is bigger than half of another?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use the kit for any item they cannot answer. For the sorting item, ask them to say 'bigger or smaller than a quarter' aloud.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 68–70",
+        "strips of paper of the same length, scissors",
+        "pencil",
+        "your fraction kit"
+      ],
+      "prep": [
+        {
+          "task": "Cut 10 paper strips, each 20 cm long and 3 cm wide",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "A flower garden in fifths and sevenths",
+      "goal": "Name parts of a garden with fractions like two-fifths and three-sevenths (pages 70 to 72).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Idha's flower garden (page 70)",
+          "mins": 12,
+          "do": "Read page 70. Idha has seeds of Rose, Mogra, Lily, Marigold and Jasmine, and plans to plant them equally in her garden, so each takes one fifth. Because she has few Lily seeds, she plants Roses in two parts: Rose is 1/5 + 1/5 = 2/5. Colour the garden pictures. Ask 'What fraction of the garden does each flower take? How much is left?' Say 'Two-fifths means two parts out of five equal ones.'"
+        },
+        {
+          "kind": "do",
+          "title": "Three-fifths, four-fifths, five-fifths (page 71)",
+          "mins": 10,
+          "do": "Look at the next garden pictures on page 71. Rose takes 1/5 + 1/5 + 1/5 = 3/5; then 4/5; and then 5/5, the whole garden. Ask 'What is 5/5?' (A whole.) 'What is 5/5 of anything?' (All of it.) Ask 'If Rose takes 3/5, how much is left for the others?' (2/5.) Use coloured strips or the kit to check."
+        },
+        {
+          "kind": "do",
+          "title": "A garden of seven (pages 71 and 72)",
+          "mins": 10,
+          "do": "Do 'Let Us Do' on pages 71 and 72. Draw a garden divided into 7 equal parts with seven flowers: Mogra, Marigold, Jasmine, Rose, Lily, Hibiscus and Periwinkle. Read tasks a, b and c and plan each garden. In task b, Lily 3/7 + Marigold 2/7 + Periwinkle 2/7 = 7/7, and in task c, Mogra 5/7 + Hibiscus 2/7 = 7/7, so no part is left over. Ask 'Do the named parts add up to a whole garden? What does that tell you about the number on top?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: equal petals and equal segments (Activity a2)",
+          "mins": 13,
+          "do": "Do Activity a2. Look at a hibiscus or similar flower with five petals, and at an orange. Ask 'How many petals? How many equal parts does the flower share the circle into?' Peel and separate an orange: count the segments (often about 8 to 12). Ask 'If the orange has 10 segments, what fraction is one segment? Three segments?' (1/10, 3/10.) Say plainly: nobody asked the plants to do fractions, and their parts are not perfectly equal. But the pattern of equal-looking parts is something you can name with a fraction.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 70–72",
+        "coloured pencils",
+        "a hibiscus or other flower with 5 petals (optional)",
+        "an orange"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Dosas and diyas: fractions in food and sets",
+      "goal": "Make dream dosas with toppings in fractions, and find a fraction of a group of diyas (pages 72 and 73).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Karan's dream dosas (page 72)",
+          "mins": 10,
+          "do": "Read page 72. Karan makes a dosa with several toppings on one dosa: classic potato, spicy onion, chilli paneer and tangy tomato. If a dosa has all four toppings equally, each takes 1/4. Draw the round dosa and colour the four toppings with four colours. Ask 'How do we know each topping has the same share?' (Fold the picture, or divide it by lines through the centre.) Ask 'What if only two toppings share it?' (1/2 each.)"
+        },
+        {
+          "kind": "do",
+          "title": "Do it yourself: write the fractions (page 73)",
+          "mins": 15,
+          "do": "Do 'Do It Yourself' on page 73. For each dosa picture, count the equal parts in all and the parts of each topping, and write fractions like 2/3 or 1/4. Then make Karan's special orders: a dosa with 2/3 spicy onion and 1/3 classic potato (divide a circle into 3 equal parts, colour 2 onion and 1 potato); and the second order on the page, a dosa shared in eighths (for example 3/8 classic potato, 4/8 chilli paneer and 1/8 tangy tomato, which add up to 8/8; check the page for the exact order). Say 'The numbers on top must add up to the number below, because the toppings together cover the whole dosa.'"
+        },
+        {
+          "kind": "do",
+          "title": "A quarter of eight diyas (page 73)",
+          "mins": 10,
+          "do": "Do 'Let Us Explore' on page 73. Meena has 8 diyas and wants to colour 1/4 of them red. Ask 'How do we find a quarter of a group?' (Divide the 8 diyas into 4 equal groups: 2 each.) Colour 2 red. Use 8 beans and group them in 4 groups. Then ask 'What is 1/2 of 8?' (4.) 'What is 3/4 of 8?' (6.) Say 'We can take a fraction of a number of things, not only of a single thing.'"
+        },
+        {
+          "kind": "talk",
+          "title": "A dosa of your own",
+          "mins": 10,
+          "do": "Ask your child to design their own dosa, a pizza or a pani puri plate: 'Choose your toppings and share the circle in fractions.' Write the fractions beside each topping. Ask 'Do your fractions add up to a whole? Can you make one topping take two-thirds of the circle?' Listen. Say 'People make up their own rules for how much each gets. That is what a design is.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 72–73",
+        "paper circles",
+        "coloured pencils",
+        "8 beans or 8 small lamps"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Fractions of a group, and fractions in the kitchen",
+      "goal": "Find a fraction of a collection of things (page 74) and look for fractions in daily life (page 75).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Cookies, hairbands and flowers (page 74)",
+          "mins": 15,
+          "do": "Do Let Us Do 1, 5 and 6 on page 74. Use 12 beans as cookies: share among 3 children (4 each, so each gets 1/3), 6 children (2 each, 1/6), 2 children (6 each, 1/2) and 4 children (3 each, 1/4). Then in question 5 place hairbands on 1/3 of Simran's friends: if there are 9 friends, 3 get hairbands. In question 6 draw flowers in 1/5 of the pots: with 10 pots, 2. Ask 'How did you find a fifth of 10?' (Divide into 5 groups of 2.)"
+        },
+        {
+          "kind": "do",
+          "title": "Barfis and ribbons (page 75)",
+          "mins": 10,
+          "do": "Do 'Let Us Find Fractions in Our Surroundings' on page 75. Question 1: a box of 16 barfis divided into 4 equal parts: 1/4 of 16 is 4 barfis. Draw it. Question 2: Mohan's ribbon is a quarter as long as Rohan's. If Mohan's is one hand-span long, Rohan's is four spans long. Draw both ribbons. Ask 'How can you check Rohan's ribbon is four times?' (Place Mohan's ribbon four times in a row.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: halves and quarters in the kitchen (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1. Cook something simple together with an adult at the stove, for example a small bowl of sheera with 1/4 cup of rava and 1/2 cup of water (or lemonade with 1/2 cup of sugar syrup). Use measuring cups marked 1/4, 1/2 and 1, or make your own marks on a katori with water. Fill the 1/4 cup and ask 'How many of these make one whole cup?' (4.) 'How many make half?' (2.) Let your child pour and measure. Say 'Every cook uses halves and quarters.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Two fractions in your own world",
+          "mins": 5,
+          "do": "Ask your child to find and write two places at home where fractions are used (a clock face: quarter past; a half-litre bottle; a half-kilogram pack). Write them on page 75 under 'Try Yourself'. Ask 'Is it half of something? What is the whole?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 74–75",
+        "12 beans, 10 paper pots",
+        "measuring cups or katoris",
+        "food items: rava, water, sugar, lemon"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Same amount, different names",
+      "goal": "Find that 1/3 and 2/6 are the same amount, using folded paper (pages 76 and 77).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Fold, colour and refold (Experiment e2)",
+          "mins": 18,
+          "do": "Do Experiment e2 and the paper folding task on page 76. Take a rectangular paper. Fold it into three equal parts and unfold. Colour one part: 1/3. Fold it back into three, then fold it in half. Open it: how many equal parts, and how many coloured? (6 parts, 2 coloured: 2/6.) Fold again in half: 12 parts, 4 coloured. Write: 1/3 = 2/6 = 4/12. Ask 'Did the coloured part get bigger or smaller?' (The same.) 'Why do the numbers change but the amount does not?' (The parts are smaller, and more of them are coloured.)",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Let us try: starting with halves (page 77)",
+          "mins": 10,
+          "do": "Do the Let Us Try task: take a new paper and fold it in half, colour one half, then halve every time: 1/2 = 2/4 = 4/8 = 8/16. Ask 'What is happening to the top and bottom numbers?' (Both double.) Ask 'What would 1/2 be in tenths?' (5/10.) Use the fraction kit to check."
+        },
+        {
+          "kind": "talk",
+          "title": "The fraction chart (page 77)",
+          "mins": 10,
+          "do": "Look at the fraction chart on page 77, with strips from a whole to tenths. Answer the questions: how many 1/4s equal 1/2? (2.) Is 1/2 less than or greater than 1? (Less.) Ten pieces of 1/10 make a whole. (True.) Three pieces of 1/6 make a half; two pieces of 1/4 also make a half, so they are equal. How many 1/8 make 1/4? (2.) Which pieces can be put together to make another bigger piece? Say 'Different fractions can name the same amount.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Indian mathematicians and fractions (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 in your own words. Show how an Indian text of long ago would write one half: the 1 above the 2, with no line. Ask the Ask question at the end. Say that people in different places wrote fractions differently, and the line between the two numbers came later.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 76–77",
+        "rectangular paper",
+        "coloured pencils",
+        "your fraction kit"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Are the parts equal? Shading fractions",
+      "goal": "Decide whether shapes are cut into equal parts, test children's claims, and shade fractions (pages 78 and 79).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Which squares are cut into equal parts? (page 78)",
+          "mins": 12,
+          "do": "Do Let Us Do 1 on page 78. Bablu cuts squares so that each piece is equal. Circle the squares cut into equal parts and write the fraction for the shaded part when possible. Ask 'How do you check?' Listen for 'cut it out and put one piece on another', 'count squares', 'fold'. Ask 'A square cut into 3 pieces of different sizes: can we say 1/3? Why not?' (The parts are not equal, so none of them is one third.) Do 2: for each child's claim (1/3, 1/6, 1/5, 1/4, 1/3, 1/4) decide if it is correct; add lines to make equal parts if you need to."
+        },
+        {
+          "kind": "do",
+          "title": "Name and shade (page 79)",
+          "mins": 13,
+          "do": "Do questions 3, 4 and 5 on pages 78 and 79. Name the fraction shown by the coloured parts in each picture. For blue parts, count the equal parts in all and the blue ones. Then shade 2/3, 4/6, 1/4 and 3/4 of the shapes given, and find ways to show 1/8. Ask 'Are 2/3 and 4/6 the same? How can you see it?' (Both cover the same amount of the same shape.) For 1/8: fold a paper three times and colour one part."
+        },
+        {
+          "kind": "think",
+          "title": "Fair or not?",
+          "mins": 8,
+          "do": "Ask 'Samina wanted two quarters because it sounds bigger. Now that you know better, what would you tell her?' Listen. Then ask 'If two children share one laddoo and one child gets a bigger piece, is it a half each? Is it fair? Is it equal?' Say 'Fair means everyone agrees. Equal means the pieces match. They are not always the same: a sick child may need a bigger share, but then we should say so openly.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Do Worksheet 2 (stretch). Let your child use the fraction kit for any item they find hard, and ask them to explain each reasoning item aloud before writing.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 78–79",
+        "coloured pencils",
+        "scissors",
+        "your fraction kit",
+        "paper squares"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review fractions, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Hold up the fraction kit. Ask 'Show me a half. A quarter. What do two quarters make? What is 3/4 of 8? Which is bigger, 1/3 or 1/5? Show me with pieces.' Praise any method and let your child check with the kit."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud before writing. For the question about 'who is right', say there is no single right answer at first; what matters is the reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child answer with the kit or by folding. If an answer is wrong, do not correct at once: ask 'Show me with the kit.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach a soft toy: 'What is a half? A quarter? Why do the pieces get smaller when more people share? What does 3/5 mean?' Then ask the big question: 'Who decides the whole? Is half of ₹100 the same as half of ₹10?' Listen. Say 'A half is always half of something. Choose a different whole and you get a different amount, but the idea of equal parts stays the same.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 62–79",
+        "your fraction kit",
+        "paper",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Halves, quarters and shares",
+      "day": 4,
+      "sections": [
+        [
+          "A. Halves and quarters",
+          [
+            {
+              "t": "mcq",
+              "p": "A paper is divided into 4 equal parts. Each part is:",
+              "opts": [
+                "one half",
+                "one quarter",
+                "one third",
+                "one whole"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is true?",
+              "opts": [
+                "Two quarters are bigger than one half",
+                "Two quarters are equal to one half",
+                "Two quarters are smaller than one half",
+                "Nobody can say"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT one half of a roti?",
+              "opts": [
+                "A roti folded exactly in the middle and cut",
+                "A roti cut into two pieces of the same size",
+                "A roti cut into one big piece and one small piece",
+                "A roti cut through the centre in a different direction"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "4 quarters make ____ whole.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the words to the fraction.",
+              "pairs": [
+                [
+                  "one half",
+                  "1/2"
+                ],
+                [
+                  "one quarter",
+                  "1/4"
+                ],
+                [
+                  "one third",
+                  "1/3"
+                ],
+                [
+                  "one fifth",
+                  "1/5"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. The dhokla",
+          [
+            {
+              "t": "mcq",
+              "p": "A dhokla is shared equally among 4 people. Each gets:",
+              "opts": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "1/5"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "If the dhokla is shared among 5 people, each piece is:",
+              "opts": [
+                "1/4",
+                "1/5",
+                "1/6",
+                "1/10"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "It takes ____ pieces of one-sixth to make a whole dhokla.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Sumedha first shares a dhokla with one friend, so her share is 1/2. Later the same dhokla is shared equally by 8 people. Her share is now:",
+              "opts": [
+                "1/8",
+                "1/2",
+                "1/4",
+                "8"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which fractions are bigger than 1/4?",
+              "items": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "1/8",
+                "1/5"
+              ],
+              "cats": [
+                "Bigger than 1/4",
+                "1/4 or smaller"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Fractions of wholes and groups",
+      "day": 9,
+      "sections": [
+        [
+          "A. Naming parts",
+          [
+            {
+              "t": "fill",
+              "p": "A garden has 5 equal parts. Rose takes 2 parts, Mogra 1 and Lily 1. Jasmine takes the rest: ____/5.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rose has 3 of the 5 equal parts. We write this as:",
+              "opts": [
+                "3/5",
+                "5/3",
+                "1/5",
+                "35"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A garden has 7 equal parts. Mogra takes 3/7. What fraction is NOT Mogra?",
+              "opts": [
+                "3/7",
+                "4/7",
+                "7/7",
+                "1/7"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1/4 of 8 diyas = ____ diyas.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1/4 of 16 barfis = ____ barfis.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1/3 of 12 cookies = ____ cookies.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "3/4 of 8 diyas are red. How many are red?",
+              "opts": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Same amount",
+          [
+            {
+              "t": "fill",
+              "p": "1/2 = ____/4",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1/3 = 2/____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fraction is the same as 1/2?",
+              "opts": [
+                "1/4",
+                "3/6",
+                "2/5",
+                "1/3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger?",
+              "opts": [
+                "1/5",
+                "1/4",
+                "They are equal",
+                "Cannot say"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why does a bigger number below the line (like 1/8 compared with 1/4) mean a smaller piece?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking with fractions",
+      "day": 10,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena eats 1/2 of a chapati and Rohan eats 1/4 of the same chapati. How much of the chapati is eaten?",
+              "opts": [
+                "1/6",
+                "2/6",
+                "3/4",
+                "1/4"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "5 friends share 2 chapatis equally. How much does each get?",
+              "opts": [
+                "1/5 of a chapati",
+                "2/5 of a chapati",
+                "2 chapatis",
+                "5/2 chapatis"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A dosa has 4 equal toppings; 2 of them are onion. Onion covers:",
+              "opts": [
+                "2/4, which is the same as 1/2",
+                "1/4",
+                "3/4",
+                "4/2"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "1/8 + 1/8 + 1/8 + 1/8 = ____/8.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "1 laddoo is shared by 3 children, and 2 laddoos are shared by 6 children. Each child's share is:",
+              "opts": [
+                "The same in both cases",
+                "Bigger in the first",
+                "Bigger in the second",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A child says 'my piece is 1/3' of a pizza cut into 3 pieces of different sizes. Is she right?",
+              "opts": [
+                "Yes, always",
+                "Only if the 3 pieces are equal",
+                "Never",
+                "Only if hers is the biggest"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Samina chose two quarters because it sounded like more than a half. How would you convince her with paper?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Is half of ₹100 the same as half of ₹10? What does this tell you about 'half'?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a rectangle and cut it into 3 equal parts in two different ways. Shade one part in each."
+            },
+            {
+              "t": "write",
+              "p": "Two people share one chapati. One gets a bigger piece because he is very hungry. Is the sharing equal? Is it fair? Is it the same thing?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Half or two quarters?",
+      "day": 1,
+      "question": "Is one half of a paper more than, less than or the same as two quarters of the same paper?",
+      "need": [
+        "2 sheets of paper of the same size",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Fold one sheet into two equal parts and cut along the fold. Label one piece 1/2.",
+        "Fold the second sheet in half, then in half again, to make four equal parts. Cut.",
+        "Put the half on the table. Place two of the quarters on top of it.",
+        "Do they cover the half exactly?",
+        "Try with three quarters. Is that more than the half?"
+      ],
+      "predict": "Ask: 'Which will be bigger: one half or two quarters? Write your guess.'",
+      "observe": "Two quarters cover the half exactly. They are equal. Three quarters are more than a half.",
+      "why": "Four equal parts are each half the size of two equal parts, so two of them make the same amount. A bigger number of smaller pieces can still equal a smaller number of bigger pieces. We always need to say how big each piece is.",
+      "safety": "Use scissors carefully.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Same amount, different names",
+      "day": 8,
+      "question": "Can the same part of a paper be named by different fractions?",
+      "need": [
+        "a rectangular sheet of paper",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Fold the paper into three equal parts and open it. Colour one part. Write 1/3.",
+        "Fold it back into thirds, then fold it in half. Open it: count all parts and the coloured ones. Write the fraction.",
+        "Fold it once more in half and open. Count again and write the fraction.",
+        "Write all the fractions in a row: 1/3 = 2/6 = 4/12.",
+        "Do the same starting with 1/2."
+      ],
+      "predict": "Ask: 'When we fold again, will the coloured part get bigger, smaller or stay the same?' Write the guess.",
+      "observe": "The coloured part is always the same size. The number of parts doubles and so does the number coloured: 1/3 = 2/6 = 4/12; 1/2 = 2/4 = 4/8.",
+      "why": "Cutting every part into two smaller equal parts doubles the parts we count, both the coloured ones and all of them. The amount is the same, so the fractions are equal. Fractions with different numbers can be the same amount.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: halves and quarters in the kitchen",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "measuring cups or a katori",
+        "rava or rice, water, sugar",
+        "a pot and a stove (adult only)"
+      ],
+      "steps": [
+        "Use a cup marked 1 and a katori marked 1/2 and 1/4 by pouring water.",
+        "Measure 1/4 cup of rava and 1/2 cup of water. Say how many 1/4s make 1/2.",
+        "Make a small bowl of sheera or upma together, with an adult at the stove.",
+        "Say what fraction of the bowl each person gets when you share.",
+        "Write what you measured."
+      ],
+      "outcome": "A bowl of food cooked with fractions of cups, and a feeling that fractions are used for real."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: equal petals and orange segments",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "a flower with 5 petals (hibiscus)",
+        "an orange",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count the petals of the flower. Draw the flower from above.",
+        "Draw lines from the centre to show the equal parts.",
+        "Peel an orange and separate the segments. Count them.",
+        "Write what fraction of the orange is one segment, and three segments.",
+        "Talk: do the parts look equal? Are they exactly equal?"
+      ],
+      "outcome": "A drawing of a flower shared into fifths and a count of orange segments with their fractions."
+    },
+    {
+      "id": "a4",
+      "title": "Make a fraction kit",
+      "day": 4,
+      "mins": 18,
+      "need": [
+        "10 strips of paper each 20 cm long",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Leave one strip whole. Label it 1.",
+        "Fold the next strip in half and cut. Label each piece 1/2.",
+        "Fold others into 3, 4, 5, 6, 8, 10 equal parts. Cut and label each piece.",
+        "Stack the pieces to compare them.",
+        "Keep the kit in an envelope."
+      ],
+      "outcome": "A set of fraction strips to use all chapter."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian mathematicians and the Bakhshali manuscript, India",
+      "idea": "Old Indian mathematics books wrote a fraction as one number above another, with no line between them. The Bakhshali manuscript, written on birch bark and found in 1881 near the village of Bakhshali (in present-day Pakistan), shows fractions written like this. Experts have dated it in the first centuries CE, though the dates of its different parts are still debated.",
+      "then": "The line between the numerator and denominator was added later; the bar appears in the work of Arab mathematicians around the 12th century. Different peoples wrote fractions in different ways, so the first reader of a text had to learn how.",
+      "now": "We use the bar today. The Indian way of writing fractions as a pair of numbers is part of what we now write as a/b.",
+      "status": "accepted",
+      "ask": "A fraction needs two numbers: how many equal parts the whole is cut into, and how many of them we take. Which number tells the size of each piece?",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "What does 'equal parts' mean? Can equal parts have different shapes?",
+      "a": "The same size. Yes, a rectangle can be halved down the middle or along the diagonal and the two halves are equal in size."
+    },
+    {
+      "q": "Is one half the same as two quarters?",
+      "a": "Yes. Two quarters cover exactly one half."
+    },
+    {
+      "q": "What happens to the size of each piece when more people share the same dhokla?",
+      "a": "Each piece gets smaller."
+    },
+    {
+      "q": "Which is bigger, 1/3 or 1/5? How do you know?",
+      "a": "1/3. A whole cut in 3 parts has bigger parts than the same whole cut in 5."
+    },
+    {
+      "q": "What does 3/5 mean?",
+      "a": "The whole is cut into 5 equal parts and we take 3 of them."
+    },
+    {
+      "q": "What is 1/4 of 8? What is 3/4 of 8?",
+      "a": "2 and 6."
+    },
+    {
+      "q": "Show that 1/2 and 2/4 are the same amount.",
+      "a": "Fold a paper in half and colour one half; fold again into quarters: 2 of the 4 parts are coloured. The coloured amount did not change."
+    },
+    {
+      "q": "Is half of ₹100 equal to half of ₹10?",
+      "a": "No. A half depends on the whole: half of ₹100 is ₹50 and half of ₹10 is ₹5."
+    }
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "key": "ncert|math|4|7",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 7,
+  "title": "The Cleanest Village",
+  "source": "NCERT Maths Mela, Class 4, Chapter 7 (pages 95–114)",
+  "summary": "Your child follows a school trip to the village of Mawlynnong in Meghalaya, using a price list to find costs, the balance on a bill, and the cost of the trip. They add and subtract three-digit numbers by regrouping tens and hundreds, estimate answers first, and solve word problems about pages, mangoes and train passengers. The big ideas: regrouping makes ten of one place into one of the next, an estimate checks an answer, and money is an agreement people make.",
+  "goals": [
+    "By the end your child can add costs from a price list and find the balance in different ways.",
+    "By the end your child can estimate an answer before working it out.",
+    "By the end your child can add two- and three-digit numbers with regrouping, in columns.",
+    "By the end your child can subtract two- and three-digit numbers with regrouping, and check by adding back.",
+    "By the end your child can solve word problems by drawing what is happening first.",
+    "By the end your child can say why we regroup ten ones as one ten."
+  ],
+  "words": [
+    [
+      "cost",
+      "the price we pay for something"
+    ],
+    [
+      "balance",
+      "the money given back when we pay more than the cost"
+    ],
+    [
+      "estimate",
+      "a close guess of the answer before we work it out"
+    ],
+    [
+      "regroup",
+      "swap ten of one place for one of the next place"
+    ],
+    [
+      "price list",
+      "a list of what each thing costs"
+    ],
+    [
+      "rupee",
+      "the money of India; 1 rupee is 100 paise"
+    ],
+    [
+      "add",
+      "join numbers to find the total"
+    ],
+    [
+      "subtract",
+      "take away to find what is left or the difference"
+    ],
+    [
+      "difference",
+      "how much bigger or smaller one number is than another"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "The school trip and the price list",
+      "goal": "Read a trip poster, work out costs, and use a price list to add up costs of fruit and vegetables (pages 95 and 96).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What do we need for a trip?",
+          "mins": 8,
+          "do": "Ask your child 'If our family went on a day trip, what would we buy first? What would we carry?' Write a list together: food, water, a hat, tickets. Ask 'How would we know how much money to take?' Listen for 'add up all the prices'. Say 'Today a school is planning a trip to a village, and its children have to work out the costs.'"
+        },
+        {
+          "kind": "read",
+          "title": "The poster (page 95)",
+          "mins": 10,
+          "do": "Open page 95. Read the poster for the school trip to Mawlynnong, a village in the East Khasi Hills of Meghalaya known for its cleanliness, and its famous living root bridge made by the Khasi people from the roots of rubber fig trees. Find on the poster: the date, the distance (79 km from Shillong), the cost (₹500 per child), departure at 7 am and return at 4 pm. Ask 'What do we need to take?' (A hat, a water bottle, lunch.) Ask 'How many hours will the children be away?' (9 hours.) Ask 'What would the cost be for 3 children?' (₹1500.) Show it on a number line in jumps of 500."
+        },
+        {
+          "kind": "read",
+          "title": "Sapan Dada's price list (pages 95 and 96)",
+          "mins": 12,
+          "do": "Look at the price list on pages 95 and 96: cost for 1 kg of custard apple ₹45, radish ₹23, onion ₹32, potato ₹37, yam ₹45, sapota ₹70, papaya ₹65, banana ₹55 (the price for beans is on the page). Ask 'Which is the most costly? The cheapest?' (Among the prices printed here, sapota and radish; check the price of beans on the page too.) Ask 'Which two cost the same?' (Custard apple and yam.) Say 'Prices are chosen by sellers and can change by day and by place. The price list shows one day's prices at one cart.'"
+        },
+        {
+          "kind": "do",
+          "title": "Costs of kilograms (pages 96 and 97)",
+          "mins": 15,
+          "do": "Do the cost tasks. Use a number line, play money or any method. 1 kg radish + 1 kg yam = 23 + 45 = ₹68. 2 kg radish + 2 kg papaya = 46 + 130 = ₹176. 1 kg onion + 1 kg potato = 32 + 37 = ₹69; 2 kg onion + 2 kg potato = ₹138. Ask 'What do you notice about these two costs?' (₹138 is double ₹69, as double the amount costs double.) Do the other tasks for beans and sapota, and custard apple, from the page. Let your child try different methods: counting on from 45, or splitting 37 into 30 and 7."
+        }
+      ],
+      "need": [
+        "Textbook pages 95–97",
+        "play money",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "What could Mother have bought? And a play shop",
+      "goal": "Find more than one way to spend ₹163, run your own shop at home, and meet the rupee (pages 96 and 97).",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Spending ₹163 (page 97)",
+          "mins": 12,
+          "do": "Read the question on page 97: Mother buys things for ₹163; what might she have bought? There is more than one possibility. Ask your child to find at least three combinations using the price list on page 96 (for example, 2 kg sapota is ₹140 and 1 kg radish is ₹23: 140 + 23 = 163). Ask 'How did you find it? By trying, or by working backwards?' Say 'More than one answer is fine. Maths often has many right answers.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our own shop (Activity a1)",
+          "mins": 20,
+          "do": "Do Activity a1. Make a price list for six things from your kitchen (rice 1 kg ₹60; atta 1 kg ₹45; dal 1 kg ₹120; sugar 1 kg ₹44; salt 1 kg ₹22; tea 250 g ₹90). Use play money. Your child is the shopkeeper; you are the customer who asks for 2 kg of rice and 1 kg of dal, and so on. Let them add the cost and give the balance. Swap roles. Ask 'How did you add? Did you use the number line or the notes?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "A coin called the rupee (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Show your child a ₹1 or ₹10 coin and a note. Ask the Ask question at the end. Say that the rupee has a long history and that money, like measures, is something people agreed on.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Make my own budget",
+          "mins": 5,
+          "do": "Ask your child to plan a snack for four people: choose fruit from the price list (for example 1 kg banana ₹55 and 1 kg custard apple ₹45). Add the cost: ₹100. Ask 'If we have ₹150, what is the balance?' (₹50.) Write the sum."
+        }
+      ],
+      "need": [
+        "Textbook pages 96–97",
+        "play money, paper",
+        "a price list you make"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Giving back the balance",
+      "goal": "Find the balance by counting on from the cost, as shopkeepers do (pages 97 and 98).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Udaya Didi's store (page 97)",
+          "mins": 10,
+          "do": "Read page 97. Daisy and Lou help Udaya Didi, who runs a store of rice, atta, dal and spices, to give back the balance. Look at the example: cost ₹113, paid ₹150, balance ₹37. Show it two ways: subtract 150 - 113; and count on from 113: 113 to 120 is 7, 120 to 150 is 30; total 37. Ask 'Which did you find easier?' Say 'Shopkeepers often count on, because it is how you hand over the change.'"
+        },
+        {
+          "kind": "act",
+          "title": "Count on to find the change (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Put play money on the table. Your child plays the shopkeeper and counts up from the cost to the money paid, handing over coins and notes as they go: for cost ₹185 paid ₹200: 185 to 190 is 5, 190 to 200 is 10; balance 15. Do: cost ₹435 paid ₹500: balance 65; cost ₹149 paid ₹500: balance 351 (149 to 150 is 1, 150 to 200 is 50, 200 to 500 is 300: 1 + 50 + 300 = 351).",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Missing numbers in the balance boxes (page 98)",
+          "mins": 12,
+          "do": "Do the balance boxes on page 98 together. For each box find the missing number: cost ₹200, paid ₹200, balance ₹0 means the cost was ₹200 (if paid and balance are given). Cost ? with paid ₹200 and balance ₹75 means the cost was 125. Cost ₹580 and balance ₹120 means the shopkeeper was paid ₹700. Ask 'How did you find the missing number? Which operation?' (Add the cost and balance to get the paid amount; subtract the balance from the paid amount to get the cost.) Let your child choose a note for the last boxes and find the balance."
+        },
+        {
+          "kind": "think",
+          "title": "Three kilos of bananas (page 98)",
+          "mins": 8,
+          "do": "Do the banana question on page 98: Lou and Daisy buy 3 kg bananas at ₹55 a kg. Work out the cost: 55 + 55 + 55 = ₹165. Look at the options a to d (pictures of notes and coins). Add up each and say which pay enough (₹165 or more) and which are exact. Ask 'If they pay ₹200, what is the balance?' (₹35.) Say 'There is more than one way to pay.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 97–98",
+        "play money",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "A strange puzzle and the triangle",
+      "goal": "Find the balance each naughty kid gets, and solve a triangle number puzzle (pages 99 and 100).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Four kids and the oranges (page 99)",
+          "mins": 14,
+          "do": "Read the rhyme on page 99 in your own words: four children each buy two oranges at ₹21 each from a farmer, and pay with different notes: Krishna ₹50, Sudama ₹100, Mala ₹200, Neela ₹500. First ask 'What does each child pay for?' (Two oranges: 21 + 21 = ₹42.) Then find the balance: Krishna 50 - 42 = ₹8; Sudama ₹58; Mala ₹158; Neela ₹458. Ask 'What is the same for all four? What is different?' (Cost is the same; what they paid and the balance differ.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Triangle number puzzle (Experiment e1)",
+          "mins": 20,
+          "do": "Do Experiment e1 and 'Let Us Play' on page 100. Write the numbers 1 to 6 on paper slips. Place them on the three corners and three middles of a triangle so that each side adds to 9, with no repeats. Let your child try for a few minutes. Hint: the numbers 1, 2 and 3 go on the corners. Solution: corners 1, 2, 3 with 6 between 1 and 2, 4 between 2 and 3, 5 between 3 and 1. Then make 10 (corners 1, 3, 5 with 6, 2, 4 in between), and find 12 (corners 4, 5, 6 with 3, 1, 2 in between). Can you make 13? Try: no.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why can't it be 13?",
+          "mins": 6,
+          "do": "Ask 'The biggest corners are 4, 5, 6, and the middles are 1, 2, 3. What is the largest sum on a side we can make?' (12.) Say 'When we make a rule, we can sometimes show that something is impossible. That is as useful as finding an answer.' Ask 'What strategy helped you place the numbers?' Listen for 'put the big ones on the corners because each corner is counted twice'."
+        },
+        {
+          "kind": "do",
+          "title": "Make your own change puzzle",
+          "mins": 5,
+          "do": "Ask your child to write their own change puzzle: 'I buy two items for ₹X each. I pay with ₹Y. What is my balance?' Check each other's puzzles. Ask 'Can you make a puzzle where the balance is zero?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 99–100",
+        "paper slips numbered 1 to 6",
+        "play money",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Adding with regrouping, part 1",
+      "goal": "Add two-digit numbers by regrouping ones into a ten (page 101), and meet a bee that adds.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Teachers on the bus (page 101)",
+          "mins": 12,
+          "do": "Read the first part of page 101. 24 teachers from Daisy and Lou's school and 28 teachers from a neighbouring school are going on the trip. First estimate: about 20 + 30 = 50. Then add: 24 + 28 using tens and ones. Ones: 4 + 8 = 12 ones, which is 1 ten and 2 ones. Tens: 2 + 2 + 1 (regrouped) = 5 tens. So 52. Use bundles of ten sticks and loose sticks to do it. Ask 'Why does the 1 go up to the tens column?' (Ten ones are swapped for one ten.)"
+        },
+        {
+          "kind": "act",
+          "title": "Make it with sticks or tokens",
+          "mins": 15,
+          "do": "Make 24 with 2 bundles of ten and 4 loose sticks, and 28 with 2 bundles and 8 loose. Join them: 4 bundles and 12 loose. Swap 10 loose for a new bundle: 5 bundles and 2 loose. Write in a column: 24 above 28, and the carried ten written small. The Note for Teachers on page 101 says to use the word 'regrouping' instead of 'carrying', and to draw pictures of the question rather than look for key words such as 'total' or 'left'. Ask your child to draw the bus problem as a picture before adding."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees that add and subtract (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2. Tell your child: scientists in Australia and France trained honeybees (Scarlett Howard and colleagues, 2019) so that a blue shape meant 'add one' and a yellow shape meant 'take one away'. The bees learned to pick the right answer to sums like 2 + 1 and 3 - 1 and were rewarded with sugar water. Scientists still discuss how the bees do it. Ask 'If bees can do small sums, do you think they know the number words? What do they need?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Three practice sums",
+          "mins": 8,
+          "do": "Give your child 36 + 27, 49 + 25 and 58 + 34 to write in columns. Estimate first: 30 + 30, 50 + 30, 60 + 30. Ask for each 'How many ones? Did you need to regroup?' (63, 74, 92.) If stuck, build with bundles."
+        }
+      ],
+      "need": [
+        "Textbook page 101",
+        "ice-cream sticks or toothpicks, rubber bands",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make bundles of 10 ice-cream sticks with rubber bands (10 bundles) and keep 30 loose",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Adding with regrouping, part 2: hundreds",
+      "goal": "Add three-digit numbers, regrouping tens into a hundred (pages 102 to 104).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Children going to the village (page 102)",
+          "mins": 12,
+          "do": "Read page 102. 438 children from Daisy and Lou's school and 476 from a nearby school are going on the trip. Estimate: 400 + 500 = 900 (or 440 + 480 = 920). Then add: ones 8 + 6 = 14 ones = 1 ten and 4 ones; tens 3 + 7 + 1 = 11 tens = 1 hundred and 1 ten; hundreds 4 + 4 + 1 = 9 hundreds. So 914. Say 'Ten ones become one ten; ten tens become one hundred.' Show with beans in cups: 10 beans in a cup is a ten; 10 cups is a hundred bag."
+        },
+        {
+          "kind": "do",
+          "title": "Pusaw: 38 + 16 (page 103)",
+          "mins": 10,
+          "do": "Do page 103. Daisy and Lou ate a large piece of pusaw (a traditional Khasi snack made from red rice) for ₹38 and a small piece for ₹16. Ask 'How much did they spend?' Estimate: 40 + 20 = 60. Add: 8 + 6 = 14 ones; 3 + 1 + 1 = 5 tens. So ₹54. Fill the tokens and boxes as the page shows. Ask 'Why is the estimate not the same as the answer? Is it close?' (60 is close to 54.)"
+        },
+        {
+          "kind": "do",
+          "title": "185 + 125 (page 104)",
+          "mins": 13,
+          "do": "Do page 104. Daisy and Lou have ₹185 in the piggy bank and their mother gives ₹125. Estimate: 200 + 100 = 300. Add: ones 5 + 5 = 10 = 1 ten and 0 ones; tens 8 + 2 + 1 = 11 tens = 1 hundred and 1 ten; hundreds 1 + 1 + 1 = 3. So ₹310. Use tokens of 100, 10 and 1 to do it, and then the column. Ask 'Where did the new ten, and the new hundred, come from?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Estimate first, then add (Experiment e2)",
+          "mins": 10,
+          "do": "Do Experiment e2. Pick 4 addition sums such as 276 + 349, 408 + 195, 654 + 288 and 137 + 596. Estimate by rounding each number to the nearest hundred, then add exactly. Write both in a table. Ask 'Is the estimate always a bit more or a bit less than the answer? Does it help to catch a mistake?'",
+          "ref": "e2"
+        }
+      ],
+      "need": [
+        "Textbook pages 102–104",
+        "cups, beans, paper tokens",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Practice: adding in the music school",
+      "goal": "Estimate and add in a table, and solve a word problem (page 105), then check with a worksheet.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Kalakshitij music school (page 105)",
+          "mins": 15,
+          "do": "Do question 1 on page 105. A school of performing arts has tabla players and singers, boys and girls: boys play tabla 78 and sing 532; girls play tabla 95 and sing 346. Estimate then find: total boys 78 + 532 = 610; total girls 95 + 346 = 441; total tabla players 78 + 95 = 173; total singers 532 + 346 = 878. Then 15 more girls join the tabla class: 95 + 15 = 110 girls play tabla now. Ask 'How can you check the total of all four numbers in two ways?' (Add across and add down; they must match: 610 + 441 = 1051 and 173 + 878 = 1051.)"
+        },
+        {
+          "kind": "do",
+          "title": "Add by aligning (page 105)",
+          "mins": 10,
+          "do": "Do question 2: align the numbers in columns and add: 32 + 47 = 79; 654 + 95 = 749; 286 + 123 = 409; 476 + 324 = 800; 700 + 289 = 989; 534 + 483 = 1017. Ask 'Where did you regroup? Which sum gave a number above 1000?' (534 + 483 = 1017.) Ask 'Why does the page ask us to align digits in columns?' (So that we add ones to ones, tens to tens, hundreds to hundreds.)"
+        },
+        {
+          "kind": "think",
+          "title": "Preeti's school (page 105)",
+          "mins": 8,
+          "do": "Do question 3: Preeti's school has 423 children, which is 178 fewer than her cousin's school. Ask 'Does her cousin's school have more or fewer children?' (More.) 'So do we add or subtract 178?' (Add: 423 + 178 = 601.) Say 'Words like less can trick us: Preeti has less than the cousin, so the cousin has more. Draw a picture of two bars before you decide.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1 (core). Let your child use tokens or play money for any item they find hard, and say aloud each regrouping step.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 105",
+        "play money, tokens",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Subtracting with regrouping",
+      "goal": "Take away with regrouping a ten or a hundred (pages 106 and 107), and meet Lilavati.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Who bought more pusaw? (page 106)",
+          "mins": 12,
+          "do": "Read page 106. 83 children bought pusaw and 46 children bought fruit plates. How many more children bought pusaw? 83 - 46. Estimate: 80 - 50 = 30. Subtract: ones 3 - 6 cannot be done, so regroup: 1 ten becomes 10 ones, so 83 is 7 tens and 13 ones. Now 13 - 6 = 7 ones; 7 - 4 = 3 tens. 37 children. Show with sticks: take apart one bundle. Ask 'What does regrouping change? Does the number change?' (No: only the way we write it.)"
+        },
+        {
+          "kind": "do",
+          "title": "438 - 215 and 310 - 179 (pages 106 and 107)",
+          "mins": 15,
+          "do": "Do the next two problems. 438 children, 215 go to see the living root bridge; how many wait? 438 - 215: no regrouping needed: 8 - 5 = 3, 3 - 1 = 2, 4 - 2 = 2, so 223. Then 310 - 179: Daisy and Lou had ₹310 and are left with ₹179; how much have they spent? 310 is 3 hundreds, 1 ten and 0 ones. Take 1 ten and make it 10 ones: 3 hundreds, 0 tens, 10 ones. Now the tens are short (0 is less than 7), so take 1 hundred and make it 10 tens: 2 hundreds, 10 tens, 10 ones. Subtract: 10 - 9 = 1 one; 10 - 7 = 3 tens; 2 - 1 = 1 hundred: ₹131. Ask 'Check: 131 + 179 = ?' (310.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Lilavati, the book of sums (Voice v2)",
+          "mins": 10,
+          "do": "Read Voice v2 in your own words. Ask the Ask question at the end. Say that long ago in India a book of problems about money, fractions and measures was written in verse so that people could remember it, and that adding up and giving change is very old maths.",
+          "ref": "v2"
+        },
+        {
+          "kind": "do",
+          "title": "Check by adding back",
+          "mins": 8,
+          "do": "Pick any subtraction your child has done today and check it by adding back: 83 - 46 = 37, and 37 + 46 = 83. Ask 'Why does this check work?' (Subtraction undoes addition.) Do the same for 438 - 215 = 223: 223 + 215 = 438."
+        }
+      ],
+      "need": [
+        "Textbook pages 106–107",
+        "ice-cream sticks and bundles",
+        "play money",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Subtraction practice and the library",
+      "goal": "Subtract in problems about mangoes, dolls and library books (pages 108 to 110).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Mangoes and dolls (page 108)",
+          "mins": 12,
+          "do": "Do the two problems on page 108. Ram Chacha got 264 mangoes last year and 527 this year: how many more this year? Estimate: 530 - 260 = 270. Then 527 - 264 = 263. Ranganna made 639 dolls for the Gombe Habba doll display (in Karnataka during Dussehra) and sold 531: 639 - 531 = 108 left. Use tokens or draw them. Ask 'Did you need to regroup in either? Which?' (527 - 264: yes, in the tens, because 2 tens is less than 6 tens, so one hundred becomes 10 more tens. 639 - 531: no.)"
+        },
+        {
+          "kind": "do",
+          "title": "Subtract by aligning (page 109)",
+          "mins": 10,
+          "do": "Do question 5 on page 109. Align and subtract: 83 - 29 = 54; 345 - 123 = 222; 763 - 437 = 326; 803 - 350 = 453; 900 - 328 = 572. Ask 'Which needed regrouping? How did you handle 900 - 328 with zeros?' (Regroup a hundred to tens, then a ten to ones: 900 = 8 hundreds, 9 tens, 10 ones.) Ask your child to check each by adding back."
+        },
+        {
+          "kind": "do",
+          "title": "The community library (pages 109 and 110)",
+          "mins": 15,
+          "do": "Do 'Let Us Solve' pages 109 and 110. The books: Swami and Friends 179 pages; Panchatantra Tales 236; Karadi Tales 30; Akbar Birbal 96; Blue Umbrella 90; Adventures of Feluda 128. (a) Rami read Panchatantra (236); Kesu read Akbar Birbal, Karadi Tales and Blue Umbrella (96 + 30 + 90 = 216). Rami read more, by 20. (b) Sumi has read 23 pages of Feluda: 128 - 23 = 105 left. (c) Jaggu wants all the books. Total: 179 + 236 + 30 + 96 + 90 + 128 = 759. He has finished 179 + 96 + 50 = 325: 759 - 325 = 434 pages left. Ask 'Which part needed adding first, then subtracting?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Sums and stories",
+          "mins": 8,
+          "do": "Ask your child to make up a story with 'more' or 'fewer' in it and write the sum for it. Give an example: 'There are 256 mango trees on one farm and 98 fewer on another.' Ask 'Which is bigger: the second number or the first?' Listen. Say 'A story word like fewer can tell us to subtract, but we draw it to check.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 108–110",
+        "tokens",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "The train, quick ways and your own problems",
+      "goal": "Read a train problem, use quick ways to add and subtract, and write problems (pages 110 to 112).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The Delhi to Aligarh train (pages 110 and 111)",
+          "mins": 14,
+          "do": "Look at the train problem on page 110: a daily train between Delhi and Aligarh travels 131 km, and the picture shows how many people boarded and got off at each stop (158 boarded and 23 alighted at one stop; 894 boarded at another; 67 boarded and 75 alighted at another). Read each count from the picture. Do (a) to (d): how many are on the train when it leaves Dadri; how many got off at Aligarh; whether there were more people in New Delhi or in Aligarh and by how much; how many people travelled in all. Let your child draw a bar for each stop. Say that it helps to draw a table: stop, boarded, alighted, on the train."
+        },
+        {
+          "kind": "do",
+          "title": "Quick ways of solving (page 111)",
+          "mins": 12,
+          "do": "Do 'Let Us Solve c' on page 111. Think in jumps: 326 + 25 = 351 (add 20 then 5); 675 + 5 = 680; 410 - 12 = 398 (410 - 10 = 400, then 2 less than 400 is 398); 204 - 10 = 194; 811 + 99 = 910 (add 100 then take 1 away); 945 - 19 = 926 (take 20 and put 1 back). Ask 'Which is the quickest way for 811 + 99?' Let your child invent a trick for numbers that end in 9 or 99."
+        },
+        {
+          "kind": "do",
+          "title": "Align and solve, and make two problems (pages 111 and 112)",
+          "mins": 12,
+          "do": "Do d on page 111: 38 + 943 = 981; 465 + 305 = 770; 435 + 462 = 897; 764 - 657 = 107; 518 - 209 = 309; 879 - 53 = 826. Then e on page 112: find two numbers that add to 856 (for example 400 + 456, or 500 + 356) and two numbers whose difference is 563 (for example 600 - 37, or 700 - 137). Ask your child to write a word problem for each. Ask 'Is there only one pair?' (No: many.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 7,
+          "do": "Start Worksheet 2 (stretch) and finish it tomorrow if needed, doing the subtraction section today. Let your child use tokens for any item that needs regrouping.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 110–112",
+        "tokens",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Number pairs, missing digits, review and teach it back",
+      "goal": "Hunt for number pairs and fill missing digits (pages 112 to 114), then review and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Number pair hunt (page 112)",
+          "mins": 12,
+          "do": "Do the Number Pair Hunt on page 112. The grid has 16 numbers; a pair is two numbers next to each other, up-down or left-right. Count the pairs: 24 (12 across and 12 down). The greatest sum is 225 + 190 = 415. The smallest sum is 68 + 54 = 122. The greatest difference is 321 - 48 = 273. The smallest difference is 68 - 54 = 14. Ask 'Should we check every pair? Is there a faster way?' (Look near the biggest numbers for the greatest sum; but the biggest numbers (321, 300) are not next to each other, so check carefully.)"
+        },
+        {
+          "kind": "do",
+          "title": "Missing digits and practice (pages 113 and 114)",
+          "mins": 10,
+          "do": "Do 'The Missing Digits' on page 113: in each sum or subtraction some digits are missing; find them by working from the ones place, using regrouping. Say 'For 35 + 4_ = 83, the ones 5 + ? must end in 3, so ? is 8 (13 ones: write 3, regroup 1 ten). Then check the tens: 3 + 4 + 1 = 8.' Then pick 6 of the practice sums on page 114: 23 + 489 = 512; 105 + 295 = 400; 630 + 56 = 686; 300 - 45 = 255; 962 - 268 = 694; 706 - 209 = 497."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge) and check",
+          "mins": 13,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud before writing. Then ask 3 of the check questions aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy: 'How do we find the balance when we pay? What is regrouping when we add? When we subtract?' Then ask the big question: 'People made up money to make buying and selling easy. What would happen if there were no money? What else could we use?' Listen. Say 'People have used grain, cattle, shells and coins. Money is an agreement. It works because we all trust it.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 112–114",
+        "tokens",
+        "play money",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Money, balance and adding",
+      "day": 7,
+      "sections": [
+        [
+          "A. Money and balance",
+          [
+            {
+              "t": "fill",
+              "p": "1 kg of onion costs ₹32 and 1 kg of potato ₹37. Together they cost ₹____.",
+              "a": [
+                "69"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 kg of onion and 2 kg of potato cost ₹____.",
+              "a": [
+                "138"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Cost ₹185, paid ₹200. The balance is ₹____.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Cost ₹435, paid ₹500. The balance is ₹____.",
+              "a": [
+                "65"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Cost ₹149, paid ₹500. The balance is:",
+              "opts": [
+                "₹351",
+                "₹361",
+                "₹349",
+                "₹451"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "3 kg of bananas at ₹55 per kg cost ₹____.",
+              "a": [
+                "165"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Adding with regrouping",
+          [
+            {
+              "t": "fill",
+              "p": "24 + 28 = ____.",
+              "a": [
+                "52"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "38 + 16 = ____.",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "438 + 476 = ____.",
+              "a": [
+                "914"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "185 + 125 = ____.",
+              "a": [
+                "310"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In 438 + 476, the ones add up to 14. How do we write 14 ones?",
+              "opts": [
+                "1 ten and 4 ones",
+                "14 tens",
+                "4 tens and 1 one",
+                "1 hundred and 4 ones"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A good estimate for 438 + 476 is:",
+              "opts": [
+                "700",
+                "800",
+                "900",
+                "1000"
+              ],
+              "a": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Subtraction and word problems",
+      "day": 10,
+      "sections": [
+        [
+          "A. Subtract",
+          [
+            {
+              "t": "fill",
+              "p": "83 - 46 = ____.",
+              "a": [
+                "37"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "438 - 215 = ____.",
+              "a": [
+                "223"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "310 - 179 = ____.",
+              "a": [
+                "131"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "527 - 264 = ____.",
+              "a": [
+                "263"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To take 46 from 83 we think of 83 as:",
+              "opts": [
+                "7 tens and 13 ones",
+                "8 tens and 13 ones",
+                "6 tens and 23 ones",
+                "7 tens and 3 ones"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Problems",
+          [
+            {
+              "t": "fill",
+              "p": "Lakshmi has ₹500 and buys a saree for ₹349. Balance: ₹____.",
+              "a": [
+                "151"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A library has 612 books and 275 are lent. Books left: ____.",
+              "a": [
+                "337"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two schools have 345 and 478 children. Together: ____.",
+              "a": [
+                "823"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Sita read 179 pages and Rohit read 96. Sita read ____ pages more.",
+              "a": [
+                "83"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a good estimate for 603 - 298?",
+              "opts": [
+                "300",
+                "400",
+                "200",
+                "500"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Write a word problem for the sum 856 = 400 + 456.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and why",
+      "day": 11,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "The numbers 1 to 6 are placed on a triangle so that each side adds to 9. Which three numbers are on the corners?",
+              "opts": [
+                "1, 2, 3",
+                "4, 5, 6",
+                "1, 3, 5",
+                "2, 4, 6"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "With the numbers 1 to 6 and each side adding to 12, the corners are 4, 5 and 6. The number between 4 and 5 is ____.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Can each side of the triangle add up to 13?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "35 + 4_ = 83. The missing digit is ____.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two numbers add up to 856 and differ by 100. The smaller number is ____.",
+              "a": [
+                "378"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "438 + 476 = 914. So 914 - 476 =",
+              "opts": [
+                "438",
+                "476",
+                "390",
+                "438 + 476"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Why do we regroup 10 ones as 1 ten when we add?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A shopkeeper gives change by counting up from the price: ₹185, then ₹190, then ₹200. Explain how that finds the balance when ₹200 is paid for ₹185.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In the number pair hunt, how could you find the greatest sum without checking every pair?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw tokens to show 185 + 125. Show where you regroup."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The triangle number puzzle",
+      "day": 4,
+      "question": "Can the numbers 1 to 6 be placed so that every side of a triangle adds up to the same number, and which sums are possible?",
+      "need": [
+        "6 paper slips numbered 1 to 6",
+        "a sheet with a triangle drawn (3 corners and 3 middles)",
+        "pencil"
+      ],
+      "steps": [
+        "Draw a large triangle. Put a circle on each corner and each middle of the sides.",
+        "Place the slips 1 to 6 so each side adds to 9. Each number is used once.",
+        "Write your answer. Try another way.",
+        "Now try to make each side add to 10, then 11 and 12.",
+        "Try 13. What happens? Write which sums are possible."
+      ],
+      "predict": "Ask: 'Which sums do you think can be made: 8? 9? 13? Write your guess.'",
+      "observe": "Sums of 9, 10, 11 and 12 can be made. For example 9: corners 1, 2, 3; 10: corners 1, 3, 5; 11: corners 2, 4, 6; 12: corners 4, 5, 6. 13 is impossible.",
+      "why": "Each corner number is counted in two sides. If the corners add to C, the three sides add to C + 21 altogether (the numbers 1 to 6 add to 21), so each side adds to (C + 21) divided by 3. The corners must add to a multiple of 3, between 6 and 15. That gives 9, 10, 11 or 12 only.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Estimate first, then add",
+      "day": 6,
+      "question": "Does an estimate help us check an exact answer?",
+      "need": [
+        "paper and pencil",
+        "tokens (optional)"
+      ],
+      "steps": [
+        "Write four sums: 276 + 349, 408 + 195, 654 + 288, 137 + 596.",
+        "Round each number to the nearest hundred and add to estimate.",
+        "Add exactly, using columns and regrouping.",
+        "Write the estimate and the exact answer in a table.",
+        "See how close they are. Say what would be strange."
+      ],
+      "predict": "Ask: 'Will the exact answer be more than the estimate or less?' Guess first.",
+      "observe": "The estimate (for 276 + 349: 300 + 300 = 600) is near the exact answer (625). Estimates can be a bit more or a bit less.",
+      "why": "Rounding changes each number a little, up or down. The estimate tells us the size of the answer. If our exact answer is far from the estimate, we know to check for a mistake.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our own shop",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "play money",
+        "6 kitchen items with price labels",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a price list for 6 things.",
+        "The shopkeeper sits behind a table.",
+        "The customer asks for items. The shopkeeper adds the cost.",
+        "The customer pays. The shopkeeper counts the balance.",
+        "Swap roles."
+      ],
+      "outcome": "A shop game that uses adding and finding the balance."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: bees that add and subtract",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "paper",
+        "blue and yellow crayons"
+      ],
+      "steps": [
+        "Draw 2 dots on a card. Say: blue means add one, yellow means take one.",
+        "Show a blue card: the 'bee' has to pick the card with 3 dots.",
+        "Show a yellow card with 3 dots: the right answer is 2 dots.",
+        "Play a few rounds with your child as the bee.",
+        "Talk: how do bees do this without words?"
+      ],
+      "outcome": "A feel for the bee experiment and a question about what understanding needs."
+    },
+    {
+      "id": "a3",
+      "title": "Count on to find the change",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "play money",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose a cost, such as ₹185, and a note, such as ₹200.",
+        "Count up from the cost to the next ten (190).",
+        "Count up to the next hundred or to the note paid.",
+        "Add the jumps.",
+        "Do 5 more with different costs and notes."
+      ],
+      "outcome": "A skill for finding the balance by counting on, as a shopkeeper does."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Sher Shah Suri (ruled 1540 to 1545), India, and the rupee",
+      "idea": "Sher Shah Suri ruled much of northern India from 1540 to 1545. He had a silver coin called the rupiya made with a fixed weight and purity, which became a standard coin across his lands. The word rupee comes from the Sanskrit rupya, meaning silver, and later rulers kept the name.",
+      "then": "Before this, many kinds of coins of different weights were in use, so traders had to weigh and check each coin. A coin whose weight and silver are fixed makes trade easier.",
+      "now": "The Indian rupee is divided into 100 paise. The name has lasted nearly five centuries, though the coins are no longer silver.",
+      "status": "accepted",
+      "ask": "A coin or note is worth something only because people agree it is. What would happen if shopkeepers stopped agreeing?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Bhaskara II, called Bhaskaracharya (born 1114 CE), India",
+      "idea": "Bhaskara II was a mathematician and astronomer who lived in the Deccan. In 1150 CE he wrote a large book called the Siddhanta Shiromani; one part, the Lilavati, is a book of arithmetic problems in verse: adding, subtracting, fractions, money, measures and more.",
+      "then": "The Lilavati was copied and used for teaching for centuries and was later translated into Persian. A popular story says that it is named for his daughter Lilavati and was written to cheer her up; historians have not found evidence to prove it, so it remains a story.",
+      "now": "The problems are still read. They show that adding up money and giving change was a part of mathematics books in India nearly nine hundred years ago.",
+      "status": "accepted",
+      "ask": "Why do you think problems were written in verse? Make up a short rhyme for a money problem of your own.",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the balance if the cost is ₹185 and you pay ₹200?",
+      "a": "₹15."
+    },
+    {
+      "q": "How can a shopkeeper find the balance without subtracting?",
+      "a": "Count on from the cost up to the money paid, adding the jumps."
+    },
+    {
+      "q": "Add 438 and 476. Where do you regroup?",
+      "a": "914. Ones 8 + 6 = 14 (1 ten, 4 ones); tens 3 + 7 + 1 = 11 (1 hundred, 1 ten)."
+    },
+    {
+      "q": "What is regrouping in addition?",
+      "a": "Swapping ten ones for one ten, or ten tens for one hundred."
+    },
+    {
+      "q": "Subtract 46 from 83. Why must we regroup?",
+      "a": "3 ones is not enough to take away 6, so we change 1 ten into 10 ones: 13 - 6 = 7 and 7 - 4 = 3: 37."
+    },
+    {
+      "q": "How do you check that 438 - 215 = 223?",
+      "a": "Add back: 223 + 215 = 438."
+    },
+    {
+      "q": "Why is estimating useful before you add?",
+      "a": "It tells us the size of the answer and helps catch mistakes."
+    },
+    {
+      "q": "A farmer sells two oranges at ₹21 each. You pay ₹100. What is your balance?",
+      "a": "₹58. Two oranges cost ₹42."
+    }
+  ]
+}

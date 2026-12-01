@@ -1,0 +1,994 @@
+{
+  "key": "ncert|math|5|7",
+  "board": "ncert",
+  "subj": "math",
+  "level": 5,
+  "n": 7,
+  "title": "Shapes and Patterns",
+  "source": "NCERT Maths Mela, Class 5, Chapter 7 (pages 92–103)",
+  "summary": "Your child weaves paper mats by rules, learns which regular shapes fit around a point without gaps (tessellation), and cuts a rhombus into triangles to explore isosceles, equilateral and scalene triangles, kites, parallelograms and rectangles. They play with tangrams, circles, a thread design, painted cubes and solid shapes. The big ideas: a pattern is a rule that repeats, shapes that fit together share the full turn at a point, and the same shapes appear in craft, honeycombs and viruses.",
+  "goals": [
+    "By the end your child can describe a weaving pattern as a repeating rule and weave a pattern from a rule.",
+    "By the end your child can say which regular shapes tessellate and why, using the idea of fitting around a point.",
+    "By the end your child can name equilateral, isosceles and scalene triangles by their sides.",
+    "By the end your child can name and describe a kite, parallelogram, rectangle and rhombus.",
+    "By the end your child can count the faces, vertices and edges of simple solids and work out the painted cube puzzle."
+  ],
+  "words": [
+    [
+      "pattern",
+      "something that repeats by a rule"
+    ],
+    [
+      "tessellate",
+      "to cover a flat surface with no gaps and no overlaps"
+    ],
+    [
+      "regular shape",
+      "a shape with all sides equal (and all angles equal)"
+    ],
+    [
+      "equilateral triangle",
+      "a triangle with all three sides equal"
+    ],
+    [
+      "isosceles triangle",
+      "a triangle with two equal sides"
+    ],
+    [
+      "scalene triangle",
+      "a triangle with no equal sides"
+    ],
+    [
+      "parallelogram",
+      "a four-sided shape with opposite sides equal"
+    ],
+    [
+      "kite",
+      "a four-sided shape with two pairs of equal adjacent sides"
+    ],
+    [
+      "rhombus",
+      "a four-sided shape with all sides equal"
+    ],
+    [
+      "vertex",
+      "a corner where edges meet"
+    ],
+    [
+      "tangram",
+      "seven pieces cut from a square that can make many pictures"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Weaving a paper mat",
+      "goal": "Weave a paper mat (page 92) and describe its pattern in words.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Look at a woven thing",
+          "mins": 8,
+          "do": "Find something woven at home: a basket, a mat, a bamboo tray, a cane stool, a charpoy or cot, or the weave of a cotton cloth. Look closely. Ask: 'What goes over and what goes under?' Ask: 'Does the pattern repeat? How do you know?' Let your child trace a strip with a finger. Say: 'A pattern is something that repeats by a rule. Today we find the rule.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make the paper mat (page 92)",
+          "mins": 25,
+          "do": "Do Activity a1 and follow steps (a) to (h) on page 92. You need a coloured sheet about 30 cm by 20 cm and eight strips, 3 cm wide, of two other colours. Fold the sheet in half along the long side, draw lines from the fold with equal gaps, and cut slits from the fold up to 3 cm before the edge. Open it up. Weave the first strip 1 under and 1 over all the way across. The second strip goes the other way: 1 over, 1 under. Keep alternating and push each strip close to the one before. Ask: 'Which strip goes where? What would happen if two strips in a row were woven the same way?' (The strips would slide and the mat would have no crossing pattern.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Say the pattern in words",
+          "mins": 7,
+          "do": "Ask your child to describe the first two rows in the words of the book: Row 1: 1 under, 1 over, repeat; Row 2: 1 over, 1 under, repeat. Ask: 'What is the rule for Row 3?' (Same as Row 1.) Ask: 'How many different rows are there?' (Two, repeating.) Say: 'We can write a long pattern with a short rule.'"
+        },
+        {
+          "kind": "talk",
+          "title": "The mat weavers of Pattamadai",
+          "mins": 5,
+          "do": "Read Voice v1 in your own words. Show any mat you have at home. Ask: 'How would you find the pattern in a real mat? Who made it?'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 92",
+        "a coloured sheet of paper (about 30 cm × 20 cm)",
+        "8 strips of paper, 3 cm wide, in two colours",
+        "scissors and a ruler",
+        "a woven mat or basket at home"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "New weaving rules",
+      "goal": "Work out and weave more complex patterns from rules (page 93) and draw a pattern on a grid.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "2 over, 1 under (page 93)",
+          "mins": 12,
+          "do": "Look at the mat in task 2 on page 93. Read the rules for the first two rows: Row 1: 2 over, 1 under, repeat. Row 2: 2 under, 1 over, repeat. Ask: 'In which place does the first strip go under? In which does the second strip go over?' Show with your finger that where the first goes under, the second goes over. Ask: 'Do the two rows ever do the same thing in the same place?' (Where one is over, the other is under.)"
+        },
+        {
+          "kind": "act",
+          "title": "Weave to a rule (page 93)",
+          "mins": 18,
+          "do": "Do Activity a2. Cut a new paper mat as before. Weave using the rules in task 3: Row 1: 2 over, 1 under; Row 2: 1 under, then 3 over, 3 under, repeat; Row 3: 2 under, 1 over; Row 4: 1 over, then 3 under, 3 over, repeat. Say the rule aloud as you weave. If your pattern looks wrong, ask: 'Which row did we weave wrongly?' and undo that strip. Ask: 'After how many rows does the pattern start repeating?' Let your child write the steps for any pattern they like in the notebook.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Try: draw a pattern on grid paper (page 93)",
+          "mins": 10,
+          "do": "Look at the pattern at the bottom of page 93 which is half done on grid paper. Ask your child to finish it by copying the rule from the part done. Ask: 'Which square comes next in this row?' Let them colour in a sheet of grid paper to match, using two colours. Say: 'The drawn grid is like a map of the weave: coloured square where the strip goes over.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why does a woven mat hold together?",
+          "mins": 5,
+          "do": "Ask: 'Why does a mat stay together when it has only strips going over and under, with no glue?' Listen for: the strips hold each other in place by crossing. Say: 'A pattern with a rule makes a strong cloth; the same idea is used in weaving a sari or a basket.'"
+        }
+      ],
+      "need": [
+        "Textbook page 93",
+        "paper for a second mat and strips",
+        "scissors",
+        "grid paper and two colours of pencils"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tiling and tessellation: which shapes fit?",
+      "goal": "Find which regular shapes fit around a point with no gap (page 94) and see hexagons in a honeycomb.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Tiles and the pentagon (page 94)",
+          "mins": 7,
+          "do": "Read page 94 with your child. Look at the picture of the tiled floor made of pentagons: it is a regular pentagon because all its sides are equal. Three regular pentagons placed round a point leave a gap that a fourth does not fill. Ask: 'Why do tilers want no gaps?' (Dirt gets in, tiles crack.) Say: 'When shapes cover a flat surface with no gaps and no overlaps we say they tessellate.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Which shapes fit around a point?",
+          "mins": 20,
+          "do": "Do Experiment e1. Cut out regular triangles, squares, pentagons, hexagons and octagons from card (the book gives some at the end). Use the same side length for each. Ask your child to guess which will tile. Put a dot on paper. Fit the shapes around the dot, one shape at a time, with the corners touching the dot. Count how many fit and say if there is a gap or an overlap.",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the honeycomb",
+          "mins": 10,
+          "do": "Do Activity a3. If you can, look at a picture of a honeycomb or a real piece. Each cell of the honeycomb is a six-sided shape, and they fit together with no gaps. Ask: 'Why a hexagon and not a circle?' (Circles leave gaps.) Say that scientists are still discussing how bees get hexagons: some say the bees build the shapes carefully, others say the wax softens and settles into hexagons by itself. Ask: 'How would you test it?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: weaving and tessellation",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core). Use your cut-out shapes to check any item.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 94",
+        "card, scissors and a ruler",
+        "regular shapes cut from card",
+        "a picture of a honeycomb, if you can find one"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Patterns with more than one shape",
+      "goal": "Make tessellating patterns with two shapes (pages 95–96).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "A pattern with two shapes (page 95)",
+          "mins": 10,
+          "do": "Look at the pattern on page 95 made with more than one shape. Name the shapes in it. Ask: 'What shape comes at the points where the corners meet? Is it the same set of shapes at each point?' Fill in the blanks in the book. Say: 'Each point should have the same angles filling a full turn.'"
+        },
+        {
+          "kind": "do",
+          "title": "Octagons do not tessellate (page 95)",
+          "mins": 8,
+          "do": "Read about the regular octagon on page 95. Draw or cut octagons and try to fit them together around a point. Two fit and leave a gap in the shape of a small square. Ask: 'What shape fits into that gap?' (A square.) Say: 'So octagons alone leave gaps, but octagons together with squares do tessellate.' Ask: 'Have you seen this on a floor?' (Often seen in old tile floors.)"
+        },
+        {
+          "kind": "do",
+          "title": "Marked points (page 96)",
+          "mins": 10,
+          "do": "Do the two patterns on page 96: one with several shapes and one with squares and triangles. At each marked point, ask: 'What shapes come together here? Are the same shapes at each point?' Ask: 'Are the triangles equilateral? How do you check?' (Measure the sides: all equal.) Continue each pattern on grid paper and colour it."
+        },
+        {
+          "kind": "act",
+          "title": "Make your own tessellation",
+          "mins": 17,
+          "do": "Do Activity a4. Use cutouts of squares and triangles, or draw on a grid. Create a pattern with at least two shapes that covers the page with no gaps. Colour it. Draw lines to show the repeating part. Ask: 'Is there a rule for how the pattern repeats?' Say: 'Floors, saris and kolams are often tessellations. Look for them around you.' Let your child look for one pattern at home to draw.",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "Textbook pages 95–96",
+        "cutouts of squares, triangles and octagons",
+        "grid paper",
+        "coloured pencils"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Triangles and four-sided shapes from a rhombus",
+      "goal": "Cut a rhombus into four triangles and make triangles and quadrilaterals (pages 96–98).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Fold and cut the rhombus",
+          "mins": 15,
+          "do": "Do Activity a5. Take a rhombus from the end of the book, or fold a sheet of paper to make a diamond with 4 equal sides. Fold along both diagonals and cut to get 4 triangles. Put two triangles together in different ways and trace the shapes. Ask: 'What shapes can you make by fitting 2 triangles together?' Trace each, name it, and keep the pieces.",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Kinds of triangles (page 97)",
+          "mins": 10,
+          "do": "Do tasks 1, 2 and 3 on page 97. Join pieces to make triangles and measure their sides. Say: 'A triangle with two equal sides is isosceles. Fold it in half: the two equal angles fit on each other.' Ask: 'Can you make a triangle with all 3 sides equal (equilateral)? With no equal sides (scalene)?' Say: 'One single piece cut from the rhombus has no equal sides, so it is a scalene triangle; measure to check.' Do 'Try This': check that all angles of an equilateral triangle are equal."
+        },
+        {
+          "kind": "do",
+          "title": "Quadrilaterals: kite and parallelogram (page 98)",
+          "mins": 12,
+          "do": "Do tasks 4 and 5 on page 98. Make four-sided shapes with 3 or 4 pieces and trace them. A kite has two pairs of equal sides that sit next to each other (adjacent sides). Measure the sides of the shapes A and B on page 98. Ask: 'Which sides are equal, those next to each other, or those opposite each other?' Read: 'Four-sided shapes whose opposite sides are equal are parallelograms.' Ask: 'Which angles are equal in a parallelogram?' (Opposite angles.) Say: 'A rectangle is a parallelogram with all right angles.'"
+        },
+        {
+          "kind": "talk",
+          "title": "The woman who found new tilings",
+          "mins": 8,
+          "do": "Read Voice v2 in your own words. Ask: 'The book says regular pentagons cannot tessellate. How could a pentagon tile if it is not regular?' Say: 'Pentagons that are not regular, with sides and angles of different sizes, can.' Ask: 'Why do you think she found things that professionals had missed?'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 96–98",
+        "a rhombus from the end of the book, or paper to fold",
+        "scissors",
+        "pencil and paper for tracing"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Tangrams and 'Which shape am I?'",
+      "goal": "Make shapes from pieces (page 99), play with a tangram and match shape clues (page 100).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Quadrilaterals on the grid (pages 98–99)",
+          "mins": 8,
+          "do": "Do task 6 on page 99: draw two different kites and two different parallelograms on the grid. Check each with a ruler: equal sides in the right places. Ask: 'Can a kite also be a parallelogram?' (Only if all four sides are equal; that shape is a rhombus.)"
+        },
+        {
+          "kind": "do",
+          "title": "Shapes from 3 and 4 pieces (page 99)",
+          "mins": 10,
+          "do": "Do tasks 7 and 8 on page 99 with your triangles from the rhombus. Using 3 pieces make a 3-sided shape, a 4-sided shape and a 5-sided shape. Using all 4 pieces, try to make a square, rectangle, triangle, pentagon, hexagon and octagon. Say: 'It is fine if some are impossible. Say which, and why you think so.' Ask: 'Which shape had the most ways?'"
+        },
+        {
+          "kind": "act",
+          "title": "Tangram (page 99)",
+          "mins": 12,
+          "do": "Do Activity a6. Cut out the tangram set at the end of the book (or fold and cut a square into 7 pieces). Name the shapes. Ask: 'How are the pieces the same or different? What do you notice about the angles and the sides?' (Most have right angles, some pieces are the same size.) Make a cat, a boat or a house with all 7 pieces. Trace each design.",
+          "ref": "a6"
+        },
+        {
+          "kind": "do",
+          "title": "Which shape am I? (page 100)",
+          "mins": 7,
+          "do": "Do 'Which Shape Am I?' on page 100. Read each statement aloud: 'All my angles are right angles but my sides are not all equal.' Ask: 'Which shape?' (Rectangle that is not a square.) Check the book's list: square, rectangle, rhombus, parallelogram, kite. Ask: 'Which statements fit more than one shape?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: triangles and quadrilaterals",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch). Use your pieces to check the items.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 98–100",
+        "the 4 triangles from the rhombus",
+        "the tangram from the end of the book, or a square of paper",
+        "a ruler and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Kites, circles and thread designs",
+      "goal": "Fold a paper kite (page 100), find shapes from diameters (page 101), and make a thread design (page 101).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fold a kite (page 100)",
+          "mins": 8,
+          "do": "Follow the steps on page 100. Take a square paper and fold along a diagonal. Open it and fold the two corners at one end in so that the edges meet along the crease. You have a kite shape. Ask: 'What shapes do you see in it?' (Two triangles and a square, or triangles.) Measure the sides: 'Which sides are equal?'"
+        },
+        {
+          "kind": "do",
+          "title": "Play with circles (page 101)",
+          "mins": 10,
+          "do": "Do the circle activity at the top of page 101. Draw a circle with a compass, mark the centre, draw a diameter and then a second diameter. Join the four end points. Ask: 'What shape do you see?' (A rectangle.) Measure the sides and angles. Try with different pairs of diameters. Ask: 'Is it possible to make a 4-sided shape that is not a rectangle?' (No: the four points always make a rectangle; a square is a special rectangle if the diameters are at right angles.) Say: 'This is something a mathematician can prove for all circles, not just ones we draw.'"
+        },
+        {
+          "kind": "act",
+          "title": "Circle thread design (page 101)",
+          "mins": 20,
+          "do": "Do Activity a7. Mark 24 points evenly round a circle on thick card (use the angle idea from chapter 3: each point is 1/24 of a turn). Number them 1 to 24. Use a needle and thread, or a pencil and ruler: join 1 to 11, then 11 to 2, 2 to 12, 12 to 3, and so on, alternating a long jump forward and a smaller jump back, until you return to 1. The thread crosses itself many times to make a ring-shaped star. Ask: 'Where do you see symmetry?' (The picture looks the same if you turn it by 1/24 of a turn, after the pattern is complete.) Say: 'If it looks wrong, check you are alternating the same two jumps.'",
+          "ref": "a7"
+        },
+        {
+          "kind": "talk",
+          "title": "Patterns that a rule makes",
+          "mins": 7,
+          "do": "Ask: 'What was the rule for the thread design? How is it like the mat rule?' Say: 'Both are step rules repeated: weaving rows and thread jumps.' Ask: 'If we changed the jump from 10 to 9, what would change?' Try it on paper with 12 points if you have time."
+        }
+      ],
+      "need": [
+        "Textbook pages 100–101",
+        "a square paper",
+        "a compass and ruler",
+        "thick card, needle and thread, or pencil and ruler"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Cubes and a puzzle",
+      "goal": "Work with cubes (page 102): views, frames, a painted cube, and a puzzle about a line of shapes.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Three views of a cube (page 102)",
+          "mins": 12,
+          "do": "Look at task 1 on page 102: three views of a cube. Use a real die or a small box with marks on each face. Say: 'Show me the three views: look at the pictures and mark each face.' Ask: 'Which faces touch each other? Which faces are on opposite sides?' Put the faces on a net (the flat cut-out). Check by folding."
+        },
+        {
+          "kind": "do",
+          "title": "Cube frames (page 102)",
+          "mins": 8,
+          "do": "Look at the big cube frames in task 2. Ask: 'How many small cubes make up the whole solid cube? How many are missing?' Count layers: if the cube is 3 by 3 by 3, it is made of 27 small cubes. Count the cubes that remain in each frame and take away from 27."
+        },
+        {
+          "kind": "act",
+          "title": "The painted cube",
+          "mins": 15,
+          "do": "Do Activity a8. Use a 3 by 3 by 3 Rubik's cube, or stack 27 small blocks or sugar cubes. Imagine all the outside is painted red. Ask: 'How many small cubes have 3 faces painted? 2 faces? 1 face? None?' Let your child predict and count. Answers: 8 corner cubes with 3 painted faces, 12 edge cubes with 2, 6 face-centre cubes with 1, and 1 hidden cube in the middle with none. Ask: 'Do they add up to 27?' (8 + 12 + 6 + 1 = 27.)",
+          "ref": "a8"
+        },
+        {
+          "kind": "think",
+          "title": "Tanu's shapes (page 102)",
+          "mins": 10,
+          "do": "Do the puzzle on page 102 with 7 paper shapes: two squares, two triangles, a circle, a hexagon and a rectangle in a line. Use all the clues in order. Ask: 'Which clue gives the first fact?' One way to start is to put the circle, a square and the rectangle together: circle, square, rectangle, then triangle next to the rectangle. The answer: circle, square, rectangle, triangle, square, triangle, hexagon. Say: 'Check each clue against it.'"
+        }
+      ],
+      "need": [
+        "Textbook page 102",
+        "a die or small box",
+        "a 3 × 3 × 3 Rubik's cube, or 27 small blocks",
+        "7 paper shapes"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Icosahedron, dodecahedron and review",
+      "goal": "Count faces, vertices and edges of solids (page 103), review the chapter, and teach it back.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Count the faces, vertices and edges (page 103)",
+          "mins": 15,
+          "do": "Do Activity a9. Use the nets at the end of the book to make an icosahedron and a dodecahedron, or build models with straws and clay. Fill in the blanks on page 103. Ask: 'Which shapes are the faces? Do all the faces look alike?' Icosahedron: 20 faces that are triangles; 5 faces meet at each of 12 vertices; 30 edges. Dodecahedron: 12 faces that are pentagons; 3 faces meet at each of 20 vertices; 30 edges. Ask: 'How can you count edges without missing or double counting?' (Count the edges at each vertex and halve, since each edge has two ends.) Say that viruses such as the adenovirus have a protein shell shaped like an icosahedron.",
+          "ref": "a9"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: solids and puzzles",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Allow the models and the cube from yesterday. Ask your child to explain two answers aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. Let your child answer first and use the cutouts to show. For any wrong answer, go back to the page named in the day."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to be the teacher. They teach you which regular shapes fit together around a point and why pentagons do not. They can use the cutouts. Ask one question as a student: 'Why do six triangles fit?' Thank them. Say: 'Patterns from weaving to honeycombs to viruses are all shapes that fit together.'"
+        }
+      ],
+      "need": [
+        "Textbook page 103",
+        "the nets from the end of the book, or straws and clay",
+        "your cutouts"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Weaving, triangles and tessellation",
+      "day": 3,
+      "sections": [
+        [
+          "A. Weaving",
+          [
+            {
+              "t": "mcq",
+              "p": "Row 1 of a mat is '1 under, 1 over, repeat'. Row 2 should be",
+              "opts": [
+                "1 over, 1 under, repeat",
+                "1 under, 1 over, repeat",
+                "2 over, 2 under, repeat",
+                "all over"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Tessellation",
+          [
+            {
+              "t": "mcq",
+              "p": "How many regular triangles fit around a point with no gap?",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "How many squares fit around a point with no gap?",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "____ regular hexagons fit around a point with no gap.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which regular shape does not tessellate on its own?",
+              "opts": [
+                "triangle",
+                "square",
+                "hexagon",
+                "pentagon"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "Which regular shapes leave gaps if used alone?",
+              "items": [
+                "triangle",
+                "pentagon",
+                "square",
+                "octagon",
+                "hexagon"
+              ],
+              "cats": [
+                "Tessellates alone",
+                "Leaves gaps"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why can five squares not fit around a point with no gap? Use words or a drawing.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Triangles",
+          [
+            {
+              "t": "match",
+              "p": "Match the triangle with its description.",
+              "pairs": [
+                [
+                  "equilateral",
+                  "all 3 sides equal"
+                ],
+                [
+                  "isosceles",
+                  "exactly 2 sides equal"
+                ],
+                [
+                  "scalene",
+                  "no sides equal"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Triangles and quadrilaterals",
+      "day": 6,
+      "sections": [
+        [
+          "A. Names",
+          [
+            {
+              "t": "match",
+              "p": "Match each shape to its clue.",
+              "pairs": [
+                [
+                  "kite",
+                  "two pairs of equal sides that sit next to each other"
+                ],
+                [
+                  "parallelogram",
+                  "opposite sides equal"
+                ],
+                [
+                  "rectangle",
+                  "a parallelogram with all right angles"
+                ],
+                [
+                  "rhombus",
+                  "all four sides equal"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Every rectangle is a",
+              "opts": [
+                "kite",
+                "parallelogram",
+                "scalene triangle",
+                "hexagon"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Is every parallelogram a rectangle?",
+              "opts": [
+                "Yes, always",
+                "No, only if all its angles are right angles",
+                "Only if it has a kite shape",
+                "Yes, if it has four sides"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "An isosceles triangle has ____ equal angles.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "All ____ angles of an equilateral triangle are equal.",
+              "a": [
+                "3"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sorting and drawing",
+          [
+            {
+              "t": "sort",
+              "p": "Sort by number of sides.",
+              "items": [
+                "kite",
+                "hexagon",
+                "scalene triangle",
+                "regular pentagon",
+                "rectangle",
+                "octagon"
+              ],
+              "cats": [
+                "3 sides",
+                "4 sides",
+                "5 or more sides"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a kite on a grid and mark the equal sides."
+            },
+            {
+              "t": "write",
+              "p": "A square is a rectangle and a rhombus. Explain why.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Solids and puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. The painted cube",
+          [
+            {
+              "t": "fill",
+              "p": "A 3 × 3 × 3 cube is painted outside. ____ small cubes have 3 faces painted.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ small cubes have exactly 2 faces painted.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ small cubes have exactly 1 face painted.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ small cube has no face painted.",
+              "a": [
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Solids",
+          [
+            {
+              "t": "fill",
+              "p": "An icosahedron has ____ faces.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A dodecahedron has ____ faces.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The faces of a dodecahedron are",
+              "opts": [
+                "triangles",
+                "squares",
+                "pentagons",
+                "hexagons"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "How many faces meet at each vertex of a dodecahedron?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "Regular octagons together leave a small gap shaped like a",
+              "opts": [
+                "square",
+                "triangle",
+                "hexagon",
+                "circle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Tanu lines up 2 squares, 2 triangles, a circle, a hexagon and a rectangle. Write the correct order using the clues from the book.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do bees' honeycombs use hexagons rather than circles? Give a reason and say what scientists are still unsure about.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Which regular shapes fit around a point?",
+      "day": 3,
+      "question": "Which regular shapes fit together around a point with no gaps and no overlaps?",
+      "need": [
+        "card",
+        "scissors",
+        "a ruler",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Cut out regular triangles, squares, pentagons, hexagons and octagons, all with the same side length.",
+        "Put a dot on a sheet of paper.",
+        "Place one shape with a corner on the dot.",
+        "Add more of the same shape around the dot.",
+        "Count how many fit, and note any gap or overlap."
+      ],
+      "predict": "Ask: 'Which shapes will tile?' Write the guess.",
+      "observe": "Triangles: 6 fit. Squares: 4 fit. Hexagons: 3 fit. Pentagons leave a gap after 3. Octagons: 2 fit and leave a gap.",
+      "why": "Around a point there is a full turn. Each corner of a shape takes up part of the turn. A shape tiles on its own only if a whole number of its corners fill the full turn exactly. The corners of regular triangles, squares and hexagons do; those of regular pentagons and octagons do not.",
+      "safety": "Take care with scissors.",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: weave a paper mat (page 92)",
+      "day": 1,
+      "mins": 25,
+      "need": [
+        "a coloured sheet of paper",
+        "8 strips in two colours",
+        "scissors and a ruler"
+      ],
+      "steps": [
+        "Fold the sheet in half along the long side.",
+        "Draw lines at equal gaps and cut slits from the fold, leaving 3 cm at the top.",
+        "Open the sheet.",
+        "Weave strip 1: 1 under, 1 over.",
+        "Weave strip 2: 1 over, 1 under, and so on."
+      ],
+      "outcome": "A paper mat with a repeating pattern, and the pattern written as a rule."
+    },
+    {
+      "id": "a2",
+      "title": "Weave to a rule (page 93)",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "a coloured sheet of paper",
+        "8 strips of two colours",
+        "scissors"
+      ],
+      "steps": [
+        "Cut a new mat as before.",
+        "Weave row 1: 2 over, 1 under.",
+        "Weave row 2: 1 under, then 3 over, 3 under.",
+        "Continue with rows 3 and 4.",
+        "Say when the pattern starts to repeat."
+      ],
+      "outcome": "A second mat with a more complex pattern."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the honeycomb",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "a picture of a honeycomb",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the picture of a honeycomb.",
+        "Count the sides of one cell.",
+        "Draw a row of cells.",
+        "Try to draw a row of circles and see the gaps.",
+        "Talk about why bees might build hexagons."
+      ],
+      "outcome": "A drawing of hexagons that fit together, and a talk about what we do and do not know."
+    },
+    {
+      "id": "a4",
+      "title": "Make a tessellation (pages 95–96)",
+      "day": 4,
+      "mins": 17,
+      "need": [
+        "cutouts of squares and triangles or grid paper",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Choose two shapes.",
+        "Fit them together with no gaps or overlaps.",
+        "Trace the shapes and extend the pattern across the page.",
+        "Colour the pattern.",
+        "Mark the part that repeats."
+      ],
+      "outcome": "A coloured page of a tessellating pattern."
+    },
+    {
+      "id": "a5",
+      "title": "Cut a rhombus into triangles (page 96)",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "a rhombus or a paper diamond",
+        "scissors",
+        "paper for tracing"
+      ],
+      "steps": [
+        "Fold along both diagonals.",
+        "Cut along the folds to get 4 triangles.",
+        "Join 2 triangles in different ways.",
+        "Trace and name each shape.",
+        "Keep the pieces for the next day."
+      ],
+      "outcome": "Four triangles and a set of traced shapes."
+    },
+    {
+      "id": "a6",
+      "title": "Tangram (page 99)",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "the tangram from the end of the book, or a square of paper",
+        "scissors"
+      ],
+      "steps": [
+        "Cut out the seven pieces.",
+        "Name each shape.",
+        "Find which pieces are the same size.",
+        "Make a cat or a house with all 7.",
+        "Trace the finished picture."
+      ],
+      "outcome": "A tangram picture made from all seven pieces."
+    },
+    {
+      "id": "a7",
+      "title": "Circle thread design (page 101)",
+      "day": 7,
+      "mins": 20,
+      "need": [
+        "thick card",
+        "a compass",
+        "a ruler and pencil",
+        "a needle and thread (or just pencil)"
+      ],
+      "steps": [
+        "Draw a circle and mark 24 equal points.",
+        "Number the points 1 to 24.",
+        "Join 1 to 11, 11 to 2, 2 to 12, and so on.",
+        "Keep going until you return to 1.",
+        "Look for symmetry in the design."
+      ],
+      "outcome": "A ring-shaped star design made by following a rule."
+    },
+    {
+      "id": "a8",
+      "title": "The painted cube (page 102)",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "a 3 × 3 × 3 Rubik's cube or 27 small blocks"
+      ],
+      "steps": [
+        "Make or find a 3 × 3 × 3 cube.",
+        "Pretend the outside is painted.",
+        "Predict how many small cubes have 3, 2, 1 and 0 faces painted.",
+        "Count them.",
+        "Check that the total is 27."
+      ],
+      "outcome": "A count: 8, 12, 6 and 1."
+    },
+    {
+      "id": "a9",
+      "title": "Icosahedron and dodecahedron (page 103)",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "the nets from the end of the book, or straws and clay",
+        "glue and scissors"
+      ],
+      "steps": [
+        "Cut out and fold a net, or join straws with clay.",
+        "Count the faces.",
+        "Count the vertices.",
+        "Count the edges without double counting.",
+        "Fill in the blanks on page 103."
+      ],
+      "outcome": "Two solids and a table of faces, vertices and edges."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The mat weavers of Pattamadai, Tamil Nadu",
+      "idea": "In the village of Pattamadai near Tirunelveli in Tamil Nadu, families weave very fine mats called Pattamadai pai from korai grass. The weaving is by hand and many of the weavers are women. The over and under crossing of the grass strips follows a repeating pattern, just like the mat you wove.",
+      "then": "The mats have been made for generations, and are valued for being fine and smooth.",
+      "now": "The mats are recognised as a special product of the region. How well the weavers are paid, and how the craft can be kept alive, are still discussed.",
+      "status": "accepted",
+      "ask": "A weaver must remember her pattern row after row. How do you think she does it? Who in your family or town makes something by hand, and what rules does she follow?",
+      "day": 1
+    },
+    {
+      "id": "v2",
+      "who": "Marjorie Rice (1923–2017), USA",
+      "idea": "Marjorie Rice was a homemaker in San Diego with no university training in maths. In the 1970s she read about a puzzle: which five-sided shapes, not regular, can tile a flat surface? She made up her own way of drawing and checking, and found four new types of pentagon that tile the plane.",
+      "then": "In 1968 a mathematician had announced a list of eight types and many believed it was complete, until a ninth was found in 1975. Marjorie Rice then found four more. Professional mathematicians checked her work and agreed that her pentagons were new, and her results were published with credit to her.",
+      "now": "A fifteenth type of tiling pentagon was found in 2015, and in 2017 a mathematician announced a proof that there are no more of the convex type. Her story shows that important discoveries are not limited to people in universities.",
+      "status": "accepted",
+      "ask": "Why do you think professionals had not found these? Who else might be doing maths who is not in a university?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "How many regular triangles, squares and hexagons fit around a point with no gap?",
+      "a": "6 triangles, 4 squares and 3 hexagons."
+    },
+    {
+      "q": "Why can regular pentagons not tile a floor?",
+      "a": "Three fit around a point and leave a gap that a fourth does not fill."
+    },
+    {
+      "q": "What is an isosceles triangle? An equilateral triangle? A scalene triangle?",
+      "a": "Isosceles: 2 equal sides (and 2 equal angles). Equilateral: all 3 sides equal. Scalene: no sides equal."
+    },
+    {
+      "q": "What is a parallelogram? Is a rectangle one?",
+      "a": "A four-sided shape with opposite sides equal. Yes, a rectangle is a parallelogram whose angles are all right angles."
+    },
+    {
+      "q": "What shape do you get by joining the ends of two diameters of a circle?",
+      "a": "A rectangle (a square if the diameters are at right angles)."
+    },
+    {
+      "q": "In a painted 3 × 3 × 3 cube, how many small cubes have 3 faces painted?",
+      "a": "8, one at each corner."
+    },
+    {
+      "q": "How many faces does an icosahedron have, and what shape are they?",
+      "a": "20 triangles."
+    },
+    {
+      "q": "Describe a weaving pattern in words.",
+      "a": "For example: Row 1: 1 under, 1 over, repeat. Row 2: 1 over, 1 under, repeat. Then the rows repeat."
+    }
+  ]
+}
