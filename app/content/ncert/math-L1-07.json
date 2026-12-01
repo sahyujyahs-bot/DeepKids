@@ -1,0 +1,906 @@
+{
+  "key": "ncert|math|1|7",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 7,
+  "title": "Lina's Family",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 7 (pages 72–83)",
+  "summary": "Your child compares heights in Lina's family and in their own, says what is nearer and farther on a map picture, compares long and short, thick and thin, measures with a handspan, fingers and footspan, compares weights and finds how many glasses or jugs fill a bucket. They hear about the Statue of Unity, the old Indian measures angula and hasta, and the weights of the Indus cities, and they learn why people agreed on shared units. The big ideas: to compare, line things up fairly; and a measure depends on the unit chosen.",
+  "goals": [
+    "By the end your child can say who is taller, shorter, tallest and shortest in a group and solve a simple puzzle about it.",
+    "By the end your child can say which of two places is nearer and which is farther.",
+    "By the end your child can compare length, thickness, weight and capacity with the words longer, shorter, thicker, thinner, heavier, lighter, more and less.",
+    "By the end your child can measure a short length with a handspan, fingers or a footspan and count the units.",
+    "By the end your child can say why different hands give different numbers and why a shared unit is useful.",
+    "By the end your child can say that a bigger container needs fewer turns to fill a bucket."
+  ],
+  "words": [
+    [
+      "taller",
+      "higher than another person or thing"
+    ],
+    [
+      "shorter",
+      "less high, or less long, than another"
+    ],
+    [
+      "tallest",
+      "the highest of three or more"
+    ],
+    [
+      "shortest",
+      "the least high of three or more"
+    ],
+    [
+      "near",
+      "a short way off"
+    ],
+    [
+      "far",
+      "a long way off"
+    ],
+    [
+      "handspan",
+      "the length from the thumb tip to the little finger tip with the hand spread out"
+    ],
+    [
+      "heavier",
+      "pulls down more; more weight"
+    ],
+    [
+      "lighter",
+      "less weight"
+    ],
+    [
+      "holds more",
+      "has room for more water or other things inside"
+    ],
+    [
+      "unit",
+      "a measure we count with, like a handspan or a cup"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Who is the tallest in the family?",
+      "goal": "Compare heights in Lina's family (pages 72–73) and in your own family by lining people up.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Stand back to back",
+          "mins": 5,
+          "do": "Ask two family members, or your child and a parent, to stand back to back with feet on the floor. Ask your child: 'Who is taller? How can you tell?' Then try your child and a younger or older child, or a doll. Say the words: taller, shorter. Ask 'Is your head higher or lower than mine?' Use the words higher and lower too."
+        },
+        {
+          "kind": "read",
+          "title": "Lina's family get together (pages 72–73)",
+          "mins": 10,
+          "do": "Open page 72 and read about Lina, who lives with her grandparents, parents and brother Shanbor in a village. Look at the picture of the family. Ask your child to find Lina standing on a stool and to circle the tallest person. Then on page 73 do the questions together: how many members are in Lina's family, tick the tallest, draw a cap on the shortest. Count slowly, touching each person once. Ask 'Is Lina really the tallest? What is she standing on?' (A stool.) Say: 'To compare heights fairly, everyone must stand on the same floor.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Height strips of our family",
+          "mins": 12,
+          "do": "Do Experiment e1. Cut a strip of paper or string for each family member, the length of their height (measure from the floor to the top of the head with the person standing against a wall). Stick them on a wall side by side, or lay them on the floor, and put them in order from shortest to tallest. Ask 'Who is tallest? Who is shortest? Who is taller than you but shorter than Amma or Appa?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone stands different",
+          "mins": 3,
+          "do": "Ask: 'Does it matter who is tallest? Is a tall person better than a short person?' Listen. Say plainly: 'No. Tall and short are only facts about height. Short people can reach different things, and tall people can reach others.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 72–73",
+        "strips of paper or string, scissors",
+        "tape",
+        "family members"
+      ],
+      "prep": [
+        {
+          "task": "Cut 6 strips of old newspaper or string, each about 2 metres long",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Taller than, shorter than, and near and far",
+      "goal": "Use taller, shorter, tallest and shortest in puzzles (page 73) and say what is near and far (page 74).",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Questions D to G (page 73)",
+          "mins": 10,
+          "do": "Return to page 73. Question D: who is taller than Lina's mother but shorter than Lina's father? Look at the picture and find the person who stands between them: use your finger. Questions E, F, G ask about your own family and class. If you have no class, ask about your cousins or the children in your lane. For G, write 'taller than me' people on a list and count them."
+        },
+        {
+          "kind": "do",
+          "title": "Near and far (page 74)",
+          "mins": 8,
+          "do": "Open page 74. Lina's hut-shaped house is in the hills. Look for her house with your child. Do tasks A, B, C: circle nearest to or farthest from. Ask your child to say how they know, using words like 'I can count the houses between' or 'it is a long way along the path'."
+        },
+        {
+          "kind": "act",
+          "title": "Walk and map: near and far from home",
+          "mins": 6,
+          "do": "Do Activity a3. Go to the door or a window. Ask your child to say which of three places is nearest and which is farthest from your home: for example, the shop, the school and the temple. If they have not walked there, you may give rough guesses: a few minutes, many minutes. Draw a map: your house in the middle, and the three places at different distances.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: taller, shorter, near, far",
+          "mins": 6,
+          "do": "Do Worksheet 1 (core) together. Read each puzzle slowly and draw people as sticks on scrap paper if your child likes.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 73–74",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The tallest statue, longest and thickest",
+      "goal": "Look at the Statue of Unity (page 74) and compare long and short, thick and thin (page 75).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Amazing facts: Statue of Unity (page 74)",
+          "mins": 8,
+          "do": "Look at the bottom of page 74. This is the Statue of Unity in Gujarat, a statue of Sardar Vallabhbhai Patel. It is about 182 metres tall, and the book calls it the tallest statue in the world. It was designed by the Indian sculptor Ram Sutar. Ask 'How tall is a coconut tree?' (About 20 to 30 metres.) 'This statue is as tall as six to nine coconut trees standing one on top of the other.' Ask: 'How can we measure something that tall?' (You cannot hold a strip against it: you need a very long measure.)"
+        },
+        {
+          "kind": "do",
+          "title": "Longest, shortest, thickest, thinnest (page 75)",
+          "mins": 10,
+          "do": "Open page 75 and do tasks A to D. For each picture ask your child to say which is longer, and then tick the longest; tick the shortest; tick the thickest; tick the thinnest. Ask 'How can you tell? Is it hard when the objects lie in different directions?' If they cannot tell, lay two real things (a pencil and a broom stick, a thin and a thick rope) side by side with one end lined up."
+        },
+        {
+          "kind": "exp",
+          "title": "Line them up: longest to shortest",
+          "mins": 8,
+          "do": "Collect 5 things from home (a pencil, a spoon, a ladle, a comb, a brush). Ask your child to guess the order from longest to shortest. Then check: put them side by side with one end on the same line. Ask 'What do we have to do to compare fairly?' (Line up the starting ends.)"
+        },
+        {
+          "kind": "talk",
+          "title": "How big is big?",
+          "mins": 4,
+          "do": "Ask: 'Is a mango big? Is it big for an ant? Is it big for an elephant?' Say: 'Big and small depend on what we compare with.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 74–75",
+        "5 things of different lengths (pencil, spoon, ladle, comb, brush)",
+        "a thick rope and a thin rope or two sticks"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Handspans: measuring with our bodies",
+      "goal": "Measure things with a handspan (pages 76–77) and find out why different hands give different answers.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Chitra's handspan (page 76)",
+          "mins": 8,
+          "do": "Open page 76. Draw a stick longer than the one in the book, and a rope shorter than the other. Then look at the picture of Dadi measuring Chitra's sweater with a handspan. Show your child a handspan: spread the fingers wide and place the thumb tip and little-finger tip on a table; mark the end, then move the hand forward so the thumb is at the mark. Do one together on the table: count the hops."
+        },
+        {
+          "kind": "exp",
+          "title": "How many handspans?",
+          "mins": 14,
+          "do": "Do Experiment e2. Measure the table, your bag, a book, an arm and the door with your child's handspan. Then measure the same things with your own handspan (a parent's, bigger). Fill in the answers on page 77 (A to F) in your child's book. Notice that you got fewer handspans each time for the same thing. Ask 'Why do the numbers not match?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Whose hand is right?",
+          "mins": 6,
+          "do": "Ask: 'Who is right: the number with your hand or mine?' (Both: each hand is a different size.) Ask 'If Appa says my table is 8 handspans long and the carpenter makes a table using his handspan, will it fit?' Say 'This is why people agreed on a measure everyone uses, like the metre. We will meet it in a later class.'"
+        },
+        {
+          "kind": "think",
+          "title": "Smaller than a handspan",
+          "mins": 2,
+          "do": "Ask your child to circle things shorter than a handspan (page 77): a pencil stub, a key, an eraser. For these, use fingers instead."
+        }
+      ],
+      "need": [
+        "Textbook pages 76–77",
+        "a table, a bag, a book, a door",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Fingers, feet and the old Indian measures",
+      "goal": "Choose between handspan, fingers and footspan (pages 78–79), and meet the angula and hasta.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Handspan or fingers? (page 78)",
+          "mins": 10,
+          "do": "Open page 78. For each thing (bottle, spoon, pencil, nose, leg, key) ask your child to guess which measure to use: fingers for small things, handspan for bigger. Write a guess for the number, then measure. Fill in the table. Ask 'Which did you guess well? Which was a surprise?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Footspan of our home",
+          "mins": 10,
+          "do": "Do Experiment e3 (page 79 table). Walk heel to toe to measure the distance between your seat and the door, one side of a room, the bed and the washroom, and between two walls. Guess first, then measure. Write both numbers. Ask 'Was your guess close? What would a bigger person's footspan give?'",
+          "ref": "e3"
+        },
+        {
+          "kind": "talk",
+          "title": "Hasta and angula: old Indian measures",
+          "mins": 6,
+          "do": "Read Voice v1 in your own words. Show your child the width of their finger and the span from elbow to fingertip. Ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "think",
+          "title": "Change of unit",
+          "mins": 4,
+          "do": "Ask: 'You measured the room in footspans. Now measure the same room in your big footspan, and your small footspan. Which gives more steps?' (The smaller foot gives more steps.) Say 'A smaller unit gives a bigger number.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 78–79",
+        "paper and pencil",
+        "a bottle, spoon, pencil, key"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Heavier and lighter",
+      "goal": "Compare weights by holding and by balancing (pages 79–80), and meet crabs that compare shells.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Heavier or lighter? (pages 79–80)",
+          "mins": 8,
+          "do": "Open page 79. Do tasks A and B (tick the heavier, tick the lighter), and C and D on page 80 (colour the heavier, colour the lighter). Ask your child to guess from the picture, then check with real things. Ask 'Is the bigger thing always heavier?' (No: a big balloon is lighter than a small stone.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Make a balance",
+          "mins": 12,
+          "do": "Do Experiment e4. Hang a ruler or a stick from the middle with a string, or rest it on a pencil. Put a bag or a small cup at each end. Put 2 things in the cups, such as a stone and a ball of dough, and see which end goes down. The heavier one goes down. Test 6 pairs of things and write which is heavier.",
+          "ref": "e4"
+        },
+        {
+          "kind": "talk",
+          "title": "Indus weights",
+          "mins": 5,
+          "do": "Read Voice v2 in your own words. Ask the question at the end.",
+          "ref": "v2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: hermit crabs and shells",
+          "mins": 5,
+          "do": "Do Activity a2 by talking. Tell your child about hermit crabs, who live in empty shells and have to find a bigger one as they grow. Scientists have watched crabs line up when a big new shell turns up, from the largest to the smallest, and each moves into the next shell in turn. Ask: 'How does a crab know which shell fits?' Say that crabs check the size by feeling the shell with their claws and legs.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 79–80",
+        "a ruler or stick, string, 2 cups or bags",
+        "stones, dough, spoons, fruit to weigh"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "How much water? Filling and holding",
+      "goal": "Find how many jugs, glasses or bowls fill a bucket (pages 81–82) and think about saving water (page 83).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Fill the bucket",
+          "mins": 8,
+          "do": "Do Experiment e5 (the bucket task on page 81). Use a bucket or large pot and three smaller containers: a jug, a glass and a bowl. Count how many of each it takes to fill the bucket. Guess first. Fill in A on page 81. Ask 'Which container needed the most turns? Which needed the fewest? Why?' (A small container needs more turns.)",
+          "ref": "e5"
+        },
+        {
+          "kind": "do",
+          "title": "Which bottle holds more? (pages 81–82)",
+          "mins": 5,
+          "do": "Do B and C on page 81: how many cups fill your water bottle and your friend's (or another bottle at home)? Which holds more? Then page 82, D: tick the right amount of water for brushing teeth (a mug), for bathing (a bucket), for two glasses of lemon water (a jug), and for watering a plant (a mug). Ask 'Why is a mug enough for brushing?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: measure the rice",
+          "mins": 5,
+          "do": "Do Activity a1. While cooking, let your child help to measure rice or dal with a cup (the cup is the unit) and count how many cups go into the pot. Ask 'How many cups of rice for 4 people? For 2?' Then pour the same into a bigger cup: does it take more or fewer scoops?",
+          "ref": "a1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: measuring, weight and water",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch) together. Read each item aloud. For the sorting item, let your child hold or imagine each thing. For the water items, use a glass and a bucket if they are unsure.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Saving water (page 83)",
+          "mins": 4,
+          "do": "Read the project on page 83: why a bucket for bathing is better than a shower or an open tap. Ask: 'How many glasses of water do you drink in a day? What do we do with the water left in a glass?' (Give it to a plant.) Ask 'Who has to walk far to bring water? What would we do if we had to carry it?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 81–83",
+        "a bucket or large pot, a jug, a glass, a bowl",
+        "a cup, rice or dal",
+        "water"
+      ],
+      "prep": [
+        {
+          "task": "Keep a bucket and a tray ready so spilled water is not wasted; water plants with it after",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review comparing and measuring, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire comparing",
+          "mins": 5,
+          "do": "Without the book, hold up two things at a time and ask: 'Which is longer? Which is heavier? Which holds more?' Let your child test where they are not sure."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to say how they know for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 5,
+          "do": "Ask the check questions aloud and let your child answer by showing."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy how to find out who is taller, which is longer, which is heavier and which holds more. Then ask: 'If you measure a table with your handspan and I measure it with mine, we get different numbers. What could we do so that we all get the same?' (Use the same unit, like a ruler.) Say: 'People had to agree on one measure, and that agreement is a choice.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 72–83",
+        "a soft toy",
+        "a ruler"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Taller, shorter, near and far",
+      "day": 2,
+      "sections": [
+        [
+          "A. Heights",
+          [
+            {
+              "t": "mcq",
+              "p": "Asha is taller than Bala. Bala is taller than Chitra. Who is the tallest?",
+              "opts": [
+                "Asha",
+                "Bala",
+                "Chitra",
+                "We cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "In the same group, who is the shortest?",
+              "opts": [
+                "Asha",
+                "Bala",
+                "Chitra",
+                "We cannot tell"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Dev is taller than Esha. Dev is shorter than Farid. Who is the tallest of the three?",
+              "opts": [
+                "Dev",
+                "Esha",
+                "Farid",
+                "We cannot tell"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "In the same group, the person who is shorter than Dev is ____.",
+              "a": [
+                "Esha"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Near and far",
+          [
+            {
+              "t": "mcq",
+              "p": "The shop is next to your house. The school is a long walk away. Which is nearer?",
+              "opts": [
+                "The shop",
+                "The school",
+                "Both",
+                "Neither"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Priya's house is nearer to the school than Tara's. Who has the shorter walk?",
+              "opts": [
+                "Priya",
+                "Tara",
+                "Same",
+                "We cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which are usually near, and which far, from the house of a family in a village?",
+              "items": [
+                "The well in the lane",
+                "The town hospital",
+                "The neighbour's door",
+                "The sea (if you live inland)"
+              ],
+              "cats": [
+                "Near",
+                "Far"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name one place near your home and one place far from it.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Measuring with hands, weights and water",
+      "day": 7,
+      "sections": [
+        [
+          "A. Length",
+          [
+            {
+              "t": "mcq",
+              "p": "A table is 8 of Chitra's handspans long. Which is true?",
+              "opts": [
+                "Another person with a bigger hand gets fewer handspans",
+                "Another person with a bigger hand gets more handspans",
+                "Everyone gets 8",
+                "The table changes length"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which is better to measure a key: handspan or fingers?",
+              "opts": [
+                "Handspan",
+                "Fingers",
+                "Footspan",
+                "Neither"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The thing that is measured with a footspan is usually ____ than a pencil. (longer or shorter)",
+              "a": [
+                "longer"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Weight and water",
+          [
+            {
+              "t": "sort",
+              "p": "Which are usually heavier than a book, and which lighter?",
+              "items": [
+                "Brick",
+                "Feather",
+                "Bucket of water",
+                "Paper clip",
+                "Iron pan",
+                "Handkerchief"
+              ],
+              "cats": [
+                "Heavier",
+                "Lighter"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A big glass and a small cup are used to fill a bucket. Which needs more turns?",
+              "opts": [
+                "The big glass",
+                "The small cup",
+                "The same",
+                "We cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which holds more water?",
+              "opts": [
+                "A mug",
+                "A bucket",
+                "A spoon",
+                "A glass"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the job to the amount of water.",
+              "pairs": [
+                [
+                  "Brushing teeth",
+                  "A mug"
+                ],
+                [
+                  "Bathing",
+                  "A bucket"
+                ],
+                [
+                  "Watering a plant",
+                  "A mug or a small can"
+                ],
+                [
+                  "Filling a tank",
+                  "Many buckets"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Think about measuring",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Rani is taller than Lata. Lata is taller than Meena. Meena is taller than Nisha. Who is shorter than Lata but taller than Nisha?",
+              "opts": [
+                "Rani",
+                "Meena",
+                "Lata",
+                "Nisha"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A bucket is filled by 5 jugs or by 10 glasses. Which holds more?",
+              "opts": [
+                "A glass",
+                "A jug",
+                "Both the same",
+                "We cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If a small foot takes 12 steps to cross a room, a bigger foot takes ____ steps. (more or fewer)",
+              "a": [
+                "fewer"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A big bag of cotton wool and a small iron ball. Which is likely heavier?",
+              "opts": [
+                "The cotton wool, since it is bigger",
+                "The iron ball",
+                "They must be the same",
+                "We cannot tell"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Why do we need a measure everyone agrees on? Explain with handspans.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A tower is 6 of your handspans tall. Your friend says it is 5. Can both be right? Why?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Measure three things at home with your handspan.",
+              "cols": [
+                "Thing",
+                "My guess",
+                "I measured"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a family of 5 people from tallest to shortest. Write who is the second tallest."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Height strips of our family",
+      "day": 1,
+      "question": "How can we compare heights fairly, and who is tallest?",
+      "need": [
+        "paper strips or string",
+        "scissors",
+        "tape",
+        "a wall"
+      ],
+      "steps": [
+        "Ask the first person to stand with their back flat against the wall and feet on the floor.",
+        "Mark the top of their head on the wall, or hold a strip beside them.",
+        "Cut the strip to the height.",
+        "Do this for each family member.",
+        "Stick the strips side by side or lay them in a row from shortest to tallest."
+      ],
+      "predict": "Ask: 'Who do you think is tallest? Who shortest? In what order will we stand?' Write the guesses.",
+      "observe": "Compare the order of the strips with the guesses. Notice whether the tallest looked tallest. Check how many strips are longer than yours.",
+      "why": "Comparing lengths is easy when the starting points are the same: the longer one reaches farther. Strips let us keep a person's height after they walk away, and compare it with others. A strip is a first measuring tool.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How many handspans?",
+      "day": 4,
+      "question": "Does the number of handspans depend on whose hand we use?",
+      "need": [
+        "a table, a door, a book",
+        "your child's hand and an adult's hand",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put your child's thumb tip on the edge of the table, stretch the little finger and mark where it ends.",
+        "Move the hand forward so the thumb is on the mark and count.",
+        "Keep going to the end of the table. Count the handspans.",
+        "Now do the same with a bigger hand.",
+        "Compare the numbers."
+      ],
+      "predict": "Ask: 'Will my hand give more handspans or fewer?' Write the guess.",
+      "observe": "Write both numbers for each thing. The bigger hand gives fewer handspans. Look for something that has the same count with both hands.",
+      "why": "A handspan is a unit. A bigger unit fits fewer times into the same length, a smaller unit fits more times. The length of the table did not change. Hands differ, so the number changes: this is why people agreed on one common unit, a choice made so we can all use the same number.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Footspans of our home",
+      "day": 5,
+      "question": "How many footspans long are things at home, and how good are our guesses?",
+      "need": [
+        "paper and pencil",
+        "the floor of a room"
+      ],
+      "steps": [
+        "Choose four distances to measure, such as seat to door, one wall, bed to washroom, and between two walls.",
+        "Guess how many footspans for each.",
+        "Walk heel to toe along the distance and count each step.",
+        "Write the real number.",
+        "Check how close each guess was."
+      ],
+      "predict": "Ask: 'Which will be the longest distance? How many footspans do you think?'",
+      "observe": "Compare guesses with counts. Does the guess get closer by the fourth?",
+      "why": "A footspan is a unit made from the body. Guessing a length before measuring is called estimating, and it improves with practice. Footspans of different people differ, so only the same person's footspans can be compared fairly.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e4",
+      "title": "Make a balance",
+      "day": 6,
+      "question": "How can we tell which of two things is heavier without a weighing machine?",
+      "need": [
+        "a ruler or long stick",
+        "a string",
+        "two light cups or bags",
+        "a pencil or something to rest it on",
+        "small things: stone, dough, spoon, fruit"
+      ],
+      "steps": [
+        "Tie the string around the middle of the ruler and hang it, or rest the ruler on the pencil.",
+        "Hang a cup or bag from each end.",
+        "Put one thing in each cup.",
+        "See which end goes down.",
+        "Write which is heavier. Test six pairs."
+      ],
+      "predict": "Ask: 'Which of the two will go down?' Write the guess before each test.",
+      "observe": "Which end goes down? Was it always the bigger thing? Find a pair where the smaller thing is heavier.",
+      "why": "The heavier thing pulls its end down more. A balance compares two things without needing numbers. If the balance stays level, the two are about equally heavy. Size and weight are different things: a small stone can be heavier than a big sponge.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e5",
+      "title": "Fill the bucket",
+      "day": 7,
+      "question": "How many glasses, jugs or bowls does it take to fill a bucket, and why do the numbers differ?",
+      "need": [
+        "a bucket or big pot",
+        "a jug, a glass and a bowl",
+        "water",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Guess how many glasses will fill the bucket. Write it.",
+        "Fill the glass at a tap or from another container, pour it into the bucket, and count.",
+        "Keep going until the bucket is full. Write the number.",
+        "Empty the bucket into a tray and use it for plants.",
+        "Do the same with the jug and the bowl."
+      ],
+      "predict": "Ask: 'Which container will need the most turns?' Write the order.",
+      "observe": "Write the count for each container. Which took the most? Which took the fewest?",
+      "why": "The bucket holds the same amount of water each time. A bigger container holds more, so we need fewer of them to fill the bucket. The amount a container can hold is its capacity.",
+      "safety": "Keep the water: do not waste it; use any leftover water on plants.",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: measure the rice",
+      "day": 7,
+      "mins": 6,
+      "need": [
+        "a cup",
+        "rice or dal",
+        "a cooking pot",
+        "a bigger cup or a ladle"
+      ],
+      "steps": [
+        "Fill the cup with rice and count how many cups go in the pot.",
+        "Ask: how many cups for four people? For two?",
+        "Fill the pot's water the same way: cups of water.",
+        "Use a bigger ladle: do you need more or fewer scoops?",
+        "Say: the cup is our unit of measure."
+      ],
+      "outcome": "A child who measures food with a cup and counts the cups, as every cook does."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: hermit crabs and shells",
+      "day": 6,
+      "mins": 5,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Tell your child about hermit crabs and shells.",
+        "Draw three shells in three sizes and a crab.",
+        "Ask which shell is too small, too big and just right.",
+        "Tell how crabs wait in line for a bigger shell.",
+        "Draw the line of crabs from biggest to smallest."
+      ],
+      "outcome": "A talk and a drawing about animals that compare sizes."
+    },
+    {
+      "id": "a3",
+      "title": "Walk and map: near and far from home",
+      "day": 2,
+      "mins": 6,
+      "need": [
+        "paper and pencil",
+        "crayons"
+      ],
+      "steps": [
+        "Draw your house in the middle.",
+        "Decide three places you know: a shop, a school, a temple, a tree.",
+        "Say which is nearest and which is farthest.",
+        "Draw them closer or farther on the map.",
+        "Walk to the nearest and count steps."
+      ],
+      "outcome": "A simple map showing near and far."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The angula and hasta: old Indian measures",
+      "idea": "Old Indian books on building and temple design measure with the angula, about the width of a finger, and the hasta, from the elbow to the tip of the middle finger, counted as 24 angulas. Builders used these to make houses, tanks and temples to proper proportions.",
+      "then": "The exact size of an angula was fixed in different ways in different books and regions, and some texts used the width of the maker's own finger. That made measuring easy but not exactly the same everywhere.",
+      "now": "Our standard metre was agreed in the 1790s in France and today is used everywhere. Traditional measures like the hasta are still used by many craftspeople. Historians agree that Indian builders used such body measures, but the exact lengths in different times and places are still being studied.",
+      "status": "accepted",
+      "ask": "If everyone uses their own finger, what goes wrong when a builder from one place makes a door for a house in another place? What would you do to fix it?",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "The people of the Indus cities (about 4,500 years ago)",
+      "idea": "In the Indus cities such as Harappa and Mohenjo-daro, in what is now India and Pakistan, people made baked bricks in one shape, with sides in the ratio 1 to 2 to 4. They also made small stone weights in a series that doubled: 1, 2, 4, 8, 16, 32, and so on. Traders could use them to weigh goods the same way in many towns.",
+      "then": "We do not know the names of the people who made the weights, and we cannot read the Indus script, so we do not know what the traders called them or how they used them in daily life.",
+      "now": "Archaeologists agree on the doubling series of the weights and the brick shapes. What the weights meant to the people, and who decided the standard, is still unknown.",
+      "status": "accepted",
+      "ask": "Why would a trader want the weights to be exactly the same in every town? Who decides what a 'kilo' is in your market?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "Asha is taller than Bala and Bala is taller than Chitra. Who is shortest?",
+      "a": "Chitra."
+    },
+    {
+      "q": "How do we compare the lengths of two things fairly?",
+      "a": "Line them up so that they start at the same place, then see which goes farther."
+    },
+    {
+      "q": "Which is heavier: a brick or a feather? How do you know?",
+      "a": "A brick; it pulls down more on a balance, and it feels heavier."
+    },
+    {
+      "q": "You measure a table in handspans. Your mother gets fewer. Why?",
+      "a": "Her hand is bigger, so fewer handspans fit in the same length."
+    },
+    {
+      "q": "A bucket needs 6 glasses or 3 jugs to fill. Which holds more, a glass or a jug?",
+      "a": "A jug, because fewer are needed."
+    },
+    {
+      "q": "Which is near and which is far: the shop next door or the school across the town?",
+      "a": "The shop is near and the school is far."
+    },
+    {
+      "q": "Name one way to save water at home.",
+      "a": "Use a bucket for a bath, close the tap, give left-over water to plants."
+    }
+  ]
+}

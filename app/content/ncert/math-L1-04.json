@@ -1,0 +1,840 @@
+{
+  "key": "ncert|math|1|4",
+  "board": "ncert",
+  "subj": "math",
+  "level": 1,
+  "n": 4,
+  "title": "Making 10",
+  "source": "NCERT Joyful Mathematics, Class 1, Chapter 4 (pages 33–47)",
+  "summary": "Your child sees small numbers in dot patterns without counting one by one, meets zero through the story of Gola's vanishing buttons, finds all the pairs that make 5 and 10, and counts on from ten to twenty using groups of ten and ones. They play a make-10 card game and make bead strings and ten frames. The big ideas: zero is a number, ten is a group we choose, and numbers can be seen at a glance when the dots are in a pattern.",
+  "goals": [
+    "By the end your child can say how many dots there are in a pattern up to 6 without counting one by one.",
+    "By the end your child can say that zero means none, and give examples of zero.",
+    "By the end your child can find the partner of any number from 0 to 10 that makes 10.",
+    "By the end your child can count to 20 and say each number from 11 to 19 as ten and some ones.",
+    "By the end your child can compare and order numbers to 20 and say which is bigger and why.",
+    "By the end your child can say that people chose to count in tens, and that other groups are possible."
+  ],
+  "words": [
+    [
+      "zero",
+      "the number for none; nothing left"
+    ],
+    [
+      "dots",
+      "small round marks we can count"
+    ],
+    [
+      "pair",
+      "two things that go together"
+    ],
+    [
+      "ten",
+      "one group of ten ones, as many as the fingers on both hands"
+    ],
+    [
+      "ten frame",
+      "a box of two rows of five squares used to show up to ten"
+    ],
+    [
+      "eleven to twenty",
+      "ten and one more, up to ten and ten"
+    ],
+    [
+      "bigger",
+      "more; later when we count"
+    ],
+    [
+      "smaller",
+      "less; earlier when we count"
+    ]
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Dots without counting",
+      "goal": "See small numbers at a glance with the dotty bug on page 33, and make dot designs.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Flash the dots",
+          "mins": 5,
+          "do": "Put 1 to 5 beans in a pattern on a plate, cover them with a cloth, lift the cloth for two seconds and ask 'How many?' Do it a few times with different numbers. Ask 'Did you count one by one, or did you just see it?' Many children just see 3 or 4. That is a real skill called subitising (you may tell them the word)."
+        },
+        {
+          "kind": "read",
+          "title": "Dotty Bug and her designs (page 33)",
+          "mins": 8,
+          "do": "Open page 33 and read the story about the ladybug. Do task A: write the number of dots on each bug. Count by touching each dot once. Then ask 'Which bug has the most dots? Which has the fewest?' Let your child check by counting again. Task C on page 34: write the numbers made by the arrangement of red bindis. Read the instruction aloud and let your child touch each bindi once."
+        },
+        {
+          "kind": "act",
+          "title": "Dot designs and the kolam",
+          "mins": 12,
+          "do": "Do Activity a1. Use tamarind seeds, pebbles, buttons or bindis to make dot designs on a plate: the dots of a dice, a flower, a house. Count each design and write the number. Then show your child a pulli kolam: a kolam (rangoli) of dots with a line drawn around them. Draw a 3 by 3 grid of dots on paper (3 rows, 3 dots in each row), count them (9), then draw a looping line around the dots. Ask 'How many dots? Can you see the number without counting one by one?' (3 rows of 3 is 9.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why do dice use dot patterns?",
+          "mins": 5,
+          "do": "Ask: 'Why do you think dice have dots in patterns, and not just any place?' Listen. Say 'The patterns help us see the number fast, without counting. People who play ludo every day see 5 or 6 in a flash.' Ask: 'Which number can you see at once, and which do you need to count?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 33–34",
+        "beans, tamarind seeds or buttons",
+        "a plate and a cloth",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The vanishing buttons",
+      "goal": "Play the dice game on page 34, and meet zero through the buttons on page 35.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Dice and colouring boxes (page 34)",
+          "mins": 8,
+          "do": "Do task D on page 34. Take turns rolling a dice. Each time, colour as many boxes as the dots on the dice, with your own colour for each player. After 5 turns each, count the boxes of each colour. Ask 'Who has more? How many more?' Let your child find out by matching one box to one box."
+        },
+        {
+          "kind": "read",
+          "title": "Vanishing buttons (page 35)",
+          "mins": 9,
+          "do": "Open page 35 and read the story of Gola the monkey. Gola's shirt has four buttons. Read aloud, and at each page ask your child to count how many buttons are left, before you say it. At the end, when there are no buttons, ask 'How many buttons are left now?' Zero. Say 'Zero is a number too. It means none.'"
+        },
+        {
+          "kind": "act",
+          "title": "Act out the buttons",
+          "mins": 8,
+          "do": "Do Activity a2. Put 4 buttons on a cloth. Your child is Gola. Each time Gola eats a banana, one button pops off. Take one away and ask 'How many are left?' until there are 0. Then play again with 5 buttons, counting back: 5, 4, 3, 2, 1, 0.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Where do we see zero?",
+          "mins": 5,
+          "do": "Ask: 'How many elephants are in our kitchen? How many suns can you see at night?' (Zero.) Read 'Think and Tell' on page 36 together: the suns in the night, the moons at noon. Note that the book says that the Moon can sometimes be seen in the daytime: if your child says so, they are right. Say 'Good thinking: the question was a bit tricky.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 34–35",
+        "a dice and 2 crayons",
+        "4 or 5 buttons and a cloth"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Zero is a number",
+      "goal": "Think about zero on page 36, learn where the word zero came from, and meet the bee that understands 'none'.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Write zero (page 36)",
+          "mins": 6,
+          "do": "Open page 36. Do the task: write the number of birds on the branch of the tree. Where there are none, write 0. Ask your child to write 0 in the air first. Many children write it as a letter O. That is fine. Say 'Zero looks like a round O and means empty.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Zero long ago: Brahmagupta",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the ask-question at the end. Say that Indian thinkers gave us the idea that 'nothing' can be treated like a number, and the Sanskrit word for empty, shunya, became the word zero after travelling through the Arabic word sifr.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bee and zero",
+          "mins": 8,
+          "do": "Do Activity a5. Tell your child that scientists in Australia taught honeybees to pick the picture with fewer dots to get a reward. The bees then did well when one card was blank, suggesting they treat 'none' as fewer than one. Ask 'If you were a bee, how would you know an empty card has less?' Say plainly that scientists are still arguing about how to describe what the bees are doing.",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: dots and zero",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core). Read each item aloud. Let your child count dots by touching them with a finger. For the 'zero' items, ask them to say what is missing.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 36",
+        "paper and pencil",
+        "a blank card and a card with 1 dot (for the bee idea)"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Nine and one more makes ten",
+      "goal": "Count to 10 with the birthday story on page 37, then make a string of ten beads and a ten frame (page 38).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Tenth birthday (page 37)",
+          "mins": 8,
+          "do": "Open page 37. Read the story of Aastha's tenth birthday. Ask 'How many years old was Aastha last year? After one more year? How many diyas will she light?' (9, 10, 10.) Do the counting tasks: count the beads, laddoos, crayons, bananas and leaves, and write each number. Count 10 on your fingers: both hands, all fingers."
+        },
+        {
+          "kind": "act",
+          "title": "Bead string and ten frame (page 38)",
+          "mins": 14,
+          "do": "Do Activity a3. Make a string of 10 beads with a thread (or draw one): let your child count out 10 beads into a bowl, then thread them. Then fold a sheet of paper into two rows of five squares to make a ten frame, and place buttons in it one at a time. Ask 'How many are in? How many more to fill it?' Do tasks A and B on page 38: draw beads to make 10 and draw buttons to fill the ten frame.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Why 10?",
+          "mins": 8,
+          "do": "Ask: 'Why do you think we count in tens? What do we have ten of?' (Fingers.) Then tell your child that not all people counted in tens. Some counted twelve using the joints on four fingers of one hand (with the thumb as a pointer), and the Maya people counted in twenties. Say plainly: 'We choose a size for our groups. Ten is the one most of the world uses now.' Ask 'Would it have been hard to count if we had chosen a different group?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 37–38",
+        "20 beads, buttons or lentils",
+        "thread (optional)",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Collect 20 beads, buttons or large seeds",
+          "when": "morning"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Pairs that make 5 and 10",
+      "goal": "Find number pairs of 5 and 10 with fingers (pages 39–40) and play the card game on page 41.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Pairs of 10",
+          "mins": 12,
+          "do": "Do Experiment e1. Your child holds up some fingers and you hold up the rest to make ten. Fill in the table on page 40: 1 and 9, 2 and 8, 3 and 7, and so on. Watch for the pattern: one number goes up, and the other goes down.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "The handy five (page 39)",
+          "mins": 6,
+          "do": "Open page 39 and do the 'Handy Five': follow the pattern and write the pairs: 1 and 4, 2 and 3, 3 and 2, 4 and 1, 5 and 0. Ask 'Show 3 fingers. Now show how many more to make 5.' (2.) Play 'Let us Play' on page 39 a few times."
+        },
+        {
+          "kind": "game",
+          "title": "Make 10 card game (page 41)",
+          "mins": 8,
+          "do": "Do Activity a4. Use the number cards 0 to 10 (make them if you have not; use the ones from Chapter 3 and add 0 and 10). Place the cards face down. Each player turns one card face up in turn. If the pair makes 10, the second player takes both. Play until the cards are done, then count who has more.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Tell me the partner",
+          "mins": 4,
+          "do": "Say a number from 0 to 10 and ask for its partner to make 10. (3 and 7, 6 and 4, 10 and 0.) Do the same for 5. Ask 'What is the partner of 5 to make 10?' (5.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 39–41",
+        "number cards 0 to 10",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Ten and some more: 11 to 20",
+      "goal": "Count beyond ten using groups of ten and ones (pages 41–43).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Simran packs oranges (pages 41–42)",
+          "mins": 8,
+          "do": "Open page 41. Read the story: Simran helps her father pack oranges, ten to a box. Ask 'How many in a full box?' (10.) Then read each line down pages 41 and 42: ten and one is eleven, ten and two is twelve, up to ten and ten is twenty. Pause at each and ask your child to say the next. Use real objects: put 10 beans in a cup and add one at a time on the table, saying the number each time."
+        },
+        {
+          "kind": "exp",
+          "title": "Guess the handful",
+          "mins": 10,
+          "do": "Do Experiment e2, from the note on page 43. Take a handful of beans (under 20), have your child guess how many, then make groups of ten and ones and count. Write the guess and the count in a table. Ask how close the guess was.",
+          "ref": "e2"
+        },
+        {
+          "kind": "do",
+          "title": "Write 11 to 20 (page 43)",
+          "mins": 6,
+          "do": "Do the writing task on page 43. Your child writes the numbers 11 to 20 in order and fills the missing ones. Say each number as it is written."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: tens and ones",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch) together. Read each item aloud. For the pairs of 10, let your child show the first number on fingers and fold down to find the partner. For the ten-and-ones items, use beans in a cup and a heap.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 41–43",
+        "a cup, 20 beans or seeds",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Counting, comparing, ordering to 20",
+      "goal": "Count to 20 on pages 44 to 47, compare and order, and look for groups of ten at home.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Count and write (pages 44–45)",
+          "mins": 9,
+          "do": "Open page 44 and do tasks A, B and C: count and write, colour the tens frames to show 14, 19 and 16, and write the missing numbers in sequence. Then on page 45 do D and E: ring a group of ten in each picture and match it with the number, and tick the tallest tower, the tower with the most blocks and the one with the fewest. Note that the tallest tower might not have the most blocks if the blocks are different sizes. Ask 'Is the tallest tower the one with the most blocks? How do you know?'"
+        },
+        {
+          "kind": "do",
+          "title": "Smallest, biggest, missing (pages 46–47)",
+          "mins": 9,
+          "do": "Do the page 46 tasks: circle the smallest and the biggest number, find the numbers hidden under the paw, and write the numbers from biggest to smallest. Ask your child why one number is bigger: 'It is bigger because it comes later when we count, and it has more ones.' Do task F on page 47: join the numbers 1 to 20 to find the picture (it asks whether it is an animal or a bird)."
+        },
+        {
+          "kind": "talk",
+          "title": "Groups of ten around us (page 47 project)",
+          "mins": 8,
+          "do": "Ask your child to find things at home that come in tens: a pack of 10 bindis, a sheet of 10 stickers, your fingers. Talk about what we do when we buy things in tens or dozens. Ask 'Why do shopkeepers pack things in groups?' (Counting is faster.) Ask your child to make number cards 10 to 20 on old cardboard if they like."
+        },
+        {
+          "kind": "think",
+          "title": "How many more?",
+          "mins": 4,
+          "do": "Ask: 'What is 5 more than 10? What is 3 more than 15?' Let them count on fingers. Praise any method."
+        }
+      ],
+      "need": [
+        "Textbook pages 44–47",
+        "blocks or cups for towers (optional)",
+        "old cardboard and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review dot patterns, zero, number pairs of 10 and numbers to 20, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask: 'Zero buttons, then one more, two more… count to 20.' Show a dot pattern for two seconds and ask how many. Say a number and ask for its partner to make 10."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud and let your child answer by showing with fingers or objects."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy: 'What is zero? What makes ten? What comes after nineteen?' Then ask the big question: 'Is zero a number, or is it nothing?' Listen. Say 'People argued about this for a long time. Today we count it as a number because it is useful.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 33–47",
+        "number cards 0 to 20",
+        "a soft toy"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Dots, zero and ten",
+      "day": 3,
+      "sections": [
+        [
+          "A. Dots and zero",
+          [
+            {
+              "t": "mcq",
+              "p": "A dice shows the dots in a pattern of two rows of three. How many dots?",
+              "opts": [
+                "5",
+                "6",
+                "7",
+                "3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A shirt has 3 buttons. All 3 fall off. How many buttons are left?",
+              "opts": [
+                "3",
+                "1",
+                "0",
+                "10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "When there is nothing, the number is ____.",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is zero?",
+              "opts": [
+                "Elephants standing in your kitchen",
+                "Fingers on one hand",
+                "Wheels on a bicycle",
+                "Legs of a cow"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Up to ten",
+          [
+            {
+              "t": "fill",
+              "p": "9 and 1 more make ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Aastha is 9. After one more year she will be ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many fingers on two hands?",
+              "opts": [
+                "5",
+                "8",
+                "10",
+                "12"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match the pairs that make 5.",
+              "pairs": [
+                [
+                  "1 and",
+                  "4"
+                ],
+                [
+                  "2 and",
+                  "3"
+                ],
+                [
+                  "3 and",
+                  "2"
+                ],
+                [
+                  "4 and",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Pairs of 10, and 11 to 20",
+      "day": 6,
+      "sections": [
+        [
+          "A. Pairs of 10",
+          [
+            {
+              "t": "fill",
+              "p": "7 and ____ make 10.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 and ____ make 10.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "0 and ____ make 10.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the number to its partner that makes 10.",
+              "pairs": [
+                [
+                  "1",
+                  "9"
+                ],
+                [
+                  "2",
+                  "8"
+                ],
+                [
+                  "5",
+                  "5"
+                ],
+                [
+                  "8",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Ten and ones",
+          [
+            {
+              "t": "fill",
+              "p": "10 and 4 is ____.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 and 7 is ____.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is 10 and 9?",
+              "opts": [
+                "19",
+                "20",
+                "9",
+                "18"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A box holds 10 oranges. There is one full box and 3 more oranges. How many oranges?",
+              "opts": [
+                "3",
+                "10",
+                "13",
+                "30"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Which numbers are more than 15?",
+              "items": [
+                "12",
+                "16",
+                "20",
+                "14",
+                "18",
+                "11"
+              ],
+              "cats": [
+                "More than 15",
+                "15 or less"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking with numbers",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Which pair of numbers does NOT make 10?",
+              "opts": [
+                "4 and 6",
+                "3 and 8",
+                "5 and 5",
+                "2 and 8"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the biggest number?",
+              "opts": [
+                "14",
+                "19",
+                "11",
+                "17"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The number after 19 is ____.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number before 15 is ____.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Put in order from smallest: 12, 9, 16.",
+              "opts": [
+                "9, 12, 16",
+                "16, 12, 9",
+                "12, 9, 16",
+                "9, 16, 12"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Is zero a number? Say why you think so.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why do you think people count in tens? What else could they have used?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw 10 dots so that you can see the ten at once, without counting. Show how you grouped them."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Pairs of 10",
+      "day": 5,
+      "question": "How many ways can ten be split into two parts, and what is the pattern?",
+      "need": [
+        "10 beans or buttons",
+        "paper and pencil",
+        "your own fingers"
+      ],
+      "steps": [
+        "Count out 10 beans.",
+        "Split them into two heaps any way you like, such as 3 and 7.",
+        "Write the two numbers.",
+        "Move one bean from one heap to the other. Write the new pair.",
+        "Keep going until you have all the pairs from 0 and 10 to 10 and 0. Look at your list."
+      ],
+      "predict": "Ask: 'How many different pairs do you think there are?' Write the guess.",
+      "observe": "The pairs 1 and 9, 2 and 8, 3 and 7, and so on. When one number goes up by one, the other goes down by one. Also notice that every pair appears twice, in the other order (3 and 7, then 7 and 3).",
+      "why": "Whenever a total stays 10, taking from one part gives to the other. There are 11 ways if we count 0 and 10, and 10 and 0. This pattern is the root of all addition and subtraction facts.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Guess the handful",
+      "day": 6,
+      "question": "How good can we get at guessing how many, and does grouping in tens help?",
+      "need": [
+        "a bowl of beans or seeds",
+        "a cup",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take a handful of fewer than 20 beans and keep it hidden in a closed hand.",
+        "Show it quickly on the table and ask your child to guess how many.",
+        "Write the guess.",
+        "Group the beans in tens and ones, and count.",
+        "Write the real number. Find how close the guess was. Repeat three times."
+      ],
+      "predict": "Ask: 'How close do you think your guess will be?'",
+      "observe": "The guess and the count in a table. Is the guess getting closer each time? Do children guess too small or too big?",
+      "why": "Guessing how many is called estimating. Grouping into tens lets us count quickly and exactly. People who count a lot, such as shopkeepers, get good at estimating because they see many groups.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: dot designs and the pulli kolam (page 33)",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "tamarind seeds, pebbles, buttons or bindis",
+        "a plate",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Arrange seeds into a pattern on the plate, such as a dice pattern.",
+        "Count them and write the number.",
+        "Draw a 3 by 3 grid of dots (3 rows of 3). Count the dots.",
+        "Draw a looping line around the dots without lifting the pencil, like a pulli kolam.",
+        "Try 5 dots in a plus shape. How many dots?"
+      ],
+      "outcome": "A set of dot designs, a small kolam drawn by your child, and the idea that arranged dots show a number at a glance."
+    },
+    {
+      "id": "a2",
+      "title": "Act out the vanishing buttons",
+      "day": 2,
+      "mins": 8,
+      "need": [
+        "4 or 5 buttons",
+        "a cloth"
+      ],
+      "steps": [
+        "Put 4 buttons on the cloth.",
+        "Say 'Gola ate a banana' and take one away.",
+        "Say how many are left.",
+        "Keep going to zero.",
+        "Play again, starting with 5."
+      ],
+      "outcome": "A child who has taken the buttons away one at a time and seen zero appear."
+    },
+    {
+      "id": "a3",
+      "title": "Make a bead string and a ten frame (page 38)",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "20 beads or buttons",
+        "thread",
+        "a sheet of paper",
+        "pencil"
+      ],
+      "steps": [
+        "Count 10 beads and thread them.",
+        "Fold a paper to make two rows of five squares.",
+        "Put buttons in the squares one by one and say the number.",
+        "Say how many more are needed to fill it.",
+        "Colour the frame to show 7, then 9."
+      ],
+      "outcome": "A bead string of ten and a ten frame."
+    },
+    {
+      "id": "a4",
+      "title": "The make-10 card game (page 41)",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "number cards 0 to 10"
+      ],
+      "steps": [
+        "Shuffle and place the cards face down.",
+        "Player 1 turns up a card. Player 2 turns up a card.",
+        "If the two cards make 10, Player 2 takes both.",
+        "Then player 2 starts the next turn.",
+        "Count the cards you each won at the end."
+      ],
+      "outcome": "A game that makes pairs of 10 quick."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: the bee and zero",
+      "day": 3,
+      "mins": 8,
+      "need": [
+        "two blank cards",
+        "a card with 1 dot",
+        "paper"
+      ],
+      "steps": [
+        "Show the card with 1 dot and the blank card.",
+        "Ask which has fewer dots.",
+        "Tell the story of the bees that learned to choose the fewer.",
+        "Ask: 'Is blank also a number of dots?'",
+        "Draw a bee on a flower with zero dots."
+      ],
+      "outcome": "A talk about whether a being without words could understand zero."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Brahmagupta (born 598 CE), India",
+      "idea": "Brahmagupta was a mathematician and astronomer who lived in Rajasthan, India, and wrote a book in 628 CE. In it he gave the first rules we have in writing for using zero as a number: a number plus zero is the number, a number minus zero is the number, and a number times zero is zero.",
+      "then": "People in India, and in other places such as Babylon and among the Maya, had used a mark to show an empty place in a written number before this. Brahmagupta's rules treated zero as a number to add, subtract and multiply. Not everyone found the idea easy, and for a long time some thought that a number meaning nothing was strange.",
+      "now": "His rules for adding, subtracting and multiplying with zero are accepted today. His rule for dividing by zero is not accepted: today we say that division by zero cannot be done. The Sanskrit word shunya, meaning empty, travelled through Arabic as sifr and became our words cipher and zero.",
+      "status": "accepted",
+      "ask": "Zero stands for nothing, yet it is a number we use. Is there something in your home that has zero in it, like zero stars on a cloudy night? Is nothing a thing?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "How many dots does a dice show when the pattern is two rows of three?",
+      "a": "Six."
+    },
+    {
+      "q": "What number do you write for no buttons?",
+      "a": "0 (zero)."
+    },
+    {
+      "q": "What number do you add to 7 to make 10?",
+      "a": "3."
+    },
+    {
+      "q": "What is 10 and 5? What do we call it?",
+      "a": "Fifteen."
+    },
+    {
+      "q": "What number comes after 19?",
+      "a": "Twenty."
+    },
+    {
+      "q": "Which is bigger, 14 or 19? How do you know?",
+      "a": "19, because it is 5 more than 14 and comes later when we count."
+    },
+    {
+      "q": "Why do many people count in groups of ten?",
+      "a": "We have ten fingers. It is a choice people made; others have counted in 12 or 20."
+    }
+  ]
+}
