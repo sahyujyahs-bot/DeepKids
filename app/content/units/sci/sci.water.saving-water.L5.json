@@ -430,9 +430,9 @@
    "concept": "Used water can be cleaned and used again, by machines or by wetlands",
    "status": "defined",
    "definition": "Wastewater is water that has been used. Greywater is used water from bathing and washing. Sewage is water from toilets. A sewage treatment plant cleans wastewater so that it can be released or reused.",
-   "description": "Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further. Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean water as it slowly passes. Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.",
+   "description": "Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further. Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean the water as it slowly passes. Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.",
    "examples": [
-    "The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean it, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.",
+    "The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean the sewage, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.",
     "Singapore cleans its used water so thoroughly that it is added back to the city's supply.",
     "Greywater from a washing machine or a bath can water a garden or flush a toilet."
    ],
@@ -479,7 +479,7 @@
  "agreed": [
   {
    "text": "The ground under north-west India has been losing water, and the loss can be measured from space.",
-   "evidence": "Two satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009, Matthew Rodell, Isabella Velicogna and James Famiglietti used these data. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost roughly 109 cubic kilometres of groundwater."
+   "evidence": "Two satellites flew over India and felt the Earth pull on them. Less water underground gives a slightly weaker pull. In 2009, three scientists, Matthew Rodell, Isabella Velicogna and James Famiglietti, used these readings. They found that between 2002 and 2008, Rajasthan, Punjab and Haryana lost roughly 109 cubic kilometres of groundwater."
   },
   {
    "text": "Some of the water pumped from deep aquifers fell as rain many thousands of years ago.",
@@ -1156,7 +1156,7 @@
   {
    "term": "Sewage",
    "meaning": "Used water that carries waste from toilets.",
-   "example": "A treatment plant cleans sewage before it is released.",
+   "example": "A treatment plant cleans sewage before the water is released.",
    "art": "A pipe leading from a toilet to a plant."
   },
   {
@@ -1167,7 +1167,7 @@
   },
   {
    "term": "Wetland",
-   "meaning": "A shallow area of water with plants, where algae, bacteria and plants clean water as it slowly passes.",
+   "meaning": "A shallow area of water with plants, where algae, bacteria and plants clean the water as it slowly passes.",
    "example": "The East Kolkata Wetlands clean much of the city's sewage.",
    "art": "A shallow pond with reeds and fish."
   },
