@@ -1,0 +1,788 @@
+{
+ "id": "sci.habitats.city-nature.L3",
+ "title": "Nature in towns and cities: who lives here, and how they find food, water and shelter",
+ "level": 3,
+ "summary": {
+  "text": "People built the city for people. So why are crows, pigeons, geckos, ants, bats and peepal seedlings doing so well in it? In this lesson you find out how wild animals and plants get food, water and shelter among buildings, and how city life helps some of them and harms others. You count the human-made things near your home that other living beings have put to their own use. You also learn how to look after city nature safely, which starts with never touching or feeding a wild animal.",
+  "art": "A city street at dawn with crows at a bin, pigeons on a ledge, a squirrel on a cable, bats hanging in a rain tree and a peepal seedling growing from a wall."
+ },
+ "intro": {
+  "hook": "Stand at a window for one minute and count every living being you can see who is not a person and not a pet. Then ask: who invited them?",
+  "text": "Nobody planned a city for crows or geckos. No one leaves out a nest for a pigeon or a pot for a peepal seedling on a wall. Yet they are here, in every Indian town. In this lesson you find out how each of them makes a living in a place built for someone else, and what that tells us about cities, about them and about us.",
+  "art": "A child at a window with a tally sheet, looking out at wires, ledges and a tree, each with a bird or small animal on it."
+ },
+ "outcomes": [
+  "I can explain why a town or city is a habitat, and name the four things every habitat must give.",
+  "I can sort city animals into those who thrive, those who manage and those who leave, and give a reason for each.",
+  "I can describe how crows, pigeons, sparrows, geckos, ants and bats each find food and shelter in a city.",
+  "I can explain what street trees, wasteland, lakes and wetlands give to living beings and to the city.",
+  "I can give three ways a city helps wild life and three ways a city harms wild animals and plants.",
+  "I can say why we never touch or feed wild animals, and what to do if I find an animal who is hurt.",
+  "I can name four safe ways to help city nature, and keep a record of what I see.",
+  "I can give more than one view on whether a city is part of nature."
+ ],
+ "explanations": [
+  {
+   "concept": "A town or city is a habitat",
+   "status": "defined",
+   "definition": "A habitat is a place where a living being finds food, water, shelter and enough space to raise young. A city gives these to many kinds of living beings besides people.",
+   "description": "A city looks like a place of concrete, tar and glass. Look again, and you find rubbish bins, leaking taps, ledges, drains, lamps, street trees, empty plots and lakes. To a crow, a bin is food. To a pigeon, a ledge is shelter. To a frog, a drain is water. People made the city for themselves. Other living beings then moved in, and found in it the same four things that a forest or a pond gives. More than half of all the people in the world now live in towns and cities. So for a growing share of the world's wild life, a city is home too.",
+   "examples": [
+    "A flyover's underside shelters pigeons from rain and sun.",
+    "A dripping air-conditioner pipe is a drinking place for mynas and bees in summer.",
+    "A single old banyan in a temple yard or a schoolyard can house hundreds of birds, bats and squirrels."
+   ],
+   "perspectives": [],
+   "one_view": "That cities hold wild life who feed, drink, shelter and breed there can be seen on any street, and is agreed. Whether a city counts as 'nature' is argued, and that question has a card of its own.",
+   "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree.",
+   "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space."
+  },
+  {
+   "concept": "Some living beings thrive in a city, some manage, and some leave",
+   "status": "defined",
+   "definition": "Scientists sort city wild life into three groups: those who do better in cities than anywhere else, those who can live in cities and outside them, and those who cannot live in cities.",
+   "description": "House crows, rock pigeons, common mynas, black kites and rats do better near people than away from them. They eat many kinds of food and are not afraid of noise. Scientists call them urban exploiters. Sparrows, bulbuls, palm squirrels, geckos and small bats manage in a city if they find the right corner, such as a garden or an old wall. They are called urban adapters. Many forest birds, most large animals and many frogs need quiet, clean water or one special food. When a city grows over their land, they die out there or move away. They are called urban avoiders.",
+   "examples": [
+    "A house crow eats rice, fish scraps, insects, fruit, eggs and dead animals. A bird with so many foods seldom goes hungry.",
+    "A sunbird can live in a city garden that has flowers, and cannot live in a street that has none.",
+    "A hornbill needs tall old trees with large hollows and fruit all year, and is seldom seen in the middle of a big city."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Blair, an American scientist, who named the three groups in 1996",
+     "explanation": "He counted birds from wild land to a city centre in California. The number of kinds was highest in the green suburbs between the two, and lowest in the centre, where a few kinds were present in huge numbers."
+    },
+    {
+     "who": "Many scientists who study behaviour",
+     "explanation": "The three groups are not fixed boxes. Some animals change in a city within a few years. A kind who avoids cities today may be an adapter in fifty years, and a kind who thrives today may fade."
+    }
+   ],
+   "art": "Three columns headed thrive, manage and leave, with a crow, pigeon and myna in the first, a sparrow, squirrel and gecko in the second, and a hornbill and a forest frog walking away in the third.",
+   "context": "This card sorts city wild life by how well each kind does among people, and gives the reason."
+  },
+  {
+   "concept": "Food: what people throw away feeds crows and kites",
+   "status": "defined",
+   "definition": "A scavenger is an animal who eats dead animals and leftover food. In a city, much of the food for scavengers comes from human waste.",
+   "description": "An Indian city throws out thousands of tonnes of waste each day, and much of that waste is food. House crows and black kites have learnt the timetable. They gather at fish markets as the stalls close, at bins before the lorry comes, and at dumps all day. The house crow lives almost only where people live, and is rare in forests. Delhi has one of the densest gatherings of birds of prey ever counted in any city, and nearly all of them are black kites. By eating scraps and dead animals, these birds also clean the city. That food would otherwise rot and breed germs.",
+   "examples": [
+    "Nishant Kumar and his team counted kite nests across Delhi from 2013. Nests were closest together where people throw meat scraps to the kites as an act of kindness.",
+    "A kite can snatch a scrap from the ground, or from a hand, without landing.",
+    "Rats and street dogs share the same supply of waste."
+   ],
+   "perspectives": [
+    {
+     "who": "City health officers",
+     "explanation": "Open rubbish feeds very large numbers of crows, rats and dogs, and that brings risks of bites and illness. Covered bins and quick collection keep the numbers at a level a city can live with."
+    },
+    {
+     "who": "Ecologists who study scavengers",
+     "explanation": "Crows and kites do a cleaning job for free. A city that lost its scavengers would have to pay for that work, or live with rotting waste."
+    }
+   ],
+   "art": "A fish market at closing time with crows on the ground among scraps and black kites circling above.",
+   "context": "This card shows how city waste becomes food for crows, kites and other scavengers, and what work they do."
+  },
+  {
+   "concept": "Shelter: to a pigeon, a building is a cliff",
+   "status": "defined",
+   "definition": "City pigeons are descended from rock doves, wild birds who nest on the ledges of cliffs.",
+   "description": "Wild rock doves live on sea cliffs and rocky hills, and nest on narrow ledges out of reach of foxes and cats. Thousands of years ago, people tamed these doves for food and for carrying messages. Some tame birds escaped. Their descendants are the pigeons of today's cities. To a pigeon's eyes, a block of flats is a cliff. Window ledges, air-conditioner tops and the beams under a flyover are just the right ledges. This is why pigeons took to cities so easily, while most birds who nest in tree branches did not.",
+   "examples": [
+    "A pigeon's nest is a thin heap of twigs on a flat, hard ledge.",
+    "Swifts, who glue their nests to rock faces, also nest under bridges and in the arches of old buildings.",
+    "Barn owls roost in the towers and lofts of old buildings, and hunt the rats nearby."
+   ],
+   "perspectives": [],
+   "one_view": "The descent of city pigeons from tamed rock doves is well supported by history and by studies of their genes.",
+   "art": "A sea cliff with rock doves on its ledges drawn beside a block of flats with pigeons on its ledges, the two shapes matching.",
+   "context": "This card explains why pigeons fit so well into buildings."
+  },
+  {
+   "concept": "House sparrows need holes and insects, and nobody is sure why they became fewer",
+   "status": "debated",
+   "definition": "The house sparrow is a small brown bird who has lived beside people for thousands of years. In many big cities their numbers fell in recent decades, and scientists disagree about the main cause.",
+   "description": "A house sparrow nests in a hole: under a roof tile, behind a pipe, in a gap in a wall. The adults eat grain. The chicks cannot digest grain in their first days, so the parents must bring them soft insects. A sparrow family therefore needs three things close together: a hole, grain and insects. Old houses, grain shops and gardens gave all three. In many Indian cities, people have noticed fewer sparrows than before. In other places, such as small towns and some markets, sparrows are still plentiful. Scientists have several explanations, and each has some evidence.",
+   "examples": [
+    "Mohammed Dilawar of Nashik started World Sparrow Day on 20 March 2010, to draw attention to the birds.",
+    "A wooden nest box with a small round entrance gives sparrows a hole on a modern wall.",
+    "Sparrows take dust baths in dry soil, which needs a patch of bare ground."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study buildings and nests",
+     "explanation": "Modern buildings of glass and smooth concrete have no holes. With nowhere to nest, sparrows cannot breed, however much food there is."
+    },
+    {
+     "who": "Scientists who study insects in cities",
+     "explanation": "Paved ground, lawns of foreign grass and sprays against insects leave too few soft insects for the chicks. The chicks starve in the nest, even where adults find grain."
+    },
+    {
+     "who": "People who study how food is sold",
+     "explanation": "Grain was once sold loose from open sacks and cleaned on doorsteps, and plenty was spilt. Grain in sealed packets spills nothing."
+    }
+   ],
+   "art": "A sparrow pair at a hole under a roof tile, one carrying a caterpillar, with a small diagram linking three needs: a hole, grain and insects.",
+   "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers."
+  },
+  {
+   "concept": "Geckos hunt where our lamps gather insects",
+   "status": "defined",
+   "definition": "A house gecko is a small lizard who lives on walls and ceilings and eats insects.",
+   "description": "Many flying insects are drawn to a lamp at night. A house gecko has learnt to wait beside the lamp. The lamp does the work of gathering the food, and the gecko has only to run a few steps. A gecko can run up glass and across a ceiling. Each toe has pads covered with millions of tiny hairs. Each hair is so fine that it clings to the wall by the weak attraction that exists between any two things brought very close together. Geckos eat mosquitoes, moths and cockroaches, and they harm nobody in a house.",
+   "examples": [
+    "Kellar Autumn and his team in the United States of America showed in 2000 and 2002 how gecko toe hairs cling.",
+    "Engineers have copied gecko toes to make tapes that stick without glue.",
+    "The 'tchak-tchak' call from a wall at night is a gecko speaking to other geckos."
+   ],
+   "perspectives": [
+    {
+     "who": "Many households across India",
+     "explanation": "Some families welcome the gecko as the one who keeps mosquitoes down. Others fear geckos or believe that they are poisonous. House geckos have no poison."
+    },
+    {
+     "who": "Scientists who study light at night",
+     "explanation": "The gecko's gain is the moth's loss. Lamps pull in huge numbers of night insects who then cannot find mates or flowers. The same lamp is a help to one animal and a harm to another."
+    }
+   ],
+   "art": "A wall lamp at night with moths around it, a gecko waiting below on the wall, and a zoom-in circle showing the ridged pads under one toe.",
+   "context": "This card shows how a gecko uses a human lamp as a hunting place, and how gecko feet hold on."
+  },
+  {
+   "concept": "Ants under the pavement clear the city's crumbs",
+   "status": "defined",
+   "definition": "An ant colony is a large family of ants, mostly sisters, who live in one nest and share the work.",
+   "description": "Ant nests lie under pavements, in wall cracks and in flowerpots. A worker ant who finds food lays a trail of scent on her way home. Her sisters follow the scent, and soon a line of ants runs between the food and the nest. Ants carry away dropped rice, sugar, dead insects and bits of fruit. In 2014 Elsa Youngsteadt and her team put out weighed food on the pavements and road dividers of New York. They worked out that the ants and other small animals of one long street could eat about as much dropped food in a year as 60,000 hot dogs. Ants also dig the soil and let air and water into it.",
+   "examples": [
+    "Wipe a damp finger across an ant trail. The ants on each side stop and search, because the scent has been broken.",
+    "Weaver ants stitch living leaves into nests in mango and pongam trees, using the silk made by their own young.",
+    "Ants are food for geckos, garden lizards, spiders and many birds."
+   ],
+   "perspectives": [],
+   "one_view": "How ants find, signal and carry food has been observed and measured many times, and is agreed.",
+   "art": "A cut-away drawing of a pavement showing an ant nest below the slabs and a line of ants carrying rice grains home.",
+   "context": "This card shows how ants live under a city's surface and what their work does for the street."
+  },
+  {
+   "concept": "Bats work the night shift",
+   "status": "defined",
+   "definition": "Bats are mammals who fly. Indian towns have large fruit bats and small bats who eat insects.",
+   "description": "Two very different kinds of bats share Indian towns. The Indian flying fox is a fruit bat with wings that span more than a metre. Flying foxes rest by day in large groups in tall trees, and fly out at dusk to eat figs, mangoes and nectar. They carry pollen from flower to flower, and they drop seeds far from the parent tree. The small bats rest in roof spaces, cracks and old buildings. They hunt moths and mosquitoes in the dark by sending out high squeaks and listening for the echoes. Bats are shy and do not attack people. A bat can carry germs, as any wild animal can, so nobody should ever touch one.",
+   "examples": [
+    "A bat lying on the ground may be ill or hurt. Keep away, keep pets away, and tell a grown-up.",
+    "Small bats often hunt around street lamps, where insects gather.",
+    "Some villages in Tamil Nadu have gone without firecrackers for many years, so as not to frighten the flying foxes in their trees."
+   ],
+   "perspectives": [
+    {
+     "who": "Fruit growers in some parts of India",
+     "explanation": "Flying foxes eat ripe fruit in orchards, and some growers see them as thieves."
+    },
+    {
+     "who": "Scientists who study bats and forests",
+     "explanation": "Many trees depend on fruit bats to carry their pollen and seeds. An orchard and a forest would both be poorer without bats. Nets over fruit protect a crop without harming the bats."
+    },
+    {
+     "who": "Donald Griffin and Robert Galambos, American scientists, about 1940",
+     "explanation": "They proved that small bats find their way by echoes of sounds too high for human ears. Before that, how bats flew in the dark was a mystery that Lazzaro Spallanzani of Italy had studied in the 1790s without solving."
+    }
+   ],
+   "art": "A tall tree at dusk with flying foxes leaving from the branches, and below, a small bat near a street lamp with curved lines showing squeaks going out and echoes returning from a moth.",
+   "context": "This card introduces the two kinds of bats in Indian towns, what each eats, and why we never touch a bat."
+  },
+  {
+   "concept": "A street tree is a home, a food shop and a cooler",
+   "status": "defined",
+   "definition": "A street tree is a tree growing beside a road. One large tree gives shelter and food to many living beings, and lowers the heat of the street.",
+   "description": "Count the lives in one big tree. Birds nest in the branches. Squirrels and bats eat the fruit. Bees visit the flowers. Caterpillars eat the leaves, and birds eat the caterpillars. Ants run on the bark, and fungi live in the dead wood. Fig trees such as the banyan and the peepal are specially generous, because some fig tree in a neighbourhood is in fruit in almost every month. A tree also cools the street. The leaves throw shade, and they give off water that carries heat away. Scientists in Bengaluru measured roads with and without trees on the same afternoons. The air was several degrees Celsius cooler under the trees, and the road surface was far cooler.",
+   "examples": [
+    "Each kind of fig tree has a tiny wasp partner who carries their pollen, and in nearly every case that wasp visits no other kind of fig. The fig and the wasp cannot breed without each other.",
+    "Neem, peepal, banyan and pongam trees are native to India. The gulmohar came from Madagascar and the rain tree from the Americas.",
+    "Harini Nagendra of Bengaluru has written about the lives of Indian city trees in 'Cities and Canopies', with Seema Mundoli, in 2019."
+   ],
+   "perspectives": [
+    {
+     "who": "Road engineers and electricity workers",
+     "explanation": "Roots lift pavements, branches fall on wires and vehicles, and trees stand in the way of a wider road. From this side, a tree is a cost and a risk."
+    },
+    {
+     "who": "Ecologists and many city residents",
+     "explanation": "A tree's shade, cooler air and wild life are worth far more than the repairs. A road can be planned around a large old tree, which cannot be replaced in a human lifetime."
+    },
+    {
+     "who": "Many Indian traditions",
+     "explanation": "The peepal and the banyan have been protected as sacred for thousands of years. Many of the oldest trees in Indian towns are alive today for that reason."
+    }
+   ],
+   "art": "One large banyan beside a road with labels on a parakeet in a hollow, a squirrel eating a fig, a bee at a flower, ants on the bark, and two thermometers showing a lower reading in the shade than in the sun.",
+   "context": "This card shows how much life one street tree supports, and how trees lower a street's heat."
+  },
+  {
+   "concept": "Plants find a foothold in cracks and on empty land",
+   "status": "defined",
+   "definition": "Wasteland is the name people give to land that nobody is using, such as an empty plot. Wild plants and animals often use such land well.",
+   "description": "A seed needs very little: a pinch of dust, some water and light. Wind blows dust into a crack in a wall. A bird leaves a peepal seed there in a dropping. Rain does the rest, and a seedling grows two floors above the ground. On an empty plot, grasses and wild flowers come up by themselves within one monsoon. Butterflies, grasshoppers, garden lizards and small seed-eating birds follow. People often call such plants weeds. A weed is only a plant growing where people did not plan one. Many empty plots hold more kinds of living beings than a mown lawn.",
+   "examples": [
+    "The small daisy called tridax, with one flower on a long thin stalk, grows on roadsides across India. Their seeds float on tiny parachutes.",
+    "The touch-me-not folds their leaves when touched, and grows wild on open ground.",
+    "Calotropis, a milky shrub of waste ground, is the food plant of the plain tiger butterfly's caterpillars.",
+    "A peepal growing from a wall sends roots along the wall in search of water from pipes and drains."
+   ],
+   "perspectives": [
+    {
+     "who": "City councils and many neighbours",
+     "explanation": "An overgrown plot looks untidy, gathers rubbish and may hide snakes and mosquitoes. The usual wish is to clear it."
+    },
+    {
+     "who": "Ecologists who survey city plants",
+     "explanation": "Unplanned patches are where much of a city's wild life lives and feeds. A patch can be kept free of rubbish and still be left wild."
+    }
+   ],
+   "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe, and below, an empty plot with wild grasses, tridax flowers and butterflies.",
+   "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'."
+  },
+  {
+   "concept": "Lakes, tanks and wetlands are the richest wild places in a city",
+   "status": "defined",
+   "definition": "A wetland is land that is covered by shallow water for all or part of the year. A tank is a lake that people built to store rain.",
+   "description": "Wherever a city has water, wild life gathers. Herons, egrets and cormorants fish there. Kingfishers dive. Dragonflies lay eggs in the water, and their young eat mosquito larvae. In winter, ducks arrive from as far away as Central Asia. Most lakes of Bengaluru are tanks that people built over hundreds of years, joined in chains so that one overflows into the next. To the east of Kolkata lies a wetland of about 12,500 hectares. For about a hundred years, fishers and farmers there have run the city's waste water through shallow ponds. Sunlight, algae and fish clean the water, and the ponds produce fish and vegetables for the city.",
+   "examples": [
+    "Dhrubajyoti Ghosh, an engineer, studied the East Kolkata Wetlands from the 1980s and showed the world how the fishers' method works. The wetland was given international protection in 2002.",
+    "Pallikaranai marsh in Chennai has shrunk to a small part of its old size, and still hosts well over a hundred kinds of birds.",
+    "A shallow, muddy edge is where wading birds feed. A lake with steep stone sides all round has no place for them."
+   ],
+   "perspectives": [
+    {
+     "who": "Builders and many city planners of the last hundred years",
+     "explanation": "A marsh was seen as wasted, unhealthy land. Draining and filling it gave room for houses, roads and bus stands. Many Indian cities lost most of their lakes in this way."
+    },
+    {
+     "who": "Scientists who study floods",
+     "explanation": "Lakes and marshes hold storm water like a sponge and let it go slowly. Cities that built over them, such as Chennai and Bengaluru, now flood more badly in heavy rain."
+    }
+   ],
+   "art": "A city lake with a heron in the shallows, a kingfisher on a post, ducks on the water, a dragonfly, and blocks of flats behind.",
+   "context": "This card shows what city lakes and wetlands hold, and how one wetland in Kolkata cleans a city's water."
+  },
+  {
+   "concept": "Water and shelter are found in small places",
+   "status": "defined",
+   "definition": "In a city, most water and shelter for wild life comes in small pieces: a puddle, a drip, a hole, a gap.",
+   "description": "A river or a forest is not needed. A leaking tap gives a myna a drink. A puddle gives a wasp the mud for a nest. An overflowing tank gives a crow a bath. In the hot months these small supplies dry up, and birds and squirrels can be seen panting with open mouths. Shelter is found in the same small way. A hollow in an old tree holds a parakeet's or an owlet's nest. A gap behind a signboard holds a myna's nest. A stack of old tiles shelters a toad. Old trees and old buildings have many such holes. New, smooth ones have few.",
+   "examples": [
+    "Crows in several cities have been seen building nests partly out of wire and metal strips.",
+    "A spotted owlet often spends the day in a tree hollow beside a busy road.",
+    "A shallow dish of clean water set out in summer is visited by birds, bees and squirrels."
+   ],
+   "perspectives": [],
+   "one_view": "These uses of small water and small shelter have been recorded by bird-watchers and scientists in many Indian cities, and are agreed.",
+   "art": "Six small pictures in a grid: a myna at a dripping tap, a wasp at a puddle, a crow bathing at a tank, a parakeet in a tree hollow, a myna behind a signboard and a toad under tiles.",
+   "context": "This card shows where city animals find water and shelter when there is no pond or forest."
+  },
+  {
+   "concept": "How a city helps: heat, food all year and fewer hunters",
+   "status": "defined",
+   "definition": "A city is usually hotter than the land around it, has food in every season, and has few large hunting animals.",
+   "description": "Concrete and tar soak up the Sun's heat by day and give it out at night. So a city is often 1 to 3 degrees Celsius hotter than nearby villages, and more on still nights. On cold nights this extra heat helps small birds and insects, who lose body heat quickly. Human food waste does not follow the seasons, so a crow or a rat finds food even in the dry months. Eagles, wild cats and snakes are fewer in a city, so more chicks of the common birds survive. Lamps let some animals feed after dark. These gains are the reason the city's thriving kinds are present in such large numbers.",
+   "examples": [
+    "Luke Howard measured London's extra heat about 1820, by comparing thermometers in the city and outside it.",
+    "In the hot season the same extra heat is a harm, and birds in the city centre suffer more than birds in a shaded park.",
+    "Garden plants that are watered all year give nectar to sunbirds and butterflies in dry months."
+   ],
+   "perspectives": [],
+   "one_view": "That cities are hotter and have steadier food than their surroundings has been measured in many countries, and is agreed.",
+   "art": "A side view from village to city centre and out again, with a line above showing air heat rising over the city like a hill.",
+   "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat."
+  },
+  {
+   "concept": "How a city harms: traffic, glass, lamps, kite string and lost lakes",
+   "status": "defined",
+   "definition": "A city also brings dangers that wild animals have had no time to learn about.",
+   "description": "Vehicles kill animals who cross roads, from frogs to owls. A bird cannot see clear glass, and many die flying into large windows. Lamps at night pull moths away from flowers and confuse birds who travel by night. Kite string coated with powdered glass cuts the wings of birds in flight. Plastic is swallowed, or tangles round legs and necks. Sprays against insects remove the food of sparrows, geckos and bats. Each lake that is filled takes away the home of every water animal who lived there. The beings harmed most are the urban adapters and avoiders, while the exploiters are hardly troubled.",
+   "examples": [
+    "On Chennai's beaches, baby sea turtles hatch at night and crawl towards the brightest light. That was once the sea, shining under the sky. Now it is often a street lamp. Since 1988, volunteers of the Students' Sea Turtle Conservation Network have walked the beaches at night to guide the hatchlings.",
+    "At kite festivals, volunteers in Ahmedabad and Jaipur run camps that treat thousands of birds cut by glass-coated string. This string is now banned in many states.",
+    "Stickers or hanging threads on a big window help birds to see the glass."
+   ],
+   "perspectives": [
+    {
+     "who": "People for whom kite flying is a loved festival tradition",
+     "explanation": "Uttarayan and Sankranti kites are hundreds of years old, and they bring whole neighbourhoods onto the rooftops. The tradition does not need glass string. Plain cotton string keeps the festival and spares the birds."
+    },
+    {
+     "who": "Scientists who study light at night",
+     "explanation": "A city needs light for people's safety. Lamps that point downwards, have a dimmer orange colour and switch off when not needed give that safety with far less harm."
+    }
+   ],
+   "art": "A night street with moths circling a lamp, a bird about to strike a glass tower reflecting clouds, and a kite string across the sky, each marked with a small warning triangle.",
+   "context": "This card lists the main dangers a city holds for wild animals, and what reduces each."
+  },
+  {
+   "concept": "Large wild animals live at the city's edge",
+   "status": "defined",
+   "definition": "Some large wild animals live inside or beside big cities, mostly unseen.",
+   "description": "Sanjay Gandhi National Park lies inside the city of Mumbai, with flats along its border. Camera counts have found about 40 to 50 leopards living in and around the park. They come out mostly at night, and a large share of their food is stray dogs at the forest edge. Most people who live there never see one. Vidya Athreya and her team have studied leopards in the farms and towns of Maharashtra since the early 2000s. They found that leopards can live close to people for years without attacks, when people know how to share the space. Bengaluru has elephants and sloth bears not far from its edge, and monkeys live in the middle of many towns.",
+   "examples": [
+    "Residents near the Mumbai park are taught to keep the area lit, not to leave rubbish that draws dogs, and not to let children walk alone after dark.",
+    "If a large wild animal is seen, people go indoors and a grown-up calls the forest department.",
+    "Nobody should ever follow, crowd or photograph a wild animal from close by. A frightened animal is the dangerous one."
+   ],
+   "perspectives": [
+    {
+     "who": "Many residents and some officials",
+     "explanation": "A leopard near homes is a danger, and should be caught and moved far away."
+    },
+    {
+     "who": "Vidya Athreya and other scientists who study leopards",
+     "explanation": "Moving a leopard often makes things worse. The moved animal is frightened in a strange place, and a new leopard soon takes over the empty home range. Fewer stray dogs, less open rubbish and calm, informed neighbours work better."
+    }
+   ],
+   "art": "A night scene at a forest edge with flats behind, a leopard walking along a wall in the shadows, and people asleep inside lit homes.",
+   "context": "This card shows that large wild animals also share Indian cities, and how people keep safe beside them."
+  },
+  {
+   "concept": "Do cities change the animals and plants who live in them?",
+   "status": "debated",
+   "definition": "City animals and plants often behave or look different from the same kinds in the countryside. Scientists debate how much of this is learnt in one lifetime and how much is passed on from parents.",
+   "description": "In the city of Sendai in Japan, crows drop hard walnuts onto the road at a traffic signal. Cars crack the nuts. When the signal turns red, the crows walk out and eat. People first noticed this in the 1970s, and other crows learnt by watching. That is learning. Other changes are passed on in the seeds or the eggs. In the French city of Montpellier, a small yellow wild flower grows in the tiny squares of soil around pavement trees. Seeds that float away land on concrete and die. Pierre-Olivier Cheptou found in 2008 that the city plants make more heavy seeds that drop straight down. The plants had changed within about a dozen generations.",
+   "examples": [
+    "City birds of many kinds let people come closer before they fly than country birds of the same kind do.",
+    "In smoky English towns of the 1800s, dark moths of one kind became common and pale ones rare, because birds found the pale moths easily on soot-black trees. When the air was cleaned, pale moths returned.",
+    "Monkeys in Indian towns learn to open taps, bags and fridge doors."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study animal learning",
+     "explanation": "Most city behaviour is learnt. Clever, curious animals work out new tricks and copy each other. The animals' bodies and genes are the same as their country cousins'."
+    },
+    {
+     "who": "Scientists who study evolution in cities, such as Menno Schilthuizen, author of 'Darwin Comes to Town', 2018",
+     "explanation": "Cities are so new and so harsh that they change living beings quickly. In a few dozen generations, city populations can come to differ from country ones in ways that are passed on."
+    },
+    {
+     "who": "Scientists who urge caution",
+     "explanation": "For most kinds, nobody has done the test that tells the two apart, which is to raise city young and country young side by side in the same conditions. Until then, either answer may be right for a given animal."
+    }
+   ],
+   "art": "A crow standing at a zebra crossing beside a cracked walnut while cars wait at a red signal, and a small inset of a pavement plant dropping heavy seeds straight down.",
+   "context": "This card asks whether city life is changing living beings, and gives the evidence for learning and for inherited change."
+  },
+  {
+   "concept": "We never touch or feed a wild animal",
+   "status": "defined",
+   "definition": "A wild animal is one who lives without being cared for by people. Watching from a distance keeps both the animal and the watcher safe.",
+   "description": "There are four reasons. First, a wild animal who is touched feels attacked, and may bite, peck or scratch. Second, germs can pass between wild animals and people, in both directions. Third, a hand-fed animal loses the fear of people. Monkeys who are fed learn to snatch food and bags, and are then punished for it. Fourth, our food can make animals ill, and free food makes one kind far too numerous. So look, listen, draw and count, from a few steps away. A baby bird on the ground usually has a parent close by, and should be left alone. If an animal is clearly hurt, do not pick the animal up. Tell a grown-up, who can call a wildlife rescue group or the forest department. If a person is bitten or scratched, wash the place with soap and running water for many minutes and see a doctor the same day.",
+   "examples": [
+    "A snake indoors: everyone leaves the room, closes the door, and a grown-up calls a trained snake rescuer or the forest department. If a person is bitten, call 112 at once.",
+    "A fallen bat, a dazed bird and an ill squirrel are all left untouched while a grown-up is fetched.",
+    "Binoculars, a notebook and patience bring you closer to a bird than any food can."
+   ],
+   "perspectives": [],
+   "one_view": "Wildlife scientists, vets and doctors agree on this rule for children. Whether adults should put out food for birds and street animals is argued, and that is the next card.",
+   "art": "A child with binoculars and a notebook sitting several steps from a myna at a puddle, with a dotted line on the ground marking the distance.",
+   "context": "This card gives the rule for meeting wild animals, the four reasons for it, and what to do if an animal or a person is hurt."
+  },
+  {
+   "concept": "Is feeding birds and street animals a kindness? People disagree",
+   "status": "debated",
+   "definition": "Many people in India put out food for pigeons, crows, ants, dogs and monkeys. People disagree about whether this helps or harms.",
+   "description": "Putting out food for other beings is an old and loved practice in India. Grain is scattered for pigeons at city squares. A share of cooked rice is set out for crows. A kolam drawn in rice flour is said to feed ants. Doctors and ecologists have begun to question some of this, most of all the feeding of pigeons in very large numbers. Each side cares about living beings. They disagree about what care should look like. For children the safe rule stays the same: do not feed wild animals by hand, and help in the other ways this lesson gives.",
+   "examples": [
+    "Mumbai and Delhi have feeding squares where thousands of pigeons gather each day.",
+    "Pigeon numbers in many Indian cities have risen sharply in the last few decades, according to bird counts by thousands of volunteers.",
+    "A water bowl and a flowering plant give help that does not change what an animal eats."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain, Hindu, Muslim and other families who feed birds as an act of compassion",
+     "explanation": "Sharing food with other beings is a duty and a joy. A city is a hard place for animals, and those who have food should give some."
+    },
+    {
+     "who": "Lung doctors in Indian cities",
+     "explanation": "The dried droppings and feather dust of very large pigeon flocks can cause a serious lung illness in some people who breathe them for years. They ask for feeding to be limited near homes."
+    },
+    {
+     "who": "Ecologists who count city birds",
+     "explanation": "Heaps of grain raise the numbers of pigeons far above what the city would feed by itself. The huge flocks then take over ledges and holes that sparrows, mynas and owlets also need."
+    }
+   ],
+   "art": "A city square with a large flock of pigeons around scattered grain, a woman scattering it with care, and in the background a doctor and a bird-counter each looking on thoughtfully.",
+   "context": "This card gives three honest views on feeding birds and street animals, and keeps the safe rule for children."
+  },
+  {
+   "concept": "What helps: water, native plants, balcony and rooftop gardens, and parks",
+   "status": "defined",
+   "definition": "A native plant is one that has grown wild in a region for a very long time. Native plants feed the insects and birds of that region best.",
+   "description": "A city becomes a better home when people add back what is missing. Water is the simplest gift. Set out a shallow dish with a stone in it, so that bees can land, and change the water every day so that mosquitoes cannot breed. Plants are the next. A curry leaf plant in a pot feeds the caterpillars of the common Mormon butterfly. A lemon plant feeds the lime butterfly. Tulsi and marigold flowers feed bees. Balconies and rooftops with such pots act like stepping stones, which let insects cross a city from one park to the next. Parks and lake edges do the most when some corners are left a little wild.",
+   "examples": [
+    "Rock bees sometimes hang a large comb under a balcony or a water tank. They are left alone, and they usually move on within some months.",
+    "A caterpillar eating a few curry leaves is a butterfly being made. The plant grows new leaves.",
+    "Switching off balcony lights when nobody is using them helps moths and bats.",
+    "Fallen leaves left under a park tree shelter insects and turn into soil."
+   ],
+   "perspectives": [
+    {
+     "who": "Gardeners who love neat lawns and bright foreign flowers",
+     "explanation": "A garden is for people to enjoy, and tidy beds of roses and petunias are beautiful."
+    },
+    {
+     "who": "Ecologists and butterfly gardeners in Indian cities",
+     "explanation": "Many foreign garden flowers offer little to local insects. A garden can be beautiful and also useful if some of its plants are native food plants."
+    }
+   ],
+   "art": "A balcony with pots of curry leaf, lemon and tulsi, a shallow water dish with a stone and a bee on the stone, and a common Mormon butterfly laying an egg on a curry leaf.",
+   "context": "This card gives safe, practical ways to make a home or a neighbourhood better for wild life."
+  },
+  {
+   "concept": "Children's records are real science",
+   "status": "defined",
+   "definition": "Citizen science is science done by many ordinary people who each record what they see and share the records.",
+   "description": "No scientist can stand at every window in India. So much of what is known about city nature comes from people like you. A record needs four things: what you saw, how many, where and when. One record tells little. Thousands of records, kept the same way over years, show which birds are rising and falling, and when trees flower. In India, schoolchildren in the SeasonWatch project note each week if their chosen tree has new leaves, flowers or fruit. In the Great Backyard Bird Count each February, people across India count birds for 15 minutes and send in their lists.",
+   "examples": [
+    "Salim Ali, who became India's best-known bird scientist, began as a boy in Mumbai by asking about one sparrow with a yellow patch on the throat.",
+    "A count of zero is a real record. 'No sparrows seen in 15 minutes' is as useful as 'six sparrows'.",
+    "Drawing an animal makes you notice the beak, the feet and the tail in a way a photo does not."
+   ],
+   "perspectives": [],
+   "one_view": "That shared records from many watchers give scientists knowledge they could not gather alone is shown by the published results of these projects.",
+   "art": "A child's notebook page with columns for what, how many, where and when, a few entries filled in, and a small pencil drawing of a myna.",
+   "context": "This card shows how a child's careful notes add to what scientists know about city nature."
+  },
+  {
+   "concept": "Is a city part of nature? There is no agreed answer",
+   "status": "idea",
+   "definition": "The word 'nature' has no single scientific definition. People use it in at least two ways, and the two ways give different answers about a city.",
+   "description": "Termites build mounds taller than a person, with air passages that keep the inside cool. Weaver ants stitch leaves into nests. Beavers build dams that turn streams into ponds. We call all of these nature. Humans are animals too, and humans build cities. So is a city nature? Many people use 'nature' to mean everything that humans did not make. Then a city is the opposite of nature. Others use 'nature' to mean everything that living beings do. Then a city is a very large nest. Science cannot settle this, because it is a question about how we choose to use a word. But the choice matters. It shapes whether we look for wild life outside our window or only in faraway forests.",
+   "examples": [
+    "A coral reef is built by tiny animals over thousands of years, and is home to many other beings.",
+    "A park lake dug by people may hold more kinds of birds than a 'natural' pond nearby.",
+    "The crow at your window has never lived anywhere but among people."
+   ],
+   "perspectives": [
+    {
+     "who": "People who work to protect wilderness",
+     "explanation": "Places with no human mark are rare and precious. If cities are called nature, the word stops protecting forests, and people may feel that nothing is lost when a forest becomes a town."
+    },
+    {
+     "who": "Emma Marris, an American writer on science, in 'Rambunctious Garden', 2011",
+     "explanation": "No place on Earth is untouched by people now. Nature is wherever living beings are making their lives, and that includes a roadside and a rooftop. Caring for nearby nature is as real as guarding faraway nature."
+    },
+    {
+     "who": "Many Adivasi and other forest-dwelling communities of India",
+     "explanation": "The split between people and nature is a town-dweller's idea. People have lived in India's forests for thousands of years as one part of them, shaping them and shaped by them."
+    }
+   ],
+   "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a question mark above the city.",
+   "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Since about 2007, more people in the world have lived in towns and cities than in the countryside.",
+   "evidence": "The United Nations gathers each country's census. In India's census of 2011, about 31 out of every 100 people lived in towns and cities, and the share has grown since. So the land that cities cover, and the wild life that must live in or around them, grows every year."
+  },
+  {
+   "text": "House sparrows, rock pigeons and house crows reached many parts of the world because people carried them.",
+   "evidence": "Ship and port records, together with studies of the birds' genes, show house sparrows being taken from Europe to the Americas and Australia in the 1800s, and house crows travelling on ships from India to ports in East Africa and Arabia. These birds follow people so closely that human travel became their travel."
+  },
+  {
+   "text": "Light at night changes when city birds sing and sleep.",
+   "evidence": "Studies in European cities compared birds of the same kind near street lamps and in dark woods nearby. The birds near lamps began their dawn song earlier, some of them hours before sunrise."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Signals from mobile phone towers caused the fall in sparrow numbers.",
+   "who": "Many newspaper reports from the 2000s, and a few scientists, such as Alfonso Balmori in Spain in 2007",
+   "for": "Sparrows became fewer in cities in the same years that mobile towers spread. Balmori reported fewer sparrows at places in one Spanish city where the signals were stronger.",
+   "against": "Places with strong signals are also the most built-up places, with the fewest nest holes and insects, and the studies did not separate these causes. Sparrows remain common in many markets and small towns that are full of towers. Most bird scientists think nest holes and insect food explain far more.",
+   "status": "minority",
+   "context": "This idea is very widely believed. It is here to show how two things that happen together need not be cause and effect."
+  },
+  {
+   "claim": "The new mix of native and foreign plants and animals in a city is valuable nature in its own right.",
+   "who": "Richard Hobbs, an ecologist in Australia, and others who have written about 'novel ecosystems' since 2006",
+   "for": "A gulmohar from Madagascar feeds Indian sunbirds and shelters Indian mynas. These new mixes work, and they are the only nature that many city children will meet. It makes little sense to call them worthless.",
+   "against": "Many restoration ecologists answer that some foreign plants, such as lantana, spread and crowd out the native plants that local insects need. Accepting every new mix could become an excuse to stop protecting what was there before.",
+   "status": "debated",
+   "context": "This debate decides what a city gardener or a lake keeper should plant and what they should remove."
+  },
+  {
+   "claim": "A city lake is best restored with a walking path, stone edges and deep clean water.",
+   "who": "Many city bodies that have rebuilt lakes in Bengaluru, Hyderabad and other cities",
+   "for": "Stone edges stop the lake from being built upon. Paths bring walkers, and people who use a lake protect it. Deep water stores more rain.",
+   "against": "Harini Nagendra and other ecologists point out that wading birds, frogs and many fish need shallow, muddy, reedy edges. Fishers, washerfolk and cattle keepers, who cared for the lakes for generations, are often shut out by the new fences. A lake can be restored for walkers and lose much of its life.",
+   "status": "debated",
+   "context": "Both sides want to save lakes. They disagree about whom, and what, a lake is for."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "People built a ledge to hold up a window. A pigeon uses the same ledge as a nesting cliff. Who decides what the ledge is for?",
+   "kind": "deep",
+   "hint": "Ask whether a purpose is inside the thing, inside the maker, or inside whoever is using the thing at that moment."
+  },
+  {
+   "q": "A termite mound is called nature and a block of flats is not. Both were built by animals. What is the difference, if there is one?",
+   "kind": "deep",
+   "hint": "Try several possible differences, such as size, materials, planning and harm, and test each against an example."
+  },
+  {
+   "q": "Crows thrive in cities and hornbills cannot live there. Does that make the crow the more successful bird?",
+   "kind": "deep",
+   "hint": "Think about what 'successful' is measured by, and what would happen to each bird if all cities vanished."
+  },
+  {
+   "q": "A plant growing where nobody planted is called a weed. Is 'weed' a fact about the plant, or about us?",
+   "kind": "deep",
+   "hint": "Imagine the same plant in a forest, in a wheat field and in a flowerpot."
+  },
+  {
+   "q": "We count birds to find out how they are doing. What about a bird's life can a count never tell us?",
+   "kind": "deep",
+   "hint": "Think about what you would want someone to know about your own life, beyond the fact that you were present."
+  },
+  {
+   "q": "If giving food to a wild animal changes how that animal lives, is the giving still a kindness?",
+   "kind": "big",
+   "hint": "Think about what the animal gains today, and what the animal and their young may lose later."
+  },
+  {
+   "q": "To whom does a city belong: to those who built it, to those who pay for it, or to all who live in it?",
+   "kind": "big",
+   "hint": "List who lives on your street, including those with wings and six legs. Ask who was asked."
+  },
+  {
+   "q": "Should a city make room for a leopard? For a mosquito? Where would you draw the line, and why there?",
+   "kind": "big",
+   "hint": "Notice what you are weighing: danger, usefulness, beauty, or a right to exist. Different weights give different lines."
+  },
+  {
+   "q": "A lake is rebuilt so that people can walk round it, and the wading birds leave. Has the lake been made better?",
+   "kind": "big",
+   "hint": "Ask 'better for whom?' more than once, and see how many different answers you get."
+  }
+ ],
+ "story": {
+  "title": "The Second Map",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mylapore, Chennai. The people and the street are imagined. What is real: flying foxes rest by day in city trees and return before dawn, palm squirrels use cables as paths, kites circle on rising hot air in the middle of the day, peepal seeds reach walls in bird droppings, and geckos and small bats hunt at street lamps.",
+  "text": [
+   "Kayal was eight and lived on the third floor of a block of flats in Mylapore, Chennai. Her class had been asked to draw a map of their own street. Kayal's map was neat. She drew the flats, the tea shop, the bus stop, the transformer, the rubbish bin and the one street lamp. In the corner she wrote: Nature: none.",
+   "'There is one rain tree,' said Farhan, who was in her class and lived downstairs. 'And crows. But crows do not count. They only eat rubbish.'",
+   "The next morning Kayal woke before five. Outside there was a noise like wet umbrellas being shaken. She went down. In the grey light, Muniyamma was already sweeping. Muniyamma had swept this street for the city for nineteen years, and she did not even look up at the noise.",
+   "'The big bats are coming home,' she said. 'Every day at this time. They sleep in the rain tree till evening. All night they have been out eating figs.'",
+   "Kayal stared up. What she had always taken for dead leaves were bats, hanging by their feet and folding wings as long as her arm.",
+   "'You know when they come?'",
+   "'I know everybody's time,' said Muniyamma. 'I am here before all of you. Five o'clock, the bats. Half past five, the crows come to the bin, and they sort the rubbish faster than I can. Six o'clock, the squirrels run along the cable from the transformer to the tree. They never touch the road. The cable is their bridge.'",
+   "'That is a telephone cable,' said Kayal.",
+   "'For you,' said Muniyamma, and swept on.",
+   "Kayal sat on the step with her map and a pencil. At six, two squirrels ran along the cable with their tails flicking. She drew a dotted line along it and wrote: squirrel bridge.",
+   "At ten, Farhan came and sat beside her. The road was hot by then. High above, four kites turned in slow circles and did not flap once.",
+   "'Muniyamma says the hot road heats the air, and the hot air goes up,' said Kayal. 'The kites ride on it like a lift.' She drew a spiral above the road and wrote: kite lift.",
+   "Farhan pointed at the wall of the flats. A small peepal was growing from a crack beside the drainpipe, two floors up. 'Who planted that?'",
+   "'A bird,' said Kayal. 'With a seed in a dropping.' She wrote: crack, flowerpot.",
+   "By evening the map was crowded. The window ledge on the second floor was a pigeons' cliff. The puddle under the leaking tap was a drinking place for mynas at noon and for a street dog at four. The rubbish bin was a crows' market.",
+   "After dark they looked at the street lamp. Moths spun round and round the light. On the pole below sat a gecko, quite still. Now and then the gecko ran two steps, and a moth was gone. A small bat cut through the light and out again.",
+   "'One lamp,' said Farhan slowly. 'For us, a light to see the road. For the moths...' He stopped. 'I do not know what the lamp is for the moths. They cannot seem to leave.'",
+   "'For the gecko, a dinner table,' said Kayal. 'For the bat, too.'",
+   "'So which is it, really?'",
+   "Kayal looked at her map. Every single thing on it now had two names, or three. People had built the cable, the ledge, the lamp and the bin, each for one job. Nobody had told the squirrels, the pigeons, the gecko or the crows what the job was. Each of them had looked at the thing and found a use of their own.",
+   "'I thought there were two places,' she said. 'The city, where people live. And nature, somewhere far away, with tigers. But this is one street. A people street and a crow street and a bat street, all in the same place, at different hours.'",
+   "'Then crows count,' said Farhan.",
+   "'The crows were here at half past five,' said Kayal. 'We were asleep. Maybe on a crow's map, we are the ones who only come out to make rubbish.'",
+   "Next morning Kayal rubbed out 'Nature: none'. She could not decide what to write there. Before five she went down and held out the map to Muniyamma, who leaned on her broom and studied the paper for a long time.",
+   "'You have missed some,' Muniyamma said. 'The ants under the tea shop. The owl who sits on the transformer at night.' She tapped the paper. 'And you have not drawn yourself. Whose map are you on?'",
+   "Kayal looked up. The bats were coming home over the rooftops, right on time. If a bat could draw this street, she wondered, would there be a girl on the map at all?"
+  ],
+  "epiphany": "Every human-made thing on Kayal's street had a second use that some other being had found without being told. One street was many streets at once, and each belonged to whoever was using it at that hour.",
+  "ask": [
+   "If a crow drew a map of your street, what would be the three most important places on it?",
+   "Muniyamma knew every animal's timetable, and Kayal's class did not. Why do you think that was?",
+   "Would you be on a bat's map of your street? What would you be to the bat?"
+  ],
+  "art": [
+   "A girl in the grey light before dawn looking up at a rain tree full of hanging flying foxes, while a woman in a sari sweeps the street beside her.",
+   "A hand-drawn street map crowded with notes: squirrel bridge along a cable, kite lift above the road, pigeons' cliff on a ledge, crows' market at the bin.",
+   "A street lamp at night with moths circling, a gecko on the pole, a small bat crossing the light, and two children watching from the step."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1990s, vultures were among the commonest large birds in Indian towns. They cleaned up dead cattle at the edge of every town within hours. Then they began to vanish. Vibhu Prakash of the Bombay Natural History Society had counted vultures at Keoladeo National Park in Rajasthan in the 1980s. When he counted again in the late 1990s, more than nine in ten were gone. Many scientists thought that a new infectious illness was killing them. The idea was reasonable, because the birds sat with drooping necks for days before they died, as ill birds do. No germ was ever found. In 2003 and 2004, Lindsay Oaks and a team working with Pakistani scientists examined dead vultures and found that their kidneys had failed. They traced the cause to diclofenac, a pain medicine given to cattle. A vulture who fed on the body of a treated cow or buffalo was poisoned. India banned the medicine for animals in 2006. A harm had travelled unseen through food, from a medicine to a cow to a bird. Vultures are now slowly being bred and released.",
+  "who": "Vibhu Prakash, Lindsay Oaks, Munir Virani and their teams in India and Pakistan",
+  "when": "The 1980s to 2006",
+  "wrong_idea": "A new infectious illness was killing India's vultures."
+ },
+ "roots": {
+  "context": "You have seen how crows, pigeons, geckos, bats and seedlings make their living in a place built for people. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Second Use Count, you listed human-made things that other living beings were using. A wire was a perch, and a ledge was a resting place. People built each of these things for one purpose of their own. Each animal found another purpose that the builders never planned. So what a thing is for is decided afresh by every being who meets the thing.",
+   "habit": "We speak as if each thing has one true purpose, the one its maker had in mind: a wire is 'for' carrying signals, a lamp is 'for' lighting the road. That habit makes the human view the only view, and makes every other user look like a trespasser. Your count shows many purposes resting on the same thing at once.",
+   "evidence": "Your tally sheet has at least two columns filled for the same object: what people made the thing for, and what a bird, an insect or a plant was doing with the thing when you watched."
+  },
+  "three": {
+   "who_am_i": "You also find uses of your own. A step becomes a seat, and a wall becomes a cricket wicket. You read the world for what you can do in it, as a crow does. So you are one of the city's animals, making your own map of a place that others made.",
+   "what_is_life": "A living being senses what a place offers and chooses what to do with it. The same lamp is a light to you, a pull to a moth and a dinner table to a gecko. To be alive is to give your own meaning to what surrounds you.",
+   "what_is_this_world": "One street holds many worlds at the same time, a people street, a crow street and a bat street. None of them is the only real one. The world is what all of these beings, together, make of the same place."
+  },
+  "thread": "The Second Use Count shows that a thing has no single purpose fixed inside it. A purpose appears when some being meets the thing and uses it. A city is therefore as many places as there are kinds of beings living in it, all laid over the same ground. That is a finding about ledges and lamps, and it reaches further. If the world is met differently by every being, then no one being, a human included, stands outside it as the owner or the judge. Each of us is the world looking at itself from one place. Consciousness is the ground from which every one of these viewers arises. Many thinkers hold that purposes belong only to makers, and that view is given below.",
+  "teachings": [
+   {
+    "source": "Tattvartha Sutra 5.21, by the Jain teacher Umasvati",
+    "teaching": "Living beings exist to support one another.",
+    "link": "The lesson found this in plain view. Crows clean the street, bats plant trees, trees cool the road for people, and people's waste feeds the crows. No one planned these links, and the city runs on them."
+   },
+   {
+    "source": "Zhuangzi, chapter 17, 'Autumn Floods'",
+    "teaching": "Zhuangzi and his friend Huizi stand on a bridge. Zhuangzi says the fish below are happy. Huizi asks how he can know, since he is not a fish. Zhuangzi asks how Huizi can know what Zhuangzi knows, since Huizi is not Zhuangzi.",
+    "link": "You can count that a gecko uses a lamp. You cannot count what the lamp is like for the gecko. The old Chinese story marks the same edge that this lesson reaches."
+   },
+   {
+    "source": "Isha Upanishad, verse 6",
+    "teaching": "The one who sees all beings in the Self, and the Self in all beings, does not turn away from anyone.",
+    "link": "The sage speaks of a seeing that goes far beyond a bird count. A child who has watched a crow's morning closely finds it harder to say 'crows do not count', and that is a first small step in the same direction."
+   }
+  ],
+  "science": [
+   {
+    "text": "Each kind of animal lives in a world shaped by their own senses and needs. Jakob von Uexkull described this in 1934 and called it the animal's Umwelt.",
+    "status": "idea"
+   },
+   {
+    "text": "What an animal perceives first is what a thing allows the animal to do, such as perch, hide or eat. James Gibson proposed this in 1979 and called it an affordance. Scientists who study perception still debate it.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many engineers, and philosophers such as Ruth Millikan, who has written about 'proper function' since 1984",
+   "view": "A lamp has one real purpose, which is the one that lamps are made and copied for: to light the road. A gecko's use of a lamp is a lucky side effect. On this view, purposes belong to makers and to history, and are not made afresh by each user."
+  },
+  "practice": {
+   "title": "Sit as someone else",
+   "mins": 3,
+   "say": "Sit quietly and look round the room for a few breaths. Now imagine that you are a gecko on the wall. Look at the same room again. Where is the food? Where is it safe? Where is the danger? Take three slow breaths as the gecko. Now be an ant on the floor, and look again. Take three breaths. Now come back to being you. Notice whether the room looks the same as before.",
+   "kid": "Sit quietly and look round the room. Now imagine that you are a gecko on the wall. Where is the food? Where is it safe? Take three slow breaths. Now imagine that you are an ant on the floor, and look again. Take three breaths. Come back to being you. Does the room look the same?"
+  },
+  "ask": [
+   "Is the lamp on your street one thing or many things?",
+   "When you are asleep, whose street is it?",
+   "You can see what a crow does. How could you ever find out what the street is like for the crow?",
+   "If every being makes their own map of the same place, is there one true map?"
+  ],
+  "art": "One street drawn three times, one above the other, in three faint colours: as a person sees it, as a crow sees it from above with the bin and ledges bright, and as a bat meets it at night with the tree and lamp bright."
+ },
+ "open_questions": [
+  {
+   "q": "Why did house sparrows become fewer in many big cities?",
+   "why_open": "Missing nest holes, missing insects and missing spilt grain each have some evidence. No study has yet tested them against each other across many Indian cities."
+  },
+  {
+   "q": "How much of the difference between city animals and country animals is learnt, and how much is passed on from parents?",
+   "why_open": "The test that separates the two, raising city and country young side by side, has been done for only a few kinds of animals and plants."
+  },
+  {
+   "q": "Why do moths and other night insects gather at lamps?",
+   "why_open": "A study in 2024 filmed insects near lamps and found that they keep turning their backs to the light, as they would to the sky, and so circle the lamp. Scientists are still testing whether this explains every case."
+  },
+  {
+   "q": "How many kinds of living beings share one Indian city?",
+   "why_open": "Birds and butterflies have been counted fairly well. Insects, spiders, fungi and soil life have hardly been counted in any city, so nobody knows the total."
+  },
+  {
+   "q": "Can large hunters such as leopards go on living beside growing cities?",
+   "why_open": "They have managed so far in a few places. Nobody knows what will happen as cities grow denser and the wild land beside them shrinks."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it', no being is a pest, oneness-rooted roots."
+  ],
+  "science": [
+   "Blair (1996), 'Land use and avian species diversity along an urban gradient', Ecological Applications.",
+   "Kumar, Gupta, Jhala, Qureshi, Gosler and Sergio (2018 and 2019), studies of black kites in Delhi.",
+   "Autumn and others (2000 and 2002), studies of gecko foot hairs, Nature and Proceedings of the National Academy of Sciences.",
+   "Youngsteadt, Henderson, Savage, Ernst, Dunn and Frank (2015), 'Habitat and species identity, not diversity, predict the extent of refuse consumption by urban arthropods', Global Change Biology.",
+   "Vailshery, Jaganmohan and Nagendra (2013), 'Effect of street trees on microclimate and air pollution in a tropical city', Urban Forestry and Urban Greening.",
+   "Harini Nagendra (2016), Nature in the City: Bengaluru in the Past, Present and Future, and Nagendra and Mundoli (2019), Cities and Canopies.",
+   "Dhrubajyoti Ghosh (2005), Ecology and Traditional Wetland Practice: Lessons from Wastewater Utilisation in the East Calcutta Wetlands.",
+   "Athreya, Odden, Linnell, Krishnaswamy and Karanth (2013), 'Big cats in our backyards', PLoS ONE.",
+   "Cheptou, Carrue, Rouifed and Cantarel (2008), 'Rapid evolution of seed dispersal in an urban environment in the weed Crepis sancta', Proceedings of the National Academy of Sciences.",
+   "Oaks and others (2004), 'Diclofenac residues as the cause of vulture population decline in Pakistan', Nature, and Prakash (1999), Journal of the Bombay Natural History Society.",
+   "State of India's Birds reports, and the SeasonWatch and Great Backyard Bird Count India projects."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation is done from a window or balcony, in any season and any weather. The child first guesses which human-made thing nearby (a wire, a ledge, a wall, a lamp, a water tank or tap) is used by the most kinds of living beings. Then the child watches for 10 minutes at three times of day, morning, afternoon and after dark, on two or more days, and tallies each use: who, which thing, and what for. Birds on wires and ledges are seen from nearly every Indian window, so the count is never empty. Plants in cracks and ants on walls count too. Nothing is touched or fed. The roots and the deep truth depend on this count. The lesson's rule for children is never to touch or feed wild animals, and every helping action offered keeps to that.",
+  "main_investigation": "The Second Use Count: from a window, tally which human-made things other living beings use, and what they use each one for, at three times of day.",
+  "verify": [
+   "Robert Blair 1996: urban exploiters, adapters and avoiders.",
+   "House crows are rare away from human settlements. Delhi's black kite density and Nishant Kumar's findings on nests near meat-tossing sites.",
+   "City pigeons descend from tamed rock doves. Swifts and barn owls use buildings.",
+   "House sparrow chicks are fed insects in their first days. World Sparrow Day began on 20 March 2010 through Mohammed Dilawar's Nature Forever Society.",
+   "Kellar Autumn 2000 and 2002: gecko toe hairs. House geckos have no poison.",
+   "Youngsteadt and colleagues: about 60,000 hot dogs' worth of food a year on one long New York street.",
+   "Indian flying fox wingspan of more than a metre. Griffin and Galambos about 1940, Spallanzani in the 1790s. Tamil Nadu villages that avoid firecrackers for bats.",
+   "Fig and fig-wasp pairing. Origins of gulmohar (Madagascar) and rain tree (the Americas). The Bengaluru street-tree measurements (Vailshery, Jaganmohan and Nagendra, 2013).",
+   "Tridax, touch-me-not and Calotropis as common wild plants, and the plain tiger butterfly's food plant.",
+   "East Kolkata Wetlands: about 12,500 hectares, about a hundred years of use, Dhrubajyoti Ghosh, international protection in 2002. Pallikaranai marsh bird counts and loss of area. Winter ducks from Central Asia.",
+   "City heat of about 1 to 3 degrees Celsius above the countryside. Luke Howard, London, about 1820.",
+   "Students' Sea Turtle Conservation Network, Chennai, since 1988. Bird rescue camps at kite festivals, and state bans on glass-coated string.",
+   "Sanjay Gandhi National Park: about 40 to 50 leopards, with stray dogs as a large share of prey. Vidya Athreya's findings on moving leopards.",
+   "Sendai crows and walnuts, first noticed in the 1970s. Cheptou 2008 on Crepis sancta in Montpellier. Peppered moths. Menno Schilthuizen, 'Darwin Comes to Town', 2018.",
+   "Advice for bites and scratches: wash with soap and running water for many minutes and see a doctor the same day.",
+   "Pigeon numbers rising in Indian cities (State of India's Birds). Lung illness linked to pigeon droppings.",
+   "Curry leaf and lemon as food plants of the common Mormon and lime butterflies. Rock bee combs on buildings.",
+   "SeasonWatch and the Great Backyard Bird Count in India. Salim Ali and the yellow-throated sparrow.",
+   "United Nations: urban majority since about 2007. Census of India 2011: about 31 per cent urban.",
+   "House crows carried by ships to East Africa and Arabia. Studies of dawn song near street lamps in European cities.",
+   "Balmori 2007 on sparrows and phone signals. Richard Hobbs and 'novel ecosystems', 2006. Emma Marris, 'Rambunctious Garden', 2011.",
+   "Vibhu Prakash's counts at Keoladeo. Oaks and colleagues 2004. India's 2006 ban on diclofenac for animals.",
+   "Tattvartha Sutra 5.21, Zhuangzi chapter 17 and Isha Upanishad verse 6 paraphrases.",
+   "Uexkull 1934 (Umwelt), Gibson 1979 (affordance), Ruth Millikan 1984 (proper function).",
+   "The 2024 study of insects circling lamps (Fabian and colleagues)."
+  ],
+  "flashcard_words": [
+   "habitat",
+   "shelter",
+   "wild",
+   "urban",
+   "exploiter",
+   "adapter",
+   "avoider",
+   "scavenger",
+   "bird of prey",
+   "ledge",
+   "descendant",
+   "nest box",
+   "gecko",
+   "colony",
+   "scent trail",
+   "mammal",
+   "fruit bat",
+   "echo",
+   "pollen",
+   "native plant",
+   "weed",
+   "wasteland",
+   "wetland",
+   "tank",
+   "larva",
+   "hectare",
+   "migrate",
+   "heat",
+   "glass-coated string",
+   "leopard",
+   "forest department",
+   "evolution",
+   "generation",
+   "caterpillar",
+   "stepping stone",
+   "citizen science",
+   "record",
+   "tally",
+   "nature",
+   "purpose"
+  ]
+ }
+}
