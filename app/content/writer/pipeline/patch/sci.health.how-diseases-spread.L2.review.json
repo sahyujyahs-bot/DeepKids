@@ -1,0 +1,190 @@
+{
+ "unit": "sci.health.how-diseases-spread.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the body has cells of its own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "A cut that is washed and covered keeps new germs out and keeps the germs already there in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "After your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once. A vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds a memory without the illness. Vaccines are given as drops or as a small injection. A vaccinated person often protects others too, because the germ's journey is often stopped at them."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "A body together with the microbes who live on and in the body can be seen as one living unit. Lynn Margulis named such a unit a holobiont in 1991."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.meaning",
+   "value": "Defender cells that remember a germ for years, so that the body can fight the germ fast when the germ returns."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The link is not found in every study, and nobody can yet say which microbes matter or when. Being 'too clean' is a poor summary. Washing hands after the toilet and before food stops harmful germs. It does not remove the helpful meetings with soil, other animals and people."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Compare the two tries. Ask your child what the soap did. Say that water alone leaves many germs behind. Soap with 20 seconds of rubbing and a rinse lifts most of them off. This test cannot tell us how many real germs soap takes off, which scientists measured in other studies."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Add one empty ring at the end for the next person. Ask what that person can do so that the chain stops. Cut the empty ring when your child has said an answer. It could be covering a cough, washing hands with soap or resting at home. Cut the ring with safe scissors and a grown-up's help."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek was a cloth merchant in Delft in the Netherlands. He made tiny lenses. With them he saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2002 and 2003 Stephen Luby and his team worked with nine hundred households in crowded neighbourhoods of Karachi in Pakistan. Some neighbourhoods were given soap and shown when to wash. Others carried on as before. Children in the soap neighbourhoods had about half as many bouts of loose motions and of chest infection. The results were published in 2005."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2014 Lydia Bourouiba and her team at the Massachusetts Institute of Technology filmed sneezes and coughs with very fast cameras. The films showed a puff of moist air. The puff carried small droplets several metres across a room and up towards the ceiling."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Illness comes from the smell of rotting things."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "From the 1860s to the 1880s, Louis Pasteur, Robert Koch and others showed that particular microbes cause particular illnesses. A bad smell on its own does not spread illness, and clear water with germs can make a person very ill."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "The germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache. Clean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. A grown-up does the boiling. Keep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "A vaccine is a weakened or dead germ, or a harmless piece of a germ, that teaches the body to know the real germ."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.meaning",
+   "value": "A safe lesson for the body: a weakened or dead germ, or a harmless piece of one, that teaches the body to know the real germ."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Go to the sink. Wash hands together, rubbing with soap for 20 seconds. Count slowly to 20 together, or sing 'Twinkle, twinkle' once through. Rinse under running water and dry on a clean cloth. Ask your child to point out the thumbs, the fingertips and the nails as you wash."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Fill the bottle with water and stir in a pinch of turmeric. Stick one sheet of paper to a wall at the height of a child's face. Mark a spot on the floor 30 centimetres from the wall and another spot 1 metre from the wall. Spray only at the paper and never at a person. Check that the spray is a fine mist and not a jet. Turmeric stains, so wear old clothes and use a wall you can wipe, such as bathroom tiles, or a board."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If the print is faint, use a little more flour, press harder, or let person two have slightly damp hands. The print should show a little in most tries. If none shows, try cornflour or rice flour. Between tries, wash hands and wipe the tumbler so that each try starts clean."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a creative solution. A grown-up pokes a tiny hole in the cap of a plastic bottle and fills the bottle with water. Hang the bottle upside down on a string, with the cap end down. Water drips slowly from the hole. To stop the water, tip the bottle upright. Wet the hands, stop the water, rub soap for 20 seconds, then start the water and rinse. Count how many people can wash. If the bottle will not drip, squeeze it gently or ask the grown-up to make the hole a little bigger."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Place the bucket under the bottle so that nothing spills. Use a hook or a string, hung by a grown-up at the right height for children. Nobody climbs on a stool."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why did the bent elbow get picked for the sneeze team?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "It always catches."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Powder Chain Test, powder from your hand reached a cloth that your hand never touched. The powder travelled by steps: your hand, a tumbler, another hand, the cloth. Each step usually carried less powder, and wiping the tumbler ended the journey. Germs travel between people by steps like these. So a cold spreads along a path that many people share, and anyone on the path can end the journey."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The dark cloth usually showed powder although only the second person's hand had touched the cloth. When the tumbler was wiped between the two hands, the cloth usually stayed clean. If your own tries came out differently, the print may have been too faint to see, which is worth trying again."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "The air that rises from rotting things is what causes illness."
+  },
+  {
+   "op": "set",
+   "path": "warmup.0.q",
+   "value": "Name one place where tiny living beings, called microbes, live."
+  },
+  {
+   "op": "set",
+   "path": "warmup.0.a",
+   "value": "Skin, soil, water, air, curd or the gut."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "One child in a class has a cold on Monday, and by Friday five children are sneezing. How did the cold get from one nose to another? In this lesson you meet germs, the tiny living beings who can make us ill, and the many more who do no harm or help us. You follow the paths a germ takes, from the air to a fly's feet, and you test how a powder passes from hand to hand. You learn the acts that stop a germ's journey, with no blame for anyone who falls ill."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4",
+   "value": {
+    "t": "fill",
+    "p": "A tiny living being that is too small to see without a microscope is called a ____.",
+    "a": [
+     "microbe"
+    ],
+    "why": "A microbe is a living being too small to see without a microscope. Germs are the few microbes that can make people ill.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "On Friday you have a cold. On Monday three people near you sniffled. Can you tell which one passed it on?",
+    "opts": [
+     "Yes, the one who sat closest",
+     "No. Germs cannot be seen, so nobody can know, and blame would be unfair",
+     "Yes, the one who sniffled loudest"
+    ],
+    "a": 1,
+    "why": "Germs cannot be seen, and a cold passes along a long chain of people. So nobody can know where it came from, and nobody can fairly be blamed.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Escombe 2007 and the Luby 2005 numbers in the cards are summarised in plain words: please check 'about half' and 'far more often' against the papers."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Thumbs and nails are the parts that most people miss. Draw them big."
+  }
+ ]
+}

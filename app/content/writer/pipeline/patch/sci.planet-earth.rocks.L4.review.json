@@ -1,0 +1,284 @@
+{
+ "unit": "sci.planet-earth.rocks.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "How did a shell get inside a rock on a mountain, far from any sea, and how did the rock get up there? In this lesson you find the three ways that rocks are made, and how any rock can slowly become any other. You test what it takes for mud to keep the shape of a leaf, which is how fossils begin. You meet the lava rock of the Deccan, the old granite of South India, the sandstone of Rajasthan and the marble of Makrana. You also ask what we take from the Earth, such as metals, oil and natural gas, and who pays for the taking."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Lava is hotter than 700 degrees Celsius, and some is near 1,200. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.one_view",
+   "value": "Around 1800 the Scottish scientist James Hall melted basalt in a furnace and cooled it at different speeds. The result has been repeated many times since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "At Mamallapuram in Tamil Nadu, sculptors of the 7th century CE carved whole temples out of granite boulders where they lay. They also carved a huge scene of humans and other animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He wrote that some stone forms when soft mud dries and hardens over a very long time. He also wrote that mountains are raised and then carved by water. He took shells in rock to be the remains of water animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Around Ariyalur in Tamil Nadu, the rocks hold shells and other remains of sea animals. They lived there more than 66 million years ago, when the sea covered that land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "He studied the fossil plants of India. He showed how they could be used to work out the age of rocks and the past positions of the land. In 1946 he founded an institute for this work in Lucknow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "A body usually becomes a fossil only when it is buried quickly, before other beings eat it, water scatters it or air rots it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Two huge events happened close together in time. The Deccan lava was pouring out in India, releasing gases that could heat, cool and poison the air and the sea. And a rock from space, about 10 kilometres across, struck the Earth where Mexico is today. Around the world there is a thin layer of clay of that age. It is rich in a metal called iridium, which is rare on Earth and common in rocks from space. The buried crater has been found. Both events are real. The argument is about which did the killing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "She argues that the Deccan eruptions were the main cause. Her studies of tiny sea fossils suggest that life was already in trouble before the impact. She also finds that the largest lava flows came very close to the time of the dying."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "At Zawar near Udaipur in Rajasthan, miners and metal workers were making zinc metal on a large scale by about the 12th century CE. This was hundreds of years before anyone in Europe could."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "This Indian text on running a state is about two thousand years old. It tells how to recognise ores of gold, silver, copper and iron by their colour, weight and other signs. It treats mines as a main source of a kingdom's strength."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "A mineral is usually defined as a natural solid with its particles in a regular pattern. By that rule, ice is a mineral, and a glacier, which is a mass of ice crystals, is a rock. Coal is called a rock, though it is made of plant remains and not of minerals. Obsidian is called a rock, though it is a glass with no crystals at all. Stranger still, most kinds of mineral exist only because of living beings. The American scientist Robert Hazen and his colleagues proposed in 2008 that many minerals need oxygen. About two-thirds of the kinds of mineral on Earth, they said, could not form until life had filled the air with oxygen. So is a rock alive? What do you think the word should cover?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "Life began in pools on land beside volcanoes. Sea water is too salty and too wide for the first molecules to gather. A pool that dries and refills presses them together again and again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples",
+   "value": [
+    "In 1956 the American scientist Clair Patterson measured lead in meteorites, which are rocks fallen from space, and found the age of the Earth.",
+    "Tiny zircon crystals from Australia are about 4.4 billion years old, older than any whole rock."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Robert Stern and others reply that the clear signs of plates sinking appear only in rock younger than about 1 billion years. Certain metamorphic rocks are one such sign. They think the early Earth had a single unbroken lid of rock."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. They said that a start in the 1950s is too recent and too sharp. People have been changing the Earth for thousands of years, at different times in different places."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Buried Print Test, the print covered at once should stay sharpest. The open print may dry and crack, and the print sprinkled with water should blur or be lost by morning. A living being usually becomes a fossil only when mud covers the body quickly, and that is rare. So the rocks hold the shapes of very few of the beings who have lived. When no fossil is found in a rock, we cannot say that nobody lived there. If your three prints turned out differently, write down what you saw."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Three prints are made in the same dough with the same leaf. Only what happens afterwards differs. The print covered at once should be the one that stays sharpest the next day. Home trials differ with the dough and the weather."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Living beings build rock, as limestone and coal show. Rock, broken into soil, builds living beings. The story of life and the story of rock cannot be told apart. Life is far larger than the small part of it that the rocks have kept."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Your test showed how easily a shape is lost and how much luck it takes to keep one. Every fossil in every museum is a piece of such luck. So what we know of the past is true, and it is a small window. The same care applies to rocks themselves. Granite, sandstone and marble are names for stages, and each is turning into another too slowly for us to see. Consciousness is the ground from which rock and life both arise. The living being and the stone that keeps her shape are that one ground in two forms. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Hold a small stone. Or put your hand flat on a stone floor. Close your eyes. Feel how cool and heavy the stone is. Breathe slowly three times. Think of what the stone once was. Think of what the stone will become. Feel your teeth with your tongue. They are mineral too."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "The deepest hole ever drilled went down about 12 kilometres. The centre of the Earth is more than 6,000 kilometres down. Everything deeper is worked out from earthquake waves, from laboratory tests and from rocks that volcanoes bring up."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The dough takes the print best when it is firm and smooth. If your dough is too wet, the leaf sticks and tears. If it is too dry, the print is faint. Raw flour is not for eating. Any wheat flour works if you have no atta."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "On day 2, lift the cover from print A gently. Do not touch the print itself. Place the three plates side by side, and turn off the room light if you can. Shine a torch along each print from the side. Look at how clear the veins are. Give each print a score from 0 (gone) to 3 (every vein clear). Write what you see in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "Our estimate is from working it out, and not from a home trial. Print A should stay clear. Print B dries and may crack but stays partly readable. Print C turns soft and smudged, so its veins blur. Yours may differ. If the open prints are still soft and clear, the weather is cold or damp, so wait another day and look again. In humid weather dough can grow mould after two or three days, so do not keep it longer. If you cannot look on day 2, a day later is fine. If mould appears, put the dough in the bin without sniffing it, and wash your hands."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Choose three stone things at home. Good ones are a granite counter, a marble or tiled floor, a grinding stone, a stone step or a salt crystal. Look at each closely with the lens. Look for grains, specks, bands and shiny flakes."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Draw each stone in a circle. Write what it looks like. Then write which group you think it belongs to, and why. The groups are melted rock that cooled, settled grains that stuck together, and rock changed by heat and squeezing."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Put three things on a dark plate: a pinch of salt, a pinch of fine sugar and a piece of mishri. Look at each with the lens. Draw one crystal of each. Do not taste them, and wash your hands after touching them."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.0.do",
+   "value": "Write the four roles on four cards. The roles are a mining engineer, a mine worker, a village council whose hill it is, and a recycling engineer. Each person takes a card. A hill holds iron ore that could make steel for houses and railways. It is also the home of a village and its forest."
+  },
+  {
+   "op": "set",
+   "path": "activities.7.flow.1.do",
+   "value": "At home, wash the stones in a bowl of water with a brush. Wash your hands. Look at each stone with the lens. Label it with where you found it and what you notice, and put it in an egg tray cup."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Work out where each of these goes. Count along the ribbon from the 'Now' end. The distance in centimetres is the age in millions of years, divided by 10. Zircon crystals of about 4.4 billion years are the oldest bits of rock. The oldest whole rock is about 4 billion years. The oldest signs of life are about 3.5 billion years. South Indian granite is between 2.5 and 3.4 billion years old, so mark the two ends. The Deccan lava is about 66 million years old. Tie a tag for each."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Make a table with the event, its age in billions of years, and its distance from the end of the ribbon in centimetres. Draw the ribbon with the tags. If you miss a day, carry on when you can. The ribbon and the tags keep."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "In this design problem you sort a mix of gravel, sand and mud into three piles using only kitchen tools. A river sorts what it carries in a similar way."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Now try something creative. You may stir the mix into a jug of water. Wait a few seconds, and pour off the muddy water. The sand and gravel stay behind. You may also stack two strainers of different sizes. Time your best idea and compare it with the usual way."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time. Coins used as markers are small parts, so keep them away from children under 5, or use small paper squares instead."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": "Answers vary. A good answer says animals and decay break the leaf down, and wind and rain scatter the pieces. Mud or sand that covers the leaf quickly, and keeps air and water out, changes this."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "Answers vary. A strong answer weighs the need for metal against the loss of a home. It asks who gains and who loses, and may suggest recycling, mining less or deciding together."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.a",
+   "value": "Answers vary. A good answer names the thing and what it began as, such as steel from iron ore. It also says one step of how people got it out of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": "Answers vary. A good question is on the list of open ones. Examples are when the plates began to move, how life began, or what the deep Earth is like. A good answer names a way to look, such as tiny crystals or earthquake waves."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Answers vary. A good answer might say that the atoms stay the same while the arrangement and name change. Or it might say that the name changes and nothing stays except the material. Any reasoned view is welcome."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "Four boxes: a shelled animal on the sea floor, the shell half buried in mud, and the shell deep under layers. The last box shows a cliff with the fossil shell showing."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": "Answers vary. A good answer says to look closely with a lens and to leave the rock where it is. Sharp chips can blind an eye, and some places are protected."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A river slows down as it reaches a wide flat plain. What happens to the sand and mud it was carrying?",
+    "opts": [
+     "The river turns them into granite at once",
+     "The river carries them back uphill",
+     "The river drops them, and they settle in layers"
+    ],
+    "a": 2,
+    "why": "A slow river cannot carry heavy grains, so it drops them. Layer settles on layer, and buried layers can become sandstone and mudstone.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "A rock on a hillside looks perfectly still. Which fact shows that it is still changing?",
+    "opts": [
+     "Rain, roots and frost slowly break it into grains that rivers carry away",
+     "Its colour is the same every year",
+     "It is heavy and does not move when pushed"
+    ],
+    "a": 0,
+    "why": "Weathering wears every rock a little at a time. Staying the same colour or not moving only shows that the change is slow.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is a mineral?",
+    "a": "A natural solid whose tiny particles are arranged in a regular pattern."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "Name one rock of India made from lava.",
+    "a": "Basalt, which covers the Deccan."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "What does weathering mean?",
+    "a": "Wearing rock down into small pieces by rain, wind, ice and roots."
+   }
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"unit": "sci.light.shadows.L4", "ops": [
+ {"op": "set", "path": "videos.0", "value": {"title": "Make Your Own Sundial!", "channel": "SciShow Kids", "mins": 4, "youtube": "SeSexM-wVzA", "why": "To see how a shadow moving round a flat dial tells the time, and how you can make one yourself."}},
+ {"op": "set", "path": "videos.1", "value": {"title": "Carl Sagan explains how Eratosthenes calculated circumference of the Earth", "channel": "furdong (clip of Carl Sagan's explanation)", "mins": 2, "youtube": "f-ppBtuc_wQ", "why": "To hear how two sticks in two towns, and their shadows, were used to measure the size of the Earth."}},
+ {"op": "set", "path": "videos.2", "value": {"title": "How to Safely Watch a Solar Eclipse", "channel": "AAS Press Office", "mins": 4, "youtube": "hTCkC5ANlJg", "why": "To learn the proper eclipse glasses and filters for watching the Sun, and why looking at it directly is never safe."}}
+]}

@@ -1,0 +1,5 @@
+{"unit": "sci.making-things.paper.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Kagzipura: This Indian village turns old clothes into handmade paper", "channel": "BBC News India", "mins": 8, "youtube": "AOXUUnM0RxM", "why": "To see old cotton cloth turned into handmade paper in an Indian village, the way Kagzi papermakers have worked."}},
+{"op": "set", "path": "videos.1", "value": {"title": "How do they turn wood into paper?", "channel": "Mystery Science", "mins": 5, "youtube": "0VEJCWvfhQg", "why": "To see how wood is chipped, cooked and pressed into paper at a mill, the large-scale version of the home sheet."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Invention Of BRAILLE - Language Of The Blind", "channel": "Peekaboo Kidz (The Dr. Binocs Show)", "mins": 6, "youtube": "8hzPIKmCHUA", "why": "To see how raised dots let people read by touch, and how Louis Braille came to invent the system."}}
+]}

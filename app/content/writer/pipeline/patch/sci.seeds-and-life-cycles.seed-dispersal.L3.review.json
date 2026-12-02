@@ -1,0 +1,342 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A small peepal tree is growing from a crack high on a wall. Nobody planted them, and a tree cannot walk, so how did the seed get there? In this lesson you find out why a plant's seeds need to move away. You see how fruits are shaped to travel by wind, by water, by animals, by bursting and with people. You test why ripe fruits are coloured, and you plant a seed yourself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Picture twenty moong seeds sown in one small cup. All twenty sprout. Within two weeks they are thin and tangled, and they lean over each other to reach the light. Now picture three seeds in the same cup. Each has room. Under a big tree, life is harder still. The parent's leaves take most of the light. The parent's roots take most of the water. A seedling who lands a little way off meets less crowding."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "The idea of Daniel Janzen and Joseph Connell is this. The insects and fungi who feed on one kind of tree are most common close to adult trees of that kind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In the kitchen, 'fruit' means something sweet. In science, a fruit is any part that grows from a flower and holds seeds. A drumstick is a fruit. A bhindi is a fruit. A coconut is a fruit. The seed is the young plant inside. The fruit is the travelling case. Look at a fruit's shape and you can often guess the journey. Light and fluffy fruits go by wind. Hollow, waterproof ones float on water. Juicy ones are eaten by animals. Hooked ones catch in fur."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "The DNA shows two home regions and a spread that matches human voyages. So people in boats probably carried coconuts over much of the long distance, over thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A raw ber is green, hard and sour. Green hides the fruit among the leaves. Sour keeps mouths away. The seed inside is not yet ready to travel. When the seed is ready, the tree changes the fruit. It turns yellow and then red-brown. It turns soft and sweet. Now a bird can spot the fruit from far off. Birds see red and yellow very well against green. So the colour says 'ready', and the sweetness is the payment for the ride."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.art",
+   "value": "One ber branch showing three fruits: a green one hidden among leaves, a yellow one, and a red-brown one with a bird looking at the fruit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Look at a picture of a castor seed. Never put a castor seed in your mouth, because castor seeds are poisonous. At one end is a small pale knob. The knob is rich in oil, and ants want it. A worker ant picks up the whole seed by the knob and carries the seed to her nest. There the ants eat the knob. The seed is left unharmed in the nest's rubbish heap, which is rich, damp and hidden from seed-eating birds. It is a good place to sprout. Scientists count about 11,000 kinds of plants whose seeds ants carry."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.art",
+   "value": "A worker ant carrying a mottled castor seed by the pale knob at one end of the seed, toward a nest entrance in the soil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.art",
+   "value": "A balsam plant with a fat green pod, and beside it the same pod an instant after a finger touched the pod: walls curled up and seeds flying outward."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "The dry brown pods of the 'cracker plant' pop open when they get wet. Children drop them in water or wet them with a drop of water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A plant does not send seeds off at any time. An unripe balsam pod will not burst, however you press it. A raw mango stays green and sour while the seed inside is still growing. A drumstick pod stays shut until it is dry, and then opens on a dry, breezy day when wings fly best. Plants feel, remember and decide. The plant senses the state of the seeds and the weather, and acts at a fitting moment. Some scientists call this an automatic response."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "Saalumarada Thimmakka of Karnataka planted and raised three hundred and eighty-five banyan trees along a road near her village, carrying water to them for years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A small plant with white flowers, called parthenium, now grows along roads all over India. People first noticed them near Pune in the 1950s. The seeds are thought to have come mixed in shiploads of wheat. Lantana, with pink and yellow flowers, was brought as a garden plant about 200 years ago. Birds eat lantana berries and have carried the seeds into forests. Both plants now crowd out other plants in many places. Chilli was also brought from outside, and nobody calls chilli a weed. Lantana berries are poisonous to people, and parthenium can make skin itch, so look at both and never taste or handle them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Plants on far ocean islands tend to be kinds whose seeds float, fly or travel with birds. Coconut palms line the coral islands of Lakshadweep, for example."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.0.explanation",
+   "value": "The teacher Uddalaka asks his son Shvetaketu to break open a banyan fruit and then one of the tiny seeds. 'What do you see inside?' 'Nothing.' The father says the great tree stands on that finest part, which cannot be seen. He says the same finest part is the self of everything."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "In forests in Uganda and Madagascar, fruits carried by birds stand out strongly to a bird's eye. Fruits carried by mammals who rely on smell are duller and have a stronger scent."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "Anthony Trewavas and other plant scientists who study plant behaviour"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.context",
+   "value": "Plants sense and decide. Most plant scientists prefer other words for this, and the argument is about what counts as deciding."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the early 1800s most naturalists believed that plants could not cross a sea. Seeds soaked in salt water, they thought, would die. It was believable, because garden seeds left in water do rot. To explain why the same plants grew on lands far apart, some argued that land bridges had once joined them and later sunk. In 1855 Charles Darwin tested the belief at his home in England. He kept seeds of 87 kinds of plants in bottles of salt water. After 28 days, seeds of 64 kinds still sprouted. He also washed the mud from the feet of birds and from a pond's edge, kept it damp and counted hundreds of seedlings coming up. So seeds could cross seas, in water and on birds. In 1883 the volcano of Krakatau destroyed the plants of an island. The botanist Melchior Treub went there in 1886 and found new plants already arriving by sea and by air. In 1930 Henry Ridley gathered every known case into one large book on how plants travel. He had worked for years at the botanic garden in Singapore."
+  },
+  {
+   "op": "set",
+   "path": "story.art.4",
+   "value": "A paint bucket holding the seedling, standing by a door, ready to be carried out."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Ripe Fruit Hunt, your eyes found the red and yellow dots fast, and missed many green ones. A ber tree keeps their fruits green and sour while the seeds are unready. When the seeds are ready, the fruits turn red-brown and sweet. The colour suits a bird's eye, and the sweetness suits a tongue. So the tree builds the fruit, and the animals who eat ripe fruit help to shape how the fruit looks."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In ten seconds of picking on a green cloth, the child collected most of the red and yellow dots. They collected only a few of the green ones, round after round."
+  },
+  {
+   "op": "set",
+   "path": "terms.9.example",
+   "value": "A bean pod splits along the seam and shows the beans inside."
+  },
+  {
+   "op": "set",
+   "path": "terms.11.meaning",
+   "value": "A seed's wing is a thin flat part that makes the seed spin or glide while falling."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.art",
+   "value": "A red fruit among green leaves, with a bird looking at the fruit."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.art",
+   "value": "A dry seed in a palm, next to a green seedling."
+  },
+  {
+   "op": "set",
+   "path": "games.0.context",
+   "value": "This is a sorting game about how seeds travel. You put each fruit or seed on the mat that names how that kind travels: wind, water, animals, bursting or people. You will find out how a fruit's shape tells you its journey."
+  },
+  {
+   "op": "set",
+   "path": "games.0.context",
+   "value": "This is a sorting game about how seeds travel. You put each fruit or seed on the mat for its way of travelling: wind, water, animals, bursting or people. You will find out how a fruit's shape tells you the journey."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.check.options",
+   "value": [
+    "It sticks to fur or clothes on the outside of an animal",
+    "A bird eats the fruit and drops the seed",
+    "It floats on a river"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.ask.0.good",
+   "value": [
+    "A bird can find the fruit and carry the seed.",
+    "The colour tells animals the fruit is ready."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Write each guess down. A seed's age and dryness change how the seed behaves, so what you see may differ from another family's, and that is fine."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "What this test cannot tell: floating for one minute is not the same as floating on the sea for months. Floating is not enough to sprout, either. Scientists argue about how much of the coconut's journey around the world was by sea and how much was by boat."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.say",
+   "value": "A breeze pushes sideways while the seed is falling. Which seed gives the breeze more time to push?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.check.why",
+   "value": "While the seed is in the air, any breeze carries the seed along. The longer the seed stays in the air, the farther the seed can go."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "If you have a real burr from a walk, look at it too. The hooks of a burr are curved like fishing hooks. A Swiss engineer got the idea for this strip in 1941, after he found burrs on his dog."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.say",
+   "value": "Invent your own burr. How will the hooks be shaped? Which animal will the burr ride on?"
+  },
+  {
+   "op": "set",
+   "path": "activities.3.setup.1.art",
+   "value": "A finger pressing a small dip in the soil, and a methi seed dropped in the dip."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "A big tree needs open ground and lots of room. If you plant a mango stone, ask where the tree could live for many years before you plant the seedling out."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "A paper clip is your 'seed'. Design a parachute or a wing for it so that it falls slowly from shoulder height. A slow fall gives a breeze a long time to carry it."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "A bird swallows the fruit whole",
+    "It floats down a river",
+    "It sticks to the fur or clothes of a passing animal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.pairs.0",
+   "value": [
+    "Erukku",
+    "silk-tufted seeds blown by wind"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.items",
+   "value": [
+    "The stone lands in damp soil",
+    "A bird eats the sweet flesh",
+    "A new ber plant can sprout",
+    "The hard stone is dropped far from the tree"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.opts",
+   "value": [
+    "Erukku seed on silk",
+    "Cotton seed with hairs",
+    "Silk-cotton seed with floss",
+    "Burr with hooks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.items",
+   "value": [
+    "The seeds are thrown out",
+    "A touch breaks the seams",
+    "The pod swells and its walls stretch tight",
+    "The walls curl in a snap"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.why",
+   "value": "Different eyes see different colours. A fruit's colour suits the eyes of the animal that needs to find the fruit."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.opts",
+   "value": [
+    "Peepal",
+    "Banyan",
+    "Ber",
+    "Erukku"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "Peepal, banyan and ber seeds are carried by birds and other animals who eat the fruit. The erukku's seeds have silk tufts and travel on wind."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "An engineer wants a tiny device that drifts down slowly from the sky. Which seed shape could she copy?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.opts",
+   "value": [
+    "A heavy smooth seed that drops fast",
+    "A tuft of hairs or a spinning wing",
+    "A burr with hooks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.why",
+   "value": "Hairs and spinning wings slow the fall, so a device built like them drifts down slowly. A heavy seed drops fast, and hooks are for sticking, not for drifting."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts",
+   "value": [
+    "Chilli came from far away too, and is not called a weed",
+    "Because she is pretty",
+    "Because no plant ever travels"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "The hook-and-loop fastener on shoes and school bags copies the hooks of a burr. A Swiss engineer invented it after looking at burrs on his dog."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Forest workers and scientists in Arunachal Pradesh follow hornbills. Nyishi villagers near Pakke guard hornbill nests, because the birds carry the seeds of many forest trees."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.0",
+   "value": "Where could you find a plant growing where nobody sowed a seed?"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0.0",
+   "value": "Plants cannot walk, so their seeds do the travelling."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0.2",
+   "value": "Only the seed can move to a new place. The rest of the plant stays rooted."
+  }
+ ]
+}

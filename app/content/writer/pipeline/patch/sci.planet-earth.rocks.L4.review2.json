@@ -1,0 +1,25 @@
+{
+ "unit": "sci.planet-earth.rocks.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Everything in the last two cards was dug by someone. Mining and quarrying are hard and risky work. Fine rock dust, breathed in for years, damages the lungs. Many sandstone workers in Rajasthan have fallen ill this way, with a disease called silicosis. In parts of Jharkhand and Bihar, children have been found working in small mica mines when they should be in school. A mine also removes forest and farmland, and often the land belongs to Adivasi communities. None of this is a child's fault, and nobody can live without mined materials. The honest question is how to mine less, how to mine safely, and how to share the costs fairly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts.0",
+   "value": "Rain and roots slowly break it into grains"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Folded layers can be seen in road cuttings and on mountainsides in the Himalaya and the Aravalli hills. In laboratories, rock squeezed slowly at high temperature flows and folds. The same rock struck quickly when cold shatters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.3.explanation",
+   "value": "Old phones, cables and cans already hold refined metal. Collecting and melting them is sometimes called mining the city. It reduces the need for new mines, though it cannot yet replace them."
+  }
+ ]
+}

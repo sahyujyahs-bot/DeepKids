@@ -1,0 +1,38 @@
+{
+ "unit": "sci.food.caring-for-food.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Rice Reaches your plate? | Do not Waste Food",
+    "channel": "Online Granny",
+    "mins": 3,
+    "youtube": "ZBEzJHQWTYg",
+    "why": "To see how rice travels from the field to your plate, and why none of it should be thrown away."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Make the Most of Compost!",
+    "channel": "SciShow Kids",
+    "mins": 5,
+    "youtube": "Q5s4n9r-JGU",
+    "why": "To see how peels and scraps can be used to make soil instead of being thrown away."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Food Riddle Song + Unscramble the Food Game",
+    "channel": "Early Start Play & Learn",
+    "mins": 4,
+    "youtube": "neKODP02VxU",
+    "why": "To guess food riddles and sing along to a food song, a fun way to make your own rhymes."
+   }
+  }
+ ]
+}

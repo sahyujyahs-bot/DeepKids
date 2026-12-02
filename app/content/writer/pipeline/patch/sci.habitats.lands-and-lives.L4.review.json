@@ -1,0 +1,342 @@
+{
+ "unit": "sci.habitats.lands-and-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "Height above the sea, the amount of rain and the range of temperature are the three main features of a land. People and other living beings must find an answer to each."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "If all of Kochi's yearly rain stayed where it fell, the water would be deeper than a tall grown-up. Leh's would be only as deep as your hand is wide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "In Tamil Nadu the river Kaveri built a wide delta of silt around Thanjavur. It grows so much paddy that people call it the rice bowl of the state."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "About two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri. It guides her water to the fields. It is still in use."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.4",
+   "value": "Summers on the plains pass 40 degrees Celsius and winter nights come close to freezing. So the same family wears thin cotton in May and wool in January."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "People of the Thar have worked out, over many generations, ways to catch and keep rain. They also grow food with little water, and stay cool and covered."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community held on to a khejri tree. She wanted to stop the king's men from cutting the tree. She and 362 other Bishnois were killed protecting the trees. The Bishnois protect trees and wild animals to this day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "On one day in May, the plain at the foot of the hills can be 40 degrees Celsius. Shimla, about 2,200 metres up, is near 25."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits. Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs. Then the water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams. Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Clothing answers what the body needs in each land. It gives shade in a hot desert, a layer of still air in the cold, and moving air on a damp coast."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin. So people wear long, loose cotton. It shades the whole body and lets air pass underneath. In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer. On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Pongal, Lohri, Makar Sankranti and Magh Bihu all fall in the same week of January. Each marks the harvest or the turning of winter in its own land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "In the Nilgiris, Toda families have herded buffaloes, and Kota families have been potters, smiths and musicians. Irula and Kurumba families have gathered honey and forest plants."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The fit between lands and lives is easy to see: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again. Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone. Most geographers now say that the land sets limits and makes some things easy and others hard. People choose among what is possible, using what they know and value."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.3.explanation",
+   "value": "They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser. No evidence supports any such ranking."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500 CE. Ships, many of them Portuguese, brought them to India's west coast after that. Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper. A way of life is not fixed for ever. People in every land keep testing new things against what their land allows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100 centimetres. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "A common rule calls a place a desert if it gets less than 25 centimetres of rain a year. Some scientists also count how fast water dries up there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each. It names the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.0",
+   "value": "Chewang Norphel, an engineer in Ladakh, has since 1987 guided winter stream water on to shaded slopes near villages. There the water freezes into sheets of ice that melt in time for sowing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "She argued in the strongest words that people are a product of the Earth's surface. She held that the land shapes their bodies, their minds and their ways. This view is called environmental determinism."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "Dry ground heats up and cools down several times faster than water. This is why an inland desert swings between hot days and cold nights while a coast stays steady."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Put the same amount of heat into a kilogram of dry sand and a kilogram of water. The sand's temperature rises about five times as much. Weather records show the result: the gap between the hottest and coldest hour of a day is far wider in Jaisalmer than in Mumbai or Chennai."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. People whose families have lived at great heights for hundreds of generations, such as Tibetans and Ladakhis, carry inherited differences in how their blood handles oxygen. Geneticists have identified these differences."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Finn Danielsen and colleagues (Science, 2005), and Kandasamy Kathiresan and Narayanasamy Rajendran of Annamalai University (2005), on villages in Cuddalore district, Tamil Nadu"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Alexander Kerr and Andrew Baird and their colleagues looked at the same data. They replied that the villages behind mangroves were also farther from the sea and on higher ground. Once that is counted, the trees add little against a wave as large as a tsunami."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Rice needs far more water than Punjab's rain provides, so it is grown on water pumped from under the ground. The level of that water is falling in much of the state. Writers such as Vandana Shiva, in 'The Violence of the Green Revolution', 1991, add that soils and older crops were lost. Swaminathan himself warned from 1968 that farming this way without care would harm the land."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "If you could know only one thing about a place, which would tell you most about life there: its height, its rain or its distance from the sea?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "No line on the ground separates a hill from a mountain. So are plain, desert, coast and mountain facts about India, or tools for thinking about India?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, many thinkers held that climate makes people what they are. About 400 BCE, a Greek medical book called 'On Airs, Waters and Places' said that the people of each land take their bodies and their natures from its weather. The book was handed down under the name of Hippocrates. The idea fitted what travellers saw: different lands, different customs. In 1377 CE Ibn Khaldun in North Africa gave it a more careful form, adding the way people earn a living. By the 1800s European writers were using it to claim that the peoples they ruled were made lesser by their climates. The test came from living with people instead of writing about them from far away. In 1883 a young German scientist, Franz Boas, went to Baffin Island in the Arctic, sure that ice and cold explained everything about Inuit life. He spent a year travelling with Inuit families, who kept him alive and taught him. He came back saying that their stories, history and choices shaped their lives as much as the cold did. Around 1900 the French geographer Paul Vidal de la Blache showed, region by region, that people in similar lands live differently. The ranking of peoples by climate was given up as false."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Change the tilt of a card roof and the water behaves differently, though the water is the same. Change the land and people live differently, though people are the same. A person raised in Leh and a person raised in Kochi are doing one thing. Each is staying alive and well where they are, with what their land gives. Seen this way, the many ways of life in India are one activity answering many places. Consciousness is the ground from which land and people both arise, and each way of life is that one ground meeting itself in a particular place. Many people do not accept this last step, and another view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The poet says: every town is my town, and every person is my kin. He adds that good and ill do not come to us from others. He says he neither looks up in wonder at the great nor looks down on the small."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "All people alive today belong to one species. Any two people share about 99.9 parts in every 100 of their DNA, the long molecules in each cell that carry inherited instructions."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "How much of any way of life comes from the land and how much from history and choice cannot be measured exactly. Nobody can run the history of a people twice."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put both feet flat on the floor. Breathe slowly three times. Think of what is under you: floor, building, ground. What kind of land is it? Then think of one food you ate today. Where did that food grow? Take one more slow breath."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Nobody has a final definition of life. Biologists use a working list: taking in energy, growing, responding and making more of their kind. By any list, every living being answers a place. A khejri sends roots deep, a mangrove lifts roots into the air, a goose flies between two lands, and a family builds a tanka. Life is never simply placed on a land. Life and land keep shaping each other."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Roof and Rain Test, the steeper the roof, the more of the water ran off, and the flat roof kept the most. Your numbers will differ with your cloth. If the tilts show no difference, check the cloth as in step 3 and try again. Kerala's wet coast has steep roofs. Jaisalmer in the hot desert and Leh in the high mountains both have flat roofs, because little rain falls on either. Two peoples who live far apart built alike where their rain was alike. So when two ways of life differ, look first at what each land asks of the people who live there."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Stone tools and genetic studies give different dates. Part of what helps Tibetans live in thin air was inherited from an ancient kind of human, the Denisovans. How that happened is still being worked out."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.do",
+   "value": "Count the cards that fit and write the scores on the score sheet. Talk about a card that fitted two lands."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Lay the cloth on the board and clip it at the high end so it cannot slide. Put the tray on the table. Make four book stacks of 0 centimetres (none), 3, 8 and 15 centimetres. Check the heights with the ruler. Put the board in the tray. Set its low end on the tray floor and its high end on the first stack. Fill the jug with water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Pour three times on the flat roof. Then pour three times on the low tilt."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Ask your child to say why each food is on the plate. Then ask what would change if the plain were a desert or a mountain."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Cut four strips, each 3 centimetres wide. Make them 30 centimetres, 7 centimetres, 2 centimetres and 1 centimetre long. If your paper is shorter than 30 centimetres, tape two pieces end to end. Write Kochi on the longest. Write Amritsar on the second, Jaisalmer on the third and Leh on the shortest. These are rounded figures, each 1 centimetre for every 10 centimetres of rain a year."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Draw a table with six rows and eight columns, because the first row and the first column hold the names. Write the four lands down the left, and your own place in the fifth row below them. Write trees, animals, houses, clothes, food, festivals and art across the top."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.kid",
+   "value": "Draw the table. Write the lands down the side. Write the seven questions across the top."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.do",
+   "value": "Ask your child to say what the people in the land would wear, eat and build. Ask what festival they might keep. Then ask which of those things come from the land and which come from people's choice."
+  },
+  {
+   "op": "set",
+   "path": "activities.7.flow.0.do",
+   "value": "Lay a plastic board, or a stiff card inside a plastic bag, in the tray. Prop its high end on two books. Let its low end hang a little over the tray's edge, with two clear cups side by side under it. Spread damp soil about 2 centimetres deep over the top two-thirds of the board. Push a strip of folded card into the soil down the middle, to keep the two halves apart. Smooth the soil on the left half into a slope. On the right half, press the soil into three flat steps, with a low ridge at the front of each step."
+  },
+  {
+   "op": "set",
+   "path": "activities.7.flow.0.kid",
+   "value": "Make one smooth slope and one stepped slope of soil on the board."
+  },
+  {
+   "op": "set",
+   "path": "activities.7.flow.0.parent",
+   "value": "The left cup catches the water from the smooth slope, and the right cup from the steps. If the soil slides off the plastic, use stiff card without a bag and pour at once. Use soil from a pot, or damp sand if soil is hard to find. Keep the tray on a counter or in a sink. Put the soil on plants afterwards, or in the bin. Wash your hands."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you find where each food in five days of meals came from. You colour a map of India to show which lands fed you."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "In this design problem you build a roof that sends as much rain as you can into a cup. The people of the Thar do this with a roof and a tanka."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual fixes. Fold a gutter from card or foil. Tape it along the low edge so that it ends over the cup. Raise low walls along the two sides of the roof. Try a different tilt. Test each one three times and write the spoonfuls caught."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.do",
+   "value": "Compare your three results. Say which design caught the most and why. Then ask what else a real tank needs. A real tank needs a cover, a clean roof and a way to take out water."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": "Answers vary. A good answer says water runs down faster on a steeper slope, so it has less time to soak in. A larger share then leaves the roof."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "A table with the seven headings and a row for the child's own place. At least three boxes are filled with real things from where they live."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Answers vary. A strong answer asks about cost, safety in an earthquake, how well it holds heat in winter and who builds them, and may find a mix of both."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.p",
+   "value": "One mountain valley builds in wood and the next builds in stone. What does this say about 'the land decides'?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "The Himalaya stop the rain clouds that blow in from the sea, so rain falls on the plains.",
+    "a": true,
+    "why": "True. The clouds rise against the mountains and drop their rain before they can cross. This is also why Ladakh, behind the high Himalaya, is a cold desert.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts.2",
+   "value": "The land close by gives what is needed to grow or make them"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A visitor from the coast says the mountain way of building is not as good as hers. What is a fair reply?"
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "What is silt?",
+    "a": "Fine grains of rock and soil that a river carries and drops where it slows down."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What does a family in the Thar use a tanka for?",
+    "a": "To store rain from a roof or courtyard, so that the water lasts for months."
+   }
+  }
+ ]
+}

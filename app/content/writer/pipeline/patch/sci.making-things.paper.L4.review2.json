@@ -1,0 +1,40 @@
+{
+ "unit": "sci.making-things.paper.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "If your plain sheet held together with nothing added, what held the fibres? If it crumbled, what would you change? Say how you could test your idea."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Leave the first A4 sheet whole. Fold the second sheet in half across the middle and press the fold. This is the A5 size. Fold the third sheet in half, and then in half again. This is the A6 size. Stack the three with one corner together. Turn each so that its long side runs the same way as the long side of the whole A4 sheet."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.a.0",
+   "value": "A tree grows and builds wood"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Is a tree trunk alive, or only the thin layer under the bark?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Sheets Test, the sheet with no fenugreek and no glue should hold together when dry. If yours crumbled, it was most likely too thin or mashed too briefly, so mash longer, press it thicker and try again before you decide. In water, the same newspaper had come apart into loose fibres. So the fibres that a plant made held the old page, and can hold the new one. Paper is one arrangement of those fibres. Pulp, a carton and soil are others. The thing we call a page is a plant's fibres at one stage of a long journey."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Silverfish and termites damage books in many libraries in hot, damp places. Biologists have taken cellulases out of fungi. Cellulases are the substances that cut cellulose. They have also found them in microbes who live inside termites."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Kabadiwalas and waste pickers sort old paper into grades. Clean dry newspaper, notebook paper and oily paper are worth different amounts. Ask your local kabadiwala what each grade fetches."
+  }
+ ]
+}

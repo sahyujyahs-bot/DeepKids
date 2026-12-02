@@ -1,0 +1,10 @@
+{"unit":"sci.planet-earth.soil-and-crops.L5","ops":[
+{"op":"set","path":"projects.0.flow.0.parent","value":"Use bottles prepared as in the rain test, by a grown-up. Dry the old rain test soil on newspaper for a day and crumble it. Use only seeds from the kitchen. If you have no methi, use mustard seeds or whole moong or chana, which also sprout fast. Do not use seed sold for sowing, because it may be treated and can poison. Prop both bottles on the same books on a windowsill or a table in light. The bare bottle gets watered the same way, to keep the test fair. Wash your hands with soap after the sowing."},
+{"op":"append_text","path":"projects.0.flow.1.parent","text":" If a day is missed, water that day's amount next day and measure then. Write 'missed' in the table. Two missed days in a row are fine, but wait to pour the rain until day 8 or later."},
+{"op":"append_text","path":"projects.0.flow.2.parent","text":" A farm's jobs run in order: prepare the field, sow, add manure, water, weed, protect the crop and harvest. Your bottle did the first five. Do not eat the shoots, because they grew in soil that is not for food unless a grown-up says so."},
+{"op":"append_text","path":"activities.3.flow.2.parent","text":" Seed that farmers buy for sowing is sometimes treated with a chemical or a bio-fertiliser. This protects it from disease and helps it sprout evenly. Treated seed is often coloured and can poison, so a child never handles, tastes or sows it. Use only seed from the kitchen in this lesson."},
+{"op":"append_text","path":"games.0.rules.5","text":" In round 2, a wrong card is put aside and is not played again."},
+{"op":"append_text","path":"games.0.flow.0.parent","text":" Writing 20 cards takes time, so write them the day before if you can. The grown-up can write the backs while the child writes the fronts."},
+{"op":"append_text","path":"challenges.0.flow.2.parent","text":" Wash your hands with soap after touching the soil."},
+{"op":"set","path":"activities.1.flow.2.say","value":"Which group do you see most in the market? Which group would a farm sell for money?"}
+]}
