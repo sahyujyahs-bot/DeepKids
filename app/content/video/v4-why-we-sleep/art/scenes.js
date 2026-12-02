@@ -76,7 +76,7 @@ function brain(c, x, y, s, t, p = 1) {
 
 
 // ---------- 4: the lab, macro ----------
-SCENES.fly = (c, t) => {
+SCENES.fly = (c, t, o = {}) => {
   c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#06121e'], [.5, '#0b2234'], [1, '#04080f']]); c.fillRect(0, 0, W, H);
   // bokeh: out-of-focus cold lab lights and other tubes
   const rb = rng(21); c.save(); c.globalCompositeOperation = 'lighter'; c.filter = 'blur(5px)';
@@ -85,7 +85,7 @@ SCENES.fly = (c, t) => {
   for (let i = 0; i < 4; i++) wash(c, `M${-50 + i * 160} 0L${60 + i * 160} 0L${300 + i * 160} 960L${190 + i * 160} 960Z`, 'rgba(160,220,255,.05)', { blur: 12 });
   glow(c, 120, 80, 520, 'rgba(160,225,255,A)', .5);
   // shaking: ghost copies of the tube
-  const shake = Math.sin(t * 24) * 3.5;
+  const shake = Math.sin(t * 24) * 3.5 * (o.shake == null ? 1 : o.shake);
   const tube = (dx, dy, a) => { c.save(); c.translate(270 + dx, 480 + dy); c.rotate(-.22);
     const T = 'M-420 -170H420V170H-420Z'; wash(c, T, lin(c, 0, -170, 0, 170, [[0, 'rgba(160,230,255,.22)'], [.5, 'rgba(90,160,200,.07)'], [1, 'rgba(160,230,255,.25)']]), { alpha: a });
     ink(c, 'M-420 -170H420M-420 170H420', { col: '#bff0ff', w: 2.2, alpha: a, glow: 9 }); ink(c, 'M-420 -150H420', { col: '#fff', w: 1, alpha: a * .8, glow: 3 }); ink(c, 'M-420 120H420', { col: '#9fe3f2', w: .8, alpha: a * .5 }); c.restore(); };
@@ -120,6 +120,5 @@ SCENES.fly = (c, t) => {
   motes(c, t, { n: 50, seed: 4, size: 1, alpha: .4, col: '#cfeaff', vy: -3 });
   // frame-edge foreground blur (shallow depth of field)
   wash(c, 'M0 0H540V70C380 40 160 40 0 70Z', '#04080f', { blur: 14, alpha: .8 }); wash(c, 'M0 960H540V890C380 920 160 920 0 890Z', '#04080f', { blur: 14, alpha: .8 });
-  cap(c, '“I don’t know the answer. But does your wanting to know it make it right to hurt me?”', 270, 880, { size: 19, lines: ['“I don’t know the answer. But does your wanting', 'to know it make it right to hurt me?”'], a: .95 });
 };
 

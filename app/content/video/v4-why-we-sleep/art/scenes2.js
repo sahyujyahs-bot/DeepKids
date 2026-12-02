@@ -3,7 +3,7 @@ function limb(c, d, w, col, lw, edge) { const q = P(d).p; c.save(); c.lineCap = 
 
 // ---------- 1 & 6: the lamp-lit room ----------
 function room(c, t, o = {}) {
-  const asleep = !!o.asleep, fx = 505, fy = 632, z = o.zoom || 1, dim = asleep ? .6 : 1;
+  const asleep = !!o.asleep, fx = 505, fy = 632, z = 1, dim = asleep ? .6 : 1;
   c.save();
   if (z !== 1) { c.translate(o.cx, o.cy); c.scale(z, z); c.translate(-fx, -fy); }
   c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#0e0b22'], [.6, '#21142a'], [1, '#2a1a1c']]); c.fillRect(-400, -400, W + 800, H + 800);
@@ -33,7 +33,7 @@ function room(c, t, o = {}) {
   const pil = 'M150 866C150 816 230 801 320 804C410 808 450 836 440 876C430 911 330 921 240 916C180 912 150 896 150 866Z';
   wash(c, pil, lin(c, 150, 820, 440, 930, [[0, '#a89888'], [1, '#f0e2c8']])); ink(c, pil, { w: 1.3, col: '#ffe8c4' });
   // the child, lying on her back, face up
-  profile(c, 300, 790, 1.15, { skin: SKIN.child, nose: .55, rot: -1.5, hair: 'long', eyes: asleep ? 'closed' : 'sleepy', mouth: asleep ? 'closed' : 'open', rim: '#ffe2b0' });
+  profile(c, 300, 790, 1.15, { skin: SKIN.child, nose: .55, rot: -1.5, hair: 'long', eyes: asleep ? 'closed' : 'sleepy', blink: !asleep, talk: 'child', rim: '#ffe2b0' });
   const bl = 'M352 758C420 738 480 746 560 726V980H250C300 950 330 900 346 850C352 820 352 790 352 758Z';
   wash(c, bl, lin(c, 350, 740, 560, 980, [[0, '#b05a3c'], [.5, '#8a3a30'], [1, '#3a1824']]));
   wash(c, bl, rad(c, fx, fy, 0, 330, [[0, 'rgba(255,190,110,.6)'], [1, 'rgba(255,190,110,0)']]), { comp: 'lighter', alpha: dim });
@@ -47,7 +47,7 @@ function room(c, t, o = {}) {
     ink(c, 'M-30 262Q14 252 58 218', { w: lw * 1.8, col: '#ffcf96', glow: 4 });
     handS(c, 56, 220, .2, 1.9, SKIN.mother);
   });
-  profile(c, 267, 457, 1.55, { skin: SKIN.mother, rot: .75, hair: 'bun', eyes: 'sleepy', mouth: 'smile', bindi: true, rim: '#ffd49a' });
+  profile(c, 267, 457, 1.55, { skin: SKIN.mother, rot: .75, hair: 'bun', eyes: 'sleepy', mouth: 'smile', talk: 'mother', bindi: true, rim: '#ffd49a' });
   // bedside table and brass lamp
   wash(c, 'M462 980V700H560V980Z', '#24140c'); ink(c, 'M462 700H560', { w: 1.6, col: '#c99a60' });
   const base = 'M478 700C476 680 485 668 505 668C525 668 534 680 532 700Z';
@@ -61,13 +61,8 @@ function room(c, t, o = {}) {
 SCENES.roomWide = (c, t) => room(c, t);
 SCENES.roomFlame = (c, t) => room(c, t, { zoom: 3, cx: 270, cy: 420 });
 SCENES.roomAsleep = (c, t) => room(c, t, { asleep: true });
-SCENES.end = (c, t) => {
-  room(c, t, { asleep: true }); c.fillStyle = 'rgba(8,6,20,.55)'; c.fillRect(0, 0, W, H);
-  c.save(); c.textAlign = 'center'; c.fillStyle = '#fff6e0'; c.shadowColor = 'rgba(0,0,0,.9)'; c.shadowBlur = 10;
-  c.font = '34px "Rozha One"'; c.fillText('Nobody knows', 270, 300); c.fillText('why we sleep.', 270, 342);
-  c.font = '30px "Rozha One"'; c.fillStyle = '#ffd98a'; c.fillText('What do you think?', 270, 410);
-  c.font = '600 18px Mukta'; c.fillStyle = '#e8ecff'; c.fillText('DeepKids  ·  app.deepkids.in', 270, 900); c.restore();
-};
+SCENES.room = (c, t, o) => room(c, t, o);
+SCENES.end = (c, t) => { room(c, t, { asleep: true }); };
 
 // ---------- 3: the seminar ----------
 SCENES.seminar = (c, t) => {
@@ -99,7 +94,7 @@ SCENES.seminar = (c, t) => {
 };
 
 // ---------- 5: the ashram under the banyan, golden hour ----------
-SCENES.ashram = (c, t) => {
+SCENES.ashram = (c, t, o = {}) => {
   c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#b8602a'], [.4, '#e09048'], [.62, '#a8682c'], [1, '#2a1808']]); c.fillRect(0, 0, W, H);
   const sx = 285, sy = 560;
   glow(c, sx, sy, 460, 'rgba(255,210,120,A)', .6); glow(c, sx, sy, 110, 'rgba(255,245,210,A)', .8);
@@ -128,7 +123,7 @@ SCENES.ashram = (c, t) => {
     limb(c, 'M8 125Q20 200 30 252Q66 236 92 186', 26, SKIN.sage[1], lw, '#2a140c'); ink(c, 'M30 252Q66 236 92 186', { w: lw * 2, col: '#ffe0a0', glow: 4 });
     handS(c, 92, 186, -1.25, 1.6, SKIN.sage);
   });
-  profile(c, 150, 470, 1.3, { skin: SKIN.sage, hair: 'jata', hairCol: '#eae4d8', beard: true, eyes: 'open', mouth: 'open', rim: '#ffe0a0', brow: 'M18 -15Q28 -20 37 -12' });
+  profile(c, 150, 470, 1.3, { skin: SKIN.sage, hair: 'jata', hairCol: '#eae4d8', beard: true, eyes: 'open', talk: 'sage', rim: '#ffe0a0', brow: 'M18 -15Q28 -20 37 -12' });
   // Shvetaketu, listening
   fig(c, 405, 575, 1.0, -1, 0, (lw) => {
     const legs = 'M-70 232C-86 250,-84 290,-60 298L150 298C172 290,170 252,140 238C100 228,30 228,-70 232Z';
@@ -144,6 +139,6 @@ SCENES.ashram = (c, t) => {
   wash(c, 'M228 876L336 876L328 846L236 846Z', '#4a2a14'); ink(c, 'M228 876L336 876L328 846L236 846Z', { w: 1.3, col: '#e8b060' });
   flame(c, 282, 842, 1.6, t, { a: .9, r: 130 }); flame(c, 262, 846, .9, t + 1, { a: .3 }); flame(c, 304, 846, .8, t + 2, { a: .3 });
   motes(c, t, { n: 160, seed: 8, size: 1, alpha: .9, col: '#fff0c0', vy: -5, vx: 4 });
-  cap(c, 'a tradition’s teaching · Chandogya Upanishad 6.8.1', 270, 40, { size: 17, a: .95 });
-  cap(c, '“...he is gone to his own (self): svapiti”', 270, 64, { size: 17, a: .95, col: '#ffe9b8' });
+  cap(c, 'a tradition’s teaching · Chandogya Upanishad 6.8.1', 270, 40, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA) });
+  cap(c, '“...he is gone to his own (self): svapiti”', 270, 64, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA), col: '#ffe9b8' });
 };
