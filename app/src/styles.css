@@ -54,6 +54,11 @@
   --sunbg: #fdf2d6;
   --sunink: #8a5a06;
   --aquabg: #e2f1ef;
+  /* motion: every animation in the app uses these timings and curves */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.3, 1);
+  --ease-spring: cubic-bezier(0.3, 1.6, 0.5, 1);
+  --t-fast: 0.15s;
+  --t-med: 0.3s;
 }
 * {
   box-sizing: border-box;
@@ -1462,6 +1467,9 @@ dialog.sheet::backdrop {
   cursor: pointer;
   background: var(--surface);
   box-shadow: var(--shadow);
+  transition:
+    transform var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out);
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
@@ -1497,6 +1505,18 @@ dialog.sheet::backdrop {
 .skyt .glow {
   fill: var(--c);
   opacity: 0.18;
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+.skyt .glow:nth-of-type(3n) {
+  animation-delay: -1.2s;
+}
+.skyt .glow:nth-of-type(3n + 1) {
+  animation-delay: -2.4s;
+}
+@keyframes twinkle {
+  50% {
+    opacity: 0.4;
+  }
 }
 .skyt .on {
   fill: var(--c);
@@ -3303,9 +3323,8 @@ a.btn {
 .iopt,
 .exopt,
 .offer,
-.menurow,
 .chip {
-  transition: transform 0.12s ease;
+  transition: transform var(--t-fast) var(--ease-spring);
 }
 .iopt:active,
 .exopt:active,
@@ -5181,6 +5200,9 @@ strong {
   border: 0 !important;
   border-radius: var(--r-card) !important;
   background: var(--surface);
+  transition:
+    transform var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out);
 }
 .card {
   padding: 18px;
@@ -5243,6 +5265,9 @@ strong {
   font: 700 var(--fs-5) var(--body) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
+  transition:
+    transform var(--t-fast) var(--ease-spring),
+    filter var(--t-fast);
 }
 .btn.green {
   background: var(--forest);
@@ -5271,7 +5296,7 @@ strong {
   border: 1.5px solid var(--ink) !important;
 }
 .btn:active {
-  transform: translateY(1px);
+  transform: scale(0.96);
 }
 .link {
   background: 0 0;
@@ -7737,4 +7762,38 @@ select.inp {
 .wbbar .fxsm {
   margin-left: auto;
   color: #fff;
+}
+
+/* motion: titles settle in after the screen, the open tab's icon stands a little taller, and on a mouse
+   the things you can press lift (touch screens skip the lift so nothing stays stuck "hovered") */
+#main.enter :is(h1, h2) {
+  animation: dktitle 0.6s var(--ease-out) 0.12s both;
+}
+@keyframes dktitle {
+  0% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
+.nav button svg {
+  transition: transform var(--t-med) var(--ease-spring);
+}
+.nav button[aria-current="page"] svg {
+  transform: translateY(-2px) scale(1.12);
+}
+@media (hover: hover) and (pointer: fine) {
+  button.card:hover,
+  a.card:hover,
+  button.tile:hover,
+  .menurow:hover,
+  .skyt:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 28px -18px rgba(30, 30, 60, 0.55) !important;
+  }
+  .btn:hover:not(:disabled) {
+    filter: brightness(1.08);
+  }
+  .nav button:hover svg {
+    transform: translateY(-2px) scale(1.08);
+  }
 }

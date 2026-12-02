@@ -692,7 +692,6 @@ function findBar() {
 function viewToday() {
   const items = dayPlan(today),
     real = items.filter(isTask),
-    dn = real.filter((i) => i.done).length,
     f = focusOf(items, today);
   const lessons = real.filter((i) => i.kind === "lesson"),
     lessonsDone = lessons.length > 0 && lessons.every((i) => i.done);
