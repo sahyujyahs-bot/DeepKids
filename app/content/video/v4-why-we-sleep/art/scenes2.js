@@ -19,7 +19,9 @@ function room(c, t, o = {}) {
   // her shadow, thrown big onto the wall by the lamp
   wash(c, 'M-60 960C-60 700 -40 520 0 430C30 350 100 320 140 370C180 430 190 640 210 960Z', '#05030c', { blur: 18, alpha: .5 * dim });
   // the mother, bending over her
-  fig(c, 190, 425, 1.55, 1, .12, (lw) => {
+  const BR0 = .22, HR = .5, mk = (px, py) => [190 + 1.55 * (Math.cos(BR0) * px - Math.sin(BR0) * py), 425 + 1.55 * (Math.sin(BR0) * px + Math.cos(BR0) * py)], nk = mk(-6, 104), hx = nk[0] - 1.55 * (Math.cos(HR) * -2 - Math.sin(HR) * 58), hy = nk[1] - 1.55 * (Math.sin(HR) * -2 + Math.cos(HR) * 58);
+  profile(c, hx, hy, 1.55, { skin: SKIN.mother, rot: HR, hair: 'bun', eyes: 'sleepy', mouth: 'smile', talk: 'mother', bindi: true, rim: '#ffd49a' });
+  fig(c, 190, 425, 1.55, 1, BR0, (lw) => {
     const sr = 'M-34 92C-58 120,-78 210,-92 330C-100 400,-104 460,-104 560L120 560C116 470,110 380,100 300C92 236,80 170,58 128C42 104,20 94,0 92C-12 90,-24 90,-34 92Z';
     wash(c, sr, lin(c, -100, 0, 160, 0, [[0, '#3a0c18'], [.6, '#7a1f2e'], [1, '#b8443a']]));
     wash(c, sr, rad(c, 160, 200, 0, 260, [[0, 'rgba(255,170,90,.45)'], [1, 'rgba(255,170,90,0)']]), { comp: 'lighter', alpha: dim });
@@ -27,34 +29,33 @@ function room(c, t, o = {}) {
     ['M-60 200C-40 300,-30 400,-40 520', 'M0 260C20 340,40 430,50 540', 'M60 330C80 400,96 470,110 550'].forEach((d, i) => ink(c, d, { w: lw * 1.2, col: '#ffb8a0', alpha: .5, seed: i + 3 }));
     ink(c, 'M0 92C20 94,42 104,58 128C82 170,98 236,116 300', { w: lw * 2, col: '#ffcf96', glow: 5 });
   });
-  // bed, pillow
-  wash(c, 'M-20 846C100 836 200 850 300 852C400 854 480 842 560 834V980H-20Z', lin(c, 0, 836, 0, 980, [[0, '#c8a888'], [1, '#5a3a30']]));
-  c.save(); c.translate(55, 0);
-  const pil = 'M150 866C150 816 230 801 320 804C410 808 450 836 440 876C430 911 330 921 240 916C180 912 150 896 150 866Z';
-  wash(c, pil, lin(c, 150, 820, 440, 930, [[0, '#a89888'], [1, '#f0e2c8']])); ink(c, pil, { w: 1.3, col: '#ffe8c4' });
-  // the child, lying on her back, face up
-  profile(c, 300, 790, 1.15, { skin: SKIN.child, nose: .55, rot: -1.5, hair: 'long', eyes: asleep ? 'closed' : 'sleepy', blink: !asleep, talk: 'child', rim: '#ffe2b0' });
-  const bl = 'M352 758C420 738 480 746 560 726V980H250C300 950 330 900 346 850C352 820 352 790 352 758Z';
-  wash(c, bl, lin(c, 350, 740, 560, 980, [[0, '#b05a3c'], [.5, '#8a3a30'], [1, '#3a1824']]));
-  wash(c, bl, rad(c, fx, fy, 0, 330, [[0, 'rgba(255,190,110,.6)'], [1, 'rgba(255,190,110,0)']]), { comp: 'lighter', alpha: dim });
-  ink(c, bl, { w: 1.4, col: '#ffd0a0' }); ['M380 800C420 820 470 815 520 800', 'M360 870C420 890 480 880 540 860', 'M330 930C400 945 470 940 540 925'].forEach((d, i) => ink(c, d, { w: 1, col: '#f0b890', alpha: .7, seed: i }));
-  ink(c, 'M352 758C420 738 480 746 560 726', { w: 3, col: '#e8b860', glow: 3 }); // gold border
-  handS(c, 384, 758, 2.3, .95, SKIN.child);
-  c.restore();
-  fig(c, 190, 425, 1.55, 1, .12, (lw) => {
-    limb(c, 'M8 125Q-34 205 -30 262Q14 252 58 218', 30, SKIN.mother[1], lw, '#3a1a10');
-    limb(c, 'M8 125Q-22 175 -27 212', 36, '#0f4e4a', lw, '#3a1a10'); ink(c, 'M-40 205Q-27 220 -12 210', { w: lw * 2, col: '#e8b860', glow: 2 }); // blouse sleeve
-    ink(c, 'M-30 262Q14 252 58 218', { w: lw * 1.8, col: '#ffcf96', glow: 4 });
-    handS(c, 56, 220, .2, 1.9, SKIN.mother);
-  });
-  profile(c, 267, 457, 1.55, { skin: SKIN.mother, rot: .75, hair: 'bun', eyes: 'sleepy', mouth: 'smile', talk: 'mother', bindi: true, rim: '#ffd49a' });
   // bedside table and brass lamp
-  wash(c, 'M462 980V700H560V980Z', '#24140c'); ink(c, 'M462 700H560', { w: 1.6, col: '#c99a60' });
+  wash(c, 'M452 900V700H560V900Z', '#24140c'); ink(c, 'M452 700H560', { w: 1.6, col: '#c99a60' });
   const base = 'M478 700C476 680 485 668 505 668C525 668 534 680 532 700Z';
   wash(c, base, lin(c, 478, 668, 532, 700, [[0, '#f0c060'], [1, '#7a4a18']])); ink(c, base, { w: 1.3, col: '#ffe0a0' });
   const ch = 'M489 668C484 636 486 602 494 586Q505 575 516 586C524 602 526 636 521 668Z';
   wash(c, ch, 'rgba(255,230,170,.16)', { comp: 'lighter' }); ink(c, ch, { w: 1.2, col: '#ffe9b8', alpha: .85 });
   flame(c, 505, 640, 1.1, t, { a: .75 * dim });
+  // bed, pillow
+  wash(c, 'M-20 846C100 836 200 850 300 852C400 854 480 842 560 834L820 826V1250H-20Z', lin(c, 0, 836, 0, 980, [[0, '#c8a888'], [1, '#5a3a30']]));
+  c.save(); c.translate(55, 0);
+  const pil = 'M150 866C150 816 230 801 320 804C410 808 450 836 440 876C430 911 330 921 240 916C180 912 150 896 150 866Z';
+  wash(c, pil, lin(c, 150, 820, 440, 930, [[0, '#a89888'], [1, '#f0e2c8']])); ink(c, pil, { w: 1.3, col: '#ffe8c4' });
+  // the child, lying on her back, face up
+  profile(c, 300, 790, 1.15, { skin: SKIN.child, nose: .55, rot: -1.5, hair: 'long', eyes: asleep ? 'closed' : 'sleepy', blink: !asleep, talk: 'child', rim: '#ffe2b0' });
+  const bl = 'M352 758C420 738 480 746 560 726L820 700V1250H170C230 1000 320 900 346 850C352 820 352 790 352 758Z';
+  wash(c, bl, lin(c, 350, 740, 560, 980, [[0, '#b05a3c'], [.5, '#8a3a30'], [1, '#3a1824']]));
+  wash(c, bl, rad(c, fx, fy, 0, 330, [[0, 'rgba(255,190,110,.6)'], [1, 'rgba(255,190,110,0)']]), { comp: 'lighter', alpha: dim });
+  ink(c, bl, { w: 1.4, col: '#ffd0a0' }); ['M380 800C420 820 470 815 520 800', 'M360 870C420 890 480 880 540 860', 'M330 930C400 945 470 940 540 925'].forEach((d, i) => ink(c, d, { w: 1, col: '#f0b890', alpha: .7, seed: i }));
+  ink(c, 'M352 758C420 738 480 746 560 726L820 700', { w: 3, col: '#e8b860', glow: 3 }); // gold border
+  handS(c, 384, 758, 2.3, .95, SKIN.child);
+  c.restore();
+  fig(c, 190, 425, 1.55, 1, BR0, (lw) => {
+    limb(c, 'M8 125Q-34 205 -30 262Q14 252 58 218', 30, SKIN.mother[1], lw, '#3a1a10');
+    limb(c, 'M8 125Q-22 175 -27 212', 36, '#0f4e4a', lw, '#3a1a10'); ink(c, 'M-40 205Q-27 220 -12 210', { w: lw * 2, col: '#e8b860', glow: 2 }); // blouse sleeve
+    ink(c, 'M-30 262Q14 252 58 218', { w: lw * 1.8, col: '#ffcf96', glow: 4 });
+    handS(c, 56, 220, .2, 1.9, SKIN.mother);
+  });
   motes(c, t, { n: 70, seed: 3, box: [250, 380, 540, 860], size: 1, alpha: .7, vy: -4, vx: -2 });
   c.restore();
 }

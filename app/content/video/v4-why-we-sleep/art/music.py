@@ -1,6 +1,6 @@
 # Soundtrack: a soft tanpura drone (Pa Sa Sa Sa), ocean wash under the sea scene, airy swells at the flame transitions. All synthesised here.
 import numpy as np, wave
-SR, D = 44100, 90.0
+SR, D = 44100, 89.5
 N = int(SR * D); t = np.arange(N) / SR; out = np.zeros(N)
 rng = np.random.default_rng(3)
 def pluck(f, t0, amp):
@@ -22,14 +22,26 @@ def env(a, b, fa=1.5, fb=1.5):
     return np.clip((t - a) / fa, 0, 1) * np.clip((b - t) / fb, 0, 1)
 # ocean: brown noise, low-passed, slow swells
 w = np.cumsum(rng.standard_normal(N)); w -= np.convolve(w, np.ones(4410) / 4410, 'same'); w /= np.abs(w).max()
-ocean = w * (.6 + .4 * np.sin(2 * np.pi * t / 6.5)) * env(7.6, 21.0, 1.2, 1.0)
+ocean = w * (.6 + .4 * np.sin(2 * np.pi * t / 6.5)) * env(5.8, 19.8, 1.2, 1.0)
 # lab: a cold high hum, very quiet
-lab = (np.sin(2 * np.pi * 880 * t) * .3 + np.sin(2 * np.pi * 1320 * t) * .15) * env(33.8, 43.2, .8, .8) * .25
+lab = (np.sin(2 * np.pi * 880 * t) * .3 + np.sin(2 * np.pi * 1320 * t) * .15) * env(32.6, 42.8, .8, .8) * .25
 # swells into and out of the flame
 sw = rng.standard_normal(N); sw = np.convolve(sw, np.ones(30) / 30, 'same'); sw /= np.abs(sw).max()
-swell = sw * (env(44.5, 47.9, 3.0, .3) + env(65.8, 68.2, 1.4, .6) + env(47.7, 49.5, .05, 1.6) * .6)
-tan_env = np.clip(t / 2.5, 0, 1) * np.clip((D - t) / 3, 0, 1) * (1 - .55 * env(8.0, 20.8, .8, .8)) * (1 - .6 * env(34, 43.2, .5, .5))
-mix = out * tan_env * .55 + ocean * .5 + lab + swell * .25
+swell = sw * (env(43.6, 47.4, 3.0, .3) + env(64.2, 65.8, 1.2, .6) + env(47.4, 49.0, .05, 1.6) * .6)
+tan_env = np.clip(t / 2.5, 0, 1) * np.clip((D - t) / 3, 0, 1) * (1 - .55 * env(6.0, 19.6, .8, .8)) * (1 - .6 * env(32.6, 42.8, .5, .5))
+# dolphin whistles (rising and falling sweeps), soft click trains, and her breath at the surface
+dol = np.zeros(N)
+for t0, f0, f1, dur in [(6.2, 2600, 5200, .45), (6.75, 4800, 2900, .5), (16.5, 3000, 6200, .55), (17.3, 5600, 3400, .6), (18.4, 2800, 4600, .4)]:
+    s0 = int(t0 * SR); n = int(dur * SR); tt = np.arange(n) / SR; f = f0 + (f1 - f0) * (tt / dur) + 300 * np.sin(2 * np.pi * 9 * tt)
+    dol[s0:s0 + n] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / dur) ** 2 * .5
+for t0 in np.arange(7.0, 16.0, 2.3):
+    for k in range(14):
+        s0 = int((t0 + k * .022) * SR); dol[s0:s0 + 60] += rng.standard_normal(60) * np.exp(-np.arange(60) / 12) * .25
+br = rng.standard_normal(int(.7 * SR)); br = np.diff(br, prepend=0) * np.sin(np.pi * np.arange(len(br)) / len(br)) ** .7 * .5
+s0 = int(16.2 * SR); dol[s0:s0 + len(br)] += br
+# the shaker's rattle in the lab
+rat = rng.standard_normal(N) * (np.sin(2 * np.pi * 30 * t) > .4) * env(32.6, 36.4, .2, .4) * .12
+mix = dol * .6 + rat + out * tan_env * .55 + ocean * .5 + lab + swell * .25
 mix /= np.abs(mix).max(); mix *= .5
 with wave.open('music.wav', 'wb') as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype(np.int16).tobytes())

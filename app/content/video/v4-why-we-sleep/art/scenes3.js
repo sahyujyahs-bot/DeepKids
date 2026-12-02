@@ -1,54 +1,81 @@
 // v4 scenes: the rich ocean (2), Maiken Nedergaard's seminar (3). Overrides earlier versions.
 SKIN.maiken = ['#c4927a', '#f6d8c2'];
-function bottlenose(c, x, y, s, rot, t, o = {}) {
-  c.save(); c.translate(x, y); c.rotate(rot + Math.sin(t * 1.3 + (o.ph || 0)) * .025); c.scale(s, s);
-  const kick = Math.sin(t * 2.6 + (o.ph || 0)) * 10;
-  const body = `M250 2C238 -4,222 -6,206 -9C196 -22,182 -36,160 -46C120 -60,60 -64,10 -62C-60 -58,-130 -44,-190 -24C-215 -16,-232 -12,-246 ${-10 + kick * .3}L-300 ${-40 + kick}C-296 ${-26 + kick},-280 ${-12 + kick * .6},-262 ${-2 + kick * .5}C-280 ${8 + kick * .6},-296 ${22 + kick},-302 ${34 + kick}L-244 ${6 + kick * .3}C-200 22,-120 42,-40 54C40 62,120 54,170 34C196 22,212 12,226 8C234 6,244 5,250 2Z`;
-  wash(c, body, lin(c, 0, -64, 0, 60, [[0, o.dark || '#2a4a78'], [.45, o.mid || '#5f86b0'], [.62, '#b8cfe0'], [1, '#eef0ea']]), { seed: 2 });
-  // caustic light dancing on her back
-  c.save(); c.clip(P(body).p); c.globalCompositeOperation = 'lighter'; c.strokeStyle = 'rgba(170,250,255,.16)'; c.lineWidth = 1.4; c.filter = 'blur(1.5px)';
-  const r = rng(77); for (let k = 0; k < 14; k++) { const cx = -240 + r() * 480, cy = -60 + r() * 30, rr = 8 + r() * 12; c.beginPath(); c.ellipse(cx + Math.sin(t * 1.1 + k) * 10, cy + Math.cos(t * .9 + k) * 4, rr, rr * .45, r() * 3, 0, 6.3); c.stroke(); } c.restore();
-  hatch(c, body, { ang: -.15, gap: 3.5, alpha: .25, col: '#0a1840', fade: [0, 40, 0, -20] });
-  ink(c, body, { w: 1.6 / s * .8, col: '#e8fbff', glow: 4 });
-  const fin = 'M40 -58C30 -86,6 -116,-26 -128C-20 -108,-22 -84,-46 -58Z';
-  wash(c, fin, lin(c, 0, -128, 0, -58, [[0, '#1c3460'], [1, o.dark || '#2a4a78']]), { seed: 3 }); ink(c, fin, { w: 1.4 / s * .8, col: '#e8fbff', glow: 3 });
-  const pec = 'M120 40C108 62,84 86,52 100C66 78,74 60,78 46Z';
-  wash(c, pec, '#3e6290', { seed: 4 }); ink(c, pec, { w: 1.3 / s * .8, col: '#e8fbff' });
-  ink(c, 'M250 3C236 9,220 12,206 8', { w: 1.3 / s * .8, col: '#0c1a34', glow: 0, pass: 1 });
-  ink(c, 'M206 -9C196 -4,192 2,194 8', { w: 1 / s * .8, col: '#0c1a34', glow: 0, pass: 1, alpha: .6 });
-  if (o.eye !== false) { c.fillStyle = '#06101e'; c.beginPath(); c.ellipse(178, -10, 6, 5, 0, 0, 6.3); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(180, -12, 1.6, 0, 6.3); c.fill(); ink(c, 'M170 -15Q178 -20 187 -14', { w: 1 / s, col: '#e8fbff', glow: 2 }); }
-  if (o.brain) { // one half awake (gold), one half resting (deep blue)
-    const k = o.brain; c.save(); c.translate(110, -30); c.globalAlpha = k;
-    glow(c, 0, 0, 70, 'rgba(255,200,110,A)', .7 * k);
-    wash(c, 'M0 -26C-30 -26,-44 -6,-40 10C-36 24,-16 28,0 24Z', 'rgba(255,196,96,.95)', { tex: false }); wash(c, 'M0 -26C30 -26,44 -6,40 10C36 24,16 28,0 24Z', 'rgba(40,70,150,.95)', { tex: false });
-    ink(c, 'M0 -26C-30 -26,-44 -6,-40 10C-36 24,-16 28,0 24C16 28,36 24,40 10C44 -6,30 -26,0 -26M0 -26V24', { w: 1.8, col: '#fff6e0', glow: 6 });
-    ink(c, 'M-30 -8C-22 -14,-14 -4,-8 -12M-30 8C-20 2,-12 14,-6 6M10 -12C18 -4,24 -14,32 -6M10 8C18 14,26 4,32 10', { w: 1.2, col: '#fff6e0', glow: 2, alpha: .8 });
-    c.restore(); }
-  c.restore();
+// A living dolphin: a spine that bends, a body built around it, flukes that beat up and down.
+// (x,y) = rostrum tip, ang = heading, L = length, beat = tail phase; o.bend = steady curve of the body (turning up or down)
+function dolphinSkel(x, y, ang, L, beat, bend, amp) {
+  const N = 40, pts = []; let px = x, py = y, a = ang + Math.PI;
+  for (let i = 0; i <= N; i++) { const s = i / N; pts.push([px, py, a - Math.PI, s]);
+    const da = (bend || 0) / N + (amp == null ? .55 : amp) * (Math.pow(s, 2.2) * Math.cos(beat - 5 * s) - Math.pow(Math.max(0, s - 1 / N), 2.2) * Math.cos(beat - 5 * (s - 1 / N)));
+    a += da; px += Math.cos(a) * L / N; py += Math.sin(a) * L / N; }
+  return pts;
 }
+function wTop(s) { return s < .07 ? .016 + s * .12 : s < .2 ? .024 + (s - .07) * .62 : s < .45 ? .105 - (s - .2) * .02 : s < .9 ? .1 - Math.pow((s - .45) / .45, 1.3) * .085 : .015; }
+function wBot(s) { return s < .07 ? .014 + s * .06 : s < .3 ? .018 + (s - .07) * .36 : s < .55 ? .1 - (s - .3) * .04 : s < .9 ? .09 - Math.pow((s - .55) / .35, 1.2) * .078 : .012; }
+function bottlenose(c, x, y, ang, L, t, o = {}) {
+  const beat = t * (o.hz || 2.4) * 6.283 + (o.ph || 0), P0 = dolphinSkel(x, y, ang, L, beat, o.bend, o.amp);
+  const nrm = (p) => [Math.sin(p[2]), -Math.cos(p[2])]; // dorsal side
+  const top = P0.map((p) => { const n = nrm(p); return [p[0] + n[0] * wTop(p[3]) * L, p[1] + n[1] * wTop(p[3]) * L]; });
+  const bot = P0.map((p) => { const n = nrm(p); return [p[0] - n[0] * wBot(p[3]) * L, p[1] - n[1] * wBot(p[3]) * L]; });
+  const tail = P0[P0.length - 1], tn = nrm(tail), tt = [Math.cos(tail[2]), Math.sin(tail[2])], fl = L * .13;
+  const pt = (q) => q[0].toFixed(1) + ' ' + q[1].toFixed(1);
+  let d = 'M' + pt(top[0]); for (let i = 1; i < top.length; i++) d += 'L' + pt(top[i]);
+  d += 'L' + pt([tail[0] - tt[0] * fl * .9 + tn[0] * fl * .55, tail[1] - tt[1] * fl * .9 + tn[1] * fl * .55]) + 'L' + pt([tail[0] - tt[0] * fl * .35, tail[1] - tt[1] * fl * .35]) + 'L' + pt([tail[0] - tt[0] * fl * .9 - tn[0] * fl * .55, tail[1] - tt[1] * fl * .9 - tn[1] * fl * .55]);
+  for (let i = bot.length - 1; i >= 0; i--) d += 'L' + pt(bot[i]); d += 'Z';
+  const m = P0[12], mn = nrm(m), back = [m[0] + mn[0] * L * .12, m[1] + mn[1] * L * .12], belly = [m[0] - mn[0] * L * .1, m[1] - mn[1] * L * .1];
+  // fins, drawn behind/around the body
+  const fp = P0[17], fn = nrm(fp), fa = fp[2] + Math.PI;
+  const fin = `M${pt([fp[0] + fn[0] * L * .08 + Math.cos(fa) * -L * .05, fp[1] + fn[1] * L * .08 + Math.sin(fa) * -L * .05])}Q${pt([fp[0] + fn[0] * L * .19 + Math.cos(fa) * L * .02, fp[1] + fn[1] * L * .19 + Math.sin(fa) * L * .02])} ${pt([fp[0] + fn[0] * L * .23 + Math.cos(fa) * L * .12, fp[1] + fn[1] * L * .23 + Math.sin(fa) * L * .12])}Q${pt([fp[0] + fn[0] * L * .12 + Math.cos(fa) * L * .07, fp[1] + fn[1] * L * .12 + Math.sin(fa) * L * .07])} ${pt([fp[0] + fn[0] * L * .07 + Math.cos(fa) * L * .12, fp[1] + fn[1] * L * .07 + Math.sin(fa) * L * .12])}Z`;
+  wash(c, fin, o.dark || '#22406e', { seed: 3 }); ink(c, fin, { w: 1.2, col: '#e8fbff', glow: 3 });
+  wash(c, d, lin(c, back[0], back[1], belly[0], belly[1], [[0, o.dark || '#22406e'], [.45, o.mid || '#5f86b0'], [.72, '#c4d8e8'], [1, '#f2f2ea']]), { seed: 2 });
+  c.save(); c.clip(P(d).p); c.globalCompositeOperation = 'lighter'; c.filter = 'blur(2px)'; // sunlight rippling on her back
+  const r = rng(77); for (let k = 0; k < 10; k++) { const q = P0[3 + Math.floor(r() * 30)], qn = nrm(q); c.fillStyle = 'rgba(170,250,255,.12)'; c.beginPath(); c.ellipse(q[0] + qn[0] * L * .06 + Math.sin(t * 1.3 + k) * 6, q[1] + qn[1] * L * .06, L * .05, L * .018, q[2], 0, 6.3); c.fill(); } c.restore();
+  ink(c, d, { w: Math.max(.8, L / 300), col: '#e8fbff', glow: 4 });
+  const pp = P0[9], pn = nrm(pp), pa = pp[2] + Math.PI + .5 + Math.sin(beat * .5) * .12;
+  const pec = `M${pt([pp[0] - pn[0] * L * .05, pp[1] - pn[1] * L * .05])}Q${pt([pp[0] - pn[0] * L * .1 + Math.cos(pa) * L * .06, pp[1] - pn[1] * L * .1 + Math.sin(pa) * L * .06])} ${pt([pp[0] - pn[0] * L * .1 + Math.cos(pa) * L * .14, pp[1] - pn[1] * L * .1 + Math.sin(pa) * L * .14])}Q${pt([pp[0] - pn[0] * L * .06 + Math.cos(pa) * L * .05, pp[1] - pn[1] * L * .06 + Math.sin(pa) * L * .05])} ${pt([pp[0] - pn[0] * L * .02 + Math.cos(pa) * L * .04, pp[1] - pn[1] * L * .02 + Math.sin(pa) * L * .04])}Z`;
+  wash(c, pec, o.dark || '#22406e', { seed: 4 }); ink(c, pec, { w: 1, col: '#e8fbff', glow: 2 });
+  // mouth line (opens a little when she speaks), eye, blowhole
+  const jaw = o.talk && E.spk === o.talk ? E.amp * .025 : 0, m0 = P0[0], m1 = P0[4], mn1 = nrm(m1);
+  ink(c, `M${pt(m0)}Q${pt([m1[0] - mn1[0] * L * (.004 + jaw), m1[1] - mn1[1] * L * (.004 + jaw)])} ${pt([P0[5][0] + mn1[0] * L * .005, P0[5][1] + mn1[1] * L * .005])}`, { w: 1, col: '#0c1a34', glow: 0, pass: 1 });
+  const ep = P0[6], en = nrm(ep), ex = ep[0] + en[0] * L * .012, ey = ep[1] + en[1] * L * .012;
+  if (o.eye !== false) { c.fillStyle = '#06101e'; c.beginPath(); c.ellipse(ex, ey, L * .011, L * .009, ep[2], 0, 6.3); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(ex + L * .003, ey - L * .004, Math.max(.6, L * .003), 0, 6.3); c.fill(); }
+  const bh = P0[8], bn = nrm(bh); o.blowhole && o.blowhole([bh[0] + bn[0] * wTop(.2) * L, bh[1] + bn[1] * wTop(.2) * L], bh[2]);
+  if (o.brain) { const k = o.brain, h = P0[7], hn = nrm(h); c.save(); c.translate(h[0] + hn[0] * L * .05, h[1] + hn[1] * L * .05); c.rotate(h[2]); c.scale(L / 380, L / 380); c.globalAlpha = k;
+    glow(c, 0, 0, 70, 'rgba(255,200,110,A)', .7 * k);
+    wash(c, 'M0 -26C-30 -26,-44 -6,-40 10C-36 24,-16 28,0 24Z', 'rgba(40,70,150,.95)', { tex: false }); wash(c, 'M0 -26C30 -26,44 -6,40 10C36 24,16 28,0 24Z', 'rgba(255,196,96,.95)', { tex: false });
+    ink(c, 'M0 -26C-30 -26,-44 -6,-40 10C-36 24,-16 28,0 24C16 28,36 24,40 10C44 -6,30 -26,0 -26M0 -26V24', { w: 1.8, col: '#fff6e0', glow: 6 });
+    ink(c, 'M-30 -8C-22 -14,-14 -4,-8 -12M-30 8C-20 2,-12 14,-6 6M10 -12C18 -4,24 -14,32 -6M10 8C18 14,26 4,32 10', { w: 1.2, col: '#fff6e0', glow: 2, alpha: .8 }); c.restore(); }
+  if (o.talk && E.spk === o.talk && E.amp > .1) { const h = P0[5]; c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 3; i++) { const rr = L * (.06 + ((t * .9 + i / 3) % 1) * .22); c.strokeStyle = `rgba(200,250,255,${.45 * E.amp * (1 - ((t * .9 + i / 3) % 1))})`; c.lineWidth = 1.6; c.beginPath(); c.arc(h[0], h[1], rr, h[2] - .7, h[2] + .7); c.stroke(); } c.restore(); }
+  return P0;
+}
+// the sea; o.u: 0..1 her rise to the surface and back; o.px: camera drift; o.brain: half-awake brain inset
 SCENES.sea = (c, t, o = {}) => {
-  const up = o.up || 0, px = o.px || 0; // up: 0..1 the pair rises toward the surface; px: camera drift for parallax
+  const px = o.px || 0, u = o.u || 0;
   c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#7fe6e0'], [.12, '#2bb3c4'], [.35, '#127a9c'], [.62, '#163e7e'], [.85, '#1c1d5a'], [1, '#120c30']]); c.fillRect(0, 0, W, H);
-  // Snell's window: the sun seen through the moving surface
   const sx = 330 - px * .2; glow(c, sx, 20, 260, 'rgba(255,250,220,A)', .7); glow(c, sx, 20, 80, 'rgba(255,255,240,A)', .9);
   for (let i = 0; i < 10; i++) { const a = 1.57 + (i - 4.5) * .085 + Math.sin(t * .3 + i * 1.7) * .03; beam(c, sx + (i - 4.5) * 6, 0, a - .025, a + .025 + (i % 3) * .01, 1000, 'rgba(200,255,250,A)', .18 - (i % 3) * .04, 'lighter', 6); }
-  // surface, seen from below: bright wavy sheet with caustic net
-  const sf = `M-20 0H560V${70 + Math.sin(t) * 3}C470 ${84 + Math.sin(t * 1.2) * 5},400 ${62 + Math.sin(t * .8) * 4},300 ${76 + Math.sin(t * 1.4) * 5}C200 ${90 + Math.sin(t) * 4},100 ${64 + Math.sin(t * .9) * 5},-20 ${78}Z`;
-  wash(c, sf, lin(c, 0, 0, 0, 90, [[0, '#e8fff8'], [1, 'rgba(150,240,240,.3)']]), { tex: false });
-  c.save(); c.globalCompositeOperation = 'lighter'; c.strokeStyle = 'rgba(220,255,250,.4)'; c.lineWidth = 1; c.filter = 'blur(.8px)'; const rg = rng(4);
-  for (let k = 0; k < 70; k++) { const x0 = rg() * W, y0 = 70 + Math.pow(rg(), 1.5) * 300, rx = 6 + rg() * 16 * (1 - y0 / 420); c.globalAlpha = .55 * (1 - (y0 - 70) / 330); c.beginPath(); c.ellipse(x0 + Math.sin(t * .7 + k) * 9, y0 + Math.cos(t * .6 + k) * 4, rx, rx * .4, Math.sin(k) * .4, 0, 6.3); c.stroke(); } c.restore();
-  ink(c, sf.split('V')[1].replace(/^[^C]*/, `M560 ${70 + Math.sin(t) * 3}`).replace('Z', ''), { col: '#ffffff', w: 2, glow: 10 });
-  // far school of fish, drifting
+  const sy = (x) => 70 + Math.sin(x * .02 + t * 1.3) * 4 + Math.sin(x * .05 - t * 2) * 2;
+  let sf = 'M-20 0H560'; for (let x = 560; x >= -20; x -= 20) sf += `L${x} ${sy(x).toFixed(1)}`; sf += 'Z';
+  wash(c, sf, lin(c, 0, 0, 0, 80, [[0, '#e8fff8'], [1, 'rgba(150,240,240,.35)']]), { tex: false });
+  ink(c, sf.replace('M-20 0H560L', 'M').replace('Z', ''), { col: '#ffffff', w: 1.8, glow: 10 });
+  c.save(); c.globalCompositeOperation = 'lighter'; c.strokeStyle = 'rgba(220,255,250,.35)'; c.lineWidth = 1; c.filter = 'blur(.8px)'; const rg = rng(4);
+  for (let k = 0; k < 60; k++) { const x0 = rg() * W, y0 = 80 + Math.pow(rg(), 1.5) * 280, rx = 5 + rg() * 14 * (1 - y0 / 420); c.globalAlpha = .5 * (1 - (y0 - 80) / 300); c.beginPath(); c.ellipse(x0 + Math.sin(t * .7 + k) * 9, y0 + Math.cos(t * .6 + k) * 4, rx, rx * .4, Math.sin(k) * .4, 0, 6.3); c.stroke(); } c.restore();
   c.save(); c.fillStyle = 'rgba(20,50,110,.55)'; const rf = rng(9); for (let i = 0; i < 46; i++) { const fx = ((rf() * 700 + t * 18 - px * .3) % 700) - 80, fy = 300 + rf() * 90 + Math.sin(t + i) * 6; c.save(); c.translate(fx, fy); c.beginPath(); c.ellipse(0, 0, 6, 2.2, 0, 0, 6.3); c.moveTo(-5, 0); c.lineTo(-10, -3); c.lineTo(-10, 3); c.fill(); c.restore(); } c.restore();
-  // coral reef far below, peach and rose against the deep blue
-  const reef = (y, col, a, k, sh) => { let d = `M-20 ${y}`; const rr = rng(k); for (let x = -20; x <= 580; x += 30) d += `Q${x + 15 - sh} ${y - 30 - rr() * 70} ${x + 30 - sh} ${y - rr() * 20}`; d += 'V980H-20Z'; wash(c, d, col, { alpha: a, seed: k }); ink(c, d.replace('V980H-20Z', ''), { w: 1, col: '#ffd8c8', alpha: a * .5, glow: 2 }); };
+  const reef = (y, col, a, k, sh) => { let d = `M-40 ${y}`; const rr = rng(k); for (let x = -40; x <= 600; x += 30) d += `Q${x + 15 - sh} ${y - 30 - rr() * 70} ${x + 30 - sh} ${y - rr() * 20}`; d += 'V980H-40Z'; wash(c, d, col, { alpha: a, seed: k }); ink(c, d.replace('V980H-40Z', ''), { w: 1, col: '#ffd8c8', alpha: a * .5, glow: 2 }); };
   reef(860, '#3a2a6a', .8, 11, px * .3); reef(910, '#8a4a6a', .85, 12, px * .5);
-  for (let i = 0; i < 7; i++) { const bx = 40 + i * 80 - px * .5, by = 900; ink(c, `M${bx} ${by}C${bx - 10} ${by - 40},${bx + 14} ${by - 60},${bx + 4} ${by - 90}M${bx + 2} ${by - 50}C${bx + 20} ${by - 60},${bx + 26} ${by - 70},${bx + 30} ${by - 84}`, { w: 2.4, col: i % 2 ? '#f6a888' : '#f08aa0', glow: 4, alpha: .85, seed: i }); }
-  bottlenose(c, 470 - px * .6, 640, .28, -.05, t + 2, { eye: false, dark: '#24406e', mid: '#4a6e9a', ph: 2 }); // a far pod member
-  const my = 520 - up * 330, cy = 690 - up * 360;
-  bottlenose(c, 260 - px, my, .82, -.16 - up * .35, t, { brain: o.brain || 0 }); // the mother
-  bottlenose(c, 230 - px * 1.1, cy, .42, -.12 - up * .38, t + .7, { dark: '#3a5a8a', mid: '#7a9cc4', ph: 1 }); // her calf, close under her
-  if (up > .6) { const k = (up - .6) / .4; for (let i = 0; i < 14; i++) { const bx = 300 + Math.sin(i * 3) * 30, by = 200 - k * 160 - i * 9 - (t * 60 % 40); c.strokeStyle = 'rgba(230,255,255,.8)'; c.lineWidth = 1; c.beginPath(); c.arc(bx, by, 2 + (i % 3), 0, 6.3); c.stroke(); } }
+  for (let i = 0; i < 7; i++) { const bx = 40 + i * 80 - px * .5, by = 900, sw = Math.sin(t * 1.2 + i) * 6; ink(c, `M${bx} ${by}C${bx - 10} ${by - 40},${bx + 14 + sw} ${by - 60},${bx + 4 + sw * 1.5} ${by - 90}M${bx + 2} ${by - 50}C${bx + 20} ${by - 60},${bx + 26 + sw} ${by - 70},${bx + 30 + sw * 1.4} ${by - 84}`, { w: 2.4, col: i % 2 ? '#f6a888' : '#f08aa0', glow: 4, alpha: .85, seed: i }); }
+  bottlenose(c, 560 - ((t * 22) % 700) + px * .2, 640 + Math.sin(t * .8) * 8, Math.PI + .03, 120, t + 2, { eye: false, dark: '#24406e', mid: '#4a6e9a', ph: 2, amp: .45 }); // a far pod member swimming by
+  // mother's path: cruising, then a curve up to the surface, a breath, and back down
+  const path = (k) => { const q = Math.max(0, Math.min(1, k)); const x0 = 300, y0 = 520; if (q <= 0) return [x0 + Math.sin(t * .5) * 10, y0 + Math.sin(t * .9) * 10];
+    const bx = (1 - q) * (1 - q) * x0 + 2 * q * (1 - q) * 420 + q * q * 300, by = (1 - q) * (1 - q) * y0 + 2 * q * (1 - q) * 380 + q * q * 52; return [bx, by]; };
+  const up = Math.min(1, u * 1.6), down = Math.max(0, u * 1.6 - 1) / .6;
+  let p = path(up), p2 = path(up + .02); if (down > 0) { p = [300 - down * 40, 52 + down * 150]; p2 = [300 - down * 40 - 3, 52 + down * 150 + 6]; }
+  let ang = u > 0 ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : -.12 + Math.sin(t * .6) * .03; if (u > 0 && Math.hypot(p2[1] - p[1], p2[0] - p[0]) < .01) ang = -1.4;
+  const L = 330, head = [p[0] + Math.cos(ang) * L * .5, p[1] + Math.sin(ang) * L * .5];
+  const spout = (bh, a) => { if (u > .55 && u < .78) { const k = (u - .55) / .23; c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 30; i++) { const rr = rng(i + 3), dy = -k * 90 * rr() - 10, dx = (rr() - .5) * 40 * k; c.strokeStyle = 'rgba(235,255,255,' + (.8 * (1 - k)) + ')'; c.lineWidth = 1.2; c.beginPath(); c.arc(bh[0] + dx, bh[1] + dy, 2 + rr() * 5, 0, 6.3); c.stroke(); } c.restore(); } };
+  // her calf swims tucked in beside and a little below her (echelon swimming)
+  bottlenose(c, head[0] - Math.cos(ang) * 120 + Math.sin(ang) * -60, head[1] - Math.sin(ang) * 120 + Math.cos(ang) * 70, ang + .05, 160, t + .35, { dark: '#3a5a8a', mid: '#7a9cc4', ph: 1.2, hz: 3.1, bend: u > 0 && u < .62 ? -.25 : 0 });
+  bottlenose(c, head[0], head[1], ang, L, t, { brain: o.brain || 0, talk: 'dolphin', bend: u > 0 && u < .62 ? -.3 : (down > 0 ? .25 : 0), blowhole: spout });
+  if (up >= 1 && down < .4) { const k = Math.min(1, (u - .62) / .1); c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 3; i++) { c.strokeStyle = 'rgba(255,255,255,' + (.6 * (1 - ((k + i * .3) % 1))) + ')'; c.lineWidth = 1.5; c.beginPath(); c.ellipse(head[0], 70, 20 + ((k + i * .3) % 1) * 90, 5 + ((k + i * .3) % 1) * 10, 0, 0, 6.3); c.stroke(); } c.restore(); }
   motes(c, t, { n: 170, seed: 6, speed: 4, size: 1, alpha: .55, col: '#e6fbff', vy: -6, vx: -px * .05 });
 };
 SCENES.seaEye = (c, t) => {
@@ -70,7 +97,7 @@ SCENES.seaEye = (c, t) => {
   c.globalCompositeOperation = 'lighter'; glow(c, -40, -50, 46, 'rgba(255,255,255,A)', .95); glow(c, 46, 34, 20, 'rgba(180,240,255,A)', .7);
   c.strokeStyle = 'rgba(200,250,255,.5)'; c.lineWidth = 1.2; for (let i = 0; i < 5; i++) { c.beginPath(); c.ellipse(-30, -40, 26 + i * 9, 7 + i * 2, .3 + Math.sin(t + i) * .06, 0, 6.3); c.stroke(); }
   // in the eye's reflection: her calf, swimming close
-  c.save(); c.translate(30, -10); c.scale(-.11, .11); c.globalAlpha = .7; bottlenose(c, 0, 0, 1, 0, t, { eye: false, dark: '#9ad8f0', mid: '#c8f0ff' }); c.restore();
+  c.save(); c.globalAlpha = .6; bottlenose(c, 60, -12, Math.PI + .1, 60, t, { eye: false, dark: '#9ad8f0', mid: '#c8f0ff' }); c.restore();
   c.restore();
   ink(c, lid, { w: 2.4, col: '#e8fbff', glow: 8 });
   ink(c, `M${-R - 30} 0C${-R * .5} ${-R * 1.2},${R * .6} ${-R * 1.2},${R + 34} 0`, { w: 1.4, col: '#e8fbff', alpha: .7 });
