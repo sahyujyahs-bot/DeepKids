@@ -1,0 +1,420 @@
+{
+ "unit": "sci.habitats.city-nature.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Nobody planned a city for crows or geckos. No one leaves out a nest for a pigeon or a pot for a peepal seedling on a wall. Yet they are here, in every Indian town. In this lesson you find out how each of them makes a living in a place built for someone else. You also find out what that tells us about cities, about them and about us."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "Scientists sort city wild life into three groups. Some do better in cities than anywhere else. Some can live in cities and outside them. Some cannot live in cities at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "He counted birds from wild land to a city centre in California. The number of kinds was highest in the green suburbs between the two. It was lowest in the centre, where a few kinds were present in huge numbers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Ant nests lie under pavements, in wall cracks and in flowerpots. A worker ant who finds food lays a trail of scent on her way home. Her sisters follow the scent, and soon a line of ants runs between the food and the nest. Ants carry away dropped rice, sugar, dead insects and bits of fruit. In 2014 Elsa Youngsteadt and her team put out weighed food on the pavements and road dividers of New York. They worked out the food eaten by the ants and other small animals of one long street. In a year it came to about as much as 60,000 hot dogs. Ants also dig the soil and let air and water into it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Each kind of fig tree has a tiny wasp partner who carries their pollen. In nearly every case that wasp visits no other kind of fig. The fig and the wasp cannot breed without each other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Residents near the Mumbai park are taught three things. Keep the area lit. Leave no rubbish that draws dogs. Never let children walk alone after dark."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "In smoky English towns of the 1800s, dark moths of one kind became common and pale ones rare. Birds found the pale moths easily on soot-black trees. When the air was cleaned, pale moths returned."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "For most kinds, nobody has done the test that tells the two apart. The test is to raise city young and country young side by side in the same conditions. Until then, either answer may be right for a given animal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Municipal officers and neighbours who want an empty plot cleared"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "Residents near forests, and some forest officials who have trapped and moved leopards"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Ship and port records, together with studies of the birds' genes, show house sparrows taken from Europe to the Americas and Australia in the 1800s. They show house crows carried on ships from India to ports in East Africa and Arabia. These birds follow people so closely that human travel became their travel."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We speak as if each thing has one true purpose, the one its maker had in mind. A wire is 'for' carrying signals. A lamp is 'for' lighting the road. That habit makes the human view the only view, and makes every other user look like a trespasser. Your count shows many purposes resting on the same thing at once."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Your tally sheet should show two things for the same object. One is what people made the object for. The other is what a bird, an insect or a plant was doing with it when you watched. If your count was thin, count again from a spot with a tree."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "The sage speaks of a seeing that goes far beyond a bird count. A child who has watched a crow's morning closely finds it harder to say 'crows do not count'. That is a first small step in the same direction."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "A study in 2024 filmed insects near lamps. The insects kept turning their backs to the light, as they would to the sky, and so circled the lamp. Scientists are still testing whether this explains every case."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Concrete and tar soak up the Sun's heat by day and give it out at night. So a city is often 1 to 3 degrees Celsius hotter than nearby villages, and by even more on still nights. On cold nights this extra heat helps small birds and insects, who lose body heat quickly. Human food waste does not follow the seasons, so a crow or a rat finds food even in the dry months. Eagles, wild cats and snakes are fewer in a city, so more chicks of the common birds survive. Lamps let some animals feed after dark. These gains are the reason the city's thriving kinds are present in such large numbers."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Ask your child to say what they thought, what they saw and why. Say that a city with more concrete and fewer trees is often 1 to 3 degrees Celsius hotter than nearby villages. This test cannot tell us how much a whole street of trees cools a whole city, which scientists measure with many readings."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Choose a watching spot with a grown-up. It may be a window, a balcony, a rooftop, a gate or a park bench. From it you should see a few human-made things. Look for a wire, a ledge, a wall, a lamp, a tap or a water tank. Rule a tally sheet with five columns. They are the thing, what people made it for, who used it, what for, and the time of day. Ask your child to guess which thing will have the most users."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.ask.0.good.0",
+   "value": "A wire as a perch, a ledge as a nest place, or a tap as a drinking place. A wall crack as a home for a plant is another."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "After-dark count with a grown-up, the next day. Sit at a window, a balcony or a lit gate. You should see a street lamp, a wall lamp or a lit window. Watch for 10 minutes and write a line for each use you see. Do not shine a torch at any animal. If there is no lamp in view, watch a wall near a house light."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Ask your child to say what they thought, what they saw and why. Then ask the questions below. This count shows the second uses on one street over a few days. It cannot tell us what the thing is like for each being. It cannot tell us how many beings use it when we are not watching."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Choose a morning or late afternoon, and a place with sun and shade. Mark four spots with chalk or paper: A, bare floor or paving in direct sun. B, bare floor or paving in the shade of a wall. C, soil in a pot in the sun. D, the floor or soil under a big leafy plant or tree. Draw the table. If you have no outdoor place, use four indoor spots. Use a sunny floor patch by a window, a shady patch, a pot of soil and the floor under a houseplant."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Find a line of ants at home, on a wall, on a balcony or in a garden. If you cannot find any, look again later, or look near a garden wall, a tree trunk or a drain. Do not put out food for them. Watch from about 20 centimetres. Do not touch the ants or the nest. If the ants are large and red, stay further away. Wash hands afterwards."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Ask your child to draw a map of the street or the view from a window, as a person sees it. Mark the places that matter to a person. They are the flats, a shop, a bus stop, a school gate, a lamp and a bin."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.0.do",
+   "value": "Ask your child to draw a plan of a balcony, a window sill or a rooftop corner. Mark pots of curry leaf, lemon, tulsi and marigold. Add a shallow dish of water with a stone for bees to land on. Say that the water is changed every day, so that mosquitoes cannot breed. Mark a quiet corner where fallen leaves may stay."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "With a grown-up, choose a shaded, safe spot for the dish. It may be a balcony floor, a window ledge, a terrace corner or a school corner. You must be able to watch it from a few steps away. Put a flat stone or a few pebbles in the dish, so that bees can land without drowning. Pour in clean water about 2 centimetres deep. Rule your notebook into four columns: what, how many, where and when. Draw the spot. If you have no outdoor spot, choose a park or a street corner. Make the record there without a dish, as a weekly watch."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Pour out the old water and scrub the dish with a clean cloth. Wash your hands with soap, and refill the dish with clean water. Watch from a few steps away for 5 minutes. Record every visitor: what, how many, where and when. If there is none, write 'none'. A count of zero is a real record."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Watch with a grown-up. Stay well back from any balcony rail, window sill or roof edge. Never lean out, and never climb on a rail, a sill or a chair to see better. After dark, stay at a window or balcony with a grown-up and do not shine a torch at an animal. Never touch or feed any wild animal. Wash hands with soap after being outside."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Keep back from rails, sills and edges. The three counts may be on one day or on up to three days, in any order. If you miss one, do it the next time you can. If you have no window with a view, use a park or street corner with a grown-up, or the stairwell window of a building. Do not touch or feed any wild animal."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "No lamp, no problem: watch a lit window or any light with a grown-up. A count with few uses is a real record. To write in the dark, point a torch at your sheet only, and use no flame, no diya and no candle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Use a thermometer that works for air and surfaces. Never use a mercury thermometer. No thermometer? Hold the back of a finger on each spot for one second, never on dark tar, metal or hot stone, and rank the spots from hottest to coolest. In a monsoon or winter, the differences are smaller. Pick a day when the sun is out, or repeat on another day."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Do not touch any visitor. Never lean over or climb on a balcony rail or window sill to watch. Watch from a few steps back, with a grown-up. Keep the dish where small children cannot fall. If bees or wasps come in numbers, move the dish farther from where people sit. Wash hands with soap after touching the dish. If you miss a day, write 'missed' and carry on. Five days of records are enough for the chart."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Read the four reasons together. First, a wild animal who is touched feels attacked, and may bite, peck or scratch. Second, germs can pass between wild animals, other animals and people. Third, a hand-fed animal loses fear of people and may be punished. Fourth, our food can make animals ill. Say that anyone badly hurt means calling 112 at once. If a person is bitten or scratched, a grown-up washes the place with soap and running water for at least 15 minutes. Then the person sees a doctor the same day, in case rabies shots are needed."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Close the curtains in a room in the daytime, so that it is dim. Put the torch on a stack of books at about the height of a child's shoulder. Point it sideways at the wall. Switch it on. Tape a strip of paper to the wall. Mark on the strip with a pencil how high the light reaches, and measure the lit height in centimetres. Mark a pencil cross on the floor path below, and notice how well it is lit."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "Look at a street lamp or a wall lamp at night, from a window. Notice the moths, and notice if a gecko or a small bat is nearby. Notice where the gecko waits. Stay well back from the window edge, and never lean out."
+  },
+  {
+   "op": "set",
+   "path": "spotted.7.text",
+   "value": "On a rooftop, balcony or in a park, look for a patch of wild plants on an empty plot or a corner left alone. Notice the butterflies and grasshoppers that visit. On a rooftop or a balcony, stay well back from the edge."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.meaning",
+   "value": "What makes things hot. Heat flows from a hotter thing to a cooler one. Concrete and tar soak up the Sun's heat by day and give it out at night."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.meaning",
+   "value": "A plant that grows where people did not plan for any plant. It is not a kind of plant, and it does not mean a bad plant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A city becomes a better home when people add back what is missing. Water is the simplest gift. Set out a shallow dish with a stone in it, so that bees can land, and change the water every day so that mosquitoes cannot breed. Plants are the next. A curry leaf plant in a pot feeds the caterpillars of the common Mormon butterfly. A lemon plant feeds the lime butterfly. Tulsi flowers feed bees, and so do marigolds, which came from the Americas long ago. Balconies and rooftops with such pots act like stepping stones, which let insects cross a city from one park to the next. Parks and lake edges do the most when some corners are left a little wild."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.say",
+   "value": "Where does this one go? Does this one eat many foods? Does this one need quiet, or one special tree?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.p",
+   "value": "Match each animal to its way of using a city."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "A baby bird on the ground usually has a parent close by, so the bird is best left alone."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts.2",
+   "value": "Pick the snake up with a cloth"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "She heard there was a light snack. The gecko heard the same thing."
+  },
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "The next morning Kayal woke before five. Outside there was a noise like wet umbrellas being shaken. She and the grown-up who looked after her went down to the gate. In the grey light, Muniyamma was already sweeping. Muniyamma had swept this street for the city for nineteen years, and she did not even look up at the noise."
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "After dark, with a grown-up beside them, they looked at the street lamp. Moths spun round and round the light. On the pole below sat a gecko, quite still. Now and then the gecko ran two steps, and a moth was gone. A small bat cut through the light and out again."
+  },
+  {
+   "op": "set",
+   "path": "story.text.23",
+   "value": "Next morning Kayal rubbed out 'Nature: none'. She could not decide what to write there. Before five she went down to the gate with the grown-up who looked after her, and held out the map to Muniyamma, who leaned on her broom and studied the paper for a long time."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "People built the city for people, so why are crows, pigeons, geckos, ants, bats and peepal seedlings doing so well here? In this lesson you find out how wild animals and plants find food, water and shelter among buildings. You count the human-made things near your home that other living beings have put to their own use. You learn how city life helps some beings and harms others, and how to look after city nature safely. That starts with never touching or feeding a wild animal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "There are four reasons. First, a wild animal who is touched feels attacked, and may bite, peck or scratch. Second, germs can pass between wild animals, other animals and people, in both directions. Third, a hand-fed animal loses the fear of people. Monkeys who are fed learn to snatch food and bags, and are then punished for it. Fourth, our food can make animals ill, and free food makes one kind far too numerous. So look, listen, draw and count, from a few steps away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples",
+   "value": [
+    "Binoculars, a notebook and patience bring you closer to a bird than any food can.",
+    "Many wild animals fly or run off when a person comes too close. Staying back lets them carry on with their day.",
+    "A drawing of a visitor, made from a few steps away, is a better keepsake than a touch."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.context",
+   "value": "This card gives the rule for meeting wild animals and the four reasons for it."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 16,
+   "item": {
+    "concept": "If an animal is hurt or a person is bitten, a grown-up takes charge",
+    "status": "defined",
+    "definition": "A hurt or lost wild animal is left alone while a grown-up gets help. A bite or scratch from a wild animal needs washing and a doctor the same day.",
+    "description": "A baby bird on the ground usually has a parent close by, and should be left alone. If an animal is clearly hurt, do not pick the animal up. Tell a grown-up, who can call a wildlife rescue group or the forest department. If a person is bitten or scratched, a grown-up washes the place with soap and running water for at least 15 minutes. The person then sees a doctor the same day. A wild animal, or a stray dog, may carry rabies, and rabies shots work best when they are started early. After a snake bite, or any bad injury, call 112 at once.",
+    "examples": [
+     "A snake indoors: everyone leaves the room, closes the door, and a grown-up calls a trained snake rescuer or the forest department. If a person is bitten, call 112 at once.",
+     "A fallen bat, a dazed bird and an ill squirrel are all left untouched while a grown-up is fetched.",
+     "A young bird hopping on the ground, with feathers, is often learning to fly. Her parents are usually close by."
+    ],
+    "perspectives": [],
+    "one_view": "Wildlife rescuers, vets and doctors agree on these steps for children.",
+    "art": "A child standing well back and pointing a grown-up towards a small bird on the ground, with a dotted line marking the distance.",
+    "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "People built a ledge to hold up a window. A pigeon nests on it. What does this show?",
+    "opts": [
+     "The pigeon is a trespasser, because the ledge was made only for the builder",
+     "The ledge stops being a ledge",
+     "The ledge has a second use that its builders never planned"
+    ],
+    "a": 2,
+    "why": "Things made for one job can be used for another by other beings. The builders planned a ledge for a window, and the pigeon found a nest place. Neither use cancels the other.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Why is the air under a big leafy tree cooler than the air over bare concrete in the same sun?",
+    "opts": [
+     "Concrete is made of ice",
+     "Trees make the Sun weaker",
+     "Leaves throw shade and give off water that carries heat away"
+    ],
+    "a": 2,
+    "why": "Leaves block sunlight, and they give off water that takes heat with it. Concrete soaks up the Sun's heat and gives it out again. You can test this with a thermometer on a sunny day.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "truefalse",
+    "p": "Wasteland is land with nothing living on it.",
+    "a": false,
+    "why": "False. Wasteland is land that nobody is using. Grasses and wild flowers come up by themselves, and butterflies, grasshoppers and small birds follow.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "write",
+    "p": "Your class wants to help city wild life without touching or feeding any animal. Name two things you could do.",
+    "lines": 2,
+    "a": "Set out a shallow water dish with a stone and change it every day. Grow curry leaf, lemon, tulsi or marigold in a pot. Switch off a light that nobody is using. Count and record the visitors.",
+    "why": "A strong answer names two real ways to help that need no touching and no feeding.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "Switching off a balcony light that nobody is using helps moths and bats.",
+    "a": true,
+    "why": "True. Lamps pull moths away from flowers and from finding mates, and small bats follow the insects. A light that nobody needs does harm and no good.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "A gardener sprays a balcony garden to kill every insect. Which animals are most likely to lose their food first?",
+    "opts": [
+     "Crows, who eat scraps and many other foods",
+     "Geckos and bats, who eat insects",
+     "Pigeons, who nest on ledges"
+    ],
+    "a": 1,
+    "why": "Sprays remove the insects that geckos, sparrows and small bats eat. Crows eat many foods, so they are hurt less.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.0",
+   "value": {
+    "q": "Name the three groups of city wild life.",
+    "a": "Those who thrive (urban exploiters), those who manage (urban adapters) and those who leave (urban avoiders)."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is a tally?",
+    "a": "A way of counting by making one mark for each thing you see."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "Name one animal who avoids big cities.",
+    "a": "A hornbill, or a forest frog."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.6",
+   "value": {
+    "q": "What is a nest box for?",
+    "a": "It gives a sparrow a small round hole to nest in on a smooth wall."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.mins",
+   "value": 16
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.mins",
+   "value": 31
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Animal bites and scratches: wash with soap and running water for at least 15 minutes, then see a doctor the same day (rabies). Wild animals and stray dogs may carry rabies."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Marigold (Tagetes) came from the Americas; tulsi, curry leaf and lemon are native to India or Asia."
+  }
+ ]
+}
