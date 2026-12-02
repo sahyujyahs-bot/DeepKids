@@ -3,7 +3,11 @@
 @font-face{font-family:"Rozha One";src:url(../fonts/rozha-one-latin-400-normal.woff2)}
 @font-face{font-family:Mukta;font-weight:600;src:url(../fonts/mukta-latin-600-normal.woff2)}
 body{margin:0;background:#000}canvas{display:block}</style>
-<canvas id=cv></canvas>
+<svg width="0" height="0" style="position:absolute"><filter id="gou" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="4" result="n"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+<feComponentTransfer in="d"><feFuncR type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncR><feFuncG type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncG><feFuncB type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncB></feComponentTransfer>
+</filter></svg><canvas id=cv></canvas>
 <script src=engine.js></script><script src=scenes.js></script>
 <script>
 const K=+(new URLSearchParams(location.search).get('k')||2);
@@ -11,5 +15,15 @@ const cv=document.getElementById('cv');cv.width=540*K;cv.height=960*K;
 const c=cv.getContext('2d');
 window.draw=async(name,t)=>{await document.fonts.load('17px Caveat');await document.fonts.load('30px "Rozha One"');await document.fonts.load('600 18px Mukta');
  c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(K,0,0,K,0,0);
- SCENES[name](c,t);E.post(c,cv,t,name=='ashram'?{bloom:.1}:{});return true};
+ SCENES[name](c,t);blue(c,t,name);E.post(c,cv,t,{bloom:.12,grain:.2});return true};
+function blue(c,t,name){const s=document.createElement('canvas');s.width=cv.width;s.height=cv.height;const g=s.getContext('2d');g.drawImage(cv,0,0);
+ c.save();c.setTransform(1,0,0,1,0,0);c.filter='url(#gou) saturate(1.1)';c.drawImage(s,0,0);c.filter='none';c.globalCompositeOperation='screen';c.fillStyle='rgba(30,70,150,.42)';c.fillRect(0,0,cv.width,cv.height);c.restore();
+ c.save();c.setTransform(K,0,0,K,0,0);
+ // blueprint paper: grid, guide circles, axes, ticks (thin chalk lines)
+ c.strokeStyle='rgba(200,225,255,.10)';c.lineWidth=.6;for(let x=0;x<=540;x+=30){c.beginPath();c.moveTo(x,0);c.lineTo(x,960);c.stroke()}for(let y=0;y<=960;y+=30){c.beginPath();c.moveTo(0,y);c.lineTo(540,y);c.stroke()}
+ c.strokeStyle='rgba(235,245,255,.32)';c.lineWidth=.9;const r=E.rng(name.length*7);
+ for(let i=0;i<3;i++){c.beginPath();c.arc(270+(r()-.5)*60,480+(r()-.5)*160,140+i*70+Math.sin(t*.5+i)*3,0,6.3);c.stroke()}
+ c.setLineDash([6,5]);c.beginPath();c.moveTo(270,20);c.lineTo(270,940);c.moveTo(14,480);c.lineTo(526,480);c.stroke();c.setLineDash([]);
+ for(let y=60;y<900;y+=20){c.beginPath();c.moveTo(14,y);c.lineTo(y%100==0?30:22,y);c.stroke()}
+ c.restore();}
 </script>
