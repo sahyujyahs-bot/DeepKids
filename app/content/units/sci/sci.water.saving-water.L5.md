@@ -71,9 +71,9 @@
 - **Reverse osmosis**: A way of cleaning water by pushing it through a very fine sheet that holds back dissolved salts. *e.g.* A reverse osmosis filter sends a share of the water down the drain.
 - **Wastewater**: Water that has been used and must be cleaned or released. *e.g.* Water from baths, kitchens and toilets becomes wastewater.
 - **Greywater**: Used water from bathing and washing, with no toilet waste in it. *e.g.* Greywater from a washing machine can water a garden.
-- **Sewage**: Used water that carries waste from toilets. *e.g.* A treatment plant cleans sewage before it is released.
+- **Sewage**: Used water that carries waste from toilets. *e.g.* A treatment plant cleans sewage before the water is released.
 - **Treatment plant**: A place where used or dirty water is cleaned in steps. *e.g.* A treatment plant lets solids settle, then uses microbes to eat the dissolved waste.
-- **Wetland**: A shallow area of water with plants, where algae, bacteria and plants clean water as it slowly passes. *e.g.* The East Kolkata Wetlands clean much of the city's sewage.
+- **Wetland**: A shallow area of water with plants, where algae, bacteria and plants clean the water as it slowly passes. *e.g.* The East Kolkata Wetlands clean much of the city's sewage.
 - **Comet**: A ball of ice and dust that travels around the Sun. *e.g.* Some scientists asked if comets brought water to the Earth.
 - **Meteorite**: A rock from space that has fallen to the ground. *e.g.* Some meteorites hold water.
 - **Hydrogen**: The lightest gas, and one of the two kinds of atoms in a water molecule. *e.g.* Water is made of hydrogen and oxygen.
@@ -254,8 +254,8 @@ Boiling is the surest home method against microbes. The World Health Organizatio
 ### Used water can be cleaned and used again, by machines or by wetlands · *defined*
 **Definition:** Wastewater is water that has been used. Greywater is used water from bathing and washing. Sewage is water from toilets. A sewage treatment plant cleans wastewater so that it can be released or reused.
 
-Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further. Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean water as it slowly passes. Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.
-- e.g. The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean it, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.
+Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further. Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean the water as it slowly passes. Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.
+- e.g. The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean the sewage, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.
 - e.g. Singapore cleans its used water so thoroughly that it is added back to the city's supply.
 - e.g. Greywater from a washing machine or a bath can water a garden or flush a toilet.
 - **City engineers in Bengaluru:** Since 2018, treated wastewater from the city has been pumped to refill hundreds of dry tanks in Kolar district. Wells there have risen, and farmers are growing crops again.
@@ -271,7 +271,7 @@ Every drop you measured today is very old. But scientists do not agree on how wa
 - **The Rig Veda, book 10, hymn 129, the Nasadiya hymn:** The poet pictures the beginning as darkness and unbroken water, and then asks who truly knows how it all arose. He ends without an answer.
 
 ## Mostly agreed
-- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* Two satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009, Matthew Rodell, Isabella Velicogna and James Famiglietti used these data. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost roughly 109 cubic kilometres of groundwater.
+- The ground under north-west India has been losing water, and the loss can be measured from space. *How we know:* Two satellites flew over India and felt the Earth pull on them. Less water underground gives a slightly weaker pull. In 2009, three scientists, Matthew Rodell, Isabella Velicogna and James Famiglietti, used these readings. They found that between 2002 and 2008, Rajasthan, Punjab and Haryana lost roughly 109 cubic kilometres of groundwater.
 - Some of the water pumped from deep aquifers fell as rain many thousands of years ago. *How we know:* Scientists date groundwater by measuring slowly changing kinds of atoms dissolved in it. Water from the deep aquifer under the Sahara desert has been dated at tens of thousands of years or more. Such water is not being replaced at the rate it is pumped, so it can be used only once.
 - Taking the salt out of sea water works, and it needs a great deal of energy. *How we know:* Modern plants push sea water through very fine sheets at high pressure. Measured across many plants, this takes about 3 to 4 units of electricity for every 1,000 litres, several times more than cleaning river or lake water. The salty water left over must also be returned to the sea with care.
 
