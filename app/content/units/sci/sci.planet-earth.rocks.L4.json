@@ -1,0 +1,798 @@
+{
+ "id": "sci.planet-earth.rocks.L4",
+ "title": "Rocks: how they form, how they change into each other, and what they keep of the past",
+ "level": 4,
+ "summary": {
+  "text": "A shell lies inside a rock on a mountain, far from any sea. How did the shell get into the rock, and how did the rock get up the mountain? In this lesson you find the three ways that rocks are made, and how any rock can slowly become any other. You test what it takes for mud to keep the shape of a leaf, which is how fossils begin. You meet the lava rock of the Deccan, the old granite of South India, the sandstone of Rajasthan and the marble of Makrana. You also ask what we take from the Earth, such as metals, oil and natural gas, and who pays for the taking.",
+  "art": "A cut-away hillside showing flat coloured rock layers with a spiral shell fossil in one layer, and a child with a hand lens looking at a loose stone."
+ },
+ "intro": {
+  "hook": "Find something made of stone at home: a kitchen counter, a grinding stone, a floor tile or a pebble. Look at it very closely, the way you would look at a face. Is it one colour or many? Can you see grains, specks or layers? What do you notice? What do you wonder?",
+  "text": "A stone that looks plain from across the room is usually a crowd of small pieces when you look closely. Some pieces glitter, some are dull, some are dark. Each piece has a history. Some grew slowly, deep under the ground. Some were carried by a river. Some were once part of a living being. Today you will learn to read a rock, and you will test how a shape gets kept in mud.",
+  "art": "A child's eye close to a polished granite kitchen counter, with a magnified circle showing grey, pink and black grains."
+ },
+ "outcomes": [
+  "I can say what a rock is: a solid made of grains or crystals of one or more minerals.",
+  "I can name the three ways rocks are made (igneous, sedimentary, metamorphic) and give an Indian example of each.",
+  "I can explain how a fossil forms, and why quick burial matters, using my own test.",
+  "I can describe the rock cycle: how any rock can slowly become any other.",
+  "I can explain how scientists work out the age of a rock.",
+  "I can name useful materials that come from the Earth, such as stone, metals, oil and natural gas, and say why they can run out.",
+  "I can give two views on a question about rocks that people still argue about.",
+  "I can look at and collect small loose stones safely, without harming myself or a protected place."
+ ],
+ "explanations": [
+  {
+   "concept": "A rock is made of minerals, packed together as grains or crystals",
+   "status": "defined",
+   "definition": "A mineral is a natural solid whose tiny particles are arranged in a regular pattern. A rock is a solid made of one or more minerals packed together.",
+   "description": "Look closely at a piece of granite, such as a kitchen counter or a grinding stone. You can see three kinds of grain. The glassy grey ones are a mineral called quartz. The pink or white ones are feldspar. The small black or shiny flakes are mica. Each grain is a crystal. A crystal is a solid with flat faces, which grew that way because its particles are stacked in a regular pattern. Granite is these three minerals locked together. Most rocks are like this: a mix of minerals. A few are made of only one.",
+   "examples": [
+    "A grain of table salt is a crystal of a mineral. Under a hand lens each grain is a tiny cube.",
+    "Marble is made almost wholly of one mineral, called calcite.",
+    "Sand on many beaches is mostly loose grains of quartz.",
+    "Soapstone, used for cooking pots called kalchatti in Tamil Nadu and Kerala, is made mostly of talc, the softest common mineral."
+   ],
+   "perspectives": [],
+   "one_view": "The minerals in a rock can be seen with a lens and named by tests, so there is one honest view here. What counts as a mineral at the edges has its own card.",
+   "art": "A piece of speckled granite with three arrows to enlarged grains labelled quartz, feldspar and mica.",
+   "context": "This card says what a rock is made of, before we ask how rocks are made."
+  },
+  {
+   "concept": "Geologists sort rocks by how they were made, and there are three ways",
+   "status": "defined",
+   "definition": "Igneous rocks formed from melted rock that cooled. Sedimentary rocks formed from grains that settled and stuck together. Metamorphic rocks formed when heat and squeezing changed an older rock.",
+   "description": "A geologist is a scientist who studies the Earth and its rocks. Geologists do not sort rocks by colour or by hardness. They sort them by history. Did this rock cool from a melt? Then it is igneous, from a Latin word for fire. Did it form from grains or shells that settled in layers? Then it is sedimentary, from a Latin word for settling. Was it an older rock that was heated and squeezed until it changed? Then it is metamorphic, from Greek words that mean a change of form. So the name of a rock's group tells you what happened to it.",
+   "examples": [
+    "Granite and basalt are igneous.",
+    "Sandstone and limestone are sedimentary.",
+    "Marble and slate are metamorphic.",
+    "Two rocks made of the same mineral can belong to different groups. Limestone and marble are both calcite. Their histories differ."
+   ],
+   "perspectives": [],
+   "one_view": "Geologists everywhere use these three groups. How they came to accept that some rocks were once melted is told in the history part of this lesson.",
+   "art": "Three panels: a glowing melt cooling into a speckled rock, grains settling in water into layers, and a layered rock being squeezed and heated into a banded rock.",
+   "context": "This card gives the three groups that the next cards explain one by one."
+  },
+  {
+   "concept": "Igneous rock: melted rock that cooled and turned solid",
+   "status": "defined",
+   "definition": "Igneous rock forms when melted rock cools and becomes solid. Melted rock under the ground is called magma. When it flows out on the surface it is called lava.",
+   "description": "Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Lava is between about 700 and 1,200 degrees Celsius. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock.",
+   "examples": [
+    "Basalt is lava that cooled on the surface. It is dark and heavy.",
+    "Granite is magma that cooled several kilometres underground.",
+    "Pumice is lava that frothed with gas as it cooled. It is so full of bubbles that a piece can float on water.",
+    "Obsidian is lava that cooled so fast that no crystals had time to grow. It is a natural glass."
+   ],
+   "perspectives": [],
+   "one_view": "People have watched lava cool into rock at many volcanoes, so there is one honest view of how this group forms.",
+   "art": "A cut-away volcano with red magma rising, some stopping underground in a large pocket and some flowing out of the top as lava.",
+   "context": "This card explains the first of the three groups: rocks that were once liquid."
+  },
+  {
+   "concept": "Crystal size tells how fast a melt cooled: granite and basalt",
+   "status": "defined",
+   "definition": "A melt that cools slowly grows large crystals. A melt that cools quickly grows crystals too small to see.",
+   "description": "A crystal grows by adding particles one layer at a time, and that takes time. Deep underground, a body of magma is wrapped in hot rock. It may take many thousands of years to cool. A few crystals start, and they have time to grow large. That is why you can see the grains in granite with your bare eyes. Lava on the surface meets air or water and cools in days or weeks. Many crystals start at once, and none has time to grow. That is why basalt looks plain and dark, with no grains to see. So a rock's grain size is a record of how fast it cooled.",
+   "examples": [
+    "The pink and grey grains in a granite counter are a few millimetres across.",
+    "A dark basalt step or paving stone shows no grains even under a hand lens.",
+    "Sugar shows the same rule. Large crystals of sugar candy, called kalkandu or mishri, are grown slowly over days. Fine sugar is made quickly."
+   ],
+   "perspectives": [],
+   "one_view": "Around 1800 the Scottish scientist James Hall melted basalt in a furnace and cooled it at different speeds, and the result has been repeated many times since.",
+   "art": "Two rock pieces side by side: speckled granite with large clear grains labelled cooled slowly, deep down, and plain dark basalt labelled cooled quickly, at the surface.",
+   "context": "This card shows how to read the cooling history of an igneous rock from its grains."
+  },
+  {
+   "concept": "The Deccan: lava that covered much of western and central India",
+   "status": "defined",
+   "definition": "The Deccan Traps are a huge pile of basalt lava flows that cover most of Maharashtra and parts of the states around it.",
+   "description": "About 66 million years ago, lava poured out of long cracks in the ground in what is now western India. It did not come from one cone-shaped volcano. Flow after flow spread across the land, one on top of another. Today this basalt still covers about 5 lakh square kilometres. Near the Western Ghats the pile is more than 2 kilometres thick. From a distance the hills look like giant steps, because each flow makes one step. The name Traps comes from a Swedish word for stairs.",
+   "examples": [
+    "The black soil of Maharashtra, in which cotton grows well, is basalt broken down by rain and time.",
+    "The caves of Ajanta and Ellora were cut into Deccan basalt. The Kailasa temple at Ellora was carved downwards out of one mass of rock in the 8th century CE.",
+    "At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall six-sided columns."
+   ],
+   "perspectives": [],
+   "one_view": "The extent, thickness and age of the Deccan lava have been measured by many teams, so there is one honest view of these facts. What the eruptions did to life on Earth is debated, and that has its own card.",
+   "art": "Flat-topped hills of the Western Ghats in stepped layers of dark rock, with a small map of India showing the Deccan lava area shaded.",
+   "context": "This card shows igneous rock on a huge scale in India."
+  },
+  {
+   "concept": "The old granite and gneiss of South India",
+   "status": "defined",
+   "definition": "Much of South India stands on granite and a banded rock called gneiss. Some of this rock is more than 3 billion years old, among the oldest in the world.",
+   "description": "A billion is a thousand million. The hard grey rock under Bengaluru, Hyderabad, Hampi and much of Tamil Nadu formed between about 2.5 and 3.4 billion years ago. That was long before any animal or plant lived on land. This rock formed deep underground. Over an immense time, the rock above it wore away, and the deep rock came to the surface. It is very hard and takes a fine polish, so people have carved and built with it for thousands of years.",
+   "examples": [
+    "The rock hill in Lalbagh garden in Bengaluru is gneiss about 3 billion years old, and is a protected national geological monument.",
+    "At Mamallapuram in Tamil Nadu, sculptors of the 7th century CE carved whole temples and a huge scene of people and animals out of granite boulders where they lay.",
+    "The great temple at Thanjavur, finished in 1010 CE, is built of granite.",
+    "A dark rock from St Thomas Mount in Chennai was used for the tombstone of Job Charnock in Kolkata. In 1893 the geologist Thomas Holland named that kind of rock charnockite after him."
+   ],
+   "perspectives": [],
+   "one_view": "The ages of these rocks have been measured in several laboratories with atoms that keep time, as a later card explains.",
+   "art": "Rounded grey granite boulders with a carved stone temple among them, and a child's hand resting on the rock.",
+   "context": "This card shows that the ground under much of South India is some of the oldest rock on Earth."
+  },
+  {
+   "concept": "Sedimentary rock: grains that settled, were buried and stuck together",
+   "status": "defined",
+   "definition": "Sediment is loose material such as sand, mud and shells that settles in layers. Sedimentary rock forms when sediment is buried, pressed and cemented into stone.",
+   "description": "Rain, wind, ice and roots break rock into small pieces. Rivers carry the pieces away and drop them where the water slows down: on a river plain, in a lake, on the sea floor. Layer settles on layer. The weight of the upper layers presses the lower ones and squeezes out water. Water that seeps between the grains leaves minerals behind, and these minerals glue the grains together. This natural glue is called cement. After a very long time, sand has become sandstone and mud has become mudstone. In sandstone you can still see and feel the sand grains.",
+   "examples": [
+    "The red and pink sandstone of Rajasthan built the Hawa Mahal in Jaipur. Sandstone from Dholpur in Rajasthan built Rashtrapati Bhavan in Delhi.",
+    "The red colour of many sandstones is iron joined with oxygen, the same material as rust, coating the grains.",
+    "Rub two pieces of sandstone together and loose sand falls out.",
+    "The painted rock shelters of Bhimbetka in Madhya Pradesh are hollows in sandstone. People painted animals and hunters on their walls thousands of years ago."
+   ],
+   "perspectives": [],
+   "one_view": "Sediment can be watched settling in rivers and lakes today, and drilling into the sea floor shows it hardening with depth.",
+   "art": "A river carrying sand into a sea, with a cut-away of the sea floor showing loose sand at the top grading down into solid layered sandstone.",
+   "context": "This card explains the second of the three groups: rocks made of settled grains."
+  },
+  {
+   "concept": "Layers are pages, with the oldest at the bottom",
+   "status": "defined",
+   "definition": "In a stack of sedimentary layers that has not been overturned, each layer is younger than the one below it.",
+   "description": "A layer cannot settle on a layer that is not yet there. So the bottom layer of a stack was laid first and the top one last. This simple rule lets geologists read a cliff like a book, from the bottom up. A layer of sandstone with ripple marks says that shallow water moved here. A layer of mudstone says that the water was still. A layer with sea shells says that this place was once under the sea. Layers can later be tilted, bent into folds or even turned over, so geologists look for clues that show which way was up.",
+   "examples": [
+    "Road cuttings through hills often show layers as clear stripes.",
+    "The steps of the Deccan hills are layers too, though each is a lava flow and not sediment.",
+    "A stack of newspapers in a corner follows the same rule. The oldest paper is at the bottom."
+   ],
+   "perspectives": [
+    {
+     "who": "Ibn Sina, in the Book of Healing, written in Persia about 1027 CE",
+     "explanation": "He wrote that some stone forms when soft mud dries and hardens over a very long time, and that mountains are raised and then carved by water. He took shells in rock to be the remains of water animals."
+    },
+    {
+     "who": "Shen Kuo, in the Dream Pool Essays, written in China in 1088 CE",
+     "explanation": "He saw a band of sea shells in a cliff of the Taihang Mountains, hundreds of kilometres from the sea. He reasoned that the cliff had once been a seashore and that mud carried by rivers had built the land since."
+    },
+    {
+     "who": "Nicolas Steno, a Danish scientist working in Italy, in 1669",
+     "explanation": "He stated the rule plainly: layers are laid down flat, one upon another, and the lower is the older. Where layers are tilted, something moved them afterwards."
+    }
+   ],
+   "art": "A cliff with five coloured layers numbered 1 at the bottom to 5 at the top, with ripple marks in one layer and shells in another.",
+   "context": "This card gives the rule for reading a stack of rock layers, and credits three people who reasoned it out in three countries."
+  },
+  {
+   "concept": "Limestone and coal: rock made by living beings",
+   "status": "defined",
+   "definition": "Limestone is a sedimentary rock made mostly of calcite, much of it from the shells and skeletons of sea animals. Coal is a rock made from buried plants.",
+   "description": "Snails, clams, corals and many tiny sea creatures build their shells from a material dissolved in sea water. When they die, their shells fall to the sea floor. Over millions of years the shell mud piles up, is buried and hardens into limestone. So a limestone hill is largely made of the hard parts of beings who once lived. Coal began as thick layers of dead plants in swamps. The plants were buried before they could rot, and were pressed and heated for millions of years. Some rock is built by living beings while they are alive. Mats of bacteria in shallow water trap mud, layer upon layer, and build banded rocks called stromatolites.",
+   "examples": [
+    "Cement is made from limestone, so a concrete building is partly made from ancient shells.",
+    "The Belum caves in Andhra Pradesh and the long caves of Meghalaya were dissolved out of limestone by water.",
+    "Most of India's coal, mined in Jharkhand, West Bengal, Odisha and Chhattisgarh, formed from forests that grew more than 250 million years ago.",
+    "Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Much younger stromatolites are found in Rajasthan."
+   ],
+   "perspectives": [],
+   "one_view": "Shell pieces can be seen in limestone under a lens, and plant remains in coal under a microscope, so there is one honest view here.",
+   "art": "A sea floor with clams, snails and corals above a cut-away that shows shell mud grading down into solid limestone full of shell shapes.",
+   "context": "This card shows that living beings make rock, which blurs the line between the living world and the rock world."
+  },
+  {
+   "concept": "Fossils: the shapes of past life kept in rock",
+   "status": "defined",
+   "definition": "A fossil is the remains or the trace of a living being from the distant past, kept in rock.",
+   "description": "Suppose a sea animal dies and sinks into soft mud. More mud covers the body. The soft parts usually rot, but the shell or bones stay. As the mud hardens into rock, water seeping through may slowly replace the shell with minerals, grain by grain, keeping the shape exactly. Or the shell may dissolve and leave a hollow of the same shape, called a mould. Tracks, burrows and droppings can be kept too. These are called trace fossils. Almost all fossils are found in sedimentary rock. Melted rock would destroy them, and so would strong heat and squeezing.",
+   "examples": [
+    "Around Ariyalur in Tamil Nadu, the rocks hold shells and other remains of sea animals who lived there more than 66 million years ago, when the sea covered that land.",
+    "At Balasinor in Gujarat, people have found nests of dinosaur eggs and the bones of a meat-eating dinosaur named Rajasaurus.",
+    "At Thiruvakkarai in Tamil Nadu lie tree trunks that have turned to stone.",
+    "The shaligram stones of the Kali Gandaki river in Nepal, held sacred by many people, are fossils of coiled sea animals called ammonites."
+   ],
+   "perspectives": [
+    {
+     "who": "Mary Anning of Lyme Regis in England, who lived from 1799 to 1847",
+     "explanation": "She collected fossils from sea cliffs from childhood and sold them for a living. She found the first complete skeletons of several great sea reptiles and worked out what they were. The scientists who wrote about her finds seldom named her, and as a woman she could not join their society."
+    },
+    {
+     "who": "Birbal Sahni, who lived from 1891 to 1949",
+     "explanation": "He studied the fossil plants of India and showed how they could be used to work out the age of rocks and the past positions of the land. In 1946 he founded an institute for this work in Lucknow."
+    },
+    {
+     "who": "People for whom a fossil is sacred, such as those who honour the shaligram",
+     "explanation": "A fossil can be a record for a geologist and a holy object for a worshipper at once. The stone is the same. The questions asked of it differ."
+    }
+   ],
+   "art": "Four steps in a row: a shelled sea animal on the sea floor, the shell half buried in mud, the shell deep under many layers, and a cliff with the fossil shell showing.",
+   "context": "This card explains how the shape of a living being comes to be kept in stone."
+  },
+  {
+   "concept": "Fossils are rare: quick burial is needed, and most beings leave none",
+   "status": "defined",
+   "definition": "A body becomes a fossil only when it is buried quickly, before other beings eat it, water scatters it or air rots it.",
+   "description": "When an animal dies in a forest, others eat the body within days. Bones are gnawed, scattered and broken down by weather. Leaves rot into soil. For a shape to be kept, mud or sand must cover the body soon after death and keep air out. That happens in few places: a sea floor, a lake bed, a river in flood. Beings with shells and bones are kept far more often than soft beings such as worms and jellyfish. So the fossils in the rocks are a small and uneven sample of everyone who has lived. A missing fossil does not show that a being was missing.",
+   "examples": [
+    "In your own test, a print covered at once stays sharp, and a print left open and sprinkled with water is lost.",
+    "Sea animals with shells are common as fossils. Forest birds and insects are very rare.",
+    "Insects are sometimes kept whole in amber, which is hardened tree resin that trapped them and sealed out the air."
+   ],
+   "perspectives": [],
+   "one_view": "Scientists who study how bodies break down have watched this on beaches, in forests and in laboratories, so there is one honest view here.",
+   "art": "A split picture: on the left a leaf on open ground breaking up in rain, on the right the same leaf under a fresh layer of mud with its outline kept.",
+   "context": "This card explains why so few living beings become fossils, and links to the test you do at home."
+  },
+  {
+   "concept": "Sea shells on mountain tops: rock is lifted",
+   "status": "defined",
+   "definition": "Rock that formed on a sea floor can be pushed up, very slowly, to become high land.",
+   "description": "The rock at the very top of Mount Everest is limestone, and it holds the remains of sea animals. That rock formed under a sea. It is now more than 8,800 metres above the sea. The Earth's outer shell is broken into huge slabs, called plates, that move a few centimetres a year. The plate that carries India has been pushing into Asia for tens of millions of years. The sea floor that lay between them was squeezed, folded and lifted to make the Himalaya. The pushing has not stopped, and the mountains are still rising by some millimetres each year.",
+   "examples": [
+    "Ammonite fossils, who were sea animals, are found high in the Himalaya of Nepal, Uttarakhand and Spiti.",
+    "Layers that were laid flat on a sea floor can be seen bent into great folds on Himalayan mountainsides.",
+    "The fossils near Ariyalur lie on dry land in the middle of Tamil Nadu, far from today's shore."
+   ],
+   "perspectives": [],
+   "one_view": "Satellites now measure the movement of the plates and the rise of the Himalaya directly, so there is one honest view of this today.",
+   "art": "A mountain peak with a zoom-in circle showing shell fossils in the summit rock, and a small diagram of two slabs of land pushing together with folded layers between them.",
+   "context": "This card answers the puzzle the lesson opened with: how a sea shell comes to be on a mountain."
+  },
+  {
+   "concept": "Metamorphic rock: changed by heat and squeezing, without melting",
+   "status": "defined",
+   "definition": "Metamorphic rock forms when an older rock is heated and squeezed deep in the Earth until its minerals change, while the rock stays solid.",
+   "description": "The deeper you go into the Earth, the hotter it gets: about 25 degrees Celsius hotter for each kilometre down. The weight of the rock above also presses harder. When rock is buried deep, or caught where two plates push together, its crystals slowly regrow in new sizes and new arrangements. The rock never melts. It changes while solid, over a very long time. Limestone becomes marble, with larger, sparkling crystals. Sandstone becomes quartzite, so hard that it breaks through the grains instead of around them. Mudstone becomes slate, which splits into flat sheets. Granite becomes gneiss, with its minerals drawn out into bands.",
+   "examples": [
+    "The white marble of the Taj Mahal came from Makrana in Rajasthan, where it is still quarried.",
+    "Slate from the hills of Himachal Pradesh covers roofs there, and children once wrote on slates with a slate pencil.",
+    "Bread shows a small likeness. Dough put in a hot oven changes into something new without ever melting."
+   ],
+   "perspectives": [],
+   "one_view": "Laboratories have heated and squeezed rock samples and watched these changes happen, so there is one honest view here.",
+   "art": "Four pairs joined by arrows: limestone to marble, sandstone to quartzite, mudstone to slate, granite to banded gneiss.",
+   "context": "This card explains the third of the three groups: rocks that were changed while still solid."
+  },
+  {
+   "concept": "The rock cycle: any rock can become any other",
+   "status": "defined",
+   "definition": "The rock cycle is the set of slow changes by which rock is broken down, carried, buried, changed, melted and made again.",
+   "description": "No rock is finished. Granite on a hill is broken by rain, by heat and cold, and by the roots of plants. This breaking down is called weathering. Lichens, who are a fungus and an alga living as one, dissolve rock a little at a time. Rivers carry the grains to the sea. There they may become sandstone. Buried deeper, sandstone becomes quartzite. Deeper still, it may melt and later cool into a new igneous rock. Lifted up, that rock is worn down again. Any of the three kinds can become any of the three. One turn takes many millions of years.",
+   "examples": [
+    "The Ganga and the Brahmaputra together carry about a billion tonnes of sediment out of the Himalaya every year.",
+    "That sediment has built a pile on the floor of the Bay of Bengal that is the largest of its kind on Earth.",
+    "A grinding stone that has been used for many years has a hollow in it. The missing rock was worn off as fine powder."
+   ],
+   "perspectives": [
+    {
+     "who": "James Hutton, a Scottish farmer and scientist, in 'Theory of the Earth', 1788",
+     "explanation": "He saw land being worn into the sea and old sea floor lifted into land, round and round. He wrote that in the Earth he could find no trace of a beginning and no sign of an end."
+    },
+    {
+     "who": "The Tao Te Ching, chapter 78",
+     "explanation": "Nothing in the world is softer or weaker than water, the text says, yet nothing is better at wearing down what is hard and strong."
+    },
+    {
+     "who": "Planetary scientists who study the Moon and Mars",
+     "explanation": "The cycle is not the same everywhere. The Moon has no rain and no moving plates, so its rocks have sat almost unchanged for billions of years. Mars has mudstone laid down in ancient lakes, found by a rover, so part of the cycle once ran there."
+    }
+   ],
+   "art": "A circle of arrows joining three rocks labelled igneous, sedimentary and metamorphic, with small pictures on the arrows: rain and a river, burial and squeezing, melting and cooling.",
+   "context": "This card joins the three groups into one slow cycle."
+  },
+  {
+   "concept": "Reading a loose stone, and collecting without harm",
+   "status": "defined",
+   "definition": "Hardness is how well a mineral resists being scratched. A harder thing scratches a softer thing, and never the other way round.",
+   "description": "You can learn a lot from a small loose stone with your eyes, a fingernail and a steel spoon. Are there grains you can see? Are there layers or bands? Is there anything shaped like a shell or a leaf? Then test hardness. In 1812 the German scientist Friedrich Mohs ranked ten minerals from 1 to 10. Talc is 1 and diamond is 10. A fingernail is about 2 and a half. A steel spoon is about 5 to 6. Quartz is 7. So steel scratches marble, which is calcite at 3. Steel cannot scratch the quartz in granite. Collect with care, for your sake and the land's.",
+   "examples": [
+    "Pick up only small, loose stones from open ground, a roadside heap or a riverbank, and wash your hands afterwards.",
+    "Never break a rock with a hammer or by throwing it. Sharp chips fly, and they can blind an eye.",
+    "Never climb a cliff or go into a quarry or a mine to collect. Rock falls without warning.",
+    "Never take stones or fossils from a national park, a sanctuary, a fossil park, a temple or any old monument. Take a photograph and leave them for the next person."
+   ],
+   "perspectives": [],
+   "one_view": "The scratch test gives the same order for everyone, and the safety rules come from real injuries, so there is one honest view here.",
+   "art": "A child's hands scratching a white stone with a steel spoon on a newspaper, with a small row of stones in an egg tray, each with a paper label.",
+   "context": "This card shows how to study a stone yourself, and how to collect safely and lawfully."
+  },
+  {
+   "concept": "How old is a rock? Atoms that keep time",
+   "status": "defined",
+   "definition": "Some kinds of atom change into other kinds at a steady, known rate. By measuring how much has changed inside a crystal, scientists can tell how long ago the crystal formed.",
+   "description": "An atom is one of the tiny particles that everything is made of. Atoms of uranium slowly change into atoms of lead. In 4.5 billion years, half of any amount of the common kind of uranium becomes lead. A crystal called zircon takes uranium into itself when it forms, and takes no lead. So any lead found inside a zircon was once uranium. Measure the two amounts, and you know how long the crystal has existed. By this method the oldest known rock on Earth, in Canada, is about 4 billion years old. The Earth itself is about 4.54 billion years old. What time itself is, science has not settled. Clocks and atoms measure it, and nobody has yet said what it is.",
+   "examples": [
+    "In 1956 the American scientist Clair Patterson measured lead in meteorites, which are rocks fallen from space, and found the age of the Earth.",
+    "Tiny zircon crystals from Australia are about 4.4 billion years old, older than any whole rock.",
+    "Zircon crystals about 4.2 billion years old have been reported from rock in Odisha."
+   ],
+   "perspectives": [
+    {
+     "who": "James Ussher, an Irish archbishop, in 1650",
+     "explanation": "He added up the ages of people named in the Bible and placed the making of the world in 4004 BCE. Many people in Europe accepted this for two centuries."
+    },
+    {
+     "who": "The Vishnu Purana, book 1, chapter 3",
+     "explanation": "The text counts time in vast cycles. One day of Brahma, called a kalpa, is given as 4.32 billion years. The number is close in size to the measured age of the Earth. It was reached by counting cycles and not by measuring rocks."
+    },
+    {
+     "who": "Lord Kelvin, a British physicist, in the 1860s",
+     "explanation": "He worked out how long a melted Earth would take to cool and got between 20 and 100 million years. His sums were careful. He did not know that changing atoms inside the Earth keep giving off heat, so his answer was far too small."
+    },
+    {
+     "who": "Geologists today, following Arthur Holmes and Clair Patterson",
+     "explanation": "Several different kinds of changing atom give the same ages for the same rocks. That agreement is why the age of about 4.54 billion years is trusted."
+    }
+   ],
+   "art": "A zircon crystal drawn three times, at formation, at half time and now, with green dots for uranium slowly replaced by grey dots for lead.",
+   "context": "This card explains how the huge ages in this lesson are measured, and how the answer changed over time."
+  },
+  {
+   "concept": "What killed the dinosaurs: the Deccan lava, a rock from space, or both?",
+   "status": "debated",
+   "definition": "About 66 million years ago, about three-quarters of the kinds of animals and plants on Earth died out, including all dinosaurs except the birds. Scientists disagree about the main cause.",
+   "description": "Two huge events happened close together in time. The Deccan lava was pouring out in India, releasing gases that could heat, cool and poison the air and the sea. And a rock from space, about 10 kilometres across, struck the Earth where Mexico is today. Around the world there is a thin layer of clay of that age which is rich in a metal called iridium, rare on Earth and common in rocks from space. The buried crater has been found. Both events are real. The argument is about which did the killing.",
+   "examples": [
+    "The iridium layer has been found at more than a hundred places around the world.",
+    "The crater, called Chicxulub, is about 180 kilometres across and lies buried under the coast of Mexico."
+   ],
+   "perspectives": [
+    {
+     "who": "Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel, in 1980",
+     "explanation": "They found the iridium layer and proposed that a great rock from space struck the Earth. The dust and soot would have blocked the Sun for months, so plants died, and then the animals who ate them."
+    },
+    {
+     "who": "Gerta Keller, a geologist at Princeton University, with Indian geologists who study the Deccan",
+     "explanation": "She argues that the Deccan eruptions were the main cause. Her studies of tiny sea fossils suggest that life was already in trouble before the impact, and that the largest lava flows came very close to the time of the dying."
+    },
+    {
+     "who": "Many geologists today",
+     "explanation": "They think the impact was the final blow to a world that the eruptions had already strained. A large study in 2020 found that the impact fits the timing of the dying better than the eruptions do. The question is not closed."
+    }
+   ],
+   "art": "A split scene: on the left, lava pouring across a plain under a smoky sky, on the right a bright streak falling towards a sea, with a thin dark layer drawn in a cliff between them.",
+   "context": "This card gives a live debate among scientists, in which India's own rocks are part of the evidence."
+  },
+  {
+   "concept": "The Earth is the source of our materials: stone, sand, salt and metals",
+   "status": "defined",
+   "definition": "Almost every material that is not grown comes out of the Earth. An ore is rock that holds enough of a metal to be worth mining.",
+   "description": "Look around a room. The steel of a spoon began as iron ore, a red-brown rock. The aluminium of a pressure cooker began as a reddish rock called bauxite. Copper wire began as copper ore. Glass is melted sand. Bricks and clay pots are baked clay. Cement is made from limestone. Salt is dried from sea water or dug as rock salt. A phone holds more than thirty different materials from rocks, including copper, gold and lithium. To get a metal, people dig the ore, crush it and heat it strongly until the metal separates. All of this takes a great deal of energy.",
+   "examples": [
+    "Iron ore is mined around Ballari in Karnataka and in Odisha. Bauxite is mined in Odisha.",
+    "The Kolar Gold Fields in Karnataka were among the deepest mines in the world, going down about 3 kilometres, before they closed in 2001.",
+    "At Zawar near Udaipur in Rajasthan, miners and metal workers were making zinc metal on a large scale by about the 12th century CE, hundreds of years before anyone in Europe could.",
+    "Steel makers in South India made a famous hard steel in small clay pots more than two thousand years ago. It was sold far across the sea."
+   ],
+   "perspectives": [
+    {
+     "who": "Kautilya's Arthashastra, book 2, chapter 12, on the work of the director of mines",
+     "explanation": "This Indian text on running a state, about two thousand years old, tells how to recognise ores of gold, silver, copper and iron by their colour, weight and other signs. It treats mines as a main source of a kingdom's strength."
+    },
+    {
+     "who": "The Dongria Kondh people of the Niyamgiri hills in Odisha",
+     "explanation": "The hill is their home and the home of Niyam Raja, whom they honour. For them the hill is a relative to be cared for. In 2013 all twelve village councils that were asked voted against a bauxite mine there."
+    }
+   ],
+   "art": "A kitchen shelf with a steel spoon, an aluminium pressure cooker, a copper wire, a glass tumbler, a clay pot and a phone, each joined by a thin line to a small picture of the rock it came from.",
+   "context": "This card teaches that the Earth is the source of many useful materials, including metals."
+  },
+  {
+   "concept": "Oil, natural gas and coal: old life, buried and heated",
+   "status": "defined",
+   "definition": "Oil and natural gas formed from the remains of tiny sea beings buried in mud. Coal formed from buried plants. All three are called fossil fuels.",
+   "description": "Tiny living beings drift in the sea in vast numbers. When they died, their remains sank into the mud of the sea floor. More mud buried them. Deep down, at about 60 to 120 degrees Celsius, their remains slowly changed into oil over millions of years. Where it was hotter, they changed into natural gas. Oil and gas do not lie in underground lakes. They sit in the tiny holes of rocks such as sandstone, the way water sits in a sponge. People drill down and pump them out. Petrol, diesel, cooking gas and most plastics are made from them. They form over millions of years and are used up in a few hundred. Burning them adds a gas to the air that is heating the Earth.",
+   "examples": [
+    "India's first oil well was drilled at Digboi in Assam in 1889.",
+    "Since the 1970s India has pumped oil and gas from under the sea floor west of Mumbai.",
+    "The CNG in a bus or an autorickshaw is natural gas squeezed into a tank.",
+    "A coal seam, which is a layer of coal, can be many metres thick. Each metre was once many metres of dead plants."
+   ],
+   "perspectives": [],
+   "one_view": "How fossil fuels form, and that burning them heats the Earth, are both agreed by scientists. What to do about it is a matter of many views.",
+   "art": "A cut-away of sea and rock in three time steps: tiny beings sinking to the sea floor, mud burying them, and a drill reaching dark oil held in the pores of a sandstone layer.",
+   "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out."
+  },
+  {
+   "concept": "Mining: who digs, who pays the cost, and who decides",
+   "status": "debated",
+   "definition": "Mining gives everyone the materials of daily life. It also changes land for ever and can harm the people who do the digging and the people who live nearby.",
+   "description": "Everything in the last two cards was dug by someone. Mining and quarrying are hard and risky work. Fine rock dust, breathed in for years, damages the lungs. Many sandstone workers in Rajasthan have fallen ill this way, with a disease called silicosis. In parts of Jharkhand and Bihar, children have been found working in small mica mines when they should be in school. A mine also removes forest and farmland, and often the land belongs to Adivasi communities. None of this is a child's fault, and nobody can live without mined materials. The honest question is how to mine less, more safely and more fairly.",
+   "examples": [
+    "Wet cutting and masks keep rock dust out of workers' lungs.",
+    "Melting old aluminium to use again takes about one-twentieth of the energy of making it from ore.",
+    "River sand for concrete is dug faster than rivers bring it, which lowers riverbeds and harms the fish and plants who live there."
+   ],
+   "perspectives": [
+    {
+     "who": "Mining engineers and government planners",
+     "explanation": "Houses, railways, hospitals, phones and solar panels all need mined materials. A country that does not mine must buy from others who do. Modern rules can make mines far safer than before."
+    },
+    {
+     "who": "Mine workers' unions and doctors who treat lung disease",
+     "explanation": "Rules help only when they are followed. Many workers are hired by the day in small quarries, with no masks and no health checks. The people who take the most risk are paid the least."
+    },
+    {
+     "who": "Adivasi communities such as the Dongria Kondh, and those who study forests",
+     "explanation": "A hill is a home for people, animals, trees and streams. Once it is removed, no payment brings it back. The people who live on the land should decide."
+    },
+    {
+     "who": "Engineers who work on recycling",
+     "explanation": "Old phones, cables and cans already hold refined metal. Collecting and melting them is sometimes called mining the city, and it reduces the need for new mines, though it cannot yet replace them."
+    }
+   ],
+   "art": "A stone quarry with workers in masks and helmets cutting stone under a spray of water, and a forested hill with a village behind.",
+   "context": "This card looks honestly at what it costs to take materials from the Earth, with several views and no blame on the family."
+  },
+  {
+   "concept": "What counts as a rock or a mineral? Ice, coal, glass and the edges of the words",
+   "status": "idea",
+   "definition": "The words rock and mineral have working definitions that fit most cases. Some cases sit on the edge, and scientists have settled them by agreement.",
+   "description": "A mineral is usually defined as a natural solid with its particles in a regular pattern. By that rule, ice is a mineral, and a glacier, which is a mass of ice crystals, is a rock. Coal is called a rock, though it is made of plant remains and not of minerals. Obsidian is called a rock, though it is a glass with no crystals at all. Stranger still, most kinds of mineral exist only because of living beings. The American scientist Robert Hazen and his colleagues proposed in 2008 that about two-thirds of the kinds of mineral on Earth could not have formed until life had filled the air with oxygen. So is a rock alive? What do you think the word should cover?",
+   "examples": [
+    "The mineral of your bones and teeth is very like a rock mineral called apatite.",
+    "A pearl is layers of mineral laid down by a living oyster.",
+    "Rock salt, called sendha namak, is a rock that people eat."
+   ],
+   "perspectives": [
+    {
+     "who": "The International Mineralogical Association, which keeps the official list of minerals",
+     "explanation": "It accepts ice as a mineral. It does not accept materials made directly by living beings, such as a pearl, unless natural processes in the ground have also acted on them."
+    },
+    {
+     "who": "Robert Hazen and colleagues, in a paper of 2008",
+     "explanation": "Minerals have a history that is tied to life. The young Earth had perhaps a few hundred kinds. Today about six thousand are known, and life made most of them possible."
+    },
+    {
+     "who": "Many peoples of the world, such as the Anangu of central Australia, for whom the great rock Uluru is sacred",
+     "explanation": "A rock or a hill can be an ancestor, a relative or a person, to be greeted and cared for. On this view the question of whether a rock is alive was answered long ago."
+    }
+   ],
+   "art": "A row of five things with question marks above them: an ice cube, a lump of coal, a piece of black volcanic glass, a pearl and a tooth.",
+   "context": "This card shows where the definitions of rock and mineral run out, and invites the child to question them."
+  },
+  {
+   "concept": "Did life begin on rock?",
+   "status": "idea",
+   "definition": "Nobody knows how life began. Several leading ideas place the beginning at a meeting of rock and water.",
+   "description": "The oldest signs of life are about 3.5 billion years old, and they are in rock. So life began early, on a young Earth of rock, water and gases. One idea is that life began at vents on the deep sea floor. There, hot water rich in minerals flows out of the rock and builds chimneys full of tiny holes. The holes could have held the first chemicals close together. Another idea is that life began in shallow pools on volcanic land, which dried out and filled again. Drying pushes small molecules to join into long ones. A molecule is a group of atoms joined together. Science has no agreed definition of life, so even what counts as the beginning is not settled.",
+   "examples": [
+    "In 2000, scientists found a field of tall white mineral chimneys on the floor of the Atlantic Ocean and named it the Lost City.",
+    "Clay minerals have surfaces on which small molecules line up and join."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Russell and William Martin, from the 1990s onwards",
+     "explanation": "Life began in the mineral chimneys of sea-floor vents. The rock supplied the energy, the metals and the tiny chambers that the first living chemistry needed."
+    },
+    {
+     "who": "David Deamer and Bruce Damer",
+     "explanation": "Life began in pools on land beside volcanoes. Sea water is too salty and too wide for the first molecules to gather, while a pool that dries and refills presses them together again and again."
+    },
+    {
+     "who": "Rig Veda 10.129, the Nasadiya hymn",
+     "explanation": "The hymn asks where this creation came from and who can truly know. It ends by saying that perhaps even the one who looks down from the highest heaven does not know."
+    }
+   ],
+   "art": "A split picture: on the left a tall mineral chimney on a dark sea floor with shimmering water rising, on the right a steaming pool on volcanic rock under an early sky.",
+   "context": "This card follows rocks out to one of the biggest open questions in science."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The rock of the ocean floor is basalt, and it is young compared with the rock of the continents.",
+   "evidence": "Ships have drilled into the sea floor in every ocean. Nowhere is its basalt older than about 200 million years, while rock on the continents is as old as 4 billion years. New sea floor is made at long cracks in mid-ocean, and old sea floor sinks back into the Earth at the edges of the plates."
+  },
+  {
+   "text": "Solid rock can bend. Squeezed slowly, deep down and hot, layers fold instead of breaking.",
+   "evidence": "Folded layers can be seen in road cuttings and on mountainsides in the Himalaya and the Aravalli hills. In laboratories, rock samples that are squeezed slowly at high temperature flow and fold, while the same rock struck quickly when cold shatters."
+  },
+  {
+   "text": "The oldest rocks we can hold came from space.",
+   "evidence": "Meteorites dated by several kinds of changing atom give ages of about 4.57 billion years. That is older than any rock formed on Earth, because the Earth's own first rocks were melted and remade."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Earth's plates have been moving since very soon after the Earth formed, more than 4 billion years ago.",
+   "who": "Michelle Hopkins, Mark Harrison and Craig Manning, in a study of very old zircon crystals from Australia, published in 2008",
+   "for": "Tiny grains trapped inside the 4-billion-year-old crystals formed under conditions like those found today where one plate sinks beneath another.",
+   "against": "Robert Stern and others reply that the clear signs of plates sinking, such as certain metamorphic rocks, appear only in rock younger than about 1 billion years. They think the early Earth had a single unbroken lid of rock.",
+   "status": "debated",
+   "context": "This is here because the moving plates drive the rock cycle, and nobody yet knows when the cycle as we know it began."
+  },
+  {
+   "claim": "We are living in a new chapter of rock time, made by people, called the Anthropocene.",
+   "who": "The chemist Paul Crutzen, who proposed the name in 2000, and a working group of geologists who studied the idea for fifteen years",
+   "for": "Layers now forming everywhere hold plastic, concrete, ash from burnt fuels and traces of nuclear bomb tests. A geologist far in the future could find our time as a clear line in the rock.",
+   "against": "In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. They said that a start in the 1950s is too recent and too sharp, because people have been changing the Earth for thousands of years, at different times in different places.",
+   "status": "debated",
+   "context": "This is here to show that the pages of rock are still being written, and that scientists argue about how to name the newest page."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Granite can become sand, then sandstone, then quartzite, then melt and become granite again. Through all of that, is anything the same rock?",
+   "kind": "deep",
+   "hint": "Decide what you would follow to find out: the grains, the atoms, the shape or the name."
+  },
+  {
+   "q": "Most beings who ever lived left no fossil. How much can we truly say about the living world of the past?",
+   "kind": "deep",
+   "hint": "Think about which kinds of beings and which kinds of places are most likely to be kept, and which are most likely to be missing."
+  },
+  {
+   "q": "A hill holds the ore for a million cooking pots, and it is also the home and the sacred place of a people. Who should decide what happens to the hill?",
+   "kind": "big",
+   "hint": "List everyone who would gain and everyone who would lose, including those who are not people and those not yet born."
+  },
+  {
+   "q": "The oldest layer is at the bottom, unless the stack has been turned over. How could you tell if a pile of rock layers is upside down?",
+   "kind": "deep",
+   "hint": "Think of things that have a top and a bottom when they form, such as ripples, footprints and burrows."
+  },
+  {
+   "q": "Oil took millions of years to form and people are burning it in a few hundred. What do we owe the people who will live after it is gone?",
+   "kind": "big",
+   "hint": "Imagine a child of your age living two hundred years from now, and what that child would want to ask us."
+  },
+  {
+   "q": "By the geologists' rule, ice is a mineral and a glacier is a rock. Does that change what you think a rock is?",
+   "kind": "deep",
+   "hint": "Write your own rule for the word rock, then test it on ice, coal, glass and a brick."
+  },
+  {
+   "q": "Stone tools last more than a million years, and the hands that made them leave nothing. What will the rocks keep of our own time?",
+   "kind": "big",
+   "hint": "Go through one day's rubbish and ask of each thing: would this survive being buried in mud?"
+  },
+  {
+   "q": "A rock looks perfectly still, yet it is being worn, carried and changed. Is doing something very slowly different from doing nothing?",
+   "kind": "deep",
+   "hint": "Ask how long you would have to watch, and who or what could watch for that long."
+  },
+  {
+   "q": "Some peoples greet a hill as a relative. Geologists read the same hill as a record. Can both be right at once?",
+   "kind": "big",
+   "hint": "Ask what question each of them is trying to answer about the hill."
+  }
+ ],
+ "story": {
+  "title": "Three Birthdays for One Stone",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mamallapuram, Tamil Nadu. The people are imagined. What is real: Mamallapuram is a town of stone carvers. The granite and related rock there formed more than two billion years ago. The Shore Temple was built about 1,300 years ago, and salt wind from the sea has worn its carvings. Carvers do test a block by wetting and tapping it, and by tradition the eyes of a figure are cut last. Tooth enamel is a mineral. What the sea thinks is, of course, the old woman's way of speaking.",
+  "text": [
+   "In Mamallapuram the sound of the morning is tink, tink, tink. All along the road, sculptors sit under palm-leaf shades and cut elephants, gods and grinding stones out of granite. Kayal, who was nine, swept the stone chips at Ponni akka's shed before school and was paid in stories.",
+   "That morning a young woman with a notebook and a hand lens was crouched beside Ponni akka's newest piece, a sitting bull as long as Kayal's arm. Her name was Zoya, and she was studying geology in Hyderabad.",
+   "'How old is he?' Zoya asked, half to herself.",
+   "'Three weeks,' said Kayal proudly. 'I watched him come out.'",
+   "'More than two thousand million years,' said Zoya at the same moment.",
+   "They stared at each other. Dinesh, who was seven and followed Kayal everywhere, looked from one to the other and waited to see who would win.",
+   "Zoya held her lens over the bull's flank. 'Look. Grey glassy grains, pinkish ones, black specks. These crystals grew when melted rock cooled, many kilometres under the ground. Grains this big need a very long, slow cooling. It happened before there was one animal or one plant on the land. Then the rock above wore away, grain by grain, until the deep rock lay at the surface, and Ponni akka's chisel found it.'",
+   "Ponni akka did not look up from her work. 'She is right, and Kayal is right,' she said. 'The stone is old. The bull is three weeks. I will tell you a third thing. Before I cut, I wet the block and tap it and listen. A block with a hidden crack sounds dull. The grain runs one way, and the chisel must follow it. I can cut only the bull that this stone allows. So some of him was settled before I was born.'",
+   "'Then the stone made the bull?' said Dinesh.",
+   "'We made him together,' said Ponni akka.",
+   "After school Zoya walked with the children to the Shore Temple. Mariamma paati sat mending a net in its shadow, as she had done most afternoons of her life. On the side that faced the sea, the carved figures were as smooth as soap that has been used for a month.",
+   "'My grandmother said you could once count their fingers,' said Mariamma paati. 'The wind carries salt. The salt gets into the stone, and the stone lets go, one grain at a time.'",
+   "'About thirteen hundred years of wind did that,' said Zoya.",
+   "Kayal picked up a handful of beach sand. 'Where do the grains go?'",
+   "'Look at what you are holding,' said Zoya, and gave her the lens. The sand was full of clear glassy grains, like the grey ones in the bull. 'Much of a beach is grains that came out of rock like this. Rivers carried most of them here. If this sand is buried deep for long enough, the grains will be pressed and stuck into sandstone. Pushed deeper and heated, the sandstone changes again. If it melts, it can cool into granite.'",
+   "Kayal thought it through slowly. The bull had not really started three weeks ago. The granite had not really started two thousand million years ago either, because some older rock had melted to make it. And the bull would not stop. He would lose his horns to the wind and turn to sand, and the sand would go on to be something else.",
+   "'Then what is his birthday?' she said. 'Everybody has one.'",
+   "'Geologists pick one,' said Zoya. 'We say a rock's age is the time since its crystals last formed. It is a useful rule. But it is a rule we chose.'",
+   "'My rule is the day I cut the eyes,' said Ponni akka's voice in Kayal's head. That was always the last thing she carved.",
+   "Mariamma paati pulled a knot tight. 'Ask the sea,' she said. 'The sea thinks nothing has a birthday. Things only come in and go out.'",
+   "'I have a birthday,' said Dinesh. 'In June.'",
+   "'You do,' said Zoya. 'And the hard part of your teeth is a mineral. The calcium in it was in rock before it was in a plant or in milk.' Dinesh shut his mouth and felt his teeth with his tongue for a long time.",
+   "Kayal went home with one chip from the bull in her pocket, sharp-edged and glittering. Three weeks old, she thought. Or two thousand million years. Or older than that, or not finished yet. She could not decide which to write on the label, so she wrote all of them."
+  ],
+  "epiphany": "Kayal sees that the age of a thing depends on which beginning we choose to count from. The crystals, the carved shape and the grains each have a beginning of their own, and none of them is the first.",
+  "ask": [
+   "How old is the bull? Give your answer, and say which beginning you chose to count from.",
+   "Ponni akka says some of the bull was settled before she was born. What did the stone bring to the bull, and what did she bring?",
+   "If the calcium in your teeth was once in rock, what does your own birthday count from?"
+  ],
+  "art": [
+   "A woman sculptor under a palm-leaf shade carving a granite bull with a chisel, while a girl with a broom and a young woman with a hand lens look on.",
+   "A weathered stone temple beside the sea, its carvings worn smooth, with an old woman mending a fishing net in its shadow.",
+   "A girl's open palm holding beach sand under a hand lens, with clear glassy grains showing in the magnified circle."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1780s the most respected teacher of rocks in Europe was Abraham Werner, at a mining school in Saxony, Germany. He taught that all rocks, even granite and basalt, had settled out of a great ocean that once covered the Earth. The idea was believable. Many rocks lie in layers, and many hold sea shells. Students came from many countries and carried his teaching home. In France, Nicolas Desmarest had already followed columns of basalt back to old volcanoes, and so linked basalt to lava. In Scotland, James Hutton went looking for a place where granite met other rock. In 1785, in a valley called Glen Tilt, he found veins of pink granite pushing up into darker, older rock, like fingers into clay. Granite must have been liquid, and it was younger than the rock it entered. Around 1800 his friend James Hall melted basalt in a furnace. Cooled fast, it became glass. Cooled slowly, it became rock with crystals again. Within a few decades, even Werner's own students accepted that some rocks are born from heat. The miners and quarry workers who dug out the samples for all of them are not named in the books.",
+  "who": "Abraham Werner, Nicolas Desmarest, James Hutton, James Hall, and the miners and quarry workers who supplied their samples",
+  "when": "The 1760s to the early 1800s",
+  "wrong_idea": "All rocks settled out of an ancient ocean. It was believable because so many rocks lie in layers and hold sea shells, and because nobody had watched granite form."
+ },
+ "roots": {
+  "context": "We have been learning how rocks form, change and keep fossils. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Buried Print Test, the leaf print left open was gone after the water, and the print covered at once stayed sharp. A living being becomes a fossil only when mud covers the body quickly, and that is rare. So the rocks hold the shapes of very few of the beings who have lived. When no fossil is found in a rock, we cannot say that nobody lived there.",
+   "habit": "We treat what has been found as if it were all there was. 'No trace was found' quietly turns into 'nothing was there'. The habit makes the past look emptier and simpler than it was.",
+   "evidence": "Two prints were made in the same dough with the same leaf. Only the way they were covered differed, and only one could still be read the next day."
+  },
+  "three": {
+   "who_am_i": "The mineral in your bones and teeth was rock before it was soil, a plant and food. For some years, a small part of the Earth's rock is moving about as you. And most of what you think and do each day will leave no mark anywhere, just as most lives left no fossil. That does not make it less real.",
+   "what_is_life": "Living beings build rock, as limestone and coal show. Rock, broken into soil, builds living beings. The story of life and the story of rock cannot be told apart from each other, and life is far larger than the small part of it that the rocks have kept.",
+   "what_is_this_world": "The ground looks finished and still. It is a record that is still being written, with most of its pages missing, and it is on its way to becoming something else. A mountain is one stage of sand, and sand is one stage of a mountain."
+  },
+  "thread": "Your test showed how easily a shape is lost and how much luck it takes to keep one. Every fossil in every museum is a piece of such luck. So what we know of the past is true, and it is a small window. The same care applies to rocks themselves: granite, sandstone and marble are names for stages, and each is turning into another too slowly for us to see. Consciousness is the ground from which rock and life both arise, and the living being and the stone that keeps her shape are that one ground in two forms. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Udana 6.4, in the Buddhist Pali Canon",
+    "teaching": "The Buddha tells of a king who has an elephant shown to people who have been blind from birth. One touches the ear, one the tusk, one the leg, one the tail. Each then says what an elephant is like, and each is sure, and they quarrel.",
+    "link": "A geologist with a handful of fossils is touching one part of a very large animal. The lesson's test shows why the part is small: most shapes are never kept. The story warns against taking the part for the whole. Jain teachers use the same story for their teaching of many-sidedness, called anekantavada."
+   },
+   {
+    "source": "Dhammapada, verse 277",
+    "teaching": "All things that are put together pass away. One who sees this with understanding grows calm in the face of sorrow.",
+    "link": "The rock cycle shows this of the hardest things we know. Granite, the rock people choose when they want something to last, is on its way to becoming sand. The verse draws a lesson for the heart. The geology only shows that the statement holds for stone."
+   },
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer than water, yet nothing is better at overcoming the hard and strong.",
+    "link": "Weathering is exactly this: rain and rivers take mountains apart. The text uses it to teach about gentleness. The lesson's science agrees about the water and is silent about the gentleness."
+   }
+  ],
+  "science": [
+   {
+    "text": "The calcium, silicon, oxygen and iron in rocks, and in your body, were made inside stars. Margaret Burbidge, with Geoffrey Burbidge, William Fowler and Fred Hoyle, showed in 1957 how stars make these atoms.",
+    "status": "settled"
+   },
+   {
+    "text": "Most of the kinds of mineral on Earth may exist only because living beings changed the air and water.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka thinkers of ancient India, and many scientists today",
+   "view": "A rock is atoms arranged in crystals, and nothing more. Rock does not keep a record. We are the ones who read marks in it and call them a record. To speak of rock and life as one ground is to add a story that the evidence does not ask for."
+  },
+  "practice": {
+   "title": "Holding old time",
+   "mins": 3,
+   "say": "Hold a small stone in your palm, or lay your hand flat on a stone floor or a kitchen counter. Close your eyes. Feel how cool and heavy the stone is. Breathe in and out slowly three times. Think: this was once sand in a river, or melted rock deep underground. Take one breath. Think: one day this will be sand again. Take one breath. Now run your tongue over your teeth, and think: this is mineral too. Open your eyes.",
+   "kid": "Hold a small stone, or put your hand flat on a stone floor. Close your eyes. Feel how cool and heavy the stone is. Breathe slowly three times. Think of what the stone once was. Think of what the stone will become. Feel your teeth with your tongue. They are mineral too."
+  },
+  "ask": [
+   "If most beings left no trace, how sure can anyone be about who lived long ago?",
+   "Is there anything you can think of that is not on its way to becoming something else?",
+   "Your teeth are mineral and your thoughts leave no fossil. Which of the two is more you?"
+  ],
+  "art": "A child's hand holding a small speckled stone, with faint pictures inside the stone of a river, a volcano, a shell and a star."
+ },
+ "open_questions": [
+  {
+   "q": "When did the Earth's plates begin to move?",
+   "why_open": "Almost no rock survives from the Earth's first 500 million years, because the rock cycle has remade it. Scientists must reason from a few tiny crystals, and they read those crystals in different ways."
+  },
+  {
+   "q": "Did life begin at vents on the sea floor, in pools on land, or somewhere else?",
+   "why_open": "No rocks survive from the time and place where life began, and nobody has yet made a living cell from simple chemicals in a laboratory. Each idea explains some steps and not others."
+  },
+  {
+   "q": "How much of the great dying 66 million years ago was caused by the Deccan lava, and how much by the rock from space?",
+   "why_open": "The two events happened within a few hundred thousand years of each other. Dating rocks that old to within a few thousand years is at the edge of what laboratories can do."
+  },
+  {
+   "q": "What is the deep inside of the Earth really like?",
+   "why_open": "The deepest hole ever drilled went down about 12 kilometres, and the centre of the Earth is more than 6,000 kilometres down. Everything deeper is worked out from earthquake waves, from laboratory tests and from rocks that volcanoes bring up."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, no age-gating, India first, underdogs credited"
+  ],
+  "science": [
+   "Cambridge Primary Science, Stage 3: the Earth as the source of many useful materials, including oil, natural gas and metals",
+   "Geological Survey of India: national geological monuments, the Deccan Traps and the Peninsular Gneiss",
+   "James Hutton, 'Theory of the Earth', 1788",
+   "Clair Patterson, 'Age of meteorites and the Earth', Geochimica et Cosmochimica Acta, 1956",
+   "Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel, 'Extraterrestrial cause for the Cretaceous-Tertiary extinction', Science, 1980",
+   "Gerta Keller and colleagues, studies of Deccan volcanism and the end-Cretaceous extinction",
+   "Robert Hazen and others, 'Mineral evolution', American Mineralogist, 2008",
+   "Michelle Hopkins, Mark Harrison and Craig Manning, Nature, 2008, on Hadean zircons",
+   "Shanti Pappu and others, Science, 2011, on the early stone tools of Attirampakkam, Tamil Nadu"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The main investigation uses atta dough, a leaf with clear veins or a coin, and a little dry flour or turmeric between layers so that they part cleanly. It works in any season in a city flat and needs no stones. Rock collecting is kept outside the core path. Any collecting step must repeat the safety rules on the card: loose small stones only, no hammering or breaking, no cliffs, quarries or mines, nothing from protected places or monuments, and hands washed afterwards. Mining is described truthfully and without graphic detail. No scratch test on glass is used. The fact about stone tools near Chennai, about 1.5 million years old, is used only in a big question and should be checked before any other part builds on it.",
+  "main_investigation": "The Buried Print Test: press the same leaf into three flat pieces of atta dough. Cover one print at once with a dusting of dry flour and a second layer of dough. Leave one open on a plate. Leave one open and sprinkle a spoon of water over it three times in an hour. The next day, uncover them and compare which print can still be read.",
+  "verify": [
+   "Lava between about 700 and 1,200 degrees Celsius",
+   "James Hall's furnace experiments on basalt, around 1800",
+   "Deccan Traps: about 66 million years old, about 5 lakh square kilometres, more than 2 km thick near the Western Ghats, and the Swedish origin of the word trap",
+   "Kailasa temple at Ellora, 8th century CE",
+   "St Mary's Islands columnar volcanic rock",
+   "South Indian granite and gneiss about 2.5 to 3.4 billion years old, and the Lalbagh rock about 3 billion years old",
+   "Mamallapuram carvings, 7th century CE, and the Thanjavur temple finished in 1010 CE, in granite",
+   "Charnockite named by Thomas Holland in 1893 after Job Charnock's tombstone",
+   "Hawa Mahal in sandstone, and Dholpur sandstone in Rashtrapati Bhavan",
+   "Bhimbetka shelters in sandstone",
+   "Ibn Sina, Book of Healing, about 1027 CE, on stones and mountains",
+   "Shen Kuo, Dream Pool Essays, 1088 CE, on shells in the Taihang Mountains",
+   "Nicolas Steno, 1669",
+   "Belum caves in limestone, and Indian coal more than 250 million years old",
+   "Stromatolites about 3.5 billion years old in Australia, and stromatolites in Rajasthan",
+   "Ariyalur sea fossils older than 66 million years, Balasinor dinosaur eggs and Rajasaurus, Thiruvakkarai fossil wood",
+   "Shaligram stones as ammonite fossils from the Kali Gandaki",
+   "Mary Anning, 1799 to 1847, and Birbal Sahni, 1891 to 1949, with his institute founded in 1946",
+   "Summit rock of Everest is limestone with sea fossils, and the Himalaya rise some millimetres a year",
+   "Temperature rises about 25 degrees Celsius for each kilometre of depth",
+   "Makrana marble in the Taj Mahal",
+   "Ganga and Brahmaputra carry about a billion tonnes of sediment a year, and the Bengal Fan is the largest of its kind",
+   "Hutton, 'Theory of the Earth', 1788, and his words about no beginning and no end",
+   "Tao Te Ching chapter 78",
+   "Mars mudstone found by a rover",
+   "Mohs scale, 1812: fingernail about 2.5, steel about 5 to 6, calcite 3, quartz 7",
+   "Uranium half-life about 4.5 billion years, oldest rock about 4 billion years in Canada, zircons of 4.4 billion years in Australia and about 4.2 billion years in Odisha, age of the Earth 4.54 billion years",
+   "Clair Patterson, 1956. Ussher, 1650, 4004 BCE. Kelvin's estimate of 20 to 100 million years",
+   "Vishnu Purana book 1 chapter 3: a kalpa of 4.32 billion years",
+   "Extinction 66 million years ago: about three-quarters of species, impactor about 10 km, Chicxulub crater about 180 km, iridium layer at more than a hundred places",
+   "Alvarez, Alvarez, Asaro and Michel, 1980. Gerta Keller's argument. The 2020 study favouring the impact",
+   "Ballari iron ore, Odisha bauxite, Kolar Gold Fields about 3 km deep and closed in 2001",
+   "Zawar zinc production by about the 12th century CE, and South Indian crucible steel more than two thousand years ago",
+   "Arthashastra book 2 chapter 12 on mines",
+   "Niyamgiri: twelve village councils voted against the mine in 2013",
+   "Oil forms at about 60 to 120 degrees Celsius. Digboi well in 1889. Oil from the sea floor off Mumbai since the 1970s",
+   "Silicosis among sandstone workers in Rajasthan, and children found working in mica mines in Jharkhand and Bihar",
+   "Recycling aluminium takes about one-twentieth of the energy",
+   "The International Mineralogical Association accepts ice as a mineral",
+   "Hazen 2008: about two-thirds of mineral kinds depend on life, and about six thousand minerals known",
+   "Uluru and the Anangu",
+   "Lost City vent field found in 2000. Russell and Martin. Deamer and Damer",
+   "Rig Veda 10.129",
+   "Ocean floor nowhere older than about 200 million years, and meteorites about 4.57 billion years old",
+   "Hopkins, Harrison and Manning, 2008. Robert Stern's view",
+   "Anthropocene proposal by Paul Crutzen in 2000, and the vote against it in March 2024",
+   "Werner, Desmarest, Hutton at Glen Tilt in 1785",
+   "Deepest drilled hole about 12 km",
+   "Udana 6.4 and Dhammapada 277",
+   "Shore Temple about 1,300 years old, and Mamallapuram rock more than two billion years old",
+   "Attirampakkam stone tools about 1.5 million years old (Shanti Pappu and others, 2011)"
+  ],
+  "flashcard_words": [
+   "rock",
+   "mineral",
+   "crystal",
+   "grain",
+   "geologist",
+   "igneous rock",
+   "magma",
+   "lava",
+   "granite",
+   "basalt",
+   "sediment",
+   "sedimentary rock",
+   "layer",
+   "cement",
+   "sandstone",
+   "limestone",
+   "coal",
+   "fossil",
+   "trace fossil",
+   "mould",
+   "amber",
+   "metamorphic rock",
+   "marble",
+   "slate",
+   "gneiss",
+   "weathering",
+   "lichen",
+   "rock cycle",
+   "plate",
+   "hardness",
+   "atom",
+   "molecule",
+   "billion",
+   "meteorite",
+   "ore",
+   "metal",
+   "mining",
+   "quarry",
+   "oil",
+   "natural gas",
+   "fossil fuel",
+   "glacier",
+   "extinction",
+   "life",
+   "time"
+  ]
+ }
+}
