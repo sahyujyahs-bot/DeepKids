@@ -1026,6 +1026,24 @@
    "meaning": "An illness caused by having too little vitamin C for a long time. The gums bleed and the body feels very tired.",
    "example": "Sailors on long voyages without fresh fruit used to get scurvy, and oranges and lemons helped them recover.",
    "art": "An old sailing ship with a crate of oranges on the deck."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of matter. Everything made of matter is made of atoms, which are far too small to see.",
+   "example": "An iron nail is made of iron atoms, so small that millions would fit across the width of a pin's head.",
+   "art": "A nail with a very small circle zoomed out of its surface showing a few dots."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word for the physics of very small things such as atoms and light, which behave in ways that are unlike everyday things.",
+   "example": "When one unstable atom breaks up, quantum physics can say how likely it is, but not exactly when it will happen.",
+   "art": "A tiny glowing dot with a question mark beside it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall towards the Earth. Scientists describe how it acts very well, but they still debate what gravity is, deep down.",
+   "example": "A ball you let go falls to the floor, and water poured on a slope runs downhill.",
+   "art": "A ball falling with an arrow pointing to the ground."
   }
  ],
  "experiments": [

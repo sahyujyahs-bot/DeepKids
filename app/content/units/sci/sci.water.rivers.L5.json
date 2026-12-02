@@ -3,7 +3,7 @@
  "title": "Journey of a river: the Godavari from the hills to the sea, and the rivers that shaped India",
  "level": 5,
  "summary": {
-  "text": "The Godavari begins in hills only about 80 kilometres from the Arabian Sea. Yet the river turns away from that sea and travels about 1,465 kilometres to the Bay of Bengal. Why? In this lesson you build a small river in a tray of sand and watch water cut a channel, carry the sand and drop it as a tiny delta. You follow the Godavari from source to sea, and meet the Ganga, Brahmaputra, Krishna, Kaveri, Narmada and Indus. You also weigh what dams give and what they take, and ask what a river really is.",
+  "text": "The Godavari begins in hills only about 80 kilometres from the Arabian Sea. Why, then, does the river travel about 1,465 kilometres to the Bay of Bengal? In this lesson you build a small river in a tray of sand and watch water cut a channel, carry the sand and drop it as a tiny delta. You follow the Godavari from source to sea, and meet the Ganga, Brahmaputra, Krishna, Kaveri, Narmada and Indus. You also weigh what dams give and what they take, and ask what a river really is.",
   "art": "A tilted tray of damp sand with a thin stream of water cutting a winding channel and spreading a small fan of sand at the bottom, a child pouring from a bottle."
  },
  "intro": {
@@ -12,8 +12,7 @@
   "art": "A wide river seen from a bridge, with a child looking down and small arrows showing the water moving away under the bridge."
  },
  "outcomes": [
-  "I can explain why rivers start in high places and follow the slope of the land.",
-  "I can tell a perennial river from a seasonal one, and say where the water comes from in dry weeks.",
+  "I can explain why rivers start in high places and follow the slope, and tell a perennial river from a seasonal one, and say where the water comes from in dry weeks.",
   "I can use the words source, tributary, confluence, basin, meander, distributary, delta and mouth correctly.",
   "I can describe the Godavari's journey from the Western Ghats to the Bay of Bengal.",
   "I can explain how flowing water wears away land, carries it and lays it down somewhere else.",
@@ -339,7 +338,7 @@
    "context": "This card explains what a dam is and the three things a dam's stored water is used for."
   },
   {
-   "concept": "A dam also drowns land and moves people and animals, and those who gain are often not those who lose",
+   "concept": "A dam also drowns land and moves people and other animals, and those who gain are often not those who lose",
    "status": "debated",
    "definition": "Displacement is the forced moving of people from their homes and land. Submergence is the flooding of land under a reservoir.",
    "description": "The reservoir behind a dam covers a valley for good. Villages, fields, forests, temples, burial grounds and the homes of animals go under water. The people must leave. The water and electricity usually go to farms and cities far downstream. The land is lost by people upstream, who are very often Adivasi and forest communities. India kept no full count of the people moved by dams since 1947. Researchers' estimates differ widely and run into crores. Many families received little land or money in return. A dam also changes the river. The silt that used to build the delta settles in the reservoir. Fish that travel upstream to lay eggs meet a wall. So people weigh a dam very differently, depending on where along the river they live.",
@@ -789,5 +788,2659 @@
    "current",
    "legal person"
   ]
+ },
+ "terms": [
+  {
+   "term": "River",
+   "meaning": "A natural stream of fresh water that flows along a channel from higher land to lower land.",
+   "example": "The Godavari is a river that flows from the Western Ghats across the Deccan to the Bay of Bengal.",
+   "art": "A winding blue line running down a green slope to a sea."
+  },
+  {
+   "term": "Source",
+   "meaning": "The place where a river begins, such as a spring, a melting glacier or a patch of boggy ground.",
+   "example": "A small spring in the hills is the source of many rivers.",
+   "art": "A trickle of water coming out of rock on a hillside."
+  },
+  {
+   "term": "Mouth",
+   "meaning": "The place where a river ends, in a sea, a lake or a bigger river.",
+   "example": "The Godavari's mouth is in the Bay of Bengal.",
+   "art": "A wide river spreading into the sea."
+  },
+  {
+   "term": "Slope",
+   "meaning": "How steeply the ground tilts. Water runs from the higher end of a slope to the lower end.",
+   "example": "A tray with one end propped up on books has a slope.",
+   "art": "A tray tilted on a stack of books, with an arrow pointing downhill."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall towards the Earth. Scientists describe how it acts very well, but they still debate what gravity is, deep down.",
+   "example": "A ball you let go falls, and water poured on a slope runs downhill.",
+   "art": "A ball falling with an arrow pointing to the ground."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A huge, slow river of ice that forms high in the mountains where snow piles up and is pressed into ice.",
+   "example": "The Himalayas have glaciers whose melting water feeds rivers.",
+   "art": "A white tongue of ice in a mountain valley with a stream running from its end."
+  },
+  {
+   "term": "Groundwater",
+   "meaning": "Water that is held in the soil and the rock under the ground and seeps out slowly.",
+   "example": "Water held in sand under a dry river bed keeps a village well full.",
+   "art": "A cross-section of the ground with water in the gaps of sand and rock."
+  },
+  {
+   "term": "Spring",
+   "meaning": "A place where groundwater comes out of the ground and starts to flow.",
+   "example": "A spring in a hillside fills a small pool and then a stream.",
+   "art": "Water coming out of a hillside into a stone-lined pool."
+  },
+  {
+   "term": "Perennial river",
+   "meaning": "A river that has water flowing in every month of the year.",
+   "example": "A river fed by melting snow and groundwater keeps flowing in the dry months.",
+   "art": "A river with water in every month shown as twelve small pictures."
+  },
+  {
+   "term": "Seasonal river",
+   "meaning": "A river that flows only in the rainy months and shrinks to pools, or dries up, in the dry months.",
+   "example": "A stream that roars in the monsoon and is a line of pools in April.",
+   "art": "A river bed with a line of pools and a dry sandy bed."
+  },
+  {
+   "term": "Monsoon",
+   "meaning": "The season of heavy rain that arrives in much of India from about June, brought by winds from the sea.",
+   "example": "In the monsoon, rivers in the peninsula swell and run brown.",
+   "art": "A dark rain cloud over a river and a farmer holding an umbrella."
+  },
+  {
+   "term": "Tributary",
+   "meaning": "A stream or river that flows into a bigger river.",
+   "example": "The Pranhita brings water into the Godavari as a tributary.",
+   "art": "A small blue line joining a bigger blue line at an angle."
+  },
+  {
+   "term": "Confluence",
+   "meaning": "The place where two rivers meet and become one.",
+   "example": "At a confluence you can sometimes see two colours of water side by side.",
+   "art": "Two streams of different colours meeting and mixing."
+  },
+  {
+   "term": "River basin",
+   "meaning": "All the land from which water drains into one river and its tributaries.",
+   "example": "Every raindrop that falls in the Godavari basin ends up in the Godavari, or soaks into the ground.",
+   "art": "A map with a river and a dotted line around all the land that drains to it."
+  },
+  {
+   "term": "Plateau",
+   "meaning": "A wide area of high, fairly flat land.",
+   "example": "The Deccan plateau covers most of peninsular India and slopes gently down to the east.",
+   "art": "A wide flat table of land with steep edges."
+  },
+  {
+   "term": "Western Ghats",
+   "meaning": "A line of hills along the west coast of India, which form the raised western edge of the Deccan plateau.",
+   "example": "Many rivers of the south begin in the Western Ghats.",
+   "art": "A long green hill range beside the Arabian Sea."
+  },
+  {
+   "term": "Upper course",
+   "meaning": "The first, steep part of a river, in the hills, where the river cuts downward.",
+   "example": "In the upper course a river runs fast over rocks.",
+   "art": "A fast stream over boulders in a narrow mountain valley."
+  },
+  {
+   "term": "Erosion",
+   "meaning": "The wearing away of rock and soil by moving water, wind or ice.",
+   "example": "A river wears a gorge into rock over very long time.",
+   "art": "A river cutting a deep groove into a hillside."
+  },
+  {
+   "term": "Valley",
+   "meaning": "A long, low stretch of land between hills, often made by a river.",
+   "example": "A river valley runs between two hill ranges.",
+   "art": "A river running through a gap between two hills."
+  },
+  {
+   "term": "Gorge",
+   "meaning": "A deep, narrow valley with steep rock walls, cut by a river.",
+   "example": "Fast water in a gorge cuts into the rock beside it.",
+   "art": "A narrow canyon with a thin river at the bottom."
+  },
+  {
+   "term": "Waterfall",
+   "meaning": "A place where a river drops over a steep step in the land.",
+   "example": "Water falls from a cliff in a waterfall and cuts into the rock below.",
+   "art": "A white sheet of water falling over a rock step into a pool."
+  },
+  {
+   "term": "Sediment",
+   "meaning": "The rock, sand, silt and clay that a river carries along.",
+   "example": "The brown colour of a river in the monsoon is sediment.",
+   "art": "A brown river with grains drawn in the water."
+  },
+  {
+   "term": "Silt",
+   "meaning": "Very fine grains of soil, finer than sand, that float in water and settle slowly.",
+   "example": "When the muddy water of a puddle settles, a soft layer of silt lies at the bottom.",
+   "art": "A glass of muddy water with a layer of silt at the bottom."
+  },
+  {
+   "term": "Transport",
+   "meaning": "The carrying of sediment by moving water.",
+   "example": "A river in flood transports sand and mud from the hills to the plains.",
+   "art": "Arrows carrying small grains along with a river."
+  },
+  {
+   "term": "Deposition",
+   "meaning": "The laying down of sediment where moving water slows.",
+   "example": "Sand settles at a bend or at the mouth where the water slows.",
+   "art": "Grains dropping out of slowing water to form a sandbank."
+  },
+  {
+   "term": "Meander",
+   "meaning": "A wide, looping bend in a river.",
+   "example": "A river on a flat plain swings from side to side in meanders.",
+   "art": "A snake-like river seen from above."
+  },
+  {
+   "term": "Ox-bow lake",
+   "meaning": "A curved lake left behind when a river cuts across the neck of a meander and leaves the loop cut off.",
+   "example": "An ox-bow lake looks like a curved piece of a river that has been left behind.",
+   "art": "A curved lake beside a straighter river."
+  },
+  {
+   "term": "Floodplain",
+   "meaning": "The flat land beside a river that the river covers in a flood.",
+   "example": "Fields on a floodplain get a fresh layer of silt after a flood.",
+   "art": "A wide green plain beside a river, half under shallow water."
+  },
+  {
+   "term": "Distributary",
+   "meaning": "A branch that a river splits into near its mouth, which carries water away from the main river.",
+   "example": "The Godavari splits into branches near the sea.",
+   "art": "A river splitting into several channels as it nears the sea."
+  },
+  {
+   "term": "Delta",
+   "meaning": "Land built at a river's mouth from sediment dropped where the river meets the sea.",
+   "example": "The Godavari delta is rich farmland made of silt.",
+   "art": "A fan-shaped area of green land at the end of a river."
+  },
+  {
+   "term": "Estuary",
+   "meaning": "The wide mouth of a river where fresh river water mixes with sea water.",
+   "example": "An estuary is salty at one end and fresh at the other.",
+   "art": "A wide river mouth with a gradient from blue to green."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A tree that grows in salty water along muddy coasts, with roots that stand in the water.",
+   "example": "Mangrove trees along a delta give shelter to young fish and shield the coast from waves.",
+   "art": "Mangrove trees with roots above the muddy water at a river mouth."
+  },
+  {
+   "term": "Northern plains",
+   "meaning": "The broad belt of flat land in northern India, built from sediment laid down by rivers such as the Indus, the Ganga and the Brahmaputra.",
+   "example": "The northern plains are very good for growing crops because of the silt.",
+   "art": "A wide flat green land with three rivers crossing it."
+  },
+  {
+   "term": "Irrigation",
+   "meaning": "Bringing water to crops through canals, channels, tanks or pipes.",
+   "example": "A farmer lets water from a canal run along furrows between rows of rice.",
+   "art": "A canal with a gate and water running into a field."
+  },
+  {
+   "term": "Anicut",
+   "meaning": "A low dam built across a river to raise the water and turn part of it into canals.",
+   "example": "An anicut on a southern river sends water to many fields.",
+   "art": "A low wall across a river with water going into a canal."
+  },
+  {
+   "term": "Canal",
+   "meaning": "A channel made by people to carry water from a river to fields or towns.",
+   "example": "A canal runs straight from the river to the fields.",
+   "art": "A straight channel with water between two banks."
+  },
+  {
+   "term": "Tank",
+   "meaning": "A large pond or lake, dug or built by people, that collects and stores rain and river water.",
+   "example": "A village tank fills in the monsoon and serves the fields for months.",
+   "art": "A large pond with a stone bund and fields around it."
+  },
+  {
+   "term": "Ecosystem",
+   "meaning": "A community of living beings together with the water, soil and weather they live in and depend on.",
+   "example": "A river ecosystem includes the fish, the plants, the bacteria and the water and bed.",
+   "art": "A river cross-section with fish, plants, insects and birds."
+  },
+  {
+   "term": "Settlement",
+   "meaning": "A place where people live together, such as a village, a town or a city.",
+   "example": "Many old settlements began beside rivers.",
+   "art": "A cluster of houses on a river bank."
+  },
+  {
+   "term": "Flood",
+   "meaning": "What happens when a river carries more water than its channel can hold and the water spreads over the land beside it.",
+   "example": "After very heavy rain the river spreads over its floodplain.",
+   "art": "A river overflowing onto fields and the banks."
+  },
+  {
+   "term": "Embankment",
+   "meaning": "A raised wall of earth or stone built along a river to hold floodwater in the channel.",
+   "example": "An embankment can keep a flood off the fields until it breaks or the water rises above it.",
+   "art": "A long earth wall beside a river with a road on top."
+  },
+  {
+   "term": "Drought",
+   "meaning": "A long period with much less rain than usual.",
+   "example": "In a drought, ponds shrink and rivers fall.",
+   "art": "A cracked dry field under a bright sky."
+  },
+  {
+   "term": "Dam",
+   "meaning": "A wall built across a river to hold the water back.",
+   "example": "A dam holds back a river and forms a lake behind it.",
+   "art": "A tall curved wall across a valley with a lake behind it."
+  },
+  {
+   "term": "Reservoir",
+   "meaning": "The lake that forms behind a dam.",
+   "example": "The water that a city drinks may come from a reservoir far away.",
+   "art": "A large calm lake behind a dam wall."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel that is turned by moving water, steam or wind and that drives a machine making electricity.",
+   "example": "Water falling through pipes from a dam spins the turbine.",
+   "art": "A wheel with curved blades inside a pipe with water rushing through."
+  },
+  {
+   "term": "Hydroelectricity",
+   "meaning": "Electricity made from the energy of falling water.",
+   "example": "A dam sends water through turbines to make hydroelectricity.",
+   "art": "Water falling through a pipe to a turbine with a lightning bolt."
+  },
+  {
+   "term": "Displacement",
+   "meaning": "The forced moving of people from their homes and land.",
+   "example": "Families whose village goes under a reservoir face displacement.",
+   "art": "A family leaving a village with bundles while water rises behind them."
+  },
+  {
+   "term": "Submergence",
+   "meaning": "The flooding of land under a reservoir.",
+   "example": "Villages and fields can go under the water in a submergence.",
+   "art": "A line of houses with water rising to their roofs."
+  },
+  {
+   "term": "Environmental flow",
+   "meaning": "The amount of water, and the timing of it, that a river needs to keep its living community healthy.",
+   "example": "A river with too little flow cannot carry away waste or keep its fish alive.",
+   "art": "A river with a gauge showing a healthy flow marked in green."
+  },
+  {
+   "term": "Current",
+   "meaning": "The steady movement of water in one direction.",
+   "example": "A river's current can push a person off their feet, even in shallow water.",
+   "art": "Arrows in the water pushing a standing person sideways."
+  },
+  {
+   "term": "Legal person",
+   "meaning": "Someone or something that the law treats as having rights of its own, which others can defend in court.",
+   "example": "In some places, a court has said that a river can be a legal person.",
+   "art": "A river drawn beside a courtroom scale."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which slows a moving thing down.",
+   "example": "A marble rolled on a rug stops sooner than on a tiled floor, because the rug rubs against it more.",
+   "art": "A marble rolling on a rug and a tiled floor."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A natural solid, with a fixed makeup, from which rocks are made.",
+   "example": "The sparkling grains in sand and granite are often the mineral quartz.",
+   "art": "A close-up of sand grains with one grain pointed out."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something has. We find it by weighing, and it is measured in grams and kilograms.",
+   "example": "A bag of rice with a mass of 1 kilogram holds more matter than a bag with a mass of half a kilogram.",
+   "art": "A kitchen scale with a bag of rice on it."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Tray River: how does the slope change the way water runs and carries sand?",
+   "mins": 50,
+   "days": 1,
+   "question": "A cup of water is poured onto a tilted tray of damp sand. How does the slope change the time the water takes to reach the bottom, and the fan of sand that it builds there?",
+   "predict": "Guess how the steeper slope will change how fast the water reaches the bottom and how wide the sand fan grows. Say why you think so.",
+   "fair_test": "Only the slope changes: one, two or three stacks of newspaper under one end. The same bottle with the same hole, the same cup of water, the same pouring spot and the same damp sand smoothed flat before every try all stay the same. Each slope is tried twice, in the order 1, 2, 3, 3, 2, 1, so that a tired hand or a wearing bottle cap is shared out evenly. A pour is poured by a grown-up, so the pouring is always done in the same way.",
+   "results_table": [
+    "Slope (stacks of newspaper)",
+    "Try",
+    "Time for the water to reach the bottom (seconds)",
+    "Width of the sand fan at the bottom (cm)",
+    "What the channel looked like"
+   ],
+   "materials": [
+    {
+     "item": "a baking tray with a rim, a large steel thali or a big plastic lid, at least 25 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "about 2 kilograms of fine sand, or sandy garden soil",
+     "qty": 1
+    },
+    {
+     "item": "a plastic bottle with a screw cap, with one small hole in the cap made by a grown-up with a pin or a needle",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup or a mug to measure one cup of water, about 250 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a large plastic tub, a bucket or a bath mat in a bathroom, to catch water and sand",
+     "qty": 1
+    },
+    {
+     "item": "old newspapers, folded into stacks about 2 centimetres thick",
+     "qty": 3
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a spoon, for smoothing the sand",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table and the chart",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 50,
+     "what": "Set up the tray, make six pours at three slopes, draw the chart and add a tributary."
+    }
+   ],
+   "record": "Fill in the table for six tries. Draw a bar chart with the three slopes along the bottom and the average width of the sand fan up the side. Sketch the channel for each slope. Then write three sentences: what I think, what I saw, and why.",
+   "context": "In this experiment you make a small river on a tray of damp sand and change only the slope. You see how a river follows the slope, cuts a channel, carries sand and lays it down in a fan, as a real river builds a delta.",
+   "setup": [
+    {
+     "art": "A baking tray lying in a plastic tub with one end propped on a stack of folded newspapers and a ruler beside it.",
+     "caption": "1. Put the tray in a tub. Prop one end on a stack of newspapers 2 centimetres thick."
+    },
+    {
+     "art": "A tray with a 2 centimetre layer of damp sand over its upper two thirds, and a bare strip at the low end.",
+     "caption": "2. Spread damp sand 2 centimetres deep over the top two thirds. Leave the bottom third bare."
+    },
+    {
+     "art": "A grown-up pouring slowly from a plastic bottle with a small hole in its cap onto the top of the sand, while a child watches with a phone stopwatch.",
+     "caption": "3. A grown-up pours one cup of water slowly from the bottle onto the top of the sand."
+    },
+    {
+     "art": "A fan of sand at the bottom end of the tray, with a ruler across it showing its width.",
+     "caption": "4. Measure the width of the sand fan at its widest part with the ruler."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Write the plan on one page. The thing you change is the slope, which is the number of newspaper stacks under one end of the tray. The two things you measure are the time for the first water to reach the bottom and the width of the sand fan. The things you keep the same are the bottle, the hole, the amount of water, the pouring spot and the sand. Write your prediction with a reason. Draw the table with six rows, one for each try.",
+     "say": "What do we change, what do we measure and what do we keep the same? If the slope is steeper, what do you think the water will do? Why do you think so?",
+     "kid": "Write the plan. Draw the table with six rows. Write your guess and why.",
+     "adult": false,
+     "parent": "Let your child think it through and do not correct the prediction. If your child says the water will go faster on a steeper slope, ask what makes it go faster. Gravity pulls the water down the slope, and a steeper slope lets it run faster."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "A grown-up makes one small hole in the middle of the bottle cap with a pin or a needle. The water then comes out as a thin trickle. Put the tray in the tub, or in the bathroom, or on a bath mat. Prop one end on one stack of newspapers, about 2 centimetres thick. Mix the sand with a little water, spoon by spoon, until it clumps when you squeeze it and no water drips out. Spread it 2 centimetres deep over the top two thirds of the tray. Leave the bottom third bare, as a sea. Press the sand flat with the back of a spoon. Measure one cup of water with the cup and fill the bottle with it.",
+     "say": "Why should the sand be damp and not dry or soaking? Why is the bottom end left bare?",
+     "kid": "A grown-up makes the hole in the cap. Prop up the tray. Spread damp sand. Leave the bottom end bare. Fill the bottle with one cup of water.",
+     "adult": true,
+     "parent": "Damp sand is firm enough for a channel to form. Dry sand swallows the water, and soaking sand turns to mud. If the water sinks in without running, add a little water to the sand and press it harder. If it runs as one wide sheet, use a bottle cap with a smaller hole or pour more slowly. If your sand is clayey, mix half sand and half soil. If you have no sand, use plain fine soil from a plant pot. Wash hands after handling sand and soil."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Do one practice pour on the medium slope, which is two stacks. Do not write any number. Let the water reach the bottom. Then smooth the sand flat again with the spoon and empty the water from the bottom end into the tub.",
+     "say": "What did the water do? Where did it go first? What happened to the sand? Now we start properly.",
+     "kid": "Do a practice pour. Smooth the sand flat again.",
+     "adult": false,
+     "parent": "After each pour, tip the water at the bottom end into the tub. Smooth the sand with the spoon so each try starts the same way. The practice pour also shows whether the sand is damp enough and whether the hole is the right size."
+    },
+    {
+     "id": "s4",
+     "mins": 18,
+     "do": "Do six pours in this order of slopes: 1, 2, 3, 3, 2, 1 stacks. For each pour, set the slope, smooth the sand flat and fill the bottle with one cup. A grown-up holds the bottle with its cap about a hand-width above the top of the sand, always over the same spot, and lets the water run. Start the stopwatch when the water first touches the sand and stop it when the first water reaches the bottom end. Let the bottle empty. Measure the width of the sand fan at its widest part with the ruler. Write both numbers and a few words about the channel in the table. Smooth the sand and tip out the water before the next try.",
+     "say": "Is the water reaching the bottom sooner or later when the slope is steeper? Which slope made the biggest fan? Why do we repeat each slope and use the order 1, 2, 3, 3, 2, 1?",
+     "kid": "Do six pours. For each, time the water, measure the fan and sketch the channel. Write the numbers in your table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did the steeper slope change the channel and the fan?",
+       "good": [
+        "The water reached the bottom sooner and cut a deeper channel.",
+        "More sand was carried down, so the fan was wider."
+       ]
+      }
+     ],
+     "parent": "Expect water to reach the bottom sooner on the steeper slopes. Expect a deeper, straighter channel and a wider fan of sand there. Your sand and bottle will differ from someone else's, so write exactly what you see. Meanders may not form in so short a tray, so do not look for them. If two tries for the same slope differ a lot, do a third and write it down. A pour that goes wrong, such as water jumping out of the tray, is written in the last column and done again. The order 1, 2, 3, 3, 2, 1 is a way to share out any slow change, such as a tired hand or a bottle cap wearing bigger.",
+     "check": {
+      "t": "mcq",
+      "q": "Why do we pour from the same bottle and the same cup of water every time?",
+      "options": [
+       "So only the slope changes",
+       "So the sand stays dry",
+       "So the tray feels lighter"
+      ],
+      "a": 0,
+      "why": "If the water amount or the bottle changed, we could not tell whether the slope or the water made the difference. Keeping them the same means only the slope changes. The sand is damp on purpose, and the weight of the tray does not matter."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Work out the average fan width for each slope by adding its two numbers and dividing by 2. Draw a bar chart with the three slopes along the bottom and the average width up the side, from 0. Look at your three channel sketches. Write one sentence for each: the pattern in the fan widths, the pattern in the times, and the change in the channel.",
+     "say": "Why is a bar chart right for three separate slopes? What happened to the time as the slope got steeper? Where did the sand go?",
+     "kid": "Work out the averages. Draw the bar chart. Write one sentence for each pattern you see.",
+     "adult": false,
+     "parent": "If the two tries for a slope are far apart, say so in your notes, and use all three numbers if you did a third try. Each slope is a separate group, so a bar chart fits and a line does not. The sand that left the upper tray is the sediment, and the fan at the bottom is deposition, where the water slowed and dropped it. This is a small model of how a river wears away the land, carries it and builds a delta."
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Now add a tributary. Set the slope to two stacks and smooth the sand flat. A grown-up pours half a cup from the top of the sand. About 5 seconds later, the grown-up pours the other half cup from a spot a hand-width to one side and a third of the way down the tray. Look at where the two channels meet, and draw what you see. When you have finished, put the sand in a plant pot or a bucket for next time. Do not wash it down the sink. Wash your hands.",
+     "say": "Where do the two streams meet? What do we call a stream that joins a bigger one? What do we call the place where they meet?",
+     "kid": "Pour half a cup at the top and half a cup from the side a little later. Draw where the channels meet. Put the sand in a plant pot. Wash your hands.",
+     "adult": false,
+     "parent": "The joining stream is a tributary, and the meeting place is a confluence. The test cannot show how real rivers behave over years or how big rivers cut meanders, and a tray has no plants or rock. Ask your child what they would change to find out more. Sand down the sink blocks pipes, so use a plant pot or a bucket.",
+     "think": "If you could keep pouring for a thousand years, what do you think would happen to the sand, the channel and the fan?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The Godavari on a string: how long is the river, and how far is the nearest sea?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you lay a string along the Godavari on a map, measure it and work out the river's length. You also compare it with a straight line, and find out why the river goes the long way round to the Bay of Bengal.",
+   "materials": [
+    {
+     "item": "a school atlas, or a phone showing a map of India with a scale bar",
+     "qty": 1
+    },
+    {
+     "item": "a piece of thread or thin string about 2 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or the phone's calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Find the Godavari on a map. Lay a string along it, measure the string and use the scale to work out the length. Compare the river with a straight line and with the distance to the nearest sea."
+    }
+   ],
+   "record": "The map's scale, the string's length in centimetres, your working-out in kilometres, the straight-line length, the distance from the source to the Arabian Sea, and one sentence about what the numbers show.",
+   "setup": [
+    {
+     "art": "A map of India open in an atlas with the Godavari marked, and a string laid along its curves from the west to the east coast.",
+     "caption": "1. Find the Godavari on the map and lay a string along its path from source to mouth."
+    },
+    {
+     "art": "A ruler laid beside the straightened string, with the scale bar on the map shown nearby.",
+     "caption": "2. Straighten the string and measure it with the ruler. Use the scale bar to change centimetres into kilometres."
+    },
+    {
+     "art": "A ruler drawn straight from the Godavari's source to the Arabian Sea coast and another to the Bay of Bengal.",
+     "caption": "3. Measure straight lines from the source to the nearest sea and to the sea the river reaches."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Find a map of India that shows rivers. Find the Western Ghats, the hills along the west coast. Find the Godavari, which begins near Trimbak in Maharashtra, inside the Western Ghats, and ends in the Bay of Bengal. Put your finger on the source and your other finger on the mouth. Find the scale bar of the map, which tells you how many kilometres a centimetre stands for.",
+     "say": "Which sea is nearest to the source of the Godavari? Which sea does the river reach? What do you notice about the direction the river flows?",
+     "kid": "Find the Godavari on the map. Put one finger on its source and one on its mouth. Find the scale bar.",
+     "adult": false,
+     "parent": "If you have no atlas, use a phone map of India zoomed so that the whole river shows, and use its scale bar. If the map does not show the river, search for 'Godavari river map'. Write down the scale: for example, 1 centimetre may stand for 100 kilometres."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Lay the string along the river's path from the source to the mouth, following every bend as closely as you can. Hold the string in place with your fingers as you go. Mark the mouth on the string with a pencil. Lift the string, straighten it along a ruler and measure the length in centimetres. Use the scale bar to work out the river's length in kilometres. For example, if 1 centimetre stands for 100 kilometres and the string is 15 centimetres, the river is 15 times 100 kilometres. Write your answer.",
+     "say": "How long is the river, according to your string? The lesson says the Godavari is about 1,465 kilometres. Is your answer close? Why might your answer be a little different?",
+     "kid": "Lay the string along the river. Mark the mouth. Measure the string. Work out the length in kilometres.",
+     "adult": false,
+     "parent": "Your answer will not match exactly, and that is fine. A river winds, and the finer the map, the more bends are counted, so a river's length is always about. Different maps give different answers because they show different amounts of detail. The same river with a different scale gives a different string.",
+     "check": {
+      "t": "mcq",
+      "q": "A map says 1 cm stands for 50 km. A river's string measures 20 cm. How long is the river?",
+      "options": [
+       "1,000 km",
+       "70 km",
+       "2.5 km"
+      ],
+      "a": 0,
+      "why": "20 × 50 = 1,000 kilometres. Adding the numbers gives 70, which mixes two different units. Dividing 50 by 20 would give 2.5, but that finds the wrong thing. Multiply the string length by what each centimetre stands for."
+     }
+    },
+    {
+     "id": "a1s3",
+     "mins": 9,
+     "do": "Use the ruler to measure a straight line from the source to the Bay of Bengal, and write its length in kilometres with the scale. Then measure a straight line from the source to the nearest point on the Arabian Sea coast, and write that too. Compare the three numbers: the river's length, the straight line to the Bay of Bengal and the straight line to the Arabian Sea. Write one sentence about what they show.",
+     "say": "The Arabian Sea is much nearer to the source. Why does the river not go there? Which is longer, the river or the straight line?",
+     "kid": "Measure a straight line from the source to each sea. Compare them with the river's length. Write one sentence.",
+     "adult": false,
+     "parent": "The river follows the slope and not the nearest sea. The Western Ghats are the raised western edge of the Deccan plateau, and the plateau tilts gently down to the east, so the slope leads east. The river is longer than a straight line because it winds. The test cannot tell us why the plateau tilts east. Ask your child what they would look up to find out.",
+     "think": "If you could change the slope of the land with a magic wand, where would the Godavari go?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Where does the water come from in dry weeks? A bare cup and a sand cup",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you pour the same 'rain' onto two cups with holes, one bare and one filled with sand. You see why a river with the ground behind it keeps flowing when the rain stops, and a river with only rain does not.",
+   "materials": [
+    {
+     "item": "plastic cups of about 200 millilitres, two with holes and two to catch the drips",
+     "qty": 4
+    },
+    {
+     "item": "a pin or a needle, for a grown-up to make the holes",
+     "qty": 1
+    },
+    {
+     "item": "clean sand, about one cup",
+     "qty": 1
+    },
+    {
+     "item": "a small piece of thin cloth to line the bottom of the sand cup",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup or a mug, for 100 millilitres of water",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table and the graph of drips",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the two cups, pour the same water on both, and count the drips in 10 seconds at four times. Draw a graph."
+    }
+   ],
+   "record": "A table with two rows, the bare cup and the sand cup, and four columns for the times 10 seconds, 1 minute, 3 minutes and 5 minutes, each holding the drips counted in 10 seconds. A line graph with two lines.",
+   "setup": [
+    {
+     "art": "Two plastic cups with small holes in the bottom, one empty and one with a cloth and sand in it, each standing in a catch cup.",
+     "caption": "1. Make two cups with holes. Put a cloth and sand in one. Stand each in a catch cup."
+    },
+    {
+     "art": "A hand pouring a small cup of water onto each cup at once, with a phone stopwatch beside them.",
+     "caption": "2. Pour the same amount of water into each cup at the same moment and start the stopwatch."
+    },
+    {
+     "art": "A child counting drips from the bottom of each cup with a finger.",
+     "caption": "3. Count the drips from each cup in 10 seconds at four times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "A grown-up makes four holes in the bottom of each of two plastic cups, with a pin or a needle. Lay a small piece of cloth in the bottom of one cup. Fill that cup about 3 centimetres deep with clean sand. Leave the other cup empty. Stand each cup inside a second cup that catches the drips. The two cups with holes are the same kind of cup.",
+     "say": "The empty cup is like bare rock. The sand cup is like ground that holds water. What do you think will happen when we pour the same rain on both? Why do you think so?",
+     "kid": "A grown-up makes the holes. Put sand and a cloth in one cup. Stand each cup inside another to catch the drips.",
+     "adult": true,
+     "parent": "The cloth stops the sand from falling through the holes. If the holes are too small, the water may not drip in a reasonable time, so make four holes and widen them gently if you need to. Wash hands after handling sand."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Measure 100 millilitres of water in the cup. Pour it onto the bare cup and start the stopwatch. At the same time, a second person pours 100 millilitres onto the sand cup, or you pour onto the sand cup right after and start the count at the same moment. At 10 seconds, at 1 minute, at 3 minutes and at 5 minutes, count the drips from each cup in 10 seconds. Write the numbers in your table. If a cup has stopped dripping, write 0.",
+     "say": "What did the bare cup do? What did the sand cup do? Which cup was still dripping when the other had stopped?",
+     "kid": "Pour the same water on both cups. At four times, count the drips in 10 seconds from each. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cup kept dripping longer, and why?",
+       "good": [
+        "The sand cup, because the sand held water and let it out slowly.",
+        "The bare cup had nothing to hold the water, so it all ran out at once."
+       ]
+      }
+     ],
+     "parent": "Expect the bare cup to run out quickly and stop, while the sand cup holds some water and lets it out slowly for much longer. Your numbers will differ from other families', so write what you see. If the sand cup stops as fast as the bare cup, the sand is too thin or too coarse, so use a deeper layer of sand or a finer sand and try again. If neither cup drips, the holes are blocked, so make them again."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Draw a line graph. Put the time in minutes along the bottom, with four marks for 10 seconds, 1, 3 and 5 minutes. Put the drips in 10 seconds up the side, from 0. Draw one line for each cup. Write what the lines show. Then say what the bare cup and the sand cup stand for. Pour the sand into a plant pot or the bin, not down the sink.",
+     "say": "Which line drops to zero first? What does the sand cup stand for in a real river? What else feeds a river in dry weeks besides the ground?",
+     "kid": "Draw the two lines. Say what each cup stands for. Put the sand in a plant pot.",
+     "adult": false,
+     "parent": "The bare cup stands for a river that has only rain to feed it, which is a seasonal river. The sand cup stands for the ground that holds water and lets it seep out slowly, which keeps many rivers flowing in dry months. Melting snow and glaciers also feed some rivers. The model cannot show snow, the sun drying a river, or how much groundwater a real river bed holds. Ask your child what they would add to make it truer.",
+     "think": "If a town pumped too much water out of the ground beside a river, what do you think would happen to the river in the dry months?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Build a town on the tray river, then send a flood",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you place a small paper town on your tray river, work out how far each house is from the water, and then send a flood. You find why towns grow beside rivers, and why a flood is a danger to some places and a gift to others.",
+   "materials": [
+    {
+     "item": "the tray, damp sand and holed-cap bottle that you used before",
+     "qty": 1
+    },
+    {
+     "item": "small pieces of paper folded into tents to be houses, about 3 centimetres wide",
+     "qty": 6
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup for two cups of water",
+     "qty": 1
+    },
+    {
+     "item": "a large tub or a bucket to catch water",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make a river channel in the sand, place six paper houses, measure each one's distance from the water, send a flood and see which houses stay dry."
+    }
+   ],
+   "record": "A table with the six houses numbered, each house's distance from the river in centimetres, and whether it stayed dry in the flood. One sentence about the best place for a town and why.",
+   "setup": [
+    {
+     "art": "A tray of damp sand with a finger-drawn channel down the middle and six paper tent houses placed in a few spots.",
+     "caption": "1. Draw a river channel in the sand. Place six paper houses where you like."
+    },
+    {
+     "art": "A ruler laid from a paper house to the edge of the river channel, with the distance written beside it.",
+     "caption": "2. Measure how far each house is from the river."
+    },
+    {
+     "art": "A grown-up pouring two cups of water quickly down the channel and the water spreading beside the river.",
+     "caption": "3. A grown-up pours a flood. See which houses get wet."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Put the tray in the tub with two stacks of newspaper under one end, as before. Smooth damp sand 2 centimetres deep. With a finger, draw a river channel from the top of the sand to the bottom. A grown-up pours one cup of water slowly into the top of the channel, and the water follows it. Then, while the sand is damp, place six paper tent houses wherever you like on the sand. Measure each house's distance from the nearest edge of the channel with the ruler, and write it in the table. Each house must walk to the river for water, so a house far from the river has a long walk.",
+     "say": "Where would you put a town on this tray if everyone needed water every day? Why would a house far from the river be a problem? Which houses would you put closest?",
+     "kid": "Draw a channel. Pour a cup of water down it. Place six houses. Measure how far each is from the river.",
+     "adult": true,
+     "parent": "This step uses the idea that people need dependable fresh water for drinking, farming, cooking and travel, which is why towns grew by rivers. Wash hands after handling sand."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "A grown-up pours two cups of water quickly into the top of the channel, to make a flood. Watch where the water goes. Look for houses that are wet, houses that are washed away and houses that stay dry. Write 'dry' or 'wet' in the table for each house. Then ask: which houses were close to the river but safe?",
+     "say": "Which houses did the flood reach? Were any close to the river and still dry? What was different about where those houses stood?",
+     "kid": "A grown-up pours the flood. See which houses get wet. Write dry or wet for each house.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do people build towns near rivers even though floods happen?",
+       "good": [
+        "Rivers give water to drink and to grow food, and a way to travel.",
+        "A flood leaves rich silt, so the soil is good for farming."
+       ]
+      }
+     ],
+     "parent": "Houses on slightly higher sand or farther from the channel usually stay dry. A flood is ordinary for a river, because the floodplain was built by floods. It becomes a disaster when homes stand where the water goes. Do not make this a story about blame. Real families choose river banks because the water, fields and travel were worth the risk."
+    },
+    {
+     "id": "a3s3",
+     "mins": 9,
+     "do": "Smooth the sand and place the six houses again, in the best places you can find. Think about two things: close enough to the river for water, and high enough to stay dry. Measure the distances again and write them in the table. Pour one more flood and see which houses stay dry. Write one sentence about the best place for a town. Put the sand in a plant pot. Wash your hands.",
+     "say": "Where did you put the houses the second time? What did you give up to be safe? Who might not be able to choose the safest place?",
+     "kid": "Place the houses again in better spots. Pour another flood. Write one sentence about the best place for a town.",
+     "adult": false,
+     "parent": "The best places are close enough for water and high enough to be safe, which is a trade-off. In real life, families with less money and land often have to live on the lowest ground. Ask your child to think about that kindly. The tray cannot show how real floods rise or how long they last.",
+     "think": "If a river floods every year, is it better to move the town, build a wall, or learn to live with the flood? Who should decide?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "A store of ice and a store of rain: two ways to feed a river",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you compare a cup that holds a little melting ice with a cup that is filled with water all at once. It shows why rivers that rise in the Himalayas, where there is snow and ice, flow through dry months, and why rivers of the peninsula depend on the rains and on dams, canals and tanks.",
+   "materials": [
+    {
+     "item": "plastic cups of about 200 millilitres, two with holes and two to catch the drips",
+     "qty": 4
+    },
+    {
+     "item": "a pin or a needle, for a grown-up to make the holes",
+     "qty": 1
+    },
+    {
+     "item": "small ice cubes from the freezer",
+     "qty": 6
+    },
+    {
+     "item": "a measuring cup for 100 millilitres of water",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "an atlas or a phone map of India",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make two cups with holes. Put 100 millilitres of water in one and six ice cubes in the other. Count the drips from each at four times, and look at a map for where the rivers begin."
+    }
+   ],
+   "record": "A table with two rows, the water cup and the ice cup, and four columns for the times 10 seconds, 5 minutes, 10 minutes and 20 minutes, each holding the drips counted in 10 seconds. One sentence for what the ice cup stands for.",
+   "setup": [
+    {
+     "art": "Two plastic cups with holes standing in two catch cups, one holding water and the other holding six ice cubes.",
+     "caption": "1. Make two cups with holes. Put water in one and ice cubes in the other."
+    },
+    {
+     "art": "A child counting the drips falling from each cup, with a clock and a table beside them.",
+     "caption": "2. Count the drips from each cup at four times."
+    },
+    {
+     "art": "An atlas open at India showing the Himalayas in the north and the Western Ghats in the south-west with fingers pointing at each.",
+     "caption": "3. On a map, find where the Ganga and Brahmaputra begin, and where the Krishna and Cauvery begin."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "A grown-up makes four holes in the bottom of each of two plastic cups, with a pin or a needle. Stand each cup inside a catch cup. Measure 100 millilitres of water in the measuring cup. Put six small ice cubes in the second cup. Pour the water into the first cup and start the stopwatch at that moment.",
+     "say": "One cup holds water only. The other holds ice. What do you think each cup will do over the next twenty minutes? Why do you think so?",
+     "kid": "A grown-up makes the holes. Pour water in one cup and put ice in the other. Start the clock.",
+     "adult": true,
+     "parent": "Use a pin or needle to make the holes, which is why a grown-up does this step. The water cup stands for a river fed only by rain that has just fallen. The ice cup stands for mountains with snow and glaciers that melt slowly, as the Himalayas do."
+    },
+    {
+     "id": "a4s2",
+     "mins": 12,
+     "do": "At 10 seconds, at 5 minutes, at 10 minutes and at 20 minutes, count the drips from each cup in 10 seconds and write the numbers. If a cup has stopped dripping, write 0. Between counts, look at an atlas or a phone map of India. Find where the Ganga and the Brahmaputra begin, in or near the Himalayas, and where the Krishna and the Cauvery begin, in the hills of the Western Ghats.",
+     "say": "Which cup is still dripping? Which cup has stopped? What does that tell you about a river fed by snow and a river fed only by rain?",
+     "kid": "Count the drips from each cup at four times. Look at a map between counts. Write the numbers.",
+     "adult": false,
+     "parent": "Expect the water cup to empty quickly and stop, and the ice cup to keep dripping for a long time as the ice melts. In a cool room ice melts slowly, so if the ice cup has not dripped by 5 minutes, put it in a warmer place or use smaller cubes. In a very warm room, the ice may melt faster, so the pattern is the same but quicker. Do not claim exact times. The model leaves out rain and groundwater, which also feed Himalayan rivers."
+    },
+    {
+     "id": "a4s3",
+     "mins": 7,
+     "do": "Write one sentence about what each cup stands for. Then write what southern rivers can do in dry months when their rain has gone. Think of dams, canals and tanks. Pour the water down the sink. Wash your hands.",
+     "say": "Which kind of river do the Ganga and the Brahmaputra look like? How do the Krishna and the Cauvery manage in dry months? What do the dams and tanks do?",
+     "kid": "Say what the ice cup and the water cup stand for. Say how the southern rivers manage in dry months.",
+     "adult": false,
+     "parent": "Himalayan rivers such as the Ganga and the Brahmaputra feed the northern plains through the year, because snow and glaciers keep melting and rain falls too. Southern rivers such as the Krishna and the Cauvery depend more on rain, so people store water in dams and tanks and send it to fields through canals. This is a simplification and some southern rivers have deep groundwater too. The test cannot show how fast real glaciers melt.",
+     "think": "If the glaciers shrink, what do you think will happen to the rivers that depend on them? What might people do?",
+     "check": {
+      "t": "mcq",
+      "q": "Which cup stands for mountains with snow that melts slowly?",
+      "options": [
+       "The ice cup",
+       "The water cup",
+       "The catch cup"
+      ],
+      "a": 0,
+      "why": "Ice melts slowly and keeps feeding drips, as snow in the mountains feeds a river for months. The water cup stands for rain that runs out quickly. The catch cup only holds what drips."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "Throw, don't go: practise a river rescue on dry land",
+   "mins": 20,
+   "days": 1,
+   "safety": "Practise only on a dry, clear floor with nobody in the way. Never loop the rope round a wrist, hand or neck. Never practise near a real river without a grown-up, and never go near the water alone.",
+   "context": "In this activity you practise the safest way to help someone who has fallen into a river: stay on the bank, call for help and throw something that floats. You do it with a rope and a bottle on dry land.",
+   "materials": [
+    {
+     "item": "a plastic bottle with a screw cap, with a little water in it and the cap shut tight",
+     "qty": 1
+    },
+    {
+     "item": "a rope or a long strip of old cloth about 6 metres long, tied firmly round the neck of the bottle",
+     "qty": 1
+    },
+    {
+     "item": "a mat, a thali or a hoop as the target on the floor",
+     "qty": 1
+    },
+    {
+     "item": "a clear corridor, hall or terrace of at least 6 metres",
+     "qty": 1
+    },
+    {
+     "item": "a phone to practise the call",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Learn the three rules, practise throwing the rope to a target five times and practise the words to say when calling 112."
+    }
+   ],
+   "record": "Write the three rules and your score out of five throws. Write your family's river safety plan in three lines.",
+   "setup": [
+    {
+     "art": "A corridor with a mat as target, a bottle on a rope and a child standing 4 metres from the mat holding the end of the rope.",
+     "caption": "1. Put the mat 4 metres away. Stand behind a line holding the end of the rope."
+    },
+    {
+     "art": "A child throwing the bottle underarm so that it lands beside the mat.",
+     "caption": "2. Throw the bottle underarm so that it lands beyond the mat. Keep hold of the rope."
+    },
+    {
+     "art": "A child on a phone with a grown-up beside them, with the digits 112 shown.",
+     "caption": "3. Practise the call: say where you are, what has happened and how many people need help."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 5,
+     "do": "Read the rules together. First, reach: hold out a long stick, a branch or a scarf from the bank while you hold on to something firm. Second, throw: throw a rope, a bag or something that floats. Third, don't go: never jump in, because the current can pull the helper under as well. Shout for help and call 112. Write the three rules on paper in your own words.",
+     "say": "Why do we not jump in to help? What can a person in the water hold on to? Who should we call first?",
+     "kid": "Write the three rules: reach, throw, don't go. Say what you would shout.",
+     "adult": false,
+     "parent": "Moving water pushes hard. It can knock a grown person over at knee depth, and the river bed can drop away suddenly. Rescuers are trained to help from the bank, which is why the rule is to reach or throw and never go. 112 is the emergency number to call first."
+    },
+    {
+     "id": "a5s2",
+     "mins": 10,
+     "do": "Lay the mat on the floor 4 metres from a line. Hold the end of the rope in one hand, standing behind the line. Swing the bottle gently underarm and throw it so that it lands beyond the mat. Do not whirl it. Pull it back by the rope. Try five throws. Score a point each time that the bottle lands beyond the mat and the rope lies across it. Practise throwing with each hand.",
+     "say": "Did the rope land across the mat? What would you do if the person was moving downstream? Where should you stand?",
+     "kid": "Hold the rope end. Throw the bottle underarm beyond the mat. Do it five times. Count your score.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we throw the rope and not jump in?",
+       "good": [
+        "The current is strong and could pull me under too.",
+        "Staying on the bank means I can still help or run for more help."
+       ]
+      }
+     ],
+     "parent": "Make sure nobody walks in front of the thrower. Do not allow whirling the bottle overhead. A real rescue rope is thrown so that the person can grab it, and a thrown rope may need to be thrown a little beyond the person. If you have a younger child, use a soft toy on a short rope. This is only practice on land. It does not make anyone ready for a real rescue, so the first plan is always to stay away from deep or fast water."
+    },
+    {
+     "id": "a5s3",
+     "mins": 5,
+     "do": "Practise the call to 112. Say your name, where you are, what has happened and how many people need help. Pretend a friend has slipped into the river at the bridge near your home. Then write a river safety plan in three lines. Say who goes to the river, which grown-up is beside you and what you will do if someone falls in.",
+     "say": "What would you say on the phone? What is the first rule at any river? Who will be beside you?",
+     "kid": "Practise calling 112 and saying where you are. Write a three-line river safety plan.",
+     "adult": false,
+     "parent": "Never press the real number during practice. Say the words aloud without dialling, or use a pretend phone. The first rule is: never swim or paddle in a river alone, and go in only with a grown-up who is right beside you and knows the place. Wear a life jacket in a boat. The level of a river can rise within minutes, even when the sky above you is clear, if rain has fallen upstream or a dam has released water.",
+     "think": "What is one thing that would make a river bank safer in your own town?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The river behind your tap: where does your home's water come from?",
+   "days": 5,
+   "mins": 100,
+   "context": "In this project you find out how much water your home uses in a day, trace where it comes from back to a river, a well or a dam, and draw its whole journey. You see how a river's water is shared between people and other beings.",
+   "materials": [
+    {
+     "item": "a bucket or large mug",
+     "qty": 1
+    },
+    {
+     "item": "a 1-litre bottle for measuring, or a measuring jug",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil for the water diary",
+     "qty": 1
+    },
+    {
+     "item": "an atlas or a phone map",
+     "qty": 1
+    },
+    {
+     "item": "large paper and coloured pencils for the journey map",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Measure how many litres your bucket and mug hold. Make a water diary page with a row for each use of water."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Keep the diary all day and count each bucket, mug or bottle of water your family uses. Add up the day's total."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Find out where your home's water comes from. Ask a grown-up, look at a bill or ask the neighbours or building. Find that place on a map."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Draw the journey of your water from its source to your tap and on to the drain. Mark the river, any dam or tank and the pipes."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Work out the litres each person uses. Write three questions about the river and say who else needs its water."
+    }
+   ],
+   "record": "A water diary with each use of water and its litres, the day's total and the litres for each person. A journey map from the source to the tap and the drain, with the river named. Then three questions for the river and a list of who else needs its water.",
+   "setup": [
+    {
+     "art": "A bucket being filled from a tap, with a one-litre bottle beside it to measure the amount.",
+     "caption": "1. Measure how many litres a bucket and a mug hold, using a one-litre bottle."
+    },
+    {
+     "art": "A notebook page with rows for washing, cooking, drinking and cleaning and a tally of buckets.",
+     "caption": "2. Keep a water diary for a day. Make a mark for each bucket or mug used."
+    },
+    {
+     "art": "A map with a line drawn from a river and a lake to a city, and a tap at the end.",
+     "caption": "3. Find where your water comes from and draw its journey on a map."
+    },
+    {
+     "art": "A large paper map with a river, a dam, pipes and a house, and the drain returning to a river.",
+     "caption": "4. Draw the whole journey, from source to tap to drain."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Fill the one-litre bottle with water and pour it into the bucket. Count how many bottles fill the bucket. Do the same for a mug. Write 'one bucket is about this many litres' and 'one mug is about this many litres'. Rule a page of the notebook into rows: drinking and cooking, washing hands and dishes, bathing, toilet, washing clothes, cleaning and other uses.",
+     "say": "How many litres do you think your home uses in a day? Which use do you think takes the most? Why do you think so?",
+     "kid": "Find how many litres a bucket and a mug hold. Make the diary page. Guess your day's total.",
+     "adult": false,
+     "parent": "Do not tell your child the answer. The guess is a start. In many homes, a bucket holds 10 to 15 litres, but measure yours. If your home gets water from a tanker or a handpump, count those buckets too."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Keep the diary all day, by making a mark in the row for each bucket, mug or bottle of water used. At the end of the day, change the marks to litres, and add them up for the whole family. Divide by the number of people at home. Write the litres for each person in the day.",
+     "say": "Which use took the most water? Did the numbers surprise you? Which use could be done with less, and which cannot be cut?",
+     "kid": "Make a mark for each bucket or mug used. At the end, add up the litres. Divide by the number of people.",
+     "adult": false,
+     "parent": "This diary counts only the water you can see being poured. Water used in a toilet cistern or a shower can be guessed from a mug or a bucket. Do not shame any family member for what they use. Different homes use water in different ways, and some families walk a long way for every bucket.",
+     "check": {
+      "t": "mcq",
+      "q": "A family of 4 uses 400 litres in a day. How many litres is that for each person?",
+      "options": [
+       "100 litres",
+       "404 litres",
+       "1,600 litres"
+      ],
+      "a": 0,
+      "why": "400 ÷ 4 = 100 litres each. Adding 4 gives 404, which mixes up the number of people with litres. Multiplying gives the wrong thing. Share the total equally among the people."
+     }
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Find out where your home's water comes from. Ask a grown-up, look at a water bill, or ask a neighbour or the building's caretaker. It may come from a river, a dam, a lake, a borewell, a well, a handpump or a tanker. Find that place on a map, or find the nearest river on a map. If you cannot find out, write 'we do not know yet' and write who you could ask. Write the name of the river, the nearest big river or the place.",
+     "say": "Where does your water come from? How far has it travelled to get to your tap? Does it come from the same river every month of the year?",
+     "kid": "Find out where your water comes from. Look at the map. Write the name of the river or the place.",
+     "adult": false,
+     "parent": "Many cities pipe their water from rivers and dams far away. Some homes use groundwater from a borewell or a well. A tanker brings water from somewhere else, so ask where the tanker fills. It is fine not to know, and this is how a real investigation begins. Do not share a bill or an address with anyone online."
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "On a large sheet of paper, draw the journey of your water. Start with the source, such as rain on a hill or a river. Draw a dam or a tank if one is on the way, then the pipes, the treatment, the tank in your building and your tap. Then draw where the used water goes, to a drain and, in some places, back to a river. Write the name of the river wherever you know it.",
+     "say": "Which parts of the journey can you see in your town? Which parts happen far away? Who else lives along the river and needs its water?",
+     "kid": "Draw the journey of your water from source to tap to drain. Write the river's name.",
+     "adult": false,
+     "parent": "Mark what you know and use a question mark for what you do not know. If the water goes back to a river, the next town downstream may use it. The test cannot show how much water the river holds, only how your family uses it.",
+     "think": "If everyone in your town used half as much water, who else could use the rest of the river?"
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Write three questions about the river that you would like to ask. Write who else needs its water: farmers, fishers, other towns, and the fish, birds and plants of the river. Say one thing your family could do to use less water, and one thing the town could do to share it fairly.",
+     "say": "Who else needs this river? Who decides how much each one gets? What would the river say if it could speak?",
+     "kid": "Write three questions about your river. Name who else needs its water. Say one thing your family could do.",
+     "adult": false,
+     "parent": "Rivers that run through several states, such as the Godavari, are shared, and people have gone to court to decide how. There is no single answer here. Let your child say what seems fair. Never visit a river alone or go near the edge. If you visit one, go only with a grown-up and stay at a safe place.",
+     "think": "Whose river is it?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Hold the water, keep the village: a small dam on the tray river",
+   "mins": 35,
+   "context": "This is a design problem. You build a small dam on the tray river that stores water for dry weeks, without drowning the houses upstream, and still lets some water flow on to the fields below. There is more than one good answer.",
+   "problem": "Build a dam on the tray river that stores as much water as you can behind it, floods no more than one of four paper houses upstream and lets some water pass to a farm at the bottom of the tray. Nobody gets everything, so you must decide what to give up.",
+   "constraints": [
+    "Use only the tray, the damp sand, a spoon, a few small pebbles or a strip of card, and the same bottle and cup of water as before.",
+    "A grown-up pours two cups of water slowly from the bottle at the top of the tray each time.",
+    "Place four paper houses in the valley, two above the dam site and two below, and put a paper farm at the bottom end.",
+    "Measure the water stored behind your dam in tablespoons, by scooping it out with a spoon afterwards.",
+    "Test each design twice, and smooth the sand and reset the houses each time."
+   ],
+   "materials": [
+    "the same tray, sand and bottle as in The Tray River",
+    "four small paper tent houses and one small paper farm",
+    "a tablespoon, for scooping out the stored water",
+    "small pebbles or a strip of card",
+    "a tub or a bucket to catch water",
+    "a ruler, paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A tray of damp sand tilted on two stacks of newspaper, a channel down the middle, two paper houses upstream, two below and a paper farm at the bottom end.",
+     "caption": "1. Set the tray at a medium slope. Draw a channel. Place four houses and the farm."
+    },
+    {
+     "art": "A wall of damp sand pressed across the channel in the narrow part of the valley with water gathering behind it.",
+     "caption": "2. Build a dam across the channel with sand. Press it firm."
+    },
+    {
+     "art": "A hand scooping the stored water from behind the dam with a tablespoon and counting.",
+     "caption": "3. After the pour, scoop the stored water out with a tablespoon and count."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Set the tray at a medium slope with two stacks of newspaper. Smooth damp sand. Draw a channel from top to bottom. Place the four houses, two upstream of where you will build the dam and two below. Place the paper farm at the bottom end. Build a plain straight wall of damp sand across the whole channel and press it firm. A grown-up pours two cups slowly at the top. See what happens to the water, to the houses and to the farm. Scoop the stored water with a tablespoon and count the spoonfuls. Write all three results.",
+     "say": "How much water did the dam store? Did any house get flooded? Did any water reach the farm?",
+     "kid": "Build a plain sand wall across the channel. A grown-up pours. Count the spoonfuls stored, the houses flooded and whether the farm got water.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Who gains and who loses with the plain wall?",
+       "good": [
+        "The town below gains stored water, but the houses upstream lose their land under the water.",
+        "The farm below loses water if the wall holds it all back."
+       ]
+      }
+     ],
+     "parent": "Wash hands after handling sand. Expect a straight wall to store plenty and perhaps flood the upstream houses, and to send little or no water to the farm. This is a model, so your results will differ from other families'. Smooth the sand and set up again for each new design."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. First, build the wall lower, so less water is stored and fewer houses flood. Second, make a notch in the top of the wall, called a spillway, so that extra water flows over and some reaches the farm. Third, build the wall farther down the valley, where the valley is narrower. Test each twice and write the spoonfuls, the houses flooded and the water to the farm.",
+     "say": "Which fix kept the most water and flooded the fewest houses? Which sent water to the farm? What did you give up?",
+     "kid": "Try a lower wall, a notch and a narrower place. Count spoonfuls and flooded houses each time.",
+     "adult": false,
+     "parent": "Each fix trades something. A lower wall stores less water, a notch sends water on but holds less, and moving the dam down may flood other places. There is no free choice, and this is what real dam builders face.",
+     "check": {
+      "t": "mcq",
+      "q": "A notch in the top of a dam wall lets extra water flow over. What is the trade-off?",
+      "options": [
+       "Less water is stored, but some flows on",
+       "More water is stored and none flows on",
+       "The dam gets taller"
+      ],
+      "a": 0,
+      "why": "A notch lets water over the wall, so some flows on to the farm, but the dam stores less. It does not make the dam taller or hold more. Trade-offs are central to dam design."
+     }
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative fixes. Build a row of small low walls down the channel instead of one big wall, which is called a series of check dams. Dig a pond beside the river and let some water run into it through a small channel. Push a drinking straw through the wall, so that water seeps out slowly. Move the houses higher up the sand before you pour. Test each twice, and write the spoonfuls, the houses flooded and the water to the farm.",
+     "say": "Which of these made the best bargain? Did some water soak into the sand? What did the small dams do for the farm?",
+     "kid": "Try several small walls, a side pond, a straw through the wall and moved houses. Test each twice and write the results.",
+     "adult": false,
+     "parent": "Small dams, ponds and tanks spread the water over many places and flood less land. Soaking some water into the ground also feeds groundwater. Moving the houses is a real option, but it takes people from their homes, so ask who decides and who pays. A straw can carry water out slowly, which models keeping a river's flow going below a dam."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Write all your results in a table. Choose your best design. Write what you built, what it stored, how many houses it flooded, whether the farm got water and what you gave up. Put the sand in a plant pot. Wash your hands.",
+     "say": "Which design would you choose? Who gains from it and who loses? What would the river say about your dam?",
+     "kid": "Write a table of the results. Choose your best design. Write who gains and who loses.",
+     "adult": false,
+     "parent": "There is no single right answer, and no design is best for everybody. Real dams do store water for lakhs of people and also drown land and move families, who are often forest communities. Ask your child which of those families they would want to hear from.",
+     "think": "Can the size of the gain ever make up for the loss of someone's home? Who should decide?"
+    }
+   ],
+   "general": [
+    "Build a straight wall of sand across the channel and press it firm, then use a lower wall so fewer houses flood.",
+    "Cut a notch in the top of the wall so extra water flows over and some reaches the farm.",
+    "Move the wall to a narrower part of the valley, where less land lies behind it."
+   ],
+   "creative": [
+    "Build a series of small low walls down the channel instead of one big wall, so that each holds a little and less land floods.",
+    "Dig a pond beside the river and let some water flow into it through a small channel, so that water soaks into the ground as well.",
+    "Push a drinking straw through the wall so that water slowly seeps out and keeps some flow going to the farm below."
+   ],
+   "your_turn": "Invent your own design for the tray river. How much water does it store, how many houses does it flood and how much reaches the farm? Whose needs did you put first? Is there a design that is fair to everyone?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Source to Sea: a board game about a river's journey",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a board game. Each player is a drop of water that starts at the source and travels down a river to the sea, meeting slopes, tributaries, a dam and dry weeks on the way. You collect water tokens that help through dry weeks and silt tokens that build rich land.",
+   "setup": [
+    {
+     "art": "A strip of 20 squares drawn on paper from a source in the hills to a sea, with a small coin on the first square.",
+     "caption": "1. Cut out the 20 squares and lay them in a line from 1 to 20. Put everyone's pawn on square 1."
+    },
+    {
+     "art": "A pile of 12 flow cards face down and two heaps of tokens, water and silt, beside the board.",
+     "caption": "2. Shuffle the 12 flow cards face down. Put the water and silt tokens in two heaps."
+    },
+    {
+     "art": "A player drawing a flow card and moving a coin along the squares.",
+     "caption": "3. On your turn, draw a flow card and move your pawn along the river."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "20 river squares",
+     "items": [
+      "1. Source. A spring in the hills. Everyone starts here.",
+      "2. Steep hill slope. The water runs fast. Move 1 extra square.",
+      "3. A spring joins from the ground. Take 1 water token.",
+      "4. Gorge. The river cuts a narrow valley. Move 1 extra square.",
+      "5. Waterfall. The water drops over a step. Move 2 extra squares.",
+      "6. Rocky bed. The water slows. Your next flow card counts 1 less, but never less than 1.",
+      "7. A tributary joins. Take 1 water token and move 1 extra square.",
+      "8. The plain begins and the slope eases. Your next flow card counts 1 less, but never less than 1.",
+      "9. Meander. The bend slows the water and drops mud. Take 1 silt token.",
+      "10. Floodplain. The river spreads and leaves silt. Take 1 silt token.",
+      "11. Dam. You choose between storing water and letting the river flow. The rules say what each choice does.",
+      "12. A canal takes some water for fields. Give back 1 water token if you have one.",
+      "13. Dry weeks. Spend 1 water token to keep flowing. If you have none, miss your next turn.",
+      "14. A big tributary joins. Move 2 extra squares.",
+      "15. A meander is cut off and leaves an ox-bow lake. Move 1 extra square.",
+      "16. Flood. The river spreads over the plain. Take 1 silt token. Your next flow card counts 1 less, but never less than 1.",
+      "17. Dry weeks again. Spend 1 water token to keep flowing. If you have none, miss your next turn.",
+      "18. Delta begins. The river drops silt and splits. Take 1 silt token.",
+      "19. Distributaries. The branches carry the water to the sea. Move 1 extra square.",
+      "20. Mouth. The river reaches the sea. You are home."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 flow cards",
+     "items": [
+      "Flow card: move 1 square",
+      "Flow card: move 1 square",
+      "Flow card: move 1 square",
+      "Flow card: move 1 square",
+      "Flow card: move 2 squares",
+      "Flow card: move 2 squares",
+      "Flow card: move 2 squares",
+      "Flow card: move 2 squares",
+      "Flow card: move 3 squares",
+      "Flow card: move 3 squares",
+      "Flow card: move 3 squares",
+      "Flow card: move 3 squares"
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "32 tokens: 16 water and 16 silt",
+     "items": [
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Water token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token",
+      "Silt token"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name, order of arrival points, silt tokens, water tokens left, total"
+     ]
+    }
+   ],
+   "rules": [
+    "Each player uses a pawn, such as a coin, a button or a small stone. All pawns start on square 1. Shuffle the 12 flow cards face down. Put the 16 water tokens and the 16 silt tokens in two heaps beside the board.",
+    "On your turn, draw the top flow card and move your pawn that many squares along the river. Read the square you land on and do what it says. Then put the flow card face up on a discard pile. When the draw pile is empty, shuffle the discard pile and make a new draw pile.",
+    "When a square says to move extra squares, move at once. Do not do what the new square says if you land on it by an extra move.",
+    "When a square says your next flow card counts 1 less, it never counts less than 1. When a square says to miss your next turn, your pawn stays, and on your next turn you move as usual and do not repeat the square you are on.",
+    "On the Dam square, you choose to store water or to let the river flow. If you store, you take 2 water tokens and miss your next turn.",
+    "Water tokens help you through dry weeks and silt tokens stand for rich new land. If a heap runs out, you take nothing.",
+    "If a move would take you beyond square 20, stop on square 20. The game ends when every pawn is on square 20.",
+    "Score points. The first pawn to reach square 20 gets as many points as there are players, the next gets one fewer, down to 1 point for the last. Add 1 point for each silt token and 1 point for each water token you still hold. The player with the most points wins. If players tie, they share the win.",
+    "To play alone, move one pawn down the river. At the end, count your silt and water tokens together. Try to beat your total next time. Think about which squares give water and which give silt."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 20 squares and the 12 flow cards and 32 tokens. Lay the squares in a line, from 1 to 20. Shuffle the flow cards. Read the squares aloud together so that everyone knows what a gorge, a meander, a floodplain and a delta are.",
+     "say": "The river starts as a spring in the hills and ends in the sea. Which squares do you think will help you, and which will slow you down?",
+     "kid": "Cut out the cards, squares and tokens. Lay the squares in a line. Read them aloud.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. Keep the pieces in an envelope. Use a coin, a button or a small stone for each pawn. Keep small pieces away from children under 5."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Take turns to draw a flow card, move your pawn and do what the square says. Say aloud what each square means as you land on it. Keep each player's tokens in a pile in front of them.",
+     "say": "What does a tributary do for a river? What does a dam give, and what does it cost? Why are water tokens useful in dry weeks?",
+     "kid": "Draw a flow card. Move your pawn. Do what the square says. Say what the square means.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might you choose to store water at the dam, and why might you not?",
+       "good": [
+        "Stored water helps when the dry weeks come.",
+        "Storing costs a turn, and the river below gets less water."
+       ]
+      }
+     ],
+     "parent": "At the Dam square, ask the player why they chose to store or to let the river flow. There is no single right choice. Storing gives water for dry weeks and costs time, which stands for the cost to the river and those downstream."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "When every pawn has reached the sea, work out the scores. Name the winner. Then choose the square that surprised you most and say what happens to a real river there.",
+     "say": "Which square did you like most? Which real river do you know that has a dam or a delta?",
+     "kid": "Work out the scores. Name the winner. Say which square surprised you.",
+     "adult": false,
+     "parent": "The game is a model. Real rivers have many more tributaries, dams and dry weeks than 20 squares can show. Ask your child what square they would add.",
+     "think": "What square would you add to the river to make the game fairer to the river itself?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Rivers, the slope and the words (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know why rivers flow downhill, what feeds them and the words for the parts of a river.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A river begins at its ____ and ends at its mouth.",
+     "a": [
+      "source"
+     ],
+     "why": "The source is where a river begins, such as a spring or melting ice. The mouth is where it ends, in a sea, a lake or a bigger river.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A farmer wants a canal to carry river water to a field. What must be true of the land?",
+     "opts": [
+      "The field must be higher than the canal",
+      "The field must be as high as the sea",
+      "The field must lie lower than the start of the canal"
+     ],
+     "a": 2,
+     "why": "Water runs downhill. A canal can carry water only to land that is lower than where it starts.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A river can keep flowing in weeks with no rain because groundwater seeps into it.",
+     "a": true,
+     "why": "True. The ground holds water and lets it out slowly through springs and the river bed. Melting snow also feeds some rivers.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact by the kind of river it describes.",
+     "cats": [
+      "Perennial river",
+      "Seasonal river"
+     ],
+     "items": [
+      [
+       "Flows in every month of the year",
+       "Perennial river"
+      ],
+      [
+       "Shrinks to pools in the dry months",
+       "Seasonal river"
+      ],
+      [
+       "Is fed by melting snow and groundwater as well as rain",
+       "Perennial river"
+      ],
+      [
+       "Runs only after the rains",
+       "Seasonal river"
+      ],
+      [
+       "Is still flowing in April",
+       "Perennial river"
+      ],
+      [
+       "May dry up completely in summer",
+       "Seasonal river"
+      ]
+     ],
+     "a": "as given",
+     "why": "A perennial river has water in every month, because snow or groundwater keeps feeding it. A seasonal river depends on rain, so it shrinks or dries when the rain is gone.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Where two rivers meet",
+       "Confluence"
+      ],
+      [
+       "A stream that joins a bigger river",
+       "Tributary"
+      ],
+      [
+       "Where a river begins",
+       "Source"
+      ],
+      [
+       "Where a river ends in a sea",
+       "Mouth"
+      ]
+     ],
+     "a": "as given",
+     "why": "A tributary brings water into a bigger river. The meeting place is a confluence. A river begins at its source and ends at its mouth.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these places in order along a river, from the hills to the sea.",
+     "a": [
+      "The source in the hills",
+      "A gorge and a waterfall",
+      "Meanders on the plain",
+      "The delta",
+      "The sea"
+     ],
+     "why": "A river starts steep in the hills, where it cuts deep valleys and waterfalls. It swings in bends across the plain, and it spreads into a delta where it meets the sea.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "The Godavari begins near the west coast but flows east. Say in two sentences why.",
+     "lines": 3,
+     "a": "A river does not head for the nearest sea. It follows the slope of the land, and the Deccan plateau tilts down to the east, so the Godavari flows east to the Bay of Bengal.",
+     "why": "A strong answer says the slope of the land decides the path, and names the plateau tilting east.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which word means all the land that drains into one river?",
+     "opts": [
+      "River basin",
+      "Delta",
+      "Mouth"
+     ],
+     "a": 0,
+     "why": "A river basin is all the land whose water drains into one river and its tributaries. The delta and the mouth are places at the end of a river.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a river from source to mouth. Label the source, a tributary, a confluence, a meander and the delta.",
+     "a": "A river starting in hills with a label for the source, a small stream joining it with a label for the tributary and the meeting point labelled confluence, a bend labelled meander on a plain, and a fan of branches at the sea labelled delta.",
+     "why": "Drawing all five parts in order shows you know what each word means and where it belongs on the river.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Where should the 'source' of a big river be counted from?",
+     "views": [
+      {
+       "who": "A mapmaker, an imagined view",
+       "says": "Choose the stream farthest from the mouth, so the river's length is the longest it can be."
+      },
+      {
+       "who": "A temple priest at a holy spring, an imagined view",
+       "says": "Choose the place that tradition has always named, because that is where people honour the river."
+      }
+     ],
+     "ask": "Which would you use? Could both be right?",
+     "a": "Answers vary. A strong answer says that people use different rules, such as the farthest stream, the biggest stream or the traditional place, and that the choice is a convention and not just a measurement.",
+     "why": "Each way is reasonable. For a river with many head streams there is no single measured answer, so the choice is a matter of agreement.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A river measures 120 cm on a map where 1 cm stands for 10 km. How long is the river, in kilometres?",
+     "a": "1200",
+     "why": "120 × 10 = 1,200 kilometres. The map scale says what each centimetre stands for.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A tributary is a bigger river that a small stream flows into.",
+     "a": false,
+     "why": "False. A tributary is the smaller stream or river that flows into the bigger one.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which sea does the Godavari finally reach?",
+     "opts": [
+      "The Arabian Sea",
+      "The Bay of Bengal",
+      "A lake in the hills"
+     ],
+     "a": 1,
+     "why": "The Godavari flows across the Deccan to the east and ends in the Bay of Bengal. The Arabian Sea is nearer to its source, but the slope leads the other way.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A sand cup keeps dripping after a bare cup stops. Say what each cup stands for.",
+     "lines": 3,
+     "a": "The bare cup stands for a river fed only by rain, which runs out when the rain stops. The sand cup stands for ground that holds water and lets it out slowly, so the river keeps flowing in dry weeks.",
+     "why": "A strong answer links the bare cup to a seasonal river and the sand cup to groundwater feeding a river.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "For water to flow from place A to place B, which must be true?",
+     "opts": [
+      "A must be higher than B",
+      "A must be bigger than B",
+      "B must be wetter than A"
+     ],
+     "a": 0,
+     "why": "Water flows from higher ground to lower ground. A river runs along a slope that goes down from its source to its mouth.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "How rivers shape land and feed India (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to follow a river's sand and mud, tell the two kinds of Indian rivers apart and think about the people who live by a river.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Near the sea, a river's water slows. What happens to the sediment it carries?",
+     "opts": [
+      "It is laid down and builds new land",
+      "It vanishes into the sea",
+      "It turns into water"
+     ],
+     "a": 0,
+     "why": "Slow water cannot carry as much, so it drops its sand and silt. Year after year this builds a delta.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a grain of sand in a river.",
+     "a": [
+      "Erosion wears it from a hillside",
+      "The river carries it downstream",
+      "The water slows near the sea",
+      "It is laid down and helps build a delta"
+     ],
+     "why": "Water wears the land away, carries what it wears and lays it down where it slows. Wearing away, carrying and laying down are the three steps.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A river lays down its load where the water slows.",
+     "a": true,
+     "why": "True. The faster the water, the more it carries. Where it slows, it drops the heaviest pieces first and the finest last.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each river or structure to what it does.",
+     "pairs": [
+      [
+       "The Ganga and the Brahmaputra",
+       "Begin in the Himalayas and feed the northern plains"
+      ],
+      [
+       "The Krishna and the Cauvery",
+       "Water the peninsula through dams, canals and tanks"
+      ],
+      [
+       "The Godavari",
+       "Flows east across the Deccan to the Bay of Bengal"
+      ],
+      [
+       "An anicut",
+       "A low dam that turns part of a river into canals"
+      ]
+     ],
+     "a": "as given",
+     "why": "Himalayan rivers have snow and ice behind them. Southern rivers depend more on rain, so people store water and carry it by canal.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name two things that keep the Ganga flowing in April when rain is rare.",
+     "lines": 3,
+     "a": "Melting snow and glaciers in the high mountains, and groundwater that seeps out slowly. Some rain also falls over the large area that drains into it.",
+     "why": "A strong answer names melting snow and ice, and groundwater.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The flat land beside a river that the river covers in a flood is called the ____.",
+     "a": [
+      "floodplain"
+     ],
+     "why": "A floodplain was built by floods and gets a new layer of silt each time.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A flood is both a danger and a gift. What is the gift?",
+     "opts": [
+      "Salt that cleans the soil",
+      "Stones that harden the ground",
+      "Silt that makes the plain's soil rich"
+     ],
+     "a": 2,
+     "why": "Each flood leaves fresh silt that feeds the soil, which is why floodplains and deltas are good for farming. The danger is that homes and crops may stand where the water goes.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one as a gain or a danger of living beside a river.",
+     "cats": [
+      "Gain",
+      "Danger"
+     ],
+     "items": [
+      [
+       "Rich soil left by floods",
+       "Gain"
+      ],
+      [
+       "Water for drinking and farming",
+       "Gain"
+      ],
+      [
+       "Fish to eat and sell",
+       "Gain"
+      ],
+      [
+       "Floods that cover houses",
+       "Danger"
+      ],
+      [
+       "A strong current near the bank",
+       "Danger"
+      ],
+      [
+       "A way to travel by boat",
+       "Gain"
+      ]
+     ],
+     "a": "as given",
+     "why": "The same river gives and takes. Water, soil, fish and travel are gains. Floods and strong currents are dangers.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "A new dam would store water for a city but drown some villages.",
+     "views": [
+      {
+       "who": "A city water engineer, an imagined view",
+       "says": "The dam would give clean water to lakhs of people and cut shortages in summer."
+      },
+      {
+       "who": "A village elder, an imagined view",
+       "says": "The dam would drown our fields, our temple and our forest, and nothing replaces them."
+      }
+     ],
+     "ask": "Who should decide, and what could be done for those who lose?",
+     "a": "Answers vary. A strong answer says both gains and costs are real, that they fall on different people and beings, and that fair help, a say in the decision or a different design could reduce the harm.",
+     "why": "Both people have real needs. A dam's gains and losses fall on different people, which is why people weigh a dam so differently.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A family uses 15 buckets of water in a day. A bucket holds 12 litres. How many litres is that?",
+     "a": "180",
+     "why": "15 × 12 = 180 litres a day.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name one thing a dam gives and one thing it costs, and say who pays the cost.",
+     "lines": 3,
+     "a": "A dam gives stored water, electricity or water for farms. It costs land, homes and the places where animals live under the reservoir. The people who live upstream, often forest communities, pay the cost, and fish that travel upstream meet a wall.",
+     "why": "A strong answer names both a gain and a cost, and says who carries each.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "The people who gain from a dam are often not the people who lose from it.",
+     "a": true,
+     "why": "True. The water and electricity usually go to farms and cities far downstream, while the people upstream lose their land.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a delta. Show the river, the sediment, the branches and the sea.",
+     "a": "A river entering a sea and splitting into several branches. Arrows or dots show sediment being dropped, with new land in a fan shape between the branches. Labels for distributaries, sediment and sea.",
+     "why": "A delta is made where slow water drops its sediment. The branches are distributaries, and the new land is built out into the sea.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which helps a southern river farm when the rain fails?",
+     "opts": [
+      "Snow melting in the Western Ghats",
+      "Water stored earlier in a dam or a tank",
+      "A bigger sea"
+     ],
+     "a": 1,
+     "why": "Southern rivers depend more on rain, so people store water in dams and tanks while the rain falls and use it later. Snow does not fall on the Western Ghats in the way it does in the Himalayas.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Ganga, Brahmaputra, Indus, Cauvery.",
+     "a": "The Cauvery, because it is a river of the peninsula, fed mostly by rain. The other three begin near the Himalayas and are fed by snow and ice as well as rain.",
+     "why": "Himalayan rivers flow through the year because snow and ice keep melting. The Cauvery depends more on rain.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Rivers, rights, safety and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet tests whether you can think about river safety, about who a river belongs to and about questions with no single answer.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "At a river bank, a child drops a ball into the water. What should she do?",
+     "opts": [
+      "Let it go and tell a grown-up",
+      "Wade in to fetch it",
+      "Lean over the edge to reach it"
+     ],
+     "a": 0,
+     "why": "A ball is never worth a risk. Moving water pushes hard, and banks of mud and wet rock are slippery. Telling a grown-up is the safe choice.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write a three-line river safety plan. Say who goes, where you stand and what to do if someone falls in.",
+     "lines": 4,
+     "a": "A grown-up comes with me and stays right beside me. We stay on the bank and away from the edge, and we never swim or paddle alone. If someone falls in, we shout for help, throw something that floats or a rope, do not jump in and call 112.",
+     "why": "A strong answer names a grown-up, a safe place and the rule to throw and not go, and puts 112 first as the number to call.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Water up to your knees is too shallow to knock a person over.",
+     "a": false,
+     "why": "False. Water flowing at walking speed and reaching only the knees can knock a grown person over. A river bed can also drop away in one step.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for helping someone who has fallen into a river.",
+     "a": [
+      "Shout for help and call 112",
+      "Reach or throw a rope or something that floats",
+      "Keep your feet on the bank",
+      "Wait for trained help to arrive"
+     ],
+     "why": "Calling for help comes first, so that trained people are on the way. Then reach or throw from the bank. Never jump in.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "In some places, a court has said that a river can be a legal person with rights of its own.",
+     "views": [
+      {
+       "who": "A river's guardian in court, an imagined view",
+       "says": "A river cannot speak, so people must speak for it, and the law should protect the river itself."
+      },
+      {
+       "who": "A farmer who uses the river, an imagined view",
+       "says": "A river is not a person. People who need the water have to be heard first."
+      }
+     ],
+     "ask": "Which view do you find stronger? What would the river want, and who could know?",
+     "a": "Answers vary. A strong answer says people disagree, and that the rights of a river could protect it for living beings who cannot speak, while the needs of people who live by it are real too.",
+     "why": "Both views are serious. Science sorts rivers by what they do, and many peoples have spoken of rivers as alive. Nobody can speak for the river with certainty.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do people disagree about dams?",
+     "opts": [
+      "Dams are always built badly",
+      "Nobody has ever measured the water",
+      "The gains and the costs fall on different people and beings"
+     ],
+     "a": 2,
+     "why": "A dam gives water and electricity to some and takes land and homes from others. People weigh it very differently depending on where along the river they live.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A dam stores water for a city. Name one gain and one cost, and say who gets each.",
+     "lines": 3,
+     "a": "A gain is clean water for the people in the city, who live far downstream. A cost is that villages, fields and forests go under the reservoir, so people and other animals upstream lose their homes.",
+     "why": "A strong answer names a gain and a cost and says they go to different people and beings.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each person or being to what they might say about a new dam.",
+     "pairs": [
+      [
+       "A city family short of water",
+       "I need the water in summer"
+      ],
+      [
+       "A farmer whose field would be flooded",
+       "I will lose my land"
+      ],
+      [
+       "A fish that swims upstream to lay eggs",
+       "I cannot pass the wall"
+      ],
+      [
+       "A power engineer",
+       "Falling water can make electricity"
+      ]
+     ],
+     "a": "as given",
+     "why": "A dam changes life along the whole river. Each person or being has a real view from where they live, and a fair decision hears them all.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A reservoir holds 600 lakh litres. A town uses 20 lakh litres a day. For how many days does it last?",
+     "a": "30",
+     "why": "600 ÷ 20 = 30 days. In real life the reservoir loses water to the sun and the town's use changes.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Dam, reservoir, hydroelectricity, floodplain.",
+     "a": "Floodplain, because it is land that a river makes by itself. The other three are to do with a dam.",
+     "why": "A dam holds back water into a reservoir, and falling water can make hydroelectricity. A floodplain comes from the river's own floods.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Two books give different lengths for the same river. What is the likeliest reason?",
+     "opts": [
+      "One book is always wrong",
+      "People choose which stream counts as the source",
+      "The river keeps changing speed"
+     ],
+     "a": 1,
+     "why": "A river has many head streams, and people use different rules for the source. A winding river is also longer on a finer map. So a river's length is always 'about'.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of drips against time for a bare cup and a sand cup after the same rain.",
+     "a": "Time along the bottom, drips up the side. A line for the bare cup that starts high and falls to zero quickly. A line for the sand cup that starts lower and falls slowly, staying above zero for much longer.",
+     "why": "The bare cup stands for a rain-fed river that stops when the rain stops. The sand cup stands for the ground, which keeps the river fed.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "The Godavari begins near the west coast and ends on the east. What does this tell you about the land's slope?",
+     "lines": 3,
+     "a": "The land must slope down from the west to the east, because a river follows the slope. The Western Ghats are the high western edge of the Deccan plateau, and the plateau tilts gently down to the east.",
+     "why": "A strong answer reads the river's path as a clue to the shape of the land.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Southern rivers depend mostly on rain, so dams, canals and tanks store water for dry months.",
+     "a": true,
+     "why": "True. Himalayan rivers have snow and ice behind them. Southern rivers depend more on rain, so people store the water while it falls.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain how a flood can help the people who live on a plain.",
+     "lines": 3,
+     "a": "Each flood leaves a layer of fresh silt on the floodplain. The silt feeds the soil, so crops grow well, and a flood also fills tanks and wells with water.",
+     "why": "A strong answer names the silt that feeds the soil, and may also say that floods refill the water that people use.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A stream starts on an 800 metre hill. A lake lies at 100 metres. Which way can the stream flow?",
+   "opts": [
+    "Up, because water spreads everywhere",
+    "Down towards the lake, following the slope",
+    "Either way, depending on the day"
+   ],
+   "a": 1,
+   "why": "Water runs from higher land to lower land. A river follows the slope, so a stream from an 800 metre hill can only run down towards the lower lake.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these can be the source of a river?",
+   "opts": [
+    "A town on a plain",
+    "The sea",
+    "A spring, melting ice or rain on high ground"
+   ],
+   "a": 2,
+   "why": "A river starts where water first gathers and begins to flow, usually in high land. The sea is where a river ends. A town on a plain is not a start.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A river flows all year, even in weeks with no rain. What may be feeding it?",
+   "opts": [
+    "Groundwater seeping out, and melting snow in the hills",
+    "The river bed makes new water",
+    "The clouds pour water in"
+   ],
+   "a": 0,
+   "why": "The ground holds rain water and lets it out slowly through springs and the river bed, and snow and glaciers keep melting in high mountains. A river bed does not make water, and clouds do not pour into rivers without rain.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A stream flows from July to October and is a line of pools in April. What kind is it?",
+   "opts": [
+    "A perennial river",
+    "A tributary",
+    "A seasonal river"
+   ],
+   "a": 2,
+   "why": "A seasonal river flows only in the rainy months. A perennial river flows all year. A tributary is a river that joins a bigger one and can be either kind.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two streams join to make one bigger river at a place. What is that place called?",
+   "opts": [
+    "A delta",
+    "A confluence",
+    "A source"
+   ],
+   "a": 1,
+   "why": "A confluence is where two rivers meet. A delta is where a river ends, and a source is where it begins.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Near the sea a river splits into branches that carry water away. What are the branches called?",
+   "opts": [
+    "Distributaries",
+    "Tributaries",
+    "Meanders"
+   ],
+   "a": 0,
+   "why": "A tributary brings water into a river, and a distributary takes water out. A meander is a bend, not a branch.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The Godavari begins near the west coast but ends in the Bay of Bengal. Why?",
+   "opts": [
+    "Rivers choose the biggest sea",
+    "The nearest sea is always dry",
+    "The plateau slopes down to the east, and the river follows the slope"
+   ],
+   "a": 2,
+   "why": "A river does not head for the nearest sea. It follows the slope, and the Deccan plateau tilts gently down towards the east.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair names where the Godavari begins and where it ends?",
+   "opts": [
+    "The Western Ghats and the Bay of Bengal",
+    "The Himalayas and the Arabian Sea",
+    "The Thar Desert and the Indian Ocean"
+   ],
+   "a": 0,
+   "why": "The Godavari begins in the Western Ghats, near Trimbak, and flows east across the Deccan to the Bay of Bengal. The Himalayas are the source of other rivers, and the Thar is a desert with no great river.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a river drop sand and silt near the sea?",
+   "opts": [
+    "The sea pushes the sand out",
+    "The water slows, so it cannot carry them any more",
+    "The sand gets too heavy to float in the sun"
+   ],
+   "a": 1,
+   "why": "Moving water can carry sediment only while it is fast enough. Where the river meets the almost still sea, the water slows and drops its load, which builds a delta.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the hills a river cuts down into rock and makes a gorge. What is this wearing away called?",
+   "opts": [
+    "Deposition",
+    "Irrigation",
+    "Erosion"
+   ],
+   "a": 2,
+   "why": "Erosion is the wearing away of rock and soil by moving water. Deposition is the laying down of what was carried, and irrigation is bringing water to crops.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do the Ganga and the Brahmaputra keep flowing in the dry months?",
+   "opts": [
+    "They are shorter than southern rivers",
+    "Snow and glaciers in the high mountains keep feeding them",
+    "They have no dams to store water"
+   ],
+   "a": 1,
+   "why": "Himalayan rivers are fed by melting snow and ice as well as rain, so they flow through the year. Southern rivers depend more on rain, so people store water in dams and tanks.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What does an anicut or a tank do for a southern river's water?",
+   "opts": [
+    "It holds the water and sends it to the fields",
+    "It makes snow in the hills",
+    "It stops the rain"
+   ],
+   "a": 0,
+   "why": "Southern rivers rely mostly on rain, so people hold the water in tanks and behind low dams called anicuts, and send it to fields through canals.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why did many old towns grow beside rivers?",
+   "opts": [
+    "Rivers never flood",
+    "Land beside rivers is the highest",
+    "Rivers gave dependable water, food and a way to travel"
+   ],
+   "a": 2,
+   "why": "People needed water to drink and farm, fish to eat and a way to travel. Floods do happen, and the land beside a river is usually low.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A flood leaves a layer of silt on a plain. Why can this help the farmers there?",
+   "opts": [
+    "Silt adds fine, rich soil",
+    "Silt adds salt to the field",
+    "Silt hardens the ground"
+   ],
+   "a": 0,
+   "why": "A floodplain was built by floods, and each flood leaves fresh silt that feeds the soil. The same flood can also be a danger to those in its way.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A new dam stores water for a city and farms. Who may lose?",
+   "opts": [
+    "Nobody, because the water is useful",
+    "People and other beings whose homes and land go under the reservoir",
+    "Only the people who use the water"
+   ],
+   "a": 1,
+   "why": "The reservoir covers land for good. Villages, forests and the homes of animals can go under, and fish that travel upstream meet a wall. Those who gain are often not those who lose.",
+   "outcome": 6
+  },
+  {
+   "t": "truefalse",
+   "p": "A dam only has benefits, because it stores water.",
+   "a": false,
+   "why": "False. A dam stores water for drinking, farming and electricity, and it also drowns land, moves people and changes the river below. Both sides must be counted.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A friend slips into a fast river. What is the safest first action?",
+   "opts": [
+    "Jump in and pull your friend out",
+    "Wade in and reach for a hand",
+    "Shout for help and throw something that floats, then call 112"
+   ],
+   "a": 2,
+   "why": "A helper who jumps in can be swept away too. Staying on the bank, shouting, throwing a rope or a floating thing and calling 112 is the safe way to help.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why is shallow, fast water dangerous?",
+   "opts": [
+    "The current can push a person off their feet",
+    "It is colder than deep water",
+    "It is always muddy"
+   ],
+   "a": 0,
+   "why": "Moving water pushes hard. Water that reaches only the knees can knock a person over, and the river bed can drop away in one step.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "On a map, 1 centimetre stands for 10 kilometres. A string laid along a river measures 120 centimetres. How long is the river? On another map, 1 centimetre stands for 20 kilometres. How long will the string be on that map?",
+   "answer": "The river is about 1,200 kilometres. On the second map, the string will be 60 centimetres.",
+   "explain": "120 × 10 = 1,200 kilometres. On the second map each centimetre stands for twice as much, so the string is half as long: 1,200 ÷ 20 = 60 centimetres.",
+   "math_unit": "math.measurement-basics.scale-models.L5",
+   "how": "a1",
+   "context": "This problem uses a map scale to turn the length of a string into the length of a river.",
+   "why_maths": "A scale is a ratio, and a river's length can be worked out from a short string only if you use it."
+  },
+  {
+   "problem": "A reservoir holds 1,500 lakh litres. A town of 50,000 people uses 100 litres each in a day. For how many days could the reservoir supply the town, if nothing else changed?",
+   "answer": "30 days.",
+   "explain": "50,000 × 100 = 50,00,000 litres, which is 50 lakh litres a day. Then 1,500 lakh ÷ 50 lakh = 30 days. The numbers are invented to show the method.",
+   "math_unit": "math.measurement-basics.standard-units.L5",
+   "how": "p1",
+   "context": "This problem uses invented numbers for a town's water use and a reservoir.",
+   "why_maths": "A dam's stored water is useful only if we compare it with how much people use each day."
+  },
+  {
+   "problem": "The tray for The Tray River is 30 centimetres long. Its raised end is lifted 2 centimetres, 4 centimetres and 6 centimetres. For each, write the rise divided by the length as a fraction in its simplest form. Which slope is the steepest, and how many times as steep is it as the gentlest?",
+   "answer": "The slopes are 2/30 = 1/15, 4/30 = 2/15 and 6/30 = 1/5. The 6 centimetre slope is steepest and 3 times as steep as the 2 centimetre slope.",
+   "explain": "A slope is the rise divided by the length. 2 ÷ 30 simplifies to 1/15, 4 ÷ 30 to 2/15 and 6 ÷ 30 to 1/5. The ratio of 6 to 2 is 3, so the steep slope is 3 times as steep.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem turns the heights used in the Tray River into slopes that can be compared.",
+   "why_maths": "A slope is a ratio of rise to length, and ratios let us compare steepness for tilts of any size."
+  }
+ ],
+ "applications": [
+  "A city's tap water is the last part of a long journey that began as rain or snow in a river basin. Look up which river or dam your city draws its water from.",
+  "Farmers in the south use tanks, canals and anicuts to store and carry water from rivers that depend on the rains. A village tank fills in the monsoon and feeds the fields for months.",
+  "Government river offices measure how high rivers are and warn towns when a flood is coming. Families who hear the warning move to higher ground with a grown-up and call 112 if they need help.",
+  "A dam sends water through turbines to make hydroelectricity. The same dam also decides how much water is left for the river below it, so engineers must think about the fish, farms and towns downstream.",
+  "Ferries and bridges carry people across rivers every day. A ferry master looks at the current and the level before each crossing, because rivers rise within minutes.",
+  "Fishers on India's rivers and deltas know when the water rises and falls. Their work depends on a river that keeps enough flow all year, and on the fish that travel up and down the river.",
+  "Geologists read rock layers to see where old rivers once flowed. A river leaves sand and pebbles that stay in the rock for millions of years, so a layer of rounded pebbles can show a river was once there."
+ ],
+ "spotted": [
+  {
+   "text": "After a rain, look at water running along a road, a courtyard or a roof gutter. Notice how it follows the lowest line and how it carries tiny grains of mud. Notice where it leaves a small fan of sand.",
+   "art": "Rain water running along a street edge, carrying mud into a small fan at a drain."
+  },
+  {
+   "text": "On a bridge, a ferry or a ghat, look at the surface of a river or canal. Notice which way the water moves and whether it moves faster in the middle or near the edge. Stay behind the railing, and never lean over.",
+   "art": "A view from a bridge railing of a river with ripples and arrows showing the direction of the flow."
+  },
+  {
+   "text": "Look at a glass of muddy water that has been left still for an hour. Notice how the grains settle, the heaviest first and the finest last, and how the water above clears.",
+   "art": "A glass of muddy water in three stages: swirling, settling and nearly clear with a layer of silt at the bottom."
+  },
+  {
+   "text": "Find a place in your town where a drain or stream joins a bigger one, even a tiny one. Notice the meeting place and the two colours of water, and ask where the bigger one goes.",
+   "art": "Two drains of different colours joining into one wider drain on a street."
+  },
+  {
+   "text": "Look at the bathroom or kitchen floor. Notice how the floor slopes towards the drain and how a spilled mug of water finds that path by itself.",
+   "art": "Water from a spilled mug running along a tiled floor towards a drain."
+  },
+  {
+   "text": "At a water tank or a tap, look for a meter, a gauge or a tank level mark. Notice how a household's water arrives and how the tank empties through the day.",
+   "art": "A rooftop water tank with a pipe going down into a building, and a level mark painted on its side."
+  }
+ ],
+ "ask_kids": [
+  "If you had to follow the water in your tap back to where it began, where do you think you would end up?",
+  "Why do you think the water in a river looks brown in the monsoon and clearer in winter?",
+  "If you could ask a river one question, what would it be? What do you think it would say?",
+  "Which animals or plants live along the nearest river, canal or pond to your home? What do they need from it?",
+  "Think of a place far from any river. How do people there get water? Where does that water really come from?",
+  "A river gives a town its water and sometimes its floods. Would you choose to live beside one? Why or why not?",
+  "If a dam were planned near your home, who would you want to hear from before it was built?",
+  "What is the safest way to enjoy a river with your family? Who needs to be beside you?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the river say to the lake?",
+   "a": "'You are so still. I could never stay put like you. I have places to be!'"
+  },
+  {
+   "j": "Why did the river never get lost?",
+   "a": "It always followed the slope, and nobody ever asked it for directions."
+  },
+  {
+   "j": "Why is a river the best student?",
+   "a": "It always follows the course."
+  },
+  {
+   "j": "What did the tributary say to the big river?",
+   "a": "'I am so glad to join you. I was feeling a bit shallow on my own.'"
+  },
+  {
+   "j": "Why did the delta have so many friends?",
+   "a": "Because it knew how to branch out."
+  },
+  {
+   "j": "What do you call a river that is always telling stories?",
+   "a": "A long-winded stream."
+  },
+  {
+   "j": "Why did the dam feel so important?",
+   "a": "Because everyone said it held a lot back, and it never told anyone why."
+  },
+  {
+   "j": "What does a river like to read?",
+   "a": "The current news, and anything with a good flow."
+  },
+  {
+   "j": "What did the silt say to the farmer?",
+   "a": "'I came a long way to see you, and I brought lunch for your crops.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which way does a river always flow?",
+   "a": "Downhill, following the slope of the land."
+  },
+  {
+   "q": "Name two things that feed a river besides rain.",
+   "a": "Melting snow or ice, and groundwater."
+  },
+  {
+   "q": "What is a stream that joins a bigger river called?",
+   "a": "A tributary."
+  },
+  {
+   "q": "What is the place where two rivers meet called?",
+   "a": "A confluence."
+  },
+  {
+   "q": "What is a river's mouth?",
+   "a": "Where it ends, in a sea, a lake or another river."
+  },
+  {
+   "q": "Which part of a river is steep and cuts down into rock?",
+   "a": "The upper course, in the hills."
+  },
+  {
+   "q": "What does a delta get built from?",
+   "a": "Sediment that the river drops where it meets the sea."
+  },
+  {
+   "q": "What number do you call first in an emergency in India?",
+   "a": "112."
+  }
+ ],
+ "warm": {
+  "words": [
+   "RIVER",
+   "DELTA",
+   "SILT",
+   "SLOPE",
+   "BASIN"
+  ],
+  "quiz": [
+   [
+    "A river follows the slope of the land.",
+    true,
+    "Water runs from higher ground to lower ground."
+   ],
+   [
+    "A river heads for the nearest sea.",
+    false,
+    "It follows the slope, which may lead to a sea far away."
+   ],
+   [
+    "A tributary joins a bigger river.",
+    true,
+    "It brings water into the bigger river."
+   ],
+   [
+    "A seasonal river flows in every month of the year.",
+    false,
+    "That is a perennial river. A seasonal river flows only in the rains."
+   ],
+   [
+    "Slow water drops its sand and silt.",
+    true,
+    "It cannot carry as much when it slows."
+   ],
+   [
+    "A flood always has only bad effects.",
+    false,
+    "A flood leaves silt that feeds the soil, though it can also harm homes."
+   ],
+   [
+    "A dam gives benefits and costs.",
+    true,
+    "It stores water and also drowns land."
+   ],
+   [
+    "Knee-deep fast water cannot knock a person over.",
+    false,
+    "It can, and the river bed may drop away suddenly."
+   ],
+   [
+    "You should jump in to help someone who falls in a river.",
+    false,
+    "Shout for help, throw something that floats and call 112."
+   ],
+   [
+    "A delta is built from sediment.",
+    true,
+    "It is built where the river drops what it carries."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Source",
+     "Tributary",
+     "Mouth",
+     "Anicut"
+    ],
+    "Anicut",
+    "The first three are parts of a river. An anicut is a low dam people build."
+   ],
+   [
+    [
+     "Gorge",
+     "Waterfall",
+     "Delta",
+     "Meander"
+    ],
+    "Delta",
+    "The gorge and the waterfall are in the hills, and the meander is in the plain. The delta is at the mouth."
+   ],
+   [
+    [
+     "Silt",
+     "Sand",
+     "Pebble",
+     "Rain"
+    ],
+    "Rain",
+    "The first three are sediment that a river carries."
+   ],
+   [
+    [
+     "Dam",
+     "Reservoir",
+     "Turbine",
+     "Confluence"
+    ],
+    "Confluence",
+    "The first three go with a dam. A confluence is where rivers meet."
+   ],
+   [
+    [
+     "Glacier",
+     "Spring",
+     "Groundwater",
+     "Canal"
+    ],
+    "Canal",
+    "The first three feed a river naturally. A canal is dug by people."
+   ]
+  ]
+ },
+ "links": [
+  {
+   "title": "India Water Portal",
+   "url": "https://www.indiawaterportal.org/",
+   "kind": "website",
+   "why": "News and explainers about rivers, dams and water in India, written for general readers."
+  },
+  {
+   "title": "Central Water Commission, India",
+   "url": "https://cwc.gov.in/",
+   "kind": "website",
+   "why": "The government body that tracks river levels and issues flood information. A good place to look up the rivers of your state."
+  },
+  {
+   "title": "NCERT textbooks and e-books",
+   "url": "https://ncert.nic.in/textbook.php",
+   "kind": "website",
+   "why": "Free books from the national board, with the chapters on rivers and water."
+  },
+  {
+   "title": "CK-12",
+   "url": "https://www.ck12.org/",
+   "kind": "website",
+   "why": "Free chapters on rivers and erosion. Search for 'rivers'."
+  },
+  {
+   "title": "Nehru Science Centre",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science centre with hands-on displays about water and the Earth. Check opening times first."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How rivers shape the land: erosion, transport and deposition",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 5,
+   "why": "To see a river wearing away land, carrying sediment and laying it down in a delta.",
+   "check": "Not yet found. Find one, watch it, and check that it shows erosion, transport and deposition with moving water."
+  },
+  {
+   "title": "Following the Godavari across India",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 6,
+   "why": "To follow one great Indian river across the peninsula from source to delta.",
+   "check": "Not yet found. Find one, watch it, and check that it gives the source near Trimbak and the end in the Bay of Bengal, and that its length is given as about 1,465 kilometres."
+  },
+  {
+   "title": "Dams, benefits and costs: who gains and who loses",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 6,
+   "why": "To hear both the gains and the costs of a dam, including for the people who are moved.",
+   "check": "Not yet found. Find one, watch it, and check that it gives both gains and costs and does not blame any group."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-sand",
+   "item": "Clean fine sand, about 2 kilograms",
+   "kind": "material",
+   "why": "For the tray river, the town and the dam challenge. Play sand or aquarium sand costs about Rs 40 to 100 for a few kilograms.",
+   "url": "https://www.amazon.in/s?k=play+sand+2+kg",
+   "used_in": [
+    "e1",
+    "a2",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Fine sandy soil from a plant pot or a building site, or plain soil mixed half and half with sand."
+  },
+  {
+   "id": "b-tray",
+   "item": "A baking tray with a rim",
+   "kind": "tool",
+   "why": "To hold the sand and water for the tray river. About Rs 150 to 300 for a steel tray.",
+   "url": "https://www.amazon.in/s?k=baking+tray+steel",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "A large steel thali, a big plastic lid or a shallow plastic tub."
+  },
+  {
+   "id": "b-tub",
+   "item": "A large plastic tub or basin",
+   "kind": "tool",
+   "why": "To catch water and sand while the tray is tilted. About Rs 100 to 250.",
+   "url": "https://www.amazon.in/s?k=plastic+tub+large+basin",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "A bucket, or the bathroom floor with a bath mat."
+  },
+  {
+   "id": "b-cups",
+   "item": "Plastic cups of about 200 millilitres, a packet of 25",
+   "kind": "material",
+   "why": "For the groundwater and the ice cups. About Rs 30 to 60 a packet.",
+   "url": "https://www.amazon.in/s?k=plastic+cups+200+ml",
+   "used_in": [
+    "a2",
+    "a4"
+   ],
+   "plan": "Used plastic or paper cups that are clean, with a pin hole made by a grown-up."
+  },
+  {
+   "id": "b-rope",
+   "item": "6 metres of light rope",
+   "kind": "tool",
+   "why": "For the throw-don't-go practice. About Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=nylon+rope+6+metre",
+   "used_in": [
+    "a5"
+   ],
+   "plan": "A long strip of old cloth, such as a worn dupatta, knotted firmly."
+  },
+  {
+   "id": "b-atlas",
+   "item": "A school atlas of India",
+   "kind": "book",
+   "why": "For the Godavari string map and the river maps. About Rs 100 to 250.",
+   "url": "https://www.amazon.in/s?k=school+atlas+india",
+   "used_in": [
+    "a1",
+    "a4",
+    "p1"
+   ],
+   "plan": "A phone map zoomed to show the whole river, with its scale bar."
+  },
+  {
+   "id": "b-needle",
+   "item": "A strong pin or a darning needle",
+   "kind": "tool",
+   "why": "A grown-up makes holes in the bottle cap and the cups. About Rs 5 to 20.",
+   "url": "https://www.amazon.in/s?k=darning+needles",
+   "used_in": [
+    "e1",
+    "a2",
+    "a4"
+   ],
+   "plan": "Any sewing needle or a thick pin from the house."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the river game",
+   "kind": "printing",
+   "why": "The 20 squares, 12 flow cards and 32 tokens fit on about 3 pages. About Rs 2 to 5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the squares and cards by hand on paper, and use dried beans or buttons as tokens."
+  },
+  {
+   "id": "b-book",
+   "item": "A picture book about rivers, to read aloud",
+   "kind": "book",
+   "why": "Reading about a river you know adds to the journey. Look in a library or a children's bookshop for a book about a river in your own state.",
+   "url": "https://www.amazon.in/s?k=children+book+river+india",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Borrow one from a library or read about your river in a newspaper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a4",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a5",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.water.L5",
+  "title": "Where the Water Goes",
+  "note": "Topic-level song"
  }
 }

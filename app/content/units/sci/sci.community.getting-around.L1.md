@@ -1,7 +1,7 @@
 # Getting around: ways to travel, road signs and staying safe
 `sci.community.getting-around.L1`
 
-**Summary.** A bus driver sees a small red lamp and stops a bus that weighs about as much as three elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking and cycling to bullock carts, boats, buses, trains and lorries, and you find out what each one suits. You learn what road signs and signals say, and you test how much room a moving body needs to stop. You also meet the helpers of the road, and you learn when to call 112.
+**Summary.** A bus driver sees a small red lamp and stops a bus as heavy as three elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking to boats, buses and trains. You read road signs and signals, and test how much room a moving body needs to stop. You also meet the helpers of the road and learn when to call 112.
 
 **Intro.** *Walk from one wall of the room to the other. That was a journey. Now think of the rice or the atta in your kitchen. How did that food reach your home? Did the rice walk?* You moved across the room with your own legs. The rice came much further, perhaps on a bullock cart, then a lorry, then a cycle or a person's shoulder. People and things are on the move all day long. In this lesson you find out how they travel, how so many travellers share one road, and what keeps them from bumping into each other.
 
@@ -58,7 +58,7 @@ You get around every day. You walk to the door. You may ride on a cycle, in an a
 - e.g. On Dal Lake in Srinagar, a long boat called a shikara is the school bus for some children.
 - e.g. A person on a cycle brings milk cans, gas cylinders or parcels to many homes.
 ### Each way of travelling suits a different job · *defined*
-**Definition:** The best transport for a trip depends on how far the trip is, how many people or things must go, and whether the way is land or water.
+**Definition:** The best transport for a trip depends on three things. One is how far the trip is. Another is how many people or things must go. The last is whether the way is land or water.
 
 A child walks one kilometre in about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift. A boat suits a place where the water is the road. A bullock cart suits a narrow field track. No one kind is the best for every trip.
 - e.g. For a trip to a shop 200 metres away, walking is quicker than waiting for a bus.
@@ -110,7 +110,7 @@ Walking is a good and proper way to travel. Use the footpath where there is one.
 **Definition:** A traffic signal is a set of coloured lamps that tells road users whose turn it is to go.
 
 Red means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. Amber means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely. Amber is there because of stopping distance. Without amber, a bus near the line would have no room to stop. Many signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.
-- e.g. Red is always the top lamp and green is always the bottom one.
+- e.g. On Indian signals red is the top lamp and green is the bottom one.
 - e.g. Some signals count down the seconds, so that everyone knows how long the wait is.
 - e.g. At a railway level crossing, a red lamp and a closed gate mean that a train is coming.
 - e.g. When a traffic police officer gives a hand signal, the hand counts before the lamp.
@@ -133,7 +133,7 @@ A driver has about one second to read a sign. So signs use shapes and pictures i
 - e.g. A picture of a bump warns of a speed breaker ahead.
 - e.g. On forest roads near Mudumalai and Bandipur, signs warn that elephants and deer may cross.
 - e.g. India has many languages and scripts. A picture can be read by a driver from any state.
-- **The countries that signed the Vienna Convention on Road Signs and Signals in 1968:** They agreed to use the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language.
+- **The countries that signed the Vienna Convention on Road Signs and Signals in 1968:** They agreed to use mostly the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language.
 - **Blind people, and the groups that speak for them:** A painted sign says nothing to a person who cannot see. A crossing also needs signals that beep, and bumpy tiles on the footpath that a foot or a cane can feel.
 ### A road rule works because everyone shares it · *defined*
 **Definition:** A road rule is an agreement that tells every road user what the others will do.
@@ -186,7 +186,7 @@ For most of history, roads were used by walkers, carts and animals. Motor cars a
 - Human eyes judge the speed of a vehicle coming straight towards them poorly, and children's eyes are still learning to do it. *How we know:* In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Most could not reliably tell that a vehicle was coming closer when the vehicle moved faster than about 30 kilometres per hour. Adults made the same mistake at higher speeds. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools.
 
 ## How we found out
-**John Peake Knight, William Potts, Garrett Morgan, June McCarroll, 1868 to 1951.** When motor cars were new, most people thought that two signals were enough: stop and go. It seemed sensible, because a walker can stop in one step. The first street signal stood outside Parliament in London in 1868. A railway engineer, John Peake Knight, designed it with moving arms and gas lamps, and a police officer worked it by hand. Electric lamps of red and green came to American cities in the 1910s. But crashes kept happening at the moment of change. A driver close to the line could not stop in time, and the cross traffic was already starting. In 1920 William Potts, a police officer in Detroit, added a third, amber lamp. In 1923 Garrett Morgan, an African American inventor, patented a signal with a pause that halted every direction. The pause gave moving vehicles room to stop. About 1917 June McCarroll, a doctor in California, painted a white line down the middle of a road by hand, after a lorry forced her car off the road. In 1951 the first zebra crossing was painted in Slough, in England.  
+**John Peake Knight, William Potts, Garrett Morgan, June McCarroll, 1868 to 1951.** When motor cars were new, most people thought that two signals were enough: stop and go. It seemed sensible, because a walker can stop in one step. The first street signal stood outside Parliament in London in 1868. A railway engineer, John Peake Knight, designed it with moving arms and gas lamps, and a police officer worked it by hand. Electric lamps of red and green came to American cities in the 1910s. But crashes kept happening at the moment of change. A driver close to the line could not stop in time, and the cross traffic was already starting. In 1920 William Potts, a police officer in Detroit, added a third, amber lamp. In 1923 Garrett Morgan, an African American inventor, patented a signal with a pause that halted every direction. The pause gave moving vehicles room to stop. About 1917 June McCarroll, a woman in California, painted a white line down the middle of a road by hand. A lorry had forced her car off the road.  In 1951 the first zebra crossing was painted in Slough, in England.  
 *What people believed before:* Two signals, stop and go, are enough, because stopping takes no time.
 
 ## Challenging perspectives
@@ -203,19 +203,19 @@ For most of history, roads were used by walkers, carts and animals. Motor cars a
 ## Roots
 You have learnt how people get around, and how rules and signals keep them safe. Now we ask what a shared road tells us about ourselves and the world.
 
-**Deep truth.** In the Stop Line Test, you heard 'stop' at the line, and your feet still went past it. When you walked fast, your feet went further past. The word needed time to reach your legs, and your moving body needed room to slow down. A bus is far heavier and faster than you, so a bus needs far more room. So stopping is never done in one moment, by anyone.  
+**Deep truth.** In the Stop Line Test, you heard 'stop' at the line, and your feet still went past it. When you walked fast, your feet went further past. The word needed time to reach your legs, and your moving body needed room to slow down. For a bus the gap is far larger. So stopping is never done in one moment, by anyone.  
 *Habit it breaks:* We speak of 'stop' as if it were a switch that works in an instant. That makes us think a driver who has seen us can halt at once, and that each mover is in full charge of their own stopping. The test shows that stopping is a stretch of time and ground, which other people have to leave free.  
-*Evidence:* On the slow walks your toes ended a little past the line. On the fast walks they ended further past, on every try, although you were trying your best to stop.
+*Evidence:* On the slow walks your toes ended a little past the line. On the fast walks they ended further past, on most tries, although you were trying your best to stop. If your own numbers came out differently, that is worth a second look: was the fast walk really fast?
 
 - *who am i:* Your body is a mover, like a bus, a bullock and a rolling ball. One rule of motion holds for all of you: once moving, you need time and room to stop. On a road you are also one of the keepers of the agreement. When you wait at red, you are part of what makes the road safe.
-- *what is life:* Every living being who moves has to judge speed and room. A dog crossing a lane does it, and so does a crow lifting off before a car, and an ant on a busy trail. Living together on one path means leaving others the room they need to stop and turn.
+- *what is life:* Every living being who moves has to judge speed and room. A dog crossing a lane judges speed and room. So does a crow lifting off before a car. So does an ant on a busy trail. Living together on one path means leaving others the room they need to stop and turn.
 - *what is this world:* A road looks like tar and paint. What makes the road work cannot be seen. It is thousands of strangers, each expecting the same thing from all the others. Much of the world is held together in this unseen way.
 
 The Stop Line Test shows that no mover can stop in an instant. So nobody on a road is safe by their own skill alone. A walker depends on a driver's eyes and brakes, and the driver depends on the walker's waiting. The red lamp has no force of its own. The stopping comes from many minds holding one agreement, and for that moment many separate people act as one. Consciousness is the ground from which all these minds arise. Many thinkers do not accept this last step, and one such view is given below.
 
 - **Isha Upanishad, verse 1:** Everything that moves in this moving world is filled with the One. Enjoy what is given by letting go, and do not grab what belongs to another. (The sage speaks of the whole of life, and not of traffic. A junction gives a small picture of the same teaching. Each road user gives up a turn, and by that giving, everyone gets through.)
 - **Tao Te Ching, chapter 64:** A journey of a thousand li begins under one's own feet. A li is an old Chinese measure, about half a kilometre. (This lesson found the same thing in a plain way. Every trip by bus, train or boat begins and ends with a walk. The walker is the root of all transport.)
-- Science (settled): A moving body keeps moving until a force slows it down. Isaac Newton stated this as his first law of motion in 1687.
+- Science (settled): In 1687 Isaac Newton wrote his first law of motion. A moving body keeps going straight at the same speed, unless a force acts on it.
 - Science (settled): A person needs about a fifth of a second to react to a simple signal. A driver often needs about one second to begin braking.
 - Other view, Thomas Hobbes, in 'Leviathan', 1651: People are separate, and each looks after their own safety first. They keep rules because they fear being punished or hurt. On this view a junction shows fear and self-interest at work, and no oneness is needed to explain it.
 - Practice, The red lamp breath (3 min): Walk slowly on the spot. When I say 'red', stop and stand as still as you can. Now notice what has not stopped. Is your chest moving? Can you feel your heart? Are you swaying a little? Take three slow breaths. When I say 'green', walk again. We will do this three times.
@@ -278,7 +278,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ### g1 · Sign and Meaning Pairs: a card game with eight pairs (20 min)
 - **rules:** There are 16 cards: 8 sign cards and 8 meaning cards. Mix them and lay them face down in four rows of four.; Players take turns. On your turn, turn over two cards and read them out loud.; If one is a sign card and the other is the meaning of that sign, it is a pair. Keep both cards and take another turn.; If they are not a pair, turn them face down again in the same places. The next player goes.; When you keep a pair, say the meaning in your own words. A grown-up helps with the reading.; The game ends when all 8 pairs have been found. The player with the most pairs wins. If players have the same number, they all win.; Playing alone: count how many turns you need to find all 8 pairs. Try to use fewer turns next time.; With 2, 3 or 4 players, every turn finds out something, because every card is turned face up at some time.
 - **Printable cards: 8 sign cards:** Sign card 1: a red eight-sided board with the white word STOP.; Sign card 2: a red triangle with a small schoolchild inside.; Sign card 3: a blue square with a white walker on white stripes.; Sign card 4: a traffic signal with the top red lamp lit.; Sign card 5: a traffic signal with the middle amber lamp lit.; Sign card 6: a traffic signal with the bottom green lamp lit.; Sign card 7: a red standing figure on a walker's signal.; Sign card 8: a green walking figure on a walker's signal.
-- **Printable cards: 8 meaning cards:** Meaning card 1: Stop. Wait until the way is clear.; Meaning card 2: Slow down. Children are near.; Meaning card 3: Walkers cross here. Drivers slow down and wait.; Meaning card 4: Stop behind the line and wait.; Meaning card 5: The signal is about to turn red. Get ready to stop.; Meaning card 6: Go, if the way is clear.; Meaning card 7: Walker, wait. Do not step out.; Meaning card 8: Walker, cross now, after you have looked.
+- **Printable cards: 8 meaning cards:** Meaning card 1: Stop fully at this sign. Go on when the way is clear.; Meaning card 2: Slow down. Children are near.; Meaning card 3: Walkers cross here. Drivers slow down and wait.; Meaning card 4: Red lamp. Stop behind the line and wait.; Meaning card 5: Amber lamp. The signal is about to turn red. Get ready to stop.; Meaning card 6: Green lamp. Go, if the way is clear.; Meaning card 7: Walker, wait. Do not step out.; Meaning card 8: Walker, cross now, after you have looked.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player, with a box for each pair won:** Player name and eight small boxes to colour in, one for each pair won.; Total pairs for each player.
 - **g1s1 (6 min) · grown-up needed**  
   *Parent does:* Cut out or copy the 16 cards by hand. A grown-up does the cutting. Draw a small picture on each sign card and write the words on each meaning card. Mix them and lay them face down in four rows.  
@@ -324,15 +324,15 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
   *Parent does:* Do three fast walks in the same way. Say 'stop' at the very moment the toes touch the line. Put a chappal at the toes and count the foot-lengths again. Write each number in the table.  
   *Parent says:* Now the quick walk. Do you think your toes will go further past this time, or the same?  
   *Child mode:* Walk fast, but do not run. Stop when you hear 'stop'. Count your foot-lengths past the line.
-  - Ask: Which walk ended further past the line? (good: The fast walk went further past every time.; My feet needed more room when I was going faster.)
-  - Note: You should see about 0 to 1 foot-length on the slow walks and about 2 to 4 on the fast walks. If both are the same, the fast walk was not fast enough. Start further back and walk quicker.
+  - Ask: Which walk ended further past the line? (good: The fast walk went further past on most tries.; My feet needed more room when I was going faster.)
+  - Note: Numbers differ with the child's foot size, speed and how quickly the grown-up says 'stop'. A slow walk may end about 1 to 2 foot-lengths past the line and a fast walk about 3 to 6. What matters is that the fast walk goes further past on most tries. If both are the same, the fast walk was not fast enough. Start further back and walk quicker. If one try is odd, repeat it.
 - **s5 (4 min)**  
   *Parent does:* Look at the table. For each pair of tries, circle the bigger number. Draw a short arrow for the slow walks and a long arrow for the fast walks on your paper.  
   *Parent says:* Look at the numbers. In how many tries did the fast walk go further past the line?  
   *Child mode:* Circle the bigger number in each row. Draw a short arrow and a long arrow.
   - Check: Which walk needed more room to stop? → **The fast walk**
 - **s6 (4 min)**  
-  *Parent does:* Ask your child to say what they thought, what they saw and why. Then ask the questions below. Say that a bus is much heavier and faster than a child, so the bus needs far more room to stop. This test cannot tell us how much room a bus needs. It only shows that more speed needs more room.  
+  *Parent does:* Ask your child to say what they thought, what they saw and why. Then ask the questions below. Say that a bus is much heavier and faster than a child, so the bus needs far more room to stop. Part of each gap is the grown-up's own moment to say 'stop'. That moment is the same for both walks, so the comparison is still fair. This test cannot tell us how much room a bus needs. It only shows that more speed needs more room.  
   *Parent says:* What did you think? What did you see? Why do you think your toes did not stop on the line?  
   *Child mode:* Say what you thought, what you saw and why.
   - Ask: Why did your toes go past the line when you were trying to stop? (good: The word had to get to my ears, then to my brain, then to my legs, and that took time.; My body was moving, and it could not stop at once.)
@@ -408,12 +408,12 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ### a3 · Make a paper stop sign, a school-ahead sign and a zebra crossing sign (20 min)
 - **record:** Keep the three signs. Write or say the message of each one in a short sentence.
 - **a3s1 (8 min)**  
-  *Parent does:* Help your child draw a big stop sign. Draw a square, and then draw short slanting lines across each corner to make eight sides. Colour it red and write STOP in white or on a white strip. Ask how many sides it has.  
+  *Parent does:* Help your child draw a big stop sign. Draw a square, and then draw short slanting lines across each corner to make eight sides. A grown-up does any cutting. Colour it red and write STOP in white or on a white strip. Ask how many sides it has.  
   *Parent says:* The stop sign has eight sides. No other road sign has that shape. So even if it is dusty, a driver knows it is stop. Let us draw it.  
-  *Child mode:* Draw a square. Cut off the corners with slanting lines. Colour it red. Write STOP.
+  *Child mode:* Draw a square. Draw a short slanting line across each corner. Colour it red. Write STOP.
   - Note: The eight-sided shape is called an octagon. Count the sides together.
 - **a3s2 (8 min)**  
-  *Parent does:* Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a blue square with a white walking figure and white stripes. Ask what each sign tells a driver.  
+  *Parent does:* Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a blue square with a white walking figure and white stripes. Signs differ a little from place to place, so look for the ones on your own roads. Ask what each sign tells a driver.  
   *Parent says:* A red triangle is a warning. What do you think the school sign tells a driver? A blue board gives helpful news. What does the crossing sign tell?  
   *Child mode:* Draw a red triangle with a child inside. Draw a blue square with a walker on stripes.
   - Ask: What does the school-ahead sign tell a driver? (good: Slow down, because children are near.; Watch out, there is a school ahead.)
@@ -443,7 +443,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ### a5 · The passenger who keeps going: a ball on a tray (15 min)
 - **record:** Draw the tray, the ball and an arrow showing where the ball went when the tray stopped.
 - **a5s1 (5 min)**  
-  *Parent does:* Put the ball or lemon on the middle of the tray. Slide the tray slowly along the floor. Ask your child to guess what the passenger will do when you stop the tray suddenly against a book.  
+  *Parent does:* Put the ball or lemon on the middle of the tray. No tray? Use a chopping board or the lid of a box. Slide the tray slowly along the floor. Ask your child to guess what the passenger will do when you stop the tray suddenly against a book.  
   *Parent says:* The tray is a bus. The ball is a passenger. What do you think will happen to the passenger when the bus stops suddenly?  
   *Child mode:* Put the ball on the tray. Say what you think will happen when the tray stops.
   - Note: Keep the slide slow and short. The ball may roll away, so stand where it cannot reach the stairs or a road.
@@ -484,11 +484,11 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - **record:** Keep both tally sheets. On day 3, circle the kind of mover you saw most on each day.
 - **schedule:** day 1: Watch for 5 minutes with a grown-up. Make a tally mark for each mover. (10 min); day 2: Watch again at a different time of day, and make new marks. (10 min); day 3: Compare the two sheets, find the signs and helpers, and draw your road. (15 min)
 - **p1s1 (10 min)**  
-  *Parent does:* Choose a safe place with a grown-up where your child can see a road: a window, a balcony or a gate. Never stand near the road itself. Set the clock for 5 minutes. Make one tally mark for every walker, cycle, scooter, auto, car, bus, lorry or animal that goes past. If there is no view of a road, count the movers in a picture of a street from a book or a newspaper.  
+  *Parent does:* Choose a safe place with a grown-up where your child can see a road: a window, a balcony or a gate. Never stand near the road itself. Set the clock for 5 minutes. Make one tally mark for every walker, cycle, scooter, auto, car, bus, lorry or animal that goes past. If there is no view of a road, use a picture of a street from a book or a newspaper. Count the movers in the picture.  
   *Parent says:* We will count who uses the road. Which mover do you think we will see most? Why?  
   *Child mode:* Watch the road for 5 minutes. Make a mark for each mover.
   - Ask: Which mover do you think will be the most? (good: Any guess with a reason, such as scooters or walkers.)
-  - Note: Ask the child to stay on the safe side of the window or balcony rail. If you see a helper such as a traffic police officer, a conductor or a person sweeping the road, make a note of it too.
+  - Note: Safety: the child sits or stands behind the grown-up, never leans over or climbs on a window sill or balcony rail, and a grown-up stays beside them. Count only from a gate or a window that is closed to the road, or from a picture. If you see a helper such as a traffic police officer, a conductor or a person sweeping the road, make a note of it too.
 - **p1s2 (10 min)**  
   *Parent does:* Watch again at a different time of day, such as morning one day and evening the next, for 5 minutes. Make a new sheet of tally marks. If you cannot go to the same place, use another picture of a street.  
   *Parent says:* Is it the same as yesterday? Who is on the road now?  
@@ -506,15 +506,15 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - **problem:** Make a crossing on the floor where a toy person can cross a road of toy cars. It must work five times in a row, with no toy car touching the person. There is more than one good answer.
 - **your turn:** Build your own crossing from things at home and test it five times. What did you add that made it safer for everyone? Is there a crossing that is right for every place?
 - **constraints:** Use only paper, tape, crayons and things you find at home.; Toy cars are let go down a small ramp. They are never pushed by hand while a person is crossing.; The crossing must work five times in a row.; At least one part of your crossing must work for a person who cannot see.
-- **general:** Paint white stripes as a zebra crossing and put a stop line behind them for the cars.; Use a traffic signal with a red lamp that makes the cars wait while the person crosses.; Add a sign that warns drivers that a crossing is ahead, and a pavement on each side.
-- **creative:** Add a speed breaker, such as a rolled towel, so that the cars slow down before the crossing.; Add a beeping sound, such as a spoon tapped on a katori. Add bumpy tiles on the pavement too. Then a person who cannot see knows when to cross.; Ask a helper to act as a traffic police officer, who stops the cars with a flat hand and waves the person across.
+- **general:** Paint white stripes as a zebra crossing and put a stop line behind them for the cars.; Use a traffic signal with a red lamp that makes the cars wait while the person crosses.; Add a sign that warns drivers that a crossing is ahead, and a footpath on each side.
+- **creative:** Add a speed breaker, such as a rolled towel, so that the cars slow down before the crossing.; Add a beeping sound, such as a spoon tapped on a katori. Add bumpy tiles on the footpath too. Then a person who cannot see knows when to cross.; Ask a helper to act as a traffic police officer, who holds the cars back with a flat hand and waves the person across.
 - **ch1s1 (5 min)**  
   *Parent does:* Make the road: two tape lines about 40 centimetres apart. Make a ramp at one end from a book. Let a toy car roll down the ramp and along the road. Put a paper person on one side. Ask your child what could go wrong when the person tries to cross.  
   *Parent says:* A person wants to cross, and cars are coming. What could go wrong? What would make it safe?  
   *Child mode:* Make the road. Roll a toy car down the ramp. Where could a person cross safely?
   - Ask: What could go wrong when the person crosses? (good: A car could not stop in time.; The driver might not see the person.)
 - **ch1s2 (10 min)**  
-  *Parent does:* Try the usual solutions. Lay white stripes across the road as a zebra crossing. Put a stop line before it for the cars. Make a paper traffic signal and ask a helper to show the red lamp to the cars before the person crosses. Test five times and note how many times it works.  
+  *Parent does:* Try the usual solutions. Lay white stripes across the road as a zebra crossing. Put a stop line before it for the cars. Make a paper traffic signal and ask a helper to show the red lamp to the cars before the person crosses. Test five times and note how many times it works. A helper holds each car at the top of the ramp as the 'red lamp'. The helper lets the car go only when the paper person is off the road.  
   *Parent says:* Which of these makes it safer? How many times out of five did it work?  
   *Child mode:* Make stripes, a stop line and a paper signal. Test it five times.
   - Ask: Which usual idea worked best? (good: Any honest answer based on the tests.; The one that gave the car time and room to stop.)
@@ -576,9 +576,9 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 10. (fill) When you call 112, you tell the helper what has happened, where you are and your ____.  
    **Answer:** ['name']. *Why:* The helper needs to know what, where and who, so that help can come and can call you back.
 ### Why rules, signs and signals work (challenge) (challenge, 10 questions)
-1. (mcq) A driver sees a child 10 steps ahead. The bus needs 25 steps to stop. What is the main problem?  
-   Options: The bus has 10 steps but needs 25 / The driver is not looking / The child is too small  
-   **Answer:** The bus has 10 steps but needs 25. *Why:* The driver may see the child perfectly well. The bus still has 15 steps too few, because stopping takes room.
+1. (mcq) A car needs about 25 metres to stop on a dry road. Then rain falls. How much room does it need now?  
+   Options: Less than 25 metres / The same, 25 metres / More than 25 metres  
+   **Answer:** More than 25 metres. *Why:* On a wet road the wheels rub less on the ground and slide more, so the car takes longer to stop. That is the same thing the ball showed on the bare floor and the towel.
 2. (truefalse) If France keeps right and India keeps left, one of them has the wrong rule.  
    **Answer:** False. *Why:* False. Both rules are good. What matters is that everyone on a road keeps the same side.
 3. (write) Your toes went past the line even though you wanted to stop. Give two reasons.  
@@ -651,7 +651,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ## Applications
 - A railway level crossing closes its gate well before a train arrives, because a fast train needs about a kilometre to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.
 - A school zone has a low speed limit, a red triangle sign and often a speed breaker. Next time you pass one, notice how all three make a driver slow down. Then the bus has room to stop for a child who steps out.
-- Ferries in Kochi and in the backwaters of Kerala carry people and bicycles all day. In those places the water is the road. A life jacket on a boat does the job that a seat belt does in a car.
+- Ferries in Kochi and in the backwaters of Kerala carry people and bicycles all day. In those places the water is the road. A life jacket on a boat is a passenger's safety gear, as a seat belt is in a car.
 - A traffic police officer at a junction in Mysuru or Chennai guides vehicles with a hand signal when the lamps do not work. Notice that drivers obey a raised hand because they have agreed to.
 - A bus lane carries many people in one vehicle, so that fewer vehicles are on the road. Planners in Indian cities count how many people a lane moves, and give buses and walkers more room.
 
@@ -659,7 +659,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - On your way to the shop or to school, look for a road sign. Notice its shape and colour before you read the picture. A red triangle warns, and a red circle gives an order.
 - Next time you ride in a bus or an auto, notice what happens to your body when the vehicle stops. Notice how it moves forward, and how you hold the rail or the seat.
 - Watch a cyclist or a scooter come to a stop at a junction. Notice that the front wheel stops a little past the line, and how early the rider begins to slow down.
-- At a zebra crossing or a signal, watch what the vehicles do as the walkers step out. Notice which vehicles stop early and which stop late. Notice the big ones.
+- At a zebra crossing or a signal, stand back on the footpath with a grown-up and watch what the vehicles do as the walkers step out. Notice which vehicles stop early and which stop late. Notice the big ones.
 - Look at the signal at a junction for one minute. Notice the order of the lamps: red on top, then amber, then green at the bottom. Notice the walking figure for people.
 - When you meet a cow, a dog or a goat on a road, notice how drivers slow down and go round. Notice who gives way to whom.
 
@@ -681,7 +681,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - Why did the stop sign get so many compliments? *Everybody said it had eight sides to its story.*
 - Why did the cycle fall over? *It was two-tyred.*
 - What did your toes say to the stop line? *'Sorry, we heard you. We were just on our way past.'*
-- Why did the traffic light go to bed early? *It was tired of changing all day.*
+- What did the bus say to the child who stepped out suddenly? *'I would love to stop at once, but I need about 25 metres first!'*
 - Why did the cow sit in the middle of the road? *She said it was the best seat in town, and every bus came round to say hello.*
 - What does a bus say when its brakes squeak? *'Please stop me. I am too busy to stop myself!'*
 - Why was the ball on the tray so surprised when the tray stopped? *Nobody had told it that the bus was going to stop. It kept going and said, 'Wheee!'*
@@ -689,7 +689,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ## Connected maths
 - On a slow walk, your toes ended 1 foot-length past the line. On a fast walk, they ended 3 foot-lengths past it. How many more foot-lengths did the fast walk need? How many times as far was it? **2 more foot-lengths. 3 times as far.**. 3 − 1 = 2, so 2 more. 3 is three times 1, so the fast walk went 3 times as far. (queues `math.length.comparing-length.L1`)
 - A bus needs 20 giant steps of room to stop. It is 12 giant steps from a child who is crossing. How many giant steps short is the room? **8 giant steps short.**. The bus needs 20 and has 12. 20 − 12 = 8. The bus would go on 8 steps past the child, so the driver must start slowing down much earlier. (queues `math.addition-subtraction.word-problems.L1`)
-- Twelve children go to school. One bus carries all twelve. A car carries 4 children. How many cars would be needed? One bus takes the road space of about 3 cars. Which way uses less road space? **3 cars. The bus uses about the same road space as the 3 cars, with one engine and one driver.**. 12 ÷ 4 = 3, which you can count as 4, 8, 12. So the bus and the 3 cars take about the same road space. But the bus has one driver and one engine, and the cars have three. (queues `math.addition-subtraction.word-problems.L1`)
+- Twelve children go to school. One bus carries all twelve. A car carries 4 children. How many cars would be needed? One bus takes the road space of about 3 cars. Fifty children go to a big school. How many cars would they need, and which way uses less road space? **12 children need 3 cars, about the same road space as the bus. 50 children need 13 cars, but one bus. A full bus uses far less road space.**. 12 ÷ 4 = 3, which you can count as 4, 8, 12. So for 12 children the bus and the 3 cars take about the same road space. For 50 children, 50 ÷ 4 is 12 and 2 left over, so 13 cars are needed. 13 cars take far more road space than one bus, and one bus has one driver and one engine. A bus saves space when it is full. (queues `math.addition-subtraction.word-problems.L1`)
 
 ## Song
 Look Right, Look Left, Look Right (sci.community.L1): Topic-level song

@@ -66,6 +66,7 @@
 - **Standard**: A legal limit for a pollutant. Breaking it can bring a penalty. *e.g.* A law sets a standard for how much of a pollutant a factory may let out.
 - **Guideline**: The level of a pollutant that health scientists advise, which can be lower than the legal standard. *e.g.* Health scientists advise a lower level of fine particles in the air than the law allows.
 - **Cyanobacteria**: Tiny bacteria that live in water and make food from sunlight. About 2.4 billion years ago, they changed the whole Earth's air. *e.g.* Early cyanobacteria released so much oxygen that the air changed for every being on Earth.
+- **Mass**: How much matter something has. We find it by weighing, and it is measured in grams and kilograms. *e.g.* A bag of rice with a mass of 1 kilogram holds more matter than a bag with a mass of half a kilogram.
 
 ## Explanations
 ### A pollutant is something added to air, water or soil faster than the place can take it in · *defined*

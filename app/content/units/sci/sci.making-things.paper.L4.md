@@ -1,7 +1,7 @@
 # Paper: how trees, grasses and old cloth become a sheet you can write on
 `sci.making-things.paper.L4`
 
-**Summary.** Tear a page slowly and look at the torn edge: tiny hairs stick out. What are they, and what holds them together when nobody added glue? In this lesson you find that paper is a mat of plant fibres, most of them from trees, and you make a new sheet from old newspaper. You follow paper from a wasp's nest and Cai Lun's workshop in China to the Kagzi papermakers of Sanganer and a mill beside the sugarcane fields of Tamil Nadu. You also ask what a sheet costs in trees, water and energy, and how dots pressed into paper let people read by touch.
+**Summary.** Tear a page slowly and look at the torn edge: tiny hairs stick out. What are they, and what holds them together when nobody added glue? In this lesson you find that paper is a mat of plant fibres, most of them from trees, and you make a new sheet from old newspaper. You follow paper from a wasp's nest and Cai Lun's workshop in China to the Kagzi papermakers of Sanganer and to a mill in Tamil Nadu. You also ask what a sheet costs in trees, water and energy, and how dots pressed into paper let people read by touch.
 
 **Intro.** *Hold one sheet of newspaper up to a bright window. Is the light even all over, or cloudy in patches? Now tear a corner off slowly and look very closely at the torn edge. What do you notice? What do you wonder?* The cloudy patches are places where more fibres landed than in the places beside them. The fuzz on the torn edge is the fibres themselves. Every page you have ever touched is made of these thin threads, and each thread was built by a plant. Nobody glued them together. Today you will take a newspaper apart in water until the page is gone, and then get a page back.
 
@@ -11,7 +11,7 @@
 2. I can make a sheet of recycled paper from soaked newspaper and test how strong it is.
 3. I can explain why the fibres hold together without glue, and why wet paper is weak.
 4. I can tell how paper began in China, how it reached India, and how Kagzi papermakers make paper from cotton rags.
-5. I can name what a mill uses to make paper (trees or other plants, water and energy) and give reasons to use paper only when it is needed.
+5. I can name what a mill uses to make paper: trees or other plants, water and energy. I can give reasons to use paper only when it is needed.
 6. I can explain how Braille lets people read by touch.
 7. I can give two sides of a question about paper that people still argue about.
 
@@ -66,7 +66,7 @@ Tear a page slowly. The torn edge is fuzzy. Each tiny hair is a fibre, a thin th
 ### The fibres are made of cellulose, which a plant builds from air and water · *defined*
 **Definition:** Cellulose is the material of plant cell walls. It is made of long chains of sugar units joined end to end.
 
-A plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. The plant then joins thousands of sugar units into long chains. These chains are cellulose. Every plant cell has a wall around it, built of cellulose. A paper fibre is the wall of one long, thin cell. Cotton hairs are about 90 parts cellulose in every 100. Wood is about 40 to 50 parts cellulose in every 100. So most of the weight of a page was once air and water, put together by a plant.
+A plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. The plant then joins thousands of sugar units into long chains. These chains are cellulose. The wall of every plant cell is built of cellulose. A paper fibre is the wall of one long, thin cell. Cotton hairs are about 90 parts cellulose in every 100. Wood is about 40 to 50 parts cellulose in every 100. So most of the weight of a page was once air and water, put together by a plant.
 - e.g. The tough strings in a drumstick pod or a banana stem are bundles of fibres.
 - e.g. Cotton wool is almost pure cellulose, which is why old cotton cloth makes very good paper.
 - e.g. People cannot digest cellulose. Cows and termites can, with the help of the microbes who live inside them.
@@ -82,7 +82,7 @@ In a tree, lignin glues the fibres to each other so firmly that the trunk can st
 ### A sheet forms when very watery pulp is drained on a screen · *defined*
 **Definition:** A sheet of paper is formed by letting water drain away through a fine screen. The fibres cannot pass, so they are left behind as a thin, even layer.
 
-Pulp that is ready to become a sheet is nearly all water. In 100 cups of it, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub and lifts it out flat. Water runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat. Why so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.
+Pulp that is ready to become a sheet is nearly all water. In every 100 cups of it, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub, and lifts the frame out flat. Water runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat. Why so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.
 - e.g. A tea strainer works the same way. The tea runs through and the leaves stay on the mesh.
 - e.g. A Kagzi papermaker gives the mould a quick shake as the water drains, so that the fibres settle in every direction.
 - e.g. When you make a sheet at home, a piece of cotton cloth does the job of the screen.
@@ -96,7 +96,7 @@ As the wet mat dries, the last of the water pulls the soft fibres flat against e
 - e.g. A paper cup holds tea only because a thin coat of plastic or wax keeps the water away from the fibres.
 - e.g. A sheet made at home from soaked newspaper holds together when dry, though nothing was added to it.
 - **Papermakers at the tub, from Cai Lun's time in China to the Kagzis of India today:** They knew by hand that well-beaten wet pulp dries into a strong sheet with nothing added, and that damp ruins it. They knew this for about 1,700 years before any chemist could say why.
-- **Paper chemists of the 20th century:** Hydrogen bonds between cellulose surfaces explain both facts at once: why dry fibres hold, and why water, which forms the same kind of bond, can push in and release them.
+- **Paper chemists of the 20th century:** Hydrogen bonds between cellulose surfaces explain both facts. They explain why dry fibres hold. They also explain why water, which forms the same kind of bond, can push in and release them.
 - **Researchers at Graz University of Technology in Austria, in a study of single fibre joins published in 2015:** They measured the join between two fibres and reported that other attractions count for a great deal too. One is the weak attraction between any two surfaces that lie very close. Another is the way soft fibre surfaces press into each other. How much each one adds is still being studied.
 ### Beating the pulp frays the fibres, and frayed fibres hold more tightly · *defined*
 **Definition:** Beating means pounding or rubbing wet fibres until they soften and fray at the surface. Frayed fibres touch each other in many more places.
@@ -134,17 +134,17 @@ People wrote long before paper existed. In South India, scribes scratched letter
 ### Paper began in China: Cai Lun in 105 CE, and the older sheets found since · *defined*
 **Definition:** The oldest known paper comes from China. A court record credits Cai Lun in 105 CE, but older pieces of paper have been dug up since.
 
-A Chinese history, the Book of the Later Han, says this. In 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper from tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on strips of bamboo, which were heavy, and on silk, which was costly. For many centuries Cai Lun was named as the inventor of paper. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE. So workers whose names nobody wrote down were making paper about two centuries before Cai Lun.
+A Chinese history, the Book of the Later Han, says this. In 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on strips of bamboo, which were heavy, and on silk, which was costly. For many centuries Cai Lun was named as the inventor of paper. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE. So workers whose names nobody wrote down were making paper about two centuries before Cai Lun.
 - e.g. A cart of bamboo-strip books held about as many words as one paper book that a child can carry.
 - e.g. The oldest printed book that carries a date is a paper scroll of the Diamond Sutra, printed in China in 868 CE.
 - e.g. Cai Lun's list of materials is a list of waste: rags, old nets and hemp ends. The first famous paper was recycled.
-- **Fan Ye, who put together the Book of the Later Han in the 5th century CE:** The record names Cai Lun as the person who first made paper from bark, hemp, rags and nets, and says that people everywhere then used his paper.
+- **Fan Ye, who put together the Book of the Later Han in the 5th century CE:** The record names Cai Lun as the first to make paper from bark, hemp, rags and nets. It says that people everywhere then used his paper.
 - **Chinese archaeologists, after finds at Baqiao in 1957 and Fangmatan in 1986:** Paper scraps from these sites are older than Cai Lun by a century or two. Paper was not the work of one person in one year.
 - **The historian Tsien Tsuen-hsuin, in his 1985 volume on paper and printing in 'Science and Civilisation in China':** The early scraps were coarse and may have been used mostly for wrapping. Cai Lun's work was to make good writing paper from cheap materials and to make it widely known, and he deserves credit for that.
 ### Paper came to India, and the Kagzis made it from cotton rags · *defined*
 **Definition:** Kagzi is the name of the communities of hand papermakers of India. The word comes from kagaz, which means paper.
 
-The craft of papermaking moved west from China along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. In India, a well-known early centre was Kashmir. Sultan Zain-ul-Abidin, who ruled Kashmir from about 1420 to 1470 CE, is recorded as having brought papermakers there from Samarkand. Families who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth.
+The craft of papermaking moved west from China along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. In India, a well-known early centre was Kashmir. Sultan Zain-ul-Abidin, who ruled Kashmir from about 1420 CE to 1470 CE, is recorded as having brought papermakers there from Samarkand. Families who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth.
 - e.g. Sanganer, near Jaipur in Rajasthan, has been a Kagzi centre for several hundred years. Its workshops now use cotton cuttings left over from clothing factories.
 - e.g. Other old papermaking places include Kagzipura near Daulatabad in Maharashtra and Kalpi in Uttar Pradesh.
 - e.g. In Puducherry, a handmade paper workshop has made paper from cotton rags since 1959.
@@ -156,7 +156,7 @@ The craft of papermaking moved west from China along the trade roads. By the 8th
 
 A paper wasp lands on a dry fence or branch. She scrapes off a thin strip of wood with her jaws. She chews the strip with her saliva into a wet ball of pulp. At the nest she spreads the ball into a thin strip, and the strip dries into grey paper. In 1719 the French scientist René Réaumur watched wasps do this. He wrote that people, too, could make paper from wood. At that time Europe's paper was made from rags, and rags were running short. It still took more than a hundred years. In the 1840s Friedrich Keller in Germany and Charles Fenerty in Canada, working separately, ground wood into pulp that made usable paper.
 - e.g. A wasp nest often has bands of different greys and browns. Each band came from a different piece of wood.
-- e.g. If you find a grey papery nest under a ledge, watch from a few steps away and never touch it. Wasps sting to protect their young.
+- e.g. If you find a grey papery nest under a ledge, watch from a few steps away and never touch it. Wasps sting to protect their young. If someone is stung and swells up or has trouble breathing, call 112 first.
 - e.g. Wasps were making paper long before there were any people.
 - **Biologists who study how wasps build:** A wasp senses, chooses and builds. She picks dry wood, tests the wall with her feelers and keeps every wall the same thickness. Some scientists describe all of this as built-in behaviour that needs no choosing.
 - **René Réaumur, in a paper read to the French Royal Academy of Sciences in 1719:** The wasp shows that paper can be made from the fibres of plants directly, with no need for rags. He urged papermakers to try wood. He never tried it himself.
@@ -165,7 +165,7 @@ A paper wasp lands on a dry fence or branch. She scrapes off a thin strip of woo
 
 On a visit to a mill you would see the same steps as at the Kagzi's tub, made very large. Logs lose their bark and are cut into chips. The chips are cooked or ground into pulp. The pulp is washed, and often whitened. It is mixed with a great deal of water and sprayed on to a wide moving belt of fine mesh. Water drains away. Rollers press the wet sheet, and steam-heated drums dry it. The paper is wound on to a reel that can weigh many tonnes. A modern machine can make a strip several metres wide at more than 1,000 metres every minute. That is as fast as a bus on a highway.
 - e.g. The first machine to make paper as one long strip was built by Louis-Nicolas Robert in France in 1798.
-- e.g. Mill work is done in shifts, day and night, by people who tend the cookers, watch the fast sheet for breaks, test samples in a laboratory and repair the machines. The work is hot and noisy, and workers need ear and eye protection.
+- e.g. Mill work is done in shifts, day and night. People tend the cookers, watch the fast sheet for breaks, test samples in a laboratory and repair the machines. The work is hot and noisy, and workers need ear and eye protection.
 - e.g. If no mill is near you, a handmade paper workshop shows every step slowly enough to follow.
 - e.g. Good questions for a visit: Where does your fibre come from? Where does the water come from, and where does it go afterwards?
 ### A4: a paper size designed so that half a sheet keeps the same shape · *defined*
@@ -190,7 +190,7 @@ A schoolbook, a newspaper, a paper napkin and a sheet of chart paper look differ
 Only about half of the wood that is cooked becomes pulp. So about 2 tonnes of dry wood go into 1 tonne of such paper. Many mills use tens of thousands of litres of water for each tonne. That is about one glass of water for each A4 sheet. Drying the wet sheet needs a lot of heat, and papermaking is one of the big energy-using industries. Mills get much of their steam by burning the lignin they cooked out of the wood. Water from a mill carries fibre and chemicals. If it is not cleaned, it harms the fish and the people downstream. None of this is a child's fault. Paper carries books, medicine labels and drawings. The useful question is: is this sheet needed?
 - e.g. Writing on both sides of a page halves the paper a notebook needs.
 - e.g. Pages used on one side can be clipped together as a rough book.
-- e.g. A cloth napkin or a steel tumbler can be washed and used thousands of times, in place of a paper napkin or a paper cup used once.
+- e.g. A cloth napkin or a steel tumbler can be washed and used thousands of times. A paper napkin or a paper cup is used once.
 - **The NCERT Class 4 textbook:** Making paper from wood pulp needs many trees, water and energy. So paper should be used only when it is needed, and used paper should be recycled.
 - **Engineers who run modern mills:** A well-run mill uses the same water many times, makes much of its own energy from lignin and plants more trees than it cuts. They say the cost of a sheet is much lower than it once was.
 - **Fishing and farming families who live downstream of mills, and the pollution control boards that inspect mills:** What matters to a river is what actually flows out of the pipe each day. Rules exist, but they protect a river only when they are followed and checked.
@@ -207,9 +207,9 @@ Because water undoes the hold between fibres, old paper needs no cooking. The sc
 
 A natural forest is a community of many kinds of trees, animals, fungi and microbes. A pulp plantation is rows of one kind of tree, cut every few years and planted again. Bamboo is a grass who grows back from the same roots after cutting. Bagasse and straw are left over after a crop has fed people. Each source has people who speak for it, and each has a cost.
 - e.g. A eucalyptus tree on a farm is often cut for pulp after about five to seven years.
-- e.g. A mill that takes bagasse from a sugar mill must give the sugar mill another fuel in return, because sugar mills burn bagasse to make their steam.
+- e.g. A mill that takes bagasse from a sugar mill must give the sugar mill another fuel in return. Sugar mills burn bagasse to make their steam.
 - **Farmers who grow pulp trees, and the foresters who work for mills:** Trees grown on farms give a family an income from land that grows little else. They also mean that mills need not cut natural forest.
-- **The ecologist Madhav Gadgil and the historian Ramachandra Guha, in 'This Fissured Land', 1992:** A plantation is not a forest, and few other beings can live in rows of one tree. They also wrote that forest bamboo in Karnataka was sold to paper mills very cheaply, while basket-weaving families who had always used that bamboo paid far more and saw it run short.
+- **The ecologist Madhav Gadgil and the historian Ramachandra Guha, in 'This Fissured Land', 1992:** A plantation is not a forest, and few other beings can live in rows of one tree. They also wrote that forest bamboo in Karnataka was sold to paper mills very cheaply. Basket-weaving families who had always used that bamboo paid far more and saw it run short.
 - **Engineers at mills that use bagasse and straw:** Farm leftovers need no new land and no new trees. Against this, their short fibres make weaker paper and need more washing.
 - **Bamboo growers of Northeast India:** Bamboo regrows in a few years from the same clump, holds soil on slopes, and has been cut and tended by village communities for generations.
 ### Braille: paper that is read with the fingertips · *defined*
@@ -229,14 +229,14 @@ Louis Braille, a boy in France, lost his sight as a small child after an acciden
 A paper fibre is the wall of a plant cell. In a living tree, most of the wood is made of cells who have already died. The tree builds each water-carrying cell, the cell dies, and the empty wall goes on carrying water for years. So a living trunk is mostly made of parts that are no longer alive, wrapped in a thin living layer under the bark. Was the fibre in your page ever alive? Is it now? Biologists use working lists to decide: a living being takes in energy, grows, responds and makes more of their kind. No list is agreed by everyone. What do you think? What would you test?
 - e.g. Your hair and nails are made by living cells, and are not alive themselves in the biologists' sense.
 - e.g. A dry seed can lie still for years and then sprout when water comes.
-- e.g. Paper left on damp soil is eaten by fungi and bacteria, and its material becomes part of new plants.
+- e.g. Paper left on damp soil is eaten by fungi and bacteria, and the paper's material becomes part of new plants.
 - **Most biologists:** A cell wall is something a living cell makes, like the shell a snail makes. The cell was alive. The wall never was, and paper is made of walls.
 - **Jagadish Chandra Bose, in Kolkata in the early 1900s:** He built instruments that recorded how plants respond to touch, heat and poisons, and his measurements were real and ahead of their time. He went further and argued that there is no sharp line between how living and non-living things respond. Most scientists do not accept that further step.
 - **Chandogya Upanishad 6.11:** The teacher Uddalaka says that a great tree is filled through and through by the living self. If life leaves one branch, that branch dries up. If life leaves the whole tree, the whole tree dries up.
 ### How long does a page last? Rag paper, acid paper, palm leaf and computer files · *debated*
 **Definition:** Every way of keeping words wears out. People who look after old writing disagree about which way is safest.
 
-Paper made from cotton rags has lasted many centuries. Much of the paper made in mills from about 1850 to about 1980 has not. It was sized with a material that slowly turns to acid inside the sheet. Books made of it turn brown and crumble within about a hundred years. Most book paper today is made without acid, with a little chalk in it. A palm leaf lasts a few hundred years in the damp heat of South India, so scribes copied each book on to fresh leaves before the old ones broke. A computer file wears out in a different way. The machines that can read it go out of use within a few decades.
+Paper made from cotton rags has lasted many centuries. Much of the paper made in mills from about 1850 to about 1980 has not. It was sized with a material that slowly turns to acid inside the sheet. Books made of it turn brown and crumble within about a hundred years. Most book paper today is made without acid, with a little chalk in it. A palm leaf lasts a few hundred years in the damp heat of South India. So scribes copied each book on to fresh leaves before the old ones broke. A computer file wears out in a different way. The machines that can read it go out of use within a few decades.
 - e.g. An old paperback that sheds brown flakes when you turn a page is made of acid paper.
 - e.g. The verses of the Vedas were passed from teacher to student by memory alone for about three thousand years, with careful ways of checking every sound.
 - **Archivists, the people who look after old records in libraries and archives:** Good paper kept cool, dry and dark needs no machine to read it and has been shown to last for centuries. They trust what has already been tested by time.
@@ -244,9 +244,9 @@ Paper made from cotton rags has lasted many centuries. Much of the paper made in
 - **The tradition of scribes and reciters:** No material lasts. A text lives only as long as people care enough to copy it or learn it again. The copying is what keeps the words, whatever they are written on.
 
 ## Mostly agreed
-- Paper curls and wrinkles when it gets damp, because each fibre swells sideways much more than it swells along its length. *How we know:* Measurements of single wet fibres show that a fibre grows about a fifth wider and hardly any longer. Wet one side of a strip of paper with a damp finger and the strip curls away from the wet side within seconds, as the fibres on that side swell.
-- A flat sheet is strong when it is pulled and weak when it is pushed, and bending it into a tube or a wave makes it strong against a push. *How we know:* A strip of paper can hang a small weight without tearing, yet the same strip stood on its edge folds under almost nothing. Rolled into a tube, the sheet carries a book. Carton makers use this: the wavy middle layer of a carton wall is paper folded into ridges.
-- Insects, fungi and bacteria can live on paper, because they make substances that cut cellulose chains back into sugar. *How we know:* Silverfish and termites damage books in every library in a hot, damp climate. Biologists have separated the cellulose-cutting substances, called cellulases, from fungi and from the microbes who live inside termites.
+- Paper curls and wrinkles when it gets damp, because each fibre swells sideways much more than it swells along its length. *How we know:* Measurements of single wet fibres show that a fibre grows about a fifth wider and hardly any longer. Wet one side of a strip of paper with a damp finger. Within seconds the strip curls away from the wet side, as the fibres on that side swell.
+- A flat sheet is strong when it is pulled and weak when it is pushed. Bending it into a tube or a wave makes it strong against a push. *How we know:* A strip of paper can hang a small weight without tearing, yet the same strip stood on its edge folds under almost nothing. Rolled into a tube, the sheet carries a book. Carton makers use this: the wavy middle layer of a carton wall is paper folded into ridges.
+- Insects, fungi and bacteria can live on paper, because they make substances that cut cellulose chains back into sugar. *How we know:* Silverfish and termites damage books in many libraries in hot, damp places. Biologists have taken cellulases out of fungi. Cellulases are the substances that cut cellulose. They have also found them in microbes who live inside termites.
 
 ## How we found out
 **René Réaumur, Jacob Christian Schäffer, Matthias Koops, Friedrich Keller, Charles Fenerty, and the rag collectors and rag sorters whose names were not recorded, 1719 to the 1840s.** For hundreds of years papermakers in Europe and West Asia held that paper could be made only from old cloth. The idea fitted what they saw. Linen and cotton rags gave strong, clean sheets, and nobody had got a usable sheet from anything else. Rag collectors went from door to door, and in the mills the rags were sorted and cut, mostly by women. By the 1700s more people could read, more books were printed, and there were not enough rags. In 1719 René Réaumur in France watched wasps scrape wood and wrote that wood could make paper. From 1765 Jacob Christian Schäffer in Germany made small sheets from wasp nests, moss, straw and cabbage stalks, and bound the samples into books. Few papermakers changed their ways. In 1800 Matthias Koops in London made paper from straw, and his mill failed. Then, in the 1840s, Friedrich Keller in Germany and Charles Fenerty in Canada each ground wood against a wet stone and made paper from the pulp. Within a few decades most of the world's paper came from trees.  
@@ -255,10 +255,10 @@ Paper made from cotton rags has lasted many centuries. Much of the paper made in
 ## Challenging perspectives
 - **A paper bag is always kinder to the Earth than a plastic bag.** (Many shoppers, and several cities that have banned thin plastic bags; *debated*)  
   For: Paper comes from plants and rots within weeks. A thin plastic bag lasts for a very long time, blocks drains and can choke the cows, turtles and birds who swallow it.  
-  Against: A study for the Environment Agency of England in 2011 added up the energy, water and gases involved in making each kind of bag. It found that a paper bag must be used at least three times to do as little harm to the climate as a thin plastic bag used once. Paper bags also tear when wet.
+  Against: A study for the Environment Agency of England in 2011 added up the energy, water and gases involved in making each kind of bag. It found that a paper bag must be used at least three times. Only then does it do as little harm to the climate as a thin plastic bag used once. Paper bags also tear when wet.
 - **Paper fibres can be recycled only five to seven times.** (Many recycling guides and paper industry handbooks; *debated*)  
   For: Each round of soaking, beating and drying shortens and stiffens the fibres. Mills see short fibres wash out as sludge, and they must add new fibre to keep paper strong.  
-  Against: In 2021 researchers at Graz University of Technology in Austria recycled carton board 25 times in their laboratory and reported that the board had not lost strength. Others reply that a careful laboratory is gentler than a real mill, where ink, glue and dirt must also be removed.
+  Against: In 2021 researchers in Graz, Austria, recycled carton board 25 times in their laboratory. They reported that the board had not lost strength. Others reply that a careful laboratory is gentler than a real mill, where ink, glue and dirt must also be removed.
 - **Reading on a screen is better for the Earth than reading on paper.** (Makers of reading devices, and many offices that have stopped printing; *debated*)  
   For: A device uses no trees, and one device can hold thousands of books. Sending a file needs no lorry.  
   Against: A device is made from mined metals and needs energy to make and to charge. Most are replaced within a few years. A paper book needs no charging and can be passed from reader to reader for decades. Studies give different answers, depending mostly on how many books a person reads on one device.
@@ -266,11 +266,11 @@ Paper made from cotton rags has lasted many centuries. Much of the paper made in
 ## Roots
 We have been learning how plant fibres become a sheet of paper and how a sheet becomes pulp again. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Two Sheets Test, the sheet with no fenugreek and no glue still held together when dry. In water, the same newspaper had come apart into loose fibres. So the fibres that a plant made held the old page, and now hold the new one. Paper is one arrangement of those fibres, and pulp, a carton and soil are others. The thing we call a page is a plant's fibres at one stage of a long journey.  
-*Habit it breaks:* We call a sheet 'paper' as if paper were a material of its own, separate from the tree before it and the pulp after it. The name makes one stage look like a finished thing with nothing behind it.  
-*Evidence:* A printed newspaper page vanished in a bowl of water overnight, and a new sheet appeared on the cloth two days later. Nothing was added to the plain sheet and nothing was taken away except water.
+**Deep truth.** In the Two Sheets Test, the sheet with no fenugreek and no glue should hold together when dry. If yours crumbled, it was most likely too thin or mashed too briefly, so mash longer, press it thicker and try again before you decide. In water, the same newspaper had come apart into loose fibres. So the fibres that a plant made held the old page, and can hold the new one. Paper is one arrangement of those fibres. Pulp, a carton and soil are others. The thing we call a page is a plant's fibres at one stage of a long journey.  
+*Habit it breaks:* We call a sheet 'paper' as if paper were a material of its own. We forget the tree that came before and the pulp that comes after. The name makes one stage look like a finished thing with nothing behind it.  
+*Evidence:* In the test, a printed newspaper page goes soft in a bowl of water overnight and becomes pulp when mashed. Two days later a new sheet is drying on the cloth. Nothing is added to the plain sheet and nothing is taken away except water. Home trials differ with the paper, the mashing and the weather, so write down what your own sheet did.
 
-- *who am i:* Your body, like a page, is made of material that was something else before. The food you ate last month is now your skin and bone. Seeing a sheet as a stage in a journey helps you ask the same of yourself: which part of me is the material, and which part is the arrangement?
+- *who am i:* Your body, like a page, is made of material that was something else before. The food you ate last month is now your skin and bone. Seeing a sheet as a stage in a journey helps you ask the same of yourself. Which part of me is the material, and which part is the arrangement?
 - *what is life:* A plant took air, water and sunlight and built fibres strong enough to hold up a tree. Those fibres go on working for years in a book, long after the cell that made them died. Life leaves its work behind, and other beings, including us, build with it.
 - *what is this world:* To make one sheet, the world needed rain, soil, a plant, sunlight, a river, a fire and many hands. Take any one away and there is no sheet. A page looks like a single thing on a desk, and it is a meeting of all of these.
 
@@ -281,7 +281,7 @@ When you soaked the newspaper, you did not destroy anything. You only undid an a
 - Science (settled): Matter is not made or destroyed when paper is made, soaked or rotted. The carbon in a page came from carbon dioxide in the air, and returns to the air and soil when the page burns or rots.
 - Science (settled): The carbon and oxygen atoms in cellulose were made inside stars that lived and died before the Sun formed. Margaret Burbidge, with Geoffrey Burbidge, William Fowler and Fred Hoyle, showed in 1957 how stars make these atoms.
 - Other view, The Charvaka thinkers of ancient India, and many chemists today: A sheet of paper is cellulose and a little else. The tree is gone and the cloud is gone. To say they are 'in' the paper is a pleasant way of saying where the atoms used to be. Any meaning in a page is put there by the person who reads it.
-- Practice, Looking through a page (3 min): Hold one sheet of paper up to a window and sit still. Breathe in and out slowly three times. Look at the cloudy pattern in the sheet. Say quietly, one at a time, the things that had to happen for this sheet to be in your hand: a seed, rain, sunlight, a plant growing, somebody cutting, water, somebody lifting the sheet, somebody carrying it here. After each one, take one breath. Then put the sheet down and notice what you want to do with it now.
+- Practice, Looking through a page (3 min): Hold one sheet of paper up to a window and sit still. Breathe in and out slowly three times. Look at the cloudy pattern in the sheet. Say quietly, one at a time, the things that had to happen for this sheet to be in your hand. Say a seed, rain, sunlight, a plant growing, somebody cutting, water, somebody lifting the sheet, somebody carrying it here. After each one, take one breath. Then put the sheet down and notice what you want to do with it now.
 - Ask: When the newspaper was pulp in the bowl, where was the page?
 - Ask: Is there anything in your room that is not a stage in some longer journey?
 - Ask: If a sheet needs rain, sunlight and many hands to exist, where does the sheet stop and the rest of the world begin?
@@ -292,7 +292,7 @@ When you soaked the newspaper, you did not destroy anything. You only undid an a
 - *big:* A newspaper is read for one day and a school notebook is kept for a year. Should both be made from the same kind of fibre? (hint: List what each one needs to do, and for how long. Then think about what each kind of fibre costs.)
 - *big:* Farmers, mill workers, Kagzis and waste pickers all handled the fibre in your notebook, but only a brand name is printed on the cover. Whose names would you print, and how would you decide? (hint: Follow one fibre from the plant to your desk and count the hands along the way.)
 - *deep:* Wasps were making paper from wood in plain sight, yet people took until the 1840s to do it. Why can something be so hard to see when it is right in front of us? (hint: Ask what papermakers already believed paper had to be made from, and what that belief stopped them from trying.)
-- *deep:* Most of a living tree's trunk is made of cells who have already died. Is the trunk alive? (hint: Decide first what you mean by alive. Then see if your meaning also works for your hair, a dry seed and a sheet of paper.)
+- *deep:* Is a tree trunk alive, or only the thin layer under the bark? (hint: Decide first what you mean by alive. Then see if your meaning also works for your hair, a dry seed and a sheet of paper.)
 - *big:* Braille was banned by teachers who could see and kept alive by students who could not. Who should decide which tools a group of people uses? (hint: Think about who knows most about what a tool is like to use every day.)
 - *deep:* One fibre can be part of a tree, a book, a carton, an egg tray and then soil. When we say 'this is paper', are we naming a material or a stage? (hint: Ask what stays the same through all five, and what changes.)
 - *big:* If paper costs trees, water and energy, is there any writing or drawing that is worth that cost no matter what? Who gets to say? (hint: Think of one sheet you would never want unmade, and one you would not miss.)
@@ -324,7 +324,7 @@ Rahmath aunty did not argue. She untied a long, narrow bundle held between two w
 
 'Ask the wasp which one is the real window,' said Rahmath aunty.
 
-Thenmozhi tried to think it through. The wood had been a tree, then a shutter, and now a part of it was a nest. The cotton had been a plant, then a veshti, then a page. Nothing had been made from nothing. The wasp, the papermaker and the scribe had each taken fibres that a plant had built, and laid them down in a new order. The words had done the same thing the other way round. They had stayed the same words while their bodies changed, leaf after leaf after page.
+Thenmozhi tried to think it through. The wood had been a tree, then a shutter, and now a piece of that wood was a nest. The cotton had been a plant, then a veshti, then a page. Nothing had been made from nothing. The wasp, the papermaker and the scribe had each taken fibres that a plant had built, and laid them down in a new order. The words had done the same thing the other way round. They had stayed the same words while their bodies changed, leaf after leaf after page.
 
 'The fibres stay and the shape changes,' she said slowly. 'The words stay and the fibres change. It is like two rivers going opposite ways.'
 
@@ -375,13 +375,13 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 - **safety:** A grown-up cuts the cardboard frame and the strips. Keep coins and seeds away from children under 5, who may swallow them. Newspaper ink is not for eating, so wash your hands after mashing. Do not use a mixer, a stove or a hairdryer for this test.
 - **record:** Write your guess on day 1. On day 4, fill in the table, and write one sentence each for what you think, what you saw and why. Then say what this test cannot tell us.
 - **results table:** Strip | Sheet A (no binder): coins held before it bent too far or tore | Sheet B (fenugreek): coins held before it bent too far or tore
-- **schedule:** day 1: In the evening, tear the newspaper, soak it in bowls A and B, and soak the fenugreek seeds in the katori. (20 min); day 2: Mash both bowls by hand, add the binder or the plain water, spread two sheets of each pulp inside the frame on the cloth, and press them. (45 min); day 3: Check that the sheets are drying. Do not peel. In monsoon weather, expect to wait until day 5 or 6. (5 min); day 4: Peel the dry sheets, compare them, test three strips of each with coins, and test a scrap of each in water. If a sheet is still damp, wait one more day and keep it airy. (40 min)
-- **s1 (15 min)**  
-  *Parent does:* First, a grown-up cuts a hole 16 by 12 centimetres in the middle of a piece of cereal-box cardboard. This is the frame. Tear 2 newspaper pages into pieces about the size of a postage stamp and put them in steel bowl A. Do the same with 2 pages in bowl B. Cover each with water until the water is two finger-widths above the paper. Write A and B on two scraps of paper and put one beside each bowl. Put 1 tablespoon of fenugreek seeds into the katori and add a quarter cup of water.  
+- **schedule:** day 1: In the evening, tear the newspaper, soak it in bowls A and B, and soak the fenugreek seeds in the katori. (20 min); day 2: Mash both bowls by hand and add the binder or the plain water. Spread two sheets of each pulp inside the frame on the cloth, and press them. (45 min); day 3: Check that the sheets are drying. Do not peel. In monsoon weather, expect to wait until day 5 or 6. (5 min); day 4: Peel the dry sheets, compare them, test three strips of each with coins, and test a scrap of each in water. If a sheet is still damp, wait one more day and keep it airy. (40 min)
+- **s1 (15 min) · grown-up needed**  
+  *Parent does:* First, a grown-up cuts a hole 16 by 12 centimetres in the middle of a piece of cereal-box cardboard. This is the frame. Tear 3 big newspaper pages into pieces about the size of a postage stamp and put them in steel bowl A. Do the same with 3 pages in bowl B. Cover each with water until the water is two finger-widths above the paper. Write A and B on two scraps of paper and put one beside each bowl. Put 1 tablespoon of fenugreek seeds into the katori and add a quarter cup of water.  
   *Parent says:* Newspaper is made of fibres, and water can undo what holds them. What do you think will happen to the paper by tomorrow? Why do you think so?  
   *Child mode:* Tear the newspaper small. Put it in bowls A and B. Cover with water. Soak the seeds in the katori.
   - Ask: What do you think holds the pieces of a page together? (good: Glue, or the ink, or the way it was pressed.; Any honest guess is welcome. The test will show whether glue is needed.)
-  - Note: Tearing along the grain of newspaper is easier. Tell the child that newspaper has no glue added. Use cold tap water only.
+  - Note: Tearing along the grain of newspaper is easier. Tell the child that newspaper has no glue added. Use cold tap water only. If you cannot mash on day 2, the soaked paper keeps one more day. After that, pour off the water and add fresh cold water.
   - Wait: Leave the bowls and the seeds overnight, for 8 to 12 hours
 - **s2 (5 min)**  
   *Parent does:* Write down your guess about sheet A and sheet B, and why you think so. Do not change it later.  
@@ -389,7 +389,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
   *Child mode:* Write your guess about sheet A and sheet B. Say why.
   - Think: Could a sheet hold together with nothing added at all?
 - **s3 (16 min)**  
-  *Parent does:* Pour off most of the water from each bowl, keeping the paper. Mash bowl A with clean hands for 8 minutes. Squeeze and rub the pieces between your palms until you cannot see any scrap of a page, and the pulp looks like thick grey porridge. Then mash bowl B for 8 minutes in the same way.  
+  *Parent does:* Pour off most of the water from each bowl, keeping the paper. Mash bowl A with clean hands for 8 minutes. Squeeze and rub the pieces between your palms until no scrap of a page is left. The pulp should look like thick grey porridge. Then mash bowl B for 8 minutes in the same way.  
   *Parent says:* Mashing is called beating, and it frays the fibres so that they touch in more places. We mash both bowls for the same time so that the test is fair.  
   *Child mode:* Mash bowl A for 8 minutes. Then mash bowl B for 8 minutes. Make a smooth grey porridge.
   - Note: Use a timer. If a bowl still has bits of page after 8 minutes, mash 3 minutes more in both bowls, to keep the test fair. Hands and nails will turn grey. Wash them afterwards.
@@ -400,9 +400,9 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
   - Ask: Why does bowl A get 3 spoons of plain water? (good: So the only difference between the bowls is the fenugreek.; To keep the test fair, with the same amount of water in each.)
   - Note: If your seeds do not make slippery water, they may be old. Use 1 tablespoon of isabgol (psyllium husk) soaked in a quarter cup of water for 20 minutes, in the same way.
 - **s5 (15 min)**  
-  *Parent does:* Lay the cotton cloth flat on the steel plate. Put the cardboard frame on the left side of the cloth. Press handfuls of pulp from bowl A into the frame with your fingers, until it is full and flat, about as thick as 2 coins. Lift the frame away and make a second sheet from bowl A beside the first. Then make two sheets from bowl B on the right side of the cloth. Put the paper slip A beside the first two sheets and B beside the other two.  
+  *Parent does:* Lay the cotton cloth flat on the steel plate. Put the cardboard frame on the left side of the cloth. Press handfuls of pulp from bowl A into the frame with your fingers. Fill the frame and press it flat, about as thick as 2 coins. Lift the frame away and make a second sheet from bowl A beside the first. Then make two sheets from bowl B on the right side of the cloth. Put the paper slip A beside the first two sheets and B beside the other two.  
   *Parent says:* Why do we use a frame? The frame makes every sheet the same size and the same thickness, so only the fenugreek can make a difference.  
-  *Child mode:* Press pulp into the frame. Make two sheets from bowl A on the left and two from bowl B on the right.
+  *Child mode:* Press pulp into the frame. Make two sheets from bowl A on the left. Make two from bowl B on the right.
   - Note: If you have no frame, shape each sheet by hand about 16 by 12 centimetres and as thick as 2 coins. Do not spread the pulp thinner, because a very thin sheet crumbles when peeled. Use the spare sheets if one goes wrong.
 - **s6 (8 min)**  
   *Parent does:* Lay the second cloth over all four sheets. Press down with your palms, and then roll the rolling pin over the cloth with firm pressure, 10 times. Lift the top cloth away. If the top cloth is soaked, use a dry part of it, and roll again. Leave the sheets on the cloth.  
@@ -410,10 +410,10 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
   *Child mode:* Cover the sheets with a cloth. Press and roll to squeeze out the water.
   - Wait: Dry in an airy place indoors, away from rain, for 1 to 2 days. In monsoon weather, 3 to 4 days
 - **s7 (5 min)**  
-  *Parent does:* On day 3, look at the sheets. They should be paler and firmer. If they are still dark and soft, turn the cloth over and leave them in a draughty spot, such as beside a window. If it is monsoon weather, press them under a dry newspaper and change the newspaper in the morning and evening. Do not peel yet.  
+  *Parent does:* On day 3, look at the sheets. They should be paler and firmer. If they are still dark and soft, move the cloth to a draughty spot, such as beside a window. If it is monsoon weather, press them under a dry newspaper and change the newspaper in the morning and evening. Do not peel yet.  
   *Parent says:* Are the sheets getting lighter? Why do you think the colour changes as they dry?  
   *Child mode:* Look at the sheets. Do not peel them. Wait until they feel dry.
-  - Note: A sheet is dry when no cool damp spot is left. Test with the back of a finger. Do not use sunshine, a heater or a hairdryer, because hot drying makes a sheet curl and crack.
+  - Note: A sheet is dry when no cool damp spot is left. Test with the back of a finger. Do not use sunshine, a heater or a hairdryer, because hot drying makes a sheet curl and crack. If a sheet grows white or black spots, it dried too slowly. Put it in the bin, wash your hands, and make a thinner sheet from the leftover pulp. Do not sniff it.
   - Wait: Wait until the sheets are fully dry. If a sheet is still damp on day 4, wait one more day
 - **s8 (10 min)**  
   *Parent does:* On day 4, peel each sheet gently from a corner. Hold each sheet up to a window and describe it. Which is smoother, which is cloudier, and which feels stiffer? Lift each sheet by one corner and bend it gently. Write what you see.  
@@ -462,7 +462,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
   *Child mode:* Guess which paper will let the drop spread most. Write the order.
   - Think: What is different about the napkin and the notebook page?
 - **a2s2 (5 min)**  
-  *Parent does:* Put one small drop of water from a teaspoon on each paper. Touch the felt pen to each paper for 3 seconds. Look at each paper after one minute, and measure the width of each wet circle and each ink blot with the ruler.  
+  *Parent does:* Put one small drop of water from a teaspoon on each paper. Touch the felt pen to each paper for 3 seconds. Look at each paper after one minute. Measure the width of each wet circle and each ink blot with the ruler.  
   *Parent says:* We use one drop and one minute for every paper, so that the test is fair.  
   *Child mode:* Put a drop on each paper. Touch a pen to each one. Wait one minute. Measure the circles.
   - Note: Expect the napkin and the newspaper to spread the most. The glossy page should hold the drop in a bead. The notebook page spreads a little. Write what you really see.
@@ -481,7 +481,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
   - Ask: How many different patterns can six places make? (good: 64, if the blank cell is counted, and 63 if it is not.; Each place has 2 choices, so 2 × 2 × 2 × 2 × 2 × 2 = 64.)
   - Note: Louis Braille made six places, in two columns of three. Because each place is raised or flat, there are 64 ways and 63 patterns that are not blank.
 - **a3s2 (10 min)**  
-  *Parent does:* Choose a word made only of the letters A to J, such as BAG, CAB, FACE, HEAD or BEAD. Lay the chart paper back side up on the folded towel. Press each dot with the blunt pencil. On the back the cell is turned round, so dot 1 is at the top right and dot 4 is at the top left. Write the letters from right to left, so that the word reads from left to right on the front. Leave a gap of one cell between letters.  
+  *Parent does:* Choose a word made only of the letters A to J, such as BAG, CAB, FACE, HEAD or BEAD. Lay the chart paper back side up on the folded towel. Press each dot with the blunt pencil. On the back the cell is turned round. Dot 1 is at the top right and dot 4 is at the top left. Write the letters from right to left, so that the word reads from left to right on the front. Leave a gap of one cell between letters.  
   *Parent says:* On the back the dots are in mirror order. Why do you think they are written from the back?  
   *Child mode:* Choose a word. Press its dots into the back of the paper. Write from right to left.
   - Note: This is how a real Braille slate works. The writer presses from the back, so the dots stand up on the front. If your pencil makes a hole, press more gently. If the dots are flat, use a softer cloth or a folded towel under the sheet.
@@ -494,9 +494,9 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 ### a4 · Does half keep its shape? Fold an A4 sheet (15 min)
 - **record:** Write the long side and the short side of A4, A5 and A6, and divide the long side by the short side for each.
 - **a4s1 (5 min)**  
-  *Parent does:* Fold one A4 sheet in half across the middle, and press the fold. Fold again. Open it out, and then place a second whole A4 sheet below. Lay the half sheet (A5) on top of the A4 sheet with one corner together, and then the quarter sheet (A6) on top of that.  
+  *Parent does:* Leave the first A4 sheet whole. Fold the second sheet in half across the middle and press the fold. This is the A5 size. Fold the third sheet in half, and then in half again. This is the A6 size. Stack the three with one corner together. Turn each so that its long side runs the same way as the long side of the whole A4 sheet.  
   *Parent says:* What shape do you think a half sheet has? Is it the same shape as the whole sheet, or a different one?  
-  *Child mode:* Fold the sheet in half twice. Stack the three sizes with one corner together.
+  *Child mode:* Fold one sheet once and one sheet twice. Stack the three sizes with one corner together.
 - **a4s2 (5 min)**  
   *Parent does:* Draw a straight line from the shared corner to the opposite corner of the A4 sheet. Look at where the line passes through the A5 and the A6 sheets. Say what you see.  
   *Parent says:* If the line cuts the far corners of all three, what does that tell you about their shapes?  
@@ -536,7 +536,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 ### a7 · Visit a paper maker: plan your questions (16 min)
 - **record:** Write your six questions and your answers. Draw one thing you saw or one thing you would like to see.
 - **a7s1 (8 min) · grown-up needed**  
-  *Parent does:* Choose a place. Good places are a handmade paper workshop, such as those at Sanganer near Jaipur or in Puducherry, a paper mill, a newspaper press or a printer's shop. If none is near, choose a stationer or a kabadiwala. A grown-up phones to ask if a visit is possible, and when.  
+  *Parent does:* Choose a place. Good places are a handmade paper workshop, a paper mill, a newspaper press or a printer's shop. Sanganer near Jaipur and Puducherry have handmade paper workshops. If none is near, choose a stationer or a kabadiwala. A grown-up phones to ask if a visit is possible, and when.  
   *Parent says:* Where could we see paper made or used near us? Who could we ask?  
   *Child mode:* Choose a place or a person to ask. A grown-up phones to ask if you can come.
   - Note: Mills and presses can be loud and hot, and some places do not allow young children inside. Ask first, follow what the staff say, and keep a grown-up beside the child at all times. If you cannot visit, watch a video of a mill or a handmade paper workshop instead, and ask the same questions of the video.
@@ -550,10 +550,10 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 ## Projects
 ### p1 · What eats paper? A 14-day test in damp soil (80 min, 14 days)
 - **safety:** A grown-up cuts the strips. Moulds can upset people with asthma or allergies, so such a person should not open the tub. Do not sniff the soil. Use a spoon, and wash your hands after touching soil or paper. Keep the tub away from children under 5.
-- **record:** Make a table with five rows (newspaper, notebook, glossy, cup, dry strip) and two columns (day 7 and day 14). In each box write the colour, whether it is soft, and whether it has holes. Draw each strip.
+- **record:** Make a table with five rows (newspaper, notebook, glossy, cup, dry strip) and two columns (day 7 and day 14). In each box write the colour, whether it is soft, and whether it has holes. Draw each strip. If you miss a watering day, water when you remember. If you miss a dig-up day, dig up a day or two late and write the real day.
 - **schedule:** day 1: Cut and mark 9 strips, bury 8 in damp soil in two rows, and put the ninth in a dry drawer. (25 min); day 3: Look at the soil without digging. Add a spoon of water if it looks dry. (5 min); day 5: Look again, and add a spoon of water if the soil is dry. (5 min); day 7: Dig up one strip of each kind from row 1. Look, feel and draw them. Rebury nothing. (20 min); day 10: Check the soil is damp. Add water if it is dry. (5 min); day 14: Dig up the second strip of each kind and the dry strip. Compare all of them and write what you found. (20 min)
 - **p1s1 (25 min) · grown-up needed**  
-  *Parent does:* A grown-up cuts 8 strips, 6 by 3 centimetres: 2 each of newspaper, notebook paper, glossy magazine paper and paper cup. Cut a ninth strip of newspaper. Mark each kind by cutting off a different corner, and draw a key. Half fill the tub with soil and sprinkle it with water until it is damp like a squeezed sponge. Bury one row of the four kinds 2 centimetres deep, and a second row beside it. Put the lid on loosely. Put the ninth strip in a dry drawer. Guess which paper will be eaten first.  
+  *Parent does:* A grown-up cuts 8 strips, 6 by 3 centimetres. Cut 2 each of newspaper, notebook paper, glossy magazine paper and paper cup. Cut a ninth strip of newspaper. Mark each kind by cutting off a different corner, and draw a key. Half fill the tub with soil and sprinkle it with water until it is damp like a squeezed sponge. Bury one row of the four kinds 2 centimetres deep, and a second row beside it. Put the lid on loosely. Put the ninth strip in a dry drawer. Guess which paper will be eaten first.  
   *Parent says:* Fungi and bacteria eat what plants made, and paper is made of plants. Which strip do you think will go first? Which will last? Why do you think so?  
   *Child mode:* Bury the strips in damp soil. Put the ninth strip in a dry drawer. Guess which will be eaten first.
   - Ask: Why do we keep one strip in a dry drawer? (good: It shows what happens to paper that is kept dry, to compare with the buried ones.; So we can tell if the soil, and not just time, changed the paper.)
@@ -590,6 +590,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 ## Challenges
 ### ch1 · One sheet, one bridge: carry the most coins across a 20 centimetre gap (35 min)
 - **problem:** Use one sheet of used A4 paper to make a bridge across a gap of 20 centimetres between two stacks of books. The bridge must carry a small cup of coins at its middle. The winner is the bridge that carries the most coins, but there is more than one good way to make one.
+- **safety:** A grown-up cuts the paper and the tape. Coins are small parts, so keep them away from the youngest children.
 - **your turn:** Design your own bridge and test it. What did you change that made it carry more? Would you choose the same design for a bridge that has to be light, or one that must last in the rain?
 - **constraints:** Use only one sheet of A4 paper, used on one side. Cut the paper only if a grown-up helps.; You may use up to 30 centimetres of tape, and no glue.; Each end may rest on a book stack by no more than 2 centimetres.; Count the coins at the moment the bridge sags until the cup touches the table, or breaks, or you reach 60 coins.
 - **general:** Fold the sheet into an accordion of pleats, so that every pleat is a small ridge that stiffens the middle.; Roll the sheet into a tube along its long side and tape the seam. A tube resists bending in every direction.; Fold the long edges up to make a channel shaped like a U. The raised edges keep the middle from sagging.
@@ -630,7 +631,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
    **Answer:** Cai Lun, 105 CE → a court record of paper from bark, rags and nets; Kagzi families of Sanganer → hand-made paper from cotton rags; The mill at Kagithapuram → paper made mainly from sugarcane stalks; Louis Braille → six-place cells of raised dots. *Why:* Each pair joins a person or place with the plant fibre or the idea they used.
 6. (order) Put these steps of making a sheet from old newspaper in order.  
    **Answer:** ['Tear the paper and soak it in water', 'Mash the paper into pulp', 'Spread the pulp on a cloth and press out the water', 'Dry the sheet in an airy place']. *Why:* Soaking frees the fibres, mashing frays them, pressing squeezes out water and drying lets the fibres bond as the last water leaves.
-7. (write) Your plain sheet held together with nothing added. What do you think held the fibres? Say how you could test your idea.  
+7. (write) What held your plain sheet together, with nothing added? If it crumbled, what would you change?  
    **Answer:** Answers vary. A good answer says the dry fibres lie across each other and cling to each other where they touch, and that water takes the hold away. A test is to wet a scrap and watch it fall apart.. *Why:* The aim is a reason and a test. 'Magic' or 'glue' without a check does not explain the result.
 8. (mcq) Plan A makes books from new pulp. Plan B makes the same books from old paper. Which saves more trees?  
    Options: Plan A, because new pulp is fresher / Plan B, because old paper replaces much of the wood / They are equal, because paper is paper  
@@ -638,9 +639,9 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 9. (draw) Draw the four steps of making a sheet from pulp, and write a short label under each.  
    **Answer:** Four boxes: pulp in a tub, a screen lifted out with water draining, wet sheet pressed with rollers or a cloth, and a dry sheet. Each box has a label.. *Why:* Making a sheet is a sequence. Drawing it shows if you know what comes after what.
 10. (perspective) Should a school stop printing worksheets for every child?  
-   **Answer:** Answers vary. A strong answer weighs the value of a sheet against its cost and offers something between the two sides, such as printing on both sides or reusing sheets.. *Why:* Both views have real evidence, and a good plan keeps the useful sheets and drops the unneeded ones.
-11. (truefalse) A wet sheet of paper is weaker than a dry sheet, because water gets between the fibres.  
-   **Answer:** True. *Why:* True. Water forms the same weak attractions as the fibres do, so it slips between them and lets them go. That is why a wet bag tears.
+   **Answer:** Answers vary. A strong answer weighs the value of a sheet against its cost. It offers something between the two sides, such as printing on both sides or reusing sheets.. *Why:* Both views have real evidence, and a good plan keeps the useful sheets and drops the unneeded ones.
+11. (truefalse) When you soak newspaper into pulp, the fibres in the pulp are the same fibres that were in the page.  
+   **Answer:** True. *Why:* True. Soaking does not destroy fibres. Water only undoes the weak hold between them, so the same fibres can form a new sheet.
 12. (mcq) In the Two Sheets Test, three strips were tested from each sheet. Why?  
    Options: Three strips weigh more than one / Strips from one sheet cost less / One strip alone could be a fluke  
    **Answer:** One strip alone could be a fluke. *Why:* A single strip may have a thin spot or a crack by chance. Three strips give a fairer picture of the sheet.
@@ -658,10 +659,10 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 2. (mcq) A paper boat sails well for a few minutes and then sags. What is happening?  
    Options: Water is slipping between its fibres and loosening them / The paper is melting into the water / Paper gets heavier and falls through  
    **Answer:** Water is slipping between its fibres and loosening them. *Why:* Water is not a solvent for cellulose, so paper does not melt. It lets the touching fibres go, so the boat loses its strength.
-3. (order) Put these events in order, from earliest to latest.  
-   **Answer:** ['Paper scraps in China made before 100 BCE', 'Cai Lun shows the emperor paper in 105 CE', 'Papermakers are brought to Kashmir around 1420 CE', 'Paper from wood pulp is made in Germany and Canada in the 1840s']. *Why:* Archaeologists found paper before Cai Lun. His court report came in 105 CE. Kashmir's sultan brought papermakers from Samarkand in the 1400s. Wood pulp paper came only in the 1840s.
-4. (sort) Sort each material by whether it has lignin that must be separated.  
-   **Answer:** pine wood → Lignin must be removed or ground; cotton wool → Almost no lignin; bamboo → Lignin must be removed or ground; cotton rags → Almost no lignin; eucalyptus wood → Lignin must be removed or ground. *Why:* Wood and bamboo are stiff because of lignin. Cotton is nearly pure cellulose, so it needs only soaking and beating.
+3. (order) Put these in order for the journey of one fibre, from first to last.  
+   **Answer:** ['A tree grows and builds wood', 'The wood is cooked into pulp', 'The pulp is made into a notebook page', 'The old notebook is soaked and pressed into an egg tray']. *Why:* A fibre can go round more than once. Each round it gets shorter, so an egg tray is often its last use.
+4. (sort) Sort each use by the length of fibre it needs.  
+   **Answer:** cement bag → Needs long fibres; currency note → Needs long fibres; egg tray → Short fibres are enough; newspaper read for one day → Short fibres are enough; thick sheet for Braille dots → Needs long fibres. *Why:* Long fibres tie a sheet together, so bags, notes and Braille sheets need them. Egg trays and newspapers only need to last a short time.
 5. (match) Match each cost of making paper from wood to the thing it is about.  
    **Answer:** about 2 tonnes of dry wood → for 1 tonne of paper by cooking; about one glass of water → for one A4 sheet in many mills; steam-heated drums → dry the wet sheet; cleaned used water → what a mill must do before water returns to a river. *Why:* Each cost belongs with its measure. Cleaning is the cost that protects the fish and the people downstream.
 6. (fill) In the Two Sheets Test, the one thing that differs between sheet A and sheet B is the ____.  
@@ -749,12 +750,12 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 7. (mcq) Which list shows what a mill uses to make paper from wood?  
    Options: Wood and glue only / Wood only, as water and heat are free / Wood, a great deal of water and a great deal of energy  
    **Answer:** Wood, a great deal of water and a great deal of energy. *Why:* Mills use wood or other plant fibre, tens of thousands of litres of water for each tonne, and heat to dry the sheet. That is why using paper only when needed saves more than a thought.
-8. (mcq) Louis Braille cut Barbier's twelve dots down to six places. Why did six work better?  
+8. (mcq) Braille's cell has only six places. Why does a small cell like this work well?  
    Options: Six dots are easier to count than twelve / A fingertip can feel a whole six-place pattern at once / Paper cannot hold more than six dots  
-   **Answer:** A fingertip can feel a whole six-place pattern at once. *Why:* A fingertip is small, so a pattern must fit under it. Six places that are raised or flat still give 63 patterns, enough for letters, numbers and marks.
+   **Answer:** A fingertip can feel a whole six-place pattern at once. *Why:* A fingertip is small, so a whole pattern must fit under it. Six places that are raised or flat still give 63 patterns, enough for letters, numbers and marks.
 9. (mcq) A friend says a paper bag is always kinder to the Earth than a plastic bag. What is a fair reply?  
    Options: It depends on what you count, and a bag used many times harms least / She is right, because paper comes from plants / She is wrong, because plastic costs less  
-   **Answer:** It depends on what you count, and a bag used many times harms least. *Why:* Paper rots and does not choke animals. Even so, a study for the Environment Agency of England found that a paper bag must be used at least three times to match one plastic bag for climate. Both sides have evidence.
+   **Answer:** It depends on what you count, and a bag used many times harms least. *Why:* Paper rots and does not choke animals. Even so, a study for the Environment Agency of England found that a paper bag must be used at least three times. Only then does it match one plastic bag for climate. Both sides have evidence.
 10. (mcq) A school wants to use fewer trees for paper. Which action helps the most?  
    Options: Choose coloured paper, so it looks new / Throw used paper into a green bin / Use both sides of a sheet and reuse sheets used on one side  
    **Answer:** Use both sides of a sheet and reuse sheets used on one side. *Why:* Using a sheet twice halves the paper needed, and it also saves the water and energy. A green bin helps only if the paper is clean and collected.
@@ -768,7 +769,7 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
 ## Applications
 - Cartons are paper made strong by shape. The wavy middle layer is a sheet folded into ridges. A thin box can carry a heavy fan, and it is easy to flatten and recycle.
 - Banknotes use cotton fibres, which are long, and a watermark in the paper. The long fibres let the note survive thousands of folds, and the watermark helps a person tell a real note from a copy.
-- Kabadiwalas and waste pickers sort old paper into grades, because clean dry newspaper, notebook paper and oily paper are worth different amounts. Ask your local kabadiwala what each grade fetches.
+- Kabadiwalas and waste pickers sort old paper into grades. Clean dry newspaper, notebook paper and oily paper are worth different amounts. Ask your local kabadiwala what each grade fetches.
 - Braille on medicine cartons tells blind and low-vision people the name of a medicine. Look at one and notice that the dots sit on thick paper, so they stay raised.
 - Handmade paper workshops such as those at Sanganer in Rajasthan and in Puducherry make paper from cotton cloth scraps. They give work to many families and keep out the waste of clothing factories.
 - Archives keep old paper cool, dry and dark. India's National Mission for Manuscripts, begun in 2003, photographs old palm leaf and paper books so that their words can be read in many places.
@@ -816,7 +817,7 @@ Fibres, Water and Sun (sci.making-things.L4): Topic-level song
 ## Things to buy
 - [Fenugreek (methi) seeds, 100 grams](https://www.amazon.in/s?k=methi+seeds+100g) (material): The Two Sheets Test needs 1 tablespoon. About ₹15 to ₹30 from any grocery shop. Used in e1. Isabgol (psyllium husk), soaked in cold water for 20 minutes, gives a similar gel. Or leave out the binder and simply compare the two sheets.
 - [A thin cotton cloth for the sheets](https://www.amazon.in/s?k=mulmul+cotton+cloth+1+metre) (material): Pulp is spread and pressed on it, and it must be thin, smooth and cotton. About ₹30 to ₹80 for half a metre of mulmul or voile. Used in e1. Use an old thin cotton dupatta, a handkerchief or a plain cotton vest, washed and dried.
-- [Old newspaper, a week's worth or from a kabadiwala](https://www.amazon.in/s?k=newspaper+bundle) (material): The Two Sheets Test needs 4 pages, and the soil project needs a few strips. Usually free at home, or about ₹10 to ₹20 a kilogram. Used in e1, a1, a2, a5, p1. Ask a neighbour for old newspapers, and do not buy any.
+- [Old newspaper, a week's worth or from a kabadiwala](https://www.amazon.in/s?k=newspaper+bundle) (material): The Two Sheets Test needs 6 big pages, and the soil project needs a few strips. Usually free at home, or about ₹10 to ₹20 a kilogram. Used in e1, a1, a2, a5, p1. Ask a neighbour for old newspapers, and do not buy any.
 - [A magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): To look closely at torn paper edges. About ₹50 to ₹150. Used in a1, a2. Use a phone camera zoomed in, or a clear water drop on a clear plastic sheet.
 - [A washable felt pen](https://www.amazon.in/s?k=washable+felt+pen) (tool): For the ink and water spread test on four papers. About ₹20 to ₹50. Used in a2. Use a drop of food colour on the end of a toothpick, or a fountain pen with water-based ink.
 - [A Braille alphabet card, or a Braille slate and stylus](https://www.amazon.in/s?k=braille+slate+and+stylus) (tool): To check your patterns, and to write real Braille with a slate. About ₹150 to ₹400. A slate is for a child who is ready for it. Used in a3. Use the patterns written in the activity. Chart paper and a blunt pencil are enough.
@@ -830,9 +831,9 @@ Fibres, Water and Sun (sci.making-things.L4): Topic-level song
 ## Warm-up
 - What is a sheet of paper made of? → A mat of thin plant fibres lying across each other.
 - What is the first step of making paper from wood? → Separating the fibres from each other, so that they float free in water.
-- What happens to a paper bag when it gets wet? → It goes weak and tears, because water gets between the fibres and lets them go.
+- Which spreads a drop of ink more, a napkin or a notebook page? → The napkin, because it has no sizing to fill the gaps between its fibres.
 - Which is stronger when pulled, a flat sheet or the same sheet rolled into a tube? → The flat sheet is strong when pulled. A rolled tube is far stronger when pushed.
-- How many dots are in one Braille cell? → Six places, each raised or flat.
+- What do the cloudy patches in a sheet held up to a window show? → Places where more fibres landed.
 - Name two plants besides trees that Indian mills use for paper. → Bamboo, sugarcane stalks (bagasse) and wheat straw are three.
 
 ## Plan

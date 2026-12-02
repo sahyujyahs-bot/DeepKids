@@ -58,6 +58,9 @@
 - **Capillary action**: The way water climbs through very narrow gaps, such as the gaps between the fibres of paper. *e.g.* Water climbs up a paper strip, and up the strips of cloth in a wick, without anyone lifting it.
 - **Fibre**: A very thin thread. Paper is made of many tiny fibres from plants, pressed together. *e.g.* If you tear newspaper slowly you can see a fuzzy edge made of fibres.
 - **Scurvy**: An illness caused by having too little vitamin C for a long time. The gums bleed and the body feels very tired. *e.g.* Sailors on long voyages without fresh fruit used to get scurvy, and oranges and lemons helped them recover.
+- **Atom**: A tiny building block of matter. Everything made of matter is made of atoms, which are far too small to see. *e.g.* An iron nail is made of iron atoms, so small that millions would fit across the width of a pin's head.
+- **Quantum**: A word for the physics of very small things such as atoms and light, which behave in ways that are unlike everyday things. *e.g.* When one unstable atom breaks up, quantum physics can say how likely it is, but not exactly when it will happen.
+- **Gravity**: The pull that makes things fall towards the Earth. Scientists describe how it acts very well, but they still debate what gravity is, deep down. *e.g.* A ball you let go falls to the floor, and water poured on a slope runs downhill.
 
 ## Explanations
 ### A question you can test names two things: what you will change and what you will measure · *defined*

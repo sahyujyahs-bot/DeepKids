@@ -1,0 +1,369 @@
+{
+ "unit": "sci.making-things.paper.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Tear a page slowly and look at the torn edge: tiny hairs stick out. What are they, and what holds them together when nobody added glue? In this lesson you find that paper is a mat of plant fibres, most of them from trees. You make a new sheet from old newspaper. You follow paper from a wasp's nest and Cai Lun's workshop in China to the Kagzi papermakers of Sanganer and a mill beside the sugarcane fields of Tamil Nadu. You also ask what a sheet costs in trees, water and energy, and how dots pressed into paper let people read by touch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. The plant then joins thousands of sugar units into long chains. These chains are cellulose. The wall of every plant cell is built of cellulose. A paper fibre is the wall of one long, thin cell. Cotton hairs are about 90 parts cellulose in every 100. Wood is about 40 to 50 parts cellulose in every 100. So most of the weight of a page was once air and water, put together by a plant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Pulp that is ready to become a sheet is nearly all water. In every 100 cups of it, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub, and lifts the frame out flat. Water runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat. Why so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "Hydrogen bonds between cellulose surfaces explain both facts. They explain why dry fibres hold. They also explain why water, which forms the same kind of bond, can push in and release them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A Chinese history, the Book of the Later Han, says this. In 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on strips of bamboo, which were heavy, and on silk, which was costly. For many centuries Cai Lun was named as the inventor of paper. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE. So workers whose names nobody wrote down were making paper about two centuries before Cai Lun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "The record names Cai Lun as the first to make paper from bark, hemp, rags and nets. It says that people everywhere then used his paper."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The craft of papermaking moved west from China along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. In India, a well-known early centre was Kashmir. Sultan Zain-ul-Abidin, who ruled Kashmir from about 1420 CE to 1470 CE, is recorded as having brought papermakers there from Samarkand. Families who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "If you find a grey papery nest under a ledge, watch from a few steps away and never touch it. Wasps sting to protect their young. If someone is stung and swells up or has trouble breathing, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Mill work is done in shifts, day and night. People tend the cookers, watch the fast sheet for breaks, test samples in a laboratory and repair the machines. The work is hot and noisy, and workers need ear and eye protection."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A cloth napkin or a steel tumbler can be washed and used thousands of times. A paper napkin or a paper cup is used once."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "A mill that takes bagasse from a sugar mill must give the sugar mill another fuel in return. Sugar mills burn bagasse to make their steam."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "A plantation is not a forest, and few other beings can live in rows of one tree. They also wrote that forest bamboo in Karnataka was sold to paper mills very cheaply. Basket-weaving families who had always used that bamboo paid far more and saw it run short."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "Paper left on damp soil is eaten by fungi and bacteria, and the paper's material becomes part of new plants."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Paper made from cotton rags has lasted many centuries. Much of the paper made in mills from about 1850 to about 1980 has not. It was sized with a material that slowly turns to acid inside the sheet. Books made of it turn brown and crumble within about a hundred years. Most book paper today is made without acid, with a little chalk in it. A palm leaf lasts a few hundred years in the damp heat of South India. So scribes copied each book on to fresh leaves before the old ones broke. A computer file wears out in a different way. The machines that can read it go out of use within a few decades."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Measurements of single wet fibres show that a fibre grows about a fifth wider and hardly any longer. Wet one side of a strip of paper with a damp finger. Within seconds the strip curls away from the wet side, as the fibres on that side swell."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A flat sheet is strong when it is pulled and weak when it is pushed. Bending it into a tube or a wave makes it strong against a push."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Silverfish and termites damage books in many libraries in hot, damp places. Biologists have separated the cellulose-cutting substances, called cellulases, from fungi and from the microbes who live inside termites."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "A study for the Environment Agency of England in 2011 added up the energy, water and gases involved in making each kind of bag. It found that a paper bag must be used at least three times. Only then does it do as little harm to the climate as a thin plastic bag used once. Paper bags also tear when wet."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2021 researchers at Graz University of Technology in Austria recycled carton board 25 times in their laboratory. They reported that the board had not lost strength. Others reply that a careful laboratory is gentler than a real mill, where ink, glue and dirt must also be removed."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Sheets Test, the sheet with no fenugreek and no glue should hold together when dry. If yours crumbled, it was most likely too thin or mashed too briefly, so mash longer, press it thicker and try again before you decide. In water, the same newspaper had come apart into loose fibres. So the fibres that a plant made held the old page, and can hold the new one. Paper is one arrangement of those fibres, and pulp, a carton and soil are others. The thing we call a page is a plant's fibres at one stage of a long journey."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We call a sheet 'paper' as if paper were a material of its own, separate from the tree that came before and the pulp that comes after. The name makes one stage look like a finished thing with nothing behind it."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the test, a printed newspaper page goes soft in a bowl of water overnight and becomes pulp when mashed. Two days later a new sheet is drying on the cloth. Nothing is added to the plain sheet and nothing is taken away except water. Home trials differ with the paper, the mashing and the weather, so write down what your own sheet did."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body, like a page, is made of material that was something else before. The food you ate last month is now your skin and bone. Seeing a sheet as a stage in a journey helps you ask the same of yourself. Which part of me is the material, and which part is the arrangement?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Hold one sheet of paper up to a window and sit still. Breathe in and out slowly three times. Look at the cloudy pattern in the sheet. Say quietly, one at a time, the things that had to happen for this sheet to be in your hand. Say a seed, rain, sunlight, a plant growing, somebody cutting, water, somebody lifting the sheet, somebody carrying it here. After each one, take one breath. Then put the sheet down and notice what you want to do with it now."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Name each thing that made this sheet reach you. Take one breath for each."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Is a tree trunk alive, or only a thin part of it?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.hint",
+   "value": "Decide first what you mean by alive. Then see if your meaning also works for your hair, a dry seed and a sheet of paper."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.1.what",
+   "value": "Mash both bowls by hand and add the binder or the plain water. Spread two sheets of each pulp inside the frame on the cloth, and press them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "First, a grown-up cuts a hole 16 by 12 centimetres in the middle of a piece of cereal-box cardboard. This is the frame. Tear 3 big newspaper pages into pieces about the size of a postage stamp and put them in steel bowl A. Do the same with 3 pages in bowl B. Cover each with water until the water is two finger-widths above the paper. Write A and B on two scraps of paper and put one beside each bowl. Put 1 tablespoon of fenugreek seeds into the katori and add a quarter cup of water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Tearing along the grain of newspaper is easier. Tell the child that newspaper has no glue added. Use cold tap water only. If you cannot mash on day 2, the soaked paper keeps one more day. After that, pour off the water and add fresh cold water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Pour off most of the water from each bowl, keeping the paper. Mash bowl A with clean hands for 8 minutes. Squeeze and rub the pieces between your palms until no scrap of a page is left. The pulp should look like thick grey porridge. Then mash bowl B for 8 minutes in the same way."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Lay the cotton cloth flat on the steel plate. Put the cardboard frame on the left side of the cloth. Press handfuls of pulp from bowl A into the frame with your fingers. Fill the frame and press it flat, about as thick as 2 coins. Lift the frame away and make a second sheet from bowl A beside the first. Then make two sheets from bowl B on the right side of the cloth. Put the paper slip A beside the first two sheets and B beside the other two."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.kid",
+   "value": "Press pulp into the frame. Make two sheets from bowl A on the left. Make two from bowl B on the right."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "On day 3, look at the sheets. They should be paler and firmer. If they are still dark and soft, move the cloth to a draughty spot, such as beside a window. If it is monsoon weather, press them under a dry newspaper and change the newspaper in the morning and evening. Do not peel yet."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "A sheet is dry when no cool damp spot is left. Test with the back of a finger. Do not use sunshine, a heater or a hairdryer, because hot drying makes a sheet curl and crack. If a sheet grows white or black spots, it dried too slowly. Put it in the bin, wash your hands, and make a thinner sheet from the leftover pulp. Do not sniff it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0",
+   "value": {
+    "item": "old newspaper, 6 big pages (3 for each bowl)",
+    "qty": 6
+   }
+  },
+  {
+   "op": "insert",
+   "list": "experiments.0.materials",
+   "after": "end",
+   "item": {
+    "item": "2 small bowls of water for the last test",
+    "qty": 2
+   }
+  },
+  {
+   "op": "insert",
+   "list": "experiments.0.materials",
+   "after": "end",
+   "item": {
+    "item": "a timer or the phone clock, and 2 scraps of paper to write A and B on",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Put one small drop of water from a teaspoon on each paper. Touch the felt pen to each paper for 3 seconds. Look at each paper after one minute. Measure the width of each wet circle and each ink blot with the ruler."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Choose a word made only of the letters A to J, such as BAG, CAB, FACE, HEAD or BEAD. Lay the chart paper back side up on the folded towel. Press each dot with the blunt pencil. On the back the cell is turned round. Dot 1 is at the top right and dot 4 is at the top left. Write the letters from right to left, so that the word reads from left to right on the front. Leave a gap of one cell between letters."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.materials.0",
+   "value": {
+    "item": "3 sheets of A4 paper",
+    "qty": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Leave the first A4 sheet whole. Fold the second sheet in half across the middle and press the fold. This is the A5 size. Fold the third sheet in half, and then in half again. This is the A6 size. Stack the three with one corner together, each turned so that its long side runs the same way as the long side of the whole A4 sheet."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.kid",
+   "value": "Fold one sheet once and one sheet twice. Stack the three sizes with one corner together."
+  },
+  {
+   "op": "set",
+   "path": "activities.6.flow.0.do",
+   "value": "Choose a place. Good places are a handmade paper workshop, a paper mill, a newspaper press or a printer's shop. Sanganer near Jaipur and Puducherry have handmade paper workshops. If none is near, choose a stationer or a kabadiwala. A grown-up phones to ask if a visit is possible, and when."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "A grown-up cuts 8 strips, 6 by 3 centimetres. Cut 2 each of newspaper, notebook paper, glossy magazine paper and paper cup. Cut a ninth strip of newspaper. Mark each kind by cutting off a different corner, and draw a key. Half fill the tub with soil and sprinkle it with water until it is damp like a squeezed sponge. Bury one row of the four kinds 2 centimetres deep, and a second row beside it. Put the lid on loosely. Put the ninth strip in a dry drawer. Guess which paper will be eaten first."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Make a table with five rows (newspaper, notebook, glossy, cup, dry strip) and two columns (day 7 and day 14). In each box write the colour, whether it is soft, and whether it has holes. Draw each strip. If you miss a watering day, water when you remember. If you miss a dig-up day, dig up a day or two late and write the real day."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up cuts the paper and the tape. Keep coins away from children under 5, who may swallow them."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "Paper rots and does not choke animals. Even so, a study for the Environment Agency of England found that a paper bag must be used at least three times. Only then does it match one plastic bag for climate. Both sides have evidence."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.p",
+   "value": "Braille's cell has only six places. Why does a small cell like this work well?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.why",
+   "value": "A fingertip is small, so a whole pattern must fit under it. Six places that are raised or flat still give 63 patterns, enough for letters, numbers and marks."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "If your plain sheet held together with nothing added, what do you think held the fibres? If it crumbled, what would you change? Say how you could test your idea."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "Answers vary. A strong answer weighs the value of a sheet against its cost. It offers something between the two sides, such as printing on both sides or reusing sheets."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "truefalse",
+    "p": "When you soak newspaper into pulp, the fibres in the pulp are the same fibres that were in the page.",
+    "a": true,
+    "why": "True. Soaking does not destroy fibres. Water only undoes the weak hold between them, so the same fibres can form a new sheet.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "order",
+    "p": "Put these in order for the journey of one fibre, from first to last.",
+    "a": [
+     "A tree grows and builds its wood",
+     "The wood is cooked into pulp",
+     "The pulp is made into a notebook page",
+     "The old notebook is soaked and pressed into an egg tray"
+    ],
+    "why": "A fibre can go round more than once. Each round it gets shorter, so an egg tray is often its last use.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3",
+   "value": {
+    "t": "sort",
+    "p": "Sort each use by the length of fibre it needs.",
+    "cats": [
+     "Needs long fibres",
+     "Short fibres are enough"
+    ],
+    "items": [
+     [
+      "cement bag",
+      "Needs long fibres"
+     ],
+     [
+      "currency note",
+      "Needs long fibres"
+     ],
+     [
+      "egg tray",
+      "Short fibres are enough"
+     ],
+     [
+      "newspaper read for one day",
+      "Short fibres are enough"
+     ],
+     [
+      "thick sheet for Braille dots",
+      "Needs long fibres"
+     ]
+    ],
+    "a": "as given",
+    "why": "Long fibres tie a sheet together, so bags, notes and Braille sheets need them. Egg trays and newspapers only need to last a short time.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "Which spreads a drop of ink more, a napkin or a notebook page?",
+    "a": "The napkin, because it has no sizing to fill the gaps between its fibres."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What do the cloudy patches in a sheet held up to a window show?",
+    "a": "Places where more fibres landed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "The Two Sheets Test needs 6 big pages, and the soil project needs a few strips. Usually free at home, or about ₹10 to ₹20 a kilogram."
+  }
+ ]
+}
