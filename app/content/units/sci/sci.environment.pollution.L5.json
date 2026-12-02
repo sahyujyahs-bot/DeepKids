@@ -3,7 +3,7 @@
  "title": "Pollution: air, water, soil and noise, who pays for it, and what can be changed",
  "level": 5,
  "summary": {
-  "text": "A phone alarm rings in a room. Three steps away it is useful, and through the wall it is a nuisance to the neighbour. So is the alarm pollution or not? In this lesson you measure how far a sound travels and what stops it, and you use that to understand all four kinds of pollution: air, water, soil and noise. You find out how pollutants get into bodies, what the air quality number on the news means, who really pays when a river is used as a drain, and how people, courts and new machines have cleaned things up.",
+  "text": "A phone alarm rings in a room. Three steps away it is useful, and through the wall it is a nuisance to the neighbour. So is the alarm pollution or not? You measure how far a sound travels and what stops it, then use that to meet four kinds of pollution: air, water, soil and noise. You learn how pollutants get into bodies, what the air quality number means, and who pays when a river is used as a drain.",
   "art": "A phone ringing on the floor of a room, with curved sound lines passing through a wall to a neighbour holding their ears, and a pillow lying nearby."
  },
  "intro": {
@@ -13,7 +13,7 @@
  },
  "outcomes": [
   "I can say what makes something a pollutant: the amount, the place and who is there to take it in.",
-  "I can explain how tiny particles and gases in the air get into our bodies when we breathe, and why burning tyres, plastic and garbage is harmful.",
+  "I can explain how tiny particles and gases get into our bodies when we breathe. I can say why burning tyres, plastic and garbage is harmful.",
   "I can read an air quality index number and say what to do on a bad air day.",
   "I can explain how sewage, fertiliser and factory water harm a river, and why clear water is not always clean.",
   "I can explain how garbage and sprayed chemicals can make soil barren.",
@@ -35,7 +35,7 @@
    "perspectives": [
     {
      "who": "The anthropologist Mary Douglas, in her book Purity and Danger, 1966",
-     "explanation": "Douglas described dirt as 'matter out of place'. Soil in the garden is soil. The same soil on the bed is dirt. On her view, calling something dirty always says something about where we think it belongs."
+     "explanation": "Douglas described dirt as 'matter out of place'. Soil in the garden is soil. The same soil on the bed is dirt. On her view, calling something dirty always tells us where we think it belongs."
     },
     {
      "who": "Scientists who study poisons, called toxicologists",
@@ -88,7 +88,7 @@
    "perspectives": [
     {
      "who": "M. C. Mehta, a lawyer who took the case of the Taj Mahal to the Supreme Court of India",
-     "explanation": "Mehta argued that foundries, an oil refinery and other industries around Agra were damaging the marble with their gases. In 1996 the Court ordered industries in the area to switch from coal and coke to cleaner gas, or to move away."
+     "explanation": "Mehta argued that foundries, an oil refinery and other industries around Agra were damaging the marble with their gases. In 1996 the Court ordered them to use cleaner gas and not coal or coke, or to move away."
     },
     {
      "who": "Owners and workers of Agra's small foundries at the time",
@@ -111,11 +111,11 @@
    "perspectives": [
     {
      "who": "City sanitation workers and waste pickers, such as the members of the SWaCH cooperative in Pune",
-     "explanation": "Workers who handle waste point out that they recover and recycle a large share of a city's plastic and paper, and that fires at dumps harm them first. They say burning happens where the system leaves waste uncollected and unsorted. They ask for sorting at home and for fair pay, not for blame."
+     "explanation": "Workers who handle waste point out that they recover and recycle a large share of a city's plastic and paper. Fires at dumps harm them first. They say burning happens where the system leaves waste uncollected and unsorted. They ask for sorting at home and for fair pay, not for blame."
     },
     {
      "who": "Engineers who design waste-to-energy plants",
-     "explanation": "These engineers argue that waste can be burnt safely at very high heat in a closed furnace, with filters on the chimney, and the heat used to make electricity. Critics answer that mixed, wet Indian waste burns poorly, and that such plants have sometimes broken their pollution limits. This argument is not settled."
+     "explanation": "These engineers argue that waste can be burnt safely at very high heat in a closed furnace. Filters on the chimney clean the smoke, and the heat can make electricity. Critics answer that mixed, wet Indian waste burns poorly, and that such plants have sometimes broken their pollution limits. This argument is not settled."
     }
    ],
    "art": "A small roadside heap of mixed waste with a tyre giving off black smoke that drifts towards open windows, drawn with a clear cross over the fire.",
@@ -148,7 +148,7 @@
    "concept": "The same smoke gives clean air on one day and choking air on another, because air can be trapped under a lid",
    "status": "defined",
    "definition": "A temperature inversion is a layer of colder air held near the ground beneath a layer of hotter air. Pollutants released under it cannot rise and spread.",
-   "description": "On most days the ground is heated by the Sun and heats the air just above. Hot air is lighter, so it rises and carries smoke up and away. On still winter nights the ground cools fast. A layer of cold, heavy air forms near the ground, with hotter air above. This is the reverse of the usual order, so it is called an inversion. The hotter layer acts like a lid. Smoke from every engine and fire stays underneath and builds up day after day. This is one reason the plains of North India, far from the sea and walled in by the Himalayas, have their worst air in November, December and January.",
+   "description": "On most days the ground is heated by the Sun and heats the air just above. Hot air is lighter, so it rises and carries smoke up and away. On still winter nights the ground cools fast. A layer of cold, heavy air forms near the ground, with hotter air above. This is the reverse of the usual order, so it is called an inversion. The hotter layer acts like a lid. Smoke from every engine and fire stays underneath and builds up day after day. This is one reason North India has its worst air in November, December and January. The plains lie far from the sea and are walled in by the Himalayas.",
    "examples": [
     "On a cold still morning, smoke from a chimney rises a little and then spreads out flat, as if it had met a ceiling.",
     "Chennai, Kochi and Mumbai get a sea breeze most afternoons that carries pollution away. Their air can still be poor near busy roads and factories.",
@@ -163,20 +163,20 @@
    "concept": "Sewage in a river uses up the oxygen that fish breathe",
    "status": "defined",
    "definition": "Sewage is the used water from toilets, kitchens and bathrooms. Dissolved oxygen is the oxygen gas mixed into water, which fish and other water beings breathe.",
-   "description": "Water holds a little oxygen gas mixed into it. Fish take this dissolved oxygen in through their gills. When sewage enters a river, bacteria in the water begin to eat the waste. That is useful, because it is how a river cleans itself. But the bacteria breathe oxygen as they work. A little sewage, and the river keeps up. Too much, and the bacteria use the oxygen faster than the air can put it back. Fish then die or leave. Sewage also carries germs that cause illnesses such as cholera and typhoid. Untreated sewage from cities and towns is the largest polluter of India's rivers. A sewage treatment plant lets the bacteria do the same work in tanks, with air pumped in, before the water goes to the river.",
+   "description": "Water holds a little oxygen gas mixed into it. Fish take this dissolved oxygen in through their gills. When sewage enters a river, bacteria in the water begin to eat the waste. That is useful, because it is how a river cleans itself. But the bacteria breathe oxygen as they work. A little sewage, and the river keeps up. Too much, and the bacteria use the oxygen faster than the air can put it back. Fish then die or leave. Sewage also carries germs that cause illnesses such as cholera and typhoid. Untreated sewage from cities and towns is one of the largest polluters of India's rivers. A sewage treatment plant lets the bacteria do the same work in tanks, with air pumped in, before the water goes to the river.",
    "examples": [
     "India's rule for river water fit for bathing asks for at least 5 milligrams of dissolved oxygen in each litre.",
-    "The Yamuna passes through Delhi for only a small part of the river's length, yet that stretch receives most of the river's pollution, much of it sewage.",
-    "A river below a town often runs dark and smelly for some kilometres, and then clearer again further down, where the bacteria have finished and air has mixed back in."
+    "The Yamuna passes through Delhi for only a small part of the river's length. Yet that stretch receives most of the river's pollution, much of it sewage.",
+    "A river below a town often runs dark and smelly for some kilometres. Further down the water runs clearer again, because the bacteria have finished and air has mixed back in."
    ],
    "perspectives": [
     {
      "who": "City water engineers",
-     "explanation": "Engineers say the answer is pipes and plants: connect every home to a sewer and treat all of the water. A report of the Central Pollution Control Board in 2021 found that working plants could treat well under half of the sewage that India's cities and towns produce."
+     "explanation": "Engineers say the answer is pipes and plants: connect every home to a sewer and treat all of the water. A 2021 report of the Central Pollution Control Board found that working plants could treat well under half of the sewage from India's cities and towns."
     },
     {
      "who": "Groups that build small local treatment systems, such as those using planted gravel beds",
-     "explanation": "These groups argue that giant plants and long sewers are costly and often fail. They treat sewage near where it is made, in beds of gravel and reeds where bacteria and roots clean the water, and reuse the water for gardens."
+     "explanation": "These groups argue that giant plants and long sewers are costly and often fail. They treat sewage near where it is made. Beds of gravel and reeds, where bacteria and roots clean the water, do the work, and the water is reused for gardens."
     }
    ],
    "art": "A river in three stretches: clear with fish above a town, dark below a drain pipe with fish at the surface, and clearing again further downstream with small bubbles of air mixing in.",
@@ -205,7 +205,7 @@
    "examples": [
     "Around Tiruppur in Tamil Nadu, dye water released for years into the Noyyal river made well water downstream too salty for many crops.",
     "Along the Palar river near Vellore, water from tanneries spoiled farmland and wells.",
-    "A factory with an effluent treatment plant cleans its water before release. Some clean it so well that they use the same water again and release none."
+    "A factory with an effluent treatment plant cleans the used water before release. Some clean it so well that they use the same water again and release none."
    ],
    "perspectives": [
     {
@@ -239,16 +239,16 @@
    "concept": "Chemicals sprayed to protect crops can harm soil, water and the people who live nearby",
    "status": "defined",
    "definition": "A pesticide is a chemical used to kill insects, fungi or unwanted plants that damage a crop. Some pesticides stay in soil and in bodies for years.",
-   "description": "Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks. Trouble comes with pesticides that last for years, with spraying far more than needed, and with spraying from the air, where wind carries the chemical beyond the field. The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.",
+   "description": "Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks. Trouble comes in three ways. Some pesticides last for years. Some farms spray far more than needed. And spraying from the air lets wind carry the chemical beyond the field. The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.",
    "examples": [
-    "In Kasaragod district of Kerala, the pesticide endosulfan was sprayed from helicopters over cashew plantations for more than twenty years, until about 2000. Many people in the villages below had serious health problems.",
+    "In Kasaragod district of Kerala, helicopters sprayed a pesticide, endosulfan, over cashew plantations. This went on for more than twenty years, until about 2000. Many people in the villages below had serious health problems.",
     "India's Supreme Court stopped the making and use of endosulfan across the country in 2011.",
     "Sikkim stopped the use of chemical pesticides and fertilisers step by step, and declared itself a fully organic farming state in 2016."
    ],
    "perspectives": [
     {
-     "who": "Leelakumari Amma, an agriculture department worker in Kasaragod, and the village groups who joined her",
-     "explanation": "Leelakumari Amma saw illness in her own family and neighbourhood, and went to court against the spraying in the late 1990s. She and local doctors and teachers held that people who live beside a field must have a say in what is sprayed over them."
+     "who": "Leelakumari Amma of Kasaragod, and the village groups who joined her",
+     "explanation": "Leelakumari Amma saw how many people around her were ill, and went to court against the spraying in the late 1990s. She and others in the villages held that people who live beside a field must have a say in what is sprayed over them."
     },
     {
      "who": "Many farm scientists",
@@ -289,7 +289,7 @@
    "concept": "Noise can be reduced in three places: at the source, on the way and at the ear",
    "status": "defined",
    "definition": "Noise is reduced by making less of it, by blocking or soaking it up as it travels, or by protecting the listener.",
-   "description": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning, and the area within 100 metres of a hospital, school or court is a silence zone.",
+   "description": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning. The area within 100 metres of a hospital, school or court is a silence zone.",
    "examples": [
     "A generator placed inside a lined box, on rubber pads, is far quieter than one standing bare on a concrete floor.",
     "In 2020 the Mumbai police tried traffic signals that stayed red longer whenever the honking of waiting drivers passed 85 decibels.",
@@ -298,11 +298,11 @@
    "perspectives": [
     {
      "who": "Sumaira Abdulali of the Awaaz Foundation in Mumbai",
-     "explanation": "Abdulali has measured noise at festivals, roads and building sites for about twenty years and taken the numbers to court. She holds that rules work only when citizens measure and report, and that the right to quiet belongs to everyone, including the sick and the very young."
+     "explanation": "Abdulali has measured noise at festivals, roads and building sites for about twenty years and taken the numbers to court. She holds that rules work only when citizens measure and report. The right to quiet, she says, belongs to everyone, including the sick and the very young."
     },
     {
      "who": "Organisers of festivals and processions",
-     "explanation": "Many organisers answer that celebrations are loud by nature and happen on a few days a year, while traffic is loud every day and is rarely fined. Some have moved to quieter drums and time limits by their own choice."
+     "explanation": "Many organisers answer that celebrations are loud by nature and happen on a few days a year. Traffic is loud every day and is rarely fined. Some have moved to quieter drums and time limits by their own choice."
     }
    ],
    "art": "A drawing in three parts joined by a sound wave: a car horn with a hand held back from it, a wall and a curtain weakening the wave, and a worker wearing ear muffs.",
@@ -314,7 +314,7 @@
    "definition": "Sound and artificial light are forms of energy. When they disturb the lives of other beings, they are forms of pollution, though they leave no substance behind.",
    "description": "Many beings use sound to find a mate, food or one another. A bird sings to hold a territory. A whale calls across many kilometres of sea. When our engines fill the same range of sound, their messages are drowned. Light at night does similar harm. Many animals tell the time and find their way by darkness, the Moon and the stars. Noise and light differ from smoke in one way. Switch off the source, and the pollution is gone at once.",
    "examples": [
-    "Great tits, small songbirds of Europe, were found to sing at a higher pitch in noisy cities than in quiet forests, which helps their song to be heard above the traffic.",
+    "Great tits are small songbirds of Europe. They were found to sing at a higher pitch in noisy cities than in quiet forests. A higher song is easier to hear above traffic.",
     "Ships' engines fill the sea with low sound. Researchers have recorded whales changing their calls when ships are near.",
     "Olive ridley turtle hatchlings on the beaches of Odisha and Chennai crawl towards the brightest horizon, which should be the sea. Street lights can lead them inland instead. Volunteers in Chennai walk the beaches at night in the nesting season to guide them to the water."
    ],
@@ -352,7 +352,7 @@
     },
     {
      "who": "E. F. Schumacher, in Small Is Beautiful, 1973",
-     "explanation": "Schumacher, an economist who had studied village industry in India and Burma, argued for a middle way he called intermediate technology: tools better than the old ones, yet small, cheap and gentle on the land."
+     "explanation": "Schumacher was an economist who had studied village industry in India and Burma. He argued for a middle way, which he called intermediate technology. These are tools better than the old ones, yet small, cheap and gentle on the land."
     }
    ],
    "art": "A balance scale with a motorbike in the middle and, on its two pans, a nurse reaching a village on one side and exhaust and noise on the other.",
@@ -375,7 +375,7 @@
     },
     {
      "who": "Some makers of CFCs in the 1970s",
-     "explanation": "The companies argued at first that the idea was unproven and that changing over would cost jobs. After the thinning over Antarctica was measured, the largest makers agreed to stop, and found replacements faster than expected."
+     "explanation": "The companies argued at first that the idea was unproven and that changing over would cost jobs. Then the thinning over Antarctica was measured. The largest makers agreed to stop, and they found replacements faster than expected."
     }
    ],
    "art": "A globe seen from below the South Pole with a pale thin patch in a blue layer, drawn three times in a row with the patch shrinking.",
@@ -387,7 +387,7 @@
    "definition": "An industrial disaster is a sudden release of a harmful substance from a factory. The gas leak at Bhopal in 1984 was one of the worst in history.",
    "description": "On the night of 2 December 1984, a poisonous gas leaked from a pesticide factory in Bhopal, in Madhya Pradesh. The factory belonged to the company Union Carbide. The gas, called methyl isocyanate, spread over the homes nearby while people slept. Thousands of people died, and several lakh people were hurt. Many of them have had breathing and eye problems ever since. Enquiries found that safety systems at the factory were not working that night. The people living nearest had not been told what was stored there, or what to do in a leak. In 1986 India passed the Environment (Protection) Act, which lets the government set limits and close a unit that breaks them. Factories that hold dangerous chemicals must now have emergency plans.",
    "examples": [
-    "If there is ever a chemical smell, a leak or a fire near you, move away with a grown-up, against the wind if you can, and call 112.",
+    "If there is ever a chemical smell, a leak or a fire near you, call 112. Move away with a grown-up, against the wind if you can.",
     "Survivors' groups in Bhopal, many of them led by women, have kept asking for medical care, clean water and the clean-up of the old factory site.",
     "Rashida Bee and Champa Devi Shukla, two survivors who led such a group, were given the Goldman Environmental Prize in 2004."
    ],
@@ -413,11 +413,11 @@
     },
     {
      "who": "The Supreme Court of India, in the Vellore tanneries judgment of 1996",
-     "explanation": "The Court made 'polluter pays' part of Indian law, along with a second principle: where serious harm is likely, lack of full scientific proof is no reason to delay action. This second one is called the precautionary principle."
+     "explanation": "The Court made 'polluter pays' part of Indian law. It added a second principle: where serious harm is likely, lack of full scientific proof is no reason to delay action. This second one is called the precautionary principle."
     },
     {
      "who": "Environmental justice groups, including many Adivasi and fishing communities",
-     "explanation": "These groups warn that 'pay' can turn into 'pay and carry on'. They hold that some places and some harms must be refused at any price, and that the people who live there must be the ones to decide."
+     "explanation": "These groups warn that 'pay' can turn into 'pay and carry on'. They hold that some places and some harms must be refused at any price. The people who live there, they say, must be the ones to decide."
     }
    ],
    "art": "A price tag on a bolt of dyed cloth, with a dotted line running from the tag to a farmer by a dry field and a fish in a coloured stream, each holding a small part of the bill.",
@@ -455,10 +455,10 @@
     },
     {
      "who": "Government regulators in India and many other countries",
-     "explanation": "Regulators argue for limits that can be met in stages. They point out that a large share of India's dust comes from dry soil and wind, which no rule can stop, and that a target must be reachable to be enforced."
+     "explanation": "Regulators argue for limits that can be met in stages. They point out that a large share of India's dust comes from dry soil and wind, which no rule can stop. A target, they add, must be reachable to be enforced."
     },
     {
-     "who": "Citizens' groups in polluted cities",
+     "who": "Clean-air citizens' groups in Delhi and Mumbai",
      "explanation": "These groups reply that 'reachable' is decided by people who can afford air purifiers. They ask that the people who breathe the worst air, such as traffic police, street vendors and children walking to school, help to set the limit."
     }
    ],
@@ -471,7 +471,7 @@
    "definition": "About 2.4 billion years ago, tiny water-living beings called cyanobacteria released so much oxygen that the air of the whole Earth changed. Scientists call this the Great Oxidation Event.",
    "description": "We think of oxygen as the very meaning of clean air. Yet the early Earth's air had almost none. Then cyanobacteria, tiny beings who live in water, began to make food from sunlight, and they gave off oxygen as waste. Over a very long time the oxygen built up. For most microbes alive then, oxygen was a poison, and they survived only in airless mud and deep water. Much later, other beings came to use oxygen, and in time animals like us. So the gas we cannot live without began as one group's waste. Does the word 'pollution' fit? People who study this do not agree, and what you answer depends on what you think the word is for.",
    "examples": [
-    "Bands of rust-red iron in very old rocks, including rocks mined in Karnataka and Odisha, formed as that new oxygen joined with iron dissolved in the sea.",
+    "Many iron ore beds are bands of rust-red iron in very old rock. They formed when oxygen made by early living beings joined with iron dissolved in the sea. India's iron-ore hills in Karnataka and Odisha include such bands.",
     "A volcano sends out sulphur dioxide and ash with no help from people.",
     "Pollen from grasses and trees fills the air each flowering season and gives many people sneezes and wheezing."
    ],
@@ -504,10 +504,10 @@
   },
   {
    "text": "Lead harms the growing brain, and removing lead from petrol lowered the lead in children's blood.",
-   "evidence": "From the 1960s the geochemist Clair Patterson showed that lead in the air, in the sea and in people was far above natural levels and came largely from petrol. In country after country, blood lead levels fell within a few years of the ban."
+   "evidence": "From the 1960s the geochemist Clair Patterson showed that lead in the air, the sea and people was far above natural levels. Much of it came from petrol. In country after country, blood lead levels fell within a few years of the ban."
   },
   {
-   "text": "Smoke from cooking on wood, dung or coal inside the home is a major cause of lung disease, and it harms most the people who cook and the small children beside them.",
+   "text": "Smoke from cooking on wood, dung or coal inside the home is a major cause of lung disease. It harms most the people who cook and the small children beside them. Families use these fuels because a cleaner fuel costs more or is far away, not by choice.",
    "evidence": "Measurements in kitchens with open fires find PM2.5 many times higher than on a busy road. Health studies in India and many other countries link this smoke to pneumonia in children and long-term lung disease in adults. Cleaner fuels and chimneys lower the levels."
   }
  ],
@@ -516,14 +516,14 @@
    "claim": "Burning of crop straw by farmers is the main cause of Delhi's winter smog.",
    "who": "Many commentators and some city officials, each October and November",
    "for": "Satellites count thousands of fires in Punjab and Haryana in the same weeks that Delhi's air is worst, and the wind then blows towards Delhi.",
-   "against": "Studies of what Delhi's particles are made of, such as one by the Indian Institute of Technology Kanpur published in 2016, find that vehicles, road and building dust, industry, power plants and household fuels pollute all year. Straw smoke is a large share for some days and a small share over the whole winter. Farmers also point out that they breathe the smoke first and have few affordable choices.",
+   "against": "Studies of what Delhi's particles are made of find many sources all year. One was done by the Indian Institute of Technology Kanpur and published in 2016. It named vehicles, road and building dust, industry, power plants and household fuels. Straw smoke is a large share for some days and a small share over the whole winter. Farmers also point out that they breathe the smoke first and have few affordable choices.",
    "status": "debated",
    "context": "Each winter people argue about who is to blame for North India's smog. The measurements point to many sources at once."
   },
   {
    "claim": "A country must grow rich first, and can clean up its pollution afterwards.",
    "who": "The economists Gene Grossman and Alan Krueger, who in 1991 described what was later named the environmental Kuznets curve",
-   "for": "In several rich countries, some kinds of air and water pollution rose as industry grew and then fell as people could afford cleaner machines and demanded them.",
+   "for": "In several rich countries, some kinds of air and water pollution rose as industry grew. Then they fell, as people could afford cleaner machines and demanded them.",
    "against": "The pattern holds for some pollutants and not for others. Part of the fall came from moving dirty factories to poorer countries. Harm such as a lost species, poisoned groundwater or a child's damaged lungs cannot be undone later.",
    "status": "debated",
    "context": "This is one of the main arguments in decisions about factories, jobs and pollution limits."
@@ -598,7 +598,7 @@
    "'When I was a boy, we grew paddy and turmeric here,' he said. 'Then the river began to come down a new colour every day. The colour was not the worst of it. Dyeing uses a great deal of salt, and the salt came down in the water. It went into the soil and into this well. The paddy died first. Coconut palms are tougher. They hung on.'",
    "Tamilselvi felt her face grow hot. 'My mother works in a dyeing unit,' she said.",
    "Rahim looked at her kindly. 'Then your mother had that water on her hands before it ever reached my field. I never blamed the workers. Nobody asked her where the water should go. Nobody asked me either.'",
-   "On the way back, the bus stopped at a dyeing unit. The owner, Mrs. Sundari, showed them the great steel vats. 'In those years every unit let its water into the river,' she said. 'I did too. Cleaning the water costs money. If I alone had cleaned mine, my shirts would have cost more than the shirts next door, and the buyers would have gone next door.'",
+   "On the way back, the bus stopped at a dyeing unit. The owner, Mrs. Sundari, showed them the great steel vats. 'In those years every dye works let its water into the river,' she said. 'I did too. Cleaning the water costs money. If I alone had cleaned mine, my shirts would have cost more than the shirts next door, and the buyers would have gone next door.'",
    "'Then what changed?' asked Tamilselvi.",
    "'The farmers went to court. In 2011 the court shut every one of us.' Mrs. Sundari was quiet for a moment. 'That was a hard year.'",
    "Tamilselvi remembered that year, though she had been very small. Her mother had had no work for months. They had eaten rice and rasam, and nothing else, for weeks.",
@@ -629,26 +629,26 @@
   "story": "For centuries, most doctors in Europe held that diseases such as cholera came from 'miasma', which meant bad-smelling air from rotting things. It fitted what people saw, because illness was worst in the smelliest, most crowded streets. In 1854 cholera struck the Soho area of London. A doctor named John Snow marked each death on a street map. The marks crowded around one public water pump on Broad Street. Workers at a brewery nearby, who drank from the brewery's own well, stayed healthy. Snow persuaded the officials to take the handle off the pump. A leaking cesspit was later found beside its well. The cause was in the water, and it had no smell at all. In December 1952 a thick smog of coal smoke lay over London for five days, trapped under a lid of hotter air. At least 4,000 people died. Britain passed its Clean Air Act in 1956. In 1962 the biologist Rachel Carson showed, in her book Silent Spring, how pesticides sprayed on fields were killing birds and building up in bodies. India passed its Water Act in 1974, its Air Act in 1981 and, after Bhopal, the Environment (Protection) Act in 1986.",
   "who": "John Snow, Rachel Carson, and the lawmakers of Britain and India",
   "when": "1854 to 1986",
-  "wrong_idea": "People held that harm from dirty surroundings came only from what could be smelt, and that smoke and waste simply went 'away' once they were out of sight. A map of deaths around one water pump showed that the most dangerous pollution can be the kind that no sense notices."
+  "wrong_idea": "People held that harm from dirty surroundings came only from what could be smelt. They thought smoke and waste simply went 'away' once out of sight. A map of deaths around one water pump showed that the most dangerous pollution can be the kind that no sense notices."
  },
  "roots": {
   "context": "You have learnt how air, water, soil and quiet are polluted and cleaned. Now we ask what pollution shows about how we are joined to everything around us.",
   "deep_truth": {
-   "truth": "In the Muffle Test the alarm never changed. Bare on the floor, it could be heard many steps away. Under a pillow it could be heard only a few steps away, because the pillow's fibres took the sound in. The sound was a nuisance only in the places it reached with nothing to take it in. Smoke, sewage and plastic follow the same rule. Each becomes pollution where it arrives faster than air, water, soil and living beings can take it in.",
+   "truth": "In the Muffle Test the alarm never changed. Bare on the floor, it can be heard many steps away. Under a pillow it is usually heard only a few steps away, because the pillow's fibres take some of the sound in. Your steps will differ with your phone and your home. The sound was a nuisance only in the places it reached with nothing to take it in. Smoke, sewage and plastic follow the same rule. Each becomes pollution where it arrives faster than air, water, soil and living beings can take it in.",
    "habit": "We sort the world into clean things and dirty things, as if 'dirty' were a property that some substances carry inside them. That label lets us think the answer is to send the dirty thing away. The test shows that pollution is a mismatch between what arrives at a place and what that place can take in.",
-   "evidence": "The same alarm at the same volume gave different hearing distances under no cover, a steel dabba, a cardboard box, a towel and a pillow. Only what lay between the sound and the listener had changed."
+   "evidence": "The same alarm at the same volume usually gives different hearing distances under each cover. The covers were no cover, a steel dabba, a cardboard box, a towel and a pillow. Only what lies between the sound and the listener has changed."
   },
   "three": {
    "who_am_i": "Every few seconds you take the outside air into the deepest part of your body, and some of that air becomes part of your blood. The air sacs in your lungs have walls so thin that you have no solid edge there. So you cannot be clean inside dirty air. Caring for the air is caring for your own body.",
    "what_is_life": "In a healthy pond or forest, what one being throws away, another being eats. Bacteria take in sewage, fungi take in dead leaves, and plants take in the carbon dioxide you breathe out. Life keeps going by passing things on. Pollution is a place where the passing on has stopped.",
    "what_is_this_world": "Sound from your room reaches your neighbour, and smoke from a field reaches a city two days later. The dye from a shirt reaches a farmer's well. There is no place called 'away' to throw things. The world is one room with many beings in it, and whatever is released stays in the room."
   },
-  "thread": "Pollution is the clearest proof a child can find that things are joined. A sound does not stop at a wall. A gas does not stop at a nose. Salt does not stop at a factory gate. Each time we follow a pollutant, we find it has travelled into someone else's body, field or home. The line we draw around 'mine' holds nothing in. Consciousness is the ground from which the breather, the breath and the air all arise, and so harm done to air or river comes back to the one who did it. Many economists and scientists treat pollution as a practical problem only, and their view is given below.",
+  "thread": "Pollution is the clearest proof a child can find that things are joined. A sound does not stop at a wall. A gas does not stop at a nose. Salt does not stop at a factory gate. Each time we follow a pollutant, we find it has travelled into someone else's body, field or home. The line we draw around 'mine' holds nothing in. Consciousness is the ground from which the breather, the breath and the air all arise. So harm done to air or river comes back to the one who did it. Many economists and scientists treat pollution as a practical problem only, and their view is given below.",
   "teachings": [
    {
     "source": "Atharva Veda 12.1.35, in the Bhumi Sukta, the hymn to the Earth",
     "teaching": "The poet says to the Earth: whatever I dig from you, may it grow back quickly. May I not strike your vital parts or your heart.",
-    "link": "The verse asks that taking from the Earth stay within what the Earth can heal. The lesson's science says the same in measured form: a river can take in a little sewage and recover, and too much leaves the river without oxygen."
+    "link": "The verse asks that taking from the Earth stay within what the Earth can heal. The lesson's science says the same in measured form. A river can take in a little sewage and recover. Too much leaves the river without oxygen."
    },
    {
     "source": "Thich Nhat Hanh, in the essay 'Interbeing' in The Heart of Understanding, 1988",
@@ -678,7 +678,7 @@
   "practice": {
    "title": "One minute of listening outward",
    "mins": 3,
-   "say": "Sit with your child by an open window or door. Say: 'Close your eyes. For one minute, we will only listen. Find the nearest sound first. Then the next nearest. Then the farthest sound you can catch.' Sit quietly for a full minute. Then ask: 'Which sounds were made by people or machines? Which by other beings or the wind? Which sound of ours do you think reaches someone else right now?' End with three slow breaths, noticing the air going in and coming out.",
+   "say": "Sit with your child by an open window or door. Say: 'Close your eyes. For one minute, we will only listen. Find the nearest sound first. Then the next nearest. Then the farthest sound you can catch.' Sit quietly for a full minute. Then ask: 'Which sounds were made by people or machines? Which by other beings or the wind? Which sound of ours might reach someone else right now?' To end, take three slow breaths together.",
    "kid": "Sit by an open window and close your eyes. Listen for one minute. Find the nearest sound, then the farthest. Think about which of your own sounds someone else can hear. Then take three slow breaths and feel the air go in and out."
   },
   "ask": [
@@ -699,7 +699,7 @@
   },
   {
    "q": "On a given bad air day in an Indian city, how much of the pollution comes from each source?",
-   "why_open": "The answer changes with the wind, the season and the hour. Different methods, such as analysing the particles or running computer models, give different shares, and many towns have no measurements at all."
+   "why_open": "The answer changes with the wind, the season and the hour. Different methods give different shares. One method analyses the particles and another runs computer models. Many towns have no measurements at all."
   },
   {
    "q": "How much does our noise harm life in the sea?",
@@ -760,7 +760,10 @@
    "Grossman and Krueger, 1991. Arthur Pigou, 1920. Gandhi's Hind Swaraj, 1909. Schumacher, 1973, and his work in India and Burma.",
    "London smog of December 1952, at least 4,000 deaths, Clean Air Act 1956. John Snow, 1854, the brewery workers and the cesspit.",
    "Atharva Veda 12.1.35 wording. Isha Upanishad verse 1 wording. Thich Nhat Hanh's 'Interbeing' essay and its book and year.",
-   "Sound falling about 6 decibels for each doubling of distance."
+   "Sound falling about 6 decibels for each doubling of distance.",
+   "The salt project: whether 4 pinches of table salt in about 100 millilitres slows moong in a home trial; the card says to report whatever happens and to try 8 and 16 pinches if nothing changes.",
+   "Iron-ore hills of Karnataka and Odisha as banded iron formations, linked to the Great Oxidation Event: the card now says 'include such bands'.",
+   "Leelakumari Amma: her job title was removed from the card; check the court case dates and her role before adding it back."
   ],
   "flashcard_words": [
    "pollution",
@@ -1121,6 +1124,12 @@
    "meaning": "How much matter something has. We find it by weighing, and it is measured in grams and kilograms.",
    "example": "A bag of rice with a mass of 1 kilogram holds more matter than a bag with a mass of half a kilogram.",
    "art": "A kitchen scale with a bag of rice on it."
+  },
+  {
+   "term": "Chit",
+   "meaning": "A small slip of paper with a mark or a name on it, folded and drawn from a bowl so that chance decides.",
+   "example": "Five chits marked 1 to 5 stand for the five covers. You draw one without looking to choose the next cover.",
+   "art": "Three small folded paper slips next to a bowl."
   }
  ],
  "experiments": [
@@ -1207,16 +1216,16 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "Write the plan on one page. The thing you change is the cover. The thing you measure is the number of steps the listener takes before the sound can no longer be heard. The things you keep the same are the phone, the volume, the sound, the place on the floor, the start line and the listener's pace. Write your prediction with a reason. Draw a table with five rows, one for each cover, and the columns for three tries, the average and 'What else I noticed'.",
+     "do": "Write the plan on one page. The thing you change is the cover. The thing you measure is the number of steps the listener takes before the sound can no longer be heard. Keep the same the phone, the volume, the sound, the place on the floor, the start line and the listener's pace. Write your prediction with a reason. Draw a table with five rows, one for each cover. Add columns for three tries, the average and 'What else I noticed'.",
      "say": "What do we change and what do we measure? What must stay the same? Which cover do you think will cut the sound most? Why do you think so?",
      "kid": "Write the plan. Draw the table. Write your guess and why.",
      "adult": false,
-     "parent": "Do not correct the prediction. If your child says 'the hard dabba, because it is hard', ask what a sound does when it meets a hard wall, and what it does when it meets a soft cloth."
+     "parent": "Do not correct the prediction. If your child says 'the hard dabba, because it is hard', ask two questions. What does a sound do when it meets a hard wall? What does it do when it meets a soft cloth?"
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "Choose the straight line on the floor. Stick a tape line at one end for the start. Lay the phone flat on the floor on the start line. Start the steady sound at the lowest volume. Make five chits marked 1 to 5. On a list, write that 1 is no cover, 2 the steel dabba, 3 the cardboard box, 4 the folded towel and 5 the pillow. Put the chits in a bowl. If you are alone, lay paper squares along the line, one big step apart. Then read the number of the last one you passed.",
+     "do": "Choose the straight line on the floor. Stick a tape line at one end for the start. Lay the phone flat on the floor on the start line. Start the steady sound at the lowest volume. Make five chits marked 1 to 5. On a list, write what each number means. 1 is no cover and 2 is the steel dabba. 3 is the cardboard box, 4 the folded towel and 5 the pillow. Put the chits in a bowl. If you are alone, lay paper squares along the line, one big step apart. Then read the number of the last one you passed.",
      "say": "Why do we keep the phone on the same spot each time? What would happen to our test if the phone was moved?",
      "kid": "Mark the start line. Lay the phone on it. Make five chits, one for each cover.",
      "adult": false,
@@ -1225,7 +1234,7 @@
     {
      "id": "s3",
      "mins": 6,
-     "do": "Find the volume. Stand one step from the phone. Raise the volume one notch at a time until the listener, standing one step away with no cover, can just hear the sound. Stop there. The sound must be no louder than a whisper from one step away. Now the listener walks slowly straight ahead, facing forward, with their back to the phone. The listener stops and raises a hand when the sound can no longer be heard. Count the steps. The listener should stop before about two thirds of the line. If the sound lasts nearly to the end, lower the volume by one notch. If it fades in fewer than 4 steps, raise it by one notch, but never above half volume. After that, do not touch the volume again.",
+     "do": "Find the volume. Stand one step from the phone. Raise the volume one notch at a time. Stop when the listener, one step away with no cover, can just hear the sound. Stop there. The sound must be no louder than a whisper from one step away. Now the listener walks slowly straight ahead, facing forward, with their back to the phone. The listener stops and raises a hand when the sound can no longer be heard. Count the steps. The listener should stop before about two thirds of the line. If the sound lasts nearly to the end, lower the volume by one notch. If it fades in fewer than 4 steps, raise it by one notch, but never above half volume. After that, do not touch the volume again.",
      "say": "Why must the volume stay the same for every cover? Why should the sound never be loud?",
      "kid": "Find the quietest volume you can just hear. Walk away slowly and raise a hand when the sound is gone. Then keep the volume the same.",
      "adult": false,
@@ -1378,7 +1387,7 @@
     {
      "id": "e2s1",
      "mins": 15,
-     "do": "Write the plan. The thing you change is the place. The thing you measure is the number of specks in a square of 1 centimetre on the tape. The things you keep the same are the card, the tape, the height from the floor and the time, which is two days. Write your prediction and your reason. Cut four squares of dark paper. Stick a strip of tape across each, sticky side up, and fold the ends to the back. Label the cards A, B, C and D on the back. Put A on a window sill, B on a kitchen shelf and C on a shelf in a bedroom, each face up and flat. Put D into a zip bag or a closed box straight away. Do not touch the sticky part with your fingers.",
+     "do": "Write the plan. The thing you change is the place. The thing you measure is the number of specks in a square of 1 centimetre on the tape. Keep the same the card, the tape, the height from the floor and the time, which is two days. Write your prediction and your reason. Cut four squares of dark paper. Stick a strip of tape across each, sticky side up, and fold the ends to the back. Label the cards A, B, C and D on the back. Put A on a window sill, B on a kitchen shelf and C on a bedroom shelf. Lay each one face up and flat. Put D into a zip bag or a closed box straight away. Do not touch the sticky part with your fingers.",
      "say": "What do we change here, and what do we keep the same? Why do we seal one card in a bag? What would that card show us?",
      "kid": "Make four cards. Put three in three places. Seal the fourth in a bag. Write your guess.",
      "adult": true,
@@ -1391,7 +1400,7 @@
      "say": "Do you see anything on the tape yet? Does any card look different from the others? Do not count yet. Just look.",
      "kid": "Look at each card with a torch from the side. Write what you see.",
      "adult": false,
-     "parent": "Light skimming over the tape makes specks glint, even small ones. If a card has nothing at all, wait. Two days is the plan, and cards from a very clean flat may need two more days.",
+     "parent": "Light skimming over the tape makes specks glint, even small ones. If a card has nothing at all, wait. Two days is the plan, and cards from a very clean flat may need two more days. If you miss this look, nothing is lost: just collect all the cards on the same later day.",
      "wait": "Leave the cards for two days in all."
     },
     {
@@ -1503,7 +1512,7 @@
      "mins": 7,
      "do": "Look at your map. Which sound was the loudest or the longest? Choose it. Write three ideas to reduce it. One idea is at the source, where the sound is made, such as turning it down. One idea is on the way, between the sound and the ear, such as a thick curtain or a shut window. One idea is at the ear, protecting the listener, such as moving to a quieter room.",
      "say": "Which of the three ideas would work best? Which one would be cheapest? Which one would be fair to the person or thing making the sound?",
-     "kid": "Pick the noisiest sound on your map. Write one idea at the source, one on the way and one at the ear.",
+     "kid": "Pick the noisiest sound on your map. Write an idea for the source, the way and the ear.",
      "adult": false,
      "parent": "Say that stopping noise at the source works best, because the noise is never made. Sometimes the source is a being with a right to be heard, such as a baby crying or a bird calling. Then the fix is on the way or at the ear.",
      "think": "If a sound is loud but kind, such as a festival drum, is it noise? Who decides?"
@@ -1515,7 +1524,7 @@
    "title": "A plastic bag on trial: who gains, who loses, what can change?",
    "mins": 22,
    "days": 1,
-   "context": "In this activity you look at one ordinary technology, a plastic carry bag, from the points of view of different people and other beings. You find that the same technology can help and harm at once, and you think about what could be changed.",
+   "context": "In this activity you look at one ordinary technology, a plastic carry bag, through the eyes of different people and other beings. The same bag can help and harm at once, and you think about what could be changed.",
    "materials": [
     {
      "item": "a clean plastic carry bag",
@@ -1556,7 +1565,7 @@
     {
      "id": "a2s1",
      "mins": 5,
-     "do": "Write five roles on five slips. The roles are a vegetable seller, a cow that wanders the street, a fish in a pond, a waste picker and a child on the way to school. Fold the slips and put them in a bowl or a pile. If there are fewer than five people, one person takes more than one slip.",
+     "do": "Write five roles on five slips. The roles are a vegetable seller and a cow that wanders the street. The others are a fish in a pond, a waste picker and a child on the way to school. Fold the slips and put them in a bowl or a pile. If there are fewer than five people, one person takes more than one slip.",
      "say": "Today a plastic bag is on trial. It has been used for a short time. Who will speak for it and who will speak against it?",
      "kid": "Write the five roles on five slips. Fold them.",
      "adult": false,
@@ -1620,7 +1629,7 @@
      "what": "Look up today's air quality number. Make six band cards. Match five practice numbers to a band and an action. Write a family plan for a bad air day."
     }
    ],
-   "record": "Six band cards in colour with their number ranges, the five practice numbers matched to a band, and a short family plan for a bad air day.",
+   "record": "Six band cards in colour, with their number ranges. The five practice numbers matched to a band. A short plan for a bad air day.",
    "setup": [
     {
      "art": "A phone screen showing a city's air quality number in a coloured circle, with a pencil and paper beside it.",
@@ -1648,7 +1657,7 @@
     {
      "id": "a3s2",
      "mins": 8,
-     "do": "Draw six cards. Write on them the bands of India's index. They are 0 to 50 Good, 51 to 100 Satisfactory, 101 to 200 Moderate, 201 to 300 Poor, 301 to 400 Very Poor and 401 to 500 Severe. Colour them from green through yellow and orange to dark red. Lay them in a row. On the back of each, write what to do. For Poor and worse, write: play indoors, keep hard exercise for another day, and if you must go out, wear a well-fitted N95 mask.",
+     "do": "Draw six cards. Write on them the bands of India's index. They are 0 to 50 Good, 51 to 100 Satisfactory and 101 to 200 Moderate. The rest are 201 to 300 Poor, 301 to 400 Very Poor and 401 to 500 Severe. Colour them from green through yellow and orange to dark red. Lay them in a row. On the back of each, write what to do. For Poor and worse, write: play indoors, keep hard exercise for another day, and if you must go out, wear a well-fitted N95 mask.",
      "say": "Which bands would make you change your plans for the day? What is the same for all of us on a Severe day?",
      "kid": "Draw the six band cards in order. Colour them. Write what to do on the back of each.",
      "adult": false,
@@ -1683,7 +1692,7 @@
    "mins": 25,
    "days": 1,
    "safety": "Do not blow on the powders, sniff them or breathe in the dust. Sift over a large tray and stand back. A child with asthma or a dust allergy lets a grown-up do the sifting.",
-   "context": "In this activity you sieve a mix of four kitchen powders through a steel strainer and a cloth. You see that big pieces are caught and the finest pass through, which is why the smallest pollution particles get past the nose and into the lungs.",
+   "context": "In this activity you sieve a mix of four kitchen powders through a steel strainer and a cloth. You see that big pieces are caught and the finest pass through. That is why the smallest pollution particles get past the nose and into the lungs.",
    "materials": [
     {
      "item": "a steel tea strainer or a small sieve",
@@ -1717,7 +1726,7 @@
      "what": "Mix the four powders. Sieve the mix through the strainer, then through one layer of cloth, then through two layers. Record what each catches."
     }
    ],
-   "record": "A table with three rows for the strainer, one layer of cloth and two layers of cloth, and a column for what was caught and what passed through. One sentence about what the finest powder did.",
+   "record": "A table with three rows: the strainer, one layer of cloth and two layers of cloth. It has a column for what was caught and what passed through. One sentence about what the finest powder did.",
    "setup": [
     {
      "art": "A bowl with four small heaps of rice, sooji, atta and cornflour, and a tray beside it.",
@@ -1745,7 +1754,7 @@
     {
      "id": "a4s2",
      "mins": 10,
-     "do": "Hold the strainer over the tray. Put a spoonful of the mix in it. Tap the side of the strainer gently ten times with a finger, keeping your face away from it. Look at what stays in the strainer and what has fallen on the tray. Write both in your table. Then do the same with what fell on the tray, but this time on a single layer of cloth stretched over the bowl. Tap ten times. Look and write again. Then fold the cloth in two and do it a third time with what is left on the tray.",
+     "do": "Hold the strainer over the tray. Put a spoonful of the mix in it. Tap the side of the strainer gently ten times with a finger, keeping your face away from it. Look at what stays in the strainer and what has fallen on the tray. Write both in your table. Then pour what fell on the tray onto a single layer of cloth stretched over the bowl, and tap again. Tap ten times. Look and write again. Then fold the cloth in two and do it a third time with what is left on the tray.",
      "say": "What did the strainer catch? What passed through? Did the cloth catch more or less than the strainer? What got through two layers?",
      "kid": "Tap the mix through the strainer. Look at what stays. Then pour the rest through the cloth, then through two layers. Write what you see each time.",
      "adult": false,
@@ -1821,8 +1830,8 @@
      "qty": 1
     },
     {
-     "item": "a coin",
-     "qty": 1
+     "item": "four paper chits marked 1 to 4, to choose the place of each dish",
+     "qty": 4
     },
     {
      "item": "a notebook and pencil for the table and the notes",
@@ -1838,7 +1847,7 @@
     {
      "day": 2,
      "mins": 25,
-     "what": "Make the four mixes. Wet a tissue in each dish. Spread ten seeds on each. Cover and toss a coin for their places."
+     "what": "Make the four mixes. Wet a tissue in each dish. Spread ten seeds on each. Cover and draw chits for their places."
     },
     {
      "day": 3,
@@ -1899,9 +1908,9 @@
     {
      "id": "p1s2",
      "mins": 25,
-     "do": "Pour about 100 millilitres, which is about half a cup or a small katori, of tap water into each of four cups. Label them 0, 1, 2 and 4. Stir 1 pinch of salt into cup 1, 2 pinches into cup 2 and 4 pinches into cup 4. Add no salt to cup 0. A pinch is what you hold between your thumb and two fingers. Look at the cups. Then fold a tissue into each dish. Wet it by dipping it in its own cup and pressing out the extra, so it is damp with no pool. Drain the soaked seeds. Spread ten seeds on each dish with a little space between them. Cover each dish. Toss a coin to choose the place of each dish on a shelf in a warm place away from the sun. Write the weather.",
+     "do": "Pour about 100 millilitres, which is about half a cup or a small katori, of tap water into each of four cups. Label them 0, 1, 2 and 4. Stir 1 pinch of salt into cup 1, 2 pinches into cup 2 and 4 pinches into cup 4. Add no salt to cup 0. A pinch is what you hold between your thumb and two fingers. Look at the cups. Then fold a tissue into each dish. Wet it by dipping it in its own cup and pressing out the extra, so it is damp with no pool. Drain the soaked seeds. Spread ten seeds on each dish with a little space between them. Cover each dish. Draw chits marked 1 to 4 to choose the place of each dish, in a warm place away from the sun. Write the weather.",
      "say": "Which cup has the most salt? Can you see any difference between the cups? What do you think the seeds in the cup 4 dish will do? Why do we put no salt in cup 0?",
-     "kid": "Make four mixes. Wet each tissue with its own mix. Spread ten seeds on each dish. Cover them. Toss a coin for their places.",
+     "kid": "Make four mixes. Wet each tissue with its own mix. Spread ten seeds on each dish. Cover them. Draw a chit for each dish's place.",
      "adult": false,
      "parent": "Do not taste the water or the seeds. The water looks clear in every cup, which is the point. The same pinch should be used for all, so use the same fingers. Keep the dishes side by side, at about the same height, away from a fan. The salty water models what seeps out of waste heaps or factories. Real polluted water is never collected for tests. Leftover salt water goes down the drain."
     },
@@ -1921,7 +1930,7 @@
      "say": "Do the seeds in the saltiest dish look different from the plain dish? Describe what you see.",
      "kid": "Add 2 teaspoons from each cup to its dish. Write what you notice.",
      "adult": false,
-     "parent": "Do not count today. Keep the same time of day for every visit."
+     "parent": "Do not count today. Keep the same time of day for every visit. If you miss a day, add the water as soon as you remember. Never skip a count: count a day late and write 'counted a day late' beside the number."
     },
     {
      "id": "p1s5",
@@ -1944,7 +1953,7 @@
     {
      "id": "p1s7",
      "mins": 20,
-     "do": "On day 7, make the third count. Work out the percent: each seed is 10 percent of the ten in a dish. Draw a bar chart for day 7 with the four dishes along the bottom and the number sprouted up the side, from 0 to 10. Draw a line graph with days along the bottom and the number sprouted up the side, one line for each dish. Write what the salt did to the seeds. Then write what this model cannot tell us about real soil or real rivers. Pour the leftover salt water down the drain, and put the seeds in the bin. Wash your hands.",
+     "do": "On day 7, make the third count. Work out the percent: each seed is 10 percent of the ten in a dish. Draw a bar chart for day 7. Put the four dishes along the bottom and the number sprouted up the side, from 0 to 10. Draw a line graph with days along the bottom and the number sprouted up the side, one line for each dish. Write what the salt did to the seeds. Then write what this model cannot tell us about real soil or real rivers. Pour the leftover salt water down the drain, and put the seeds in the bin. Wash your hands.",
      "say": "Did the clear water harm the seeds? Is salt a pollutant? What decides whether it is? What does this model leave out about real polluted soil?",
      "kid": "Count a third time. Draw the bar chart and the line graph. Write what the salt did and what this model cannot tell you. Pour the salt water down the drain.",
      "adult": false,
@@ -1960,7 +1969,7 @@
    "title": "A quieter study corner: cut the noise at the source, on the way and at the ear",
    "mins": 35,
    "context": "This is a design problem. A noisy sound reaches a corner where someone wants to study or read. You find ways to make that corner quieter using things at home, and test each way with a quiet phone sound and a listener.",
-   "problem": "Make the corner of a room where you read or study as quiet as you can, when a steady sound plays in another part of the home. A way works best if the listener needs a louder phone volume to hear the sound. There is more than one good answer.",
+   "problem": "Make the corner where you read or study as quiet as you can, while a steady sound plays in another part of the home. A way works best if the listener needs a louder phone volume to hear the sound. There is more than one good answer.",
    "constraints": [
     "Use only things you have at home. No new furniture and nothing bought.",
     "The sound must always be quiet. Raise the phone volume one notch at a time, never above half volume, and never hold the phone near an ear. Do not use earphones.",
@@ -1995,9 +2004,9 @@
     {
      "id": "ch1s1",
      "mins": 7,
-     "do": "Put the phone on the floor at one end of a room, or just outside the room, playing a steady sound at the lowest volume. Put a chair in the corner where you want to read, at least 3 metres from the phone. The listener sits on the chair. Raise the volume one notch at a time, waiting a few seconds each time, until the listener says 'I can hear it'. Write the number of notches. Do this three times. Never go above half volume. This is your plain corner, with no changes.",
+     "do": "Put the phone on the floor at one end of a room, or just outside it. Play a steady sound with the volume turned right down to silence. Put a chair in the corner where you want to read, at least 3 metres from the phone. The listener sits on the chair. Raise the volume one notch at a time, waiting a few seconds each time, until the listener says 'I can hear it'. Write the number of notches. Do this three times. Never go above half volume. If you reach half volume and still hear nothing, write 'more than half' and stop. This is your plain corner, with no changes.",
      "say": "How many notches did it take before you could hear the sound? Why must we start from silence and go up, and not start loud?",
-     "kid": "Put the phone down. Sit in the corner. The helper raises the volume one notch at a time until you say you can hear it. Write the notches, three times.",
+     "kid": "Put the phone down. Sit in the corner. The helper raises the volume a notch at a time. Say when you hear it. Write the notches, three times.",
      "adult": false,
      "ask": [
       {
@@ -2033,7 +2042,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Try creative ways. Make a wall of books, a low bookshelf or stacked boxes in a line between the phone and the corner. Move the chair to a different corner, so that more of the room, or a thick wall, lies between you and the sound. Add a second layer: a book wall and a blanket together. Test each three times and write the notches.",
+     "do": "Try creative ways. Make a wall of books, a low bookshelf or stacked boxes in a line between the phone and the corner. Move the chair to a different corner. Then more of the room, or a thick wall, lies between you and the sound. Add a second layer: a book wall and a blanket together. Test each three times and write the notches.",
      "say": "Which ways surprised you? Did two layers work better than one? Would moving yourself away be a fix at the source, on the way or at the ear?",
      "kid": "Try a book wall, a new corner and two layers together. Write the notches for each.",
      "adult": false,
@@ -2405,7 +2414,7 @@
     {
      "t": "draw",
      "p": "Draw a lung's journey for a PM2.5 particle. Label the nose hairs, the mucus, the air sacs and the blood.",
-     "a": "A nose with hairs and a sticky layer labelled, a windpipe going down, a bunch of tiny air sacs at the end with a thin wall, and an arrow into a blood vessel. An arrow showing a tiny particle slipping past the hairs and mucus.",
+     "a": "A nose with hairs and a sticky layer labelled, and a windpipe going down. A bunch of tiny air sacs at the end with a thin wall, and an arrow into a blood vessel. An arrow showing a tiny particle slipping past the hairs and mucus.",
      "why": "The drawing should show that the nose filters big pieces and that the smallest particles slip past and reach the thin-walled air sacs.",
      "outcome": 1
     },
@@ -2567,7 +2576,7 @@
      "p": "Name three causes of noise pollution near you and one way to reduce each.",
      "lines": 4,
      "a": "Answers vary. Causes include traffic and horns, loudspeakers, construction, generators, trains and aircraft. A good answer gives a fix for each, such as honking less, turning a loudspeaker down at night or shutting windows.",
-     "why": "A strong answer names three real causes from the child's own life and ties each to a fix at the source, on the way or at the ear.",
+     "why": "A strong answer names three real causes from the child's own life. Each is tied to a fix at the source, on the way or at the ear.",
      "outcome": 5
     },
     {
@@ -2627,7 +2636,7 @@
     },
     {
      "t": "count",
-     "p": "It faded at 12 steps with no cover and at 3 steps under a pillow. How many times as far did it travel?",
+     "p": "A sound faded at 12 steps bare and 3 steps under a pillow. How many times as far did it go bare?",
      "a": "4",
      "why": "12 ÷ 3 = 4, so the sound travelled four times as far with no cover.",
      "outcome": 5
@@ -2672,7 +2681,7 @@
       "They can keep harming long after the spraying stops"
      ],
      "a": 2,
-     "why": "A chemical that lasts can harm soil life, water and bodies for a long time, not only the insect it was sprayed to kill. That is why such pesticides are used with great care.",
+     "why": "A chemical that lasts can harm soil life, water and bodies for a long time, not only the insects the spray was meant to kill. That is why such pesticides are used with great care.",
      "outcome": 4
     }
    ]
@@ -2700,7 +2709,7 @@
      "t": "write",
      "p": "A very cheap plastic toy is for sale. Name one cost to the place that the buyer does not pay.",
      "lines": 3,
-     "a": "Answers vary. A good answer names a real cost. It could be litter that blocks a drain, smoke from making the toy, waste that a waste picker must handle, or microplastic that stays in soil and water.",
+     "a": "Answers vary. A good answer names a real cost. Examples are litter that blocks a drain, smoke from making the toy, waste that a waste picker must handle, and microplastic in soil and water.",
      "why": "A strong answer names a real cost carried by someone or something else, which is why prices can hide pollution.",
      "outcome": 7
     },
@@ -2782,7 +2791,7 @@
     },
     {
      "t": "count",
-     "p": "One PM10 particle is 10 micrometres across and a PM2.5 particle is 2.5. How many PM2.5 particles fit across one PM10?",
+     "p": "A PM10 particle is 10 micrometres across and a PM2.5 particle is 2.5. How many PM2.5 fit across one PM10?",
      "a": "4",
      "why": "10 ÷ 2.5 = 4, so four PM2.5 particles fit across one PM10 particle.",
      "outcome": 1
@@ -2790,7 +2799,7 @@
     {
      "t": "draw",
      "p": "Draw a pond with fertiliser washing in. Show each step until the fish gasp.",
-     "a": "A field beside a pond, with rain carrying fertiliser into the water. Then green algae on the surface, dead algae rotting below, a label saying the rotting uses up the dissolved oxygen, and a fish gasping near the top.",
+     "a": "A field beside a pond, with rain carrying fertiliser into the water. Then green algae on the surface and dead algae rotting below. A label says the rotting uses up the dissolved oxygen, and a fish gasps near the top.",
      "why": "The chain is fertiliser, then algae growth, then rotting, then a loss of oxygen, then gasping fish.",
      "outcome": 3
     },
@@ -2835,7 +2844,7 @@
       }
      ],
      "ask": "Who should pay, and what could help both?",
-     "a": "Answers vary. A strong answer says the polluter pays principle puts the cost on the works, and that rules, filters and time to change could protect both jobs and the river.",
+     "a": "Answers vary. A strong answer says the polluter pays principle puts the cost on the works. Rules, filters and time to change could protect both jobs and the river.",
      "why": "Both people have real needs. The fair answer asks the works to stop the harm and pay for it, with help for the change.",
      "outcome": 7
     }
@@ -2984,6 +2993,18 @@
   },
   {
    "t": "mcq",
+   "p": "Which list names some main causes of noise pollution in a town?",
+   "opts": [
+    "Birdsong, rain and a gentle breeze",
+    "Horns, loudspeakers, construction and generators",
+    "A ticking clock, a whisper and a turning page"
+   ],
+   "a": 1,
+   "why": "Traffic and horns, loudspeakers, building work and generators are loud, and many of them run for hours. Birdsong, a whisper and a ticking clock are quiet sounds that rarely harm hearing or sleep.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
    "p": "A thick curtain on a window cuts street noise. Which of the three places is that?",
    "opts": [
     "At the source",
@@ -3030,8 +3051,8 @@
    "p": "A dye factory pollutes a stream. Under 'polluter pays', who bears the clean-up cost?",
    "opts": [
     "Nobody, because water is free",
-    "The factory that caused it",
-    "The village downstream"
+    "The village downstream",
+    "The factory that caused it"
    ],
    "a": 2,
    "why": "The rule says whoever causes pollution pays to prevent it, clean it and make good the harm. The village did not cause it and should not carry the cost.",
@@ -3079,7 +3100,7 @@
  ],
  "applications": [
   "India's pollution control boards publish an air quality number for many cities every hour. Anyone can look it up on a phone, and schools and families can use it to decide whether to hold sports outdoors that day.",
-  "Waste pickers in many Indian cities, including cooperatives in Pune and other cities, collect, sort and sell dry waste from homes. Every kilogram that reaches them is a kilogram that is not burnt in the open or left to leak onto a field.",
+  "Waste pickers in many Indian cities, including cooperatives in Pune, collect, sort and sell dry waste from homes. Every kilogram that reaches them is not burnt in the open or left to leak onto a field.",
   "Sewage treatment plants pump air into big tanks. Helpful bacteria there break down the waste before the water goes back to a river. Look up which sewage plant serves your city and where the cleaned water goes.",
   "Rules mark silence zones near hospitals, schools and courts. Look for a sign in your town, and notice how far the zone reaches and whether drivers keep to it.",
   "Farmers who use compost, a mix of crops and birds and other natural helpers can protect a crop with less pesticide. Organic farming is practised in many parts of India, and Sikkim is known for it.",
@@ -3153,7 +3174,7 @@
   },
   {
    "j": "Why was the moong seed worried about the salty dish?",
-   "a": "It had heard that a pinch is nothing, but four pinches is a plot twist."
+   "a": "She had heard that a pinch is nothing, but four pinches is a plot twist."
   },
   {
    "j": "How many PM2.5 particles does it take to fill a nose?",
