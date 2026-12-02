@@ -222,21 +222,35 @@ function girlFront(parent) { // a girl in a kurta with two plaits, facing us; ab
   const g = new THREE.Group();
   inked(g, spline([[-34, 0], [-36, 90], [-52, 150], [-46, 205], [46, 205], [52, 150], [36, 90], [34, 0]], 6), '#2a9d8f'); // dupatta/trousers
   inked(g, spline([[-64, 120], [-56, 215], [-36, 250], [36, 250], [56, 215], [64, 120], [40, 80], [-40, 80]], 6, true), '#E8A317'); // kurta
-  inked(g, ell(-84, 150, 17, 62, 20, 0, Math.PI * 2, 0.25), '#B9744A'); inked(g, ell(84, 150, 17, 62, 20, 0, Math.PI * 2, -0.25), '#B9744A'); // arms
+  inked(g, ell(-70, 140, 15, 62, 20, 0, Math.PI * 2, 0.06), '#B9744A'); inked(g, ell(70, 140, 15, 62, 20, 0, Math.PI * 2, -0.06), '#B9744A'); // arms
   inked(g, ell(-25, 190, 18, 78, 20, 0, Math.PI * 2, 0.12), '#1a1428'); inked(g, ell(25, 190, 18, 78, 20, 0, Math.PI * 2, -0.12), '#1a1428'); // plaits
   inked(g, ell(0, 292, 46, 50, 36), '#B9744A'); // face
   inked(g, spline([[-48, 292], [-44, 330], [0, 350], [44, 330], [48, 292], [28, 318], [0, 322], [-28, 318]], 6, true), '#1a1428'); // hair
   circle(g, -17, 290, 4.5, INK); circle(g, 17, 290, 4.5, INK); circle(g, 0, 312, 4, RED);
+  for (const sx of [-1, 1]) { const b = new Ribbon(g, { color: INK, width: 3, max: 8, wob: 0.5 }); b.set(ell(sx * 17, 301, 11, 6, 8, Math.PI * 0.15, Math.PI * 0.85)); circle(g, sx * 30, 278, 8, '#d9826a', 0.5); }
+  for (let i = 0; i < 6; i++) circle(g, -40 + i * 16, 262 + (i % 2) * 6, 3.5, '#fff7dd', 1); // jasmine at the parting
+  inked(g, [[-22, 0], [-22, -14], [-4, -14], [-4, 0]], '#B9744A'); inked(g, [[4, 0], [4, -14], [22, -14], [22, 0]], '#B9744A'); // feet
+  const nk = new Ribbon(g, { color: '#c4711a', width: 4, max: 20, wob: 0.6 }); nk.set(ell(0, 246, 30, 14, 14, Math.PI * 1.1, Math.PI * 1.9)); // neckline
+  for (let i = 0; i < 5; i++) circle(g, -30 + i * 15, 150 + (i % 2) * 22, 4, '#fff1c2', 0.9); // block-print dots
   const sm = new Ribbon(g, { color: INK, width: 4, max: 12, wob: 0.6 }); sm.set(ell(0, 276, 14, 9, 10, Math.PI * 1.15, Math.PI * 1.85));
   parent.add(g); return g;
 }
-function girlBack(parent) { // seen from behind, sitting; origin at the seat, about 300 tall
-  const g = new THREE.Group();
-  inked(g, spline([[-95, 0], [-88, 80], [-60, 150], [-34, 188], [34, 188], [60, 150], [88, 80], [95, 0]], 6, false), '#2a9d8f');
-  inked(g, spline([[-44, 150], [-30, 215], [30, 215], [44, 150], [20, 138], [-20, 138]], 6, true), '#2a9d8f');
-  inked(g, ell(0, 252, 52, 58, 36), '#1a1428'); // head of hair
-  inked(g, spline([[-10, 200], [-16, 120], [-8, 40], [4, 0], [14, 40], [10, 120], [12, 200]], 6, true), '#1a1428'); // plait down her back
-  circle(g, 0, 40, 9, RED, 1);
+function girlBack(parent) { // a girl seen from behind, sitting cross-legged on the terrace; origin at the seat, about 330 tall
+  const g = new THREE.Group(), SKIN = '#B9744A', HAIR = '#171126', TEAL = '#2a9d8f', DEEP = '#1c6f68';
+  inked(g, ell(0, 18, 170, 40, 40), DEEP); // crossed legs
+  inked(g, spline([[-92, 30], [-84, 100], [-64, 170], [-40, 205], [40, 205], [64, 170], [84, 100], [92, 30]], 6), TEAL); // kurta back
+  const mid = new Ribbon(g, { color: '#17756e', width: 4, max: 12, op: 0.8, wob: 0.8 }); mid.set([[0, 190], [0, 40]]);
+  for (let i = 0; i < 5; i++) circle(g, -40 + i * 20, 70 + (i % 2) * 36, 5, '#ffd166', 0.9); // little block-print dots
+  inked(g, spline([[-70, 188], [-30, 150], [30, 120], [96, 90], [100, 120], [60, 175], [30, 205], [-30, 205]], 6, true), '#E8A317'); // dupatta over the shoulder
+  inked(g, [[-14, 200], [-14, 232], [14, 232], [14, 200]], SKIN, 1, CHALK, 4); // neck
+  inked(g, ell(-50, 262, 9, 14, 12), SKIN, 1, CHALK, 3); inked(g, ell(50, 262, 9, 14, 12), SKIN, 1, CHALK, 3); // ears
+  inked(g, ell(0, 268, 52, 58, 40), HAIR); // head
+  const part = new Ribbon(g, { color: '#5a4aa0', width: 4, max: 20, wob: 0.8 }); part.set(ell(0, 268, 38, 48, 14, Math.PI * 0.62, Math.PI * 0.18)); // shine on the hair
+  for (let i = 0; i < 7; i++) { const a = Math.PI * (0.15 + i * 0.11); circle(g, Math.cos(a) * 46, 262 + Math.sin(a) * 50, 5.5, '#fff7dd', 1); } // jasmine flowers in her hair
+  inked(g, spline([[-8, 216], [-18, 150], [-10, 80], [-2, 30], [6, 80], [14, 150], [10, 216]], 6, true), HAIR); // long plait
+  for (let i = 0; i < 5; i++) { const r = new Ribbon(g, { color: '#5a4aa0', width: 2.5, max: 6, op: 0.7, wob: 0.6 }); r.set([[-9 + i * 0.5, 200 - i * 34], [8 - i * 0.5, 184 - i * 34]]); }
+  circle(g, 2, 34, 8, RED, 1);
+  glow(g, 0, 300, 220, '#ffe9b0', 0.22); glow(g, 50, 200, 160, '#ffe9b0', 0.14); // starlight on her hair and shoulder
   parent.add(g); return g;
 }
 function onion(parent) { // purple onion with a green shoot, origin at its middle
@@ -467,7 +481,7 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
   const S = Q.q4, g = S.g;
   glow(g, -300, 360, 560, '#5be3c8', 0.1); glow(g, -300, -60, 560, '#d460a0', 0.1);
   S.girl = girlFront(g); S.girl.position.set(-300, 120, 0); S.girl.scale.setScalar(1.2);
-  S.onion = onion(g); S.onion.position.set(-300, -270, 0); S.onion.scale.setScalar(1.1);
+  S.onion = onion(g); S.onion.position.set(-300, -300, 0); S.onion.scale.setScalar(1.1);
   S.l1 = ladder(g, '#7bd3ff', '#ffb0d6'); S.l2 = ladder(g, '#ffd166', '#b7f07a');
   S.q = qMark(g); S.qGlow = glow(g, 0, 0, 260, '#ffe9b0', 0.6);
   S.tag = paperTag(g, 'Why onions have more DNA than people', 920); S.tag.position.set(0, -560, 0);
@@ -477,7 +491,7 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
     S.girl.position.y = 120 + Math.sin(NOW * 1.3) * 3;
     const g0 = 2.6, speed = 170; // both strands unwind at the same speed: the onion's goes on and on
     const lg = Math.max(0, (t - g0) * speed);
-    const L1 = 300, L2 = 760; S.l1.draw(-110, -110 + L1, 370, 44, 80, NOW * 1.5, clamp(lg / L1)); S.l2.draw(-110, -110 + L2, -240, 50, 80, NOW * 1.5, clamp(lg / L2));
+    const L1 = 300, L2 = 760; S.l1.draw(-110, -110 + L1, 370, 44, 80, NOW * 1.5, clamp(lg / L1)); S.l2.draw(-110, -110 + L2, -270, 50, 80, NOW * 1.5, clamp(lg / L2));
     const fl = flights.find((f) => f.i === 3), fp = clamp((NOW - fl.t0) / (fl.t1 - fl.t0)), pp = flightPos(fl, fp);
     const qa = sstep(6.2, 6.9, t); S.q.visible = qa > 0 && NOW < fl.t1; S.qGlow.visible = S.q.visible;
     S.q.position.set(pp[0], pp[1], 0); S.qGlow.position.set(pp[0], pp[1], 0); S.q.setS(lerp(46, 22, fp) * qa, 1); S.qGlow.scale.setScalar(lerp(260, 140, fp)); setO(S.qGlow, 0.6 * qa);
@@ -551,14 +565,19 @@ const SE = newScene('end', TL.C - 0.6, TL.END + 0.2);
   inked(g, spline([[-40, -960], [-40, -610], [120, -615], [220, -640], [540, -640], [540, -960]], 4), '#241540', 1, '#6a5a95', 3);
   inked(g, [[360, -640], [360, -560], [470, -560], [470, -640]], '#1b1030', 1, '#6a5a95', 3);
   SE.girl = girlBack(g); SE.girl.position.set(60, -620, 0); SE.girl.scale.setScalar(1.35);
-  // her arm and pencil reaching to the sky
-  SE.arm = new Ribbon(g, { color: '#B9744A', width: 24, max: 30, wob: 1.0 }); SE.pen = new Ribbon(g, { color: SUN, width: 7, max: 6, wob: 0.5 });
+  // her arm reaching to the sky: sleeve, forearm, bangles, an open hand with a finger pointing
+  SE.sleeve = new Ribbon(g, { color: '#2a9d8f', width: 40, max: 12, wob: 0.8, taper: false }); SE.fore = new Ribbon(g, { color: '#B9744A', width: 24, max: 12, wob: 0.8, taper: false });
+  SE.cuff = new Ribbon(g, { color: CHALK, width: 3, max: 4, wob: 0.5 });
+  SE.hand = circle(g, 0, 0, 17, '#B9744A', 1); SE.fing = new Ribbon(g, { color: '#B9744A', width: 11, max: 8, wob: 0.6 }); SE.bang = [circle(g, 0, 0, 7, RED, 1), circle(g, 0, 0, 7, '#ffd166', 1)];
   SE.note = glow(g, -10, -540, 220, '#ffe9b0', 0.4);
   SE.big = glow(g, 0, 0, 1, '#fff', 0, starTex); SE.big2 = glow(g, 0, 0, 1, '#ffd166', 0, glowTex);
   SE.update = (t) => {
     const T = NOW, up = eo3((T - (TL.C + 0.2)) / 1.3); // she lifts her arm while the voice says "Maybe your child..."
-    const sx = 128, sy = -425, tx = lerp(190, 260, up), ty = lerp(-330, -170, up);
-    const arm = []; for (let i = 0; i <= 10; i++) { const u = i / 10; arm.push([lerp(sx, tx, u) + Math.sin(u * 3.14) * 18, lerp(sy, ty, u)]); } SE.arm.set(arm); SE.pen.set([[tx, ty], [tx + 6, ty + 36]]);
+    const sx = 146, sy = -372, ex = lerp(215, 262, up), ey = lerp(-380, -300, up), wx = lerp(250, 292, up), wy = lerp(-420, -178, up);
+    SE.sleeve.set([[sx, sy], [lerp(sx, ex, 0.5) + 6, lerp(sy, ey, 0.5)], [ex, ey]]); SE.fore.set([[ex, ey], [lerp(ex, wx, 0.5) + 4, lerp(ey, wy, 0.5)], [wx, wy]]);
+    const dx = wx - ex, dy = wy - ey, dl = Math.hypot(dx, dy) || 1, ux = dx / dl, uy = dy / dl;
+    SE.hand.position.set(wx + ux * 14, wy + uy * 14, 0); SE.fing.set([[wx + ux * 20, wy + uy * 20], [wx + ux * 44 + 3, wy + uy * 44]]);
+    SE.bang[0].position.set(wx - ux * 4 - 8, wy - uy * 4, 0); SE.bang[1].position.set(wx - ux * 4 + 8, wy - uy * 4 + 2, 0);
     setO({ material: SE.note.material }, 0.35 + 0.15 * Math.sin(T * 2));
     // the third star in the sky grows bright at "find the answer"
     const k = sstep(TL.C + 1.6, TL.C + 2.6, T); const p = CP[2];
