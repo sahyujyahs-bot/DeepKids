@@ -721,9 +721,9 @@ The next Sunday there were two red T-shirts at the market, on two stalls. One co
    **Answer:** Answers vary. A strong answer says the polluter pays principle puts the cost on the works. Rules, filters and time to change could protect both jobs and the river.. *Why:* Both people have real needs. The fair answer asks the works to stop the harm and pay for it, with help for the change.
 
 ## Videos
-- **What is air pollution? PM2.5 and PM10 explained** (to be found, 5 min) id `to find`: To see what tiny particles are and how they travel into the lungs. *Check:* Not yet found. Find one, watch it, and check that it says PM2.5 is 2.5 micrometres or smaller and that a hair is about 50 to 70 micrometres.
-- **How sewage and fertiliser use up the oxygen in a river** (to be found, 5 min) id `to find`: To see how algae and bacteria use up the dissolved oxygen that fish need. *Check:* Not yet found. Find one, watch it, and check that it explains algal blooms and dissolved oxygen.
-- **How a sewage treatment plant treats used water** (to be found, 6 min) id `to find`: To see how air and helpful bacteria break down waste in tanks before the water goes back to a river. *Check:* Not yet found. Find one, watch it, and check that it does not suggest the treated water is fit to drink.
+- **Air Pollution 101** (National Geographic, 4 min) id `e6rglsLy1Ys`: To see what makes the air dirty, from smoke and dust, and why the tiniest particles are the most harmful. *Check:* 
+- **Why are our rivers polluted? | Children investigate local water pollution** (BBC Newsround, 3 min) id `5EvDSVAlqg0`: To see children look into the water pollution near their own home and ask who made the river dirty. *Check:* 
+- **Noise Pollution | Science for Kids** (Little School, 5 min) id `qfUhc4cZEuw`: To see what makes noise harmful, and how it can be cut at its source and on the way to our ears. *Check:* 
 
 ## Quiz
 1. (mcq) Thin wood ash helps a vegetable bed. A lorry of ash dumped in a stream harms it. What decides this?  

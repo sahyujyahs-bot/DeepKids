@@ -744,9 +744,9 @@ Kayal looked up. The bats were coming home over the rooftops, right on time. If 
    **Answer:** Geckos and bats, who eat insects. *Why:* Sprays remove the insects that geckos, sparrows and small bats eat. Crows eat many foods, so they are hurt less.
 
 ## Videos
-- **How birds and animals use the city: crows, pigeons, kites and geckos** (, 5 min) id `to find`: To see city animals using ledges, wires, lamps and bins, with an Indian city as the setting. *Check:* Find a video about urban wild life in India that does not encourage hand-feeding or touching. A parent should preview it.
-- **How bats find their way in the dark: echoes** (, 4 min) id `to find`: To see how a small bat sends squeaks and listens for the echoes to catch a moth. *Check:* Find an accurate video on bat echolocation suitable for children. A parent should preview it.
-- **Counting birds as citizen science: the Great Backyard Bird Count India** (, 4 min) id `to find`: To see how a child's careful count of birds adds to what scientists know. *Check:* Find a video about bird counts or SeasonWatch in India. A parent should preview it.
+- **Animals that live in the City! K-3 SCIENCE FOR KIDS** (Little Cozy Nook, 5 min) id `d1bX6ruurQo`: To meet the animals that live in cities, and see where they find their food and shelter. *Check:* 
+- **How Do Bats See with Sound? | Echolocation | Amazing Animal Senses** (SciShow Kids, 4 min) id `fSIFU8OTwrg`: To see how a bat sends out sounds and listens for the echoes to find its way in the dark. *Check:* 
+- **Great Backyard Bird Count 2025 (GBBC 2025) testimonials: All-Women Walks and inspiring new birders!** (Bird Count India, 3 min) id `JzfXaPrnolw`: To see how ordinary people in India count birds and share what they see, which is real science. *Check:* 
 
 ## Quiz
 1. (mcq) A crow finds a leaking tap, a bin and a big tree in one street. What does this show about the street?  

@@ -623,9 +623,9 @@ That night Tara looked at the long row of question marks. Each one was a real pe
    **Answer:** Wiping hands on trousers, because the other three are steps of washing and trousers carry germs from other places.. *Why:* Washing has wet, soap, rub, rinse and dry on a clean cloth. Wiping on clothes puts germs back.
 
 ## Videos
-- **How to wash your hands properly: the six steps** (, 3 min) id `to find`: To see the six steps of washing with soap, with the thumbs, fingertips and nails shown clearly. *Check:* Find a calm video that shows about 20 seconds of washing with soap and running water. A parent should preview it.
-- **How germs spread: a cold goes from person to person** (, 4 min) id `to find`: To see the way out, the way across and the way in of a germ's journey, without any fear or blame. *Check:* Find a video made for children that shows droplets and hands without scary pictures. A parent should preview it.
-- **Helpful microbes: from curd to the soil** (, 5 min) id `to find`: To see that most tiny living beings are harmless or helpful, and what they do in curd, in the gut and in the soil. *Check:* Find a video on helpful microbes that is accurate for children. A parent should preview it.
+- **20 Second Hand Washing - The Science behind it and why it WORKS!** (Kid Explorer, 2 min) id `GVI-idwm_io`: To see how long to wash with soap and running water, and why the time matters. *Check:* 
+- **Journey of a Germ** (PBS KIDS, 2 min) id `mI_Tl9A_vM0`: To follow a germ from one child to another, and see how washing hands and covering a cough can stop it. *Check:* 
+- **Why Are There Bacteria In My Yogurt?** (SciShow, 3 min) id `Xs2xGeu6fHc`: To learn that some tiny living beings, such as the ones that turn milk into curd, are helpful. *Check:* 
 
 ## Quiz
 1. (mcq) Why can we not see germs with our eyes alone?  

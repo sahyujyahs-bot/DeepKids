@@ -1,0 +1,19 @@
+# Batch 4C: videos added (for founder veto list)
+
+Each video below was added to its unit's three empty slots by patch file (`<id>.videos.json`). YouTube ids were checked with the oEmbed endpoint; all nine return a title and channel.
+
+| Unit id | Title | Channel | Mins | YouTube id | Why (parent sentence) | Unsure |
+|---|---|---|---|---|---|---|
+| sci.how-we-know.fair-tests.L5 | Bowled Over - Isolating Variables: Crash Course Kids #39.1 | Crash Course Kids | 5 | BXFU86GNmrg | To see how a fair test changes only one thing at a time, and keeps the others the same. | Not watched in full. Check the bowling set-up is simple and safe for children to copy. |
+| sci.how-we-know.fair-tests.L5 | Testing and Trials: Crash Course Kids #44.2 | Crash Course Kids | 5 | 8Uznr8uiVh0 | To see why a test is tried more than once, so that one odd try does not fool you. | Not watched in full. Check it shows repeats and does not use unsafe kit. |
+| sci.how-we-know.fair-tests.L5 | Introduction to line plots | Khan Academy | 4 | AtiOjlyOQf4 | To see how each measurement is marked as a dot above a number line, so every result stays visible. | Made for younger maths learners (Early Math). It covers dot plots only in part, not bar charts or line graphs. Not watched in full. |
+| sci.environment.pollution.L5 | Air Pollution 101 | National Geographic | 4 | e6rglsLy1Ys | To see what makes the air dirty, from smoke and dust, and why the tiniest particles are the most harmful. | Check it does not show frightening disaster footage. Not watched in full. |
+| sci.environment.pollution.L5 | Why are our rivers polluted? \| Children investigate local water pollution | BBC Newsround | 3 | 5EvDSVAlqg0 | To see children look into the water pollution near their own home and ask who made the river dirty. | UK, not India. Check that the children do not taste or handle river water, and that no one is blamed for poverty. Not watched in full. |
+| sci.environment.pollution.L5 | Noise Pollution \| Science for Kids | Little School | 5 | qfUhc4cZEuw | To see what makes noise harmful, and how it can be cut at its source and on the way to our ears. | Channel not known to us; check the tone and that it is calm. Not watched in full. |
+| sci.water.rivers.L5 | The source of the Ganges - Ganges - BBC | BBC Studios | 4 | OGeU350SkRc | To follow the Ganga from its source in the Himalaya down to the plains, and see where the river begins. | BBC Studios is the BBC's commercial arm. Check the calm tone and any spiritual claims are presented as beliefs. Not watched in full. |
+| sci.water.rivers.L5 | Godavari River and Its Tributaries \| Complete Course \| Tributaries, Dams, Delta | Base IAS | 9 | NU3zcGpWX8o | To trace the Godavari on a map, from the Western Ghats to the Bay of Bengal, with the streams that join it. | Exam-coaching channel (UPSC) with a map-led style; may be aimed at adults. Check the level and that it does not mention the dams' harms only in passing. Not watched in full. |
+| sci.water.rivers.L5 | The Power of Water for Kids: How Erosion by Water Shapes Landforms for Children | Free School | 3 | qqsTS67BKmA | To see how moving water wears away rock and carries soil down, and so shapes the land. | Check the content matches the unit's river erosion and deposition points. Not watched in full. |
+
+Gaps: the rivers unit has no dam video, because its three slots went to the Ganga, the Godavari and erosion. A dam explainer could replace one of them if the founder wants it (search results seen: Plufo "Dams of India", KidsMathTV "Dams: Why Are They Important?", Media Pixelogy "Dam for Kids"; none watched).
+
+Rejected in this batch: disaster footage and news clips of floods and cyclones (the search results showed some); and clickbait or short shorts-style clips. Videos were chosen from search titles and channels, so each one still needs a preview.

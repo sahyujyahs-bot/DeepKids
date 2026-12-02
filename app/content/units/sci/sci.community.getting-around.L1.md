@@ -600,9 +600,9 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
    **Answer:** A road with a school, a walker and a cycle. A red triangle with a schoolchild is on a pole before the school.. *Why:* The sign tells drivers to slow down, so that they have room to stop for children.
 
 ## Videos
-- **Crossing the road safely for children: stop, look and listen** (, 4 min) id `to find`: To see the steps for crossing a road shown slowly with a grown-up beside the child. *Check:* Find a calm, accurate video that keeps to the left, uses 'look right, left, right' and shows a grown-up holding the child's hand. A parent should preview it.
-- **How a traffic signal works, and why there is an amber lamp** (, 4 min) id `to find`: To see how a signal changes through red, amber and green, and why amber gives vehicles room to stop. *Check:* Find a video that explains amber in terms of stopping room. A parent should preview it.
-- **Why a heavy vehicle needs a long way to stop** (, 5 min) id `to find`: To see how a bus or a train keeps moving after the brakes are pressed, and why drivers slow down near children. *Check:* Find a video on stopping distance that shows a train or a bus braking. A parent should preview it.
+- **Moe Explores Road Safety | Kids Learn Road Safety Rules** (Moe & Friends, 4 min) id `T3f7N109ZN0`: To see a friendly character learn the steps for crossing a road and staying safe as a walker. *Check:* 
+- **How Do Traffic Lights Work?** (STEMRocket, 2 min) id `SWJP-RXOk6M`: To see how a traffic light changes from red to amber to green, and why amber gives vehicles time to stop. *Check:* 
+- **Stopping Distance - Heavy Vehicles** (Watto Training, 2 min) id `_yndd0h12uo`: To see why a heavy bus or lorry needs a long way to stop, shown simply. *Check:* 
 
 ## Quiz
 1. (mcq) Ten sacks of rice must cross a wide river to a village with no bridge. Which transport suits this trip best?  

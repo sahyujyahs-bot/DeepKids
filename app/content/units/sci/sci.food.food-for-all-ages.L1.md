@@ -562,9 +562,9 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
    **Answer:** Food A needed more chewing than food B. *Why:* Chew counts tell how much chewing a food needs. They do not tell if a food is healthy or tasty.
 
 ## Videos
-- **Chewing and swallowing: how food goes down** (, 4 min) id `to find`: To see how teeth, tongue and spit work on food, and how the flap protects the windpipe when you swallow. *Check:* Find a calm, accurate video that shows the swallow flap. A parent should preview it.
-- **How cooking changes food: why heat makes food soft** (, 4 min) id `to find`: To see what heat does to rice, dal and vegetables, and why cooked food needs less chewing. *Check:* Find a video on cooking and softening. A parent should preview it.
-- **What children eat around India: millets, rice and wheat** (, 5 min) id `to find`: To see the staple foods of different regions of India and the grains that grow there. *Check:* Find a video that shows regional staples without ranking any plate as better. A parent should preview it.
+- **Mechanism of Swallowing, Animation in Child model** (Alila Medical Media, 3 min) id `mcmp9s2ra2c`: To see how food travels from the mouth down the throat when we swallow, and how the windpipe is kept shut. *Check:* 
+- **The Science of Cooking: How Heat Changes Food!** (Bright Minds TV, 3 min) id `2WQjmRujMXA`: To see what heat does to food, and why cooked food is softer and easier to chew. *Check:* 
+- **Major Crops in India - Rice, Wheat, Millets, Maize, and Pulses** (Discover Agriculture, 3 min) id `r21RZFHWcic`: To see the main grains and pulses grown in different parts of India, and how each region has its own staples. *Check:* 
 
 ## Quiz
 1. (mcq) Which job of food is bigger for a six-year-old than for a grown-up who has stopped growing taller?  

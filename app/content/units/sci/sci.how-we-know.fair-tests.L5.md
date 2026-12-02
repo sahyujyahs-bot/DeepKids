@@ -713,9 +713,9 @@ Gowramma tied up two bags of seed that night, one old and one new, and hung both
    **Answer:** A fair test shows that changing only A changes B, every time. Nobody has agreed what a cause is, deep down. We see one thing and then another, and we never see the 'causing' pass between them.. *Why:* A strong answer gives the working meaning and also says that science has no final definition of the word cause.
 
 ## Videos
-- **What is a fair test? Changing one thing at a time** (to be found, 5 min) id `to find`: To see a short test where one thing changes and the rest stays the same, with the variables named. *Check:* Not yet found. Find one, watch it, and check that it names the variable you change, the variable you measure and the ones you keep the same.
-- **How to draw a line graph and a bar chart from results** (to be found, 6 min) id `to find`: To watch a graph being drawn step by step, with equal scales and labelled axes. *Check:* Not yet found. Find one, watch it, and check that the bar chart is for groups and the line graph is for numbers on a scale.
-- **Hans the clever horse and how a blind test was born** (to be found, 6 min) id `to find`: To see why a tester's hopes can change a result, and how hiding the labels removes them. *Check:* Not yet found. Find one, watch it, and check the story against the card: Pfungst's finding that Hans read the questioner's tiny movements.
+- **Bowled Over - Isolating Variables: Crash Course Kids #39.1** (Crash Course Kids, 5 min) id `BXFU86GNmrg`: To see how a fair test changes only one thing at a time, and keeps the others the same. *Check:* 
+- **Testing and Trials: Crash Course Kids #44.2** (Crash Course Kids, 5 min) id `8Uznr8uiVh0`: To see why a test is tried more than once, so that one odd try does not fool you. *Check:* 
+- **Introduction to line plots** (Khan Academy, 4 min) id `AtiOjlyOQf4`: To see how each measurement is marked as a dot above a number line, so every result stays visible. *Check:* 
 
 ## Quiz
 1. (mcq) Asha tests if the depth of soil in a pot changes how tall a bean plant grows. What does she measure?  

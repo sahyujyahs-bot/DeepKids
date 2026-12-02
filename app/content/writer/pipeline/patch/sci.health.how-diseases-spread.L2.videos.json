@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.how-diseases-spread.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "20 Second Hand Washing - The Science behind it and why it WORKS!",
+    "channel": "Kid Explorer",
+    "mins": 2,
+    "youtube": "GVI-idwm_io",
+    "why": "To see how long to wash with soap and running water, and why the time matters."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Journey of a Germ",
+    "channel": "PBS KIDS",
+    "mins": 2,
+    "youtube": "mI_Tl9A_vM0",
+    "why": "To follow a germ from one child to another, and see how washing hands and covering a cough can stop it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why Are There Bacteria In My Yogurt?",
+    "channel": "SciShow",
+    "mins": 3,
+    "youtube": "Xs2xGeu6fHc",
+    "why": "To learn that some tiny living beings, such as the ones that turn milk into curd, are helpful."
+   }
+  }
+ ]
+}

@@ -3363,31 +3363,25 @@
  ],
  "videos": [
   {
-   "title": "What is air pollution? PM2.5 and PM10 explained",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
-   "mins": 5,
-   "why": "To see what tiny particles are and how they travel into the lungs.",
-   "check": "Not yet found. Find one, watch it, and check that it says PM2.5 is 2.5 micrometres or smaller and that a hair is about 50 to 70 micrometres."
+   "title": "Air Pollution 101",
+   "channel": "National Geographic",
+   "mins": 4,
+   "youtube": "e6rglsLy1Ys",
+   "why": "To see what makes the air dirty, from smoke and dust, and why the tiniest particles are the most harmful."
   },
   {
-   "title": "How sewage and fertiliser use up the oxygen in a river",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
-   "mins": 5,
-   "why": "To see how algae and bacteria use up the dissolved oxygen that fish need.",
-   "check": "Not yet found. Find one, watch it, and check that it explains algal blooms and dissolved oxygen."
+   "title": "Why are our rivers polluted? | Children investigate local water pollution",
+   "channel": "BBC Newsround",
+   "mins": 3,
+   "youtube": "5EvDSVAlqg0",
+   "why": "To see children look into the water pollution near their own home and ask who made the river dirty."
   },
   {
-   "title": "How a sewage treatment plant treats used water",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
-   "mins": 6,
-   "why": "To see how air and helpful bacteria break down waste in tanks before the water goes back to a river.",
-   "check": "Not yet found. Find one, watch it, and check that it does not suggest the treated water is fit to drink."
+   "title": "Noise Pollution | Science for Kids",
+   "channel": "Little School",
+   "mins": 5,
+   "youtube": "qfUhc4cZEuw",
+   "why": "To see what makes noise harmful, and how it can be cut at its source and on the way to our ears."
   }
  ],
  "buy": [

@@ -2599,31 +2599,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Crossing the road safely for children: stop, look and listen",
-   "channel": "",
+   "title": "Moe Explores Road Safety | Kids Learn Road Safety Rules",
+   "channel": "Moe & Friends",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the steps for crossing a road shown slowly with a grown-up beside the child.",
-   "check": "Find a calm, accurate video that keeps to the left, uses 'look right, left, right' and shows a grown-up holding the child's hand. A parent should preview it."
+   "youtube": "T3f7N109ZN0",
+   "why": "To see a friendly character learn the steps for crossing a road and staying safe as a walker."
   },
   {
-   "title": "How a traffic signal works, and why there is an amber lamp",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a signal changes through red, amber and green, and why amber gives vehicles room to stop.",
-   "check": "Find a video that explains amber in terms of stopping room. A parent should preview it."
+   "title": "How Do Traffic Lights Work?",
+   "channel": "STEMRocket",
+   "mins": 2,
+   "youtube": "SWJP-RXOk6M",
+   "why": "To see how a traffic light changes from red to amber to green, and why amber gives vehicles time to stop."
   },
   {
-   "title": "Why a heavy vehicle needs a long way to stop",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a bus or a train keeps moving after the brakes are pressed, and why drivers slow down near children.",
-   "check": "Find a video on stopping distance that shows a train or a bus braking. A parent should preview it."
+   "title": "Stopping Distance - Heavy Vehicles",
+   "channel": "Watto Training",
+   "mins": 2,
+   "youtube": "_yndd0h12uo",
+   "why": "To see why a heavy bus or lorry needs a long way to stop, shown simply."
   }
  ],
  "song": {
