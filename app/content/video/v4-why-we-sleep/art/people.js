@@ -1,63 +1,52 @@
-// People: a proper face and hand kit. Local head space: x -45..45, y -55..55 (head height ~105), facing +x; dir=-1 mirrors.
-const SK = { warm: ['#e8b088', '#b87850'], brown: ['#d49a6c', '#9a6038'], child: ['#eebb90', '#c28458'], deep: ['#c28458', '#80482c'] };
-function eyeP(cx, cy, w, k) { // k: open | sleepy | closed
-  const h = w * .5;
-  if (k === 'closed') return { line: `M${cx - w / 2} ${cy - 1}Q${cx} ${cy + h * .75} ${cx + w / 2} ${cy - 1}`, lash: `M${cx + w / 2} ${cy - 1}l3 3M${cx + w / 4} ${cy + h * .45}l1.5 3.5M${cx - w / 4} ${cy + h * .45}l-1 3.5` };
-  const top = k === 'sleepy' ? cy - h * .12 : cy - h * .9;
-  return { sclera: `M${cx - w / 2} ${cy}Q${cx} ${top} ${cx + w / 2} ${cy}Q${cx} ${cy + h * .7} ${cx - w / 2} ${cy}Z`, line: `M${cx - w / 2 - 1} ${cy + 1}Q${cx} ${top - 1.5} ${cx + w / 2 + 1} ${cy}`, lash: `M${cx + w / 2} ${cy}l3.5 -2.5M${cx + w / 2 - 3} ${cy - h * .5}l2.5 -3` };
+// People in profile. Local units: head height ~100 (crown y -58, chin y 51), facing +x. Body proportions in head units:
+// adult 7.5 heads, child 5.5. Shoulders ~1.1 heads below head centre, elbow ~2.6, waist ~3.2.
+const SKIN = { mother: ['#a46c46', '#e7ad7a'], child: ['#b47c52', '#f2c08e'], sci: ['#9c6440', '#dca070'], sage: ['#8a5430', '#d8955a'], boy: ['#9c5e38', '#e6a66c'] };
+function headPath(n) { // n = nose length (child ~.55)
+  const nx = 38 + 13 * n, ny = 6 + 7 * n;
+  return `M-20 96C-22 60,-26 46,-30 34C-46 18,-48 -22,-34 -40C-20 -58,12 -60,26 -46C34 -38,38 -26,38 -16C39 -12,40 -9,38 -6C${39 + 3 * n} 0,${nx - 4} ${ny - 5},${nx} ${ny}C${nx - 1} ${ny + 4},${nx - 6} ${ny + 5},41 18C43 21,43 24,41 25C40 26,40 27,41 28C42 31,40 33,38 34C37 36,38 40,38 43C37 49,30 52,22 51C16 51,14 56,14 62C14 70,15 84,16 96Z`;
 }
-function hair(c, kind, col, s, back) {
-  const hl = (d, a) => wash(c, d, col, { alpha: a == null ? 1 : a });
-  if (back) { // behind the head
-    if (kind === 'long') hl('M-48 -20C-62 30,-56 80,-42 120L36 120C52 70,54 14,46 -30C44 -62,-44 -70,-48 -20Z');
-    if (kind === 'bun') { hl('M-34 -50a22 22 0 1 0 1 0Z'.replace('a22 22 0 1 0 1 0', 'a21 21 0 1 0 1 0')); }
-    if (kind === 'knot') hl('M-4 -64a13 13 0 1 0 1 0Z');
-    return;
-  }
-  if (kind === 'long' || kind === 'bun' || kind === 'swept') {
-    hl('M-43 -8C-48 -48,-14 -64,12 -60C38 -56,48 -36,43 -6C36 -30,12 -44,-14 -38C-30 -34,-38 -22,-43 -8Z');
-    ink(c, 'M-10 -58C-2 -48,0 -42,-2 -36M-24 -50C-22 -44,-22 -40,-24 -34', { w: .9, col: '#6a5a74', alpha: .7, glow: 0, pass: 1 });
-  }
-  if (kind === 'knot') { hl('M-42 -8C-46 -40,-18 -56,6 -54C34 -52,46 -34,42 -6C32 -26,10 -38,-12 -34C-28 -30,-38 -20,-42 -8Z'); }
-  if (kind === 'white') { hl('M-42 -8C-46 -40,-18 -56,6 -54C34 -52,46 -34,42 -6C32 -26,10 -38,-12 -34C-28 -30,-38 -20,-42 -8Z'); }
-}
-// gouache face: o = {dir, skin, eyes, mouth, hair, hairCol, beard, glasses, bindi, lit(0..1 rim from the facing side), rot}
-function face(c, x, y, s, o = {}) {
-  const dir = o.dir || 1, sk = o.skin || SK.warm, ink0 = o.line || '#fff1d8', lw = 1.5 / s;
-  c.save(); c.translate(x, y); c.rotate(o.rot || 0); c.scale(s * dir, s);
-  const H = 'M-39 -8C-41 -42,-18 -55,4 -55C28 -55,44 -35,42 -8C41 14,32 34,16 46C7 53,-6 53,-15 46C-31 35,-38 17,-39 -8Z';
-  hair(c, o.hair, o.hairCol || '#150c14', s, true);
-  wash(c, 'M-18 38L-20 90L24 90L19 40Z', sk[1]); // neck, in shadow
-  ink(c, 'M-18 40L-20 90M19 42L24 90', { w: lw, col: ink0, alpha: .8, glow: 0 });
-  wash(c, 'M-39 -6C-52 -10,-52 12,-38 14', sk[0]); ink(c, 'M-39 -6C-52 -10,-52 12,-38 14', { w: lw, col: ink0, glow: 0 });
-  wash(c, H, lin(c, -40, 0, 42, 0, [[0, sk[1]], [.45, sk[0]], [1, sk[0]]]));
-  wash(c, H, rad(c, 30, 4, 0, 60, [[0, 'rgba(255,225,170,.45)'], [1, 'rgba(255,225,170,0)']]), { comp: 'lighter' }); // key light on the facing cheek
-  wash(c, 'M-26 18a10 7 0 1 0 1 0Z', 'rgba(220,90,90,.28)', { blur: 3 }); wash(c, 'M18 18a10 7 0 1 0 1 0Z', 'rgba(220,90,90,.3)', { blur: 3 });
-  ink(c, H, { w: lw * 1.2, col: ink0, glow: 1 });
-  // eyes
-  [[-16, -4, 21], [19, -4, 18]].forEach(([cx, cy, w], i) => {
-    const e = eyeP(cx, cy, w, o.eyes || 'open');
-    if (e.sclera) { wash(c, e.sclera, '#fff8ea'); c.save(); c.clip(P(e.sclera).p); c.fillStyle = o.iris || '#3a2010'; c.beginPath(); c.arc(cx + 2.5 + (o.gaze || 0), cy + 1, w * .3, 0, 6.3); c.fill(); c.fillStyle = '#0a0404'; c.beginPath(); c.arc(cx + 2.5 + (o.gaze || 0), cy + 1, w * .15, 0, 6.3); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(cx + 4.5 + (o.gaze || 0), cy - 1, 1.5, 0, 6.3); c.fill(); c.restore(); }
-    ink(c, e.line, { w: lw * 1.6, col: '#2a1410', glow: 0, pass: 1 }); ink(c, e.lash, { w: lw * .9, col: '#2a1410', glow: 0, pass: 1 });
-    if (o.glasses) { ink(c, `M${cx - w / 2 - 3} ${cy}a${w / 2 + 3} ${w / 2 + 3} 0 1 0 ${w + 6} 0a${w / 2 + 3} ${w / 2 + 3} 0 1 0 ${-w - 6} 0`, { w: lw * 1.1, col: '#ffe9b8', glow: 2 }); }
+function facePath(n) { return 'M26 -46' + headPath(n).split('C-20 -58,12 -60,26 -46')[1].replace(/Z$/, ''); }
+function fig(c, x, y, s, dir, rot, fn) { c.save(); c.translate(x, y); c.rotate(rot || 0); c.scale(s * (dir || 1), s); fn(1 / s); c.restore(); }
+// light: 'front' = key light on the face side, 'back' = backlit (rim only)
+function profile(c, x, y, s, o = {}) {
+  const sk = o.skin || SKIN.mother, n = o.nose == null ? 1 : o.nose, rim = o.rim || '#ffd9a0', H = headPath(n), hc = o.hairCol || '#120a10';
+  fig(c, x, y, s, o.dir, o.rot, (lw) => {
+    if (o.hair === 'bun') { wash(c, 'M-61 -18a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z', hc); ink(c, 'M-58 -26Q-44 -14 -30 -22M-60 -14Q-46 -4 -32 -12', { w: lw, col: '#5a4a64', glow: 0, pass: 1, alpha: .8 });
+      for (let i = 0; i < 9; i++) { const a = -1.2 + i * .33; wash(c, `M${-44 + Math.cos(a) * 19} ${-18 + Math.sin(a) * 19}a2.6 2.6 0 1 0 1 0Z`, '#fff8ec'); } } // jasmine gajra
+    if (o.hair === 'long') { wash(c, 'M-30 -50C-80 -46,-104 10,-96 70C-80 50,-62 40,-40 30Z', hc); wash(c, 'M-40 10C-70 40,-84 70,-70 110C-60 80,-44 60,-30 40Z', hc); }
+    const lit = o.light === 'back' ? [[0, sk[0]], [1, sk[0]]] : [[0, sk[0]], [.55, sk[0]], [1, sk[1]]];
+    wash(c, H, lin(c, -46, 0, 52, 0, lit));
+    if (o.light !== 'back') wash(c, H, rad(c, 40, 0, 0, 46, [[0, 'rgba(255,230,190,.35)'], [1, 'rgba(255,230,190,0)']]), { comp: 'lighter' });
+    wash(c, 'M10 4a13 10 0 1 0 26 0a13 10 0 1 0 -26 0Z', 'rgba(210,80,80,.22)', { blur: 4 });
+    ink(c, H, { w: lw * 1.3, col: '#2a1410', glow: 0, pass: 1, alpha: .55 });
+    ink(c, facePath(n), { w: lw * 2, col: rim, glow: 6 }); // rim light along forehead, nose, lips, chin
+    wash(c, 'M-4 -8C-14 -10,-16 8,-6 15C-3 11,-1 3,-4 -8Z', sk[0]); ink(c, 'M-4 -8C-14 -10,-16 8,-6 15M-7 -2Q-10 3 -7 8', { w: lw, col: '#3a1a10', glow: 0, pass: 1, alpha: .8 });
+    ink(c, 'M-2 32C8 44,16 49,24 51', { w: lw * .8, col: '#3a1a10', glow: 0, pass: 1, alpha: .35 });
+    // eye
+    const e = o.eyes || 'open';
+    if (e === 'closed') { ink(c, 'M21 -5Q27 0 33 -5', { w: lw * 1.8, col: '#1a0a08', glow: 0, pass: 1 }); ink(c, 'M31 -3l1.5 3M27 -2l.5 3.2M23 -3l-.5 3', { w: lw * .9, col: '#1a0a08', glow: 0, pass: 1 }); }
+    else { const top = e === 'sleepy' ? -6.5 : -10; wash(c, `M21 -5Q27 ${top} 33 -5Q27 -1 21 -5Z`, '#fbf2e2');
+      c.save(); c.clip(P(`M21 -5Q27 ${top} 33 -5Q27 -1 21 -5Z`).p); c.fillStyle = '#20100a'; c.beginPath(); c.ellipse(30 + (o.gaze || 0), -4.6, 2.8, 3.6, 0, 0, 6.3); c.fill(); c.restore();
+      wash(c, 'M30.6 -6.4a.9 .9 0 1 0 1.8 0a.9 .9 0 1 0 -1.8 0Z', '#fff');
+      ink(c, `M20.5 -5Q27 ${top - .5} 33.5 -5.5`, { w: lw * 1.8, col: '#1a0a08', glow: 0, pass: 1 }); ink(c, 'M33 -6l2.5 -2M31.5 -7.5l1.5 -2.6', { w: lw * .9, col: '#1a0a08', glow: 0, pass: 1 }); }
+    ink(c, o.brow || 'M18 -15Q28 -19 36 -13', { w: lw * 2, col: hc === '#eae4d8' ? '#d8d0c0' : '#1a0a08', glow: 0, pass: 1 });
+    ink(c, `M${38 + 3 * n} ${10 + 4 * n}Q${41 + 3 * n} ${13 + 4 * n} ${44 + 3 * n} ${11 + 4 * n}`, { w: lw, col: '#4a2014', glow: 0, pass: 1 });
+    const m = o.mouth || 'closed';
+    if (m === 'open') wash(c, 'M41 25L35 26.5L40.5 30Z', '#4a1014'); else if (m === 'smile') ink(c, 'M41 27Q38 29 34.5 26', { w: lw * 1.2, col: '#5a1a14', glow: 0, pass: 1 }); else ink(c, 'M41 26.6L36 27.2', { w: lw * 1.1, col: '#5a1a14', glow: 0, pass: 1 });
+    if (o.bindi) wash(c, 'M34.5 -24a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z', '#c8202a');
+    // hair cap over the skull, ear left showing
+    if (o.hair && o.hair !== 'bald') { const cap = 'M31 -38C22 -60,-22 -66,-42 -40C-54 -22,-52 14,-34 40C-30 26,-26 12,-18 4C-16 -6,-12 -14,-4 -20C8 -28,20 -30,31 -38Z';
+      wash(c, cap, hc); wash(c, cap, lin(c, 30, -40, -40, 20, [[0, 'rgba(255,200,150,.12)'], [.4, 'rgba(255,200,150,0)']]), { comp: 'lighter' });
+      ['M28 -40C10 -56,-20 -56,-36 -36', 'M20 -36C2 -48,-22 -46,-34 -24', 'M8 -30C-8 -38,-26 -32,-34 -10'].forEach((d, i) => ink(c, d, { w: lw * .9, col: hc === '#eae4d8' ? '#fff' : '#6a5a7a', glow: 0, pass: 1, alpha: .6, seed: i }));
+      ink(c, 'M31 -38C22 -60,-22 -66,-42 -40', { w: lw * 1.6, col: rim, glow: 5, alpha: .8 }); }
+    if (o.hair === 'knot' || o.hair === 'jata') { const r = o.hair === 'jata' ? 15 : 10; wash(c, `M${-12 - r} -62a${r} ${r * .85} 0 1 0 ${2 * r} 0a${r} ${r * .85} 0 1 0 ${-2 * r} 0Z`, hc); ink(c, `M${-12 - r} -62a${r} ${r * .85} 0 1 0 ${2 * r} 0`, { w: lw * 1.3, col: rim, glow: 4 }); }
+    if (o.glasses) { ink(c, 'M22 -5a7.5 6 0 1 0 15 0a7.5 6 0 1 0 -15 0M22 -5L-4 -6', { w: lw * 1.2, col: '#f0e6c8', glow: 3 }); }
+    if (o.beard) { const B = 'M-4 12C-10 46,6 80,32 112C42 88,47 62,42 32C36 36,30 42,22 46C12 40,4 28,-4 12Z'; wash(c, B, '#e6e0d2'); for (let i = 0; i < 8; i++) ink(c, `M${2 + i * 5} ${26 + i * 2}C${4 + i * 5} 60,${10 + i * 4} 84,${18 + i * 3} 104`, { w: lw * .8, col: '#9a8e7c', glow: 0, pass: 1, alpha: .7, seed: i });
+      ink(c, B, { w: lw * 1.4, col: rim, glow: 5 }); wash(c, 'M41 19C45 27,34 31,22 27C30 26,36 23,41 19Z', '#efe8da'); ink(c, 'M41 19C45 27,34 31,22 27', { w: lw, col: '#fff', glow: 2 }); }
   });
-  if (o.glasses) ink(c, 'M-2 -4Q2 -7 6 -4', { w: lw, col: '#ffe9b8', glow: 0 });
-  ink(c, 'M-28 -17Q-17 -25 -5 -19M9 -19Q20 -26 31 -19', { w: lw * 1.7, col: o.brow || '#1a0c10', glow: 0, pass: 1 });
-  ink(c, 'M4 -2C7 5,10 10,11 14C7 18,-1 17,-4 14', { w: lw, col: '#7a4a30', glow: 0, alpha: .9 }); ink(c, 'M1 14Q4 16 8 15', { w: lw * .8, col: '#5a2a20', glow: 0, pass: 1 });
-  const m = o.mouth || 'soft';
-  if (m === 'o') { wash(c, 'M-4 29C0 24,8 24,12 29C8 37,0 37,-4 29Z', '#6a1c20'); ink(c, 'M-4 29C0 24,8 24,12 29C8 37,0 37,-4 29Z', { w: lw * 1.2, col: '#c46a5a', glow: 0, pass: 1 }); }
-  else if (m === 'smile') { ink(c, 'M-10 28Q3 40 17 27', { w: lw * 1.5, col: '#a04038', glow: 0, pass: 1 }); ink(c, 'M-4 35Q4 38 10 34', { w: lw, col: '#c46a5a', glow: 0, pass: 1, alpha: .7 }); }
-  else if (m === 'neutral') ink(c, 'M-8 31Q3 33 13 30', { w: lw * 1.5, col: '#a04038', glow: 0, pass: 1 });
-  else { ink(c, 'M-9 30Q3 35 15 29', { w: lw * 1.5, col: '#a04038', glow: 0, pass: 1 }); ink(c, 'M-2 36Q5 38 9 35', { w: lw, col: '#c46a5a', glow: 0, pass: 1, alpha: .7 }); }
-  if (o.bindi) wash(c, 'M0 -26a2.6 2.6 0 1 0 1 0Z', '#c8202a');
-  if (o.beard) { const B = 'M-36 16C-40 52,-22 96,4 108C30 96,44 52,40 14C30 34,16 40,2 36C-12 40,-26 34,-36 16Z'; wash(c, B, o.beard); for (let i = 0; i < 9; i++) ink(c, `M${-26 + i * 7} 36C${-24 + i * 7} 60 ${-20 + i * 6} 82 ${-14 + i * 5} 100`, { w: lw * .8, col: '#9a8a74', glow: 0, pass: 1, alpha: .7 }); ink(c, B, { w: lw * 1.1, col: '#fff', glow: 1 }); wash(c, 'M-16 26C-6 20,6 22,18 26C8 32,-6 32,-16 26Z', o.beard); }
-  hair(c, o.hair, o.hairCol || '#150c14', s, false);
-  c.restore();
 }
-// a simple expressive hand (fingers together, slightly curled): x,y = wrist, rotated by ang, scale s
-function hand(c, x, y, s, ang, sk, o = {}) {
-  c.save(); c.translate(x, y); c.rotate(ang); c.scale(s * (o.dir || 1), s);
-  const Hd = 'M-9 0C-12 -12,-10 -26,-5 -34C-3 -40,3 -40,4 -34C6 -40,12 -39,11 -32C14 -37,19 -34,17 -27C17 -14,14 -6,10 2Z';
-  wash(c, Hd, lin(c, -10, 0, 18, -30, [[0, sk[1]], [1, sk[0]]])); ink(c, Hd, { w: 1.2 / s, col: '#fff1d8', glow: 0 }); ink(c, 'M2 -34V-18M10 -31V-18', { w: .8 / s, col: '#7a4a30', glow: 0, pass: 1, alpha: .8 });
-  c.restore();
+// side-view hand, wrist at origin, fingers along +x
+function handS(c, x, y, ang, s, sk, dir) {
+  fig(c, x, y, s, dir, ang, (lw) => { const Hd = 'M0 -6C8 -8,16 -8,25 -6C29 -5,30 -2,27 -1C29 0,29 3,26 3C20 4,14 4,9 5C12 8,11 12,6 10C3 9,1 8,-1 6Z';
+    wash(c, Hd, lin(c, 0, 8, 10, -8, [[0, sk[0]], [1, sk[1]]])); ink(c, Hd, { w: lw * 1.2, col: '#ffdcae', glow: 3, alpha: .8 }); ink(c, 'M12 -1L26 -1M12 2.5L25 2', { w: lw * .7, col: '#5a2a14', glow: 0, pass: 1, alpha: .6 }); });
 }

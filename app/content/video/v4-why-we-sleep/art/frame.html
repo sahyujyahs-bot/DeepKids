@@ -8,7 +8,7 @@ body{margin:0;background:#000}canvas{display:block}</style>
 <feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
 <feComponentTransfer in="d"><feFuncR type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncR><feFuncG type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncG><feFuncB type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncB></feComponentTransfer>
 </filter></svg><canvas id=cv></canvas>
-<script src=engine.js></script><script src=scenes.js></script>
+<script src=engine.js></script><script src=people.js></script><script src=scenes.js></script><script src=scenes2.js></script>
 <script>
 const K=+(new URLSearchParams(location.search).get('k')||2);
 const cv=document.getElementById('cv');cv.width=540*K;cv.height=960*K;
