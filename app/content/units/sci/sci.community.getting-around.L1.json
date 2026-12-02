@@ -519,7 +519,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The main investigation needs a floor about 4 metres long, a line (a strip of cloth or chalk) and nothing else. The child walks slowly, then fast, towards the line and keeps the same pace until the grown-up says 'stop' at the moment the child's toes reach the line. The grown-up measures how far past the line the toes end, in the child's own foot-lengths, three tries at each pace. Fast walking only, no running indoors. The result (further past the line when faster) appears every time. The roots practice and the deep truth depend on this test.",
+  "note": "Only the deep fields are written here. The main investigation needs a floor about 4 metres long, a line (a strip of cloth or chalk) and nothing else. The child walks slowly, then fast, towards the line and keeps the same pace until the grown-up says 'stop' at the moment the child's toes reach the line. The grown-up measures how far past the line the toes end, in the child's own foot-lengths, three tries at each pace. Fast walking only, no running indoors. The result (further past the line when faster) appears every time. The roots practice and the deep truth depend on this test. Routine parts, written from reading and working out on paper, not yet tried at home. Foot-lengths past the line: about 0 to 1 for slow walks and 2 to 4 for fast walks is the expected range, so a family should try it once. The ball on the towel (e2) should stop in under half the distance. The cardboard phone in the 112 practice is a pretend phone, so nobody is called by mistake.",
   "main_investigation": "The Stop Line Test: walk slowly and then fast towards a line, stop on the word 'stop', and measure how far past the line your toes end.",
   "verify": [
    "A loaded city bus weighs about as much as three Asian elephants (about 12 to 15 tonnes).",
@@ -570,6 +570,2208 @@
    "emergency",
    "landmark",
    "junction"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Transport",
+   "meaning": "Any way of carrying people or things from one place to another.",
+   "example": "A bus carries people to school. A lorry carries rice to the market.",
+   "art": "A row of a cycle, a bus, a boat and a lorry, each with a small arrow pointing forward."
+  },
+  {
+   "term": "Vehicle",
+   "meaning": "A thing made to carry people or loads along the ground or on water.",
+   "example": "A cycle, an auto, a bus and a boat are all vehicles.",
+   "art": "A cycle, an auto and a bus drawn side by side."
+  },
+  {
+   "term": "Passenger",
+   "meaning": "A person who rides in a vehicle and does not drive it.",
+   "example": "A girl sitting by the window of a bus is a passenger.",
+   "art": "A girl in a bus seat looking out of the window."
+  },
+  {
+   "term": "Pedestrian",
+   "meaning": "A person who is walking.",
+   "example": "A man crossing at the zebra crossing is a pedestrian.",
+   "art": "A man and a child walking across a road on a crossing."
+  },
+  {
+   "term": "Footpath",
+   "meaning": "A raised path at the side of a road, made for people who walk.",
+   "example": "Walk on the footpath, away from the vehicles.",
+   "art": "A road with a raised footpath at the side and two walkers on it."
+  },
+  {
+   "term": "Traffic",
+   "meaning": "All the people, animals and vehicles moving along a road.",
+   "example": "At school time the road is full of traffic.",
+   "art": "A busy road with walkers, a cycle, an auto, a bus and a cow."
+  },
+  {
+   "term": "Force",
+   "meaning": "A push or a pull that makes something start moving, speed up, slow down or stop.",
+   "example": "Your legs push on the ground, and that push moves you forward.",
+   "art": "A child's foot pushing back on the ground, with an arrow showing the push."
+  },
+  {
+   "term": "Engine",
+   "meaning": "A machine that burns fuel and turns the wheels.",
+   "example": "A bus has an engine under the floor or at the front.",
+   "art": "A cut-open bus with a small engine and arrows to the wheels."
+  },
+  {
+   "term": "Fuel",
+   "meaning": "Something that is burned in an engine to make it work, such as diesel or petrol. Food is the fuel for your body.",
+   "example": "A lorry fills its tank with diesel at a pump.",
+   "art": "A lorry at a fuel pump, and beside it a child eating a meal."
+  },
+  {
+   "term": "Diesel",
+   "meaning": "A kind of fuel that many buses and lorries burn in their engines.",
+   "example": "The pump at the edge of town sells diesel for the buses.",
+   "art": "A fuel pump with a hose and a bus beside it."
+  },
+  {
+   "term": "Load",
+   "meaning": "The things a vehicle carries.",
+   "example": "The lorry's load was forty sacks of rice.",
+   "art": "A lorry with sacks stacked on its back."
+  },
+  {
+   "term": "Ferry",
+   "meaning": "A boat that carries people and sometimes vehicles across water, again and again.",
+   "example": "A ferry crosses the water between Fort Kochi and Vypin all day.",
+   "art": "A ferry with people on the deck crossing a wide stretch of water."
+  },
+  {
+   "term": "Bullock cart",
+   "meaning": "A cart with two wheels that is pulled by two bullocks.",
+   "example": "A bullock cart carries cut sugarcane from the field to the mill.",
+   "art": "Two bullocks pulling a wooden cart piled with sugarcane."
+  },
+  {
+   "term": "Brake",
+   "meaning": "The part of a vehicle that slows its wheels and makes it stop.",
+   "example": "A cyclist squeezes the brake handle to stop.",
+   "art": "A cycle handlebar with a hand squeezing the brake handle."
+  },
+  {
+   "term": "Speed",
+   "meaning": "How fast something moves, which is how far it goes in a given time.",
+   "example": "A bus on a highway has more speed than a walking child.",
+   "art": "A snail, a child and a bus with longer and longer arrows."
+  },
+  {
+   "term": "Stopping distance",
+   "meaning": "The room a moving thing needs to stop. More speed needs more room.",
+   "example": "A bus needs much more stopping distance than a child on foot.",
+   "art": "A child, a cycle and a bus each stopping at a line, with a bar showing how far past it each goes."
+  },
+  {
+   "term": "Traffic signal",
+   "meaning": "A set of coloured lamps that tells road users whose turn it is to go.",
+   "example": "The traffic signal at the junction turns red and the bus waits.",
+   "art": "A tall pole with a red, an amber and a green lamp."
+  },
+  {
+   "term": "Amber",
+   "meaning": "The yellow lamp between red and green. It means the signal is about to turn red, so get ready to stop.",
+   "example": "The amber lamp comes on, and the autos slow down.",
+   "art": "A traffic signal with the middle amber lamp lit."
+  },
+  {
+   "term": "Zebra crossing",
+   "meaning": "A band of broad white stripes across a road, where walkers cross and drivers slow down and wait.",
+   "example": "Wait at the edge of the zebra crossing until the vehicles have stopped.",
+   "art": "A road with white stripes across it and a child and a grown-up waiting at the edge."
+  },
+  {
+   "term": "Road sign",
+   "meaning": "A board with a shape, a colour and a picture that gives a message to road users.",
+   "example": "A red triangle with a schoolchild is a road sign that says children are near.",
+   "art": "Three road signs on poles beside a road."
+  },
+  {
+   "term": "Octagon",
+   "meaning": "A shape with eight straight sides.",
+   "example": "The stop sign is an octagon.",
+   "art": "A red eight-sided sign with the word STOP."
+  },
+  {
+   "term": "Rule",
+   "meaning": "An agreement that tells everyone what to do, so that everyone knows what the others will do.",
+   "example": "In India there is a rule that vehicles keep to the left side of the road.",
+   "art": "Two lines of vehicles passing smoothly on a road, both keeping left."
+  },
+  {
+   "term": "Speed limit",
+   "meaning": "The fastest speed that is allowed on a road.",
+   "example": "A sign near a school shows a low speed limit, so that drivers go slowly.",
+   "art": "A red circle sign with the number 30 beside a school gate."
+  },
+  {
+   "term": "Helmet",
+   "meaning": "A hard cap that guards the head of a person on a scooter or a motorbike. The strap must be done up.",
+   "example": "A rider fastens the strap of the helmet before the scooter starts.",
+   "art": "A child in a scooter helmet with the strap fastened."
+  },
+  {
+   "term": "Seat belt",
+   "meaning": "A strap in a car that holds a passenger in the seat.",
+   "example": "Click the seat belt before the car moves.",
+   "art": "A child in a car seat with a belt across the chest."
+  },
+  {
+   "term": "Driver",
+   "meaning": "The person who steers and controls a vehicle.",
+   "example": "The bus driver watches the road and the mirrors.",
+   "art": "A woman in a bus driver's seat holding the wheel."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "The person on a bus who gives out tickets and tells the driver when to stop and go.",
+   "example": "The conductor rang the bell twice, and the bus moved on.",
+   "art": "A conductor with a ticket machine and a bell cord."
+  },
+  {
+   "term": "Traffic police",
+   "meaning": "Police officers who guide traffic at junctions and keep road users safe.",
+   "example": "A traffic police officer raised one hand, and the bus stopped.",
+   "art": "An officer in uniform at a junction with a raised hand."
+  },
+  {
+   "term": "Emergency",
+   "meaning": "A time when someone needs help at once, because they are badly hurt or in danger.",
+   "example": "A fire in a house is an emergency. A lost pencil is not.",
+   "art": "A child pointing a grown-up to a fallen scooter and a hurt rider."
+  },
+  {
+   "term": "Landmark",
+   "meaning": "Something big and easy to spot that helps you say where you are.",
+   "example": "Tell the helper that you are outside the temple, and they can find you.",
+   "art": "A street with a temple, a school and a shop, each with a label."
+  },
+  {
+   "term": "Junction",
+   "meaning": "A place where two or more roads meet.",
+   "example": "Many buses and autos wait at the junction near the market.",
+   "art": "Two roads crossing, with vehicles waiting at the meeting place."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Stop Line Test: how far past the line do your toes go?",
+   "mins": 25,
+   "days": 1,
+   "question": "You walk towards a line, and a grown-up says 'stop' just as your toes reach it. Do your toes stop exactly on the line, and does a slow walk end in the same place as a fast walk?",
+   "predict": "Before you start, guess. Will your toes stop on the line? Will you go further past the line on a slow walk or on a fast walk? Say why you think so.",
+   "fair_test": "The line, the floor, your feet and the word 'stop' stay the same. The grown-up says 'stop' at the moment your toes touch the line, every time. Only how fast you walk changes: slow or fast. You do each pace three times, because one try can be a fluke.",
+   "results_table": [
+    "Try",
+    "Slow walk: foot-lengths past the line",
+    "Fast walk: foot-lengths past the line"
+   ],
+   "materials": [
+    {
+     "item": "a strip of cloth, paper tape or chalk for the stop line",
+     "qty": 1
+    },
+    {
+     "item": "a clear dry floor about 4 metres long, such as a hall, a corridor or a bare room",
+     "qty": 1
+    },
+    {
+     "item": "a chappal or a pencil to mark where your toes end up",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Walk fast, but never run. Walk on bare feet or in the same chappals on a dry floor. Socks slip on a smooth floor. Clear away toys and furniture first.",
+   "record": "Fill in the table with the foot-lengths for the three slow walks and the three fast walks. Draw a long arrow for the fast walks and a short arrow for the slow walks. Then say one sentence each for what you thought, what you saw and why.",
+   "context": "In this test you find out whether a moving body can stop the instant it is told to. You walk towards a line at two speeds and measure how far past it your toes end up.",
+   "setup": [
+    {
+     "art": "A strip of cloth lying across a bare floor with a child standing about four big steps back from it and a grown-up beside the line.",
+     "caption": "1. Lay the stop line. Stand about four metres back from it."
+    },
+    {
+     "art": "A child walking slowly towards the line while a grown-up with an open mouth says the word stop as the toes touch the line.",
+     "caption": "2. Walk towards the line. The grown-up says 'stop' the moment your toes touch it."
+    },
+    {
+     "art": "A chappal placed at the tip of the child's toes, and the child laying one foot after another from the line to the chappal.",
+     "caption": "3. Put a chappal at your toes. Count the foot-lengths from the line to the chappal."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Lay the cloth, tape or chalk line across the floor. Mark a start spot about 4 metres back from it. If the room is shorter, 3 metres is enough. Check that the floor is dry and clear. Make the table on paper with six rows: three for the slow walk and three for the fast walk.",
+     "say": "We will find out if a walker can stop exactly on a line. First, what do you think? Will your toes stop on the line, or somewhere else? Why do you think so?",
+     "kid": "Put the line on the floor. Stand at the start spot. Say what you think will happen.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will you go further past the line on a slow walk or on a fast walk?",
+       "good": [
+        "Any guess with a reason is good, such as 'fast, because I will be going quicker'.",
+        "The child says they are not sure, and that is fine, because the test will show."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Barefoot on a dry floor is best. If your child is wearing socks, take them off."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Practise once. Ask your child to walk slowly like a tortoise, then briskly like someone who is late for school. Show how you will say 'stop' loudly and clearly the moment their toes touch the line.",
+     "say": "Slow like a tortoise first. Then quick, like you are late for school. But no running.",
+     "kid": "Practise a slow walk and a fast walk, with no running. Listen for the word 'stop'.",
+     "adult": false,
+     "parent": "Brisk means big, quick steps. If the fast walk looks only a little faster than the slow one, ask for bigger steps."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Do three slow walks. In each one, your child walks from the start spot towards the line. Say 'stop' at the moment the toes touch the line. Your child stops as soon as they hear it. Put a chappal at the tip of the toes. Your child counts the foot-lengths from the line to the chappal. They place one foot after another, heel to toe, and you write the number. A part of a foot counts as a half.",
+     "say": "Walk slowly. Stop when you hear 'stop'. Now, where are your toes? Let us measure.",
+     "kid": "Walk slowly to the line. Stop when you hear 'stop'. Count your foot-lengths past the line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did your toes stop on the line?",
+       "good": [
+        "No. They went a little past it.",
+        "They stopped just past the line, even though I tried to stop at the word."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Do three fast walks in the same way. Say 'stop' at the very moment the toes touch the line. Put a chappal at the toes and count the foot-lengths again. Write each number in the table.",
+     "say": "Now the quick walk. Do you think your toes will go further past this time, or the same?",
+     "kid": "Walk fast, but do not run. Stop when you hear 'stop'. Count your foot-lengths past the line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which walk ended further past the line?",
+       "good": [
+        "The fast walk went further past every time.",
+        "My feet needed more room when I was going faster."
+       ]
+      }
+     ],
+     "parent": "You should see about 0 to 1 foot-length on the slow walks and about 2 to 4 on the fast walks. If both are the same, the fast walk was not fast enough. Start further back and walk quicker."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Look at the table. For each pair of tries, circle the bigger number. Draw a short arrow for the slow walks and a long arrow for the fast walks on your paper.",
+     "say": "Look at the numbers. In how many tries did the fast walk go further past the line?",
+     "kid": "Circle the bigger number in each row. Draw a short arrow and a long arrow.",
+     "adult": false,
+     "check": {
+      "t": "mcq",
+      "q": "Which walk needed more room to stop?",
+      "options": [
+       "The slow walk",
+       "The fast walk",
+       "Both the same"
+      ],
+      "a": 1,
+      "why": "The fast walk ended further past the line, so it needed more room. If you chose the slow walk, look again at the bigger numbers in the table."
+     }
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Ask your child to say what they thought, what they saw and why. Then ask the questions below. Say that a bus is much heavier and faster than a child, so the bus needs far more room to stop. This test cannot tell us how much room a bus needs. It only shows that more speed needs more room.",
+     "say": "What did you think? What did you see? Why do you think your toes did not stop on the line?",
+     "kid": "Say what you thought, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did your toes go past the line when you were trying to stop?",
+       "good": [
+        "The word had to get to my ears, then to my brain, then to my legs, and that took time.",
+        "My body was moving, and it could not stop at once."
+       ]
+      },
+      {
+       "q": "What would a bus need, if it is much faster and heavier than you?",
+       "good": [
+        "A lot more room to stop.",
+        "A very long way past the line."
+       ]
+      }
+     ],
+     "think": "If you could not see the line, how could you know when to start stopping?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The rolling ball: where does it stop on a floor and on a towel?",
+   "mins": 20,
+   "days": 1,
+   "question": "A ball rolls off a small ramp. Does the ball roll as far over a towel as over a bare floor?",
+   "predict": "Before you roll the ball, guess. Will it stop sooner on the towel or on the bare floor? Say why you think so.",
+   "fair_test": "The ball, the ramp, the place where the ball is let go and the floor stay the same. The ball is let go and never pushed. Only the ground changes: bare floor or towel. You roll it three times on each, because one try can be a fluke.",
+   "results_table": [
+    "Try",
+    "Bare floor: foot-lengths from the ramp",
+    "Towel: foot-lengths from the ramp"
+   ],
+   "materials": [
+    {
+     "item": "a small ball that rolls well, such as a rubber ball or a tennis ball",
+     "qty": 1
+    },
+    {
+     "item": "a hardback book for a ramp and 3 or 4 other books to lift one end by about the height of a hand",
+     "qty": 1
+    },
+    {
+     "item": "a folded bath towel or a thick cloth about 2 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a smooth bare floor with about 3 metres of clear space, away from stairs",
+     "qty": 1
+    },
+    {
+     "item": "a chappal to mark where the ball stops, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write the foot-lengths for the three rolls on the floor and the three on the towel. Say which ground stopped the ball sooner, and what you think the towel did to the ball.",
+   "context": "In this test you find out what slows a moving ball down. You roll the same ball over two kinds of ground and measure how far it goes.",
+   "setup": [
+    {
+     "art": "A hardback book resting on a pile of books as a ramp, with a ball held at the top and a bare floor beyond it.",
+     "caption": "1. Make a ramp from a hardback book on a pile of books."
+    },
+    {
+     "art": "A ball rolling across a bare floor with a chappal marking where it stopped.",
+     "caption": "2. Roll the ball on the bare floor. Put a chappal where it stops."
+    },
+    {
+     "art": "The same ball rolling onto a flat towel beyond the ramp, stopping near the start of the towel.",
+     "caption": "3. Lay the towel flat in the ball's path. Roll the ball again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Build the ramp by lifting one end of the hardback book on a pile of books about one hand high. Choose the spot at the top where the ball will be let go. Mark it with a bit of tape. Check that the ball's path is clear and points away from any stairs.",
+     "say": "A ball rolls down a ramp, and then it stops. What do you think makes it stop? Will a towel change that?",
+     "kid": "Build the ramp. Choose the place where the ball is let go.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where will the ball stop sooner, on the bare floor or on the towel?",
+       "good": [
+        "The towel, because it is rough or soft.",
+        "I think the same, and I would like to try it."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. If the ball rolls off in a curve, move the ramp a little, or use a flatter spot on the floor."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Roll the ball down the ramp onto the bare floor three times. Let it go from the same spot each time and never push it. Put a chappal where the front of the ball stops. Your child counts the foot-lengths from the ramp's end to the chappal and you write each number.",
+     "say": "Let it go, and do not push. Where did it stop? Count your feet from the ramp to the ball.",
+     "kid": "Let the ball go from the marked place three times. Count the foot-lengths each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the ball stop in the same place every time?",
+       "good": [
+        "It was nearly the same, but not exactly.",
+        "A little different each time, which is why we try three times."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Lay the folded towel flat on the floor right after the ramp. Tape or press its edge so that it does not slide. Roll the ball three times from the same spot. Mark where it stops each time and count the foot-lengths from the ramp.",
+     "say": "Now the same ball, the same ramp and the same place. Only the ground has changed. Where will it stop?",
+     "kid": "Lay the towel flat. Let the ball go three times. Count the foot-lengths each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the ball roll as far on the towel as on the floor?",
+       "good": [
+        "No. It stopped much sooner on the towel.",
+        "It rolled a shorter way on the towel every time."
+       ]
+      }
+     ],
+     "parent": "If the ball stops in under half a foot-length, raise the ramp by one more book and repeat both parts. If it jumps over the towel, fold the towel into thicker layers."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Look at the two columns together. Say which ground stopped the ball sooner. Explain that the towel rubs against the ball more, and that rubbing slows a moving thing. This test does not show why the rubbing is stronger, or how brakes work. Ask your child what else they could test.",
+     "say": "Which ground stopped the ball sooner? What do you think the towel did to the ball? What else could you try?",
+     "kid": "Say which ground stopped the ball sooner. Say what the towel did.",
+     "adult": false,
+     "think": "What happens to a bus on a wet, slippery road, where there is less rubbing?",
+     "check": {
+      "t": "mcq",
+      "q": "Why did the ball stop sooner on the towel?",
+      "options": [
+       "The towel rubbed against the ball more",
+       "The towel was heavier than the floor",
+       "The ball was tired"
+      ],
+      "a": 0,
+      "why": "A rough or soft ground rubs against a rolling ball more, so the ball slows down sooner. If you chose another answer, remember that the ball and the ramp were the same each time. Only the ground changed."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Match the trip to the ride",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows that each way of travelling suits a different trip. You match six trips to the kinds of transport that suit them best.",
+   "materials": [
+    {
+     "item": "6 small pieces of paper for trip cards",
+     "qty": 6
+    },
+    {
+     "item": "a pencil or crayons",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write or draw six trip cards, match each to a ride, and say why."
+    }
+   ],
+   "record": "Put the six trip cards in a row. Under each one, draw the ride you chose.",
+   "setup": [
+    {
+     "art": "Six paper cards on a table, each with a small drawing of a trip: a shop nearby, a school, a river crossing, a heap of bricks, a far city, a muddy field track.",
+     "caption": "1. Make six trip cards."
+    },
+    {
+     "art": "Eight small drawings of a walker, a cycle, a bus, a train, an auto, a boat, a bullock cart and a lorry in a row, with a trip card under each choice.",
+     "caption": "2. Put each trip card under the ride that suits it best."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Help your child make six trip cards. The trips are: to a shop 200 metres away, to school 1 kilometre away, across a wide river, and carrying 500 bricks. The last two are to a city 1,000 kilometres away, and along a muddy field track with heavy sacks. A drawing for each card is enough.",
+     "say": "Here are six trips. Each trip needs a ride. Let us make a card for each trip.",
+     "kid": "Draw a small picture on each card: a shop, a school, a river, bricks, a faraway city and a muddy track.",
+     "adult": false,
+     "parent": "The grown-up writes the words. The child draws. Add a trip from your own life if you like."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Put the eight rides in a row, as words or small drawings: walking, cycle, bus, train, auto, boat, bullock cart and lorry. Ask your child to put each trip card next to the ride that suits it. Ask why, for each one.",
+     "say": "Which ride suits this trip best? Why do you think so? Could two rides both work?",
+     "kid": "Put each trip card next to the ride that suits it. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which ride suits 500 bricks?",
+       "good": [
+        "A lorry, because it carries a heavy load.",
+        "A bullock cart for a short, slow trip, or a lorry for a long one."
+       ]
+      },
+      {
+       "q": "Which ride suits a trip of 1,000 kilometres?",
+       "good": [
+        "A train, because it goes far and carries many people.",
+        "Not walking, because it would take months."
+       ]
+      }
+     ],
+     "parent": "Many answers can be right. The answer is good if the child gives a reason about distance, load or the way being land or water."
+    },
+    {
+     "id": "a1s3",
+     "mins": 3,
+     "do": "Ask your child to choose the ride they use most often, and to draw it on the back of a card.",
+     "say": "Which ride do you use most? Is it the best for every trip?",
+     "kid": "Draw the ride you use most.",
+     "adult": false,
+     "think": "Is there any trip where walking is the best ride?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Red, amber, green: a game with paper lamps",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows why a traffic signal has an amber lamp. You play a stopping game with three paper lamps and find out why 'get ready' helps.",
+   "materials": [
+    {
+     "item": "a red, a yellow or orange, and a green sheet of paper, or white paper and crayons",
+     "qty": 3
+    },
+    {
+     "item": "a clear floor space about 4 steps long",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make three lamps, play the game, swap roles and talk about amber."
+    }
+   ],
+   "record": "Draw a traffic signal with three lamps and write what each one means.",
+   "setup": [
+    {
+     "art": "Three paper circles, red, yellow and green, being cut or drawn on a table.",
+     "caption": "1. Make three paper lamps: red, amber and green."
+    },
+    {
+     "art": "A grown-up holding up a red paper lamp while a child stands still on a floor line.",
+     "caption": "2. The grown-up holds up a lamp. You do what it says."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Colour three big circles on paper, one red, one yellow or orange for amber, and one green. A circle can be drawn around a plate or a katori. Ask your child what each colour means on a road. Cut-out circles are not needed. Whole sheets of coloured paper work too.",
+     "say": "Which colour means stop? Which means go? What do you think the one in the middle means?",
+     "kid": "Colour three lamps: red, amber and green.",
+     "adult": false,
+     "parent": "Amber is the lamp between red and green. It means that the signal is about to turn red and that you should get ready to stop."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Ask your child to walk on the spot, or walk slowly along a clear floor, while you hold up the lamps. Red means stand still at once. Green means walk. Amber means slow down and get ready to stop. Show the lamps in a mixed order, about ten times. Keep to slow walking.",
+     "say": "I am the traffic signal. When I show green, you walk. When I show amber, slow down. When I show red, stand still. Ready?",
+     "kid": "Walk when you see green. Slow down at amber. Stand still at red.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was it easier to stop with the amber lamp or without it?",
+       "good": [
+        "It was easier with amber, because I had time to get ready.",
+        "Without amber I had to stop in a hurry, and I went a bit past."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Swap. Your child holds up the lamps, and you move. Walk on a little after a red lamp, as a heavy bus would, and then stop. Ask what the signal would need to do to give a bus enough room.",
+     "say": "Now you are the signal. I am a heavy bus. When you show red, I cannot stop at once. What should you show first, so that I have room?",
+     "kid": "Hold up the lamps and make the grown-up stop. Show amber first, to give them room.",
+     "adult": false,
+     "think": "Why does a bus need amber more than a child does?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Make a paper stop sign, a school-ahead sign and a zebra crossing sign",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity teaches what three road signs look like and say. You draw them and use them in a pretend street.",
+   "materials": [
+    {
+     "item": "3 sheets of paper or old cardboard",
+     "qty": 3
+    },
+    {
+     "item": "a red crayon or pen, a black pen and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a safe pair of scissors, used only by the grown-up, if you want to cut the shapes out",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the stop sign, the school-ahead sign and the zebra crossing sign. Stand them up in a pretend street and say what each tells drivers."
+    }
+   ],
+   "record": "Keep the three signs. Write or say the message of each one in a short sentence.",
+   "setup": [
+    {
+     "art": "A red eight-sided shape with the white word STOP on a sheet of paper.",
+     "caption": "1. Draw a stop sign with eight sides."
+    },
+    {
+     "art": "A red triangle with a small black drawing of two schoolchildren walking.",
+     "caption": "2. Draw a school-ahead sign: a red triangle with a child inside."
+    },
+    {
+     "art": "A blue square with a white walking figure on a striped crossing.",
+     "caption": "3. Draw a zebra crossing sign: a blue square with a walker on stripes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Help your child draw a big stop sign. Draw a square, and then draw short slanting lines across each corner to make eight sides. Colour it red and write STOP in white or on a white strip. Ask how many sides it has.",
+     "say": "The stop sign has eight sides. No other road sign has that shape. So even if it is dusty, a driver knows it is stop. Let us draw it.",
+     "kid": "Draw a square. Cut off the corners with slanting lines. Colour it red. Write STOP.",
+     "adult": false,
+     "parent": "The eight-sided shape is called an octagon. Count the sides together."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a blue square with a white walking figure and white stripes. Ask what each sign tells a driver.",
+     "say": "A red triangle is a warning. What do you think the school sign tells a driver? A blue board gives helpful news. What does the crossing sign tell?",
+     "kid": "Draw a red triangle with a child inside. Draw a blue square with a walker on stripes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the school-ahead sign tell a driver?",
+       "good": [
+        "Slow down, because children are near.",
+        "Watch out, there is a school ahead."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Stand the three signs up on the floor with toy cars or small boxes as vehicles. Ask your child to drive a toy car past each sign and to do what it says. If you want the shapes cut out, a grown-up should do the cutting.",
+     "say": "Drive your toy car along the street. What do you do at each sign?",
+     "kid": "Drive a toy car past each sign. Do what the sign says.",
+     "adult": true,
+     "think": "Which sign was the easiest to know from far away? Why?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "The zebra crossing on the floor: practise crossing with toy vehicles",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity practises the steps for crossing a road. You do them on a pretend road on the floor, where it is safe, before you ever do them near a real road.",
+   "materials": [
+    {
+     "item": "paper tape or chalk for two kerb lines and 6 white stripes",
+     "qty": 1
+    },
+    {
+     "item": "2 or 3 toy cars or small boxes as vehicles",
+     "qty": 2
+    },
+    {
+     "item": "a pencil, to be a pretend lamp",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make a pretend road, learn the crossing steps, and practise them three times."
+    }
+   ],
+   "record": "Draw the crossing steps as four pictures in a row: stop, look right, look left, walk across.",
+   "setup": [
+    {
+     "art": "A strip of floor with two parallel tape lines as kerbs, white stripes between them and two toy cars waiting at the edge.",
+     "caption": "1. Make a pretend road with a zebra crossing on the floor."
+    },
+    {
+     "art": "A child at the edge of the stripes turning the head to the right, then left, then right again, with a grown-up beside holding a hand.",
+     "caption": "2. Stop at the edge. Look right, then left, then right again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 4,
+     "do": "Lay two tape lines on the floor about 60 centimetres apart for the road. Lay six short stripes across it for the zebra crossing. Put two toy cars at one end. Remind your child that in India vehicles keep to the left, so the ones nearest to the walker come from the right.",
+     "say": "This is a pretend road. Vehicles keep to the left. We will practise how to cross a road here, where it is safe.",
+     "kid": "Make a road on the floor with stripes. Put two toy cars on the left.",
+     "adult": false,
+     "parent": "This is only a practice. Real roads are never practised without a grown-up holding the child's hand."
+    },
+    {
+     "id": "a4s2",
+     "mins": 6,
+     "do": "Say the steps together. Stop at the edge. Look right, look left and look right again. Wait until the vehicles have stopped. Walk straight across, keep looking, and hold a grown-up's hand. Then you roll a toy car towards the crossing and stop it. Your child waits until it has stopped before stepping onto the stripes.",
+     "say": "First stop at the edge. Then look right, then left, then right again. Wait until the car has stopped. Then walk. Do not run.",
+     "kid": "Stop. Look right. Look left. Look right again. Wait. Walk across.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we wait until the vehicle has fully stopped?",
+       "good": [
+        "A vehicle cannot stop at once, so it may still be rolling.",
+        "The driver needs room to stop."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Practise three times. In one round, roll a toy car slowly and in the next roll it quickly. Do not let it run into the child. Ask your child to say when it is safe to go, and why. Then ask what to do at a signal and what to do near a parked bus.",
+     "say": "This time the car is going quickly. Is it safe to step out now? How do you know when it is safe?",
+     "kid": "Practise crossing three times. Wait for the car to stop every time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Should you cross just in front of a stopped bus?",
+       "good": [
+        "No. A stopped bus hides the road, so nobody can see you.",
+        "I should wait until the bus has gone and I can see the whole road."
+       ]
+      }
+     ],
+     "think": "What does your hand in the grown-up's hand tell a driver?"
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "The passenger who keeps going: a ball on a tray",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows why a passenger must be held. A ball on a tray is the passenger and the tray is the vehicle.",
+   "materials": [
+    {
+     "item": "a flat steel tray, a large plate or a thin hardback book",
+     "qty": 1
+    },
+    {
+     "item": "a lemon, a small rubber ball or a marble. Use a marble only if there is no child under 5 in the home",
+     "qty": 1
+    },
+    {
+     "item": "a katori, a cup or a roll of paper tape for the seat",
+     "qty": 1
+    },
+    {
+     "item": "a clear, smooth floor with 2 metres of space",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Slide the tray and stop it suddenly, watch the passenger, and then build a seat that holds the passenger."
+    }
+   ],
+   "record": "Draw the tray, the ball and an arrow showing where the ball went when the tray stopped.",
+   "setup": [
+    {
+     "art": "A steel tray on a tiled floor with a lemon resting on it, and a child pushing the tray gently.",
+     "caption": "1. Put the passenger on the tray. Slide the tray along the floor."
+    },
+    {
+     "art": "The tray stopped against a book while the lemon rolls forward off the front of it.",
+     "caption": "2. Stop the tray suddenly. Watch what the passenger does."
+    },
+    {
+     "art": "A katori fixed with tape to the tray, holding the lemon in place as the tray stops.",
+     "caption": "3. Make a seat that holds the passenger."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 5,
+     "do": "Put the ball or lemon on the middle of the tray. Slide the tray slowly along the floor. Ask your child to guess what the passenger will do when you stop the tray suddenly against a book.",
+     "say": "The tray is a bus. The ball is a passenger. What do you think will happen to the passenger when the bus stops suddenly?",
+     "kid": "Put the ball on the tray. Say what you think will happen when the tray stops.",
+     "adult": false,
+     "parent": "Keep the slide slow and short. The ball may roll away, so stand where it cannot reach the stairs or a road."
+    },
+    {
+     "id": "a5s2",
+     "mins": 5,
+     "do": "Slide the tray along the floor and stop it against a book. Do it three times. The ball should roll forward. Ask your child what the ball did, and why.",
+     "say": "Stop the bus. What did the passenger do? Did the passenger stop when the bus stopped?",
+     "kid": "Slide the tray and stop it. Watch the ball. Does it stop too?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the ball do when the tray stopped?",
+       "good": [
+        "It kept going forward and rolled off the front.",
+        "It did not stop at the same time as the tray."
+       ]
+      }
+     ],
+     "parent": "If the ball stays put, slide the tray a little faster. A very smooth, slippery tray works best."
+    },
+    {
+     "id": "a5s3",
+     "mins": 5,
+     "do": "Ask your child to make a seat that holds the passenger. A katori taped to the tray, a strip of tape across it or a ring of rolled paper might all work. Test it with a fast slide and a sudden stop. Talk about seat belts, helmets and holding the rail in a bus.",
+     "say": "How can we hold the passenger so that it does not roll away when the bus stops? What do people use in real vehicles?",
+     "kid": "Build a seat or a belt. Slide the tray and stop it. Does your passenger stay?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What holds a person in a real bus or car?",
+       "good": [
+        "A seat belt in a car, a rail to hold in a bus, and a helmet on a scooter.",
+        "Something that holds them so they do not keep going when the vehicle stops."
+       ]
+      }
+     ],
+     "think": "Why does a seat belt matter more when a vehicle goes faster?"
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "title": "Call 112: a pretend call with a cardboard phone",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity teaches what to say in an emergency and when to call 112. You practise with a pretend phone, so nobody is called by mistake.",
+   "materials": [
+    {
+     "item": "a cardboard rectangle as a pretend phone, or an old toy phone with no calling",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pen for three speech bubbles",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Learn what an emergency is, practise a pretend call, and name the helpers."
+    }
+   ],
+   "record": "Draw three speech bubbles: what has happened, where I am, and my name.",
+   "setup": [
+    {
+     "art": "A child holding a cardboard phone with the numbers 1 1 2 drawn on it.",
+     "caption": "1. Make a pretend phone and write 112 on it."
+    },
+    {
+     "art": "A grown-up with a cardboard phone listening as a child speaks into the other one.",
+     "caption": "2. Take turns to be the caller and the helper."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a6s1",
+     "mins": 5,
+     "do": "Make the pretend phone from cardboard and write 1 1 2 on it. Never use a real phone to practise, and never press 112 for fun. Talk about what an emergency is: someone badly hurt, a crash, a fire, or a person in danger. Ask your child which of these is an emergency: a lost toy, a fire, a late bus, a person who has fallen and is hurt.",
+     "say": "112 is the number for an emergency. It is free from any phone. Which of these needs help at once?",
+     "kid": "Make a pretend phone. Say which of these is an emergency.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is a late bus an emergency?",
+       "good": [
+        "No. Nobody needs help at once.",
+        "No. A late bus is annoying, but nobody is hurt."
+       ]
+      }
+     ],
+     "parent": "Say plainly: first tell the nearest grown-up. If there is no grown-up, call 112."
+    },
+    {
+     "id": "a6s2",
+     "mins": 7,
+     "do": "Practise a pretend call. The grown-up is the helper. The child holds the phone and says what has happened. Then they say where they are, naming something big nearby such as a temple, a school or a shop. Last, they say their name. Then they swap. Use a made-up emergency, such as a scooter that has fallen with a person hurt.",
+     "say": "Hello, this is 112. What has happened? Where are you? What is your name?",
+     "kid": "Pretend to call 112. Say what happened, where you are and your name.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What three things do you tell the helper?",
+       "good": [
+        "What has happened.",
+        "Where I am, with a big place nearby.",
+        "My name."
+       ]
+      }
+     ],
+     "parent": "Help the child learn the name of their street and one landmark near home. Never ask for a family detail beyond this."
+    },
+    {
+     "id": "a6s3",
+     "mins": 3,
+     "do": "Talk about who else helps on the road. There are the bus driver, the conductor and the traffic police. There are also people who paint lines and mend lamps at night. Ask your child to draw one helper.",
+     "say": "Who helps keep us safe on the road? Who do you want to say thank you to?",
+     "kid": "Draw one helper of the road.",
+     "adult": false,
+     "think": "Which helper do you see on your way every day?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Road watch: who uses my road?",
+   "days": 3,
+   "mins": 35,
+   "context": "In this project you watch one road for three days and count the kinds of movers on it. You find out who shares a road and what helps them share it.",
+   "materials": [
+    {
+     "item": "a window, balcony or gate with a view of a road, or a picture of a street from a book or a newspaper",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper with 8 rows: walkers, cycles, scooters, autos, cars, buses, lorries, animals",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a clock",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Watch for 5 minutes with a grown-up. Make a tally mark for each mover."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Watch again at a different time of day, and make new marks."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Compare the two sheets, find the signs and helpers, and draw your road."
+    }
+   ],
+   "record": "Keep both tally sheets. On day 3, circle the kind of mover you saw most on each day.",
+   "setup": [
+    {
+     "art": "A child at a window with a grown-up, looking at a street while holding a tally sheet.",
+     "caption": "1. Day 1: watch a road for 5 minutes and make tally marks."
+    },
+    {
+     "art": "The same window in the evening light with a second tally sheet.",
+     "caption": "2. Day 2: watch at another time of day."
+    },
+    {
+     "art": "Two tally sheets side by side with the longest row circled on each.",
+     "caption": "3. Day 3: compare the two sheets."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Choose a safe place with a grown-up where your child can see a road: a window, a balcony or a gate. Never stand near the road itself. Set the clock for 5 minutes. Make one tally mark for every walker, cycle, scooter, auto, car, bus, lorry or animal that goes past. If there is no view of a road, count the movers in a picture of a street from a book or a newspaper.",
+     "say": "We will count who uses the road. Which mover do you think we will see most? Why?",
+     "kid": "Watch the road for 5 minutes. Make a mark for each mover.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which mover do you think will be the most?",
+       "good": [
+        "Any guess with a reason, such as scooters or walkers."
+       ]
+      }
+     ],
+     "parent": "Ask the child to stay on the safe side of the window or balcony rail. If you see a helper such as a traffic police officer, a conductor or a person sweeping the road, make a note of it too."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Watch again at a different time of day, such as morning one day and evening the next, for 5 minutes. Make a new sheet of tally marks. If you cannot go to the same place, use another picture of a street.",
+     "say": "Is it the same as yesterday? Who is on the road now?",
+     "kid": "Watch again at a different time. Make new marks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the road the same at this time as before?",
+       "good": [
+        "No. There are more or fewer of some movers.",
+        "Yes, it is about the same, and that is good to notice too."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Look at both sheets. Which kind of mover had the longest row each time? Which had the shortest? Draw your road with the movers you counted. Add any signs, signals, crossings and helpers that you saw. If you saw none, draw the ones you think the road needs.",
+     "say": "Which mover do we see most? Which are the fewest? What helps them all share the road?",
+     "kid": "Compare the sheets. Draw your road with all the movers and helpers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What helps so many movers share one road?",
+       "good": [
+        "Rules, such as keeping left, and signals, signs and helpers.",
+        "People wait for each other."
+       ]
+      }
+     ],
+     "think": "Who on your road has the hardest job? Who needs the most room to stop?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A safe crossing for toy people",
+   "mins": 30,
+   "context": "This is a design problem. You build a crossing on the floor so that toy people can cross a road while toy cars go past. It must work for everyone, including a toy person who cannot see.",
+   "problem": "Make a crossing on the floor where a toy person can cross a road of toy cars. It must work five times in a row, with no toy car touching the person. There is more than one good answer.",
+   "constraints": [
+    "Use only paper, tape, crayons and things you find at home.",
+    "Toy cars are let go down a small ramp. They are never pushed by hand while a person is crossing.",
+    "The crossing must work five times in a row.",
+    "At least one part of your crossing must work for a person who cannot see."
+   ],
+   "materials": [
+    "paper tape or chalk for the road and stripes",
+    "2 or 3 toy cars and a book for a ramp",
+    "a small toy, a clothes peg or a paper person to cross the road",
+    "paper, crayons and a rolled-up towel or sock for a speed breaker",
+    "a steel spoon and a katori for a sound signal"
+   ],
+   "setup": [
+    {
+     "art": "A toy road made with two tape lines, a ramp of books at one end and a paper person at the other side.",
+     "caption": "1. Make the road and the ramp. Put the paper person on one side."
+    },
+    {
+     "art": "A paper traffic light and white stripes laid across the road with a toy car stopped at a line.",
+     "caption": "2. Try the usual ideas first."
+    },
+    {
+     "art": "A rolled towel across the road and a steel spoon tapping a bowl beside a crossing.",
+     "caption": "3. Try a surprising idea. Then build your own."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Make the road: two tape lines about 40 centimetres apart. Make a ramp at one end from a book. Let a toy car roll down the ramp and along the road. Put a paper person on one side. Ask your child what could go wrong when the person tries to cross.",
+     "say": "A person wants to cross, and cars are coming. What could go wrong? What would make it safe?",
+     "kid": "Make the road. Roll a toy car down the ramp. Where could a person cross safely?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could go wrong when the person crosses?",
+       "good": [
+        "A car could not stop in time.",
+        "The driver might not see the person."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions. Lay white stripes across the road as a zebra crossing. Put a stop line before it for the cars. Make a paper traffic signal and ask a helper to show the red lamp to the cars before the person crosses. Test five times and note how many times it works.",
+     "say": "Which of these makes it safer? How many times out of five did it work?",
+     "kid": "Make stripes, a stop line and a paper signal. Test it five times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which usual idea worked best?",
+       "good": [
+        "Any honest answer based on the tests.",
+        "The one that gave the car time and room to stop."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising solution. Make a speed breaker from a rolled towel, so that cars slow down. Add a sound for a person who cannot see: the helper taps a spoon on a katori when it is safe to cross. Or ask a helper to be a traffic police officer who uses a hand signal. Test each one five times.",
+     "say": "What if the person cannot see? How could they know when it is safe? What would slow the cars down?",
+     "kid": "Try a speed breaker, a sound signal or a helper with a hand signal. Test each five times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could a person who cannot see know it is safe to cross?",
+       "good": [
+        "A beeping sound or a tap that says now.",
+        "The engines go quiet, and they listen for that."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Ask your child to build their own crossing with any parts they like. Test it five times. Count the successes. Talk about which parts they would keep.",
+     "say": "Build the crossing you think is best. Test it five times. What did you keep, and what did you change?",
+     "kid": "Build your own crossing. Test it five times. Write the number of times it worked.",
+     "adult": false,
+     "think": "Is there only one right crossing? Who else might need a different one?"
+    }
+   ],
+   "general": [
+    "Paint white stripes as a zebra crossing and put a stop line behind them for the cars.",
+    "Use a traffic signal with a red lamp that makes the cars wait while the person crosses.",
+    "Add a sign that warns drivers that a crossing is ahead, and a pavement on each side."
+   ],
+   "creative": [
+    "Add a speed breaker, such as a rolled towel, so that the cars slow down before the crossing.",
+    "Add a beeping sound, such as a spoon tapped on a katori. Add bumpy tiles on the pavement too. Then a person who cannot see knows when to cross.",
+    "Ask a helper to act as a traffic police officer, who stops the cars with a flat hand and waves the person across."
+   ],
+   "your_turn": "Build your own crossing from things at home and test it five times. What did you add that made it safer for everyone? Is there a crossing that is right for every place?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Sign and Meaning Pairs: a card game with eight pairs",
+   "mins": 20,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a memory game with 16 cards. Eight cards show a sign or a signal, and eight cards say what it means. You find the pairs and learn the messages of the road.",
+   "setup": [
+    {
+     "art": "Sixteen cards cut out and laid face down in four rows of four on a table.",
+     "caption": "1. Cut out the 16 cards and lay them face down in four rows."
+    },
+    {
+     "art": "A player turning over two cards: a red eight-sided sign and a card that says stop and wait.",
+     "caption": "2. Turn over two cards. If they make a pair, keep them."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "8 sign cards",
+     "items": [
+      "Sign card 1: a red eight-sided board with the white word STOP.",
+      "Sign card 2: a red triangle with a small schoolchild inside.",
+      "Sign card 3: a blue square with a white walker on white stripes.",
+      "Sign card 4: a traffic signal with the top red lamp lit.",
+      "Sign card 5: a traffic signal with the middle amber lamp lit.",
+      "Sign card 6: a traffic signal with the bottom green lamp lit.",
+      "Sign card 7: a red standing figure on a walker's signal.",
+      "Sign card 8: a green walking figure on a walker's signal."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 meaning cards",
+     "items": [
+      "Meaning card 1: Stop. Wait until the way is clear.",
+      "Meaning card 2: Slow down. Children are near.",
+      "Meaning card 3: Walkers cross here. Drivers slow down and wait.",
+      "Meaning card 4: Stop behind the line and wait.",
+      "Meaning card 5: The signal is about to turn red. Get ready to stop.",
+      "Meaning card 6: Go, if the way is clear.",
+      "Meaning card 7: Walker, wait. Do not step out.",
+      "Meaning card 8: Walker, cross now, after you have looked."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with a box for each pair won",
+     "items": [
+      "Player name and eight small boxes to colour in, one for each pair won.",
+      "Total pairs for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "There are 16 cards: 8 sign cards and 8 meaning cards. Mix them and lay them face down in four rows of four.",
+    "Players take turns. On your turn, turn over two cards and read them out loud.",
+    "If one is a sign card and the other is the meaning of that sign, it is a pair. Keep both cards and take another turn.",
+    "If they are not a pair, turn them face down again in the same places. The next player goes.",
+    "When you keep a pair, say the meaning in your own words. A grown-up helps with the reading.",
+    "The game ends when all 8 pairs have been found. The player with the most pairs wins. If players have the same number, they all win.",
+    "Playing alone: count how many turns you need to find all 8 pairs. Try to use fewer turns next time.",
+    "With 2, 3 or 4 players, every turn finds out something, because every card is turned face up at some time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out or copy the 16 cards by hand. A grown-up does the cutting. Draw a small picture on each sign card and write the words on each meaning card. Mix them and lay them face down in four rows.",
+     "say": "Here are eight signs and eight meanings. Each sign has one meaning that goes with it. Let us make the cards.",
+     "kid": "Help make the cards. Mix them and lay them face down.",
+     "adult": true,
+     "parent": "Use paper or thin card. If you are short of time, make fewer cards: 4 signs and 4 meanings."
+    },
+    {
+     "id": "g1s2",
+     "mins": 10,
+     "do": "Play the game. Take turns turning over two cards. Keep every pair that you find and say the meaning aloud. Carry on until all 8 pairs are found. Count the pairs.",
+     "say": "Turn over two cards. Is one a sign and the other its meaning? Do they match?",
+     "kid": "Turn over two cards. If they match, keep them and say the meaning.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the amber lamp go between red and green?",
+       "good": [
+        "To give vehicles room to stop before the red.",
+        "It tells drivers to get ready to stop."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Count the pairs each player has and say who won, or that all won. Turn all the cards face down and play a fast second round with the cards laid out again.",
+     "say": "Who has the most pairs? Which sign do you think is the most important? Why?",
+     "kid": "Count your pairs. Play one more round if you like.",
+     "adult": false,
+     "think": "Which sign would you put in a new road near a school?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Ten sacks of rice must cross a wide river to a village with no bridge. Which transport suits this trip best?",
+   "opts": [
+    "A cycle on the river bank",
+    "A boat or a ferry",
+    "Walking with one sack at a time"
+   ],
+   "a": 1,
+   "why": "Here the water is the road, so a boat or ferry suits the trip. A cycle or a walker would have to carry the load round by land, which could take very long.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A bullock cart moves along a field track. What makes it move?",
+   "opts": [
+    "Its wheels turn all by themselves",
+    "A hidden engine under the cart",
+    "Two bullocks pulling with their muscles"
+   ],
+   "a": 2,
+   "why": "Nothing starts moving without a push or a pull. Here the bullocks pull. If you chose the wheels, ask what first made the wheels turn.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A loaded trolley can roll at a walking pace or at a running pace. At which pace does it need more room to stop?",
+   "opts": [
+    "The running pace",
+    "The walking pace",
+    "The same room at both paces"
+   ],
+   "a": 0,
+   "why": "More speed needs more room to stop. If you chose the same room, try the Stop Line Test again and compare your slow and fast walks.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A driver sees a red triangle with a schoolchild on it. What should the driver do?",
+   "opts": [
+    "Speed up to pass the school",
+    "Blow the horn loudly",
+    "Slow down, because children are near"
+   ],
+   "a": 2,
+   "why": "The red triangle warns, and the child tells you who may be near. Slowing down gives the driver room to stop. A horn or more speed makes things more dangerous.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A road has no zebra crossing. Where is the safest place to cross, with a grown-up?",
+   "opts": [
+    "Where you can see far along the road both ways",
+    "Between two parked cars",
+    "Just in front of a stopped bus"
+   ],
+   "a": 0,
+   "why": "You must see the vehicles and they must see you. A parked car or a bus hides you, and a driver of another vehicle cannot see you either.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Half the cars in a town keep left and half keep right. What happens?",
+   "opts": [
+    "Nothing changes, because both sides are good",
+    "Cars meet face to face, so everyone must choose one side",
+    "Every road gets wider"
+   ],
+   "a": 1,
+   "why": "Neither side is better, but a rule works only when everyone shares it. Then two streams pass each other and never meet.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A child sees a person fall from a scooter and lie hurt. No grown-up is near. What should the child do first?",
+   "opts": [
+    "Wait and see what happens",
+    "Pick up the person",
+    "Call 112 from any phone and say where they are"
+   ],
+   "a": 2,
+   "why": "A hurt person needs help at once, and 112 is free from any phone. A child should not move a hurt person, because that can hurt them more.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A wheelchair user wants to ride a bus. Which bus suits her best?",
+   "opts": [
+    "One with three tall steps",
+    "One with a low floor and a ramp",
+    "One that never stops"
+   ],
+   "a": 1,
+   "why": "The best transport is one you can get into. A bus with a ramp and a low floor suits everyone, but a bus with tall steps suits only some people.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cyclist stops pedalling on flat ground. What happens next?",
+   "opts": [
+    "The cycle slows down and stops",
+    "The cycle keeps going for ever",
+    "The cycle speeds up"
+   ],
+   "a": 0,
+   "why": "Rubbing between the wheels, the ground and the air slows the cycle down. Without a new push, the cycle stops. It does not go on for ever or speed up.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bus is 20 steps away and needs 30 steps of room to stop. Can the driver stop before reaching you?",
+   "opts": [
+    "Yes, because the driver sees you",
+    "Yes, because a bus is big and strong",
+    "No, it would still be rolling 10 steps past you"
+   ],
+   "a": 2,
+   "why": "Seeing you is not enough. The bus keeps moving while the brakes work. It needs 30 steps and has only 20, so it would roll 10 steps past you.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why is there an amber lamp between red and green?",
+   "opts": [
+    "To make the signal look bright",
+    "To give vehicles time to stop before red",
+    "To tell everyone to go faster"
+   ],
+   "a": 1,
+   "why": "Vehicles cannot stop at once. Amber warns them early, so they have room to stop. If you chose go faster, that is the opposite of what amber says.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why should a passenger in a bus hold a rail?",
+   "opts": [
+    "If the bus stops suddenly, the body keeps moving forward",
+    "Rails make the bus go faster",
+    "Holding a rail is a rule only for adults"
+   ],
+   "a": 0,
+   "why": "A passenger moves as fast as the bus. When the bus stops, the body tries to keep going, so it must be held.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A queue at a bus stop works well. What makes it work?",
+   "opts": [
+    "The biggest person always goes first",
+    "Nobody is allowed to wait",
+    "Everyone shares the same idea of whose turn is next"
+   ],
+   "a": 2,
+   "why": "A rule works when everyone has the same agreement in mind. Then strangers can share a space without pushing.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What should you say when you call 112?",
+   "opts": [
+    "Only my favourite colour",
+    "What has happened, where I am and my name",
+    "Nothing, and wait for the helper to guess"
+   ],
+   "a": 1,
+   "why": "The helper needs to know what has happened and where to go. Your name helps them call you back. Staying silent gives them nothing to work with.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Ways to travel, signs and crossing (core)",
+   "tier": "core",
+   "mins": 15,
+   "context": "This sheet checks that you know the ways people get around, what the signals and signs say, and how to cross a road.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these carries the most people at one time?",
+     "opts": [
+      "A cycle",
+      "A local train",
+      "An auto"
+     ],
+     "a": 1,
+     "why": "A local train carries more than a thousand people. A cycle carries one or two, and an auto carries about three or four.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each ride to what makes it go.",
+     "pairs": [
+      [
+       "a cycle",
+       "the rider's legs on the pedals"
+      ],
+      [
+       "a bullock cart",
+       "two bullocks pulling"
+      ],
+      [
+       "a bus",
+       "an engine burning diesel"
+      ],
+      [
+       "a sailing boat",
+       "the wind"
+      ]
+     ],
+     "a": "as given",
+     "why": "Every mover needs a push or a pull. It can come from legs, from animals, from an engine or from the wind.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A runner who is told to stop can halt on the exact spot at once.",
+     "a": false,
+     "why": "False. The word needs time to reach the brain and the legs, and a moving body needs room to slow down.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what it tells you.",
+     "cats": [
+      "Stop",
+      "Get ready to stop",
+      "Go"
+     ],
+     "items": [
+      [
+       "the red lamp",
+       "Stop"
+      ],
+      [
+       "the amber lamp",
+       "Get ready to stop"
+      ],
+      [
+       "the green lamp",
+       "Go"
+      ],
+      [
+       "the red standing figure for walkers",
+       "Stop"
+      ],
+      [
+       "the green walking figure for walkers",
+       "Go"
+      ]
+     ],
+     "a": "as given",
+     "why": "Red and the standing figure say wait. Amber gives early warning. Green says go, if the way is clear.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A stop sign has ____ sides.",
+     "a": [
+      "eight",
+      "8"
+     ],
+     "why": "The stop sign is an octagon, which has eight sides. No other road sign has that shape.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps for crossing a road in order.",
+     "a": [
+      "Stop at the edge",
+      "Look right, then left, then right again",
+      "Wait until the vehicles have stopped",
+      "Walk straight across, holding a grown-up's hand"
+     ],
+     "why": "You stop first so that you can look. You wait until the vehicles have really stopped, and then you walk.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why do all the vehicles on one road keep to the same side?",
+     "lines": 2,
+     "a": "So that the vehicles going one way and the vehicles going the other way pass each other and never meet. A rule works when everyone shares it.",
+     "why": "A strong answer says that the rule tells each driver what the others will do.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw where your toes ended after a slow walk and after a fast walk.",
+     "a": "A line, and two pairs of feet past it. The pair from the fast walk is further from the line than the pair from the slow walk.",
+     "why": "A faster body needs more room to stop, so it ends further past the line.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "A bus driver and a walker both use the same road.",
+     "views": [
+      {
+       "who": "A bus driver (an imagined view)",
+       "says": "A bus cannot stop quickly. I hope that walkers stay back and wait for me to stop."
+      },
+      {
+       "who": "A walker with a child (an imagined view)",
+       "says": "The road is my way home too. I need a crossing and drivers who slow down."
+      }
+     ],
+     "ask": "Which of them do you agree with? Could both be right?",
+     "a": "Answers vary. A strong answer says that both are right. The bus needs room, and the walker needs a safe place to cross. So the road should be shared.",
+     "why": "Each view is true from the place where the person stands. Safe roads give both of them what they need.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "The number to call in an emergency is ____.",
+     "a": [
+      "112"
+     ],
+     "why": "112 is free from any phone in India and brings the police, an ambulance or the fire service.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Stopping, passengers and helpers (stretch)",
+   "tier": "stretch",
+   "mins": 20,
+   "context": "This sheet asks how much room things need to stop, how passengers stay safe and who helps on the road.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A loaded bus and a toy car both roll at walking pace. Which needs more room to stop?",
+     "opts": [
+      "The toy car",
+      "Both the same",
+      "The loaded bus"
+     ],
+     "a": 2,
+     "why": "A heavier thing takes more room to slow down. A loaded bus is far heavier than a toy car.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A passenger who is not held keeps moving forward when a vehicle stops suddenly.",
+     "a": true,
+     "why": "True. The passenger was moving as fast as the vehicle, and the body goes on moving when the vehicle stops.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each sign to its message.",
+     "pairs": [
+      [
+       "a red triangle with a schoolchild",
+       "slow down, children are near"
+      ],
+      [
+       "a red eight-sided board",
+       "stop"
+      ],
+      [
+       "white stripes across the road",
+       "walkers cross here"
+      ],
+      [
+       "a blue board with a hospital",
+       "a hospital is near"
+      ]
+     ],
+     "a": "as given",
+     "why": "The shape, the colour and the picture together give the message in a second.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A ferry, a shikara, a sailing boat, a lorry.",
+     "a": "A lorry, because it travels on land. The other three travel on water.",
+     "why": "A ferry, a shikara and a sailing boat are boats. The lorry is the only one that needs a road.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from needing the least room to stop to needing the most.",
+     "a": [
+      "A child walking slowly",
+      "A cyclist",
+      "A car at 50 kilometres an hour",
+      "A fast train"
+     ],
+     "why": "A heavier or faster thing needs more room. A fast train needs about a kilometre to stop.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why should you wait until a bus has left before you cross the road behind it?",
+     "lines": 2,
+     "a": "While the bus is there, it hides the road, so you cannot see the vehicles coming and they cannot see you. When it has gone, you can see the whole road.",
+     "why": "A strong answer says that you and the drivers must be able to see each other.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Who gives out tickets and tells the driver when everyone is safely on the bus?",
+     "opts": [
+      "The traffic police officer",
+      "The conductor",
+      "The train driver"
+     ],
+     "a": 1,
+     "why": "The conductor works inside the bus. Traffic police guide traffic at junctions.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a traffic signal with three lamps and colour them. Write what each lamp means.",
+     "a": "A pole with three lamps. The red lamp is on top and means stop. The amber lamp is in the middle and means get ready to stop. The green lamp is at the bottom and means go, if the way is clear.",
+     "why": "Red is always on top and green is always at the bottom. A person who cannot tell the colours can read the place.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Two ideas about what keeps a road safe.",
+     "views": [
+      {
+       "who": "People who make laws (an imagined view)",
+       "says": "Fines and police keep the road safe, because people follow rules when they fear punishment."
+      },
+      {
+       "who": "A neighbour who walks the same road every day (an imagined view)",
+       "says": "People keep the road safe by looking out for each other. They wait, nod, wave and slow down."
+      }
+     ],
+     "ask": "Which view do you agree with? Can a road use both?",
+     "a": "Answers vary. A strong answer says that rules and police matter, and so does everyone's care for others. Many people say a safe road needs both.",
+     "why": "Both views describe real things on real roads. Scientists who study traffic still argue about how much each one matters.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "When you call 112, you tell the helper what has happened, where you are and your ____.",
+     "a": [
+      "name"
+     ],
+     "why": "The helper needs to know what, where and who, so that help can come and can call you back.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Why rules, signs and signals work (challenge)",
+   "tier": "challenge",
+   "mins": 20,
+   "context": "This sheet has trickier questions about why stopping takes room, why rules and signs work and how roads can be fair.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A driver sees a child 10 steps ahead. The bus needs 25 steps to stop. What is the main problem?",
+     "opts": [
+      "The bus has 10 steps but needs 25",
+      "The driver is not looking",
+      "The child is too small"
+     ],
+     "a": 0,
+     "why": "The driver may see the child perfectly well. The bus still has 15 steps too few, because stopping takes room.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If France keeps right and India keeps left, one of them has the wrong rule.",
+     "a": false,
+     "why": "False. Both rules are good. What matters is that everyone on a road keeps the same side.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Your toes went past the line even though you wanted to stop. Give two reasons.",
+     "lines": 2,
+     "a": "The word 'stop' took time to travel to my ears, my brain and my legs. My moving body also needed room to slow down.",
+     "why": "A strong answer names both the time the message takes and the room a moving body needs.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one into safe or not safe.",
+     "cats": [
+      "Safe",
+      "Not safe"
+     ],
+     "items": [
+      [
+       "holding a grown-up's hand near a road",
+       "Safe"
+      ],
+      [
+       "playing ball on the road",
+       "Not safe"
+      ],
+      [
+       "waiting for the bus to stop before you step forward",
+       "Safe"
+      ],
+      [
+       "wearing loud music in your ears while you cross",
+       "Not safe"
+      ],
+      [
+       "crossing between two parked cars",
+       "Not safe"
+      ]
+     ],
+     "a": "as given",
+     "why": "Safe ways keep you where drivers can see you and leave room to stop. A ball and loud music take away your attention. Parked cars hide you.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each helper to the work they do.",
+     "pairs": [
+      [
+       "a conductor",
+       "gives tickets and tells the driver when to go"
+      ],
+      [
+       "a traffic police officer",
+       "guides traffic with hand signals"
+      ],
+      [
+       "a road sweeper",
+       "keeps the road clear and clean"
+      ],
+      [
+       "a person painting white lines",
+       "marks where lanes and crossings are"
+      ]
+     ],
+     "a": "as given",
+     "why": "Many helpers keep roads working, and some of them we rarely see.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A new crossing is planned across a wide, busy road.",
+     "views": [
+      {
+       "who": "Road engineers (an imagined view)",
+       "says": "Build a foot overbridge. Then walkers and vehicles never meet."
+      },
+      {
+       "who": "A planner who thinks of people first (an imagined view)",
+       "says": "Build a crossing at ground level with slow traffic, because many people cannot climb the stairs of a bridge."
+      }
+     ],
+     "ask": "Who might find the stairs of a bridge hard? Which would you choose?",
+     "a": "Answers vary. A strong answer says that older people, small children, people with loads and wheelchair users may not manage the stairs. Real cities try both ideas.",
+     "why": "Both views want fewer people hurt. They disagree about how to get there, and this question is still argued.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the red lamp always on top and the green lamp always at the bottom?",
+     "opts": [
+      "Because red is heavier",
+      "So the place of the lamp can be read without colour",
+      "It just looks nicer"
+     ],
+     "a": 1,
+     "why": "A person whose eyes do not tell red from green can still read the lamp by its place. So the order never changes.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Think of a rule at home or school that needs everyone to follow it. What goes wrong if some people do not?",
+     "lines": 2,
+     "a": "Answers vary. For example, a queue for water works only if nobody pushes in. If some did, it would turn into a squabble and people would get hurt or go without.",
+     "why": "A strong answer picks a real rule and says how it lets people trust each other.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Legs on pedals, two bullocks pulling, a push on a swing, a red lamp.",
+     "a": "A red lamp, because it gives a message and does not push or pull. The other three are pushes or pulls.",
+     "why": "A red lamp cannot push a bus. The stopping comes from the driver, who understands the message.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a road near a school. Show two kinds of movers and the sign that a driver would see.",
+     "a": "A road with a school, a walker and a cycle. A red triangle with a schoolchild is on a pole before the school.",
+     "why": "The sign tells drivers to slow down, so that they have room to stop for children.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "On a slow walk, your toes ended 1 foot-length past the line. On a fast walk, they ended 3 foot-lengths past it. How many more foot-lengths did the fast walk need? How many times as far was it?",
+   "answer": "2 more foot-lengths. 3 times as far.",
+   "explain": "3 − 1 = 2, so 2 more. 3 is three times 1, so the fast walk went 3 times as far.",
+   "math_unit": "math.length.comparing-length.L1",
+   "how": "e1",
+   "context": "This problem uses the numbers from the Stop Line Test to compare how far past the line your toes went.",
+   "why_maths": "Subtracting gives how much more room was needed. Comparing how many times as far shows that a small rise in speed can change the room a lot."
+  },
+  {
+   "problem": "A bus needs 20 giant steps of room to stop. It is 12 giant steps from a child who is crossing. How many giant steps short is the room?",
+   "answer": "8 giant steps short.",
+   "explain": "The bus needs 20 and has 12. 20 − 12 = 8. The bus would go on 8 steps past the child, so the driver must start slowing down much earlier.",
+   "math_unit": "math.addition-subtraction.word-problems.L1",
+   "context": "This problem uses stopping distance, the room a moving bus needs, and compares it with the room that is there.",
+   "why_maths": "Taking the room that is there from the room that is needed shows how much too late a stop would be. This is why drivers slow down near schools."
+  },
+  {
+   "problem": "Twelve children go to school. One bus carries all twelve. A car carries 4 children. How many cars would be needed? One bus takes the road space of about 3 cars. Which way uses less road space?",
+   "answer": "3 cars. The bus uses about the same road space as the 3 cars, with one engine and one driver.",
+   "explain": "12 ÷ 4 = 3, which you can count as 4, 8, 12. So the bus and the 3 cars take about the same road space. But the bus has one driver and one engine, and the cars have three.",
+   "math_unit": "math.addition-subtraction.word-problems.L1",
+   "context": "This problem compares sharing one bus with sharing cars, as road planners do when they count the room on a road.",
+   "why_maths": "Counting in groups of 4 shows how many vehicles a number of people needs. City planners count people per vehicle to decide how to use road space."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the red light say to the green light?",
+   "a": "'Do not look. I am changing!'"
+  },
+  {
+   "j": "What did the zebra say at the zebra crossing?",
+   "a": "'At last, a road with my name on it!'"
+  },
+  {
+   "j": "Why did the stop sign get so many compliments?",
+   "a": "Everybody said it had eight sides to its story."
+  },
+  {
+   "j": "Why did the cycle fall over?",
+   "a": "It was two-tyred."
+  },
+  {
+   "j": "What did your toes say to the stop line?",
+   "a": "'Sorry, we heard you. We were just on our way past.'"
+  },
+  {
+   "j": "Why did the traffic light go to bed early?",
+   "a": "It was tired of changing all day."
+  },
+  {
+   "j": "Why did the cow sit in the middle of the road?",
+   "a": "She said it was the best seat in town, and every bus came round to say hello."
+  },
+  {
+   "j": "What does a bus say when its brakes squeak?",
+   "a": "'Please stop me. I am too busy to stop myself!'"
+  },
+  {
+   "j": "Why was the ball on the tray so surprised when the tray stopped?",
+   "a": "Nobody had told it that the bus was going to stop. It kept going and said, 'Wheee!'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which colour means stop on a traffic signal?",
+   "a": "Red."
+  },
+  {
+   "q": "Which side of the road do vehicles keep to in India?",
+   "a": "The left side."
+  },
+  {
+   "q": "Name two ways to travel on water.",
+   "a": "A boat, a ferry, a shikara or a sailing boat."
+  },
+  {
+   "q": "What is a person who walks called?",
+   "a": "A pedestrian."
+  },
+  {
+   "q": "What do you do at the edge of a road before you step down?",
+   "a": "Stop, and look right, then left, then right again."
+  },
+  {
+   "q": "Who can help you in an emergency if you call 112?",
+   "a": "The police, an ambulance or the fire service."
+  }
+ ],
+ "ask_kids": [
+  "How did you get here today? What pushed or pulled you along?",
+  "Think of a trip you made. Why was that kind of ride a good one for it?",
+  "Where have you seen a road sign with a picture on it? What did the picture tell you?",
+  "When you stop running, does your body stop at once? What do you feel?",
+  "Who helped you stay safe on your last trip? How could you say thank you?"
+ ],
+ "spotted": [
+  {
+   "text": "On your way to the shop or to school, look for a road sign. Notice its shape and colour before you read the picture. A red triangle warns, and a red circle gives an order.",
+   "art": "A child pointing at a red triangle sign on a pole beside a road."
+  },
+  {
+   "text": "Next time you ride in a bus or an auto, notice what happens to your body when the vehicle stops. Notice how it moves forward, and how you hold the rail or the seat.",
+   "art": "A child on a bus seat leaning forward as the bus brakes, holding a rail."
+  },
+  {
+   "text": "Watch a cyclist or a scooter come to a stop at a junction. Notice that the front wheel stops a little past the line, and how early the rider begins to slow down.",
+   "art": "A cyclist slowing down well before a stop line at a junction."
+  },
+  {
+   "text": "At a zebra crossing or a signal, watch what the vehicles do as the walkers step out. Notice which vehicles stop early and which stop late. Notice the big ones.",
+   "art": "A zebra crossing with a bus stopped well back and a scooter stopped at the stripes."
+  },
+  {
+   "text": "Look at the signal at a junction for one minute. Notice the order of the lamps: red on top, then amber, then green at the bottom. Notice the walking figure for people.",
+   "art": "A traffic signal at a junction with a walkers' signal showing a green walking figure."
+  },
+  {
+   "text": "When you meet a cow, a dog or a goat on a road, notice how drivers slow down and go round. Notice who gives way to whom.",
+   "art": "A cow standing in a lane while an auto and a scooter slow down and pass on both sides."
+  }
+ ],
+ "applications": [
+  "A railway level crossing closes its gate well before a train arrives, because a fast train needs about a kilometre to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.",
+  "A school zone has a low speed limit, a red triangle sign and often a speed breaker. Next time you pass one, notice how all three make a driver slow down. Then the bus has room to stop for a child who steps out.",
+  "Ferries in Kochi and in the backwaters of Kerala carry people and bicycles all day. In those places the water is the road. A life jacket on a boat does the job that a seat belt does in a car.",
+  "A traffic police officer at a junction in Mysuru or Chennai guides vehicles with a hand signal when the lamps do not work. Notice that drivers obey a raised hand because they have agreed to.",
+  "A bus lane carries many people in one vehicle, so that fewer vehicles are on the road. Planners in Indian cities count how many people a lane moves, and give buses and walkers more room."
+ ],
+ "links": [],
+ "videos": [
+  {
+   "title": "Crossing the road safely for children: stop, look and listen",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the steps for crossing a road shown slowly with a grown-up beside the child.",
+   "check": "Find a calm, accurate video that keeps to the left, uses 'look right, left, right' and shows a grown-up holding the child's hand. A parent should preview it."
+  },
+  {
+   "title": "How a traffic signal works, and why there is an amber lamp",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a signal changes through red, amber and green, and why amber gives vehicles room to stop.",
+   "check": "Find a video that explains amber in terms of stopping room. A parent should preview it."
+  },
+  {
+   "title": "Why a heavy vehicle needs a long way to stop",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a bus or a train keeps moving after the brakes are pressed, and why drivers slow down near children.",
+   "check": "Find a video on stopping distance that shows a train or a bus braking. A parent should preview it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.community.L1",
+  "title": "Look Right, Look Left, Look Right",
+  "note": "Topic-level song"
+ },
+ "cards_mins": 12,
+ "buy": [
+  {
+   "id": "b-tape",
+   "item": "Paper masking tape, one roll",
+   "kind": "material",
+   "why": "For the stop line, the zebra crossing and the toy road. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape+25+mm",
+   "used_in": [
+    "e1",
+    "a4",
+    "ch1"
+   ],
+   "plan": "Chalk on a tiled floor, a strip of cloth or a row of chappals also works."
+  },
+  {
+   "id": "b-paper",
+   "item": "Coloured chart paper: red, yellow and green, 3 sheets",
+   "kind": "material",
+   "why": "For the paper lamps and the road signs. About ₹10 to ₹20 a sheet.",
+   "url": "https://www.amazon.in/s?k=chart+paper+coloured",
+   "used_in": [
+    "a2",
+    "a3",
+    "g1"
+   ],
+   "plan": "White paper with red, yellow and green crayons or pencils."
+  },
+  {
+   "id": "b-cars",
+   "item": "Small toy cars, a set of 3 to 5",
+   "kind": "material",
+   "why": "For the pretend road, the crossing and the toy-people challenge. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=small+toy+cars+set",
+   "used_in": [
+    "a3",
+    "a4",
+    "ch1"
+   ],
+   "plan": "Small boxes, matchbox-sized stones from a safe place, or erasers can be used as vehicles."
+  },
+  {
+   "id": "b-ball",
+   "item": "A small rubber ball",
+   "kind": "material",
+   "why": "For the rolling ball test and the passenger tray. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=small+rubber+ball",
+   "used_in": [
+    "e2",
+    "a5"
+   ],
+   "plan": "A lemon, a round fruit that is firm, or a ball of rolled-up paper."
+  },
+  {
+   "id": "b-crayons",
+   "item": "A set of crayons or sketch pens",
+   "kind": "material",
+   "why": "For the signs, lamps and worksheets. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=crayons+set+kids",
+   "used_in": [
+    "a2",
+    "a3",
+    "a6",
+    "p1",
+    "g1"
+   ],
+   "plan": "Any coloured pencils the child already has."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "About 6 pages of printing at ₹2 to ₹5 a page at a local print shop. The game cards print best on thicker paper.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 16 cards by hand onto small pieces of paper, and do the worksheets on notebook paper."
+  },
+  {
+   "id": "b-book",
+   "item": "A picture book about roads, vehicles and helpers, to read aloud",
+   "kind": "book",
+   "why": "A book to read aloud about the movers of a road is a good way to talk about the ideas of this lesson. About ₹150 to ₹300.",
+   "url": "https://www.amazon.in/s?k=children+book+road+safety+vehicles",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "Borrow a transport book from a school or a library, or look through a newspaper's street pictures."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a2",
+   "a1",
+   "a4",
+   "e2",
+   "g1",
+   "a3",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a5",
+   "a6",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a4",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

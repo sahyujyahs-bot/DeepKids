@@ -773,5 +773,2697 @@
    "fibre",
    "scurvy"
   ]
+ },
+ "terms": [
+  {
+   "term": "Investigation",
+   "meaning": "A careful way of finding something out by asking a question, trying something and writing down what happens.",
+   "example": "Finding out how high water climbs up a strip of newspaper is an investigation.",
+   "art": "A child with a notebook, a ruler and a paper strip hanging in a tumbler of water."
+  },
+  {
+   "term": "Variable",
+   "meaning": "Anything in a test that could be different from one try to the next.",
+   "example": "In a test of paper strips, the width of the strip, the kind of paper and the time are all variables.",
+   "art": "Three paper strips of different widths and lengths laid side by side with labels."
+  },
+  {
+   "term": "Independent variable",
+   "meaning": "The variable that the tester changes on purpose.",
+   "example": "In the climbing water test, the time is the variable that you change, by reading at 1, 2, 4, 6, 8 and 10 minutes.",
+   "art": "A clock face with six marked times beside a paper strip in a tumbler."
+  },
+  {
+   "term": "Dependent variable",
+   "meaning": "The variable that the tester measures, because its value depends on what was changed.",
+   "example": "The height of the wet part of the strip is measured, and it depends on how many minutes have passed.",
+   "art": "A ruler held beside a wet strip, with a pencil line at the wet edge."
+  },
+  {
+   "term": "Control variable",
+   "meaning": "A variable that the tester keeps the same in every try.",
+   "example": "Every strip is 2 centimetres wide and dips into 1 centimetre of water, so the width and the depth are control variables.",
+   "art": "Three identical tumblers with the same water depth marked by a pencil line."
+  },
+  {
+   "term": "Plan",
+   "meaning": "A written list of the question, the variables, the steps, the things needed and the prediction, made before the test.",
+   "example": "Before the climbing water test, you write the question, the three kinds of variable and your guess on one page.",
+   "art": "A notebook page with a question at the top and short lists under it."
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A guess about what will happen, written down with a reason before the test.",
+   "example": "'The water will slow down, because higher water has more weight to lift' is a prediction with a reason.",
+   "art": "A child writing a guess in a notebook with a thought bubble above her head."
+  },
+  {
+   "term": "Range",
+   "meaning": "The spread from the smallest to the largest value of the variable you change.",
+   "example": "Times of 1 to 10 minutes have a range of 9 minutes.",
+   "art": "A number line from 1 to 10 with the two ends circled."
+  },
+  {
+   "term": "Interval",
+   "meaning": "The gap between one value you test and the next.",
+   "example": "Reading the strips at 2 minutes and then at 4 minutes gives an interval of 2 minutes.",
+   "art": "A number line with equal jumps drawn as arcs between marks."
+  },
+  {
+   "term": "Results table",
+   "meaning": "A grid of rows and columns that holds each measurement beside the value that produced it.",
+   "example": "The table for the strips has a row for each minute and a column for each strip.",
+   "art": "A hand-drawn table with six rows, headings in the top row and empty boxes."
+  },
+  {
+   "term": "Unit",
+   "meaning": "The name of the size that a number counts, such as centimetres or minutes.",
+   "example": "In the heading 'Height of wet part (cm)', the unit is centimetres.",
+   "art": "A table heading with the unit in brackets circled in a different colour."
+  },
+  {
+   "term": "Average",
+   "meaning": "One number that stands for several tries of the same measurement, found by adding them up and dividing by how many there are.",
+   "example": "Strips that reach 5, 6 and 7 centimetres have an average of 6 centimetres, because 18 divided by 3 is 6.",
+   "art": "Three paper strips of slightly different wet heights with a line across at the average."
+  },
+  {
+   "term": "Diagram",
+   "meaning": "A simple line drawing of the equipment or the thing observed, with labels and sizes.",
+   "example": "A side view of a strip hanging in a tumbler, with 'strip 2 cm wide' and 'water 1 cm deep' written beside it.",
+   "art": "A labelled line drawing of a tumbler, a pencil across the top and a strip hanging down."
+  },
+  {
+   "term": "Label",
+   "meaning": "A word or a few words joined to a part of a drawing by a straight line.",
+   "example": "A straight line from the wet edge of the strip to the words 'wet edge'.",
+   "art": "A drawing of a strip with three straight label lines ending in words."
+  },
+  {
+   "term": "Bar chart",
+   "meaning": "A chart with one bar for each separate group, where the height of the bar is the measurement for that group.",
+   "example": "Three bars show how high water climbed up newspaper, brown paper and notebook paper.",
+   "art": "Three bars of different heights with gaps between them and labels under each."
+  },
+  {
+   "term": "Line graph",
+   "meaning": "A graph with a number scale on both lines, where the points are joined to show how one measured number changes with another.",
+   "example": "Heights of the wet edge at six times, joined by a line that rises and bends flatter.",
+   "art": "A graph with time across the bottom, height up the side and a rising curve of crosses."
+  },
+  {
+   "term": "Dot plot",
+   "meaning": "A number line with one dot above it for every single measurement.",
+   "example": "Twenty grains of rice measured in millimetres show as twenty dots above a number line, stacked where lengths match.",
+   "art": "A number line with stacks of dots and one dot sitting alone at the far end."
+  },
+  {
+   "term": "Scale",
+   "meaning": "The set of equally spaced numbers along the side or bottom of a graph or a ruler.",
+   "example": "A bar chart scale that starts at 0 and goes up in steps of 2 centimetres.",
+   "art": "A graph side line numbered 0, 2, 4, 6 with equal gaps."
+  },
+  {
+   "term": "Axis",
+   "meaning": "One of the two lines of a graph that carry the scale and the label. The plural is axes.",
+   "example": "The bottom axis of the climbing water graph is labelled 'Time (minutes)'.",
+   "art": "A graph with the bottom and side lines highlighted and named."
+  },
+  {
+   "term": "Pattern",
+   "meaning": "A way the results repeat or change that you can describe in a sentence.",
+   "example": "'As the minutes go on, the water climbs quickly at first and then more slowly' describes a pattern.",
+   "art": "A graph curve with an arrow beside it that bends over."
+  },
+  {
+   "term": "Interpolate",
+   "meaning": "To read a value between two points that you measured.",
+   "example": "On a graph with readings at 4 and 6 minutes, you read the height at 5 minutes from the line between them.",
+   "art": "A graph with a dotted line from the 5-minute mark up to the curve and across to the side scale."
+  },
+  {
+   "term": "Extrapolate",
+   "meaning": "To read or guess a value beyond the last point that you measured.",
+   "example": "Following the line out to 30 minutes when you measured only to 10 is extrapolating, and it is only a guess.",
+   "art": "A graph where the line continues as a dashed line with a question mark at its end."
+  },
+  {
+   "term": "Anomalous result",
+   "meaning": "A measurement that lies far from the others taken in the same way. It is also called an outlier.",
+   "example": "Seven strips reach about 6 centimetres and one strip reaches 5.1.",
+   "art": "A dot plot with one dot far from a crowd of dots."
+  },
+  {
+   "term": "Spread",
+   "meaning": "How far apart a set of measurements lie from each other.",
+   "example": "Strips at 5.6, 6.0 and 6.3 centimetres have a wider spread than strips at 5.9, 6.0 and 6.1.",
+   "art": "Two dot plots, one with dots close together and one with dots far apart."
+  },
+  {
+   "term": "Fair test",
+   "meaning": "A test in which only one thing is changed, the rest are kept the same, and every try is measured in the same way.",
+   "example": "Hanging every strip from a pencil so each dips the same depth keeps the test fair.",
+   "art": "Two tumblers that look exactly alike, side by side, with one strip in each."
+  },
+  {
+   "term": "Unfair test",
+   "meaning": "A test in which something other than the thing you chose to change could have caused the difference.",
+   "example": "A wide strip in warm water against a thin strip in cold water is an unfair test of which paper is better.",
+   "art": "Two tumblers of different sizes with different strips, joined by a crossed-out equals sign."
+  },
+  {
+   "term": "Randomise",
+   "meaning": "To let chance, such as a coin toss or a draw of chits, decide which sample gets which treatment or which try comes first.",
+   "example": "Tossing a coin for each strip decides which tumbler it goes in.",
+   "art": "A hand tossing a coin above two tumblers."
+  },
+  {
+   "term": "Sample",
+   "meaning": "The group of things or beings that are actually tested.",
+   "example": "The ten moong seeds that you sow are your sample of moong.",
+   "art": "Ten seeds in a row on a plate."
+  },
+  {
+   "term": "Percent",
+   "meaning": "A number out of one hundred. It is a way to compare counts from groups of different sizes.",
+   "example": "Eight sprouted seeds out of ten is 80 percent, and 4 out of 5 is also 80 percent.",
+   "art": "A hundred-square grid with 80 squares coloured in."
+  },
+  {
+   "term": "Field trial",
+   "meaning": "A test done outdoors, in real conditions, where some variables cannot be controlled and so are written down instead.",
+   "example": "Two methi trays on a balcony, sown on the same day and side by side, with a column for each day's rain.",
+   "art": "Two trays of seedlings on a balcony rail with a notebook beside them."
+  },
+  {
+   "term": "Bias",
+   "meaning": "A leaning towards one result that happens without anyone meaning it, such as seeing what you hope to see.",
+   "example": "If you hope newspaper wins, your eye may read the fuzzy edge a little higher for newspaper.",
+   "art": "A pair of scales that tips to one side before anything is put on it."
+  },
+  {
+   "term": "Blind test",
+   "meaning": "A test in which the person measuring does not know which sample is which until all the measurements are written down.",
+   "example": "A helper marks the strips A, B and C and keeps the key, and the reader measures all three before learning which paper is which.",
+   "art": "Three strips labelled A, B and C with a sealed envelope beside them."
+  },
+  {
+   "term": "Evaluate",
+   "meaning": "To judge how far the results of a test can be trusted and what would make them more trustworthy.",
+   "example": "After the climbing water test you ask whether the fuzzy edge could have made your readings wrong.",
+   "art": "A child looking at her own table and graph with a pencil raised."
+  },
+  {
+   "term": "Improvement",
+   "meaning": "A change that makes the next test more trustworthy, with the weak point named and the reason it helps.",
+   "example": "'The edge was fuzzy, so I will add haldi to the water, because a coloured edge is easier to see.'",
+   "art": "A before and after pair of strips, the second with a clear yellow edge."
+  },
+  {
+   "term": "Conclusion",
+   "meaning": "A statement of what the results show, with its limits, answering the question that the plan asked.",
+   "example": "'In our test, water climbed 6 centimetres up newspaper in 10 minutes' stays inside what was done.",
+   "art": "A notebook page with the final sentence underlined."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "The measurements and observations that a claim stands on.",
+   "example": "The six readings in your table are the evidence for the claim that water slows down as it climbs.",
+   "art": "A table and a graph with an arrow pointing to a claim written above them."
+  },
+  {
+   "term": "Replicate",
+   "meaning": "To repeat a test from its written method, usually done by a different person, and compare the results.",
+   "example": "A friend in another town follows your plan and gets her own heights to set beside yours.",
+   "art": "Two children in two homes holding the same plan page."
+  },
+  {
+   "term": "Method",
+   "meaning": "The written steps of a test, in order, with sizes and amounts, so that anyone can follow it.",
+   "example": "'Cut the strip 2 centimetres wide and 14 centimetres long' belongs to the method.",
+   "art": "A numbered list of short steps beside a drawing of the set-up."
+  },
+  {
+   "term": "Cause",
+   "meaning": "In everyday science, something that changes a result when it is changed while everything else is kept the same. Nobody has a final definition of the word.",
+   "example": "Dipping the strip in water causes the water to climb, because a strip that is not dipped stays dry.",
+   "art": "Two strips side by side, one dipped and wet, one dry."
+  },
+  {
+   "term": "Capillary action",
+   "meaning": "The way water climbs through very narrow gaps, such as the gaps between the fibres of paper.",
+   "example": "Water climbs up a paper strip, and up the strips of cloth in a wick, without anyone lifting it.",
+   "art": "A close-up of paper fibres with water creeping up between them."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "A very thin thread. Paper is made of many tiny fibres from plants, pressed together.",
+   "example": "If you tear newspaper slowly you can see a fuzzy edge made of fibres.",
+   "art": "A close-up of a torn paper edge with fine threads sticking out."
+  },
+  {
+   "term": "Scurvy",
+   "meaning": "An illness caused by having too little vitamin C for a long time. The gums bleed and the body feels very tired.",
+   "example": "Sailors on long voyages without fresh fruit used to get scurvy, and oranges and lemons helped them recover.",
+   "art": "An old sailing ship with a crate of oranges on the deck."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Climbing Water Test: how high, and how fast?",
+   "mins": 65,
+   "days": 2,
+   "question": "How does the height of water climbing up a strip of newspaper change as the minutes go by? And do different kinds of paper let water climb to the same height?",
+   "predict": "Before you start, guess how high the water will be after 1 minute and after 10 minutes. Will it climb at the same speed all the time? Say why you think so.",
+   "fair_test": "In part 1 only the time changes. The height of the wet edge is what you measure. The kind of paper, the width of the strip, the depth of the water and the tumbler stay the same. Three strips are measured, because one strip can be a fluke. In part 2 only the kind of paper changes. A helper hides which paper is which, so that your hopes cannot tilt your reading.",
+   "results_table": [
+    "Time (minutes)",
+    "Strip 1 height (cm)",
+    "Strip 2 height (cm)",
+    "Strip 3 height (cm)",
+    "Average (cm)",
+    "What else I noticed"
+   ],
+   "materials": [
+    {
+     "item": "three tall tumblers or steel glasses of the same size, at least 10 centimetres tall",
+     "qty": 3
+    },
+    {
+     "item": "a page of plain newspaper, not a glossy supplement",
+     "qty": 1
+    },
+    {
+     "item": "a piece of brown packing paper or a brown paper bag",
+     "qty": 1
+    },
+    {
+     "item": "a page of notebook paper",
+     "qty": 1
+    },
+    {
+     "item": "pencils, to lay across the tumblers",
+     "qty": 3
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "scissors, for a grown-up or older child to use",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape or masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of haldi (turmeric powder), or a drop of ink",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup or a small steel bowl for pouring the water",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a cloth to dry the tumblers and wipe spills",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the plan, the table and the graph",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 40,
+     "what": "Write the plan, draw the table and the diagram, then run part 1 with three newspaper strips and draw the line graph."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Run part 2 with three kinds of paper, labelled by a helper. Draw the bar chart, then judge the test and write an improvement and a conclusion."
+    }
+   ],
+   "record": "Fill in the table as the minutes pass. Draw the line graph for part 1 and the bar chart for part 2. Then write three sentences: what I think, what I saw, and why. Finish with one improvement that names the weak point, the change and why it helps.",
+   "context": "In this investigation you plan a test, record it in a table and a diagram and draw its graphs. Then you judge whether your own test was fair. The test itself is simple: you watch water climb up paper.",
+   "setup": [
+    {
+     "art": "A notebook page with the question at the top, three headed lists for change, measure and keep the same, and a six-column table drawn below.",
+     "caption": "1. Write the plan and draw the table before anything gets wet."
+    },
+    {
+     "art": "A side view of a tall tumbler with a pencil across its mouth, a strip taped to the pencil and hanging to the bottom, water 1 centimetre deep and a ruler beside it.",
+     "caption": "2. Tape each strip to a pencil so the bottom end rests on the tumbler floor. Add 1 centimetre of water."
+    },
+    {
+     "art": "A child's eye level with a paper strip, holding a ruler beside the wet edge, with a phone stopwatch on the table.",
+     "caption": "3. Read the wet edge at 1, 2, 4, 6, 8 and 10 minutes with your eye level with the edge."
+    },
+    {
+     "art": "Three strips marked A, B and C, with a sealed paper envelope beside them holding the key.",
+     "caption": "4. Part 2: a helper marks three kinds of paper A, B and C and keeps the key until you have measured all three."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Write the plan on one page. Write the question, then three headed lists. 'I will change' holds the time. 'I will measure' holds the height of the wet part of the strip, in centimetres. 'I will keep the same' holds the kind of paper, the strip width of 2 centimetres, the depth of water of 1 centimetre and the tumbler. Then write your prediction with a reason.",
+     "say": "Which thing do we change, and which do we measure? What else could change the height of the water, which we must keep the same? Write down everything your child can think of.",
+     "kid": "Write the plan. Write what you change, what you measure and what you keep the same. Then write your guess and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your list is the one you change, and which is the one you measure?",
+       "good": [
+        "The time is what I change. The height of the wet part is what I measure.",
+        "I measure the height because it depends on the time."
+       ]
+      }
+     ],
+     "parent": "Let your child do the thinking and the writing. If the list of 'keep the same' stops at two or three things, ask 'What else could change how high the water climbs?' and wait. Do not correct the prediction. It is a guess."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Draw the results table before the test. Draw a grid of 7 rows and 6 columns. Write the headings: Time (minutes), Strip 1 height (cm), Strip 2 height (cm), Strip 3 height (cm), Average (cm), What else I noticed. Write the times 1, 2, 4, 6, 8 and 10 down the first column. Then draw a side view of the set-up with labels and sizes, including 'strip 2 cm wide' and 'water 1 cm deep'.",
+     "say": "Why do we write the times in the table now, before we have any results? Why do we draw the set-up as well?",
+     "kid": "Draw the table with the headings and the six times. Then draw the set-up from the side and write the sizes on it.",
+     "adult": false,
+     "parent": "The table is the plan for the numbers. A child who draws it first does not lose a reading with wet hands. The diagram records what the numbers cannot: the width of the strip, the depth of the water and where the ruler stood. Seven rows means one heading row and six time rows.",
+     "check": {
+      "t": "mcq",
+      "q": "Why does the unit go in the heading, such as 'Height (cm)'?",
+      "options": [
+       "So each box holds only a number",
+       "So the table looks long",
+       "So nobody needs a ruler"
+      ],
+      "a": 0,
+      "why": "Writing 'cm' once in the heading keeps the boxes clean, and every number is read in the same unit. If you chose the second option, the length of the table does not matter. Try reading a table with 'cm' written after every number to see how crowded it gets."
+     }
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Cut six strips, each 2 centimetres wide and about 14 centimetres long, all along the length of the page. Cut three from the newspaper, one from the brown paper, one from the notebook paper and one spare from the newspaper. Keep the brown, the notebook and one newspaper strip for day 2. Lay a pencil across the mouth of a tumbler. Hold one strip against the inside of the tumbler so its bottom end rests on the floor. Fold any extra length over the pencil and tape it there, so the strip hangs straight with its bottom end just touching the floor. Do this for the three newspaper strips and the three tumblers. With the pencil, draw a line across each strip 1 centimetre up from its bottom end. Stir a pinch of haldi into the measuring cup of water. Do not pour the water yet.",
+     "say": "Why do we cut all three strips the same width and the same way? What would happen to our test if one strip were wider?",
+     "kid": "Cut six strips 2 centimetres wide. Tape three newspaper strips to pencils so each hangs to the floor of a tumbler. Draw a line 1 centimetre up from the bottom of each.",
+     "adult": true,
+     "parent": "Scissors are for a grown-up or an older child. All six strips are cut now, so that day 2 has no cutting. The line 1 centimetre up is the water level, and heights are measured from that line. If your tumblers are not the same size, measure the strip length for each one, so that all three strips hang to the floor. Haldi stains cloth and fingers, so wipe spills at once. Ink in the water also works."
+    },
+    {
+     "id": "s4",
+     "mins": 2,
+     "do": "Ask your child to read the prediction aloud, and leave it unchanged. Pour about half a cup of water into the measuring cup, enough for about 1 centimetre in each of the three tumblers. Dip the ruler into a tumbler to check how much makes 1 centimetre.",
+     "say": "Read your guess once more. We will not change it, even if the water surprises us.",
+     "kid": "Read your guess. Do not change it.",
+     "adult": false,
+     "parent": "With the haldi stirred in, tilt-pour so the same amount of water goes into each tumbler: 1 centimetre deep. A tumbler with a narrower floor needs less water than a wider one, so check each with the ruler."
+    },
+    {
+     "id": "s5",
+     "mins": 11,
+     "do": "Pour 1 centimetre of the haldi water into each of the three tumblers. Start the stopwatch as the last strip touches the water. At 1, 2, 4, 6, 8 and 10 minutes, hold the ruler beside each strip with 0 at the pencil line. Read the height of the wet edge at eye level. Write each number in the table. If you doubt a reading, write it and put a small star beside it.",
+     "say": "Where do you think the wet edge will be at the next time? Watch the edge now. Is it moving as fast as it did a minute ago? Was it hard to decide where the wet edge ends?",
+     "kid": "Pour 1 centimetre of water into each tumbler. Start the timer. At each time, measure the wet edge and write the number. Put a star beside a number you doubt.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the water climbing the same height every minute?",
+       "good": [
+        "No. It climbed more in the first minutes than in the later ones.",
+        "The climbing slows down as the water gets higher."
+       ]
+      }
+     ],
+     "parent": "Expect the wet edge to climb quickly in the first minutes and then more slowly. The exact heights depend on your newspaper and on how hot and dry your room is. If the wet edge reaches the pencil before 10 minutes, write 'top' in the table. Note in the last column that the tumbler was too short for this paper. If the edge is hard to see, the haldi helps, and you may also hold the strip against a window. A strip that touches the side of the tumbler will give an odd reading, so write down if that happens.",
+     "check": {
+      "t": "mcq",
+      "q": "Strip 1 reads 5.6 cm, strip 2 reads 6.0 cm and strip 3 reads 6.4 cm. What is the average?",
+      "options": [
+       "6.0 cm",
+       "6.4 cm",
+       "18.0 cm"
+      ],
+      "a": 0,
+      "why": "5.6 plus 6.0 plus 6.4 is 18.0, and 18.0 divided by 3 is 6.0. Choosing 18.0 adds the numbers but forgets to divide by the three strips."
+     }
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Work out the average for each time and write it in the table. On squared paper, draw a line graph. Put 'Time (minutes)' along the bottom, from 0 to 10, in equal steps. Put 'Height (cm)' up the side, in equal steps from 0. Mark each average with a small cross and join the crosses. Write one sentence under the graph that says the pattern.",
+     "say": "Look at where your line is steep and where it is flat. What does a steep part mean? Would it be safe to read the height at 5 minutes from your graph? Would it be safe to read the height at 30 minutes?",
+     "kid": "Work out the averages. Draw the line graph. Write one sentence about the pattern.",
+     "adult": false,
+     "parent": "On the bottom line, 6 minutes sits three times as far from 0 as 2 minutes. Reading the height at 5 minutes is called interpolating, and it is safe, because measured points lie on both sides. Reading at 30 minutes is extrapolating, and it is only a guess. Do not claim a number for your child. The graph shows what your own paper did.",
+     "think": "Why did we join the crosses with a line here, but we would not join the tops of bars in a bar chart?"
+    },
+    {
+     "id": "s7",
+     "mins": 12,
+     "do": "On day 2, dry the three tumblers. Cut three new strips of the same size, one from the newspaper, one from the brown paper and one from the notebook paper. Ask a helper to write A, B and C on three pieces of sticky tape. The helper sticks them on the tumblers in an order that you do not see. The helper writes the key on a folded paper and keeps it. Tape each strip to a pencil as before. The helper hangs one in each tumbler. Then pour 1 centimetre of haldi water into each. Wait 10 minutes. At 10 minutes read the height of the wet edge on A, B and C and write it in the table. Then open the key.",
+     "say": "You do not know which paper is in which tumbler. Why do we hide it? When you read the fuzzy edge, which paper might you want to be highest?",
+     "kid": "Dry the tumblers. Use the strips from day 1. A helper hides which paper is which and marks A, B and C. Hang the strips and wait 10 minutes. Then read each one and write it down.",
+     "adult": false,
+     "parent": "If you are alone, close your eyes while someone swaps the strips. Then write the key on paper. The notebook paper may hardly wet at all, and that is a real result, so write 0 or the small height you read. If you only have one pencil per tumbler, make sure the pencils are the same kind. Keep reading from the line 1 centimetre above each bottom end.",
+     "wait": "Wait 10 minutes after pouring the water."
+    },
+    {
+     "id": "s8",
+     "mins": 13,
+     "do": "Draw a bar chart. Write the three kinds of paper along the bottom and the height of the wet edge in centimetres up the side, starting from 0. Draw one bar for each paper with gaps between them. Then judge the test. Ask: did more than one thing change in either part? Were all strips read the same way? How many strips were there for each paper in part 2? Who chose which strip went in which tumbler? Write one improvement. Name the weak point, say the change, and explain how the change helps. Then write a conclusion that says only what you found, in this test, with this paper and this many tries.",
+     "say": "Why is a bar chart right for the papers and a line graph right for the minutes? What is the weakest thing about our test? What can our test not tell us?",
+     "kid": "Draw the bar chart. Find the weak point of the test. Write one improvement and one honest conclusion.",
+     "adult": false,
+     "parent": "Part 2 used only one strip of each paper, so the weak point is that one strip can be a fluke. Other weak points are the fuzzy wet edge and a hot or dry room that dries the strips from the top. The test cannot tell us why one paper lets water climb higher than another, or what would happen over 30 minutes or with rainwater. Scientists disagree about nothing here, but they do argue about how many repeats are enough, so ask your child how many they would want. If your results differ from someone else's, nobody is wrong. A difference is a clue that something varied between two homes.",
+     "think": "If a friend repeated your test and got different heights, what would you want to find out?",
+     "check": {
+      "t": "mcq",
+      "q": "Which is a good improvement to write?",
+      "options": [
+       "Be more careful next time",
+       "Test three strips of each paper, because one strip can be a fluke",
+       "Do it again"
+      ],
+      "a": 1,
+      "why": "A useful improvement names the weak point, says the change and explains how it helps. 'Be more careful' and 'do it again' give nobody anything to do. Try asking 'what exactly would I change, and why?'"
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Three floors, five rolls each: dot plots and the order of tries",
+   "mins": 30,
+   "days": 1,
+   "question": "Does a rolling marble go the same distance on a tiled floor, on a doormat and on a folded towel? How much does the distance change from one roll to the next?",
+   "predict": "Guess which floor will let the marble roll farthest and which will stop it soonest. Say why you think so.",
+   "fair_test": "Only the surface changes. The marble, the ramp, the height of the ramp and the place where the marble is let go stay the same. The marble is let go and never pushed. Each surface gets five rolls, because one roll can be a fluke. A draw of chits decides the order of the fifteen rolls. Then a tired hand or a dusty marble cannot favour one surface.",
+   "results_table": [
+    "Roll",
+    "Surface",
+    "Distance rolled from the foot of the ramp (cm)",
+    "What else I noticed"
+   ],
+   "materials": [
+    {
+     "item": "a marble, a small ball or a round torch cell that rolls straight",
+     "qty": 1
+    },
+    {
+     "item": "a hardback book or a stiff tray to make a ramp",
+     "qty": 1
+    },
+    {
+     "item": "books to raise one end of the ramp by 5 to 8 centimetres",
+     "qty": 3
+    },
+    {
+     "item": "a tiled or smooth floor with 1.5 metres of clear space",
+     "qty": 1
+    },
+    {
+     "item": "a doormat or a small rug that lies flat",
+     "qty": 1
+    },
+    {
+     "item": "a folded towel or thick cloth about 40 centimetres wide and 1.5 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a ruler with centimetres",
+     "qty": 1
+    },
+    {
+     "item": "paper chits, small squares of paper, marked 1 to 15 or with the three surface names five times each",
+     "qty": 15
+    },
+    {
+     "item": "a bowl to draw the chits from",
+     "qty": 1
+    },
+    {
+     "item": "paper, a pencil and squared paper for the dot plots",
+     "qty": 1
+    }
+   ],
+   "safety": "A marble is small enough to be swallowed. Keep it away from children under 5, or use a bigger ball or a round torch cell with the battery lid closed.",
+   "record": "Fill in the table for all fifteen rolls. Then draw one dot plot for each surface on the same number line, one above the other. Write what you see: where most dots sit, how far they spread and if one dot stands alone.",
+   "context": "In this experiment you compare how far a marble rolls on three surfaces and draw each surface's five results as a dot plot. A dot plot shows every roll, so you can see how far the rolls differ from one another, which an average would hide.",
+   "setup": [
+    {
+     "art": "A hardback book sloping from three books down to a tiled floor, with a marble held at a pencil line near the top.",
+     "caption": "1. Make a ramp 5 to 8 centimetres high. Draw a line near the top to let the marble go from."
+    },
+    {
+     "art": "Three surfaces laid end to end in a corridor in turn: a tiled floor, a doormat and a folded towel, each starting at the foot of the ramp.",
+     "caption": "2. Choose one surface at a time. Put it so the marble rolls off the ramp straight onto it."
+    },
+    {
+     "art": "A bowl of fifteen folded paper chits and a child drawing one, with a table listing the order beside it.",
+     "caption": "3. Draw a chit to choose which surface comes next. Do this for every roll."
+    },
+    {
+     "art": "Two dot plots above one number line, one with dots tightly bunched and one with dots spread out, and one dot alone.",
+     "caption": "4. Draw one dot for each roll above a number line for each surface."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Write the plan. The thing you change is the surface. The thing you measure is how far the marble rolls from the foot of the ramp, in centimetres. The things you keep the same are the marble, the ramp, its height, the place where you let go and how you let go. Draw the table with 15 rows. Write your prediction and your reason.",
+     "say": "What do we change, what do we measure, and what do we keep the same? Which surface do you think will stop the marble soonest? Why?",
+     "kid": "Write the plan. Draw the table. Write your guess and why.",
+     "adult": false,
+     "parent": "Do not correct the prediction. If your child says the rug will stop the marble soonest because it is rough, ask what 'rough' would do to the marble."
+    },
+    {
+     "id": "e2s2",
+     "mins": 6,
+     "do": "Build the ramp with a hardback book and about 5 to 8 centimetres of books under one end. Draw a pencil line across the ramp near the top, and let the marble go from behind that line each time. Lay the tiled floor, the doormat and the folded towel so that each starts at the foot of the ramp. Do three practice rolls on the surface you expect to stop the marble soonest. If the marble stops in less than 10 centimetres, add one book to the ramp. If the marble rolls off the end of the floor, take one book away. After that, do not change the ramp again.",
+     "say": "We need a ramp that makes the marble go far enough to measure on the roughest surface and not too far on the smoothest. Why must we not change the ramp after the practice?",
+     "kid": "Build the ramp. Lay the three surfaces. Do three practice rolls. Fix the ramp height and then leave it.",
+     "adult": false,
+     "parent": "If the floor is very rough everywhere, use a bigger marble or a rubber ball. If a surface is not straight in front of the ramp, the marble will curve, so lay it flat and in line. The marble may stop under the doormat's edge, so tuck the edge down with tape."
+    },
+    {
+     "id": "e2s3",
+     "mins": 12,
+     "do": "Put fifteen chits in a bowl. Five say Tile, five say Mat and five say Towel. Draw one chit without looking. Lay that surface at the foot of the ramp and roll the marble. Do not push. Measure from the foot of the ramp to where the marble stops, in centimetres, and write the number in the table next to the surface. Put the chit aside, draw the next one and continue until all fifteen chits are used. If a roll goes wrong, because the marble hits a chappal or leaves the surface, write the cause in the last column. Mark the number with a star and roll again.",
+     "say": "Why do we draw the order from a bowl, instead of doing all the tile rolls first? What do you think might happen to the rolls if we did the tile rolls first and the towel rolls last?",
+     "kid": "Draw a chit. Lay that surface. Let the marble go and measure how far it rolls. Write the number. Do this fifteen times.",
+     "adult": false,
+     "parent": "This is randomising. The order is chosen by chance so that no surface gets all the early rolls or all the late ones. A marble can wear a little or pick up dust, and a hand tires, and those small changes should be shared out. A marble that stops on the line between two numbers is read to the nearest centimetre. If the rolls on a surface are nearly the same distance, that is a result too.",
+     "check": {
+      "t": "mcq",
+      "q": "Why do we draw chits for the order of the rolls?",
+      "options": [
+       "Because chance shares out hidden changes among the surfaces",
+       "Because it is quicker",
+       "Because the marble prefers it"
+      ],
+      "a": 0,
+      "why": "A draw of chits stops all the tired hands or the dusty marble from landing on one surface. Choosing 'quicker' misses that: drawing is slower. Try imagining the last five rolls done with a dusty marble."
+     }
+    },
+    {
+     "id": "e2s4",
+     "mins": 7,
+     "do": "Draw a number line along the bottom of a page. Mark it in equal steps so that the smallest and the largest distances both fit. Draw three number lines, one above the other, with the same scale: one for the tile, one for the mat and one for the towel. For each roll, draw one dot above the number line, at the distance rolled. Dots with equal distances stack up. Write the name of each surface beside its line.",
+     "say": "Where do most of the dots sit? How far do they spread? Is there a dot that stands alone? Do the three groups of dots overlap, or are they far apart?",
+     "kid": "Draw three number lines on the same scale. Put one dot for each roll. Write the surface name beside each line.",
+     "adult": false,
+     "parent": "Use the same scale for all three lines, or the comparison is not honest. A dot that stands alone is an anomalous result. Look for a cause first. If you find none, the dot stays. When the dots of two surfaces overlap a lot, a small difference in the averages may be only chance. The test cannot tell why the surfaces stopped the marble, how a different marble would behave or what happens with a bigger ramp. Ask your child what they would change to find out.",
+     "think": "Would the order of the three surfaces be the same if you used a heavier ball? How could you find out?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two points or five? How long a thread, how long a swing",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you time a swinging key on threads of five different lengths. You see why a test needs many values spread wide, and you read a value from your own graph and then check it by measuring.",
+   "materials": [
+    {
+     "item": "a key or a steel nut as a weight",
+     "qty": 1
+    },
+    {
+     "item": "a strong thread or thin string about 70 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a pencil to hang the thread from",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape to fix the pencil to the edge of a table",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or a measuring tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone or a clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper, a pencil and squared paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Time 10 swings with two close thread lengths, then with five lengths spread wide, draw the line graph, read a value from it and check it."
+    }
+   ],
+   "record": "Write a table with the thread length in the first column and the time for 10 swings in the second. Then draw the line graph and write one sentence about the pattern.",
+   "setup": [
+    {
+     "art": "A pencil taped so it sticks out over the edge of a table, with a thread and a key hanging from it and a ruler beside the thread.",
+     "caption": "1. Tape a pencil to the table edge so it sticks out. Hang the key from it on a thread."
+    },
+    {
+     "art": "A key swinging a hand-width to one side, with a phone stopwatch on the table and a finger counting swings.",
+     "caption": "2. Pull the key back one hand-width and let it go. Count 10 swings there and back."
+    },
+    {
+     "art": "A graph with five crosses joined by a curve, and a dotted line from 35 centimetres up to the curve and across.",
+     "caption": "3. Draw the graph. Read what you expect at 35 centimetres, then measure it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Tape the pencil so that half of it sticks out over the table edge, with a heavy book on the taped end. Tie the thread to the key. Tie or tape the other end of the thread to the pencil. Measure from the pencil to the middle of the key. Make that length 20 centimetres. Pull the key back one hand-width, let it go, and time 10 swings. One swing is there and back. Then make the length 25 centimetres and time 10 swings again. Write both times.",
+     "say": "We have two lengths and two times. What pattern do you see? Could you draw the line for all lengths from only two points? What do you think would happen at 50 centimetres?",
+     "kid": "Hang the key on 20 centimetres of thread. Time 10 swings. Then do it for 25 centimetres. Write both times.",
+     "adult": false,
+     "parent": "Let the key swing only a small way, about one hand-width, so it swings the same way each time. Two points can always be joined by a straight line, so two lengths can never show if the pattern is straight or bent. Do not tell your child the answer. Let the five lengths show it."
+    },
+    {
+     "id": "a1s2",
+     "mins": 4,
+     "do": "Ask your child to write the plan in four lines. First, I change the thread length. Second, I measure the time for 10 swings. Third, I keep the same the key, the hand-width of the start and the 10 swings. Then draw the table with the lengths 10, 20, 30, 40 and 50 centimetres in the first column.",
+     "say": "Why do we choose lengths from short to long, with equal gaps? Where would you put more lengths if you expected the biggest change there?",
+     "kid": "Write the plan. Draw the table with five lengths from 10 to 50 centimetres.",
+     "adult": false,
+     "parent": "The range here is 10 to 50 centimetres and the interval is 10 centimetres. Having at least five values lets the shape show. Leave out 35 centimetres on purpose, because the child will read it from the graph later."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Time 10 swings for each length: 10, 20, 30, 40 and 50 centimetres. Start the stopwatch when you let the key go and stop it at the tenth swing. Do each length twice and write both times. If the two times differ by more than half a second, do a third try and write all three. Write the average for each length in the table.",
+     "say": "Which length took longest and which took the shortest time? Does the time double when the length doubles? Why do you think we do each length more than once?",
+     "kid": "Time 10 swings for each of the five lengths. Do each twice. Write the average.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did doubling the thread double the time?",
+       "good": [
+        "No. The time went up by less than double.",
+        "The time grew more slowly than the length."
+       ]
+      }
+     ],
+     "parent": "Expect the longer thread to take longer for 10 swings, but not in a straight line: doubling the length does not double the time. Your numbers will differ with your thread, key and table. If the key swings in a circle, stop and start again from a straight pull. Short threads of 10 centimetres are quick to count, so count aloud."
+    },
+    {
+     "id": "a1s4",
+     "mins": 7,
+     "do": "On squared paper, draw a line graph. Put the thread length across the bottom, from 0 to 50 centimetres. Put the time for 10 swings up the side, from 0. Mark each average with a cross and join the crosses. Now find 35 centimetres on the bottom line, go up to the line and read across. Write your guess from the graph. Then hang the key at 35 centimetres, time 10 swings twice, and compare. Last, say if it would be safe to read the time for 100 centimetres from your graph.",
+     "say": "Your graph gave a guess for 35 centimetres. How close was it? Why is that guess safer than a guess for 100 centimetres?",
+     "kid": "Draw the graph. Read the time for 35 centimetres from it. Then measure it and compare. Say if it is safe to read 100 centimetres.",
+     "adult": false,
+     "parent": "Reading 35 centimetres from the graph is interpolating, because measured points lie on both sides. Reading 100 centimetres is extrapolating, which is a guess until someone measures it. Only try 100 centimetres if you can hang a thread from a high place without climbing. Do not climb on a chair.",
+     "think": "If you had only tested 20 and 25 centimetres, what would you have wrongly believed about the pattern?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Twenty grains of rice: a dot plot that shows every one",
+   "mins": 22,
+   "days": 1,
+   "context": "In this activity you measure twenty rice grains and draw a dot plot. You see how much the grains differ from one another, and you meet an odd result that you must look into and not rub out.",
+   "materials": [
+    {
+     "item": "a spoonful of uncooked rice",
+     "qty": 1
+    },
+    {
+     "item": "a plate or a steel tray",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 22,
+     "what": "Pick 20 grains by chance and measure each one. Draw the dot plot, look into the odd result and write a sentence about the spread."
+    }
+   ],
+   "record": "A table of grain numbers and lengths in millimetres, and one dot plot. Under it, one sentence about where most dots sit, how far they spread and what stands alone.",
+   "setup": [
+    {
+     "art": "A steel plate with a heap of rice, and a child picking grains with her fingertips with her eyes closed.",
+     "caption": "1. Tip a spoonful of rice on a plate. Pick 20 grains with your eyes closed."
+    },
+    {
+     "art": "A grain of rice laid along a millimetre ruler with its tip at 0, and a pencil pointing at the other end.",
+     "caption": "2. Lay each grain along the ruler with one end at 0. Read the other end to the nearest half millimetre."
+    },
+    {
+     "art": "A number line from 4 to 10 millimetres with stacks of dots and one dot far off to the left.",
+     "caption": "3. Draw one dot for each grain above a number line. Stack equal values."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Tip one spoonful of rice onto the plate. Spread it out. Close your eyes and pick up 20 grains one at a time, putting each in a row. Take any grain you touch, even a broken one. Write 1 to 20 on your table. Wash your hands after touching the rice.",
+     "say": "Why do we pick with our eyes closed? What would happen to our dot plot if we chose only the grains that look good?",
+     "kid": "Tip rice on a plate. Close your eyes and pick 20 grains. Do not choose.",
+     "adult": false,
+     "parent": "Picking blind is a way to make chance choose, so that the sample is not shaped by what looks best. Broken grains belong in the sample. Rice is not to be eaten from this activity. Pour it back into a bowl for birds or keep it for the next time."
+    },
+    {
+     "id": "a2s2",
+     "mins": 9,
+     "do": "Lay each grain along the ruler with one end at 0. Read the length of the grain to the nearest half millimetre. Write the number in the table. If a grain is broken, measure it all the same and write 'broken' in the notes.",
+     "say": "Which unit are we using, and why millimetres and not centimetres? Do you think all twenty grains will have the same length?",
+     "kid": "Measure each grain in millimetres. Write the number. Write 'broken' if it is broken.",
+     "adult": false,
+     "parent": "Lengths of a half millimetre are fine. If a grain rolls, hold it with a fingertip against the ruler. If your ruler has no millimetres, rule a strip of paper by hand with marks 1 millimetre apart using a printed ruler beside it."
+    },
+    {
+     "id": "a2s3",
+     "mins": 8,
+     "do": "Draw a number line along the bottom of a page, marked in whole millimetres from just under the smallest grain to just over the largest. Draw one dot above the line for each grain, at its length. Dots with the same length stack up. Then ask: where do most dots sit? How far do the dots spread? Does one dot stand alone? If it does, look for a cause. Was it a broken grain? Was it measured from the wrong end?",
+     "say": "Do not rub out the lonely dot. First find out why it is there. What did you find?",
+     "kid": "Draw the dot plot. Find where most dots sit and if one stands alone. Look into why.",
+     "adult": false,
+     "parent": "An anomalous result is looked into, not rubbed out. If it was a broken grain, write that and say if you left it out of an average. If you find no cause, it stays. The test cannot tell whether a different kind of rice, such as basmati and ponni, would have the same spread. Ask your child how they would find out.",
+     "think": "Would the dots for another kind of rice sit in the same place? How would you test it?",
+     "check": {
+      "t": "mcq",
+      "q": "One grain is far shorter than the rest. What is the first thing to do?",
+      "options": [
+       "Look for a cause, such as a break",
+       "Rub the dot out",
+       "Say the plot is wrong"
+      ],
+      "a": 0,
+      "why": "A far-off dot is a clue. Rubbing it out hides what the world is doing. Checking for a mistake or a broken grain comes first. If you find nothing, the dot stays in the plot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Make a test unfair, then mend it: two paper aeroplanes",
+   "mins": 26,
+   "days": 1,
+   "safety": "Throw only along a clear corridor with nobody in front. Fold the pointed tip back about 1 centimetre, so that it cannot hurt an eye.",
+   "context": "In this activity you first run an unfair test of two paper aeroplanes and count the ways it was unfair. Then you mend the test, run it again and write an improvement.",
+   "materials": [
+    {
+     "item": "sheets of plain paper of the same size, cut from newspaper and from a notebook, 4 of each",
+     "qty": 8
+    },
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1
+    },
+    {
+     "item": "masking tape or chalk for a throwing line",
+     "qty": 1
+    },
+    {
+     "item": "a clear corridor, hall or terrace at least 5 metres long",
+     "qty": 1
+    },
+    {
+     "item": "two small paper chits marked N and B, or a coin",
+     "qty": 2
+    },
+    {
+     "item": "paper and a pencil for tables",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 26,
+     "what": "Run the unfair test once, list what was unfair, run the fair test with five throws each and write one improvement."
+    }
+   ],
+   "record": "Two tables: one for the unfair test and one for the fair test. Under them, a list of what was unfair and one improvement in three parts.",
+   "setup": [
+    {
+     "art": "A corridor with a tape line, two paper aeroplanes, a newspaper one and a notebook one, and a measuring tape laid out along the floor.",
+     "caption": "1. Mark a throwing line. Fold two aeroplanes from different paper."
+    },
+    {
+     "art": "A child throwing the newspaper plane hard from the line, then a notebook plane thrown gently from a step beyond it.",
+     "caption": "2. The unfair test: throw one hard and one gently, from different places, once each."
+    },
+    {
+     "art": "A coin toss over two chits, and a child throwing the same way each time from the same line, with five marks on the floor.",
+     "caption": "3. The fair test: same fold, same throw, same line, five throws each, chits for the order."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Fold two aeroplanes the same way, one from newspaper and one from notebook paper, each cut to the same size. Fold the tip back 1 centimetre. Stick a tape line on the floor. Then do the unfair test on purpose. Throw the newspaper plane as hard as you can from the line. Walk one big step beyond the line and throw the notebook plane gently. Throw each plane once. Measure how far each flew and write the numbers.",
+     "say": "Which plane flew farther? Can you say that newspaper or notebook paper is better? Why not?",
+     "kid": "Fold two planes. Throw one hard and one gently, from different places. Measure each flight.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "List everything that was different between the two throws besides the paper.",
+       "good": [
+        "The hardness of the throw.",
+        "The place the throw started from.",
+        "I threw each plane only once."
+       ]
+      }
+     ],
+     "parent": "The test is unfair on purpose. Do not let the child say the winner is the better paper. Ask what else was different: the throw, the starting place, the number of tries and the folds. Safety: the corridor must have nobody in front."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Write the four questions of the detective on a page: Did more than one thing change? Was every measurement taken in the same way? Was each try repeated? Who chose what went where, and did they hope for one answer? Answer each question for the unfair test. Then write a plan for the fair test. You change the paper. You measure the distance flown from the line. You keep the same the fold, the throw, the line, the person who throws and the size of the paper.",
+     "say": "Which of the four questions did our unfair test fail? What will we keep the same this time?",
+     "kid": "Answer the four questions for the unfair test. Write a plan for a fair test.",
+     "adult": false,
+     "parent": "Four 'yes, that went wrong' answers are likely. The fair test must still change only the kind of paper. The same person throws every time, in the same way, from the same line. A gentle, level throw is easier to repeat than a hard one."
+    },
+    {
+     "id": "a3s3",
+     "mins": 14,
+     "do": "Make four planes from each paper, all folded in the same way, and mark each plane N for newspaper or B for notebook. Put the eight planes in a bowl, or use a coin for each throw to choose N or B. Throw five planes of each kind in the order the chits give, always from the line and always gently. Measure from the line to where the nose of the plane first touches the floor, and write each distance in the table. Work out the average distance for each paper. Write one improvement for the test: the weak point, the change and how it helps.",
+     "say": "How different are the five throws of the same paper? Is the gap between the papers bigger than the gap between throws of the same paper? What would you change in the test next time?",
+     "kid": "Throw five of each kind, in the order the chits give. Measure each flight. Work out the average. Write one improvement.",
+     "adult": false,
+     "parent": "Expect the throws of one paper to differ from each other, because hands are not exactly the same each time. If the two averages are close and the throws overlap a lot, the difference may be only chance. Do not say which paper is better until the numbers are in. If a plane hits a wall or turns, write the cause and throw again. One possible improvement is a launching ramp made from a book, because it gives every plane the same start.",
+     "think": "Is there any way to make a paper plane test completely fair? What could never be controlled?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Ten seeds of each: a seed count that shows weather, soil and chance",
+   "days": 7,
+   "mins": 91,
+   "context": "In this project you sow ten seeds each of moong, methi and mustard and count how many sprout on days 3, 5 and 7. You then think about what else could have caused the counts, as field testers do.",
+   "materials": [
+    {
+     "item": "whole green moong seeds, ten",
+     "qty": 10
+    },
+    {
+     "item": "methi seeds, ten",
+     "qty": 10
+    },
+    {
+     "item": "mustard seeds, ten",
+     "qty": 10
+    },
+    {
+     "item": "flat steel plates or shallow dishes, one for each kind of seed",
+     "qty": 3
+    },
+    {
+     "item": "bowls or plates to cover each dish",
+     "qty": 3
+    },
+    {
+     "item": "sheets of kitchen tissue or small pieces of clean cloth, folded in two",
+     "qty": 3
+    },
+    {
+     "item": "a steel bowl for soaking",
+     "qty": 1
+    },
+    {
+     "item": "masking tape and a pen for labels",
+     "qty": 1
+    },
+    {
+     "item": "a coin",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and pencil for the table and the weather notes",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "In the evening, count ten seeds of each kind. Soak all three kinds in water in one bowl for about 8 hours, so that every kind soaks for the same time. Write the weather and the room."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Drain the seeds. Fold a tissue on each dish and wet it. Spread the ten seeds of each kind on their dish. Cover. Toss a coin to choose which dish goes on which shelf. Write the weather."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "First count: for each dish, count the seeds with a white root tip at least 2 millimetres long. Write the number and the weather. Rinse the tissue gently and drain."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Rinse and drain only. Write the weather and anything you notice."
+    },
+    {
+     "day": 5,
+     "mins": 12,
+     "what": "Second count, the same way. Write the weather. Rinse and drain."
+    },
+    {
+     "day": 6,
+     "mins": 5,
+     "what": "Rinse and drain only. Write the weather and anything you notice."
+    },
+    {
+     "day": 7,
+     "mins": 20,
+     "what": "Third count. Draw the bar chart for day 7 and the line graph of the counts for each crop. Work out the percent. Write the causes you think could explain the counts, and a conclusion."
+    }
+   ],
+   "record": "A table with a row for each count day and a column for each crop, and one more column for the weather that day. Two charts and a list. The charts are a bar chart of the final counts and a line graph of how the counts grew. The list holds the causes that might explain the counts, each with a way to test it.",
+   "setup": [
+    {
+     "art": "Three small piles of ten seeds each of moong, methi and mustard on a steel plate, in a neat row of ten.",
+     "caption": "1. Count ten seeds of each kind. Soak them in the evening for about 8 hours."
+    },
+    {
+     "art": "Three steel dishes with folded damp tissue, ten seeds spread on each, covered with an upturned plate, and labelled with tape.",
+     "caption": "2. Spread each kind on damp tissue in its own dish. Label and cover."
+    },
+    {
+     "art": "A hand holding a coin over two shelf positions, deciding where the dishes go.",
+     "caption": "3. Toss a coin to choose which dish sits in which place."
+    },
+    {
+     "art": "A table with days across the top, and a bar chart of sprouted seeds for three crops beside a weather note.",
+     "caption": "4. Count sprouts on days 3, 5 and 7 and draw the charts."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 12,
+     "do": "In the evening, count ten moong seeds, ten methi seeds and ten mustard seeds. Put all three kinds in a steel bowl. Cover them with water, about 2 finger-widths above the seeds, so that every kind soaks for the same time. Soak them for about 8 hours. Write down what the weather is like today and how warm or cool the room feels.",
+     "say": "Seeds are alive. Each one is a different someone. Why do we sow ten of each kind and not one? Which crop do you think will sprout first? Why do you think so?",
+     "kid": "Count ten seeds of each kind. Put them in water for the night. Write the weather.",
+     "adult": false,
+     "parent": "Write the weather down every day. You cannot control the heat, but you can record it. Wash your hands after touching seeds and wet cloth. These sprouts are for the test only, so do not eat them. In cold weather the seeds soak slowly, so soak for 10 hours instead.",
+     "wait": "Leave the seeds to soak for about 8 hours."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Drain the seeds. Fold a piece of kitchen tissue and lay it on each of three flat dishes. Wet each tissue with the same amount of water, about 2 tablespoons, so it is damp but has no pool of water. Use masking tape and a pen to label the dishes Moong, Methi and Mustard. Spread the ten seeds of each kind on their own dish, with a little space between them. Cover each dish with an upturned plate or bowl. Toss the coin to choose the shelf for each dish, in a warm place away from direct sun. Write the weather.",
+     "say": "Why do all three dishes need the same tissue and the same water? Why do we toss a coin for the place of each dish?",
+     "kid": "Wet the tissue. Spread the seeds. Cover the dishes. Toss a coin for each place.",
+     "adult": false,
+     "parent": "Keep the three dishes side by side on shelves at about the same height, so that they get the same room. Do not put them near a fan or a fridge motor. Tissue that is too wet makes seeds rot, and tissue that dries out stops them. Damp, not dripping, is right."
+    },
+    {
+     "id": "p1s3",
+     "mins": 12,
+     "do": "On day 3, lift each cover. For each dish, count the seeds that have a white root tip at least 2 millimetres long. Write the number in the table. Write the weather. Do not pick up the seeds with dirty hands. Gently rinse each tissue and drain the extra water. Cover again.",
+     "say": "How many of ten sprouted in each dish? Is that the same for every crop? What could have made the difference?",
+     "kid": "Count the sprouted seeds in each dish. Write the number and the weather. Rinse and cover again.",
+     "adult": false,
+     "parent": "Fix the word 'sprouted' before you count: a white root tip at least 2 millimetres long. A seed that is swollen but has no root does not count yet. If there is white fuzz that looks like cotton wool and smells sour, it is mould. Do not touch it with your face. Rinse your hands, lift that dish away, write it in the notes and start that crop again with new seeds. Wash hands after."
+    },
+    {
+     "id": "p1s4",
+     "mins": 5,
+     "do": "On day 4, rinse each tissue gently and drain the extra water. Write the weather. Write anything you notice in the last column.",
+     "say": "What do you notice about the seeds that have not sprouted? Do they look different from the ones that have?",
+     "kid": "Rinse and drain. Write what you notice.",
+     "adult": false,
+     "parent": "Do not count today. Keep the same time of day for every rinse and count."
+    },
+    {
+     "id": "p1s5",
+     "mins": 12,
+     "do": "On day 5, count the sprouted seeds in each dish as before. Write the number and the weather. Rinse and drain, and cover.",
+     "say": "Did more seeds sprout since day 3? Did the crop that was ahead stay ahead?",
+     "kid": "Count again. Write the numbers and the weather. Rinse and cover.",
+     "adult": false,
+     "parent": "If a dish has fewer than 3 sprouted seeds by day 5, do not give up. Cold rooms slow seeds. Leave them for the day 7 count and for 2 more days if needed."
+    },
+    {
+     "id": "p1s6",
+     "mins": 5,
+     "do": "On day 6, rinse and drain. Write the weather.",
+     "say": "What do you think the final counts will be? Which crop do you think was slowest? Why?",
+     "kid": "Rinse and drain. Write the weather.",
+     "adult": false,
+     "parent": "Nothing to count today."
+    },
+    {
+     "id": "p1s7",
+     "mins": 20,
+     "do": "On day 7, make the third count. Work out the percent: 10 seeds is 100 percent, so each seed is 10 percent. Draw a bar chart for day 7 with the three crops along the bottom and the number sprouted up the side, from 0 to 10. Draw a line graph with days along the bottom and the number sprouted up the side, one line for each crop. Write down every cause that could explain the counts, such as old seeds, cold, too wet, too dry, a different packet, a seed sown too thick. For each, write how you would test it. Write an honest conclusion that says only what you found, in your home, in this week.",
+     "say": "Are all the crops equal? Before you blame one crop, what else could explain a low count? What would you test next?",
+     "kid": "Count a third time. Draw the bar chart and the line graph. List what could explain the counts. Write an honest conclusion.",
+     "adult": false,
+     "parent": "Do not tell your child the counts should have been higher. The test cannot say which crop is best, only how these seeds did in your home. If a crop has fewer than 3 sprouts, leave it 2 more days, write that you did and try again with a fresh packet. A low count from an old packet is a real result. A second try with new seeds tests 'old seeds' as a cause. Outdoors, testers cannot control weather, so they record it and grow trials side by side. The result is true for this soil, this weather and these seeds. Do not eat the sprouts from this test.",
+     "think": "If you tried the same test in the next season, would you expect the same counts? What would you do to find out?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A reading you can trust: measure a fuzzy wet edge so two people agree",
+   "mins": 35,
+   "context": "This is a design problem. The wet edge on a paper strip is fuzzy, and two people may read it differently. You find a way to read it so that two people agree and nobody's hopes can tilt the reading.",
+   "problem": "Find a way to read the wet edge on three paper strips. Two different people reading the same strip at the same time must get readings within 2 millimetres of each other. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home. A phone is allowed.",
+    "All three strips are the same paper, the same width and are dipped the same depth in the same water.",
+    "Read each strip at 5 minutes, after the water has been climbing for exactly 5 minutes.",
+    "At least two people must read each strip, and neither may see the other's reading before writing their own.",
+    "Write down all readings, including the ones you doubt."
+   ],
+   "materials": [
+    "three tall tumblers of the same size, with a pencil across each",
+    "three strips of newspaper 2 centimetres wide, taped to the pencils",
+    "a ruler with millimetres",
+    "a pinch of haldi or a drop of ink",
+    "a phone with a camera and a stopwatch",
+    "a clear plastic sheet from a packet or a file cover, and a marker pen",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "Three tumblers with newspaper strips hanging from pencils, haldi water 1 centimetre deep and a ruler standing beside one strip.",
+     "caption": "1. Set up three strips in 1 centimetre of water, as in the first test."
+    },
+    {
+     "art": "Two children reading the same wet edge with two rulers and writing their numbers on separate slips of paper.",
+     "caption": "2. Two people read the same strip and write their numbers on separate slips."
+    },
+    {
+     "art": "A clear plastic strip with millimetre lines drawn on it with a marker, held beside a wet strip.",
+     "caption": "3. Try a better way to read, such as a see-through ruler or a photograph."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Set up three strips as in the first test, with haldi water 1 centimetre deep. Wait 5 minutes. Then have two people read the wet edge on each strip with an ordinary ruler. Each person writes a number on a slip, in millimetres, and does not show it. Compare the slips. Work out the gap between the two readers for each strip.",
+     "say": "Did the two readers agree? How big was the biggest gap? Why do you think the gap is not zero?",
+     "kid": "Set up the strips. Wait 5 minutes. Both of you read each strip and write your number on a slip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might two honest readers give different numbers for the same wet edge?",
+       "good": [
+        "The edge is fuzzy, so each person picks a different place.",
+        "Each person's eye is at a different height, so the ruler seems to move.",
+        "One of us hoped for a certain number."
+       ]
+      }
+     ],
+     "parent": "This is the plain method. Do not hint to the readers. The gaps are often 2 to 5 millimetres. If you are alone, read the strips and then ask someone to read them. If there is only one reader, take two readings at different times and note that the water kept climbing in between."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Both readers hold their eyes at the same level as the edge. Add more haldi so the edge is clearer. Agree before reading on a rule, such as 'the edge is where the colour stops, not where the damp spreads'. Draw a pencil line at the edge on the strip, then measure the line. Repeat the readings on three new strips, with the same two readers, and write the gaps.",
+     "say": "Which fix made the gaps smaller? Did agreeing on a rule help?",
+     "kid": "Try each fix. Compare the gaps between the two readers.",
+     "adult": false,
+     "parent": "Use fresh strips for each new attempt, because the water keeps climbing on a used strip. Keep the water, width and depth the same as before. If you have no ink or haldi, try a drop of tea. Do not taste it.",
+     "check": {
+      "t": "mcq",
+      "q": "Why should each reader write a number before seeing the other's?",
+      "options": [
+       "So one reader cannot copy or lean on the other",
+       "So the readings are quicker",
+       "So the strip stays dry"
+      ],
+      "a": 0,
+      "why": "If a reader sees another number first, their own reading may drift towards it without them noticing. Writing first keeps the two readings separate. Try swapping readers and the order to check."
+     }
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Lay a clear plastic strip beside the wet strip and draw a millimetre line on the plastic with a marker, using a ruler. Or photograph each strip with the ruler beside it, from the front at the same distance. Let each reader measure the photograph on screen on their own. Or ask a helper to cover the labels so neither reader knows which strip is which. Repeat on three new strips and write the gaps.",
+     "say": "Which of the surprising fixes gave the smallest gaps? Which kept the readers from guessing what you hoped for?",
+     "kid": "Try the see-through ruler or the photograph. Write the new gaps.",
+     "adult": false,
+     "parent": "A photograph freezes the moment, so two people can measure the same picture. It also lets someone measure later without knowing the labels. Hold the phone straight on and not from above. If you cannot photograph, use the plastic ruler. If the plastic is hard to read, use tape marked with lines."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Write all the gaps from every method in a table. Choose the method with the smallest gaps. Write a short note: what the weak point was, what you changed and how it helped. Then write what your best method still cannot tell you.",
+     "say": "Which method would you trust? Can any method remove the reader's hopes completely?",
+     "kid": "Write the gaps for each method. Choose the best. Say what it still cannot fix.",
+     "adult": false,
+     "parent": "No method removes the reader's influence completely. A better method only makes it smaller. Ask your child to say what they would try next.",
+     "think": "Could a machine read the edge without hopes? Would the machine also have a human's choices built into it?"
+    }
+   ],
+   "general": [
+    "Hold both readers' eyes at the same level as the wet edge, and agree a rule for where the edge is.",
+    "Add haldi or ink to the water so the edge is a clear colour, and draw a pencil line at the edge before measuring.",
+    "Read each strip at exactly 5 minutes, and have both readers write their numbers before comparing."
+   ],
+   "creative": [
+    "Photograph each strip with a ruler beside it and measure the photographs later, with the labels covered.",
+    "Draw millimetre lines on a clear plastic strip and lay it against the paper, so the lines sit right next to the edge.",
+    "Let a helper mix the strips behind a screen, so neither reader knows which is which until all readings are written."
+   ],
+   "your_turn": "Invent your own way to read the wet edge, using things at home. Test it with two readers on three strips. How much closer together are the readings? Do you think a reading can ever be exactly right?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Test Detective: a card game about fair and unfair tests",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game. A judge reads a short case about a test. The other players decide what went wrong, or whether the test was fair. Then the judge reads the verdict on the back.",
+   "setup": [
+    {
+     "art": "A table with 24 case cards in a face-down pile and five verdict cards laid in a row.",
+     "caption": "1. Cut out the 24 case cards and the 5 verdict cards. Shuffle the cases and lay out the verdict cards."
+    },
+    {
+     "art": "A judge holding a case card up and reading it aloud, while two players write a number on small slips.",
+     "caption": "2. The judge reads the front of a case. Everyone else writes a verdict number on a slip."
+    },
+    {
+     "art": "Slips turned over at the same time, and the judge reading the back of the card.",
+     "caption": "3. Turn the slips over together. The judge reads the back. A matching verdict scores 1 point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 case cards",
+     "items": [
+      {
+       "f": "Case 1. Lakshmi tests whether fertiliser helps her tulsi plants. One pot gets fertiliser and sits on the sunny balcony. The other gets none and sits in the shade. After a month the fertilised plant is taller.",
+       "b": "Verdict 1: more than one thing changed. Fertiliser and sunlight both changed, so nobody can say which one made the plant taller. Fix: put both pots in the same place."
+      },
+      {
+       "f": "Case 2. Irfan drops a rubber ball and a steel ball from the same height onto the same floor. He drops each ball once and says the rubber ball bounces higher, so rubber is bouncier than steel.",
+       "b": "Verdict 3: only one try. A single drop can be a fluke, such as a ball hitting a bump. Fix: drop each ball five times and compare the averages."
+      },
+      {
+       "f": "Case 3. Meera measures how far two toy cars roll. For the red car she measures to its nose. For the blue car she measures to its back wheels.",
+       "b": "Verdict 2: measured in different ways. A car's length is added to one distance and not the other. Fix: measure to the same part of each car."
+      },
+      {
+       "f": "Case 4. Kofi hopes his new idli batter rises more than his old one. He knows which jar is which while he reads the line at the side of each. The new batter reads a little higher.",
+       "b": "Verdict 4: hopes or hidden labels. Kofi may read a fuzzy line a little higher for the batter he hopes will win. Fix: a friend labels the jars A and B and keeps the key."
+      },
+      {
+       "f": "Case 5. Sunita tests how the amount of water changes how many of 10 methi seeds sprout in 5 days. She uses four dishes with 0, 1, 2 and 3 spoons of water, the same seeds, the same cloth and the same shelf. A coin decides the place of each dish. A cousin counts the sprouts without knowing which dish is which.",
+       "b": "Verdict 5: a fair test. Only the water changes, the rest is kept the same, the places are chosen by chance and the counter is blind. A second round would make it stronger, but nothing in it is unfair."
+      },
+      {
+       "f": "Case 6. Anika tests whether a big umbrella keeps more rain off than a small one. She holds a big red umbrella in a light shower and a small blue one in a heavy shower.",
+       "b": "Verdict 1: more than one thing changed. The size of the umbrella and the strength of the rain both changed. Fix: test both umbrellas in the same rain, one after the other, or side by side."
+      },
+      {
+       "f": "Case 7. A shop says its new battery lasts longer. It tests one new battery and one old battery in the same torch. The new one lights the torch 20 minutes longer.",
+       "b": "Verdict 3: only one try. One old battery may simply have been a weak one. Fix: test several batteries of each kind."
+      },
+      {
+       "f": "Case 8. Pooja tests which of two ropes stretches more when a bag hangs from it. She measures the first rope with a ruler in centimetres. She measures the second with her hand-spans.",
+       "b": "Verdict 2: measured in different ways. A centimetre and a hand-span are different sizes, and a hand-span is hard to repeat. Fix: measure both ropes with the same ruler."
+      },
+      {
+       "f": "Case 9. Hari asks if the length of a skipping rope changes how many skips his friend does in one minute. His friend skips with five rope lengths, three tries for each, with a two-minute rest between tries. Hari draws chits to choose the order. The same floor and the same stopwatch are used.",
+       "b": "Verdict 5: a fair test. Only the rope length changes. Each length gets three tries, the rests are the same and chance chooses the order, so a tired friend does not favour one length."
+      },
+      {
+       "f": "Case 10. Gurpreet tests two kinds of paddy seed. He sows the seed his uncle praised in the plot near the well. He sows the other kind in the dry plot far away. The praised seed gives more rice.",
+       "b": "Verdicts 1 and 4 both score. The plots differ in water, so more than one thing changed (1). Gurpreet also chose the better plot for the seed he hoped would win (4). A coin toss for each plot would fix both."
+      },
+      {
+       "f": "Case 11. Mohan wants to know if salt makes ice melt faster. He puts salt on one ice cube in a steel plate. He puts a bigger cube with no salt in a plastic plate. The salted cube melts first.",
+       "b": "Verdict 1: more than one thing changed. Salt, the size of the cube and the plate all changed. Fix: two cubes of the same size in two plates of the same kind, with salt on one."
+      },
+      {
+       "f": "Case 12. Seetha tests if rinsing seeds twice a day helps them sprout. She rinses one moong seed twice a day and does not rinse another. The rinsed seed sprouts first.",
+       "b": "Verdict 3: only one try. One seed each tells almost nothing, because seeds differ from one another. Fix: use ten seeds in each group."
+      },
+      {
+       "f": "Case 13. Bhavna asks which of two paper boats carries more. She counts pebbles into the first boat until it sinks. For the second she adds spoons of sand until it sinks.",
+       "b": "Verdict 2: measured in different ways. Pebbles and spoons of sand are different amounts, and cannot be compared. Fix: use the same load for both, such as pebbles, and count them."
+      },
+      {
+       "f": "Case 14. Ritu thinks her cousin's painting is the best in the school show. She asks five friends to score two paintings out of ten. As she hands over each painting she says, 'This one is my cousin's.'",
+       "b": "Verdict 4: hopes or hidden labels. Her friends know whose painting is whose, and Ritu's hopes may reach them. Fix: hide the names and show the paintings as A and B."
+      },
+      {
+       "f": "Case 15. Isha asks if a steeper ramp makes a toy car roll farther. She uses the same car and floor, four ramp heights and three rolls each. She lets the car go without pushing. She measures from the foot of the ramp every time.",
+       "b": "Verdict 5: a fair test. Only the height changes, every other thing is kept the same, each height has repeats and the measuring is always the same."
+      },
+      {
+       "f": "Case 16. Rahul tests whether music makes basil grow. He plays songs near one plant by the window and plays none near another in the corner. A neighbour waters the first one and Rahul waters the second.",
+       "b": "Verdict 1: more than one thing changed. Music, light and the person who waters all changed. Fix: put both plants in the same spot and water both in the same way."
+      },
+      {
+       "f": "Case 17. Kabir says his lucky pen writes straighter. He writes one line with it and one line with a new pen. He knows which is which. The lucky pen's line is straighter.",
+       "b": "Verdicts 3 and 4 both score. One line each is only one try (3). Kabir also hopes the lucky pen wins and knows which is which (4). Fix: several lines each, judged by someone who does not know which pen made which."
+      },
+      {
+       "f": "Case 18. Latha asks on which window sill a wet handkerchief dries first. She presses the one in the sun with a finger every 10 minutes. She weighs the one in the shade on kitchen scales every half hour.",
+       "b": "Verdict 2: measured in different ways. A finger press and kitchen scales do not say the same thing, and the times of checking differ. Fix: check both in the same way at the same times."
+      },
+      {
+       "f": "Case 19. Dev asks if more pebbles in a plastic bottle slow its roll down a ramp. He uses four pebble amounts, the same bottle and ramp and four rolls for each. A friend fills the bottle behind a screen and draws chits for the order. Dev measures how far it rolls.",
+       "b": "Verdict 5: a fair test. Only the pebbles change, every try is repeated, chance chooses the order and the person measuring does not know the amount."
+      },
+      {
+       "f": "Case 20. Parvati tests which soil holds water best. She pours a cup of water into clay soil in a tall pot. She pours half a cup into sand in a wide pot. More water runs out of the sand.",
+       "b": "Verdict 1: more than one thing changed. The soil, the amount of water and the pot all changed. Fix: use the same amount of water and two pots of the same kind."
+      },
+      {
+       "f": "Case 21. A school stall tests if its new drink sells more. The manager puts the new drink at the front of the stall and the old one at the back, then counts sales.",
+       "b": "Verdicts 1 and 4 both score. The drink and its place both changed (1). The manager also chose the better place for the one she hoped would win (4). Fix: swap the places on different days, or toss a coin."
+      },
+      {
+       "f": "Case 22. Ibrahim says tying a cloth round a sapling stops the sapling wilting. He ties it once, on one sapling, after a hot day. The sapling does not wilt.",
+       "b": "Verdict 3: only one try. There is no second sapling without a cloth to compare, and this sapling may not have wilted anyway. Fix: use several saplings, with and without cloth."
+      },
+      {
+       "f": "Case 23. Ayesha's class tests two kinds of ragi seed in twelve grow bags on a terrace. They toss a coin for each bag to choose the seed. They give every bag the same soil and water. They write the rain and clouds each day. Another class counts the sprouts without seeing the labels.",
+       "b": "Verdict 5: a fair test. A coin shares out hidden differences, the weather is recorded because it cannot be controlled and the counters are blind."
+      },
+      {
+       "f": "Case 24. Sam compares two brands of sticky tape. For brand A he adds coins to a bag until the tape lets go and the bag falls. For brand B he stops adding as soon as the tape starts to peel, before the bag falls.",
+       "b": "Verdict 2: measured in different ways. One tape is measured at the fall and the other at the first peel. Fix: choose one moment, such as the fall, and use it for both."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "5 verdict cards",
+     "items": [
+      "1. More than one thing changed",
+      "2. Measured in different ways",
+      "3. Only one try",
+      "4. Hopes or hidden labels",
+      "5. A fair test"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: 12 rows, one for each case",
+     "items": [
+      "Case 1: judge's name, then each player's verdict number and a tick for a match",
+      "Case 2: judge's name, then each player's verdict number and a tick for a match",
+      "Case 3: judge's name, then each player's verdict number and a tick for a match",
+      "Case 4: judge's name, then each player's verdict number and a tick for a match",
+      "Case 5: judge's name, then each player's verdict number and a tick for a match",
+      "Case 6: judge's name, then each player's verdict number and a tick for a match",
+      "Case 7: judge's name, then each player's verdict number and a tick for a match",
+      "Case 8: judge's name, then each player's verdict number and a tick for a match",
+      "Case 9: judge's name, then each player's verdict number and a tick for a match",
+      "Case 10: judge's name, then each player's verdict number and a tick for a match",
+      "Case 11: judge's name, then each player's verdict number and a tick for a match",
+      "Case 12: judge's name, then each player's verdict number and a tick for a match"
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 case cards and take 12 for this game. The other 12 are for another game. Lay the 5 verdict cards in a row where everyone can see them.",
+    "Players take turns to be the judge, one case each, in a circle. With 2 players each is judge for 6 cases. With 3 players each is judge for 4 cases. With 4 players each is judge for 3 cases.",
+    "The judge reads the front of a case aloud and does not read the back. Every other player writes a verdict number from 1 to 5 on a small slip of paper, and keeps it face down.",
+    "When everyone has written a number, all slips are turned over at the same time. The judge then reads the back of the card.",
+    "A player scores 1 point if their number matches the verdict on the back. When the back lists two verdicts, either number scores.",
+    "A player who wrote a different number may say why. If the judge and the other players accept the reason, that player also scores 1 point. The judge does not score points for judging.",
+    "After 12 cases the game ends. The player with the most points wins. If players tie, they share the win.",
+    "To play alone, read a case, write your number on a slip, then read the back and score 1 point for a match. Try to beat your own score with the other 12 cards next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 case cards and the 5 verdict cards. Shuffle the cases and lay out 12 for this game. Lay the verdict cards in a row. Read the five verdicts together and say what each means in your own words.",
+     "say": "A fair test changes one thing, keeps the rest the same, measures in the same way, repeats and keeps hopes out. Which verdict goes with each of those?",
+     "kid": "Cut out the cards. Read the five verdicts. Say what each one means.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. Keep the cards in an envelope. Paper and a pencil are all that is needed for the slips."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 12 cases. The judge reads each case aloud. Everyone writes a verdict number, then the slips are turned over together. The judge reads the back. Keep the score sheet up to date.",
+     "say": "Which of the four questions does this case fail? Or does it pass them all? Would you defend a different verdict?",
+     "kid": "Read the case. Write a number from 1 to 5. Turn over together. Score 1 point for a match.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can a case be unfair in two ways at once?",
+       "good": [
+        "Yes. A test can change two things and also have a tester who hopes for one result.",
+        "Yes. That is why some cards list two verdicts."
+       ]
+      }
+     ],
+     "parent": "Some cards have two good verdicts. Let your child argue for the one they chose. The game is more about the argument than the points."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the scores. Name the winner. Then choose the case you found hardest, and say what you would change to make it fair.",
+     "say": "Which case fooled you? Which of the four questions do you now ask first?",
+     "kid": "Add up your scores. Pick the hardest case and say how to mend it.",
+     "adult": false,
+     "parent": "Do not make the winner prouder than the one who found the trickiest case.",
+     "think": "Can you make up a case of your own that has two things wrong with it?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Plans, tables and charts (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can plan a test, set out a table and choose a chart that suits the results.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Rohit changes the number of coins in a paper boat and times how long it floats. What does he measure?",
+     "opts": [
+      "The number of coins",
+      "The kind of paper",
+      "How long the boat floats"
+     ],
+     "a": 2,
+     "why": "He changes the number of coins and measures the floating time, which depends on it. The kind of paper is kept the same.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The variable that the tester changes on purpose is called the ____ variable.",
+     "a": [
+      "independent"
+     ],
+     "why": "The independent variable is the one you change. The dependent variable is the one you measure, and its value depends on what you changed.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A prediction should be written after the test, once you know what happened.",
+     "a": false,
+     "why": "False. A prediction written first can be argued with. One written afterwards can be changed to fit the result and shows nothing.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which column heading carries its unit properly?",
+     "opts": [
+      "Distance rolled (cm)",
+      "Distance rolled",
+      "Distance rolled 12"
+     ],
+     "a": 0,
+     "why": "Writing 'cm' once in brackets in the heading tells you what every number below means. Without it, 12 could be metres or centimetres.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a test in order.",
+     "a": [
+      "Write the question and the prediction",
+      "Draw the results table",
+      "Do the test and fill the table",
+      "Draw the graph and say the pattern",
+      "Write what you would improve"
+     ],
+     "why": "The plan and the table come first, so that nothing is forgotten and nothing is changed afterwards. Graph and improvement come only once the numbers are in.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each set of results by the chart that suits it.",
+     "cats": [
+      "Bar chart",
+      "Line graph",
+      "Dot plot"
+     ],
+     "items": [
+      [
+       "How many of 10 seeds sprouted for ragi, moong and methi",
+       "Bar chart"
+      ],
+      [
+       "The height of a bean seedling measured each morning for 10 days",
+       "Line graph"
+      ],
+      [
+       "The lengths of 20 rice grains from one handful",
+       "Dot plot"
+      ],
+      [
+       "The pages in four different notebooks",
+       "Bar chart"
+      ],
+      [
+       "The distance a car rolls when the ramp has 1, 2, 3, 4 and 5 books under it",
+       "Line graph"
+      ],
+      [
+       "Five throws of one paper plane, in metres",
+       "Dot plot"
+      ]
+     ],
+     "a": "as given",
+     "why": "Separate groups with no in-between suit bars. A number that runs on a scale suits a line. A set of repeats of one thing suits a dot plot, which shows every one.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each way of reading or marking a graph to its name.",
+     "pairs": [
+      [
+       "Reading a value between two measured points",
+       "Interpolating"
+      ],
+      [
+       "Reading beyond the last measured point",
+       "Extrapolating"
+      ],
+      [
+       "A measurement far from the others",
+       "An anomalous result"
+      ],
+      [
+       "The gap between one tested value and the next",
+       "The interval"
+      ]
+     ],
+     "a": "as given",
+     "why": "Reading between points is safe because measured points lie on both sides. Reading beyond the last point is only a guess. An odd result is looked into. The interval is the step between tested values.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend's table has no units and no space for odd things. Say two things to add and why.",
+     "lines": 3,
+     "a": "Units in the headings, so every number is read in the same way. A last column called 'what else I noticed', so odd things are written when they are seen.",
+     "why": "A strong answer says the unit is written once in each heading. Odd things are caught when they happen, not remembered later.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why must the tops of the bars in a bar chart not be joined by a line?",
+     "opts": [
+      "Lines are harder to draw",
+      "A line claims in-between values that do not exist",
+      "Bars cannot touch lines"
+     ],
+     "a": 1,
+     "why": "There is nothing halfway between ragi and moong, so a line there would say something false. A line is for numbers on a scale, where in-between values exist.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a line graph for these results. Minutes: 1, 2, 4, 6. Heights in cm: 1, 2, 3, 3.5.",
+     "a": "Time across the bottom with equal steps, so 4 sits twice as far as 2. Height up the side from 0. Crosses at (1, 1), (2, 2), (4, 3) and (6, 3.5), joined by a line, and both axes labelled with units.",
+     "why": "Equal steps matter: 4 minutes must be twice as far along as 2. The line bends flatter, which shows the climbing slowing down.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Two friends disagree about how to draw a class's seed counts.",
+     "views": [
+      {
+       "who": "Dhruv, an imagined friend",
+       "says": "Start the side scale at 0, so the bars are honest about their sizes."
+      },
+      {
+       "who": "Anjali, an imagined friend",
+       "says": "Start the scale at the smallest count, so small differences are easy to see."
+      }
+     ],
+     "ask": "Which would you use? What would you write beside the chart?",
+     "a": "Answers vary. A strong answer says starting at 0 is honest for bars, and starting higher can be used if the break is marked and said aloud. Either way, say where the scale starts.",
+     "why": "Starting at 0 keeps sizes honest. A higher start shows small differences but can mislead, so it must be marked and said.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Ten moong seeds are sown and 7 sprout. What percent sprouted?",
+     "a": "70",
+     "why": "10 seeds is 100 percent, so each seed is 10 percent. 7 seeds is 70 percent.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Starting a bar chart's side scale at 0 keeps the sizes of the bars honest.",
+     "a": true,
+     "why": "True. Bars compare heights, and heights from 0 show the true sizes. A scale that starts higher makes small differences look large.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Turn 'Which toy car is best?' into a question you can test. Name what you change and what you measure.",
+     "lines": 3,
+     "a": "For example: 'How does the height of the ramp change how far the car rolls?' I change the ramp height. I measure the distance rolled in centimetres. I keep the car, the floor and the way I let go the same.",
+     "why": "A testable question says best at what. It names one thing to change and one to measure, so that anyone knows what to do.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why take six readings of the wet edge instead of two?",
+     "opts": [
+      "Six points can show if the climb slows down",
+      "Two readings are never allowed",
+      "Six readings are quicker"
+     ],
+     "a": 0,
+     "why": "Two points can always be joined by a straight line, so they hide the shape. Six points can show if the climb slows down. Taking more readings takes longer, not less time.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Reading graphs and spotting unfairness (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to read graphs, judge tests for unfairness and decide how far a conclusion can go.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A seedling is 4 cm on day 3 and 8 cm on day 7, growing steadily. How tall is she on day 5?",
+     "a": "6",
+     "why": "Day 5 is halfway between day 3 and day 7, so the height is halfway between 4 and 8, which is 6. This is a safe reading, because measured points lie on both sides.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A line goes up steeply and then flattens. What does the flat part mean?",
+     "opts": [
+      "The measuring stopped",
+      "The measured number has nearly stopped changing",
+      "The graph is wrong"
+     ],
+     "a": 1,
+     "why": "A steep line is a fast change and a flat line is almost none. A flat part is a result and not an error. It may mean that the thing being measured has reached a limit for now.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If two groups differ in only one thing, the test is certainly fair.",
+     "a": false,
+     "why": "False. A test also needs the same way of measuring, repeats, and a tester whose hopes cannot tilt the result. One thing changing is only the first of four questions.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each test by its main fault.",
+     "cats": [
+      "More than one thing changed",
+      "Only one try",
+      "Hopes or hidden labels"
+     ],
+     "items": [
+      [
+       "A big strip in warm water against a thin strip in cold water",
+       "More than one thing changed"
+      ],
+      [
+       "A baker reads the line on the jar of her own recipe, knowing which jar it is",
+       "Hopes or hidden labels"
+      ],
+      [
+       "One ball is dropped once and another ball is dropped once",
+       "Only one try"
+      ],
+      [
+       "One pot in the sun with fertiliser against one pot in the shade",
+       "More than one thing changed"
+      ],
+      [
+       "A shop tests one new tube light and calls it better",
+       "Only one try"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each case fails a different question. Two changes mix their causes. One try may be a fluke. A tester who knows the labels may lean towards a hoped-for result.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the result you can trust least to the one you can trust most.",
+     "a": [
+      "One try by someone who hopes to win",
+      "Three tries by the same person",
+      "Three tries with the labels hidden",
+      "The same test repeated by someone else from your written plan"
+     ],
+     "why": "Repeats guard against a fluke. Hidden labels guard against hopes. A different person following your plan guards against a mistake you make every time.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each weak point to the change that helps.",
+     "pairs": [
+      [
+       "My readings were a little late each time",
+       "Film the test and count frames"
+      ],
+      [
+       "I tested only two values of the changed thing",
+       "Use five values spread wide"
+      ],
+      [
+       "The tester knew the labels",
+       "Let a helper hide the labels"
+      ],
+      [
+       "Pot places may have favoured one seed",
+       "Toss a coin for each pot"
+      ]
+     ],
+     "a": "as given",
+     "why": "A good improvement fits its weak point. Late fingers are replaced by a camera. Two values hide the shape. A helper hides the labels. A coin shares out the places.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Two friends ran the same test and got different results. What might this tell us, and what should they do?",
+     "lines": 3,
+     "a": "Nobody has failed. Something may have varied between their homes, such as the paper, the room or how they measured. They should compare their written methods step by step and find the difference.",
+     "why": "A strong answer treats the difference as a clue, not a failure, and looks for a variable nobody had listed.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which sentence is an honest conclusion for a swinging key test?",
+     "opts": [
+      "A longer thread always swings slower anywhere",
+      "A pendulum shows how time works",
+      "In our 5 lengths, 10 swings took longer on longer threads"
+     ],
+     "a": 2,
+     "why": "An honest conclusion stays inside the lengths and the tries that were done. 'Always, anywhere' goes beyond the test. The pendulum sentence says something the test cannot show.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A test can support a prediction without proving it.",
+     "a": true,
+     "why": "True. One test cannot rule out every other explanation. Scientists say 'support' and keep the question open.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Ten seeds are treated alike and seven sprout. Which is the best next question?",
+     "opts": [
+      "What might have been different for the three that did not?",
+      "Was the test pointless because three failed?",
+      "Do seeds always sprout 70 percent everywhere?"
+     ],
+     "a": 0,
+     "why": "The three that did not sprout are a clue, not a failure. They may have been old, deeper, or wetter. Calling the test pointless or turning 7 of 10 into a rule goes beyond the evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "A strip gives an odd reading because it touched the glass.",
+     "views": [
+      {
+       "who": "Sneha, an imagined tester",
+       "says": "Leave that number out of the average, say so, and repeat that try."
+      },
+      {
+       "who": "Walid, an imagined tester",
+       "says": "Keep every number in, and work out the average both ways, with and without it."
+      }
+     ],
+     "ask": "Which would you choose? What would you write beside the number?",
+     "a": "Answers vary. A strong answer says either choice is honest if it is said aloud, and the odd number is never silently rubbed out.",
+     "why": "Both testers keep the odd number visible and give a cause. They differ in whether it leaves the average. What matters is that the reader can see it.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the set-up for a test of how the number of coins changes how long a paper boat floats. Label what stays the same.",
+     "a": "A side view of a bowl of water with a paper boat and coins in it. Labels such as 'same bowl', 'same paper and size', 'same amount of water', 'number of coins: 0, 2, 4, 6, 8' and a clock for the time.",
+     "why": "The diagram records what the numbers cannot: what was kept the same and how the test was set up.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why show ten paper-plane throws as a dot plot and not only as an average?",
+     "lines": 3,
+     "a": "A dot plot shows every throw, so you can see where most sit, how far they spread and if one stands alone. An average hides all of that.",
+     "why": "Two sets of throws can have the same average but very different spreads. Only the dots show it.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A bar chart's side scale should start at ____.",
+     "a": [
+      "0",
+      "zero"
+     ],
+     "why": "Bars show sizes by height. Starting at 0 keeps the heights true.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two bars read 50 and 52 on a scale from 0 to 60. What does the chart show honestly?",
+     "opts": [
+      "One bar is much taller",
+      "The bars cannot be compared",
+      "The bars are almost equal in height"
+     ],
+     "a": 2,
+     "why": "On a scale from 0 the bars look nearly equal, which is honest, because 52 is only a little more than 50. Starting the scale at 49 would make the second bar three times as tall.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Judging evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet tests whether you can judge a test as a whole, and think about what a test can and cannot tell us.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a medicine test, patients and doctors both know who gets the medicine. What may go wrong?",
+     "opts": [
+      "The medicine stops working",
+      "The patients lose count",
+      "Hopes can tilt what people report and read"
+     ],
+     "a": 2,
+     "why": "People who know may feel or read better results without meaning to. Hiding who gets what, from patients and doctors, is called a double-blind test.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Ten pots stand on a balcony. Name two hidden differences between pots that a coin toss would spread out.",
+     "lines": 3,
+     "a": "For example, some pots get more wind than others, and some get more sun at different times of day.",
+     "why": "A strong answer names easy-to-miss differences, such as wind, sun or a draught. A coin shares them among all the groups.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "When a repeat gives a different answer, the first tester has failed.",
+     "a": false,
+     "why": "False. A difference is a clue. Something that varied between the two homes matters, and nobody had listed it.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? More repeats, a wider range, hidden labels, 'I will be more careful'.",
+     "a": "'I will be more careful', because it names no change and nobody can act on it. The others each name a change that can be done.",
+     "why": "A useful improvement says what to change. 'More careful' does not.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in the best order for reading a graph.",
+     "a": [
+      "Check where the scale starts and the units",
+      "Say the pattern in one sentence",
+      "Read a value between two points",
+      "Decide if a reading beyond the last point is safe"
+     ],
+     "why": "Check the scale first, so the picture is not fooling you. Then say the pattern, then use it between points, and be careful beyond the last point.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A scale runs 0, 10, 20, 50, 100 in equal spaces. What is wrong?",
+     "opts": [
+      "Unequal steps in equal spaces bend every line",
+      "Nothing, because it is a number line",
+      "The numbers are too big"
+     ],
+     "a": 0,
+     "why": "Equal spaces must mean equal steps. Here the same space means 10 at first and 30 later, so a straight rise would be drawn as a bend.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each odd count to what to check first.",
+     "pairs": [
+      [
+       "Mustard 4 of 10 and moong 9 of 10, with the mustard from an old packet",
+       "How old the seeds are"
+      ],
+      [
+       "December seeds did worse than May seeds",
+       "The weather, written beside the table"
+      ],
+      [
+       "One seed's plant grew far taller than the rest",
+       "Why, and saving that plant's seeds"
+      ],
+      [
+       "Only 1 of 10 sprouted in every dish",
+       "The soak time and how wet the tissue was"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each odd count points to a different possible cause. Check the easy, common causes first, and write the weather down because it cannot be controlled.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Rewrite as an honest conclusion: 'Newspaper is the best paper.' The test was one tumbler, 10 minutes and tap water.",
+     "lines": 3,
+     "a": "In our test, in tap water, over 10 minutes, water climbed higher on newspaper than on the other papers we tried. We do not know what happens over a longer time or with other papers.",
+     "why": "An honest conclusion names the conditions and the tries, and ends with what the test could not tell us.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is a fair test the only way to know something?",
+     "views": [
+      {
+       "who": "A scientist who tests medicines, an imagined view",
+       "says": "For 'does this change that?', only a fair test can separate cause from chance."
+      },
+      {
+       "who": "A historian of rivers, an imagined view",
+       "says": "For 'what happened long ago?', nobody can rerun it, so we reason from records and clues."
+      }
+     ],
+     "ask": "Which questions suit a fair test, and which do not?",
+     "a": "Answers vary. A strong answer says fair tests suit questions of the shape 'does changing this affect that?', while questions about the past or about right and wrong need other ways of knowing.",
+     "why": "Both views are right for their own kind of question. Knowing which kind you have is part of doing science well.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A seed company's own test says its new seed is best. What would you most want to know?",
+     "opts": [
+      "How big the company is",
+      "Who chose the plots, and did the counters know the labels?",
+      "What colour the packet is"
+     ],
+     "a": 1,
+     "why": "If the company chose the plots and knew the labels, its hopes could lean on the result. A fair test uses chance and blind counting.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "9 of 10 moong seeds and 6 of 10 methi seeds sprouted. By how many percent points did moong beat methi?",
+     "a": "30",
+     "why": "9 of 10 is 90 percent and 6 of 10 is 60 percent. 90 minus 60 is 30 percent points.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a dot plot for these heights in cm: 4, 5, 5, 5, 6, 6, 9. Circle the odd result.",
+     "a": "A number line from 3 to 10. Dots at 4, three stacked at 5, two stacked at 6 and one at 9. The dot at 9 is circled, with a note to look into why it is far from the rest.",
+     "why": "A dot plot shows all seven measurements. The 9 stands alone, so it must be looked into and never rubbed out.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "You time a run with your own finger on a stopwatch. Name the weak point, the change and how it helps.",
+     "lines": 3,
+     "a": "The weak point: my finger is late or early by a different amount each time. The change: film the run and count frames. How it helps: the phone records the moment evenly, so my finger does not matter.",
+     "why": "A full improvement has three parts: the weak point, the change and how the change helps.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Sowing one seed of each crop is enough if the seeds come from a new packet.",
+     "a": false,
+     "why": "False. Each seed is a living being with their own health. Even in a new packet, some seeds may not sprout, so ten tell you much more than one.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "What does a fair test show about a cause? What can nobody yet say about it?",
+     "lines": 4,
+     "a": "A fair test shows that changing only A changes B, every time. Nobody has agreed what a cause is, deep down. We see one thing and then another, and we never see the 'causing' pass between them.",
+     "why": "A strong answer gives the working meaning and also says that science has no final definition of the word cause.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Asha tests if the depth of soil in a pot changes how tall a bean plant grows. What does she measure?",
+   "opts": [
+    "The depth of the soil",
+    "The height of the bean plant",
+    "The kind of bean she sows"
+   ],
+   "a": 1,
+   "why": "She changes the soil depth, so that is the variable she changes. She measures the height, which depends on it. The kind of bean must stay the same. If you chose the depth, you named what she changes and not what she measures.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which question can be tested just as it is written?",
+   "opts": [
+    "Which toy is best?",
+    "Why are carts fun?",
+    "How does the weight in a cart change how far it rolls?"
+   ],
+   "a": 2,
+   "why": "A testable question names one thing to change, the weight, and one thing to measure, the distance rolled. 'Best' and 'fun' do not say what to measure. Try asking 'best at what?'",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Meena finishes a test with three numbers on a scrap and cannot tell which try each came from. What would have prevented this?",
+   "opts": [
+    "A table drawn before the test, with a column for each try",
+    "A bigger pencil",
+    "Doing fewer tries"
+   ],
+   "a": 0,
+   "why": "A table drawn first gives every measurement a place. Fewer tries would mean less evidence, and a bigger pencil does nothing. Next time, draw the headings and the units before starting.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a results table, where does the unit, such as cm, usually go?",
+   "opts": [
+    "After every number in the boxes",
+    "Nowhere, because you remember it",
+    "Once, in the column heading"
+   ],
+   "a": 2,
+   "why": "Writing the unit once in the heading keeps every box a clean number, and everyone reads them the same way. If a unit is not written, a reader may not know whether a number means centimetres or millimetres.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A class counts how many of 10 seeds sprouted for ragi, moong and methi. Which chart suits?",
+   "opts": [
+    "A line graph joining the three crops",
+    "A bar chart with one bar for each crop",
+    "A single average of all three"
+   ],
+   "a": 1,
+   "why": "Ragi, moong and methi are separate groups, with nothing halfway between them. A line would claim in-between crops that do not exist. An average would hide the differences.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A bean seedling is measured every morning for ten days. Which graph shows the change best?",
+   "opts": [
+    "A line graph with the days across",
+    "A bar chart sorted from tallest to shortest",
+    "One average of all ten heights"
+   ],
+   "a": 0,
+   "why": "The days are numbers on a scale, so a line graph shows how the height changes from day to day. Sorting the bars by height destroys the order of the days. One average hides the growing.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A seedling is 5 cm tall on day 4 and 9 cm on day 6. About how tall on day 5?",
+   "opts": [
+    "About 14 cm",
+    "It cannot be read from the graph",
+    "About 7 cm, read between the points"
+   ],
+   "a": 2,
+   "why": "Day 5 lies between two measured days, so the line gives a safe reading near the middle, about 7 cm. 14 cm adds the two heights, which has no meaning. Reading between measured points is allowed.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A line graph of a seedling stops at day 8. Why is reading its height at day 30 risky?",
+   "opts": [
+    "Nothing measured shows what happens after day 8",
+    "Because 30 is a bigger number than 8",
+    "Because the line is too short to see"
+   ],
+   "a": 0,
+   "why": "Beyond the last point you are guessing. The plant may stop growing, fall over or grow faster. Only a new measurement can check. The size of the number is not the problem.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A bar chart's side scale starts at 90, not 0. What should you watch for?",
+   "opts": [
+    "The bars will be too short to see",
+    "Small differences look much bigger than they are",
+    "Nothing, because the numbers are the same"
+   ],
+   "a": 1,
+   "why": "Two bars of 94 and 96 look like one is twice as tall when the scale starts at 90. The numbers are the same but the picture misleads. Check where the scale starts before you believe a bar chart.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Kiran tests which of two stickers lasts longer on a steel bottle. He rinses one bottle daily and never rinses the other. What is unfair?",
+   "opts": [
+    "Using two bottles",
+    "Using steel bottles",
+    "Rinsing is a second thing that changed"
+   ],
+   "a": 2,
+   "why": "Two bottles are needed for a comparison, and steel is fine if both are steel. The unfairness is that rinsing changed as well as the sticker, so nobody can tell which caused the difference.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why toss a coin to decide which pot gets which kind of seed?",
+   "opts": [
+    "Chance shares hidden differences among the pots",
+    "It makes the seeds grow faster",
+    "It saves time"
+   ],
+   "a": 0,
+   "why": "Some pots may sit in more wind or light, and you cannot list every hidden difference. A coin shares those differences out so that no seed kind gets all the luck. It does not change how the seeds grow.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a helper hide which strip is which until all the readings are written?",
+   "opts": [
+    "The strips would dry out",
+    "The reader's hopes cannot tilt the reading",
+    "The helper needs a job"
+   ],
+   "a": 1,
+   "why": "A fuzzy edge may be read a little higher for the paper you hope wins, without you noticing. Hiding the labels removes the chance. The strips do not need hiding to stay wet.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Priya's stopwatch presses were a little late on every run. Which improvement is useful?",
+   "opts": [
+    "Film the run and count frames, so no finger presses",
+    "Be more careful next time",
+    "Do it again and hope for luck"
+   ],
+   "a": 0,
+   "why": "A useful improvement names the weak point, makes a change and says how it helps. Counting frames takes the finger out of the timing. 'Be more careful' gives nobody anything to do.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Three strips read 5.6, 6.0 and 6.3 centimetres, a wide gap. Which improvement helps most?",
+   "opts": [
+    "Rub out the highest strip",
+    "Use only the lowest strip",
+    "Test eight strips, so one odd strip matters less"
+   ],
+   "a": 2,
+   "why": "More strips make the average less dependent on one odd strip, and the spread becomes easier to see. Rubbing out or keeping only one number hides what the strips did.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In a cool flat, 3 of 10 methi seeds sprouted in 5 days. Which conclusion is honest?",
+   "opts": [
+    "Methi never grows in cool weather",
+    "In our flat, 3 of 10 methi seeds sprouted in 5 days",
+    "Methi is a weak crop"
+   ],
+   "a": 1,
+   "why": "An honest conclusion stays inside what was done: this flat, this week, this many seeds. 'Never' and 'weak' go beyond the test. A cool room is a possible cause to test next.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why sow ten seeds of each crop and not one?",
+   "opts": [
+    "One seed may be old or weak, and ten show what usually happens",
+    "Ten seeds make a faster test",
+    "One seed cannot be measured"
+   ],
+   "a": 0,
+   "why": "Each seed is a living being with their own store of food and health. If one fails, you have learnt almost nothing. Ten tell you how many usually sprout.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Neha sows mustard and moong on the same day. 9 of 10 moong sprout and 2 of 10 mustard sprout. What should she check before blaming mustard?",
+   "opts": [
+    "Whether moong seeds are bigger than mustard seeds",
+    "Nothing, because the counts are clear",
+    "Whether the mustard seeds were old or from a different packet"
+   ],
+   "a": 2,
+   "why": "Old or poor seeds are a cause that has nothing to do with the crop. She should check that before saying mustard is hard to grow. Seed size alone does not explain 2 of 10.",
+   "outcome": 7
+  },
+  {
+   "t": "truefalse",
+   "p": "A coin toss can decide which strip goes in which tumbler.",
+   "a": true,
+   "why": "True. A coin has no favourites. It shares hidden differences, such as a warmer spot, among all the groups.",
+   "outcome": 4
+  },
+  {
+   "t": "truefalse",
+   "p": "An odd measurement should be rubbed out so that the graph looks neat.",
+   "a": false,
+   "why": "False. Put a star beside it and look for a cause. If you find a mistake, write it and repeat that try. A missing number is not honest, and an odd result may be the most important one.",
+   "outcome": 5
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Three strips of the same paper reach 5.2, 6.0 and 5.6 centimetres after 10 minutes. Find the average. Then find the range, the gap from the smallest to the largest. Say what the range tells you about how far to trust the average.",
+   "answer": "The average is 5.6 centimetres and the range is 0.8 centimetres.",
+   "explain": "5.2 + 6.0 + 5.6 = 16.8. Then 16.8 ÷ 3 = 5.6. The range is 6.0 - 5.2 = 0.8. A small range means the strips agree, so the average stands for all three. A big range means you should not trust the average without more strips.",
+   "math_unit": "math.data.averages.L5",
+   "how": "e1",
+   "context": "This problem uses invented strip heights to show how three tries become one number and how the spread is measured.",
+   "why_maths": "The average squeezes several tries into one number, and the range says how much it hides."
+  },
+  {
+   "problem": "A bar chart has two bars that stand for 50 and 52. On a scale from 0 the first bar is 50 squares tall. On a scale that starts at 49 the first bar is 1 square tall. How many times as tall as the first bar is the second bar on each scale? Which picture is honest?",
+   "answer": "About 1.04 times as tall on the scale from 0, and exactly 3 times as tall on the scale from 49. The scale from 0 is honest.",
+   "explain": "On the scale from 0, the bars are 50 and 52 squares, and 52 ÷ 50 = 1.04. On the scale from 49, the bars are 50 - 49 = 1 square and 52 - 49 = 3 squares. So the second bar is 3 times as tall. The numbers are the same but the ratio of the bars is changed.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem shows how the same two numbers give very different pictures depending on where the scale starts.",
+   "why_maths": "Bars carry their meaning in their ratios, so a scale that does not start at zero changes the message."
+  },
+  {
+   "problem": "Ravi sows 10 seeds and 7 sprout. Tara sows 30 seeds and 18 sprout. Who has the higher percent? How many sprouted seeds would Tara need out of 30 to match Ravi's percent?",
+   "answer": "Ravi has 70 percent and Tara has 60 percent. Tara would need 21 seeds.",
+   "explain": "Ravi: 7 ÷ 10 = 0.7, which is 70 percent. Tara: 18 ÷ 30 = 0.6, which is 60 percent. 70 percent of 30 is 0.7 × 30 = 21.",
+   "math_unit": "math.fractions.percentages.L5",
+   "how": "p1",
+   "context": "This problem compares two seed counts out of different numbers of seeds.",
+   "why_maths": "Percent lets you compare counts from groups of different sizes."
+  },
+  {
+   "problem": "A paper boat floats for 40 seconds with 0 coins. It floats 36 seconds with 2 coins, 30 seconds with 4 coins and 22 seconds with 6 coins. Does each extra pair of coins cost the same number of seconds? What does this say about the pattern?",
+   "answer": "No. The losses are 4, 6 and 8 seconds. Each extra pair of coins costs more seconds than the one before, so the line bends downward more steeply.",
+   "explain": "40 - 36 = 4, 36 - 30 = 6 and 30 - 22 = 8. The losses grow, so the drop speeds up. A straight line would show equal losses. These numbers are invented to show the method.",
+   "math_unit": "math.data.line-graphs.L5",
+   "context": "This problem uses invented numbers to read the pattern of a line graph from the gaps between its points.",
+   "why_maths": "Comparing the gaps between neighbouring points shows how a line bends, which a single number cannot."
+  }
+ ],
+ "applications": [
+  "New crop varieties in India are tried in many places and over several seasons before farmers are advised to grow them. Soil, rain and heat differ from district to district, so a result from one field is only true for that field.",
+  "When a new medicine or vaccine is tested, a coin or a computer decides who gets which. Often neither the patients nor the doctors know. This is the same trick as hiding the labels on your paper strips.",
+  "The India Meteorological Department keeps records of rain and temperature day by day. Farm scientists lay a year's harvest beside that year's weather to see which weather could explain a good or a poor harvest.",
+  "Newspapers and advertisements draw bar charts. Look at where the side scale starts. A scale that starts high can make a tiny difference look huge.",
+  "A seed packet in a nursery or shop often says what percent of seeds sprouted when it was tested. That percent comes from counting a sample, as you did with ten seeds, though a real laboratory uses many more.",
+  "Two families compare the mileage of two scooters. A fair test uses the same road, the same load and the same fuel. It gives each scooter several runs, not one ride on a different day.",
+  "A school can compare two ways of teaching a lesson. A fair comparison gives both ways to similar classes chosen by chance and measures both with the same quiz. If the quiz is marked by someone who does not know which class is which, hopes cannot tilt the marks."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a bar chart in a newspaper or on an advertisement. Find where the side scale starts. Notice if it starts at zero, and what the bars would look like if it did.",
+   "art": "A newspaper bar chart with a finger pointing to the bottom number on the side scale."
+  },
+  {
+   "text": "Look at the weather page of a newspaper or the weather on a phone. Find a line graph of temperature across a day. Notice where the line is steep and where it is flat, and read a value between two marked hours.",
+   "art": "A phone screen showing a temperature line through a day with a finger touching a point between two hours."
+  },
+  {
+   "text": "At a nursery or a seed shop, read the packet. Look for a percent of seeds that sprout and a date. Notice how old the seeds could be and why that matters when you sow ten.",
+   "art": "A seed packet in a hand, with a printed percentage and a date circled."
+  },
+  {
+   "text": "In a recipe book, look at a recipe that says 'cook for 10 to 12 minutes' or 'a little more if needed'. Notice that the cook has tried the dish many times and found a range, not one number.",
+   "art": "A recipe page with the cooking time range underlined."
+  },
+  {
+   "text": "When a friend says 'I tried it and it worked', ask: how many times, and compared with what? Notice if there was a second thing to compare, such as a plant with no fertiliser.",
+   "art": "Two children talking, one holding up a pot plant, the other with a raised finger and a question mark."
+  },
+  {
+   "text": "At a cricket match or in a score summary, find a run-rate graph or a bar of runs for each over. Notice that the graph's height changes if the picture is drawn taller, though the runs are the same.",
+   "art": "A run-rate graph drawn twice, once short and once tall, with the same numbers."
+  }
+ ],
+ "ask_kids": [
+  "If a friend says a toy is the fastest because it won once, what would you ask them?",
+  "Think of something you want to be true. How could that wish change what you see when you test it?",
+  "What is one thing at home that you could measure many times and watch change? It might be a plant's height or the water in a jar.",
+  "Is there something you believe that you have never tested yourself? Who do you trust to have tested it, and why?",
+  "You drew a line through your points. What is one thing the line says that you did not measure?",
+  "When you did the climbing water test, what did you notice that your table had no place to write?",
+  "If two people do the same test and get different numbers, who is right? What would you ask each of them?",
+  "What is a question about your own life that a fair test cannot answer? How would you still try to find out?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the scientist test the paper strip in three tumblers?",
+   "a": "Because one tumbler can always have a bad day."
+  },
+  {
+   "j": "What did the line graph say to the bar chart?",
+   "a": "'You can stay in your groups. I am going places, and I am not leaving anything out between the points.'"
+  },
+  {
+   "j": "Why did the seed packet say '9 out of 10 will sprout'?",
+   "a": "The tenth seed read the packet and decided to take a holiday."
+  },
+  {
+   "j": "Why was the dot plot never short of company?",
+   "a": "It had a whole crowd of dots, except the one in the corner, who was looking into it."
+  },
+  {
+   "j": "What did the ruler say to the wet strip?",
+   "a": "'Stop climbing! I have run out of numbers to measure you.'"
+  },
+  {
+   "j": "Why did the coin get invited to every science test?",
+   "a": "It had no favourites, and it never said 'I knew that would happen'."
+  },
+  {
+   "j": "A cat jumped on a scientist's results table. What did the scientist write in the last column?",
+   "a": "'What else I noticed: the cat is very sure she is a control variable.'"
+  },
+  {
+   "j": "Why did the fair test refuse to share its secret?",
+   "a": "Because it only changed one thing, and it was already tired of explaining."
+  },
+  {
+   "j": "Why was the graph's scale so grumpy?",
+   "a": "Everyone kept starting it at the wrong place."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A test asks how the amount of water changes a plant's height. What do you change, what do you measure and what do you keep the same?",
+   "a": "I change the amount of water. I measure the height of the plant. I keep the same the plant, the soil and the place."
+  },
+  {
+   "q": "Why do we write the prediction before the test?",
+   "a": "So that we cannot change our guess to fit the result."
+  },
+  {
+   "q": "What is a bar chart for, and what is a line graph for?",
+   "a": "A bar chart is for separate groups. A line graph is for numbers on a scale, where in-between values exist."
+  },
+  {
+   "q": "What does a steep part of a line graph tell you?",
+   "a": "The measured number is changing fast there."
+  },
+  {
+   "q": "What is the safest way to read a value on a line graph?",
+   "a": "Between two measured points. Beyond the last point it is only a guess."
+  },
+  {
+   "q": "What do you do with an odd result?",
+   "a": "Star it, look for a cause and never rub it out."
+  },
+  {
+   "q": "Why do we toss a coin to decide which pot gets which seed?",
+   "a": "Chance shares out the hidden differences between the pots."
+  },
+  {
+   "q": "Name two ways to make a test more trustworthy.",
+   "a": "Repeat it more times, and hide the labels from the person who measures. A wider range or a better tool also help."
+  }
+ ],
+ "warm": {
+  "words": [
+   "GRAPH",
+   "TABLE",
+   "CHART",
+   "CHANCE",
+   "RANGE"
+  ],
+  "quiz": [
+   [
+    "A fair test changes one thing and keeps the rest the same.",
+    true,
+    "That is what makes the result point to one cause."
+   ],
+   [
+    "A bar chart is the best graph for minutes on a clock.",
+    false,
+    "Minutes run on a scale, so a line graph suits them better."
+   ],
+   [
+    "A bar chart should start its side scale at zero.",
+    true,
+    "Bars show sizes by height, and heights from zero are honest."
+   ],
+   [
+    "An odd result should be rubbed out.",
+    false,
+    "Star it and look for a cause. It might be the most important one."
+   ],
+   [
+    "A coin toss can choose which strip goes where.",
+    true,
+    "A coin has no favourites, so hidden differences are shared."
+   ],
+   [
+    "One try is enough if the test was careful.",
+    false,
+    "One try can be a fluke, so repeat it."
+   ],
+   [
+    "Reading a graph between two measured points is safe.",
+    true,
+    "Measured points lie on both sides of the reading."
+   ],
+   [
+    "The tester's hopes can never change a reading.",
+    false,
+    "Hopes can tilt a fuzzy reading without the tester noticing."
+   ],
+   [
+    "A diagram records how a test was set up.",
+    true,
+    "It holds the sizes and positions that a table leaves out."
+   ],
+   [
+    "A line graph joins points where in-between values exist.",
+    true,
+    "That is why the line makes a claim about the in-between."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Bar chart",
+     "Line graph",
+     "Dot plot",
+     "Pencil"
+    ],
+    "Pencil",
+    "The other three are ways of showing results."
+   ],
+   [
+    [
+     "Question",
+     "Prediction",
+     "Plan",
+     "Rubbing out"
+    ],
+    "Rubbing out",
+    "The others come before the test. Rubbing out an odd result is never right."
+   ],
+   [
+    [
+     "Interpolate",
+     "Extrapolate",
+     "Evaluate",
+     "Randomise"
+    ],
+    "Randomise",
+    "The first three are about reading or judging results. Randomise is about choosing by chance."
+   ],
+   [
+    [
+     "Strip",
+     "Tumbler",
+     "Ruler",
+     "Prediction"
+    ],
+    "Prediction",
+    "The other three are things you use in the test. A prediction is a guess you write before it."
+   ],
+   [
+    [
+     "Repeat",
+     "Range",
+     "Interval",
+     "Axis"
+    ],
+    "Repeat",
+    "The others describe a graph or a set of values. Repeat is about doing a test again."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.how-we-know.L5",
+  "title": "What Would We See?",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "NCERT textbooks and e-books",
+   "url": "https://ncert.nic.in/textbook.php",
+   "kind": "website",
+   "why": "Free books from the national board. Look in the science and maths books for graphs, measurements and investigations."
+  },
+  {
+   "title": "Khan Academy: reading graphs and data",
+   "url": "https://www.khanacademy.org/",
+   "kind": "website",
+   "why": "Free lessons and practice. Search inside the site for 'bar graphs', 'line graphs' and 'dot plots'."
+  },
+  {
+   "title": "CK-12",
+   "url": "https://www.ck12.org/",
+   "kind": "website",
+   "why": "Free chapters and practice on data, graphs and the scientific method. Search for 'variables' and 'graphs'."
+  },
+  {
+   "title": "Visvesvaraya Industrial and Technological Museum",
+   "url": "https://www.vitm.res.in/",
+   "kind": "place",
+   "where": "Bengaluru",
+   "why": "A science museum with hands-on displays. Check the website for opening times before going."
+  },
+  {
+   "title": "Nehru Science Centre",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science centre with many hands-on exhibits about measuring and testing. Check opening times first."
+  }
+ ],
+ "videos": [
+  {
+   "title": "What is a fair test? Changing one thing at a time",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 5,
+   "why": "To see a short test where one thing changes and the rest stays the same, with the variables named.",
+   "check": "Not yet found. Find one, watch it, and check that it names the variable you change, the variable you measure and the ones you keep the same."
+  },
+  {
+   "title": "How to draw a line graph and a bar chart from results",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 6,
+   "why": "To watch a graph being drawn step by step, with equal scales and labelled axes.",
+   "check": "Not yet found. Find one, watch it, and check that the bar chart is for groups and the line graph is for numbers on a scale."
+  },
+  {
+   "title": "Hans the clever horse and how a blind test was born",
+   "channel": "to be found",
+   "status": "find-id",
+   "youtube": "",
+   "mins": 6,
+   "why": "To see why a tester's hopes can change a result, and how hiding the labels removes them.",
+   "check": "Not yet found. Find one, watch it, and check the story against the card: Pfungst's finding that Hans read the questioner's tiny movements."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A ruler with millimetres",
+   "kind": "tool",
+   "why": "The strip tests, the rice grains and the paper planes all need centimetres and millimetres. A school ruler costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler+steel",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "a3",
+    "ch1"
+   ],
+   "plan": "A strip of paper marked by holding it against a printed ruler works for centimetres."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "For the rolling marble and the paper planes. A tailor's tape costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e2",
+    "a3"
+   ],
+   "plan": "A string marked every 10 centimetres against a ruler also works."
+  },
+  {
+   "id": "b-marble",
+   "item": "A packet of marbles",
+   "kind": "material",
+   "why": "The rolling test needs a marble that rolls straight. About Rs 20 to 50 for a packet of marbles.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A small rubber ball or a round torch cell with its lid closed. Keep marbles away from under-5s."
+  },
+  {
+   "id": "b-tape-masking",
+   "item": "Paper masking tape",
+   "kind": "material",
+   "why": "Fixes strips to pencils, labels dishes and marks lines on the floor. About Rs 30 to 60 a roll.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "a1",
+    "a3",
+    "p1"
+   ],
+   "plan": "Ordinary sticky tape and a chalk line also work."
+  },
+  {
+   "id": "b-seeds",
+   "item": "Packets of moong, methi and mustard seeds",
+   "kind": "material",
+   "why": "For the ten-seed project. Whole moong, methi and mustard from the kitchen shelf work. A small packet costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=methi+seeds+sprouting",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Kitchen moong, methi and mustard from the dabba work well, if they are fresh and whole."
+  },
+  {
+   "id": "b-stopwatch",
+   "item": "A digital stopwatch (optional)",
+   "kind": "tool",
+   "why": "The strip test and the swinging key need exact times. A phone stopwatch does the job. A simple stopwatch costs about Rs 150 to 300.",
+   "url": "https://www.amazon.in/s?k=digital+stopwatch+sports",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1"
+   ],
+   "plan": "The phone's stopwatch or a wall clock with a seconds hand."
+  },
+  {
+   "id": "b-squared",
+   "item": "A squared notebook or graph paper pad",
+   "kind": "material",
+   "why": "For the line graphs, bar charts and dot plots. About Rs 40 to 80.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "p1"
+   ],
+   "plan": "Plain paper with a ruler-drawn grid works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the Test Detective game",
+   "kind": "printing",
+   "why": "The 24 case cards, 5 verdict cards and the score sheet fit on about 6 pages. About Rs 2 to 5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy each card by hand on small paper squares, or read the cards from a phone screen and write verdicts on slips."
+  },
+  {
+   "id": "b-plastic",
+   "item": "A clear plastic file cover or sheet",
+   "kind": "material",
+   "why": "To make a see-through ruler in the design challenge. About Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=transparent+plastic+file+cover",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "The clear lid of a packet or a thin plastic bag cut flat."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }
