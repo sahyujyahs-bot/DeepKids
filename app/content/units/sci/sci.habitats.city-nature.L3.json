@@ -713,7 +713,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The main investigation is done from a window or balcony, in any season and any weather. The child first guesses which human-made thing nearby (a wire, a ledge, a wall, a lamp, a water tank or tap) is used by the most kinds of living beings. Then the child watches for 10 minutes at three times of day, morning, afternoon and after dark, on two or more days, and tallies each use: who, which thing, and what for. Birds on wires and ledges are seen from nearly every Indian window, so the count is never empty. Plants in cracks and ants on walls count too. Nothing is touched or fed. The roots and the deep truth depend on this count. The lesson's rule for children is never to touch or feed wild animals, and every helping action offered keeps to that.",
+  "note": "Only the deep fields are written here. The main investigation is done from a window or balcony, in any season and any weather. The child first guesses which human-made thing nearby (a wire, a ledge, a wall, a lamp, a water tank or tap) is used by the most kinds of living beings. Then the child watches for 10 minutes at three times of day, morning, afternoon and after dark, on two or more days, and tallies each use: who, which thing, and what for. Birds on wires and ledges are seen from nearly every Indian window, so the count is never empty. Plants in cracks and ants on walls count too. Nothing is touched or fed. The roots and the deep truth depend on this count. The lesson's rule for children is never to touch or feed wild animals, and every helping action offered keeps to that. Routine parts, written from reading and working out on paper, not yet tried at home. The Second Use Count takes two days and needs one after-dark count at a window with a grown-up, and a count with few uses is still a real record. The Sun, shade and leaves test needs a day with sun, and gives smaller differences on a cloudy day. The ant trail needs ants, and a paper-dot game is given for homes with none. No step touches or feeds a wild animal.",
   "main_investigation": "The Second Use Count: from a window, tally which human-made things other living beings use, and what they use each one for, at three times of day.",
   "verify": [
    "Robert Blair 1996: urban exploiters, adapters and avoiders.",
@@ -1025,6 +1025,12 @@
    "meaning": "What a thing is used for. A thing may have different purposes for different living beings.",
    "example": "A lamp's purpose for people is light, and for a gecko it is a place to find food.",
    "art": "A lamp with a person, a gecko and a moth around it."
+  },
+  {
+   "term": "Ecosystem",
+   "meaning": "A community of living beings and the place they share, with the water, soil and air.",
+   "example": "A pond, with its fish, frogs, plants, water and mud, is an ecosystem, and so is a street tree.",
+   "art": "A pond with fish, a frog, reeds and a dragonfly in one picture."
   }
  ],
  "experiments": [
@@ -1094,7 +1100,7 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "Choose a watching spot with a grown-up: a window, a balcony, a rooftop, a gate or a park bench, where you can see a few human-made things such as a wire, a ledge, a wall, a lamp, a tap or a water tank. Rule a tally sheet with five columns: the thing, what people made it for, who used it, what for, and the time of day. Ask your child to guess which thing will have the most users.",
+     "do": "Choose a watching spot with a grown-up. It may be a window, a balcony, a rooftop, a gate or a park bench. From it you should see a few human-made things, such as a wire, a ledge, a wall, a lamp, a tap or a water tank. Rule a tally sheet with five columns: the thing, what people made it for, who used it, what for, and the time of day. Ask your child to guess which thing will have the most users.",
      "say": "Look at the human-made things you can see. Which one do you think the most kinds of living beings use? Why do you think so?",
      "kid": "Choose a spot. Rule a tally sheet with five columns. Say which thing you think will have the most users.",
      "adult": false,
@@ -1107,12 +1113,12 @@
        ]
       }
      ],
-     "parent": "Stay away from balcony rails and roof edges. If you have no window with a view, use a park or street corner with a grown-up, or the stairwell window of a building. Do not touch or feed any wild animal."
+     "parent": "Keep back from rails and edges. If you have no window with a view, use a park or street corner with a grown-up, or the stairwell window of a building. Do not touch or feed any wild animal."
     },
     {
      "id": "s2",
      "mins": 10,
-     "do": "Morning count. Set a timer for 10 minutes. Watch quietly from the same spot, between about 7 and 11 in the morning. Every time a living being uses a human-made thing, write one line: the thing, what it is for in people's lives, who is using it, what they are using it for, and the time. Count birds, squirrels, geckos, ants, and also plants growing from cracks. If nothing happens in a minute, look more closely at walls, wires and cracks.",
+     "do": "Morning count. Set a timer for 10 minutes. Watch quietly from the same spot, between about 7 and 11 in the morning. Every time a living being uses a human-made thing, write one line. Write the thing, what people made it for, who is using it, what they use it for, and the time. Count birds, squirrels, geckos, ants, and also plants growing from cracks. If nothing happens in a minute, look more closely at walls, wires and cracks.",
      "say": "Watch for 10 minutes. Each time a living being uses a human-made thing, write a line. What is a wire for? What is a crow doing with it?",
      "kid": "Watch for 10 minutes. Write a line for each use you see.",
      "adult": false,
@@ -1130,7 +1136,7 @@
     {
      "id": "s3",
      "mins": 10,
-     "do": "Afternoon count. Do the same for 10 minutes from the same spot, between about 3 and 5 in the afternoon, or at another time that is not the morning. Keep adding lines to the same sheet.",
+     "do": "Afternoon count. Do the same for 10 minutes from the same spot. Do it between about 3 and 5 in the afternoon, or at another time that is not the morning. Keep adding lines to the same sheet.",
      "say": "Same spot, a different time of day. Who is here now? Who was here this morning?",
      "kid": "Watch again for 10 minutes. Write a line for each use you see.",
      "adult": false,
@@ -1257,7 +1263,7 @@
     {
      "id": "e2s1",
      "mins": 5,
-     "do": "Choose a morning or late afternoon, and a place with sun and shade. Mark four spots with chalk or paper: A, bare floor or paving in direct sun. B, bare floor or paving in the shade of a wall. C, soil in a pot in the sun. D, the floor or soil under a big leafy plant or tree. Draw the table. If you have no outdoor place, use a sunny patch on the floor by a window, a shady patch, a pot of soil and the floor under a houseplant.",
+     "do": "Choose a morning or late afternoon, and a place with sun and shade. Mark four spots with chalk or paper: A, bare floor or paving in direct sun. B, bare floor or paving in the shade of a wall. C, soil in a pot in the sun. D, the floor or soil under a big leafy plant or tree. Draw the table. If you have no outdoor place, use four indoor spots. They are a sunny patch on the floor by a window, a shady patch, a pot of soil and the floor under a houseplant.",
      "say": "We will measure the heat on four spots. Which do you think will be hottest? Why?",
      "kid": "Mark four spots, A to D. Draw the table.",
      "adult": false,
@@ -1279,7 +1285,7 @@
        ]
       }
      ],
-     "parent": "Do not correct the guess. A thermometer lying in the sun heats up itself a little, so the numbers are not the exact heat of the surface, but the same thermometer is used at every spot, so the order is fair."
+     "parent": "Do not correct the guess. A thermometer lying in the sun heats up a little itself. So the numbers are not the exact heat of the surface. The same thermometer is used at every spot, so the order is fair."
     },
     {
      "id": "e2s3",
@@ -1373,7 +1379,7 @@
     {
      "id": "a1s1",
      "mins": 6,
-     "do": "Ask your child to make 13 cards, one for each living being: house crow, rock pigeon, common myna, black kite, rat, house sparrow, bulbul, palm squirrel, house gecko, small bat, sunbird, hornbill and forest frog. A small drawing and the name on each card is enough. Write the three headings on three sheets.",
+     "do": "Ask your child to make 13 cards, one for each living being. They are the house crow, rock pigeon, common myna, black kite, rat, house sparrow and bulbul. They are also the palm squirrel, house gecko, small bat, sunbird, hornbill and forest frog. A small drawing and the name on each card is enough. Write the three headings on three sheets.",
      "say": "Some living beings do better in a city than anywhere else. Some manage if they find the right corner. Some cannot live in a city at all. Let us make cards and sort them.",
      "kid": "Make 13 cards with a drawing and a name. Write three headings: Thrive, Manage, Leave.",
      "adult": false,
@@ -1467,7 +1473,7 @@
        ]
       }
      ],
-     "parent": "No ants? Use the backup game at the end of the step list. Do not poke the ants or their nest."
+     "parent": "No ants? Use the backup game in step 3. Do not poke the ants or their nest."
     },
     {
      "id": "a2s2",
@@ -1637,7 +1643,7 @@
     {
      "id": "a4s1",
      "mins": 6,
-     "do": "Read the four reasons together. First, a wild animal who is touched feels attacked, and may bite, peck or scratch. Second, germs can pass between wild animals and people. Third, a hand-fed animal loses fear of people and may be punished. Fourth, our food can make animals ill. Say that if a person is bitten or scratched, a grown-up washes the place with soap and running water for many minutes and sees a doctor the same day, and that anyone badly hurt means calling 112 at once.",
+     "do": "Read the four reasons together. First, a wild animal who is touched feels attacked, and may bite, peck or scratch. Second, germs can pass between wild animals and people. Third, a hand-fed animal loses fear of people and may be punished. Fourth, our food can make animals ill. Say that anyone badly hurt means calling 112 at once. If a person is bitten or scratched, a grown-up washes the place with soap and running water for many minutes. Then the person sees a doctor the same day.",
      "say": "We never touch or feed a wild animal. There are four reasons. If a person is badly hurt, we call 112 at once.",
      "kid": "Read the four reasons. Say the rule in your own words.",
      "adult": false,
@@ -1655,7 +1661,7 @@
     {
      "id": "a4s2",
      "mins": 10,
-     "do": "Write five scenes on five cards: a baby bird on the ground, a bat lying on the ground, a snake in the living room, a monkey holding out a hand for a snack, and a squirrel who looks hurt. Take turns. One person reads a card, and the other says what to do. Check the answers: leave a baby bird alone, because a parent is usually close. Keep away from the bat, keep pets away and tell a grown-up. For the snake, everyone leaves the room, shuts the door, and a grown-up calls a snake rescuer or the forest department. Keep the snack and move away from the monkey. Do not pick up the squirrel. Tell a grown-up, who calls a wildlife rescue group.",
+     "do": "Write five scenes on five cards. They are a baby bird on the ground, a bat lying on the ground and a snake in the living room. The last two are a monkey holding out a hand for a snack, and a squirrel who looks hurt. Take turns. One person reads a card, and the other says what to do. Check the answers: leave a baby bird alone, because a parent is usually close. Keep away from the bat, keep pets away and tell a grown-up. For the snake, everyone leaves the room, shuts the door, and a grown-up calls a snake rescuer or the forest department. Keep the snack and move away from the monkey. Do not pick up the squirrel. Tell a grown-up, who calls a wildlife rescue group.",
      "say": "I will read a scene. You tell me what to do. Remember: look, do not touch, tell a grown-up.",
      "kid": "Take turns to read a scene card and say what to do.",
      "adult": false,
@@ -1841,7 +1847,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "With a grown-up, choose a shaded, safe spot where a dish can sit, such as a balcony floor, a window ledge, a terrace corner or a school corner, and where you can watch from a few steps away. Put a flat stone or a few pebbles in the dish, so that bees can land without drowning. Pour in clean water about 2 centimetres deep. Rule your notebook into four columns: what, how many, where and when. Draw the spot. If you have no outdoor spot, choose a park or a street corner and make the record without a dish, as a weekly watch.",
+     "do": "With a grown-up, choose a shaded, safe spot for the dish. It may be a balcony floor, a window ledge, a terrace corner or a school corner. You must be able to watch it from a few steps away. Put a flat stone or a few pebbles in the dish, so that bees can land without drowning. Pour in clean water about 2 centimetres deep. Rule your notebook into four columns: what, how many, where and when. Draw the spot. If you have no outdoor spot, choose a park or a street corner and make the record without a dish, as a weekly watch.",
      "say": "A shallow dish with a stone can give a drink to birds, bees and squirrels. Who do you think will come? How long will it take?",
      "kid": "Choose a spot. Set out the dish with a stone. Rule the notebook.",
      "adult": false,
@@ -1937,7 +1943,7 @@
    "title": "A shade for a street lamp that lights the path and spares the night sky",
    "mins": 30,
    "context": "This is a design problem. A street lamp should light the path for people, but a lamp that shines everywhere pulls moths from flowers and confuses birds and baby turtles. You design a shade for a pretend lamp and test it with a battery torch.",
-   "problem": "Make a shade for a battery torch, a pretend street lamp, that still lights a floor path but sends as little light as you can up the wall and sideways. There is more than one good answer.",
+   "problem": "Make a shade for a battery torch, which is a pretend street lamp. The shade must still light a floor path. It must send as little light as you can up the wall and sideways. There is more than one good answer.",
    "constraints": [
     "Use a battery torch only. Do not use any mains electricity.",
     "The path on the floor must still be lit well enough to see a pencil mark.",
@@ -1969,7 +1975,7 @@
     {
      "id": "ch1s1",
      "mins": 5,
-     "do": "In a dim room, with the curtains closed in the daytime, put the torch on a stack of books at about the height of a child's shoulder, pointing sideways at the wall. Switch it on. Mark on the wall with a pencil how high the light reaches, and measure the lit height in centimetres. Mark a pencil cross on the floor path below, and notice how well it is lit.",
+     "do": "Close the curtains in a room in the daytime, so that it is dim. Put the torch on a stack of books at about the height of a child's shoulder. Point it sideways at the wall. Switch it on. Mark on the wall with a pencil how high the light reaches, and measure the lit height in centimetres. Mark a pencil cross on the floor path below, and notice how well it is lit.",
      "say": "A street lamp shines everywhere. Where does the light go? How high up the wall does it reach? What does that light do to moths and birds?",
      "kid": "Switch on the torch. Measure how high the light goes up the wall. Write the number.",
      "adult": false,
@@ -2037,7 +2043,7 @@
    "creative": [
     "Line the inside of the shade with foil, so that light that would go sideways is sent down onto the path.",
     "Use a softer orange or yellow light, which troubles night animals less than bright white light.",
-    "Make a slit in the shade so that only a stripe of light falls on the path, and a narrow beam lights just the people on it."
+    "Make a slit in the shade, so that only a stripe of light falls on the path. Then a narrow beam lights just the people on it."
    ],
    "your_turn": "Design your own lamp shade from things at home. How much lower did the light on the wall go, and could you still see the path? What would a city need to decide to make all its lamps like this?"
   }
@@ -2132,7 +2138,7 @@
     "Players take turns. On your turn, draw the top card and read it out loud.",
     "If it is a place card, put it under an animal it suits, in the slot for its need. Each slot holds one card. Everyone may help to choose.",
     "If every animal that the card suits already has that slot filled, put the card in the spare pile. Nobody is ever stuck.",
-    "If it is a danger card, take away the card that it names from any animal that it names, and put the removed card in the spare pile. If no animal has a card of that kind to lose, nothing is taken away. Then say one thing that people can do to help.",
+    "If it is a danger card, take away the card that it names from any animal that it names. Put the removed card in the spare pile. If no animal has a card of that kind to lose, nothing is taken away. Then say one thing that people can do to help.",
     "The game ends when the pile is finished. Count how many animals have all four slots filled.",
     "If three or more animals have all four needs, the team wins and the city is a good home. If five or six, the team has done very well. If fewer than three, play again and see how the team can plan better.",
     "Playing alone: draw all the cards one at a time and place them, and try to give at least three animals all four needs.",
@@ -2184,5 +2190,1160 @@
     }
    ]
   }
- ]
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A crow finds a leaking tap, a bin and a big tree in one street. What does this show about the street?",
+   "opts": [
+    "It is a farm for the crow",
+    "It is a habitat for the crow",
+    "It is a wilderness"
+   ],
+   "a": 1,
+   "why": "A habitat gives food, water, shelter and space. The tap, the bin and the tree give the crow these things, so the street is her habitat, though people built it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A habitat gives space to raise young. Which city thing gives a sparrow that space?",
+   "opts": [
+    "A bin full of scraps",
+    "A smooth glass wall",
+    "A hole under a roof tile"
+   ],
+   "a": 2,
+   "why": "A sparrow nests in a hole, such as one under a roof tile or in a nest box. A bin gives food, and a smooth wall gives no hole.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Sparrows live in a city if they find the right corner, but many forest birds cannot. What group are sparrows in?",
+   "opts": [
+    "Urban adapters",
+    "Urban exploiters",
+    "Urban avoiders"
+   ],
+   "a": 0,
+   "why": "Adapters live in cities and outside them. Exploiters do better in cities than anywhere else, such as crows. Avoiders cannot live in a city.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do house crows do so well near people?",
+   "opts": [
+    "They are afraid of forests",
+    "They eat many foods, and city waste feeds them all year",
+    "They only eat fruit"
+   ],
+   "a": 1,
+   "why": "A bird who eats many foods seldom goes hungry, and human food waste does not follow the seasons. A bird who eats only fruit would struggle.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do pigeons nest so easily on window ledges?",
+   "opts": [
+    "Pigeons like noise",
+    "People trained pigeons to live on ledges",
+    "Their wild ancestors nested on cliff ledges"
+   ],
+   "a": 2,
+   "why": "Wild rock doves nest on narrow cliff ledges. To a pigeon, a block of flats is a cliff, so a ledge is a nest place.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A gecko waits beside a lamp at night. What is the gecko waiting for?",
+   "opts": [
+    "Insects drawn to the light",
+    "Sunlight to warm up",
+    "A drink from the lamp"
+   ],
+   "a": 0,
+   "why": "A lamp gathers flying insects, and the gecko has only to run a few steps. The lamp does the work of gathering the gecko's food.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "On the same afternoon, which is true about two roads, one with big shady trees and one with none?",
+   "opts": [
+    "The road without trees is cooler",
+    "The roads are the same",
+    "The road with trees is cooler"
+   ],
+   "a": 2,
+   "why": "Leaves throw shade and give off water that carries heat away. Measured roads with trees were several degrees cooler than roads without.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why are lakes and wetlands among the richest places for wild life in a city?",
+   "opts": [
+    "They are always dry",
+    "They give water, food and shallow edges for many animals",
+    "They have no plants"
+   ],
+   "a": 1,
+   "why": "Herons fish there, dragonflies lay eggs and ducks arrive in winter. Shallow, muddy edges suit wading birds.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a harm that a city brings to birds?",
+   "opts": [
+    "Large clear glass windows",
+    "Leaking taps",
+    "Street trees"
+   ],
+   "a": 0,
+   "why": "Birds cannot see clear glass and many fly into it. Taps and trees help birds.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A street lamp helps a gecko. What does it do to the moths?",
+   "opts": [
+    "Helps them feed",
+    "Nothing",
+    "Pulls them from flowers and from mates"
+   ],
+   "a": 2,
+   "why": "A lamp gathers insects, which feeds the gecko. For the moths, it draws them away from flowers and from finding mates. One lamp can help one animal and harm another.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why should you never hand-feed a monkey?",
+   "opts": [
+    "Monkeys never eat food",
+    "A fed monkey loses fear, snatches and may be punished",
+    "Monkeys should not drink"
+   ],
+   "a": 1,
+   "why": "A hand-fed animal learns to snatch food and bags and is then punished for it. Watching from a distance keeps both safe.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "You find a bat lying on the ground. What should you do?",
+   "opts": [
+    "Keep away, keep pets away and tell a grown-up",
+    "Pick her up gently to help",
+    "Give her water by hand"
+   ],
+   "a": 0,
+   "why": "A bat on the ground may be ill or hurt, and she may carry germs, as any wild animal can. A grown-up can call a wildlife rescue group.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a safe way to help city wild life?",
+   "opts": [
+    "Put out bread by hand for crows",
+    "Set out a shallow water dish with a stone, and change it daily",
+    "Take a baby bird from the ground"
+   ],
+   "a": 1,
+   "why": "A water dish helps without touching or changing what animals eat. A changed dish also stops mosquitoes from breeding. A baby bird usually has a parent close by.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a count of zero matter in a record?",
+   "opts": [
+    "It does not matter",
+    "It shows the counter made a mistake",
+    "It is a real record that shows who was missing"
+   ],
+   "a": 2,
+   "why": "'No sparrows in 15 minutes' tells scientists where sparrows are not, and is as useful as a count of six.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why can people disagree about whether a city is nature?",
+   "opts": [
+    "They use the word 'nature' in different ways",
+    "Cities are not real",
+    "Scientists have measured the answer"
+   ],
+   "a": 0,
+   "why": "Some people use 'nature' to mean everything people did not make, and some to mean everything that living beings do. Science cannot settle a choice of words.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A termite builds a tall mound. A person builds a block of flats. Which is a fair thing to say?",
+   "opts": [
+    "Only the mound is nature, and that is a fact",
+    "Neither was built by an animal",
+    "It depends on how people use the word nature"
+   ],
+   "a": 2,
+   "why": "Both are built by animals, and humans are animals. Whether each is called nature depends on the meaning chosen for the word.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a crow or a rat find food even in the dry months in a city?",
+   "opts": [
+    "Cities have rain all year",
+    "Human food waste does not follow the seasons",
+    "Animals sleep through the dry months"
+   ],
+   "a": 1,
+   "why": "A city throws out food all through the year, so scavengers do not face the empty months that a forest has.",
+   "outcome": 4
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Habitats, city animals and safe watching (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a habitat gives, how some animals use a city and how to watch wild animals safely.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these gives a crow water in a city?",
+     "opts": [
+      "A leaking tap",
+      "A closed lamp",
+      "A brick wall"
+     ],
+     "a": 0,
+     "why": "A drip from a tap gives a crow a drink. A lamp and a wall give no water.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A habitat gives food, water, shelter and ____ to raise young.",
+     "a": [
+      "space"
+     ],
+     "why": "These four things make a place a habitat. A city gives them to many kinds of living beings besides people.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each animal into the group that fits best.",
+     "cats": [
+      "Thrives in cities",
+      "Manages with the right corner",
+      "Leaves cities"
+     ],
+     "items": [
+      [
+       "house crow",
+       "Thrives in cities"
+      ],
+      [
+       "rock pigeon",
+       "Thrives in cities"
+      ],
+      [
+       "house sparrow",
+       "Manages with the right corner"
+      ],
+      [
+       "palm squirrel",
+       "Manages with the right corner"
+      ],
+      [
+       "hornbill",
+       "Leaves cities"
+      ],
+      [
+       "common myna",
+       "Thrives in cities"
+      ]
+     ],
+     "a": "as given",
+     "why": "Crows, pigeons and mynas eat many foods and are not troubled by people. Sparrows and squirrels need the right corner. Hornbills need tall old trees and quiet.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each animal to how it uses a city.",
+     "pairs": [
+      [
+       "crow",
+       "clears scraps at bins and markets"
+      ],
+      [
+       "pigeon",
+       "nests on ledges, which are like cliffs"
+      ],
+      [
+       "gecko",
+       "waits beside a lamp for insects"
+      ],
+      [
+       "ant",
+       "follows a scent trail to crumbs"
+      ],
+      [
+       "small bat",
+       "hunts moths at lamps by echoes"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each has found a food, shelter or hunting place that people built for something else.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A baby bird on the ground usually has a parent close by, so it is best left alone.",
+     "a": true,
+     "why": "True. The parent is usually watching and feeding, and the bird may be learning to fly. Picking her up can take her away from her parent.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "You see a hurt squirrel in a park. What do you do?",
+     "opts": [
+      "Pick her up in a cloth",
+      "Give her water from your hand",
+      "Keep away and tell a grown-up"
+     ],
+     "a": 2,
+     "why": "A hurt wild animal may bite from fear, and germs can pass between animals and people. A grown-up can call a wildlife rescue group.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for how an ant trail forms.",
+     "a": [
+      "A worker ant finds food",
+      "She lays a scent trail on the way home",
+      "Her sisters follow the scent",
+      "A line of ants runs between the food and the nest"
+     ],
+     "why": "No ant gives orders. A worker marks the way with scent, and the others follow it, so the line builds up.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A glass tower, glass-coated string, a water dish, a lamp left on all night.",
+     "a": "A shallow dish of water, because it helps wild life. The other three can harm birds or moths.",
+     "why": "Glass confuses birds, glass string cuts wings and lamps pull moths from flowers. A dish gives a drink and harms nobody.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name one way a city helps wild animals and one way it harms them.",
+     "lines": 2,
+     "a": "A city helps with heat, with food in every season or with few large hunters. It harms with glass, lamps at night, traffic, kite string, plastic or lost lakes.",
+     "why": "A strong answer names one help and one harm, with a short reason for each.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a balcony that is a good home for bees and butterflies.",
+     "a": "Pots of tulsi, marigold, curry leaf or lemon, and a shallow dish of water with a stone. A light that is switched off.",
+     "why": "Flowers feed bees, leaves feed caterpillars, and a dish of water gives a drink.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A weed is a kind of bad plant.",
+     "a": false,
+     "why": "False. A weed is only a plant growing where people did not plan one. Many weeds feed butterflies and bees.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives food and shelter to the most beings on one street?",
+     "opts": [
+      "A new smooth wall",
+      "One large old fig tree",
+      "A car park"
+     ],
+     "a": 1,
+     "why": "A big tree holds nests, fruit, flowers and bark for many birds, squirrels, bats, bees and ants. A wall and a car park give little.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a city part of nature?",
+     "views": [
+      {
+       "who": "A person who protects forests (an imagined view)",
+       "says": "Nature means places with no human mark. If we call a city nature, people may think nothing is lost when a forest is cut."
+      },
+      {
+       "who": "A person who watches city birds (an imagined view)",
+       "says": "Nature is wherever living beings make their lives, and that includes a roadside and a rooftop."
+      }
+     ],
+     "ask": "Which view do you agree with? What would you say to the other person?",
+     "a": "Answers vary. A strong answer says that the word 'nature' is used in two ways, and that science cannot settle which is right. Both people want to care for living beings.",
+     "why": "Both views are real. The choice of the meaning changes what people look after.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "In 15 minutes: crow 6, pigeon 4, sparrow 0, myna 3. How many birds? What does the 0 tell us?",
+     "a": "13 birds. No sparrows were seen, and a zero is a real record.",
+     "why": "6 + 4 + 0 + 3 = 13. A zero shows that sparrows were not there at that time and place, which is useful to scientists.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Animals who do better in cities than anywhere else are called urban ____.",
+     "a": [
+      "exploiters"
+     ],
+     "why": "Crows, pigeons, mynas, kites and rats eat many foods and are not troubled by noise, so they do better near people.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Food, shelter and the city's helps and harms (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to explain how different animals live in a city and to weigh what helps and harms them.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why do the parents of a house sparrow bring soft insects to the chicks?",
+     "opts": [
+      "The chicks cannot digest grain in their first days",
+      "Grain is too costly",
+      "The parents do not eat grain"
+     ],
+     "a": 0,
+     "why": "Chicks need soft food that they can digest, so a sparrow family needs a hole, grain and insects close together.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Moving a leopard far away from a town makes things safer for ever.",
+     "a": false,
+     "why": "False. The moved leopard is frightened in a strange place, and a new leopard soon takes over the empty home. Fewer stray dogs and less open rubbish work better.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each plant or place to who it helps.",
+     "pairs": [
+      [
+       "a tall banyan with hollows",
+       "squirrels, bats and birds"
+      ],
+      [
+       "a muddy, shallow lake edge",
+       "wading birds and frogs"
+      ],
+      [
+       "Calotropis on waste ground",
+       "plain tiger butterfly caterpillars"
+      ],
+      [
+       "a curry leaf pot on a balcony",
+       "common Mormon butterfly caterpillars"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each plant or place gives something that a particular animal needs, such as food for caterpillars or a feeding edge for waders.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into helps city wild life, or harms city wild life.",
+     "cats": [
+      "Helps",
+      "Harms"
+     ],
+     "items": [
+      [
+       "a dish of water in summer",
+       "Helps"
+      ],
+      [
+       "clear glass windows with no marks",
+       "Harms"
+      ],
+      [
+       "plain cotton kite string",
+       "Helps"
+      ],
+      [
+       "filling in a lake",
+       "Harms"
+      ],
+      [
+       "a balcony pot of tulsi",
+       "Helps"
+      ],
+      [
+       "a lamp left on all night",
+       "Harms"
+      ]
+     ],
+     "a": "as given",
+     "why": "Water, flowers and plain string give help. Clear glass, a lost lake and a lamp left on all night take things away.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Concrete and tar soak up the Sun's heat by day and give it out at ____.",
+     "a": [
+      "night"
+     ],
+     "why": "This is why a city is often 1 to 3 degrees Celsius hotter than nearby villages, even after dark.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A sparrow family needs a hole, grain and insects close together. Give one reason sparrows may have become fewer in some cities.",
+     "lines": 2,
+     "a": "Smooth modern buildings have no holes. Sprays and paved ground leave too few soft insects. Grain sold in sealed packets spills less. Scientists still disagree about which matters most.",
+     "why": "A strong answer gives a reason from the lesson and says that the cause is still debated.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw one big tree and label five different living beings that use it.",
+     "a": "A tree with five beings. For example, a parakeet in a hollow, a squirrel eating fruit, a bee at a flower, ants on the bark and a bat in the branches.",
+     "why": "One big tree gives nests, fruit, flowers and bark to many kinds of beings.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is not an insect eater? A gecko, a small bat, a sparrow chick, a flying fox.",
+     "a": "A flying fox, because she eats fruit and nectar. The gecko, small bat and sparrow chick eat insects.",
+     "why": "Flying foxes are large fruit bats. Small bats hunt moths and mosquitoes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a lamp help a gecko and harm a moth?",
+     "opts": [
+      "Lamps are hot",
+      "Moths like geckos",
+      "The lamp gathers insects, so one feeds and others lose flowers"
+     ],
+     "a": 2,
+     "why": "One lamp is a dinner table for a gecko. For the moths it pulls them away from the flowers they need.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A count of zero sparrows in 15 minutes is not a useful record.",
+     "a": false,
+     "why": "False. A zero is real information about where and when sparrows are not found.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A child finds a bat lying on the ground. Write three things that the child does.",
+     "lines": 2,
+     "a": "Keep away. Keep pets away. Tell a grown-up, who calls a wildlife rescue group or the forest department. Do not pick her up.",
+     "why": "A strong answer says never to touch the bat, and to tell a grown-up.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Open rubbish bins feed many crows and rats, and city health officers want covered bins.",
+     "views": [
+      {
+       "who": "City health officers (an imagined view)",
+       "says": "Covered bins and quick collection keep numbers of crows, rats and dogs low and lower the risk of illness."
+      },
+      {
+       "who": "Ecologists who study scavengers (an imagined view)",
+       "says": "Crows and kites clean up food waste for free. A city that lost them would have to pay for the cleaning or live with rotting waste."
+      }
+     ],
+     "ask": "How could a city cover its bins and still keep its scavengers? What would you try?",
+     "a": "Answers vary. A strong answer says that covered bins and quick collection reduce risks. It adds that scavengers still clean up scraps at markets and dumps. Both sides care about a clean city.",
+     "why": "Both views are true. The numbers matter: too many crows and rats cause trouble, and too few leave waste behind.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Crows counted on three days: 8, 5 and 11. How many in all? How many more on day 3 than day 2?",
+     "a": "24 crows in all. 6 more.",
+     "why": "8 + 5 + 11 = 24. 11 − 5 = 6.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A woman says, 'Nature is wherever living beings are making their lives.' What does she think about a city?",
+     "opts": [
+      "The city counts as nature too",
+      "The city is the opposite of nature",
+      "Nature cannot be studied"
+     ],
+     "a": 0,
+     "why": "On her view, a roadside and a rooftop where beings live are part of nature. Others use the word differently.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each habitat need to a city thing that gives it.",
+     "pairs": [
+      [
+       "food",
+       "scraps at a fish market"
+      ],
+      [
+       "water",
+       "a leaking tap"
+      ],
+      [
+       "shelter",
+       "a hollow in an old tree"
+      ],
+      [
+       "space to raise young",
+       "a nest box with a small round hole"
+      ]
+     ],
+     "a": "as given",
+     "why": "A habitat must give all four. A city gives each of them in small pieces.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Weighing views: sparrows, leopards, lakes and nature (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to weigh evidence, to compare views and to decide how to look after city nature.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Many people blame mobile phone towers for fewer sparrows. What does the evidence show?",
+     "opts": [
+      "Towers are the only cause",
+      "Towers sit where holes and insects are few",
+      "Towers help sparrows"
+     ],
+     "a": 1,
+     "why": "Strong signals and few nest holes occur in the same built-up places, and sparrows are common in many towns full of towers. Two things that happen together need not be cause and effect.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "City pigeons are the descendants of wild rock doves who nested on cliff ledges.",
+     "a": true,
+     "why": "True. Tamed rock doves escaped over many centuries, and their descendants are the pigeons of cities, who use ledges as cliffs.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A hornbill needs tall old trees with big hollows. Explain why she avoids a city centre.",
+     "lines": 2,
+     "a": "A city centre has few tall old trees with hollows, little fruit all year round and much noise. The hornbill needs all four of her needs together, and the city gives too few of them.",
+     "why": "A strong answer links the hornbill's needs to what the city lacks.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "People put out grain for pigeons in many Indian cities.",
+     "views": [
+      {
+       "who": "Families who feed birds as an act of compassion (an imagined view)",
+       "says": "Sharing food with other beings is a duty and a joy, and a city is a hard place for animals."
+      },
+      {
+       "who": "Lung doctors (an imagined view)",
+       "says": "The dried droppings and feather dust of very large flocks can cause a serious lung illness in some people."
+      },
+      {
+       "who": "Ecologists who count city birds (an imagined view)",
+       "says": "Heaps of grain raise pigeon numbers far above what the city would feed, and the flocks take over ledges that sparrows and owlets need."
+      }
+     ],
+     "ask": "Which view would you give most weight to? What could be done that respects all three?",
+     "a": "Answers vary. A strong answer says that each side cares for living beings. Options such as a water dish, planting flowers and limiting feeding near homes help without harming. The rule for children stays: never hand-feed wild animals.",
+     "why": "All three views are real. People disagree about what care looks like, and the evidence from bird counts and doctors matters.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into learnt behaviour, or a change passed on to the next generation.",
+     "cats": [
+      "Learnt behaviour",
+      "Passed on to the young"
+     ],
+     "items": [
+      [
+       "Sendai crows drop walnuts at a crossing",
+       "Learnt behaviour"
+      ],
+      [
+       "Montpellier plants make heavier seeds",
+       "Passed on to the young"
+      ],
+      [
+       "monkeys open taps and bags",
+       "Learnt behaviour"
+      ],
+      [
+       "dark moths common in sooty towns",
+       "Passed on to the young"
+      ]
+     ],
+     "a": "as given",
+     "why": "Crows and monkeys copy each other, which is learning. The plants and moths changed their seeds and colours across generations, which is a change passed on.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A snake is found in a living room. What is the safest first step?",
+     "opts": [
+      "Everyone leaves, shuts the door and a grown-up calls a rescuer",
+      "Throw a stick at the snake",
+      "Pick it up with a cloth"
+     ],
+     "a": 0,
+     "why": "A frightened animal is the dangerous one. A trained rescuer or the forest department can move her safely. If a person is bitten, call 112 at once.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Plain cotton string spares the birds and keeps the festival. Why is this a good answer for kite lovers?",
+     "lines": 2,
+     "a": "It keeps the tradition of kites and the joy of the rooftop, and it removes the harm to birds. People do not have to give up the festival to protect the birds.",
+     "why": "A strong answer says that the tradition does not need glass string.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A water dish, a curry leaf pot, a nest box, hand-fed monkeys.",
+     "a": "Bread thrown by hand to monkeys, because it is feeding a wild animal. The other three help without touching or feeding.",
+     "why": "Hand-feeding teaches wild animals to snatch and can get them punished. The other three leave animals free.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a peepal seedling on a wall.",
+     "a": [
+      "A bird eats a fig",
+      "A seed falls in a dropping onto a wall crack",
+      "Dust and rain give a pinch of soil and water",
+      "A seedling grows from the crack"
+     ],
+     "why": "A seed needs only a pinch of dust, some water and light. A bird carries it, and the crack and the rain do the rest.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why might a restored lake with deep stone edges lose its wading birds?",
+     "opts": [
+      "Waders dislike water",
+      "Waders eat stones",
+      "Waders need shallow, muddy, reedy edges"
+     ],
+     "a": 2,
+     "why": "Wading birds, frogs and many fish need shallow edges to feed. A lake built for walkers can lose much of its life.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Science can settle for ever whether a city is nature.",
+     "a": false,
+     "why": "False. It is a question about how we use the word, so science cannot settle it.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Give two different meanings of the word 'nature' and say what each says about a city.",
+     "lines": 2,
+     "a": "One meaning is everything that people did not make, so a city is not nature. The other is everything that living beings do, so a city is a very large nest and is nature.",
+     "why": "A strong answer gives both meanings and says that the choice matters for what we look for in our own streets.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a record page with four columns, what, how many, where and when. Fill in two lines.",
+     "a": "A page with four headed columns and two lines. One line could be 'crow, 6, at the bin by the school, 7 in the morning'. Another could be 'sparrow, 0, on the wall, 4 in the afternoon'.",
+     "why": "A good record says what, how many, where and when. A count of zero is a real record.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "In 15 minutes a child sees 6 crows, 4 pigeons, 3 mynas, 0 sparrows, 2 squirrels. How many are birds?",
+     "a": "13 birds. 2 squirrels.",
+     "why": "6 + 4 + 3 + 0 = 13 birds. The squirrels are mammals, so 2 animals are not birds.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A sparrow chick starves in the nest although the adults find grain. What is the most likely missing thing?",
+     "opts": [
+      "A bigger nest",
+      "Soft insects for the chicks",
+      "More water"
+     ],
+     "a": 1,
+     "why": "Chicks cannot digest grain in their first days, so they need soft insects. Paved ground and sprays can leave too few.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "At 3 in the afternoon, a pavement with no trees reads 38 degrees Celsius and a road with big trees reads 33 degrees Celsius. How many degrees cooler is the road with trees? If a street with trees was 4 degrees cooler on each of 5 afternoons, how many degrees is that in all?",
+   "answer": "5 degrees cooler. 20 degrees in all.",
+   "explain": "38 − 33 = 5. And 4 × 5 = 20. The twenty is only a total of the five differences, not one temperature.",
+   "math_unit": "math.data.bar-charts.L3",
+   "how": "e2",
+   "context": "This problem uses temperatures like those in the Sun, shade and leaves test, to compare a tree-lined road with a bare one.",
+   "why_maths": "Taking one reading from the other gives the cooling effect of trees. A rule of the same difference, repeated, shows how it builds up over many days."
+  },
+  {
+   "problem": "Scientists found that the small animals of one long street clear food worth 60,000 hot dogs in a year. How many hot dogs' worth is that in one month, if the months are equal? How many in a day, if a year has 360 days?",
+   "answer": "About 5,000 a month. Roughly 167 a day.",
+   "explain": "60,000 ÷ 12 = 5,000. 60,000 ÷ 360 is roughly 167, because 360 × 167 = 60,120, which is just over 60,000.",
+   "math_unit": "math.division.division-facts.L3",
+   "context": "This problem splits the yearly work of the ants on one street into months and days.",
+   "why_maths": "Dividing a large yearly total into equal parts shows how much work the ants do in a day, which is easier to picture."
+  },
+  {
+   "problem": "In India's census of 2011, about 31 out of every 100 people lived in towns and cities. How many people out of 100 did not? In a group of 200 people with the same share, about how many live in a town or city?",
+   "answer": "69 out of every 100. About 62 out of 200.",
+   "explain": "100 − 31 = 69. 200 is two lots of 100, so 31 × 2 = 62.",
+   "math_unit": "math.fractions.ratio-and-proportion.L3",
+   "context": "This problem uses the share of Indian people who live in cities, to see how it scales to a bigger group.",
+   "why_maths": "A ratio like 31 in every 100 gives the same share for any bigger group. Scientists use this to plan for the wild life that must live near so many people."
+  },
+  {
+   "problem": "A child counts crows on five mornings and gets 6, 9, 5, 7 and 8. Find the total and the average. Then say if one morning of 12 crows would be a surprise.",
+   "answer": "Total 35. Average 7. A count of 12 would be well above the usual.",
+   "explain": "6 + 9 + 5 + 7 + 8 = 35. 35 ÷ 5 = 7. Most mornings are near 7, so 12 would be an unusual count, and worth asking why.",
+   "math_unit": "math.number-sense.estimation.L3",
+   "how": "e1",
+   "context": "This problem uses five mornings of a crow count, like the Second Use Count, to find the usual number.",
+   "why_maths": "An average shows the usual number, so that a very high or very low count can be spotted. This is how scientists find out whether a bird is rising or falling."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the crow get a job at the market?",
+   "a": "She was brilliant at sorting out the scraps."
+  },
+  {
+   "j": "What did the pigeon say about the tall block of flats?",
+   "a": "'Nice cliff!'"
+  },
+  {
+   "j": "Why do geckos make such good friends?",
+   "a": "They always stick around."
+  },
+  {
+   "j": "How do bats ask for directions?",
+   "a": "'Echo, echo, am I there yet?'"
+  },
+  {
+   "j": "What did the peepal seedling say to the wall?",
+   "a": "'Thanks for the crack. I will make myself at home!'"
+  },
+  {
+   "j": "What did the squirrel say about the telephone cable?",
+   "a": "'My favourite road. No traffic, and it goes all the way to the tree!'"
+  },
+  {
+   "j": "What did the myna say at the leaking tap?",
+   "a": "'Excuse me, I am just here for the drip-in.'"
+  },
+  {
+   "j": "Why was the ant so good at the crumb job?",
+   "a": "She always followed the trail, and so did her five thousand sisters."
+  },
+  {
+   "j": "Why did the moth go to the lamp?",
+   "a": "It heard there was a light snack. The gecko heard the same thing."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What four things does a habitat give?",
+   "a": "Food, water, shelter and space to raise young."
+  },
+  {
+   "q": "Which bird nests on ledges as if they were cliffs?",
+   "a": "The rock pigeon."
+  },
+  {
+   "q": "What should you do if you find a hurt bird or a bat on the ground?",
+   "a": "Keep away, keep pets away and tell a grown-up."
+  },
+  {
+   "q": "What is a scavenger?",
+   "a": "An animal who eats dead animals and leftover food, such as a crow or a kite."
+  },
+  {
+   "q": "How do small bats find their way in the dark?",
+   "a": "They send out high squeaks and listen for the echoes."
+  },
+  {
+   "q": "Which is cooler on a hot afternoon, a street with big trees or a bare street?",
+   "a": "The street with big trees."
+  },
+  {
+   "q": "Why do we never hand-feed a monkey?",
+   "a": "She loses her fear of people, may snatch things and may be punished."
+  },
+  {
+   "q": "What does a tally sheet record?",
+   "a": "What you saw, how many, where and when."
+  }
+ ],
+ "ask_kids": [
+  "What is the most surprising use you have seen a bird or an insect make of something people built?",
+  "Where does a crow get her water in your street?",
+  "Which is the biggest tree you can see from home? Who lives in it?",
+  "If a bat drew a map of your street, what would be the three biggest places?",
+  "What could you add to a window or a balcony that would help city nature without touching any animal?",
+  "Is a city part of nature, or the opposite of nature? Why do you think so?"
+ ],
+ "spotted": [
+  {
+   "text": "Look at a leaking tap, a puddle or a dripping air-conditioner pipe in summer. Notice who comes to drink: a myna, a crow, a bee or a squirrel. Notice at what time of day they come.",
+   "art": "A myna drinking from a dripping tap beside a wall."
+  },
+  {
+   "text": "Look at a street lamp or a wall lamp at night, from a window. Notice the moths, and notice if a gecko or a small bat is nearby. Notice where the gecko waits.",
+   "art": "A lamp at night with moths and a gecko on the pole below."
+  },
+  {
+   "text": "Look at a telephone or electricity cable between a pole and a tree. Notice whether a squirrel or a bird uses it. Notice how the squirrel runs along it with her tail flicking.",
+   "art": "A palm squirrel running along a cable between a pole and a tree."
+  },
+  {
+   "text": "Look at a window ledge, a flyover or a beam under a bridge. Notice pigeons or swifts. Notice the twigs of a nest and the droppings below it.",
+   "art": "Pigeons on a ledge under a flyover with a small nest of twigs."
+  },
+  {
+   "text": "Look at a crack in a wall or a pavement. Notice any plant growing from it, and look for ants on the wall nearby. Notice how little soil the plant has.",
+   "art": "A small peepal growing from a wall crack beside a drainpipe."
+  },
+  {
+   "text": "Walk with a grown-up under a big tree at dusk. Notice the birds returning to roost and, in some places, flying foxes leaving. Notice how many different beings use one tree.",
+   "art": "A big tree at dusk with birds settling and flying foxes setting out."
+  },
+  {
+   "text": "Look at the front of a tall glass building, from the outside, with a grown-up. Notice how the glass looks like sky, and look for stickers or threads that help birds see it.",
+   "art": "A glass building that reflects clouds with small stickers on the glass."
+  },
+  {
+   "text": "On a rooftop, balcony or in a park, look for a patch of wild plants on an empty plot or a corner left alone. Notice the butterflies and grasshoppers that visit.",
+   "art": "An empty plot with tall grasses, yellow flowers and butterflies."
+  }
+ ],
+ "applications": [
+  "On a visit to the coast, look at how the beach lights are placed. Lamps that point down and shine orange spare baby turtles. Chennai's student volunteers have shown for over thirty years what a small group can do.",
+  "If your family flies kites at Uttarayan or Sankranti, choose plain cotton string. It keeps the rooftop festival and spares the birds. Look for the bird rescue camp in your city.",
+  "The East Kolkata Wetlands, about 12,500 hectares, clean the city's waste water in shallow ponds with sunlight, algae and fish. They give the city fish and vegetables, and they were given international protection in 2002.",
+  "Pick one tree near home and look at it once a week for a year. Write down if it has new leaves, flowers or fruit. Ask your teacher about joining SeasonWatch, so that your notes join thousands of others.",
+  "One day in February, count birds for 15 minutes with a grown-up and write a list. You can add it to the national count, and scientists use such lists to see which birds are rising or falling.",
+  "Residents near the Sanjay Gandhi National Park in Mumbai keep the area lit and keep rubbish and stray dogs away. They do not let children walk alone after dark. This lets people and leopards share the space for years."
+ ],
+ "links": [],
+ "videos": [
+  {
+   "title": "How birds and animals use the city: crows, pigeons, kites and geckos",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see city animals using ledges, wires, lamps and bins, with an Indian city as the setting.",
+   "check": "Find a video about urban wild life in India that does not encourage hand-feeding or touching. A parent should preview it."
+  },
+  {
+   "title": "How bats find their way in the dark: echoes",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a small bat sends squeaks and listens for the echoes to catch a moth.",
+   "check": "Find an accurate video on bat echolocation suitable for children. A parent should preview it."
+  },
+  {
+   "title": "Counting birds as citizen science: the Great Backyard Bird Count India",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a child's careful count of birds adds to what scientists know.",
+   "check": "Find a video about bird counts or SeasonWatch in India. A parent should preview it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.habitats.L3",
+  "title": "Everybody Lives Somewhere",
+  "note": "Topic-level song for Habitats L3"
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-binoculars",
+   "item": "Small binoculars, 8 x 21 or similar (optional)",
+   "kind": "tool",
+   "why": "To watch birds from a distance, without any touching or feeding. About ₹400 to ₹900. They make the watching more fun, though they are not needed.",
+   "url": "https://www.amazon.in/s?k=binoculars+for+kids+8x21",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Watch with your own eyes from a window. A phone camera with zoom also works."
+  },
+  {
+   "id": "b-thermo",
+   "item": "A digital thermometer that reads surface temperature, or a simple room thermometer",
+   "kind": "tool",
+   "why": "For the Sun, shade and leaves test. About ₹150 to ₹350. Never use a mercury thermometer.",
+   "url": "https://www.amazon.in/s?k=digital+thermometer+room+kids",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "The back of your fingers, for a second, to feel which spot is hotter, in the morning or late afternoon only."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small battery torch",
+   "kind": "tool",
+   "why": "For the lamp shade challenge. About ₹80 to ₹200. It uses batteries and no mains electricity.",
+   "url": "https://www.amazon.in/s?k=small+led+torch+battery",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A phone torch, held steady by a stack of books."
+  },
+  {
+   "id": "b-orange",
+   "item": "Orange or yellow cellophane, 2 sheets, or orange tissue paper",
+   "kind": "material",
+   "why": "For the orange layer on the lamp shade. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=orange+cellophane+paper",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Orange or yellow paper from a sweet wrapper or a flower wrapper, in thin layers."
+  },
+  {
+   "id": "b-dish",
+   "item": "A clay saucer or a shallow dish for the water dish",
+   "kind": "material",
+   "why": "For the weekly watch. About ₹20 to ₹60. A clay saucer from a pot shop is cheap and cool.",
+   "url": "https://www.amazon.in/s?k=clay+saucer+for+plant+pot",
+   "used_in": [
+    "p1",
+    "a5"
+   ],
+   "plan": "An old steel plate or a plastic tray, scrubbed clean."
+  },
+  {
+   "id": "b-plant",
+   "item": "A curry leaf, tulsi or marigold plant in a pot",
+   "kind": "plant",
+   "why": "To feed caterpillars and bees. About ₹40 to ₹100 from a local nursery.",
+   "url": "https://www.amazon.in/s?k=curry+leaf+plant+live",
+   "used_in": [
+    "a5",
+    "p1"
+   ],
+   "plan": "Any native plant already at home, or a cutting from a neighbour."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A small notebook for records",
+   "kind": "material",
+   "why": "For tally sheets and the weekly record. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=small+notebook+ruled",
+   "used_in": [
+    "e1",
+    "p1",
+    "a2",
+    "a3"
+   ],
+   "plan": "Sheets of paper stapled together."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "About 12 pages of printing at ₹2 to ₹5 a page at a local print shop. The game cards print best on thicker paper.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 36 cards by hand onto small pieces of paper, and do the worksheets on notebook paper."
+  },
+  {
+   "id": "b-book",
+   "item": "A field guide to common Indian birds, or a book about city nature in India, to read from",
+   "kind": "book",
+   "why": "A bird guide helps to name the birds on your street and gives pictures to check. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=field+guide+common+birds+of+india",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1"
+   ],
+   "plan": "Borrow a bird book from a library, or use a school or neighbour's copy."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "e2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "a4",
+   "a5",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
 }
