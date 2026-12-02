@@ -1,0 +1,60 @@
+{
+ "unit": "sci.weather.natural-events.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A 25 cm by 40 cm tray has water 5 mm deep. How many ml? One cubic cm is 1 ml."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Pour from the same height each time, about 10 centimetres above the plate. Expect between 170 and 195 millilitres to reach the bowl, with a little left as a wet film on the plate."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In the largest floods, the soil is already full after days of rain. A 2005 report on forests and floods looked at the evidence. It came from the Food and Agriculture Organization and the Center for International Forestry Research. It found that forests make little difference in such floods."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Reliable worldwide records begin only with satellites, about sixty years ago. Computer models of the future disagree on the number. Most agree that the strongest storms will carry more rain."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Do communities that face shared danger become more caring for good? This is still being studied. Researchers have recorded strong helping after many disasters. They disagree on how long it lasts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "The Arabian Sea has warmed. Studies from the Indian Institute of Tropical Meteorology in Pune report that very strong cyclones there have become more common in recent decades."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "In 1999 a very strong cyclone struck Odisha and about 10,000 people died. In 2013 another very strong cyclone struck the same coast and fewer than 50 died. What changed? In this lesson you learn how cyclones, floods, landslides and droughts happen, using safe models on a tray and on paper. You also learn the steps that keep people and other animals safe, and see how warnings, planning and neighbours change what an event does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Heavy rain events have become more frequent over most land regions. They have also become more intense. The share of very strong cyclones has probably risen. Human-caused warming is the main driver."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.b",
+   "value": "NEVER. Families often have little choice about where they live. The useful question is what was missing, such as a warning or a shelter."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Tarun Bharat Sangh, a group in Rajasthan, worked with villagers to rebuild hundreds of johads, small earth dams that hold rain. Wells in the area filled again, and the Arvari river now flows all year."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Houses on bamboo stilts in Assam, called chang ghar, let the yearly flood flow underneath. In Meghalaya, living root bridges of rubber fig trees stay standing through the monsoon."
+  }
+ ]
+}

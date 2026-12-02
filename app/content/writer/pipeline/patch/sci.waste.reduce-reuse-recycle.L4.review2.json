@@ -1,0 +1,40 @@
+{
+ "unit": "sci.waste.reduce-reuse-recycle.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2015 Jenna Jambeck and her colleagues combined waste records from many coastal countries. They estimated that between about 5 and 13 million tonnes of plastic reached the oceans in the year 2010."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "Factories and cities should copy these loops, so that every used thing becomes the start of something else. Critics answer that no human loop is perfect. Every round loses some material and needs energy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Much waste is decided at the drawing board. A torch glued shut must be thrown away when one part fails. The same torch held by screws can be opened and mended. Engineers who think about waste ask questions early. Can this be refilled? Can one material be used in place of three? Will a scrap dealer want it afterwards? Some engineers find a use for waste that nobody wants. Rajagopalan Vasudevan, a chemistry professor in Madurai, worked out how to shred waste plastic and coat hot stone chips with it. The chips are then mixed in bitumen, the black binder of roads. Since about 2002, many thousands of kilometres of road in India have been laid this way."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Air measurements near rubbish fires show high levels of tiny specks that can enter the lungs. Doctors link such smoke to coughs and breathing illness. This is why India's waste rules of 2016 ban open burning."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.2",
+   "value": "REUSE: use the same thing again, as it is."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "In Pune, waste pickers themselves own and run the SWaCH cooperative. A family can help by handing over dry waste that is clean and sorted."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "A road near you may already hold plastic. Rajagopalan Vasudevan, a chemistry professor in Madurai, found a way to coat hot stone chips with shredded waste plastic. The chips are then mixed into road tar, and the method has spread across India since about 2002."
+  }
+ ]
+}

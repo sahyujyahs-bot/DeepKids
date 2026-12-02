@@ -1981,6 +1981,7 @@ Object.assign(ACT, {
   },
   pacego(b, e, a, k) {
     navPush();
+    tab = "week";
     ui.seg = { ...(ui.seg || {}), week: "family" };
     sfx("flip");
     render();

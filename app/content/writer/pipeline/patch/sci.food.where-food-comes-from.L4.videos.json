@@ -1,0 +1,8 @@
+{
+ "unit": "sci.food.where-food-comes-from.L4",
+ "ops": [
+  {"op": "set", "path": "videos.0", "value": {"title": "How Rice Is Produced and Harvested | Explained for Kids", "channel": "Whimsy Wonders", "mins": 5, "youtube": "T1JVFZRat7M", "why": "To see the steps from sowing to harvest of rice, in simple words a child can follow."}},
+  {"op": "set", "path": "videos.1", "value": {"title": "3D Paddy Processing Animation | Parboiling of Paddy | Rice Milling Process", "channel": "EFFE Animation", "mins": 5, "youtube": "HQhbZPzkGFc", "why": "To see how paddy becomes rice in a mill, shown as a clear animation."}},
+  {"op": "set", "path": "videos.2", "value": {"title": "Saving India's traditional rice varieties", "channel": "BBC News", "mins": 3, "youtube": "GqKTealvO24", "why": "To meet the people who keep old kinds of rice alive by saving their seeds."}}
+ ]
+}

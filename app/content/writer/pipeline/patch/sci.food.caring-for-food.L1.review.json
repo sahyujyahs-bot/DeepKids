@@ -1,0 +1,20 @@
+{"unit":"sci.food.caring-for-food.L1","ops":[
+{"op":"set","path":"explanations.8.description","value":"A crow, a dog or a cow may eat what you leave. But their bodies are not like yours. Chocolate, grapes and onions can make a dog very ill. Salty, spicy and oily food is hard on birds. Cooked and salty leftovers are not good for street dogs and cows either, so we do not put them out. Ask a grown-up before you feed any animal. Never put food out inside a plastic bag. A hungry cow may swallow the bag with the food, and the plastic stays in her stomach. Put plain food in a bowl or on a leaf, and wash your hands after."},
+{"op":"append_text","path":"explanations.9.description","text":" The Sun heats the ground, and the ground sends some of that heat back up. Methane catches some of it on the way out."},
+{"op":"set","path":"explanations.11.description","value":"Waste does not start at your plate. Grain gets wet in the rain. Tomatoes get squashed in a lorry. Mangoes all ripen in the same few weeks. So people learned to save extra food. Much of this knowledge was kept and passed on by women in their kitchens and yards. They dried food in the Sun. The microbes who spoil food need water. Dry food gives them none, so it keeps."},
+{"op":"set","path":"challenging.2.who","value":"Readers of the 2024 United Nations Food Waste Index who take its household figures as the whole story"},
+{"op":"set","path":"games.0.flow.2.check.q","value":"What is the same about the cards on the 'Not saved' mat?"},
+{"op":"set","path":"games.0.flow.2.check.options","value":["Each is made of rice","Each was eaten from, left in the heat or smells odd","Each is a food nobody likes"]},
+{"op":"set","path":"games.0.flow.2.check.a","value":1},
+{"op":"set","path":"games.0.flow.2.check.why","value":"Food from an eaten plate, food left out in the heat and food that smells odd are not saved. Microbes grow fast in them, so a grown-up does not keep them for the next meal."},
+{"op":"set","path":"activities.1.flow.0.ask.0.q","value":"Here is the second riddle. I hang on a tree in summer. I am green and sour when young, and yellow and sweet when ripe. Who am I?"},
+{"op":"set","path":"activities.1.flow.0.ask.1.q","value":"Here is the third riddle. I am white and thick. A spoon of me cools a spicy meal. I am made when milk sets. Who am I?"},
+{"op":"set","path":"worksheets.0.items.1.items","value":["A shop sells the atta","Wheat grows in a field","A cook cooks the chapati","A mill grinds the grain into atta"]},
+{"op":"set","path":"worksheets.1.items.4.items","value":["It feeds a new plant","A peel is put in the pot with soil","It turns dark and crumbly","Worms and tiny living beings eat it"]},
+{"op":"set","path":"worksheets.1.items.3.why","value":"Drying and pickling keep food for months. Cooks, many of them women in their kitchens, worked this out long ago."},
+{"op":"set","path":"jokes.1.a","value":"It heard the worms were hiring!"},
+{"op":"set","path":"jokes.2.j","value":"Who is faster at lunch, your eyes or your tummy?"},
+{"op":"set","path":"jokes.2.a","value":"Your eyes! They fill your plate in one second, while your tummy is still putting on its shoes."},
+{"op":"set","path":"jokes.4.j","value":"Why did the ant feel like a weightlifter?"},
+{"op":"set","path":"jokes.4.a","value":"She carried a grain of rice bigger than her head!"}
+]}

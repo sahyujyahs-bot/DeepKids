@@ -1,0 +1,5 @@
+{"unit": "sci.weather.natural-events.L4", "ops": [
+ {"op": "set", "path": "videos.0", "value": {"title": "Formation Of A Tropical Cyclone", "channel": "ClickView", "mins": 4, "youtube": "UKL9NIxLIIE", "why": "To see how warm sea water and rising air start a cyclone, and why it spins and has a calm eye."}},
+ {"op": "set", "path": "videos.1", "value": {"title": "Explainer: How India Drastically Cut Storm Fatalities | From 1999 Odisha Super Cyclone To 2026", "channel": "India Today", "mins": 4, "youtube": "s7VrRBzbgaw", "why": "To see how warnings, early moves to shelters and planning cut the death toll in Odisha over the years."}},
+ {"op": "set", "path": "videos.2", "value": {"title": "Landslides: How Gravity Moves Earth and Rock Down Slopes", "channel": "Lumina Learning", "mins": 2, "youtube": "ZU6QsMvMWrs", "why": "To see how gravity pulls soil and rock down a slope, and how rain can make the slope give way."}}
+]}
