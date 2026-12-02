@@ -19,7 +19,7 @@ function ink(c, d, o = {}) {
   const col = o.col || INK, w = o.w || 1.4, p = o.p == null ? 1 : o.p, q = P(d), r = rng(o.seed || 7);
   if (p <= 0) return;
   c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
-  c.shadowColor = o.gcol || col; c.shadowBlur = o.glow == null ? 5 : o.glow;
+  c.shadowColor = o.gcol || col; c.shadowBlur = o.glow == null ? 1.5 : o.glow;
   for (let i = 0; i < (o.pass || 2); i++) {
     c.save(); c.translate((r() - .5) * 1.6, (r() - .5) * 1.6);
     c.globalAlpha = (o.alpha == null ? 1 : o.alpha) * (i ? .5 : 1); c.lineWidth = w * (i ? .55 : 1); c.strokeStyle = col;
