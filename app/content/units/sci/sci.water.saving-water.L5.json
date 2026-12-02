@@ -1258,7 +1258,7 @@
     },
     {
      "art": "Two piles of cards beside the row of tanks.",
-     "caption": "2. Shuffle the 8 weather cards for a normal year, and shuffle the 12 event cards. Put both piles face down."
+     "caption": "2. Stack the 8 weather cards in order, round 1 on top, and shuffle the 12 event cards. Put both piles face down."
     },
     {
      "art": "A parent and a child at a table with the tanks and a score sheet.",
@@ -1286,7 +1286,7 @@
       "Weather, round 4. Rain: 2 tokens for every tank.",
       "Weather, round 5. No rain this round.",
       "Weather, round 6. No rain this round.",
-      "Weather, round 7. Rain: 1 tokens for every tank.",
+      "Weather, round 7. Rain: 1 token for every tank.",
       "Weather, round 8. No rain this round."
      ]
     },
@@ -1297,7 +1297,7 @@
       "Dry-year weather, round 1. Rain: 2 tokens for every tank.",
       "Dry-year weather, round 2. Rain: 3 tokens for every tank.",
       "Dry-year weather, round 3. Rain: 3 tokens for every tank.",
-      "Dry-year weather, round 4. Rain: 1 tokens for every tank.",
+      "Dry-year weather, round 4. Rain: 1 token for every tank.",
       "Dry-year weather, round 5. No rain this round.",
       "Dry-year weather, round 6. No rain this round.",
       "Dry-year weather, round 7. No rain this round.",
@@ -1364,7 +1364,7 @@
     }
    ],
    "rules": [
-    "Lay the four tank mats in a row. Each tank holds up to 6 tokens. Put 2 tokens in each tank. Keep the other tokens in a heap beside the mats. Shuffle the weather cards and the event cards.",
+    "Lay the four tank mats in a row. Each tank holds up to 6 tokens. Put 2 tokens in each tank. Keep the other tokens in a heap beside the mats. Stack the weather cards in order, with round 1 on top. Shuffle the event cards.",
     "With 2 players, each looks after 2 tanks. With 3 players, one looks after 2 tanks. With 4 players, each looks after 1 tank. You are one team.",
     "Each round has five steps. Step 1: turn over a weather card. Every tank receives the rain tokens, filling Tank A first. Tokens that do not fit in a tank spill into the next tank down. Tokens that spill from Tank D are lost.",
     "Step 2: turn over an event card and do what it says. Silt lowers a tank's holding to 4 tokens, and any extra tokens spill down at once. A leak takes 1 token from that tank at the end of each round.",
@@ -1379,11 +1379,11 @@
     {
      "id": "g1s1",
      "mins": 6,
-     "do": "Cut out the cards from the printed sheet, or write them on paper slips. Lay out four paper mats for Tank A to D, and put 2 tokens in each. Shuffle the weather cards and the event cards.",
+     "do": "A grown-up cuts out the cards from the printed sheet, or writes them on paper slips. Lay out four paper mats for Tank A to D, and put 2 tokens in each. Stack the weather cards in order, round 1 on top, and shuffle the event cards.",
      "say": "Each tank is a village, and the extra water from each tank runs down to the next. If a village wastes water, who loses?",
-     "kid": "Cut out the cards. Lay out four tanks. Put 2 beans in each.",
+     "kid": "Ask a grown-up to cut out the cards. Lay out four tanks. Put 2 beans in each.",
      "adult": false,
-     "parent": "A grown-up cuts the cards if the child is under 8. Dried beans or paper squares are the tokens. Keep small beans away from children under 5. If you have no printer, write the cards on paper. The game shows how a chain of tanks works, where the overflow of each tank goes to the next village.",
+     "parent": "The grown-up always does the cutting, because it needs scissors. Dried beans or paper squares are the tokens. Keep small beans away from children under 5. If you have no printer, write the cards on paper. The game shows how a chain of tanks works, where the overflow of each tank goes to the next village.",
      "think": "Is the village at the top of the slope more important than the one at the bottom?"
     },
     {
@@ -1720,8 +1720,8 @@
    ],
    "materials": [
     {
-     "item": "4 clear plastic cups or the cut bottoms of bottles",
-     "qty": 4
+     "item": "6 clear plastic cups or the cut bottoms of bottles (rinse and reuse a cup once its water has been looked at)",
+     "qty": 6
     },
     {
      "item": "2 tablespoons of soil",
@@ -2106,7 +2106,7 @@
     {
      "id": "a3s1",
      "mins": 8,
-     "do": "Do this over a tray or in a bathroom. Stack the books against one side of the tub, like stairs, with the largest at the bottom and smaller ones above. Add water until the water just covers the lowest step. This is the wet season, and the water is high.",
+     "do": "Do this over a tray or in a bathroom. Stack the books against one side of the tub, like stairs, with the largest at the bottom and smaller ones above. Add water until it comes up to just below the top step. This is the wet season, and the water is high.",
      "say": "In a stepwell, the water is high after the monsoon. Where would you stand to reach the water now?",
      "kid": "Build book stairs in the tub. Fill with water to the top step.",
      "adult": false,
@@ -2429,7 +2429,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Choose the bucket and put a label on it: reuse bucket, not for drinking. Decide what water to catch. Rinse water from rice, dal and vegetables is good. Water from the first minute of a tap before it runs warm or cold is good too. Water with soap, oil or salt in it should not go on food plants. Make a table with a column for each day and a column for where the water went.",
+     "do": "Choose the bucket and put a label on it: reuse bucket, not for drinking. Decide what water to catch. Rinse water from rice, dal and vegetables is good. So is the first litre from a tap while you wait for it to run cool. Water with soap, oil or salt in it should not go on food plants. Make a table with a column for each day and a column for where the water went.",
      "say": "What water goes down the drain in your home that could be used twice? Where could it go next?",
      "kid": "Label a bucket. Choose the water to catch. Draw a table for 7 days.",
      "adult": false,
@@ -2460,7 +2460,7 @@
        ]
       }
      ],
-     "parent": "A day with no water caught is a real result. If the bucket smells, empty it and rinse it. If you forget a day, write 'missed' and carry on. A week is long enough to see a pattern. The numbers say nothing about who is a better family."
+     "parent": "A day with no water caught is a real result. If the bucket smells, empty it and rinse it. If you forget a day, write 'missed' and carry on. A week is long enough to see a pattern. The numbers say nothing about who is a better family. A grown-up lifts and empties a full bucket. Wash your hands with soap after touching the bucket water."
     },
     {
      "id": "p1s3",
