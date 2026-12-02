@@ -1,0 +1,714 @@
+{
+ "id": "sci.habitats.lands-and-lives.L4",
+ "title": "Different lands, different lives: the plains, deserts, coasts and mountains of India",
+ "level": 4,
+ "summary": {
+  "text": "In Leh, high in the mountains, houses have flat mud roofs. In Kochi, beside the sea, roofs are steep and tiled. Why would people build so differently in one country? In this lesson you test how a roof sheds rain, and you follow that idea through four kinds of land: plains, deserts, coasts and mountains. You find how each land shapes food, clothes, houses, festivals and art, and where the people themselves do the choosing.",
+  "art": "Four small scenes in a row: a wheat field on a plain, a sand dune with a khejri tree, a beach with a fishing boat and coconut palms, and a snowy mountain with stepped fields."
+ },
+ "intro": {
+  "hook": "Look at your plate at your next meal. Pick one thing on it, such as rice, roti, fish, dal or curd. Where did it grow or live? Could it have grown on a snowy mountain? In a desert? What do you notice? What do you wonder?",
+  "text": "Most of what a family eats, wears and builds with began as an answer to the land around them. Rice needs standing water. Wheat needs a cool, dry winter. Coconut palms need heat and damp air. India has high mountains, wide plains, dry deserts and a very long coast, so India has many answers. Today you will test one of them with a card roof and a cup of water.",
+  "art": "A steel plate with rice, sambar, a piece of fish and a roti, with thin dotted lines leading from each food to a small picture of the land that grew it."
+ },
+ "outcomes": [
+  "I can name four landforms of India (plains, deserts, coasts and mountains) and say what each is like.",
+  "I can explain how a land's height, water, heat and cold shape the food, clothes and houses of the people who live there.",
+  "I can describe life on the Amritsar plains, and say why makki di roti, sarson da saag and lassi are eaten there.",
+  "I can test how the slope of a roof changes how much rain runs off, and use the result to explain roofs in different lands.",
+  "I can compare the four lands in a table: trees, animals, houses, clothes, food, festivals and art.",
+  "I can give reasons why no land and no way of life is better than another, and credit the knowledge of the people of each land.",
+  "I can design a land of my own by mixing features, and explain its benefits and its difficulties.",
+  "I can give two views on whether the land decides how people live."
+ ],
+ "explanations": [
+  {
+   "concept": "A landform is the shape of the land, and India has many",
+   "status": "defined",
+   "definition": "A landform is a natural shape of the Earth's surface, such as a mountain, a plain, a desert or a coast.",
+   "description": "Stand anywhere and look around. The land may be flat, or it may rise steeply. It may be wet or dry. It may end at the sea. These natural shapes are called landforms. India has four that this lesson looks at closely. In the north stand the Himalaya, the highest mountains on Earth. Below them lie wide, flat plains. In the west is the Thar Desert. Along three sides runs the coast, where land meets sea. These four are not the whole of India. There are also plateaus, which are high flat lands such as the Deccan, and there are islands, forests and wetlands.",
+   "examples": [
+    "Chennai, Kochi, Mumbai and Puri are on the coast.",
+    "Amritsar, Patna and Thanjavur are on plains.",
+    "Jaisalmer is in the Thar Desert. Leh is in a cold desert high in the mountains.",
+    "Ooty in the Nilgiris and Shimla in the Himalaya are in mountains.",
+    "Bengaluru and Hyderabad are on the Deccan plateau."
+   ],
+   "perspectives": [],
+   "one_view": "Geographers agree on what these landforms are and where they lie in India. Where exactly one ends and the next begins has its own card.",
+   "art": "A simple outline map of India with the Himalaya, the northern plains, the Thar Desert, the Deccan plateau and the two coasts shaded in different colours.",
+   "context": "This card names the four kinds of land in the lesson and says honestly that India has more than four."
+  },
+  {
+   "concept": "Three things about a land shape daily life most: its height, its water, and its heat and cold",
+   "status": "defined",
+   "definition": "Height above the sea, the amount of rain and the range of temperature are the main features of a land that plants, animals and people must answer.",
+   "description": "Compare four places. Kochi is at the level of the sea and gets about 300 centimetres of rain in a year. Amritsar is on a plain and gets about 70 centimetres. Jaisalmer, in the Thar, gets less than 20 centimetres. Leh is about 3,500 metres above the sea and gets about 10 centimetres. Rain decides what can grow. Height decides how cold the air is. Heat and cold decide what a body needs from clothes and walls. Know these three things about a place, and you can already guess a good deal about its fields, its roofs and its food.",
+   "examples": [
+    "If all of Kochi's yearly rain stayed where it fell, the water would be deeper than a tall grown-up. Leh's would not cover your ankle.",
+    "In the Thar a summer afternoon can pass 45 degrees Celsius. In Ladakh a winter night can fall below minus 20.",
+    "Mawsynram in Meghalaya gets about 1,100 centimetres of rain in a year, among the highest in the world."
+   ],
+   "perspectives": [],
+   "one_view": "Height, rain and temperature are measured every day by weather stations, so there is one honest view of these numbers.",
+   "art": "Four tall measuring jars side by side labelled Kochi, Amritsar, Jaisalmer and Leh, filled with water to show each place's yearly rain.",
+   "context": "This card gives the three measurements that explain most of what follows in the lesson."
+  },
+  {
+   "concept": "The plains: flat land built by rivers, where the soil is deep",
+   "status": "defined",
+   "definition": "A plain is a wide stretch of flat, low land. India's great northern plains were built from fine soil carried down by rivers.",
+   "description": "Rivers that start in the Himalaya carry fine grains of rock and soil, called silt. When a river reaches flat land, the water slows down and drops its silt. Flood after flood, over a very long time, the rivers Indus, Ganga and Brahmaputra laid down a plain that runs across the whole north of India. In places the silt is more than a kilometre deep. Flat land holds water, is easy to plough and is easy to build roads on. So plains can feed and hold a great many people. The same rivers also flood, and a flood can take a year's crop and many homes.",
+   "examples": [
+    "The plain of the Ganga is one of the most crowded farming regions on Earth.",
+    "In Tamil Nadu the river Kaveri built a wide delta of silt around Thanjavur, which grows so much paddy that people call it the rice bowl of the state.",
+    "About two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri to guide her water to the fields. It is still in use.",
+    "Trees of the plains include banyan, peepal, neem and mango. Animals include the nilgai, the sarus crane and, in the rivers, the Ganges river dolphin."
+   ],
+   "perspectives": [],
+   "one_view": "How rivers build plains can be watched after every flood and measured by drilling into the silt.",
+   "art": "A wide river winding across flat green fields, with a cut-away view of the ground showing deep layers of fine brown silt.",
+   "context": "This card says what a plain is and why so many people live and farm on one."
+  },
+  {
+   "concept": "Life on the Amritsar plains: wheat, maize, mustard and milk",
+   "status": "defined",
+   "definition": "Amritsar lies on the plains of Punjab, where rich, fertile soil and river water make farming the main work.",
+   "description": "Fertile soil is soil in which crops grow well. Around Amritsar the soil is deep river silt. The name Punjab means the land of five rivers. Farmers sow wheat as winter begins and cut it in April. They grow maize in the rains and mustard in the cold months. Buffaloes and cows eat the leftover stalks and give milk. So the food of a Punjab winter comes straight from the fields. Makki di roti is a flat bread of maize flour. Sarson da saag is mustard leaves cooked slowly until soft. Lassi is curd churned with water. All three are on the plate because all three grow or are made a short walk away.",
+   "examples": [
+    "Lohri, in the middle of January, is kept around a fire in the coldest weeks, with peanuts, jaggery sweets and popped maize.",
+    "Baisakhi, in the middle of April, comes when the wheat is ready to cut.",
+    "Phulkari, which means flower work, is embroidery that the women of Punjab stitch in bright silk thread on thick cotton cloth.",
+    "Many older houses are of brick with flat roofs, where families dry grain and sleep on hot summer nights.",
+    "Summers on the plains pass 40 degrees Celsius and winter nights come close to freezing, so the same family wears thin cotton in May and wool in January."
+   ],
+   "perspectives": [],
+   "one_view": "What is grown and eaten around Amritsar can be seen in any season. How Punjab's farming changed after the 1960s is argued about, and both sides are given under the challenging ideas.",
+   "art": "A winter plate with a yellow maize roti, green mustard saag and a tall steel glass of lassi, with a mustard field in flower and a wheat field behind.",
+   "context": "This card shows one plain closely, so that the link from soil to plate can be followed step by step."
+  },
+  {
+   "concept": "The desert: land with very little rain, hot or cold",
+   "status": "defined",
+   "definition": "A desert is land that gets very little rain, usually less than 25 centimetres in a year. A desert can be hot, like the Thar, or cold, like Ladakh.",
+   "description": "What makes a desert is dryness, not heat. The Thar Desert in Rajasthan is hot. Ladakh, behind the high Himalaya, is a cold desert, because the mountains stop the rain clouds before they arrive. Dry air and bare ground change temperature quickly. With no clouds and little water in the air, the ground heats fast under the Sun and loses its heat fast after dark. So a desert day can be very hot and the night that follows can be cold. Plants are few and far apart, because each one needs a wide patch of ground to find enough water.",
+   "examples": [
+    "In the Thar, a winter day can be pleasant and the night can fall close to freezing.",
+    "The khejri tree of the Thar sends roots very deep to reach water, and stays green when everything around is dry.",
+    "Animals of the Thar include the camel, the chinkara and the great Indian bustard, a large bird of whom very few are left.",
+    "In Ladakh, yaks and pashmina goats grow thick coats, and people grow barley in the short summer."
+   ],
+   "perspectives": [],
+   "one_view": "Rainfall is measured, and geographers agree that both the Thar and Ladakh are deserts by that measure.",
+   "art": "A split picture: on the left a hot sand dune with a camel and a khejri tree, on the right a cold bare valley with a yak and snow peaks behind.",
+   "context": "This card says what a desert is and corrects the common idea that a desert must be hot."
+  },
+  {
+   "concept": "Life in the Thar: every drop of water and every tree is counted",
+   "status": "defined",
+   "definition": "People of the Thar have worked out, over many generations, ways to catch and keep rain, to grow food with little water, and to stay cool and covered.",
+   "description": "In the Thar almost all the year's rain falls in a few weeks. So families catch it. A tanka is an underground tank that collects rain from a roof or a courtyard. A kund is a covered well with a wide sloping apron around it to gather rain. One good rain, stored with care, can last a family for months. The main grain is bajra, a millet that grows with little water. Ker berries and the beans of the khejri tree, called sangri, are dried and kept for the year. Houses have thick walls of mud or stone and small windows, so the heat of the day stays out. Clothes are long, loose and cotton. They cover the skin from the Sun and let air move.",
+   "examples": [
+    "In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community held on to a khejri tree to stop the king's men from cutting it. She and 362 other Bishnois were killed protecting the trees. The Bishnois protect trees and wild animals to this day.",
+    "A turban of many metres of cloth shades the head and neck, and can be a rope, a pillow or a water filter when needed.",
+    "The writer Anupam Mishra spent years recording how the people of Rajasthan catch rain, in his book 'Rajasthan ki Rajat Boondein'.",
+    "Teej is a festival that welcomes the rains. Bandhani, cloth tied in tiny knots and dyed, and the songs of the Manganiyar musicians are among the arts of the Thar."
+   ],
+   "perspectives": [],
+   "one_view": "These ways of living can be seen in Thar villages today, and those who study water credit them as careful engineering.",
+   "art": "A Thar courtyard with a round covered kund and its sloping apron, a thick-walled mud house with a small window, and a khejri tree giving shade.",
+   "context": "This card shows how people who live with very little rain have made that land a home."
+  },
+  {
+   "concept": "The coast: where the land meets the sea",
+   "status": "defined",
+   "definition": "A coast is the strip of land beside the sea. India's coast runs along the Arabian Sea, the Indian Ocean and the Bay of Bengal.",
+   "description": "The sea heats up slowly and cools down slowly. So a place beside the sea has smaller changes of temperature than a place far inland. Chennai and Kochi are hot through most of the year, and never freezing. The air holds a lot of water, and sweat dries slowly, so people feel sticky. Wind blows in from the sea by day and out from the land by night. The sea gives fish, salt and a road for boats. The same sea also sends cyclones, which are huge storms with strong winds and floods.",
+   "examples": [
+    "For decades, books gave the length of India's coast as about 7,500 kilometres. Measured again with finer maps, it is now given as about 11,100 kilometres. The coast did not grow. A finer ruler follows more of its bends.",
+    "Salt is made at Thoothukudi in Tamil Nadu and on the coast of Gujarat by letting sea water dry in shallow pans under the Sun.",
+    "Mangroves are trees who grow in salty mud with roots that stand above the water. Their forests line the coast at Pichavaram in Tamil Nadu and in the Sundarbans of Bengal.",
+    "Olive ridley turtles come ashore by the thousand on the beaches of Odisha to lay their eggs."
+   ],
+   "perspectives": [],
+   "one_view": "The steadier temperatures of the coast, the sea winds and the length of the coast are all measured.",
+   "art": "A coast seen from above with a beach, coconut palms, a river mouth lined with mangroves, salt pans and fishing boats on the water.",
+   "context": "This card says what the sea does to the land beside it, both as a help and as a danger."
+  },
+  {
+   "concept": "Life on the coast: knowing the sea",
+   "status": "defined",
+   "definition": "People of the coast have built their food, boats, houses and festivals around the sea, the rain and the coconut palm.",
+   "description": "Fishing families read the sea the way a farmer reads soil. They know the winds by name. Tamil fishers call the north wind vaadai and the east wind kondal. They watch the colour of the water, the birds and the stars to find fish and to get home. The food of the coast is rice with fish, cooked with coconut and something sour, such as tamarind. Fish that cannot be eaten fresh are salted and dried. Clothes are thin cotton, wrapped so that air can pass. On coasts with heavy rain, such as Kerala's, roofs are steep and tiled, and they hang far over the walls to keep them dry.",
+   "examples": [
+    "The Tamil word kattumaram means logs tied together. It names a fishing boat, and it gave English the word catamaran.",
+    "Onam, in Kerala, comes after the rains when the harvest is in. Long snake boats, each rowed by about a hundred people, race on the backwaters.",
+    "On Narali Purnima, at the end of the monsoon, Koli fishing families of Maharashtra offer coconuts to the sea before the boats go out again.",
+    "Fishing is stopped by law for about two months each year, so that fish can breed.",
+    "Arts of the coast include Kathakali dance in Kerala and Pattachitra painting in Odisha."
+   ],
+   "perspectives": [],
+   "one_view": "These ways of living can be seen along the coast today, and scientists who study the sea often work with fishers because of what fishers know.",
+   "art": "A fishing family pulling a log boat up a beach at dawn, with a steep tiled house under coconut palms behind them and fish drying on a rack.",
+   "context": "This card shows how people who live beside the sea have made that land a home."
+  },
+  {
+   "concept": "Mountains: the air gets colder as you climb, and the ground is steep",
+   "status": "defined",
+   "definition": "A mountain is land that rises high and steeply above the land around it. The higher you go, the colder and thinner the air.",
+   "description": "Climb 1,000 metres and the air is about 6 degrees Celsius colder. So a mountain has many climates stacked one above another. At the foot there may be hot forest. Higher up there are pine and deodar trees. Above them there is grass, then bare rock, then snow that never melts. Steep ground lets water and soil run downhill. So mountain farmers cut the slope into flat steps, called terraces, with a low wall at the edge of each. A terrace holds water and soil in place long enough for a crop to grow. Roads are few and winding, and a village across the valley may be a day's walk away.",
+   "examples": [
+    "On one day in May, the plain at the foot of the hills can be 40 degrees Celsius while Shimla, about 2,200 metres up, is near 25.",
+    "Ooty, in the Nilgiris of Tamil Nadu, is cool enough for tea, carrots and potatoes, a few hours' drive from very hot plains.",
+    "Animals of the high Himalaya include the snow leopard, the yak and the red panda. Trees include deodar, pine, oak and rhododendron.",
+    "Landslides, when wet soil and rock slide down a slope, are a danger in every rainy season."
+   ],
+   "perspectives": [],
+   "one_view": "The fall in temperature with height is measured by every weather balloon and every climber's thermometer.",
+   "art": "A mountainside in bands from bottom to top: broad-leaved forest, pine forest, stepped fields with a village, grass, bare rock and snow.",
+   "context": "This card gives the two facts about mountains that shape life there: cold that grows with height, and steep ground."
+  },
+  {
+   "concept": "Life in the mountains: the Himalaya, the Nilgiris and the Khasi hills",
+   "status": "defined",
+   "definition": "People of the mountains have worked out houses that hold heat and bend in earthquakes, clothes of wool, and food that keeps through a long winter.",
+   "description": "In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass, with a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow.",
+   "examples": [
+    "Food is dried or soured to last the winter. Families in the eastern Himalaya make gundruk, which is leafy greens left to turn sour and then dried.",
+    "Finger millet, maize, potatoes and apples grow on terraces where rice cannot.",
+    "Losar, the new year of Ladakh and other Himalayan peoples, comes in the quiet cold weeks when no farm work can be done.",
+    "Arts of the mountains include the woven shawls of Kullu, the red and black embroidery of the Toda and the painted cloth scrolls called thangka."
+   ],
+   "perspectives": [],
+   "one_view": "These ways of building and living can be seen today. Engineers who study earthquakes have tested and praised the kath-kuni wall.",
+   "art": "Three small scenes: a wood-and-stone kath-kuni house with a slate roof, a barrel-shaped Toda house with a tiny door, and a bridge of living tree roots over a stream.",
+   "context": "This card shows how people in three different mountain regions have made steep, cold land a home."
+  },
+  {
+   "concept": "A roof follows the rain and the snow",
+   "status": "defined",
+   "definition": "The shape of a roof answers how much rain or snow falls on it. Steep roofs shed water quickly. Flat roofs suit places where little falls.",
+   "description": "Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits. Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs, so that water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams. Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof.",
+   "examples": [
+    "A Kerala tiled roof slopes steeply and hangs well beyond the walls.",
+    "A Ladakhi roof is flat, made of poles, twigs and packed mud. Families stack firewood and animal feed on it for the winter.",
+    "In Punjab, with moderate rain, many older houses have flat brick roofs with a slight tilt and a spout.",
+    "In your own roof test, you can measure how much water runs off at each tilt in ten seconds."
+   ],
+   "perspectives": [],
+   "one_view": "How fast water leaves a slope can be measured at home, and builders in every land work from it.",
+   "art": "Three houses side by side under their own weather: a steep tiled roof in heavy rain, a steep slate roof with snow sliding off, and a flat mud roof under a clear sky with firewood stacked on it.",
+   "context": "This card explains the puzzle the lesson opened with, and links it to the roof test you do at home."
+  },
+  {
+   "concept": "Food follows what grows, and what grows follows soil, water, heat and cold",
+   "status": "defined",
+   "definition": "Each crop needs its own amount of water and its own range of temperature. So each land grows certain foods easily, and those become the daily meal.",
+   "description": "Follow the chain. The land sets the water and the temperature. Those decide which plants grow well. Those plants become the main food. Rice needs standing water and heat, so rice is the main grain of the wet coasts and river deltas. Wheat needs a cool, dry winter, so wheat is the main grain of the northern plains. Millets such as bajra and ragi need little water, so they feed dry lands. Barley ripens in a short, cool summer, so barley feeds Ladakh. People also need to keep food for the months when nothing grows. Dry lands dry their food in the Sun. Coasts salt and dry their fish. Cold lands sour and dry their greens.",
+   "examples": [
+    "Idli and dosa are made from rice and urad dal, both grown in the wet south.",
+    "Ragi mudde, a ball of cooked finger millet, is a daily food on the drier Deccan plateau of Karnataka.",
+    "In Ladakh, roasted barley flour is stirred into butter tea. The butter and salt give energy and replace what the body loses in dry, cold air.",
+    "Coconut grows on hot, damp coasts, so coconut is in almost every dish of Kerala and coastal Karnataka."
+   ],
+   "perspectives": [],
+   "one_view": "What each crop needs is tested on farms and in agricultural colleges, so there is one honest view of this chain.",
+   "art": "Four arrows in a row: a cloud and a thermometer, then a growing plant, then a sack of grain, then a cooked dish on a plate.",
+   "context": "This card gives the chain that links any land to the food on its plates."
+  },
+  {
+   "concept": "Clothes cover the skin from the Sun, hold body heat in the cold, or let sweat dry",
+   "status": "defined",
+   "definition": "Clothing answers what the body needs in each land: shade in a hot desert, a layer of still air in the cold, and moving air on a damp coast.",
+   "description": "A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin, so people wear long, loose cotton that shades the whole body and lets air pass underneath. In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer. On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work.",
+   "examples": [
+    "In the Thar, both women and men cover the head: women with a long cloth called an odhni, men with a turban.",
+    "In Ladakh, the goncha is a long, thick woollen robe tied at the waist.",
+    "On the coast of Tamil Nadu and Kerala, a cotton veshti or mundu and a thin cotton saree let air reach the skin.",
+    "Pashmina, the very fine wool of goats herded by the Changpa people of Ladakh, holds a great deal of still air for its weight."
+   ],
+   "perspectives": [],
+   "one_view": "How cloth holds heat or lets it pass can be measured, and the clothing of each land fits those measurements.",
+   "art": "Three people side by side: one in long loose white cotton and a turban under a hot Sun, one in a thick woollen robe in snow, one in a thin cotton wrap on a humid beach.",
+   "context": "This card explains clothes in each land by what a body needs there."
+  },
+  {
+   "concept": "Festivals follow the land's calendar, and art uses the land's materials",
+   "status": "defined",
+   "definition": "Many festivals mark the moments in a land's year that matter most, such as harvest or the coming of rain. Much art is made from what the land gives.",
+   "description": "A harvest festival comes when the crop of that land is ready, so different lands celebrate in different months. Pongal in Tamil Nadu comes in the middle of January, when the new rice is in. New rice is boiled with milk in a new pot until it spills over. Bihu in Assam marks sowing in April and harvest in January. In the Thar, where rain decides everything, Teej welcomes the monsoon. Art begins with what is near. On the plains of Bihar, women paint Madhubani pictures, first made on the mud walls of houses. In Tamil Nadu, women draw a kolam on the ground each morning with rice flour.",
+   "examples": [
+    "Pongal, Lohri, Makar Sankranti and Magh Bihu all fall in the same week of January, each marking the harvest or the turning of winter in its own land.",
+    "The Wangala festival of the Garo hills in Meghalaya thanks the Sun after the harvest, with the beating of a hundred drums.",
+    "Phool Dei in Uttarakhand marks the first flowers of spring. Children place flowers on the doorsteps of their village.",
+    "Coast artists work with shell and palm leaf, mountain artists with wool and wood, and desert artists with dyed cloth, mirrors and thread."
+   ],
+   "perspectives": [],
+   "one_view": "The dates of these festivals and the seasons they mark are known to the people who keep them. Festivals also carry meanings from history and faith that the land does not explain, and no card here claims otherwise.",
+   "art": "A circle showing the months of the year, with small pictures placed on it: a pot boiling over for Pongal in January, wheat for Baisakhi in April, rain for Teej, snake boats for Onam.",
+   "context": "This card shows how a land's seasons and materials appear in its festivals and art."
+  },
+  {
+   "concept": "The four lands side by side",
+   "status": "defined",
+   "definition": "A comparison table sets the same questions to each land: its trees, animals, houses, clothes, food, festivals and art.",
+   "description": "Reading across the four lands shows the pattern. Each line below is a set of examples from named places. It is never the whole of a land, because every land holds many peoples and many ways of living. Try to fill the same seven boxes for the place where you live.",
+   "examples": [
+    "Plains, around Amritsar and Thanjavur. Trees: banyan, neem, mango. Animals: buffalo, nilgai, sarus crane. Houses: brick or mud, often with flat roofs. Clothes: cotton in summer, wool in a northern winter. Food: wheat, rice, maize, milk. Festivals: Lohri, Baisakhi, Pongal. Art: phulkari, Madhubani, kolam.",
+    "Deserts, the Thar and Ladakh. Trees: khejri and ker in the Thar, willow and poplar in Ladakh. Animals: camel, chinkara, yak, pashmina goat. Houses: thick mud or stone walls, small windows, flat roofs. Clothes: long loose cotton in the Thar, thick wool in Ladakh. Food: bajra and dried beans, barley and butter tea. Festivals: Teej, Losar. Art: bandhani, Manganiyar music, thangka painting.",
+    "Coasts, such as Kerala, Tamil Nadu and Odisha. Trees: coconut, mangrove. Animals: fish, crabs, olive ridley turtles, sea birds. Houses: steep tiled or thatched roofs. Clothes: thin wrapped cotton. Food: rice, fish, coconut. Festivals: Onam, Narali Purnima. Art: Kathakali, Pattachitra, shell craft.",
+    "Mountains, such as Himachal, the Nilgiris and Meghalaya. Trees: deodar, pine, oak, rhododendron. Animals: snow leopard, red panda, Nilgiri tahr. Houses: wood and stone with sloping roofs, or the barrel-shaped Toda house. Clothes: wool in layers. Food: millet, maize, potatoes, dried and soured greens. Festivals: Losar, Wangala, Phool Dei. Art: Kullu shawls, Toda embroidery, wood carving."
+   ],
+   "perspectives": [],
+   "one_view": "The table gathers facts already given, and its purpose is to compare them, so there is no second view to add.",
+   "art": "A table with four rows labelled plains, deserts, coasts and mountains and seven columns with small picture headings for trees, animals, houses, clothes, food, festivals and art.",
+   "context": "This card puts the four lands in one table so that the pattern across them can be seen."
+  },
+  {
+   "concept": "One land holds many ways of living",
+   "status": "defined",
+   "definition": "People who share a land do not all live the same way. They do different work, know different things and make different choices.",
+   "description": "It is easy to say 'desert people' or 'coast people' as if each land had one kind of person. Look closely at the Thar. Bishnoi families farm and protect trees and wild animals. Raika families herd camels and sheep and know every grazing ground. Manganiyar families are musicians who carry songs hundreds of years old. Traders in Jaisalmer once ran caravans across the sand. Today, technicians look after some of the largest solar parks in the world there. All of them live in one desert. The land gives each the same Sun and the same thirst. What each does with them differs.",
+   "examples": [
+    "On the coast at Thoothukudi, some families fish, some make salt, some load ships at the port and some teach in schools.",
+    "In the Nilgiris, Toda families have herded buffaloes, Kota families have been potters, smiths and musicians, and Irula and Kurumba families have gathered honey and forest plants.",
+    "In every land today, a great many people live in towns and work in shops, offices, hospitals and factories."
+   ],
+   "perspectives": [],
+   "one_view": "That many kinds of work and knowledge exist in each land is plain to anyone who visits, so there is one honest view here.",
+   "art": "A desert scene with four small groups: a farmer beside a khejri tree, a herder with camels, two musicians with instruments, and a technician beside rows of solar panels.",
+   "context": "This card guards against a mistake: thinking that everyone in one land is the same."
+  },
+  {
+   "concept": "Does the land decide how people live?",
+   "status": "debated",
+   "definition": "Geographers have long disagreed about how much the land decides. One side says the land sets the way of life. The other says the land offers choices and people choose.",
+   "description": "The fit between lands and lives is easy to see: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again. Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone. Most geographers now say that the land sets limits and makes some things easy and others hard, and that people choose among what is possible, using what they know and value.",
+   "examples": [
+    "Ladakh and the Thar are both dry, yet one drinks butter tea and the other buttermilk. The dryness is the same. The answers differ.",
+    "The same Punjab plain grew millets and pulses a hundred years ago and grows mostly wheat and rice today."
+   ],
+   "perspectives": [
+    {
+     "who": "Ibn Khaldun, in the Muqaddimah, written in North Africa in 1377 CE",
+     "explanation": "He held that climate and the way people earn their living shape how groups behave. He wrote that the hard life of the desert makes people depend closely on each other, and that this bond weakens in the comfort of cities."
+    },
+    {
+     "who": "Ellen Churchill Semple, an American geographer, in 'Influences of Geographic Environment', 1911",
+     "explanation": "She argued in the strongest words that people are a product of the Earth's surface: the land enters their bones, their minds and their ways. This view is called environmental determinism."
+    },
+    {
+     "who": "Paul Vidal de la Blache, a French geographer of the early 1900s",
+     "explanation": "He replied that the land offers possibilities and people choose among them. Two peoples in the same kind of land often live quite differently. This view is called possibilism."
+    },
+    {
+     "who": "Most geographers today",
+     "explanation": "They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser, and that no evidence supports any such ranking."
+    }
+   ],
+   "art": "A balance scale with a mountain, a river and a cloud on one pan and a group of people holding tools, seeds and plans on the other.",
+   "context": "This card gives a real debate among geographers, and says which part of the old view has been rejected and why."
+  },
+  {
+   "concept": "'Traditional' food keeps changing: maize, chilli and potato came across the sea",
+   "status": "defined",
+   "definition": "Many foods that feel as old as the land were brought from far away within the last five hundred years. People tried them, kept them and made them their own.",
+   "description": "Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500. Ships, many of them Portuguese, brought them to India's west coast after that. Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper. A way of life is not fixed for ever. People in every land keep testing new things against what their land allows.",
+   "examples": [
+    "Black pepper is native to the wet hills of Kerala, and ships came from far away to buy it.",
+    "The potato in a masala dosa and the tomato in rasam are both newcomers from the Americas.",
+    "Tea was grown in Assam and Darjeeling on a large scale only from the 1800s, and most Indian homes began to drink it in the 1900s."
+   ],
+   "perspectives": [],
+   "one_view": "Where each crop was first grown is known from old plant remains and from written records, so there is one honest view here.",
+   "art": "A sailing ship unloading baskets of maize cobs, chillies, potatoes and tomatoes on an Indian shore, with a cook in the foreground holding a maize roti.",
+   "context": "This card pushes against the idea that a land's food has always been the same."
+  },
+  {
+   "concept": "Lands shape each other, people shape lands, and every feature brings a benefit and a difficulty",
+   "status": "defined",
+   "definition": "No landform stands alone. Mountains change the rain on plains, rivers build coasts, and people change all of them.",
+   "description": "The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others.",
+   "examples": [
+    "A mountain gives rivers, cool air and shelter from wind. It also gives landslides and long, hard journeys.",
+    "A plain gives deep soil and easy roads. It also gives floods and summer heat.",
+    "A coast gives fish, salt and trade. It also gives cyclones and salty water in the wells.",
+    "A desert gives clear skies, strong sunshine for solar power, and salt. It also gives thirst.",
+    "The canal in the Thar brought wheat and cotton fields to dry land. In some places it also left the soil soggy and salty, and took grazing land from herders."
+   ],
+   "perspectives": [],
+   "one_view": "How mountains change rainfall is measured by rain gauges on both sides of the hills. Whether a change such as a canal is good is a matter of many views, and the examples give both.",
+   "art": "A made-up land seen from above with a mountain range, a river running down to a plain and out to a coast, and a dry patch behind the mountains, with arrows showing rain clouds stopping at the mountains.",
+   "context": "This card prepares you to design a land of your own and to explain what is good and what is hard about each feature."
+  },
+  {
+   "concept": "Where does a hill become a mountain? The four names are lines that people draw",
+   "status": "debated",
+   "definition": "There is no single agreed rule for where a hill ends and a mountain begins, or where dry land becomes desert. The names are tools for thinking.",
+   "description": "The land itself changes little by little. A plain rises into low hills, and the hills into mountains, with no line on the ground. People draw the lines, and they draw them in different places. The Nilgiris are called hills, yet their highest point, Doddabetta, is about 2,600 metres high. That is about twice the height of the highest mountain in Britain. One place can also sit in two boxes at once. Ladakh is mountain and desert. The Rann of Kutch is a salt desert in the dry months and a shallow sea in the rains. So the four names help us compare, and the land does not have to obey them.",
+   "examples": [
+    "Anamudi in Kerala, about 2,700 metres high, is the highest point in South India. It stands in a range called the Anamalai Hills.",
+    "A common rule calls a place a desert if it gets less than 25 centimetres of rain a year, but some scientists also count how fast water dries up there."
+   ],
+   "perspectives": [
+    {
+     "who": "The United Nations Environment Programme, in a world map of mountains made in 2000",
+     "explanation": "It counts land as mountain by height together with steepness. Lower land counts only if it is steep, and very high land counts even if it is flat."
+    },
+    {
+     "who": "The people who live in a place, in their own languages",
+     "explanation": "Local names came first and follow local use. What a Tamil speaker calls malai and an English map calls a hill may be the same ground. The people who walk the slopes named them for what they needed to say."
+    }
+   ],
+   "art": "A long side view of land rising smoothly from a flat plain through low hills to a high peak, with three different dotted lines where three different people have written 'mountains start here'.",
+   "context": "This card says honestly that the four kinds of land are useful boxes with no sharp edges."
+  },
+  {
+   "concept": "The five landscapes of old Tamil poetry: each land with its own life and its own feeling",
+   "status": "idea",
+   "definition": "The Tamil grammar Tolkappiyam describes five landscapes, called tinai. Each has its own people, work, plants, animals, music and mood.",
+   "description": "About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each: the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart.",
+   "examples": [
+    "The kurinji shrub of the Nilgiris and Kerala's hills flowers once in about twelve years and turns whole slopes blue.",
+    "A poet had only to name a seashore flower, and listeners knew that the poem was about waiting for someone.",
+    "The Tamil epic Silappatikaram says that when the rains fail, mountain land and forest land lose their nature and take the form of palai. So the poets knew that a land can change."
+   ],
+   "perspectives": [
+    {
+     "who": "Tolkappiyam, Porulatikaram, in its opening chapter on the poetry of love",
+     "explanation": "Land, season and living beings belong together. To speak of a place is already to speak of the life lived there and of what people feel there."
+    },
+    {
+     "who": "The poet and scholar A. K. Ramanujan, in 'The Interior Landscape', 1967",
+     "explanation": "He explained to modern readers that the five landscapes work as a language. The outer land is used to say what is happening inside a person."
+    },
+    {
+     "who": "Geographers today",
+     "explanation": "They sort lands by rock, height and rainfall, which can be measured. A feeling cannot be measured in that way, so they leave it out. Their maps and the poets' maps answer different questions."
+    }
+   ],
+   "art": "Five small panels in a row showing a blue-flowered mountain slope, a forest pasture with cattle, a river beside paddy fields, a seashore with a boat, and a dry cracked plain.",
+   "context": "This card gives a view of lands and lives from South India that is about two thousand years old."
+  },
+  {
+   "concept": "When the land changes, lives change: shrinking ice and a rising sea",
+   "status": "defined",
+   "definition": "Measurements show that the Earth is heating up. Mountain ice is shrinking and the sea is rising, and people in each land are working out new answers.",
+   "description": "Burning coal, oil and gas adds gases to the air that hold in the Sun's heat. The glaciers of the Himalaya, which are slow rivers of ice, are shrinking, and faster than before. Villages in Ladakh water their barley with melted ice. The seed must be sown in April, but the high ice now melts too late. The sea is rising slowly, and in the Sundarbans some islands have lost much of their land. On the plains, summers bring more days of dangerous heat. This is not the fault of any child. People in each land are using what they know to answer the change.",
+   "examples": [
+    "Chewang Norphel, an engineer in Ladakh, has since 1987 guided winter stream water on to shaded slopes near villages, where the water freezes into sheets of ice that melt in time for sowing.",
+    "In 2013 Sonam Wangchuk and his students in Ladakh began building ice stupas. Each one is a tall cone of ice, and a cone melts more slowly than a flat sheet.",
+    "Along the coasts of Tamil Nadu and Odisha, villages plant mangroves and other trees as a living wall against storm waves."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers and villagers of Ladakh, such as Chewang Norphel and Sonam Wangchuk",
+     "explanation": "People who know a land closely can build answers that fit it, with local stone, pipes and winter cold. Such answers can be made now, by the people who need them."
+    },
+    {
+     "who": "Climate scientists who write the reports of the United Nations climate panel",
+     "explanation": "Local answers buy time, and they are needed. But the ice will keep shrinking until the world stops adding heat-holding gases to the air. Both kinds of work have to go on together."
+    }
+   ],
+   "art": "A Ladakh village in spring with a tall cone of ice beside green barley shoots, and bare brown mountains with a small glacier far above.",
+   "context": "This card shows that lands are changing in our own time, and how people are answering."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Dry ground heats up and cools down several times faster than water, which is why an inland desert swings between hot days and cold nights while a coast stays steady.",
+   "evidence": "Put the same amount of heat into a kilogram of dry sand and a kilogram of water, and the sand's temperature rises about five times as much. Weather records show the result: the gap between the hottest and coldest hour of a day is far wider in Jaisalmer than in Mumbai or Chennai."
+  },
+  {
+   "text": "At about 3,500 metres, the height of Leh, each breath holds only about two-thirds of the oxygen that a breath holds at the sea.",
+   "evidence": "Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. People whose families have lived at great heights for hundreds of generations, such as Tibetans and Ladakhis, carry inherited differences in how their blood handles oxygen, which geneticists have identified."
+  },
+  {
+   "text": "A flood harms and feeds at once: the water that destroys a crop leaves behind the silt that grows the next one.",
+   "evidence": "Soil scientists measure a fresh layer of fine silt on fields after a flood of the Brahmaputra or the Ganga. Farmers on these plains have long sown their best crops on land that the river has just left."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Mangrove forests protected coastal villages from the tsunami of 2004.",
+   "who": "Finn Danielsen and colleagues, writing in the journal Science in 2005 about villages in Cuddalore district, Tamil Nadu, and Kandasamy Kathiresan and Narayanasamy Rajendran of Annamalai University in the same year",
+   "for": "Villages that stood behind thick mangroves had fewer deaths and less damage than villages on open shore nearby. Tree trunks and roots slow moving water.",
+   "against": "Alexander Kerr and Andrew Baird and their colleagues looked at the same data and replied that the villages behind mangroves were also farther from the sea and on higher ground. Once that is counted, the trees add little against a wave as large as a tsunami.",
+   "status": "debated",
+   "context": "Both sides agree that mangroves blunt ordinary storm waves and shelter young fish. What is argued about is how much they can do against the very largest waves."
+  },
+  {
+   "claim": "Turning Punjab's plains to wheat and rice, grown with tube wells and fertiliser, was the right answer to that land.",
+   "who": "The plant scientist M. S. Swaminathan and the planners of the Green Revolution of the 1960s",
+   "for": "In the 1960s India did not grow enough grain and depended on ships of wheat from abroad. Punjab's harvests grew several times over and fed the country. Hunger on that scale has not returned.",
+   "against": "Rice needs far more water than Punjab's rain provides, so it is grown on water pumped from under the ground, and the level of that water is falling across most of the state. Writers such as Vandana Shiva, in 'The Violence of the Green Revolution', 1991, add that soils and older crops were lost. Swaminathan himself warned from 1968 that farming this way without care would harm the land.",
+   "status": "debated",
+   "context": "This is here because the same plain can be farmed in more than one way, and each way has a cost. The farmers did what the country asked of them."
+  },
+  {
+   "claim": "A land's climate decides how clever or how hard-working its people are.",
+   "who": "The French writer Montesquieu in 'The Spirit of the Laws', 1748, and many writers of the colonial period after him",
+   "for": "They pointed to the way customs differ between hot and cold countries and took the match as proof.",
+   "against": "The same land has held very different societies at different times. People who move to a new land do not change their minds with the weather. No measurement has ever supported the claim. It was used to excuse one people ruling another.",
+   "status": "rejected",
+   "context": "This is here because the idea was once taught as science. Knowing why it was rejected helps us notice when lands or peoples are being ranked today."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If you could know only one thing about a place, its height, its rain or its distance from the sea, which would tell you most about life there?",
+   "kind": "deep",
+   "hint": "Try each one on Leh, Jaisalmer, Kochi and Amritsar, and see how much each lets you guess."
+  },
+  {
+   "q": "Maize reached Punjab less than five hundred years ago, yet makki di roti is called traditional. How old must a custom be before it is traditional?",
+   "kind": "deep",
+   "hint": "Think of something your own family does that feels very old, and ask who started it."
+  },
+  {
+   "q": "A cement flat in Chennai, in Leh and in Jaisalmer can look exactly the same. What is gained, and what is lost, when houses stop answering their land?",
+   "kind": "big",
+   "hint": "Think about cost, speed and comfort, and then about what each house needs in June and in January."
+  },
+  {
+   "q": "A family moves from the coast to the mountains. Which parts of their life will the land change, and which parts could they keep?",
+   "kind": "big",
+   "hint": "Sort their day into what the weather touches and what it does not."
+  },
+  {
+   "q": "Does the land shape people, or do people shape the land? Looking at a hillside cut into terraces, how would you tell?",
+   "kind": "deep",
+   "hint": "Ask what the hillside looked like before, and what the farmers would have grown without the steps."
+  },
+  {
+   "q": "People once used climate to rank peoples as better and worse. Why might that idea have seemed convincing, and what evidence would you use to test it?",
+   "kind": "big",
+   "hint": "Think about who was doing the ranking, and where they placed themselves."
+  },
+  {
+   "q": "If no line on the ground separates a hill from a mountain, are plain, desert, coast and mountain facts about India or tools for thinking about India?",
+   "kind": "deep",
+   "hint": "Ask what would change on the ground if everyone agreed to move the line."
+  },
+  {
+   "q": "The canal brought wheat fields to part of the Thar, and took grazing land from some herders. When changing a land helps some lives and harms others, how should the choice be made?",
+   "kind": "big",
+   "hint": "List everyone who lives from that land, including those who are not people."
+  },
+  {
+   "q": "The old Tamil poets gave each land a feeling. Does the land you live in change how you feel, or only what you do?",
+   "kind": "deep",
+   "hint": "Remember a time you were in a very different place, and how the first evening felt."
+  }
+ ],
+ "story": {
+  "title": "The Goose Who Lived in Two Lands",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story. Chellam, Dolkar and their families are imagined. What is real: Korzok is a village beside the lake Tso Moriri in Ladakh, where Changpa families herd pashmina goats. Bar-headed geese raise their young beside the high lakes of Ladakh in summer, and many spend the winter at wetlands across India, including Koonthankulam in Tirunelveli district, Tamil Nadu. Geese carrying small trackers have been recorded crossing the Himalaya at heights above 6,000 metres. What it is like to be a goose is not known to anyone.",
+  "text": [
+   "Chellam was nine when her mother, a nurse, was posted from Tirunelveli to the hospital in Leh. In Tirunelveli the land was flat and green with paddy, and the air sat on your skin like a hot wet towel. In Leh the mountains were brown and bare, the sky was a hard blue, and her lips cracked within a week.",
+   "Everything here was wrong, she decided. The tea had salt and butter in it. The bread was thick and round, and there was barley in everything. Nobody grew rice. She had not seen a single coconut.",
+   "Dolkar, who was ten and lived upstairs, thought Chellam was the odd one. 'You put sugar in tea?' she said. 'And you pour sour brown water on rice?'",
+   "'That is rasam,' said Chellam, 'and it is normal.'",
+   "'Butter tea is normal,' said Dolkar. They glared at each other, and then they both laughed, because neither could prove it.",
+   "In July, Dolkar's family took Chellam to Korzok, a village beside the great lake Tso Moriri, where Dolkar's grandmother kept pashmina goats. The lake lay higher than any place Chellam had ever stood, and ten quick steps left her puffing. Dolkar's grandmother, whom everyone called Abi-le, walked ahead of them all, uphill, talking.",
+   "At the edge of the lake Chellam stopped. On the grass stood a pale grey goose with two black bars across the back of her white head. Four fluffy goslings waddled behind her.",
+   "'I know her!' said Chellam. 'I mean, I know her kind. They come to the big tank at Koonthankulam, near my grandmother's village, every winter. Hundreds of them. We thought they were our birds.'",
+   "Abi-le laughed when Dolkar put this into Ladakhi for her. 'Tell the girl that we thought they were ours,' she said. 'They come when the ice breaks. They leave when the lake starts to freeze.'",
+   "'They fly over the Himalaya to get here,' said Dolkar's uncle Tashi, who was stirring the pot. 'People have followed them with tiny trackers. Some fly more than six thousand metres up, where the air is less than half as thick as it is beside the sea.'",
+   "Chellam watched the goose pull at the short lake grass. At Koonthankulam, she remembered, the geese walked through the cut paddy fields at dusk and ate the fallen grain. Here there was no paddy for a thousand kilometres. The same bird ate one way in one land and another way in the other. Nobody had ever told her she was doing it wrong.",
+   "'So is she a Ladakhi goose or a Tamil goose?' Chellam asked.",
+   "Abi-le thought about it while she poured the tea. 'Ask her where she is from,' she said, 'and she will ask you: in which month?'",
+   "That evening the wind came down off the snow, and Chellam understood the tea. Her hands were stiff with cold. The butter and salt went down like a small stove. In Tirunelveli it would have been horrible. Here her body wanted it. She thought of her grandmother's rasam, thin and sour and peppery, made for a place where you sweat all day.",
+   "'Your tea is not wrong,' she told Dolkar. 'Rasam is an answer to Tirunelveli. This is an answer to here.'",
+   "'Then what is the question?' said Dolkar.",
+   "Chellam looked at Abi-le's low stone house, with its small windows turned away from the wind. She thought of her grandmother's house, with its wide open verandah and its sloping tiled roof. 'The same one, I think,' she said. 'How do we stay alive and well in this place? Only the place is different.'",
+   "Tashi shook his head. 'It is not only the place,' he said. 'My friends in Leh eat rice and noodles from the shop now, and build with cement. Nobody made them. People choose, too.' Abi-le said something sharp about cement houses in winter, and everyone laughed, and the argument was left where it was.",
+   "The goose had tucked her goslings under her for the night. In October she would lift off this lake and cross the highest mountains on Earth. By December she might be standing in a cut paddy field in the south, among egrets and storks. Chellam thought: she will be at home in both places. Am I allowed to be?"
+  ],
+  "epiphany": "Chellam sees that salted butter tea and peppery rasam are two answers to one question, asked by two different lands. She also sees a being who belongs fully to both lands, and wonders if a person can.",
+  "ask": [
+   "Is the goose from Ladakh or from Tamil Nadu? What would you need to know before you answered?",
+   "Tashi says that people choose, too. Which things in your own day did your land decide, and which did people choose?",
+   "Chellam asks if she is allowed to be at home in two places. What do you think it means to be from a place?"
+  ],
+  "art": [
+   "Two girls, one in a cotton frock and one in a woollen robe, frowning at each other over two cups of tea, on a rooftop in Leh with bare brown mountains behind.",
+   "A grey goose with two black bars on her white head, standing on short grass beside a wide blue mountain lake, with four goslings behind her.",
+   "A low stone house at dusk beside the lake, with a family and two girls sitting close around a stove, and snow peaks turning pink."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, many thinkers held that climate makes people what they are. About 400 BCE, a Greek medical book called 'On Airs, Waters and Places', handed down under the name of Hippocrates, said that the people of each land take their bodies and their natures from its weather. The idea fitted what travellers saw: different lands, different customs. In 1377 CE Ibn Khaldun in North Africa gave it a more careful form, adding the way people earn a living. By the 1800s European writers were using it to claim that the peoples they ruled were made lesser by their climates. The test came from living with people instead of writing about them from far away. In 1883 a young German scientist, Franz Boas, went to Baffin Island in the Arctic, sure that ice and cold explained everything about Inuit life. He spent a year travelling with Inuit families, who kept him alive and taught him. He came back saying that their stories, history and choices shaped their lives as much as the cold did. Around 1900 the French geographer Paul Vidal de la Blache showed, region by region, that people in similar lands live differently. The ranking of peoples by climate was given up as false.",
+  "who": "The author of 'On Airs, Waters and Places', Ibn Khaldun, Franz Boas and the Inuit families of Baffin Island who taught him, Paul Vidal de la Blache",
+  "when": "About 400 BCE to the early 1900s",
+  "wrong_idea": "Climate decides what a people are like, and so peoples can be ranked by their lands. It was believable because lands and customs really do match in many ways, and because the people who wrote it placed themselves at the top."
+ },
+ "roots": {
+  "context": "We have been learning how plains, deserts, coasts and mountains shape food, clothes, houses and festivals. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Roof and Rain Test, the steep roof shed nearly all the water and the flat roof held it. Kerala's wet coast has steep roofs. Jaisalmer in the hot desert and Leh in the high mountains both have flat roofs, because little rain falls on either. Two peoples who live far apart built alike where their rain was alike. So when two ways of life differ, look first at what each land asks of the people who live there.",
+   "habit": "We say 'mountain people', 'desert people' and 'coast people' as if a way of life came from inside the people and marked them as different kinds. The label hides the land, which is asking each of them a different question.",
+   "evidence": "In the roof test, only the tilt changed and the same water behaved differently. On the map, the same flat roof appears in the Thar and in Ladakh, two lands that share little except dryness."
+  },
+  "three": {
+   "who_am_i": "Your food, your clothes and the roof over you are answers to a land, worked out by many people before you were born. You carry those answers without noticing. Knowing this, you can ask which of your habits are your own choice, and which are your land's answer passed down to you.",
+   "what_is_life": "Every living being answers a place. A khejri sends roots deep, a mangrove lifts roots into the air, a goose flies between two lands, and a family builds a tanka. Life is never simply placed on a land. Life and land keep shaping each other.",
+   "what_is_this_world": "India's lands are joined. Himalayan snow feeds the rivers of the plains. The rivers build the coast. Wind from the sea carries rain back to the mountains. Each land is the way it is because of the others."
+  },
+  "thread": "Change the tilt of a card roof and the water behaves differently, though the water is the same. Change the land and people live differently, though people are the same. A person raised in Leh and a person raised in Kochi are doing one thing: staying alive and well where they are, with what their land gives. Seen this way, the many ways of life in India are one activity answering many places. Consciousness is the ground from which land and people both arise, and each way of life is that one ground meeting itself in a particular place. Many people do not accept this last step, and another view is given below.",
+  "teachings": [
+   {
+    "source": "Purananuru 192, a Tamil poem by Kaniyan Pungundranar, about two thousand years old",
+    "teaching": "The poet says: every town is my town, and every person is my kin. He adds that good and ill do not come to us from others, and that he neither looks up in wonder at the great nor looks down on the small.",
+    "link": "The lesson found that people in different lands are answering different questions, and that none of the answers is higher or lower. The poet says the same of people. He reached it by reflection, and the lesson reaches part of it by comparing roofs, food and clothes."
+   },
+   {
+    "source": "Atharva Veda 12.1, the Hymn to the Earth, verses 12 and 45",
+    "teaching": "The hymn says: the Earth is my mother, and I am her child. It also says that the Earth carries people who speak many languages and follow many customs, each according to their home.",
+    "link": "The hymn names what the lesson describes: one Earth and many ways of living on her, each fitted to a home. The hymn speaks in praise. The lesson's science can show how the fitting happens, and cannot say whether the Earth is a mother."
+   }
+  ],
+  "science": [
+   {
+    "text": "All people alive today belong to one species, and any two people share about 99.9 parts in every 100 of their DNA, the long molecules in each cell that carry inherited instructions.",
+    "status": "settled"
+   },
+   {
+    "text": "How much of any way of life comes from the land and how much from history and choice cannot be measured exactly, because nobody can run the history of a people twice.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Many economists and city planners",
+   "view": "The differences between lands mattered when people could not move goods or cool their rooms. With roads, pipes, fans and cement, people everywhere want much the same comforts, and one modern way of living can suit nearly everyone. On this view the land matters less every year, and the old answers are history, however clever they were."
+  },
+  "practice": {
+   "title": "What is under my feet",
+   "mins": 3,
+   "say": "Sit or stand with both feet flat on the floor. Breathe in and out slowly three times. Now think downwards. Under your feet is a floor. Under the floor is a building. Under the building is ground. What kind of land is that ground: plain, coast, plateau, hill? Take one breath for each. Now think of one thing you ate today and where that food grew. Take one more breath, and notice that the land is in you as well as under you.",
+   "kid": "Put both feet flat on the floor. Breathe slowly three times. Think of what is under you: floor, building, ground. What kind of land is it? Then think of one food you ate today and where that food grew. Take one more slow breath."
+  },
+  "ask": [
+   "If you had been born in Leh, or in Jaisalmer, or in Kochi, which parts of you would be the same?",
+   "The flat roof was invented in two far-apart lands. Did those two peoples have the same idea, or did the land have it?",
+   "When you call some food or some custom 'normal', what are you comparing it with?"
+  ],
+  "art": "A child's bare feet on a floor, with a cut-away view going down through the building and the ground, and thin lines running out from the child to a mountain, a river plain, a coast and a desert."
+ },
+ "open_questions": [
+  {
+   "q": "How much of the Himalaya's ice will be left by the year 2100, and what will happen to the rivers of the plains?",
+   "why_open": "The answer depends on how much coal, oil and gas the world goes on burning, which nobody can know yet. It also depends on how snowfall changes, and different computer models of the mountains give different answers."
+  },
+  {
+   "q": "How wide must a belt of mangroves be to protect a village from the largest waves?",
+   "why_open": "Studies after the tsunami of 2004 disagreed, because villages behind mangroves also differed in height and distance from the sea. A fair test would need many matched villages and a great wave, and nobody can arrange that."
+  },
+  {
+   "q": "How much of a way of life is decided by the land, and how much by history and choice?",
+   "why_open": "Nobody can run the history of a people twice in two different lands. Geographers compare cases, and good cases point both ways."
+  },
+  {
+   "q": "When and how did people first learn to live at heights above 3,000 metres?",
+   "why_open": "Stone tools and genetic studies give different dates. Part of what helps Tibetans live in thin air was inherited from an ancient kind of human, the Denisovans, and how that happened is still being worked out."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, no ranking of lands or peoples, India first, underdogs credited"
+  ],
+  "science": [
+   "NCERT Class 4 textbook for The World Around Us: the four landforms, the Amritsar plains, the comparison table and the design-a-landform task",
+   "Anupam Mishra, 'Rajasthan ki Rajat Boondein', 1995",
+   "Ellen Churchill Semple, 'Influences of Geographic Environment', 1911",
+   "Ibn Khaldun, 'The Muqaddimah', 1377 CE",
+   "A. K. Ramanujan, 'The Interior Landscape: Love Poems from a Classical Tamil Anthology', 1967",
+   "Finn Danielsen and others, 'The Asian tsunami: a protective role for coastal vegetation', Science, 2005",
+   "Alexander Kerr and Andrew Baird, 'Natural barriers to natural disasters', BioScience, 2007",
+   "Vandana Shiva, 'The Violence of the Green Revolution', 1991",
+   "India Meteorological Department climate records for rainfall and temperature"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The main investigation uses a stiff card or a steel plate covered with one layer of cotton cloth as the roof, a stack of books to set the tilt, half a cup of water and a plate to catch the run-off. The cloth matters: on bare plastic or steel, water runs off at almost any tilt and the difference is too small to see. Three tries at each tilt, because pouring by hand varies. It works in any season in a city flat. Every card speaks of named places and named communities as examples and never as the whole of a land. Words that rank peoples or lands were kept out on purpose. Festivals are described by season and custom only, with no worship asked of the family.",
+  "main_investigation": "The Roof and Rain Test: cover a stiff card with cotton cloth, set it flat and then at three steeper tilts on a stack of books, pour the same half cup of water on each for ten seconds, and measure in spoonfuls how much runs off into a plate and how much stays in the cloth.",
+  "verify": [
+   "Yearly rainfall: Kochi about 300 cm, Amritsar about 70 cm, Jaisalmer under 20 cm, Leh about 10 cm, Mawsynram about 1,100 cm, Mangaluru about 350 cm, Bengaluru about 100 cm",
+   "Leh about 3,500 m above the sea, and air pressure there about two-thirds of sea level",
+   "Northern plains silt more than a kilometre deep in places",
+   "Kallanai on the Kaveri, about two thousand years old, credited to Karikalan",
+   "Amritsar's crops and seasons: wheat cut in April, maize in the rains, mustard in winter",
+   "Lohri foods and Baisakhi timing",
+   "Khejarli, 1730, Amrita Devi and 363 Bishnois in all",
+   "Anupam Mishra, 'Rajasthan ki Rajat Boondein'",
+   "India's coastline: about 7,500 km in older books and about 11,100 km after the recent re-measurement",
+   "Tamil wind names vaadai (north) and kondal (east)",
+   "Kattumaram as the origin of catamaran",
+   "Snake boats rowed by about a hundred people",
+   "Fishing ban of about two months each year",
+   "Temperature falls about 6 degrees Celsius for each 1,000 m",
+   "Shimla about 2,200 m, Doddabetta about 2,600 m, Anamudi about 2,700 m",
+   "Kath-kuni walls and their behaviour in earthquakes",
+   "Toda houses and Toda embroidery, Kota and Irula and Kurumba livelihoods in the Nilgiris",
+   "Living root bridges of the Khasi and Jaintia people, from rubber fig trees",
+   "Gundruk in the eastern Himalaya",
+   "Wangala of the Garo hills and Phool Dei of Uttarakhand",
+   "Maize, chilli, potato and tomato reached India after about 1500",
+   "Tea drinking became common in Indian homes in the 1900s",
+   "The canal in the Thar: benefits and waterlogging",
+   "United Nations Environment Programme mountain definition of 2000",
+   "Tolkappiyam, Porulatikaram, on the five tinai and their moods",
+   "Silappatikaram, canto 11, on mountain and forest land taking the form of palai",
+   "Kurinji flowering about once in twelve years",
+   "Chewang Norphel's artificial glaciers since 1987 and Sonam Wangchuk's ice stupas from 2013",
+   "Himalayan glaciers shrinking faster than before, and land lost on islands of the Sundarbans",
+   "Danielsen and others 2005, Kathiresan and Rajendran 2005, Kerr and Baird's reply",
+   "M. S. Swaminathan's warning of 1968, and Vandana Shiva's book of 1991",
+   "Montesquieu, 'The Spirit of the Laws', 1748",
+   "'On Airs, Waters and Places', about 400 BCE, and Franz Boas on Baffin Island from 1883",
+   "Purananuru 192 and Atharva Veda 12.1, verses 12 and 45",
+   "Bar-headed geese: breeding at Tso Moriri, wintering at Koonthankulam, flight above 6,000 m",
+   "Dry sand heats about five times as much as water for the same heat",
+   "People share about 99.9% of their DNA, and Denisovan ancestry of a high-altitude gene variant in Tibetans"
+  ],
+  "flashcard_words": [
+   "landform",
+   "plain",
+   "desert",
+   "coast",
+   "mountain",
+   "plateau",
+   "silt",
+   "fertile soil",
+   "delta",
+   "flood",
+   "rainfall",
+   "cold desert",
+   "tanka",
+   "kund",
+   "millet",
+   "khejri",
+   "mangrove",
+   "cyclone",
+   "sea breeze",
+   "terrace",
+   "landslide",
+   "glacier",
+   "kath-kuni",
+   "living root bridge",
+   "harvest festival",
+   "phulkari",
+   "kolam",
+   "tinai",
+   "environmental determinism",
+   "possibilism",
+   "canal",
+   "ice stupa",
+   "tsunami",
+   "groundwater",
+   "DNA"
+  ]
+ }
+}

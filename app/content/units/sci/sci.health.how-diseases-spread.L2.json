@@ -1,0 +1,592 @@
+{
+ "id": "sci.health.how-diseases-spread.L2",
+ "title": "How germs spread and how we stop them: the journey of a cold from one person to the next",
+ "level": 2,
+ "summary": {
+  "text": "One child in a class has a cold on Monday, and by Friday five children are sneezing. How did the cold get from one nose to another? In this lesson you meet germs, the tiny living beings who can make us ill, and the far greater number of tiny beings who do us no harm or who help us. You follow the paths a germ can take: through the air, on hands and things, in water and food, and on the feet of a fly. Then you test how a powder travels from hand to hand, and you learn the simple acts that end a germ's journey, with no blame for anyone who falls ill.",
+  "art": "A row of five children at school desks, with a dotted trail of tiny dots passing from the first child's sneeze to a desk, a hand and the next child's nose."
+ },
+ "intro": {
+  "hook": "Think of the last time you had a cold. Did someone near you have a cold a few days before? Did someone near you get one a few days after?",
+  "text": "A cold does not start by itself. Something far too small to see has to travel from one person to another. In this lesson you find out who these tiny travellers are, which roads they use, and how any person on the road can stop the journey.",
+  "art": "A child with a hanky and a red nose, with a question mark over a faint trail leading off to one side."
+ },
+ "outcomes": [
+  "I can say what a germ is, and that most tiny living beings do us no harm.",
+  "I can name the three parts of a germ's journey: a way out, a way across and a way in.",
+  "I can describe four paths germs take: air, hands and things, water and food, and insects.",
+  "I can show how to wash my hands with soap and how to cover a cough.",
+  "I can say how clean water, covered food and fresh air stop germs.",
+  "I can explain why nobody is to blame for being ill, and how to be kind to someone who is.",
+  "I can name who helps when we are ill, and say when to call 112."
+ ],
+ "explanations": [
+  {
+   "concept": "Germs are living beings too small to see",
+   "status": "defined",
+   "definition": "A microbe is a living being too small to see without a microscope. 'Germ' is the everyday word for a microbe who can make us ill.",
+   "description": "Look at the smallest mark on your ruler, one millimetre. About a thousand bacteria could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms. Microbes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time.",
+   "examples": [
+    "A pinch of garden soil can hold about as many bacteria as there are people in India.",
+    "A microscope is a tool with lenses that makes tiny things look hundreds of times bigger.",
+    "The yeast that makes bread and bhatura rise is a microbe."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain teachers, in the Acharanga Sutra, more than two thousand years ago",
+     "explanation": "Earth, water and air are full of countless lives too small for the eye to see. A careful person moves gently so as not to harm them. This was taught long before any microscope was made."
+    },
+    {
+     "who": "Scientists who study microbes today",
+     "explanation": "Most kinds of microbes have never been named or grown in a laboratory. Nobody knows how many kinds there are. Guesses run to many millions."
+    }
+   ],
+   "art": "A ruler with one millimetre marked, and a zoom-in circle showing a long row of tiny rod-shaped bacteria lying across that one millimetre.",
+   "context": "This card says what microbes and germs are, and how small they are."
+  },
+  {
+   "concept": "Most microbes do us no harm, and many help us",
+   "status": "defined",
+   "definition": "Only a small share of all the kinds of microbes can make people ill. Most kinds live beside us without harm, and some do work that we need.",
+   "description": "Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as it has cells of its own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.",
+   "examples": [
+    "A spoon of old curd stirred into milk carries the bacteria who make the next day's curd.",
+    "Dosa batter smells sour because bacteria in the batter have made a mild acid.",
+    "A compost heap turns kitchen peels into dark soil through the work of microbes."
+   ],
+   "perspectives": [],
+   "one_view": "That most microbes are harmless to people, and that many are needed, has been measured many times and is agreed.",
+   "art": "A child's outline filled with tiny friendly dots on the skin and in the gut, beside a bowl of curd, a plate of idlis and a compost pot.",
+   "context": "This card shows that harmful microbes are the few, and names the work that helpful ones do."
+  },
+  {
+   "concept": "Feeling ill is partly your own body at work",
+   "status": "defined",
+   "definition": "An infection happens when germs get inside a body and multiply there.",
+   "description": "When germs multiply inside you, your body notices and acts. Your nose makes extra mucus, which traps germs and washes them out. That is a runny nose. A cough or a sneeze throws germs out fast. Your body may raise its own heat, and this is a fever. Many germs grow more slowly in that heat, and your body's defenders work faster. You feel tired, so you rest, and your body spends its energy on the fight. Most colds end in about a week. Always tell a grown-up when you feel ill, because some illnesses need a doctor and a medicine.",
+   "examples": [
+    "White blood cells are defenders in your blood. Some of them swallow germs whole.",
+    "Pus in a small wound is mostly white blood cells who died fighting germs.",
+    "A scab is your body's own cover over a cut, and keeps germs out while new skin grows."
+   ],
+   "perspectives": [
+    {
+     "who": "Most doctors, through much of the 1900s",
+     "explanation": "A fever was seen as part of the illness and a harm in itself. The doctor's task was to bring the heat down quickly."
+    },
+    {
+     "who": "Matthew Kluger, an American scientist, in 1975",
+     "explanation": "He gave desert lizards a bacterial infection. The ill lizards moved to hotter places and raised their own body heat. Lizards who were kept from heating up died more often. So a fever can be a defence."
+    },
+    {
+     "who": "Doctors today",
+     "explanation": "A mild fever is part of the body's defence, and rest and water are often enough. A high fever, a fever that lasts, or any fever in a small baby needs a doctor."
+    }
+   ],
+   "art": "A child resting under a sheet, with small labels: mucus traps germs, a sneeze throws them out, body heat slows them, rest saves energy.",
+   "context": "This card explains what a runny nose, a cough, a fever and tiredness are for."
+  },
+  {
+   "concept": "To spread, a germ must make a journey in three parts",
+   "status": "defined",
+   "definition": "Spreading means that a germ leaves one body, crosses to another body and gets inside.",
+   "description": "A germ has no legs and no wings. To reach a new person, a germ needs a way out, a way across and a way in. Ways out are a sneeze, a cough, spit, poo, or the wet of a sore. Ways across are the air, hands, things, water, food and some insects. Ways in are the nose, the mouth, the eyes and a break in the skin. Whole, unbroken skin is a good wall. If any one of the three parts fails, the germ does not arrive. Many illnesses make no such journey at all. A broken arm, asthma and an allergy cannot pass from one person to another.",
+   "examples": [
+    "You cannot catch a friend's asthma or a friend's broken leg by sitting beside them.",
+    "A plaster over a cut closes one way in.",
+    "Rubbing your eyes with unwashed fingers opens a way in."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors, who look from the side of the person",
+     "explanation": "A sneeze is the body clearing germs out of the nose. It is part of getting better."
+    },
+    {
+     "who": "Paul Ewald, an American biologist, in 'Evolution of Infectious Disease', 1994",
+     "explanation": "Look from the side of the germ. A cold virus who makes a person sneeze is carried to new people. So the sneeze serves the virus too. One sneeze can belong to the body and to the virus at once."
+    }
+   ],
+   "art": "Two children with three arrows between them labelled way out, way across, way in, and a pair of scissors cutting the middle arrow.",
+   "context": "This card gives the idea behind the whole lesson: a germ's journey has three parts, and any part can be blocked."
+  },
+  {
+   "concept": "Path one: coughs, sneezes and breath",
+   "status": "defined",
+   "definition": "A droplet is a tiny drop of liquid. A cough or a sneeze sprays out droplets, and droplets from an ill person carry germs.",
+   "description": "One sneeze sprays out many thousands of droplets. The big ones fall to the ground or a table within a metre or two. The smallest ones are so light that they float in the air of a closed room for many minutes. Another person breathes them in, and the germs have crossed. Talking and singing send out droplets too, though fewer. Colds, coughs and flu mostly travel in this way. That is why these illnesses pass quickly through a crowded, closed room.",
+   "examples": [
+    "Breathe onto a cold steel plate. The mist on the plate shows that your breath carries water.",
+    "In a beam of sunlight you can see dust floating. The smallest droplets float in the same way.",
+    "Out of doors, moving air carries droplets away quickly."
+   ],
+   "perspectives": [],
+   "one_view": "That coughs and sneezes carry germs in droplets is agreed. How much of the spread is by big droplets and how much by the smallest floating ones is still argued, and that is given in the challenging views.",
+   "art": "A child sneezing in side view, with large drops falling in a short curve to the floor and a cloud of tiny dots drifting further across the room.",
+   "context": "This card explains how germs cross from person to person through the air."
+  },
+  {
+   "concept": "Path two: hands and things",
+   "status": "defined",
+   "definition": "Germs spread by contact when skin, or a thing that carries germs, touches another person.",
+   "description": "A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. People touch their own faces about 20 times an hour and do not notice. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.",
+   "examples": [
+    "Door handles, taps, switches, phones and shared pencils are touched by many hands.",
+    "Head lice are tiny insects and not germs. They walk from head to head and ride on shared combs. Lice live in clean hair as happily as in any other.",
+    "A cut that is washed and covered keeps germs out and keeps its own germs in."
+   ],
+   "perspectives": [],
+   "one_view": "That germs cross on hands and shared things has been shown in many studies, and is agreed.",
+   "art": "A chain of four pictures joined by arrows: a cough into a palm, the palm on a door handle, a second hand on the handle, and that hand rubbing an eye.",
+   "context": "This card explains how germs cross by touch, and why towels and combs are not shared."
+  },
+  {
+   "concept": "Path three: water and food",
+   "status": "defined",
+   "definition": "Germs from poo that reach water or food can cause tummy upsets in the people who swallow them.",
+   "description": "The germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache. Clean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. Keep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream.",
+   "examples": [
+    "Wash fruit that is eaten raw, and wash hands before cooking and before eating.",
+    "Cooked food left open for many hours can gather germs, so freshly cooked or reheated food is safer.",
+    "After floods, health workers ask everyone to boil drinking water, because flood water mixes with waste."
+   ],
+   "perspectives": [
+    {
+     "who": "Many homes in Kerala and Tamil Nadu",
+     "explanation": "Drinking water is boiled with jeera or with herbs and kept in a covered pot. The boiling is the part that kills germs. The herbs add taste and a family's own way."
+    },
+    {
+     "who": "Sanitation workers and the engineers of water works",
+     "explanation": "A town's health depends on pipes, drains and cleaning that most people never see. The people who do this work protect everyone from water germs. In India many of them come from Dalit communities and work in unsafe conditions, and they are seldom thanked."
+    }
+   ],
+   "art": "A covered clay pot with a tap and a long-handled ladle hanging beside it, and next to it a pot of water at a full boil with a small clock showing one minute.",
+   "context": "This card explains how tummy germs travel in water and food, and how clean water stops them."
+  },
+  {
+   "concept": "Path four: flies and mosquitoes",
+   "status": "defined",
+   "definition": "A carrier is an animal who moves a germ from one place or body to another.",
+   "description": "A housefly feeds on rubbish, on poo and on our food alike. Germs stick to the fly's hairy feet and body. When the fly lands on uncovered food, some germs are left behind. So we cover food, close bins and keep toilets clean. A female mosquito needs a meal of blood to make her eggs. If she bites an ill person and later bites another person, she can carry some kinds of germs across. Mosquitoes lay their eggs in still water. So we empty old tyres, pots and trays of water every week, and many people sleep under nets. Flies and mosquitoes do not know what they carry.",
+   "examples": [
+    "A plate or a mesh cover over food keeps a fly's feet off the food.",
+    "The young of flies, called maggots, clean up dead plants and animals.",
+    "Flies and mosquitoes are food for geckos, frogs, spiders, dragonflies and many birds."
+   ],
+   "perspectives": [
+    {
+     "who": "Ronald Ross, working in Secunderabad in 1897, with Indian helpers such as Husein Khan and later Kishori Mohan Bandyopadhyay",
+     "explanation": "Ross found the germ of a common fever inside the stomach of a mosquito who had bitten an ill man. This showed that a mosquito can carry an illness between people. Husein Khan was the man who agreed to be bitten. The helpers' part is often left out of the story."
+    },
+    {
+     "who": "Scientists who study the web of living beings",
+     "explanation": "Flies and mosquitoes are part of how a place lives. They clean up waste, carry pollen to some flowers and feed many other animals. The aim is to keep them away from our food and skin, and not to end them."
+    }
+   ],
+   "art": "A fly with hairy feet standing on uncovered food with tiny dots left behind, and beside it the same food under a mesh cover with the fly outside.",
+   "context": "This card explains how flies and mosquitoes can carry germs, and what keeps them from doing so."
+  },
+  {
+   "concept": "Washing hands with soap breaks the hand path",
+   "status": "defined",
+   "definition": "Washing with soap and running water removes most germs from the hands.",
+   "description": "Wash your hands after the toilet. Wash them before you eat or touch food. Wash them after you cough, sneeze or blow your nose. Wash them after play, after touching animals or rubbish, and when you come home. Here is how. Wet your hands. Rub soap over the palms, the backs, between the fingers, the thumbs, under the nails and the wrists. Keep rubbing for about 20 seconds. Rinse under running water. Dry on a clean cloth. Water alone leaves many germs behind. The parts most often missed are the thumbs and the fingertips.",
+   "examples": [
+    "Twenty seconds is about the time it takes to count slowly to twenty.",
+    "A bar of soap, liquid soap and soap powder all work.",
+    "Where there is no water, a hand rub helps, but it does not clean hands that have mud or food on them."
+   ],
+   "perspectives": [],
+   "one_view": "That handwashing with soap lowers the spread of illness has been measured in many trials, and one of them is given under what scientists agree on.",
+   "art": "Six small pictures of hands showing the steps: wet, soap on palms, backs, between fingers, thumbs and nails, rinse.",
+   "context": "This card says when and how to wash hands so that germs cannot cross on them."
+  },
+  {
+   "concept": "Covering coughs, and fresh air, break the air path",
+   "status": "defined",
+   "definition": "Covering the mouth and nose catches droplets as they leave. Fresh air thins out the droplets that escape.",
+   "description": "When you feel a cough or a sneeze coming, turn your head away from people and food. Cover your mouth and nose with the inside of your bent elbow, or with a hanky or a tissue. Your palm is the worst cover, because your palm touches everything next. Put a used tissue in the bin, and wash a hanky every day. Then wash your hands. A mask worn by a person who is ill catches droplets at the start of their journey. Open windows help too. Moving air carries floating droplets out of the room and spreads the rest thin.",
+   "examples": [
+    "A sneeze into the elbow lands on a sleeve that touches very little.",
+    "A classroom with windows open on two sides changes its air many times in an hour.",
+    "Sitting a little apart from others while you have a cold shortens the reach of your droplets."
+   ],
+   "perspectives": [
+    {
+     "who": "People in Japan and other countries of East Asia",
+     "explanation": "For about a hundred years, wearing a mask when you have a cold has been plain good manners there. The mask is worn to protect other people."
+    },
+    {
+     "who": "Florence Nightingale, in 'Notes on Nursing', 1860",
+     "explanation": "She told nurses to keep windows open and the air of a sickroom fresh. She believed that bad air itself caused illness. That reason was wrong. The advice still helped, because fresh air carries germs away."
+    }
+   ],
+   "art": "A child sneezing into a bent elbow beside an open window, with small arrows showing air moving through the room and out.",
+   "context": "This card shows how to cover a cough or sneeze, and why open windows help."
+  },
+  {
+   "concept": "Nobody is to blame for being ill, and resting at home helps everyone",
+   "status": "defined",
+   "definition": "Nobody chooses to catch a germ. Catching one is never a fault.",
+   "description": "A child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can pass on a cold a day before feeling ill at all. So nobody can know the moment a germ arrives or leaves. Germs do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong. When you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes.",
+   "examples": [
+    "Teasing or avoiding a child after they come back from an illness hurts, and has no use. A person who is well again spreads nothing.",
+    "Families with little clean water or space fall ill more often. The cause is the water and the crowding, and never the people.",
+    "Many times in history, people blamed strangers or one community for an illness. Each time the blame was wrong, and cruel."
+   ],
+   "perspectives": [
+    {
+     "who": "Workers who are paid by the day, and their unions",
+     "explanation": "Staying at home costs a day's pay, and many families cannot afford that. So staying home when ill has to be made possible, with paid sick days, and cannot be left to each person alone."
+    },
+    {
+     "who": "Health workers who plan for a whole town",
+     "explanation": "One person resting at home for three days can save ten others from falling ill. The rest protects the town as well as the person."
+    }
+   ],
+   "art": "A child resting at home by a window, waving to a friend at the gate who holds up a drawing.",
+   "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness."
+  },
+  {
+   "concept": "The body remembers a germ, and a vaccine teaches the body safely",
+   "status": "defined",
+   "definition": "A vaccine is a weakened germ, or a harmless piece of a germ, that teaches the body to know the real germ.",
+   "description": "After your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once. A vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds its memory without the illness. Vaccines are given as drops or as a small injection. A vaccinated person also protects others, because the germ's journey cannot pass through them.",
+   "examples": [
+    "One illness that once harmed people in every country has been ended across the whole world by vaccines. It was declared gone in 1980.",
+    "The word 'vaccine' comes from 'vacca', the Latin word for a cow, because an early vaccine came from a mild illness of cows.",
+    "A sore arm or a mild fever for a day after a vaccine is the body doing its learning."
+   ],
+   "perspectives": [
+    {
+     "who": "Healers of India, China, Africa and Turkey, long before 1700",
+     "explanation": "They protected people by scratching a tiny amount of matter from a mild case of an illness into the skin of a healthy person. In Bengal, travelling healers did this work. In 1721 an enslaved African man named Onesimus taught the method in Boston. Lady Mary Wortley Montagu learnt it from women in Turkey and carried it to England."
+    },
+    {
+     "who": "Edward Jenner, an English doctor, in 1796",
+     "explanation": "He used matter from a mild illness of cows, which was much safer than the older way. Vaccines today grew from this step."
+    },
+    {
+     "who": "People who feel unsure about vaccines",
+     "explanation": "Some people worry about harm from a vaccine. Doctors answer that mild effects are common, that serious harm is very rare and is watched for, and that the illnesses are far more dangerous. Honest questions deserve honest answers."
+    }
+   ],
+   "art": "A defender cell holding a small 'wanted' picture of a germ, and beside it a health worker giving a baby vaccine drops.",
+   "context": "This card explains how the body remembers germs, and how a vaccine uses that memory."
+  },
+  {
+   "concept": "Who helps when we are ill",
+   "status": "defined",
+   "definition": "A person who is ill is helped first by the grown-up who cares for them, then by trained health helpers.",
+   "description": "When you feel ill, tell a grown-up who cares for you. Say what you feel, where it hurts and since when. The grown-up decides between rest at home and a visit to a doctor. A doctor or a nurse examines you. A pharmacist gives the medicine the doctor has written down. Take only the medicine that a grown-up gives you. Near most Indian homes there is also a health worker. ASHA workers are about ten lakh women who visit families, bring vaccines close and guide people to a hospital. In an emergency, such as a person who cannot breathe well or cannot be woken, tell a grown-up and call 112. Say what has happened and where you are.",
+   "examples": [
+    "For loose motions, a drink called ORS puts back the water and salts that the body has lost. It is clean water with sugar and salt in exact amounts.",
+    "In 1971 Dr Dilip Mahalanabis used ORS in crowded camps at Bangaon in West Bengal, when hospital drips ran out. Far fewer people died. ORS has since saved many lakhs of lives.",
+    "Anganwadi workers and nurses who give vaccines are health helpers too."
+   ],
+   "perspectives": [
+    {
+     "who": "Families who use Ayurveda, Siddha, Unani or home remedies",
+     "explanation": "Rasam, kashayam, turmeric milk and steam have comforted ill people for generations. Many families turn to these first for a cold."
+    },
+    {
+     "who": "Doctors trained in modern medicine",
+     "explanation": "Some home remedies have been tested and do soothe. Many have not been tested yet. For a high fever, trouble with breathing, loose motions that go on, or an ill baby, a doctor should see the person quickly."
+    }
+   ],
+   "art": "An ASHA worker in a pink sari at a doorway talking with a family, a packet of ORS and a tumbler of water on a stool, and a phone showing 1-1-2.",
+   "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112."
+  },
+  {
+   "concept": "Are viruses alive? Scientists do not agree",
+   "status": "debated",
+   "definition": "A virus is a set of instructions, called genes, inside a tiny coat. Science has no agreed definition of life, so whether a virus is alive is an open question.",
+   "description": "A bacterium is a whole cell. A bacterium takes in food, grows and splits into two. A virus is far smaller. Outside a cell, a virus does nothing that we can measure. When a virus enters a cell, the virus's instructions lead the cell to build new viruses. Viruses belong to the story of life. They carry genes, they change over time, and they have left their mark on every living being. Yet scientists have never agreed on what 'alive' means. So they give different answers about viruses. What do you think a thing must do to be called alive?",
+   "examples": [
+    "A seed can lie dry and still for years, and then sprout when water comes.",
+    "The cold viruses change a little every year, which is one reason colds return.",
+    "Some viruses attack only bacteria, and never people, animals or plants."
+   ],
+   "perspectives": [
+    {
+     "who": "Many biologists",
+     "explanation": "A living being makes its own energy and copies itself. A virus does neither without a cell. So a virus is not alive, though viruses are part of biology."
+    },
+    {
+     "who": "Patrick Forterre, a French biologist, from about 2010",
+     "explanation": "The living form of a virus is the cell that the virus has entered and taken over. The tiny particle that travels between cells is like a seed. On this view viruses are alive."
+    },
+    {
+     "who": "The French teams who described giant viruses from 2003",
+     "explanation": "Some viruses are as big as small bacteria and have more genes than some bacteria do. These giants blur the line between a virus and a cell."
+    }
+   ],
+   "art": "A bacterium drawn as a small busy cell beside a much smaller virus drawn as a coat with a coil inside, and a large question mark between the labels 'alive' and 'not alive'.",
+   "context": "This card says honestly that science has no final definition of life, using viruses as the example."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Handwashing with soap sharply lowers tummy and chest illness in children.",
+   "evidence": "In 2002 and 2003 Stephen Luby and his team worked with about 900 households in crowded neighbourhoods of Karachi in Pakistan. Some neighbourhoods were given soap and shown when to wash. Others carried on as before. Children in the soap neighbourhoods had about half as many bouts of loose motions and of chest infection. The results were published in 2005."
+  },
+  {
+   "text": "A sneeze is a cloud, and its smallest droplets travel much further than was once thought.",
+   "evidence": "In 2014 Lydia Bourouiba and her team at the Massachusetts Institute of Technology filmed sneezes and coughs with very fast cameras. The films showed a puff of moist air that carries small droplets several metres across a room and up towards the ceiling."
+  },
+  {
+   "text": "Opening windows and doors clears germs from a room's air very well.",
+   "evidence": "In 2007 Rod Escombe and his team measured the air in hospital rooms in Lima, Peru. Old rooms with high ceilings and large open windows changed their air far more often than modern rooms with machines for moving air. They worked out that the risk of catching an illness through the air was much lower in the open rooms."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Children who meet many harmless microbes early in life have fewer allergies later.",
+   "who": "David Strachan, a British doctor, in 1989, and Graham Rook, who named the 'old friends' idea in 2003",
+   "for": "Strachan found that children with more older brothers and sisters had less hay fever. Later studies found fewer allergies in children who grew up on farms, with soil and animals around them. Rook argued that the body's defenders need to meet harmless microbes in order to learn calm.",
+   "against": "The link is not found in every study, and nobody can yet say which microbes matter or when. Being 'too clean' is a poor summary. Washing hands after the toilet and before food stops harmful germs and does not remove the helpful meetings with soil, animals and people.",
+   "status": "debated",
+   "context": "This is a real question in science. It never means that dirty hands at mealtime are good."
+  },
+  {
+   "claim": "Colds and flu spread mainly by large droplets that fall within one or two metres.",
+   "who": "Most health bodies of the world, for about a hundred years",
+   "for": "People who stand close to an ill person catch the illness most often. Large droplets can be seen and measured, and they do fall quickly.",
+   "against": "Linsey Marr, Lidia Morawska and other scientists who study the air showed that much smaller droplets float for a long time and also carry germs. In 2021 the World Health Organization agreed that these floating droplets matter. How much each kind of droplet matters for each kind of germ is still being measured.",
+   "status": "debated",
+   "context": "The answer changes what protects us best: keeping apart, or fresh air, or both."
+  },
+  {
+   "claim": "Illness is caused by bad air that rises from rotting things.",
+   "who": "Most healers in Europe for about two thousand years, and Florence Nightingale as late as 1860",
+   "for": "Smelly, crowded places really did have more illness. Cleaning up waste and opening windows really did help.",
+   "against": "From the 1860s to the 1880s, Louis Pasteur, Robert Koch and others showed that particular microbes cause particular illnesses. A bad smell with no germs harms nobody, and clear water with germs can make a person very ill.",
+   "status": "rejected",
+   "context": "This old idea was wrong about the cause and partly right about the cure. It shows how a wrong idea can still lead to useful acts."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You carry about as many bacteria as cells of your own. So when you say 'me', who is included?",
+   "kind": "deep",
+   "hint": "Think about what would happen to you if every one of those bacteria left."
+  },
+  {
+   "q": "A cold virus makes you sneeze, and the sneeze carries the virus onwards. Whose sneeze is it?",
+   "kind": "deep",
+   "hint": "Ask what the sneeze does for your body. Then ask what the same sneeze does for the virus."
+  },
+  {
+   "q": "Nobody has ever seen a germ with bare eyes. How can we be sure of something we cannot see?",
+   "kind": "deep",
+   "hint": "Think of other things you are sure about and have never seen, such as air, or the far side of the Moon."
+  },
+  {
+   "q": "When a cold passes through a whole class, is anyone to blame? What would a person have to know and choose in order to be blamed?",
+   "kind": "big",
+   "hint": "Think about whether the first child knew, and who gave the cold to that child."
+  },
+  {
+   "q": "Staying at home protects other people, but you may miss a day you were looking forward to. What is fair to ask of a person who is ill?",
+   "kind": "big",
+   "hint": "Think about it from the side of the ill child, and from the side of a classmate with a baby at home."
+  },
+  {
+   "q": "If we could get rid of every microbe in the world, should we?",
+   "kind": "big",
+   "hint": "List what microbes do in a day in your kitchen, your gut and the soil."
+  }
+ ],
+ "story": {
+  "title": "The Paper Chain",
+  "mins": 6,
+  "read_aloud": true,
+  "note": "A made-up story set in Thiruvananthapuram, Kerala. The people are imagined. What is real: ASHA health workers visit homes in every ward, a person can pass on a cold a day before the first sneeze, and colds have passed from person to person for a very long time.",
+  "text": [
+   "Tara was seven, and she had a cold. For two days she stayed at home in Thiruvananthapuram with a red nose, a pile of hankies and a pair of scissors. She cut strips of old newspaper and glued them into rings, each ring through the last. By the second evening her paper chain reached from the window to the door.",
+   "On the third day her friend Imran, who was also seven, came to the gate. He did not come in. He sneezed twice and scowled. 'You gave me your cold,' he said. 'This is your fault.'",
+   "Tara felt her face go hot. She had not meant to give anybody anything.",
+   "Shyla chechi was just leaving the house next door. She was the health worker for their ward. She carried a blue bag, and she knew every baby in the lane by name. She stopped at the gate. 'Whose fault?' she said. 'Let us find out. Tara, bring your chain and a pen.'",
+   "They sat on the step, well apart, with the chain lying between them. Shyla chechi wrote IMRAN on the last ring. 'Who gave the cold to Imran?'",
+   "'Tara,' said Imran. Shyla chechi wrote TARA on the ring before.",
+   "'And who gave the cold to Tara?'",
+   "Tara thought. 'Meera sat next to me on Monday. She was sniffing.' So MEERA went on the next ring.",
+   "'And who gave the cold to Meera?'",
+   "Nobody knew. Shyla chechi drew a question mark. She drew another on the ring before that, and another. 'Somebody sneezed near Meera. Somebody coughed near that somebody. Back and back.' She ran her hand along the whole chain to its far end. 'This kind of cold has been passing from person to person since long before anyone now alive was born. So show me the ring with the person who started it.'",
+   "Imran looked along the chain. Every ring hung from another ring. There was no first ring that he could point to.",
+   "'Then nobody is to blame?' he said.",
+   "'I have looked for twenty years,' said Shyla chechi, 'and I have never found a ring to blame. Tara did not make this cold. She did not ask for the germs. On Monday she did not even know they were in her nose, because a cold can travel for a whole day before the first sneeze.'",
+   "Tara lifted the very last ring, the one after IMRAN. That ring was empty. 'Whose name goes here?'",
+   "'That is the only ring anybody can do something about,' said Shyla chechi. 'Imran, suppose you sneeze into your elbow, wash your hands with soap and rest at home tomorrow. What happens then?'",
+   "Imran took the scissors and thought for a long moment. Then he snipped the empty ring. The end of the chain dropped onto the step.",
+   "'The cold stops at me,' he said.",
+   "'To the cold germs,' said Shyla chechi, 'your sneeze is the bus to the next town. You have just cancelled the bus.'",
+   "Imran laughed, and sneezed, into his elbow this time. Tara pushed the glue pot across the step with one finger. 'Tomorrow you will be stuck at home too,' she said. 'You can start a chain of your own.'",
+   "That night Tara looked at the long row of question marks. Each one was a real person, somewhere, who had sneezed and never known what they passed on. Were all those strangers joined to her? And was she joined to whoever might have come next?"
+  ],
+  "epiphany": "The chain of who-gave-whom had no first ring to blame. The one ring that anyone could change was the next one, their own.",
+  "ask": [
+   "If you followed your last cold backwards from person to person, where do you think the trail would end?",
+   "Imran could not undo catching the cold. What could he still choose?",
+   "Tara wondered if she was joined to strangers she will never meet. What do you think?"
+  ],
+  "art": [
+   "A girl with a red nose sitting by a window, gluing newspaper rings into a long paper chain that crosses the room.",
+   "A health worker with a blue bag writing names on paper rings, with a boy and a girl sitting well apart on a step.",
+   "A boy snipping the last, empty ring of the chain with scissors, the end of the chain falling."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek, a cloth merchant in Delft in the Netherlands, made tiny lenses and saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today.",
+  "who": "The authors of the Sushruta Samhita, Antonie van Leeuwenhoek, Ignaz Semmelweis, Louis Pasteur, Robert Koch, Fanny Hesse",
+  "when": "Ancient India to the 1880s",
+  "wrong_idea": "Illness comes from bad air that rises from rotting things."
+ },
+ "roots": {
+  "context": "You have followed the paths that germs take from one person to another, and learnt how to end them. Now we ask what those paths tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Powder Chain Test, powder from your hand reached a cloth that your hand never touched. The powder travelled by steps: your hand, a tumbler, another hand, the cloth. Each step carried less powder, and wiping the tumbler ended the journey. Germs travel between people by steps like these. So a cold spreads along a path that many people share, and anyone on the path can end the journey.",
+   "habit": "We say 'she gave me her cold', as if an illness sits inside one person and that person hands it over. That way of speaking puts the whole cause, and the blame, in one body. The test shows a path with many steps, held by many people and things together.",
+   "evidence": "The dark cloth showed powder although only the second person's hand had touched the cloth. When the tumbler was wiped between the two hands, the cloth stayed clean."
+  },
+  "three": {
+   "who_am_i": "You are joined to the people around you by the air you all breathe and the things you all touch. Germs show these joins, because germs travel along them. You are also one step on the path, and you can choose what passes through you.",
+   "what_is_life": "Every living being trades tiny lives with their neighbours all day long. Most of what is traded does no harm, and some of it helps. The same sharing that brings a cold also brings the helpful bacteria of curd and of your own gut.",
+   "what_is_this_world": "The edge of a body looks like a firm line. Breath, droplets and microbes cross that line all the time. The world of living beings is one large mixing, with bodies as its busy meeting places."
+  },
+  "thread": "The Powder Chain Test shows that what is on one hand soon reaches places that the hand never touched. People are linked by shared air, water and things, whether or not they ever meet. An illness travels along these links, and so do the helpful microbes. So your health is never only yours, and other people's health is partly in your hands. Consciousness is the one ground from which all these linked lives arise. Many scientists describe each body as a separate self, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The image of Indra's net, from the Avatamsaka Sutra and the Huayan Buddhist teachers of China",
+    "teaching": "Picture a net that stretches without end. At every knot hangs a jewel, and every jewel reflects all the other jewels. Nothing in the net stands alone.",
+    "link": "The teaching is about all things. This lesson gives a small, plain case. Each person is a knot through which breath and microbes pass to others, so one person's act shows up in many."
+   },
+   {
+    "source": "Acharanga Sutra, book 1, first lecture",
+    "teaching": "Earth, water, fire and air hold living beings too small to notice. Knowing this, a wise person acts with care towards them.",
+    "link": "Jain teachers asked people to strain water and cover the mouth so as to protect the tiny lives. Science asks for the same acts to protect ourselves. The two meet in the same care, for different reasons."
+   },
+   {
+    "source": "Chandogya Upanishad 6.13",
+    "teaching": "A father asks his son to put salt in water and to look for the salt the next day. The salt cannot be seen, yet every sip tastes of it. In the same way, the father says, the finest essence is present everywhere, unseen.",
+    "link": "The sage is pointing to the ground of everything, and not to germs. Microbes give a small lesson of the same kind: something real can be present everywhere while the eye finds nothing."
+   }
+  ],
+  "science": [
+   {
+    "text": "A baby gathers their first microbes from the people and places around them at birth and in the months after.",
+    "status": "settled"
+   },
+   {
+    "text": "A body together with all its microbes can be seen as one living unit. Lynn Margulis named such a unit a holobiont in 1991.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Frank Macfarlane Burnet, an Australian scientist, in 1949, and many scientists of the body's defences since",
+   "view": "A body is a separate self. The body's defenders learn early what is 'self' and what is 'not self', and they guard that border for life. On this view, health is the keeping of a clear line between one body and everything else."
+  },
+  "practice": {
+   "title": "The shared breath",
+   "mins": 3,
+   "say": "Sit near an open window. Breathe in slowly through your nose and feel the air come in. This air has been in trees, in birds and in other people. Breathe out slowly and feel the air leave. This air will go on to others. Do this five times. Then cough once, softly, into your bent elbow, and notice how your arm catches your breath.",
+   "kid": "Sit near an open window. Breathe in slowly and feel the air come in. Breathe out slowly and feel the air go. Think of who breathed this air before you, and who will breathe it next. Do this five times."
+  },
+  "ask": [
+   "Where does the air in your chest go after you breathe out?",
+   "If helpful microbes and harmful ones travel by the same paths, can we close the paths to one kind only?",
+   "Which is the truer picture of you: one separate body, or a meeting place?"
+  ],
+  "art": "A group of children and a tree drawn as outlines, with a soft stream of tiny dots flowing in and out of all of them through the air."
+ },
+ "open_questions": [
+  {
+   "q": "Is a virus alive?",
+   "why_open": "Science has no agreed definition of life. A virus fits some working definitions and fails others, so biologists give different answers."
+  },
+  {
+   "q": "Why does one person fall ill from a germ while another person who met the same germ stays well?",
+   "why_open": "It depends on the number of germs, the body's memory, sleep, food and things not yet understood. Doctors cannot yet predict it for one person."
+  },
+  {
+   "q": "How many kinds of microbes are there on Earth?",
+   "why_open": "Most microbes cannot be grown in a laboratory, so they are known only from traces of their genes. Estimates range from millions of kinds to far more."
+  },
+  {
+   "q": "Do the microbes a baby meets shape that child's health for life?",
+   "why_open": "Studies show links between early microbes and later allergies and weight. Scientists do not yet know which microbes do what, or how long the effect lasts."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings and viruses are never 'it', no blame for illness, oneness-rooted roots."
+  ],
+  "science": [
+   "Luby and others (2005), 'Effect of handwashing on child health: a randomised controlled trial', The Lancet.",
+   "Bourouiba, Dehandschoewercker and Bush (2014), 'Violent expiratory events: on coughing and sneezing', Journal of Fluid Mechanics.",
+   "Escombe and others (2007), 'Natural ventilation for the prevention of airborne contagion', PLoS Medicine.",
+   "Sender, Fuchs and Milo (2016), 'Revised estimates for the number of human and bacteria cells in the body', PLoS Biology.",
+   "Kluger, Ringler and Anver (1975), 'Fever and survival', Science.",
+   "Strachan (1989), 'Hay fever, hygiene, and household size', British Medical Journal.",
+   "World Health Organization and UNICEF guidance on handwashing, safe drinking water and oral rehydration salts.",
+   "National Health Mission, Government of India: ASHA programme."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation needs a spoon of rice flour or atta, two clean steel tumblers, a dark cloth and two people. Person one rubs a pinch of flour on a dry palm and holds tumbler A. Person two, with clean hands, holds tumbler A where it was held and then presses that hand on the dark cloth. Look for flour on the cloth. Repeat with tumbler B, but wipe the tumbler with a damp cloth before person two holds it. Three tries of each. Flour shows clearly on steel and on dark cloth in any season. If the print on the cloth is faint, use a little more flour or slightly damp hands. No illness is named in a way meant to frighten, and no step blames an ill person. The roots and the deep truth depend on this test.",
+  "main_investigation": "The Powder Chain Test: follow a pinch of flour from one hand to a tumbler, to a second hand and to a dark cloth, and then see what wiping the tumbler changes.",
+  "verify": [
+   "About a thousand bacteria side by side span one millimetre. A pinch of soil can hold about a billion bacteria.",
+   "Sender, Fuchs and Milo 2016: about as many bacterial cells as human cells in a body.",
+   "Fewer than about 1,500 kinds of microbes are known to cause illness in people.",
+   "Acharanga Sutra, book 1, first lecture: living beings in earth, water, fire and air.",
+   "Kluger 1975: desert iguanas, fever and survival.",
+   "Paul Ewald, 'Evolution of Infectious Disease', 1994.",
+   "People touch their faces about 20 times an hour (Kwok and colleagues, 2015).",
+   "Boil water for at least one full minute at a rolling boil.",
+   "Ronald Ross, Secunderabad, 1897. The parts played by Husein Khan and Kishori Mohan Bandyopadhyay.",
+   "Children have about six to eight colds a year and adults two to four. More than 200 kinds of virus cause colds. A cold can be passed on a day before symptoms.",
+   "Inoculation in Bengal before 1800, Onesimus in Boston in 1721, Lady Mary Wortley Montagu, Edward Jenner 1796, and the worldwide end of one illness declared in 1980.",
+   "About ten lakh ASHA workers. Dr Dilip Mahalanabis and ORS at Bangaon in 1971.",
+   "Patrick Forterre's virocell idea. Giant viruses described from 2003.",
+   "Luby 2005 (Karachi, about 900 households, about half the illness). Bourouiba 2014. Escombe 2007 (Lima).",
+   "Strachan 1989 and Rook 2003. Marr, Morawska and the World Health Organization's 2021 statement on airborne spread.",
+   "Masks worn for colds in Japan for about a hundred years. Florence Nightingale, 'Notes on Nursing', 1860.",
+   "Sushruta Samhita (Nidana Sthana, chapter 5) on illnesses that pass by contact. Leeuwenhoek in the 1670s. Semmelweis 1847. Fanny Hesse and agar, 1881.",
+   "Indra's net and the Avatamsaka Sutra. Chandogya Upanishad 6.13.",
+   "Macfarlane Burnet's 'self and not-self', 1949. Lynn Margulis and 'holobiont', 1991."
+  ],
+  "flashcard_words": [
+   "microbe",
+   "germ",
+   "bacteria",
+   "virus",
+   "fungus",
+   "microscope",
+   "infection",
+   "mucus",
+   "fever",
+   "white blood cells",
+   "spread",
+   "droplet",
+   "contact",
+   "loose motions",
+   "boil",
+   "filter",
+   "carrier",
+   "housefly",
+   "mosquito",
+   "soap",
+   "mask",
+   "fresh air",
+   "vaccine",
+   "memory cells",
+   "health worker",
+   "pharmacist",
+   "ORS",
+   "emergency",
+   "blame",
+   "gene",
+   "cell"
+  ]
+ }
+}

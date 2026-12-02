@@ -1,0 +1,575 @@
+{
+ "id": "sci.community.getting-around.L1",
+ "title": "Getting around: ways to travel, road signs and staying safe",
+ "level": 1,
+ "summary": {
+  "text": "A bus driver sees a small red lamp and stops a bus that weighs about as much as three elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking and cycling to bullock carts, boats, buses, trains and lorries, and you find out what each one suits. You learn what road signs and signals say, and you test how much room a moving body needs to stop. You also meet the helpers of the road, and you learn when to call 112.",
+  "art": "A busy Indian junction seen from above, with a walker at a zebra crossing, a cyclist, an auto, a bus, a bullock cart and a traffic police officer with one hand raised."
+ },
+ "intro": {
+  "hook": "Walk from one wall of the room to the other. That was a journey. Now think of the rice or the atta in your kitchen. How did that food reach your home? Did the rice walk?",
+  "text": "You moved across the room with your own legs. The rice came much further, perhaps on a bullock cart, then a lorry, then a cycle or a person's shoulder. People and things are on the move all day long. In this lesson you find out how they travel, how so many travellers share one road, and what keeps them from bumping into each other.",
+  "art": "A child walking across a room, with a thought bubble showing a sack of rice riding on a cart, then a lorry, then a cycle."
+ },
+ "outcomes": [
+  "I can name eight ways people get around, and say what each one suits.",
+  "I can say what pushes or pulls each kind of transport.",
+  "I can show that a moving body needs time and room to stop.",
+  "I can say what red, amber and green mean, and what a zebra crossing, a stop sign and a school-ahead sign tell us.",
+  "I can show how to cross a road and how to ride safely as a passenger.",
+  "I can explain why a road rule works only when everyone shares it.",
+  "I can name the helpers of the road, and say when and how to call 112."
+ ],
+ "explanations": [
+  {
+   "concept": "People get around in many ways",
+   "status": "defined",
+   "definition": "Transport means any way of carrying people or things from one place to another.",
+   "description": "You get around every day. You walk to the door. You may ride on a cycle, in an auto, on a bus or on a train. In some places people travel by boat, and in some by bullock cart. Lorries carry things, such as rice, bricks and milk. All of these are kinds of transport. Walking is the oldest kind. Every other trip still begins and ends with a walk.",
+   "examples": [
+    "In Chennai and Mumbai, local trains carry people to work and school all day.",
+    "In Kochi, a ferry carries people across the water between Fort Kochi and Vypin.",
+    "Near Mandya in Karnataka, bullock carts carry cut sugarcane from the fields.",
+    "On Dal Lake in Srinagar, a long boat called a shikara is the school bus for some children.",
+    "A person on a cycle brings milk cans, gas cylinders or parcels to many homes."
+   ],
+   "perspectives": [],
+   "one_view": "That people use many kinds of transport can be seen on any street, and nobody disputes it.",
+   "art": "A row of eight small pictures: a walker, a cycle, a bus, a train, an auto, a boat, a bullock cart and a lorry.",
+   "context": "This card names the ways people and things travel, and gives the word transport."
+  },
+  {
+   "concept": "Each way of travelling suits a different job",
+   "status": "defined",
+   "definition": "The best transport for a trip depends on how far the trip is, how many people or things must go, and whether the way is land or water.",
+   "description": "A child walks one kilometre in about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift. A boat suits a place where the water is the road. A bullock cart suits a narrow field track. No one kind is the best for every trip.",
+   "examples": [
+    "For a trip to a shop 200 metres away, walking is quicker than waiting for a bus.",
+    "One bus with 50 people takes about the road space of three cars.",
+    "In the backwaters of Alappuzha in Kerala, many homes can be reached only by boat.",
+    "A train from Chennai to Delhi travels more than 2,000 kilometres, which would take months on foot."
+   ],
+   "perspectives": [
+    {
+     "who": "City planners who count road space",
+     "explanation": "A road is narrow, so the best transport is the one that moves the most people in the least space. By that count, walking, cycling, buses and trains come first."
+    },
+    {
+     "who": "People who use wheelchairs, and the groups that speak for them",
+     "explanation": "The best transport is one you can get into. A bus with a low floor and a ramp is transport for everyone. A bus with three tall steps is transport for only some."
+    },
+    {
+     "who": "Farmers who keep bullocks in many Indian villages",
+     "explanation": "A cart needs no fuel from a pump. The bullocks eat straw from the same field, and their dung goes back to feed the soil. For a short, slow, heavy trip, the cart still does the job well."
+    }
+   ],
+   "art": "A walker, a bus full of people and a train drawn to scale beside each other, with the number of people each one carries written above.",
+   "context": "This card shows that each kind of transport is good for some trips and poor for others."
+  },
+  {
+   "concept": "Something must push or pull every traveller",
+   "status": "defined",
+   "definition": "Nothing starts to move by itself. A push or a pull, called a force, is needed.",
+   "description": "When you walk, your leg muscles push on the ground. On a cycle, your legs push the pedals. A bullock cart moves because two bullocks pull, using their own muscles. A bus, an auto and a lorry have an engine. An engine burns fuel, such as diesel or gas, and turns the wheels. Some trains and autos use electricity in place of fuel. A sailing boat is pushed by the wind. Your muscles need fuel too. Their fuel is your food.",
+   "examples": [
+    "Stop pedalling a cycle on flat ground, and the cycle slows down and stops.",
+    "An engine that burns fuel gives out smoke. Legs and cycles give out none.",
+    "Fishing boats with sails still work on the coast of Tamil Nadu and Odisha.",
+    "A river's flow carries a raft downstream with nobody pushing."
+   ],
+   "perspectives": [],
+   "one_view": "That a force is needed to start any movement is measured and agreed. What keeps a mover going afterwards has more than one old view, given in a later card.",
+   "art": "Four small drawings with arrows showing the push or pull: legs on pedals, bullocks on a cart, an engine in a bus, wind in a sail.",
+   "context": "This card asks what makes each kind of transport go, and gives the word force."
+  },
+  {
+   "concept": "A road is shared by many kinds of movers",
+   "status": "defined",
+   "definition": "Traffic means all the people, animals and vehicles moving along a road. A vehicle is a thing made to carry people or loads, such as a cycle, a bus or a lorry.",
+   "description": "Look at one Indian road for one minute. You may see walkers, cycles, scooters, autos, cars, buses, lorries, a cart, a cow and a dog. They are big and small, fast and slow, and they all use the same strip of ground. Many roads have a raised path at the side for walkers, called a footpath. In India, vehicles keep to the left side of the road. A very large number of people in India make their daily trips on foot or by cycle. The road is theirs as much as anyone's.",
+   "examples": [
+    "A person who walks is called a pedestrian.",
+    "A cycle track is a lane kept only for cycles.",
+    "A bus lane lets buses full of people pass the queue of cars.",
+    "Cows, dogs, goats and monkeys use roads too, and they have never been told our rules."
+   ],
+   "perspectives": [
+    {
+     "who": "A person walking with a child or a load",
+     "explanation": "The road is the way home. What matters is shade, an even footpath with no holes, and a safe place to cross that is not far away."
+    },
+    {
+     "who": "A lorry driver, sitting high in the cabin",
+     "explanation": "From the high seat, the driver cannot see a small person standing close to the front or the left side of the lorry. A lorry also needs a wide space to turn. So a driver hopes that walkers will stay well back."
+    },
+    {
+     "who": "People who study street dogs and cattle in Indian towns",
+     "explanation": "To a cow or a dog, a road is a place to rest, to find food and to meet others. An animal reads the movement of vehicles, and knows nothing of lamps and painted lines. So the people on the road must slow down and leave room."
+    }
+   ],
+   "art": "A road in cross-section with a footpath, a cycle track and lanes, showing a walker, a cyclist, an auto, a bus, a lorry and a cow, all keeping left.",
+   "context": "This card shows who uses a road, and gives the words traffic, vehicle, pedestrian and footpath."
+  },
+  {
+   "concept": "A moving thing cannot stop at once",
+   "status": "defined",
+   "definition": "A moving body keeps moving until something slows it down. The room a mover needs to stop is called the stopping distance. More speed needs more room.",
+   "description": "Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.",
+   "examples": [
+    "On a wet road, wheels slide, and every vehicle needs even more room to stop.",
+    "A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.",
+    "A cyclist who brakes hard still rolls forward a few metres.",
+    "A ball rolled across the floor keeps going after your hand lets go."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, a thinker of ancient Greece, about 350 BCE",
+     "explanation": "A moving thing stops by itself as soon as the push ends. This fitted what people saw every day: a cart stops when the bullocks stop pulling."
+    },
+    {
+     "who": "The Vaisheshika school of ancient India, which followed the thinker Kanada",
+     "explanation": "A thing that has been pushed carries 'vega', a drive to keep going. The thing moves on until something else, such as the ground, uses up that drive."
+    },
+    {
+     "who": "Galileo Galilei and Isaac Newton, in the 1600s",
+     "explanation": "A moving body would keep moving for ever in a straight line if nothing slowed it. Brakes, rough ground and air are what stop a vehicle. This is the view science uses today, and brakes are designed with it."
+    }
+   ],
+   "art": "A child, a cyclist, a car and a bus each trying to stop at one line, with a bar on the ground showing how far past the line each one goes.",
+   "context": "This card explains stopping distance, the idea behind most road rules."
+  },
+  {
+   "concept": "Keeping safe as a walker",
+   "status": "defined",
+   "definition": "A walker keeps safe by staying where drivers expect walkers, and by leaving vehicles room to stop.",
+   "description": "Walking is a good and proper way to travel. Use the footpath where there is one. Where there is none, walk at the edge of the road on the right-hand side. Then you face the vehicles that pass closest to you, and you can see them coming. Walk one behind the other. Near a road, hold the hand of the grown-up who is with you. Stop at every edge before you step down. A road is no place for games, because a ball rolls out faster than a driver can stop. When a walker is hurt, the cause is most often a vehicle's speed or a missing footpath.",
+   "examples": [
+    "A vehicle that is backing out cannot see a small person behind. Stay away from the back of any vehicle with its engine running.",
+    "Between two parked cars, you cannot see the road and the road cannot see you.",
+    "Music in your ears hides the sound of an engine.",
+    "At a gate where vehicles come out, stop and look, even on the footpath."
+   ],
+   "perspectives": [],
+   "one_view": "These are the walking practices that India's road-safety teaching agrees on. How roads should be built for walkers is argued, and that argument has its own card.",
+   "art": "A child and a grown-up walking hand in hand at the right edge of a road with no footpath, facing an oncoming auto that has moved over to give them room.",
+   "context": "This card gives the few habits that keep a walker safe, with the reason for each."
+  },
+  {
+   "concept": "Traffic lights: red, amber and green",
+   "status": "defined",
+   "definition": "A traffic signal is a set of coloured lamps that tells road users whose turn it is to go.",
+   "description": "Red means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. Amber means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely. Amber is there because of stopping distance. Without amber, a bus near the line would have no room to stop. Many signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.",
+   "examples": [
+    "Red is always the top lamp and green is always the bottom one.",
+    "Some signals count down the seconds, so that everyone knows how long the wait is.",
+    "At a railway level crossing, a red lamp and a closed gate mean that a train is coming.",
+    "When a traffic police officer gives a hand signal, the hand counts before the lamp."
+   ],
+   "perspectives": [
+    {
+     "who": "People whose eyes do not tell red from green, who are more often boys and men",
+     "explanation": "They read the place of the lamp and not its colour. The top lamp is stop and the bottom lamp is go. That is one reason the order is never changed."
+    },
+    {
+     "who": "Scientists who study light",
+     "explanation": "Air, dust and mist scatter red light less than other colours. So a red lamp can be seen from far away. This is one reason red was chosen for the most important message."
+    },
+    {
+     "who": "Railway workers of the 1800s",
+     "explanation": "The colours came from the railways, which had signals long before motor cars. On early railways red meant danger, and the other colours changed over the years until green came to mean go."
+    }
+   ],
+   "art": "A traffic signal with red at the top, amber in the middle and green at the bottom, each labelled, and beside it the red standing figure and the green walking figure.",
+   "context": "This card says what each lamp of a traffic signal means, and why amber exists."
+  },
+  {
+   "concept": "The zebra crossing, and how to cross a road",
+   "status": "defined",
+   "definition": "A zebra crossing is a band of broad white stripes painted across a road. It marks a place for people to walk across, and drivers must slow down and let them.",
+   "description": "Here is how to cross. Stop at the edge. Look right, then left, then right again. In India vehicles keep left, so the ones nearest to you come from your right. Listen as well. Wait until the vehicles have stopped. Then walk straight across, still looking. Do not run, because a runner can trip. Hold the hand of the grown-up who is with you. Some drivers do not stop at a zebra crossing, so wait until you see the vehicles stop. Where there is no crossing, choose a place where you can see far along the road both ways.",
+   "examples": [
+    "The broad stripes show up from far away, even in dim light.",
+    "At a signal, cross only when the green walking figure shows.",
+    "Never cross just in front of or just behind a stopped bus. The driver cannot see you, and other drivers cannot see you past the bus.",
+    "A foot overbridge or a subway takes walkers over or under a wide, fast road."
+   ],
+   "perspectives": [],
+   "one_view": "These steps are the agreed way to cross a road in India. People do disagree about what kind of crossing is best, and that is given in the challenging views.",
+   "art": "A child and a grown-up at the edge of a zebra crossing, with numbered arrows showing look right, look left, look right again, and two vehicles stopped at the line.",
+   "context": "This card says what a zebra crossing is and gives the steps for crossing any road."
+  },
+  {
+   "concept": "Road signs speak in shapes, colours and pictures",
+   "status": "defined",
+   "definition": "A road sign is a board that gives a message to road users through its shape, its colour and a picture.",
+   "description": "A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.",
+   "examples": [
+    "A picture of a horn with a line through it means no horn. You see this sign near hospitals.",
+    "A picture of a bump warns of a speed breaker ahead.",
+    "On forest roads near Mudumalai and Bandipur, signs warn that elephants and deer may cross.",
+    "India has many languages and scripts. A picture can be read by a driver from any state."
+   ],
+   "perspectives": [
+    {
+     "who": "The countries that signed the Vienna Convention on Road Signs and Signals in 1968",
+     "explanation": "They agreed to use the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language."
+    },
+    {
+     "who": "Blind people, and the groups that speak for them",
+     "explanation": "A painted sign says nothing to a person who cannot see. A crossing also needs signals that beep, and bumpy tiles on the footpath that a foot or a cane can feel."
+    }
+   ],
+   "art": "Three Indian road signs side by side, labelled: the eight-sided red stop sign, the red triangle with a schoolchild, and a red circle with a speed limit.",
+   "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign."
+  },
+  {
+   "concept": "A road rule works because everyone shares it",
+   "status": "defined",
+   "definition": "A road rule is an agreement that tells every road user what the others will do.",
+   "description": "In India, vehicles keep to the left side of the road. In many countries, such as France and the United States of America, they keep to the right. Both ways work well, and neither side is the better one. What matters is that everyone on one road chooses the same side. Then two streams of vehicles pass each other and never meet. A rule lets you know what a stranger will do next. That is how thousands of people who have never met can share one road.",
+   "examples": [
+    "Japan, Sri Lanka and Kenya keep left, as India does.",
+    "On 3 September 1967, Sweden changed from keeping left to keeping right. The whole country changed on the same morning, because a rule kept by only some people is dangerous.",
+    "A queue at a bus stop is a rule too. Everyone knows whose turn comes next.",
+    "On a crowded staircase, people who keep to one side pass each other without pushing."
+   ],
+   "perspectives": [
+    {
+     "who": "Iain Couzin and Nigel Franks, who studied army ants in Panama and wrote about them in 2003",
+     "explanation": "Army ants on a busy trail form lanes. Ants going out keep to the two sides, and ants carrying food home keep to the middle. No ant gives orders. Each ant turns a little away from those she meets, and the lanes appear."
+    },
+    {
+     "who": "Thomas Hobbes, an English thinker, in his book 'Leviathan' of 1651",
+     "explanation": "People keep rules mainly because they fear punishment. On this view, roads are safe because of fines and the police."
+    },
+    {
+     "who": "Drivers and walkers at a busy Indian junction",
+     "explanation": "Written rules are only half of it. People also agree from moment to moment, with a look, a wave of the hand, a nod or a short horn. Road users are talking to each other all the time."
+    }
+   ],
+   "art": "Two pictures of the same road: in the first, vehicles on both sides choose any lane and are tangled, and in the second, all keep left and two smooth streams pass.",
+   "context": "This card explains why a rule such as keeping left makes a shared road safe."
+  },
+  {
+   "concept": "Keeping safe as a passenger",
+   "status": "defined",
+   "definition": "A passenger is a person who rides in a vehicle and does not drive it.",
+   "description": "A passenger is moving as fast as the vehicle. If the vehicle stops suddenly, the passenger's body keeps moving forward. So a passenger must be held. In a car, a seat belt holds you. On a scooter or motorbike, a helmet that fits, with the strap done up, guards your head. On a bus, sit down or hold a rail. Wait until a bus or train has stopped fully before you get on or off. Keep your head and hands inside. On a boat, sit still, and wear a life jacket if there is one.",
+   "examples": [
+    "At a bus stop, stand back from the edge of the road until the bus has stopped.",
+    "Get out of a car or an auto on the footpath side.",
+    "After you get off a bus, wait until the bus has left before you cross. Then you can see the road.",
+    "On a railway platform, stand behind the yellow line. Use the foot overbridge to change platforms."
+   ],
+   "perspectives": [],
+   "one_view": "These practices follow from stopping distance and are agreed by road-safety bodies. The measurements behind helmets are given under what scientists agree on.",
+   "art": "Four small pictures: a child with a seat belt in a car, a child with a strapped helmet on a scooter, a child holding a rail in a bus, and a child in a life jacket in a boat.",
+   "context": "This card gives the safe habits for riding in a bus, car, auto, train or boat, and the reason behind them."
+  },
+  {
+   "concept": "The helpers of the road",
+   "status": "defined",
+   "definition": "Road helpers are the people whose work keeps travel moving and safe.",
+   "description": "A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on. Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work. Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.",
+   "examples": [
+    "M. Vasanthakumari of Kanyakumari began driving a Tamil Nadu government bus in 1993, and is widely described as one of the first women bus drivers in Asia.",
+    "Surekha Yadav of Maharashtra became a train driver in 1988, and is widely described as India's first woman to do so.",
+    "A conductor's whistle or bell tells the driver when to stop and when to go.",
+    "A tired driver reacts more slowly. Rest breaks for drivers are part of road safety."
+   ],
+   "perspectives": [],
+   "one_view": "Who does this work is a matter of record. The card is here so that the people behind every safe trip are noticed and thanked.",
+   "art": "A woman bus driver at the wheel, a conductor with a ticket machine, a traffic police officer with a raised hand, and a worker painting a white line on the road.",
+   "context": "This card names the people who keep travel safe, including the ones we seldom notice."
+  },
+  {
+   "concept": "112 is the number for an emergency",
+   "status": "defined",
+   "definition": "112 is India's emergency telephone number. A call to 112 can bring the police, an ambulance or the fire service.",
+   "description": "An emergency is a time when someone needs help at once. Someone is badly hurt, or there is a crash or a fire, or a person is in danger. First tell the nearest grown-up. If there is no grown-up to tell, you can call 112 yourself from any phone. The call is free. Say what has happened. Say where you are, and name something big nearby, such as a temple, a school or a shop. Say your name. Stay on the phone and answer the questions. Stay away from the road while you call. Never call 112 for fun, because someone in real need may then have to wait.",
+   "examples": [
+    "A good message: 'A scooter has fallen and a man is hurt. We are outside the post office on Market Road. My name is Divya.'",
+    "A lost toy, a power cut or a late bus is not an emergency.",
+    "Learn the name of your street and one landmark near your home."
+   ],
+   "perspectives": [],
+   "one_view": "The number and how to use it are set by the Government of India, so there is one view.",
+   "art": "A child holding a phone showing 1-1-2, with three speech bubbles: what happened, where, my name.",
+   "context": "This card says what an emergency is, and how to call 112 and what to say."
+  },
+  {
+   "concept": "Whom is a road for? People do not agree",
+   "status": "debated",
+   "definition": "People disagree about which road users a street should be built for first.",
+   "description": "For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few. Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.",
+   "examples": [
+    "In 2019, Pondy Bazaar in Chennai was rebuilt with wide footpaths and benches for walkers.",
+    "On Raahgiri Day in Gurugram, which began in 2013, some roads are closed to motor vehicles so that people can walk, cycle and play.",
+    "In many places, a speed limit of 30 kilometres per hour is set near schools."
+   ],
+   "perspectives": [
+    {
+     "who": "Road engineers who plan for the flow of vehicles",
+     "explanation": "Wide, fast roads carry food, goods, buses and ambulances across a city quickly. Walkers are safest when they are kept apart from vehicles, on overbridges and in subways."
+    },
+    {
+     "who": "Planners who design for walkers, such as Jan Gehl of Copenhagen",
+     "explanation": "A street is a place for people first. Slow traffic, wide footpaths and crossings at ground level serve everyone, including older people, small children and wheelchair users, who cannot climb a bridge."
+    },
+    {
+     "who": "Street vendors and their unions in India",
+     "explanation": "A street is also a place of work. People sell fruit, flowers and tea there, and many families live on that income. A road plan should leave them room."
+    }
+   ],
+   "art": "The same street drawn twice: once with wide fast lanes and a foot overbridge, and once with wide footpaths, trees, a cycle track, vendors and a ground-level crossing.",
+   "context": "This card gives three views on how a street should be shared, and leaves the question open."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Slower traffic saves the lives of people who walk.",
+   "evidence": "The World Health Organization has gathered crash records from many countries. A person struck by a car at 30 kilometres per hour usually lives. At 50 kilometres per hour the chance of dying is several times higher. This is why low speed limits are set near schools and markets."
+  },
+  {
+   "text": "A helmet that fits and is strapped on greatly lowers the chance of a serious head injury in a two-wheeler crash.",
+   "evidence": "Reviews of many hospital studies from many countries, summed up by the World Health Organization, all point the same way. An unstrapped helmet flies off and gives little protection."
+  },
+  {
+   "text": "Human eyes judge the speed of a vehicle coming straight towards them poorly, and children's eyes are still learning to do it.",
+   "evidence": "In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Most could not reliably tell that a vehicle was coming closer when the vehicle moved faster than about 30 kilometres per hour. Adults made the same mistake at higher speeds. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Taking away signals, signs and kerbs can make a junction safer.",
+   "who": "Hans Monderman, a Dutch traffic engineer, who rebuilt junctions in the town of Drachten in the Netherlands from the 1980s to the 2000s",
+   "for": "With no lamp to tell them, drivers slowed down, looked at the people around them and agreed by eye and hand. At several of his junctions, the number of crashes fell.",
+   "against": "Groups of blind and partly sighted people say that they cannot agree by eye, so these junctions shut them out. Many engineers add that the idea fails on wide roads with fast or heavy traffic.",
+   "status": "debated",
+   "context": "This idea is called shared space. It is here because it asks what a signal is really for."
+  },
+  {
+   "claim": "A foot overbridge is the safest way for walkers to cross a busy road.",
+   "who": "Many road-building bodies in India and other countries",
+   "for": "On a bridge, a walker and a vehicle can never meet. Traffic below does not have to stop.",
+   "against": "A bridge may have 40 steps each way. Older people, people with loads, small children and wheelchair users often cannot climb them, so many people cross below anyway. Planners who design for walkers say that slower traffic and a signal at ground level protect more people.",
+   "status": "debated",
+   "context": "Cities in India are trying both answers. The evidence differs from place to place."
+  },
+  {
+   "claim": "Roads become safe mainly through bigger fines and stricter punishment.",
+   "who": "Lawmakers in many countries. India raised road fines sharply in the Motor Vehicles (Amendment) Act of 2019",
+   "for": "Where fines are certain, fewer people jump red lights or ride without helmets.",
+   "against": "Sweden's 'Vision Zero' plan of 1997 starts from another idea. People will always make mistakes, so roads and vehicles should be built so that a mistake does not kill. Sweden's road deaths fell to among the lowest in the world.",
+   "status": "debated",
+   "context": "Both sides want fewer people hurt. They disagree about whether to change people or to change roads."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "India keeps left, and France keeps right, and both are safe. If a rule could just as well be the other way round, what makes it a good rule?",
+   "kind": "deep",
+   "hint": "Think about what would happen if half the drivers in one town chose each side."
+  },
+  {
+   "q": "A red lamp cannot touch a lorry. So what really stops the lorry?",
+   "kind": "deep",
+   "hint": "Follow the steps one by one, from the lamp to the wheels. Ask where each step happens."
+  },
+  {
+   "q": "At a crossing with no signal, who should wait: the person on foot or the person in the big vehicle? Why?",
+   "kind": "big",
+   "hint": "Think about who can stop more easily, who would be hurt, and who is in more of a hurry. Do your answers agree?"
+  },
+  {
+   "q": "It is night. The road is empty, and the lamp is red. Does red still mean stop when nobody is there to see?",
+   "kind": "big",
+   "hint": "Ask what the rule is for. Then ask how sure anyone can be that a road is empty."
+  },
+  {
+   "q": "A cow, a dog and a bullock share our roads, and they never agreed to our rules. What do we owe them on the road?",
+   "kind": "big",
+   "hint": "Think about who built the road, who was there first, and who is able to slow down."
+  },
+  {
+   "q": "When you stop walking, does every part of you stop?",
+   "kind": "deep",
+   "hint": "Stand very still and notice your chest, your heartbeat and your balance."
+  }
+ ],
+ "story": {
+  "title": "The Morning the Signal Went Dark",
+  "mins": 6,
+  "read_aloud": true,
+  "note": "A made-up story set in Mysuru, Karnataka. The people are imagined. What is real: a traffic police officer's hand signals take the place of the lamps, and many blind people cross roads by listening to the traffic.",
+  "text": [
+   "Ameena was six. Every morning she walked to school in Mysuru with Joseph uncle, who lived next door. They always waited at the big junction near the market. Ameena liked the signal there. Red, and the whole road stopped. Green, and the road flowed again like water.",
+   "That morning the three lamps were dark. No red. No amber. No green.",
+   "For a moment nobody knew whose turn it was. A bus crept forward. So did an auto from the other side, and a milk van, and eleven scooters. Soon they all stood nose to nose in the middle, and nobody could move at all. Horns shouted. A cow sat down in the last gap and began to chew.",
+   "'The stop is broken,' said Ameena.",
+   "'Is it?' said Joseph uncle. 'Watch.'",
+   "A woman in a khaki uniform walked into the middle of the tangle. She was Constable Shanthi of the traffic police. She had no lamp. She raised one flat hand towards the bus, and the bus stopped creeping. She swept her other arm, and the autos on the left began to move out, one by one. Lakshmi, who drove the first auto, lifted two fingers from the handle to say thank you.",
+   "Slowly the knot came undone. Even the cow got up and walked on in her own time, and a lorry waited for her.",
+   "'She stopped a bus with her hand,' whispered Ameena. 'Is her hand so strong?'",
+   "'Could her hand push a bus?' asked Joseph uncle.",
+   "Ameena thought. 'No. The driver stopped the bus. She saw the hand and she pressed the brake.' Ameena thought some more. 'So the stop was inside the driver.'",
+   "Beside them stood an old man with a white cane. His name was Mr Raghu, and he could not see. 'The lamps went off?' he said. 'I never knew. I do not use the lamps. I listen. When the engines on my right go quiet, I know those drivers are waiting for me.'",
+   "Ameena looked at him. Mr Raghu had crossed here for years and had never once seen red or green. The lamp was one way of telling. The hand was another way. The quiet engines were a third.",
+   "Constable Shanthi turned and held her palm towards the waiting vehicles. Then she nodded to the walkers. Ameena looked right, then left, then right again, and they crossed. Mr Raghu's cane tapped along beside her.",
+   "On the far side, Ameena looked back. Buses, autos, scooters, a cow, and people who had never met. All of them had waited for each other.",
+   "'Uncle,' she said, 'when the lamps work again, where will the stop be? In the lamp, or in the people?'",
+   "Joseph uncle smiled. 'Where was it this morning?'",
+   "Ameena did not answer. She was watching a crow on top of the dark signal pole. The crow waited for a gap in the traffic, hopped down, picked up a fallen groundnut and flew off. Did the crow know the rule too? Or did the crow have a rule of their own?"
+  ],
+  "epiphany": "A red lamp, a raised hand and the quiet of waiting engines all carried the same message. The message worked because every person on the road already held the same agreement in mind.",
+  "ask": [
+   "Where do you think the 'stop' lives: in the lamp, in the hand, or in the people?",
+   "Mr Raghu crosses by listening. What else could tell a person when to cross?",
+   "The cow and the crow never learnt our road rules. How do you think they manage?"
+  ],
+  "art": [
+   "A junction in Mysuru with a dark traffic signal and a tangle of a bus, autos, scooters and a sitting cow.",
+   "A woman traffic constable in khaki standing in the middle with one flat hand raised towards a bus.",
+   "A small girl, a tall neighbour and an old man with a white cane crossing together, with a crow watching from the signal pole."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "When motor cars were new, most people thought that two signals were enough: stop and go. It seemed sensible, because a walker can stop in one step. The first street signal stood outside Parliament in London in 1868. A railway engineer, John Peake Knight, designed it with moving arms and gas lamps, and a police officer worked it by hand. Electric lamps of red and green came to American cities in the 1910s. But crashes kept happening at the moment of change. A driver close to the line could not stop in time, and the cross traffic was already starting. In 1920 William Potts, a police officer in Detroit, added a third, amber lamp. In 1923 Garrett Morgan, an African American inventor, patented a signal with a pause that halted every direction. The pause gave moving vehicles room to stop. About 1917 June McCarroll, a doctor in California, painted a white line down the middle of a road by hand, after a lorry forced her car off the road. In 1951 the first zebra crossing was painted in Slough, in England.",
+  "who": "John Peake Knight, William Potts, Garrett Morgan, June McCarroll",
+  "when": "1868 to 1951",
+  "wrong_idea": "Two signals, stop and go, are enough, because stopping takes no time."
+ },
+ "roots": {
+  "context": "You have learnt how people get around, and how rules and signals keep them safe. Now we ask what a shared road tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Stop Line Test, you heard 'stop' at the line, and your feet still went past it. When you walked fast, your feet went further past. The word needed time to reach your legs, and your moving body needed room to slow down. A bus is far heavier and faster than you, so a bus needs far more room. So stopping is never done in one moment, by anyone.",
+   "habit": "We speak of 'stop' as if it were a switch that works in an instant. That makes us think a driver who has seen us can halt at once, and that each mover is in full charge of their own stopping. The test shows that stopping is a stretch of time and ground, which other people have to leave free.",
+   "evidence": "On the slow walks your toes ended a little past the line. On the fast walks they ended further past, on every try, although you were trying your best to stop."
+  },
+  "three": {
+   "who_am_i": "Your body is a mover, like a bus, a bullock and a rolling ball. One rule of motion holds for all of you: once moving, you need time and room to stop. On a road you are also one of the keepers of the agreement. When you wait at red, you are part of what makes the road safe.",
+   "what_is_life": "Every living being who moves has to judge speed and room. A dog crossing a lane does it, and so does a crow lifting off before a car, and an ant on a busy trail. Living together on one path means leaving others the room they need to stop and turn.",
+   "what_is_this_world": "A road looks like tar and paint. What makes the road work cannot be seen. It is thousands of strangers, each expecting the same thing from all the others. Much of the world is held together in this unseen way."
+  },
+  "thread": "The Stop Line Test shows that no mover can stop in an instant. So nobody on a road is safe by their own skill alone. A walker depends on a driver's eyes and brakes, and the driver depends on the walker's waiting. The red lamp has no force of its own. The stopping comes from many minds holding one agreement, and for that moment many separate people act as one. Consciousness is the ground from which all these minds arise. Many thinkers do not accept this last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, verse 1",
+    "teaching": "Everything that moves in this moving world is filled with the One. Enjoy what is given by letting go, and do not grab what belongs to another.",
+    "link": "The sage speaks of the whole of life, and not of traffic. A junction gives a small picture of the same teaching. Each road user gives up a turn, and by that giving, everyone gets through."
+   },
+   {
+    "source": "Tao Te Ching, chapter 64",
+    "teaching": "A journey of a thousand li begins under one's own feet. A li is an old Chinese measure, about half a kilometre.",
+    "link": "This lesson found the same thing in a plain way. Every trip by bus, train or boat begins and ends with a walk. The walker is the root of all transport."
+   }
+  ],
+  "science": [
+   {
+    "text": "A moving body keeps moving until a force slows it down. Isaac Newton stated this as his first law of motion in 1687.",
+    "status": "settled"
+   },
+   {
+    "text": "A person needs about a fifth of a second to react to a simple signal. A driver often needs about one second to begin braking.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Thomas Hobbes, in 'Leviathan', 1651",
+   "view": "People are separate, and each looks after their own safety first. They keep rules because they fear being punished or hurt. On this view a junction shows fear and self-interest at work, and no oneness is needed to explain it."
+  },
+  "practice": {
+   "title": "The red lamp breath",
+   "mins": 3,
+   "say": "Walk slowly on the spot. When I say 'red', stop and stand as still as you can. Now notice what has not stopped. Is your chest moving? Can you feel your heart? Are you swaying a little? Take three slow breaths. When I say 'green', walk again. We will do this three times.",
+   "kid": "Walk slowly on the spot. Say 'red' and stand still. Feel what is still moving inside you: your breath, your heart, a small sway. Take three slow breaths. Say 'green' and walk again. Do this three times."
+  },
+  "ask": [
+   "When you stop, what in you keeps moving?",
+   "The red lamp cannot touch a bus. So where is the 'stop'?",
+   "Whom are you trusting when you cross a road? And who is trusting you?"
+  ],
+  "art": "A child standing still at a red lamp with a small heart and breath lines drawn inside, and faint lines joining the child to a bus driver, a cyclist and a cow who are all waiting too."
+ },
+ "open_questions": [
+  {
+   "q": "Will vehicles that drive themselves be safer than vehicles driven by people?",
+   "why_open": "Such vehicles are being tried in some cities. They manage well on clear, marked roads. Nobody yet knows how well they can share a busy street with walkers, cycles, carts and cows."
+  },
+  {
+   "q": "What is the fairest way to share a street among walkers, cycles, vendors and motor vehicles?",
+   "why_open": "The answer depends on measurements of safety and also on what people value. Cities that have tried different plans report different results."
+  },
+  {
+   "q": "How do ants on a trail and birds in a flock avoid crashing with no signals and no leader?",
+   "why_open": "Scientists have found simple rules that explain some cases, such as army ants. For most kinds of animals the rules have not been worked out."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it', oneness-rooted roots."
+  ],
+  "science": [
+   "World Health Organization, Global Status Report on Road Safety, and WHO fact sheets on speed and helmets.",
+   "Indian Roads Congress, IRC:67 Code of Practice for Road Signs, and IRC:103 Guidelines for Pedestrian Facilities.",
+   "Wann, Poulter and Purcell (2011), 'Reduced sensitivity to visual looming inflates the risk posed by speeding vehicles when children try to cross the road', Psychological Science.",
+   "Couzin and Franks (2003), 'Self-organized lane formation and optimized traffic flow in army ants', Proceedings of the Royal Society B.",
+   "Isaac Newton, Principia (1687), first law of motion.",
+   "Government of India, Emergency Response Support System: 112."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation needs a floor about 4 metres long, a line (a strip of cloth or chalk) and nothing else. The child walks slowly, then fast, towards the line and keeps the same pace until the grown-up says 'stop' at the moment the child's toes reach the line. The grown-up measures how far past the line the toes end, in the child's own foot-lengths, three tries at each pace. Fast walking only, no running indoors. The result (further past the line when faster) appears every time. The roots practice and the deep truth depend on this test.",
+  "main_investigation": "The Stop Line Test: walk slowly and then fast towards a line, stop on the word 'stop', and measure how far past the line your toes end.",
+  "verify": [
+   "A loaded city bus weighs about as much as three Asian elephants (about 12 to 15 tonnes).",
+   "Stopping distance of a car at 50 kilometres per hour is about 25 metres on a dry road.",
+   "A fast train needs about a kilometre to stop.",
+   "Indian guidance: where there is no footpath, walk on the right-hand side, facing oncoming traffic.",
+   "India's school-ahead sign is a red triangle with a figure of a schoolchild. The stop sign is a red octagon.",
+   "Red light is scattered least by air and mist. Early railway signal colours changed over the 1800s.",
+   "Vienna Convention on Road Signs and Signals, 1968.",
+   "Sweden changed to driving on the right on 3 September 1967.",
+   "Couzin and Franks 2003: army ant lanes, with returning ants in the middle.",
+   "The Vaisheshika idea of 'vega' as a drive that keeps a body moving.",
+   "M. Vasanthakumari (bus driver, 1993) and Surekha Yadav (train driver, 1988).",
+   "112 calls are free and work from any phone in India.",
+   "Pondy Bazaar pedestrian plaza, Chennai, 2019. Raahgiri Day, Gurugram, 2013.",
+   "WHO figures on pedestrian survival at 30 and 50 kilometres per hour, and on helmets.",
+   "Wann and colleagues 2011: more than 100 children, about 20 miles per hour.",
+   "Hans Monderman and Drachten. Sweden's Vision Zero, 1997. Motor Vehicles (Amendment) Act, 2019.",
+   "John Peake Knight 1868, William Potts 1920, Garrett Morgan 1923, June McCarroll about 1917, Slough zebra crossing 1951.",
+   "Isha Upanishad verse 1 and Tao Te Ching chapter 64 paraphrases.",
+   "Reaction times: about 0.2 seconds for a simple signal, about 1 second for a driver to begin braking."
+  ],
+  "flashcard_words": [
+   "transport",
+   "vehicle",
+   "passenger",
+   "pedestrian",
+   "footpath",
+   "traffic",
+   "force",
+   "engine",
+   "fuel",
+   "load",
+   "ferry",
+   "stopping distance",
+   "traffic signal",
+   "amber",
+   "zebra crossing",
+   "road sign",
+   "octagon",
+   "rule",
+   "speed limit",
+   "helmet",
+   "seat belt",
+   "driver",
+   "conductor",
+   "traffic police",
+   "emergency",
+   "landmark",
+   "junction"
+  ]
+ }
+}

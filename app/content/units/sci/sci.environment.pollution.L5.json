@@ -1,0 +1,818 @@
+{
+ "id": "sci.environment.pollution.L5",
+ "title": "Pollution: air, water, soil and noise, who pays for it, and what can be changed",
+ "level": 5,
+ "summary": {
+  "text": "A phone alarm rings in a room. Three steps away it is useful, and through the wall it is a nuisance to the neighbour. So is the alarm pollution or not? In this lesson you measure how far a sound travels and what stops it, and you use that to understand all four kinds of pollution: air, water, soil and noise. You find out how pollutants get into bodies, what the air quality number on the news means, who really pays when a river is used as a drain, and how people, courts and new machines have cleaned things up.",
+  "art": "A phone ringing on the floor of a room, with curved sound lines passing through a wall to a neighbour holding their ears, and a pillow lying nearby."
+ },
+ "intro": {
+  "hook": "Cow dung spread on a field helps the crop grow. The same dung washed into a pond can leave the fish short of air. It is the same dung. So what makes something pollution?",
+  "text": "Ask your child to answer before you go on. Most of us think of pollution as bad things: smoke, plastic, dirty water. But the dung did not change between the field and the pond. What changed was where it went, how much arrived, and who was there to use it. Keep that puzzle in mind. Today you will test it with sound, the one kind of pollution that leaves nothing behind when it stops.",
+  "art": "The same basket of cow dung shown twice: once being spread on a green field, once washing into a small pond with fish near the surface."
+ },
+ "outcomes": [
+  "I can say what makes something a pollutant: the amount, the place and who is there to take it in.",
+  "I can explain how tiny particles and gases in the air get into our bodies when we breathe, and why burning tyres, plastic and garbage is harmful.",
+  "I can read an air quality index number and say what to do on a bad air day.",
+  "I can explain how sewage, fertiliser and factory water harm a river, and why clear water is not always clean.",
+  "I can explain how garbage and sprayed chemicals can make soil barren.",
+  "I can list the causes of noise pollution and three kinds of ways to reduce noise.",
+  "I can give an example of a technology that has both good and bad effects on the place around it.",
+  "I can explain the 'polluter pays' idea and name people who have cleaned up a river, a beach or the air."
+ ],
+ "explanations": [
+  {
+   "concept": "A pollutant is something added to air, water or soil faster than the place can take it in",
+   "status": "defined",
+   "definition": "Pollution is the adding of a substance or a form of energy, such as sound, to a place in an amount that harms living beings there. The thing added is called a pollutant.",
+   "description": "A little smoke from one lamp spreads out and is gone. Smoke from ten thousand engines in one valley stays and stings the eyes. A handful of leaves in a pond is food for the beings who live there. A truckload of rotting waste in the same pond uses up the pond's air. In each pair the substance is the same. The amount and the place differ. Air, water, soil and living beings can take in and change a certain amount of many things. A substance becomes a pollutant when more arrives than they can take in, or when nothing alive can break it down at all.",
+   "examples": [
+    "Salt in the sea is where sea life lives. The same salt soaked into a paddy field stops the paddy from growing.",
+    "A pinch of soap in a bucket of bath water soaks away into soil. The soap water of a whole city in one lake makes foam.",
+    "Some plastics take hundreds of years to break down, because very few living beings can digest them."
+   ],
+   "perspectives": [
+    {
+     "who": "The anthropologist Mary Douglas, in her book Purity and Danger, 1966",
+     "explanation": "Douglas described dirt as 'matter out of place'. Soil in the garden is soil. The same soil on the bed is dirt. On her view, calling something dirty always says something about where we think it belongs."
+    },
+    {
+     "who": "Scientists who study poisons, called toxicologists",
+     "explanation": "Toxicologists agree that the amount matters for most things. They add that a few substances, such as lead and mercury, do harm in very small amounts and have no place in a body at all. For these, 'out of place' means almost everywhere."
+    }
+   ],
+   "art": "Two ponds side by side: one with a few floating leaves and lively fish, one with a heap of waste and fish gasping at the surface.",
+   "context": "This card says what turns an ordinary substance into a pollutant."
+  },
+  {
+   "concept": "The most harmful air pollution is made of particles too small to see",
+   "status": "defined",
+   "definition": "Particulate matter, written PM, is the mix of tiny solid bits and droplets floating in air. PM10 means particles 10 micrometres across or smaller. PM2.5 means particles 2.5 micrometres across or smaller.",
+   "description": "Smoke that you can see is made of large particles. The particles that do most harm are far too small to see one by one. Scientists sort them by size. The unit is the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 70 micrometres across. PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. More than twenty of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields.",
+   "examples": [
+    "A sunbeam through a window shows the largest dust as bright specks. PM2.5 is much smaller than those specks.",
+    "PM2.5 is so light that it can float for days and travel hundreds of kilometres on the wind.",
+    "Air quality stations give PM in micrograms per cubic metre: the mass of particles in a box of air one metre long, wide and high."
+   ],
+   "perspectives": [],
+   "one_view": "The size classes PM10 and PM2.5 are measuring standards used around the world. The debate is about how much is safe, which has its own card.",
+   "art": "A greatly enlarged cross-section of a human hair, with a small PM10 dot and a much smaller PM2.5 dot drawn to scale beside it.",
+   "context": "This card explains what PM10 and PM2.5 are, the two numbers most often given for dirty air."
+  },
+  {
+   "concept": "How pollutants in the air get into the body when we breathe",
+   "status": "defined",
+   "definition": "The lungs end in millions of tiny air sacs with very thin walls, where oxygen passes into the blood. Particles small enough to reach the air sacs can stay there, and the very smallest can pass into the blood.",
+   "description": "You breathe in thousands of litres of air every day. Your body filters that air. Hairs in the nose catch large dust. A sticky layer called mucus, which lines the nose and windpipe, traps more. Tiny moving hairs sweep the mucus up and out, and you cough or swallow it. This filter works well down to about PM10. PM2.5 slips past. These particles reach the smallest air sacs, deep in the lungs. The walls there are very thin, so that oxygen can cross into the blood. Some of the smallest particles and many gases cross with the oxygen. The blood then carries them to the heart, the brain and every other part.",
+   "examples": [
+    "After a ride on a dusty road, the mucus you blow out is grey. That is the filter working on large dust.",
+    "Children take more breaths each minute than grown-ups and are often outdoors running, so they take in more air for their size.",
+    "Over years, breathing dirty air raises the chance of asthma, long-lasting coughs and diseases of the heart and lungs."
+   ],
+   "perspectives": [],
+   "one_view": "How particles travel into the lungs and blood has been measured directly. Scientists are still finding out what the smallest ones do once inside, which is listed under open questions.",
+   "art": "A simple side view of a child's nose, windpipe and lungs, with large dots stopped in the nose, medium dots stuck in the windpipe and the smallest dots reaching a bunch of tiny air sacs.",
+   "context": "This card follows a breath of polluted air into the body and shows where each size of particle stops."
+  },
+  {
+   "concept": "Burning fuel also makes gases we cannot see, and some of them turn rain sour",
+   "status": "defined",
+   "definition": "Burning coal, petrol and diesel releases gases, including sulphur dioxide, nitrogen oxides and carbon monoxide. Sulphur dioxide and nitrogen oxides dissolve in water in the air to make acids.",
+   "description": "Coal, petrol and diesel are fuels. Burning them gives heat, and it also gives off gases with no colour. Coal and some oils contain sulphur, which burns to a gas called sulphur dioxide. In the great heat of an engine, nitrogen and oxygen from the air itself join to make nitrogen oxides. Both gases irritate the lungs. Both dissolve in the tiny water droplets of clouds and make weak acids. When that water falls, it is called acid rain. Acid rain slowly eats marble and limestone, harms leaves and makes lakes too sour for fish. In sunlight, nitrogen oxides also help to form ozone near the ground, a gas that stings the chest.",
+   "examples": [
+    "A power station that burns coal sends sulphur dioxide from its chimney unless a cleaning unit called a scrubber removes the gas first.",
+    "The white marble of the Taj Mahal in Agra has yellowed over the years, and polluted air is one cause.",
+    "Carbon monoxide comes from fuel that burns without enough air. It has no smell. This is why a generator or a coal fire is never run in a closed room."
+   ],
+   "perspectives": [
+    {
+     "who": "M. C. Mehta, a lawyer who took the case of the Taj Mahal to the Supreme Court of India",
+     "explanation": "Mehta argued that foundries, an oil refinery and other industries around Agra were damaging the marble with their gases. In 1996 the Court ordered industries in the area to switch from coal and coke to cleaner gas, or to move away."
+    },
+    {
+     "who": "Owners and workers of Agra's small foundries at the time",
+     "explanation": "Many said that the order put thousands of jobs at risk, and that the large refinery and city traffic did more harm than small workshops. Later studies found that dust and soot from many sources, including burning waste, also stain the marble. Protecting the building has meant changing many things, not one."
+    }
+   ],
+   "art": "A factory chimney and a row of vehicles sending faint wavy lines into a cloud, with drops falling from the cloud onto a white marble dome.",
+   "context": "This card covers the invisible gases from burning fuels and how they harm lungs, buildings and lakes."
+  },
+  {
+   "concept": "Burning tyres, plastic, polythene and garbage sends poisons into the air everyone breathes",
+   "status": "defined",
+   "definition": "Open burning is the burning of waste in the open air at low heat, without any filter. It releases soot and poisonous chemicals that a proper furnace would destroy or trap.",
+   "description": "Tyres, plastic and polythene bags are made from oil, with other chemicals added. In an open fire they burn at low heat and with too little air. So they do not burn fully. A burning tyre gives off thick black smoke full of soot and sulphur dioxide. Plastics that contain chlorine, such as the PVC of pipes and wire covers, give off some of the most poisonous chemicals known, called dioxins. The smoke carries PM2.5, which reaches the deep parts of the lungs of everyone nearby. The ash that is left holds poisons too, and rain washes them into soil. This is harmful and is never something to try, even with a small piece.",
+   "examples": [
+    "A heap of mixed garbage burning at a street corner on a winter morning pollutes the air of the whole lane for hours.",
+    "Smoke from a burning dump can make people cough far downwind, in homes that never saw the fire.",
+    "Where there is no regular waste collection, burning can be the only way a neighbourhood has to get rid of waste. The cure is collection, not blame."
+   ],
+   "perspectives": [
+    {
+     "who": "City sanitation workers and waste pickers, such as the members of the SWaCH cooperative in Pune",
+     "explanation": "Workers who handle waste point out that they recover and recycle a large share of a city's plastic and paper, and that fires at dumps harm them first. They say burning happens where the system leaves waste uncollected and unsorted. They ask for sorting at home and for fair pay, not for blame."
+    },
+    {
+     "who": "Engineers who design waste-to-energy plants",
+     "explanation": "These engineers argue that waste can be burnt safely at very high heat in a closed furnace, with filters on the chimney, and the heat used to make electricity. Critics answer that mixed, wet Indian waste burns poorly, and that such plants have sometimes broken their pollution limits. This argument is not settled."
+    }
+   ],
+   "art": "A small roadside heap of mixed waste with a tyre giving off black smoke that drifts towards open windows, drawn with a clear cross over the fire.",
+   "context": "This card explains why open burning of tyres, plastic and garbage is harmful, and where the real fix lies."
+  },
+  {
+   "concept": "The Air Quality Index turns many measurements into one number and one colour",
+   "status": "defined",
+   "definition": "The Air Quality Index, written AQI, is a number from 0 to 500 that tells how polluted the air is. In India it is worked out from up to eight pollutants, and the worst one sets the number.",
+   "description": "A monitoring station measures several pollutants every hour, including PM2.5, PM10, nitrogen dioxide, sulphur dioxide and ozone. Few people can follow eight numbers. So each one is turned into a score, and the worst score becomes the day's AQI. India's index has six bands. 0 to 50 is Good. 51 to 100 is Satisfactory. 101 to 200 is Moderate. 201 to 300 is Poor. 301 to 400 is Very Poor. 401 to 500 is Severe. On Poor days and worse, play indoors and keep hard exercise for another day. If you must go out, a well-fitted N95 mask filters most fine particles. A loose cloth mask stops very little PM2.5.",
+   "examples": [
+    "The Central Pollution Control Board shows the AQI of hundreds of Indian stations on its website and on its Sameer app.",
+    "An AQI of 80 with PM10 as the worst pollutant means dusty but fair air. An AQI of 350 with PM2.5 as the worst means smoke-filled air.",
+    "People with asthma keep their inhaler with them on bad air days and follow the plan their doctor gave them."
+   ],
+   "perspectives": [
+    {
+     "who": "Public health doctors",
+     "explanation": "One number makes it easy for a family to decide about outdoor play. Many doctors add a caution. The bands can make 'Moderate' sound harmless, while studies find some harm to health even at levels the index calls Satisfactory."
+    },
+    {
+     "who": "Residents of towns and villages with no monitoring station",
+     "explanation": "Most stations stand in big cities. Many small towns and villages near brick kilns, mines or power stations have no station at all. People there say that air which is not measured is treated as if it were clean."
+    }
+   ],
+   "art": "A strip of six coloured bands labelled Good, Satisfactory, Moderate, Poor, Very Poor and Severe with their number ranges, and a child checking a phone before going out to play.",
+   "context": "This card explains the AQI number given on the news and what to do when it is high."
+  },
+  {
+   "concept": "The same smoke gives clean air on one day and choking air on another, because air can be trapped under a lid",
+   "status": "defined",
+   "definition": "A temperature inversion is a layer of colder air held near the ground beneath a layer of hotter air. Pollutants released under it cannot rise and spread.",
+   "description": "On most days the ground is heated by the Sun and heats the air just above. Hot air is lighter, so it rises and carries smoke up and away. On still winter nights the ground cools fast. A layer of cold, heavy air forms near the ground, with hotter air above. This is the reverse of the usual order, so it is called an inversion. The hotter layer acts like a lid. Smoke from every engine and fire stays underneath and builds up day after day. This is one reason the plains of North India, far from the sea and walled in by the Himalayas, have their worst air in November, December and January.",
+   "examples": [
+    "On a cold still morning, smoke from a chimney rises a little and then spreads out flat, as if it had met a ceiling.",
+    "Chennai, Kochi and Mumbai get a sea breeze most afternoons that carries pollution away. Their air can still be poor near busy roads and factories.",
+    "In October and November, smoke from burning paddy straw in Punjab and Haryana adds to the mix. Farmers have only about two to three weeks between the paddy harvest and wheat sowing, and machines that clear straw without fire cost money."
+   ],
+   "perspectives": [],
+   "one_view": "Inversions are measured daily with weather balloons and are not disputed. How much each source adds under the lid is debated, and is given in the challenging views.",
+   "art": "A side view of a city in a wide plain, with a band of cold air near the ground full of grey haze, a clear band of hotter air above it, and chimney smoke flattening out where the two meet.",
+   "context": "This card explains why air pollution is far worse in some seasons and places than others."
+  },
+  {
+   "concept": "Sewage in a river uses up the oxygen that fish breathe",
+   "status": "defined",
+   "definition": "Sewage is the used water from toilets, kitchens and bathrooms. Dissolved oxygen is the oxygen gas mixed into water, which fish and other water beings breathe.",
+   "description": "Water holds a little oxygen gas mixed into it. Fish take this dissolved oxygen in through their gills. When sewage enters a river, bacteria in the water begin to eat the waste. That is useful, because it is how a river cleans itself. But the bacteria breathe oxygen as they work. A little sewage, and the river keeps up. Too much, and the bacteria use the oxygen faster than the air can put it back. Fish then die or leave. Sewage also carries germs that cause illnesses such as cholera and typhoid. Untreated sewage from cities and towns is the largest polluter of India's rivers. A sewage treatment plant lets the bacteria do the same work in tanks, with air pumped in, before the water goes to the river.",
+   "examples": [
+    "India's rule for river water fit for bathing asks for at least 5 milligrams of dissolved oxygen in each litre.",
+    "The Yamuna passes through Delhi for only a small part of the river's length, yet that stretch receives most of the river's pollution, much of it sewage.",
+    "A river below a town often runs dark and smelly for some kilometres, and then clearer again further down, where the bacteria have finished and air has mixed back in."
+   ],
+   "perspectives": [
+    {
+     "who": "City water engineers",
+     "explanation": "Engineers say the answer is pipes and plants: connect every home to a sewer and treat all of the water. A report of the Central Pollution Control Board in 2021 found that working plants could treat well under half of the sewage that India's cities and towns produce."
+    },
+    {
+     "who": "Groups that build small local treatment systems, such as those using planted gravel beds",
+     "explanation": "These groups argue that giant plants and long sewers are costly and often fail. They treat sewage near where it is made, in beds of gravel and reeds where bacteria and roots clean the water, and reuse the water for gardens."
+    }
+   ],
+   "art": "A river in three stretches: clear with fish above a town, dark below a drain pipe with fish at the surface, and clearing again further downstream with small bubbles of air mixing in.",
+   "context": "This card explains how sewage harms a river, through the oxygen dissolved in the water."
+  },
+  {
+   "concept": "Fertiliser and detergent in water feed algae, and too many algae leave a lake short of oxygen",
+   "status": "defined",
+   "definition": "Eutrophication is what happens when extra plant food, such as fertiliser, enters a lake or slow river. Algae multiply, then die and rot, and the rotting uses up the dissolved oxygen.",
+   "description": "Fertiliser is plant food that farmers add to soil. Rain washes some of it off fields into streams and lakes. Many detergents also contain plant food, in the form of phosphates. Algae are tiny green beings who live in water and make their food from sunlight. With all this extra food, they multiply until the water turns green and thick. This is called an algal bloom. The thick layer blocks sunlight from the plants below. When the algae die, bacteria rot them and use up the oxygen. Fish then run short of oxygen. So a lake can be harmed by too much of something that helps life grow.",
+   "examples": [
+    "A village pond turns bright green in summer after the fields around it are fertilised.",
+    "Bellandur lake in Bengaluru has thrown up heaps of white foam from detergents and sewage, and the foam has spilled onto the roads beside it.",
+    "The white froth seen on the Yamuna in Delhi in some months comes largely from detergents and other chemicals in untreated water."
+   ],
+   "perspectives": [],
+   "one_view": "The chain from extra plant food to low oxygen has been measured in lakes around the world, and scientists agree on it.",
+   "art": "A cut-away lake with a thick green layer on top, dim water below, dead water plants on the bottom and a fish at the surface.",
+   "context": "This card shows how plant food from fields and detergents can leave a lake without enough oxygen."
+  },
+  {
+   "concept": "Factory chemicals can make water harmful while it still looks clear",
+   "status": "defined",
+   "definition": "Effluent is the used water that flows out of a factory. It can carry dissolved salts, dyes, acids and metals such as chromium, lead and mercury.",
+   "description": "Dyeing cloth, tanning leather, making paper and plating metal all use a great deal of water. The used water, called effluent, carries what the work leaves behind. Dye works release colour and salt. Leather tanneries release chromium, a metal that harms living cells. Many of these substances dissolve fully, the way sugar does. The water can look clear and still do harm. Salt and metals also do not rot away as sewage does. They soak into the ground and reach wells. This is why nobody can judge water by looking, and why children never test water by tasting it. Only a laboratory test can say what is dissolved in water.",
+   "examples": [
+    "Around Tiruppur in Tamil Nadu, dye water released for years into the Noyyal river made well water downstream too salty for many crops.",
+    "Along the Palar river near Vellore, water from tanneries spoiled farmland and wells.",
+    "A factory with an effluent treatment plant cleans its water before release. Some clean it so well that they use the same water again and release none."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vellore Citizens' Welfare Forum, which took the tanneries' pollution to the Supreme Court of India",
+     "explanation": "The Forum argued that farmers and villagers were paying for the tanneries' waste with their land and health. In 1996 the Court agreed. It ruled that the one who pollutes must pay for the harm and for the cleaning, and that this principle is part of Indian law."
+    },
+    {
+     "who": "Owners of small dyeing and tanning units",
+     "explanation": "Many small owners said that a treatment plant cost more than their whole workshop, and that buyers would not pay a higher price. Shared treatment plants, paid for by many units together, became one way through."
+    }
+   ],
+   "art": "Two identical glasses of clear water with a laboratory report beside each, one marked safe and one marked with high salt and chromium, and a child with a finger raised to say 'do not taste'.",
+   "context": "This card covers pollution of water by factories, and why clear water is not proof of clean water."
+  },
+  {
+   "concept": "Garbage left on land can turn living soil barren",
+   "status": "defined",
+   "definition": "Soil pollution is the adding of waste or chemicals to soil in amounts that harm the living beings in the soil and the plants growing there. Barren soil is soil in which little or nothing will grow.",
+   "description": "A handful of good soil is alive. Earthworms, fungi and countless bacteria live there, and they turn dead leaves into food for plants. When mixed garbage is dumped on a field, several things happen. Polythene bags and wrappers form layers that stop rain from soaking in and stop roots from spreading. As the wet waste rots under the heap, a dark liquid seeps out, called leachate. It carries salts, acids and metals from batteries, paints and electronic waste down into the soil and the water below. The soil beings die or leave. After some years, crops will not grow there. The soil has become barren.",
+   "examples": [
+    "A cow who feeds at a garbage heap can swallow polythene bags along with food scraps, and the plastic collects in her stomach.",
+    "One leaking button cell or battery in a heap adds metals that stay in the soil for a very long time.",
+    "Plastic in soil slowly breaks into bits smaller than 5 millimetres, called microplastics, which have now been found in farm soils in many countries."
+   ],
+   "perspectives": [],
+   "one_view": "That dumped mixed waste damages soil and groundwater is well measured. What microplastics do to soil life is still being studied, and is listed under open questions.",
+   "art": "A cut-away of a field edge: on one side dark crumbly soil with roots and an earthworm, on the other a garbage heap with plastic layers and a dark liquid seeping down into pale, empty soil.",
+   "context": "This card explains how garbage dumped on land pollutes soil and can make it barren."
+  },
+  {
+   "concept": "Chemicals sprayed to protect crops can harm soil, water and the people who live nearby",
+   "status": "defined",
+   "definition": "A pesticide is a chemical used to kill insects, fungi or unwanted plants that damage a crop. Some pesticides stay in soil and in bodies for years.",
+   "description": "Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks. Trouble comes with pesticides that last for years, with spraying far more than needed, and with spraying from the air, where wind carries the chemical beyond the field. The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.",
+   "examples": [
+    "In Kasaragod district of Kerala, the pesticide endosulfan was sprayed from helicopters over cashew plantations for more than twenty years, until about 2000. Many people in the villages below had serious health problems.",
+    "India's Supreme Court stopped the making and use of endosulfan across the country in 2011.",
+    "Sikkim stopped the use of chemical pesticides and fertilisers step by step, and declared itself a fully organic farming state in 2016."
+   ],
+   "perspectives": [
+    {
+     "who": "Leelakumari Amma, an agriculture department worker in Kasaragod, and the village groups who joined her",
+     "explanation": "Leelakumari Amma saw illness in her own family and neighbourhood, and went to court against the spraying in the late 1990s. She and local doctors and teachers held that people who live beside a field must have a say in what is sprayed over them."
+    },
+    {
+     "who": "Many farm scientists",
+     "explanation": "These scientists point out that pesticides, used with care, have saved harvests and helped to end famines. They ask for safer chemicals, correct doses and training, and do not want all pesticides banned."
+    },
+    {
+     "who": "Farmers who practise natural and organic farming",
+     "explanation": "These farmers protect crops by mixing different crops together, by using neem and other plant extracts, and by keeping the insects who eat crop-eating insects. They accept somewhat lower harvests in some years as the price of living soil."
+    }
+   ],
+   "art": "A helicopter spraying a fine mist over hillside cashew trees, with the mist drifting past the trees towards a house, a well and a stream below.",
+   "context": "This card covers pollution of soil by farm chemicals, with a real case from Kerala."
+  },
+  {
+   "concept": "Noise is unwanted sound, measured in decibels",
+   "status": "defined",
+   "definition": "Noise pollution is sound that is loud enough, or goes on long enough, to harm or disturb living beings. Loudness is measured in decibels, written dB.",
+   "description": "Sound is a to-and-fro shaking of the air that travels outward from whatever made it. The stronger the shaking, the louder the sound. Loudness is measured in decibels. A whisper is about 30 decibels. Ordinary talk is about 60. A busy road is about 80. A vehicle horn close by can pass 100. The scale has a twist. Every 10 decibels more means ten times as much sound energy. So 80 decibels carries a hundred times the energy of 60. The main causes of noise pollution are traffic and horns, loudspeakers, firecrackers, construction and factory machines, generators, aircraft and trains. Long hours at 85 decibels or more slowly damage hearing. Even quieter noise at night breaks sleep and raises stress.",
+   "examples": [
+    "Deep inside the ear are tiny sensing cells with fine hairs. Very loud sound flattens them, and in people they do not grow back.",
+    "A ringing in the ears after a loud function is a sign that these cells were strained.",
+    "India's rules allow 55 decibels by day and 45 by night in areas where people live. Measured levels beside busy city roads are often far above this."
+   ],
+   "perspectives": [
+    {
+     "who": "Ear doctors and India's Noise Pollution Rules of 2000",
+     "explanation": "On this view noise is a matter of measurement. Above a set number of decibels, sound is pollution, whatever its source, and the rules set limits by area and by time of day."
+    },
+    {
+     "who": "The Canadian composer R. Murray Schafer, who began the World Soundscape Project in the late 1960s",
+     "explanation": "Schafer argued that decibels miss half the matter. A temple bell, a call to prayer or a koel may be louder than a generator and still be loved, because people give them meaning. He asked each community to listen to its own sounds and decide which to keep."
+    }
+   ],
+   "art": "A vertical decibel ladder with small pictures beside the steps: a whisper at 30, two people talking at 60, a busy road at 80 and a horn at 100.",
+   "context": "This card explains what noise pollution is, how loudness is measured and what causes it."
+  },
+  {
+   "concept": "Noise can be reduced in three places: at the source, on the way and at the ear",
+   "status": "defined",
+   "definition": "Noise is reduced by making less of it, by blocking or soaking it up as it travels, or by protecting the listener.",
+   "description": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning, and the area within 100 metres of a hospital, school or court is a silence zone.",
+   "examples": [
+    "A generator placed inside a lined box, on rubber pads, is far quieter than one standing bare on a concrete floor.",
+    "In 2020 the Mumbai police tried traffic signals that stayed red longer whenever the honking of waiting drivers passed 85 decibels.",
+    "A row of trees hides a road from view but stops only a little of its noise. A solid wall stops more."
+   ],
+   "perspectives": [
+    {
+     "who": "Sumaira Abdulali of the Awaaz Foundation in Mumbai",
+     "explanation": "Abdulali has measured noise at festivals, roads and building sites for about twenty years and taken the numbers to court. She holds that rules work only when citizens measure and report, and that the right to quiet belongs to everyone, including the sick and the very young."
+    },
+    {
+     "who": "Organisers of festivals and processions",
+     "explanation": "Many organisers answer that celebrations are loud by nature and happen on a few days a year, while traffic is loud every day and is rarely fined. Some have moved to quieter drums and time limits by their own choice."
+    }
+   ],
+   "art": "A drawing in three parts joined by a sound wave: a car horn with a hand held back from it, a wall and a curtain weakening the wave, and a worker wearing ear muffs.",
+   "context": "This card gives the ways to reduce noise, sorted by where on the sound's path they act."
+  },
+  {
+   "concept": "Other beings live by sound and darkness, and our noise and light reach them too",
+   "status": "defined",
+   "definition": "Sound and artificial light are forms of energy. When they disturb the lives of other beings, they are forms of pollution, though they leave no substance behind.",
+   "description": "Many beings use sound to find a mate, food or one another. A bird sings to hold a territory. A whale calls across many kilometres of sea. When our engines fill the same range of sound, their messages are drowned. Light at night does similar harm. Many animals tell the time and find their way by darkness, the Moon and the stars. Noise and light differ from smoke in one way. Switch off the source, and the pollution is gone at once.",
+   "examples": [
+    "Great tits, small songbirds of Europe, were found to sing at a higher pitch in noisy cities than in quiet forests, which helps their song to be heard above the traffic.",
+    "Ships' engines fill the sea with low sound. Researchers have recorded whales changing their calls when ships are near.",
+    "Olive ridley turtle hatchlings on the beaches of Odisha and Chennai crawl towards the brightest horizon, which should be the sea. Street lights can lead them inland instead. Volunteers in Chennai walk the beaches at night in the nesting season to guide them to the water."
+   ],
+   "perspectives": [
+    {
+     "who": "Hans Slabbekoorn and Margriet Peet, who published the study of great tits in 2003",
+     "explanation": "They showed that these birds adjust to noise. Some biologists take hope from this: many beings are flexible and can live beside us."
+    },
+    {
+     "who": "Biologists who study bats, owls and frogs",
+     "explanation": "These researchers point out that species who hunt by listening for faint sounds cannot simply sing higher. For them a noisy place is a place where they cannot find food, so they leave. A city can be full of the few species who cope and empty of the many who cannot."
+    }
+   ],
+   "art": "A beach at night with tiny turtle hatchlings, some heading to the moonlit sea and some turning towards a row of street lights, with two volunteers holding a shaded torch.",
+   "context": "This card looks at noise and light pollution from the side of birds, whales and turtles."
+  },
+  {
+   "concept": "The same technology can help and harm the place around it",
+   "status": "defined",
+   "definition": "Technology is any tool, machine or method that people make to solve a problem. Its effects on the local environment can be good, bad or both together.",
+   "description": "Take one invention and list both sides. A motorbike carries a nurse to a village in minutes. It also adds exhaust and noise to that village. Plastic keeps medicines clean and is light to carry. It also lasts for centuries as litter. Chemical fertiliser has helped to feed billions of people. It also washes into lakes. A dye works gives thousands of people jobs and gives all of us coloured clothes. It can also turn a river salty. In each case the good and the bad come from the same machine. So the useful question about a technology is this: who gets the good, who gets the harm, and can the harm be designed out?",
+   "examples": [
+    "A borewell pump brings water up for a farm, and many pumps together can empty the groundwater of a whole village.",
+    "A solar panel makes electricity with no smoke, and the mines and factories that make panels have their own waste.",
+    "A sewage treatment plant is a technology whose whole purpose is to help the local environment."
+   ],
+   "perspectives": [
+    {
+     "who": "Mohandas Gandhi, in Hind Swaraj, 1909",
+     "explanation": "Gandhi warned that machinery, pursued for its own sake, would make people serve the machine and would gather wealth in a few hands. He favoured simple tools that a village could own, mend and control."
+    },
+    {
+     "who": "Jawaharlal Nehru and the planners of India's first decades after 1947",
+     "explanation": "Nehru held that large dams, steel plants and laboratories were the fastest way out of hunger and poverty for a very poor country. He called for a 'scientific temper' in every citizen."
+    },
+    {
+     "who": "E. F. Schumacher, in Small Is Beautiful, 1973",
+     "explanation": "Schumacher, an economist who had studied village industry in India and Burma, argued for a middle way he called intermediate technology: tools better than the old ones, yet small, cheap and gentle on the land."
+    }
+   ],
+   "art": "A balance scale with a motorbike in the middle and, on its two pans, a nurse reaching a village on one side and exhaust and noise on the other.",
+   "context": "This card shows that science and technology have both good and bad effects on the local environment."
+  },
+  {
+   "concept": "Pollution has been reversed when the science was heard and the rules changed",
+   "status": "defined",
+   "definition": "A pollutant can be phased out, which means its making and use are stopped step by step under an agreed rule.",
+   "description": "Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas by about 2002.",
+   "examples": [
+    "Scientists expect the ozone layer to return to its earlier state around the middle of this century.",
+    "The last country to stop selling leaded petrol did so in 2021.",
+    "The gases that replaced CFCs spare the ozone layer but trap heat, so they too are now being phased out. A fix can bring a new problem that needs its own fix."
+   ],
+   "perspectives": [
+    {
+     "who": "Mario Molina, a chemist from Mexico, and Sherwood Rowland",
+     "explanation": "They held that when the chemistry is clear, action should not wait for the damage to be seen. For years they spoke in public about a danger that nobody had yet measured in the sky."
+    },
+    {
+     "who": "Some makers of CFCs in the 1970s",
+     "explanation": "The companies argued at first that the idea was unproven and that changing over would cost jobs. After the thinning over Antarctica was measured, the largest makers agreed to stop, and found replacements faster than expected."
+    }
+   ],
+   "art": "A globe seen from below the South Pole with a pale thin patch in a blue layer, drawn three times in a row with the patch shrinking.",
+   "context": "This card gives three real cases where pollution was reduced after scientists, courts and governments acted."
+  },
+  {
+   "concept": "Bhopal, 1984: a factory leak, and the laws that followed",
+   "status": "defined",
+   "definition": "An industrial disaster is a sudden release of a harmful substance from a factory. The gas leak at Bhopal in 1984 was one of the worst in history.",
+   "description": "On the night of 2 December 1984, a poisonous gas leaked from a pesticide factory in Bhopal, in Madhya Pradesh. The factory belonged to the company Union Carbide. The gas, called methyl isocyanate, spread over the homes nearby while people slept. Thousands of people died, and several lakh people were hurt. Many of them have had breathing and eye problems ever since. Enquiries found that safety systems at the factory were not working that night. The people living nearest had not been told what was stored there, or what to do in a leak. In 1986 India passed the Environment (Protection) Act, which lets the government set limits and close a unit that breaks them. Factories that hold dangerous chemicals must now have emergency plans.",
+   "examples": [
+    "If there is ever a chemical smell, a leak or a fire near you, move away with a grown-up, against the wind if you can, and call 112.",
+    "Survivors' groups in Bhopal, many of them led by women, have kept asking for medical care, clean water and the clean-up of the old factory site.",
+    "Rashida Bee and Champa Devi Shukla, two survivors who led such a group, were given the Goldman Environmental Prize in 2004."
+   ],
+   "perspectives": [],
+   "one_view": "The main facts of the leak are a matter of record. People still disagree about how the blame should be shared and about the counts of those harmed, so this card gives no exact count.",
+   "art": "A calm night scene of a group of women holding candles and a banner outside a closed factory gate, with no smoke or injury shown.",
+   "context": "This card tells calmly what happened at Bhopal in 1984 and how India's law changed afterwards."
+  },
+  {
+   "concept": "Polluter pays: the cost of cleaning belongs to the one who made the mess",
+   "status": "defined",
+   "definition": "The 'polluter pays' principle says that whoever causes pollution must bear the cost of preventing it, cleaning it and making good the harm.",
+   "description": "Cleaning dirty water costs money. A factory that lets its water go uncleaned saves that money. But the cost does not vanish. It lands on the farmer downstream whose crop fails, on the family who must buy drinking water, and on the fish. They pay, though they made nothing and sold nothing. The 'polluter pays' principle puts the cost back where it began. It applies to cities too. A municipality that pours sewage into a river is a polluter. Notice who is usually hurt most. The people nearest a dump, a drain or a highway are often the poorest, and they made the least waste. Waste pickers, who pull paper, plastic and metal out of the waste to sell for recycling, reduce pollution. They are among a city's cleaners.",
+   "examples": [
+    "In Pune, a cooperative of waste pickers called SWaCH collects sorted waste from homes door to door, and its members are paid for the service.",
+    "A factory fined a small amount for a large saving may treat the fine as a fee and carry on. The payment has to be at least as large as the harm.",
+    "Some things cannot be paid back at all, such as a lost species or a child's health."
+   ],
+   "perspectives": [
+    {
+     "who": "The economist Arthur Pigou, in The Economics of Welfare, 1920",
+     "explanation": "Pigou argued that when a factory's smoke harms its neighbours, the price of its goods is too low, because it leaves out that harm. A tax equal to the harm would make the price honest."
+    },
+    {
+     "who": "The Supreme Court of India, in the Vellore tanneries judgment of 1996",
+     "explanation": "The Court made 'polluter pays' part of Indian law, along with a second principle: where serious harm is likely, lack of full scientific proof is no reason to delay action. This second one is called the precautionary principle."
+    },
+    {
+     "who": "Environmental justice groups, including many Adivasi and fishing communities",
+     "explanation": "These groups warn that 'pay' can turn into 'pay and carry on'. They hold that some places and some harms must be refused at any price, and that the people who live there must be the ones to decide."
+    }
+   ],
+   "art": "A price tag on a bolt of dyed cloth, with a dotted line running from the tag to a farmer by a dry field and a fish in a coloured stream, each holding a small part of the bill.",
+   "context": "This card explains the 'polluter pays' idea and asks who really bears the cost of pollution."
+  },
+  {
+   "concept": "People have cleaned rivers, streams and beaches, and the work is not finished",
+   "status": "defined",
+   "definition": "River restoration is the work of bringing a polluted river back towards health by stopping what flows into it and letting the river's own life return.",
+   "description": "Clean-ups are real, and they are slow. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein, a stream about 160 kilometres long, by hand. In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste. The government's Ganga Action Plan began in 1986 and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing.",
+   "examples": [
+    "London's river Thames was declared biologically dead in 1957. After decades of sewage treatment, more than a hundred kinds of fish live there again.",
+    "Arun Krishnamurthy and the volunteers of the Environmentalist Foundation of India have cleaned and restored lakes and ponds in Chennai and other cities since 2007.",
+    "A clean-up lasts only if the drains that feed the river are fixed. Picking up waste while the pipe still flows has to be done again every year."
+   ],
+   "perspectives": [],
+   "one_view": "These are records of what people did. The question of what works best, picking up or stopping the source, is answered by the examples: both are needed, and the source matters more.",
+   "art": "A line of volunteers of all ages along a stream bank passing baskets of waste hand to hand, with a kingfisher on a branch above cleaner water.",
+   "context": "This card credits people and communities in India who have cleaned up polluted waters."
+  },
+  {
+   "concept": "Is there a safe amount of pollution? Scientists and governments give different answers",
+   "status": "debated",
+   "definition": "A standard is a legal limit for a pollutant. A guideline is the level that health scientists advise. The two are often different.",
+   "description": "How much PM2.5 is safe to breathe? In 2021 the World Health Organization advised a yearly average of no more than 5 micrograms in each cubic metre of air. India's legal standard is 40. Other countries have set other numbers. Why the gap? The health advice comes from studies of very large numbers of people. Those studies keep finding a little harm even at low levels. A legal standard also weighs what a country can reach with the money and machines available. Set the limit too loose, and people fall ill. Set it where nobody can reach it, and the rule may simply be ignored. So the number is partly science and partly a choice about what a society will pay for and whose health counts.",
+   "examples": [
+    "For lead in a child's blood, health agencies say no level has been found that is free of harm.",
+    "For noise, the limit near a hospital is lower than near a factory, because the people there differ.",
+    "A standard is useful only where someone measures. A strict limit with no monitoring station protects nobody."
+   ],
+   "perspectives": [
+    {
+     "who": "Health scientists at the World Health Organization",
+     "explanation": "They hold that for fine particles no safe threshold has been found. Every reduction saves some health, so the aim should be as low as can be reached."
+    },
+    {
+     "who": "Government regulators in India and many other countries",
+     "explanation": "Regulators argue for limits that can be met in stages. They point out that a large share of India's dust comes from dry soil and wind, which no rule can stop, and that a target must be reachable to be enforced."
+    },
+    {
+     "who": "Citizens' groups in polluted cities",
+     "explanation": "These groups reply that 'reachable' is decided by people who can afford air purifiers. They ask that the people who breathe the worst air, such as traffic police, street vendors and children walking to school, help to set the limit."
+    }
+   ],
+   "art": "Two measuring jars of grey haze side by side, one filled to a line marked 5 and labelled 'health advice', one filled to a line marked 40 and labelled 'legal limit', with a question mark between.",
+   "context": "This card shows that pollution limits are debated, and why health advice and legal limits differ."
+  },
+  {
+   "concept": "Long before people, living beings changed the whole planet's air. Was that pollution?",
+   "status": "debated",
+   "definition": "About 2.4 billion years ago, tiny water-living beings called cyanobacteria released so much oxygen that the air of the whole Earth changed. Scientists call this the Great Oxidation Event.",
+   "description": "We think of oxygen as the very meaning of clean air. Yet the early Earth's air had almost none. Then cyanobacteria, tiny beings who live in water, began to make food from sunlight, and they gave off oxygen as waste. Over a very long time the oxygen built up. For most microbes alive then, oxygen was a poison, and they survived only in airless mud and deep water. Much later, other beings came to use oxygen, and in time animals like us. So the gas we cannot live without began as one group's waste. Does the word 'pollution' fit? People who study this do not agree, and what you answer depends on what you think the word is for.",
+   "examples": [
+    "Bands of rust-red iron in very old rocks, including rocks mined in Karnataka and Odisha, formed as that new oxygen joined with iron dissolved in the sea.",
+    "A volcano sends out sulphur dioxide and ash with no help from people.",
+    "Pollen from grasses and trees fills the air each flowering season and gives many people sneezes and wheezing."
+   ],
+   "perspectives": [
+    {
+     "who": "Many environmental scientists and India's pollution laws",
+     "explanation": "On this view pollution means harm caused by human activity. The word exists so that someone can be held responsible and the harm stopped. A volcano cannot be fined, so its ash is a natural hazard and not pollution."
+    },
+    {
+     "who": "Earth scientists such as James Lovelock and Lynn Margulis, who proposed the Gaia hypothesis in the 1970s",
+     "explanation": "They held that living beings have always changed air, water and rock, and that life as a whole has kept the Earth fit to live on. On this view what one being throws away, another in time learns to use. The trouble with our own wastes is their speed, since they arrive much faster than other beings can adapt."
+    },
+    {
+     "who": "Critics of the Gaia hypothesis, such as the biologist Richard Dawkins",
+     "explanation": "These critics accept that life changes the planet. They deny that this adds up to any balance being kept. The oxygen event was a disaster for most beings of the time, and nothing guarantees that such changes turn out well for those alive."
+    }
+   ],
+   "art": "An ancient shallow sea under an orange sky with mats of green microbes giving off tiny bubbles, and a cliff behind showing red and grey striped rock.",
+   "context": "This card asks if the word 'pollution' fits only what humans do, using the time when microbes filled the air with oxygen."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Sound from a small source in the open grows weaker by about 6 decibels each time the distance is doubled.",
+   "evidence": "The same sound energy spreads over a sphere that grows with distance. At twice the distance the sphere's surface is four times as large, so each patch gets a quarter of the energy. Measurements with sound level meters in open fields match this."
+  },
+  {
+   "text": "When soft, thick materials soak up sound, the sound's energy becomes a very small amount of heat.",
+   "evidence": "Sound makes the air inside the tiny spaces of a cloth or a pillow rub to and fro against the fibres. Rubbing turns motion into heat. The amount is far too small to feel, and has been measured in laboratories that test building materials."
+  },
+  {
+   "text": "Lead harms the growing brain, and removing lead from petrol lowered the lead in children's blood.",
+   "evidence": "From the 1960s the geochemist Clair Patterson showed that lead in the air, in the sea and in people was far above natural levels and came largely from petrol. In country after country, blood lead levels fell within a few years of the ban."
+  },
+  {
+   "text": "Smoke from cooking on wood, dung or coal inside the home is a major cause of lung disease, and it harms most the people who cook and the small children beside them.",
+   "evidence": "Measurements in kitchens with open fires find PM2.5 many times higher than on a busy road. Health studies in India and many other countries link this smoke to pneumonia in children and long-term lung disease in adults. Cleaner fuels and chimneys lower the levels."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Burning of crop straw by farmers is the main cause of Delhi's winter smog.",
+   "who": "Many commentators and some city officials, each October and November",
+   "for": "Satellites count thousands of fires in Punjab and Haryana in the same weeks that Delhi's air is worst, and the wind then blows towards Delhi.",
+   "against": "Studies of what Delhi's particles are made of, such as one by the Indian Institute of Technology Kanpur published in 2016, find that vehicles, road and building dust, industry, power plants and household fuels pollute all year. Straw smoke is a large share for some days and a small share over the whole winter. Farmers also point out that they breathe the smoke first and have few affordable choices.",
+   "status": "debated",
+   "context": "Each winter people argue about who is to blame for North India's smog. The measurements point to many sources at once."
+  },
+  {
+   "claim": "A country must grow rich first, and can clean up its pollution afterwards.",
+   "who": "The economists Gene Grossman and Alan Krueger, who in 1991 described what was later named the environmental Kuznets curve",
+   "for": "In several rich countries, some kinds of air and water pollution rose as industry grew and then fell as people could afford cleaner machines and demanded them.",
+   "against": "The pattern holds for some pollutants and not for others. Part of the fall came from moving dirty factories to poorer countries. Harm such as a lost species, poisoned groundwater or a child's damaged lungs cannot be undone later.",
+   "status": "debated",
+   "context": "This is one of the main arguments in decisions about factories, jobs and pollution limits."
+  },
+  {
+   "claim": "Giant outdoor air purifiers, called smog towers, can clean a city's air.",
+   "who": "Some city governments, including Delhi's, which built a tower at Connaught Place in 2021",
+   "for": "Filters do remove particles, and measurements close to a tower show cleaner air.",
+   "against": "Studies of the Delhi tower found the effect fading within a few hundred metres. A city's air is far too large and moves too fast to be filtered outdoors. Most air scientists say the money is better spent on stopping pollution at the source.",
+   "status": "minority",
+   "context": "This view shows a common hope: that a machine can clean up afterwards so that nothing needs to change at the source."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The same alarm is useful to its owner and noise to the neighbour. Is the noise in the sound, or in the listener?",
+   "kind": "deep",
+   "hint": "Think about what a decibel meter would read in both rooms, and what it could not read."
+  },
+  {
+   "q": "A T-shirt costs less because the dye water went into a river uncleaned. Who paid the rest of the price?",
+   "kind": "big",
+   "hint": "List everyone downstream, including those who are not people."
+  },
+  {
+   "q": "Oxygen began as the waste of tiny water beings and was a poison to most life of that time. Could something we call pollution today be needed by some being in the far future?",
+   "kind": "deep",
+   "hint": "Think about how long that change took, and about speed."
+  },
+  {
+   "q": "If no one lives near a place, and smoke is released there, has anything been polluted?",
+   "kind": "deep",
+   "hint": "Ask who else lives there besides people, and where the wind goes next."
+  },
+  {
+   "q": "A dye works gives a thousand people jobs and makes a river salty for farmers downstream. Who should decide if it stays open?",
+   "kind": "big",
+   "hint": "Think about who gains, who loses, and what a third choice might look like."
+  },
+  {
+   "q": "Why is it easier to get people to pick up litter on a beach than to stop a sewage pipe that nobody can see?",
+   "kind": "big",
+   "hint": "Compare what each job needs: hands, money, rules, and who has the power to act."
+  },
+  {
+   "q": "Health scientists advise one limit for dirty air, and the law sets another, eight times higher. Which one is 'the safe level'?",
+   "kind": "deep",
+   "hint": "Ask what each number was made for, and who was in the room when it was chosen."
+  },
+  {
+   "q": "Sound pollution ends the moment the sound stops, but plastic stays for centuries. Are these really the same kind of problem?",
+   "kind": "deep",
+   "hint": "Look for what the two share, using the idea of a place taking something in."
+  },
+  {
+   "q": "You breathe out carbon dioxide and make waste every day. Is it possible to live without polluting at all?",
+   "kind": "big",
+   "hint": "Think about a forest, where every being's waste is used by another, and about amounts."
+  }
+ ],
+ "story": {
+  "title": "The Price on the Red T-Shirt",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in and near Tiruppur in Tamil Nadu. The people, the prices and the kingfisher are imagined. What is real: Tiruppur knits and dyes a large share of India's cotton T-shirts. For years dye water went into the Noyyal river, and wells and fields downstream turned salty. Farmers went to court. In 2011 the Madras High Court ordered the dyeing units to close until they stopped releasing dye water. Many units now clean their water and use it again.",
+  "text": [
+   "In Tiruppur, half the lanes hum with knitting machines. Tamilselvi, who was ten, could tell what colour her mother's dyeing unit had run that day by looking at her mother's fingernails. Red on Monday. Blue on Thursday.",
+   "At the Sunday market Tamilselvi held up a red T-shirt. The tag said one hundred and twenty rupees. 'So cheap, Amma!'",
+   "Her mother Malar turned the shirt over and looked at the seams. 'When I was your age,' she said, 'it would have been cheaper still. Ask your teacher why.'",
+   "Tamilselvi did ask. Ms. Jennifer did not answer. She took the whole class by bus, an hour downstream along the Noyyal river, to meet a farmer named Rahim.",
+   "Rahim walked them through his coconut grove to an old well. He drew a pot of water and poured some over a stone. When it dried, the stone was left white with salt.",
+   "'When I was a boy, we grew paddy and turmeric here,' he said. 'Then the river began to come down a new colour every day. The colour was not the worst of it. Dyeing uses a great deal of salt, and the salt came down in the water. It went into the soil and into this well. The paddy died first. Coconut palms are tougher. They hung on.'",
+   "Tamilselvi felt her face grow hot. 'My mother works in a dyeing unit,' she said.",
+   "Rahim looked at her kindly. 'Then your mother had that water on her hands before it ever reached my field. I never blamed the workers. Nobody asked her where the water should go. Nobody asked me either.'",
+   "On the way back, the bus stopped at a dyeing unit. The owner, Mrs. Sundari, showed them the great steel vats. 'In those years every unit let its water into the river,' she said. 'I did too. Cleaning the water costs money. If I alone had cleaned mine, my shirts would have cost more than the shirts next door, and the buyers would have gone next door.'",
+   "'Then what changed?' asked Tamilselvi.",
+   "'The farmers went to court. In 2011 the court shut every one of us.' Mrs. Sundari was quiet for a moment. 'That was a hard year.'",
+   "Tamilselvi remembered that year, though she had been very small. Her mother had had no work for months. They had eaten rice and rasam, and nothing else, for weeks.",
+   "'After that,' said Mrs. Sundari, 'many units joined together and built one cleaning plant. It filters the dye water. Then it boils the water off, catches the steam and cools it back into clean water. We use the same water again and again. We even get much of the salt back. It adds a few rupees to every shirt.'",
+   "On the bus home, Tamilselvi did a sum on the back of her notebook. A shirt in the old days was cheaper by a few rupees. Those rupees had not been saved. Rahim's paddy had paid them. The fish in the Noyyal had paid them. Her mother's hands had paid them.",
+   "'The shirt was never cheap,' she told Ms. Jennifer. 'Somebody else was paying part of the price. It was just not written on the tag.'",
+   "That evening she told her mother everything. Malar listened and stirred the rasam. 'I want my job,' she said. 'And I want Rahim to have his paddy. For years they told us we had to choose one.'",
+   "'Is the river all right now?' asked Tamilselvi.",
+   "'Better. Your teacher says a kingfisher has come back near the bridge. But Rahim's well is still salty. Soil holds on to salt longer than a river does. And some buyers still go wherever shirts are cheapest, to towns where nobody is checking the water.'",
+   "The next Sunday there were two red T-shirts at the market, on two stalls. One cost a hundred and twenty rupees and one cost a hundred and thirty-five. Tamilselvi turned both tags over. Neither said a word about where its water had gone.",
+   "'Amma,' she said, 'how is anybody supposed to know?'"
+  ],
+  "epiphany": "The low price of the shirt was real, but it was not the whole price. The rest was paid in salt in a farmer's well, in a river without fish and on a worker's hands, by people and other beings who had never agreed to pay. Cleaning the water did not add a new cost. It moved a hidden cost onto the price tag, where the buyer can see it.",
+  "ask": [
+   "Rahim says he never blamed the workers. Whom, or what, would you hold responsible for the salt in his well?",
+   "Mrs. Sundari says that if she alone had cleaned her water, the buyers would have gone next door. What does that tell you about why a rule for everyone was needed?",
+   "Tamilselvi cannot tell from the tag where a shirt's water went. What would you want printed on a tag, and who would check that it was true?",
+   "The river is better but the well is still salty. Why might soil take longer to recover than a river?"
+  ],
+  "art": [
+   "A girl at a market stall holding up a red T-shirt with a price tag, her mother beside her with faintly red fingertips.",
+   "A farmer pouring well water over a flat stone in a coconut grove, with a ring of white salt on the stone and schoolchildren watching.",
+   "A woman factory owner showing children a row of steel vats, with pipes leading to a tank labelled 'clean water, used again'.",
+   "Two red T-shirts on two stalls with different price tags, and a girl turning one tag over to look at its blank back."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries, most doctors in Europe held that diseases such as cholera came from 'miasma', which meant bad-smelling air from rotting things. It fitted what people saw, because illness was worst in the smelliest, most crowded streets. In 1854 cholera struck the Soho area of London. A doctor named John Snow marked each death on a street map. The marks crowded around one public water pump on Broad Street. Workers at a brewery nearby, who drank from the brewery's own well, stayed healthy. Snow persuaded the officials to take the handle off the pump. A leaking cesspit was later found beside its well. The cause was in the water, and it had no smell at all. In December 1952 a thick smog of coal smoke lay over London for five days, trapped under a lid of hotter air. At least 4,000 people died. Britain passed its Clean Air Act in 1956. In 1962 the biologist Rachel Carson showed, in her book Silent Spring, how pesticides sprayed on fields were killing birds and building up in bodies. India passed its Water Act in 1974, its Air Act in 1981 and, after Bhopal, the Environment (Protection) Act in 1986.",
+  "who": "John Snow, Rachel Carson, and the lawmakers of Britain and India",
+  "when": "1854 to 1986",
+  "wrong_idea": "People held that harm from dirty surroundings came only from what could be smelt, and that smoke and waste simply went 'away' once they were out of sight. A map of deaths around one water pump showed that the most dangerous pollution can be the kind that no sense notices."
+ },
+ "roots": {
+  "context": "You have learnt how air, water, soil and quiet are polluted and cleaned. Now we ask what pollution shows about how we are joined to everything around us.",
+  "deep_truth": {
+   "truth": "In the Muffle Test the alarm never changed. Bare on the floor, it could be heard many steps away. Under a pillow it could be heard only a few steps away, because the pillow's fibres took the sound in. The sound was a nuisance only in the places it reached with nothing to take it in. Smoke, sewage and plastic follow the same rule. Each becomes pollution where it arrives faster than air, water, soil and living beings can take it in.",
+   "habit": "We sort the world into clean things and dirty things, as if 'dirty' were a property that some substances carry inside them. That label lets us think the answer is to send the dirty thing away. The test shows that pollution is a mismatch between what arrives at a place and what that place can take in.",
+   "evidence": "The same alarm at the same volume gave different hearing distances under no cover, a steel dabba, a cardboard box, a towel and a pillow. Only what lay between the sound and the listener had changed."
+  },
+  "three": {
+   "who_am_i": "Every few seconds you take the outside air into the deepest part of your body, and some of that air becomes part of your blood. The air sacs in your lungs have walls so thin that you have no solid edge there. So you cannot be clean inside dirty air. Caring for the air is caring for your own body.",
+   "what_is_life": "In a healthy pond or forest, what one being throws away, another being eats. Bacteria take in sewage, fungi take in dead leaves, and plants take in the carbon dioxide you breathe out. Life keeps going by passing things on. Pollution is a place where the passing on has stopped.",
+   "what_is_this_world": "Sound from your room reaches your neighbour, and smoke from a field reaches a city two days later. The dye from a shirt reaches a farmer's well. There is no place called 'away' to throw things. The world is one room with many beings in it, and whatever is released stays in the room."
+  },
+  "thread": "Pollution is the clearest proof a child can find that things are joined. A sound does not stop at a wall. A gas does not stop at a nose. Salt does not stop at a factory gate. Each time we follow a pollutant, we find it has travelled into someone else's body, field or home. The line we draw around 'mine' holds nothing in. Consciousness is the ground from which the breather, the breath and the air all arise, and so harm done to air or river comes back to the one who did it. Many economists and scientists treat pollution as a practical problem only, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Atharva Veda 12.1.35, in the Bhumi Sukta, the hymn to the Earth",
+    "teaching": "The poet says to the Earth: whatever I dig from you, may it grow back quickly. May I not strike your vital parts or your heart.",
+    "link": "The verse asks that taking from the Earth stay within what the Earth can heal. The lesson's science says the same in measured form: a river can take in a little sewage and recover, and too much leaves the river without oxygen."
+   },
+   {
+    "source": "Thich Nhat Hanh, in the essay 'Interbeing' in The Heart of Understanding, 1988",
+    "teaching": "The Vietnamese Buddhist teacher asks the reader to look at a sheet of paper and see the cloud in it. Without the cloud there is no rain, without rain no tree, without the tree no paper. The paper is made of things that are not paper. He calls this 'interbeing'.",
+    "link": "Follow a red T-shirt in the same way and you find a river, a farmer's well and a worker's hands in it. The lesson traced these links with salt and oxygen. The teaching says they are there in everything."
+   },
+   {
+    "source": "Isha Upanishad, verse 1",
+    "teaching": "All this, whatever moves in this moving world, is filled with the One. Enjoy by letting go. Do not covet what belongs to another.",
+    "link": "A factory that sends its waste downstream is taking the clean water that belonged to others. The verse and the 'polluter pays' rule meet at this point. The verse rests on a view of the world as one, and the rule rests on fairness between separate people."
+   }
+  ],
+  "science": [
+   {
+    "text": "Matter is not destroyed when it is thrown away, burnt or dissolved. Its atoms are rearranged and go on to another place. This is the law of conservation of matter.",
+    "status": "settled"
+   },
+   {
+    "text": "The atoms of your body are swapped with the air, water and soil all your life. Most of the carbon in your breath today was recently part of a plant.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Many economists and engineers",
+   "view": "Pollution is a practical problem with practical answers: measure it, price it, filter it and fine the offender. On this view nobody needs to feel at one with a river to keep a river clean. Clear rules and good machines have cleaned more air and water than changes of heart have. Separate people with separate interests can still agree on a fair price."
+  },
+  "practice": {
+   "title": "One minute of listening outward",
+   "mins": 3,
+   "say": "Sit with your child by an open window or door. Say: 'Close your eyes. For one minute, we will only listen. Find the nearest sound first. Then the next nearest. Then the farthest sound you can catch.' Sit quietly for a full minute. Then ask: 'Which sounds were made by people or machines? Which by other beings or the wind? Which sound of ours do you think reaches someone else right now?' End with three slow breaths, noticing the air going in and coming out.",
+   "kid": "Sit by an open window and close your eyes. Listen for one minute. Find the nearest sound, then the farthest. Think about which of your own sounds someone else can hear. Then take three slow breaths and feel the air go in and out."
+  },
+  "ask": [
+   "When you breathe in, at what point does the air stop being 'the air' and start being 'you'?",
+   "Is there anything you throw away that goes nowhere?",
+   "If every being's waste is some other being's food, what is it about our waste that breaks the chain?"
+  ],
+  "art": "A child sitting by an open window with eyes closed, with faint rings of sound and breath spreading outward to a tree, a neighbour's window, a bird and a far road."
+ },
+ "open_questions": [
+  {
+   "q": "What do microplastics do inside the bodies of people and other animals?",
+   "why_open": "Tiny plastic bits have been found in blood, lungs and many animals. Studies are recent and small, the particles are hard to measure, and it is not yet known how much harm they do or at what amounts."
+  },
+  {
+   "q": "How do many pollutants together, each at a low level, affect health over a lifetime?",
+   "why_open": "Safety limits are set one substance at a time. People breathe and drink mixtures of hundreds. Testing every mixture is impossible, and scientists disagree on how to estimate the combined effect."
+  },
+  {
+   "q": "On a given bad air day in an Indian city, how much of the pollution comes from each source?",
+   "why_open": "The answer changes with the wind, the season and the hour. Different methods, such as analysing the particles or running computer models, give different shares, and many towns have no measurements at all."
+  },
+  {
+   "q": "How much does our noise harm life in the sea?",
+   "why_open": "Sound travels very far in water, and whales, dolphins and fish depend on hearing. Following animals in the open sea is hard, so the long-term effects of ship and survey noise on their numbers are still uncertain."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: not human-centred, underdogs credited, many views, name systems honestly and never blame the poor, and oneness reached by the child's own thinking."
+  ],
+  "science": [
+   "Central Pollution Control Board, National Air Quality Index, 2014, and National Ambient Air Quality Standards, 2009.",
+   "World Health Organization, Global Air Quality Guidelines, 2021.",
+   "The Noise Pollution (Regulation and Control) Rules, 2000, Government of India.",
+   "Central Pollution Control Board, National Inventory of Sewage Treatment Plants, 2021.",
+   "Supreme Court of India: Vellore Citizens' Welfare Forum v. Union of India, 1996, and M. C. Mehta v. Union of India (Taj Trapezium), 1996.",
+   "The Environment (Protection) Act, 1986. The Water (Prevention and Control of Pollution) Act, 1974. The Air (Prevention and Control of Pollution) Act, 1981.",
+   "M. J. Molina and F. S. Rowland, 'Stratospheric sink for chlorofluoromethanes', Nature, 1974.",
+   "H. Slabbekoorn and M. Peet, 'Birds sing at a higher pitch in urban noise', Nature, 2003.",
+   "John Snow, On the Mode of Communication of Cholera, 2nd edition, 1855.",
+   "Rachel Carson, Silent Spring, 1962.",
+   "Mary Douglas, Purity and Danger, 1966.",
+   "Atharva Veda 12.1. Isha Upanishad. Thich Nhat Hanh, The Heart of Understanding, 1988.",
+   "Cambridge Primary Science, Stage 4, Science in Context. ICSE Class 5 Science. NIOS Open Basic Education, Level B, Environmental Studies."
+  ]
+ },
+ "playtest": {
+  "note": "The deep part only. The main investigation uses a phone or a ticking clock, household covers and counted steps. It has no flame, no chemicals, no water tasting and no mains electricity, and nothing is burnt. Thought through for a city flat in any season. The sound must be set low enough that it fades within the longest clear line in the home, so the first step is to find that volume. The listener walks away facing forward, with their back to the sound, and raises a hand when it can no longer be heard. Nobody walks backwards. Each cover is tried three times. Results vary with the phone and the room, so the cards give no fixed step counts. A hard cover such as a steel dabba may reduce the sound less than a soft pillow, which is the interesting result. A later helper should add a backup: in a very small or noisy home, use a ticking clock or a wrist watch held near the covers. Bhopal is told calmly with no exact death count. The care points on never tasting water, never burning waste, masks and staying indoors, and 112 are each in a card.",
+  "main_investigation": "The Muffle Test: play a steady, quiet sound from a phone on the floor, and count how many steps away a listener can still hear it. Change only the cover over the phone: nothing, an upturned steel dabba, a cardboard box, a folded towel, a pillow. Try each three times, record the steps in a table and draw a bar chart.",
+  "verify": [
+   "A human hair is about 50 to 70 micrometres across.",
+   "India's National AQI bands and the eight pollutants, the rule that the worst sub-index sets the AQI, and the CPCB Sameer app.",
+   "CPCB 2021: working sewage treatment plants could treat well under half of urban sewage.",
+   "Bathing-water criterion of at least 5 milligrams per litre of dissolved oxygen.",
+   "The Delhi stretch of the Yamuna receiving most of the river's pollution load.",
+   "Bellandur lake foam spilling onto roads.",
+   "Taj Trapezium judgment of 1996 and what it ordered. Later studies on dust, soot and waste burning staining the marble.",
+   "Vellore Citizens' Welfare Forum v. Union of India, 1996: polluter pays and precautionary principle.",
+   "Madras High Court order of 2011 closing Tiruppur dyeing units, and salt as the main harm to wells along the Noyyal.",
+   "Endosulfan in Kasaragod: aerial spraying for more than twenty years until about 2000, Leelakumari Amma's court case in the late 1990s, and the Supreme Court's nationwide stop in 2011.",
+   "Sikkim declared fully organic in 2016.",
+   "Noise Rules 2000: 55 and 45 decibels for residential areas, silence zones of 100 metres, loudspeakers barred from 10 pm to 6 am.",
+   "Decibel examples: whisper about 30, talk about 60, busy road about 80, horn above 100. Hearing damage from long exposure at 85 decibels or more.",
+   "Mumbai police honking signal trial of 2020 with an 85 decibel trigger.",
+   "Sumaira Abdulali and the Awaaz Foundation: about twenty years of noise measurement.",
+   "R. Murray Schafer and the World Soundscape Project, late 1960s.",
+   "Olive ridley hatchlings and street lights, and volunteer turtle walks in Chennai.",
+   "Molina and Rowland 1974, the 1985 Antarctic report, Montreal Protocol 1987, and recovery around mid-century.",
+   "India's end of leaded petrol in 2000, and the last country in 2021.",
+   "Delhi CNG: Supreme Court order of 1998 and conversion by about 2002.",
+   "Bhopal: date, company, gas, the wording 'thousands died and several lakh were hurt', failed safety systems, and the Goldman Prize of 2004 to Rashida Bee and Champa Devi Shukla.",
+   "SWaCH cooperative of waste pickers in Pune and its door-to-door collection.",
+   "Veer Bhadra Mishra and the Sankat Mochan Foundation, 1982. Balbir Singh Seechewal and the Kali Bein, about 160 kilometres, from 2000. Afroz Shah and Versova beach from 2015. Arun Krishnamurthy and the Environmentalist Foundation of India since 2007.",
+   "Ganga Action Plan 1986 and Namami Gange 2014. Thames declared biologically dead in 1957 and more than a hundred fish species now.",
+   "WHO 2021 guideline of 5 and India's standard of 40 micrograms per cubic metre for yearly PM2.5.",
+   "Great Oxidation Event about 2.4 billion years ago, and banded iron formations in Karnataka and Odisha.",
+   "IIT Kanpur source study of Delhi's air, published 2016. Delhi smog tower at Connaught Place, 2021, and studies of its reach.",
+   "Grossman and Krueger, 1991. Arthur Pigou, 1920. Gandhi's Hind Swaraj, 1909. Schumacher, 1973, and his work in India and Burma.",
+   "London smog of December 1952, at least 4,000 deaths, Clean Air Act 1956. John Snow, 1854, the brewery workers and the cesspit.",
+   "Atharva Veda 12.1.35 wording. Isha Upanishad verse 1 wording. Thich Nhat Hanh's 'Interbeing' essay and its book and year.",
+   "Sound falling about 6 decibels for each doubling of distance."
+  ],
+  "flashcard_words": [
+   "pollution",
+   "pollutant",
+   "particle",
+   "particulate matter",
+   "micrometre",
+   "PM10",
+   "PM2.5",
+   "mucus",
+   "air sac",
+   "oxygen",
+   "fuel",
+   "sulphur dioxide",
+   "nitrogen oxides",
+   "carbon monoxide",
+   "acid rain",
+   "ozone",
+   "soot",
+   "open burning",
+   "Air Quality Index",
+   "N95 mask",
+   "temperature inversion",
+   "smog",
+   "sewage",
+   "dissolved oxygen",
+   "bacteria",
+   "sewage treatment plant",
+   "fertiliser",
+   "algae",
+   "algal bloom",
+   "detergent",
+   "effluent",
+   "dissolve",
+   "barren",
+   "leachate",
+   "microplastic",
+   "pesticide",
+   "organic farming",
+   "noise",
+   "decibel",
+   "silence zone",
+   "technology",
+   "phase out",
+   "ozone layer",
+   "polluter pays",
+   "precautionary principle",
+   "waste picker",
+   "restoration",
+   "standard",
+   "guideline",
+   "cyanobacteria"
+  ]
+ }
+}
