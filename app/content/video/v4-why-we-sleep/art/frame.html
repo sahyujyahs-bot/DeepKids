@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Caveat;src:url(../fonts/caveat-latin-500-normal.woff2)}
+@font-face{font-family:"Rozha One";src:url(../fonts/rozha-one-latin-400-normal.woff2)}
+@font-face{font-family:Mukta;font-weight:600;src:url(../fonts/mukta-latin-600-normal.woff2)}
+body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id=cv></canvas>
+<script src=engine.js></script><script src=scenes.js></script>
+<script>
+const K=+(new URLSearchParams(location.search).get('k')||2);
+const cv=document.getElementById('cv');cv.width=540*K;cv.height=960*K;
+const c=cv.getContext('2d');
+window.draw=async(name,t)=>{await document.fonts.load('17px Caveat');await document.fonts.load('30px "Rozha One"');await document.fonts.load('600 18px Mukta');
+ c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(K,0,0,K,0,0);
+ SCENES[name](c,t);E.post(c,cv,t,name=='ashram'?{bloom:.1}:{});return true};
+</script>
