@@ -126,26 +126,18 @@ function textPlane(parent, w, h, draw) {
   m.material.userData.o = 1; m.renderOrder = ORDER++; parent.add(m); return m;
 }
 function wrap(x, text, maxW) { const words = text.split(' '), lines = []; let cur = ''; for (const w of words) { const t = cur ? cur + ' ' + w : w; if (x.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; } lines.push(cur); return lines; }
-/* a scrap of notebook paper with a rule, a red margin line and a strip of tape */
-function paperTag(parent, text, w = 900, rot = -0.025) {
-  const c = document.createElement('canvas').getContext('2d'); c.font = "700 52px Mukta"; const lines = wrap(c, text, w - 170);
-  const h = 70 + lines.length * 70, g = new THREE.Group(); g.rotation.z = rot;
-  const sh = textPlane(g, w + 80, h + 80, (x, cw, ch) => { x.filter = 'blur(18px)'; x.fillStyle = 'rgba(8,4,24,0.65)'; x.fillRect(50, 56, cw - 100, ch - 100); });
-  sh.position.set(6, -14, 0);
-  const pp = textPlane(g, w, h, (x, cw, ch) => {
-    x.fillStyle = PAPER; x.fillRect(0, 0, cw, ch);
-    for (let i = 0; i < 9000; i++) { x.fillStyle = `rgba(${150 + (i % 60)},${140 + (i % 50)},${120},0.05)`; x.fillRect(Math.random() * cw, Math.random() * ch, 2, 1); }
-    x.strokeStyle = 'rgba(111,142,214,0.45)'; x.lineWidth = 2; for (let y = 76; y < ch; y += 70) { x.beginPath(); x.moveTo(0, y); x.lineTo(cw, y); x.stroke(); }
-    x.strokeStyle = RED; x.lineWidth = 3; x.beginPath(); x.moveTo(70, 0); x.lineTo(70, ch); x.stroke();
-    x.fillStyle = INK; x.font = '700 52px Mukta'; x.textBaseline = 'alphabetic';
-    lines.forEach((l, i) => x.fillText(l, 100, 62 + i * 70));
-    x.strokeStyle = 'rgba(31,36,64,0.25)'; x.lineWidth = 3; x.strokeRect(1.5, 1.5, cw - 3, ch - 3);
+/* a clean caption: a small gold rule and one line of Mukta in cream, with a soft dark glow behind it for reading */
+function paperTag(parent, text, w = 900) {
+  const c = document.createElement('canvas').getContext('2d'); c.font = '700 54px Mukta'; const lines = wrap(c, text, w - 120);
+  const h = 60 + lines.length * 70, g = new THREE.Group();
+  textPlane(g, w + 200, h + 160, (x, cw, ch) => { const gr = x.createRadialGradient(cw / 2, ch / 2, 40, cw / 2, ch / 2, cw / 2); gr.addColorStop(0, 'rgba(10,5,28,0.62)'); gr.addColorStop(1, 'rgba(10,5,28,0)'); x.fillStyle = gr; x.fillRect(0, 0, cw, ch); });
+  textPlane(g, w, h, (x, cw, ch) => {
+    x.fillStyle = '#E8A317'; x.fillRect(cw / 2 - 36, 6, 72, 4);
+    x.fillStyle = CHALK; x.font = '700 54px Mukta'; x.textAlign = 'center'; x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 10;
+    lines.forEach((l, i) => x.fillText(l, cw / 2, 78 + i * 70));
   });
-  const tape = textPlane(g, 190, 52, (x, cw, ch) => { x.fillStyle = 'rgba(232,163,23,0.82)'; x.fillRect(0, 0, cw, ch); x.fillStyle = 'rgba(255,255,255,0.18)'; for (let i = 0; i < cw; i += 16) x.fillRect(i, 0, 6, ch); });
-  tape.position.set(w / 2 - 170, h / 2 - 2, 0); tape.rotation.z = 0.1;
   g.userData = { h }; parent.add(g); return g;
 }
-
 /* ---------- background: night sky of questions ---------- */
 const bgMat = new THREE.ShaderMaterial({
   uniforms: { uT: { value: 0 } }, depthTest: false, depthWrite: false,
@@ -237,7 +229,8 @@ function girlFront(parent) { // a girl in a kurta with two plaits, facing us; ab
 }
 function girlBack(parent) { // a girl seen from behind, sitting cross-legged on the terrace; origin at the seat, about 330 tall
   const g = new THREE.Group(), SKIN = '#B9744A', HAIR = '#171126', TEAL = '#2a9d8f', DEEP = '#1c6f68';
-  inked(g, ell(0, 18, 170, 40, 40), DEEP); // crossed legs
+  inked(g, spline([[-150, 4], [-120, 34], [-60, 40], [0, 30], [60, 40], [120, 34], [150, 4], [90, -6], [0, 0], [-90, -6]], 6, true), DEEP); // crossed legs
+  for (const sx of [-1, 1]) { const kn = new Ribbon(g, { color: '#2a9d8f', width: 3, max: 10, op: 0.8, wob: 0.8 }); kn.set(ell(sx * 70, 18, 40, 14, 10, 0.2, 2.9)); } // knees
   inked(g, spline([[-92, 30], [-84, 100], [-64, 170], [-40, 205], [40, 205], [64, 170], [84, 100], [92, 30]], 6), TEAL); // kurta back
   const mid = new Ribbon(g, { color: '#17756e', width: 4, max: 12, op: 0.8, wob: 0.8 }); mid.set([[0, 190], [0, 40]]);
   for (let i = 0; i < 5; i++) circle(g, -40 + i * 20, 70 + (i % 2) * 36, 5, '#ffd166', 0.9); // little block-print dots
@@ -264,6 +257,64 @@ function onion(parent) { // purple onion with a green shoot, origin at its middl
   parent.add(g); return g;
 }
 
+/* ---------- a scientist in a lab coat who scratches their head (puzzled). origin at the feet, about 340 tall ---------- */
+function scientist(parent, o) {
+  const g = new THREE.Group(), SK = o.skin, COAT = '#f1eee4';
+  if (o.hair === 'plait') inked(g, spline([[-12, 270], [-26, 190], [-18, 120], [-6, 90], [6, 120], [14, 190], [18, 270]], 6, true), o.hc, 1, CHALK, 4); // plait behind her
+  inked(g, [[-46, 0], [-46, 120], [-8, 120], [-6, 0]], '#2b2f55'); inked(g, [[6, 0], [8, 120], [46, 120], [46, 0]], '#2b2f55'); // trousers
+  inked(g, [[-52, -8], [-52, 4], [-4, 4], [-4, -8]], '#171126'); inked(g, [[4, -8], [4, 4], [52, 4], [52, -8]], '#171126'); // shoes
+  inked(g, spline([[-66, 240], [-74, 160], [-82, 85], [-40, 80], [0, 84], [40, 80], [82, 85], [74, 160], [66, 240], [30, 258], [-30, 258]], 6, true), COAT); // lab coat
+  const vee = new Ribbon(g, { color: '#8c8aa8', width: 3, max: 8, wob: 0.6 }); vee.set([[-16, 256], [0, 150], [16, 256]]);
+  inked(g, [[-16, 256], [0, 200], [16, 256]], o.under, 1, CHALK, 2); // her shirt at the neck
+  circle(g, 30, 168, 6, '#c9c4b0', 1); circle(g, 30, 125, 6, '#c9c4b0', 1); // coat buttons
+  inked(g, [[-15, 248], [-15, 276], [15, 276], [15, 248]], SK, 1, CHALK, 3); // neck
+  if (o.hair === 'bun') { inked(g, ell(0, 352, 24, 20, 20), o.hc, 1, CHALK, 3); }
+  inked(g, ell(0, 306, 48, 52, 40), SK); // face
+  inked(g, spline([[-50, 306], [-46, 346], [0, 362], [46, 346], [50, 306], [30, 332], [0, 340], [-30, 332]], 6, true), o.hc, 1, CHALK, 3); // hair
+  for (const sx of [-1, 1]) { circle(g, sx * 18, 306, 4.5, INK); const b = new Ribbon(g, { color: o.hc === '#e9e6ef' ? '#bbb' : '#1a1428', width: 4, max: 8, wob: 0.5 }); b.set([[sx * 30, 320 + (sx > 0 ? 9 : 0)], [sx * 8, 326 + (sx > 0 ? 9 : 0)]]); } // eyebrows, one raised
+  const mo = new Ribbon(g, { color: INK, width: 4, max: 12, wob: 0.6 }); mo.set(ell(0, 284, 12, 6, 10, Math.PI * 0.1, Math.PI * 0.9)); // a puzzled mouth
+  if (o.glasses) for (const sx of [-1, 1]) { const gl = new Ribbon(g, { color: '#e8d9a0', width: 4, max: 30, closed: true, wob: 0.5 }); gl.set(ell(sx * 18, 306, 15, 14, 18)); }
+  if (o.beard) inked(g, spline([[-38, 290], [-30, 262], [0, 252], [30, 262], [38, 290], [20, 276], [0, 272], [-20, 276]], 6, true), o.hc, 1, CHALK, 3);
+  if (o.bindi) circle(g, 0, 330, 4, RED);
+  // left arm hangs and holds a notebook
+  const arm1 = new Ribbon(g, { color: COAT, width: 34, max: 8, wob: 0.8, taper: false }); arm1.set([[-64, 232], [-84, 170], [-92, 120]]);
+  const arm1c = new Ribbon(g, { color: CHALK, width: 3, max: 8, wob: 0.8 }); arm1c.set([[-82, 124], [-102, 124]]);
+  circle(g, -94, 108, 14, SK, 1);
+  inked(g, [[-120, 96], [-98, 90], [-86, 135], [-108, 142]], '#E8A317', 1, CHALK, 3); // her notebook
+  // right arm goes up to the head and scratches
+  const sl = new Ribbon(g, { color: COAT, width: 34, max: 10, wob: 0.8, taper: false }), fa = new Ribbon(g, { color: SK, width: 18, max: 6, wob: 0.6, taper: false });
+  const hd = circle(g, 0, 0, 14, SK, 1), fg = new Ribbon(g, { color: SK, width: 7, max: 6, wob: 0.5 });
+  const api = { g, update(t, ph) {
+    const sc = Math.sin(t * 8 + ph), up = 1; const hx = 38 + sc * 7, hy = 338 + Math.cos(t * 8 + ph) * 5; // the scratching hand
+    const ex = 100 + Math.sin(t * 8 + ph) * 3, ey = 258 + 0;
+    sl.set([[64, 232], [88, 246], [ex, ey]]); fa.set([[ex, ey], [lerp(ex, hx, 0.55) + 4, lerp(ey, hy, 0.55) + 4], [hx + 10, hy - 6]]);
+    hd.position.set(hx, hy, 0); fg.set([[hx - 6, hy + 8], [hx - 20 + sc * 4, hy + 24]]);
+  } };
+  parent.add(g); return api;
+}
+
+/* outline of a limb (finger, thumb): a stroke along an axis with a width at each point and a round tip */
+function limb(ax, ws) {
+  const L = [], R = [], n = ax.length;
+  for (let i = 0; i < n; i++) { const a = ax[Math.max(0, i - 1)], b = ax[Math.min(n - 1, i + 1)]; let tx = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx, ty) || 1; tx /= l; ty /= l; L.push([ax[i][0] - ty * ws[i] / 2, ax[i][1] + tx * ws[i] / 2]); R.push([ax[i][0] + ty * ws[i] / 2, ax[i][1] - tx * ws[i] / 2]); }
+  const e = ax[n - 1], p = ax[n - 2], ang = Math.atan2(e[1] - p[1], e[0] - p[0]), rr = ws[n - 1] / 2, tip = [];
+  for (let k = 1; k < 10; k++) { const a = ang + Math.PI / 2 - (k / 10) * Math.PI; tip.push([e[0] + Math.cos(a) * rr, e[1] + Math.sin(a) * rr]); }
+  return { side: L.concat(tip, R.reverse()), ax, ws };
+}
+const inPoly = (x, y, P) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { if ((P[i][1] > y) !== (P[j][1] > y) && x < ((P[j][0] - P[i][0]) * (y - P[i][1])) / (P[j][1] - P[i][1]) + P[i][0]) c = !c; } return c; };
+/* an open right hand, palm towards us, fingers up (local coordinates, y up, about 520 tall) */
+const HAND = (() => {
+  const palm = spline([[-58, -340], [-66, -250], [-82, -110], [-88, 30], [-62, 50], [0, 54], [64, 50], [90, 30], [84, -110], [68, -250], [60, -340]], 6, false);
+  const F = { // fingers fanned like a real open hand, thumb far out
+    index: limb([[-62, 40], [-100, 140], [-138, 230]], [44, 41, 35]),
+    middle: limb([[-20, 48], [-32, 168], [-44, 282]], [46, 43, 37]),
+    ring: limb([[24, 44], [48, 152], [76, 248]], [44, 41, 35]),
+    little: limb([[62, 28], [102, 100], [142, 160]], [38, 35, 30]),
+    thumb: limb([[-66, -122], [-120, -90], [-164, -46], [-190, -2]], [76, 64, 56, 50]),
+  };
+  const all = [palm, ...Object.values(F).map((f) => f.side)];
+  return { palm, F, inside: (x, y) => all.some((P) => inPoly(x, y, P)) };
+})();
 /* ---------- a DNA/RNA ladder drawn left to right (2D helix) ---------- */
 function ladder(parent, color1, color2, add = true) {
   const a = new Ribbon(parent, { color: color1, width: 11, max: 220, wob: 0.8, taper: false }), b = new Ribbon(parent, { color: color2, width: 11, max: 220, wob: 0.8, taper: false });
@@ -295,7 +346,12 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
   glow(g, 0, -470, 760, '#E8A317', 0.28); glow(g, 0, -430, 420, '#ffb347', 0.35);
   const hill = spline([[-520, -960], [-520, -560], [-330, -470], [-120, -430], [120, -430], [330, -470], [520, -560], [520, -960]], 8);
   inked(g, hill, '#3a2158', 1, '#F4ECD6', 5);
-  S0.known = []; for (let i = 0; i < 6; i++) { const x = -220 + i * 88 + (r() - 0.5) * 20, y = -520 + (r() - 0.5) * 30; S0.known.push(glow(g, x, y, 70, '#ffe9b0', 0.9, starTex)); }
+  S0.sci = [
+    { x: -285, sc: 0.95, ph: 0.0, opt: { skin: '#B9744A', hair: 'plait', hc: '#171126', under: '#2a9d8f', glasses: true, bindi: true } },
+    { x: 20, sc: 1.08, ph: 1.7, opt: { skin: '#8d5a3b', hair: 'bun', hc: '#e9e6ef', under: '#9b2f5a', glasses: true } },
+    { x: 300, sc: 0.92, ph: 3.1, opt: { skin: '#d9a273', hair: 'short', hc: '#171126', under: '#E8A317', glasses: true, beard: true } },
+  ];
+  S0.sci.forEach((c, i) => { c.f = scientist(g, c.opt); c.f.g.position.set(c.x, -500 + (i === 1 ? 24 : 0), 0); c.f.g.scale.setScalar(c.sc); c.q = qMark(g, '#ffe9b0', 8); c.q.userData.i = i; });
   // the unknown: a lot of question stars, lit one by one
   S0.qs = [];
   for (let i = 0; i < 46; i++) {
@@ -304,21 +360,23 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
     S0.qs.push(q);
   }
   // the unit card: "What nobody knows yet" for DNA and RNA
-  const card = new THREE.Group(); card.rotation.z = -0.035; g.add(card);
-  const sh = textPlane(card, 860, 560, (x, w, h) => { x.filter = 'blur(20px)'; x.fillStyle = 'rgba(6,2,20,0.7)'; x.fillRect(50, 60, w - 100, h - 100); }); sh.position.set(8, -16, 0);
-  textPlane(card, 780, 480, (x, w, h) => {
-    x.fillStyle = PAPER; x.fillRect(0, 0, w, h); x.strokeStyle = 'rgba(111,142,214,0.4)'; x.lineWidth = 2; for (let y = 60; y < h; y += 48) { x.beginPath(); x.moveTo(0, y); x.lineTo(w, y); x.stroke(); }
-    x.strokeStyle = RED; x.lineWidth = 3; x.beginPath(); x.moveTo(64, 0); x.lineTo(64, h); x.stroke();
-    x.strokeStyle = RED; x.lineWidth = 14; x.strokeRect(7, 7, w - 14, h - 14);
-    x.fillStyle = INK; x.font = '400 78px "Rozha One"'; x.fillText('DNA and RNA', 104, 170);
-    x.fillStyle = RED; x.font = '700 50px Mukta'; x.fillText('What nobody knows yet', 104, 262);
-    x.fillStyle = SUN; for (let i = 0; i < 5; i++) { const cx = 126 + i * 74, cy = 360; x.beginPath(); for (let k = 0; k < 8; k++) { const a = (k * Math.PI) / 4 - Math.PI / 2, rr = k % 2 ? 7 : 26; x.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } x.closePath(); x.fill(); }
+  const card = new THREE.Group(); g.add(card);
+  textPlane(card, 940, 640, (x, w, h) => { const gr = x.createRadialGradient(w / 2, h / 2, 60, w / 2, h / 2, w / 2); gr.addColorStop(0, 'rgba(8,3,22,0.55)'); gr.addColorStop(1, 'rgba(8,3,22,0)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
+  textPlane(card, 800, 460, (x, w, h) => {
+    x.fillStyle = 'rgba(28,18,56,0.86)'; x.beginPath(); x.roundRect(0, 0, w, h, 30); x.fill();
+    x.strokeStyle = 'rgba(232,163,23,0.9)'; x.lineWidth = 3; x.beginPath(); x.roundRect(14, 14, w - 28, h - 28, 22); x.stroke();
+    x.textAlign = 'center'; x.fillStyle = CHALK; x.font = '400 92px "Rozha One"'; x.fillText('DNA and RNA', w / 2, 190);
+    x.fillStyle = '#ffd166'; x.font = '700 52px Mukta'; x.fillText('What nobody knows yet', w / 2, 282);
+    x.fillStyle = SUN; for (let i = 0; i < 5; i++) { const cx = w / 2 - 128 + i * 64, cy = 366; x.beginPath(); for (let k = 0; k < 8; k++) { const a2 = (k * Math.PI) / 4 - Math.PI / 2, rr = k % 2 ? 6 : 22; x.lineTo(cx + Math.cos(a2) * rr, cy + Math.sin(a2) * rr); } x.closePath(); x.fill(); }
   });
-  const tape = textPlane(card, 200, 54, (x, w, h) => { x.fillStyle = 'rgba(232,163,23,0.85)'; x.fillRect(0, 0, w, h); }); tape.position.set(0, 246, 0); tape.rotation.z = -0.05;
   S0.card = card; card.position.set(0, 230, 0);
   S0.update = (t) => {
     const T = NOW;
-    S0.known.forEach((k, i) => { setO(k, 0.55 + 0.4 * Math.sin(T * 1.7 + i * 1.9) * 0.5 + 0.2); });
+    S0.sci.forEach((c, i) => {
+      const a = eob((t - 0.15 - i * 0.18) / 0.6); c.f.g.scale.setScalar(c.sc * clamp(a, 0, 1.05)); c.f.update(T, c.ph);
+      const qa = sstep(0.9 + i * 0.5, 1.4 + i * 0.5, t) * (0.65 + 0.35 * Math.sin(T * 3 + c.ph)); const by = -500 + (i === 1 ? 24 : 0) + 440 * c.sc;
+      c.q.position.set(c.x + 40, by + 28 + Math.sin(T * 2 + c.ph) * 8, 0); c.q.setS(30 * clamp(qa * 1.2, 0, 1) + 0.001, 1);
+    });
     S0.qs.forEach((q) => {
       const u = eob((t - q.userData.t0) / 0.7); const a = t > q.userData.t0 ? 1 : 0;
       q.setS(q.userData.sc * 0.5 * clamp(u, 0, 1.1) + 0.001, 1); q.visible = a > 0; q.userData.gl.visible = a > 0;
@@ -337,10 +395,21 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
 const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); });
 {
   const S = Q.q1, g = S.g, r = rng(21);
-  glow(g, 0, -420, 900, '#1d8f8a', 0.22); glow(g, -300, -380, 500, '#ff7a3d', 0.25);
-  // warm pool of the early earth
-  const pool = ell(0, -330, 560, 170, 60); const pm = poly(g, pool, '#16465a', 0.9); setO(pm, 0.85);
-  for (let i = 0; i < 4; i++) { const rr = new Ribbon(g, { color: '#6fd1c8', width: 3, max: 40, op: 0.5, wob: 1.2 }); rr.set(ell(0, -330 - i * 8, 380 - i * 70, 110 - i * 20, 30, Math.PI * 1.05, Math.PI * 1.95)); }
+  // deep sea: water tint, light shafts from far above, a seabed with hot vents (one idea of where life began)
+  textPlane(g, W, H, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(10,70,96,0.62)'); gr.addColorStop(0.55, 'rgba(6,34,62,0.78)'); gr.addColorStop(1, 'rgba(3,12,28,0.92)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
+  S.shafts = new Quads(g, '#9fe8ff', 6, 0.05, true);
+  glow(g, -250, -330, 620, '#ff6a2a', 0.34); glow(g, 240, -360, 460, '#ff8a3d', 0.26);
+  const chimney = (cx, topY, baseW, topW, hgt) => {
+    inked(g, spline([[cx - baseW, -520], [cx - baseW * 0.8, topY - hgt * 0.4], [cx - topW, topY], [cx - topW * 0.5, topY + 16], [cx + topW * 0.5, topY + 10], [cx + topW, topY - 4], [cx + baseW * 0.85, topY - hgt * 0.45], [cx + baseW, -520]], 6, true), '#2a1a30', 1, '#8a6fa8', 4);
+    const rg = new Ribbon(g, { color: '#5a3d58', width: 5, max: 12, wob: 1.2, op: 0.9 }); rg.set(spline([[cx - topW * 0.6, topY - 30], [cx - baseW * 0.4, topY - hgt * 0.5], [cx - baseW * 0.55, -480]], 5));
+    glow(g, cx, topY + 10, 150, '#ffb347', 0.9); glow(g, cx, topY + 10, 60, '#fff2c4', 0.9);
+  };
+  inked(g, spline([[-540, -980], [-540, -430], [-420, -400], [-300, -440], [-120, -470], [60, -440], [220, -430], [380, -450], [540, -420], [540, -980]], 8), '#1d1230', 1, '#6a5a95', 3); // seabed
+  chimney(-250, -230, 95, 42, 260); chimney(235, -300, 75, 34, 170);
+  for (let i = 0; i < 7; i++) { const x = 40 + i * 22 + (i % 2) * 6, h2 = 50 + (i % 3) * 22; const tw = new Ribbon(g, { color: '#f4efe6', width: 11, max: 8, wob: 1.0 }); tw.set(spline([[x, -440], [x + 6 * (i % 2 ? 1 : -1), -440 + h2 * 0.5], [x + 3, -440 + h2]], 4)); circle(g, x + 3, -440 + h2, 7, RED, 1); } // tube worms
+  S.plume = particles(g, 90, 18); S.snow = particles(g, 70, 7, 0.5); S.pr = rng(5);
+  S.pseed = Array.from({ length: 90 }, () => ({ v: S.pr(), x: S.pr(), sp: lerp(0.12, 0.3, S.pr()), w: S.pr() * 6 }));
+  S.sseed = Array.from({ length: 70 }, () => ({ x: lerp(-500, 500, S.pr()), y: lerp(-400, 800, S.pr()), sp: lerp(8, 24, S.pr()), w: S.pr() * 6 }));
   S.back = new Ribbon(g, { color: '#ffd166', width: 12, max: 120, wob: 1.2, taper: false }); S.backG = new Ribbon(g, { color: '#ffd166', width: 36, max: 120, add: true, op: 0.2, taper: false });
   S.copy = new Ribbon(g, { color: '#5be3c8', width: 12, max: 120, wob: 1.2, taper: false }); S.copyG = new Ribbon(g, { color: '#5be3c8', width: 36, max: 120, add: true, op: 0.2, taper: false });
   const names = ['A', 'U', 'C', 'G']; S.N = 14; S.seq = []; for (let i = 0; i < S.N; i++) S.seq.push(names[Math.floor(r() * 4)]);
@@ -352,11 +421,16 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
   }
   S.stub = glow(g, 0, 0, 1, '#fff', 0);
   S.q = qMark(g); S.q.visible = false; S.qGlow = glow(g, 0, 0, 260, '#ffe9b0', 0.6);
-  S.spark = particles(g, 40, 22);
   S.tag = paperTag(g, 'The first instructions for life', 920); S.tag.position.set(0, -560, 0);
   const sx = (i) => -338 + i * 52; S.ty = 270; S.cy = 150;
   S.update = (t) => {
     const T = NOW, tv = t; const sway = (x) => 12 * Math.sin(x * 0.02 + T * 1.1);
+    S.shafts.set([[-380 + 30 * Math.sin(T * 0.3), 960, -140, -400], [-60, 960, 150 + 25 * Math.sin(T * 0.4), -420], [260, 960, 420, -380]].slice(0, 3), 70);
+    S.pseed.forEach((d, i) => { const vent = i % 3 === 0 ? 1 : 0, cx = vent ? 235 : -250, top = vent ? -290 : -220; const u = (d.v + T * d.sp) % 1; const col = u < 0.5 ? [1, 0.62, 0.3] : [0.55, 0.85, 1];
+      S.plume.pos[i * 3] = cx + Math.sin(T * 1.3 + d.w + u * 6) * (14 + u * 50) + (d.x - 0.5) * 24; S.plume.pos[i * 3 + 1] = top + u * 520; S.plume.pos[i * 3 + 2] = 0;
+      const f = Math.sin(Math.PI * u) * 0.9; S.plume.col[i * 3] = col[0] * f; S.plume.col[i * 3 + 1] = col[1] * f; S.plume.col[i * 3 + 2] = col[2] * f; });
+    S.sseed.forEach((d, i) => { const y = ((d.y - T * d.sp + 400) % 1200 + 1200) % 1200 - 400; S.snow.pos[i * 3] = d.x + Math.sin(T * 0.5 + d.w) * 14; S.snow.pos[i * 3 + 1] = y; S.snow.pos[i * 3 + 2] = 0; S.snow.col[i * 3] = 0.6; S.snow.col[i * 3 + 1] = 0.8; S.snow.col[i * 3 + 2] = 0.9; });
+    for (const P of [S.plume, S.snow]) { P.g.attributes.position.needsUpdate = true; P.g.attributes.col.needsUpdate = true; }
     const draw = eo3((tv - 0.5) / 1.1);
     const tp = []; for (let i = 0; i <= 56; i++) { const x = -360 + (720 * i) / 56; tp.push([x, S.ty + sway(x)]); }
     S.back.set(tp, draw); S.backG.set(tp, draw);
@@ -510,18 +584,9 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
     const k = i % 9; if (k < 8) { const d = dirs[k % 3]; leaf.push(inEll(C[0] + Math.cos(d) * 165, C[1] + 60 + Math.sin(d) * 165, 105, 165, d - Math.PI / 2)); }
     else { const y = lerp(C[1] + 60, C[1] - 250, r()); leaf.push([C[0] + (r() - 0.5) * 14, y]); }
   }
-  const cap = (x0, y0, x1, y1, w) => { const u = r(), x = lerp(x0, x1, u), y = lerp(y0, y1, u), l = Math.hypot(x1 - x0, y1 - y0), nx = -(y1 - y0) / l, ny = (x1 - x0) / l, o = (r() - 0.5) * w; return [x + nx * o, y + ny * o]; };
-  // an open hand, five fingers clearly apart (hand-local coordinates, y up)
-  const fingers = [[-92, 60, -128, 330, 36], [-32, 80, -42, 385, 36], [32, 80, 40, 365, 36], [92, 60, 124, 300, 34]];
-  const thumb = [-110, -10, -270, 150, 40];
-  for (let i = 0; i < N; i++) {
-    const k = i % 12; let p;
-    if (k < 3) p = inEll(0, -50, 125, 120, 0);
-    else if (k < 11) { const f = fingers[(k - 3) % 4]; p = cap(f[0], f[1], f[2], f[3], f[4]); }
-    else p = cap(thumb[0], thumb[1], thumb[2], thumb[3], thumb[4]);
-    hand.push([C[0] + p[0] * 1.05 + 20, C[1] - 150 + p[1] * 1.05]);
-  }
-  S.P = particles(g, N, 15); S.swirl = swirl; S.leaf = leaf; S.hand = hand; S.delay = swirl.map(() => r() * 0.5); S.curl = swirl.map(() => (r() - 0.5) * 2);
+  const HX = 0, HY = 260; // where the hand sits
+  for (let i = 0; i < N; i++) { let x, y, tries = 0; do { x = lerp(-250, 250, r()); y = lerp(-350, 290, r()); } while (!HAND.inside(x, y) && ++tries < 400); hand.push([HX + x * 0.85, HY + y * 0.85]); }
+  S.P = particles(g, N, 14); S.swirl = swirl; S.leaf = leaf; S.hand = hand; S.delay = swirl.map(() => r() * 0.5); S.curl = swirl.map(() => (r() - 0.5) * 2);
   S.cols = { s: new THREE.Color('#9fb4ff'), l: new THREE.Color('#7bd36a'), h: new THREE.Color('#ffb066') };
   S.q = qMark(g); S.qGlow = glow(g, 0, 0, 260, '#ffe9b0', 0.6);
   S.tag = paperTag(g, 'A leaf in threes, a hand with five fingers', 920); S.tag.position.set(0, -560, 0);
@@ -541,7 +606,7 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
     }
     P.g.attributes.position.needsUpdate = true; P.g.attributes.col.needsUpdate = true;
     const fl = flights.find((f) => f.i === 4), fp = clamp((NOW - fl.t0) / (fl.t1 - fl.t0)), pp = flightPos(fl, fp);
-    const qa = sstep(8.6, 9.3, t); S.q.visible = qa > 0 && NOW < fl.t1; S.qGlow.visible = S.q.visible; P.m.userData.o = 1 - 0.6 * qa;
+    const qa = sstep(8.6, 9.3, t); S.q.visible = qa > 0 && NOW < fl.t1; S.qGlow.visible = S.q.visible; P.m.userData.o = 1 - 0.3 * qa;
     S.q.position.set(pp[0], pp[1], 0); S.qGlow.position.set(pp[0], pp[1], 0); S.q.setS(lerp(50, 22, fp) * qa, 1); S.qGlow.scale.setScalar(lerp(260, 140, fp)); setO(S.qGlow, 0.6 * qa);
     const ta = eo3((t - 1.0) / 0.6); S.tag.position.y = -560 - (1 - ta) * 40; S.tag.traverse((o) => { if (o.material) o.material.userData.o = ta; });
   };
@@ -549,7 +614,7 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
 
 /* flights of the five "?" up to the constellation */
 const flightPos = (f, p) => { const e = eio(p), x = lerp(f.from[0], CP[f.i][0], e), y = lerp(f.from[1], CP[f.i][1], e); const lift = Math.sin(Math.PI * e) * 120 * (f.i % 2 ? -1 : 1); return [x + lift, y]; };
-const fromQ = [[0, 200], [0, 620], [0, 560], [0, 360], [0, 420]];
+const fromQ = [[0, 200], [0, 620], [0, 560], [0, 360], [0, 690]];
 TL.q.forEach((q, i) => { flights.push({ i, t0: q.s + q.d - 1.35, t1: q.s + q.d - 0.15, from: fromQ[i] }); });
 { // end of q1 uses the copy position for its question
 }
@@ -559,12 +624,19 @@ const SE = newScene('end', TL.C - 0.6, TL.END + 0.2);
 {
   const g = SE.g;
   glow(g, 0, -560, 1100, '#6b2f5b', 0.35);
-  // rooftops of an Indian town: water tanks, a terrace wall
-  inked(g, spline([[-540, -960], [-540, -600], [-420, -590], [-300, -600], [-300, -520], [-180, -520], [-180, -600], [-40, -610], [-40, -960]], 4), '#1b1030', 1, '#6a5a95', 3);
-  inked(g, [[-260, -520], [-250, -470], [-220, -440], [-210, -520]], '#241540', 1, '#6a5a95', 3);
-  inked(g, spline([[-40, -960], [-40, -610], [120, -615], [220, -640], [540, -640], [540, -960]], 4), '#241540', 1, '#6a5a95', 3);
-  inked(g, [[360, -640], [360, -560], [470, -560], [470, -640]], '#1b1030', 1, '#6a5a95', 3);
-  SE.girl = girlBack(g); SE.girl.position.set(60, -620, 0); SE.girl.scale.setScalar(1.35);
+  // far away: a town at night, houses with a few lit windows and a coconut palm
+  const house = (x, w, h, col) => { inked(g, [[x, -600], [x, -600 + h], [x + w, -600 + h], [x + w, -600]], col, 1, '#5a4a85', 3); for (let i = 0; i < 3; i++) for (let j = 0; j < Math.floor(h / 60); j++) if ((i * 7 + j * 3 + Math.floor(x)) % 3 === 0) { const wx = x + 14 + i * (w - 40) / 2.2, wy = -600 + 18 + j * 54; poly(g, [[wx, wy], [wx + 16, wy], [wx + 16, wy + 22], [wx, wy + 22]], '#ffd166', 0.95); } };
+  house(-520, 130, 190, '#2a1848'); house(-370, 100, 120, '#321d55'); house(-250, 120, 230, '#2a1848'); house(-110, 90, 140, '#321d55'); house(260, 110, 150, '#2a1848'); house(390, 140, 210, '#321d55');
+  glow(g, 0, -600, 1000, '#6b2f5b', 0.22);
+  // the terrace she sits on: a floor, a low wall with brick lines, and a water tank on legs
+  inked(g, [[-540, -960], [-540, -640], [540, -640], [540, -960]], '#3a2455', 1, '#7a68a8', 4);
+  for (let y = -700; y > -940; y -= 56) { const r = new Ribbon(g, { color: '#5a4780', width: 3, max: 6, op: 0.7, wob: 1.2 }); r.set([[-520, y], [520, y + (y % 3 ? 2 : -2)]]); } // floor tiles
+  inked(g, [[-540, -640], [-540, -560], [-120, -560], [-120, -640]], '#4a3270', 1, '#9b86c9', 4); // low wall
+  for (let r2 = 0; r2 < 2; r2++) for (let c2 = 0; c2 < 8; c2++) { const bx = -540 + c2 * 56 + (r2 % 2) * 28, by = -640 + r2 * 40; if (bx + 56 < -120) { const br = new Ribbon(g, { color: '#7a62a8', width: 2.5, max: 6, op: 0.7, wob: 0.8 }); br.set([[bx, by], [bx, by + 40], [bx + 56, by + 40]]); } }
+  inked(g, [[250, -640], [262, -560], [278, -560], [270, -640]], '#2a1848', 1, '#7a68a8', 3); inked(g, [[400, -640], [388, -560], [372, -560], [380, -640]], '#2a1848', 1, '#7a68a8', 3); // tank legs
+  inked(g, [[240, -560], [240, -440], [410, -440], [410, -560]], '#3d5a7a', 1, CHALK, 4); inked(g, ell(325, -440, 85, 20, 28), '#4c6e93', 1, CHALK, 4); // tank
+  for (const y of [-500, -530]) { const bd = new Ribbon(g, { color: '#2c425c', width: 5, max: 6, op: 0.9, wob: 0.8 }); bd.set([[242, y], [408, y]]); }
+  SE.girl = girlBack(g); SE.girl.position.set(60, -636, 0); SE.girl.scale.setScalar(1.35);
   // her arm reaching to the sky: sleeve, forearm, bangles, an open hand with a finger pointing
   SE.sleeve = new Ribbon(g, { color: '#2a9d8f', width: 40, max: 12, wob: 0.8, taper: false }); SE.fore = new Ribbon(g, { color: '#B9744A', width: 24, max: 12, wob: 0.8, taper: false });
   SE.cuff = new Ribbon(g, { color: CHALK, width: 3, max: 4, wob: 0.5 });
@@ -617,11 +689,11 @@ const FRAME = new THREE.Group(); scene.add(FRAME);
   corner(hw - rad, hh - rad, 0); corner(-hw + rad, hh - rad, Math.PI / 2); corner(-hw + rad, -hh + rad, Math.PI); corner(hw - rad, -hh + rad, Math.PI * 1.5);
   // densify straight runs so the wobble shows
   const dense = []; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; const n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 30)); for (let k = 0; k < n; k++) dense.push([lerp(a[0], b[0], k / n), lerp(a[1], b[1], k / n)]); }
-  FRAME.red = new Ribbon(FRAME, { color: RED, width: 20, max: dense.length + 4, closed: true, wob: 2.2 }); FRAME.red.set(dense);
-  FRAME.line = new Ribbon(FRAME, { color: '#ffb199', width: 3, max: dense.length + 4, closed: true, wob: 2.2, op: 0.6, seed: 9 }); FRAME.line.set(dense.map((p) => [p[0] * 0.992, p[1] * 0.994]));
+  FRAME.red = new Ribbon(FRAME, { color: RED, width: 7, max: dense.length + 4, closed: true, wob: 2.2 }); FRAME.red.set(dense);
+  
   const tex = canvasTex(512, 512, (x, w, h) => { const d = x.createImageData(w, h); for (let i = 0; i < w * h; i++) { const v = Math.random(); const a = v < 0.5 ? 0 : Math.pow(Math.random(), 3) * 70; const c = Math.random() < 0.5 ? 255 : 20; d.data[i * 4] = c; d.data[i * 4 + 1] = c; d.data[i * 4 + 2] = c; d.data[i * 4 + 3] = a; } x.putImageData(d, 0, 0); });
   tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(W / 512, H / 512);
-  FRAME.grain = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.22, depthTest: false, depthWrite: false })); FRAME.grain.material.userData.o = 0.22; FRAME.grain.renderOrder = ORDER++; FRAME.add(FRAME.grain);
+  FRAME.grain = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.12, depthTest: false, depthWrite: false })); FRAME.grain.material.userData.o = 0.12; FRAME.grain.renderOrder = ORDER++; FRAME.add(FRAME.grain);
   const vg = textPlane(FRAME, W, H, (x, w, h) => { const g = x.createRadialGradient(w / 2, h / 2, h * 0.28, w / 2, h / 2, h * 0.68); g.addColorStop(0, 'rgba(8,3,22,0)'); g.addColorStop(1, 'rgba(8,3,22,0.7)'); x.fillStyle = g; x.fillRect(0, 0, w, h); });
 }
 // the frame's red + a dark outer margin so it reads like a card
