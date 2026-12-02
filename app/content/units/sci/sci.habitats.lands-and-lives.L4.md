@@ -70,10 +70,10 @@ Stand anywhere and look around. The land may be flat, or it may rise steeply. It
 - e.g. Ooty in the Nilgiris and Shimla in the Himalaya are in mountains.
 - e.g. Bengaluru and Hyderabad are on the Deccan plateau.
 ### Three things about a land shape daily life most: its height, its water, and its heat and cold · *defined*
-**Definition:** Height above the sea, the amount of rain and the range of temperature are the main features of a land that plants, animals and people must answer.
+**Definition:** Height above the sea, the amount of rain and the range of temperature are the three main features of a land. People and other living beings must find an answer to each.
 
 Compare four places. Kochi is at the level of the sea and gets about 300 centimetres of rain in a year. Amritsar is on a plain and gets about 70 centimetres. Jaisalmer, in the Thar, gets less than 20 centimetres. Leh is about 3,500 metres above the sea and gets about 10 centimetres. Rain decides what can grow. Height decides how cold the air is. Heat and cold decide what a body needs from clothes and walls. Know these three things about a place, and you can already guess a good deal about its fields, its roofs and its food.
-- e.g. If all of Kochi's yearly rain stayed where it fell, the water would be deeper than a tall grown-up. Leh's would not cover your ankle.
+- e.g. If all of Kochi's yearly rain stayed where it fell, the water would be deeper than a tall grown-up. Leh's would be only as deep as your hand is wide.
 - e.g. In the Thar a summer afternoon can pass 45 degrees Celsius. In Ladakh a winter night can fall below minus 20.
 - e.g. Mawsynram in Meghalaya gets about 1,100 centimetres of rain in a year, among the highest in the world.
 ### The plains: flat land built by rivers, where the soil is deep · *defined*
@@ -81,8 +81,8 @@ Compare four places. Kochi is at the level of the sea and gets about 300 centime
 
 Rivers that start in the Himalaya carry fine grains of rock and soil, called silt. When a river reaches flat land, the water slows down and drops its silt. Flood after flood, over a very long time, the rivers Indus, Ganga and Brahmaputra laid down a plain that runs across the whole north of India. In places the silt is more than a kilometre deep. Flat land holds water, is easy to plough and is easy to build roads on. So plains can feed and hold a great many people. The same rivers also flood, and a flood can take a year's crop and many homes.
 - e.g. The plain of the Ganga is one of the most crowded farming regions on Earth.
-- e.g. In Tamil Nadu the river Kaveri built a wide delta of silt around Thanjavur, which grows so much paddy that people call it the rice bowl of the state.
-- e.g. About two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri to guide her water to the fields. It is still in use.
+- e.g. In Tamil Nadu the river Kaveri built a wide delta of silt around Thanjavur. It grows so much paddy that people call it the rice bowl of the state.
+- e.g. About two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri. It guides her water to the fields. It is still in use.
 - e.g. Trees of the plains include banyan, peepal, neem and mango. Animals include the nilgai, the sarus crane and, in the rivers, the Ganges river dolphin.
 ### Life on the Amritsar plains: wheat, maize, mustard and milk · *defined*
 **Definition:** Amritsar lies on the plains of Punjab, where rich, fertile soil and river water make farming the main work.
@@ -92,7 +92,7 @@ Fertile soil is soil in which crops grow well. Around Amritsar the soil is deep 
 - e.g. Baisakhi, in the middle of April, comes when the wheat is ready to cut.
 - e.g. Phulkari, which means flower work, is embroidery that the women of Punjab stitch in bright silk thread on thick cotton cloth.
 - e.g. Many older houses are of brick with flat roofs, where families dry grain and sleep on hot summer nights.
-- e.g. Summers on the plains pass 40 degrees Celsius and winter nights come close to freezing, so the same family wears thin cotton in May and wool in January.
+- e.g. Summers on the plains pass 40 degrees Celsius and winter nights come close to freezing. So the same family wears thin cotton in May and wool in January.
 ### The desert: land with very little rain, hot or cold · *defined*
 **Definition:** A desert is land that gets very little rain, usually less than 25 centimetres in a year. A desert can be hot, like the Thar, or cold, like Ladakh.
 
@@ -102,10 +102,10 @@ What makes a desert is dryness, not heat. The Thar Desert in Rajasthan is hot. L
 - e.g. Animals of the Thar include the camel, the chinkara and the great Indian bustard, a large bird of whom very few are left.
 - e.g. In Ladakh, yaks and pashmina goats grow thick coats, and people grow barley in the short summer.
 ### Life in the Thar: every drop of water and every tree is counted · *defined*
-**Definition:** People of the Thar have worked out, over many generations, ways to catch and keep rain, to grow food with little water, and to stay cool and covered.
+**Definition:** People of the Thar have worked out, over many generations, ways to catch and keep rain. They also grow food with little water, and stay cool and covered.
 
 In the Thar almost all the year's rain falls in a few weeks. So families catch it. A tanka is an underground tank that collects rain from a roof or a courtyard. A kund is a covered well with a wide sloping apron around it to gather rain. One good rain, stored with care, can last a family for months. The main grain is bajra, a millet that grows with little water. Ker berries and the beans of the khejri tree, called sangri, are dried and kept for the year. Houses have thick walls of mud or stone and small windows, so the heat of the day stays out. Clothes are long, loose and cotton. They cover the skin from the Sun and let air move.
-- e.g. In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community held on to a khejri tree to stop the king's men from cutting it. She and 362 other Bishnois were killed protecting the trees. The Bishnois protect trees and wild animals to this day.
+- e.g. In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community held on to a khejri tree. She wanted to stop the king's men from cutting the tree. She and 362 other Bishnois were killed protecting the trees. The Bishnois protect trees and wild animals to this day.
 - e.g. A turban of many metres of cloth shades the head and neck, and can be a rope, a pillow or a water filter when needed.
 - e.g. The writer Anupam Mishra spent years recording how the people of Rajasthan catch rain, in his book 'Rajasthan ki Rajat Boondein'.
 - e.g. Teej is a festival that welcomes the rains. Bandhani, cloth tied in tiny knots and dyed, and the songs of the Manganiyar musicians are among the arts of the Thar.
@@ -130,14 +130,14 @@ Fishing families read the sea the way a farmer reads soil. They know the winds b
 **Definition:** A mountain is land that rises high and steeply above the land around it. The higher you go, the colder and thinner the air.
 
 Climb 1,000 metres and the air is about 6 degrees Celsius colder. So a mountain has many climates stacked one above another. At the foot there may be hot forest. Higher up there are pine and deodar trees. Above them there is grass, then bare rock, then snow that never melts. Steep ground lets water and soil run downhill. So mountain farmers cut the slope into flat steps, called terraces, with a low wall at the edge of each. A terrace holds water and soil in place long enough for a crop to grow. Roads are few and winding, and a village across the valley may be a day's walk away.
-- e.g. On one day in May, the plain at the foot of the hills can be 40 degrees Celsius while Shimla, about 2,200 metres up, is near 25.
+- e.g. On one day in May, the plain at the foot of the hills can be 40 degrees Celsius. Shimla, about 2,200 metres up, is near 25.
 - e.g. Ooty, in the Nilgiris of Tamil Nadu, is cool enough for tea, carrots and potatoes, a few hours' drive from very hot plains.
 - e.g. Animals of the high Himalaya include the snow leopard, the yak and the red panda. Trees include deodar, pine, oak and rhododendron.
 - e.g. Landslides, when wet soil and rock slide down a slope, are a danger in every rainy season.
 ### Life in the mountains: the Himalaya, the Nilgiris and the Khasi hills · *defined*
 **Definition:** People of the mountains have worked out houses that hold heat and bend in earthquakes, clothes of wool, and food that keeps through a long winter.
 
-In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass, with a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow.
+In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow.
 - e.g. Food is dried or soured to last the winter. Families in the eastern Himalaya make gundruk, which is leafy greens left to turn sour and then dried.
 - e.g. Finger millet, maize, potatoes and apples grow on terraces where rice cannot.
 - e.g. Losar, the new year of Ladakh and other Himalayan peoples, comes in the quiet cold weeks when no farm work can be done.
@@ -145,9 +145,9 @@ In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, 
 ### A roof follows the rain and the snow · *defined*
 **Definition:** The shape of a roof answers how much rain or snow falls on it. Steep roofs shed water quickly. Flat roofs suit places where little falls.
 
-Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits. Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs, so that water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams. Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof.
+Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits. Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs. Then the water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams. Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof.
 - e.g. A Kerala tiled roof slopes steeply and hangs well beyond the walls.
-- e.g. A Ladakhi roof is flat, made of poles, twigs and packed mud. Families stack firewood and animal feed on it for the winter.
+- e.g. A Ladakhi roof is flat, made of poles, twigs and packed mud. Families stack firewood and animal feed on the roof for the winter.
 - e.g. In Punjab, with moderate rain, many older houses have flat brick roofs with a slight tilt and a spout.
 - e.g. In your own roof test, you can measure how much water runs off at each tilt in ten seconds.
 ### Food follows what grows, and what grows follows soil, water, heat and cold · *defined*
@@ -159,9 +159,9 @@ Follow the chain. The land sets the water and the temperature. Those decide whic
 - e.g. In Ladakh, roasted barley flour is stirred into butter tea. The butter and salt give energy and replace what the body loses in dry, cold air.
 - e.g. Coconut grows on hot, damp coasts, so coconut is in almost every dish of Kerala and coastal Karnataka.
 ### Clothes cover the skin from the Sun, hold body heat in the cold, or let sweat dry · *defined*
-**Definition:** Clothing answers what the body needs in each land: shade in a hot desert, a layer of still air in the cold, and moving air on a damp coast.
+**Definition:** Clothing answers what the body needs in each land. It gives shade in a hot desert, a layer of still air in the cold, and moving air on a damp coast.
 
-A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin, so people wear long, loose cotton that shades the whole body and lets air pass underneath. In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer. On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work.
+A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin. So people wear long, loose cotton. It shades the whole body and lets air pass underneath. In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer. On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work.
 - e.g. In the Thar, both women and men cover the head: women with a long cloth called an odhni, men with a turban.
 - e.g. In Ladakh, the goncha is a long, thick woollen robe tied at the waist.
 - e.g. On the coast of Tamil Nadu and Kerala, a cotton veshti or mundu and a thin cotton saree let air reach the skin.
@@ -170,7 +170,7 @@ A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the S
 **Definition:** Many festivals mark the moments in a land's year that matter most, such as harvest or the coming of rain. Much art is made from what the land gives.
 
 A harvest festival comes when the crop of that land is ready, so different lands celebrate in different months. Pongal in Tamil Nadu comes in the middle of January, when the new rice is in. New rice is boiled with milk in a new pot until it spills over. Bihu in Assam marks sowing in April and harvest in January. In the Thar, where rain decides everything, Teej welcomes the monsoon. Art begins with what is near. On the plains of Bihar, women paint Madhubani pictures, first made on the mud walls of houses. In Tamil Nadu, women draw a kolam on the ground each morning with rice flour.
-- e.g. Pongal, Lohri, Makar Sankranti and Magh Bihu all fall in the same week of January, each marking the harvest or the turning of winter in its own land.
+- e.g. Pongal, Lohri, Makar Sankranti and Magh Bihu all fall in the same week of January. Each marks the harvest or the turning of winter in its own land.
 - e.g. The Wangala festival of the Garo hills in Meghalaya thanks the Sun after the harvest, with the beating of a hundred drums.
 - e.g. Phool Dei in Uttarakhand marks the first flowers of spring. Children place flowers on the doorsteps of their village.
 - e.g. Coast artists work with shell and palm leaf, mountain artists with wool and wood, and desert artists with dyed cloth, mirrors and thread.
@@ -187,29 +187,29 @@ Reading across the four lands shows the pattern. Each line below is a set of exa
 
 It is easy to say 'desert people' or 'coast people' as if each land had one kind of person. Look closely at the Thar. Bishnoi families farm and protect trees and wild animals. Raika families herd camels and sheep and know every grazing ground. Manganiyar families are musicians who carry songs hundreds of years old. Traders in Jaisalmer once ran caravans across the sand. Today, technicians look after some of the largest solar parks in the world there. All of them live in one desert. The land gives each the same Sun and the same thirst. What each does with them differs.
 - e.g. On the coast at Thoothukudi, some families fish, some make salt, some load ships at the port and some teach in schools.
-- e.g. In the Nilgiris, Toda families have herded buffaloes, Kota families have been potters, smiths and musicians, and Irula and Kurumba families have gathered honey and forest plants.
+- e.g. In the Nilgiris, Toda families have herded buffaloes, and Kota families have been potters, smiths and musicians. Irula and Kurumba families have gathered honey and forest plants.
 - e.g. In every land today, a great many people live in towns and work in shops, offices, hospitals and factories.
 ### Does the land decide how people live? · *debated*
 **Definition:** Geographers have long disagreed about how much the land decides. One side says the land sets the way of life. The other says the land offers choices and people choose.
 
-The fit between lands and lives is easy to see: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again. Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone. Most geographers now say that the land sets limits and makes some things easy and others hard, and that people choose among what is possible, using what they know and value.
+The fit between lands and lives is easy to see: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again. Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone. Most geographers now say that the land sets limits and makes some things easy and others hard. People choose among what is possible, using what they know and value.
 - e.g. Ladakh and the Thar are both dry, yet one drinks butter tea and the other buttermilk. The dryness is the same. The answers differ.
 - e.g. The same Punjab plain grew millets and pulses a hundred years ago and grows mostly wheat and rice today.
 - **Ibn Khaldun, in the Muqaddimah, written in North Africa in 1377 CE:** He held that climate and the way people earn their living shape how groups behave. He wrote that the hard life of the desert makes people depend closely on each other, and that this bond weakens in the comfort of cities.
-- **Ellen Churchill Semple, an American geographer, in 'Influences of Geographic Environment', 1911:** She argued in the strongest words that people are a product of the Earth's surface: the land enters their bones, their minds and their ways. This view is called environmental determinism.
+- **Ellen Churchill Semple, an American geographer, in 'Influences of Geographic Environment', 1911:** She argued in the strongest words that people are a product of the Earth's surface. She held that the land shapes their bodies, their minds and their ways. This view is called environmental determinism.
 - **Paul Vidal de la Blache, a French geographer of the early 1900s:** He replied that the land offers possibilities and people choose among them. Two peoples in the same kind of land often live quite differently. This view is called possibilism.
-- **Most geographers today:** They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser, and that no evidence supports any such ranking.
+- **Most geographers today:** They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser. No evidence supports any such ranking.
 ### 'Traditional' food keeps changing: maize, chilli and potato came across the sea · *defined*
 **Definition:** Many foods that feel as old as the land were brought from far away within the last five hundred years. People tried them, kept them and made them their own.
 
-Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500. Ships, many of them Portuguese, brought them to India's west coast after that. Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper. A way of life is not fixed for ever. People in every land keep testing new things against what their land allows.
+Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500 CE. Ships, many of them Portuguese, brought them to India's west coast after that. Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper. A way of life is not fixed for ever. People in every land keep testing new things against what their land allows.
 - e.g. Black pepper is native to the wet hills of Kerala, and ships came from far away to buy it.
 - e.g. The potato in a masala dosa and the tomato in rasam are both newcomers from the Americas.
 - e.g. Tea was grown in Assam and Darjeeling on a large scale only from the 1800s, and most Indian homes began to drink it in the 1900s.
 ### Lands shape each other, people shape lands, and every feature brings a benefit and a difficulty · *defined*
 **Definition:** No landform stands alone. Mountains change the rain on plains, rivers build coasts, and people change all of them.
 
-The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others.
+The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100 centimetres. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others.
 - e.g. A mountain gives rivers, cool air and shelter from wind. It also gives landslides and long, hard journeys.
 - e.g. A plain gives deep soil and easy roads. It also gives floods and summer heat.
 - e.g. A coast gives fish, salt and trade. It also gives cyclones and salty water in the wells.
@@ -220,13 +220,13 @@ The Himalaya stop the rain clouds that blow in from the sea, so the rain falls o
 
 The land itself changes little by little. A plain rises into low hills, and the hills into mountains, with no line on the ground. People draw the lines, and they draw them in different places. The Nilgiris are called hills, yet their highest point, Doddabetta, is about 2,600 metres high. That is about twice the height of the highest mountain in Britain. One place can also sit in two boxes at once. Ladakh is mountain and desert. The Rann of Kutch is a salt desert in the dry months and a shallow sea in the rains. So the four names help us compare, and the land does not have to obey them.
 - e.g. Anamudi in Kerala, about 2,700 metres high, is the highest point in South India. It stands in a range called the Anamalai Hills.
-- e.g. A common rule calls a place a desert if it gets less than 25 centimetres of rain a year, but some scientists also count how fast water dries up there.
+- e.g. A common rule calls a place a desert if it gets less than 25 centimetres of rain a year. Some scientists also count how fast water dries up there.
 - **The United Nations Environment Programme, in a world map of mountains made in 2000:** It counts land as mountain by height together with steepness. Lower land counts only if it is steep, and very high land counts even if it is flat.
 - **The people who live in a place, in their own languages:** Local names came first and follow local use. What a Tamil speaker calls malai and an English map calls a hill may be the same ground. The people who walk the slopes named them for what they needed to say.
 ### The five landscapes of old Tamil poetry: each land with its own life and its own feeling · *idea*
 **Definition:** The Tamil grammar Tolkappiyam describes five landscapes, called tinai. Each has its own people, work, plants, animals, music and mood.
 
-About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each: the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart.
+About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each. It names the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart.
 - e.g. The kurinji shrub of the Nilgiris and Kerala's hills flowers once in about twelve years and turns whole slopes blue.
 - e.g. A poet had only to name a seashore flower, and listeners knew that the poem was about waiting for someone.
 - e.g. The Tamil epic Silappatikaram says that when the rains fail, mountain land and forest land lose their nature and take the form of palai. So the poets knew that a land can change.
@@ -237,28 +237,28 @@ About two thousand years ago, Tamil poets sorted their world into five landscape
 **Definition:** Measurements show that the Earth is heating up. Mountain ice is shrinking and the sea is rising, and people in each land are working out new answers.
 
 Burning coal, oil and gas adds gases to the air that hold in the Sun's heat. The glaciers of the Himalaya, which are slow rivers of ice, are shrinking, and faster than before. Villages in Ladakh water their barley with melted ice. The seed must be sown in April, but the high ice now melts too late. The sea is rising slowly, and in the Sundarbans some islands have lost much of their land. On the plains, summers bring more days of dangerous heat. This is not the fault of any child. People in each land are using what they know to answer the change.
-- e.g. Chewang Norphel, an engineer in Ladakh, has since 1987 guided winter stream water on to shaded slopes near villages, where the water freezes into sheets of ice that melt in time for sowing.
+- e.g. Chewang Norphel, an engineer in Ladakh, has since 1987 guided winter stream water on to shaded slopes near villages. There the water freezes into sheets of ice that melt in time for sowing.
 - e.g. In 2013 Sonam Wangchuk and his students in Ladakh began building ice stupas. Each one is a tall cone of ice, and a cone melts more slowly than a flat sheet.
 - e.g. Along the coasts of Tamil Nadu and Odisha, villages plant mangroves and other trees as a living wall against storm waves.
 - **Engineers and villagers of Ladakh, such as Chewang Norphel and Sonam Wangchuk:** People who know a land closely can build answers that fit it, with local stone, pipes and winter cold. Such answers can be made now, by the people who need them.
 - **Climate scientists who write the reports of the United Nations climate panel:** Local answers buy time, and they are needed. But the ice will keep shrinking until the world stops adding heat-holding gases to the air. Both kinds of work have to go on together.
 
 ## Mostly agreed
-- Dry ground heats up and cools down several times faster than water, which is why an inland desert swings between hot days and cold nights while a coast stays steady. *How we know:* Put the same amount of heat into a kilogram of dry sand and a kilogram of water, and the sand's temperature rises about five times as much. Weather records show the result: the gap between the hottest and coldest hour of a day is far wider in Jaisalmer than in Mumbai or Chennai.
-- At about 3,500 metres, the height of Leh, each breath holds only about two-thirds of the oxygen that a breath holds at the sea. *How we know:* Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. People whose families have lived at great heights for hundreds of generations, such as Tibetans and Ladakhis, carry inherited differences in how their blood handles oxygen, which geneticists have identified.
+- Dry ground heats up and cools down several times faster than water. This is why an inland desert swings between hot days and cold nights while a coast stays steady. *How we know:* Put the same amount of heat into a kilogram of dry sand and a kilogram of water. The sand's temperature rises about five times as much. Weather records show the result: the gap between the hottest and coldest hour of a day is far wider in Jaisalmer than in Mumbai or Chennai.
+- At about 3,500 metres, the height of Leh, each breath holds only about two-thirds of the oxygen that a breath holds at the sea. *How we know:* Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. Tibetans and Ladakhis carry inherited differences in how their blood handles oxygen, after living at great heights for a very long time. Geneticists have identified these differences.
 - A flood harms and feeds at once: the water that destroys a crop leaves behind the silt that grows the next one. *How we know:* Soil scientists measure a fresh layer of fine silt on fields after a flood of the Brahmaputra or the Ganga. Farmers on these plains have long sown their best crops on land that the river has just left.
 
 ## How we found out
-**The author of 'On Airs, Waters and Places', Ibn Khaldun, Franz Boas and the Inuit families of Baffin Island who taught him, Paul Vidal de la Blache, About 400 BCE to the early 1900s.** For more than two thousand years, many thinkers held that climate makes people what they are. About 400 BCE, a Greek medical book called 'On Airs, Waters and Places', handed down under the name of Hippocrates, said that the people of each land take their bodies and their natures from its weather. The idea fitted what travellers saw: different lands, different customs. In 1377 CE Ibn Khaldun in North Africa gave it a more careful form, adding the way people earn a living. By the 1800s European writers were using it to claim that the peoples they ruled were made lesser by their climates. The test came from living with people instead of writing about them from far away. In 1883 a young German scientist, Franz Boas, went to Baffin Island in the Arctic, sure that ice and cold explained everything about Inuit life. He spent a year travelling with Inuit families, who kept him alive and taught him. He came back saying that their stories, history and choices shaped their lives as much as the cold did. Around 1900 the French geographer Paul Vidal de la Blache showed, region by region, that people in similar lands live differently. The ranking of peoples by climate was given up as false.  
+**The author of 'On Airs, Waters and Places', Ibn Khaldun, Franz Boas and the Inuit families of Baffin Island who taught him, Paul Vidal de la Blache, About 400 BCE to the early 1900s.** For more than two thousand years, many thinkers held that climate makes people what they are. About 400 BCE, a Greek medical book called 'On Airs, Waters and Places' said that the people of each land take their bodies and their natures from its weather. The book was handed down under the name of Hippocrates. The idea fitted what travellers saw: different lands, different customs. In 1377 CE Ibn Khaldun in North Africa gave it a more careful form, adding the way people earn a living. By the 1800s European writers were using it to claim that the peoples they ruled were made lesser by their climates. The test came from living with people instead of writing about them from far away. In 1883 a young German scientist, Franz Boas, went to Baffin Island in the Arctic, sure that ice and cold explained everything about Inuit life. He spent a year travelling with Inuit families, who kept him alive and taught him. He came back saying that their stories, history and choices shaped their lives as much as the cold did. Around 1900 the French geographer Paul Vidal de la Blache showed, region by region, that people in similar lands live differently. The ranking of peoples by climate was given up as false.  
 *What people believed before:* Climate decides what a people are like, and so peoples can be ranked by their lands. It was believable because lands and customs really do match in many ways, and because the people who wrote it placed themselves at the top.
 
 ## Challenging perspectives
-- **Mangrove forests protected coastal villages from the tsunami of 2004.** (Finn Danielsen and colleagues, writing in the journal Science in 2005 about villages in Cuddalore district, Tamil Nadu, and Kandasamy Kathiresan and Narayanasamy Rajendran of Annamalai University in the same year; *debated*)  
+- **Mangrove forests protected coastal villages from the tsunami of 2004.** (Finn Danielsen and colleagues (Science, 2005), and Kandasamy Kathiresan and Narayanasamy Rajendran of Annamalai University (2005), on villages in Cuddalore district, Tamil Nadu; *debated*)  
   For: Villages that stood behind thick mangroves had fewer deaths and less damage than villages on open shore nearby. Tree trunks and roots slow moving water.  
-  Against: Alexander Kerr and Andrew Baird and their colleagues looked at the same data and replied that the villages behind mangroves were also farther from the sea and on higher ground. Once that is counted, the trees add little against a wave as large as a tsunami.
+  Against: Alexander Kerr and Andrew Baird and their colleagues looked at the same data. They replied that the villages behind mangroves were also farther from the sea and on higher ground. Once that is counted, the trees add little against a wave as large as a tsunami.
 - **Turning Punjab's plains to wheat and rice, grown with tube wells and fertiliser, was the right answer to that land.** (The plant scientist M. S. Swaminathan and the planners of the Green Revolution of the 1960s; *debated*)  
   For: In the 1960s India did not grow enough grain and depended on ships of wheat from abroad. Punjab's harvests grew several times over and fed the country. Hunger on that scale has not returned.  
-  Against: Rice needs far more water than Punjab's rain provides, so it is grown on water pumped from under the ground, and the level of that water is falling across most of the state. Writers such as Vandana Shiva, in 'The Violence of the Green Revolution', 1991, add that soils and older crops were lost. Swaminathan himself warned from 1968 that farming this way without care would harm the land.
+  Against: Rice needs far more water than Punjab's rain provides, so it is grown on water pumped from under the ground. The level of that water is falling in much of the state. Writers such as Vandana Shiva, in 'The Violence of the Green Revolution', 1991, add that soils and older crops were lost. Swaminathan himself warned from 1968 that farming this way without care would harm the land.
 - **A land's climate decides how clever or how hard-working its people are.** (The French writer Montesquieu in 'The Spirit of the Laws', 1748, and many writers of the colonial period after him; *rejected*)  
   For: They pointed to the way customs differ between hot and cold countries and took the match as proof.  
   Against: The same land has held very different societies at different times. People who move to a new land do not change their minds with the weather. No measurement has ever supported the claim. It was used to excuse one people ruling another.
@@ -266,20 +266,20 @@ Burning coal, oil and gas adds gases to the air that hold in the Sun's heat. The
 ## Roots
 We have been learning how plains, deserts, coasts and mountains shape food, clothes, houses and festivals. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Roof and Rain Test, the steep roof shed nearly all the water and the flat roof held it. Kerala's wet coast has steep roofs. Jaisalmer in the hot desert and Leh in the high mountains both have flat roofs, because little rain falls on either. Two peoples who live far apart built alike where their rain was alike. So when two ways of life differ, look first at what each land asks of the people who live there.  
+**Deep truth.** In the Roof and Rain Test, the steeper the roof, the more of the water ran off, and the flat roof kept the most. Your numbers will differ with your cloth. If the tilts show no difference, check the cloth as in step 3 and try again. Kerala's wet coast has steep roofs. Jaisalmer in the hot desert and Leh in the high mountains both have flat roofs, because little rain falls on either. Two peoples who live far apart built alike where their rain was alike. So when two ways of life differ, look first at what each land asks of the people who live there.  
 *Habit it breaks:* We say 'mountain people', 'desert people' and 'coast people' as if a way of life came from inside the people and marked them as different kinds. The label hides the land, which is asking each of them a different question.  
 *Evidence:* In the roof test, only the tilt changed and the same water behaved differently. On the map, the same flat roof appears in the Thar and in Ladakh, two lands that share little except dryness.
 
 - *who am i:* Your food, your clothes and the roof over you are answers to a land, worked out by many people before you were born. You carry those answers without noticing. Knowing this, you can ask which of your habits are your own choice, and which are your land's answer passed down to you.
-- *what is life:* Every living being answers a place. A khejri sends roots deep, a mangrove lifts roots into the air, a goose flies between two lands, and a family builds a tanka. Life is never simply placed on a land. Life and land keep shaping each other.
+- *what is life:* Nobody has a final definition of life. Biologists use a working list: taking in energy, growing, responding and making more of their kind. By any list, every living being answers a place. A khejri sends roots deep, a mangrove lifts roots into the air, a goose flies between two lands, and a family builds a tanka. Life is never simply placed on a land. Life and land keep shaping each other.
 - *what is this world:* India's lands are joined. Himalayan snow feeds the rivers of the plains. The rivers build the coast. Wind from the sea carries rain back to the mountains. Each land is the way it is because of the others.
 
-Change the tilt of a card roof and the water behaves differently, though the water is the same. Change the land and people live differently, though people are the same. A person raised in Leh and a person raised in Kochi are doing one thing: staying alive and well where they are, with what their land gives. Seen this way, the many ways of life in India are one activity answering many places. Consciousness is the ground from which land and people both arise, and each way of life is that one ground meeting itself in a particular place. Many people do not accept this last step, and another view is given below.
+Change the tilt of a card roof and the water behaves differently, though the water is the same. Change the land and people live differently, though people are the same. A person raised in Leh and a person raised in Kochi are doing one thing. Each is staying alive and well where they are, with what their land gives. Seen this way, the many ways of life in India are one activity answering many places. Consciousness is the ground from which land and people both arise, and each way of life is that one ground meeting itself in a particular place. Many people do not accept this last step, and another view is given below.
 
-- **Purananuru 192, a Tamil poem by Kaniyan Pungundranar, about two thousand years old:** The poet says: every town is my town, and every person is my kin. He adds that good and ill do not come to us from others, and that he neither looks up in wonder at the great nor looks down on the small. (The lesson found that people in different lands are answering different questions, and that none of the answers is higher or lower. The poet says the same of people. He reached it by reflection, and the lesson reaches part of it by comparing roofs, food and clothes.)
+- **Purananuru 192, a Tamil poem by Kaniyan Pungundranar, about two thousand years old:** The poet says: every town is my town, and every person is my kin. He adds that good and ill do not come to us from others. He says he neither looks up in wonder at the great nor looks down on the small. (The lesson found that people in different lands are answering different questions, and that none of the answers is higher or lower. The poet says the same of people. He reached it by reflection, and the lesson reaches part of it by comparing roofs, food and clothes.)
 - **Atharva Veda 12.1, the Hymn to the Earth, verses 12 and 45:** The hymn says: the Earth is my mother, and I am her child. It also says that the Earth carries people who speak many languages and follow many customs, each according to their home. (The hymn names what the lesson describes: one Earth and many ways of living on her, each fitted to a home. The hymn speaks in praise. The lesson's science can show how the fitting happens, and cannot say whether the Earth is a mother.)
-- Science (settled): All people alive today belong to one species, and any two people share about 99.9 parts in every 100 of their DNA, the long molecules in each cell that carry inherited instructions.
-- Science (open): How much of any way of life comes from the land and how much from history and choice cannot be measured exactly, because nobody can run the history of a people twice.
+- Science (settled): All people alive today belong to one species. Any two people share about 99.9 parts in every 100 of their DNA, the long molecules in each cell that carry inherited instructions.
+- Science (open): How much of any way of life comes from the land and how much from history and choice cannot be measured exactly. Nobody can run the history of a people twice.
 - Other view, Many economists and city planners: The differences between lands mattered when people could not move goods or cool their rooms. With roads, pipes, fans and cement, people everywhere want much the same comforts, and one modern way of living can suit nearly everyone. On this view the land matters less every year, and the old answers are history, however clever they were.
 - Practice, What is under my feet (3 min): Sit or stand with both feet flat on the floor. Breathe in and out slowly three times. Now think downwards. Under your feet is a floor. Under the floor is a building. Under the building is ground. What kind of land is that ground: plain, coast, plateau, hill? Take one breath for each. Now think of one thing you ate today and where that food grew. Take one more breath, and notice that the land is in you as well as under you.
 - Ask: If you had been born in Leh, or in Jaisalmer, or in Kochi, which parts of you would be the same?
@@ -287,13 +287,13 @@ Change the tilt of a card roof and the water behaves differently, though the wat
 - Ask: When you call some food or some custom 'normal', what are you comparing it with?
 
 ## Deep and big questions
-- *deep:* If you could know only one thing about a place, its height, its rain or its distance from the sea, which would tell you most about life there? (hint: Try each one on Leh, Jaisalmer, Kochi and Amritsar, and see how much each lets you guess.)
+- *deep:* Which one fact would tell you most about life in a place: its height, its rain or its distance from the sea? (hint: Try each one on Leh, Jaisalmer, Kochi and Amritsar, and see how much each lets you guess.)
 - *deep:* Maize reached Punjab less than five hundred years ago, yet makki di roti is called traditional. How old must a custom be before it is traditional? (hint: Think of something your own family does that feels very old, and ask who started it.)
 - *big:* A cement flat in Chennai, in Leh and in Jaisalmer can look exactly the same. What is gained, and what is lost, when houses stop answering their land? (hint: Think about cost, speed and comfort, and then about what each house needs in June and in January.)
 - *big:* A family moves from the coast to the mountains. Which parts of their life will the land change, and which parts could they keep? (hint: Sort their day into what the weather touches and what it does not.)
 - *deep:* Does the land shape people, or do people shape the land? Looking at a hillside cut into terraces, how would you tell? (hint: Ask what the hillside looked like before, and what the farmers would have grown without the steps.)
 - *big:* People once used climate to rank peoples as better and worse. Why might that idea have seemed convincing, and what evidence would you use to test it? (hint: Think about who was doing the ranking, and where they placed themselves.)
-- *deep:* If no line on the ground separates a hill from a mountain, are plain, desert, coast and mountain facts about India or tools for thinking about India? (hint: Ask what would change on the ground if everyone agreed to move the line.)
+- *deep:* No line on the ground separates a hill from a mountain. So are plain, desert, coast and mountain facts about India, or tools for thinking about India? (hint: Ask what would change on the ground if everyone agreed to move the line.)
 - *big:* The canal brought wheat fields to part of the Thar, and took grazing land from some herders. When changing a land helps some lives and harms others, how should the choice be made? (hint: List everyone who lives from that land, including those who are not people.)
 - *deep:* The old Tamil poets gave each land a feeling. Does the land you live in change how you feel, or only what you do? (hint: Remember a time you were in a very different place, and how the first evening felt.)
 
@@ -350,7 +350,7 @@ The goose had tucked her goslings under her for the night. In October she would 
 - **Printable cards: 4 land cards (cut out and deal one to each player):** Plains: wide flat land built by rivers, such as Punjab and Thanjavur; Desert: land with very little rain, such as the Thar and Ladakh; Coast: land beside the sea, such as Kerala, Tamil Nadu and Odisha; Mountains: high steep land, such as the Himalaya, the Nilgiris and Meghalaya
 - **Printable cards: 40 clue cards (the front is the clue, the back names the land or lands it fits):** Wheat sown as winter begins and cut in spring (back: Plains (Punjab and the Ganga plain)); Makki di roti with sarson da saag (back: Plains (Punjab)); Deep river silt that holds water (back: Plains); Lohri fire in the coldest weeks of January (back: Plains (Punjab)); Phulkari: flower embroidery in bright silk thread (back: Plains (Punjab)); Banyan, peepal and neem trees (back: Plains); Sarus crane and nilgai (back: Plains); Brick house with a flat roof for drying grain (back: Plains, and Desert too (flat roofs are common in both)); Tanka: an underground tank that stores roof rain (back: Desert (the Thar)); Khejri tree with very deep roots (back: Desert (the Thar)); Bajra millet and dried sangri beans (back: Desert (the Thar)); Long loose cotton and a turban (back: Desert (the Thar)); Camel and chinkara (back: Desert (the Thar)); Teej, which welcomes the monsoon (back: Desert (Rajasthan), and Plains too (Teej is kept across northern India)); Bandhani: cloth tied in tiny knots and dyed (back: Desert (Rajasthan)); Thick mud walls with very small windows (back: Desert, and Mountains too (thick walls keep heat or cold out)); Steep tiled roof hanging over the walls (back: Coast (Kerala), and Mountains too (wet hills like Meghalaya)); Mangroves with roots standing above salty mud (back: Coast); Rice and fish cooked with coconut and tamarind (back: Coast); Thin cotton veshti or mundu (back: Coast); Olive ridley turtles nesting on a beach (back: Coast (Odisha)); Onam snake boat races on the backwaters (back: Coast (Kerala)); Kathakali dance and Pattachitra painting (back: Coast (Kerala and Odisha)); Coconut palms growing in hot damp air (back: Coast); Terraces cut into a steep slope (back: Mountains); Kath-kuni wall of wood beams and stones (back: Mountains (Himachal Pradesh)); Woollen pheran with a small pot of hot coals (back: Mountains (Kashmir)); Deodar, pine and rhododendron trees (back: Mountains); Snow leopard and red panda (back: Mountains); Gundruk: greens soured and dried for winter (back: Mountains (the eastern Himalaya)); Losar, the new year kept in the quiet cold weeks (back: Mountains (Ladakh), and Desert too (Ladakh is a cold desert)); Kullu shawls and thangka paintings (back: Mountains); A long thick woollen robe called a goncha (back: Mountains and Desert (Ladakh is both)); Barley grown in a short cool summer (back: Mountains and Desert (Ladakh)); A flat roof with firewood stacked on top (back: Desert and Mountains (Ladakh has both)); A canal carrying river water to dry fields (back: Desert and Plains (it runs from the plains to the Thar)); Rice that needs standing water and heat (back: Coast and Plains (river deltas)); Pongal: new rice boiled in a new pot until it spills over (back: Plains (the Kaveri delta) and Coast); Floods and cyclones that sweep over farms and homes (back: Coast and Plains); Kolam drawn with rice flour at the door each morning (back: Plains and Coast (Tamil Nadu))
 - **Printable score sheet: Score sheet to copy by hand: one row for each round and one column for each player:** Round 1 to Round 3, one row each; One column for each player: cards that fit at the end; Last row: total for each player
-- **g1s1 (5 min)**  
+- **g1s1 (5 min) · grown-up needed**  
   *Parent does:* Cut out the 40 clue cards and the 4 land cards. Read the four land cards aloud together, and say one thing you know about each land.  
   *Parent says:* There are four lands in this game, and each card is a clue. Which land do you think the first card fits?  
   *Child mode:* Cut out the cards. Read the four lands aloud. Shuffle the clue cards.
@@ -362,7 +362,7 @@ The goose had tucked her goslings under her for the night. In October she would 
   - Ask: A card names two lands. Does it fit yours? (good: Yes, if your land is one of the two named on its back.; The card is both, so either player may use it and argue for it.)
   - Note: Some cards fit two lands on purpose. A card is not a trick. It shows that one answer does not belong to only one land.
 - **g1s3 (5 min)**  
-  *Parent does:* Count the cards that fit, write the scores on the score sheet and talk about a card that fitted two lands.  
+  *Parent does:* Count the cards that fit and write the scores on the score sheet. Talk about a card that fitted two lands.  
   *Parent says:* Which card fitted two lands? Why do you think the same idea turned up in both lands?  
   *Child mode:* Count your cards. Tell about a card that fitted two lands.
   - Think: Why would a mountain and a desert both build a flat roof?
@@ -376,7 +376,7 @@ The goose had tucked her goslings under her for the night. In October she would 
 - **record:** Fill in the table for all four tilts. Draw four bars, one for each tilt, to show the middle value of the run-off. Then write one sentence each for what you think, what you saw and why, and one sentence on what this test cannot tell us.
 - **results table:** Tilt (height of the high end) | Try 1: spoonfuls run off | Try 2: spoonfuls run off | Try 3: spoonfuls run off | Middle value | Spoonfuls that stay in the cloth (8 minus the middle value)
 - **s1 (8 min)**  
-  *Parent does:* Lay the cloth on the board and clip it at the high end so it cannot slide. Put the tray on the table. Make four book stacks of 0 centimetres (none), 3, 8 and 15 centimetres. Check the heights with the ruler. Put the board in the tray, with its low end on the tray floor and its high end on the first stack. Fill the jug with water.  
+  *Parent does:* Lay the cloth on the board and clip it at the high end so it cannot slide. Put the tray on the table. Make four book stacks of 0 centimetres (none), 3, 8 and 15 centimetres. Check the heights with the ruler. Put the board in the tray. Set its low end on the tray floor and its high end on the first stack. Fill the jug with water.  
   *Parent says:* The slope of a roof is called its tilt. We make four tilts and change only that. Which tilt do you think will let the most water run off?  
   *Child mode:* Cover the board with cloth. Make four book stacks. Set the roof on the first stack.
   - Note: A plastic board and a thick cloth work best. If you use a hardback book, cover it with a clean plastic bag first, so the cover stays dry.
@@ -394,7 +394,7 @@ The goose had tucked her goslings under her for the night. In October she would 
 - **s4 (12 min)**  
   *Parent does:* Do the flat tilt (0 centimetres) and the low tilt (3 centimetres), with three pours each. Before each pour, dip the cloth in the bowl and wring it out well. Press it in the dry towel so it is just damp, and clip it back. Measure 8 spoonfuls, pour in 10 seconds and scoop the run-off from the tray. Count the spoonfuls and write the count in the table. Empty the tray each time.  
   *Parent says:* We pour three times at each tilt, because one pour can be a fluke. Do you see the roof getting wet in the same way each time?  
-  *Child mode:* Do three pours on the flat roof and three on the low tilt. Wring the cloth each time. Count the spoonfuls that run off.
+  *Child mode:* Pour three times on the flat roof. Then pour three times on the low tilt.
   - Ask: What happens to the water on a flat roof? (good: It sits in the cloth, and a little spills from the edges.; It has nowhere to run to, so it soaks in or stays on top.)
   - Note: On the flat roof, expect 0 to 3 spoonfuls to spill into the tray. At the low tilt, expect 1 to 4. If you get far more, your cloth is thin, so go back to s3 and add a layer.
 - **s5 (12 min)**  
@@ -439,15 +439,15 @@ The goose had tucked her goslings under her for the night. In October she would 
   *Child mode:* Make five cards. Shuffle them. Put them in order.
   - Note: This is the chain for a winter meal on the Punjab plain. Keep the cards for next time.
 - **a2s2 (10 min)**  
-  *Parent does:* Ask your child to say why each food is on the plate, and what would change if the plain were a desert or a mountain.  
+  *Parent does:* Ask your child to say why each food is on the plate. Then ask what would change if the plain were a desert or a mountain.  
   *Parent says:* What does the Amritsar plain give that a desert does not? Which step would be hard in a mountain village?  
   *Child mode:* Say why each food is on the plate. Say what would change in a desert.
   - Ask: Why are maize, mustard and curd on a Punjab plate? (good: They grow or are made close by, in deep silt with river water.; The land gives the soil, the water and the animals' food, so the meal follows the land.)
   - Think: Which meal near you follows from the land in the same way?
 ### a3 · Rain strips: a year of rain shown as paper (20 min)
 - **record:** Write the name of each place under its strip, with its rain in centimetres. Say how many times longer the longest strip is than the shortest.
-- **a3s1 (10 min)**  
-  *Parent does:* Cut four strips, each 3 centimetres wide. Make them 30 centimetres, 7 centimetres, 2 centimetres and 1 centimetre long. Write Kochi on the longest. Write Amritsar on the second, Jaisalmer on the third and Leh on the shortest. These are rounded figures, each 1 centimetre for every 10 centimetres of rain a year.  
+- **a3s1 (10 min) · grown-up needed**  
+  *Parent does:* Cut four strips, each 3 centimetres wide. Make them 30 centimetres, 7 centimetres, 2 centimetres and 1 centimetre long. If your paper is shorter than 30 centimetres, tape two pieces end to end. Write Kochi on the longest. Write Amritsar on the second, Jaisalmer on the third and Leh on the shortest. These are rounded figures, each 1 centimetre for every 10 centimetres of rain a year.  
   *Parent says:* Kochi gets about 300 centimetres of rain, Amritsar about 70, Jaisalmer under 20 and Leh about 10. Which strip do you think is Jaisalmer?  
   *Child mode:* Cut the four strips. Write each name on its strip.
   - Note: The rainfall figures are rounded and change from year to year. Mawsynram in Meghalaya, with about 1,100 centimetres, would need a strip over 110 centimetres long, about the height of a child.
@@ -460,9 +460,9 @@ The goose had tucked her goslings under her for the night. In October she would 
 ### a4 · The four lands side by side: fill the same seven boxes (30 min)
 - **record:** Finish your table. In the last row, write about your own place under the same seven headings.
 - **a4s1 (10 min)**  
-  *Parent does:* Draw a table with five rows and seven columns. Write the four lands down the left and your own place in the fifth row. Write trees, animals, houses, clothes, food, festivals and art across the top.  
+  *Parent does:* Draw a table with six rows and eight columns, because the first row and the first column hold the names. Write the four lands down the left, and your own place in the fifth row below them. Write trees, animals, houses, clothes, food, festivals and art across the top.  
   *Parent says:* We ask the same seven questions of every land, so that we can compare them. What will you put in the first box?  
-  *Child mode:* Draw the table. Write the lands down the side and the seven questions across the top.
+  *Child mode:* Draw the table. Write the lands down the side. Write the seven questions across the top.
 - **a4s2 (15 min)**  
   *Parent does:* Fill the boxes with a word or a small drawing. Good clues: plains have banyan trees, wheat, rice and Lohri. Deserts have khejri trees, camels, bajra and bandhani. Coasts have coconut palms, fish, steep tiled roofs and Onam. Mountains have deodar trees, terraces, wool and Losar. Then fill the row for your own place.  
   *Parent says:* Which box is hardest to fill? Which land do you know least about? How could you find out?  
@@ -487,7 +487,7 @@ The goose had tucked her goslings under her for the night. In October she would 
   *Child mode:* Write the table. One row for each feature, with a benefit and a difficulty.
   - Ask: What does one feature of your land give, and what does it make hard? (good: Something useful and something difficult, said in the child's own words.; There is no wrong land, so long as each feature has both a benefit and a difficulty.)
 - **a5s3 (8 min)**  
-  *Parent does:* Ask your child to say what the people in the land would wear, eat and build, and what festival they might keep. Then ask which of those things come from the land and which come from people's choice.  
+  *Parent does:* Ask your child to say what the people in the land would wear, eat and build. Ask what festival they might keep. Then ask which of those things come from the land and which come from people's choice.  
   *Parent says:* What would people eat in your land? What roof would they build? Which choices come from the land, and which are the people's choice?  
   *Child mode:* Say what people in your land would eat, wear and build. Say which things the land decides.
   - Think: If you added a new feature to your land, what else would change?
@@ -519,10 +519,10 @@ The goose had tucked her goslings under her for the night. In October she would 
 ### a8 · Terraces: do steps stop a slope washing away? (22 min)
 - **record:** Draw the two slopes and the colour of the run-off water from each. Write which lost more soil and why you think so.
 - **a8s1 (10 min)**  
-  *Parent does:* Prop one end of the tray on two books. Spread damp soil about 2 centimetres deep at the high end of the tray. Make a smooth slope on one side of the tray. On the other half, press the soil into three flat steps, with a low ridge of soil at the front of each step. Put a clear cup at the low end of each half.  
+  *Parent does:* Lay a plastic board, or a stiff card inside a plastic bag, in the tray. Prop its high end on two books. Let its low end hang a little over the tray's edge, with two clear cups side by side under it. Spread damp soil about 2 centimetres deep over the top two-thirds of the board. Push a strip of folded card into the soil down the middle, to keep the two halves apart. Smooth the soil on the left half into a slope. On the right half, press the soil into three flat steps, with a low ridge at the front of each step.  
   *Parent says:* Mountain farmers cut steps into slopes. What do you think the steps will do when it rains?  
-  *Child mode:* Make one smooth slope and one stepped slope of soil in the tray.
-  - Note: Use soil from a pot, or damp sand if soil is hard to find. Keep the tray on a counter or in a sink. Put the soil on plants afterwards, or in the bin. Wash your hands.
+  *Child mode:* Make one smooth slope and one stepped slope of soil on the board.
+  - Note: The left cup catches the water from the smooth slope, and the right cup from the steps. If the soil slides off the plastic, use stiff card without a bag and pour at once. Use soil from a pot, or damp sand if soil is hard to find. Keep the tray on a counter or in a sink. Put the soil on plants afterwards, or in the bin. Wash your hands.
 - **a8s2 (12 min)**  
   *Parent does:* Pour 4 spoonfuls of water slowly over the top of each slope, taking about 10 seconds. Look at the water that ran into the cups. Which is muddier? Repeat once more, and write what you see.  
   *Parent says:* Which slope lost more soil? What do the steps do to the running water?  
@@ -532,7 +532,7 @@ The goose had tucked her goslings under her for the night. In October she would 
 
 ## Projects
 ### p1 · Where in India did my week's food grow? A five-day food map (75 min, 6 days)
-- **record:** Keep a table with the food, the place it came from, the land type (plain, desert, coast or mountain) and how you found out. At the end, mark each food on the map with a dot of the colour of its land.
+- **record:** Keep a table with the food, the place it came from, the land type (plain, desert, coast or mountain) and how you found out. At the end, mark each food on the map with a dot of the colour of its land. If you miss a day, write down the meals you remember, or skip that day. Four days of meals are enough for a map.
 - **schedule:** day 1: Make a table and an outline map of India. Mark the four lands on the map. (20 min); day 2: Write down every food at three meals and find where each one came from. (10 min); day 3: Do the same for three meals. (10 min); day 4: Do the same for three meals. (10 min); day 5: Do the same for three meals. (10 min); day 6: Colour the map, count foods from each land and say what you found. (15 min)
 - **p1s1 (20 min)**  
   *Parent does:* On day 1, make the table. Draw a large outline of India, or print one. Mark with a colour the northern plains, the Thar Desert, the Himalaya, the Western Ghats and the coasts. Pick four colours, one for each land, and make a key.  
@@ -578,7 +578,7 @@ The goose had tucked her goslings under her for the night. In October she would 
   *Child mode:* Tilt the roof. Pour 8 spoonfuls. Count the spoonfuls in the cup.
   - Ask: Why does some water miss the cup? (good: It runs off the sides, or splashes, or the cup is too small.; Water spreads, and a plain edge does not guide it into the cup.)
 - **ch1s2 (15 min)**  
-  *Parent does:* Try the usual fixes. Fold a gutter from card or foil and tape it along the low edge so that it ends over the cup. Raise low walls along the two sides of the roof. Try a different tilt. Test each one three times and write the spoonfuls caught.  
+  *Parent does:* Try the usual fixes. Fold a gutter from card or foil. Tape it along the low edge so that it ends over the cup. Raise low walls along the two sides of the roof. Try a different tilt. Test each one three times and write the spoonfuls caught.  
   *Parent says:* Which fix catches the most? Why does it help?  
   *Child mode:* Try a gutter, low side walls and a new tilt. Count each one.
   - Note: A gutter that is too narrow overflows. A gutter that slopes the wrong way sends water to the wrong end. Check the cup is exactly under its end.
@@ -588,7 +588,7 @@ The goose had tucked her goslings under her for the night. In October she would 
   *Child mode:* Try an unusual idea. Test it three times. Count each one.
   - Ask: What did your best design do that the plain slope did not? (good: It guided water into the cup and stopped it spilling.; The shape of the roof and the gutter mattered, not just the tilt.)
 - **ch1s4 (5 min)**  
-  *Parent does:* Compare your three results. Say which design caught the most and why. Then ask what else a real tank needs, such as a cover, a clean roof and a way to take out water.  
+  *Parent does:* Compare your three results. Say which design caught the most and why. Then ask what else a real tank needs. A real tank needs a cover, a clean roof and a way to take out water.  
   *Parent says:* A tank also needs to be kept clean and covered. What else would you need to make this a real tank?  
   *Child mode:* Compare your numbers. Say which design caught the most.
   - Think: Is the best design for catching rain the same as the best design for shedding it?
@@ -609,7 +609,7 @@ The goose had tucked her goslings under her for the night. In October she would 
 6. (order) Put these steps of a roof test in order.  
    **Answer:** ['Set the roof at a tilt on a stack of books', 'Wring the cloth and lay it on the roof', 'Pour 8 spoonfuls of water in 10 seconds', 'Scoop the run-off from the tray and count the spoonfuls']. *Why:* The roof comes first, then a cloth in the same state every time, then the pour, and last the counting, so the test stays fair.
 7. (write) A roof at a steeper tilt sheds more rain. Explain why, using what water does on a slope.  
-   **Answer:** Answers vary. A good answer says water runs down faster on a steeper slope, so it has less time to soak in, and a larger share leaves the roof.. *Why:* A good answer names what the water does and ties it to the roof's tilt.
+   **Answer:** Answers vary. A good answer says water runs down faster on a steeper slope, so it has less time to soak in. A larger share then leaves the roof.. *Why:* A good answer names what the water does and ties it to the roof's tilt.
 8. (mcq) Why can farmers on the Amritsar plain grow so much?  
    Options: Rivers laid deep fertile silt and give water / The plain has no winter / Wheat grows in any soil  
    **Answer:** Rivers laid deep fertile silt and give water. *Why:* The rivers of the plain carried silt down from the mountains and left it as deep, fertile soil. They also give water to the fields. Wheat needs a cool dry winter, so winter helps.
@@ -633,8 +633,8 @@ The goose had tucked her goslings under her for the night. In October she would 
 1. (mcq) Jaisalmer and Leh both have flat roofs, though one is hot and one is cold. What do they share?  
    Options: Very little rain / The same temperature / The same sea  
    **Answer:** Very little rain. *Why:* Both places are deserts, which means very little rain falls, so a flat roof is enough and gives a useful floor. Heat is quite different between them.
-2. (truefalse) Ladakh is a desert, though it is cold.  
-   **Answer:** True. *Why:* True. A desert is dry. The mountains stop the rain clouds before they reach Ladakh, so very little rain falls.
+2. (truefalse) The Himalaya stop the rain clouds that blow in from the sea, so rain falls on the plains.  
+   **Answer:** True. *Why:* True. The clouds rise against the mountains and drop their rain before they can cross. This is also why Ladakh, behind the high Himalaya, is a cold desert.
 3. (mcq) The sea heats and cools slowly. What does that mean for a coastal city?  
    Options: Its nights are colder than inland / It never rains there / Its day and night temperatures differ less than inland  
    **Answer:** Its day and night temperatures differ less than inland. *Why:* A big body of water changes temperature slowly, so a coastal city is steadier than a desert city. The air by the sea is also damp, so rain is common.
@@ -644,7 +644,7 @@ The goose had tucked her goslings under her for the night. In October she would 
    **Answer:** deep river silt → Benefit; a flood that takes a crop → Difficulty; fish and salt from the sea → Benefit; a cyclone → Difficulty; a steep slope that lets soil wash away → Difficulty. *Why:* Each feature of a land gives something and takes something. Naming both is a way of understanding a land honestly.
 6. (match) Match each food to the dish it makes.  
    **Answer:** maize flour → makki di roti; mustard leaves cooked slowly → sarson da saag; curd churned with water → lassi; wheat flour → roti. *Why:* These dishes are made from what the Punjab plain grows or gives. Each food leads to one dish.
-7. (write) Two valleys in the same mountains build differently, one in wood and one in stone. What does this say about 'the land decides'?  
+7. (write) One mountain valley builds in wood and the next builds in stone. What does this say about 'the land decides'?  
    **Answer:** Answers vary. A good answer says the land gives choices, such as wood and stone, and people choose using what they know. So the land limits, and choice does the rest.. *Why:* A good answer uses the example to show that the same kind of land can lead to different choices.
 8. (draw) Draw a roof for a very snowy village and show where the snow goes.  
    **Answer:** A steep roof with snow sliding off the lower edge, and thick beams under it. A label saying the steep slope lets snow slide off before its weight breaks the beams.. *Why:* Steep roofs in snowy lands shed snow so its weight does not break the roof.
@@ -682,9 +682,9 @@ The goose had tucked her goslings under her for the night. In October she would 
 7. (match) Match each person to what they said about land and people.  
    **Answer:** Ibn Khaldun → climate and the way people earn a living shape how groups behave; Ellen Churchill Semple → people are a product of the Earth's surface; Paul Vidal de la Blache → the land offers choices and people choose; Most geographers today → the land limits and nudges, and history and choice do the rest. *Why:* These four are steps in a long debate. The last shows where many geographers stand now.
 8. (perspective) A mountain village can keep its kath-kuni houses or change to cement. What would you do?  
-   **Answer:** Answers vary. A strong answer asks about cost, safety in an earthquake, warmth in winter and who builds them, and may find a mix of both.. *Why:* Neither view is wrong. The choice depends on what the people there value and can afford.
+   **Answer:** Answers vary. A strong answer asks about cost, safety in an earthquake, heat kept in winter and who builds the houses. It may find a mix of both.. *Why:* Neither view is wrong. The choice depends on what the people there value and can afford.
 9. (draw) Draw a table for your own place. Use these columns: trees, animals, houses, clothes, food, festivals, art. Fill three.  
-   **Answer:** A table with the seven headings and a row for the child's own place, with at least three boxes filled with real things from where they live.. *Why:* A comparison table asks the same questions of each place, including your own.
+   **Answer:** A table with the seven headings and a row for the child's own place. At least three boxes are filled with real things from where they live.. *Why:* A comparison table asks the same questions of each place, including your own.
 10. (count) A roof sheds 6 of the 8 spoonfuls of water poured on it. What percentage of the water stays in the cloth?  
    **Answer:** 25. *Why:* 8 − 6 = 2 spoonfuls stay. 2 ÷ 8 = 0.25, which is 25 percent.
 11. (mcq) A mountain has hot forest at its foot and snow at its top. What explains the bands?  
@@ -716,12 +716,12 @@ The goose had tucked her goslings under her for the night. In October she would 
    Options: The higher town has more sea breezes / The higher town is colder, so clothes and crops differ / The lower town has less sun  
    **Answer:** The higher town is colder, so clothes and crops differ. *Why:* Air gets colder as you climb, so clothes, crops and houses change with height. Height does not bring sea breezes or change the Sun.
 4. (mcq) Why are maize bread, mustard greens and lassi a good winter meal on the Punjab plain?  
-   Options: They can only be cooked on a plain / Punjab's farmers may not grow anything else / The things that make them grow or are made close by  
-   **Answer:** The things that make them grow or are made close by. *Why:* A meal follows the land: deep silt and river water give maize and mustard, and animals fed on the stalks give milk for lassi. No law or kitchen limits them to a plain.
+   Options: They can only be cooked on a plain / Punjab's farmers may not grow anything else / The land close by gives what is needed to grow or make them  
+   **Answer:** The land close by gives what is needed to grow or make them. *Why:* A meal follows the land: deep silt and river water give maize and mustard, and animals fed on the stalks give milk for lassi. No law or kitchen limits them to a plain.
 5. (mcq) To compare the four lands fairly, what must you do?  
    Options: Ask the same questions about each land / Count which land has most festivals / Pick the land with most trees  
    **Answer:** Ask the same questions about each land. *Why:* A table with the same boxes for every land makes a fair comparison. Counting one thing, such as festivals or trees, hides the rest.
-6. (mcq) A visitor from the coast says the mountain way of building is backward. What is a fair reply?  
+6. (mcq) A visitor from the coast says the mountain way of building is not as good as hers. What is a fair reply?  
    Options: She is right, because cement is newer / Each way answers its own land, and neither is higher or lower / She is wrong, because mountains are older  
    **Answer:** Each way answers its own land, and neither is higher or lower. *Why:* A kath-kuni wall and a coast's tiled roof each answer a land's weather and materials. Being newer or older does not settle which is better.
 7. (mcq) In a made-up land, a river runs across a plain. Which pair is a benefit and a difficulty of that river?  
@@ -761,9 +761,9 @@ The goose had tucked her goslings under her for the night. In October she would 
 
 ## Open questions
 - **How much of the Himalaya's ice will be left by the year 2100, and what will happen to the rivers of the plains?** The answer depends on how much coal, oil and gas the world goes on burning, which nobody can know yet. It also depends on how snowfall changes, and different computer models of the mountains give different answers.
-- **How wide must a belt of mangroves be to protect a village from the largest waves?** Studies after the tsunami of 2004 disagreed, because villages behind mangroves also differed in height and distance from the sea. A fair test would need many matched villages and a great wave, and nobody can arrange that.
+- **How wide must a belt of mangroves be to protect a village from the largest waves?** Studies after the tsunami of 2004 disagreed. The villages behind mangroves also differed in height and distance from the sea. A fair test would need many matched villages and a great wave, and nobody can arrange that.
 - **How much of a way of life is decided by the land, and how much by history and choice?** Nobody can run the history of a people twice in two different lands. Geographers compare cases, and good cases point both ways.
-- **When and how did people first learn to live at heights above 3,000 metres?** Stone tools and genetic studies give different dates. Part of what helps Tibetans live in thin air was inherited from an ancient kind of human, the Denisovans, and how that happened is still being worked out.
+- **When and how did people first learn to live at heights above 3,000 metres?** Stone tools and genetic studies give different dates. Part of what helps Tibetans live in thin air was inherited from an ancient kind of human, the Denisovans. How that happened is still being worked out.
 
 ## Questions to ask kids
 - If someone moved to your place from a very different land, what would they find odd about the way people here live? What would you tell them?
@@ -805,8 +805,8 @@ The Land Asks, People Answer (sci.habitats.L4): Topic-level song
 
 ## Warm-up
 - Name the four kinds of land this lesson looks at closely. → Plains, deserts, coasts and mountains.
-- Is a desert always hot? → No. A desert is dry. Ladakh is a cold desert.
-- Which roof sheds rain faster, a steep one or a flat one? → A steep one, because water runs off before it can soak in.
+- What is silt? → Fine grains of rock and soil that a river carries and drops where it slows down.
+- What does a family in the Thar use a tanka for? → To store rain from a roof or courtyard, so that the water lasts for months.
 - Why do mountain farmers cut steps into slopes? → To hold water and soil in place so that a crop can grow.
 - What does the sea do to the temperature of a coastal place? → It keeps it steadier, because the sea heats up and cools down slowly.
 - What do the four lands share? → People in each of them have found ways to stay well with what the land gives.

@@ -488,7 +488,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
   *Parent says:* We will count who uses the road. Which mover do you think we will see most? Why?  
   *Child mode:* Watch the road for 5 minutes. Make a mark for each mover.
   - Ask: Which mover do you think will be the most? (good: Any guess with a reason, such as scooters or walkers.)
-  - Note: Safety: the child sits or stands behind the grown-up, never leans over or climbs on a window sill or balcony rail, and a grown-up stays beside them. Count only from a gate or a window that is closed to the road, or from a picture. If you see a helper such as a traffic police officer, a conductor or a person sweeping the road, make a note of it too.
+  - Note: Safety: a grown-up stays beside the child. The child never leans over or climbs on a window sill or balcony rail. Watch from a gate, from a window that is closed to the road, or from a picture. If you see a helper such as a traffic police officer, a conductor or a person sweeping the road, make a note of it too.
 - **p1s2 (10 min)**  
   *Parent does:* Watch again at a different time of day, such as morning one day and evening the next, for 5 minutes. Make a new sheet of tally marks. If you cannot go to the same place, use another picture of a street.  
   *Parent says:* Is it the same as yesterday? Who is on the road now?  

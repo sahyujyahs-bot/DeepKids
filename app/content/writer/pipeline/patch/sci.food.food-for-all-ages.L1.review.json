@@ -1,0 +1,308 @@
+{
+ "unit": "sci.food.food-for-all-ages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The same pot of rice and dal can suit every mouth at the meal. For a baby, a grown-up mashes the food smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer. People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food. People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "A cow chews her food, swallows, brings the food back up and chews again, for many hours each day."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A hard sweet is a good food for a baby if the baby sucks on the sweet slowly."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Choose one meal that your child has eaten recently or likes. It could be rice and dal, idli and chutney, or roti and sabzi. Ask your child to draw the plate at the right side of a big sheet of paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Ask, one question at a time, what came before the plate. It may be the cooking, the pot and the fire, or the grinding or mashing. It may be the shop or the field. It may be the rain, the sun or the farmer. Your child draws each in a row, going backwards from the plate, with arrows."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Look at this week's meals. Ask your child to choose three foods that they have eaten, and to draw each one. Ask which of the three is a grain. A grain is rice, wheat, ragi or jowar. Then ask which is a dal or a vegetable."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Every person alive was fed by someone for their first years. A baby is fed. A small child learns to feed themselves over about two messy years. After that, most people feed themselves most of the time. But at any age a person may need to be fed again. It may be someone who is ill, or someone with a broken arm. It may be someone whose hands or muscles work differently, or someone who is very old. Some people take their food through a thin tube. Being fed does not make anyone a baby. A good helper asks first, sits at the same height, gives small spoonfuls and lets the person set the speed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "Its guidelines for Indians ask for variety. They name a grain or millet, a dal or other building food, vegetables and fruit, and some milk or curd where a family uses them. Many different plates meet this."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "To share your food with others is good. So is protecting the many kinds of living beings. The wise rank these as the highest of all the good ways."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again. Nobody forced them. Most children came to accept a food only after about eight to ten small tastes, or more, on different days."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Wash hands with soap, for the child and for you. Cut thin pieces from the raw carrot, about as wide as a thumbnail and as thin as one coin. Cut matching pieces from the cooked carrot. Put three raw pieces in one katori and three cooked pieces in another. Draw the table with three rows."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Counts differ from child to child. A thin raw piece may need about 10 to 30 chews. Stop at once if your child coughs or looks upset, and let them rest. Rest a minute before the cooked pieces, so that a tired jaw does not change the result."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "A cooked piece may need about 3 to 10 chews. What matters is that raw needs clearly more than cooked. If the raw piece needed fewer chews than the cooked one, check the sizes. Check too that the cooked piece was fully cooked."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Look at the table together. Circle the bigger number in each pair. Say that the cooking did part of the chewing before the carrot ever reached the mouth. If your child did not want to try carrot, do the roti backup. Use a thin strip of dry roti or toast, and a strip soaked for two minutes in lukewarm dal or milk. Count the chews for each, in the same way."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same carrot, cut to the same size, took fewer chews after cooking than when raw. Nothing about your teeth had changed between the two bites."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this test you find out how much of the chewing heat can do for you. You count the chews for raw and cooked pieces of the same carrot. Cook the carrot a few hours before you start."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A grown-up sits with the child for the whole test. Sit down to eat, and do not talk, laugh or walk while chewing. The pieces are thin and small. Nobody is made to eat anything. A child who would rather not swallow can spit into a tissue. A grown-up cuts the carrot with a knife. Raw carrot is hard, so only a child who chews well does this test, and never a child under five. A child with a very wobbly tooth chews on the other side. Wash hands with soap before and after."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "A grown-up holds the straw. Roll a ball of firm dough, not sticky, about as wide as the straw. Press the ball into one end of the straw, and keep that end pointing away from your face. Blow gently into the other end. This is a pretend grape in a pretend windpipe. Never suck on the straw, and never put the dough in your mouth."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.kid",
+   "value": "Roll a firm dough ball as wide as the straw. A grown-up presses it into the far end. Blow gently into the near end. Never suck."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.parent",
+   "value": "The dough is never to be eaten. If the ball slides out when you blow, press it in harder or use a slightly bigger ball. Wash hands with soap afterwards."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "A grown-up cuts the ball into four pieces with a blunt knife. Roll one piece into a thin strip, thinner than the hole in the straw. Lay the strip in the far end without pressing it. Blow gently into the near end. If the strip seals the straw, roll it thinner."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.kid",
+   "value": "Watch the dough ball being cut. Lay the thin strip in the far end of the straw. Does air get through now?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.11",
+   "value": "Food card 12: A raw carrot. Hard. Cook it soft or grate it fine for few teeth. For a mouth that chews well, cut it thin, with a grown-up beside a child."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Let the child choose any three foods. Do not ask who cooked them or who ate them. If you miss a day, do that day's step the next day. The order stays the same, and nothing is lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In the 1950s Tamil Nadu began giving school lunches to children, and other states followed."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "School lunch programmes in Tamil Nadu began in the 1950s and spread to other states. They feed many children the same hot meal, so that many children eat well each day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "At an anganwadi, a village or neighbourhood centre, workers serve cooked food to small children and to expecting and new mothers."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many doctors and families thought that a baby meets the taste of food with the first spoonful. It seemed obvious. A baby in the womb eats nothing, and a new baby drinks only milk. In 2001 Julie Mennella and her team at the Monell Chemical Senses Center in Philadelphia, in the United States of America, tested this. About 45 women who were expecting babies joined. One group drank carrot juice on several days a week in the last months before the birth. A second group drank carrot juice in the first two months of breastfeeding. A third group drank only water. Months later, each baby was offered plain cereal and cereal made with carrot juice. The babies were filmed, and people who did not know the groups studied their faces. Babies whose mothers had drunk carrot juice made fewer unhappy faces at the carrot cereal. So the flavours of a mother's food reach her baby through the water in the womb and through breastmilk. Babies who drink formula may learn the same family flavours a little later, from their first foods."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "What did the carrot tell the pot?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "'Thank you! After a long bath with you, I need hardly any chewing.'"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1",
+   "value": {
+    "claim": "Raw food is healthier than cooked food.",
+    "who": "Many people who follow raw-food diets, and some writers on food",
+    "for": "Cooking in water washes some vitamins, such as vitamin C, out of vegetables into the water. A raw salad or a raw fruit keeps all of them.",
+    "against": "Cooking makes some goodness easier for the body to take up. The orange colour in carrots, for example, is taken up better from cooked carrot. Cooking also kills germs, and the mice in Rachel Carmody's study gained more from cooked food. Most doctors advise a mix of raw and cooked food.",
+    "status": "debated",
+    "context": "Neither is best for every food. A raw guava and a cooked carrot can both be good for you."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenging.2",
+   "value": {
+    "claim": "A child should always finish everything on the plate.",
+    "who": "Many families, cooks and schools in many countries, who care about wasted food and the work of the farmer and the cook",
+    "for": "Food is the work of many people, and throwing it away is a loss. A child who learns this learns to take only what they can eat.",
+    "against": "In the 1980s Leann Birch and her team in the United States of America found that small children who were often told to clean up their plates tended to get worse at stopping when they were full. Many doctors now advise small servings, a second helping if the child asks, and no pushing.",
+    "status": "debated",
+    "context": "No family is wrong here. Care about waste and care about a child's own sense of being full can both be kept: serve a little, and offer more if it is wanted."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6",
+   "value": {
+    "t": "perspective",
+    "p": "Two ways to think about a child's plate.",
+    "views": [
+     {
+      "who": "A family who ask children to finish everything (an imagined view)",
+      "says": "Food is the work of many people, so we do not waste it."
+     },
+     {
+      "who": "A family who let a child leave food when full (an imagined view)",
+      "says": "A child knows when they are full. We serve a little and offer more, so little is wasted."
+     }
+    ],
+    "ask": "What is the same in both ways? What would you ask a doctor?",
+    "a": "Answers vary. A strong answer says that both families care about food and about the child. Both can serve small amounts, so that little is wasted.",
+    "why": "Both ways have been used by many families, and both care about food. Doctors who study children's eating tend to prefer small servings with no pushing.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "A grown-up always sits right beside a baby who is eating. Why?",
+    "opts": [
+     "A baby cannot say that something is stuck in the throat",
+     "A baby cannot hold a spoon",
+     "Grown-ups like feeding better than eating"
+    ],
+    "a": 0,
+    "why": "A baby cannot tell anyone that food is stuck, so a grown-up stays close to watch and to help. The grown-up also makes the food soft and a safe size.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "At a big feast, one person goes to eat quietly in a corner. What is the kindest thought?",
+    "opts": [
+     "The noise and smells may be too much for them, and eating quietly apart is also a good way to eat",
+     "They are being rude and must be made to join in",
+     "They do not like the food"
+    ],
+    "a": 0,
+    "why": "Some people find noise, smells and talk very strong. Eating apart takes nothing away from caring for each other, and nobody should be pushed to join.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Which food needs the least chewing before it can be swallowed?",
+    "opts": [
+     "A raw carrot",
+     "Curd rice",
+     "A piece of sugarcane"
+    ],
+    "a": 1,
+    "why": "Curd rice is already soft and moist, so almost no chewing is left for the teeth. A raw carrot and sugarcane are hard and need many chews.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5",
+   "value": {
+    "t": "truefalse",
+    "p": "A baby who is fed from a cup or a bottle is cared for just as much as a baby who is fed at the breast.",
+    "a": true,
+    "why": "True. Whether a baby is fed at the breast, from a cup or from a bottle, each baby is being fed and cared for. Milk or formula must be mixed and given safely.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "Name one soft food that a person with few teeth can eat easily.",
+    "a": "Curd rice, mashed banana, kanji, soft idli or well-cooked dal all work."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "What is the first thing to do before you touch food?",
+    "a": "Wash your hands with soap."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Fossil",
+    "meaning": "A bone, shell or footprint of a living being from very long ago, which has turned to stone or been kept in rock.",
+    "example": "Scientists measure the teeth in a fossil jaw to see what the being ate.",
+    "art": "A small stone jaw with teeth, lying in layers of rock."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.14",
+   "value": "Raw and cooked food: vitamin C lost into cooking water, and beta-carotene in carrots taken up better after cooking."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.15",
+   "value": "Birch, McPhee, Shoba, Steinberg and Krehbiel 1987, 'Clean up your plate': children often prompted to finish their food tended to regulate their intake less well."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Tamil Nadu school lunches began in the 1950s (the text says only 'in the 1950s')."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.5",
+   "value": "Birch, McPhee, Shoba, Steinberg and Krehbiel (1987), 'Clean up your plate', Learning and Motivation."
+  }
+ ]
+}

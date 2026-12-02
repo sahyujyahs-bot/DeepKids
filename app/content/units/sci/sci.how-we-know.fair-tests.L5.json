@@ -56,7 +56,7 @@
    "concept": "Write the plan and the prediction before the test, so that you cannot fool yourself afterwards",
    "status": "defined",
    "definition": "A plan is a written list of the question, the variables, the steps, the equipment and the prediction, made before any measurement is taken.",
-   "description": "After a test, it is easy to say 'I knew that would happen.' It is also easy to change the question a little, so that the result fits. A plan written first stops both. The plan holds the question, the three kinds of variable, the steps in order, the things you need and your prediction with its reason. A prediction with a reason is worth more than a bare guess. 'The water will slow down, because higher water has more weight to lift' can be checked and argued with. If the result does not match, you have learnt that your reason was wrong, which is useful.",
+   "description": "After a test, it is easy to say 'I knew that would happen.' It is also easy to change the question a little. Then the result seems to fit. A plan written first stops both. The plan holds the question, the three kinds of variable, the steps in order, the things you need and your prediction with its reason. A prediction with a reason is worth more than a bare guess. 'The water will slow down, because higher water has more weight to lift' can be checked and argued with. If the result does not match, you have learnt that your reason was wrong, which is useful.",
    "examples": [
     "A plan in six lines: my question, I will change, I will measure, I will keep the same, my steps, my prediction and why.",
     "Maya predicts that tissue will beat newspaper. Newspaper wins. Her written prediction shows she was surprised, and a surprise is where new ideas start."
@@ -82,7 +82,7 @@
    "examples": [
     "Bounce test: drop from 20, 40, 60, 80 and 100 centimetres, not from 50 and 55 only.",
     "Salt and seeds: try 0, 1, 2, 3 and 4 pinches of salt in the same amount of water. Including zero shows what happens with no salt at all.",
-    "One family's climbing water heights: 2.0, 3.1, 4.2, 5.0, 5.6 and 6.0 centimetres at 1, 2, 4, 6, 8 and 10 minutes. The slowing shows only because there are six values."
+    "Example numbers, made up and not measured. They are 2.0, 3.1, 4.2, 5.0, 5.6 and 6.0 centimetres at 1, 2, 4, 6, 8 and 10 minutes. Your own paper may give different numbers. The slowing shows only because there are six values."
    ],
    "perspectives": [],
    "one_view": "How many values are enough depends on the test, but the reason for a wide spread of values is not disputed.",
@@ -133,7 +133,7 @@
    "definition": "A bar chart shows one bar for each group. The height of the bar is the measurement for that group.",
    "description": "Suppose you test three papers: newspaper, notebook paper and brown packing paper. These are separate kinds. There is nothing halfway between newspaper and notebook paper. For separate groups like these, draw a bar chart. Write the groups along the bottom line. Mark the measurement up the side line, starting at zero, in equal steps. Draw one bar for each group, all the same width, with gaps between them. The eye compares the heights at once. Give the chart a title and label both lines, with the unit. A bar chart suits kinds of things: kinds of paper, kinds of seed, days of the week.",
    "examples": [
-    "One family's results after 10 minutes: newspaper 6.0 cm, brown paper 4.5 cm, notebook paper 0.5 cm. Three bars show the order in one glance.",
+    "Example numbers, made up and not measured: newspaper 6.0 cm, brown paper 4.5 cm, notebook paper 0.5 cm after 10 minutes. Three bars show the order in one glance. Your own papers may come in a different order.",
     "The bars could stand in any order, because the groups have no natural order. Many people sort them from tallest to shortest.",
     "Counting how many of 10 seeds sprouted for moong, methi and mustard also gives a bar chart."
    ],
@@ -148,7 +148,7 @@
    "definition": "A line graph has a number scale on both lines. Each result is a point, and the points are joined to show the change between them.",
    "description": "Time is different from kinds of paper. Between 2 minutes and 4 minutes there is 3 minutes, and the water was somewhere then too. When the thing you change is a number on a scale, draw a line graph. Put what you change along the bottom line. Put what you measure up the side line. Both lines need equal steps. Six minutes must sit three times as far along as two minutes. Mark each result with a small cross. Then join the crosses. The joining line makes a claim: the in-between values lie along here. You make that claim only when in-between values exist.",
    "examples": [
-    "Climbing water: time along the bottom from 0 to 10 minutes, height up the side from 0 to 7 centimetres, six crosses and a line that rises and bends flatter.",
+    "Climbing water: put time along the bottom, from 0 to 10 minutes. Put height up the side, from 0 to 7 centimetres. Mark six crosses and join them. The line usually rises fast and then bends flatter.",
     "Never join the tops of the bars for newspaper, brown paper and notebook paper. No paper lies halfway between two of them, so a line there would claim something false.",
     "The height of a methi seedling measured each morning for ten days suits a line graph."
    ],
@@ -188,7 +188,7 @@
    "examples": [
     "From the bounce graph: a drop of 50 centimetres would bounce to about 30, read between the points for 40 and 60.",
     "Stretching the same bounce line to a drop of 10 metres would predict a 6 metre bounce. Real balls do not do that, because the air slows a fast ball more.",
-    "A straight line through the first three points of the climbing water graph would predict 10 centimetres at 10 minutes. The measured value was 6."
+    "With the example numbers above, a straight line through the first three points would predict more than 8 centimetres at 10 minutes. The example value at 10 minutes is 6."
    ],
    "perspectives": [],
    "one_view": "The difference in safety between reading inside and outside the measured range is agreed by everyone who works with graphs.",
@@ -231,11 +231,11 @@
    "perspectives": [
     {
      "who": "Jocelyn Bell, a research student at Cambridge in 1967",
-     "explanation": "Bell checked long rolls of chart paper from a radio telescope by eye. She noticed a small smudge that did not fit, and she did not let it go. The smudge turned out to be a steady pulse from a new kind of star, now called a pulsar. The Nobel Prize of 1974 for this work went to her supervisor, Antony Hewish, and to Martin Ryle."
+     "explanation": "Bell checked long rolls of chart paper from a radio telescope by eye. She noticed a small smudge that did not fit, and she did not let it go. The smudge turned out to be a steady pulse from a new kind of star, now called a pulsar. The 1974 Nobel Prize in Physics named the discovery of pulsars, and it went to her supervisor, Antony Hewish, and not to her. Martin Ryle shared the prize for other radio astronomy work."
     },
     {
      "who": "Dadaji Khobragade, a farmer of Nanded village in Chandrapur district, Maharashtra, in the 1980s",
-     "explanation": "Khobragade noticed a few paddy plants in his field whose grains looked different from the rest. He saved their seeds and grew them apart for several seasons. The fine rice he bred from them, known as HMT, spread across central India. For years his name was left off the variety."
+     "explanation": "Khobragade noticed a few paddy plants in his field whose grains looked different from the rest. He saved their seeds and grew them apart for several seasons. The fine rice he bred from them, known as HMT, spread across central India. For many years his part in breeding it was little known."
     }
    ],
    "art": "A results table with one number starred and a handwritten note beside it, and in the corner a roll of chart paper with a small wiggle circled.",
@@ -259,7 +259,7 @@
   {
    "concept": "Some differences are hidden, so let a coin decide what goes where",
    "status": "defined",
-   "definition": "To randomise is to let chance, such as a coin toss or a draw of chits, decide which sample gets which treatment or which order the tries are done in.",
+   "definition": "To randomise is to let chance decide which sample gets which treatment, or which order the tries are done in. A coin toss or a draw of chits is chance at work.",
    "description": "You can keep the same only the things you have thought of. Paper has a hidden direction, because the paper machine lays most fibres one way. Strips cut along a newspaper page and strips cut across the page may soak differently. A tumbler near a sunny window may be a little hotter than one in the shade. You cannot list every hidden difference. So scientists use a trick. They let chance decide. Toss a coin for each strip to choose which tumbler it goes in. Draw chits to choose the order of your tries. A coin has no favourites. Over many tosses, the hidden differences get shared out among all the groups, and none of them gets all the luck.",
    "examples": [
     "Always testing newspaper first and tissue last is risky. By the last try, the water level has dropped and your hands are tired. Draw chits for the order.",
@@ -273,11 +273,11 @@
     },
     {
      "who": "Prasanta Chandra Mahalanobis, who founded the Indian Statistical Institute in Kolkata in 1931",
-     "explanation": "Mahalanobis used chance to choose which fields to measure across Bengal, so that a small sample of fields could stand for a whole crop. He added a second idea: send two separate teams to overlapping samples, and see if their answers agree."
+     "explanation": "Mahalanobis used chance to choose which fields to measure across Bengal. A small sample of fields could then stand for a whole crop. He added a second idea. Two separate teams survey overlapping samples, and then they see if their answers agree."
     },
     {
      "who": "Farmers and gardeners with long knowledge of their own land",
-     "explanation": "A farmer who knows that the low corner holds water may place plots on purpose, one of each kind in the wet part and one of each in the dry. Scientists call this blocking. It uses knowledge where there is knowledge, and the coin for the rest."
+     "explanation": "A farmer who knows that the low corner holds water may place plots on purpose. Each kind of seed gets one plot in the wet part and one in the dry. Scientists call this blocking. It uses knowledge where there is knowledge, and the coin for the rest."
     }
    ],
    "art": "A balcony with ten pots in a row, a child tossing a coin, and small labels A and B scattered in no pattern along the row.",
@@ -295,7 +295,7 @@
    ],
    "perspectives": [
     {
-     "who": "Seed-testing laboratories",
+     "who": "Seed-testing laboratories that follow the rules of the International Seed Testing Association",
      "explanation": "Seed laboratories do not test ten seeds. They commonly test several hundred from each batch, because the bigger the sample, the less luck matters. Ten is a number a family can manage, and enough to show a big difference."
     },
     {
@@ -312,14 +312,14 @@
    "definition": "A field trial is a test done outdoors in real conditions, where some variables cannot be controlled and are recorded instead.",
    "description": "On a table you can control the water, the time and the strip. In a seed bed you cannot control the rain, the heat or the hours of sun. So field testers do two things. They grow the things they are comparing side by side, at the same time. Both then get the same weather, whatever the weather is. And they record what they could not control: rain each day, hot days, cloudy days, visits from birds. Later, the record helps to explain the result. A crop that did poorly in a dry year may do well in a wet one. So one season's result is true for that soil and that weather. Testers repeat a trial in other years and other places before they say more.",
    "examples": [
-    "A balcony trial of two kinds of methi: both trays sit together, are sown on the same day, and a column in the table says 'rain today, yes or no'.",
+    "A balcony trial of two kinds of methi. Both trays sit together and are sown on the same day. A column in the table says 'rain today, yes or no'.",
     "A crop variety is tried in many places before farmers are advised to grow it, because soil and rain differ from district to district.",
     "The India Meteorological Department's rain and temperature records let farm scientists set a year's harvest beside that year's weather."
    ],
    "perspectives": [
     {
      "who": "Anna Mani, the physicist who led work on weather instruments at the India Meteorological Department from the late 1940s",
-     "explanation": "Mani held that a measurement is only as good as the instrument, and worked to have India's weather instruments made and checked to common standards. Records from two stations can be compared only if both instruments read alike."
+     "explanation": "Mani held that a measurement is only as good as the instrument. She worked to have India's weather instruments made and checked to common standards. Records from two stations can be compared only if both instruments read alike."
     },
     {
      "who": "Astronomers and geologists",
@@ -342,7 +342,7 @@
    "perspectives": [
     {
      "who": "Medical researchers, since the streptomycin trial run by Austin Bradford Hill for Britain's Medical Research Council in 1948",
-     "explanation": "In that trial chance decided which patients got the new medicine, and the doctors who read the chest X-rays were not told who had got the medicine. Many medical researchers treat this kind of blind, randomised trial as the strongest evidence that a treatment works."
+     "explanation": "In that trial chance decided which patients got the new medicine. The doctors who read the chest X-rays were not told who had got it. Many medical researchers treat this kind of blind, randomised trial as the strongest evidence that a treatment works."
     },
     {
      "who": "Researchers who study animals in the wild, such as Jane Goodall at Gombe in Tanzania from 1960",
@@ -356,7 +356,7 @@
    "concept": "Improving an investigation: name the weak point, say the change, and explain how the change helps",
    "status": "defined",
    "definition": "To evaluate an investigation is to judge how far its results can be trusted and to say what would make them more trustworthy.",
-   "description": "'I would do it more carefully' improves nothing, because nobody can act on those words. A useful improvement has three parts. Name the weak point. Say the change. Explain how the change helps. Here is one. 'The wet edge was fuzzy, so my heights could be wrong by 2 millimetres. Next time I would add a drop of ink to the water. The coloured edge is easier to see, so each reading would be closer to the true height.' Most improvements are one of five kinds: more repeats, a wider range or more values, a better measuring tool, a variable brought under control, or a way to keep the tester's hopes out.",
+   "description": "'I would do it more carefully' improves nothing, because nobody can act on those words. A useful improvement has three parts. Name the weak point. Say the change. Explain how the change helps. Here is one. 'The wet edge was fuzzy, so my heights could be wrong by 2 millimetres. Next time I would add a drop of ink to the water. The coloured edge is easier to see, so each reading should be closer to the true height.' Most improvements are one of five kinds. They are more repeats, a wider range or more values, and a better measuring tool. The other two are a variable brought under control, and a way to keep the tester's hopes out.",
    "examples": [
     "'The three strips gave 5.6, 6.0 and 6.3. That is a wide spread. I would test eight strips, so that one odd strip changes the average less.'",
     "'I stopped at 10 minutes while the water was still climbing. I would go on to 30 minutes, to find out if the water ever stops.'",
@@ -371,9 +371,9 @@
    "concept": "A conclusion says only what was found: these things, this range, this many tries",
    "status": "defined",
    "definition": "A conclusion is a statement of what the results show, with its limits, and an answer to the question the plan asked.",
-   "description": "Your test used one kind of newspaper, in tap water, for 10 minutes. An honest conclusion stays inside that. 'In our test, water climbed 6.0 centimetres up newspaper in 10 minutes, quickly at first and then more slowly.' It does not say 'water always stops at 6 centimetres' or 'newspaper is the best paper'. Go back to your prediction and say if the results support it. Scientists say 'support', not 'prove'. One test cannot rule out every other explanation. A conclusion can also end with what the test could not tell you. That is not a failure. It is the next question.",
+   "description": "Your test used one kind of newspaper, in tap water, for 10 minutes. An honest conclusion stays inside that. Here is a model sentence with made-up numbers. 'In our test, water climbed 6.0 centimetres up newspaper in 10 minutes, quickly at first and then more slowly'. It does not say 'water always stops at 6 centimetres'. It does not say 'newspaper is the best paper'. Go back to your prediction and say if the results support it. Scientists say 'support', not 'prove'. One test cannot rule out every other explanation. A conclusion can also end with what the test could not tell you. That is not a failure. It is the next question.",
    "examples": [
-    "Too wide: 'Salt stops seeds from growing.' Honest: 'With 3 pinches of salt or more in half a cup of water, none of our 10 moong seeds sprouted in 5 days.'",
+    "Too wide: salt stops seeds from growing. Honest: 'With 3 pinches of salt or more, none of our 10 moong seeds sprouted in 5 days.'",
     "Too wide: 'Brand A batteries last longest.' Honest: 'In this torch, two Brand A batteries lasted 40 minutes longer than two of Brand B. We tested one pair of each.'",
     "A useful last line: 'We do not know yet what happens after 10 minutes, or with rainwater.'"
    ],
@@ -408,8 +408,8 @@
   {
    "concept": "Is a fair test the only way to know something? People have long disagreed",
    "status": "debated",
-   "definition": "A way of knowing is a route by which a person comes to hold something as true, such as seeing, reasoning, comparing or trusting a reliable teller.",
-   "description": "You have never tested that the Earth is round, or that your town's water comes from a certain river. You know them because you trust careful people. So testing is one way of knowing among several. Thinkers have argued for at least two thousand years about which ways can be trusted. A fair test is powerful for questions of the shape 'does changing this affect that?' It is of less help with questions such as 'what happened long ago?' or 'what is right?' Knowing which kind of question you have is part of doing science well.",
+   "definition": "A way of knowing is a route by which a person comes to hold something as true. Examples are seeing, reasoning, comparing and trusting a reliable teller.",
+   "description": "You have never tested that the Earth is round, or that your town's water comes from a certain river. You know them because you trust careful people. So testing is one way of knowing among several. Thinkers have argued for at least two thousand years about which ways can be trusted. A fair test is powerful for a question such as: does changing this affect that? It helps less with questions about long ago or about right and wrong. Knowing which kind of question you have is part of good science.",
    "examples": [
     "'Does this paper soak faster?' suits a fair test.",
     "'Why did the dinosaurs die out?' cannot be rerun. Scientists reason from clues in rock.",
@@ -418,7 +418,7 @@
    "perspectives": [
     {
      "who": "The Nyaya school of Indian philosophy, in the Nyaya Sutra of Gautama, 1.1.3",
-     "explanation": "The Nyaya Sutra lists four sound ways of knowing: seeing directly with the senses, reasoning from signs, comparing with something already known, and the word of a trustworthy person. Nyaya thinkers set rules for each, including how to check that a sign really goes with what it is taken to show."
+     "explanation": "The Nyaya Sutra lists four sound ways of knowing. They are seeing directly with the senses, reasoning from signs, comparing with something already known, and the word of a trustworthy person. Nyaya thinkers set rules for each. One rule checks that a sign really goes with what it is taken to show."
     },
     {
      "who": "The Charvaka thinkers of ancient India",
@@ -444,7 +444,7 @@
    "examples": [
     "Press a switch on a torch, and the bulb lights. You see the press and the light. The path between them, through the metal strip and the cells, was worked out by many more tests.",
     "A cock crows and then the Sun rises, every single day. Nobody says the crowing causes the sunrise, because keeping the cock quiet changes nothing.",
-    "In the very small world of single atoms, some events, such as when one unstable atom breaks up, seem to have no cause that anyone can find."
+    "Among single atoms, some events seem to have no cause that anyone can find. One example is the moment when one unstable atom breaks up."
    ],
    "perspectives": [
     {
@@ -457,7 +457,7 @@
     },
     {
      "who": "Nagarjuna, the Buddhist philosopher of South India, in the Mulamadhyamakakarika, chapter 1, about the 2nd century CE",
-     "explanation": "Nagarjuna argued that nothing arises from itself alone or from something wholly other. Things arise in dependence on many conditions together, and none of those conditions is 'the' cause by itself."
+     "explanation": "Nagarjuna argued that nothing arises from itself alone, or from something wholly other. Things arise in dependence on many conditions together. None of those conditions is 'the' cause by itself."
     },
     {
      "who": "Many scientists who study causes with statistics today, such as Judea Pearl",
@@ -542,7 +542,7 @@
    "hint": "Ask who was changing something each time a question was put, and who was measuring."
   },
   {
-   "q": "A seed company tests its own new seed and reports that it is better. What would you want to know before you believed the report?",
+   "q": "A seed company tests the company's own new seed and reports that the seed does better. What would you want to know before you believed the report?",
    "kind": "big",
    "hint": "Go through the four questions for spotting an unfair test, and think about who chose the plots."
   },
@@ -584,7 +584,7 @@
    "The next day the agriculture officer, Ms. Nagaveni, came by on her scooter, and Imran told her the whole problem. She looked at the two beds. 'Cut each bed into four small plots,' she said. 'Then both seeds can live in both beds. Two plots of each seed by the well, and two of each by the road.'",
    "'And who decides which plot gets which seed?' asked Imran.",
    "'Not Gowramma. She likes the new seed. Not Puttamma. She loves the old one. Not me. I am paid to bring new seeds to farmers.' Ms. Nagaveni took a one-rupee coin from her bag. 'The coin wants nothing.'",
-   "So Imran tossed the coin for every pair of plots. Heads, the new seed took the left plot. Tails, the old seed took it. They sowed all eight plots on the same day, with the same number of seeds in each row. Imran ruled a table in an old notebook. Plot. Bed. Seed. Rain today. Grain at harvest, in kilograms. Every evening he filled in the rain column, and most evenings that June and July he wrote 'none'.",
+   "So Imran tossed the coin for every pair of plots. Heads, the new seed took the left plot. Tails, the old seed got that plot. They sowed all eight plots on the same day, with the same number of seeds in each row. Imran ruled a table in an old notebook. Plot. Bed. Seed. Rain today. Grain at harvest, in kilograms. Every evening he filled in the rain column, and most evenings that June and July he wrote 'none'.",
    "The rains came late and thin that year. At harvest they carried each plot's grain to the scale at the ration shop. By the road, where the soil had dried hard, the old ragi gave 3.9 and 4.1 kilograms. The new ragi gave 2.7 and 3.0. By the well, the old ragi gave 4.2 and 4.4. The new ragi gave 4.6 and 4.9.",
    "Imran drew four bars on a page, one for the average of each seed in each bed. Puttamma tapped the two road bars. 'There. The old seed is better.' Shanta, back with her van, tapped the two well bars. 'There. The new seed is better.'",
    "They were both pointing at the same page.",
@@ -610,7 +610,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, a remedy was judged by stories. A sick person took it and got better, and a respected doctor wrote that it worked. This was believable, because many sick people do get better, whatever they take. In 1025 CE the Persian physician Ibn Sina set out rules in his Canon of Medicine for testing a medicine, such as trying it on a simple illness and seeing the effect many times. In 1747 James Lind, a ship's surgeon on HMS Salisbury, took twelve sailors with scurvy. He kept their food the same and gave each pair a different addition. The two who got oranges and lemons were nearly well within about six days. The British navy took until 1795 to issue lemon juice. In the 1920s Ronald Fisher showed that chance should decide which plot gets which treatment. In Kolkata from the 1930s, Prasanta Chandra Mahalanobis built methods for measuring a whole crop from a sample chosen by chance. In 1948 a British trial of the medicine streptomycin, led by Austin Bradford Hill, used chance and hidden labels together.",
+  "story": "For most of history, a remedy was judged by stories. A sick person took it and got better, and a respected doctor wrote that it worked. This was believable, because many sick people do get better, whatever they take. In 1025 CE the Persian physician Ibn Sina set out rules for testing a medicine in his Canon of Medicine. One rule was to try it on a simple illness. Another was to see the effect many times. In 1747 James Lind, a ship's surgeon on HMS Salisbury, took twelve sailors with scurvy. He kept their food the same and gave each pair a different addition. The two who got oranges and lemons were nearly well within about six days. The British navy took until 1795 to issue lemon juice. In the 1920s Ronald Fisher showed that chance should decide which plot gets which treatment. In Kolkata from the 1930s, Prasanta Chandra Mahalanobis built methods for measuring a whole crop from a sample chosen by chance. In 1948 a British trial of the medicine streptomycin, led by Austin Bradford Hill, used chance and hidden labels together.",
   "who": "Ibn Sina, James Lind, Ronald Fisher, Prasanta Chandra Mahalanobis, Austin Bradford Hill",
   "when": "1025 CE to 1948",
   "wrong_idea": "People held that a treatment could be judged from single cases and from the word of respected experts. It fitted what they saw, because patients often recovered after taking a remedy. Side-by-side comparison showed that many of them would have recovered anyway."
@@ -618,14 +618,14 @@
  "roots": {
   "context": "You have planned a test, drawn its table and judged how fair it was. Now we ask what a result really is, and what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Your table had a column for minutes and a column for centimetres. While the water climbed, the strip also curled, the wet edge went wavy and the ink of the newsprint blurred. None of that reached the two columns, because the columns did not ask for it. Your result is true, and it is the answer to the question you asked. The water did more than you asked about.",
+   "truth": "Your table had a column for minutes and a column for centimetres. While the water climbed, the strip may also have curled, the wet edge may have gone wavy and the ink of the newsprint may have blurred. None of that reached the two columns, because the columns did not ask for it. Your result is true, and it is the answer to the question you asked. The water did more than you asked about.",
    "habit": "We call results 'data', a word that means 'things given', as if the world handed them to us ready-made. That way of speaking hides the asker. The test shows that a result is taken, through a question that somebody chose.",
    "evidence": "The table for the climbing water test held only time and height. Everything else the strip did could be saved only in the last column, 'What else I noticed', and only if someone was looking."
   },
   "three": {
    "who_am_i": "In every test you were the one who chose the question, drew the columns and read the fuzzy edge. Your hopes could tilt the reading, which is why you hid the labels. So you are never outside your own test. Knowing how you lean is part of knowing who you are.",
    "what_is_life": "Ten seeds treated alike did not all do the same thing. Each living being meets the same soil and water in their own way. That is why a test on living beings needs many of them, and why no two lives can be swapped one for the other.",
-   "what_is_this_world": "The world answered every question you put to it, and the same question got the same answer in another home. The world also did far more than any one table could hold. Each fair test is one clear look at something much larger."
+   "what_is_this_world": "The world answers the question you put to it, and a careful repeat in another home should give about the same answer. The world also did far more than any one table could hold. Each fair test is one clear look at something much larger."
   },
   "thread": "A fair test is a way of asking the world one clear question and keeping your own wishes out of the answer. Doing this well shows two things together. The world does not bend to what you hope, since the coin and the hidden labels proved that. And what you learn still depends on what you thought to ask. So the knower and the known cannot be fully pulled apart. Consciousness is the ground from which the asker, the question and the answer all arise, and a test is that ground looking at itself with care. Many scientists do not take this last step, and their view is given below.",
   "teachings": [
@@ -637,7 +637,7 @@
    {
     "source": "Kalama Sutta, Anguttara Nikaya 3.65",
     "teaching": "The Buddha tells the Kalama people not to go by repeated hearing, by tradition, by scripture, by clever reasoning alone or by respect for a teacher. They should accept a teaching when they know for themselves what it leads to.",
-    "link": "This is the spirit of checking for yourself. The lesson adds a step that the Kalamas would have understood: you must also check yourself, because your own liking is one of the things that can mislead you."
+    "link": "This is the spirit of checking for yourself. The lesson adds a step that the Kalamas would have understood. You must also check yourself, because your own liking is one of the things that can mislead you."
    },
    {
     "source": "Nyaya Sutra of Gautama, 1.1.3",
@@ -663,7 +663,7 @@
    "title": "One minute of 'what else?'",
    "mins": 3,
    "say": "Sit with your child and look at one ordinary thing, such as a glass of water on the table. Say: 'First, tell me one thing you could measure about it.' Wait for the answer. Then say: 'Now let us sit quietly for one minute and only look. Do not measure anything. Notice what else is there.' Sit silently for a full minute. Then each of you says three things you noticed that no ruler or clock would have caught.",
-   "kid": "Look at a glass of water. Name one thing you could measure about it. Now sit still for one minute and just look. Then say three things you noticed that a ruler or a clock could not measure."
+   "kid": "Look at a glass of water. Name one thing you could measure about it. Now sit still for one minute and just look. Then say three things you noticed that no ruler could measure."
   },
   "ask": [
    "When you chose what to measure, what did you choose not to measure?",
@@ -675,7 +675,7 @@
  "open_questions": [
   {
    "q": "What is a cause?",
-   "why_open": "Science has a working test for causes: change one thing alone and see what follows. Philosophers and physicists still disagree about what, if anything, connects a cause to its effect, and some events in the world of single atoms seem to have no findable cause."
+   "why_open": "Science has a working test for causes: change one thing alone and see what follows. Philosophers and physicists still disagree about what, if anything, connects a cause to its effect. Some events among single atoms seem to have no findable cause."
   },
   {
    "q": "Why do so many published results fail when someone repeats the test?",
@@ -727,7 +727,10 @@
    "Pre-registration and the Center for Open Science dating from about 2013.",
    "Udana 6.4 for the blind people and the elephant, and the objects each compares the elephant to. Anguttara Nikaya 3.65. Nyaya Sutra 1.1.3. Mulamadhyamakakarika chapter 1.",
    "Seed-testing laboratories commonly using several hundred seeds per batch.",
-   "The claim that decorated charts are remembered better than plain ones."
+   "The claim that decorated charts are remembered better than plain ones.",
+   "Seed-testing laboratories: the International Seed Testing Association rules and the number of seeds in a germination test (about 400 is commonly used); the card says 'several hundred'.",
+   "The 1974 Nobel Prize in Physics wording: Hewish for his role in the discovery of pulsars, Ryle for radio astronomy observations; Bell was not named.",
+   "The haldi front may lag behind the water front on paper: try it and see; the cards tell families to choose one rule and keep it."
   ],
   "flashcard_words": [
    "investigation",
@@ -944,6 +947,12 @@
    "art": "Ten seeds in a row on a plate."
   },
   {
+   "term": "Chit",
+   "meaning": "A small slip of paper with a mark or a name on it, folded and drawn from a bowl so that chance decides.",
+   "example": "Five chits say Tile, five say Mat and five say Towel. You draw one without looking to choose the next roll.",
+   "art": "Three small folded paper slips next to a bowl."
+  },
+  {
    "term": "Percent",
    "meaning": "A number out of one hundred. It is a way to compare counts from groups of different sizes.",
    "example": "Eight sprouted seeds out of ten is 80 percent, and 4 out of 5 is also 80 percent.",
@@ -982,7 +991,7 @@
   {
    "term": "Conclusion",
    "meaning": "A statement of what the results show, with its limits, answering the question that the plan asked.",
-   "example": "'In our test, water climbed 6 centimetres up newspaper in 10 minutes' stays inside what was done.",
+   "example": "A sentence such as 'In our test, water climbed 6 centimetres up newspaper in 10 minutes', with your own number, stays inside what was done.",
    "art": "A notebook page with the final sentence underlined."
   },
   {
@@ -1153,7 +1162,7 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "Write the plan on one page. Write the question, then three headed lists. 'I will change' holds the time. 'I will measure' holds the height of the wet part of the strip, in centimetres. 'I will keep the same' holds the kind of paper, the strip width of 2 centimetres, the depth of water of 1 centimetre and the tumbler. Then write your prediction with a reason.",
+     "do": "Write the plan on one page. Write the question, then three headed lists. 'I will change' holds the time. 'I will measure' holds the height of the wet part of the strip, in centimetres. Under 'I will keep the same' write four things. They are the kind of paper, the tumbler, the strip width of 2 centimetres and the water depth of 1 centimetre. Then write your prediction with a reason.",
      "say": "Which thing do we change, and which do we measure? What else could change the height of the water, which we must keep the same? Write down everything your child can think of.",
      "kid": "Write the plan. Write what you change, what you measure and what you keep the same. Then write your guess and why.",
      "adult": false,
@@ -1191,9 +1200,9 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Cut six strips, each 2 centimetres wide and about 14 centimetres long, all along the length of the page. Cut three from the newspaper, one from the brown paper, one from the notebook paper and one spare from the newspaper. Keep the brown, the notebook and one newspaper strip for day 2. Lay a pencil across the mouth of a tumbler. Hold one strip against the inside of the tumbler so its bottom end rests on the floor. Fold any extra length over the pencil and tape it there, so the strip hangs straight with its bottom end just touching the floor. Do this for the three newspaper strips and the three tumblers. With the pencil, draw a line across each strip 1 centimetre up from its bottom end. Stir a pinch of haldi into the measuring cup of water. Do not pour the water yet.",
+     "do": "Cut six strips, each 2 centimetres wide and about 14 centimetres long, all along the length of the page. Cut three from the newspaper, one from the brown paper, one from the notebook paper and one spare from the newspaper. Keep the brown, the notebook and one newspaper strip for day 2. Lay a pencil across the mouth of a tumbler. Hold one strip against the inside of the tumbler so its bottom end rests on the floor. Fold any extra length over the pencil and tape it there. The strip should hang straight, with its bottom end just touching the floor. Do this for the three newspaper strips and the three tumblers. With the pencil, draw a line across each strip 1 centimetre up from its bottom end. Stir a pinch of haldi into the measuring cup of water. Do not pour the water yet.",
      "say": "Why do we cut all three strips the same width and the same way? What would happen to our test if one strip were wider?",
-     "kid": "Cut six strips 2 centimetres wide. Tape three newspaper strips to pencils so each hangs to the floor of a tumbler. Draw a line 1 centimetre up from the bottom of each.",
+     "kid": "Cut six strips 2 centimetres wide. Tape each newspaper strip to a pencil. Hang it so it just touches the floor of a tumbler. Draw a line 1 centimetre up from the bottom of each.",
      "adult": true,
      "parent": "Scissors are for a grown-up or an older child. All six strips are cut now, so that day 2 has no cutting. The line 1 centimetre up is the water level, and heights are measured from that line. If your tumblers are not the same size, measure the strip length for each one, so that all three strips hang to the floor. Haldi stains cloth and fingers, so wipe spills at once. Ink in the water also works."
     },
@@ -1222,7 +1231,7 @@
        ]
       }
      ],
-     "parent": "Expect the wet edge to climb quickly in the first minutes and then more slowly. The exact heights depend on your newspaper and on how hot and dry your room is. If the wet edge reaches the pencil before 10 minutes, write 'top' in the table. Note in the last column that the tumbler was too short for this paper. If the edge is hard to see, the haldi helps, and you may also hold the strip against a window. A strip that touches the side of the tumbler will give an odd reading, so write down if that happens.",
+     "parent": "Expect the wet edge to climb quickly in the first minutes and then more slowly. The exact heights depend on your newspaper and on how hot and dry your room is. If the wet edge reaches the pencil before 10 minutes, write 'top' in the table. Note in the last column that the tumbler was too short for this paper. If the edge is hard to see, the haldi helps, and you may also hold the strip against a window. The yellow of the haldi may stop a little below the true wet edge, because the water can run ahead of the colour. Choose one rule, such as 'the edge is where the yellow stops', and use it for every strip. A strip that touches the side of the tumbler will give an odd reading, so write down if that happens.",
      "check": {
       "t": "mcq",
       "q": "Strip 1 reads 5.6 cm, strip 2 reads 6.0 cm and strip 3 reads 6.4 cm. What is the average?",
@@ -1248,17 +1257,17 @@
     {
      "id": "s7",
      "mins": 12,
-     "do": "On day 2, dry the three tumblers. Cut three new strips of the same size, one from the newspaper, one from the brown paper and one from the notebook paper. Ask a helper to write A, B and C on three pieces of sticky tape. The helper sticks them on the tumblers in an order that you do not see. The helper writes the key on a folded paper and keeps it. Tape each strip to a pencil as before. The helper hangs one in each tumbler. Then pour 1 centimetre of haldi water into each. Wait 10 minutes. At 10 minutes read the height of the wet edge on A, B and C and write it in the table. Then open the key.",
+     "do": "On day 2, dry the three tumblers. Take the three strips you kept from day 1: the spare newspaper strip, the brown paper strip and the notebook paper strip. Ask a helper to write A, B and C on three pieces of sticky tape. The helper sticks them on the tumblers in an order that you do not see. The helper writes the key on a folded paper and keeps it. Tape each strip to a pencil as before. The helper hangs one in each tumbler. Then pour 1 centimetre of haldi water into each. Wait 10 minutes. At 10 minutes read the height of the wet edge on A, B and C and write it in the table. Then open the key.",
      "say": "You do not know which paper is in which tumbler. Why do we hide it? When you read the fuzzy edge, which paper might you want to be highest?",
      "kid": "Dry the tumblers. Use the strips from day 1. A helper hides which paper is which and marks A, B and C. Hang the strips and wait 10 minutes. Then read each one and write it down.",
      "adult": false,
-     "parent": "If you are alone, close your eyes while someone swaps the strips. Then write the key on paper. The notebook paper may hardly wet at all, and that is a real result, so write 0 or the small height you read. If you only have one pencil per tumbler, make sure the pencils are the same kind. Keep reading from the line 1 centimetre above each bottom end.",
+     "parent": "If you miss day 2, keep the strips dry in an envelope and do part 2 on any later day. If you are alone, close your eyes while someone swaps the strips. Then write the key on paper. The notebook paper may hardly wet at all, and that is a real result, so write 0 or the small height you read. If you only have one pencil per tumbler, make sure the pencils are the same kind. Keep reading from the line 1 centimetre above each bottom end.",
      "wait": "Wait 10 minutes after pouring the water."
     },
     {
      "id": "s8",
      "mins": 13,
-     "do": "Draw a bar chart. Write the three kinds of paper along the bottom and the height of the wet edge in centimetres up the side, starting from 0. Draw one bar for each paper with gaps between them. Then judge the test. Ask: did more than one thing change in either part? Were all strips read the same way? How many strips were there for each paper in part 2? Who chose which strip went in which tumbler? Write one improvement. Name the weak point, say the change, and explain how the change helps. Then write a conclusion that says only what you found, in this test, with this paper and this many tries.",
+     "do": "Draw a bar chart. Write the three kinds of paper along the bottom. Write the height of the wet edge in centimetres up the side, starting from 0. Draw one bar for each paper with gaps between them. Then judge the test. Ask: did more than one thing change in either part? Were all strips read the same way? How many strips were there for each paper in part 2? Who chose which strip went in which tumbler? Write one improvement. Name the weak point, say the change, and explain how the change helps. Then write a conclusion that says only what you found, in this test, with this paper and this many tries.",
      "say": "Why is a bar chart right for the papers and a line graph right for the minutes? What is the weakest thing about our test? What can our test not tell us?",
      "kid": "Draw the bar chart. Find the weak point of the test. Write one improvement and one honest conclusion.",
      "adult": false,
@@ -1294,7 +1303,7 @@
    ],
    "materials": [
     {
-     "item": "a marble, a small ball or a round torch cell that rolls straight",
+     "item": "a marble or a small rubber ball that rolls straight",
      "qty": 1
     },
     {
@@ -1334,7 +1343,7 @@
      "qty": 1
     }
    ],
-   "safety": "A marble is small enough to be swallowed. Keep it away from children under 5, or use a bigger ball or a round torch cell with the battery lid closed.",
+   "safety": "A marble is small enough to be swallowed. Keep it away from children under 5, or use a bigger ball that cannot be swallowed.",
    "record": "Fill in the table for all fifteen rolls. Then draw one dot plot for each surface on the same number line, one above the other. Write what you see: where most dots sit, how far they spread and if one dot stands alone.",
    "context": "In this experiment you compare how far a marble rolls on three surfaces and draw each surface's five results as a dot plot. A dot plot shows every roll, so you can see how far the rolls differ from one another, which an average would hide.",
    "setup": [
@@ -1359,7 +1368,7 @@
     {
      "id": "e2s1",
      "mins": 5,
-     "do": "Write the plan. The thing you change is the surface. The thing you measure is how far the marble rolls from the foot of the ramp, in centimetres. The things you keep the same are the marble, the ramp, its height, the place where you let go and how you let go. Draw the table with 15 rows. Write your prediction and your reason.",
+     "do": "Write the plan. The thing you change is the surface. The thing you measure is how far the marble rolls from the foot of the ramp, in centimetres. You keep the same the marble, the ramp, its height, the place you let go and how you let go. Draw the table with 15 rows. Write your prediction and your reason.",
      "say": "What do we change, what do we measure, and what do we keep the same? Which surface do you think will stop the marble soonest? Why?",
      "kid": "Write the plan. Draw the table. Write your guess and why.",
      "adult": false,
@@ -1369,15 +1378,15 @@
      "id": "e2s2",
      "mins": 6,
      "do": "Build the ramp with a hardback book and about 5 to 8 centimetres of books under one end. Draw a pencil line across the ramp near the top, and let the marble go from behind that line each time. Lay the tiled floor, the doormat and the folded towel so that each starts at the foot of the ramp. Do three practice rolls on the surface you expect to stop the marble soonest. If the marble stops in less than 10 centimetres, add one book to the ramp. If the marble rolls off the end of the floor, take one book away. After that, do not change the ramp again.",
-     "say": "We need a ramp that makes the marble go far enough to measure on the roughest surface and not too far on the smoothest. Why must we not change the ramp after the practice?",
+     "say": "We need a ramp that sends the marble far enough to measure on the roughest surface. It must not go too far on the smoothest. Why must we not change the ramp after the practice?",
      "kid": "Build the ramp. Lay the three surfaces. Do three practice rolls. Fix the ramp height and then leave it.",
      "adult": false,
-     "parent": "If the floor is very rough everywhere, use a bigger marble or a rubber ball. If a surface is not straight in front of the ramp, the marble will curve, so lay it flat and in line. The marble may stop under the doormat's edge, so tuck the edge down with tape."
+     "parent": "If the floor is very rough everywhere, use a bigger marble or a rubber ball. If a surface is not straight in front of the ramp, the marble will curve, so lay it flat and in line. The marble may stop under the doormat's edge, so tuck the edge down with tape. If you have no doormat or towel, a thick cloth, a folded blanket or a sheet of cardboard will do."
     },
     {
      "id": "e2s3",
      "mins": 12,
-     "do": "Put fifteen chits in a bowl. Five say Tile, five say Mat and five say Towel. Draw one chit without looking. Lay that surface at the foot of the ramp and roll the marble. Do not push. Measure from the foot of the ramp to where the marble stops, in centimetres, and write the number in the table next to the surface. Put the chit aside, draw the next one and continue until all fifteen chits are used. If a roll goes wrong, because the marble hits a chappal or leaves the surface, write the cause in the last column. Mark the number with a star and roll again.",
+     "do": "Put fifteen chits in a bowl. Five say Tile, five say Mat and five say Towel. Draw one chit without looking. Lay that surface at the foot of the ramp and roll the marble. Do not push. Measure from the foot of the ramp to where the marble stops, in centimetres. Write the number in the table next to the surface. Put the chit aside, draw the next one and continue until all fifteen chits are used. If a roll goes wrong, because the marble hits a chappal or leaves the surface, write the cause in the last column. Mark the number with a star and roll again.",
      "say": "Why do we draw the order from a bowl, instead of doing all the tile rolls first? What do you think might happen to the rolls if we did the tile rolls first and the towel rolls last?",
      "kid": "Draw a chit. Lay that surface. Let the marble go and measure how far it rolls. Write the number. Do this fifteen times.",
      "adult": false,
@@ -1583,7 +1592,7 @@
     {
      "id": "a2s3",
      "mins": 8,
-     "do": "Draw a number line along the bottom of a page, marked in whole millimetres from just under the smallest grain to just over the largest. Draw one dot above the line for each grain, at its length. Dots with the same length stack up. Then ask: where do most dots sit? How far do the dots spread? Does one dot stand alone? If it does, look for a cause. Was it a broken grain? Was it measured from the wrong end?",
+     "do": "Draw a number line along the bottom of a page. Mark whole millimetres on it, from just under the smallest grain to just over the largest. Draw one dot above the line for each grain, at its length. Dots with the same length stack up. Then ask: where do most dots sit? How far do the dots spread? Does one dot stand alone? If it does, look for a cause. Was it a broken grain? Was it measured from the wrong end?",
      "say": "Do not rub out the lonely dot. First find out why it is there. What did you find?",
      "kid": "Draw the dot plot. Find where most dots sit and if one stands alone. Look into why.",
      "adult": false,
@@ -1612,8 +1621,8 @@
    "context": "In this activity you first run an unfair test of two paper aeroplanes and count the ways it was unfair. Then you mend the test, run it again and write an improvement.",
    "materials": [
     {
-     "item": "sheets of plain paper of the same size, cut from newspaper and from a notebook, 4 of each",
-     "qty": 8
+     "item": "sheets of plain paper of the same size, cut from newspaper and from a notebook, 5 of each",
+     "qty": 10
     },
     {
      "item": "a measuring tape or a ruler",
@@ -1662,10 +1671,10 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Fold two aeroplanes the same way, one from newspaper and one from notebook paper, each cut to the same size. Fold the tip back 1 centimetre. Stick a tape line on the floor. Then do the unfair test on purpose. Throw the newspaper plane as hard as you can from the line. Walk one big step beyond the line and throw the notebook plane gently. Throw each plane once. Measure how far each flew and write the numbers.",
+     "do": "Fold two aeroplanes the same way, one from newspaper and one from notebook paper. A grown-up cuts both sheets to the same size. The two planes can be used again in the fair test. Fold the tip back 1 centimetre. Stick a tape line on the floor. Then do the unfair test on purpose. Throw the newspaper plane as hard as you can from the line. Walk one big step beyond the line and throw the notebook plane gently. Throw each plane once. Measure how far each flew and write the numbers.",
      "say": "Which plane flew farther? Can you say that newspaper or notebook paper is better? Why not?",
      "kid": "Fold two planes. Throw one hard and one gently, from different places. Measure each flight.",
-     "adult": false,
+     "adult": true,
      "ask": [
       {
        "q": "List everything that was different between the two throws besides the paper.",
@@ -1690,9 +1699,9 @@
     {
      "id": "a3s3",
      "mins": 14,
-     "do": "Make four planes from each paper, all folded in the same way, and mark each plane N for newspaper or B for notebook. Put the eight planes in a bowl, or use a coin for each throw to choose N or B. Throw five planes of each kind in the order the chits give, always from the line and always gently. Measure from the line to where the nose of the plane first touches the floor, and write each distance in the table. Work out the average distance for each paper. Write one improvement for the test: the weak point, the change and how it helps.",
+     "do": "Make five planes from each paper, all folded in the same way. Mark each plane N for newspaper or B for notebook. Put all ten planes in a bowl. Draw one plane without looking and throw it from the line, always gently. Keep going until all ten are thrown. Measure from the line to where the nose of the plane first touches the floor, and write each distance in the table. Work out the average distance for each paper. Write one improvement for the test: the weak point, the change and how it helps.",
      "say": "How different are the five throws of the same paper? Is the gap between the papers bigger than the gap between throws of the same paper? What would you change in the test next time?",
-     "kid": "Throw five of each kind, in the order the chits give. Measure each flight. Work out the average. Write one improvement.",
+     "kid": "Make five planes of each kind. Draw them from a bowl and throw each one. Measure each flight. Work out the average. Write one improvement.",
      "adult": false,
      "parent": "Expect the throws of one paper to differ from each other, because hands are not exactly the same each time. If the two averages are close and the throws overlap a lot, the difference may be only chance. Do not say which paper is better until the numbers are in. If a plane hits a wall or turns, write the cause and throw again. One possible improvement is a launching ramp made from a book, because it gives every plane the same start.",
      "think": "Is there any way to make a paper plane test completely fair? What could never be controlled?"
@@ -1733,16 +1742,16 @@
      "qty": 3
     },
     {
-     "item": "a steel bowl for soaking",
-     "qty": 1
+     "item": "small bowls or cups for soaking, one for each kind of seed",
+     "qty": 3
     },
     {
      "item": "masking tape and a pen for labels",
      "qty": 1
     },
     {
-     "item": "a coin",
-     "qty": 1
+     "item": "three paper chits marked 1, 2 and 3, to choose the shelf",
+     "qty": 3
     },
     {
      "item": "a notebook and pencil for the table and the weather notes",
@@ -1758,7 +1767,7 @@
     {
      "day": 2,
      "mins": 25,
-     "what": "Drain the seeds. Fold a tissue on each dish and wet it. Spread the ten seeds of each kind on their dish. Cover. Toss a coin to choose which dish goes on which shelf. Write the weather."
+     "what": "Drain the seeds. Fold a tissue on each dish and wet it. Spread the ten seeds of each kind on their dish. Cover. Draw a chit to choose which dish goes where. Write the weather."
     },
     {
      "day": 3,
@@ -1809,7 +1818,7 @@
     {
      "id": "p1s1",
      "mins": 12,
-     "do": "In the evening, count ten moong seeds, ten methi seeds and ten mustard seeds. Put all three kinds in a steel bowl. Cover them with water, about 2 finger-widths above the seeds, so that every kind soaks for the same time. Soak them for about 8 hours. Write down what the weather is like today and how warm or cool the room feels.",
+     "do": "In the evening, count ten moong seeds, ten methi seeds and ten mustard seeds. Put each kind in its own small bowl or cup. Cover each with water, about 2 finger-widths above the seeds, so that every kind soaks for the same time. Soak them for about 8 hours. Write down what the weather is like today and how warm or cool the room feels.",
      "say": "Seeds are alive. Each one is a different someone. Why do we sow ten of each kind and not one? Which crop do you think will sprout first? Why do you think so?",
      "kid": "Count ten seeds of each kind. Put them in water for the night. Write the weather.",
      "adult": false,
@@ -1819,11 +1828,11 @@
     {
      "id": "p1s2",
      "mins": 25,
-     "do": "Drain the seeds. Fold a piece of kitchen tissue and lay it on each of three flat dishes. Wet each tissue with the same amount of water, about 2 tablespoons, so it is damp but has no pool of water. Use masking tape and a pen to label the dishes Moong, Methi and Mustard. Spread the ten seeds of each kind on their own dish, with a little space between them. Cover each dish with an upturned plate or bowl. Toss the coin to choose the shelf for each dish, in a warm place away from direct sun. Write the weather.",
-     "say": "Why do all three dishes need the same tissue and the same water? Why do we toss a coin for the place of each dish?",
-     "kid": "Wet the tissue. Spread the seeds. Cover the dishes. Toss a coin for each place.",
+     "do": "Drain the seeds. Fold a piece of kitchen tissue and lay it on each of three flat dishes. Wet each tissue with the same amount of water, about 2 tablespoons, so it is damp but has no pool of water. Use masking tape and a pen to label the dishes Moong, Methi and Mustard. Spread the ten seeds of each kind on their own dish, with a little space between them. Cover each dish with an upturned plate or bowl. Draw chits marked 1, 2 and 3 to choose the place of each dish, in a warm place away from direct sun. Write the weather.",
+     "say": "Why do all three dishes need the same tissue and the same water? Why do we draw chits for the place of each dish?",
+     "kid": "Wet the tissue. Spread the seeds. Cover the dishes. Draw a chit for each place.",
      "adult": false,
-     "parent": "Keep the three dishes side by side on shelves at about the same height, so that they get the same room. Do not put them near a fan or a fridge motor. Tissue that is too wet makes seeds rot, and tissue that dries out stops them. Damp, not dripping, is right."
+     "parent": "Keep the three dishes side by side on shelves at about the same height, so that they get the same room. If you have only one shelf, set the dishes side by side and draw chits for their order from left to right. Do not put them near a fan or a fridge motor. In hot dry weather the tissue dries fast, so rinse it twice a day. Tissue that is too wet makes seeds rot, and tissue that dries out stops them. Damp, not dripping, is right."
     },
     {
      "id": "p1s3",
@@ -1841,7 +1850,7 @@
      "say": "What do you notice about the seeds that have not sprouted? Do they look different from the ones that have?",
      "kid": "Rinse and drain. Write what you notice.",
      "adult": false,
-     "parent": "Do not count today. Keep the same time of day for every rinse and count."
+     "parent": "Do not count today. Keep the same time of day for every rinse and count. If you miss a day, rinse as soon as you remember. Never skip a count: count a day late and write 'counted a day late' beside the number."
     },
     {
      "id": "p1s5",
@@ -1864,7 +1873,7 @@
     {
      "id": "p1s7",
      "mins": 20,
-     "do": "On day 7, make the third count. Work out the percent: 10 seeds is 100 percent, so each seed is 10 percent. Draw a bar chart for day 7 with the three crops along the bottom and the number sprouted up the side, from 0 to 10. Draw a line graph with days along the bottom and the number sprouted up the side, one line for each crop. Write down every cause that could explain the counts, such as old seeds, cold, too wet, too dry, a different packet, a seed sown too thick. For each, write how you would test it. Write an honest conclusion that says only what you found, in your home, in this week.",
+     "do": "On day 7, make the third count. Work out the percent: 10 seeds is 100 percent, so each seed is 10 percent. Draw a bar chart for day 7. Put the three crops along the bottom and the number sprouted up the side, from 0 to 10. Draw a line graph with days along the bottom and the number sprouted up the side, one line for each crop. Write down every cause that could explain the counts. Some are old seeds, cold, too wet, too dry, a different packet and seeds sown too thick. For each, write how you would test it. Write an honest conclusion that says only what you found, in your home, in this week.",
      "say": "Are all the crops equal? Before you blame one crop, what else could explain a low count? What would you test next?",
      "kid": "Count a third time. Draw the bar chart and the line graph. List what could explain the counts. Write an honest conclusion.",
      "adult": false,
@@ -1954,7 +1963,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Try a surprising fix. Lay a clear plastic strip beside the wet strip and draw a millimetre line on the plastic with a marker, using a ruler. Or photograph each strip with the ruler beside it, from the front at the same distance. Let each reader measure the photograph on screen on their own. Or ask a helper to cover the labels so neither reader knows which strip is which. Repeat on three new strips and write the gaps.",
+     "do": "Try a surprising fix. Lay a clear plastic strip beside the wet strip. Draw millimetre lines on the plastic with a marker, using a ruler. Or photograph each strip with the ruler beside it, from the front at the same distance. Let each reader measure the photograph on screen on their own. Or ask a helper to cover the labels so neither reader knows which strip is which. Repeat on three new strips and write the gaps.",
      "say": "Which of the surprising fixes gave the smallest gaps? Which kept the readers from guessing what you hoped for?",
      "kid": "Try the see-through ruler or the photograph. Write the new gaps.",
      "adult": false,
@@ -2407,7 +2416,7 @@
    "items": [
     {
      "t": "count",
-     "p": "A seedling is 4 cm on day 3 and 8 cm on day 7, growing steadily. How tall is she on day 5?",
+     "p": "A seedling grows steadily, 4 cm on day 3 and 8 cm on day 7. How tall is she on day 5?",
      "a": "6",
      "why": "Day 5 is halfway between day 3 and day 7, so the height is halfway between 4 and 8, which is 6. This is a safe reading, because measured points lie on both sides.",
      "outcome": 3
@@ -2561,8 +2570,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw the set-up for a test of how the number of coins changes how long a paper boat floats. Label what stays the same.",
-     "a": "A side view of a bowl of water with a paper boat and coins in it. Labels such as 'same bowl', 'same paper and size', 'same amount of water', 'number of coins: 0, 2, 4, 6, 8' and a clock for the time.",
+     "p": "Draw the set-up for a test of how coins change how long a paper boat floats. Label what stays the same.",
+     "a": "A side view of a bowl of water with a paper boat and coins in it. Labels such as 'same bowl', 'same paper and size' and 'same amount of water'. Also 'number of coins: 0, 2, 4, 6, 8' and a clock for the time.",
      "why": "The diagram records what the numbers cannot: what was kept the same and how the test was set up.",
      "outcome": 0
     },
@@ -2710,13 +2719,13 @@
       }
      ],
      "ask": "Which questions suit a fair test, and which do not?",
-     "a": "Answers vary. A strong answer says fair tests suit questions of the shape 'does changing this affect that?', while questions about the past or about right and wrong need other ways of knowing.",
+     "a": "Answers vary. A strong answer says fair tests suit a question such as: does changing this affect that? Questions about the past, or about right and wrong, need other ways.",
      "why": "Both views are right for their own kind of question. Knowing which kind you have is part of doing science well.",
      "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "A seed company's own test says its new seed is best. What would you most want to know?",
+     "p": "The company selling a new seed ran the test and says the seed is best. What would you most want to know?",
      "opts": [
       "How big the company is",
       "Who chose the plots, and did the counters know the labels?",
@@ -2742,9 +2751,9 @@
     },
     {
      "t": "write",
-     "p": "You time a run with your own finger on a stopwatch. Name the weak point, the change and how it helps.",
+     "p": "You tested one strip of each of three papers. Name the weak point, the change and how it helps.",
      "lines": 3,
-     "a": "The weak point: my finger is late or early by a different amount each time. The change: film the run and count frames. How it helps: the phone records the moment evenly, so my finger does not matter.",
+     "a": "The weak point: one strip of each paper can be a fluke, and I cannot see the spread. The change: test three strips of each paper and use the average. How it helps: one odd strip then moves the average less, and the three readings show the spread.",
      "why": "A full improvement has three parts: the weak point, the change and how the change helps.",
      "outcome": 5
     },
@@ -2793,7 +2802,7 @@
   },
   {
    "t": "mcq",
-   "p": "Meena finishes a test with three numbers on a scrap and cannot tell which try each came from. What would have prevented this?",
+   "p": "Meena has three numbers on a scrap and cannot tell which try each came from. What would have prevented this?",
    "opts": [
     "A table drawn before the test, with a column for each try",
     "A bigger pencil",
@@ -2813,6 +2822,18 @@
    ],
    "a": 2,
    "why": "Writing the unit once in the heading keeps every box a clean number, and everyone reads them the same way. If a unit is not written, a reader may not know whether a number means centimetres or millimetres.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which detail belongs on a diagram of the set-up, and not in the results table?",
+   "opts": [
+    "The strip is 2 cm wide and dips 1 cm into the water",
+    "The height of the wet edge at 4 minutes",
+    "The average of three strips"
+   ],
+   "a": 0,
+   "why": "A diagram records how the test was set up: sizes, positions and what stayed the same. The table holds the measured numbers and the average. Without the diagram, a reader could not repeat the test.",
    "outcome": 1
   },
   {
@@ -2853,6 +2874,18 @@
   },
   {
    "t": "mcq",
+   "p": "Eight strips of one paper are tested. Which picture shows every result and the spread?",
+   "opts": [
+    "A bar chart of one average",
+    "A dot plot with one dot for each strip",
+    "A line graph joining the strips in order"
+   ],
+   "a": 1,
+   "why": "A dot plot shows every measurement, so you can see where most sit, how far they spread and if one stands alone. An average hides the spread. The strips have no order on a scale, so a line would claim something false.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
    "p": "A line graph of a seedling stops at day 8. Why is reading its height at day 30 risky?",
    "opts": [
     "Nothing measured shows what happens after day 8",
@@ -2877,7 +2910,7 @@
   },
   {
    "t": "mcq",
-   "p": "Kiran tests which of two stickers lasts longer on a steel bottle. He rinses one bottle daily and never rinses the other. What is unfair?",
+   "p": "Kiran compares two stickers on steel bottles. He rinses one bottle daily and never rinses the other. What is unfair?",
    "opts": [
     "Using two bottles",
     "Using steel bottles",
@@ -2961,7 +2994,7 @@
   },
   {
    "t": "mcq",
-   "p": "Neha sows mustard and moong on the same day. 9 of 10 moong sprout and 2 of 10 mustard sprout. What should she check before blaming mustard?",
+   "p": "Neha sows mustard and moong. 9 of 10 moong sprout but only 2 of 10 mustard. What should she check before blaming mustard?",
    "opts": [
     "Whether moong seeds are bigger than mustard seeds",
     "Nothing, because the counts are clear",
@@ -3097,8 +3130,8 @@
    "a": "'What else I noticed: the cat is very sure she is a control variable.'"
   },
   {
-   "j": "Why did the fair test refuse to share its secret?",
-   "a": "Because it only changed one thing, and it was already tired of explaining."
+   "j": "Why was the newspaper strip such a good student?",
+   "a": "It soaked up everything it was told, and then it asked for the news again."
   },
   {
    "j": "Why was the graph's scale so grumpy?",
@@ -3359,7 +3392,7 @@
    "used_in": [
     "e2"
    ],
-   "plan": "A small rubber ball or a round torch cell with its lid closed. Keep marbles away from under-5s."
+   "plan": "A small rubber ball also works. Keep marbles away from under-5s."
   },
   {
    "id": "b-tape-masking",

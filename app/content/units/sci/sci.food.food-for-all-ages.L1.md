@@ -46,6 +46,7 @@
 - **Langar**: A free meal in a Sikh gurdwara, where everyone sits in the same row and eats the same food. *e.g.* At a langar, people of every kind sit side by side to eat dal and roti.
 - **Emergency**: A time when someone needs help at once, because they are badly hurt or in danger. *e.g.* A person who cannot cough, speak or breathe after eating is an emergency, and a grown-up calls 112.
 - **Pressure cooker**: A pot with a tight lid that traps steam, so that food cooks soft much faster. *e.g.* A pressure cooker makes hard beans soft in minutes.
+- **Fossil**: A bone, shell or footprint of a living being from very long ago, which has turned to stone or been kept in rock. *e.g.* Scientists measure the teeth in a fossil jaw to see what the being ate.
 
 ## Explanations
 ### Every body needs food, and each age gives food a different job · *defined*
@@ -58,7 +59,7 @@ A baby's main job is to grow. A baby weighs twice as much at about five months a
 ### A new baby's only food is milk · *defined*
 **Definition:** For about the first six months, milk is all the food and drink that a baby needs.
 
-A new baby has no teeth. A new baby can suck and swallow, and cannot yet chew or sit up. So a new baby's food has to be a drink. Many babies drink breastmilk at the breast. Some drink breastmilk from a cup or a bottle. Some drink milk given by another mother. Some drink infant formula, which is a milk powder made specially for babies. Each of these babies is being fed and cared for. A baby's milk holds water, sugar, fat and building material in the amounts that a baby needs. Ordinary cow's milk, tea or biscuits cannot take its place for a small baby.
+A new baby has no teeth. A new baby can suck and swallow, and cannot yet chew or sit up. So a new baby's food has to be a drink. Many babies drink breastmilk at the breast. Some drink breastmilk from a cup or a bottle. Some drink milk given by another mother. Some drink infant formula, which is a milk powder made specially for babies. Each of these babies is being fed and cared for. A baby's milk holds water, sugar, fat and building material in the amounts that a baby needs. Ordinary cow's milk, tea or biscuits cannot take the place of milk for a small baby.
 - e.g. A new baby's stomach is very small, so a new baby drinks a little milk many times in a day and a night.
 - e.g. A hospital can store milk given by mothers for babies who need it. Dr Armida Fernandez started a milk bank of this kind at Sion Hospital in Mumbai in 1989.
 - e.g. Formula must be mixed with clean, boiled water in the exact amounts on the tin. A grown-up does this.
@@ -78,7 +79,7 @@ At about six months a baby can sit with help, hold the head steady and reach for
 
 Your front teeth cut, like scissors. Your back teeth grind, like two stones. While you chew, your mouth makes spit, and the spit wets the food. A dry lump would stick in the throat. A small, wet, soft ball slides down. A baby is born with no teeth showing. By about three years, a child has 20 milk teeth. From about six years, the milk teeth loosen and fall out one by one, and bigger teeth grow in their place. A grown-up can have up to 32. Some older people keep every tooth, and some have lost many.
 - e.g. Try to swallow a bite of dry rusk at once, and you cannot. Your mouth makes you chew and wet the rusk first.
-- e.g. A cow chews her food, swallows, brings it back up and chews again, for many hours each day.
+- e.g. A cow chews her food, swallows, brings the food back up and chews again, for many hours each day.
 - e.g. A hen has no teeth. She swallows small stones, and a strong muscle bag in her body, called the gizzard, grinds the grain against them.
 - e.g. A person who has lost teeth may wear a made set, called dentures.
 ### Cooking, grinding and mashing do part of the chewing before food reaches the mouth · *defined*
@@ -125,7 +126,7 @@ A small child's windpipe is about as wide as a drinking straw. A whole grape, a 
 ### Being fed is care, at every age · *defined*
 **Definition:** Feeding means giving food to someone who cannot yet, or cannot now, feed themselves.
 
-Every person alive was fed by someone for their first years. A baby is fed. A small child learns to feed themselves over about two messy years. After that, most people feed themselves most of the time. But at any age a person may need to be fed again: someone who is ill, someone with a broken arm, someone whose hands or muscles work differently, someone who is very old. Some people take their food through a thin tube. Being fed does not make anyone a baby. A good helper asks first, sits at the same height, gives small spoonfuls and lets the person set the speed.
+Every person alive was fed by someone for their first years. A baby is fed. A small child learns to feed themselves over about two messy years. After that, most people feed themselves most of the time. But at any age a person may need to be fed again. It may be someone who is ill, or someone with a broken arm. It may be someone whose hands or muscles work differently, or someone who is very old. Some people take their food through a thin tube. Being fed does not make anyone a baby. A good helper asks first, sits at the same height, gives small spoonfuls and lets the person set the speed.
 - e.g. Crow parents carry food to their chicks for weeks after the chicks hatch.
 - e.g. Pigeon parents, both the mother and the father, make a soft food in their throats and feed it to their chicks.
 - e.g. Worker ants and honeybees pass food to each other mouth to mouth.
@@ -140,7 +141,7 @@ Some families eat with their hands, some with spoons and some with chopsticks. S
 - e.g. Rice left in water overnight is a breakfast in Tamil Nadu, Odisha, Bengal and Assam. It costs little and feeds well.
 - e.g. Ragi balls with a thin curry are a full meal in the south of Karnataka.
 - e.g. Roasted gram flour mixed with water, called sattu, is a filling drink in Bihar and Jharkhand.
-- **The National Institute of Nutrition in Hyderabad:** Its guidelines for Indians ask for variety: a grain or millet, a dal or other building food, vegetables, fruit, and some milk or curd where a family uses them. Many different plates meet this.
+- **The National Institute of Nutrition in Hyderabad:** Its guidelines for Indians ask for variety. They name a grain or millet, a dal or other building food, vegetables and fruit, and some milk or curd where a family uses them. Many different plates meet this.
 - **Families who keep food customs, such as Jain families and families who fast on certain days:** Food is more than fuel. What a family eats and avoids carries their care for other living beings, their memories and their beliefs.
 - **People who have a food allergy, or who cannot digest milk:** A food that builds one body can make another body ill. Many grown-ups across the world cannot digest the sugar in milk. So even 'good food' is not good for everyone.
 ### Each region of India has everyday foods of its own, because each grows different crops · *defined*
@@ -164,40 +165,40 @@ A baby is born liking sweet tastes. Milk is sweet. A baby is also born disliking
 ### One pot can feed every age, and a shared meal joins people · *defined*
 **Definition:** A shared meal is food from the same cooking, eaten together.
 
-The same pot of rice and dal can suit every mouth at the meal. For a baby, a grown-up mashes it smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer. People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food. People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that.
+The same pot of rice and dal can suit every mouth at the meal. For a baby, a grown-up mashes the food smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer. People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food. People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that.
 - e.g. In a Sikh langar, everyone sits in the same row and eats the same food, whoever they are.
-- e.g. Tamil Nadu began giving free school lunches to many children in 1956, and other states followed.
-- e.g. At an anganwadi, women workers cook for small children and for mothers every day.
+- e.g. In the 1950s Tamil Nadu began giving school lunches to children, and other states followed.
+- e.g. At an anganwadi, a village or neighbourhood centre, workers serve cooked food to small children and to expecting and new mothers.
 - e.g. At an Onam sadya in Kerala, neighbours sit side by side to eat from banana leaves.
 - **The Sikh practice of langar, begun by Guru Nanak about 500 years ago:** Eating the same food while sitting in the same row shows that no person is higher or lower than another.
 - **People who find shared meals hard, such as some autistic people:** The noise, smells and talk of a big meal can be too much. Eating quietly apart is also a good way to eat, and takes nothing away from caring for each other.
 
 ## Mostly agreed
 - A body gets more energy from food that has been cooked or pounded than from the same food raw and whole. *How we know:* In 2011 Rachel Carmody and her team at Harvard University fed mice either raw or cooked sweet potato and meat, whole or pounded, in equal amounts. The mice on cooked food gained more weight than the mice on raw food. Pounding helped too, though less than cooking.
-- A child often needs to taste a new food many times before coming to like it. *How we know:* In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again, with no forcing. Most children accepted a food only after about eight to ten or more small tastes on different days.
+- A child often needs to taste a new food many times before coming to like it. *How we know:* In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again. Nobody forced them. Most children came to accept a food only after about eight to ten small tastes, or more, on different days.
 - On the first day of life, a baby's stomach holds only about a teaspoon of milk at a time. *How we know:* Measurements of how much newborn babies drink at each feed show a few millilitres on the first day, rising quickly over the first week. This is why a new baby feeds little and often, by day and by night.
 
 ## How we found out
-**Julie Mennella, Coren Jagnow and Gary Beauchamp, 2001.** For a long time, many doctors and families thought that a baby meets the taste of food with the first spoonful. It seemed obvious. A baby in the womb eats nothing, and a new baby drinks only milk. In 2001 Julie Mennella and her team at the Monell Chemical Senses Center in Philadelphia, in the United States of America, tested this. About 45 women who were expecting babies joined. One group drank carrot juice on several days a week in the last months before the birth. A second group drank carrot juice in the first two months of breastfeeding. A third group drank only water. Months later, each baby was offered plain cereal and cereal made with carrot juice. The babies were filmed, and people who did not know the groups studied their faces. Babies whose mothers had drunk carrot juice made fewer unhappy faces at the carrot cereal. So the flavours of a mother's food reach her baby through the water in the womb and through breastmilk. Babies who drink formula learn the same family flavours a little later, from their first foods.  
+**Julie Mennella, Coren Jagnow and Gary Beauchamp, 2001.** For a long time, many doctors and families thought that a baby meets the taste of food with the first spoonful. It seemed obvious. A baby in the womb eats nothing, and a new baby drinks only milk. In 2001 Julie Mennella and her team at the Monell Chemical Senses Center in Philadelphia, in the United States of America, tested this. About 45 women who were expecting babies joined. One group drank carrot juice on several days a week in the last months before the birth. A second group drank carrot juice in the first two months of breastfeeding. A third group drank only water. Months later, each baby was offered plain cereal and cereal made with carrot juice. The babies were filmed, and people who did not know the groups studied their faces. Babies whose mothers had drunk carrot juice made fewer unhappy faces at the carrot cereal. So the flavours of a mother's food reach her baby through the water in the womb and through breastmilk. Babies who drink formula may learn the same family flavours a little later, from their first foods.  
 *What people believed before:* A baby first meets the taste of food with the first spoonful.
 
 ## Challenging perspectives
 - **Humans began to cook nearly two million years ago, and cooking changed the human body.** (Richard Wrangham, in his book 'Catching Fire' of 2009; *debated*)  
   For: Humans have small teeth, small jaws and a short gut compared with chimpanzees, who spend about six hours a day chewing raw food. These changes appear in fossil bones of about 1.8 million years ago. Cooked food would explain them.  
   Against: Archaeologists who dig up old fireplaces find sure signs of fire only much later. The oldest strong signs are about one million years old, and regular hearths are younger still. Without older fireplaces, many of them doubt the early date.
-- **Babies should feed themselves soft pieces of food from the start, with no spoon-feeding of mash.** (Gill Rapley, a British health visitor, who named this 'baby-led weaning' in the 2000s; *debated*)  
-  For: Babies who pick up their own food practise chewing early and stop when they are full. A trial in New Zealand, reported in 2017, found no more choking in such babies when the parents had been taught which food shapes are safe.  
-  Against: Many children's doctors worry that babies may get too little iron-rich food this way, and that not every family is taught the safe shapes. Spoon-fed mash has fed babies well in countless homes. Many families now do some of each.
-- **Keeping babies away from groundnuts for their first three years prevents groundnut allergy.** (The American Academy of Pediatrics, in its advice of the year 2000; *rejected*)  
-  For: It seemed sensible. If a food can cause an allergy, keep the food away while the baby is small.  
-  Against: In 2015 Gideon Lack and his team in London reported a trial with more than 600 babies who were at high risk of allergy. Babies given smooth groundnut food from their first year had far fewer groundnut allergies at five years than babies kept away from it. The advice was changed. Whole nuts remain a choking risk, and a doctor guides the family of a baby at risk.
+- **Raw food is healthier than cooked food.** (Many people who follow raw-food diets, and some writers on food; *debated*)  
+  For: Cooking in water washes some vitamins, such as vitamin C, out of vegetables into the water. A raw salad or a raw fruit keeps all of them.  
+  Against: Cooking makes some goodness easier for the body to take up. The orange colour in carrots, for example, is taken up better from cooked carrot. Cooking also kills germs, and the mice in Rachel Carmody's study gained more from cooked food. Most doctors advise a mix of raw and cooked food.
+- **A child should always finish everything on the plate.** (Many families, cooks and schools in many countries, who care about wasted food and the work of the farmer and the cook; *debated*)  
+  For: Food is the work of many people, and throwing it away is a loss. A child who learns this learns to take only what they can eat.  
+  Against: In the 1980s Leann Birch and her team in the United States of America studied small children. Children who were often told to clean up their plates tended to get worse at stopping when full. Many doctors now advise small servings and a second helping if the child asks. They advise no pushing.
 
 ## Roots
 You have learnt what babies, children and older people eat, and who feeds whom. Now we ask what chewing and feeding tell us about ourselves and the world.
 
 **Deep truth.** In the Chew Count Test, a piece of raw carrot needed many chews, and a piece of cooked carrot needed only a few. The heat of cooking had done part of the chewing before the carrot reached your mouth. A grinding stone and a mashing spoon do the same work. A baby with no teeth can eat because other hands have chewed first. So part of your eating has always been done outside your body, by others.  
 *Habit it breaks:* We say 'I ate my food' as if eating begins at my own lips and is done by me alone. That way of speaking draws a line around one body and hides the fire, the stone and the hands that worked before the first bite.  
-*Evidence:* The same carrot, cut to the same size, took far fewer chews after cooking than when raw. Nothing about your teeth had changed between the two bites.
+*Evidence:* The same carrot, cut to the same size, took fewer chews after cooking than when raw. Nothing about your teeth had changed between the two bites.
 
 - *who am i:* Your body was built from thousands of meals that other people made soft enough for you. Their work is in your bones and teeth today. You are also becoming someone who can make food ready for another person.
 - *what is life:* A living being cannot eat alone for a whole life. A calf, a crow chick and a human baby are all fed by others first. Life is passed along by feeding, from the ones who can to the ones who cannot yet.
@@ -206,8 +207,8 @@ You have learnt what babies, children and older people eat, and who feeds whom. 
 The Chew Count Test shows that chewing can be done by heat and stone as well as by teeth. So the work of eating is spread over many hands and many hours, and only the last part happens in your mouth. A baby, a child with a gap and an old person without teeth differ only in how much of that work others do for them. Your eating joins you to all of those others. Consciousness is the one ground from which the feeder, the food and the one who is fed arise. Many scientists explain feeding without this last step, and their view is given below.
 
 - **Taittiriya Upanishad 3.2:** The student Bhrigu thought deeply and understood that food is Brahman, the ground of everything. From food all beings are born. By food they live. Into food they pass when they die. (Science agrees with the plain part of this. Every body is built from food, and in the end becomes food for other living beings. The sage's further step, that food is the ground of all, is a teaching and not a measurement.)
-- **Thiruvalluvar, Thirukkural, kural 322:** To share your food with others and to protect the many kinds of living beings is the highest of all the good ways that the wise have gathered. (This lesson found that nobody's eating is done alone. Thiruvalluvar turns that fact into a way to live: since you were fed by sharing, share.)
-- **Thich Nhat Hanh, a Buddhist teacher from Vietnam, in 'The Heart of Understanding', 1988:** Look deeply at one sheet of paper and you can see the cloud, the rain, the tree and the woodcutter in it. Nothing exists by itself alone. He called this interbeing. (A spoonful of mashed rice can be looked at in the same way. The rain, the farmer, the fire and the hand that mashed are all in it.)
+- **Thiruvalluvar, Thirukkural, kural 322:** To share your food with others is good. So is protecting the many kinds of living beings. The wise rank these as the highest of all the good ways. (This lesson found that nobody's eating is done alone. Thiruvalluvar turns that fact into a way to live: since you were fed by sharing, share.)
+- **Thich Nhat Hanh, a Buddhist teacher from Vietnam, in 'The Heart of Understanding', 1988:** Look deeply at one sheet of paper and you can see the cloud, the rain, the tree and the woodcutter in the paper. Nothing exists by itself alone. He called this interbeing. (A spoonful of mashed rice can be looked at in the same way. The rain, the farmer, the fire and the hand that mashed are all in it.)
 - Science (settled): Every bit of material in your body arrived as food, drink or air.
 - Science (idea): Human children have long been raised and fed by many carers, and this sharing may have shaped the human mind. Sarah Blaffer Hrdy argued this in 2009.
 - Other view, Biologists who follow William Hamilton (1964) and Richard Dawkins ('The Selfish Gene', 1976): Parents feed their young because genes that lead to feeding are copied into the next generation. Feeding is a result of this copying. On this view each body is a separate carrier of genes, and no oneness is needed to explain a shared meal.
@@ -283,7 +284,7 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 ### g1 · Ready for Every Mouth: a card game with 6 mouth cards and 18 food cards (20 min)
 - **rules:** Lay the 6 mouth cards face up in a row. Shuffle the 18 food cards and put them face down in a pile.; Players take turns. On your turn, turn over the top food card and read it out loud.; Choose the mouth card that you think the food suits best. Put the food card next to it. Say how the food must be made ready, for example mashed, cut, soaked or left as it is.; The other players say if they agree. If everyone agrees, you keep the card and score 1 point.; If someone disagrees, they say which mouth they would choose, and why. If the group thinks both answers are worth defending, both players score 1 point. If not, the card goes back to the bottom of the pile.; Honey is never given to a baby under one year. So a honey card must not be placed beside the baby's mouth card. Any player who sees this can say so.; No one is ever told that a food is bad. Say what to do to make a food safe for each mouth.; The game ends when the pile is finished. A card that went to the bottom of the pile is played one more time. Then it is set aside if the group still cannot agree. The player with the most points wins. Players with the same points all win.; Playing alone: place each card by yourself and say why. Count how many you can place correctly, and play again to beat your score.; With 2, 3 or 4 players, every food card is played, because the pile is turned over one card at a time.
 - **Printable cards: 6 mouth cards:** Mouth card 1: A baby of 7 months with two tiny teeth, who is fed by a grown-up.; Mouth card 2: A child of 6 with a wobbly front tooth and a gap.; Mouth card 3: A child of 7 with a sore throat today.; Mouth card 4: A person of 80 who has only a few teeth.; Mouth card 5: A person of 80 who has all their teeth and loves crunchy food.; Mouth card 6: A person with a broken arm, who needs to be fed today and chooses what to eat.
-- **Printable cards: 18 food cards:** Food card 1: Boiled rice and dal. Mash it smooth for a mouth with few teeth, or eat as it is.; Food card 2: A ripe banana. Soft. Mash it for the smallest mouth.; Food card 3: Thin ragi porridge. Soft and easy to swallow. Suits many mouths.; Food card 4: A soft idli with sambar. Soft already. Mash it with the sambar for the smallest mouth.; Food card 5: Curd rice. Soft and moist. Suits many mouths.; Food card 6: Whole groundnuts. Hard and round. Keep for mouths that chew well, and never for a baby or a small child.; Food card 7: Whole grapes. Round and slippery. Cut into four long pieces for small children.; Food card 8: A crunchy murukku. Hard. Good for a mouth with all its teeth.; Food card 9: A piece of sugarcane. Tough. Chew it and spit out the fibre, for mouths that chew well.; Food card 10: Soft egg bhurji. Soft and full of building food. Suits many mouths.; Food card 11: Boiled dal. Soft and runny. Pour it over rice to make it wetter.; Food card 12: A raw carrot. Hard. Cook it soft or grate it fine for few teeth, or cut it thin for a mouth that chews well.; Food card 13: Well-cooked vegetables. Soft. Mash them if the mouth has few teeth.; Food card 14: A tumbler of buttermilk. A drink for a mouth that feels thirst less. Never for a baby under six months.; Food card 15: Honey. Never for a baby under one year, not even a taste. Fine for older mouths.; Food card 16: Whole popcorn. Hard bits. Keep for mouths that chew well, and never for small children.; Food card 17: A soft chapati. Tear it into small pieces. Dip it in dal for a mouth with few teeth.; Food card 18: A lychee with a seed. Take the seed out, and cut the fruit for a small child.
+- **Printable cards: 18 food cards:** Food card 1: Boiled rice and dal. Mash it smooth for a mouth with few teeth, or eat as it is.; Food card 2: A ripe banana. Soft. Mash it for the smallest mouth.; Food card 3: Thin ragi porridge. Soft and easy to swallow. Suits many mouths.; Food card 4: A soft idli with sambar. Soft already. Mash it with the sambar for the smallest mouth.; Food card 5: Curd rice. Soft and moist. Suits many mouths.; Food card 6: Whole groundnuts. Hard and round. Keep for mouths that chew well, and never for a baby or a small child.; Food card 7: Whole grapes. Round and slippery. Cut into four long pieces for small children.; Food card 8: A crunchy murukku. Hard. Good for a mouth with all its teeth.; Food card 9: A piece of sugarcane. Tough. Chew it and spit out the fibre, for mouths that chew well.; Food card 10: Soft egg bhurji. Soft and full of building food. Suits many mouths.; Food card 11: Boiled dal. Soft and runny. Pour it over rice to make it wetter.; Food card 12: A raw carrot. Hard. Cook it soft or grate it fine for few teeth. For a mouth that chews well, cut it thin, with a grown-up beside a child.; Food card 13: Well-cooked vegetables. Soft. Mash them if the mouth has few teeth.; Food card 14: A tumbler of buttermilk. A drink for a mouth that feels thirst less. Never for a baby under six months.; Food card 15: Honey. Never for a baby under one year, not even a taste. Fine for older mouths.; Food card 16: Whole popcorn. Hard bits. Keep for mouths that chew well, and never for small children.; Food card 17: A soft chapati. Tear it into small pieces. Dip it in dal for a mouth with few teeth.; Food card 18: A lychee with a seed. Take the seed out, and cut the fruit for a small child.
 - **Printable score sheet: Score sheet, to copy by hand: a row for each player with a box for each card kept:** Player name and 18 small boxes to colour in, one for each food card kept.; Total cards kept for each player.
 - **g1s1 (6 min) · grown-up needed**  
   *Parent does:* Cut out the 24 cards, or copy them by hand onto small pieces of paper. A grown-up does the cutting. Read the six mouth cards together, and say that every mouth is welcome. Lay them in a row.  
@@ -306,11 +307,11 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 - **question:** A raw piece of carrot and a cooked piece of carrot are cut to the same size. Does each need the same number of chews before it is ready to swallow?
 - **predict:** Before you start, guess. Which piece will need more chews, raw or cooked? Say why you think so.
 - **fair test:** The carrot, the size of the pieces and the person who chews stay the same. The same person sits and chews each piece in the same way, until it is ready to swallow. Only one thing changes: raw or cooked. You test three pieces of each, because one try can be a fluke.
-- **safety:** A grown-up sits with the child for the whole test. Sit down to eat, and do not talk, laugh or walk while chewing. The pieces are thin and small. Nobody is made to eat anything. A child who would rather not swallow can spit into a tissue. A grown-up cuts the carrot with a knife. Wash hands with soap before and after.
+- **safety:** A grown-up sits with the child for the whole test. Sit down to eat, and do not talk, laugh or walk while chewing. The pieces are thin and small. Nobody is made to eat anything. A child who would rather not swallow can spit into a tissue. A grown-up cuts the carrot with a knife. Raw carrot is hard, so only a child who chews well does this test, and never a child under five. A child with a very wobbly tooth chews on the other side. Wash hands with soap before and after.
 - **record:** Write the number of chews for each of the three raw pieces and the three cooked pieces. Circle the bigger number in each pair of tries. Then say what you thought, what you saw and why.
 - **results table:** Piece | Raw carrot: number of chews | Cooked carrot: number of chews
 - **s1 (6 min) · grown-up needed**  
-  *Parent does:* Wash hands with soap, for the child and for you. Cut thin pieces from the raw carrot, about as wide as a thumbnail and as thick as two coins. Cut matching pieces from the cooked carrot. Put three raw pieces in one katori and three cooked pieces in another. Draw the table with three rows.  
+  *Parent does:* Wash hands with soap, for the child and for you. Cut thin pieces from the raw carrot, about as wide as a thumbnail and as thin as one coin. Cut matching pieces from the cooked carrot. Put three raw pieces in one katori and three cooked pieces in another. Draw the table with three rows.  
   *Parent says:* Today we will count chews. First, we wash our hands. Then I will cut the carrot into thin matching pieces.  
   *Child mode:* Wash your hands with soap. Look at the raw pieces and the cooked pieces. Are they the same size?
   - Note: Cook the carrot earlier in the day, whole, until a fork goes in easily. Cool it fully before the test. Cooked carrot from the day's meal also works. Cut it only after it has cooled, and do not use salt or spice. The cutting is for a grown-up. If your child dislikes carrot, use the roti backup in step s5.
@@ -325,15 +326,15 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
   *Parent says:* Chew the piece until it is soft and ready to swallow. Then nod to me. I will count.  
   *Child mode:* Sit and chew a raw piece. Do not talk. Nod when it is ready to swallow.
   - Ask: How did the raw carrot feel to chew? (good: It was hard and took a long time.; It crunched, and my jaw got tired.)
-  - Note: Expect about 15 to 30 chews for each raw piece. Stop at once if your child coughs or looks upset, and let them rest.
+  - Note: Counts differ from child to child. A thin raw piece may need about 10 to 30 chews. Stop at once if your child coughs or looks upset, and let them rest. Rest a minute before the cooked pieces, so that a tired jaw does not change the result.
 - **s4 (4 min)**  
   *Parent does:* Do the same with the three cooked pieces. Count the chews, and write the numbers.  
   *Parent says:* Now the cooked pieces. Chew until ready to swallow, and I will count again.  
   *Child mode:* Sit and chew a cooked piece. Nod when it is ready.
   - Ask: Was the cooked carrot easier to chew? (good: Yes. It was soft and took only a few chews.; It nearly squashed on my tongue.)
-  - Note: Expect about 3 to 10 chews for each cooked piece. If the raw piece needed fewer chews than the cooked one, check the sizes. Check too that the cooked piece was fully cooked.
+  - Note: A cooked piece may need about 3 to 10 chews. What matters is that raw needs clearly more than cooked. If the raw piece needed fewer chews than the cooked one, check the sizes. Check too that the cooked piece was fully cooked.
 - **s5 (3 min)**  
-  *Parent does:* Look at the table together. Circle the bigger number in each pair. Say that the cooking did part of the chewing before the carrot ever reached the mouth. If your child did not want to try carrot, do the roti backup. Use a thin strip of dry roti or toast, and a strip soaked for two minutes in warm dal or milk. Count the chews for each, in the same way.  
+  *Parent does:* Look at the table together. Circle the bigger number in each pair. Say that the cooking did part of the chewing before the carrot ever reached the mouth. If your child did not want to try carrot, do the roti backup. Use a thin strip of dry roti or toast, and a strip soaked for two minutes in lukewarm dal or milk. Count the chews for each, in the same way.  
   *Parent says:* Look at the numbers. Which needs fewer chews? What do you think the cooking did to the carrot?  
   *Child mode:* Circle the bigger number in each row.
   - Check: Which one needed fewer chews? → **The cooked carrot**
@@ -385,12 +386,12 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 ### a3 · Who cooked my lunch before I did? A food chain drawing (20 min)
 - **record:** Keep the drawing. Count the helpers and write the number at the top.
 - **a3s1 (5 min)**  
-  *Parent does:* Choose one meal that your child has eaten recently or likes, such as rice and dal, idli and chutney, or roti and sabzi. Ask your child to draw the plate at the right side of a big sheet of paper.  
+  *Parent does:* Choose one meal that your child has eaten recently or likes. It could be rice and dal, idli and chutney, or roti and sabzi. Ask your child to draw the plate at the right side of a big sheet of paper.  
   *Parent says:* Think of a meal you like. Draw it on the plate. We will find out who helped it to get here.  
   *Child mode:* Draw a meal that you like on a plate.
   - Note: Let the child choose any meal. Never ask who cooks at home or who eats with them.
 - **a3s2 (10 min)**  
-  *Parent does:* Ask, one question at a time, what came before the plate. It may be the cooking, the pot and the fire, the grinding or mashing, the shop, the field, the rain, the sun or the farmer. Your child draws each in a row, going backwards from the plate, with arrows.  
+  *Parent does:* Ask, one question at a time, what came before the plate. It may be the cooking, the pot and the fire, or the grinding or mashing. It may be the shop or the field. It may be the rain, the sun or the farmer. Your child draws each in a row, going backwards from the plate, with arrows.  
   *Parent says:* What came just before the plate? And what came before that? Keep going back as far as you can.  
   *Child mode:* Draw what helped the meal, one thing at a time, backwards from the plate.
   - Ask: What part of the chewing did the cooking, the pot and the stone do for you? (good: They softened and broke up the food before it reached my mouth.; Some of the work of chewing was done before I started.)
@@ -402,15 +403,15 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 ### a4 · The straw and the dough ball: why some foods are risky (15 min)
 - **record:** Draw the straw with the round ball stuck in it, and then the thin pieces beside it.
 - **a4s1 (5 min)**  
-  *Parent does:* Roll a ball of dough about as wide as the straw. Press the ball into one end of the straw, and try to blow through the other end. This is a pretend grape in a pretend windpipe. Never put the dough in your mouth.  
+  *Parent does:* A grown-up holds the straw. Roll a ball of firm dough, not sticky, about as wide as the straw. Press the ball into one end of the straw, and keep that end pointing away from your face. Blow gently into the other end. This is a pretend grape in a pretend windpipe. Never suck on the straw, and never put the dough in your mouth.  
   *Parent says:* A small child's windpipe is about as wide as this straw. This dough ball is a pretend grape. Can air get past it?  
-  *Child mode:* Roll a dough ball as wide as the straw. Push it into the end. Try to blow through it.
+  *Child mode:* Roll a firm dough ball as wide as the straw. A grown-up presses it into the far end. Blow gently into the near end. Never suck.
   - Ask: What happens when you blow through the straw with the ball in it? (good: No air comes through. The ball plugs it.; The ball blocks the air like a cork.)
-  - Note: The dough is never to be eaten. Wash hands with soap afterwards.
+  - Note: The dough is never to be eaten. If the ball slides out when you blow, press it in harder or use a slightly bigger ball. Wash hands with soap afterwards.
 - **a4s2 (5 min) · grown-up needed**  
-  *Parent does:* A grown-up cuts the ball into four long thin pieces with a blunt knife. Push one piece into the straw. Blow through the straw again.  
+  *Parent does:* A grown-up cuts the ball into four pieces with a blunt knife. Roll one piece into a thin strip, thinner than the hole in the straw. Lay the strip in the far end without pressing it. Blow gently into the near end. If the strip seals the straw, roll it thinner.  
   *Parent says:* Now we cut the pretend grape into four long pieces. Can air get past this time?  
-  *Child mode:* Watch the dough ball being cut. Push one piece into the straw. Does air get through now?
+  *Child mode:* Watch the dough ball being cut. Lay the thin strip in the far end of the straw. Does air get through now?
   - Ask: Why do grown-ups cut a grape into long pieces for a small child? (good: A long thin piece cannot plug the windpipe as a round whole one can.; Air can still pass the piece.)
 - **a4s3 (5 min)**  
   *Parent does:* Put two fingers lightly on the front of your throat. Swallow a little spit. Feel your throat move upwards. Say that you cannot breathe and swallow at the same moment. Talk about how to eat safely: sit down, take small bites, chew well and swallow before you speak.  
@@ -443,11 +444,11 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 - **record:** Keep the three food drawings, the notes about where each grows and the map.
 - **schedule:** day 1: Choose three foods from this week's meals, and find the grain in each. (15 min); day 2: Read a packet or ask a grown-up where each food grows and which state it comes from. (10 min); day 3: Draw a simple map of India and mark the staples you found and the ones in the lesson. (15 min)
 - **p1s1 (15 min)**  
-  *Parent does:* Look at this week's meals. Ask your child to choose three foods that they have eaten, and to draw each one. Ask which of the three is a grain, such as rice, wheat, ragi or jowar, and which is a dal or a vegetable.  
+  *Parent does:* Look at this week's meals. Ask your child to choose three foods that they have eaten, and to draw each one. Ask which of the three is a grain. A grain is rice, wheat, ragi or jowar. Then ask which is a dal or a vegetable.  
   *Parent says:* What did you eat this week? Pick three foods and draw them. Which one is a grain?  
   *Child mode:* Draw three foods you ate this week. Circle the grain.
   - Ask: Which of your foods is a grain? (good: Rice, roti, ragi, jowar or bajra, or another grain from the meal.; Any grain from the child's own plate.)
-  - Note: Let the child choose any three foods. Do not ask who cooked them or who ate them.
+  - Note: Let the child choose any three foods. Do not ask who cooked them or who ate them. If you miss a day, do that day's step the next day. The order stays the same, and nothing is lost.
 - **p1s2 (10 min)**  
   *Parent does:* Look at a packet, a label or a bag in the kitchen, or ask a grown-up where each food grows. Write or draw the name of the state or the place on each food's drawing. If there is no label, look at a map of India in a book. Find the state where the grain is a staple. Wash hands after handling any food.  
   *Parent says:* Where does your rice or your atta come from? What does the packet say?  
@@ -491,9 +492,9 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 
 ## Worksheets
 ### Food, chewing and safe eating (core) (core, 10 questions)
-1. (mcq) Which food is the only one that a new baby needs for about six months?  
-   Options: Milk / Rice and dal / Biscuits  
-   **Answer:** Milk. *Why:* A new baby can only suck and swallow, so milk is the food. Other foods are added from about six months.
+1. (mcq) Which food needs the least chewing before it can be swallowed?  
+   Options: A raw carrot / Curd rice / A piece of sugarcane  
+   **Answer:** Curd rice. *Why:* Curd rice is already soft and moist, so almost no chewing is left for the teeth. A raw carrot and sugarcane are hard and need many chews.
 2. (truefalse) Spit wets food so that it slides down your throat.  
    **Answer:** True. *Why:* True. A dry lump would stick in your throat, but a small, wet, soft ball slides down.
 3. (sort) Sort each food by what a grown-up does for a small child.  
@@ -517,7 +518,7 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 1. (mcq) Why might a six-year-old eat more often than a grown-up?  
    Options: Children are always hungry / A child's stomach is small and the body is growing / Grown-ups cannot eat  
    **Answer:** A child's stomach is small and the body is growing. *Why:* A child has a small stomach and uses food to grow, run and learn. So a child eats small meals more often.
-2. (truefalse) A hard sweet is a good food for a baby if the baby sucks it slowly.  
+2. (truefalse) A hard sweet is a good food for a baby if the baby sucks on the sweet slowly.  
    **Answer:** False. *Why:* False. A hard sweet can block a baby's windpipe, and a baby cannot say that something is stuck. Grown-ups keep sweets away from babies.
 3. (match) Match each place to the grain that people eat there most days.  
    **Answer:** Tamil Nadu and Kerala → rice; Punjab and Haryana → wheat; the south of Karnataka → ragi; Rajasthan and Gujarat → bajra. *Why:* Each grain grows best in its own rain, water and soil, so each region eats what its land grows.
@@ -525,8 +526,8 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
    **Answer:** Mashed banana, because the other three are small, round or hard and can plug a small windpipe.. *Why:* Mashed banana is soft and has no shape to get stuck. The others can block a windpipe, so grown-ups cut or keep them away.
 5. (write) A child pushes away bitter gourd, and an older person enjoys it. Give one reason.  
    **Answer:** Tongues taste differently at different ages. Many children taste bitter much more strongly than grown-ups, and some older people taste less.. *Why:* A strong answer says that taste changes with age and differs from person to person.
-6. (fill) Honey is never given to a baby before the first ____.  
-   **Answer:** ['birthday']. *Why:* Honey can carry a sleeping germ that a small baby's gut cannot stop. After the first birthday the gut can.
+6. (truefalse) A baby fed from a cup or bottle is cared for as much as a baby fed at the breast.  
+   **Answer:** True. *Why:* True. Whether a baby is fed at the breast, from a cup or from a bottle, each baby is being fed and cared for. Milk or formula must be mixed and given safely.
 7. (order) Put these in order, from first to last, for a bite of food.  
    **Answer:** ['The front teeth cut a bite', 'The back teeth grind it', 'Spit wets the bits', 'You swallow a soft, wet ball']. *Why:* Teeth cut and grind, and spit wets the food as you chew. At the end, a soft, wet ball slides down.
 8. (draw) Draw a pot, a grinding stone and a spoon. Write what each does to food before it reaches a mouth.  
@@ -550,8 +551,8 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
    **Answer:** ['Sit down', 'Take a small bite', 'Chew it well', 'Swallow before you speak']. *Why:* You sit first, because walking or running makes food go the wrong way. Then bite small, chew well and swallow before you talk.
 6. (match) Match each feeder to how they feed.  
    **Answer:** a crow parent → carries food to the chick's open mouth; a pigeon parent → makes soft food in the throat for the chick; a worker ant → passes food mouth to mouth; a grown-up with a baby → feeds milk or soft food from a cup or a spoon. *Why:* Many young animals, including human babies, are fed by others before they can eat alone.
-7. (perspective) Two ways to start a baby on soft food.  
-   **Answer:** Answers vary. A strong answer says that in both ways a grown-up stays right beside the baby, and the food is made safe. Doctors still discuss which way is better.. *Why:* Both ways have been used by many families. Doctors still discuss which is better, and many families do some of each.
+7. (perspective) Two ways to think about a child's plate.  
+   **Answer:** Answers vary. A strong answer says that both families care about food and about the child. Both can serve small amounts, so that little is wasted.. *Why:* Both ways have been used by many families, and both care about food. Doctors who study children's eating tend to prefer small servings with no pushing.
 8. (write) Name a time when a person of any age might need help to eat. How would you help kindly?  
    **Answer:** A person with a broken arm, a person who is ill or a very old person might need help. A kind helper asks first, sits level, gives small spoonfuls and lets the person set the pace.. *Why:* A strong answer names the kind steps of a helper.
 9. (draw) Draw a meal you like. Show what building food and what energy food is on the plate.  
@@ -590,18 +591,18 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 8. (mcq) Why might an older person need a tumbler of water kept close to them?  
    Options: Older people never need water / They may feel thirst less, so they may drink too little / Water makes teeth grow back  
    **Answer:** They may feel thirst less, so they may drink too little. *Why:* Many older people feel thirst less sharply, so a drink kept in reach helps them to drink enough.
-9. (mcq) What does the spit in your mouth do to food?  
-   Options: Makes the food wet so that it slides down / Turns the food into medicine / Makes the food crunchy  
-   **Answer:** Makes the food wet so that it slides down. *Why:* Spit wets the bits of food as you chew. A wet, soft ball is easier and safer to swallow than a dry lump.
+9. (mcq) At a big feast, one person goes to eat quietly in a corner. What is the kindest thought?  
+   Options: The noise and smells may be too much for them, and eating quietly apart is also a good way to eat / They are being rude and must be made to join in / They do not like the food  
+   **Answer:** The noise and smells may be too much for them, and eating quietly apart is also a good way to eat. *Why:* Some people find noise, smells and talk very strong. Eating apart takes nothing away from caring for each other, and nobody should be pushed to join.
 10. (mcq) Raw dal is too hard to eat. Which step makes it easy to eat?  
    Options: Leaving it dry in the sun / Keeping it away from water / Soaking it and then cooking or grinding it  
    **Answer:** Soaking it and then cooking or grinding it. *Why:* Water, heat and grinding soften hard food. Each does part of the chewing before the food reaches a mouth.
 11. (mcq) What is the best way to eat safely?  
    Options: Run about with food in your mouth / Sit down, take small bites and swallow before you speak / Throw nuts up and catch them in your mouth  
    **Answer:** Sit down, take small bites and swallow before you speak. *Why:* Sitting and slow bites keep the flap over the windpipe shut at the right moment. Running and tossing nuts send food to the back of the throat.
-12. (mcq) Which food is never given to a baby under one year, not even a taste?  
-   Options: Honey / Mashed banana / Rice porridge  
-   **Answer:** Honey. *Why:* Honey can carry a sleeping germ. A small baby's gut cannot stop it from growing, and the baby can fall ill. Older children's guts can.
+12. (mcq) A grown-up always sits right beside a baby who is eating. Why?  
+   Options: A baby cannot say that something is stuck in the throat / A baby cannot hold a spoon / Grown-ups like feeding better than eating  
+   **Answer:** A baby cannot say that something is stuck in the throat. *Why:* A baby cannot tell anyone that food is stuck, so a grown-up stays close to watch and to help. The grown-up also makes the food soft and a safe size.
 13. (mcq) Why is the main grain different in different parts of India?  
    Options: Rich people choose it / Everyone in the north dislikes rice / Different crops grow best in different rain and soil  
    **Answer:** Different crops grow best in different rain and soil. *Why:* Rice needs a lot of water, wheat likes a cool winter and millets grow with little rain. People eat what their land grows well.
@@ -614,7 +615,7 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 - Baby food in many Indian homes starts from the family's own staple. In the south of Karnataka it is ragi porridge. In Bengal and Odisha it is soft rice and dal, and in Punjab it is broken wheat.
 - A pressure cooker softens hard beans in minutes with heat and steam. It does part of your chewing for you.
 - A mixie or a grinding stone helps people who cannot chew hard food. It grinds batter for idli and dosa, and chutney for the whole family.
-- School lunch programmes in Tamil Nadu began in 1956 and spread to other states. They feed many children the same hot meal, so that many children eat well each day.
+- School lunch programmes in Tamil Nadu began in the 1950s and spread to other states. They feed many children the same hot meal, so that many children eat well each day.
 
 ## Spotted around us
 - Look at a grinding stone, a mixie or a pestle in a kitchen. Notice what it does to coconut, dal or chillies, and how it turns them into paste. Notice that it works like very strong teeth.
@@ -644,7 +645,7 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 - Why was the gap in the child's front teeth so happy? *It had lots of room for banana chips.*
 - What did the crow say to her chick? *'Open wide, and no talking with your beak full!'*
 - What did the pressure cooker say to the tough beans? *'Soften up! Everyone is waiting for dinner.'*
-- Why did the dal wear a raincoat? *It was always in hot water.*
+- What did the carrot tell the pot? *'Thank you! After a long bath with you, I need hardly any chewing.'*
 - What did the grinding stone say to the coconut? *'Relax. I never get tired of my teeth, because I do not have any.'*
 - Why did the spoon feel so important at the baby's meal? *It was the only one allowed to say 'open wide' and be listened to.*
 
@@ -673,8 +674,8 @@ Water in My Food (sci.food.L1): Topic-level song for Food L1
 - What do your front teeth do, and what do your back teeth do? → The front teeth cut, and the back teeth grind.
 - Which pipe carries air to your lungs? → The windpipe.
 - Name two grains that people in India eat. → Rice, wheat, ragi, jowar, bajra and barley are all grains.
-- Who do you fetch if a person cannot cough, speak or breathe? → A grown-up, at once. The grown-up helps and calls 112.
-- Do you swallow before you chew, or chew before you swallow? → You chew first, and then you swallow.
+- Name one soft food that a person with few teeth can eat easily. → Curd rice, mashed banana, kanji, soft idli or well-cooked dal all work.
+- What is the first thing to do before you touch food? → Wash your hands with soap.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, a2
@@ -688,6 +689,6 @@ Water in My Food (sci.food.L1): Topic-level song for Food L1
 - Mennella, Jagnow and Beauchamp (2001), 'Prenatal and postnatal flavor learning by human infants', Pediatrics.
 - Carmody, Weintraub and Wrangham (2011), 'Energetic consequences of thermal and nonthermal food processing', Proceedings of the National Academy of Sciences.
 - Richard Wrangham (2009), Catching Fire: How Cooking Made Us Human.
-- Du Toit and others (2015), the LEAP trial, New England Journal of Medicine.
+- Birch, McPhee, Shoba, Steinberg and Krehbiel (1987), 'Clean up your plate', Learning and Motivation.
 - Sarah Blaffer Hrdy (2009), Mothers and Others.
 - K. T. Achaya (1994), Indian Food: A Historical Companion.
