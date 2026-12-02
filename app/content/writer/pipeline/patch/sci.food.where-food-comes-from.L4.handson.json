@@ -1,0 +1,10 @@
+{"unit":"sci.food.where-food-comes-from.L4","ops":[
+{"op":"append_text","path":"experiments.0.flow.1.parent","text":" If your tablespoon and teaspoon are not from a measuring set, fill your tablespoon with raw rice from the teaspoon, count how many teaspoons it took, and multiply by that number instead of three."},
+{"op":"set","path":"experiments.1.setup.2.caption","value":"3. Rinse the grains once a day and keep the tissue damp. Measure any roots or shoots with a ruler."},
+{"op":"append_text","path":"experiments.1.flow.0.parent","text":" If you have no whole moong or whole wheat, any whole pulse such as whole chana or whole masoor works in its place."},
+{"op":"append_text","path":"experiments.1.flow.2.parent","text":" If a day is missed, rinse the grains twice the next day and keep going. Write 'missed' in the table and add one day at the end."},
+{"op":"append_text","path":"experiments.1.flow.3.parent","text":" Wash your hands with soap after touching the soil, the sprouts or the plates."},
+{"op":"set","path":"games.0.flow.0.kid","value":"Ask a grown-up to cut out the cards. Shuffle them. Fold the key."},
+{"op":"set","path":"games.0.flow.0.parent","value":"Cutting is always done by the grown-up, because it needs scissors. Keep the cards in an envelope after the game. If you have no printer, write the cards on slips of paper. The 24 job cards include farm workers, loaders and cooks on purpose."},
+{"op":"append_text","path":"projects.0.flow.0.parent","text":" If a day is missed, do that day's step the next day. The strip can wait, and four steps of 15 minutes still make a good strip."}
+]}

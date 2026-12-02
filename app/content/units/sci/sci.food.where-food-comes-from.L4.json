@@ -1164,9 +1164,9 @@
      "mins": 5,
      "do": "A grown-up cuts out the 36 cards from the printed sheet. Shuffle them. Fold the journey key and keep it out of sight. Read the three kinds of card together: a job, a trouble and a care.",
      "say": "A grain makes a long journey. Each job card is one step. Play the steps in order, and fix the troubles that come on the way.",
-     "kid": "Cut out the cards. Shuffle them. Fold the key.",
+     "kid": "Ask a grown-up to cut out the cards. Shuffle them. Fold the key.",
      "adult": false,
-     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game. If you have no printer, write the cards on slips of paper. The 24 job cards include farm workers, loaders and cooks on purpose.",
+     "parent": "Cutting is always done by the grown-up, because it needs scissors. Keep the cards in an envelope after the game. If you have no printer, write the cards on slips of paper. The 24 job cards include farm workers, loaders and cooks on purpose.",
      "think": "Why does each step have three job cards?"
     },
     {
@@ -1339,7 +1339,7 @@
      "say": "Each of these grains is a seed. Each was sown, cut and carried. How many grains do you think are in one tablespoon of rice?",
      "kid": "Count the grains in one level teaspoon of rice. Write the number. Now multiply it by three.",
      "adult": false,
-     "parent": "Raw rice often gives between 100 and 300 grains to the teaspoon, depending on the rice. Any number counts, because it is your rice. Cooked grains swell, so a spoon of cooked rice holds fewer grains than a spoon of raw rice. We use the raw count only to show how many grains stand behind one spoon.",
+     "parent": "Raw rice often gives between 100 and 300 grains to the teaspoon, depending on the rice. Any number counts, because it is your rice. Cooked grains swell, so a spoon of cooked rice holds fewer grains than a spoon of raw rice. We use the raw count only to show how many grains stand behind one spoon. If your spoons are not from a measuring set, pour raw rice from the teaspoon into the tablespoon. Count how many teaspoons fill it, and multiply by that number instead of three.",
      "think": "If one spoon holds this many grains, how many people's work is inside it?"
     },
     {
@@ -1461,7 +1461,7 @@
     },
     {
      "art": "A ruler laid beside a moong seed with a short white root.",
-     "caption": "3. Rinse the grains twice a day. Measure any roots or shoots with a ruler."
+     "caption": "3. Rinse the grains once a day and keep the tissue damp. Measure any roots or shoots with a ruler."
     },
     {
      "art": "Three plates in a row: many green shoots, a few short roots and bare rice.",
@@ -1512,7 +1512,7 @@
        ]
       }
      ],
-     "parent": "Use whole moong with its green skin, and whole wheat grains. Split moong dal and ground atta will not sprout. Do not say which one will grow. Choose a spot that stays at room temperature. In a cold season, sprouting is slower. Keep the plates in the warmest corner and add a day if needed."
+     "parent": "Use whole moong with its green skin, and whole wheat grains. Split moong dal and ground atta will not sprout. Do not say which one will grow. Choose a spot that stays at room temperature. In a cold season, sprouting is slower. Keep the plates in the warmest corner and add a day if needed. If you have no whole moong or whole wheat, any whole pulse such as whole chana or whole masoor works in its place."
     },
     {
      "id": "s2",
@@ -1540,7 +1540,7 @@
        ]
       }
      ],
-     "parent": "Moong often shows a root tip within 1 to 2 days, and wheat within 2 to 3 days. If a plate has no sprouts by day 4 in a cold home, wait one more day. If the moong still does not sprout, the packet may be old, so repeat with a fresh packet. White rice is not expected to sprout. A grown-up should look for mould, which is fuzzy and green or black, and throw away that plate."
+     "parent": "Moong often shows a root tip within 1 to 2 days, and wheat within 2 to 3 days. If a plate has no sprouts by day 4 in a cold home, wait one more day. If the moong still does not sprout, the packet may be old, so repeat with a fresh packet. White rice is not expected to sprout. A grown-up should look for mould, which is fuzzy and green or black, and throw away that plate. If a day is missed, rinse the grains twice the next day and keep going. Write 'missed' in the table and add one day at the end."
     },
     {
      "id": "s4",
@@ -1549,7 +1549,7 @@
      "say": "Which grains woke up? What does that tell us about white rice? What would you test next?",
      "kid": "Compare the plates. Write what I think, what I saw and why.",
      "adult": false,
-     "parent": "Sprouts that come from a packet are not for eating raw. A grown-up decides whether to cook them. The test cannot tell us whether a seed is alive while waiting dry, because the test only shows what happens after water arrives. Scientists have no agreed meaning for the word life, and a dormant seed sits near the edge of the working meanings. Ask your child what they would measure to decide.",
+     "parent": "Sprouts that come from a packet are not for eating raw. A grown-up decides whether to cook them. The test cannot tell us whether a seed is alive while waiting dry, because the test only shows what happens after water arrives. Scientists have no agreed meaning for the word life, and a dormant seed sits near the edge of the working meanings. Ask your child what they would measure to decide. Wash your hands with soap after touching the soil, the sprouts or the plates.",
      "think": "Was the dry moong seed alive while waiting in the tin? How could you tell?"
     }
    ]
@@ -2007,7 +2007,7 @@
        ]
       }
      ],
-     "parent": "The strip shows the main steps once each. Paddy waits in a godown before the mill and rice waits after it, so the child can add small arrows for the repeats. Sowing begins from the seed that a farmer saved from the last harvest."
+     "parent": "The strip shows the main steps once each. Paddy waits in a godown before the mill and rice waits after it, so the child can add small arrows for the repeats. Sowing begins from the seed that a farmer saved from the last harvest. If a day is missed, do that day's step the next day. The strip can wait, and four steps of 15 minutes still make a good strip."
     },
     {
      "id": "p1s2",

@@ -1,0 +1,13 @@
+{"unit":"sci.water.saving-water.L5","ops":[
+{"op":"set","path":"experiments.2.materials.0","value":{"item":"6 clear plastic cups or the cut bottoms of bottles (rinse and reuse a cup once its water has been looked at)","qty":6}},
+{"op":"set","path":"activities.2.flow.0.do","value":"Do this over a tray or in a bathroom. Stack the books against one side of the tub, like stairs, with the largest at the bottom and smaller ones above. Add water until it comes up to just below the top step. This is the wet season, and the water is high."},
+{"op":"set","path":"games.0.printables.1.items.6","value":"Weather, round 7. Rain: 1 token for every tank."},
+{"op":"set","path":"games.0.printables.2.items.3","value":"Dry-year weather, round 4. Rain: 1 token for every tank."},
+{"op":"set","path":"games.0.setup.1.caption","value":"2. Stack the 8 weather cards in order, round 1 on top, and shuffle the 12 event cards. Put both piles face down."},
+{"op":"set","path":"games.0.rules.0","value":"Lay the four tank mats in a row. Each tank holds up to 6 tokens. Put 2 tokens in each tank. Keep the other tokens in a heap beside the mats. Stack the weather cards in order, with round 1 on top. Shuffle the event cards."},
+{"op":"set","path":"games.0.flow.0.do","value":"A grown-up cuts out the cards from the printed sheet, or writes them on paper slips. Lay out four paper mats for Tank A to D, and put 2 tokens in each. Stack the weather cards in order, round 1 on top, and shuffle the event cards."},
+{"op":"set","path":"games.0.flow.0.kid","value":"Ask a grown-up to cut out the cards. Lay out four tanks. Put 2 beans in each."},
+{"op":"set","path":"games.0.flow.0.parent","value":"The grown-up always does the cutting, because it needs scissors. Dried beans or paper squares are the tokens. Keep small beans away from children under 5. If you have no printer, write the cards on paper. The game shows how a chain of tanks works, where the overflow of each tank goes to the next village."},
+{"op":"set","path":"projects.0.flow.0.do","value":"Choose the bucket and put a label on it: reuse bucket, not for drinking. Decide what water to catch. Rinse water from rice, dal and vegetables is good. So is the first litre from a tap while you wait for it to run cool. Water with soap, oil or salt in it should not go on food plants. Make a table with a column for each day and a column for where the water went."},
+{"op":"append_text","path":"projects.0.flow.1.parent","text":" A grown-up lifts and empties a full bucket. Wash your hands with soap after touching the bucket water."}
+]}

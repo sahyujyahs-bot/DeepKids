@@ -1432,7 +1432,7 @@
     "The player on your left chooses one question card and asks it about your crop. In a game for two, the other player asks.",
     "Answer in your own words. Then the asker reads the back of the card. If your answer matches the back, take 1 point.",
     "If you can defend a different answer with a reason, the asker may accept it. Both players take 1 point. The coconut card shows how.",
-    "If your answer is wrong, the asker reads the right answer and says why. The card goes to the tricky pile.",
+    "If your answer is wrong, the asker reads the right answer and says why. The card goes to the tricky pile. In round 2, a wrong card is put aside and is not played again.",
     "The round ends when the draw pile is empty. Shuffle the tricky pile and play it as round 2. Cards that are right in round 2 score 1 point as before.",
     "A back that names a place answers the season question too. Name any one place on the card.",
     "The game ends when round 2's pile is empty. The player with the most points wins. If there is a tie, you share the win and name the three seasons together."
@@ -1445,7 +1445,7 @@
      "say": "Crops belong to groups, seasons and places. Each card holds a crop and its answers. Can you remember where a crop grows?",
      "kid": "Write the 20 cards. Shuffle them. Lay out the three question cards.",
      "adult": false,
-     "parent": "If you have no printer, write the cards on paper slips from the lesson's list. A grown-up can read each answer out as the child writes the back. Keep the cards in an envelope after.",
+     "parent": "If you have no printer, write the cards on paper slips from the lesson's list. A grown-up can read each answer out as the child writes the back. Keep the cards in an envelope after. Writing 20 cards takes time, so write them the day before if you can. The grown-up can write the backs while the child writes the fronts.",
      "think": "Why do some crops have two answers?"
     },
     {
@@ -1948,7 +1948,7 @@
      "id": "a2s3",
      "mins": 5,
      "do": "Pick one crop from each group. For each, write one place in India where it is grown, using the lesson cards. Say the crop group that is most important for a family's daily meal and why.",
-     "say": "Which group do you eat from every day? Which group does your home pay for with money?",
+     "say": "Which group do you see most in the market? Which group would a farm sell for money?",
      "kid": "Pick one crop from each group. Write where it is grown.",
      "adult": false,
      "parent": "Rice and wheat belong to food crops, tea to plantation crops, jute and cotton to cash crops, and mango to horticulture crops. Many families eat from all four groups on one day.",
@@ -2133,7 +2133,7 @@
      "say": "Why do you think sprays are only for trained grown-ups? What should you do if you find a bottle?",
      "kid": "Say the safety rule aloud. Write it in your own words.",
      "adult": false,
-     "parent": "Pesticides work fast and can harm bees, fish, birds and people. Trained grown-ups handle them with gloves, a mask and full clothing. If someone swallows or breathes a spray, a grown-up calls 112 at once and keeps the bottle or its label to show. Wash fruit and vegetables under running water before eating. Do not take your child to a field that is being sprayed.",
+     "parent": "Pesticides work fast and can harm bees, fish, birds and people. Trained grown-ups handle them with gloves, a mask and full clothing. If someone swallows or breathes a spray, a grown-up calls 112 at once and keeps the bottle or its label to show. Wash fruit and vegetables under running water before eating. Do not take your child to a field that is being sprayed. Seed that farmers buy for sowing is sometimes treated with a chemical or a bio-fertiliser. This protects it from disease and helps it sprout evenly. Treated seed is often coloured and can poison, so a child never handles, tastes or sows it. Use only seed from the kitchen in this lesson.",
      "think": "Is there a way to protect a crop that hurts none of the beings in the field?"
     }
    ]
@@ -2254,7 +2254,7 @@
        ]
       }
      ],
-     "parent": "Use bottles prepared as in the rain test, by a grown-up. Dry the old rain test soil on newspaper for a day and crumble it. If you have no seed, use mustard or whole dhania seeds from the kitchen. Prop both bottles on the same books on a windowsill or a table in light. The bare bottle gets watered the same way, to keep the test fair."
+     "parent": "Use bottles prepared as in the rain test, by a grown-up. Dry the old rain test soil on newspaper for a day and crumble it. Use only seeds from the kitchen. If you have no methi, use mustard seeds or whole moong or chana, which also sprout fast. Do not use seed sold for sowing, because it may be treated and can poison. Prop both bottles on the same books on a windowsill or a table in light. The bare bottle gets watered the same way, to keep the test fair. Wash your hands with soap after the sowing."
     },
     {
      "id": "p1s2",
@@ -2272,7 +2272,7 @@
        ]
       }
      ],
-     "parent": "Methi usually shows shoots in 2 to 4 days. If nothing comes up by day 5, the seed may be old, so sow fresh seed and start the count again. Water the bare bottle the same way, so the soil stays equally damp. Keep out of hot afternoon sun."
+     "parent": "Methi usually shows shoots in 2 to 4 days. If nothing comes up by day 5, the seed may be old, so sow fresh seed and start the count again. Water the bare bottle the same way, so the soil stays equally damp. Keep out of hot afternoon sun. If a day is missed, water that day's amount next day and measure then. Write 'missed' in the table. Two missed days in a row are fine, but wait to pour the rain until day 8 or later."
     },
     {
      "id": "p1s3",
@@ -2281,7 +2281,7 @@
      "say": "Did any other plant come up? Who visits your field? Is a visitor a helper or an eater?",
      "kid": "Water and measure. Pull out any other plant. Look for visitors.",
      "adult": false,
-     "parent": "If no weed grows, say 'no weeds this time' and explain what would happen in a real field, where thousands of weed seeds wait. Do not use any spray or chemical. If ants appear, just look. If mould grows on the soil, lift the bottle into more air and water a little less.",
+     "parent": "If no weed grows, say 'no weeds this time' and explain what would happen in a real field, where thousands of weed seeds wait. Do not use any spray or chemical. If ants appear, just look. If mould grows on the soil, lift the bottle into more air and water a little less. A farm's jobs run in order: prepare the field, sow, add manure, water, weed, protect the crop and harvest. Your bottle did the first five. The shoots are for looking and are not eaten unless a grown-up says so.",
      "think": "In a real farm, who would do the weeding, and how long would it take?"
     },
     {
@@ -2376,7 +2376,7 @@
        ]
       }
      ],
-     "parent": "If a design loses nothing, make the rain heavier for every bottle, such as 2 tumblers, and test again. If all designs lose a lot, look for where the water ran."
+     "parent": "If a design loses nothing, make the rain heavier for every bottle, such as 2 tumblers, and test again. If all designs lose a lot, look for where the water ran. Soil on the hands needs a soap wash before anyone eats."
     },
     {
      "id": "ch1s4",
