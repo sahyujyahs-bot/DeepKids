@@ -264,6 +264,87 @@ function onion(parent) { // purple onion with a green shoot, origin at its middl
   parent.add(g); return g;
 }
 
+/* ---------- a scientist in a lab coat who scratches their head (puzzled). origin at the feet, about 340 tall ---------- */
+function scientist(parent, o) {
+  const g = new THREE.Group(), SK = o.skin, COAT = '#f1eee4';
+  if (o.hair === 'plait') inked(g, spline([[-12, 270], [-26, 190], [-18, 120], [-6, 90], [6, 120], [14, 190], [18, 270]], 6, true), o.hc, 1, CHALK, 4); // plait behind her
+  inked(g, [[-46, 0], [-46, 120], [-8, 120], [-6, 0]], '#2b2f55'); inked(g, [[6, 0], [8, 120], [46, 120], [46, 0]], '#2b2f55'); // trousers
+  inked(g, [[-52, -8], [-52, 4], [-4, 4], [-4, -8]], '#171126'); inked(g, [[4, -8], [4, 4], [52, 4], [52, -8]], '#171126'); // shoes
+  inked(g, spline([[-66, 240], [-74, 160], [-82, 85], [-40, 80], [0, 84], [40, 80], [82, 85], [74, 160], [66, 240], [30, 258], [-30, 258]], 6, true), COAT); // lab coat
+  const vee = new Ribbon(g, { color: '#8c8aa8', width: 3, max: 8, wob: 0.6 }); vee.set([[-16, 256], [0, 150], [16, 256]]);
+  inked(g, [[-16, 256], [0, 200], [16, 256]], o.under, 1, CHALK, 2); // her shirt at the neck
+  circle(g, 30, 168, 6, '#c9c4b0', 1); circle(g, 30, 125, 6, '#c9c4b0', 1); // coat buttons
+  inked(g, [[-15, 248], [-15, 276], [15, 276], [15, 248]], SK, 1, CHALK, 3); // neck
+  if (o.hair === 'bun') { inked(g, ell(0, 352, 24, 20, 20), o.hc, 1, CHALK, 3); }
+  inked(g, ell(0, 306, 48, 52, 40), SK); // face
+  inked(g, spline([[-50, 306], [-46, 346], [0, 362], [46, 346], [50, 306], [30, 332], [0, 340], [-30, 332]], 6, true), o.hc, 1, CHALK, 3); // hair
+  for (const sx of [-1, 1]) { circle(g, sx * 18, 306, 4.5, INK); const b = new Ribbon(g, { color: o.hc === '#e9e6ef' ? '#bbb' : '#1a1428', width: 4, max: 8, wob: 0.5 }); b.set([[sx * 30, 320 + (sx > 0 ? 9 : 0)], [sx * 8, 326 + (sx > 0 ? 9 : 0)]]); } // eyebrows, one raised
+  const mo = new Ribbon(g, { color: INK, width: 4, max: 12, wob: 0.6 }); mo.set(ell(0, 284, 12, 6, 10, Math.PI * 0.1, Math.PI * 0.9)); // a puzzled mouth
+  if (o.glasses) for (const sx of [-1, 1]) { const gl = new Ribbon(g, { color: '#e8d9a0', width: 4, max: 30, closed: true, wob: 0.5 }); gl.set(ell(sx * 18, 306, 15, 14, 18)); }
+  if (o.beard) inked(g, spline([[-38, 290], [-30, 262], [0, 252], [30, 262], [38, 290], [20, 276], [0, 272], [-20, 276]], 6, true), o.hc, 1, CHALK, 3);
+  if (o.bindi) circle(g, 0, 330, 4, RED);
+  // left arm hangs and holds a notebook
+  const arm1 = new Ribbon(g, { color: COAT, width: 34, max: 8, wob: 0.8, taper: false }); arm1.set([[-64, 232], [-84, 170], [-92, 120]]);
+  const arm1c = new Ribbon(g, { color: CHALK, width: 3, max: 8, wob: 0.8 }); arm1c.set([[-82, 124], [-102, 124]]);
+  circle(g, -94, 108, 14, SK, 1);
+  inked(g, [[-120, 96], [-98, 90], [-86, 135], [-108, 142]], '#E8A317', 1, CHALK, 3); // her notebook
+  // right arm goes up to the head and scratches
+  const sl = new Ribbon(g, { color: COAT, width: 34, max: 10, wob: 0.8, taper: false }), fa = new Ribbon(g, { color: SK, width: 18, max: 6, wob: 0.6, taper: false });
+  const hd = circle(g, 0, 0, 14, SK, 1), fg = new Ribbon(g, { color: SK, width: 7, max: 6, wob: 0.5 });
+  const api = { g, update(t, ph) {
+    const sc = Math.sin(t * 8 + ph), up = 1; const hx = 38 + sc * 7, hy = 338 + Math.cos(t * 8 + ph) * 5; // the scratching hand
+    const ex = 100 + Math.sin(t * 8 + ph) * 3, ey = 258 + 0;
+    sl.set([[64, 232], [88, 246], [ex, ey]]); fa.set([[ex, ey], [lerp(ex, hx, 0.55) + 4, lerp(ey, hy, 0.55) + 4], [hx + 10, hy - 6]]);
+    hd.position.set(hx, hy, 0); fg.set([[hx - 6, hy + 8], [hx - 20 + sc * 4, hy + 24]]);
+  } };
+  parent.add(g); return api;
+}
+
+/* outline of a limb (finger, thumb): a stroke along an axis with a width at each point and a round tip */
+function limb(ax, ws) {
+  const L = [], R = [], n = ax.length;
+  for (let i = 0; i < n; i++) { const a = ax[Math.max(0, i - 1)], b = ax[Math.min(n - 1, i + 1)]; let tx = b[0] - a[0], ty = b[1] - a[1]; const l = Math.hypot(tx, ty) || 1; tx /= l; ty /= l; L.push([ax[i][0] - ty * ws[i] / 2, ax[i][1] + tx * ws[i] / 2]); R.push([ax[i][0] + ty * ws[i] / 2, ax[i][1] - tx * ws[i] / 2]); }
+  const e = ax[n - 1], p = ax[n - 2], ang = Math.atan2(e[1] - p[1], e[0] - p[0]), rr = ws[n - 1] / 2, tip = [];
+  for (let k = 1; k < 10; k++) { const a = ang + Math.PI / 2 - (k / 10) * Math.PI; tip.push([e[0] + Math.cos(a) * rr, e[1] + Math.sin(a) * rr]); }
+  return { side: L.concat(tip, R.reverse()), ax, ws };
+}
+const inPoly = (x, y, P) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { if ((P[i][1] > y) !== (P[j][1] > y) && x < ((P[j][0] - P[i][0]) * (y - P[i][1])) / (P[j][1] - P[i][1]) + P[i][0]) c = !c; } return c; };
+/* an open right hand, palm towards us, fingers up (local coordinates, y up, about 520 tall) */
+const HAND = (() => {
+  const palm = spline([[-66, -300], [-98, -120], [-104, 30], [-60, 50], [0, 54], [60, 50], [102, 30], [96, -120], [66, -300]], 6, false);
+  const F = { // fingers fanned like a real open hand, thumb far out
+    index: limb([[-66, 40], [-92, 142], [-120, 232]], [46, 43, 38]),
+    middle: limb([[-22, 48], [-30, 162], [-40, 266]], [48, 45, 40]),
+    ring: limb([[24, 44], [42, 150], [64, 244]], [46, 43, 38]),
+    little: limb([[64, 28], [96, 102], [128, 166]], [41, 37, 32]),
+    thumb: limb([[-72, -134], [-140, -94], [-200, -36], [-236, 22]], [72, 58, 48, 42]),
+  };
+  const all = [palm, ...Object.values(F).map((f) => f.side)];
+  return { palm, F, inside: (x, y) => all.some((P) => inPoly(x, y, P)) };
+})();
+function drawHand(parent) {
+  const g = new THREE.Group(), SKIN = '#c98a5e', LINE = CHALK, DK = '#8a4f2f';
+  poly(g, HAND.palm, SKIN); for (const f of Object.values(HAND.F)) poly(g, f.side, SKIN);
+  // soft shading and a warm glow so it reads as lit by the stars
+  glow(g, 0, -40, 520, '#ffb066', 0.22);
+  const edge = (pts, w = 5, c = LINE, op = 0.95) => { const r = new Ribbon(g, { color: c, width: w, max: pts.length + 2, wob: 1.0, op }); r.set(pts); return r; };
+  edge(spline([[-104, 30], [-98, -120], [-66, -300]], 6)); edge(spline([[102, 30], [96, -120], [66, -300]], 6));
+  for (const k of ['index', 'middle', 'ring', 'little', 'thumb']) { const side = HAND.F[k].side; const n = side.length, h = Math.floor((n - 9) / 2); // left side + tip + right side, no base
+    edge(side.slice(0, n)); }
+  // nails
+  for (const [k, w] of [['index', 30], ['middle', 32], ['ring', 30], ['little', 26], ['thumb', 34]]) { const s2 = HAND.F[k].side, n = s2.length, tipc = s2[Math.floor(n / 2)]; const a = s2[Math.floor(n / 2) - 5], b = s2[Math.floor(n / 2) + 5]; const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2; const ang = Math.atan2(tipc[1] - my, tipc[0] - mx);
+    inked(g, ell(mx + Math.cos(ang) * 4 - Math.cos(ang) * 6, my + Math.sin(ang) * 4 - Math.sin(ang) * 6, w * 0.3, w * 0.4, 14, 0, 6.28, ang + Math.PI / 2), '#f5dcc6', 0.95, '#f5dcc6', 2); }
+  // knuckle creases on the fingers and the lines of the palm
+  for (const k of ['index', 'middle', 'ring', 'little', 'thumb']) { const { ax, ws } = HAND.F[k]; for (const u of k === 'thumb' ? [0.62] : [0.42, 0.74]) { const i = Math.min(ax.length - 2, Math.floor(u * (ax.length - 1))), f = u * (ax.length - 1) - i; const cx = lerp(ax[i][0], ax[i + 1][0], f), cy = lerp(ax[i][1], ax[i + 1][1], f); const dx = ax[i + 1][0] - ax[i][0], dy = ax[i + 1][1] - ax[i][1], l = Math.hypot(dx, dy), nx = -dy / l, ny = dx / l, hw = ws[i] * 0.3;
+    edge([[cx - nx * hw, cy - ny * hw], [cx + dx / l * 2, cy + dy / l * 2 - 2], [cx + nx * hw, cy + ny * hw]], 3, DK, 0.7); } }
+  edge(spline([[-96, -10], [-40, -50], [30, -34], [92, -60]], 6), 4, DK, 0.75); edge(spline([[-92, -70], [-30, -100], [40, -94], [90, -120]], 6), 4, DK, 0.65); edge(spline([[-84, -100], [-70, -170], [-38, -230]], 6), 4, DK, 0.6);
+  // sleeve of her kurta with a cuff, and a bangle
+  const sl = poly(g, [[-70, -270], [70, -270], [112, -560], [-112, -560]], '#2a9d8f'); sl.position.z = 0; edge([[-70, -296], [-112, -560]], 5); edge([[70, -296], [112, -560]], 5); poly(g, [[-76, -270], [76, -270], [80, -318], [-80, -318]], '#f1eee4'); edge([[-76, -318], [76, -318]], 4, '#9a96ad', 0.8); edge([[-76, -270], [-80, -318], [80, -318], [76, -270]], 4); circle(g, 56, -294, 6, '#c9c4b0', 1);
+  const bg = new Ribbon(g, { color: RED, width: 14, max: 30, wob: 0.8 }); bg.set(ell(0, -262, 72, 12, 24, Math.PI * 1.02, Math.PI * 1.98));
+  const bg2 = new Ribbon(g, { color: '#ffd166', width: 8, max: 30, wob: 0.8 }); bg2.set(ell(0, -240, 68, 12, 24, Math.PI * 1.02, Math.PI * 1.98));
+  parent.add(g); return g;
+}
+
 /* ---------- a DNA/RNA ladder drawn left to right (2D helix) ---------- */
 function ladder(parent, color1, color2, add = true) {
   const a = new Ribbon(parent, { color: color1, width: 11, max: 220, wob: 0.8, taper: false }), b = new Ribbon(parent, { color: color2, width: 11, max: 220, wob: 0.8, taper: false });
@@ -295,7 +376,12 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
   glow(g, 0, -470, 760, '#E8A317', 0.28); glow(g, 0, -430, 420, '#ffb347', 0.35);
   const hill = spline([[-520, -960], [-520, -560], [-330, -470], [-120, -430], [120, -430], [330, -470], [520, -560], [520, -960]], 8);
   inked(g, hill, '#3a2158', 1, '#F4ECD6', 5);
-  S0.known = []; for (let i = 0; i < 6; i++) { const x = -220 + i * 88 + (r() - 0.5) * 20, y = -520 + (r() - 0.5) * 30; S0.known.push(glow(g, x, y, 70, '#ffe9b0', 0.9, starTex)); }
+  S0.sci = [
+    { x: -285, sc: 0.95, ph: 0.0, opt: { skin: '#B9744A', hair: 'plait', hc: '#171126', under: '#2a9d8f', glasses: true, bindi: true } },
+    { x: 20, sc: 1.08, ph: 1.7, opt: { skin: '#8d5a3b', hair: 'bun', hc: '#e9e6ef', under: '#9b2f5a', glasses: true } },
+    { x: 300, sc: 0.92, ph: 3.1, opt: { skin: '#d9a273', hair: 'short', hc: '#171126', under: '#E8A317', glasses: true, beard: true } },
+  ];
+  S0.sci.forEach((c, i) => { c.f = scientist(g, c.opt); c.f.g.position.set(c.x, -500 + (i === 1 ? 24 : 0), 0); c.f.g.scale.setScalar(c.sc); c.q = qMark(g, '#ffe9b0', 8); c.q.userData.i = i; });
   // the unknown: a lot of question stars, lit one by one
   S0.qs = [];
   for (let i = 0; i < 46; i++) {
@@ -318,7 +404,11 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
   S0.card = card; card.position.set(0, 230, 0);
   S0.update = (t) => {
     const T = NOW;
-    S0.known.forEach((k, i) => { setO(k, 0.55 + 0.4 * Math.sin(T * 1.7 + i * 1.9) * 0.5 + 0.2); });
+    S0.sci.forEach((c, i) => {
+      const a = eob((t - 0.15 - i * 0.18) / 0.6); c.f.g.scale.setScalar(c.sc * clamp(a, 0, 1.05)); c.f.update(T, c.ph);
+      const qa = sstep(0.9 + i * 0.5, 1.4 + i * 0.5, t) * (0.65 + 0.35 * Math.sin(T * 3 + c.ph)); const by = -500 + (i === 1 ? 24 : 0) + 440 * c.sc;
+      c.q.position.set(c.x + 40, by + 28 + Math.sin(T * 2 + c.ph) * 8, 0); c.q.setS(30 * clamp(qa * 1.2, 0, 1) + 0.001, 1);
+    });
     S0.qs.forEach((q) => {
       const u = eob((t - q.userData.t0) / 0.7); const a = t > q.userData.t0 ? 1 : 0;
       q.setS(q.userData.sc * 0.5 * clamp(u, 0, 1.1) + 0.001, 1); q.visible = a > 0; q.userData.gl.visible = a > 0;
@@ -337,10 +427,21 @@ const S0 = newScene('sky', 0, TL.B + 3.4 + 0.3);
 const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); });
 {
   const S = Q.q1, g = S.g, r = rng(21);
-  glow(g, 0, -420, 900, '#1d8f8a', 0.22); glow(g, -300, -380, 500, '#ff7a3d', 0.25);
-  // warm pool of the early earth
-  const pool = ell(0, -330, 560, 170, 60); const pm = poly(g, pool, '#16465a', 0.9); setO(pm, 0.85);
-  for (let i = 0; i < 4; i++) { const rr = new Ribbon(g, { color: '#6fd1c8', width: 3, max: 40, op: 0.5, wob: 1.2 }); rr.set(ell(0, -330 - i * 8, 380 - i * 70, 110 - i * 20, 30, Math.PI * 1.05, Math.PI * 1.95)); }
+  // deep sea: water tint, light shafts from far above, a seabed with hot vents (one idea of where life began)
+  textPlane(g, W, H, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(10,70,96,0.62)'); gr.addColorStop(0.55, 'rgba(6,34,62,0.78)'); gr.addColorStop(1, 'rgba(3,12,28,0.92)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
+  S.shafts = new Quads(g, '#9fe8ff', 6, 0.05, true);
+  glow(g, -250, -330, 620, '#ff6a2a', 0.34); glow(g, 240, -360, 460, '#ff8a3d', 0.26);
+  const chimney = (cx, topY, baseW, topW, hgt) => {
+    inked(g, spline([[cx - baseW, -520], [cx - baseW * 0.8, topY - hgt * 0.4], [cx - topW, topY], [cx - topW * 0.5, topY + 16], [cx + topW * 0.5, topY + 10], [cx + topW, topY - 4], [cx + baseW * 0.85, topY - hgt * 0.45], [cx + baseW, -520]], 6, true), '#2a1a30', 1, '#8a6fa8', 4);
+    const rg = new Ribbon(g, { color: '#5a3d58', width: 5, max: 12, wob: 1.2, op: 0.9 }); rg.set(spline([[cx - topW * 0.6, topY - 30], [cx - baseW * 0.4, topY - hgt * 0.5], [cx - baseW * 0.55, -480]], 5));
+    glow(g, cx, topY + 10, 150, '#ffb347', 0.9); glow(g, cx, topY + 10, 60, '#fff2c4', 0.9);
+  };
+  inked(g, spline([[-540, -980], [-540, -430], [-420, -400], [-300, -440], [-120, -470], [60, -440], [220, -430], [380, -450], [540, -420], [540, -980]], 8), '#1d1230', 1, '#6a5a95', 3); // seabed
+  chimney(-250, -230, 95, 42, 260); chimney(235, -300, 75, 34, 170);
+  for (let i = 0; i < 7; i++) { const x = 40 + i * 22 + (i % 2) * 6, h2 = 50 + (i % 3) * 22; const tw = new Ribbon(g, { color: '#f4efe6', width: 11, max: 8, wob: 1.0 }); tw.set(spline([[x, -440], [x + 6 * (i % 2 ? 1 : -1), -440 + h2 * 0.5], [x + 3, -440 + h2]], 4)); circle(g, x + 3, -440 + h2, 7, RED, 1); } // tube worms
+  S.plume = particles(g, 90, 18); S.snow = particles(g, 70, 7, 0.5); S.pr = rng(5);
+  S.pseed = Array.from({ length: 90 }, () => ({ v: S.pr(), x: S.pr(), sp: lerp(0.12, 0.3, S.pr()), w: S.pr() * 6 }));
+  S.sseed = Array.from({ length: 70 }, () => ({ x: lerp(-500, 500, S.pr()), y: lerp(-400, 800, S.pr()), sp: lerp(8, 24, S.pr()), w: S.pr() * 6 }));
   S.back = new Ribbon(g, { color: '#ffd166', width: 12, max: 120, wob: 1.2, taper: false }); S.backG = new Ribbon(g, { color: '#ffd166', width: 36, max: 120, add: true, op: 0.2, taper: false });
   S.copy = new Ribbon(g, { color: '#5be3c8', width: 12, max: 120, wob: 1.2, taper: false }); S.copyG = new Ribbon(g, { color: '#5be3c8', width: 36, max: 120, add: true, op: 0.2, taper: false });
   const names = ['A', 'U', 'C', 'G']; S.N = 14; S.seq = []; for (let i = 0; i < S.N; i++) S.seq.push(names[Math.floor(r() * 4)]);
@@ -352,11 +453,16 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
   }
   S.stub = glow(g, 0, 0, 1, '#fff', 0);
   S.q = qMark(g); S.q.visible = false; S.qGlow = glow(g, 0, 0, 260, '#ffe9b0', 0.6);
-  S.spark = particles(g, 40, 22);
   S.tag = paperTag(g, 'The first instructions for life', 920); S.tag.position.set(0, -560, 0);
   const sx = (i) => -338 + i * 52; S.ty = 270; S.cy = 150;
   S.update = (t) => {
     const T = NOW, tv = t; const sway = (x) => 12 * Math.sin(x * 0.02 + T * 1.1);
+    S.shafts.set([[-380 + 30 * Math.sin(T * 0.3), 960, -140, -400], [-60, 960, 150 + 25 * Math.sin(T * 0.4), -420], [260, 960, 420, -380]].slice(0, 3), 70);
+    S.pseed.forEach((d, i) => { const vent = i % 3 === 0 ? 1 : 0, cx = vent ? 235 : -250, top = vent ? -290 : -220; const u = (d.v + T * d.sp) % 1; const col = u < 0.5 ? [1, 0.62, 0.3] : [0.55, 0.85, 1];
+      S.plume.pos[i * 3] = cx + Math.sin(T * 1.3 + d.w + u * 6) * (14 + u * 50) + (d.x - 0.5) * 24; S.plume.pos[i * 3 + 1] = top + u * 520; S.plume.pos[i * 3 + 2] = 0;
+      const f = Math.sin(Math.PI * u) * 0.9; S.plume.col[i * 3] = col[0] * f; S.plume.col[i * 3 + 1] = col[1] * f; S.plume.col[i * 3 + 2] = col[2] * f; });
+    S.sseed.forEach((d, i) => { const y = ((d.y - T * d.sp + 400) % 1200 + 1200) % 1200 - 400; S.snow.pos[i * 3] = d.x + Math.sin(T * 0.5 + d.w) * 14; S.snow.pos[i * 3 + 1] = y; S.snow.pos[i * 3 + 2] = 0; S.snow.col[i * 3] = 0.6; S.snow.col[i * 3 + 1] = 0.8; S.snow.col[i * 3 + 2] = 0.9; });
+    for (const P of [S.plume, S.snow]) { P.g.attributes.position.needsUpdate = true; P.g.attributes.col.needsUpdate = true; }
     const draw = eo3((tv - 0.5) / 1.1);
     const tp = []; for (let i = 0; i <= 56; i++) { const x = -360 + (720 * i) / 56; tp.push([x, S.ty + sway(x)]); }
     S.back.set(tp, draw); S.backG.set(tp, draw);
@@ -510,20 +616,12 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
     const k = i % 9; if (k < 8) { const d = dirs[k % 3]; leaf.push(inEll(C[0] + Math.cos(d) * 165, C[1] + 60 + Math.sin(d) * 165, 105, 165, d - Math.PI / 2)); }
     else { const y = lerp(C[1] + 60, C[1] - 250, r()); leaf.push([C[0] + (r() - 0.5) * 14, y]); }
   }
-  const cap = (x0, y0, x1, y1, w) => { const u = r(), x = lerp(x0, x1, u), y = lerp(y0, y1, u), l = Math.hypot(x1 - x0, y1 - y0), nx = -(y1 - y0) / l, ny = (x1 - x0) / l, o = (r() - 0.5) * w; return [x + nx * o, y + ny * o]; };
-  // an open hand, five fingers clearly apart (hand-local coordinates, y up)
-  const fingers = [[-92, 60, -128, 330, 36], [-32, 80, -42, 385, 36], [32, 80, 40, 365, 36], [92, 60, 124, 300, 34]];
-  const thumb = [-110, -10, -270, 150, 40];
-  for (let i = 0; i < N; i++) {
-    const k = i % 12; let p;
-    if (k < 3) p = inEll(0, -50, 125, 120, 0);
-    else if (k < 11) { const f = fingers[(k - 3) % 4]; p = cap(f[0], f[1], f[2], f[3], f[4]); }
-    else p = cap(thumb[0], thumb[1], thumb[2], thumb[3], thumb[4]);
-    hand.push([C[0] + p[0] * 1.05 + 20, C[1] - 150 + p[1] * 1.05]);
-  }
+  const HX = 10, HY = 300; // where the hand sits
+  for (let i = 0; i < N; i++) { let x, y, tries = 0; do { x = lerp(-250, 250, r()); y = lerp(-270, 290, r()); } while (!HAND.inside(x, y) && ++tries < 400); hand.push([HX + x, HY + y]); }
   S.P = particles(g, N, 15); S.swirl = swirl; S.leaf = leaf; S.hand = hand; S.delay = swirl.map(() => r() * 0.5); S.curl = swirl.map(() => (r() - 0.5) * 2);
   S.cols = { s: new THREE.Color('#9fb4ff'), l: new THREE.Color('#7bd36a'), h: new THREE.Color('#ffb066') };
   S.q = qMark(g); S.qGlow = glow(g, 0, 0, 260, '#ffe9b0', 0.6);
+  S.handG = drawHand(g); S.handG.position.set(HX, HY, 0); S.handMats = []; S.handG.traverse((o) => { if (o.material) S.handMats.push([o.material, o.material.userData.o === undefined ? o.material.opacity : o.material.userData.o]); });
   S.tag = paperTag(g, 'A leaf in threes, a hand with five fingers', 920); S.tag.position.set(0, -560, 0);
   S.t = { leaf0: 3.9, leaf1: 5.2, hand0: 6.2, hand1: 7.4 };
   S.update = (t) => {
@@ -541,7 +639,7 @@ const Q = {}; TL.q.forEach((q) => { Q[q.id] = newScene(q.id, q.s, q.s + q.d); })
     }
     P.g.attributes.position.needsUpdate = true; P.g.attributes.col.needsUpdate = true;
     const fl = flights.find((f) => f.i === 4), fp = clamp((NOW - fl.t0) / (fl.t1 - fl.t0)), pp = flightPos(fl, fp);
-    const qa = sstep(8.6, 9.3, t); S.q.visible = qa > 0 && NOW < fl.t1; S.qGlow.visible = S.q.visible; P.m.userData.o = 1 - 0.6 * qa;
+    const qa = sstep(8.6, 9.3, t); S.q.visible = qa > 0 && NOW < fl.t1; S.qGlow.visible = S.q.visible; const ha = sstep(S.t.hand1 - 0.1, S.t.hand1 + 0.9, t); S.handMats.forEach(([m, o]) => { m.userData.o = o * ha; }); P.m.userData.o = 1 - 0.5 * ha - 0.3 * qa;
     S.q.position.set(pp[0], pp[1], 0); S.qGlow.position.set(pp[0], pp[1], 0); S.q.setS(lerp(50, 22, fp) * qa, 1); S.qGlow.scale.setScalar(lerp(260, 140, fp)); setO(S.qGlow, 0.6 * qa);
     const ta = eo3((t - 1.0) / 0.6); S.tag.position.y = -560 - (1 - ta) * 40; S.tag.traverse((o) => { if (o.material) o.material.userData.o = ta; });
   };
