@@ -4,3 +4,4 @@ out/*.png
 out/*.log
 voice/*.wav
 out/parts.txt
+out/*.wav
