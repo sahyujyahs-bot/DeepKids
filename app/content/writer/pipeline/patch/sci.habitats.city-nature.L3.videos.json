@@ -1,0 +1,38 @@
+{
+ "unit": "sci.habitats.city-nature.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Animals that live in the City! K-3 SCIENCE FOR KIDS",
+    "channel": "Little Cozy Nook",
+    "mins": 5,
+    "youtube": "d1bX6ruurQo",
+    "why": "To meet the animals that live in cities, and see where they find their food and shelter."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Do Bats See with Sound? | Echolocation | Amazing Animal Senses",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "fSIFU8OTwrg",
+    "why": "To see how a bat sends out sounds and listens for the echoes to find its way in the dark."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Great Backyard Bird Count 2025 (GBBC 2025) testimonials: All-Women Walks and inspiring new birders!",
+    "channel": "Bird Count India",
+    "mins": 3,
+    "youtube": "JzfXaPrnolw",
+    "why": "To see how ordinary people in India count birds and share what they see, which is real science."
+   }
+  }
+ ]
+}

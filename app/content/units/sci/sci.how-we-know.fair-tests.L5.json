@@ -3327,31 +3327,25 @@
  ],
  "videos": [
   {
-   "title": "What is a fair test? Changing one thing at a time",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
+   "title": "Bowled Over - Isolating Variables: Crash Course Kids #39.1",
+   "channel": "Crash Course Kids",
    "mins": 5,
-   "why": "To see a short test where one thing changes and the rest stays the same, with the variables named.",
-   "check": "Not yet found. Find one, watch it, and check that it names the variable you change, the variable you measure and the ones you keep the same."
+   "youtube": "BXFU86GNmrg",
+   "why": "To see how a fair test changes only one thing at a time, and keeps the others the same."
   },
   {
-   "title": "How to draw a line graph and a bar chart from results",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
-   "mins": 6,
-   "why": "To watch a graph being drawn step by step, with equal scales and labelled axes.",
-   "check": "Not yet found. Find one, watch it, and check that the bar chart is for groups and the line graph is for numbers on a scale."
+   "title": "Testing and Trials: Crash Course Kids #44.2",
+   "channel": "Crash Course Kids",
+   "mins": 5,
+   "youtube": "8Uznr8uiVh0",
+   "why": "To see why a test is tried more than once, so that one odd try does not fool you."
   },
   {
-   "title": "Hans the clever horse and how a blind test was born",
-   "channel": "to be found",
-   "status": "find-id",
-   "youtube": "",
-   "mins": 6,
-   "why": "To see why a tester's hopes can change a result, and how hiding the labels removes them.",
-   "check": "Not yet found. Find one, watch it, and check the story against the card: Pfungst's finding that Hans read the questioner's tiny movements."
+   "title": "Introduction to line plots",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "AtiOjlyOQf4",
+   "why": "To see how each measurement is marked as a dot above a number line, so every result stays visible."
   }
  ],
  "buy": [

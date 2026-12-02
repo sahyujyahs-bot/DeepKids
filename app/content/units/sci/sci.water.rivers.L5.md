@@ -697,9 +697,9 @@ Then she stopped laughing. 'When the people of the delta talk about what to do w
    **Answer:** Each flood leaves a layer of fresh silt on the floodplain. The silt feeds the soil, so crops grow well, and a flood also fills tanks and wells with water.. *Why:* A strong answer names the silt that feeds the soil, and may also say that floods refill the water that people use.
 
 ## Videos
-- **How rivers shape the land: erosion, transport and deposition** (to be found, 5 min) id `to find`: To see a river wearing away land, carrying sediment and laying it down in a delta. *Check:* Not yet found. Find one, watch it, and check that it shows erosion, transport and deposition with moving water.
-- **Following the Godavari across India** (to be found, 6 min) id `to find`: To follow one great Indian river across the peninsula from source to delta. *Check:* Not yet found. Find one, watch it, and check that it gives the source near Trimbak and the end in the Bay of Bengal, and that its length is given as about 1,465 kilometres.
-- **Dams, benefits and costs: who gains and who loses** (to be found, 6 min) id `to find`: To hear both the gains and the costs of a dam, including for the people who are moved. *Check:* Not yet found. Find one, watch it, and check that it gives both gains and costs and does not blame any group.
+- **The source of the Ganges - Ganges - BBC** (BBC Studios, 4 min) id `OGeU350SkRc`: To follow the Ganga from its source in the Himalaya down to the plains, and see where the river begins. *Check:* 
+- **Godavari River and Its Tributaries | Complete Course | Tributaries, Dams, Delta** (Base IAS, 9 min) id `NU3zcGpWX8o`: To trace the Godavari on a map, from the Western Ghats to the Bay of Bengal, with the streams that join it. *Check:* 
+- **The Power of Water for Kids: How Erosion by Water Shapes Landforms for Children** (Free School, 3 min) id `qqsTS67BKmA`: To see how moving water wears away rock and carries soil down, and so shapes the land. *Check:* 
 
 ## Quiz
 1. (mcq) A stream starts on an 800 metre hill. A lake lies at 100 metres. Which way can the stream flow?  
