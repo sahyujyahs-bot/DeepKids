@@ -1,0 +1,17 @@
+{
+ "unit": "sci.food.where-food-comes-from.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Many homes eat rice soaked overnight the next morning. Each region has its own name for this rice, and the names are in the activity on leftovers."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.ask.0.q",
+   "value": "What do seeds need before they can grow?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

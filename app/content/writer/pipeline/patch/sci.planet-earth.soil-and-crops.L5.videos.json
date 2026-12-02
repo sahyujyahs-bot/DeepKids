@@ -1,0 +1,8 @@
+{
+ "unit": "sci.planet-earth.soil-and-crops.L5",
+ "ops": [
+  {"op": "set", "path": "videos.0", "value": {"title": "Soils of India Explained | Types, Features & Crops", "channel": "learning_lane", "mins": 4, "youtube": "fc2xKphpYCM", "why": "To see the main kinds of soil across India and which crops grow well in each."}},
+  {"op": "set", "path": "videos.1", "value": {"title": "Methods of Soil Conservation (Terrace Farming and Contour Ploughing)", "channel": "Rituparna's Class", "mins": 9, "youtube": "LpaPU-STAsY", "why": "To see how terraces and ploughing along the slope keep soil from washing away."}},
+  {"op": "set", "path": "videos.2", "value": {"title": "What Is Soil Erosion & Conservation? | The Dr. Binocs Show", "channel": "Peekaboo Kidz", "mins": 6, "youtube": "uo_ntewAemw", "why": "To see how rain and wind carry soil away, and how we can keep it in place."}}
+ ]
+}

@@ -1,0 +1,628 @@
+{
+ "unit": "sci.waste.reduce-reuse-recycle.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A sheet of paper marked 'recyclable' goes into the dry waste bin, but does the same sheet come back? In this lesson you learn the 5Rs of waste management: Refuse, Reduce, Reuse, Repurpose and Recycle. You sort everyday actions into them and make a 5R plan for paper. Then you turn a used sheet into a new one with your own hands and test how strong it is. And you meet the people who do most of India's recycling, and find out what recycling can and cannot do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.concept",
+   "value": "A reusable thing helps only if it really is reused again and again"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.concept",
+   "value": "Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A cotton bag is much thicker than a thin plastic bag. Growing the cotton takes land, water and fertiliser, and weaving it takes energy. So one cotton bag costs the Earth far more to make than one thin plastic bag. The cotton bag wins by lasting. A study for the Environment Agency of the United Kingdom, published in 2011, did the sums for climate harm. A cotton bag had to be used about one hundred and thirty times to beat a thin plastic bag used once. That is about two and a half years of weekly shopping. A cloth bag kept for ten years wins easily. Ten cloth bags lying in a cupboard do not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "Gary Anderson, a student in the United States, drew the three chasing arrows of the recycling sign in 1970 for a design contest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "An action is Reuse if the thing stays whole and keeps its job. It is Repurpose if the thing stays whole and gets a new job. It is Recycle if the thing is broken down into material. Refuse and Reduce happen before the thing is used at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Arvind Gupta trained as an engineer and became a toy maker and science teacher. He has shown many children how to make working toys from used paper, straws and bottles."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "A 5R plan is a short written list for one kind of waste in one place. It gives at least one action for each of Refuse, Reduce, Reuse, Repurpose and Recycle, in that order."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "One rule at the top of the plan helps most. Try each R in order, and move down only when the one above cannot be done."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "A steel vessel sold as scrap may already have been melted and remade several times."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Downcycling is recycling in which the new material is of lower quality than the old. It can then be used only for a less demanding purpose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A waste picker is a person who earns a living by collecting, sorting and selling things that can be recycled. The informal recycling sector is the whole chain of waste pickers, scrap dealers and small workshops. It is not run by governments or large companies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "When dry waste leaves your home, people sort it by hand. A skilled waste picker can tell many kinds of plastic apart. They use the look, the feel and the sound a piece makes when it is bent. They know which paper, metal and glass each buyer wants. Nobody has counted India's waste pickers exactly. Estimates run from about 15 lakh to 40 lakh people. They save cities money and keep a huge amount of material out of dumps. The work is hard and can be unsafe. For generations, much of this work was forced onto Dalit communities, which was and is unjust. Respect here means safe gloves, fair pay, identity cards, and waste handed over clean and sorted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "When dry waste leaves your home, people sort it by hand. A skilled waste picker can tell many kinds of plastic apart. They use the look, the feel and the sound a piece makes when it is bent. They know which paper, metal and glass each buyer wants. Nobody has counted India's waste pickers exactly. Estimates run from about 15 lakh to 40 lakh people. They save cities money and keep a huge amount of material out of dumps. The work is hard and can be unsafe. For generations, much of this work has fallen on Dalit and other marginalised communities, which is unjust. Respect here means safe gloves, fair pay, identity cards, and waste handed over clean and sorted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In Pune, SWaCH is a cooperative of waste pickers, most of them women. Under an agreement with the city, it collects waste from the doorsteps of lakhs of homes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In Bengaluru, the group Hasiru Dala, co-founded by Nalini Shekar, has helped thousands of waste pickers get city identity cards. It also helps run dry waste centres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.3",
+   "value": "A home can help directly. Rinse and dry what can be recycled, keep it apart from wet waste, and never put broken glass or blades in loose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "From 1 July 2022, India banned a list of throw-away plastic things. They include plastic straws, plastic cutlery and thin plastic sticks for balloons and ear buds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "A rebound is what happens when a step that should cut waste makes people feel free to use more. Part of the saving is then lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Designing for reuse and repair means making a product so that it lasts and can be opened and mended. It can also be refilled, or taken apart into single materials."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Much waste is decided at the drawing board. A torch glued shut must be thrown away when one part fails. The same torch held by screws can be opened and mended. Engineers who think about waste ask questions early. Can this be refilled? Can one material be used in place of three? Will a scrap dealer want it afterwards? Some engineers find a use for waste that nobody wants. Rajagopalan Vasudevan, a chemistry professor in Madurai, worked out how to shred waste plastic and coat hot stone chips with it The chips are then mixed in bitumen, the black binder of roads. Since about 2002, many thousands of kilometres of road in India have been laid this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "A decomposer is a living being, such as a fungus or a bacterium. Decomposers feed on dead plants, dead animals and dung, and turn them back into simple materials that plants can take in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.2",
+   "value": "Kintsugi is a Japanese craft of mending a broken bowl with lacquer and gold dust. The mended bowl is valued more than before."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0",
+   "value": {
+    "text": "Clean, dry, single-kind waste fetches a higher price than mixed waste.",
+    "evidence": "Scrap buyers pay by weight and by kind. A bundle of clean white paper sells for more than the same weight of mixed paper. This is why waste pickers sort by hand before they sell."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.2",
+   "value": {
+    "text": "Burning rubbish in the open puts harmful smoke into the air that people breathe.",
+    "evidence": "Air measurements near rubbish fires show high levels of tiny particles that can enter the lungs. Doctors link such smoke to coughs and breathing illness. This is why India's waste rules of 2016 ban open burning."
+   }
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "When plastics became common in the 1950s and 1960s, most people assumed that waste simply went away. The sea and the land seemed far too big to fill, and once recycling began, people trusted that it dealt with the rest. It was a reasonable belief, because a bin emptied each morning looks like a solved problem. In 1997 Charles Moore, sailing home across the Pacific Ocean, found himself among floating plastic scraps for days, far from any land. He went back with nets and measured the scraps. In 2004 Richard Thompson and his colleagues showed that plastic in the sea breaks into tiny pieces and named them microplastics. In 2015 Jenna Jambeck led the first careful estimate of how much plastic enters the oceans from land each year. In 2017 she, Roland Geyer and Kara Lavender Law counted all the plastic ever made. They found that only about 9 parts in 100 of the waste had been recycled. Meanwhile, in Indian cities, waste pickers' groups in Pune and Bengaluru were keeping records that showed how much of the real recycling they were doing by hand. Both kinds of counting pointed the same way. The surest fix lies at the start, before a thing is made."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "When plastics became common in the 1950s and 1960s, most people assumed that waste simply went away. The sea and the land seemed far too big to fill, and once recycling began, people trusted that it dealt with the rest. It was a reasonable belief, because a bin emptied each morning looks like a solved problem. In 1997 Charles Moore, sailing home across the Pacific Ocean, found himself among floating plastic scraps for days, far from any land. He went back with nets and measured the scraps. In 2004 Richard Thompson and his colleagues showed that plastic in the sea breaks into tiny pieces and named them microplastics. In 2015 Jenna Jambeck led the first careful estimate of how much plastic enters the oceans from land each year. In 2017 she, Roland Geyer and Kara Lavender Law counted all the plastic ever made. They found that only about 9 parts in 100 of the waste had been recycled. Meanwhile, waste pickers' groups in Pune and Bengaluru were keeping records. The records showed how much of the real recycling they did by hand. Both kinds of counting pointed the same way. The surest fix lies at the start, before a thing is made."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Paper's Second Life test, your new sheet came out greyer, thicker and weaker than the sheet you tore up. Soaking and mashing shortened some of the fibres, and the ink stayed in. Every round of recycling spends some of the material and needs water and work. A sheet you never took spends nothing. So the 5Rs are listed in order of how little each one loses."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the strip test, the recycled strip usually breaks after fewer folds than a strip of the same width from the original paper."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Nearly all the atoms in paper, plastic and our bodies, other than hydrogen and helium, were made inside stars. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed this in 1957."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A sheet of paper cannot be understood alone. Behind it stand a plant, sunlight, water and a mill. After it come a sorter's hands, a buyer and another product, or a dump. The 5Rs are a way of acting on that knowledge, by keeping the chain in mind each time we take something. Consciousness is the ground from which everything arises: the tree, the paper and the hands that sort the paper. Many scientists do not take that last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "If you look deeply into a sheet of paper, you see the cloud, the rain, the tree and the logger in the paper. A rose is on its way to becoming garbage, and garbage is on its way to becoming a rose. He calls this interbeing."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The lesson traced the same chain with fibres and atoms. Paper comes from plants, and rotted paper returns its carbon to soil and air, where plants take the carbon up again."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.meaning",
+   "value": "A living being, such as a fungus or a bacterium. Decomposers feed on dead plants, dead animals and dung, and turn them back into simple material that plants can take in."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Strips of the same width (2 centimetres) and length (12 centimetres) are cut from the new sheet. Strips of the same size are cut from an unused part of the original paper. Each strip is folded back and forth along the same crease in the same way. Three strips are tried of each kind and the middle value is used, because one try can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A grown-up does all the cutting and keeps the scissors out of small hands."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "Expect the original strips to take quite a few folds, and the new strips fewer. If a strip does not break by 50 folds, write 50 and move on. Use the same pressure each time, with a thumbnail on the crease."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "This test shows that the hand-made sheet is weaker in folding. It cannot tell us about strength in other ways, such as pulling. It cannot tell us how a factory sheet would compare, since mills use machines and fresh fibre. Ask what your child would try next, such as a finer pulp or a thinner layer."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "In Madurai, the chemistry professor Rajagopalan Vasudevan found a way to coat hot stone chips with shredded waste plastic. The chips are then mixed into road tar. Many thousands of kilometres of road in India have been laid this way since about 2002."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur makes paper mainly from sugarcane fibre. Both start from waste fibre."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Chhau masks of Charida in Purulia and the papier-mâché of Kashmir are made from paper and paste. You can make masks the same way from used newspaper."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "On a walk, look for things being reused or repurposed. For example, a tin used as a plant pot, a bottle with a lamp inside, or a tyre used as a swing. Notice which R each one is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.art",
+   "value": "Three before-and-after pairs: a plain bottle and a painted vase with flowers, a pile of old saris and a stitched quilt, a cracked bucket and a tulsi plant growing in the bucket."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "On the tin roof, a crow landed with a loud scrape. She hopped down to the doorway, took a long strand of white thread from the floor and flew off towards the rain tree the thread trailing behind her."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "Rohan paints an old tin and grows basil in the tin. Which R is that?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "Suppose a cloth bag takes 40 times as much material to make as a thin plastic bag. A family uses one bag each week. After how many weeks does the cloth bag begin to use less material than the plastic bags it replaces?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0",
+   "value": {
+    "day": 1,
+    "mins": 12,
+    "what": "Set up a box and a tally sheet. Decide what counts as one sheet. Then tally day 1."
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Put a box where used paper is dropped. Draw a table with seven columns, one for each day. Agree what counts as one sheet, such as a page used on one side or both. Start tallying today."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.say",
+   "value": "Put a box where used paper is dropped. Draw a table with seven columns, one for each day. Agree what counts as one sheet, such as a page used on one side or both. Start tallying today."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Each day for the next six days, put a tally mark for each sheet used. Check the box for used and fresh sheets."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.say",
+   "value": "Each day for the next six days, put a tally mark for each sheet used. Check the box for used and fresh sheets."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.parent",
+   "value": "Use your own numbers. Keep the plan about one material and one place. Check again after a month and see what changed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "mcq",
+    "p": "Why do we press the pulp hard before it dries?",
+    "opts": [
+     "So the ink comes out",
+     "So the fibres touch and hold each other",
+     "So the paper turns white"
+    ],
+    "a": 1,
+    "why": "Pressing squeezes out water and brings the fibres together, so they grip as they dry. Ink does not come out at home, and pressing does not whiten paper.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "fill",
+    "p": "Oily paper, such as a used paper plate, can go with ____ waste for composting.",
+    "a": [
+     "wet"
+    ],
+    "why": "Oil will not wash out of the fibres, so oily paper cannot be recycled as paper. It can rot with wet waste.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "truefalse",
+    "p": "Clean white paper sells for more than the same weight of mixed paper.",
+    "a": true,
+    "why": "A buyer can use clean paper of one kind straight away. Mixed paper needs more sorting first.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "A snack packet of plastic pressed with metal has arrows on it. Why do dealers not buy it?",
+    "opts": [
+     "It is too heavy to carry",
+     "The layers cannot be pulled apart cheaply",
+     "Dealers never buy any plastic"
+    ],
+    "a": 1,
+    "why": "The plastic and metal are pressed together and cannot be separated cheaply. Dealers do buy single kinds of plastic.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "fill",
+    "p": "One sachet holds 10 g of shampoo and one big bottle holds 200 g. How many sachets does the bottle replace?",
+    "a": [
+     "20"
+    ],
+    "why": "200 ÷ 10 = 20, so one bottle means 20 sachets and 20 wrappers are never made.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "fill",
+    "p": "Suppose a steel bottle takes 50 times the material of a plastic one. It saves material if refilled over ____ times.",
+    "a": [
+     "50"
+    ],
+    "why": "The steel bottle must replace more than 50 throw-away bottles before it uses less material.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "odd",
+    "p": "Three can be recycled again and again. Which one cannot?",
+    "opts": [
+     "An aluminium can",
+     "A steel spoon",
+     "A glass jar",
+     "A plastic wrapper with food stains"
+    ],
+    "a": "A plastic wrapper with food stains, because food stains and colours cannot be removed and plastic is harmed by heat.",
+    "why": "Metal and glass go round again and again. A stained wrapper is hard to recycle at all.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "draw",
+    "p": "Draw a leaf in a forest loop and a plastic bag in a dump loop. Show where each loop ends.",
+    "a": "In the leaf loop, fungi and bacteria eat the leaf and feed the soil, which feeds a tree. The plastic bag loop breaks into smaller pieces and stays in the dump.",
+    "why": "A forest keeps its loops turning with the energy of sunlight. Many things we make end where no being can use them.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12",
+   "value": {
+    "t": "count",
+    "p": "30 children each use 5 sheets a week. How many sheets are saved if everyone writes on both sides?",
+    "a": "75",
+    "why": "30 × 5 = 150 sheets. Writing on both sides halves this to 75, so 75 sheets are saved.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14",
+   "value": {
+    "t": "write",
+    "p": "What does 'waste' mean to you? Give one thing that is waste to one being and useful to another.",
+    "lines": 3,
+    "a": "Answers vary. For example, waste is whatever its holder has finished with. A banana peel is waste to the eater and food to a cow or a compost heap.",
+    "why": "A strong answer gives a meaning and an example that shows the meaning depends on the holder.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Each earlier step keeps more of the work put into the thing",
+    "Each later step is newer and better",
+    "Recycling is the first step people should try"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Both have a part, and people still disagree how to share",
+    "Only the buyer",
+    "Only the maker"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "Where does the paper in a notebook start its life?",
+     "a": "In plants such as trees, bamboo or sugarcane."
+    },
+    {
+     "q": "Why can a goli soda bottle be used for years?",
+     "a": "It is strong, so it is washed and filled again."
+    },
+    {
+     "q": "What does a kabadiwala do?",
+     "a": "Buys used paper and metal by weight and sells it to factories."
+    },
+    {
+     "q": "Why can a greasy pizza box not be recycled as paper?",
+     "a": "Oil will not wash out of the fibres."
+    },
+    {
+     "q": "Where does a hermit crab live as it grows?",
+     "a": "In the empty shell of a sea snail, moving to a bigger one."
+    },
+    {
+     "q": "What do the arrows on a plastic thing tell you?",
+     "a": "What kind of plastic it is. They do not promise it will be recycled."
+    }
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Cellulose",
+    "meaning": "Cellulose is the tough material that makes up the walls of plant cells. Paper fibres are made mostly of it.",
+    "example": "Cotton, wood and bamboo all contain a lot of cellulose.",
+    "art": "A plant cell wall drawn as a thick outline with long threads."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Compost",
+    "meaning": "Compost is rotted plant and food waste that has turned into dark, crumbly soil food for plants.",
+    "example": "Vegetable peels and dry leaves left in a pit turn into compost in a few months.",
+    "art": "A heap of peels turning into dark soil."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Ore",
+    "meaning": "Ore is rock that contains enough metal to be worth digging out and melting.",
+    "example": "Aluminium is made from an ore called bauxite.",
+    "art": "A lump of reddish rock with a shiny streak of metal."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Downcycling",
+    "meaning": "Downcycling is recycling in which the new thing is of lower quality than the old one.",
+    "example": "A clear bottle that becomes fibre for a jacket has been downcycled.",
+    "art": "A bottle turning into a smaller, lower step of a staircase."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Microplastics",
+    "meaning": "Microplastics are tiny pieces of plastic, smaller than a grain of rice, that come from bigger plastic things breaking down.",
+    "example": "Microplastics have been found in sea salt, in rain and on high mountains.",
+    "art": "Tiny coloured specks on a palm of sand."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Deposit",
+    "meaning": "A deposit is a small extra payment added to the price of a bottle. It is given back when the bottle is returned.",
+    "example": "In Germany a deposit makes people bring bottles back to the shop.",
+    "art": "A coin going into a bottle crate and another coin coming back."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Rebound",
+    "meaning": "A rebound is what happens when a step that should cut waste makes people use more, so part of the saving is lost.",
+    "example": "A recycling bin in the room can make a child use more paper.",
+    "art": "A ball bouncing back after hitting a wall."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Bitumen",
+    "meaning": "Bitumen is the thick, black, sticky material that holds the stones of a road together.",
+    "example": "Hot bitumen is mixed with stone chips to lay a road.",
+    "art": "A road being laid with black sticky material."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Carbon dioxide",
+    "meaning": "Carbon dioxide is a gas in the air. Plants take it in to make their food, and rotting and burning give it out.",
+    "example": "When a leaf rots, some of its carbon goes into the air as carbon dioxide.",
+    "art": "A leaf with small arrows of gas going up from it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Informal recycling sector",
+    "meaning": "The informal recycling sector is the whole chain of waste pickers, scrap dealers and small workshops that is not run by governments or large companies.",
+    "example": "Most of the paper and metal recycled in Indian cities passes through this chain.",
+    "art": "A line of people linked together from a lane to a workshop."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Dignity",
+    "meaning": "Dignity is the worth every person has and the respect they deserve for who they are and the work they do.",
+    "example": "A waste picker's skilled work deserves dignity, safe gloves and fair pay.",
+    "art": "A person standing tall with a badge round the neck."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Lakh and crore",
+    "meaning": "A lakh is 1,00,000, which is one hundred thousand. A crore is 1,00,00,000, which is ten million.",
+    "example": "15 lakh waste pickers means 1.5 million people.",
+    "art": "Two stacks of coins labelled lakh and crore."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Recycling aluminium saves about 95 parts in every hundred of the energy needed to make it from ore."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Plastic is where recycling does worst. In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes. Only about 9 parts in every hundred of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open. Why so little? Heat damages plastic a little each time it is melted. Colours and food stains cannot be taken out. So a clear bottle rarely becomes a bottle again. It becomes fibre for a jacket or stuffing for a pillow, and that is seldom recycled a second time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "In Germany a deposit is added to the price of a drink bottle and paid back when the bottle is returned. About 98 bottles in every hundred come back."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Recycling is the last of the 5Rs. Paper fibres wear out, and only about 9 parts in every hundred of the world's plastic waste has been recycled. Refusing, reducing and reusing save far more."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "When plastics became common in the 1950s and 1960s, most people assumed that waste simply went away. The sea and the land seemed far too big to fill, and once recycling began, people trusted that it dealt with the rest. It was a reasonable belief, because a bin emptied each morning looks like a solved problem. In 1997 Charles Moore, sailing home across the Pacific Ocean, found himself among floating plastic scraps for days, far from any land. He went back with nets and measured the scraps. In 2004 Richard Thompson and his colleagues showed that plastic in the sea breaks into tiny pieces and named them microplastics. In 2015 Jenna Jambeck led the first careful estimate of how much plastic enters the oceans from land each year. In 2017 she, Roland Geyer and Kara Lavender Law counted all the plastic ever made. They found that only about 9 parts in every hundred of the waste had been recycled. Meanwhile, waste pickers' groups in Pune and Bengaluru were keeping records. The records showed how much of the real recycling they did by hand. Both kinds of counting pointed the same way. The surest fix lies at the start, before a thing is made."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.3",
+   "value": "Geyer, Jambeck and Law 2017: about 8,300 million tonnes made, about 9 parts in every hundred recycled, about 12 burned."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "Aluminium recycling saves about 95 parts in every hundred of the energy. About three-quarters of all aluminium ever made is still in use (industry estimate)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.13",
+   "value": "Germany's bottle deposit return rate of about 98 in every hundred."
+  }
+ ]
+}

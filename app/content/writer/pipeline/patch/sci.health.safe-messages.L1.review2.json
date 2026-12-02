@@ -1,0 +1,5 @@
+{"unit":"sci.health.safe-messages.L1","ops":[
+{"op":"set","path":"explanations.9.description","value":"A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand. If five is hard to find, two or three is a good start. You can add more later."},
+{"op":"set","path":"explanations.13.art","value":"A small square stone seal with a carving of an animal on its face being pressed into clay, beside a handwritten signature and a phone lock screen."},
+{"op":"set","path":"roots.practice.kid","value":"Put a hand on your tummy and take three slow breaths. Then touch each finger of your other hand. Name a grown-up you trust on each finger, as many as you can. Say: 'I stop, I breathe and I tell.'"}
+]}

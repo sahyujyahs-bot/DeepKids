@@ -1,0 +1,19 @@
+{
+ "unit": "sci.waste.reduce-reuse-recycle.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "warm.quiz.7",
+   "value": [
+    "A recycling bin in a room can make some people use more paper.",
+    true,
+    "People may feel less guilty about using paper when they know it will be recycled."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2015 Jenna Jambeck and her colleagues added up waste records from many coastal countries. They estimated that about 5 to 13 million tonnes of plastic reached the oceans in 2010."
+  }
+ ]
+}

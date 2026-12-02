@@ -1,0 +1,58 @@
+{
+ "unit": "sci.light.shadows.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.opts",
+   "value": [
+    "The Earth tilts back and forth",
+    "The Sun is in the east, then the west",
+    "Shadows swing like a pendulum"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts",
+   "value": [
+    "A wrong height, because the Sun moved",
+    "The right height",
+    "No height at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A flagpole's shadow is 8 m. A 1.5 m stick's shadow is 2 m then. Find the flagpole's height. Show your working."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Compare a sundial with a clock through a year. The Sun's noon comes up to about 16 minutes earlier or 14 minutes later than clock noon in the same place. The Earth's path round the Sun is slightly oval, and its axis is tilted. So the Sun does not cross the sky at quite an even speed."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Does a shadow count as a thing that exists, or only as a way of speaking about light? Physics does not need to answer this. Philosophy has not settled it."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Stand with your back to the Sun or a lamp. Never look at the Sun. Look at your shadow and breathe slowly three times. Picture a straight line. It runs from the light, through your head, to your shadow's head. Lift an arm slowly and watch. Stand still for five breaths."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays. The difference in their shadows gives the size of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then double every size: a 20 centimetre pencil, with a torch 40 centimetres up and 20 centimetres away. Write the shadow length you expect."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Aryabhata, in 499 CE, explained eclipses by shadows. So did Varahamihira in his Brihat Samhita, in the 6th century CE. Shadow geometry predicts when an eclipse starts and what shape it has. The Rahu story predicts neither."
+  }
+ ]
+}

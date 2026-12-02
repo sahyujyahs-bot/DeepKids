@@ -1,0 +1,9 @@
+{"unit":"sci.seeds-and-life-cycles.seed-dispersal.L3","ops":[
+{"op":"set","path":"games.0.context","value":"This is a sorting game about how seeds travel. You put each fruit or seed on the mat that names how that kind travels: wind, water, animals, bursting or people. You will find out how a fruit's shape tells you the journey."},
+{"op":"set","path":"explanations.13.art","value":"A balsam plant with a fat green pod, and beside the plant the same pod an instant after a finger touched the pod: walls curled up and seeds flying outward."},
+{"op":"set","path":"agreed.2.evidence","value":"Around 2009 Pia Sethi and Henry Howe studied forests in Arunachal Pradesh. In some forests hornbills were hunted, and in others they were safe. In the hunted forests they counted far fewer seedlings of large-seeded, hornbill-carried trees away from the parent trees."},
+{"op":"set","path":"activities.2.context","value":"In this activity you look at a raw fruit and a ripe fruit of the same kind. You can do this at a fruit shop, a market or a bowl at home. You compare colour, firmness and smell. You will find out what a fruit tells animals when it is ready."},
+{"op":"set","path":"explanations.17.examples.2","value":"A bare sandbank in the sea gets its first plants from seeds that floated in, flew in or came with birds. Coconut palms line the coral islands of Lakshadweep, for example."},
+{"op":"set","path":"warm.quiz.1.2","value":"In science, a fruit can be a bhindi, a pea pod or a tomato."},
+{"op":"set","path":"warm.quiz.7.2","value":"Hooks grab fur and cloth. Later the burr drops off far away."}
+]}

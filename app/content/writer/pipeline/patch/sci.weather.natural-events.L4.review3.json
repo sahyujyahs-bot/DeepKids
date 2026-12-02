@@ -1,0 +1,40 @@
+{
+ "unit": "sci.weather.natural-events.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Saudamini Das studied the 1999 Odisha cyclone village by village. In 2009 she and Jeffrey Vincent reported that villages with wider mangroves between them and the sea had fewer deaths."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Squeeze the sponges as dry as you can between tries. Expect clearly less water in the bowl than from the bare plate. It may be anywhere from almost none to about 130 millilitres, because kitchen sponges soak up a lot. If a very thick towel soaks up all the water, pour another tumbler until some runs off. That is round two."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In the largest floods, the soil is already full after days of rain. A 2005 report on forests and floods found that forests then make little difference."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21.b",
+   "value": "NEVER. The wind comes back from the opposite side, often within an hour or two."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A terrace of 60 square metres has 30 millimetres of rain fall on it. How many litres of water is that?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "1,800 litres."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "One millimetre of rain on one square metre is one litre. So 30 millimetres on each square metre is 30 litres. For 60 square metres, 30 × 60 = 1,800 litres."
+  }
+ ]
+}
