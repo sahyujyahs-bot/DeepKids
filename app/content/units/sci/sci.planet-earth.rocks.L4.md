@@ -717,9 +717,9 @@ Kayal went home with one chip from the bull in her pocket, sharp-edged and glitt
    **Answer:** Answers vary. A good answer says to look closely with a lens and to leave the rock where it is. Sharp chips can blind an eye, and some places are protected.. *Why:* Hammering is unsafe and often against the rules. A lens and a photograph show a lot.
 
 ## Videos
-- **How the Deccan Traps formed (to find)** (to find, 8 min) id `to find`: To see how lava poured out across western India and cooled into stepped hills of basalt. *Check:* Not yet found. Search for a short film on the Deccan Traps by a geology institute, and check that it names the Western Ghats.
-- **Fossils of India: Ariyalur and Balasinor (to find)** (to find, 6 min) id `to find`: To see real fossils found in Tamil Nadu and Gujarat, and hear how they were kept. *Check:* Not yet found. Choose a film shot at the sites, and check that it names the rocks and the age.
-- **How scientists measure the age of a rock (to find)** (to find, 6 min) id `to find`: To see how a crystal of zircon keeps time, and how the Earth's age was measured. *Check:* Not yet found. Choose a film that explains the uranium and lead clock simply, with no mistakes about the age of the Earth.
+- **Deccan traps: Formation & structure** (Zeta Axis (UPSC-SSC), 5 min) id `Da2oHd7dmgs`: To see how lava covered a large part of western India and cooled into the stepped hills of the Deccan Traps. *Check:* 
+- **Every fossil tells a story millions of years in the making.** (Geological Survey of India Central Headquaters, 6 min) id `6RoAULxJ52Y`: To see what fossils are and what they tell us about the Earth's past, from India's Geological Survey. *Check:* 
+- **How Old is that Rock?** (Earth Sciences New Zealand, 5 min) id `s0_i8ltnbNU`: To see how scientists work out how old a rock is, using clocks that run inside the rock. *Check:* 
 
 ## Quiz
 1. (mcq) A granite counter shows grey, pink and black grains. What does this tell you?  

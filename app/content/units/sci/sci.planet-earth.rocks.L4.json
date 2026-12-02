@@ -2549,31 +2549,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How the Deccan Traps formed (to find)",
-   "channel": "to find",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how lava poured out across western India and cooled into stepped hills of basalt.",
-   "check": "Not yet found. Search for a short film on the Deccan Traps by a geology institute, and check that it names the Western Ghats."
+   "title": "Deccan traps: Formation & structure",
+   "channel": "Zeta Axis (UPSC-SSC)",
+   "mins": 5,
+   "youtube": "Da2oHd7dmgs",
+   "why": "To see how lava covered a large part of western India and cooled into the stepped hills of the Deccan Traps."
   },
   {
-   "title": "Fossils of India: Ariyalur and Balasinor (to find)",
-   "channel": "to find",
+   "title": "Every fossil tells a story millions of years in the making.",
+   "channel": "Geological Survey of India Central Headquaters",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see real fossils found in Tamil Nadu and Gujarat, and hear how they were kept.",
-   "check": "Not yet found. Choose a film shot at the sites, and check that it names the rocks and the age."
+   "youtube": "6RoAULxJ52Y",
+   "why": "To see what fossils are and what they tell us about the Earth's past, from India's Geological Survey."
   },
   {
-   "title": "How scientists measure the age of a rock (to find)",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a crystal of zircon keeps time, and how the Earth's age was measured.",
-   "check": "Not yet found. Choose a film that explains the uranium and lead clock simply, with no mistakes about the age of the Earth."
+   "title": "How Old is that Rock?",
+   "channel": "Earth Sciences New Zealand",
+   "mins": 5,
+   "youtube": "s0_i8ltnbNU",
+   "why": "To see how scientists work out how old a rock is, using clocks that run inside the rock."
   }
  ],
  "quiz": [

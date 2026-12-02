@@ -1,7 +1,7 @@
 # How germs spread and how we stop them: the journey of a cold from one person to the next
 `sci.health.how-diseases-spread.L2`
 
-**Summary.** One child in a class has a cold on Monday, and by Friday five children are sneezing. How did the cold get from one nose to another? In this lesson you meet germs, the tiny living beings who can make us ill, and the far greater number of tiny beings who do us no harm or who help us. You follow the paths a germ can take: through the air, on hands and things, in water and food, and on the feet of a fly. Then you test how a powder travels from hand to hand, and you learn the simple acts that end a germ's journey, with no blame for anyone who falls ill.
+**Summary.** One child in a class has a cold on Monday, and by Friday five children are sneezing. How did the cold get from one nose to another? In this lesson you meet germs, the tiny living beings who can make us ill, and the many more who do no harm or help us. You follow the paths a germ takes, from the air to a fly's feet, and you test how a powder passes from hand to hand. You learn the acts that stop a germ's journey, with no blame for anyone who falls ill.
 
 **Intro.** *Think of the last time you had a cold. Did someone near you have a cold a few days before? Did someone near you get one a few days after?* A cold does not start by itself. Something far too small to see has to travel from one person to another. In this lesson you find out who these tiny travellers are, which roads they use, and how any person on the road can stop the journey.
 
@@ -25,7 +25,7 @@
 - **Mucus**: The sticky wet stuff in your nose and throat that traps germs and washes them out. *e.g.* A runny nose is your body making extra mucus.
 - **Fever**: When your body's heat rises higher than usual. It can slow some germs and help your body's defenders. *e.g.* A child with a fever feels hot and tired and needs rest and water.
 - **White blood cells**: The defenders in your blood. Some of them swallow germs. *e.g.* White blood cells gather at a cut to fight germs.
-- **Spread**: To pass from one person to another. A germ spreads when it leaves one body and gets into another. *e.g.* A cold spreads quickly through a closed classroom.
+- **Spread**: To pass from one person to another. A germ spreads when the germ leaves one body and gets into another. *e.g.* A cold spreads quickly through a closed classroom.
 - **Droplet**: A tiny drop of liquid. A cough or a sneeze sprays out droplets that can carry germs. *e.g.* Your breath makes mist on a cold steel plate, because it carries droplets of water.
 - **Contact**: When skin or a thing touches another person or thing. Germs can cross by contact. *e.g.* A shared door handle is a place of contact between many hands.
 - **Loose motions**: A tummy upset in which poo is watery. It can come from germs in water or food. *e.g.* A child with loose motions needs to drink ORS and see a grown-up.
@@ -37,8 +37,8 @@
 - **Soap**: A cleaning bar or liquid that lifts dirt and germs off skin so that water can rinse them away. *e.g.* Washing with soap for 20 seconds cleans hands far better than water alone.
 - **Mask**: A cover for the nose and mouth that catches droplets. *e.g.* A person with a cold may wear a mask to protect others.
 - **Fresh air**: Moving air from outdoors, which carries floating droplets out of a room. *e.g.* Opening two windows in a classroom brings in fresh air.
-- **Vaccine**: A safe lesson for the body: a weakened germ or a harmless piece of one that teaches the body to know the real germ. *e.g.* A baby gets vaccine drops at a health centre.
-- **Memory cells**: Defender cells that remember a germ for years, so that the body can fight it fast if it returns. *e.g.* Memory cells help you stay well when a germ you have met comes again.
+- **Vaccine**: A safe lesson for the body: a weakened or dead germ, or a harmless piece of one, that teaches the body to know the real germ. *e.g.* A baby gets vaccine drops at a health centre.
+- **Memory cells**: Defender cells that remember a germ for years, so that the body can fight the germ fast when the germ returns. *e.g.* Memory cells help you stay well when a germ you have met comes again.
 - **Health worker**: A trained person who helps people stay well and get care, such as an ASHA worker, a nurse or a doctor. *e.g.* An ASHA worker visits homes in her ward and brings vaccines close.
 - **Pharmacist**: A person who gives out the medicine that a doctor has written down. *e.g.* The pharmacist gave the medicine that the doctor had written.
 - **ORS**: A drink of clean water with sugar and salt in exact amounts, which puts back the water the body loses in loose motions. *e.g.* A grown-up mixes ORS in clean water for a child with loose motions.
@@ -63,7 +63,7 @@ Look at the smallest mark on your ruler, one millimetre. About a thousand bacter
 ### Most microbes do us no harm, and many help us · *defined*
 **Definition:** Only a small share of all the kinds of microbes can make people ill. Most kinds live beside us without harm, and some do work that we need.
 
-Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as it has cells of its own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.
+Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.
 - e.g. A spoon of old curd stirred into milk carries the bacteria who make the next day's curd.
 - e.g. Dosa batter smells sour because bacteria in the batter have made a mild acid.
 - e.g. A compost heap turns kitchen peels into dark soil through the work of microbes.
@@ -99,11 +99,11 @@ One sneeze sprays out many thousands of droplets. The big ones fall to the groun
 A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. People touch their own faces about 20 times an hour and do not notice. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.
 - e.g. Door handles, taps, switches, phones and shared pencils are touched by many hands.
 - e.g. Head lice are tiny insects and not germs. They walk from head to head and ride on shared combs. Lice live in clean hair as happily as in any other.
-- e.g. A cut that is washed and covered keeps germs out and keeps its own germs in.
+- e.g. A cut that is washed and covered keeps new germs out and keeps the germs already there in.
 ### Path three: water and food · *defined*
 **Definition:** Germs from poo that reach water or food can cause tummy upsets in the people who swallow them.
 
-The germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache. Clean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. Keep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream.
+The germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache. Clean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. A grown-up does the boiling. Keep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream.
 - e.g. Wash fruit that is eaten raw, and wash hands before cooking and before eating.
 - e.g. Cooked food left open for many hours can gather germs, so freshly cooked or reheated food is safer.
 - e.g. After floods, health workers ask everyone to boil drinking water, because flood water mixes with waste.
@@ -144,9 +144,9 @@ A child catches about six to eight colds in a year, and a grown-up about two to 
 - **Workers who are paid by the day, and their unions:** Staying at home costs a day's pay, and many families cannot afford that. So staying home when ill has to be made possible, with paid sick days, and cannot be left to each person alone.
 - **Health workers who plan for a whole town:** One person resting at home for three days can save ten others from falling ill. The rest protects the town as well as the person.
 ### The body remembers a germ, and a vaccine teaches the body safely · *defined*
-**Definition:** A vaccine is a weakened germ, or a harmless piece of a germ, that teaches the body to know the real germ.
+**Definition:** A vaccine is a weakened or dead germ, or a harmless piece of a germ, that teaches the body to know the real germ.
 
-After your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once. A vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds its memory without the illness. Vaccines are given as drops or as a small injection. A vaccinated person also protects others, because the germ's journey cannot pass through them.
+After your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once. A vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds a memory without the illness. Vaccines are given as drops or as a small injection. A vaccinated person often protects others too, because the germ's journey is often stopped at them.
 - e.g. One illness that once harmed people in every country has been ended across the whole world by vaccines. It was declared gone in 1980.
 - e.g. The word 'vaccine' comes from 'vacca', the Latin word for a cow, because an early vaccine came from a mild illness of cows.
 - e.g. A sore arm or a mild fever for a day after a vaccine is the body doing its learning.
@@ -174,31 +174,31 @@ A bacterium is a whole cell. A bacterium takes in food, grows and splits into tw
 - **The French teams who described giant viruses from 2003:** Some viruses are as big as small bacteria and have more genes than some bacteria do. These giants blur the line between a virus and a cell.
 
 ## Mostly agreed
-- Handwashing with soap sharply lowers tummy and chest illness in children. *How we know:* In 2002 and 2003 Stephen Luby and his team worked with about 900 households in crowded neighbourhoods of Karachi in Pakistan. Some neighbourhoods were given soap and shown when to wash. Others carried on as before. Children in the soap neighbourhoods had about half as many bouts of loose motions and of chest infection. The results were published in 2005.
-- A sneeze is a cloud, and its smallest droplets travel much further than was once thought. *How we know:* In 2014 Lydia Bourouiba and her team at the Massachusetts Institute of Technology filmed sneezes and coughs with very fast cameras. The films showed a puff of moist air that carries small droplets several metres across a room and up towards the ceiling.
+- Handwashing with soap sharply lowers tummy and chest illness in children. *How we know:* In 2002 and 2003 Stephen Luby and his team worked with nine hundred households in crowded neighbourhoods of Karachi in Pakistan. Some neighbourhoods were given soap and shown when to wash. Others carried on as before. Children in the soap neighbourhoods had about half as many bouts of loose motions and of chest infection. The results were published in 2005.
+- A sneeze is a cloud, and its smallest droplets travel much further than was once thought. *How we know:* In 2014 Lydia Bourouiba and her team at the Massachusetts Institute of Technology filmed sneezes and coughs with very fast cameras. The films showed a puff of moist air. The puff carried small droplets several metres across a room and up towards the ceiling.
 - Opening windows and doors clears germs from a room's air very well. *How we know:* In 2007 Rod Escombe and his team measured the air in hospital rooms in Lima, Peru. Old rooms with high ceilings and large open windows changed their air far more often than modern rooms with machines for moving air. They worked out that the risk of catching an illness through the air was much lower in the open rooms.
 
 ## How we found out
-**The authors of the Sushruta Samhita, Antonie van Leeuwenhoek, Ignaz Semmelweis, Louis Pasteur, Robert Koch, Fanny Hesse, Ancient India to the 1880s.** For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek, a cloth merchant in Delft in the Netherlands, made tiny lenses and saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today.  
-*What people believed before:* Illness comes from bad air that rises from rotting things.
+**The authors of the Sushruta Samhita, Antonie van Leeuwenhoek, Ignaz Semmelweis, Louis Pasteur, Robert Koch, Fanny Hesse, Ancient India to the 1880s.** For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek was a cloth merchant in Delft in the Netherlands. He made tiny lenses. With them he saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today.  
+*What people believed before:* Illness comes from the smell of rotting things.
 
 ## Challenging perspectives
 - **Children who meet many harmless microbes early in life have fewer allergies later.** (David Strachan, a British doctor, in 1989, and Graham Rook, who named the 'old friends' idea in 2003; *debated*)  
   For: Strachan found that children with more older brothers and sisters had less hay fever. Later studies found fewer allergies in children who grew up on farms, with soil and animals around them. Rook argued that the body's defenders need to meet harmless microbes in order to learn calm.  
-  Against: The link is not found in every study, and nobody can yet say which microbes matter or when. Being 'too clean' is a poor summary. Washing hands after the toilet and before food stops harmful germs and does not remove the helpful meetings with soil, animals and people.
+  Against: The link is not found in every study, and nobody can yet say which microbes matter or when. Being 'too clean' is a poor summary. Washing hands after the toilet and before food stops harmful germs. It does not remove the helpful meetings with soil, with people and with other animals.
 - **Colds and flu spread mainly by large droplets that fall within one or two metres.** (Most health bodies of the world, for about a hundred years; *debated*)  
   For: People who stand close to an ill person catch the illness most often. Large droplets can be seen and measured, and they do fall quickly.  
   Against: Linsey Marr, Lidia Morawska and other scientists who study the air showed that much smaller droplets float for a long time and also carry germs. In 2021 the World Health Organization agreed that these floating droplets matter. How much each kind of droplet matters for each kind of germ is still being measured.
-- **Illness is caused by bad air that rises from rotting things.** (Most healers in Europe for about two thousand years, and Florence Nightingale as late as 1860; *rejected*)  
+- **The air that rises from rotting things is what causes illness.** (Most healers in Europe for about two thousand years, and Florence Nightingale as late as 1860; *rejected*)  
   For: Smelly, crowded places really did have more illness. Cleaning up waste and opening windows really did help.  
-  Against: From the 1860s to the 1880s, Louis Pasteur, Robert Koch and others showed that particular microbes cause particular illnesses. A bad smell with no germs harms nobody, and clear water with germs can make a person very ill.
+  Against: From the 1860s to the 1880s, Louis Pasteur, Robert Koch and others showed that particular microbes cause particular illnesses. A bad smell on its own does not spread illness, and clear water with germs can make a person very ill.
 
 ## Roots
 You have followed the paths that germs take from one person to another, and learnt how to end them. Now we ask what those paths tell us about ourselves and the world.
 
-**Deep truth.** In the Powder Chain Test, powder from your hand reached a cloth that your hand never touched. The powder travelled by steps: your hand, a tumbler, another hand, the cloth. Each step carried less powder, and wiping the tumbler ended the journey. Germs travel between people by steps like these. So a cold spreads along a path that many people share, and anyone on the path can end the journey.  
+**Deep truth.** In the Powder Chain Test, powder from your hand reached a cloth that your hand never touched. The powder travelled by steps: your hand, a tumbler, another hand, the cloth. Each step usually carried less powder, and wiping the tumbler ended the journey. Germs travel between people by steps like these. So a cold spreads along a path that many people share, and anyone on the path can end the journey.  
 *Habit it breaks:* We say 'she gave me her cold', as if an illness sits inside one person and that person hands it over. That way of speaking puts the whole cause, and the blame, in one body. The test shows a path with many steps, held by many people and things together.  
-*Evidence:* The dark cloth showed powder although only the second person's hand had touched the cloth. When the tumbler was wiped between the two hands, the cloth stayed clean.
+*Evidence:* The dark cloth usually showed powder although only the second person's hand had touched the cloth. When the tumbler was wiped between the two hands, the cloth usually stayed clean. If your own tries came out differently, the print may have been too faint to see, which is worth trying again.
 
 - *who am i:* You are joined to the people around you by the air you all breathe and the things you all touch. Germs show these joins, because germs travel along them. You are also one step on the path, and you can choose what passes through you.
 - *what is life:* Every living being trades tiny lives with their neighbours all day long. Most of what is traded does no harm, and some of it helps. The same sharing that brings a cold also brings the helpful bacteria of curd and of your own gut.
@@ -210,7 +210,7 @@ The Powder Chain Test shows that what is on one hand soon reaches places that th
 - **Acharanga Sutra, book 1, first lecture:** Earth, water, fire and air hold living beings too small to notice. Knowing this, a wise person acts with care towards them. (Jain teachers asked people to strain water and cover the mouth so as to protect the tiny lives. Science asks for the same acts to protect ourselves. The two meet in the same care, for different reasons.)
 - **Chandogya Upanishad 6.13:** A father asks his son to put salt in water and to look for the salt the next day. The salt cannot be seen, yet every sip tastes of it. In the same way, the father says, the finest essence is present everywhere, unseen. (The sage is pointing to the ground of everything, and not to germs. Microbes give a small lesson of the same kind: something real can be present everywhere while the eye finds nothing.)
 - Science (settled): A baby gathers their first microbes from the people and places around them at birth and in the months after.
-- Science (idea): A body together with all its microbes can be seen as one living unit. Lynn Margulis named such a unit a holobiont in 1991.
+- Science (idea): A body together with the microbes who live on and in the body can be seen as one living unit. Lynn Margulis named such a unit a holobiont in 1991.
 - Other view, Frank Macfarlane Burnet, an Australian scientist, in 1949, and many scientists of the body's defences since: A body is a separate self. The body's defenders learn early what is 'self' and what is 'not self', and they guard that border for life. On this view, health is the keeping of a clear line between one body and everything else.
 - Practice, The shared breath (3 min): Sit near an open window. Breathe in slowly through your nose and feel the air come in. This air has been in trees, in birds and in other people. Breathe out slowly and feel the air leave. This air will go on to others. Do this five times. Then cough once, softly, into your bent elbow, and notice how your arm catches your breath.
 - Ask: Where does the air in your chest go after you breathe out?
@@ -323,7 +323,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
   *Parent says:* Person one rubs a pinch of flour on a palm and holds the tumbler. Person two holds it in the same place, then presses the cloth. What do you see?  
   *Child mode:* Rub flour on your palm. Hold the tumbler for 3 seconds. Look at the cloth after the second person's hand.
   - Ask: Did flour reach the cloth? (good: Yes. There was a faint white print from the second hand.; Yes, though person one never touched the cloth.)
-  - Note: If the print is faint, use a little more flour or press harder. The print should show a little in most tries. Between tries, wash hands and wipe the tumbler so that each try starts clean.
+  - Note: If the print is faint, use a little more flour, press harder, or let person two have slightly damp hands. The print should show a little in most tries. If none shows, try cornflour or rice flour. Between tries, wash hands and wipe the tumbler so that each try starts clean.
 - **s4 (7 min)**  
   *Parent does:* Chain B. Do the same with tumbler B. This time, person two wipes tumbler B with the damp cloth after person one has held it. Person two then dries it with the dry cloth and holds it in the same place for 3 seconds. Then person two presses a palm on a fresh spot on the dark cloth. Write 0, 1 or 2 in the table. Do three tries, washing hands and wiping the tumbler between tries.  
   *Parent says:* This time, person two wipes the tumbler before holding it. Do you think flour will still reach the cloth?  
@@ -373,7 +373,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
   *Child mode:* Swap hands. Wash the right hand with water only and the left with soap. Press both on the paper.
   - Ask: Was it still the soap hand that was cleaner? (good: Yes, so it was the soap, and not which hand it was.; Yes. The soap did better with either hand.)
 - **e2s5 (2 min)**  
-  *Parent does:* Compare the two tries. Ask your child what the soap did. Say that water alone leaves many germs behind, and that soap with 20 seconds of rubbing and a rinse lifts most of them off. This test cannot tell us how many real germs soap takes off, which scientists measured in other studies.  
+  *Parent does:* Compare the two tries. Ask your child what the soap did. Say that water alone leaves many germs behind. Soap with 20 seconds of rubbing and a rinse lifts most of them off. This test cannot tell us how many real germs soap takes off, which scientists measured in other studies.  
   *Parent says:* Which was cleaner each time? What do you think the soap did?  
   *Child mode:* Look at the table. Say which hand was cleaner and why.
   - Check: Which way cleaned the hand better? → **Soap and water**
@@ -383,7 +383,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
 ### a1 · The sneeze map: where do the droplets land? (20 min)
 - **record:** Write the number of dots on each of the three sheets and circle the one with the fewest.
 - **a1s1 (5 min)**  
-  *Parent does:* Fill the bottle with water and stir in a pinch of turmeric. Stick one sheet of paper to a wall at the height of a child's face. Mark a spot on the floor 30 centimetres from the wall and another spot 1 metre from the wall. Spray only at the paper and never at a person. Check that the spray is a fine mist and not a jet.  
+  *Parent does:* Fill the bottle with water and stir in a pinch of turmeric. Stick one sheet of paper to a wall at the height of a child's face. Mark a spot on the floor 30 centimetres from the wall and another spot 1 metre from the wall. Spray only at the paper and never at a person. Check that the spray is a fine mist and not a jet. Turmeric stains, so wear old clothes and use a wall you can wipe, such as bathroom tiles, or a board.  
   *Parent says:* A sneeze sprays out tiny drops called droplets. This spray bottle is a pretend sneeze. It is plain water, and no germs. Where do you think the drops will land?  
   *Child mode:* Make a pretend sneeze with the spray. Spray only at the paper.
   - Note: Do not spray towards a person. Wipe the wall and the floor afterwards. If the dots do not show, add a little more turmeric.
@@ -404,9 +404,9 @@ That night Tara looked at the long row of question marks. Each one was a real pe
   *Parent does:* Ask your child to draw six small pictures in a row. They show wet hands, soap on the palms, and soap on the backs of the hands. Then come soap between the fingers, soap on the thumbs, fingertips and nails, and rinsing and drying. Write one short word under each.  
   *Parent says:* Washing has six steps. Let us draw them so that you can remember them.  
   *Child mode:* Draw six hand pictures: wet, palms, backs, between fingers, thumbs and nails, rinse.
-  - Note: Look closely at the thumbs and nails, which are easy to forget.
+  - Note: Thumbs and nails are the parts that most people miss. Draw them big.
 - **a2s2 (7 min)**  
-  *Parent does:* Go to the sink. Wash hands together, rubbing with soap for 20 seconds. Count slowly to 20 together, or sing a short song such as 'Twinkle, twinkle' twice. Rinse under running water and dry on a clean cloth. Ask your child to point out the thumbs, the fingertips and the nails as you wash.  
+  *Parent does:* Go to the sink. Wash hands together, rubbing with soap for 20 seconds. Count slowly to 20 together, or sing 'Twinkle, twinkle' once through. Rinse under running water and dry on a clean cloth. Ask your child to point out the thumbs, the fingertips and the nails as you wash.  
   *Parent says:* Wet your hands. Rub the soap. Count to twenty with me. Did you wash your thumbs? Your fingertips?  
   *Child mode:* Wash your hands with soap for 20 seconds. Do not forget your thumbs and fingertips.
   - Ask: When should you wash your hands? (good: After the toilet, before eating, after coughing or sneezing, and after play or touching animals or rubbish.; When coming home and before touching food.)
@@ -428,7 +428,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
   *Child mode:* Write the names backwards along the chain. Look for the first ring.
   - Ask: Is there a first ring, a person who started it? (good: No. The chain goes back and back, with nobody who started it.; Nobody can say who started it.)
 - **a3s3 (5 min) · grown-up needed**  
-  *Parent does:* Add one empty ring at the end for the next person. Ask what that person can do so that the chain stops. Cut the empty ring when your child has said an answer, such as covering a cough, washing hands with soap or resting at home. Cut the ring with safe scissors and a grown-up's help.  
+  *Parent does:* Add one empty ring at the end for the next person. Ask what that person can do so that the chain stops. Cut the empty ring when your child has said an answer. It could be covering a cough, washing hands with soap or resting at home. Cut the ring with safe scissors and a grown-up's help.  
   *Parent says:* This empty ring is the next person. What can they do so that the chain stops here? Snip!  
   *Child mode:* Say what the next person can do. Then cut the empty ring.
   - Ask: Whose job is it to stop the chain? (good: Anyone on the chain, at the next step, not blaming those behind.; Everybody can help to stop it at their own ring.)
@@ -526,8 +526,8 @@ That night Tara looked at the long row of question marks. Each one was a real pe
 - **problem:** Design a handwashing place that lets six people wash their hands with soap and rinse, using no more than one litre of water in all. There is more than one good answer.
 - **your turn:** Design your own handwashing place with only one litre of water. How many people can it serve? What would you change for a village school with a hundred children?
 - **constraints:** Use no more than one litre of water, measured with a one-litre bottle or a measuring jug.; Six people must wash with soap for 20 seconds each. Pretend people are fine, or take turns.; Use things from home, such as bottles, mugs, string and a bucket or a bowl.; The dirty water must go into a bucket or a bowl, and not onto the floor.
-- **general:** Pour a little water from a mug to wet the hands. Stop the water and rub soap for 20 seconds. Then rinse with a second small pour into a bowl.; Hang the soap on a string, so that it stays dry and nobody puts it on a wet surface.; Catch the used water in a bowl and use it to water a pot plant, if it is only soapy water.
-- **creative:** Hang a bottle with a tiny hole in the cap. Water drips only when the bottle is tipped by a string pulled with a foot, so hands never touch the tap.; Use a bottle with a squeezable cap so that each squeeze gives one small pour.; Place the bucket under the bottle so that nothing spills. Use a small stool or a hook to hold the bottle at the right height for children.
+- **general:** Pour a little water from a mug to wet the hands. Stop the water and rub soap for 20 seconds. Then rinse with a second small pour into a bowl.; Hang the soap on a string, so that it stays dry and nobody puts it on a wet surface.; Catch the used water in a bowl. If it is only mildly soapy water, a grown-up may use it on a pot plant.
+- **creative:** Hang a bottle with a tiny hole in the cap. Water drips only when the bottle is tipped by a string pulled with a foot, so hands never touch the tap.; Use a bottle with a squeezable cap so that each squeeze gives one small pour.; Place the bucket under the bottle so that nothing spills. Use a hook or a string, hung by a grown-up at the right height for children. Nobody climbs on a stool.
 - **ch1s1 (5 min)**  
   *Parent does:* Say what the problem is. Measure one litre of water into the jug. Ask your child how much water they think one wash takes, and how much six washes might take. Ask what could waste water.  
   *Parent says:* Only one litre for six people. How can we make every drop count?  
@@ -540,7 +540,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
   *Child mode:* Pour water from a mug. Wash with soap for 20 seconds. Rinse. Count the people.
   - Ask: How many people could wash with one litre? (good: Whatever number you found. Count honestly.; Perhaps three or four with a mug.)
 - **ch1s3 (10 min) · grown-up needed**  
-  *Parent does:* Try a creative solution. A grown-up pokes a tiny hole in the cap of a plastic bottle and fills the bottle with water. Hang it on a string. The hole drips slowly, so water runs only while the cap is open or tipped. Wet the hands, close the cap, rub soap for 20 seconds, then open and rinse. Count how many people can wash.  
+  *Parent does:* Try a creative solution. A grown-up pokes a tiny hole in the cap of a plastic bottle and fills the bottle with water. Hang the bottle upside down on a string, with the cap end down. Water drips slowly from the hole. To stop the water, tip the bottle upright. Wet the hands, stop the water, rub soap for 20 seconds, then start the water and rinse. Count how many people can wash. If the bottle will not drip, squeeze it gently or ask the grown-up to make the hole a little bigger.  
   *Parent says:* What if the water ran only when you needed it? How can we stop it from running while we rub the soap?  
   *Child mode:* Wet your hands. Close the water. Rub the soap for 20 seconds. Open the water. Rinse.
   - Ask: Why does turning the water off while rubbing the soap save water? (good: The water is only used for wetting and rinsing.; Water that runs while you rub is wasted.)
@@ -562,12 +562,12 @@ That night Tara looked at the long row of question marks. Each one was a real pe
    **Answer:** False. *Why:* False. Only a small share of the kinds are germs. Most are harmless, and some help us, like the ones in curd.
 4. (order) Put the steps of washing hands in order.  
    **Answer:** ['Wet your hands', 'Rub soap on every part', 'Keep rubbing for 20 seconds', 'Rinse under running water', 'Dry on a clean cloth']. *Why:* You wet the hands first and add soap. Rub for about 20 seconds, and then rinse and dry.
-5. (fill) Drinking water is made safe by boiling it for at least one full ____.  
-   **Answer:** ['minute']. *Why:* A grown-up boils water at a full boil for at least one full minute, and keeps it in a covered pot.
+5. (fill) A tiny living being that is too small to see without a microscope is called a ____.  
+   **Answer:** ['microbe']. *Why:* A microbe is a living being too small to see without a microscope. Germs are the few microbes that can make people ill.
 6. (match) Match each path to an example.  
    **Answer:** air → a sneeze in a closed room; hands and things → a door handle that many hands touch; water and food → a hand dipped into the drinking pot; insects → a fly standing on open food. *Why:* Germs cross by air, by touch, by water and food and by carriers such as flies and mosquitoes.
 7. (write) Why is nobody to blame for catching a cold?  
-   **Answer:** A cold passes along a long chain of people, and nobody can see a germ or know when it arrives. A person can pass on a cold a day before feeling ill.. *Why:* A strong answer says that nobody chooses a germ, and that the chain has no first person to blame.
+   **Answer:** A cold passes along a long chain of people, and nobody can see a germ or know when a germ arrives. A person can pass on a cold a day before feeling ill.. *Why:* A strong answer says that nobody chooses a germ, and that the chain has no first person to blame.
 8. (draw) Draw the three parts of a germ's journey with arrows between two children.  
    **Answer:** Two children with three arrows between them labelled way out, way across and way in.. *Why:* A journey has three parts. Stopping any one part stops the journey.
 9. (perspective) A cold winter day, and a teacher wants the classroom windows open.  
@@ -599,9 +599,9 @@ That night Tara looked at the long row of question marks. Each one was a real pe
    Options: So new germs, flies and hands cannot get in / So it stays hot / So that it looks neat  
    **Answer:** So new germs, flies and hands cannot get in. *Why:* Boiling kills the germs in the water. A cover keeps new germs from getting in afterwards.
 ### Tricky questions about germs and fairness (challenge) (challenge, 10 questions)
-1. (mcq) A cold can pass from a person a day before they feel ill. What does this tell us?  
-   Options: That person was careless / Nobody can know the moment a germ arrives, so blame is unfair / Colds are never caught  
-   **Answer:** Nobody can know the moment a germ arrives, so blame is unfair. *Why:* Nobody can know when a germ passes, because germs cannot be seen. So nobody can be blamed for passing on a cold.
+1. (mcq) On Friday you have a cold. On Monday three people near you sniffled. Can you tell which one passed it on?  
+   Options: Yes, the one who sat closest / No. Nobody can know, so blame would be unfair / Yes, the one who sniffled loudest  
+   **Answer:** No. Nobody can know, so blame would be unfair. *Why:* Germs cannot be seen, and a cold passes along a long chain of people. So nobody can know where it came from, and nobody can fairly be blamed.
 2. (truefalse) A mask worn by a person who has a cold protects other people.  
    **Answer:** True. *Why:* True. The mask catches droplets at the start of their journey. In Japan, wearing one when you have a cold is plain good manners.
 3. (write) Name two ways that tiny living beings help us, in your kitchen or your body.  
@@ -702,7 +702,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
 ## Jokes
 - Why did the soap get so many compliments? *It always came out clean.*
 - What did the left hand say to the right hand? *'Let us wash together. We make a great pair!'*
-- Why is the bent elbow the best sneeze catcher? *It has a built-in corner.*
+- Why did the bent elbow get picked for the sneeze team? *It always catches.*
 - What did the mosquito say to the empty water pot? *'No water, no eggs. I am buzzing off!'*
 - What did the fly say to the covered curd? *'I will just stand on the lid.'*
 - What did the paper chain say to the scissors? *'You cut me off, but only to stop the cold!'*
@@ -731,7 +731,7 @@ Handle, Cool and Hold (sci.health.L2): Topic-level song for Health and well-bein
 - [A children's book about germs and handwashing, to read aloud](https://www.amazon.in/s?k=children+book+germs+handwashing) (book): A calm book about germs for young children helps you to talk about the ideas of this lesson. About ₹150 to ₹300. Used in a2, a3, p1. Borrow a book from a school or a library.
 
 ## Warm-up
-- What do we call tiny living beings that can make people ill? → Germs.
+- Name one place where tiny living beings, called microbes, live. → Skin, soil, water, air, curd or the gut.
 - How long should you rub your hands with soap? → About 20 seconds.
 - Which part of your arm do you cough into? → The bent elbow.
 - Name a food that tiny helpful microbes help to make. → Curd, idli or dosa batter, or bread.

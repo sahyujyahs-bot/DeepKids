@@ -701,9 +701,9 @@ The goose had tucked her goslings under her for the night. In October she would 
    **Answer:** Answers vary. A good answer names three features and gives each a real benefit and a real difficulty, in the child's own words.. *Why:* Every feature of a land gives something and takes something.
 
 ## Videos
-- **How the people of the Thar catch and keep rain, tankas and kunds (to find)** (to find, 8 min) id `to find`: To see a tanka and a kund working in a Thar village, and hear how the water is shared. *Check:* Not yet found. Search for a short film on rainwater harvesting in Rajasthan, and check that it names tankas or kunds.
-- **Ice stupas of Ladakh (to find)** (to find, 6 min) id `to find`: To see how engineers and students in Ladakh store winter water for spring sowing. *Check:* Not yet found. Choose a film that shows an ice stupa being built, and check that it names Sonam Wangchuk.
-- **The living root bridges of Meghalaya (to find)** (to find, 5 min) id `to find`: To see a bridge that grows stronger each year, grown by the Khasi and Jaintia people. *Check:* Not yet found. Choose a film shot in Meghalaya with the people who tend the roots speaking.
+- **In India's driest region, Water Harvesting is the only option: Thar Diaries** (Down To Earth, 4 min) id `3_CzN-R3WkA`: To see how families in the Thar desert catch and store every drop of rain. *Check:* 
+- **Can ice stupas solve the water crisis in the Himalayan Desert?** (BBC News, 4 min) id `kptgonELj00`: To see how villagers in Ladakh build ice towers in winter to keep water for spring sowing. *Check:* 
+- **Meghalaya. Living Root Bridges.** (Thirsty Universe, 4 min) id `1H0qTm7wNjk`: To see living root bridges in Meghalaya, grown over many years by the people who tend them. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says India has only mountains and plains. Which fact corrects her?  

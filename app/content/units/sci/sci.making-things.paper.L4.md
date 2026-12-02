@@ -724,9 +724,9 @@ Walking home, Thenmozhi tore a corner off her bus ticket and looked at the fuzzy
    **Answer:** Answers vary. A good answer has one question, one change, such as mashing time or the binder, everything else kept the same, and a count of tries.. *Why:* A fair test changes one thing and keeps the rest the same.
 
 ## Videos
-- **How handmade paper is made by Kagzi papermakers in India (to find)** (to find, 8 min) id `to find`: To watch the steps of this lesson, soaking, beating, lifting a sheet on a mould, and drying, done by hand. *Check:* Not yet found. Search for a short film of a handmade paper workshop in Sanganer or Puducherry, and check that it shows pulp being lifted on a mould.
-- **How paper is made in a mill (to find)** (to find, 6 min) id `to find`: To see the same steps done on a huge machine, so the child can compare the mill with the home sheet. *Check:* Not yet found. Choose a film that shows a paper machine, and check for ear protection and a water treatment plant.
-- **How Braille is read and written (to find)** (to find, 5 min) id `to find`: To see a person read raised dots and write with a slate and stylus. *Check:* Not yet found. Choose a film made with or by blind readers, and check that it names Louis Braille.
+- **Kagzipura: This Indian village turns old clothes into handmade paper** (BBC News India, 8 min) id `AOXUUnM0RxM`: To see old cotton cloth turned into handmade paper in an Indian village, the way Kagzi papermakers have worked. *Check:* 
+- **How do they turn wood into paper?** (Mystery Science, 5 min) id `0VEJCWvfhQg`: To see how wood is chipped, cooked and pressed into paper at a mill, the large-scale version of the home sheet. *Check:* 
+- **Invention Of BRAILLE - Language Of The Blind** (Peekaboo Kidz (The Dr. Binocs Show), 6 min) id `8hzPIKmCHUA`: To see how raised dots let people read by touch, and how Louis Braille came to invent the system. *Check:* 
 
 ## Quiz
 1. (mcq) A girl tears a notebook page slowly and sees fine threads along the edge. What are they?  

@@ -2577,31 +2577,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How handmade paper is made by Kagzi papermakers in India (to find)",
-   "channel": "to find",
+   "title": "Kagzipura: This Indian village turns old clothes into handmade paper",
+   "channel": "BBC News India",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch the steps of this lesson, soaking, beating, lifting a sheet on a mould, and drying, done by hand.",
-   "check": "Not yet found. Search for a short film of a handmade paper workshop in Sanganer or Puducherry, and check that it shows pulp being lifted on a mould."
+   "youtube": "AOXUUnM0RxM",
+   "why": "To see old cotton cloth turned into handmade paper in an Indian village, the way Kagzi papermakers have worked."
   },
   {
-   "title": "How paper is made in a mill (to find)",
-   "channel": "to find",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the same steps done on a huge machine, so the child can compare the mill with the home sheet.",
-   "check": "Not yet found. Choose a film that shows a paper machine, and check for ear protection and a water treatment plant."
-  },
-  {
-   "title": "How Braille is read and written (to find)",
-   "channel": "to find",
+   "title": "How do they turn wood into paper?",
+   "channel": "Mystery Science",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a person read raised dots and write with a slate and stylus.",
-   "check": "Not yet found. Choose a film made with or by blind readers, and check that it names Louis Braille."
+   "youtube": "0VEJCWvfhQg",
+   "why": "To see how wood is chipped, cooked and pressed into paper at a mill, the large-scale version of the home sheet."
+  },
+  {
+   "title": "Invention Of BRAILLE - Language Of The Blind",
+   "channel": "Peekaboo Kidz (The Dr. Binocs Show)",
+   "mins": 6,
+   "youtube": "8hzPIKmCHUA",
+   "why": "To see how raised dots let people read by touch, and how Louis Braille came to invent the system."
   }
  ],
  "quiz": [
