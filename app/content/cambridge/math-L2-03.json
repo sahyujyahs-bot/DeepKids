@@ -1,0 +1,752 @@
+{
+  "key": "cambridge|math|2|3",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 3,
+  "title": "Measures",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 3 'Measures' (pages 52-67). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child learns why we need a standard unit by measuring a table with hands and then paper clips. They measure and draw lines in centimetres and metres, estimate first, and compare lengths. They meet Harappan builders and desert ants. The big ideas: a unit is an agreement people made, and other living beings measure too.",
+  "goals": [
+    "By the end your child can measure a line to the nearest centimetre using a ruler from the zero.",
+    "By the end your child can draw a line of a given length.",
+    "By the end your child can choose centimetres or metres for a length.",
+    "By the end your child can say how much longer one line is than another.",
+    "By the end your child can say why people use standard units."
+  ],
+  "words": [
+    [
+      "length",
+      "how long something is from one end to the other"
+    ],
+    [
+      "centimetre",
+      "a small unit of length; short form cm"
+    ],
+    [
+      "metre",
+      "a unit of length equal to 100 centimetres; short form m"
+    ],
+    [
+      "ruler",
+      "a straight tool marked in centimetres"
+    ],
+    [
+      "estimate",
+      "a sensible guess before measuring"
+    ],
+    [
+      "longer",
+      "having more length"
+    ],
+    [
+      "shorter",
+      "having less length"
+    ],
+    [
+      "difference",
+      "how much more one number or length is than another"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Whose hand is bigger? Why we need a unit",
+      "goal": "Measure a table with hands and paper clips and find why everyone needs the same unit.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Long or short?",
+          "mins": 5,
+          "do": "Ask your child to find something in the room that is longer than their arm and something shorter than their hand. Ask 'How do you know?' Say 'We use the word length for how long something is from one end to the other.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Same table, different answers (Experiment e1)",
+          "mins": 17,
+          "do": "Do Experiment e1. Measure the length of a table first with your child's hand span, then with yours, then with a row of paper clips. Write each answer. Ask 'Why did we get different numbers for the same table?' Good answer: 'My hand is smaller, so I need more spans.' Ask 'Which measure gave the same answer for both of us?' (The paper clips.)",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 52)",
+          "mins": 8,
+          "do": "Open the book at the start of Unit 3 (page 52) and read aloud the opening questions. Follow the pages in order from page 52. If there is a 'Let's talk' box, let your child answer in their own words, not in a written answer."
+        },
+        {
+          "kind": "talk",
+          "title": "Why one unit for everyone?",
+          "mins": 5,
+          "do": "Ask 'If a tailor in one town used hand spans and a tailor in another used feet, what could go wrong when they trade cloth?' Say 'People agreed on units so that a measure means the same everywhere. That agreement is a human choice, and we will meet two of those choices: centimetres and metres.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 52–53",
+        "a table",
+        "paper clips (about 30)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Centimetres and the ruler",
+      "goal": "Use a ruler properly to measure short lengths in centimetres.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Look at a ruler",
+          "mins": 6,
+          "do": "Hand your child a ruler. Ask 'What do you see? Where is the 0? What do the long lines mean?' Explain that each space between the numbers is one centimetre (cm). Ask them to put a finger on 5 cm and say 'five centimetres from the zero end'."
+        },
+        {
+          "kind": "do",
+          "title": "Measure from zero",
+          "mins": 15,
+          "do": "Collect eight small things: a pencil, a spoon, a leaf, a key, a rubber, a matchbox, a crayon, a hairpin. Predict each length, then measure with the ruler, starting exactly at 0. Write the results. Ask 'What if the ruler's end is broken?' (Start at 1 and subtract 1, or start at any number and count the gaps.) If your child starts at the edge but not at 0, show them with two pencils end to end."
+        },
+        {
+          "kind": "read",
+          "title": "Ruler pages (book from page 54)",
+          "mins": 10,
+          "do": "Follow the book from page 54 on using a ruler. Let your child use their own ruler on every page that asks to measure. If any question asks to say which is longer, ask them to explain how they know."
+        },
+        {
+          "kind": "talk",
+          "title": "Nearest centimetre",
+          "mins": 4,
+          "do": "Ask 'What if a line ends between 6 and 7?' Say 'We say it is about 7 cm if it is closer to 7 and about 6 cm if it is closer to 6. Measuring is never perfect; we say about.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 54–56",
+        "30 cm ruler",
+        "8 small things from around the house",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Metres and choosing a unit",
+      "goal": "Meet the metre and choose the right unit for each length. Practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make a metre",
+          "mins": 8,
+          "do": "Cut a piece of string 1 metre long, or use a metre stick, or a 100 cm tape. Show that it is 100 of the small centimetres. Ask 'Which things in the room are longer than the string? Which are shorter?' Good answers: the door is longer, a book is shorter."
+        },
+        {
+          "kind": "do",
+          "title": "Metre walk",
+          "mins": 10,
+          "do": "Ask your child to find five things to measure with the metre string: a bed, a door, a window, the length of the room, a sofa. Record each as 'about 2 metres'. Ask 'Why not measure the door in centimetres?' (We can, 200 cm, but metres are neater for long things.) If stuck, say 'The bigger the thing, the bigger the unit.'"
+        },
+        {
+          "kind": "read",
+          "title": "Metre pages (from page 58)",
+          "mins": 7,
+          "do": "Open the book at page 58 and follow the questions about metres in order. Read any 'Think like a mathematician' box aloud."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Centimetres and metres (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. For the ruler questions, let your child draw the ruler and tick the ends. Afterwards ask 'Which was hardest?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 58–60",
+        "string, a metre stick or tape",
+        "scissors",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Maths in life: be a tailor",
+      "goal": "Measure real things as a tailor does and see where measuring is used every day.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How tall are you?",
+          "mins": 7,
+          "do": "Mark your child's height on a wall with a pencil, then measure with a tape in metres and centimetres: for example 1 m and 15 cm, or 115 cm. Ask 'Which sounds more exact, 115 cm or about one metre?' (115 cm.) Write the number."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: be a tailor (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1. Use a soft tape to measure wrist, hand, forearm, head and waist, and write each in cm. Ask 'Who in your family would need these measures?' (A tailor for a kurta or blouse.) Ask 'Why does a tailor not use hand spans?' Say 'Tailors, carpenters and builders all rely on agreed units.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 61)",
+          "mins": 5,
+          "do": "Follow the book from page 61 in order. Let your child say aloud which unit they will use before they write the answer."
+        },
+        {
+          "kind": "talk",
+          "title": "Estimate first",
+          "mins": 5,
+          "do": "Ask 'Before you measure, guess: how long is the door, the window, your foot?' Write the guesses and check with a tape. Say 'Estimating first makes your measuring sharp.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 61–62",
+        "soft tape or a string and ruler",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Drawing and measuring lines",
+      "goal": "Draw lines of a chosen length and practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Straight lines",
+          "mins": 5,
+          "do": "Ask your child to draw a line freehand and then one with a ruler. Ask 'What is the difference?' (The ruler line is straight.) Say 'To draw a line of 8 cm, we start at the zero and mark 8, then join with the ruler.'"
+        },
+        {
+          "kind": "do",
+          "title": "Draw lines to length",
+          "mins": 15,
+          "do": "Ask your child to draw lines of 4 cm, 9 cm, 12 cm, 6 cm and 15 cm, starting each at the 0. Then ask them to swap: you draw a line, they measure. Include one that ends between marks and say 'about'. Ask 'How can you check a line is the right length?' (Measure it again.)"
+        },
+        {
+          "kind": "read",
+          "title": "Drawing lines (book from page 64)",
+          "mins": 5,
+          "do": "Follow the book from page 64 on drawing and measuring lines in order. Ask your child to do the 'work in pairs' activity with you if the page has one."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Drawing and comparing (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Ask them to explain the 'why' question in their own words first.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 64–65",
+        "ruler, sharp pencil",
+        "paper",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Everyone measures: ants count steps",
+      "goal": "See that other beings measure too, and compare lengths.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much longer?",
+          "mins": 5,
+          "do": "Cut two strips, 14 cm and 9 cm. Ask 'How much longer is the first?' Show the difference by laying them side by side: 5 cm. Say 'Difference is how much more.'"
+        },
+        {
+          "kind": "act",
+          "title": "Be an ant (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2. Walk across the room counting steps with normal strides, then take tiny steps (or giant steps), and count again. Ask 'Why did we get different counts for the same room?' Then tell the story: desert ants in the Sahara find their way home in a straight line by counting their steps, as scientists showed by changing their leg lengths and watching them miss the nest.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 66)",
+          "mins": 8,
+          "do": "Follow the book from page 66 for comparing and ordering lengths, in order. Ask your child to put three real objects in order from shortest to longest before writing."
+        },
+        {
+          "kind": "talk",
+          "title": "Ants and us",
+          "mins": 7,
+          "do": "Ask 'How is an ant counting steps like us counting paces? How is it different?' Say honestly that scientists do not know exactly what an ant counts in its body: maybe its leg movements. Ask 'Who does maths? Only people with rulers?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 66–67",
+        "strips of paper",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Brick builders and puzzles",
+      "goal": "Meet how Harappan builders used equal sizes, and tackle length puzzles.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Strings and sums",
+          "mins": 6,
+          "do": "Ask 'A string is 1 metre. I cut 30 cm. How much is left?' (70 cm.) Try two more orally, e.g. 25 cm and 60 cm."
+        },
+        {
+          "kind": "talk",
+          "title": "Harappan bricks (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud. Ask the question at the end. Ask 'Why would a builder prefer all bricks to be the same size?' Listen for 'they stack neatly, no gaps, easy to count'. Say 'Equal sizes are an agreement, and so is a standard unit.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Length puzzles (challenge)",
+          "mins": 12,
+          "do": "Give Worksheet 3. Let your child use string and a ruler if they like. Ask them to explain each answer aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "do",
+          "title": "Build a wall with equal bricks",
+          "mins": 7,
+          "do": "Cut twelve paper or cardboard bricks, all the same size. Build a short wall with them. Then cut one brick that is different and try to place it in the wall. Ask 'What goes wrong?' (Gaps, a lean.)"
+        }
+      ],
+      "need": [
+        "Textbook page 67",
+        "string and ruler",
+        "12 cardboard rectangles",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 3 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: which unit, cm or m, for a pencil, a classroom, a bus, a spoon? What is 100 cm in metres? Where do you start a ruler? A line from 3 to 11: how long? Which is longer, 1 m or 90 cm?"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any wrong ones."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you, a toy or a sibling how to measure a pencil with a ruler and say why we do not use hand spans. Ask 'What would you tell a friend who starts from the end of the ruler instead of the 0?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Still to find out",
+          "mins": 5,
+          "do": "Say 'People used the body to measure long ago. The metre was agreed much later, in France in the 1790s, and now almost all countries use it. Nobody has found a way of measuring that is the one true measure, because a measure is an agreement.'"
+        }
+      ],
+      "need": [
+        "Check questions",
+        "ruler"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Centimetres and metres",
+      "day": 3,
+      "sections": [
+        [
+          "A. Choosing units",
+          [
+            {
+              "t": "mcq",
+              "p": "Which unit would you use for the length of a pencil?",
+              "opts": [
+                "centimetres",
+                "metres",
+                "kilometres",
+                "litres"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which unit would you use for the length of a classroom?",
+              "opts": [
+                "centimetres",
+                "metres",
+                "grams",
+                "litres"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "100 cm = ____ m",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A line starts at 0 on a ruler and ends at 9. It is ____ cm long.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Would you measure these in cm or m?",
+              "items": [
+                "A pencil",
+                "A bedroom floor",
+                "A paper clip",
+                "A playground",
+                "A spoon",
+                "A bus"
+              ],
+              "cats": [
+                "cm",
+                "m"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Using a ruler",
+          [
+            {
+              "t": "mcq",
+              "p": "A ribbon starts at 3 cm and ends at 10 cm on a ruler. How long is it?",
+              "opts": [
+                "13 cm",
+                "7 cm",
+                "10 cm",
+                "6 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A pencil is 15 cm. A crayon is 9 cm. The pencil is ____ cm longer.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is longer?",
+              "opts": [
+                "1 metre",
+                "90 cm",
+                "They are the same"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A leaf is a little over 8 cm. We say it is about ____ cm.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a line 7 cm long with a ruler."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Drawing and comparing",
+      "day": 5,
+      "sections": [
+        [
+          "A. Drawing and measuring",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a line 12 cm long and label it."
+            },
+            {
+              "t": "mcq",
+              "p": "To draw a line 5 cm long, where do you start on the ruler?",
+              "opts": [
+                "At 0",
+                "At 1",
+                "At 5",
+                "Anywhere"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A line goes from 2 cm to 9 cm. It is ____ cm long.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two lines are 8 cm and 13 cm. The difference is ____ cm.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the thing to its best estimate.",
+              "pairs": [
+                [
+                  "A new pencil",
+                  "15 cm"
+                ],
+                [
+                  "A door",
+                  "2 m"
+                ],
+                [
+                  "A paper clip",
+                  "3 cm"
+                ],
+                [
+                  "A big classroom",
+                  "8 m"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Comparing",
+          [
+            {
+              "t": "sort",
+              "p": "Longer or shorter than 1 metre?",
+              "items": [
+                "A school bus",
+                "A pencil",
+                "A bed",
+                "An ant",
+                "A door",
+                "A banana"
+              ],
+              "cats": [
+                "Longer than 1 m",
+                "Shorter than 1 m"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Shortest to longest: 9 cm, 25 cm, ____ cm, 1 m. (The missing length is 60 cm.)",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Ravi's string is 40 cm. Mina's is 15 cm longer. How long is Mina's?",
+              "opts": [
+                "25 cm",
+                "45 cm",
+                "55 cm",
+                "65 cm"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Why do we need a ruler and not just hand spans?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Length puzzles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A ribbon is 1 metre. You cut off 35 cm. How many cm are left?",
+              "a": [
+                "65"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Three ropes of 20 cm, 30 cm and 25 cm are tied end to end. How long are they together?",
+              "a": [
+                "75"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A snail moves 3 cm every minute. How far does it go in 5 minutes?",
+              "opts": [
+                "8 cm",
+                "15 cm",
+                "30 cm",
+                "35 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Rani jumped 90 cm. Leela jumped 1 metre. Leela jumped ____ cm more.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A pole is 2 metres tall. How many cm is that?",
+              "opts": [
+                "20",
+                "100",
+                "200",
+                "2000"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Your hand span is shorter than your parent's. You both measure a table in spans. Who gets the bigger number? Why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Harappan builders made bricks of one size. Why does that help to build a wall?",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "A brick is about 28 cm long. Two of them end to end make ____ cm.",
+              "a": [
+                "56"
+              ]
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Same table, different answers",
+      "day": 1,
+      "question": "Do two people get the same number when they measure the same table with their hands?",
+      "need": [
+        "a table",
+        "paper clips, about 30",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure the table's length with your child's hand span, putting one hand after another. Count.",
+        "Measure the same table with your own hand span.",
+        "Measure it again with paper clips laid end to end.",
+        "Write the three numbers in a table."
+      ],
+      "predict": "Ask 'Will you and I get the same number of spans? Why or why not?' Write the guess.",
+      "observe": "Your child needs more spans than you, because their hand is smaller. The paper clips give the same number for both.",
+      "why": "A hand span is a different length for each person, so it gives different numbers. A paper clip is the same for everyone. That is why people agreed on standard units such as the centimetre and the metre, which are choices people made.",
+      "safety": "None.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: be a tailor",
+      "day": 4,
+      "mins": 18,
+      "need": [
+        "soft tape or string and ruler",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure round the wrist, the head and the waist with a tape or string.",
+        "Measure the length of the forearm and the hand.",
+        "Write each measure in cm.",
+        "Ask a family member who stitches or has clothes made which measures they use."
+      ],
+      "outcome": "A list of body measures in cm and a sense of how tailors and carpenters use units."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: be an ant",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "a room with a clear floor",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count your normal steps across the room.",
+        "Count again with tiny steps. Count a third time with giant steps.",
+        "Write the three numbers.",
+        "Talk about how desert ants count steps to find home."
+      ],
+      "outcome": "Three different step counts for one room and the idea that counting steps is a way of measuring."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The builders of the Indus (Harappan) cities, about 2500 BCE",
+      "idea": "At Mohenjo-daro, Harappa and other Indus cities, the baked bricks were made in a few standard sizes. A common brick is about 28 by 14 by 7 centimetres, each side half the one before. Standard bricks let builders lay walls and drains neatly.",
+      "then": "When archaeologists dug the cities in the 1920s, they noticed how alike the bricks were across places hundreds of kilometres apart.",
+      "now": "That the bricks follow a pattern is well established. What their measuring units were, and how they spread, are still studied, and nobody can read the Indus script yet to find out how they explained it.",
+      "status": "accepted",
+      "ask": "Why would people in different cities choose to make bricks the same size? Who decides on a standard, and who has to follow it?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "Why do people use centimetres and metres instead of hand spans?",
+      "a": "Hand spans differ for each person. Standard units give the same answer for everyone."
+    },
+    {
+      "q": "Where do you put the ruler's zero when you measure a pencil?",
+      "a": "At one end of the pencil."
+    },
+    {
+      "q": "How many centimetres are in 1 metre?",
+      "a": "100."
+    },
+    {
+      "q": "Which unit would you use for the length of a spoon, and which for a bus?",
+      "a": "Centimetres for the spoon; metres for the bus."
+    },
+    {
+      "q": "A line goes from 4 cm to 12 cm on a ruler. How long is it?",
+      "a": "8 cm."
+    },
+    {
+      "q": "How can desert ants find their way home?",
+      "a": "They count their steps; scientists showed this by changing the length of their legs."
+    },
+    {
+      "q": "Why did Harappan builders use bricks of one size?",
+      "a": "So the walls fit with no gaps and are easy to build."
+    }
+  ]
+}

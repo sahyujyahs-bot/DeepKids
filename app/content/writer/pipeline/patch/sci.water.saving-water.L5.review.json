@@ -1,0 +1,12 @@
+{
+ "unit": "sci.water.saving-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Two satellites named GRACE measured tiny changes in the Earth's pull as they passed overhead. Less water underground means a slightly weaker pull. In 2009, Matthew Rodell, Isabella Velicogna and James Famiglietti used these data. Between 2002 and 2008, Rajasthan, Punjab and Haryana together lost roughly 109 cubic kilometres of groundwater."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

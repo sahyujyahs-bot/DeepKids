@@ -1,0 +1,424 @@
+{
+ "unit": "sci.light.shadows.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "The length of a shadow on the ground depends on two things. One is the height of the object. The other is how high the light is above the ground, measured as an angle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "Outdoors, the Sun is low in the east in the morning, highest around midday and low in the west in the evening. So shadows shrink through the morning, grow through the afternoon and swing from the west side to the east side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "Draw a circle on the ground round a stick. Mark where the shadow tip touches the circle once in the morning and once in the afternoon. The line joining the two marks runs east-west."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "Builders of many old temples and of the pyramids of Egypt lined their walls up with north, south, east and west. They did this long before magnetic compasses were used for building."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A zero shadow day is a day when the Sun passes exactly overhead at local noon. The shadow of an upright object then falls straight under it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "When the light is at 90 degrees, straight overhead, the shadow rule gives a length of zero. The Sun can be straight overhead only in a belt round the middle of the Earth. The belt lies between two lines, the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram. Every place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one. The shadow is still there on that day. It is hidden under the object."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "With a small, nearby light, the size of a shadow on a wall depends on two distances. One is how far the object is from the lamp. The other is how far the wall is from the lamp."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.3",
+   "value": "In Tholpavakoothu, the shadow puppet theatre of Kerala, a leather puppet held near the lamp becomes a giant on the cloth screen. Tholu Bommalata in Andhra Pradesh uses the same trick."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Rays from a very distant source are nearly parallel. So the width of a shadow they make does not grow as the object moves away from the ground."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it. The difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum for shadow size. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1. From that far away, the rays spread very little by the time they reach your terrace. We can treat them as parallel, like the bars of a window grille."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Sunlight comes in at one angle for everything in your street at one moment. So if a 1 metre stick has a shadow half its height, every upright thing nearby has a shadow half its height. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb. The method needs flat ground, and the two measurements must be made within a few minutes of each other, because the Sun keeps moving."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon to point at the spot in the sky that the whole sky seems to turn round. The Pole Star sits close to that spot. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays, and the difference in their shadows gives the size of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 per cent of today's 40,000 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A south window in Delhi has a ledge about half as deep as the window is tall. At midday in June the ledge shades the whole window. At midday in December most of the window is sunlit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Many living beings have sensors that detect a drop in light or a change in its colour. They change what they do when a shadow falls on them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.art",
+   "value": "A seashore rock with barnacles, one with feathery legs out in the light and one closed under the shadow of a passing fish, and next to the rock a seedling leaning out from under a larger leaf."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The Sun is about four hundred times as wide as the Moon. The Sun is also about four hundred times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun. The dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour. People in the much wider penumbra see a partial eclipse, with a bite out of the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Plants gather information, weigh what they find against other needs such as water, and act differently in different conditions. That fits what we mean by deciding."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Weather stations across India record the day's highest air temperature in mid-afternoon, not at local noon. The ground goes on taking in more heat than it gives out for some hours after the Sun is highest. The ground then heats the air."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2",
+   "value": {
+    "text": "A sundial and an accurate clock can differ by up to about a quarter of an hour, and the gap changes through the year.",
+    "evidence": "People who compare sundial readings with clocks across a year find that the Sun's noon can come as much as about 16 minutes earlier or about 14 minutes later than the clock's noon for the same place. The Earth's path round the Sun is slightly oval and its axis is tilted, so the Sun's apparent speed across the sky is not quite even."
+   }
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a stick and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon. He gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil. You find the rule that joins the height of a light to the length of a shadow. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Whether a shadow counts as a thing that exists, or only as a way of speaking about light, is a question physics does not need to answer. Philosophy has not settled it."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Stand with your back to the Sun or a lamp. Never look at the Sun. Look at your shadow and breathe slowly three times. Picture a straight line. It runs from the light, through the top of your head, to your shadow's head. Lift an arm slowly and watch. Stand still for five breaths."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "A seedling and a barnacle both act on a shadow. Do they know a true fact about the world when they do?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "Turn the card over and check. If your answer and reason agree with the back, you keep the card and score 2 points."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.5.b",
+   "value": "12 metres. The shadow is half the height, so the height is twice the shadow length."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8.b",
+   "value": "East to west. The Sun climbs and sinks along matching paths, so equal shadows lean equally far from north."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "Thick cloud. Light reaches the ground from all over the sky, not from one spot."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Look only at the shadow on the paper, and never at the Sun itself, even through window glass."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "Fill in the table for all five heights. Circle the middle value in each row. Write one sentence that says what happens to the shadow as the torch goes lower. Then write the shadow length you would expect if every size were doubled: a 20 centimetre pencil, a torch 40 centimetres up and 20 centimetres away."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same torch, the same distance (2 metres) and height (about 50 centimetres) from the sticks, and the same stick length each time. Only the surface changes, from flat to round. Two tries on each surface."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Put a torch 2 metres from the slab and about 50 centimetres above the table, in a dim room. Rest it on books. Look at the two shadows. Write what you see in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from the same place as before, 2 metres away and 50 centimetres up."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "Put a torch 2 metres from the slab and about 50 centimetres above the table, in a dim room. Rest it on books. Look at the two shadows. Write what you see in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "Put the orange on a plate. Ask a grown-up to push two toothpicks into the orange. One stick faces the torch directly. The other is a quarter of the way round. Shine the torch from the same place as before, 2 metres away and 50 centimetres up."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "East, south or west windows all work. If the sill has a grille or mesh, its bars can throw shadows on your paper, so choose a clear spot. With no sunny sill, use a sunny balcony or terrace floor. If the sill is in shade for part of the day, mark as many hours as you get. Do not move the paper or the dough."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "A depth of about 5 to 6 centimetres should work. The window is fully shaded with the high torch, and about 5 to 6 centimetres of it is lit with the low torch. Torches vary a little, so test and decide."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "Answers vary. A strong answer picks one view and gives a reason. For example, a shadow cannot be picked up, or it has a size and a place."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "You want a giant shadow of a paper bird. Where do you put the lamp and the bird? Say why."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Draw a pencil, its shadow and the ray past its tip, for a low torch and a high torch."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.p",
+   "value": "A 1 metre stick has a 2 metre shadow. A pole nearby has a 10 metre shadow. Pole height: ____ metres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A torch is 50 cm from a wall. An 8 cm cut-out stands 20 cm from the torch. Shadow height: ____ cm."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A flagpole's shadow is 8 m. A 1.5 m stick's shadow is 2 m then. How tall is the flagpole? Show your working."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Draw the Sun, Moon and Earth in a row for a total solar eclipse. Mark the dark spot."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A 10 cm puppet is 30 cm from a torch. The wall is 90 cm away. How tall is its shadow?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "A 120 cm child's shadow is 60 cm. A neem tree's shadow is 7 m then. The tree is ____ m tall."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A photo of a street was taken in the early morning. Name two shadow clues that show this."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A 6 cm bird is 20 cm from a torch. The wall is 60 cm from the torch. Shadow height: ____ cm."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "The Moon's dark shadow is a spot a few hundred kilometres wide. Why do only some people see a total eclipse?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Two towns are 1,100 km apart. Their sticks' shadows differ by 10 degrees. How far is it round the Earth, in km?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": "39600"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "10 degrees is one thirty-sixth of 360 degrees, so the way round is 36 × 1,100 = 39,600 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "The Sun is behind the bikes, on the side away from the camera. Shadows point away from the Sun, so shadows that point towards the camera mean the Sun is behind the bikes."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.p",
+   "value": "A bottle's shadow is 30 cm long under a low lamp. The lamp is lifted high. What happens to the shadow?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "A 2 metre pole has a 3 metre shadow. A lamp post's shadow is 9 metres then. How tall is the post?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.why",
+   "value": "Philosophers still argue. Some say a shadow is only a place where light is missing. Others say it is a real thing you can point at and measure."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.why_maths",
+   "value": "The angle at the Earth's centre is the same share of a full circle as the distance between the towns is of the way round."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Jaali",
+    "meaning": "A stone, wood or brick screen full of small holes. It lets air and some light through.",
+    "example": "Old houses and palaces in Rajasthan have jaali windows that keep the rooms cooler.",
+    "art": "A carved stone screen with small holes and patches of light on the floor behind it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Scatter",
+    "meaning": "To scatter is to send in many directions. Air scatters sunlight, so light reaches places the Sun cannot see directly.",
+    "example": "The shade under a tree is bright enough to read in, because air scatters sunlight everywhere.",
+    "art": "Sunlight entering the air and bouncing in many directions."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Season",
+    "meaning": "A season is a part of the year with its own usual weather and its own height of the midday Sun.",
+    "example": "The midday Sun is lower in the cold season than in the hot season.",
+    "art": "Two suns in the sky, one high for summer and one low for winter."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "X-ray",
+    "meaning": "An X-ray is a kind of light that our eyes cannot see. It goes through skin and muscle but is stopped by bone.",
+    "example": "A doctor's X-ray picture shows a broken bone as a pale shape.",
+    "art": "An X-ray picture of a hand with pale bones."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Planet",
+    "meaning": "A planet is a large round world that goes round a star. The Earth is a planet that goes round the Sun.",
+    "example": "Jupiter and Venus are planets that go round our Sun.",
+    "art": "A small ball going round a bright star."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Barnacle",
+    "meaning": "A barnacle is a small sea animal who lives fixed to a rock and catches food with feathery legs.",
+    "example": "On a rocky shore, a barnacle pulls in her legs when a shadow passes.",
+    "art": "Barnacles on a seashore rock, one with feathery legs out."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Far-red light",
+    "meaning": "Far-red light is a deep red light that our eyes can hardly see. Leaves soak up ordinary red light and let far-red light pass.",
+    "example": "A seedling under a leaf gets more far-red light than a seedling in open sun.",
+    "art": "A seedling under a large leaf with deep red rays passing through."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Sphere",
+    "meaning": "A sphere is a perfectly round ball shape. Every point on its surface is the same distance from its middle.",
+    "example": "A cricket ball is nearly a sphere. The Earth is very nearly a sphere too.",
+    "art": "A ball with a dot in its middle and lines to its surface."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Indian Standard Time",
+    "meaning": "Indian Standard Time is the one clock time used across all of India. It is set for a line near Mirzapur in Uttar Pradesh.",
+    "example": "A school bell that rings at 9:00 in Dibrugarh and in Dwarka follows Indian Standard Time.",
+    "art": "A clock over a map of India with a line through Uttar Pradesh."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Pole Star",
+    "meaning": "The Pole Star is a bright star that stays almost still in the northern sky while the other stars seem to turn round it.",
+    "example": "On a clear night in India, the Pole Star shows the way north.",
+    "art": "A bright star above the north horizon with circles of star trails around it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Lakh and crore",
+    "meaning": "A lakh is 1,00,000, which is one hundred thousand. A crore is 1,00,00,000, which is ten million.",
+    "example": "15 crore kilometres is the same as 150 million kilometres.",
+    "art": "Two stacks of coins labelled lakh and crore."
+   }
+  }
+ ]
+}

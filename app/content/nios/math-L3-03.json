@@ -1,0 +1,727 @@
+{
+  "key": "nios|math|3|3",
+  "board": "nios",
+  "subj": "math",
+  "level": 3,
+  "n": 3,
+  "title": "Multiplication",
+  "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 3 (pages 53 to 64)",
+  "summary": "Your child finds out that multiplication is a quick way to add equal groups, builds the tables of 2 to 10 from beans, sees that 3 × 5 and 5 × 3 are the same, and learns what happens with 0, 1, 10 and 100. They multiply two- and three-digit numbers by a single digit with carrying, solve market problems, count the legs of garden creatures, and meet the children of Babylon who wrote their tables on clay.",
+  "goals": [
+    "By the end your child can write repeated addition as multiplication and the other way round.",
+    "By the end your child can say the tables of 2 to 10 and build any of them from adding.",
+    "By the end your child can say what happens when a number is multiplied by 0, 1, 10 and 100.",
+    "By the end your child can show that the order of the numbers does not change the product, using rows and columns.",
+    "By the end your child can multiply a two- or three-digit number by a one-digit number, with carrying.",
+    "By the end your child can solve everyday problems with multiplication."
+  ],
+  "words": [
+    [
+      "multiply",
+      "add the same number again and again; the sign is ×"
+    ],
+    [
+      "product",
+      "the answer when we multiply"
+    ],
+    [
+      "multiplicand",
+      "the number being repeated (the size of each group)"
+    ],
+    [
+      "multiplier",
+      "the number of times we repeat it (the number of groups)"
+    ],
+    [
+      "table",
+      "a list of the answers when one number is multiplied by 1, 2, 3 and so on up to 10"
+    ],
+    [
+      "carry",
+      "when a result has ten or more ones, the tens move to the next column"
+    ],
+    [
+      "array",
+      "objects in equal rows and columns, like a tray of laddus"
+    ],
+    [
+      "estimate",
+      "a careful guess close to the answer"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Adding the same number again and again",
+      "goal": "Find out that multiplication is a quick way to add equal groups, and learn its sign and its names (pages 53 and 54).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Idlis on the plate (Activity a1)",
+          "mins": 12,
+          "do": "Do Activity a1. Put out 5 plates (or 5 circles of paper) and place 4 beans on each plate as if they were idlis. Ask 'How many idlis in all?' Let your child count, then add 4 + 4 + 4 + 4 + 4. Ask 'Is there a quicker way?' Listen. Say 'Today we learn Lesson 3 of the NIOS book, multiplication.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Packets of turmeric (page 53)",
+          "mins": 10,
+          "do": "Read section 3.1 on page 53: one packet of turmeric costs ₹10; five packets cost 10 + 10 + 10 + 10 + 10 = ₹50. Ask 'What if we need 100 packets?' (Adding 100 times would take very long.) Write 10 × 5 = 50 and say 'ten multiplied by five, or five tens.' Read the Note: × is the sign of multiplication and it is a short way of adding the same number again and again."
+        },
+        {
+          "kind": "do",
+          "title": "Repeated addition to multiplication (page 54)",
+          "mins": 10,
+          "do": "Read section 3.2 on page 54: 3 + 3 = 3 × 2, 3 + 3 + 3 = 3 × 3, and so on. Ask your child to write 6 + 6 + 6 as a multiplication (6 × 3 = 18). Do 5 + 5 + 5 + 5 (5 × 4 = 20). Say 'We say six, three times.' Ask 'Which number tells us how big each group is? Which tells us how many groups?' (The number being added; the number of times.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Names of the parts (page 54)",
+          "mins": 8,
+          "do": "Read section 3.3 on page 54: multiplicand (the number we multiply), multiplier (the number of times), product (the answer). Write 5 × 4 = 20 and let your child point to each part. Say 'In everyday words: group size, number of groups, total.' Ask 'What is the product of 7 and 3?' (21.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 53 and 54",
+        "5 plates or paper circles, 20 beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The tables of 2, 3, 4 and 5",
+      "goal": "Build the tables by repeated addition and discover that rows and columns give the same product (pages 55 and 56).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Build the table of 2 and 3 (page 55)",
+          "mins": 12,
+          "do": "Read page 55. Build the table of 2 using beans: one pair, two pairs, three pairs, up to ten pairs. Say it aloud as in the book's third column: 'two ones are two, two twos are four, two threes are six.' Then the table of 3 the same way. Ask 'What do you notice about the table of 2?' (All answers are even.) Let your child write each table in a notebook, with the addition on one side and the multiplication on the other."
+        },
+        {
+          "kind": "exp",
+          "title": "Rows and columns (Experiment e1)",
+          "mins": 12,
+          "do": "Do Experiment e1. Ask your child to put 15 beans in 3 rows of 5. Ask 'How many are in each column? How many columns?' (3 in each column, 5 columns.) So 3 × 5 = 5 × 3. Try 4 rows of 6 and 6 rows of 4. Ask 'Will this be true for every pair of numbers?' Say 'Yes, rows and columns show it. This is a fact of numbers, not a rule we agreed.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Tables of 4 and 5 (page 56)",
+          "mins": 10,
+          "do": "Read page 56. Build the table of 4 by doubling the table of 2 (4 × 3 is two lots of 2 × 3). Ask 'Why does that work?' (4 is two 2s.) Build the table of 5: 5, 10, 15, 20. Ask 'What do the last digits do?' (5, 0, 5, 0.) Ask 'How many fingers on 7 hands?' (35.) Let them count on their fingers by fives."
+        },
+        {
+          "kind": "do",
+          "title": "Table race",
+          "mins": 6,
+          "do": "Set a timer for two minutes. Ask your child to say or write the tables of 2 and 5 as far as they can. Ask 'Which table is easiest? Why?' Say 'A table is not magic. Anyone can build it from adding.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 55 and 56",
+        "30 beans",
+        "notebook and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The tables of 6 to 10, and who else multiplies",
+      "goal": "Build the tables of 6 to 10, find patterns in the table of 9, and see multiplication in the legs of garden animals (pages 56 and 57).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Tables of 6 and 7 (pages 56 and 57)",
+          "mins": 10,
+          "do": "Look at the tables of 6 on page 56 and 7 on page 57. Build the table of 6 by adding 6 each time, and ask 'What is 6 × 7?' (42.) Show the trick: if you know 5 × 7 = 35, then 6 × 7 is one more 7, so 42. Ask your child to use the same trick for 7 × 6 and 7 × 8. If stuck, build with beans."
+        },
+        {
+          "kind": "do",
+          "title": "Tables of 8, 9 and 10 (page 57)",
+          "mins": 10,
+          "do": "Look at the tables of 8, 9 and 10 on page 57. Build the table of 8 by doubling the table of 4. For the table of 9, ask 'Add the digits of each answer: 18, 27, 36.' (Each sum is 9.) Say 'This works for 9 × 1 to 9 × 10. It is a pattern in numbers, not a trick people invented.' For the table of 10, ask 'What do you notice?' (A zero at the end.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: legs in the garden (Activity a2)",
+          "mins": 12,
+          "do": "Do Activity a2. Go to the garden or a window and count creatures: insects such as ants, bees and beetles have 6 legs each; spiders have 8. Ask 'How many legs on 4 ants? On 3 spiders?' (24 and 24.) Say 'These animals did not learn a table. Their bodies simply follow a pattern, and the groups of legs make multiplication true.' Ask 'What about birds? Dogs? Cows?' (2 and 4.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Multiplication tables on clay (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Say that we know of children in Babylon writing tables like these 4000 years ago, and that they counted in groups of 60, just as we count in groups of ten.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 56 and 57",
+        "30 beans",
+        "a garden, balcony or window",
+        "notebook and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Tricks of one, zero, ten and a hundred",
+      "goal": "Learn what happens when we multiply by 1, 0, 10 and 100, and check that the order does not change the product (page 57 and 58).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Special numbers (page 57)",
+          "mins": 10,
+          "do": "Read section 3.5 on page 57. Show with beans: 7 groups of 1 is 7. 4 groups of 0 is nothing. 10 groups of 3 is 30. Ask 'What is 8 × 1? 1 × 10? 4 × 0? 0 × 8?' (8, 10, 0, 0.) Write 5 × 3 = 15 and 3 × 5 = 15. Say 'The order does not matter.' Ask 'Why is anything times zero zero?' (No groups, or empty groups: nothing.)"
+        },
+        {
+          "kind": "do",
+          "title": "Multiplying by 10 and 100 (page 57)",
+          "mins": 10,
+          "do": "Show 10 × 4 = 40: 4 tens. Write 4 and add a zero. Say 'We add a zero because each digit moves one place to the left: 4 ones become 4 tens.' Do 100 × 3 = 300 (3 hundreds). Ask 'What about 10 × 25?' (250: 25 moves one place left.) Ask 'Why does the shortcut of adding a zero work?' If stuck, use bowls of ten beans."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.1 (pages 57 and 58)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 3.1' (a), (b), (c) on pages 57 and 58. For (a) and (b), write repeated additions as multiplications and back. For (c), use the tables. Ask your child to say each fact aloud first. Ask 'Which table fact was hardest? Let us build it with beans.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use the tables built earlier if needed. For the item about 5 × 0, ask them to explain with a plate and beans.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 57 and 58",
+        "beans and bowls",
+        "pencil"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Two digits times one digit",
+      "goal": "Multiply a two-digit number by a one-digit number, with and without carrying (pages 58 and 59).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Bundles in groups",
+          "mins": 8,
+          "do": "Say 'A shopkeeper sells 3 bundles of 21 sticks. How many?' Show 3 groups, each with 2 tens and 1 stick. Count: 6 tens and 3 ones. Write 21 × 3 = 63. Say 'We multiply the ones by 3, and then the tens by 3.'"
+        },
+        {
+          "kind": "do",
+          "title": "Multiply without carrying (page 58)",
+          "mins": 10,
+          "do": "Read section 3.6 on page 58. Work 21 × 3 and 42 × 4. Ask 'Which digit do we multiply first?' (The ones.) For 42 × 4: 4 × 2 = 8, and 4 × 4 tens = 16 tens = 160, so 168. Do 50 × 3 = 150 with bundles. Ask 'How can we check?' (Add 50 three times: 150.)"
+        },
+        {
+          "kind": "do",
+          "title": "Carry in multiplication (pages 58 and 59)",
+          "mins": 12,
+          "do": "Read section 3.7 on page 58: 23 × 4 = 92. Show 4 groups of 2 tens and 3 ones: 12 ones makes one ten and 2 ones. Carry 1 ten. Then 4 × 2 tens = 8 tens, plus 1 = 9 tens: 92. Do 46 × 5 and 50 × 6. Ask 'Why do we carry?' (Ten ones make one ten.) Say 'It is the same carry you used in addition.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.2 (page 59)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 3.2' (i) to (ix) on page 59 with your child, in two sittings if needed. Let them guess the size first ('about 50?'). Then check each by adding repeatedly for one or two examples. If wrong, ask 'Show me with bundles.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 58 and 59",
+        "sticks and rubber bands",
+        "pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Three digits, and multiplying in the market",
+      "goal": "Multiply a three-digit number by a one-digit number and solve everyday problems (pages 59 to 61).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Three digits times one digit (page 59)",
+          "mins": 10,
+          "do": "Read section 3.8 on page 59: 238 × 3 = 714. Do it with beans and bowls: 3 groups of 2 hundreds, 3 tens and 8 ones. Ones: 24 is 2 tens and 4 ones. Tens: 3 × 3 = 9 tens + 2 = 11 tens. Carry 1 hundred. Hundreds: 3 × 2 = 6 + 1 = 7. Answer 714. Try 112 × 4 and 175 × 5. Ask 'Where did the carry go this time?' (Tens and then hundreds.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: market prices (Activity a3)",
+          "mins": 14,
+          "do": "Do Activity a3. Set up a pretend vegetable market with prices per kilogram. Your child is the shopkeeper. Ask 'How much for 3 kg of tomatoes at ₹40 a kilogram? 5 kg of rice at ₹85?' Let them write it as a multiplication and answer. Then change roles. Read the examples in section 3.9 on pages 59 and 60 together, including the 25 rows of chairs.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.3 (page 61)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 3.3' (i) to (vi) on page 61. For each, ask 'What is one group? How many groups?' and write the multiplication before solving. Ask 'Is the 52 weeks one the same as 7 × 52?' (Yes, 364 days: 7 × 52 = 364.) Say 'A year has 365 days, so one day is left over: that is why years do not match weeks exactly.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 6,
+          "do": "Do Worksheet 2 (stretch), and if your child is tired do section A today and section B tomorrow before the revision. For the sorting item, ask 'How do you know if a number is in the table of 6?'",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 59 to 61",
+        "beans and bowls",
+        "pretend price tags",
+        "pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Revise multiplication and teach it back (pages 62 to 64).",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Let us Revise (page 62)",
+          "mins": 8,
+          "do": "Read 'Let us Revise' on page 62 aloud. After each point ask your child to give an example. For 'order does not change the product', ask for 6 × 4 and 4 × 6. For 'multiplying by 10', ask for 10 × 7. Say 'Each of these is a rule you have shown with beans.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 12,
+          "do": "Do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the question about rows and columns, ask them to draw 3 rows of 5 and show 5 rows of 3.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use beans or the tables they built. If an answer is wrong, ask 'Show me with beans.' You can also use questions 1 to 10 of the Exercise on pages 62 and 63 for extra practice."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person how 23 × 4 works, using bundles. Then ask the big question: 'Is a table something people made, or something that was always true?' Listen. Say 'The facts, such as 6 × 7 = 42, are true for everyone. The names, the signs and the way we write them are agreements. Both are part of maths.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 62 to 64",
+        "beans and bowls",
+        "a soft toy",
+        "pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tables and tricks",
+      "day": 4,
+      "sections": [
+        [
+          "A. Repeated addition",
+          [
+            {
+              "t": "fill",
+              "p": "7 + 7 + 7 + 7 = 7 × ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 + 2 + 2 + 2 + 2 + 2 = 2 × ____ = ____",
+              "a": [
+                "6",
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 × 7 = ____",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 × 8 = ____",
+              "a": [
+                "64"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 × 7 = ____",
+              "a": [
+                "63"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 × 9 = ____",
+              "a": [
+                "36"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Special numbers",
+          [
+            {
+              "t": "mcq",
+              "p": "What is 5 × 0?",
+              "opts": [
+                "0",
+                "5",
+                "50",
+                "1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "What is 8 × 1?",
+              "opts": [
+                "0",
+                "1",
+                "8",
+                "81"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "10 × 6 = ____",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "100 × 7 = ____",
+              "a": [
+                "700"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "If 3 × 5 = 15, then 5 × 3 =",
+              "opts": [
+                "8",
+                "15",
+                "35",
+                "53"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Bigger multiplications",
+      "day": 6,
+      "sections": [
+        [
+          "A. Work it out",
+          [
+            {
+              "t": "fill",
+              "p": "23 × 4 = ____",
+              "a": [
+                "92"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "46 × 5 = ____",
+              "a": [
+                "230"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "238 × 3 = ____",
+              "a": [
+                "714"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "175 × 5 = ____",
+              "a": [
+                "875"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "109 × 6 = ____",
+              "a": [
+                "654"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "50 × 6 = ____",
+              "a": [
+                "300"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Stories and tables",
+          [
+            {
+              "t": "fill",
+              "p": "A hall has 25 rows of chairs with 7 chairs in each row. There are ____ chairs.",
+              "a": [
+                "175"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1 kg of rice costs ₹85. 5 kg cost ₹____.",
+              "a": [
+                "425"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which of these numbers are in the table of 6?",
+              "items": [
+                "18",
+                "24",
+                "35",
+                "42",
+                "54",
+                "63"
+              ],
+              "cats": [
+                "In the table of 6",
+                "Not in the table of 6"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Karthik says 46 × 5 is about 250 because 46 is near 50. Is that a good estimate? Why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "48 = 6 × ____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is bigger, 9 × 6 or 7 × 8?",
+              "opts": [
+                "9 × 6",
+                "7 × 8",
+                "They are equal"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Each spider has 8 legs. 9 spiders have ____ legs.",
+              "a": [
+                "72"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tray has 7 rows of laddus with 6 in each row. There are ____ laddus.",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In how many ways can you make 12 as a product of two whole numbers, if 3 × 4 and 4 × 3 count as one way?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Draw 3 rows of 5 dots. Then show 5 rows of 3. Why must 3 × 5 and 5 × 3 be the same?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why is any number multiplied by 0 equal to 0? Use plates and beans in your answer.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "When we multiply 25 by 10 we get 250 by adding a zero. Why does adding a zero work? Think about tens and ones.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw 4 plates with 3 idlis on each plate and write the multiplication under the picture."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Rows and columns",
+      "day": 2,
+      "question": "Is 3 × 5 always the same as 5 × 3?",
+      "need": [
+        "30 beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put 15 beans in 3 rows of 5. Count the beans in each row and write 3 × 5.",
+        "Turn the paper a quarter turn. Now there are 5 rows of 3. Write 5 × 3.",
+        "Make 24 beans in 4 rows of 6, then turn the page.",
+        "Try to find a pair of numbers where the product changes when you swap them.",
+        "Write what you find."
+      ],
+      "predict": "Ask: 'Will turning the page change the number of beans?' Write the guess.",
+      "observe": "3 × 5 and 5 × 3 are both 15. 4 × 6 and 6 × 4 are both 24. You cannot find a pair where swapping changes the product.",
+      "why": "A rectangle of beans has the same number of beans however you look at it, so the rows-times-columns count is always the same as the columns-times-rows count. This is true for any whole numbers.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: idlis on plates",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "5 plates or paper circles",
+        "20 beans",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put 4 beans on each of 5 plates, as if they are idlis.",
+        "Count all the beans. Then add 4 + 4 + 4 + 4 + 4.",
+        "Write it as a multiplication: 4 × 5.",
+        "Try 3 plates with 6 idlis. Then 6 plates with 2 idlis. Write each one.",
+        "Ask: if a family needs 4 idlis each for 5 people, how many idlis? Is that the same as 5 × 4?"
+      ],
+      "outcome": "A hands-on feel for multiplication as groups of the same size."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: legs in the garden",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "paper and pencil",
+        "a garden, a balcony or a window with a view",
+        "a magnifying glass if you have one"
+      ],
+      "steps": [
+        "Look for small animals: ants, bees, flies, spiders. Count the legs on one of each (insects have 6, spiders have 8).",
+        "Draw each animal and write its leg number.",
+        "Work out the legs on 4 ants, 3 spiders and 5 bees.",
+        "Ask what makes the number the same for every ant. (Their bodies follow a pattern.)",
+        "Look up how many legs a crab or a centipede might have, and say whether the number is always the same."
+      ],
+      "outcome": "A drawing with leg counts, and the idea that animals' bodies make groups of equal size."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: market prices",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "pretend price tags",
+        "paper and pencil",
+        "toy money or beans"
+      ],
+      "steps": [
+        "Choose five things sold by the kilogram and give each a price per kg, such as tomatoes ₹40, onions ₹30, rice ₹85.",
+        "The buyer asks for some kilograms of one thing.",
+        "The shopkeeper writes the multiplication, for example 40 × 3, and the answer.",
+        "Change roles. Try three kinds of things in one bill.",
+        "Check by adding the same price again and again."
+      ],
+      "outcome": "Practice in using multiplication for prices, and checking it by adding."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Scribe students of Babylon (in what is now Iraq), about 1800 BCE",
+      "idea": "Clay tablets from this time show multiplication tables. The Babylonians counted in groups of 60, so their tables were set out for 60. Many of the tablets that survive look like school exercises, copied again and again by students.",
+      "then": "Writing numbers in clay was a skill that took years to learn, and not everyone could go to a scribe school.",
+      "now": "Historians have read many tablets and agree that the Babylonians used tables and place value with the number 60. We still use 60 for minutes in an hour and seconds in a minute.",
+      "status": "accepted",
+      "ask": "People in Babylon used 60 as their big number, and we use 10. Why might they have chosen 60? (It can be shared into halves, thirds, quarters, fifths, sixths evenly.) Why do you think we use 10?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "Write 6 + 6 + 6 + 6 as a multiplication and give the product.",
+      "a": "6 × 4 = 24."
+    },
+    {
+      "q": "What is 7 × 8? How can you check it?",
+      "a": "56. Check by 7 × 8 = 8 × 7, or by adding 7 eight times, or by 5 × 8 = 40 and 2 × 8 = 16."
+    },
+    {
+      "q": "What is 23 × 4? Say where you carry.",
+      "a": "92. 4 × 3 = 12, write 2 and carry 1; 4 × 2 = 8, plus 1 = 9."
+    },
+    {
+      "q": "What is any number multiplied by 0? By 1?",
+      "a": "0. The number itself."
+    },
+    {
+      "q": "A packet has 15 pencils. How many pencils in 6 packets?",
+      "a": "15 × 6 = 90."
+    },
+    {
+      "q": "How can you show that 4 × 6 and 6 × 4 are equal using beans?",
+      "a": "Make 4 rows of 6, then turn it to make 6 rows of 4: the same beans."
+    },
+    {
+      "q": "How many legs do 5 spiders have?",
+      "a": "8 legs each, so 5 × 8 = 40."
+    }
+  ]
+}

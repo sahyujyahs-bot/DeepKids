@@ -1,0 +1,674 @@
+{
+  "key": "cambridge|math|4|8",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 8,
+  "title": "Unit 3B: Measuring capacity, Measuring time, Calculating time",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3B core activities 21.1 to 23.1 (pages 92-101). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child measures capacity in litres and millilitres, finds that tall and thin does not mean more, times things with seconds, minutes and hours, works out how long journeys take, and then uses area and perimeter for rooms and gardens.",
+  "goals": [
+    "By the end your child can measure and convert capacity in litres and millilitres.",
+    "By the end your child can estimate and compare capacity and say why shape can fool us.",
+    "By the end your child can choose the right unit for time and work out durations, including across midnight.",
+    "By the end your child can find the area and perimeter of rectangles and L-shapes.",
+    "By the end your child can find a missing side when the area or perimeter is known."
+  ],
+  "words": [
+    [
+      "capacity",
+      "how much a container can hold"
+    ],
+    [
+      "litre",
+      "a unit of capacity; 1000 millilitres"
+    ],
+    [
+      "millilitre",
+      "a small unit of capacity; 1000 make a litre"
+    ],
+    [
+      "second",
+      "a small unit of time; 60 make a minute"
+    ],
+    [
+      "duration",
+      "how long something takes"
+    ],
+    [
+      "area",
+      "the amount of flat surface covered"
+    ],
+    [
+      "perimeter",
+      "the distance around the edge of a flat shape"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Litres and millilitres",
+      "goal": "Measure how much a container holds, using the kitchen (Core activity 21.1 Measuring capacity).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much does it hold?",
+          "mins": 8,
+          "do": "Line up a tumbler, a katori (small bowl), a tea cup, a bucket and a milk packet. Ask 'Which holds the most? The least? How can we find out?' (Fill one and pour into another.) Say 'The amount a container holds is its capacity. We measure it in litres (L) and millilitres (mL).'"
+        },
+        {
+          "kind": "act",
+          "title": "How many tumblers fill a litre? (Activity a1)",
+          "mins": 22,
+          "do": "Do Activity a1. Use a 1 litre bottle or a measuring jug. Estimate how many tumblers (or katoris) fill it, then pour and count. Record the capacity of each container in mL. Follow the book's pages for 'Core activity 21.1 Measuring capacity' (the unit starts on page 92). Say 1 L = 1000 mL, so a tumbler of 250 mL is a quarter of a litre.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Reading the jug",
+          "mins": 15,
+          "do": "Show a measuring jug and read the water level to the nearest mark. Ask 'What is each small mark worth?' Count the marks between two labelled numbers: if 500 and 1000 have 5 marks, each is 100 mL. Ask your child to pour out 350 mL (between marks) and explain how they know. Good answers use halfway between 300 and 400."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101 (follow Core activity 21.1)",
+        "a 1 L bottle or measuring jug, tumbler, katori, cup, bucket",
+        "water and a tray (to catch spills)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tall and thin, short and wide",
+      "goal": "Discover that the shape of a container does not change how much water it holds (Experiment e1).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Which glass holds more? (Experiment e1)",
+          "mins": 22,
+          "do": "Do Experiment e1. Predict first: a tall thin glass or a short wide glass, which holds more? Then pour from one to the other and see. Many children think the taller one holds more. Say 'Our eyes can be fooled; measuring tells us the truth.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Convert and add",
+          "mins": 13,
+          "do": "Practise on paper: 2 L 300 mL = 2300 mL; 1750 mL = 1 L 750 mL; 1 L 200 mL + 850 mL = 2 L 50 mL; 2 L - 650 mL = 1 L 350 mL. Ask 'How do you know?' Good answers use 1000 mL = 1 L. Draw a litre jug to help."
+        },
+        {
+          "kind": "talk",
+          "title": "Capacity in daily life",
+          "mins": 10,
+          "do": "Ask 'How much milk does your family use in a day? How much water does a bucket bath need?' Accept estimates. Say that the milkman's ladle and the water tanker both measure capacity, but at very different sizes. Ask 'Which units do they use?' (mL or L for the ladle, thousands of L for the tanker.)"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101",
+        "a tall thin glass, a short wide glass, a jug",
+        "water, a tray",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Measuring time: a leaf, a shadow and a stopwatch",
+      "goal": "Measure short and long times and see how plants and the Sun keep time (Core activity 22.1 Measuring time).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "How long is a minute?",
+          "mins": 12,
+          "do": "Use a phone stopwatch. Ask your child to close their eyes and say 'stop' when they think a minute has passed. Compare. Then time 10 jumping jacks, saying a poem, and brushing teeth. Follow the book's pages for 'Core activity 22.1 Measuring time'. Ask 'Which unit is best for each: second, minute, hour or day?' Say 60 seconds make a minute and 60 minutes an hour."
+        },
+        {
+          "kind": "act",
+          "title": "A plant's day (Activity a2)",
+          "mins": 13,
+          "do": "Do Activity a2. Choose a tamarind or touch-me-not (thotta sinungi) plant, or a bean plant, and look at its leaves in the morning, afternoon and evening. Draw each. Say that in 1729 Jean-Jacques d'Ortous de Mairan saw that mimosa leaves opened and closed on schedule even when kept in the dark, so the plant keeps its own time. Scientists now know many living things have clocks inside their cells.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "The Samrat Yantra (Voice v1)",
+          "mins": 20,
+          "do": "Read Voice v1 in your own words. Make a simple shadow clock outside: stick a pencil upright in clay on a sheet of paper in the sun and mark the shadow tip every hour. Ask 'Where is the shadow shortest? What time is it then?' (Around noon; the shadow also changes direction.) Ask the question at the end.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101 (Core activity 22.1)",
+        "a phone stopwatch",
+        "a pencil, clay, paper, a sunny spot",
+        "a tamarind or any plant that folds its leaves"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Calculating time",
+      "goal": "Work out how long things take and when they end, across noon and midnight (Core activity 22.2 Calculating time).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Count on with a time line",
+          "mins": 20,
+          "do": "Follow the book's pages for 'Core activity 22.2 Calculating time'. Use a number line of hours and minutes. 'A film starts at 7:45 pm and lasts 1 h 50 min. When does it end?' (7:45 plus 1 h is 8:45, plus 50 min is 9:35 pm.) 'A bus leaves at 22:40 and arrives at 02:15 next day. How long?' (1 h 20 to midnight and 2 h 15 more: 3 h 35.) Ask 'Why is it easier to jump to the next hour first?' Say that also 3 weeks 2 days = 23 days."
+        },
+        {
+          "kind": "talk",
+          "title": "Which takes longer?",
+          "mins": 10,
+          "do": "Ask 'Which is longer: 3 h 15 min or 190 minutes?' (3 h 15 is 195 min, longer.) Ask your child to convert 2 h 40 min into minutes (160). Ask 'How many seconds in 5 minutes?' (300)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Do Worksheet 1 together. Read each item aloud. Let your child use a time line for the time items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101 (Core activity 22.2)",
+        "paper, pencil, ruler",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Area and perimeter of rooms",
+      "goal": "Work out the floor area and the distance round a room, and find the area of an L-shape (Core activity 23.1 Area and perimeter).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tiles on the floor",
+          "mins": 8,
+          "do": "Ask 'How many square tiles would cover our kitchen floor?' Say that a tile that is 1 m by 1 m has an area of 1 square metre. Ask 'How can we find how many without counting?' (Length times width.)"
+        },
+        {
+          "kind": "act",
+          "title": "Plan a room (Activity a3)",
+          "mins": 22,
+          "do": "Do Activity a3. Draw a plan of a room on squared paper (1 square = 1 m). Count squares for the area, then walk round the edge counting squares for the perimeter. Follow the book's pages for 'Core activity 23.1 Area and perimeter'. Ask 'If the tiles cost ₹300 each square metre, what does the floor cost?' (For a 5 by 4 room: 20 x ₹300 = ₹6000.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "L-shapes",
+          "mins": 15,
+          "do": "Draw an L-shape: a 8 by 5 rectangle with a 3 by 2 corner cut out. Ask 'What is its area?' (40 - 6 = 34.) 'What is its perimeter?' (26, the same as the full rectangle, because the cut-out corner replaces the removed edges with edges of the same total length.) Check by adding every side. If stuck, label each side."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101 (Core activity 23.1)",
+        "squared paper, ruler",
+        "pencil, colours"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Area, perimeter and the best pen",
+      "goal": "Use area and perimeter together to solve problems, and finish with the stretch worksheet.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Missing sides",
+          "mins": 15,
+          "do": "Pose: 'A rectangle has area 24 square cm and one side 6 cm. What is the other side?' (4.) 'A rectangle has perimeter 30 cm and one side 9 cm. What is the other?' (6: half the perimeter is 15, take away 9.) Ask 'How do you check?' (Multiply or add back.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Same area, different fence",
+          "mins": 15,
+          "do": "Show that a 24 square cm area can be 1 by 24 (perimeter 50), 2 by 12 (28), 3 by 8 (22) or 4 by 6 (20). Ask 'Which uses the least fence?' (4 by 6, the closest to a square.) Ask 'If you must fence a goat pen, which would you choose?' Say that this is a tool for a farmer, not a rule about everything: a long thin pen may suit a river bank."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2 together. For the table let your child use squared paper.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 92 to 101",
+        "squared paper, pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and check",
+      "goal": "Review capacity, time, area and perimeter, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. For the pouring puzzle use real cans or bottles, one of 3 and one of 5 units, and a basin.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud. Note which ideas need another look (time across midnight and perimeter of L-shapes are the most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you one idea from the unit, for example how to work out how long a train journey takes, or how to find a missing side of a rectangle. Then ask: 'What did people choose here, and what is true whatever we choose?' (We chose the litre, the hour and the metre; but the amount of water in a glass is the same however we pour it.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, pencil",
+        "real cans or bottles (optional)"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Capacity and time",
+      "day": 4,
+      "sections": [
+        [
+          "A. Capacity",
+          [
+            {
+              "t": "fill",
+              "p": "1 litre = ____ millilitres",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 L 300 mL = ____ mL",
+              "a": [
+                "2300"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A jug holds 1 L. You pour out 350 mL. ____ mL are left.",
+              "a": [
+                "650"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the best unit for a spoon of medicine?",
+              "opts": [
+                "millilitres",
+                "litres",
+                "metres"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the container to its capacity.",
+              "pairs": [
+                [
+                  "bucket",
+                  "about 10 litres"
+                ],
+                [
+                  "tea cup",
+                  "about 150 millilitres"
+                ],
+                [
+                  "water tanker",
+                  "thousands of litres"
+                ],
+                [
+                  "teaspoon",
+                  "about 5 millilitres"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Time",
+          [
+            {
+              "t": "fill",
+              "p": "A film starts at 7:45 pm and lasts 1 h 50 min. It ends at ____ : ____ pm.",
+              "a": [
+                "9",
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bus leaves at 22:40 and arrives at 02:15 the next day. The journey is ____ h ____ min.",
+              "a": [
+                "3",
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 weeks and 2 days = ____ days",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many seconds are in 5 minutes?",
+              "opts": [
+                "50",
+                "300",
+                "500"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do we need both seconds and hours? Which unit would you use to time a 100 m race, and which for a train ride?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Area, perimeter and capacity",
+      "day": 6,
+      "sections": [
+        [
+          "A. Rooms and gardens",
+          [
+            {
+              "t": "fill",
+              "p": "A room is 5 m by 4 m. Its area is ____ square m.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Its perimeter is ____ m.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Tiles cost ₹300 for each square metre. The cost to tile the room is ₹____.",
+              "a": [
+                "6000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An L-shaped garden is an 8 m by 5 m rectangle with a 3 m by 2 m corner cut out. Its area is ____ square m and its perimeter is ____ m.",
+              "a": [
+                "34",
+                "26"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Missing sides",
+          [
+            {
+              "t": "mcq",
+              "p": "A rectangle has area 24 square cm and one side 6 cm. The other side is...",
+              "opts": [
+                "3 cm",
+                "4 cm",
+                "18 cm"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has perimeter 30 cm and one side 9 cm. The other side is ____ cm.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A 2 L bottle fills ____ glasses of 250 mL.",
+              "a": [
+                "8"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Fences",
+          [
+            {
+              "t": "table",
+              "p": "Rectangles with area 24 square cm: fill in the width and the perimeter.",
+              "cols": [
+                "Length",
+                "Width",
+                "Perimeter"
+              ],
+              "rows": 4,
+              "prefill": [
+                "24 cm",
+                "12 cm",
+                "8 cm",
+                "6 cm"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Which rectangle in your table needs the least fence? What shape is it close to?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Water and time",
+          [
+            {
+              "t": "fill",
+              "p": "A tap drips 1 mL each second. In one hour it drips ____ L ____ mL.",
+              "a": [
+                "3",
+                "600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In 24 hours it drips ____ L ____ mL.",
+              "a": [
+                "86",
+                "400"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which takes longer?",
+              "opts": [
+                "3 h 15 min",
+                "190 min",
+                "they are equal"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A train leaves at 06:30 and arrives at 11:05. The journey takes ____ h ____ min.",
+              "a": [
+                "4",
+                "35"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A square garden has area 49 square m. The fence round it is ____ m.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Two rectangles both have area 36 square cm. Does the one with the longer perimeter use more fence? Which would you build for a goat pen to save wire?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You have a 3 L can, a 5 L can and a tap. How can you measure exactly 4 L?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a rectangle with area 10 square units. What is its perimeter?"
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Tall and thin, short and wide",
+      "day": 2,
+      "question": "Does a tall thin glass hold more than a short wide one?",
+      "need": [
+        "a tall thin glass",
+        "a short wide glass",
+        "a jug and water",
+        "a tray"
+      ],
+      "steps": [
+        "Look at the two glasses. Write down which you think holds more.",
+        "Fill the tall glass to the top using the jug and count how many full jugs or tumblers it needed.",
+        "Do the same with the short glass.",
+        "Pour the water from the tall glass into the short one and see where the level comes to."
+      ],
+      "predict": "Ask your child to guess which holds more, and why.",
+      "observe": "Many pairs of glasses hold nearly the same, even though they look very different. Try several pairs.",
+      "why": "Capacity depends on all three sizes together (height, width and depth), not on height alone. Our eyes use the height because we notice it first.",
+      "safety": "",
+      "time": "20 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "How many tumblers fill a litre?",
+      "day": 1,
+      "mins": 22,
+      "need": [
+        "a 1 L bottle or jug",
+        "a tumbler, katori, tea cup",
+        "water, a tray",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Estimate for each container how many fill a litre.",
+        "Fill the container and pour into the 1 L bottle, counting.",
+        "Record the real number and the mL for each.",
+        "Find which container is closest to 250 mL."
+      ],
+      "outcome": "A table of containers with their capacities. (Maths in life: cooking and drinking.)"
+    },
+    {
+      "id": "a2",
+      "title": "A plant's day",
+      "day": 3,
+      "mins": 13,
+      "need": [
+        "a tamarind, touch-me-not or bean plant",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the leaves in the morning and draw them.",
+        "Look again at noon and in the evening and draw them.",
+        "Compare: which time are the leaves closed?",
+        "Say how many hours between your looks."
+      ],
+      "outcome": "Three drawings that show a plant keeping time. (Everyone does maths: plants keep time.)"
+    },
+    {
+      "id": "a3",
+      "title": "Plan a room",
+      "day": 5,
+      "mins": 22,
+      "need": [
+        "squared paper (1 square = 1 m)",
+        "ruler, pencil"
+      ],
+      "steps": [
+        "Draw a room 5 by 4 on squared paper.",
+        "Count the squares for the area.",
+        "Count along the edge for the perimeter.",
+        "Mark where the door is, and work out how many tiles are needed."
+      ],
+      "outcome": "A room plan with area, perimeter and tile cost. (Maths in life: building and flooring.)"
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Sawai Jai Singh II and the Jantar Mantar, Jaipur (early 1700s), India",
+      "idea": "The king and astronomer Jai Singh II built large stone instruments in Jaipur and other cities. The Samrat Yantra is a huge sundial, and it is often said it can read local time to within about two seconds.",
+      "then": "Telescopes and clocks were improving in Europe, and Jai Singh also collected European astronomical tables.",
+      "now": "The instruments still stand and the site was made a World Heritage Site in 2010. People still use them to read time and the positions of the Sun.",
+      "status": "accepted",
+      "ask": "Why build a clock out of stone? What can a very large clock do that a small one cannot?",
+      "day": 3
+    }
+  ],
+  "check": [
+    {
+      "q": "How many millilitres are in a litre?",
+      "a": "1000."
+    },
+    {
+      "q": "How much is left if you pour 350 mL from 1 L?",
+      "a": "650 mL."
+    },
+    {
+      "q": "A film starts at 7:45 pm and lasts 1 h 50 min. When does it end?",
+      "a": "9:35 pm."
+    },
+    {
+      "q": "How many days in 3 weeks and 2 days?",
+      "a": "23."
+    },
+    {
+      "q": "A room is 5 m by 4 m. Area and perimeter?",
+      "a": "20 square m and 18 m."
+    },
+    {
+      "q": "A rectangle has perimeter 30 cm and one side 9 cm. What is the other side?",
+      "a": "6 cm."
+    },
+    {
+      "q": "Which holds more, a tall thin glass or a short wide glass?",
+      "a": "We cannot tell by looking; it depends on all the sizes, so we measure."
+    }
+  ]
+}

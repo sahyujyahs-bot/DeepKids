@@ -1,0 +1,355 @@
+{
+ "unit": "sci.health.safe-touch.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Close your eyes. Stroke the back of your own hand with one finger, very lightly. Now ask your grown-up to ask you, 'May I stroke your hand?' Say yes, and let them stroke the same spot. Did the two strokes feel the same?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "An unsafe touch hurts you. It can also be a touch on your private parts that is not there to keep you clean or well. Any touch that someone asks you to keep secret is unsafe too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "The body's alarm is a quick change that gets you ready for danger. Your heart beats faster and your tummy feels tight. You may want to push away, run or stay very still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "People who protect children agree on three things. A child should have several trusted adults. They need not be family. And the child should tell again if the first one does not act."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick up to five, one for each finger of a hand. Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong. Go to the next one, and the next. Keep telling until someone helps."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Skin-to-skin care began in 1978, when doctors Edgar Rey Sanabria and Héctor Martínez in Bogotá, Colombia, started it. Tiny babies were held against a carer's chest, skin to skin. A large study in five countries, including India, reported in 2021 that babies held this way from birth died about a quarter less often."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, people thought the skin felt touch equally well all over, and that touch was one single sense. It seemed so, because a touch anywhere on the body is felt. In 1834, in Leipzig in Germany, Ernst Heinrich Weber tested this. He opened the two points of a drawing compass a little and touched them to a person's skin. He asked, 'One point or two?' He tried the fingertips, the lips, the arm and the back, on himself and on helpers. On the fingertip, people felt two points when they were only a few millimetres apart. On the back, they felt one point until the gap was several centimetres. Weber drew the first map of how finely each part of the skin feels. Later scientists looked at skin under microscopes and found several kinds of tiny sensors. In 2010 Ardem Patapoutian and Bertrand Coste, working in California, found the molecule in a sensor that opens when the skin is pressed. Patapoutian shared a Nobel Prize for it in 2021."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "With eyes closed, the child said 'one' on the back and upper arm, while the grown-up held two points on the skin. On the fingertip, with the same gap, the child said 'two'."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The Jain teachers gave the rule of not harming to every being who feels. The lesson's rule of asking before touching a person, a dog or a cat is one small part of that rule."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably and close your eyes. Rest one hand on your other arm. Feel the hand from the arm's side. Now feel the arm from the hand's side. Take three slow breaths. With each breath out, say quietly, 'This body is mine.' Then open your eyes. If you like, say one thing you felt that nobody else could know."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Close your eyes and rest one hand on your other arm. Feel the touch from both sides. Take three slow breaths. Say, 'This body is mine.' If you like, tell someone one thing you felt."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask",
+   "value": [
+    "When your hand rests on your arm, which one is touching and which one is being touched?",
+    "How do you find out what another person feels, when only they feel it from the inside?",
+    "A plant folds their leaves when touched. What might a touch be like for a plant?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "terms.14.meaning",
+   "value": "A trusted grown-up is any grown-up who listens to you and keeps you safe. They never ask you to keep secrets from others who care for you. You choose them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.art",
+   "value": "A child holding out a hand to a dog sniffing the child's fingers, with a cat with flat ears walking away, and a touch-me-not plant with folded leaves."
+  },
+  {
+   "op": "set",
+   "path": "story.art.3",
+   "value": "A girl on a step in the evening holding out her hand, and a grey cat pushing her head into the girl's palm."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.title",
+   "value": "My Trusted Hand: the grown-ups I can tell, and what to do if one is busy"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.schedule.0.what",
+   "value": "Trace your hand. Put one trusted grown-up on each finger you can. Practise going to the next finger."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Your child chooses up to five grown-ups they trust and draws or writes one on each finger. Include some from home, some from school and some nearby, if the child can. Any grown-up the child trusts may go on the hand."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.kid",
+   "value": "Pick up to five grown-ups you trust. Put one on each finger."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Let your child choose, and do not ask for family details. If your child can fill only two or three fingers, talk about who else could go on the hand. It could be a teacher, a neighbour or a friend's parent."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.title",
+   "value": "Practise No, Go, Tell with a rolling paper ball"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity you practise three moves: a strong voice, walking to other people and telling a grown-up. A rolling paper ball is only a toy that gives you something to say stop to. You will find out how the moves feel in your body."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.0.item",
+   "value": "a paper ball, to roll along the floor"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.setup.0.art",
+   "value": "A child standing tall with one hand held out like a stop sign, saying 'No!' to a paper ball rolling towards them along the floor."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Roll the paper ball gently along the floor towards your child. Your child stands tall, holds out a hand like a stop sign and says 'No!' in a strong voice. Do it three times."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "I will roll a paper ball to you. Stand tall, put your hand out like a stop sign and say 'No!' loud and clear."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "This is practice for the voice and the body, with a harmless paper ball. Do not act out a scary scene or a pretend person. Let your child be loud."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "Freezing is something the body does by itself. If a real time comes when your child cannot say no, tell them they did nothing wrong and can still tell. It is never too late to tell."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.parent",
+   "value": "Never dial 112 to practise. The numbers are for a real need. The person who answers 1098 is there to listen to any child who calls."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.check.q",
+   "value": "Which three things do you say first on a call for help?"
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.check.options",
+   "value": [
+    "Your name, your place and what is wrong",
+    "Your favourite food, your age and your school",
+    "Nothing, you just wait"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.check.why",
+   "value": "You give your name, your place and what is wrong. Then you stay on the phone, and the people whose job is to help know where to come."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.check.q",
+   "value": "Which person could a lost child ask for help?"
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.check.options",
+   "value": [
+    "A police officer or a worker at a shop counter",
+    "A person who offers a ride",
+    "A person who says to keep it secret"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.check.why",
+   "value": "A police officer, a shop-counter worker or a grown-up with children can help a lost child. A child does not go with a person who offers a ride or asks for a secret."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Write the guess in the table and do not say what will happen. If your child does not want to be touched, they can test you instead, with you holding your own eyes shut. Your child may skip any place they do not want touched. A child can always say stop."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Day 1. Your child writes 'My body is mine' across the top. Then they draw three small pictures: a hand held out for No, a door for Go and a speech bubble for Tell."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Day 2. Your child copies the trusted hand with its grown-ups, and writes 'Keep telling until someone helps' beside it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.1.what",
+   "value": "Add your trusted hand with its grown-ups, and the words 'Keep telling until someone helps'."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "Cards about private parts are written plainly and calmly. If your child asks a question, answer simply. If your child tells you about a real touch, stay calm and say 'Thank you for telling me. I believe you. It is not your fault.' Then call 112 or Childline 1098 for guidance. Nobody is blamed for a wrong guess."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "A child's voice would not come out when she wanted to say no. What is true?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "She did something wrong",
+    "Her body froze by itself, and she can still tell later",
+    "Then telling is not allowed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.p",
+   "value": "A touch happened a long time ago, and a child did not tell. Can that child still tell?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.items",
+   "value": [
+    "Tell a grown-up you trust",
+    "If they are busy, tell the next one",
+    "Say 'No!' in a loud, strong voice",
+    "Go to a place where there are other people"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "A hand with one or more small faces or names, one on each finger."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.why",
+   "value": "You choose your trusted grown-ups. Having several means that if one is busy, you go to the next."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.items",
+   "value": [
+    "Keep going until someone helps",
+    "Tell the next grown-up on your hand",
+    "Tell the first grown-up",
+    "They are busy or do not listen"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.pairs.2",
+   "value": "A touch-me-not plant | folds their leaves"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Childline is a free number for any child who needs help or wants to talk. It is ____."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "1098"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.why",
+   "value": "Childline 1098 is free, day and night. If someone is in danger and no trusted grown-up is near, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": "Say the rules in plain words. Say that it is never the child's fault. Practise No, Go, Tell with harmless examples. Name more than one trusted grown-up."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "A cousin says 'stop' while you are wrestling. What should you do?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts",
+   "value": [
+    "Do one more go",
+    "Keep going if they laugh",
+    "Stop at once"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "Every body belongs to its owner, so a stop means stop at once. A laugh is something the body does, and it does not mean yes."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "A grown-up sees a child laugh while being tickled. How can the grown-up find out if the child wants it to stop?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.a",
+   "value": "The grown-up asks the child, and believes the answer, because only the child can feel the touch from the inside."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.why",
+   "value": "True. A dog turns her head away, a cat flattens her ears, and a touch-me-not plant folds their leaves."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "A touch-me-not plant folding their leaves when you brush them."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "They showed everyone how to say no thank you without a word."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "How does a dog say 'no thank you' to a hug?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "She turns her head and looks very busy at the wall!"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. Checked for: a calm tone, no graphic detail, no shaming or blaming of any child, 'never your fault' stated for freezing, laughing, promising and telling late, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed. In the test the grown-up asks 'May I touch your arm?' before every touch and stops the moment the child says stop, so the test itself practises asking. Use blunt ends only, never pencil points. Before teaching, a grown-up should check that the helpline numbers below still work in their state. If a child tells about an unsafe touch during this lesson, the grown-up stays calm, says 'Thank you for telling me, I believe you, it is not your fault', and calls 112 or Childline 1098 for guidance."
+  }
+ ]
+}

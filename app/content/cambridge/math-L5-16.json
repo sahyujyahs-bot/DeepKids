@@ -1,0 +1,865 @@
+{
+ "key": "cambridge|math|5|16",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 16,
+ "title": "Time",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 16 'Time' (pages 175-183 and Project 6 (184))",
+ "summary": "Your child explores times shorter than a second, finds the length of an interval with a timeline, reads a timetable to find journeys and waits, and compares clocks across time zones, including India's single time. They test their own reaction time with a ruler, see day and night with a torch and a ball, plan a phone call across the world, solve a bedtime puzzle, and meet the body clock of a plant. The big ideas: some of time comes from nature (the turning Earth) and some from agreement (hours, minutes and the zero line at Greenwich).",
+ "goals": [
+  "By the end your child can say how long something takes with a timeline, in hours and minutes.",
+  "By the end your child can compare and order short times in seconds, including times with decimals.",
+  "By the end your child can read a timetable to find journey times, waits and the right train.",
+  "By the end your child can say why clocks differ and find the time in another zone, including crossing midnight.",
+  "By the end your child can find and explain mistakes such as writing 83 minutes.",
+  "By the end your child can say which parts of time come from nature and which come from agreement."
+ ],
+ "words": [
+  [
+   "time interval",
+   "the time between a start and an end"
+  ],
+  [
+   "timeline",
+   "a line drawn to show times and the jumps between them"
+  ],
+  [
+   "time zone",
+   "a region of the world that keeps the same standard time"
+  ],
+  [
+   "Universal Time (UT)",
+   "standard time measured at Greenwich in England"
+  ],
+  [
+   "24-hour clock",
+   "a way of writing times from 00:00 to 23:59 without a.m. or p.m."
+  ],
+  [
+   "timetable",
+   "a table of the times that things happen"
+  ],
+  [
+   "reaction time",
+   "the time between seeing something and moving"
+  ],
+  [
+   "longitude",
+   "lines on a globe that run from pole to pole; 15 degrees is 1 hour"
+  ],
+  [
+   "a.m. and p.m.",
+   "before noon and after noon"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "When is it night for someone else?",
+   "goal": "Start with the question on page 176: why is it day for one person and night for another? Meet time units again.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Units of time",
+     "mins": 8,
+     "do": "Ask your child to say how many seconds are in a minute, minutes in an hour, hours in a day, days in a week and months in a year. Write the numbers. Ask 'Who decided there would be 60 seconds in a minute and not 100?' Listen. Say 'People did. The 60 comes from the Babylonians, who counted in sixties, thousands of years ago. A day is different: it comes from the Earth turning once.'"
+    },
+    {
+     "kind": "read",
+     "title": "Getting started (page 175)",
+     "mins": 15,
+     "do": "Work through page 175 aloud. Question 1: 60 seconds, 60 minutes, 24 hours, 12 months; April has 30 days and July has 31. Question 2: a film of 2 hours 15 minutes is 135 minutes, and one of 95 minutes is 1 hour 35 minutes. Question 3: Paulo's timetable shows each lesson's start time in the 24-hour clock. Ask your child to write his science lesson start as a 12-hour time (with a.m. or p.m.), to find the length of break by subtracting the start times, and to add 10 minutes for his walk home to the finish time. If stuck, draw a clock face or a number line."
+    },
+    {
+     "kind": "talk",
+     "title": "Fred and Yuri (page 176)",
+     "mins": 12,
+     "do": "Read the top of page 176: Fred and Yuri talk on the telephone and it is day for Fred but night for Yuri. Ask 'Can you explain why?' Listen for 'the Earth is a ball and the sun only lights one side'. Then ask 'What do you know about times around the world?' Let your child share anything: relatives abroad, cricket matches played at night, flights. Write one example down."
+    },
+    {
+     "kind": "exp",
+     "title": "Day and night with a ball and a torch (Experiment e2)",
+     "mins": 10,
+     "do": "Do Experiment e2 in a dim room: a ball for the Earth, a torch for the sun, a sticky dot for where you live. Turn the ball slowly from west to east and watch when the dot goes in and out of the light. Ask 'When is it morning for the dot? When is it night?'",
+     "ref": "e2"
+    }
+   ],
+   "need": [
+    "Textbook pages 175-176",
+    "a ball and a torch",
+    "a sticky dot",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Less than a second",
+   "goal": "Explore times shorter than one second and compare times in seconds.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How long is a second?",
+     "mins": 5,
+     "do": "Ask your child to say 'one-Mississippi' or 'one hippopotamus' at an even speed and compare it with a clock's second hand. Ask 'How long do you think a blink takes?' (about a third of a second, it varies) and 'a clap?' Do not worry about precision; the aim is a feel for a second."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 16.1, questions 1 and 2 (page 178)",
+     "mins": 12,
+     "do": "Question 1 asks for an activity that takes about 0.5 seconds, 5 seconds, 0.5 minutes and 5 minutes. Good answers: a clap or a blink; tying a shoelace or a sneeze; singing a short line; boiling an egg is longer, brushing teeth is about 2 minutes. Question 2 gives the lap times of six riders in seconds, such as 52.6 and 51.5. Ask who was fastest, who was slowest and to list them from fastest to slowest. Say the smaller number is the faster time. The order is 51.5, 52.3, 52.6, 52.9, 53.1, 53.4."
+    },
+    {
+     "kind": "exp",
+     "title": "How fast are your fingers? (Experiment e1)",
+     "mins": 20,
+     "do": "Do Experiment e1: catch a falling ruler to measure your reaction time, a time of less than a second. Ask your child to predict the result before starting. Look at the table in the experiment to turn the centimetres into seconds. Say that nobody's time is fixed: it changes with tiredness, practice and attention.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Question 3: who balanced longer? (page 178)",
+     "mins": 8,
+     "do": "Arun balanced for 2 minutes and 23 seconds, Zara for 132 seconds. Ask who balanced longer. Write 2 minutes 23 seconds as 143 seconds (2 times 60 plus 23). Arun balanced longer. Then time your child standing on one leg with a phone or stopwatch and write the answer in minutes and seconds, then in seconds only."
+    }
+   ],
+   "need": [
+    "Textbook page 178",
+    "a 30 cm ruler",
+    "a stopwatch or phone timer",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Time intervals on a timeline",
+   "goal": "Find how long something takes, with a timeline.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Hours and minutes",
+     "mins": 7,
+     "do": "Ask quickly: 'How many minutes in 2 hours? In 1 and a half hours? How many hours is 150 minutes? 45 minutes?' Listen for 120, 90, 2 and a half, and three quarters of an hour. If stuck, draw a clock and shade."
+    },
+    {
+     "kind": "read",
+     "title": "Worked example 1: the concert (page 177)",
+     "mins": 13,
+     "do": "Read Worked example 1 on page 177. Sara looks at 5.37 p.m. and a concert starts at 7.15 p.m. The book draws a timeline: from 5.37 to 6 is 23 minutes, from 6 to 7 is 1 hour, from 7 to 7.15 is 15 minutes. The total is 23 minutes + 1 hour + 15 minutes = 1 hour 38 minutes. Ask your child to say the three jumps in their own words and to explain why we stop at whole hours (they are easy to add). If stuck, ask 'How long from 5.37 to 6.00?'"
+    },
+    {
+     "kind": "do",
+     "title": "Four timelines of your own",
+     "mins": 15,
+     "do": "Draw a timeline for each and let your child find the interval. 9.48 a.m. to 11.20 a.m. (12 minutes + 1 hour + 20 minutes = 1 hour 32 minutes). 2.35 p.m. to 5.10 p.m. (2 hours 35 minutes). 6.50 a.m. to 9.05 a.m. (2 hours 15 minutes). 11.25 a.m. to 1.40 p.m. (35 minutes + 1 hour + 40 minutes = 2 hours 15 minutes). Ask them to show the jumps on the line each time."
+    },
+    {
+     "kind": "do",
+     "title": "Days and hours: question 4 (page 179)",
+     "mins": 10,
+     "do": "Question 4 asks for a table of days and hours: 0.5 day is 12 hours, 1 day 24, 1.5 days 36, 2 days 48, 2.5 days 60 and 3 days 72. Ask 'What pattern do you see?' (add 12 each time). Say 'A half day is one jump of 12 hours.' Ask 'How many hours in a week?' (168)."
+    }
+   ],
+   "need": [
+    "Textbook pages 177, 179",
+    "paper and pencil",
+    "a clock"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Timetables",
+   "goal": "Read a timetable, find journey times and waiting times.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Read the timetable aloud",
+     "mins": 5,
+     "do": "Look at the train timetable on page 179: train A, B and C stopping at Ourtown, Riverton, Hillbury and Newcity. Ask your child to read out train B's times, one after another, in words ('twelve thirty-two' and so on). Ask 'Which train is the earliest? The latest?'"
+    },
+    {
+     "kind": "do",
+     "title": "Questions 5 and 6: journeys and waits (page 179)",
+     "mins": 20,
+     "do": "For question 5, find the time each journey takes. Ourtown to Riverton takes 36 minutes, Hillbury to Newcity 1 hour 15 minutes, Ourtown to Hillbury 1 hour 6 minutes, Ourtown to Newcity 2 hours 21 minutes. For question 6, find the wait for the next train. Arriving at Ourtown at 09:42 means 29 minutes. At Riverton at 10:58 the next train is B at 13:08, which is 2 hours 10 minutes. At Hillbury at 13:17, 21 minutes for train B. At Riverton at 14:36, 23 minutes for train C. Let your child use a timeline for each. Ask 'Why does the wait at Riverton come out so long?'"
+    },
+    {
+     "kind": "do",
+     "title": "Questions 7 and 8: choose the train (page 179)",
+     "mins": 10,
+     "do": "Question 7 asks for the latest train from Ourtown that arrives in time: Riverton by 12:00 is train A, Hillbury by 14:15 is B, Newcity by 15:30 is B, and Hillbury by 15:40 is C. Question 8: train C reaches Newcity at 16:44 and then Tara walks 20 minutes, so she gets home at 17:04. Ask your child to find each answer by looking at arrival times, not departure times."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 10,
+     "do": "Give your child Worksheet 1. It has a made-up bus timetable between Coimbatore and Ooty. Let them draw a timeline for any item. Ask them to explain the last item to you.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook page 179",
+    "paper and pencil",
+    "a clock"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Time zones",
+   "goal": "Learn why clocks differ around the world, and use a time-zone map.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The turning ball",
+     "mins": 8,
+     "do": "Show the ball and torch from day 1. Say 'The Earth turns all the way round, 360 degrees, in 24 hours. How many degrees in one hour?' (360 divided by 24 is 15.) Say 'That is the rule on page 177: every 15 degrees of longitude, east or west of Greenwich, is 1 hour of time difference.'"
+    },
+    {
+     "kind": "read",
+     "title": "Universal Time and the map (pages 176-177 and 180)",
+     "mins": 12,
+     "do": "Read page 177's text on Universal Time, measured at Greenwich in England, and look at the zone map on page 180 with its numbers from -12 to +12. Ask 'If it is noon at Greenwich, what time is it in a place marked +3?' (3 p.m. or 15:00, because east is ahead). 'And at -5?' (7 a.m.). Say the book's map is simple, and in real life zone borders bend around countries."
+    },
+    {
+     "kind": "do",
+     "title": "Questions 9 and 10 on the map (page 180-181)",
+     "mins": 15,
+     "do": "Question 9 asks the difference in hours between city pairs on the map: for example Quito and Lagos are about 6 hours apart, and Cape Town and Ulaanbaatar about 6 hours. Question 10 asks for times in other cities: let your child find each city's number, subtract or add, and watch for crossing midnight. Say honestly that the answers are approximate because the map is simple, and that daylight saving and half-hour zones change real answers."
+    },
+    {
+     "kind": "think",
+     "title": "Question 11: a different date",
+     "mins": 10,
+     "do": "If it is midday in Abu Dhabi, which cities on the map have a different date? Ask your child to find how many hours each city is ahead or behind. A city more than 12 hours behind midday (like Anchorage) is on the previous date, and one more than 12 hours ahead would be on the next date. Ask 'Why does the date change?' Listen for 'the day starts when it passes midnight, and midnight is at a different moment in each zone'."
+    }
+   ],
+   "need": [
+    "Textbook pages 176-181",
+    "the ball and torch",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Calling cousins, and India's one clock",
+   "goal": "Use time zones to plan a phone call, and think about India's single time.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "What time is it there?",
+     "mins": 5,
+     "do": "Ask your child to name a place where a relative or friend lives, or somewhere they would like to visit. Write the place. You will use it in the activity."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: calling cousins (Activity a1)",
+     "mins": 20,
+     "do": "Do Activity a1: find the time difference between your home and a faraway place, and choose a call time that works for both. Check each answer by drawing a timeline across midnight if needed.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "India's one clock",
+     "mins": 10,
+     "do": "Say 'All of India keeps one time, Indian Standard Time, which is 5 hours 30 minutes ahead of Greenwich. It is based on the line of 82.5 degrees east, near Mirzapur in Uttar Pradesh. But India is nearly 30 degrees wide from west to east, so the sun comes up almost 2 hours earlier in Arunachal Pradesh than in Gujarat.' Ask 'Is one time for the whole country fair or unfair? Who gains and who loses?' Mention that Assam's tea gardens have long kept their own 'tea garden time', an hour ahead. Listen to all views."
+    },
+    {
+     "kind": "talk",
+     "title": "Ghatis and nazhigai (Voice v2)",
+     "mins": 10,
+     "do": "Read Voice v2 about the old Indian way of dividing the day. Do the sum: the day is 60 ghatis, so one ghati is 24 minutes (24 hours times 60 minutes divided by 60). Ask the Ask question.",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Textbook pages 176-177",
+    "paper and pencil",
+    "a world map or globe"
+   ],
+   "prep": [
+    {
+     "task": "Ask a relative abroad what time their clock shows right now",
+     "when": "morning"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Think like a mathematician: who is right?",
+   "goal": "Check four answers to a phone-call problem, and give feedback.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Add time carefully",
+     "mins": 5,
+     "do": "Ask: 'What is 18:35 plus 48 minutes?' Let your child try it. Listen for '19:23' or a mistake such as '18:83'. Say that minutes only go to 59, so 18:83 means one more hour and 23 minutes, which is 19:23."
+    },
+    {
+     "kind": "think",
+     "title": "Amy calls Eva (page 181)",
+     "mins": 20,
+     "do": "Amy calls Eva at 18:35 in Amy's country. Eva's clock is 5 hours ahead. They talk for 48 minutes. Four children gave four answers: 19:23, 23:83, 00:23 and 14:23. The correct one is 00:23, which is just after midnight and so the next day. Ask your child to find the call's end in Amy's time (19:23) and then add 5 hours to get 00:23. Then ask what each wrong answer did: 19:23 forgot the 5 hours; 23:83 added the 5 hours but wrote 83 minutes, which does not exist; 14:23 took away 5 hours instead of adding. Ask your child to write feedback to each of the three children, saying what went wrong and how to put it right."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 12,
+     "do": "Give your child Worksheet 2. When they finish, ask them to explain one answer using a timeline.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "talk",
+     "title": "Who decided the time? (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 about Sandford Fleming and the choice of Greenwich. Ask the Ask question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "Textbook page 181",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Check your progress, the bedtime puzzle and the mimosa",
+   "goal": "Review, solve Project 6, and meet a body clock in a plant.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Check your progress (pages 182-183)",
+     "mins": 12,
+     "do": "Ask your child to do question 2 on page 183: a bus journey from stop A to stop G, with the time at each stop. A to B takes 48 minutes, E to F 1 hour 23 minutes, and D to E is the part that takes 1.5 hours. Then question 3: three friends' clocks, find the time difference and the time in 1 hour 30 minutes. Question 1 on page 182 asks about the lengths of two films from their listings. Let your child use timelines."
+    },
+    {
+     "kind": "act",
+     "title": "Project 6: Time for bed (page 184)",
+     "mins": 18,
+     "do": "It is 6.15 p.m. Harrison's bedtime is 7.45 p.m. and Sarah's is 8.15 p.m. They can watch a film of 89 minutes, or episodes of 11 minutes or of 23 minutes. Without leaving a programme unfinished: Harrison has 90 minutes, so the film (89 minutes) fits; or episodes of 11 and 23 minutes in any mix that adds to 90 or less. After Harrison goes, Sarah has 30 minutes: one 11-minute episode, two of them (22 minutes) or one 23-minute episode. Ask your child to find other combinations and to say how they know they found all of them (organise with a table)."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the mimosa's clock (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2: watch a touch-me-not or any leaf that folds at night, and record whether it is open or closed at four times of day. Say that in 1729 a French scientist found that mimosa leaves keep moving in a daily rhythm even in the dark, and that many plants and animals carry a body clock of about 24 hours.",
+     "ref": "a2"
+    }
+   ],
+   "need": [
+    "Textbook pages 182-184",
+    "paper and pencil",
+    "a touch-me-not plant or a tamarind or a prayer plant (optional)"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Review time intervals, timetables and time zones, check, and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask: 'How many seconds in 2 minutes and 23 seconds? What is 15:40 in 12-hour time? 7.35 a.m. to 9.10 a.m. is how long? It is noon in London: what is the time in Dubai (4 hours ahead)?' (143; 3.40 p.m.; 1 hour 35 minutes; 16:00)."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Give your child Worksheet 3. For the last item, say there are several right answers and the reasons matter most.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child draw a timeline for any that need it. If an answer is wrong, ask 'Show me on a timeline.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach a soft toy or another person: how to find how long something takes, how to read a timetable, and why clocks are different in different places. Then ask the big question: 'Is time something we discover or something we agree on?' Listen. Say 'The turning of the Earth is a fact we found. Seconds, minutes, zones and the zero line at Greenwich are agreements people made. Both are real in different ways.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 175-184",
+    "paper, pencil",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Intervals and a timetable",
+   "day": 4,
+   "sections": [
+    [
+     "A. Time and intervals",
+     [
+      {
+       "t": "fill",
+       "p": "2 hours 15 minutes = ____ minutes",
+       "a": [
+        "135"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "95 minutes = ____ hour ____ minutes",
+       "a": [
+        "1",
+        "35"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "A train leaves at 08:45 and arrives at 11:10. The journey takes:",
+       "opts": [
+        "2 h 25 min",
+        "2 h 35 min",
+        "3 h 25 min",
+        "2 h 05 min"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Which is 3:40 p.m. in 24-hour time?",
+       "opts": [
+        "03:40",
+        "15:40",
+        "13:40",
+        "16:40"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ hours in 2.5 days.",
+       "a": [
+        "60"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the 12-hour time with the 24-hour time.",
+       "pairs": [
+        [
+         "7:05 a.m.",
+         "07:05"
+        ],
+        [
+         "12:30 p.m.",
+         "12:30"
+        ],
+        [
+         "9:15 p.m.",
+         "21:15"
+        ],
+        [
+         "12:10 a.m.",
+         "00:10"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. A bus timetable (made up): Coimbatore 06:15, Mettupalayam 07:00, Coonoor 08:20, Ooty 09:05",
+     [
+      {
+       "t": "fill",
+       "p": "Coimbatore to Mettupalayam takes ____ minutes.",
+       "a": [
+        "45"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Mettupalayam to Coonoor takes ____ minutes.",
+       "a": [
+        "80"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How long is the whole journey from Coimbatore to Ooty?",
+       "opts": [
+        "2 h 50 min",
+        "3 h 10 min",
+        "2 h 40 min",
+        "3 h 50 min"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "You reach the Mettupalayam stop at 06:50. How long do you wait for this bus?",
+       "opts": [
+        "10 min",
+        "20 min",
+        "50 min",
+        "5 min"
+       ],
+       "a": 0
+      },
+      {
+       "t": "write",
+       "p": "A learner says 08:20 to 09:05 is 85 minutes. Explain the mistake and give the right answer.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Time zones and phone calls",
+   "day": 7,
+   "sections": [
+    [
+     "A. Zones (standard times, December): Chennai UT + 5 h 30 min, Dubai UT + 4 h, London UT + 0, Singapore UT + 8 h, New York UT - 5 h",
+     [
+      {
+       "t": "fill",
+       "p": "When it is 12:00 in London, it is ____ in Dubai.",
+       "a": [
+        "16:00"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "When it is 12:00 in London, it is ____ in Singapore.",
+       "a": [
+        "20:00"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "When it is 09:00 in London, the time in New York is:",
+       "opts": [
+        "14:00",
+        "04:00",
+        "09:00",
+        "23:00"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Chennai is how far ahead of Dubai?",
+       "opts": [
+        "1 h 30 min",
+        "4 h",
+        "5 h 30 min",
+        "9 h 30 min"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "When it is 20:00 in Chennai, it is ____ in Dubai.",
+       "a": [
+        "18:30"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Each 15 degrees of longitude is ____ hour of time difference.",
+       "a": [
+        "1"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Calls",
+     [
+      {
+       "t": "fill",
+       "p": "Amy calls at 22:15 and talks for 50 minutes. The call ends at ____ (24-hour time).",
+       "a": [
+        "23:05"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Eva is 5 hours ahead of Amy. When the call ends, Eva's clock shows ____.",
+       "a": [
+        "04:05"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Why can 23:83 not be a time?",
+       "opts": [
+        "There are only 60 minutes in an hour",
+        "There are 100 minutes in an hour",
+        "It is after midnight",
+        "83 is odd"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "It is 14:00 on Monday in Chennai. New York is 10 h 30 min behind, so there it is ____ on Monday.",
+       "a": [
+        "03:30"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Why do countries use time zones? What problem would come if the whole world used one clock?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and reasons",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "mcq",
+       "p": "A film starts at 17:50 and lasts 2 h 25 min. It ends at:",
+       "opts": [
+        "20:15",
+        "19:75",
+        "20:25",
+        "19:15"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "2 minutes 23 seconds = ____ seconds.",
+       "a": [
+        "143"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is longer?",
+       "opts": [
+        "140 seconds",
+        "2 minutes 15 seconds",
+        "They are the same",
+        "Cannot tell"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Is each time shorter or longer than 1 minute?",
+       "items": [
+        "45 seconds",
+        "90 seconds",
+        "0.5 minutes",
+        "1.5 minutes",
+        "59 seconds",
+        "61 seconds"
+       ],
+       "cats": [
+        "Shorter than 1 minute",
+        "Longer than 1 minute"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A mimosa leaf opens by day and closes by night: a cycle of about ____ hours.",
+       "a": [
+        "24"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A train leaves at 22:40 and arrives next day at 20:30. The journey is ____ hours ____ minutes.",
+       "a": [
+        "21",
+        "50"
+       ]
+      },
+      {
+       "t": "draw",
+       "p": "Draw a timeline from 4:20 p.m. to 6:05 p.m. Label the whole hour and the minutes in each part."
+      }
+     ]
+    ],
+    [
+     "B. Reason it out",
+     [
+      {
+       "t": "write",
+       "p": "Why is 6:75 not a real time? What time would it really be?",
+       "lines": 2
+      },
+      {
+       "t": "write",
+       "p": "India has one time but is almost 2 hours wide in sunshine. Give one good thing and one problem about that.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Is the length of a day decided by nature or by people? What about a minute? A week?",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "How fast are your fingers?",
+   "day": 2,
+   "question": "How long does it take you to react to something you see?",
+   "need": [
+    "a 30 cm ruler",
+    "a partner",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Your partner holds the ruler upright by the top end. You place your thumb and finger open on either side of the 0 mark, not touching it.",
+    "Without warning, your partner lets go. Catch the ruler as fast as you can.",
+    "Read the number at the top of your fingers: how many centimetres fell.",
+    "Try 5 times each and write each result. Swap roles.",
+    "Use the table to turn centimetres into time."
+   ],
+   "predict": "Ask: 'How far do you think the ruler will fall before you catch it? Will you be faster the second time?'",
+   "observe": "The ruler falls about 10 cm to 25 cm for most people. Using the usual fall of an object: 5 cm is about 0.10 seconds, 10 cm 0.14 s, 15 cm 0.18 s, 20 cm 0.20 s, 25 cm 0.23 s and 30 cm 0.25 s.",
+   "why": "The ruler falls faster and faster, so the distance grows quickly with time. A fall of 20 cm takes about 0.2 seconds, a typical reaction time. The time your body takes to see, decide and move is a fraction of a second, and it changes with tiredness and attention.",
+   "safety": "Use a plastic or wooden ruler, not a metal one.",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Day and night with a ball and a torch",
+   "day": 1,
+   "question": "Why is it day in one place and night in another at the same moment?",
+   "need": [
+    "a ball",
+    "a torch",
+    "a sticky dot",
+    "a dim room"
+   ],
+   "steps": [
+    "Stick the dot on the ball where you live. Switch on the torch in a dim room.",
+    "Hold the ball in the light. Which half is lit? Which is dark?",
+    "Turn the ball slowly from west to east (anticlockwise as seen from above the North Pole). Watch the dot come into the light, and leave it.",
+    "Place a second dot on the far side of the ball. When your dot is in the light, where is the second dot?",
+    "Say when it is morning, noon, evening and night for the first dot."
+   ],
+   "predict": "Ask: 'When it is noon where we live, will the far side of the world be light or dark?'",
+   "observe": "Only half of the ball is lit at any time. As the ball turns, the dot passes from dark to light (sunrise), through the lit side (day) and back to dark (sunset). The dot on the far side is in the dark when yours is in the light.",
+   "why": "The Earth is a ball that turns once about every 24 hours. The sun lights half at a time. Places east of us see sunrise earlier, so their clocks are ahead. This is why time zones exist.",
+   "safety": "Do not shine the torch into anyone's eyes.",
+   "time": "10 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: calling cousins",
+   "day": 6,
+   "mins": 20,
+   "need": [
+    "a world map or globe",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose a place where someone you know lives. Find its time difference from India using this guide (standard times, December): Dubai is 1 h 30 min behind India, London 5 h 30 min behind, Singapore 2 h 30 min ahead, New York 10 h 30 min behind, and Sydney 5 h 30 min ahead (Sydney uses daylight saving time in our winter).",
+    "Draw a timeline for a day in India from 06:00 to 24:00. Write the time in the other place under each hour.",
+    "Find the times that suit both: not before 07:00 and not after 21:00 for each person.",
+    "Choose the best time and say it in both places.",
+    "Check with your relative or friend the real time at their place, and see whether your answer was right."
+   ],
+   "outcome": "A call time that works for two places, and a feel for why clocks differ."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: the mimosa's clock",
+   "day": 8,
+   "mins": 15,
+   "need": [
+    "a touch-me-not (Mimosa pudica) or another plant whose leaves fold at night",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Read: the touch-me-not folds its leaves when touched, and also folds them at night and opens them in the morning. In 1729, a French scientist, Jean-Jacques d'Ortous de Mairan, kept the plant in the dark and found the leaves still opened and closed in a daily rhythm.",
+    "Look at the plant at 7 a.m., 12 noon, 5 p.m. and 9 p.m., and write open or closed in a table.",
+    "Calculate: how many hours between each check? How many hours in the daily cycle?",
+    "Say what the plant does with no clock or brain: it keeps a body clock of about 24 hours inside its cells.",
+    "Say what is known: in 2017 three scientists, Jeffrey Hall, Michael Rosbash and Michael Young, won a Nobel Prize for finding the genes of this clock in fruit flies. Many beings, including us, have one."
+   ],
+   "outcome": "A table of a plant's day, and a first meeting with the body clock that living beings carry."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Sandford Fleming (1827 to 1915), a railway engineer born in Scotland who worked in Canada",
+   "idea": "Fleming argued that the whole world should keep time in 24 zones measured from one zero line, because railways and telegraphs made town-by-town local time confusing. The story is told that his plan began after he missed a train in Ireland in 1876 because a timetable was printed wrongly.",
+   "then": "Before this, each town kept its own local time by the sun. In 1884, at a conference in Washington, most countries voted for the line through Greenwich as the zero line. France did not vote for it.",
+   "now": "Time zones are used worldwide, but their borders follow countries and politics rather than straight lines. The choice of Greenwich was a decision, not a discovery.",
+   "status": "accepted",
+   "ask": "Greenwich was chosen by a vote of countries that were then powerful. Indian astronomers had used a line through Ujjain as their zero line for centuries. Does it matter who chooses the zero line? What would be different if it ran through India?",
+   "day": 7
+  },
+  {
+   "id": "v2",
+   "who": "The traditional Indian way of keeping time (ghati and nazhigai), used across India for centuries, including in Tamil and Malayalam lands",
+   "idea": "In traditional timekeeping the day was divided into 60 ghatis (called nazhigai in Tamil), each 24 minutes long. Each ghati was divided into 60 smaller parts of 24 seconds each. Time was measured with a water clock: a small bowl with a hole in it that floats in a bigger bowl of water and sinks after a fixed time.",
+   "then": "These units were used in astronomy and in calendars. Astronomers, including those writing in Sanskrit, used them in their calculations.",
+   "now": "In daily life we use hours and minutes, but ghati and nazhigai are still known in the traditional almanac (the panchang), and they show that other ways of dividing the day are possible.",
+   "status": "accepted",
+   "ask": "Our hours and minutes use sixty because of the Babylonians, and the ghati also divides the day by sixty. Sixty has 12 whole-number factors; one hundred has 9. Why might sixty be handy for dividing a day?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "How do you find how long it is from 5.37 p.m. to 7.15 p.m.?",
+   "a": "Use a timeline: 23 minutes to 6 p.m., 1 hour to 7 p.m., 15 minutes to 7.15: 1 hour 38 minutes."
+  },
+  {
+   "q": "A train leaves at 10:11 and arrives at 12:32. How long is the journey?",
+   "a": "2 hours 21 minutes."
+  },
+  {
+   "q": "What is 143 seconds in minutes and seconds?",
+   "a": "2 minutes 23 seconds."
+  },
+  {
+   "q": "It is 12:00 noon in London. What time is it in Singapore, 8 hours ahead?",
+   "a": "20:00, which is 8 p.m."
+  },
+  {
+   "q": "Why can a call at 18:35 for 48 minutes not end at 18:83?",
+   "a": "There are only 60 minutes in an hour. 18:83 means 19:23."
+  },
+  {
+   "q": "Why are clocks different in different places?",
+   "a": "The Earth turns, so the sun reaches different places at different times. The clocks are set to match the sun."
+  },
+  {
+   "q": "India has one time zone but is about 30 degrees wide. What does that mean for the sun?",
+   "a": "The sun rises almost 2 hours earlier in the east than in the west."
+  },
+  {
+   "q": "Is a minute a fact of nature or an agreement?",
+   "a": "An agreement. The Earth's turn makes a day, but people chose to divide it into 24 hours and 60 minutes."
+  }
+ ]
+}

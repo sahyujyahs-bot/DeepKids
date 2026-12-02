@@ -1,0 +1,935 @@
+{
+  "key": "cambridge|math|2|5",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 5,
+  "title": "Working with numbers to 100",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 5 'Working with numbers to 100' (pages 79-100). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child builds the facts that make calculating quick: pairs that make 10, adding and subtracting to 20, tens and ones to 100, and then equal groups, arrays, sharing and grouping. They test whether the order matters, find fact families, and meet legs in groups and the book Lilavati. The big ideas: adding and multiplying work in any order but taking away does not, and every operation can be undone by another.",
+  "goals": [
+    "By the end your child can say pairs that make 10 and add and subtract within 20.",
+    "By the end your child can add and subtract tens, and two-digit numbers with ones, up to 100.",
+    "By the end your child can check a sum by turning it round.",
+    "By the end your child can say a multiplication as equal groups and use the 2, 5 and 10 times tables.",
+    "By the end your child can divide by sharing and by grouping."
+  ],
+  "words": [
+    [
+      "number bond",
+      "two numbers that make a total, like 6 and 4 make 10"
+    ],
+    [
+      "double",
+      "a number added to itself"
+    ],
+    [
+      "fact family",
+      "three numbers that make four related sums"
+    ],
+    [
+      "array",
+      "objects in equal rows and columns"
+    ],
+    [
+      "multiply",
+      "find the total of equal groups; the sign is ×"
+    ],
+    [
+      "divide",
+      "share or group equally; the sign is ÷"
+    ],
+    [
+      "fair share",
+      "equal parts for everyone"
+    ],
+    [
+      "remainder",
+      "what is left over when a share is not exact"
+    ],
+    [
+      "total",
+      "how many altogether"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Making ten",
+      "goal": "Know the pairs that make 10 and see why they are the base of quick adding.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Ten fingers",
+          "mins": 6,
+          "do": "Hold up both hands. Fold down some fingers and ask 'How many up? How many down? What do they make together?' Do it for 3 and 7, 6 and 4, 5 and 5, 9 and 1. Say 'These are number bonds: pairs that make 10.' Ask 'Which pair is a double?' (5 and 5.)"
+        },
+        {
+          "kind": "do",
+          "title": "Bonds with beans",
+          "mins": 12,
+          "do": "Give 10 beans and two bowls. Ask your child to split the beans between the bowls in every way they can and write each pair: 0+10, 1+9, 2+8... up to 10+0. Ask 'How many pairs? Do you see a pattern?' (11 pairs; one goes up as the other goes down.) Ask 'Is 3+7 the same as 7+3?' (Yes, both 10.) If stuck, move one bean at a time from one bowl to the other."
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 79)",
+          "mins": 10,
+          "do": "Open the book at the start of Unit 5 (page 79) and read aloud the opening questions with your child. Follow the pages from 79 in order. If a 'Let's talk' or 'Think like a mathematician' box shows up, let your child answer by talking first."
+        },
+        {
+          "kind": "game",
+          "title": "Bond snap",
+          "mins": 7,
+          "do": "Make cards with the numbers 0 to 10 (two sets). Deal them out. Each player turns over a card at the same time. If two cards make 10 together, call 'Ten!' and take the pile. Keep going until the cards run out. Ask the winner 'How did you know so fast?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 79–80",
+        "10 beans, 2 bowls",
+        "number cards 0–10 (two sets)",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Adding to 20 and doubles",
+      "goal": "Add numbers up to 20 using bonds to 10 and doubles.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Doubles",
+          "mins": 7,
+          "do": "Say 'Double 3' and let your child say 6. Do doubles 1 to 10 quickly. Ask 'How can doubles help with 6 + 7?' (6+6=12, and 1 more is 13.) Say 'Near doubles are a clever trick: double and add or take one.'"
+        },
+        {
+          "kind": "do",
+          "title": "Make ten, then add",
+          "mins": 13,
+          "do": "Show 8 + 5 with beans. Ask 'How can you make ten first?' (Take 2 from the 5 to make 10 with the 8, then there are 3 left: 13.) Do 9 + 6, 7 + 8, 6 + 9 and 8 + 7 the same way. Ask your child to draw the moving of beans. If stuck, say 'Which number is close to ten? Fill it up.'"
+        },
+        {
+          "kind": "read",
+          "title": "Adding pages (book from page 81)",
+          "mins": 10,
+          "do": "Follow the book from page 81 for adding to 20, in order. Let your child use beans or fingers for any sum they are unsure of. Ask them to explain their trick."
+        },
+        {
+          "kind": "talk",
+          "title": "Why does adding in any order work?",
+          "mins": 5,
+          "do": "Ask 'Is 8 + 5 the same as 5 + 8? Try it with beans.' Say 'Adding in any order gives the same answer. That is a rule of our number system; we will find out about a rule that is not like this, subtraction, tomorrow.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 81–83",
+        "20 beans",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Taking away and fact families",
+      "goal": "Subtract within 20 and see how addition and subtraction go together. Practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count back, count up",
+          "mins": 7,
+          "do": "Ask '15 take away 6: how can we find out?' Show two ways: count back 6 from 15 (14, 13, 12, 11, 10, 9) or count up from 6 to 15 (9 steps). Ask 'Which was quicker?' Say 'Both are right; we choose the way that suits the numbers.'"
+        },
+        {
+          "kind": "do",
+          "title": "Fact families",
+          "mins": 12,
+          "do": "Draw a house with three numbers: 6, 7 and 13. Ask your child to write four sums using only these: 6+7=13, 7+6=13, 13−6=7, 13−7=6. Do it for 8, 9, 17. Ask 'Is 13 − 7 the same as 7 − 13?' (No: we cannot take 13 from 7 with these numbers.) Say 'Adding can go any way round, but taking away cannot.'"
+        },
+        {
+          "kind": "read",
+          "title": "Subtraction pages (from page 84)",
+          "mins": 6,
+          "do": "Follow the book from page 84 on subtracting, in order. If there is a bar or number line, let your child draw their own beside it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Adding and subtracting to 20 (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Let your child use beans if needed. Afterwards ask 'Which fact family did you find easiest?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 84–86",
+        "beans",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Tens and ones: adding and subtracting",
+      "goal": "Add and subtract tens, and tens with ones, on the hundred square. Score a cricket match.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Jumping tens",
+          "mins": 6,
+          "do": "Put a counter on 30 on the hundred square. Ask 'What is 30 + 40?' (Move four rows down: 70.) 'What is 80 − 30?' (Move up 3 rows: 50.) Say 'Tens add like ones: 3 tens + 4 tens = 7 tens.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: keep the score (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1. Play a quick game of cricket with a soft ball or make a pretend one. The child keeps the scoreboard: after each ball, add runs to the total. Use totals within 100. Ask 'If you have 38 and score 6, how many now?' (44.) Ask 'How many more to reach 50?' If stuck, use the hundred square or jump to the next ten first.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Tens and ones (from page 87)",
+          "mins": 9,
+          "do": "Open the book at page 87 and follow the adding and subtracting tens pages in order. Ask your child to say each sum aloud before writing."
+        },
+        {
+          "kind": "talk",
+          "title": "Which is easier?",
+          "mins": 5,
+          "do": "Ask 'Is 40 + 30 easier or harder than 4 + 3? Why?' Say 'It is the same sum in tens. Tens are a unit we chose, so we can add them like ones.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 87–89",
+        "hundred square",
+        "soft ball or paper and pencil for the scoreboard"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Adding over the next ten",
+      "goal": "Add and subtract two-digit numbers and ones by bridging ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How far to the next ten?",
+          "mins": 7,
+          "do": "Ask 'How far is 38 from 40?' (2.) 'How far is 57 from 60?' (3.) Do five more. Say 'Next ten is a stepping stone.'"
+        },
+        {
+          "kind": "do",
+          "title": "Jump over the ten",
+          "mins": 13,
+          "do": "Draw a number line from 30 to 50. Do 38 + 5: jump 2 to 40, then 3 more to 43. Ask 'Why split the 5 into 2 and 3?' (To land on 40 first.) Do 47 + 6, 59 + 4, 65 + 8. Then subtract: 42 − 5: jump back 2 to 40, then 3 more to 37. Ask the child to show with beans in tens and ones: 38 is 3 tens and 8 ones; adding 5 makes 13 ones, which is 1 ten and 3 ones, so 4 tens and 3 ones."
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 90)",
+          "mins": 10,
+          "do": "Follow the book from page 90 in order. For each sum ask your child to say how they did it. If they count on fingers, praise honesty and show the number line as a quicker way."
+        },
+        {
+          "kind": "talk",
+          "title": "Many roads, one answer",
+          "mins": 5,
+          "do": "Ask 'Did anyone get 43 a different way?' Ask the child to find another route: 38 + 5 = 38 + 2 + 3 or 40 + 3. Say 'Different roads, same place.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 90–91",
+        "paper for number lines",
+        "beans, bundles"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Is the sum right? Practice and Worksheet 2",
+      "goal": "Use the link between adding and subtracting to check, and practise on Worksheet 2.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Undo it",
+          "mins": 7,
+          "do": "Say 'I think of a number, add 10, and get 45.' Ask 'What was it?' (35.) Say 'We went backwards: take away 10.' Do three more. Say 'Subtracting undoes adding.'"
+        },
+        {
+          "kind": "do",
+          "title": "Check by turning round",
+          "mins": 10,
+          "do": "Give 56 − 20 = 36. Ask 'How can we check?' (36 + 20 = 56.) Do it with 43 + 30 = 73, 91 − 7 = 84. Ask your child to make a mistake on purpose, like 52 + 30 = 72, and let you check. Say 'The mistake shows up when we turn the sum round: 72 − 30 = 42, not 52.'"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 92)",
+          "mins": 8,
+          "do": "Follow the book from page 92 for mixed adding and subtracting stories, in order. For each story, ask 'What is happening? Are we getting more or less?' before choosing the sum."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Tens, ones and stories (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. Ask your child to check two answers by turning the sum round.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 92–93",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Equal groups and arrays",
+      "goal": "Discover multiplication as equal groups and rows, and test if the order matters.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the wheels",
+          "mins": 6,
+          "do": "Ask 'How many wheels on 3 bicycles? On 4 autos? (Auto rickshaws have 3 wheels.)' Let your child draw groups and count: 2+2+2=6 and 3+3+3+3=12. Say 'Adding the same number again and again is the start of multiplying.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Does the order matter? (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Make an array of 3 rows of 4 beans. Write 3 rows of 4 = 12, so 3 × 4 = 12. Turn the tray a quarter turn and ask 'Now what do you see?' (4 rows of 3.) Test 2 × 5 and 5 × 2, then 5 − 2 and 2 − 5. Say honestly that checking a few examples does not prove it for all numbers; mathematicians prove it with a picture that works for every array.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Multiplication pages (from page 94)",
+          "mins": 9,
+          "do": "Follow the book from page 94 on equal groups and arrays, in order. Ask your child to say each one as 'rows of' or 'groups of'. Show the sign × and say it as 'times' or 'multiplied by'."
+        },
+        {
+          "kind": "talk",
+          "title": "Kolam arrays",
+          "mins": 5,
+          "do": "Look at a kolam grid or a tray of idlis (rows and columns). Ask 'How many dots or idlis in each row? How many rows? How many in all?' Say 'Wherever things are in neat rows, arrays and multiplying are hiding.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 94–95",
+        "30 beans on a tray",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Counting in steps and everyone's legs",
+      "goal": "Link 2s, 5s and 10s counting to times tables, and meet legs in groups.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count",
+          "mins": 6,
+          "do": "Count together in 2s to 20, in 5s to 50 and in 10s to 100. Use the hundred square and shade the numbers you land on. Ask 'What do you notice about the shaded 5s?' (They end in 0 or 5.)"
+        },
+        {
+          "kind": "do",
+          "title": "Write the tables",
+          "mins": 12,
+          "do": "Write the 2s, 5s and 10s as multiplication: 1×2=2, 2×2=4... up to 10×2=20. Do the same for 5 and 10. Ask 'What is 6 × 5?' (30.) 'Is 7 × 10 easier or harder than 7 × 2? Why?' (7 tens make 70; counting in tens is easy.) If stuck, count on the hundred square."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone has legs (Activity a2)",
+          "mins": 12,
+          "do": "Do Activity a2. Make a chart of beings and legs: a human 2, a dog 4, a hen 2, an ant 6, a spider 8. Ask 'How many legs do 3 spiders have?' (24, counting in 8s.) '5 ants?' (30.) Say 'Insects have six legs and spiders eight. Spiders are not insects.' Ask 'How many legs in your family and all your pets?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 96)",
+          "mins": 5,
+          "do": "Follow the book from page 96 on the 2, 5 and 10 times tables, in order."
+        }
+      ],
+      "need": [
+        "Textbook pages 96–97",
+        "hundred square",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Sharing and grouping: division",
+      "goal": "Share equally and group equally, and meet the sign ÷.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fair shares",
+          "mins": 7,
+          "do": "Give your child 12 beans. Ask 'Share these fairly among 3 people.' Let them deal one at a time. (4 each.) Ask 'What if there are 4 people?' (3 each.) Say 'Sharing equally is dividing.'"
+        },
+        {
+          "kind": "act",
+          "title": "Share the laddoos (Activity a3)",
+          "mins": 13,
+          "do": "Do Activity a3. Use 20 pretend laddoos (balls of clay or paper). Ask 'If 5 friends share fairly, how many each?' (4.) Then 'If I put 5 in each box, how many boxes?' (4.) Show that 20 ÷ 5 = 4 is both questions. Ask 'What if 3 are left over?' Try 14 among 4: 3 each and 2 left. Say 'Left over is okay; it is called a remainder, and we talk about it more later.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Division pages (from page 98)",
+          "mins": 10,
+          "do": "Follow the book from page 98 on dividing, in order. Let your child draw a picture before writing the sum."
+        },
+        {
+          "kind": "do",
+          "title": "Division is undoing multiplying",
+          "mins": 5,
+          "do": "Write 4 × 5 = 20 and ask your child to write two division sums from it: 20 ÷ 5 = 4 and 20 ÷ 4 = 5. Ask 'Why can we do that?' (They are a fact family, like adding and taking away.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 98–99",
+        "20 clay balls or beans",
+        "bowls or cups for boxes"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Lilavati and challenge puzzles",
+      "goal": "Meet Bhaskaracharya's arithmetic book and try challenge puzzles on Worksheet 3.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Mental arithmetic",
+          "mins": 6,
+          "do": "Fire questions: 6+7, 14−8, double 9, 3×5, 10×4, 12÷2. Ask 'Which was hardest? How did you work it out?' Let the child give the method, not just the answer."
+        },
+        {
+          "kind": "talk",
+          "title": "The book of Lilavati (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud and ask the question at the end. Read a problem in the style of the book but with our wording: 'A peacock has 7 feathers in each of 3 bunches. How many feathers?' Ask 'How can we solve it?' (3 × 7 = 21.) Say 'Problems in story form were part of maths long ago, and they still are.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Multiply, divide, think (challenge)",
+          "mins": 15,
+          "do": "Give Worksheet 3. Ask your child to say the multiplication or division sentence for each story. Ask them to write a story of their own for the last question.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (page 100)",
+          "mins": 4,
+          "do": "Look at the last page of the unit (page 100) and read aloud any investigation. Let your child answer by talking."
+        }
+      ],
+      "need": [
+        "Textbook page 100",
+        "paper and pencil",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Number games and mixed practice",
+      "goal": "Play games that make adding, subtracting, times and sharing quick.",
+      "steps": [
+        {
+          "kind": "game",
+          "title": "Race to 100",
+          "mins": 12,
+          "do": "Play with a dice and two players. Each roll, add the number to your running total. First to reach exactly 100 or past it wins. Next, play it again, subtracting from 100 to reach 0. Ask 'Which was harder? Why?' Let your child do all the adding."
+        },
+        {
+          "kind": "game",
+          "title": "Times table bingo",
+          "mins": 12,
+          "do": "Make a 3 by 3 grid of numbers from the 2, 5 and 10 times tables (for example 6, 10, 15, 20, 25, 30, 40, 50, 18). Call out sums such as 5×4 or 10×3. If the answer is on your grid, cover it. First to cover a line wins. Swap and let the child be the caller."
+        },
+        {
+          "kind": "review",
+          "title": "Spot the mistake",
+          "mins": 6,
+          "do": "Write four wrong sums and let your child find the mistake: 34 + 20 = 44; 56 − 10 = 66; 5 × 3 = 8; 12 ÷ 2 = 24. Ask 'How can you tell it is wrong?' Praise the checking, not just the correcting."
+        },
+        {
+          "kind": "talk",
+          "title": "Mistakes are friends",
+          "mins": 5,
+          "do": "Ask 'What do you do when your answer feels wrong?' Say 'Mathematicians make many mistakes and find them by checking. Checking is part of maths.'"
+        }
+      ],
+      "need": [
+        "a dice",
+        "number cards",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Review and teach it back",
+      "goal": "Review Unit 5 and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 7 + 3, 8 + 6, 15 − 7, 40 + 30, 76 − 20, 38 + 5, 4 × 5, 3 × 10, 20 ÷ 5. Let your child use beans or fingers if needed and then try without."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Note any missed ones."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you, a toy or a sibling how to do 38 + 5 using a number line and how to check it by turning it round. Ask 'What would you say to someone who says subtraction works in any order?'"
+        },
+        {
+          "kind": "talk",
+          "title": "What is still open",
+          "mins": 5,
+          "do": "Say 'Mathematicians still ask questions about the way numbers multiply, such as which big numbers are prime. These questions are unsolved, and children can ask them too.'"
+        }
+      ],
+      "need": [
+        "Check questions",
+        "beans"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding and subtracting to 20",
+      "day": 3,
+      "sections": [
+        [
+          "A. Adding",
+          [
+            {
+              "t": "fill",
+              "p": "7 + 3 = ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 + 6 = ____",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 + 9 = ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair makes 10?",
+              "opts": [
+                "6 + 3",
+                "7 + 3",
+                "5 + 4",
+                "8 + 1"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Double 7 is:",
+              "opts": [
+                "12",
+                "14",
+                "16",
+                "15"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Taking away",
+          [
+            {
+              "t": "fill",
+              "p": "15 − 6 = ____",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "13 − 5 = ____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20 − 8 = ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I know 8 + 9 = 17, so 17 − 9 = ____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the fact family.",
+              "pairs": [
+                [
+                  "6 + 7 = 13",
+                  "13 − 7 = 6"
+                ],
+                [
+                  "9 + 5 = 14",
+                  "14 − 5 = 9"
+                ],
+                [
+                  "8 + 8 = 16",
+                  "16 − 8 = 8"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Tens, ones and stories",
+      "day": 6,
+      "sections": [
+        [
+          "A. Sums",
+          [
+            {
+              "t": "fill",
+              "p": "30 + 40 = ____",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "80 − 30 = ____",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "34 + 20 = ____",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "67 − 20 = ____",
+              "a": [
+                "47"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "36 + 7 = ____",
+              "a": [
+                "43"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "52 − 6 = ____",
+              "a": [
+                "46"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Stories",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena has 45 stickers and gets 30 more. How many does she have?",
+              "opts": [
+                "65",
+                "75",
+                "15",
+                "85"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A bus has 58 seats. 9 are empty. ____ seats are full.",
+              "a": [
+                "49"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum goes with 63 − 20 = 43?",
+              "opts": [
+                "43 + 20 = 63",
+                "43 + 63 = 20",
+                "20 + 63 = 43",
+                "63 + 20 = 43"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Ravi says 40 + 30 = 80. Is he right? Show how you know.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Multiply, divide, think",
+      "day": 10,
+      "sections": [
+        [
+          "A. Groups and shares",
+          [
+            {
+              "t": "fill",
+              "p": "4 groups of 5 is ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 × 10 = ____",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Double 12 is ____",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "12 sweets are shared equally among 3 children. Each child gets:",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "20 ÷ 5 = ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the sum to the answer.",
+              "pairs": [
+                [
+                  "2 × 5",
+                  "10"
+                ],
+                [
+                  "10 ÷ 2",
+                  "5"
+                ],
+                [
+                  "5 × 5",
+                  "25"
+                ],
+                [
+                  "20 ÷ 10",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Legs and thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "A spider has 8 legs. How many legs do 3 spiders have?",
+              "opts": [
+                "11",
+                "16",
+                "24",
+                "38"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "An ant has 6 legs. 5 ants have ____ legs.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Is 3 × 4 the same as 4 × 3?",
+              "opts": [
+                "Yes, both are 12",
+                "No",
+                "Only sometimes"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Is 12 ÷ 3 the same as 3 ÷ 12? Think about 12 sweets shared by 3 children and 3 sweets shared by 12.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make up a story for 5 × 4 = 20 from your own life.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does the order matter?",
+      "day": 7,
+      "question": "Is 3 × 4 the same as 4 × 3, and is 5 − 2 the same as 2 − 5?",
+      "need": [
+        "30 beans or dal grains on a tray",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make 3 rows of 4 beans. Count them and write 3 × 4 = 12.",
+        "Turn the tray a quarter turn. What do you see? Write it as a times sum.",
+        "Try 2 rows of 5 and the other way round.",
+        "Try 5 − 2 and 2 − 5 with beans. What happens?"
+      ],
+      "predict": "Ask 'Will turning the tray change how many beans there are? Will 2 − 5 work?' Write the guess.",
+      "observe": "3 rows of 4 and 4 rows of 3 are both 12. 2 × 5 and 5 × 2 are both 10. 5 − 2 is 3, but 2 − 5 cannot be done with beans.",
+      "why": "Turning an array does not change how many beans there are, so multiplying can go in either order. The same is true of adding. Subtracting cannot, because you cannot take more away than you have. Trying a few cases is not a proof; mathematicians show it works for every array with a picture of an array turned round.",
+      "safety": "Beans are small. Keep them away from the mouth and nose.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: keep the score",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "soft ball",
+        "paper and pencil",
+        "hundred square"
+      ],
+      "steps": [
+        "Play a short game of cricket with a soft ball.",
+        "The child writes the team total after every ball.",
+        "Use the hundred square to add the runs.",
+        "Ask 'How many more to reach 50?' after each over."
+      ],
+      "outcome": "A scoreboard filled in by your child and quick adding on a real game."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: legs in groups",
+      "day": 8,
+      "mins": 12,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a chart of beings: human 2 legs, dog 4, hen 2, ant 6, spider 8.",
+        "Write how many legs 3 spiders have and 5 ants have.",
+        "Count the legs in your household, including pets.",
+        "Say the sum as groups: 3 × 8 = 24."
+      ],
+      "outcome": "A chart of legs and times sums, and the sense that groups are everywhere."
+    },
+    {
+      "id": "a3",
+      "title": "Share the laddoos",
+      "day": 9,
+      "mins": 13,
+      "need": [
+        "20 clay balls or beans",
+        "bowls"
+      ],
+      "steps": [
+        "Put 20 pretend laddoos on a plate.",
+        "Share them among 5 children and count each share.",
+        "Now put 5 in each box and count the boxes.",
+        "Try 14 among 4 and say what is left."
+      ],
+      "outcome": "Hands-on proof that division is sharing and grouping."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskaracharya (Bhaskara II) (1114 to about 1185 CE), India",
+      "idea": "In 1150 CE, Bhaskaracharya wrote a book called Lilavati about arithmetic, with puzzles about everyday things in verse. It teaches adding, subtracting, multiplying and dividing. Tradition says the book is named after his daughter Lilavati, but historians do not have proof of that story.",
+      "then": "Lilavati was copied and used in schools for centuries, and was later translated into Persian in 1587 at the court of Akbar.",
+      "now": "It is accepted as an important arithmetic text. Whether it was named for a daughter is a story with no firm evidence.",
+      "status": "accepted",
+      "ask": "Why would a teacher put sums into stories and verse? What story from your day could you turn into a sum?",
+      "day": 10
+    }
+  ],
+  "check": [
+    {
+      "q": "What are the pairs that make 10?",
+      "a": "0 and 10, 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5."
+    },
+    {
+      "q": "How can you add 8 + 5 using ten?",
+      "a": "Take 2 from the 5 to make 10, then add the 3 left: 13."
+    },
+    {
+      "q": "What is 15 − 6, and how do you check it?",
+      "a": "9; check by 9 + 6 = 15."
+    },
+    {
+      "q": "What is 45 + 30?",
+      "a": "75, because 4 tens plus 3 tens is 7 tens."
+    },
+    {
+      "q": "What is 3 × 4, and what is 4 × 3?",
+      "a": "Both are 12; the order does not matter for multiplying."
+    },
+    {
+      "q": "12 sweets are shared among 4 children. How many each?",
+      "a": "3 each; 12 ÷ 4 = 3."
+    },
+    {
+      "q": "Is 7 − 3 the same as 3 − 7? Why?",
+      "a": "No. Taking away is not the same both ways, unlike adding."
+    }
+  ]
+}

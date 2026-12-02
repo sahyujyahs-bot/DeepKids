@@ -1,0 +1,30 @@
+{
+ "unit": "sci.light.shadows.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "A planet the size of Jupiter dims a star like our Sun by about 1 per cent. A planet the size of the Earth dims it by less than one hundredth of 1 per cent."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A pencil stays 10 centimetres tall all day, yet its shadow can be 6 centimetres long or 37. What changed? In this lesson you move a torch over an upright pencil to find the rule that joins a light's height to a shadow's length. You use the rule to read shadows: the time of day, the direction of north, the season and the number of lamps. Then you follow shadows outwards, to sundials, to the two sticks that measured the Earth, and to eclipses, which are shadows thousands of kilometres wide."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.f",
+   "value": "A torch makes a huge shadow of your hand, but sunlight makes a hand-sized one. Why?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.7.b",
+   "value": "Local noon, the Sun's own midday at your place."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a sundial with a gnomon about 27 metres tall. Its shadow crawls along its scale fast enough to see, so the time can be read to within a few seconds."
+  }
+ ]
+}

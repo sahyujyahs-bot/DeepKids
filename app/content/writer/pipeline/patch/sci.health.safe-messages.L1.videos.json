@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.safe-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Waggle Dance",
+    "channel": "BBC Earth",
+    "mins": 3,
+    "youtube": "12Q8FfyLLso",
+    "why": "To see how a honeybee sends a message to its friends by dancing, a calm way to watch a message travel."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Post Office - How does Postal Service work? for kids learning Journey of a Letter",
+    "channel": "RoshRon Rockzz",
+    "mins": 2,
+    "youtube": "oBQsykVoi8I",
+    "why": "To follow a letter from the sender to the receiver, and see what happens to it on the way."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "0 - Indian Sign Language 101- Introduction",
+    "channel": "Pragya Gupta",
+    "mins": 2,
+    "youtube": "JPV-vboWfhY",
+    "why": "To see that hand signs are a full language, one more way a message can travel."
+   }
+  }
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "key": "cambridge|math|5|9",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 9,
+ "title": "Addition and subtraction of fractions",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 9 'Addition and subtraction of fractions' (pages 101-107)",
+ "summary": "Your child adds and subtracts fractions with the same denominator and then with denominators that are multiples of each other, using a fraction wall, number lines and diagrams. They find what is left from one whole, add to more than one whole, and write fractions as sums of unit fractions as the Egyptian scribes did. The big idea: fractions are pieces of a whole, and we can only add them when the pieces are the same size.",
+ "goals": [
+  "By the end your child can add and subtract two fractions with the same denominator.",
+  "By the end your child can use a fraction wall or number line to find equivalent fractions.",
+  "By the end your child can add and subtract fractions when one denominator is a multiple of the other.",
+  "By the end your child can write a sum greater than 1 as a mixed number.",
+  "By the end your child can spot the mistake of adding denominators and say why it is wrong.",
+  "By the end your child can write a fraction as a sum of two unit fractions."
+ ],
+ "words": [
+  [
+   "common denominator",
+   "a denominator that two fractions share after rewriting them"
+  ],
+  [
+   "unit fraction",
+   "a fraction with 1 on the top, like 1/5"
+  ],
+  [
+   "fraction wall",
+   "strips of equal length cut into equal parts to compare fractions"
+  ],
+  [
+   "equivalent fraction",
+   "a fraction that names the same amount, such as 1/2 and 4/8"
+  ],
+  [
+   "multiple",
+   "what you get when you multiply a number by 1, 2, 3 and so on"
+  ],
+  [
+   "mixed number",
+   "a whole number and a fraction, like 1 1/2"
+  ],
+  [
+   "improper fraction",
+   "a fraction whose top is bigger than its bottom"
+  ],
+  [
+   "numerator",
+   "the top number of a fraction"
+  ],
+  [
+   "denominator",
+   "the bottom number of a fraction"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Adding pieces of a whole",
+   "goal": "Find out what your child knows about adding fractions with the Getting started questions on page 101.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Slices of a roti",
+     "mins": 8,
+     "do": "Cut a paper circle into 4 equal quarters. Give your child 3 quarters and keep 1. Ask 'How much do we have together?' (4 quarters, one whole). Write 3/4 + 1/4 = 4/4 = 1. Say 'When the parts are the same size we just count them. The bottom number tells the size and stays the same.'"
+    },
+    {
+     "kind": "do",
+     "title": "Getting started (page 101)",
+     "mins": 17,
+     "do": "Open page 101. Question 1 asks 3/4 + 1/4. Question 2 asks what to add to a fraction to reach another, drawn on a number line marked in thirds; let your child count jumps. Question 3 has two missing-fraction sums in quarters: ask 'What do I add or take away?' Question 4: Yuri adds 8/7 and 2/7 and writes 10/14, which is wrong. Ask your child to say what Yuri did (he added the bottoms too) and the correct answer: 10/7, which is 1 3/7. If stuck, use the idea 'sevenths are the name of the pieces, like saying 8 apples and 2 apples are 10 apples, not 10 apple-apples.'"
+    },
+    {
+     "kind": "talk",
+     "title": "Where fractions add up (page 102)",
+     "mins": 12,
+     "do": "Read page 102 together. It shows fractions being added and subtracted, a banana bread recipe and a mention that Ancient Egyptians used unit fractions. Ask 'Where do you add or take away fractions in cooking?' Listen for 'half a cup and a quarter cup'. Ask your child to find fractions in your own kitchen: a measuring cup, a recipe, a half litre packet."
+    },
+    {
+     "kind": "think",
+     "title": "What is a whole?",
+     "mins": 8,
+     "do": "Ask 'If I eat half a dosa and you eat half a dosa, is the amount the same as if I ate half of a big dosa and you half of a small one?' Say that fractions only add when they are fractions of the same whole. Choose one whole and keep it the same in every problem."
+    }
+   ],
+   "need": [
+    "paper circles",
+    "scissors",
+    "the book, pages 101 and 102"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Same denominator, and what is left",
+   "goal": "Add and subtract fractions with the same denominator and find what is left from one whole (page 103).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The nine-piece cake",
+     "mins": 8,
+     "do": "Draw a cake cut into nine equal pieces. Say 'Four people each eat one piece.' Ask 'What fraction has been eaten?' (4/9). 'What is left?' (5/9). Write 1/9 + 1/9 + 1/9 + 1/9 = 4/9 and 1 − 4/9 = 5/9 and say that one whole is 9/9."
+    },
+    {
+     "kind": "read",
+     "title": "Common denominators (page 103)",
+     "mins": 10,
+     "do": "Read the first part of page 103, which shows the cake cut into nine pieces and the term common denominator. Ask 'What does common mean here?' (shared, the same). Point at 1 − 4/9 = 5/9; ask 'Why do we write 1 as 9/9?' Good answer: so we can subtract pieces of the same size."
+    },
+    {
+     "kind": "do",
+     "title": "Practise with pieces",
+     "mins": 15,
+     "do": "Give your child these on paper and let them draw a bar for each: 3/7 + 2/7, 5/8 − 3/8, 1 − 3/10, 6/12 + 5/12, and 1 − 7/9. Answers: 5/7, 2/8 (which is 1/4), 7/10, 11/12, 2/9. Ask 'What happens to the top number? What happens to the bottom?' Listen for 'the top changes, the bottom stays'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws1: core",
+     "mins": 12,
+     "do": "Give worksheet ws1. Let your child work alone, then check together. Ask them to explain Yuri's mistake in their own words.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "paper",
+    "pencil",
+    "worksheet ws1",
+    "the book, page 103"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The fraction wall",
+   "goal": "Use a fraction wall to see that 2/3 and 4/6 are the same and to add halves, thirds and sixths (pages 103 and 104).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Build a fraction wall (experiment e1)",
+     "mins": 18,
+     "do": "Do experiment e1. Your child makes strips of paper of the same length, folds them into halves, thirds, sixths, quarters and eighths, and sticks them in layers into a wall. This is the wall used on pages 103 and 104.",
+     "ref": "e1"
+    },
+    {
+     "kind": "read",
+     "title": "Worked example 1 (pages 103 and 104)",
+     "mins": 12,
+     "do": "Read worked example 1: 2/3 + 5/6. Show it on your wall: 2/3 is the same length as 4/6. Then 4/6 + 5/6 = 9/6, which is 1 3/6, or 1 1/2. Ask 'Why did we change thirds into sixths?' (so the pieces are the same size). Ask 'Is 9/6 more than one whole? How do you know?' (9 is bigger than 6)."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 9.1 questions 1 and 2 (page 104)",
+     "mins": 15,
+     "do": "Question 1: use the printed wall to find 2/3 − 1/6 (answer 1/2) and 1/6 + 1/3 (answer 1/2), laying your own wall beside the page. Question 2: 9/10 − 1/5 and 7/10 − 2/5; the wall shows 9/10 − 2/10 = 7/10 and 7/10 − 4/10 = 3/10. Ask 'How can you see the answer on the wall without calculating?'"
+    }
+   ],
+   "need": [
+    "6 strips of paper, each 24 cm long",
+    "glue",
+    "coloured pencils",
+    "the book, pages 103 and 104"
+   ],
+   "prep": [
+    {
+     "task": "Cut 6 strips of paper, each 24 cm long, for the fraction wall",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Denominators that are multiples",
+   "goal": "Add and subtract fractions whose denominators are multiples of each other (page 105).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Which is bigger?",
+     "mins": 7,
+     "do": "Show your wall and ask 'Is 3/8 more or less than 1/2? How many eighths make a half?' (4). Say 'Any fraction can be rewritten with a bigger bottom by splitting each piece in the same way. That is how we make a common denominator.'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 9.1 questions 3 and 4 (page 105)",
+     "mins": 20,
+     "do": "Question 3 has six sums with different denominators that are multiples of each other, such as 2/5 + 7/10 and 2/3 + 5/9. Rule: change the one with the smaller bottom so both have the larger bottom, then add the tops. For example 2/5 = 4/10, so 4/10 + 7/10 = 11/10 = 1 1/10. Answers to check against the page: 11/10, 11/9, 20/12 (1 2/3), 15/12 (1 1/4), 19/20, 9/8. Question 4 subtracts the same way: 1/2, 4/15, 1/3, 1/8, 7/15, 7/12. Ask 'How do you know which denominator to use?' Then use the book's prompt: compare your method with a partner (you are the partner)."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws2: stretch",
+     "mins": 13,
+     "do": "Give worksheet ws2. Your child works alone. Afterwards check together and ask them to say how they know a sum is more than 1 before they add.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "think",
+     "title": "Easiest method",
+     "mins": 5,
+     "do": "Ask 'Which method did you find easiest: drawing, the wall, a number line or changing the fractions?' Say it is fine to use different ones for different questions."
+    }
+   ],
+   "need": [
+    "the fraction wall",
+    "pencil and paper",
+    "worksheet ws2",
+    "the book, page 105"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Sharing a pizza, tables and missing numbers",
+   "goal": "Solve story problems and missing number puzzles about adding and subtracting fractions (page 105).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Exercise 9.1 questions 5 to 7 (page 105)",
+     "mins": 20,
+     "do": "Question 5: Eva eats 1/3 of a pizza, Mia eats 1/6, what is left for Dad? (1/3 + 1/6 = 1/2, so 1/2 is left). Draw a circle in six parts and shade. Question 6: sort four additions into 'less than 1', 'equal to 1' and 'more than 1'; the trick is to find the sum and compare it with 1 (the same denominator as 1). Question 7: write the missing numbers in additions such as 7/20 + □ = 17/20: subtract, so the answer is 10/20 = 1/2. Do them as number lines."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the batter and the chutney (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1. Measure and add fractions of a cup using real cups, as for dosa batter or chutney. See the activity for steps.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Look back",
+     "mins": 10,
+     "do": "Read the 'look back' box at the end of the exercise: which methods were easiest, and what can you do to improve? Ask your child to give you one question that was hard and show how they now solve it. Praise the thinking rather than the score."
+    }
+   ],
+   "need": [
+    "a measuring cup with fraction marks (or a katori and a spoon)",
+    "rice, dal or water",
+    "the book, page 105"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Egyptian fractions",
+   "goal": "Write a fraction as a sum of two unit fractions, as the scribes of Ancient Egypt did (page 106).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Unit fractions",
+     "mins": 8,
+     "do": "Write 1/2, 1/3, 1/4, 1/5 on paper and ask 'What do these have in common?' (all have 1 on top: unit fractions). Say 'The Ancient Egyptians wrote most fractions as sums of unit fractions with different bottoms. Today we do the same, as the book's Think like a mathematician says.'"
+    },
+    {
+     "kind": "think",
+     "title": "Sums of two unit fractions (page 106)",
+     "mins": 20,
+     "do": "Do the page 106 task. Find 3/8 as the sum of two unit fractions (1/4 + 1/8; hint from the book: 1/4 = 2/8, so 3/8 = 2/8 + 1/8). Then 6/10 (1/2 + 1/10; 6/10 = 5/10 + 1/10) and 7/18 (1/3 + 1/18; 6/18 + 1/18). Challenge: 7/10 = 1/2 + 1/5 (5/10 + 2/10). Ask 'How do you pick the first unit fraction?' (choose the biggest unit fraction that is not too big). Then your child makes up their own."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws3: challenge",
+     "mins": 10,
+     "do": "Give worksheet ws3. Section A links to today's puzzle. Section B uses the garden of Check your progress. Let your child try alone, then check.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "watch",
+     "title": "The scribe Ahmes (Voice v1)",
+     "mins": 7,
+     "do": "Read Voice v1 about the Rhind Papyrus and the scribe Ahmes aloud and discuss the question.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "paper and pencil",
+    "worksheet ws3"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Review and teach it back",
+   "goal": "Do Check your progress on pages 106 and 107 and teach back.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Check your progress (pages 106 and 107)",
+     "mins": 22,
+     "do": "Question 1: use the printed fraction wall for 3/4 + 1/8 (7/8), 1/2 − 1/8 (3/8), 1/8 + 1/4 (3/8) and 5/8 − 1/4 (3/8); the wall shows halves, quarters and eighths. Question 2: use a diagram to find 1/4 − 1/12 (3/12 − 1/12 = 2/12 = 1/6). Question 3: use a number line in eighths for 1/2 − 3/8 (1/8). Question 4: a vegetable garden with 2/3 potatoes and 3/12 onions; the carrots are what is left: 8/12 + 3/12 = 11/12, so carrots are 1/12. If any go wrong, go back to the day that taught that skill."
+    },
+    {
+     "kind": "act",
+     "title": "Fraction wall game",
+     "mins": 8,
+     "do": "Play with the fraction wall. Your child chooses two pieces and says the sum before you check on the wall. Take turns. Score a point when the sum is correct."
+    },
+    {
+     "kind": "check",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach you how to add 2/3 + 5/6 and to subtract 7/8 − 3/4, using the fraction wall and their own words. Then ask the check questions aloud one by one and write down any that need another look."
+    }
+   ],
+   "need": [
+    "the fraction wall",
+    "paper",
+    "the book, pages 106 and 107"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Adding and subtracting fractions",
+   "day": 2,
+   "sections": [
+    [
+     "A. Same denominator",
+     [
+      {
+       "t": "fill",
+       "p": "3/7 + 2/7 = ____/7",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "5/8 − 3/8 = ____/8",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1 − 4/9 = ____/9",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Yuri adds 8/7 + 2/7 and writes 10/14. The correct answer is:",
+       "opts": [
+        "10/14",
+        "10/7",
+        "16/7",
+        "6/7"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Explain Yuri's mistake in your own words. What did he do to the denominators?",
+       "lines": 3
+      }
+     ]
+    ],
+    [
+     "B. Using the wall",
+     [
+      {
+       "t": "mcq",
+       "p": "1/2 is the same as:",
+       "opts": [
+        "2/8",
+        "3/8",
+        "4/8",
+        "5/8"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "1/3 = ____/6",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "2/3 + 1/6 = ____/6",
+       "a": [
+        "5"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Different denominators",
+   "day": 4,
+   "sections": [
+    [
+     "A. Add",
+     [
+      {
+       "t": "mcq",
+       "p": "2/5 + 1/10 =",
+       "opts": [
+        "5/15",
+        "3/15",
+        "1/2",
+        "3/10"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "3/4 + 3/8 = ____/8",
+       "a": [
+        "9"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "3/4 + 3/8 written as a mixed number is:",
+       "opts": [
+        "1 1/8",
+        "1 3/8",
+        "9/12",
+        "1 1/4"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Subtract",
+     [
+      {
+       "t": "fill",
+       "p": "7/8 − 3/4 = ____/8",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "11/12 − 1/3 = ____/12",
+       "a": [
+        "7"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Bigger or smaller than 1",
+     [
+      {
+       "t": "sort",
+       "p": "Sort each sum by whether it is less than 1, equal to 1, or more than 1.",
+       "items": [
+        "1/2 + 1/4",
+        "3/4 + 1/4",
+        "2/3 + 1/2",
+        "5/8 + 3/8",
+        "1/3 + 1/6",
+        "3/4 + 3/8"
+       ],
+       "cats": [
+        "Less than 1",
+        "Equal to 1",
+        "More than 1"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Without adding, how can you tell that 3/4 + 3/8 is more than 1?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Egyptian fractions and the garden",
+   "day": 6,
+   "sections": [
+    [
+     "A. Unit fractions",
+     [
+      {
+       "t": "mcq",
+       "p": "Which is 3/8 written as the sum of two unit fractions?",
+       "opts": [
+        "1/4 + 1/8",
+        "1/2 + 1/8",
+        "1/3 + 1/5",
+        "1/8 + 1/8"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "3/5 = 1/2 + 1/____",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "7/18 = 1/3 + 1/____",
+       "a": [
+        "18"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "7/10 = 1/2 + ?",
+       "opts": [
+        "1/10",
+        "1/5",
+        "1/4",
+        "1/3"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. The garden",
+     [
+      {
+       "t": "fill",
+       "p": "2/3 of a garden is planted with potatoes. In twelfths this is ____/12.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3/12 is onions. Potatoes and onions together: ____/12.",
+       "a": [
+        "11"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "The rest is carrots: 1/____ of the garden.",
+       "a": [
+        "12"
+       ]
+      }
+     ]
+    ],
+    [
+     "C. Think",
+     [
+      {
+       "t": "write",
+       "p": "A friend says 1/2 + 1/3 = 2/5. What did they do wrong? What is the right answer?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Find one fraction that you can write as a sum of two unit fractions in more than one way. Show your working.",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Build a fraction wall",
+   "day": 3,
+   "question": "How do halves, thirds, quarters, sixths and eighths of the same whole compare?",
+   "need": [
+    "6 strips of paper, each 24 cm long",
+    "scissors",
+    "glue",
+    "coloured pencils",
+    "a ruler",
+    "a big sheet to stick on"
+   ],
+   "steps": [
+    "Leave one strip whole and label it 1.",
+    "Fold the second in half and label each part 1/2.",
+    "Fold the third strip into 3 equal parts, the fourth into 4, the fifth into 6 and the sixth into 8 (24 cm strips split into all of these in whole centimetres).",
+    "Stick the strips under each other so their left edges line up.",
+    "Use the wall to find pieces that are the same length: 1/2 = 2/4 = 3/6 = 4/8, 1/3 = 2/6, 1/4 = 2/8."
+   ],
+   "predict": "Ask your child before sticking: 'Which is bigger, 1/3 or 1/4? How many sixths do you think fit in a half?'",
+   "observe": "1/2 is the length of 2 quarters, 3 sixths and 4 eighths; 2/3 is the length of 4 sixths; eighths do not line up with thirds or sixths, so to add them you need pieces smaller than either.",
+   "why": "A fraction wall shows equivalent fractions because the strips are the same length: the same amount can be named by different fractions. To add fractions with different denominators we change one so both are cut into pieces of the same size, which is what the wall shows.",
+   "safety": "Supervise scissors.",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the batter and the chutney",
+   "day": 5,
+   "mins": 15,
+   "need": [
+    "a measuring cup or a katori",
+    "rice or dal in a bowl",
+    "a spoon"
+   ],
+   "steps": [
+    "Take a 1-cup measure and mark halves and quarters with a pencil line or sticker.",
+    "Measure 1/2 cup of dal into a bowl, then 1/4 cup more. Ask: how much altogether?",
+    "Measure 3/4 cup of rice. Take out 1/2 cup. How much is left?",
+    "Double a recipe: 1/2 cup of coconut and 1/4 cup of roasted gram for chutney; write the new amounts.",
+    "Write each step as a fraction sum."
+   ],
+   "outcome": "A set of fraction sums done with real measures: 1/2 + 1/4 = 3/4, 3/4 − 1/2 = 1/4, and a doubled recipe. Cooks add fractions every day."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Ahmes (about 1550 BCE), a scribe of Ancient Egypt",
+   "idea": "The Rhind Papyrus, named after the Scottish collector Alexander Rhind, is a long scroll of maths problems. Its scribe Ahmes says he copied it from an older text. It has a table of how to write 2 divided by odd numbers (2/3, 2/5 up to 2/101) as sums of unit fractions.",
+   "then": "Egyptian scribes wrote most fractions as sums of unit fractions, with 2/3 as a special case. We do not know exactly how they found their tables, and historians still discuss this.",
+   "now": "The papyrus is kept in the British Museum. Mathematicians have proved that every fraction between 0 and 1 can be written as a sum of different unit fractions (Fibonacci showed a method in 1202), but some questions are still open; for example, nobody has proved that 4/n can always be written as a sum of three unit fractions.",
+   "status": "accepted",
+   "ask": "The scribe chose to use unit fractions. People today use decimals and fractions with any top number. Which writing do you find easier to add, and why?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does the denominator stay the same when you add 3/7 + 2/7?",
+   "a": "The denominator names the size of the pieces, which does not change. We only count more pieces: 5/7."
+  },
+  {
+   "q": "Explain the mistake: 1/2 + 1/3 = 2/5.",
+   "a": "Tops and bottoms were added. Halves and thirds are different sizes; change both to sixths: 3/6 + 2/6 = 5/6."
+  },
+  {
+   "q": "Calculate 2/3 + 5/6 and write the answer as a mixed number.",
+   "a": "4/6 + 5/6 = 9/6 = 1 3/6 = 1 1/2."
+  },
+  {
+   "q": "Calculate 7/8 − 3/4.",
+   "a": "7/8 − 6/8 = 1/8."
+  },
+  {
+   "q": "Eva eats 1/3 and Mia eats 1/6 of a pizza. How much is left?",
+   "a": "1/3 + 1/6 = 1/2 eaten, so 1/2 is left."
+  },
+  {
+   "q": "Write 3/8 as the sum of two unit fractions.",
+   "a": "1/4 + 1/8."
+  },
+  {
+   "q": "How can you tell 3/4 + 3/8 is more than one without adding?",
+   "a": "3/4 is 6/8 and 6/8 + 3/8 is more than 8/8, which is 1."
+  },
+  {
+   "q": "Why must the wholes be the same size when you add fractions?",
+   "a": "A fraction is a part of a whole, so fractions of different wholes cannot be added together as one fraction of one whole."
+  }
+ ]
+}

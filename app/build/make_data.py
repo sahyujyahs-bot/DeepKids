@@ -29,6 +29,8 @@ for (subj, lvl), (book, chs) in NCERT.items():
         if subj == "sci": c = {**(c or {}), "covers": SCI_NCERT[lvl][i - 1][2], "unit": SCI_NCERT[lvl][i - 1][0]}
         add(k=f"ncert|{subj}|{lvl}|{i}", board="ncert", subj=subj, level=lvl, book=f"{book} · Class {lvl}", n=str(i), title=title,
             dk=NCERT_DK.get((lvl, i), []) if subj == "sci" else [], c=c)
+CMF = os.path.join(HERE, "..", "content", "curriculum", "cambridge_math_units.json")
+CAM_MATH_UNITS = json.load(open(CMF)) if os.path.exists(CMF) else {}
 for subj, (book, strands) in CAMBRIDGE.items():
     for lvl in LEVELS:
         if subj == "sci":  # units from the uploaded Learner's Books
@@ -36,6 +38,12 @@ for subj, (book, strands) in CAMBRIDGE.items():
             for i, (u, strand, tops) in enumerate(units, 1):
                 add(k=f"cam|sci|{lvl}|{i}", board="cambridge", subj="sci", level=lvl, book=bk.replace("Cambridge Primary Science ", ""), n=str(i), title=u.split(" ", 1)[1], dk=[],
                     c={"covers": "; ".join(tops), "topics": tops, "strand": strand})
+            continue
+        CMU = CAM_MATH_UNITS.get(str(lvl), {}).get("units") if subj == "math" else None
+        if CMU:  # Maths units as printed in the Learner's Book contents (content/curriculum/cambridge_math_units.json)
+            for u in CMU:
+                add(k=f"cam|math|{lvl}|{u['n']}", board="cambridge", subj="math", level=lvl, book=f"{book} · Stage {lvl}", n=str(u["n"]), title=u["title"], dk=[],
+                    c={"covers": "; ".join(u.get("topics") or [u["title"]]), "topics": u.get("topics") or [u["title"]]})
             continue
         for i, s in enumerate(strands, 1):
             add(k=f"cam|{subj}|{lvl}|{i}", board="cambridge", subj=subj, level=lvl, book=f"{book} · Stage {lvl}", n="Strand", title=s, dk=[])
@@ -46,10 +54,20 @@ for i, (n, t, cov) in enumerate(NIOS_B, 1):  # NIOS Level B is equivalent to Cla
 # videos made for a chapter: id, title, channel, minutes and why it matches (content/curriculum/chapter_videos*.json)
 VIDS = {}
 for vf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "chapter_videos*.json"))): VIDS.update(json.load(open(vf)))
+# NIOS Open Basic Education Mathematics, Level A (= Class 3) and Level B (= Class 5): the lessons as printed in the books
+NIOS_MATH_A = ["Reading, Understanding, Forming and Writing Numbers", "Addition and Subtraction of Numbers", "Multiplication", "Division", "Fraction", "Measurement", "Geometrical Figures"]
+NIOS_MATH_B = ["Numbers", "Addition, Subtraction, Multiplication and Division", "Fractions", "Decimals", "Perimeter, Area and Volume", "Geometry", "Data Handling"]
+for lvl, bk, L in ((3, "Mathematics (A 103) · Level A", NIOS_MATH_A), (5, "Mathematics (B 103) · Level B", NIOS_MATH_B)):
+    for i, t in enumerate(L, 1): add(k=f"nios|math|{lvl}|{i}", board="nios", subj="math", level=lvl, book=bk, n=str(i), title=t, dk=[], c={"covers": t.lower()})
+# more to use with a chapter: videos on the same topic (not made for the exact book) and worksheets, games and activities from other sites
+RES = {}
+for rf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "resources_*.json"))): RES.update(json.load(open(rf)))
 for it in items:  # attach chapter packs and videos
     pk = it["k"].replace("cam|", "cambridge|", 1)
     if pk in PACKS: it["c"] = {**(it.get("c") or {}), "p": PACKS[pk]}
     if VIDS.get(pk): it["c"] = {**(it.get("c") or {}), "vids": VIDS[pk]}
+    r = RES.get(pk) or {}
+    if r.get("videos"): it["c"] = {**(it.get("c") or {}), "tvids": r["videos"]}
 
 # what each chapter covers, from the board syllabus files (app/content/boards)
 BOARD_SUBJ = {"math": "maths", "eng": "english", "hin": "hindi"}

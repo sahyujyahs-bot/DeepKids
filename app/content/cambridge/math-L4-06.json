@@ -1,0 +1,742 @@
+{
+  "key": "cambridge|math|4|6",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 6,
+  "title": "Unit 2C: Measuring length, Telling the time (2), Using calendars",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2C core activities 15.1 to 17.2 (pages 72-81). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child measures lengths with estimates and standard units, reads 12-hour and 24-hour time, uses calendars (including the Indian Moon-and-Sun calendar), and finds area and perimeter of rectangles. The big discovery is that a fixed length of string can enclose very different areas.",
+  "goals": [
+    "By the end your child can estimate and measure lengths in mm, cm, m and km and convert between them.",
+    "By the end your child can read and write times in 12-hour and 24-hour form and find how long something lasted.",
+    "By the end your child can use a calendar to find days, dates and leap years.",
+    "By the end your child can find the area and perimeter of rectangles and simple shapes.",
+    "By the end your child can say that shapes with the same perimeter can have different areas."
+  ],
+  "words": [
+    [
+      "millimetre",
+      "a very small unit of length; 10 make a centimetre"
+    ],
+    [
+      "kilometre",
+      "1000 metres"
+    ],
+    [
+      "24-hour clock",
+      "a way of writing time from 00:00 to 23:59 with no am or pm"
+    ],
+    [
+      "leap year",
+      "a year with 366 days, with 29 February"
+    ],
+    [
+      "area",
+      "the amount of flat surface covered, counted in squares"
+    ],
+    [
+      "perimeter",
+      "the distance around the edge of a flat shape"
+    ],
+    [
+      "estimate",
+      "a sensible guess close to the true answer"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "How long is long?",
+      "goal": "Estimate and measure lengths with a ruler, and choose the right unit (Core activity 15.1 Measuring length).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose hand is bigger?",
+          "mins": 8,
+          "do": "Ask your child to measure the width of the table with their hand span, and then do it yourself with your hand span. Ask 'Why did we get different numbers for the same table?' (Our spans are different sizes.) Say 'This is why people agreed on a standard unit.'"
+        },
+        {
+          "kind": "act",
+          "title": "Estimate then measure (Activity a1)",
+          "mins": 22,
+          "do": "Do Activity a1. Your child chooses six things (a pencil, a spoon, a door, the room, a leaf, a coin) and writes an estimate in the best unit for each. Then measure with a ruler or tape and write the real length, noting how close the estimate was. Follow the book's pages for 'Core activity 15.1 Measuring length' (the unit starts on page 72). Say 'We use mm, cm, m and km: 10 mm make 1 cm, 100 cm make 1 m, 1000 m make 1 km.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Choosing the unit",
+          "mins": 15,
+          "do": "Ask 'Which unit would you use to measure: the thickness of a coin? The distance from here to the market? The height of a coconut tree?' (mm; km; m.) Ask 'Why not use kilometres for a pencil?' (The number would be tiny and hard to say.) Practise: 3 m 40 cm = 340 cm; 2500 m = 2 km 500 m; 45 mm = 4 cm 5 mm."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81 (follow Core activity 15.1)",
+        "ruler and tape measure",
+        "paper and pencil",
+        "a coin, a leaf, a spoon"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Steps, spans and the desert ant",
+      "goal": "Convert between units and see how measuring began with the body (Activity a2).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Steps, spans and the desert ant (Activity a2)",
+          "mins": 20,
+          "do": "Do Activity a2. Measure the distance across a room in your child's steps and in yours. Compare. Then say that desert ants of the Sahara (Cataglyphis) measure how far they have walked by counting their steps; scientists glued stilts to some ants' legs and they overshot their nest, and shortened legs made them stop short. Ask 'Why do your steps and the ant's steps both work for measuring, but only if the stride stays the same?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Converting and adding lengths",
+          "mins": 15,
+          "do": "Practise on paper: 1 m 25 cm + 85 cm = 2 m 10 cm; 4 km 300 m - 1 km 800 m = 2 km 500 m; 7 cm 5 mm in mm = 75 mm. Ask 'How do you know?' Good answers use 100 cm = 1 m. If stuck, draw a metre strip."
+        },
+        {
+          "kind": "talk",
+          "title": "The muzham",
+          "mins": 10,
+          "do": "In Tamil Nadu, flower sellers sell jasmine strings by the muzham, roughly the length from the elbow to the fingertip. Ask 'Is it fair if a tall person and a short person both measure with their own muzham?' Talk about why people made standard rulers. Say that a standard length is a choice we all agreed on."
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81",
+        "ruler, tape measure",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Telling the time again",
+      "goal": "Read 12-hour and 24-hour times and find how long something takes (Core activity 16.1 Telling the time).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two clocks",
+          "mins": 8,
+          "do": "Show an analogue clock and a digital clock (phone). Ask 'What time is it on each? Which one is easier to read?' Say there are two ways of writing time, 12-hour with am and pm, and 24-hour with no am or pm, as in railways."
+        },
+        {
+          "kind": "do",
+          "title": "From 12-hour to 24-hour",
+          "mins": 22,
+          "do": "Follow the book's pages for 'Core activity 16.1 Telling the time (2)'. Write morning times as they are (7:15 am = 07:15), afternoon times add 12 (3:40 pm = 15:40). Ask your child to convert 9:05 pm (21:05), 12:30 am (00:30) and 18:20 (6:20 pm). Practise 'minutes to and past'. If stuck, count round the clock face in fives."
+        },
+        {
+          "kind": "act",
+          "title": "Train timetable (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. With the made-up timetable, work out how long each train journey takes. Check by counting on: 09:45 to 12:20 is 15 minutes to 10:00, 2 hours to 12:00 and 20 minutes more, so 2 hours 35 minutes.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81 (Core activity 16.1)",
+        "a clock with hands",
+        "paper and pencil",
+        "the timetable from Activity a3"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Time sums",
+      "goal": "Work with durations and finish the core worksheet.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "How long did it last?",
+          "mins": 15,
+          "do": "Pose real questions: 'A film starts at 6:50 pm and lasts 2 h 25 min. When does it end?' (9:15 pm.) 'School starts at 08:45 and ends at 15:30. How long?' (6 h 45 min.) 'How many minutes in 2 and a half hours?' (150.) Use a number line with jumps: add the hours, then the minutes. Say there are 60 minutes in an hour because people long ago (the Babylonians) counted in 60s; it is a choice, not a law of nature."
+        },
+        {
+          "kind": "talk",
+          "title": "Seconds, minutes and hours",
+          "mins": 10,
+          "do": "Ask 'How many seconds in a minute? In an hour?' (60; 3600.) Ask your child to find something that takes about 10 seconds, about a minute, about 10 minutes. Then do each with a timer."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 20,
+          "do": "Do Worksheet 1 together. Read each item aloud. For the 24-hour item let your child use the clock.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81",
+        "a clock or phone timer",
+        "Worksheet 1"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Calendars: days, weeks and months",
+      "goal": "Use a calendar and see why the Indian calendar adds a month (Core activity 16.2 Using calendars).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Knuckles and leap years",
+          "mins": 12,
+          "do": "Follow the book's pages for 'Core activity 16.2 Using calendars'. Make fists and say the months across the knuckles: knuckles have 31 days, the dips have 30 (except February). Ask 'Why does February have 28 days?' Say a year is about 365.24 days; every fourth year gets an extra day (a leap year), except that years divisible by 100 are not, unless also divisible by 400. So 2028 is a leap year, 2100 is not, and 2000 was."
+        },
+        {
+          "kind": "act",
+          "title": "A family calendar (Activity a4)",
+          "mins": 18,
+          "do": "Do Activity a4. Make a calendar for next month. Mark festivals, birthdays and school days. Then ask 'If 3 March is a Monday, what day is 10 March? 5 March? 31 March?' (Monday; Wednesday; Monday.) 'How many days from 20 April to 5 May?' (15.) Use the rule: add 7 days and the weekday stays the same.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "The panchang (Voice v1)",
+          "mins": 15,
+          "do": "Read Voice v1 in your own words. Ask the question at the end. Say that Indian families use a calendar based on the Moon's phases that adds a leap month. Ask 'Why does a calendar that follows only the Moon drift away from the seasons?' (Twelve Moon months are about 354 days, shorter than a Sun year.)",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81 (Core activity 16.2)",
+        "a paper calendar page or paper to draw one",
+        "pencil, colours",
+        "any family calendar"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Area: covering a surface",
+      "goal": "Find area by counting squares and by multiplying (Core activity 17.1 Area (2)).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Footprint area (Activity a5)",
+          "mins": 20,
+          "do": "Do Activity a5. Trace your child's foot on squared paper (1 cm squares). Count whole squares, then count the squares that are more than half, and ignore the less-than-half ones. Say this is an estimate. Follow the book's pages for 'Core activity 17.1 Area (2)'. Ask 'Why do we count the half squares as one only if more than half?' (They balance out roughly.)",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Length times width",
+          "mins": 17,
+          "do": "Draw a rectangle 6 cm by 4 cm on squared paper. Count the squares (24). Ask 'Is there a faster way?' (6 rows of 4 squares, so 6 x 4.) Say area is in square units (cm squared). Do 9 by 4 (36), 7 by 5 (35) and a square of side 8 (64). Ask 'What if one side is in metres and the other in cm?' (Change both to the same unit first.)"
+        },
+        {
+          "kind": "think",
+          "title": "Same area, different shape",
+          "mins": 8,
+          "do": "Ask 'Can you draw two different rectangles that both have an area of 12 square cm?' (1 by 12, 2 by 6, 3 by 4.) Ask 'Do they look the same?' Say 'Area counts squares; it does not care about the shape.'"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81 (Core activity 17.1)",
+        "squared paper (1 cm squares)",
+        "ruler and pencil"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Perimeter, and the string puzzle",
+      "goal": "Measure the distance around a shape and discover that perimeter and area do not move together (Core activity 17.2 Perimeter (2), Experiment e1).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fences and borders",
+          "mins": 12,
+          "do": "Follow the book's pages for 'Core activity 17.2 Perimeter (2)'. Say perimeter is the distance around the edge of a flat shape. Ask 'What is the perimeter of a 9 cm by 4 cm rectangle?' (26 cm, as 9 + 4 + 9 + 4, or 2 x (9 + 4).) 'A square with perimeter 20 cm: what is a side?' (5 cm.) Draw an L-shape and add each side."
+        },
+        {
+          "kind": "exp",
+          "title": "Same string, different area (Experiment e1)",
+          "mins": 20,
+          "do": "Do Experiment e1. Use a 24 cm loop of string on squared paper. Make different rectangles (1 by 11, 2 by 10 and so on) and write down each area. The child guesses which will cover the most squares before testing. The answer is a surprise to many: a square.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 13,
+          "do": "Do Worksheet 2 together. For the table, let your child use the string rectangles from the experiment.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book pages 72 to 81 (Core activity 17.2)",
+        "24 cm string, squared paper",
+        "ruler, pencil",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and check",
+      "goal": "Review length, time, calendars, area and perimeter and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 20,
+          "do": "Do Worksheet 3 together. Ask 'How do you know?' for each answer, and let your child use squared paper.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Quick check",
+          "mins": 15,
+          "do": "Ask the check questions aloud. Note which ideas need another look (the 24-hour clock and perimeter versus area are the most likely)."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you how to find the area and perimeter of a rectangle, or how to find the length of a train journey. Then ask: 'What did people choose here, and what is true whatever we choose?' (We chose the metre, 60 minutes and the calendar's months; but a 6 by 4 rectangle has 24 squares whichever unit we pick.)"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "squared paper, pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Length and time",
+      "day": 4,
+      "sections": [
+        [
+          "A. Length",
+          [
+            {
+              "t": "fill",
+              "p": "3 m 40 cm = ____ cm",
+              "a": [
+                "340"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2500 m = ____ km ____ m",
+              "a": [
+                "2",
+                "500"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the best unit to measure a pencil?",
+              "opts": [
+                "mm or cm",
+                "m",
+                "km"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each to the best unit.",
+              "pairs": [
+                [
+                  "distance from Chennai to Madurai",
+                  "kilometres"
+                ],
+                [
+                  "thickness of a coin",
+                  "millimetres"
+                ],
+                [
+                  "width of a classroom",
+                  "metres"
+                ],
+                [
+                  "length of a pencil",
+                  "centimetres"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Time",
+          [
+            {
+              "t": "fill",
+              "p": "15:40 is ____ : ____ pm.",
+              "a": [
+                "3",
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A train leaves at 09:45 and arrives at 12:20. The journey takes ____ hours ____ minutes.",
+              "a": [
+                "2",
+                "35"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many minutes are in 2 and a half hours?",
+              "opts": [
+                "120",
+                "150",
+                "180"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these times.",
+              "items": [
+                "06:00",
+                "13:30",
+                "21:45",
+                "09:15",
+                "00:30",
+                "18:20"
+              ],
+              "cats": [
+                "am (before noon)",
+                "pm (after noon)"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we have two ways, 12-hour and 24-hour, to write time? Which would you use on a railway timetable, and why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Calendars, area and perimeter",
+      "day": 7,
+      "sections": [
+        [
+          "A. Calendars",
+          [
+            {
+              "t": "mcq",
+              "p": "Which year is a leap year?",
+              "opts": [
+                "2026",
+                "2028",
+                "2030",
+                "2100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If 3 March is a Monday, 5 March is a ____.",
+              "a": [
+                "Wednesday",
+                "wednesday"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ days from 20 April to 5 May.",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Area and perimeter",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle 9 cm by 4 cm has area ____ square cm and perimeter ____ cm.",
+              "a": [
+                "36",
+                "26"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square has perimeter 20 cm. Its side is ____ cm and its area ____ square cm.",
+              "a": [
+                "5",
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two rectangles have the same perimeter. Their areas are...",
+              "opts": [
+                "always the same",
+                "always different",
+                "may be the same or different"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Rectangles with perimeter 16 cm: fill in the width and the area.",
+              "cols": [
+                "Length",
+                "Width",
+                "Area"
+              ],
+              "rows": 4,
+              "prefill": [
+                "7 cm",
+                "6 cm",
+                "5 cm",
+                "4 cm"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Draw a rectangle on squared paper with area 12 square cm. What is its perimeter? Is there another rectangle with the same area but a different perimeter?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Areas and times",
+          [
+            {
+              "t": "fill",
+              "p": "An L-shaped room is a 6 m by 4 m rectangle with a 2 m by 2 m corner cut out. Its area is ____ square m.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Its perimeter is ____ m.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A film starts at 6:50 pm and lasts 2 h 25 min. It ends at ____ : ____ pm.",
+              "a": [
+                "9",
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "365 days is ____ weeks and ____ day.",
+              "a": [
+                "52",
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reason",
+          [
+            {
+              "t": "mcq",
+              "p": "How many days from 1 January to 1 March in a year that is not a leap year?",
+              "opts": [
+                "58",
+                "59",
+                "60"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1900 was not a leap year, because it is a century year not divisible by ____.",
+              "a": [
+                "400"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You have 24 m of fence for a rectangular pen. Which length and width give the biggest area? Convince me.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why can't two people use their own muzham to sell cloth fairly? What did people do about it?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw two different shapes with the same area but different perimeters."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Same string, different area",
+      "day": 7,
+      "question": "If the perimeter stays the same, does the area stay the same?",
+      "need": [
+        "a loop of string 24 cm long",
+        "squared paper (1 cm)",
+        "pencil"
+      ],
+      "steps": [
+        "Lay the string loop on squared paper in a rectangle 1 cm by 11 cm. Count its area.",
+        "Reshape it into 2 by 10, 3 by 9, 4 by 8, 5 by 7 and 6 by 6.",
+        "Record length, width and area in a table.",
+        "Look for the pattern and name the biggest."
+      ],
+      "predict": "Ask your child to guess which rectangle will cover the most squares, and why.",
+      "observe": "Areas 11, 20, 27, 32, 35 and 36. The square has the biggest area.",
+      "why": "For a fixed perimeter, the area is largest when the length and width are as close as possible. The square is the best rectangle. A circle encloses even more for the same string, which is why soap bubbles and many cells are round.",
+      "safety": "",
+      "time": "25 min"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Estimate then measure",
+      "day": 1,
+      "mins": 22,
+      "need": [
+        "ruler and tape measure",
+        "paper and pencil",
+        "six household objects"
+      ],
+      "steps": [
+        "Choose six objects and write the best unit for each.",
+        "Estimate each length.",
+        "Measure with a ruler.",
+        "Write the difference between estimate and measure and which estimate was closest."
+      ],
+      "outcome": "A table of estimates and measures. (Maths in life: tailors, carpenters and cooks measure.)"
+    },
+    {
+      "id": "a2",
+      "title": "Steps, spans and the desert ant",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "tape measure",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure the room's length in your child's steps and then your steps.",
+        "Record how many steps each, and measure one step.",
+        "Work out the room's length from steps times step length and compare with the tape.",
+        "Talk about desert ants (Cataglyphis), which find their way home partly by counting steps (Wittlinger, Wehner and Wolf, 2006)."
+      ],
+      "outcome": "The idea that steps are a measuring tool if the stride is known. (Everyone does maths: ants measure distance.)"
+    },
+    {
+      "id": "a3",
+      "title": "Train timetable",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "a made-up timetable you write for 4 trains, such as Chennai, Villupuram, Trichy, Madurai",
+        "pencil"
+      ],
+      "steps": [
+        "Write departure and arrival times in 24-hour time.",
+        "Work out the length of each journey.",
+        "Convert two to 12-hour times.",
+        "Find which train is fastest."
+      ],
+      "outcome": "Four journey times worked out. (Maths in life: travel and time.)"
+    },
+    {
+      "id": "a4",
+      "title": "A family calendar",
+      "day": 5,
+      "mins": 18,
+      "need": [
+        "paper",
+        "ruler and pencil",
+        "colours"
+      ],
+      "steps": [
+        "Draw a grid of 7 columns (days) and the right number of rows for next month.",
+        "Fill in the dates.",
+        "Mark festivals and birthdays.",
+        "Count the days between two dates."
+      ],
+      "outcome": "A calendar page for the family. (Maths in life: planning.)"
+    },
+    {
+      "id": "a5",
+      "title": "Footprint area",
+      "day": 6,
+      "mins": 20,
+      "need": [
+        "squared paper (1 cm squares)",
+        "pencil"
+      ],
+      "steps": [
+        "Trace your child's foot.",
+        "Count whole squares and squares more than half full.",
+        "Add them for an estimate of the area.",
+        "Compare with someone else's foot."
+      ],
+      "outcome": "An area estimate in square cm."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Indian lunisolar calendar (the panchang)",
+      "idea": "Many Indian calendars follow the Moon's phases for months, but also the Sun for the year. Twelve Moon months make about 354 days, so about every three years an extra month (adhika masa) is added to keep the festivals in their season.",
+      "then": "Other calendars made different choices. The Islamic calendar is purely lunar, so its festivals move through the seasons, while the Gregorian calendar used in school follows only the Sun.",
+      "now": "These are real, in use today, and each is correct for what it chose to follow; none is 'the' true calendar.",
+      "status": "accepted",
+      "ask": "If you could design a calendar, would you follow the Moon, the Sun or both? What would you gain and lose?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "How many millimetres in a centimetre? Centimetres in a metre? Metres in a kilometre?",
+      "a": "10, 100 and 1000."
+    },
+    {
+      "q": "Write 3:40 pm in 24-hour time.",
+      "a": "15:40."
+    },
+    {
+      "q": "A film starts at 6:50 pm and lasts 2 h 25 min. When does it end?",
+      "a": "9:15 pm."
+    },
+    {
+      "q": "Which years are leap years?",
+      "a": "Years divisible by 4, except century years not divisible by 400."
+    },
+    {
+      "q": "What is the area and perimeter of a rectangle 6 cm by 4 cm?",
+      "a": "24 square cm and 20 cm."
+    },
+    {
+      "q": "Can two shapes have the same perimeter and different areas?",
+      "a": "Yes, for example 1 by 11 and 6 by 6 rectangles."
+    },
+    {
+      "q": "Why do we need standard units?",
+      "a": "So that everyone gets the same number for the same length."
+    }
+  ]
+}

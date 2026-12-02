@@ -1,0 +1,955 @@
+{
+  "key": "cambridge|math|4|1",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 1,
+  "title": "Unit 1A: Multiplying and dividing by 10 and 100, Addition (1), Subtraction (1)",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 1A core activities 1.3 to 3.3 (pages 6-23). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child multiplies and divides by 10 and 100 and explains why the digits move, adds and subtracts numbers with up to four digits by several methods, learns and uses multiplication facts with doubles, and multiplies a two-digit number by a single digit. The big ideas: zero holds the empty place, there are many correct methods and good mathematicians choose one to suit the numbers, and some numbers can only be made by one times themselves.",
+  "goals": [
+    "By the end your child can multiply and divide whole numbers by 10 and 100 and explain why the digits move.",
+    "By the end your child can add and subtract numbers up to 4 digits using a written method, and check by estimating.",
+    "By the end your child can partition and use round and adjust to add and subtract.",
+    "By the end your child can recall multiplication facts and use doubles and halves to find others.",
+    "By the end your child can multiply a two-digit number by a single digit by splitting and by a written method.",
+    "By the end your child can say what a zero does in a number."
+  ],
+  "words": [
+    [
+      "place value",
+      "the value a digit has because of where it stands in a number"
+    ],
+    [
+      "placeholder",
+      "a zero that holds an empty place so other digits stay where they belong"
+    ],
+    [
+      "partition",
+      "split a number into parts, such as 347 = 300 + 40 + 7"
+    ],
+    [
+      "carry",
+      "move ten of one place to the next place when adding"
+    ],
+    [
+      "exchange",
+      "trade one of a place for ten of the place to its right when subtracting"
+    ],
+    [
+      "double",
+      "two times a number"
+    ],
+    [
+      "product",
+      "the answer to a multiplication"
+    ],
+    [
+      "estimate",
+      "find a quick answer that is close"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "title": "Ten times, a hundred times",
+      "goal": "Multiply whole numbers by 10 and 100 and say why the digits move (core activity 1.3, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Big numbers in our lives",
+          "mins": 8,
+          "do": "Ask 'What is the biggest number you have seen on a bill, a bus ticket or a news paper?' Write three of them. Ask 'Where do you put the commas?' Show the two ways: 1,00,000 (Indian: one lakh) and 100,000 (international). Say 'Both mean the same number. People chose where to put commas.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "exp",
+          "title": "The sliding digits",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child predicts what happens to 46 when we multiply by 10 and by 100, then slides digit cards on a place-value grid and records the results in a table.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 1.3 Multiplying and dividing by 10 and 100",
+          "mins": 14,
+          "do": "Open the book at the start of the unit (page 6) at 'Core activity 1.3 Multiplying and dividing by 10 and 100' and follow the book's pages. Ask 'Why is 46 × 10 = 460?' Good answer: 46 tens is 460, each digit is worth ten times as much. 'Why is 46 × 100 = 4600?' Ask for another example: 8 × 100 = 800, 35 × 100 = 3500."
+        },
+        {
+          "kind": "do",
+          "title": "Notes of ten and hundred",
+          "mins": 8,
+          "do": "Use play money. Ask 'How many ₹10 notes make ₹460?' (46.) 'How many ₹100 notes make ₹4600?' (46.) 'How much is 35 hundred-rupee notes?' (₹3500.) Ask your child to make up three of their own."
+        }
+      ],
+      "need": [
+        "place-value grid and digit cards",
+        "play money in tens and hundreds",
+        "bills or newspapers with big numbers",
+        "book (core activity 1.3)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Dividing by 10 and 100",
+      "goal": "Divide by 10 and 100 as the opposite of multiplying, and meet zero's story (core activity 1.3, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Undo it",
+          "mins": 12,
+          "do": "Start with 46. Multiply by 10 (460), then divide by 10 (46). Ask 'What happened?' (We are back where we began; division undoes multiplication.) Then divide 3700 by 100 (37), 520 by 10 (52), 8000 by 100 (80). Ask 'What happens to each digit?' (It moves to the right, one place for 10 and two places for 100.)"
+        },
+        {
+          "kind": "read",
+          "title": "Book practice (core activity 1.3)",
+          "mins": 13,
+          "do": "Go back to 'Core activity 1.3' and follow the book's pages. Let your child do the practice problems. If stuck, use the grid and slide the cards to the right. Ask 'Why can we not divide 55 by 10 and get a whole number? What do we get?' (5 with 5 left over, which is 5 and a half; whole-number division leaves a remainder.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Zero and Brahmagupta",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Ask the ask-question. Point out that in 460 the zero is a placeholder: it holds the ones place empty so that the 4 and 6 stay in the hundreds and tens.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Sort by answer",
+          "mins": 10,
+          "do": "Write on cards: 7 × 10, 7000 ÷ 100, 70 × 10, 7 × 100, 70 × 100, 700 × 10. Ask your child to sort them into three piles: answer 70, answer 700, answer 7000. Check with the grid."
+        }
+      ],
+      "need": [
+        "place-value grid and digit cards",
+        "cards with calculations",
+        "book (core activity 1.3)"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Addition (1)",
+      "goal": "Add numbers with up to four digits using a written method (core activity 2.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Add in your head",
+          "mins": 8,
+          "do": "Ask: 38 + 47, 250 + 380, 1000 + 2345. Ask 'How did you do it?' Collect the methods (adding tens then ones, counting on). Say 'There are many ways, and today we write one down so we can do big sums without losing our place.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.1 Addition (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 2.1 Addition (1)' and follow the book's pages. Teach the written method: add the ones, then the tens, hundreds, thousands, writing a carried digit above when a column makes ten or more. Example: 2345 + 1876. Ones: 5 + 6 = 11, write 1 and carry 1. Tens: 4 + 7 + 1 = 12, write 2 and carry 1. Hundreds: 3 + 8 + 1 = 12, write 2, carry 1. Thousands: 2 + 1 + 1 = 4. Answer 4221. Ask 'Why do we carry?' (Ten ones make one ten.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: scores and totals",
+          "mins": 14,
+          "do": "Do Activity a2. Look at real totals: a cricket match's runs for two innings or a family's water or electricity bill for two months. Your child adds them by the written method. Estimate first by rounding to the nearest hundred, then check the exact answer is close.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Spot the carry",
+          "mins": 9,
+          "do": "Write 4 sums with the carry missing, such as 3567 + 2845 (6412). Ask your child to put the carries in the right place and fix the answer. Check by estimating (3600 + 2800 = 6400)."
+        }
+      ],
+      "need": [
+        "paper with squared columns",
+        "a cricket scorecard or bill",
+        "book (core activity 2.1)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Subtraction (1)",
+      "goal": "Subtract numbers with up to four digits by counting up and by a written method (core activity 2.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much more?",
+          "mins": 8,
+          "do": "Ask 'A bicycle costs ₹3849 and you have ₹5000. How much is left?' Let your child count up on a number line: ₹3849 to ₹3850 (₹1), to ₹4000 (₹150), to ₹5000 (₹1000): total ₹1151. Ask 'Why is counting up good when numbers are close or have lots of zeros?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.2 Subtraction (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 2.2 Subtraction (1)' and follow the book's pages. Teach decomposition: 4208 − 1365. Ones: 8 − 5 = 3. Tens: 0 − 6 cannot, so exchange one hundred for ten tens: 2 hundreds becomes 1 hundred, 0 tens becomes 10: 10 − 6 = 4. Hundreds: 1 − 3 cannot, exchange a thousand: 4 thousands becomes 3, hundreds 11 − 3 = 8. Thousands: 3 − 1 = 2. Answer 2843. Check by adding 2843 + 1365 = 4208."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the shop till",
+          "mins": 14,
+          "do": "Do Activity a3. Set a play shop with prices in rupees up to ₹1000. Your child sells three things, takes a ₹1000 note, and works out the change by counting up and by written subtraction. Check both agree.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Which method?",
+          "mins": 9,
+          "do": "Give 5000 − 2748 (2252), 4208 − 1365, 3000 − 1999 (1001) and ask which method is easier for each. Say 'There is no best method; it depends on the numbers.'"
+        }
+      ],
+      "need": [
+        "play money",
+        "price tags",
+        "paper",
+        "book (core activity 2.2)"
+      ],
+      "n": 4
+    },
+    {
+      "title": "Partitioning to add and subtract",
+      "goal": "Split numbers into parts and use friendly numbers (core activity 2.3).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 2.3 Partitioning to add and subtract",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 2.3 Partitioning to add and subtract' and follow the book's pages. Partition: 347 + 285 = (300 + 200) + (40 + 80) + (7 + 5) = 500 + 120 + 12 = 632. Subtract: 503 − 267: 503 − 200 = 303, − 60 = 243, − 7 = 236. Round and adjust: 398 + 247 = 400 + 247 − 2 = 645. Ask 'When does round and adjust work well?' (When a number is just below or above a round number.)"
+        },
+        {
+          "kind": "do",
+          "title": "Pick a method",
+          "mins": 14,
+          "do": "Give 6 calculations: 1999 + 2001 (4000), 398 + 247 (645), 1250 + 1750 (3000), 2400 − 998 (1402), 6050 − 4975 (1075), 357 + 586 (943). Ask your child to choose a method for each and say why. Check by estimating."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: tens, hundreds, add, subtract",
+          "mins": 17,
+          "do": "Do Worksheet 1 (core). Read each item aloud. For the explanation question, ask your child to say it out loud first. Check answers by doing the opposite sum.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "book (core activity 2.3)"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Multiplication facts",
+      "goal": "Learn and use the times tables with patterns (core activity 3.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count like a song",
+          "mins": 8,
+          "do": "Count in fours, sixes, sevens and eights aloud, tapping a drum or clapping. Ask 'Which table is hardest? Which numbers keep appearing in many tables?' Say 'Every fact you know halves the number of facts you must learn: 7 × 8 and 8 × 7 are the same.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 3.1 Learning and using multiplication facts",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 3.1 Learning and using multiplication facts' and follow the book's pages. Look at the table grid. Find patterns: the 9s digits add up to 9 (18, 27, 36), the 5s end in 0 or 5, the 10s end in 0. Ask your child to use known facts: 6 × 7 = 6 × 5 + 6 × 2 = 30 + 12 = 42. Ask 'How can you work out 7 × 8 from 7 × 7?' (49 + 7 = 56.)"
+        },
+        {
+          "kind": "game",
+          "title": "Table race",
+          "mins": 8,
+          "do": "Play 'Beat the clock'. Roll two dice, multiply the numbers, score a point for a correct answer in 5 seconds. Switch players. Note facts that cause trouble and put them on a card."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the 13-year and 17-year cicadas",
+          "mins": 15,
+          "do": "Do Activity a4. Tell your child about periodical cicadas in North America: the nymphs live underground and come up all at once only every 13 or 17 years. Ask 'Can 13 or 17 be made by multiplying two whole numbers bigger than 1?' (No.) Check against the times table grid. Say that scientists have suggested that these cycles make it harder for predators with shorter cycles to match them, but they are still studying why. Ask 'What do you think?'",
+          "ref": "a4"
+        }
+      ],
+      "need": [
+        "two dice",
+        "a multiplication table grid",
+        "paper",
+        "book (core activity 3.1)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Using doubles",
+      "goal": "Use doubling and halving to find multiplication facts (core activity 3.2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 3.2 Using doubles",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 3.2 Using doubles' and follow the book's pages. Teach: × 2 is double; × 4 is double twice; × 8 is double three times. 8 × 6: double 6 = 12, double again = 24, again = 48. × 5 is half of × 10: 5 × 8 is half of 80 = 40. × 6 is double × 3. Ask 'How would you do 4 × 14?' (Double 14 = 28, double 28 = 56.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: idli plates",
+          "mins": 14,
+          "do": "Do Activity a5. A steamer has 4 plates and each makes 6 idlis. Draw the plates. Double: 2 plates make 12, 4 plates make 24. Then 8 plates for a festival make 48. Ask 'How many for 5 plates?' (30, half of 60.) Ask 'How would you use doubling to make 3 plates?'",
+          "ref": "a5"
+        },
+        {
+          "kind": "do",
+          "title": "Double and halve chain",
+          "mins": 10,
+          "do": "Do chains: 12, 24, 48, 96, 192 (double), then halve back. Ask 'Which of these are in the 8 times table?' Also try 35 → 70 → 140. Ask what stays the same when we double and then halve (we return to where we started)."
+        },
+        {
+          "kind": "game",
+          "title": "Doubling dice",
+          "mins": 7,
+          "do": "Each player rolls a dice and doubles their number again and again until it passes 100. The player who needs the fewest doublings wins. Ask 'Does the starting number matter?' (Starting at 6: 6, 12, 24, 48, 96, 192 is five doublings. Starting at 1 needs seven.)"
+        }
+      ],
+      "need": [
+        "dice",
+        "paper",
+        "a steamer picture or real idli plates",
+        "book (core activity 3.2)"
+      ],
+      "n": 7
+    },
+    {
+      "title": "Multiplying a two-digit number by a single digit",
+      "goal": "Multiply by splitting the two-digit number into tens and ones (core activity 3.3, part 1).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Grid multiplication",
+          "mins": 15,
+          "do": "Do Experiment e2. Your child builds 23 × 4 with squared paper cut into tens strips and ones squares, counts the total, then writes it as 20 × 4 + 3 × 4.",
+          "ref": "e2"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 3.3 Multiplying a two-digit number by a single digit",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 3.3 Multiplying a two-digit number by a single digit' and follow the book's pages. Model the grid: 47 × 6 = 40 × 6 + 7 × 6 = 240 + 42 = 282. Then the written way, ones first: 7 × 6 = 42, write 2 carry 4, 4 × 6 = 24 plus 4 = 28: 282. Ask 'What is the grid doing that the written method also does?'"
+        },
+        {
+          "kind": "do",
+          "title": "Try and check",
+          "mins": 16,
+          "do": "Do: 23 × 4 (92), 56 × 3 (168), 38 × 5 (190: half of 380), 64 × 7 (448). For each, check by estimating (round to the nearest ten and multiply). Ask 'Is the answer near the estimate?'"
+        }
+      ],
+      "need": [
+        "squared paper and scissors",
+        "book (core activity 3.3)"
+      ],
+      "n": 8
+    },
+    {
+      "title": "Multiplying: problems and puzzles",
+      "goal": "Use multiplication in real problems and puzzles (core activity 3.3, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Market problems",
+          "mins": 14,
+          "do": "Ask: 'A bus carries 48 passengers. 7 buses are full. How many?' (336.) '6 children each get 35 sweets. How many in all?' (210.) 'A tailor needs 3 m of cloth for each of 24 shirts. How many metres?' (72.) Ask your child to estimate first, then calculate."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: facts, doubles and 2-digit products",
+          "mins": 14,
+          "do": "Do Worksheet 2 (stretch). Let your child use the grid or doubling to check each answer.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles",
+          "mins": 17,
+          "do": "Do Worksheet 3 (challenge). Read each item aloud. For the written items, ask 'How do you know?' and listen for the reasons.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "n": 9
+    },
+    {
+      "title": "Review and check",
+      "goal": "Review place-value moves, addition, subtraction, doubles and multiplication and check.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Is it always bigger?",
+          "mins": 8,
+          "do": "Ask 'Does multiplying always make a number bigger? What about × 1 and × 0?' Listen. Say 'Rules in maths are chosen, and they hold when we agree. That is why 7 × 0 = 0.' Ask 'Why did people need a zero?'"
+        },
+        {
+          "kind": "do",
+          "title": "Quick fire",
+          "mins": 12,
+          "do": "Say quick questions: 46 × 100 (4600), 3700 ÷ 10 (370), 2345 + 1876 (4221), 5000 − 2748 (2252), 7 × 8 (56), double 35 (70), 47 × 6 (282). Mark which need practice."
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you, using a drawing, why digits move when we multiply by 10 or 100, or how to multiply 47 × 6 with a grid. Listen for the reasons, not just steps."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud one at a time. Note which ideas need more practice and revisit them over the next days."
+        }
+      ],
+      "need": [
+        "worksheets",
+        "check questions"
+      ],
+      "n": 10
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tens, hundreds, adding and subtracting",
+      "day": 5,
+      "sections": [
+        [
+          "A. Multiplying and dividing by 10 and 100",
+          [
+            {
+              "t": "fill",
+              "p": "46 × 10 = ____",
+              "a": [
+                "460"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "46 × 100 = ____",
+              "a": [
+                "4600"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3700 ÷ 100 = ____",
+              "a": [
+                "37"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "520 ÷ 10 = ____",
+              "a": [
+                "52"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "6 × 100 = ____",
+              "opts": [
+                "60",
+                "600",
+                "6000",
+                "106"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort each calculation by its answer.",
+              "items": [
+                "7 × 10",
+                "7000 ÷ 100",
+                "70 × 10",
+                "7 × 100",
+                "70 × 100",
+                "700 × 10"
+              ],
+              "cats": [
+                "70",
+                "700",
+                "7000"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Adding and subtracting",
+          [
+            {
+              "t": "fill",
+              "p": "2345 + 1876 = ____",
+              "a": [
+                "4221"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5000 − 2748 = ____",
+              "a": [
+                "2252"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4208 − 1365 = ____",
+              "a": [
+                "2843"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "398 + 247 by round and adjust (400 + 247 − 2) = ____",
+              "opts": [
+                "645",
+                "647",
+                "649",
+                "655"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "1999 + 2001 = ____",
+              "a": [
+                "4000"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Round to find a quick estimate for 4208 − 1365 and say how you did it.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Facts, doubles and products",
+      "day": 9,
+      "sections": [
+        [
+          "A. Facts and doubles",
+          [
+            {
+              "t": "fill",
+              "p": "7 × 8 = ____",
+              "a": [
+                "56"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 × 6 = ____",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12 × 7 = ____",
+              "a": [
+                "84"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 × 7 = 6 × 5 + 6 × 2 = ____",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To multiply by 4 you can double ____.",
+              "opts": [
+                "once",
+                "twice",
+                "three times",
+                "four times"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "8 × 6: double 6, double again, double again = ____",
+              "a": [
+                "48"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match.",
+              "pairs": [
+                [
+                  "double 14",
+                  "28"
+                ],
+                [
+                  "double 35",
+                  "70"
+                ],
+                [
+                  "half of 90",
+                  "45"
+                ],
+                [
+                  "5 × 8 (half of 10 × 8)",
+                  "40"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Two-digit by one digit",
+          [
+            {
+              "t": "fill",
+              "p": "23 × 4 = ____",
+              "a": [
+                "92"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "47 × 6 = ____",
+              "a": [
+                "282"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "38 × 5 = ____",
+              "a": [
+                "190"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "56 × 3 = ____",
+              "a": [
+                "168"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "36 × 7 = 30 × 7 + 6 × 7 = ____",
+              "opts": [
+                "252",
+                "242",
+                "262",
+                "212"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Explain why 29 × 6 is a little less than 180.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and thinking",
+      "day": 9,
+      "sections": [
+        [
+          "A. Problems",
+          [
+            {
+              "t": "fill",
+              "p": "A number multiplied by 100 gives 8500. The number is ____.",
+              "a": [
+                "85"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A number divided by 10 gives 230. The number is ____.",
+              "a": [
+                "2300"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "What must be added to 3467 to make 5000?",
+              "a": [
+                "1533"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two numbers have a sum of 1000 and a difference of 200. They are ____ and ____.",
+              "a": [
+                "600",
+                "400"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 full buses each carry 48 passengers. In all there are ____ passengers.",
+              "a": [
+                "336"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Ravi has ₹5000 and buys a bicycle for ₹3849. He has ₹____ left.",
+              "a": [
+                "1151"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the best estimate for 398 × 6?",
+              "opts": [
+                "240",
+                "2400",
+                "24 000",
+                "1800"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Periodical cicadas come up every 13 or 17 years. Can 13 be made by multiplying two whole numbers both bigger than 1?",
+              "opts": [
+                "Yes, 2 × 6.5",
+                "No, only 1 × 13",
+                "Yes, 3 × 4",
+                "Yes, 5 × 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Can the number be made by multiplying two whole numbers that are both bigger than 1?",
+              "items": [
+                "12",
+                "13",
+                "15",
+                "17",
+                "18",
+                "19"
+              ],
+              "cats": [
+                "Yes",
+                "No"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Ila says 9 × 6 = 54 because 10 × 6 = 60 and then she takes away 6. Is she right? Why does it work?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Does multiplying always make a number bigger? Try × 1 and × 0 and say what you find.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In 5,030 what is the zero for? What would happen to the number if we left it out?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "The sliding digits",
+      "day": 1,
+      "question": "What happens to the digits of a whole number when we multiply or divide it by 10 or 100?",
+      "need": [
+        "a place-value grid with columns thousands, hundreds, tens, ones",
+        "digit cards 0 to 9",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put the digits 4 and 6 in tens and ones to make 46. Write it.",
+        "Multiply by 10: slide every card one place to the left and put a 0 in the ones place. Read it (460).",
+        "Multiply 46 by 100: slide two places left (4600).",
+        "Now start with 4600 and divide by 100: slide two places right. What do you get?",
+        "Try 35, 128 and 7. Write each in a table: the number, × 10, × 100."
+      ],
+      "predict": "Ask 'What do you think 46 × 100 will be? Will the digits change?'",
+      "observe": "The digits keep their order and move. The zeros fill the empty places. Whether going back by dividing returns you to the start.",
+      "why": "Each place is worth ten times the place to its right, so moving a digit one place left makes it worth ten times as much. A zero is not 'added'; it holds an empty place so the other digits stay in the right columns. Dividing by 10 moves digits back to the right.",
+      "safety": "",
+      "time": "15 minutes",
+      "id": "e1"
+    },
+    {
+      "title": "Grid multiplication",
+      "day": 8,
+      "question": "How can we multiply a two-digit number by a single digit by splitting it?",
+      "need": [
+        "squared paper (1 cm squares)",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Draw 4 rows of 23 squares on the squared paper, or cut a strip of 10 squares for each ten and loose squares for ones.",
+        "Make 2 columns of ten strips (20) and 3 single squares in each of 4 rows.",
+        "Count the tens strips: 2 strips × 4 rows = 8 strips = 80. Count the ones: 3 × 4 = 12.",
+        "Add: 80 + 12 = 92. So 23 × 4 = 92.",
+        "Do the same for 17 × 3."
+      ],
+      "predict": "Ask 'About how many do you think 23 × 4 is? More than 80?'",
+      "observe": "The two parts: 20 × 4 and 3 × 4. The total, and whether it matches the written method.",
+      "why": "Splitting 23 into 20 and 3 lets us use easy tens facts and small facts, then add. This works because 23 × 4 = (20 + 3) × 4 = 20 × 4 + 3 × 4.",
+      "safety": "",
+      "time": "20 minutes",
+      "id": "e2"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Maths in life: big numbers and commas",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "bills, newspapers or posters with numbers",
+        "paper"
+      ],
+      "steps": [
+        "Find five numbers over 1000 on bills or posters.",
+        "Write each with Indian commas (1,00,000) and international commas (100,000).",
+        "Read them aloud: the lakh and crore system and the million system.",
+        "Say what stays the same and what is different."
+      ],
+      "outcome": "A page of big numbers in both comma styles.",
+      "id": "a1"
+    },
+    {
+      "title": "Maths in life: scores and totals",
+      "day": 3,
+      "mins": 14,
+      "need": [
+        "a cricket scorecard or a family bill",
+        "paper"
+      ],
+      "steps": [
+        "Find a total from two innings or two months.",
+        "Estimate by rounding to hundreds.",
+        "Add by the written method.",
+        "Compare with the estimate."
+      ],
+      "outcome": "A real total worked out and checked.",
+      "id": "a2"
+    },
+    {
+      "title": "Maths in life: the shop till",
+      "day": 4,
+      "mins": 14,
+      "need": [
+        "price tags up to ₹1000",
+        "play money",
+        "paper"
+      ],
+      "steps": [
+        "Tag ten things with prices up to ₹1000.",
+        "Buy three things and add the bill.",
+        "Pay with a ₹1000 note and find the change by counting up.",
+        "Check with written subtraction."
+      ],
+      "outcome": "Bills and change worked two ways.",
+      "id": "a3"
+    },
+    {
+      "title": "Everyone does maths: the 13-year and 17-year cicadas",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "a times table grid",
+        "paper"
+      ],
+      "steps": [
+        "Look at the times table grid and find the numbers from 2 × 2 up to 12 × 12.",
+        "Is 13 anywhere except in the 13 row? Is 17?",
+        "Check 12, 15 and 16 and see how many ways each is made.",
+        "Read about the cicadas: nymphs live underground and come up together every 13 or 17 years.",
+        "Say what scientists suggest and that they are still studying why."
+      ],
+      "outcome": "A feel for numbers that cannot be made by multiplying and an example from nature.",
+      "id": "a4"
+    },
+    {
+      "title": "Maths in life: idli plates",
+      "day": 7,
+      "mins": 14,
+      "need": [
+        "paper",
+        "a picture or real idli plates"
+      ],
+      "steps": [
+        "Draw an idli plate with 6 idlis.",
+        "Draw 2, then 4, then 8 plates, doubling each time.",
+        "Write how many idlis each time.",
+        "Find the number for 5 plates by halving the 10 plates."
+      ],
+      "outcome": "A table of doubles linked to real cooking.",
+      "id": "a5"
+    }
+  ],
+  "voices": [
+    {
+      "who": "Brahmagupta (born 598 CE), India",
+      "idea": "Brahmagupta was an Indian mathematician and astronomer. In his book of 628 CE, he wrote down rules for working with zero as a number: a number plus zero stays the same, and a number minus itself is zero. He also gave rules for negative numbers, which he called debts.",
+      "then": "Mathematicians in the Arab world translated Indian books and carried the ideas on; later they reached Europe, where zero and the place-value system were slow to be accepted.",
+      "now": "Some of his rules are what we use today. His rule that 0 divided by 0 is 0 is not accepted now: mathematicians say dividing by zero has no sensible answer. The Maya and Babylonians also used a symbol for an empty place, so no one people owns the idea of zero.",
+      "status": "accepted",
+      "ask": "Why did people need a zero when they wrote numbers in places? What would 4600 look like with no zero?",
+      "day": 2,
+      "id": "v1"
+    }
+  ],
+  "check": [
+    {
+      "q": "What is 46 × 100? Why do the digits move?",
+      "a": "4600; each digit is worth 100 times more, so it moves two places left."
+    },
+    {
+      "q": "What is 3700 ÷ 10?",
+      "a": "370."
+    },
+    {
+      "q": "Add 2345 and 1876.",
+      "a": "4221."
+    },
+    {
+      "q": "Subtract 2748 from 5000.",
+      "a": "2252."
+    },
+    {
+      "q": "Use doubles to work out 8 × 6.",
+      "a": "Double 6 is 12, double 12 is 24, double 24 is 48."
+    },
+    {
+      "q": "Work out 47 × 6 by splitting 47.",
+      "a": "40 × 6 + 7 × 6 = 240 + 42 = 282."
+    },
+    {
+      "q": "Can 13 be made by multiplying two whole numbers bigger than 1?",
+      "a": "No."
+    },
+    {
+      "q": "What is a zero for in 5030?",
+      "a": "It holds the empty tens place so the other digits stay in the right columns."
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+ "key": "cambridge|math|3|2",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 3,
+ "n": 2,
+ "title": "2D shapes, 3D shapes, Nets of 3D shapes",
+ "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 1B core activities 7.1 to 8.2 (pages 24-33). The book is a scan: the plan follows its core activity titles.",
+ "summary": "Your child names flat and solid shapes found at home, counts their sides, faces, edges and vertices, unfolds a box to see its net, finds lines of symmetry by folding and with a mirror, draws a symmetrical kolam, and walks and writes routes through a floor maze. They meet Gift and Rani Siromoney, who studied the kolam as maths, and look at honeycombs and butterflies.",
+ "goals": [
+  "By the end your child can name common 2D and 3D shapes and count their sides, faces, edges and vertices.",
+  "By the end your child can say what a net is and match a net to a solid.",
+  "By the end your child can find lines of symmetry by folding or with a mirror.",
+  "By the end your child can describe a route with forward, left and right turns."
+ ],
+ "words": [
+  [
+   "2D shape",
+   "a flat shape such as a triangle or circle"
+  ],
+  [
+   "3D shape",
+   "a solid shape such as a cube or sphere"
+  ],
+  [
+   "face",
+   "a flat or curved surface of a solid"
+  ],
+  [
+   "edge",
+   "where two faces of a solid meet"
+  ],
+  [
+   "vertex",
+   "a corner of a shape; more than one are called vertices"
+  ],
+  [
+   "net",
+   "a flat pattern that folds into a solid"
+  ],
+  [
+   "line of symmetry",
+   "a line that splits a shape into two halves that match exactly"
+  ],
+  [
+   "route",
+   "the path from one place to another"
+  ]
+ ],
+ "day_mins": 40,
+ "days": [
+  {
+   "n": 1,
+   "title": "Shapes in our house",
+   "goal": "Spot flat and solid shapes at home and sort them.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Shape hunt",
+     "mins": 8,
+     "do": "Ask your child to find in 3 minutes: something round like a circle (a plate), something with 4 corners (a window), something with 3 sides (a triangle of a samosa or a set-square). Ask 'How do you know it has 4 corners?' Good answer: 'I counted them.' If stuck, point to a roti and a book and ask 'Which is round?'"
+    },
+    {
+     "kind": "do",
+     "title": "Flat or solid?",
+     "mins": 12,
+     "do": "Put out 8 household objects: a ball, a box of matches, a steel tumbler, a plate, a book, a tin, a coin, a dice. Ask 'Which are flat shapes? Which are solid?' Say 'A flat shape has no thickness (we draw it); a solid shape takes up space (we can hold it).' Ask 'Is a coin flat?' Good answer: 'It is a thin solid, and its top is a circle.' Sort them into two groups on paper."
+    },
+    {
+     "kind": "read",
+     "title": "Peek at the unit's pages",
+     "mins": 10,
+     "do": "Open the book to the pages of this unit (pages 24 to 33; follow the book's pages) and look through them together. Name the shapes you can see. Ask 'Which shape names do you already know?' Make a list of those your child can name. Do not do the activities yet."
+    },
+    {
+     "kind": "review",
+     "title": "Today in one line",
+     "mins": 10,
+     "do": "Ask 'What is the difference between a flat shape and a solid shape?' and 'Name one of each in the kitchen.' Draw the shapes they named."
+    }
+   ],
+   "need": [
+    "8 household objects (ball, matchbox, steel tumbler, plate, book, tin, coin, dice)",
+    "paper and pencil",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "2D shapes (core activity 7.1)",
+   "goal": "Name 2D shapes and count their sides and corners.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Straight or curved?",
+     "mins": 5,
+     "do": "Draw a triangle, a circle and a square. Ask 'Which have straight sides? Which has a curved line?' Say 'A circle has no corners.'"
+    },
+    {
+     "kind": "do",
+     "title": "Sides and corners",
+     "mins": 15,
+     "do": "Draw a triangle, a square, a rectangle, a pentagon, a hexagon and an octagon (or use paper cut-outs). For each, count the sides and corners and write them in a table. Ask 'What do you notice?' (Sides and corners are always the same number.) Ask 'Is a square a kind of rectangle?' Good answer: 'Yes, it has 4 corners that are square and its opposite sides are equal, but all sides are also equal.' Say if your child is unsure: 'This is a way mathematicians have agreed to use the words.'"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 7.1 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 7.1 2D shapes'. Read what the page asks for. Your child names the shapes, counts sides and corners, and sorts them. Ask 'How do you know it is a hexagon?' (6 sides.) If stuck, count the corners with a finger."
+    },
+    {
+     "kind": "review",
+     "title": "Teach it back",
+     "mins": 8,
+     "do": "Ask your child to draw a shape with 5 sides and say its name (a pentagon). Then 'Draw one with 4 sides that is not a square.' (a rectangle, or a four-sided shape with unequal sides.)"
+    }
+   ],
+   "need": [
+    "paper and ruler",
+    "shapes cut out of paper",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "3D shapes (core activity 7.2)",
+   "goal": "Name 3D shapes and count their faces, edges and corners.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Name the solid",
+     "mins": 5,
+     "do": "Hold up the ball, the tin, the matchbox and the dice. Ask your child to name each (sphere, cylinder, cuboid, cube). Ask 'Which one rolls?' (Sphere and cylinder.)"
+    },
+    {
+     "kind": "do",
+     "title": "Faces, edges and corners",
+     "mins": 15,
+     "do": "Take a dice (cube). Ask 'How many flat faces?' (6.) 'How many edges (where two faces meet)?' (12.) 'How many corners, which we call vertices?' (8.) Write them in a table. Do the same for a matchbox (cuboid: 6, 12, 8). Ask 'What is the same between the cube and the cuboid?' Count for a tin (cylinder: 2 flat faces, 1 curved face, no vertices) and a ball (1 curved face)."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the honeycomb",
+     "mins": 8,
+     "do": "Do Activity a2. Look at a picture of a honeycomb (or a real piece from a shop). Ask 'How many sides does each cell have at the opening?' (6.) Say 'The cells are six-sided prisms. Scientists still discuss whether the bees shape them like this or whether the wax settles into this shape.' Ask 'Why might six sides be good?' (They fit with no gaps.)",
+     "ref": "a2"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 7.2 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 7.2 3D shapes'. Your child names each shape and counts faces, edges and vertices. Ask 'How do you know you did not count one twice?' If stuck, mark each with a small sticker as you count."
+    }
+   ],
+   "need": [
+    "a dice, a ball, a tin, a matchbox",
+    "small stickers",
+    "a picture of a honeycomb (optional)",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Nets of 3D shapes (core activity 7.3)",
+   "goal": "See that a solid can be unfolded into a flat pattern called a net.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Predict",
+     "mins": 5,
+     "do": "Show an empty cereal box or biscuit box. Ask 'If we cut along the edges and open it up flat, what shapes will we see?' Listen for rectangles. Write the guess."
+    },
+    {
+     "kind": "exp",
+     "title": "Unfold a box",
+     "mins": 15,
+     "do": "Do Experiment e1. Cut the box along some of the edges so it lies flat. Draw round it on paper. Count the faces (6) and name their shapes. Ask 'Which faces are the same size?' (Opposite faces.) Then fold it back up.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Core activity 7.3 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 7.3 Nets of 3D shapes'. Read the instruction aloud. Your child decides which nets would fold into a cube, cuboid or other solid. Ask 'How can you check without cutting?' Good answer: 'Imagine folding or cut and fold paper.' Mention that there are 11 different nets of a cube, if your child likes a challenge: ask them to try to find three."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1: shapes and nets",
+     "mins": 8,
+     "do": "Give your child worksheet ws1 (core). Read each question aloud. Let them use the solids on the table to check. Ask them to explain one answer aloud.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "an empty cereal or biscuit box",
+    "scissors (adult cuts)",
+    "paper and pencil",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Symmetry (core activity 8.1)",
+   "goal": "Find lines of symmetry by folding and by mirror.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Butterfly fold",
+     "mins": 5,
+     "do": "Fold a piece of paper, put a blob of paint or ink on one half, fold again and open. Ask 'What do you see?' (Two matching halves.) Say 'The fold is a line of symmetry.'"
+    },
+    {
+     "kind": "exp",
+     "title": "The mirror test",
+     "mins": 15,
+     "do": "Do Experiment e2. Take shapes cut from paper: a square, a rectangle, a triangle, a circle, a heart. Fold each so that the halves match exactly and count the ways. Check with a small mirror stood on the fold line. Ask 'How many lines of symmetry does a square have?' (4.) 'A circle?' (As many as you like, infinitely many.) 'A rectangle that is not a square?' (2.)",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 8.1 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 8.1 Symmetry'. Read what the page asks for. Your child finds the lines of symmetry in shapes and letters, or completes the other half. Ask 'How do you know it is symmetrical?' If stuck, use the mirror."
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: butterflies",
+     "mins": 8,
+     "do": "Do Activity a2 part two. Look at a picture of a butterfly or moth. Ask 'Where is the line of symmetry?' (Down the middle of the body.) Ask 'Are the two wings exactly the same?' Say 'Close but not perfectly. Real things are nearly symmetrical.'",
+     "ref": "a2"
+    }
+   ],
+   "need": [
+    "paper cut-outs of shapes",
+    "a small mirror",
+    "paint or ink",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Symmetry in kolam",
+   "goal": "See symmetry in the kolam and meet a mathematician who studied it.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Letters with symmetry",
+     "mins": 5,
+     "do": "Write the capital letters A, B, H, M, T, X, F. Ask 'Which have a line of symmetry down the middle?' (A, H, M, T, X; B has one across the middle but not down; F has none.)"
+    },
+    {
+     "kind": "act",
+     "title": "Draw a kolam",
+     "mins": 15,
+     "do": "Do Activity a1. On squared paper, draw a dot grid of 5 rows by 5 dots (or 3 by 3 if short of time). Draw a looping line around the dots, keeping both sides the same. Check by folding along the middle. Ask 'How many lines of symmetry does your kolam have?'",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Gift Siromoney and the kolam",
+     "mins": 10,
+     "do": "Do Voice v1. Tell your child that an Indian mathematician and his wife studied kolams as maths. Ask 'Why do you think a mathematician would care about a kolam?' Say 'The kolam has rules, like the rules of a game.'",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2: symmetry",
+     "mins": 10,
+     "do": "Give your child worksheet ws2 (stretch). Read each question aloud and let them use a mirror and paper to check. Ask them to explain two answers aloud.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "squared paper",
+    "a small mirror",
+    "pencil",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Maze routes (core activity 8.2)",
+   "goal": "Describe a route with directions and follow one.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Give directions",
+     "mins": 5,
+     "do": "Ask your child to tell you how to get from the front door to the kitchen using 'forward', 'turn left' and 'turn right'. Follow the directions exactly. Laugh at any mistakes and then fix them."
+    },
+    {
+     "kind": "act",
+     "title": "A floor maze",
+     "mins": 15,
+     "do": "Do Activity a3. Mark a small maze on the floor with string, chalk or tape. Your child gives you a route in steps: 'forward 3, turn right, forward 2, turn left, forward 1.' Walk it. Swap roles. Ask 'What happens if we say right when we mean left?' (We end up somewhere else.)",
+     "ref": "a3"
+    },
+    {
+     "kind": "read",
+     "title": "Core activity 8.2 in the book",
+     "mins": 12,
+     "do": "Turn to 'Core activity 8.2 Maze routes'. Read the instructions aloud. Your child traces the route with a finger and says the turns: left, right, forward. If stuck, turn the book so they face the way the route goes."
+    },
+    {
+     "kind": "review",
+     "title": "Today in one line",
+     "mins": 8,
+     "do": "Ask 'Why do left and right need to be said from the walker's point of view?' Good answer: 'Because left for me can be right for someone facing me.'"
+    }
+   ],
+   "need": [
+    "string, chalk or tape",
+    "Textbook pages 24 to 33"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Review and check",
+   "goal": "Review 2D shapes, 3D shapes, nets, symmetry and routes, and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick round",
+     "mins": 10,
+     "do": "Ask: 'How many sides has a hexagon?' (6.) 'How many faces has a cube?' (6.) 'What is a net?' (A flat pattern that folds into a solid.) 'How many lines of symmetry has a square?' (4.) Praise explanations."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3: puzzles",
+     "mins": 15,
+     "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer. Wrong answers: ask 'How could we check?' and use real solids or a mirror.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
+    },
+    {
+     "kind": "talk",
+     "title": "Teach it back",
+     "mins": 5,
+     "do": "Ask your child to choose a solid, name it and tell you its faces, edges and vertices. Then show how to unfold it into a net."
+    }
+   ],
+   "need": [
+    "a cube and a box",
+    "paper and pencil"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Shapes and nets",
+   "day": 4,
+   "sections": [
+    [
+     "A. 2D shapes",
+     [
+      {
+       "t": "mcq",
+       "p": "How many sides does a hexagon have?",
+       "opts": [
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which shape has no corners?",
+       "opts": [
+        "Square",
+        "Triangle",
+        "Circle",
+        "Rectangle"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A pentagon has ____ corners.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the shape to its number of sides.",
+       "pairs": [
+        [
+         "triangle",
+         "3"
+        ],
+        [
+         "rectangle",
+         "4"
+        ],
+        [
+         "pentagon",
+         "5"
+        ],
+        [
+         "octagon",
+         "8"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. 3D shapes and nets",
+     [
+      {
+       "t": "fill",
+       "p": "A cube has ____ faces.",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A cube has ____ vertices (corners).",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which solid has 2 flat faces and 1 curved face?",
+       "opts": [
+        "Sphere",
+        "Cylinder",
+        "Cube",
+        "Cone"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A net is:",
+       "opts": [
+        "A solid shape",
+        "A flat pattern that folds into a solid",
+        "A line of symmetry",
+        "A kind of corner"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "Which shapes will you see in the net of a cuboid? Why are some the same?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Symmetry",
+   "day": 6,
+   "sections": [
+    [
+     "A. Lines of symmetry",
+     [
+      {
+       "t": "fill",
+       "p": "A square has ____ lines of symmetry.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A rectangle that is not a square has ____ lines of symmetry.",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which letter has a line of symmetry down the middle?",
+       "opts": [
+        "F",
+        "H",
+        "G",
+        "R"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A circle has:",
+       "opts": [
+        "1 line of symmetry",
+        "4",
+        "8",
+        "as many as you like"
+       ],
+       "a": 3
+      }
+     ]
+    ],
+    [
+     "B. Real life",
+     [
+      {
+       "t": "match",
+       "p": "Match the thing to what it has.",
+       "pairs": [
+        [
+         "Butterfly",
+         "a line of symmetry down the middle (nearly)"
+        ],
+        [
+         "Kolam with equal halves",
+         "a line of symmetry"
+        ],
+        [
+         "The letter H",
+         "two lines of symmetry"
+        ],
+        [
+         "Starfish",
+         "5 matching arms"
+        ]
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort the letters: has a line of symmetry down the middle, or not.",
+       "items": [
+        "A",
+        "B",
+        "F",
+        "H",
+        "M",
+        "P"
+       ],
+       "cats": [
+        "Has one",
+        "Does not"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Draw half a shape with a fold line and ask a friend to complete it. How do you know their picture is correct?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Why is a mirror a good tool for finding a line of symmetry?",
+       "lines": 2
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles about shapes",
+   "day": 8,
+   "sections": [
+    [
+     "A. Counting",
+     [
+      {
+       "t": "fill",
+       "p": "A square pyramid has ____ faces (4 triangles and a square base).",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A triangular prism has ____ faces.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A cube has ____ edges.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "How many different nets does a cube have (not counting turned or flipped copies)?",
+       "opts": [
+        "6",
+        "8",
+        "11",
+        "12"
+       ],
+       "a": 2
+      }
+     ]
+    ],
+    [
+     "B. Think and route",
+     [
+      {
+       "t": "mcq",
+       "p": "You face north and turn right. You now face:",
+       "opts": [
+        "North",
+        "South",
+        "East",
+        "West"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "You walk forward 2, turn right, forward 2, turn right, forward 2, turn right, forward 2. What shape did you walk?",
+       "opts": [
+        "A triangle",
+        "A square",
+        "A line",
+        "A circle"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "A friend says a net of a cube could be six squares in a row. Explain why that will not fold into a cube.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Why do bees' honeycomb cells have 6 sides and not 5? What would happen with 5-sided cells?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Unfold a box",
+   "day": 4,
+   "question": "What flat shapes make up a box?",
+   "need": [
+    "an empty cereal or biscuit box",
+    "scissors (adult cuts)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Look at the box and say how many faces it has.",
+    "An adult cuts along some of the edges so that the box opens out flat.",
+    "Lay the flat box on paper and draw round it.",
+    "Name each shape and count the faces. Fold it back up."
+   ],
+   "predict": "Ask 'What shapes will you see?' and write the guess.",
+   "observe": "Six rectangles, with matching pairs. The shapes fit together as a net.",
+   "why": "A solid is made of faces that join at edges. A net shows all the faces laid flat. The same cuboid can have more than one net.",
+   "safety": "An adult uses the scissors.",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "The mirror test",
+   "day": 5,
+   "question": "Which shapes have lines of symmetry, and how many?",
+   "need": [
+    "paper cut-outs: square, rectangle, triangle, circle, heart",
+    "a small mirror",
+    "pencil"
+   ],
+   "steps": [
+    "Fold the paper square so the two halves match exactly. Draw the fold. Find every fold that works.",
+    "Stand a mirror on a fold line and see if one half and its reflection make the whole shape.",
+    "Count the lines for each shape and write them in a table.",
+    "Try the circle, rectangle, triangle (equal sides) and heart."
+   ],
+   "predict": "Ask 'How many lines will the square have?' and write the guess.",
+   "observe": "Square 4, rectangle 2, equal-sided triangle 3, circle as many as you like, heart 1.",
+   "why": "A line of symmetry splits a shape into two halves that match exactly when folded. The mirror shows that the reflection of one half is the other half.",
+   "safety": "",
+   "time": "15 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: kolam symmetry",
+   "day": 6,
+   "mins": 15,
+   "need": [
+    "squared paper",
+    "pencil",
+    "a small mirror"
+   ],
+   "steps": [
+    "Draw a 5 by 5 grid of dots.",
+    "Draw a looping line around the dots so that the left side is a mirror of the right side.",
+    "Fold along the middle to check.",
+    "Try a kolam with two lines of symmetry (up and across)."
+   ],
+   "outcome": "A kolam drawn by your child with the lines of symmetry marked."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: honeycomb and butterfly",
+   "day": 3,
+   "mins": 8,
+   "need": [
+    "a picture or real piece of honeycomb (optional)",
+    "a picture of a butterfly"
+   ],
+   "steps": [
+    "Look at the honeycomb. Count the sides of one cell.",
+    "Say that the cells are six-sided and fit together with no gaps.",
+    "Look at the butterfly and find the line of symmetry.",
+    "Ask 'Are the wings exactly the same?'"
+   ],
+   "outcome": "Two real examples of shape and symmetry in other beings, said honestly: scientists still discuss how bees get six-sided cells, and real wings are only nearly symmetrical."
+  },
+  {
+   "id": "a3",
+   "title": "A floor maze",
+   "day": 7,
+   "mins": 15,
+   "need": [
+    "string, chalk or tape",
+    "a helper"
+   ],
+   "steps": [
+    "Mark a small maze on the floor.",
+    "Child gives a route: forward, left, right, with numbers of steps.",
+    "The helper walks it exactly.",
+    "Swap roles. Then write one route on paper with arrows."
+   ],
+   "outcome": "A route written as steps and tested by walking it."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Gift Siromoney (1932 to 1988) and Rani Siromoney, India",
+   "idea": "Gift Siromoney taught at Madras Christian College in Chennai. With his wife Rani Siromoney and their students, he studied kolam patterns using ideas from computer science and showed that many kolams can be described by rules, like a short set of instructions that draws the whole pattern.",
+   "then": "Many people saw kolam as a household art, not maths, and the idea of writing rules for it was new.",
+   "now": "Their work is now part of the study of patterns and shapes made by rules. Many people draw kolams every morning, and few know the maths in them.",
+   "status": "accepted",
+   "ask": "If a kolam can be drawn by following rules, are the women who draw them every morning also doing maths?",
+   "day": 6
+  }
+ ],
+ "check": [
+  {
+   "q": "How many faces, edges and vertices does a cube have?",
+   "a": "6 faces, 12 edges, 8 vertices."
+  },
+  {
+   "q": "What is a net?",
+   "a": "A flat pattern that folds up into a solid."
+  },
+  {
+   "q": "How many sides does a hexagon have?",
+   "a": "6."
+  },
+  {
+   "q": "How many lines of symmetry does a square have?",
+   "a": "4."
+  },
+  {
+   "q": "How can you check a line of symmetry?",
+   "a": "Fold along it or stand a mirror on it. The two halves should match."
+  },
+  {
+   "q": "You face a wall and turn right. Is the wall now on your left or right?",
+   "a": "On your left."
+  },
+  {
+   "q": "Why do we use left and right from the walker's point of view?",
+   "a": "Because left for one person can be right for another facing them."
+  }
+ ]
+}

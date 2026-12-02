@@ -1,0 +1,808 @@
+{
+  "key": "cambridge|math|3|6",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 6,
+  "title": "Unit 2C: Venn diagrams, Tallying, Pictograms and bar charts",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2C core activities 20.1 to 20.3 (pages 80-87). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child sorts things by a rule, draws Venn diagrams with an overlap, tallies real things in groups of five, and shows them in a pictogram and a bar chart. They run a survey of their own and ask 'who did we not ask?' The big ideas: a rule is a choice, one thing can fit two rules, and a chart shows only the people and things that were counted.",
+  "goals": [
+    "By the end your child can sort things into a Venn diagram with two rings, including the overlap and the outside.",
+    "By the end your child can tally in groups of five and count a tally.",
+    "By the end your child can read and make a pictogram with a key where one symbol stands for more than one.",
+    "By the end your child can read and draw a bar chart with a title, labels and a scale.",
+    "By the end your child can answer 'how many more' and 'how many altogether' from a chart.",
+    "By the end your child can say who might be missing from a survey."
+  ],
+  "words": [
+    [
+      "Venn diagram",
+      "a diagram of rings that overlap, to sort things by rules"
+    ],
+    [
+      "overlap",
+      "the place where two rings meet; things there fit both rules"
+    ],
+    [
+      "tally",
+      "marks used to count, in groups of five"
+    ],
+    [
+      "pictogram",
+      "a chart that uses pictures to show how many"
+    ],
+    [
+      "key",
+      "the note that says how many each symbol stands for"
+    ],
+    [
+      "bar chart",
+      "a chart with bars whose length shows how many"
+    ],
+    [
+      "scale",
+      "the numbers up the side of a bar chart"
+    ],
+    [
+      "survey",
+      "asking many people the same question and recording the answers"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "title": "Sorting with a rule",
+      "goal": "Sort things by a rule your child chooses, and notice that a rule is a choice.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Sort the shoe rack",
+          "mins": 8,
+          "do": "Gather 10 to 12 pairs or single items from the house (chappals, spoons, steel cups, clothes pegs). Ask your child to put them in two groups using any rule. Then ask 'What is your rule? Could someone else sort them a different way?' Good answers: by colour, by size, by whether they are for feet. Re-sort the same things with a new rule. Say 'A rule is a choice. The things stay the same; we choose how to see them.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Does it fit the rule?",
+          "mins": 10,
+          "do": "Say a rule such as 'has four legs'. Name things one by one (a chair, a cow, a snake, a table, a crow) and let your child say yes or no. Ask 'Which things fit and which do not?' Then try 'lives in water'. Ask 'Is there anything that fits both rules?' (A frog lives in water and has four legs; a turtle too.) Listen for the idea that one thing can fit two rules."
+        },
+        {
+          "kind": "do",
+          "title": "Two rules, one hoop",
+          "mins": 14,
+          "do": "Do Activity a1, part 1. Lay two loops of string on the floor as two rules, apart from each other: 'has a tail' and 'is a pet'. Place picture cards or toys in the loops. Ask what to do with a dog (it has a tail AND is a pet) and with a pencil (neither). Do not push the loops together yet; just notice that some things do not fit either loop. Say 'Tomorrow the loops will overlap.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Draw it",
+          "mins": 8,
+          "do": "Ask your child to draw two rules of their own on paper as two separate rings, and write three things in each ring. Check: does every thing really fit its ring's rule? Ask 'Is there anything you could not place?'"
+        }
+      ],
+      "need": [
+        "string or rope, two loops",
+        "10 to 12 household objects",
+        "paper and pencil",
+        "picture cards or small toys (a dog, a cat, a pencil, a ball, a hen, a toy car)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Venn diagrams: the overlap",
+      "goal": "Meet the Venn diagram (core activity 20.1) and find what goes in the middle.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 20.1 Venn diagrams (start of the unit, book pages 80 onward)",
+          "mins": 12,
+          "do": "Open the book at the start of the unit, at 'Core activity 20.1 Venn diagrams'. Follow the book's pages for this activity together. Point to the two overlapping rings and ask 'What is the rule for each ring? What goes in the middle? What goes outside both rings but still inside the box?' Good answers: the middle holds things that fit both rules; outside holds things that fit neither. If the book's example is unclear, use the hoops from yesterday."
+        },
+        {
+          "kind": "do",
+          "title": "Overlapping hoops",
+          "mins": 12,
+          "do": "Do Activity a1, part 2. Push the two string loops so that they overlap. Use rules 'has wheels' and 'has a motor' with cards: scooter, bicycle, bullock cart, kite, auto-rickshaw. Ask your child to place each card, saying why. Good: scooter and auto in the overlap; bicycle and bullock cart in the wheels ring only; kite outside. Ask 'Can a boat with a motor go in the middle? Why not?' (It has no wheels.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "John Venn and the circles",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the ask-question. Say that Venn did not invent the idea of drawing circles to show groups, but he made a clear system that we still use.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Our own Venn",
+          "mins": 8,
+          "do": "Draw a Venn diagram on paper with the rules 'likes idli' and 'likes dosa'. Ask your family, a few neighbours or video-call a friend and put each person's name in the right place. Ask 'Who is in the middle? Is anyone outside both?' Count each region."
+        }
+      ],
+      "need": [
+        "hoops or two long strings",
+        "cards or toys (scooter, bicycle, bullock cart, kite, auto-rickshaw)",
+        "paper and pencil",
+        "book (core activity 20.1)"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Tallying: marks in fives",
+      "goal": "Understand why we tally in groups of five (core activity 20.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the beans",
+          "mins": 6,
+          "do": "Put 23 dried beans on a plate. Ask your child to count them, then ask 'How could you count faster next time, without losing your place?' Listen for: put them in groups. Say 'Today we count marks in groups, and use a small drawing: the tally.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Loose marks or groups?",
+          "mins": 14,
+          "do": "Do Experiment e1. Ask your child to predict which is quicker to count: 37 loose dashes or 37 marks in groups of five. Let them time both. It tests the idea behind the tally.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 20.2 Tallying",
+          "mins": 12,
+          "do": "Open the book at 'Core activity 20.2 Tallying' and follow the book's pages. Look at how a group of five is drawn: four straight lines with one line across them. Ask your child to write tallies for 3, 5, 8, 12 on a slate or paper. Ask 'How many groups of five in 12? How many are left?' (2 groups and 2 more.) Practise counting in fives aloud: 5, 10, 15, 20."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: sorting and tallies",
+          "mins": 8,
+          "do": "Start Worksheet 1 (core), sections A and B. Read each item aloud. Section B has tally marks; let your child touch each group while skip-counting by fives. Finish the rest tomorrow.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "23 dried beans and a plate",
+        "a clock or timer",
+        "paper and pencil",
+        "book (core activity 20.2)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Tally a real count",
+      "goal": "Collect real data by tallying: the courtyard count.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "What shall we count?",
+          "mins": 6,
+          "do": "Ask your child 'What could we count at our gate or window in ten minutes: vehicles, crows, people, cats, rickshaws?' Agree one thing together. Ask 'How will we make sure we count each one only once?' Good: one person counts, one tallies; or decide to count only things that pass the lamp-post."
+        },
+        {
+          "kind": "act",
+          "title": "Courtyard count (maths in life, everyone does maths)",
+          "mins": 20,
+          "do": "Do Activity a2. Sit at a window, gate or in the courtyard for 10 minutes with a paper in three columns (for example crows, sparrows, other birds, or cycles, scooters, cars). Tally each one you see. Afterwards count the tallies, saying the fives. Ask 'Which had most? Which fewest? What would change if we counted at 6 in the morning?' Mention that scientists tally birds in the same way; many people in India join bird counts every year.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: finish",
+          "mins": 14,
+          "do": "Finish Worksheet 1 (core). Check the tally answers by counting in fives. If your child makes a mistake, ask them to draw the tally again and count slowly.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "paper, pencil and clipboard",
+        "a window, gate or courtyard",
+        "a watch or phone timer"
+      ],
+      "prep": [
+        {
+          "task": "Choose a spot with a good view for the courtyard count",
+          "when": "morning"
+        }
+      ],
+      "n": 4
+    },
+    {
+      "title": "Pictograms",
+      "goal": "Use a picture to stand for a number, and read a key (core activity 20.3, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "One picture for each",
+          "mins": 6,
+          "do": "Ask your child to draw a pictogram of your family's chappals: one small drawing for each pair by the door. Ask 'What does one drawing stand for?' (one pair)."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 20.3 Pictograms and bar charts: pictograms",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 20.3 Pictograms and bar charts' and follow the book's pages, reading the pictogram part. Find the key: the box that says what each symbol stands for. Ask 'If one picture stands for 2 and a row has 4 pictures, how many?' (8). Then 'What would half a picture mean?' (1, if the key is 2.) Count in twos along the rows."
+        },
+        {
+          "kind": "do",
+          "title": "Make a pictogram from the courtyard count",
+          "mins": 14,
+          "do": "Use the courtyard count. Draw a pictogram with one symbol for 2 birds (or vehicles). Ask 'What do we do with an odd number such as 7?' (3 whole symbols and half a symbol.) Colour the symbols. Write a title and the key."
+        },
+        {
+          "kind": "talk",
+          "title": "Who chooses the key?",
+          "mins": 6,
+          "do": "Draw the same data with a key where 1 symbol is 1, then 1 symbol is 5. Ask 'Same data. Which picture is easier to draw? Which could mislead someone who does not read the key?' Say 'A chart is made by a person who chose the key. Always read the key.'"
+        }
+      ],
+      "need": [
+        "the courtyard count tallies",
+        "coloured pencils",
+        "squared or plain paper",
+        "book (core activity 20.3)"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Bar charts",
+      "goal": "Make and read a bar chart with a labelled scale (core activity 20.3, part 2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Bar charts in the book",
+          "mins": 12,
+          "do": "Return to 'Core activity 20.3' and follow the book's pages on bar charts. Point out the parts: a title, a label for each bar, a scale up the side, bars of the same width. Ask 'What does the scale go up in: ones, twos, fives?' Ask 'What does a bar that stops halfway between 4 and 6 show?' (5)"
+        },
+        {
+          "kind": "do",
+          "title": "Turn tallies into a bar chart",
+          "mins": 14,
+          "do": "Use the courtyard count again on squared paper. Draw the scale up the side (ones or twos). Draw one bar for each kind, the same width, with equal gaps. Label the bars and give a title. Ask your child to say what the chart shows in a full sentence."
+        },
+        {
+          "kind": "act",
+          "title": "Chart our own survey",
+          "mins": 8,
+          "do": "Do Activity a3, step 1 to 2: your child chooses a question to ask five to ten people (favourite fruit, favourite game). Write the choices and record each answer with a tally.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: pictograms and bar charts",
+          "mins": 6,
+          "do": "Start Worksheet 2 (stretch). Read the first items aloud. The rest comes tomorrow.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "coloured pencils and ruler",
+        "the courtyard count tallies",
+        "book (core activity 20.3)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Asking questions of charts",
+      "goal": "Read information from tallies, pictograms and bar charts and ask 'how many more?' questions.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Questions from the chart",
+          "mins": 14,
+          "do": "Take the bar chart of the survey (activity a3). Ask: 'Which got most? Which least? How many more chose mango than guava? How many people did we ask altogether?' Let your child find each answer on the chart and say how. For 'altogether', they add the bars. Ask 'Can you see a question the chart cannot answer? (Why they chose it.)'"
+        },
+        {
+          "kind": "act",
+          "title": "Finish the chart for our survey",
+          "mins": 10,
+          "do": "Do Activity a3, steps 3 to 5: finish the bar chart and the pictogram of the survey. Compare them. Ask 'Which one is easier to read at a glance? Which one shows the exact number better?' Both views are fine.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: finish",
+          "mins": 8,
+          "do": "Finish Worksheet 2 (stretch). Check that your child reads each key and scale before answering.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles",
+          "mins": 8,
+          "do": "Start Worksheet 3 (challenge): the Venn puzzle in section A. Draw the two rings and write numbers in each region. If stuck, start with the overlap number and work outwards.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "the survey data and charts",
+        "squared paper",
+        "coloured pencils"
+      ],
+      "n": 7
+    },
+    {
+      "title": "Who is missing? Review and check",
+      "goal": "Review sorting, Venn, tallies and charts, ask 'who is missing from the data?', and check.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Who did we not ask?",
+          "mins": 8,
+          "do": "Look at the survey. Ask 'Who did we not ask? Would the answer change if we asked grandparents, or children in another town?' Say 'A chart tells the truth about the people counted, not about everyone.' This is how real surveys work, and who is left out is something to ask of every chart."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: finish",
+          "mins": 12,
+          "do": "Finish Worksheet 3 (challenge), the chart section B and the written items. Check the Venn answers: people in both rings are counted once.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you, as if you were a younger child, how to make a tally chart and read a bar chart. Listen for the groups of five, the key, the scale and the title."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. Let your child answer in words or by drawing. Note which ideas need a little more practice and revisit them over the next days."
+        }
+      ],
+      "need": [
+        "worksheets 1 to 3",
+        "check questions"
+      ],
+      "n": 8
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Sorting, Venn and tallies",
+      "day": 4,
+      "sections": [
+        [
+          "A. Venn diagrams",
+          [
+            {
+              "t": "mcq",
+              "p": "A Venn diagram has the rings 'has wheels' and 'has a motor'. Where does a motorbike go?",
+              "opts": [
+                "Only in 'has wheels'",
+                "Only in 'has a motor'",
+                "In the overlap",
+                "Outside both rings"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Where does a bicycle go?",
+              "opts": [
+                "Only in 'has wheels'",
+                "Only in 'has a motor'",
+                "In the overlap",
+                "Outside both rings"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort each thing into the right place.",
+              "items": [
+                "scooter",
+                "bicycle",
+                "bullock cart",
+                "kite",
+                "auto-rickshaw",
+                "boat with a sail"
+              ],
+              "cats": [
+                "Wheels only",
+                "Wheels and a motor",
+                "Neither"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The place where two rings overlap holds things that fit ____ rules.",
+              "a": [
+                "both",
+                "two",
+                "2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tally",
+          [
+            {
+              "t": "fill",
+              "p": "A group of five in a tally is four lines and one line ____ them.",
+              "a": [
+                "across",
+                "over"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each tally to its number.",
+              "pairs": [
+                [
+                  "卌 |",
+                  "6"
+                ],
+                [
+                  "卌 卌",
+                  "10"
+                ],
+                [
+                  "卌 卌 |||",
+                  "13"
+                ],
+                [
+                  "||||",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tally has 3 groups of five and 2 more lines. The total is ____.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we tally in groups of five?",
+              "opts": [
+                "So we can count in fives and not lose our place",
+                "So the tally looks longer",
+                "Because five is the only number that works",
+                "No reason"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "In the word MALAYALAM the letter A is there ____ times.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Tally the letters of MALAYALAM.",
+              "cols": [
+                "Letter",
+                "Tally",
+                "Total"
+              ],
+              "rows": 4,
+              "prefill": [
+                "A",
+                "M",
+                "L",
+                "Y"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Pictograms and bar charts",
+      "day": 6,
+      "sections": [
+        [
+          "A. Pictograms",
+          [
+            {
+              "t": "fill",
+              "p": "In a pictogram each star stands for 2 children. A row has 5 stars. How many children?",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Each symbol stands for 10. A row has 3 whole symbols and half a symbol. How many?",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A row shows 14 children and each symbol stands for 2. How many symbols?",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does a pictogram need a key?",
+              "opts": [
+                "It says how many each symbol stands for",
+                "It makes it look nice",
+                "It locks the chart",
+                "It shows the title"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Bar chart: favourite fruit (mango 9, banana 6, guava 3, papaya 5)",
+          [
+            {
+              "t": "mcq",
+              "p": "Which bar is the tallest?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Guava",
+                "Papaya"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many more children chose mango than guava?",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children were asked altogether?",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bar for twice as many as guava would reach ____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bar stops halfway between 4 and 6 on a scale going up in ones. It shows ____.",
+              "opts": [
+                "4",
+                "5",
+                "6",
+                "10"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why must every bar be the same width, with the same gaps?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Venn and chart puzzles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Venn puzzle: 20 children, 12 like dosa, 9 like idli, 5 like both",
+          [
+            {
+              "t": "fill",
+              "p": "How many like dosa only?",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many like idli only?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many like neither?",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many like at least one of the two?",
+              "opts": [
+                "16",
+                "21",
+                "12",
+                "20"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Tally puzzle: red 卌 ||, blue 卌 卌, green |||",
+          [
+            {
+              "t": "fill",
+              "p": "How many tallies altogether?",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more blue than green?",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is the statement always true?",
+              "items": [
+                "The tallest bar is the biggest number",
+                "One symbol always stands for 1",
+                "A tally group has five",
+                "The outside of a Venn diagram holds things that fit neither rule"
+              ],
+              "cats": [
+                "Always true",
+                "Not always true"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "We surveyed ten friends and made a chart called 'The favourite game of children in India'. What is wrong with the title? Who is missing?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Can the same data look very different on two charts? Explain with an example about the key or scale.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "Loose marks or groups?",
+      "day": 3,
+      "question": "Is it quicker to count marks in groups of five than loose marks?",
+      "need": [
+        "a pencil and two sheets of paper",
+        "a clock with a second hand or a timer"
+      ],
+      "steps": [
+        "On sheet 1 draw 37 short upright marks in a long scattered row. Ask your child to count them while you time.",
+        "On sheet 2 draw 37 marks as a tally: seven groups of five and 2 more. Time counting again.",
+        "Write both times. Try again with a different number, 43, to see if it holds."
+      ],
+      "predict": "Ask 'Which will be quicker?' and why.",
+      "observe": "Time taken and number of mistakes for each. Whether your child lost their place.",
+      "why": "Groups of five let us count in fives (5, 10, 15 ...) and see each group at a glance, so we make fewer mistakes. The number five is a choice, partly because of our hand; people also grouped marks in tens or twelves.",
+      "safety": "",
+      "time": "15 minutes",
+      "id": "e1"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Hoops and overlap",
+      "day": 1,
+      "mins": 20,
+      "need": [
+        "string",
+        "small objects or cards"
+      ],
+      "steps": [
+        "Two loops apart: sort cards by two rules.",
+        "Overlap them: place each card, saying why.",
+        "Choose two new rules of your own, such as 'is red' and 'is round', and sort again; draw what you built."
+      ],
+      "outcome": "A floor Venn diagram and an understanding of overlap.",
+      "id": "a1"
+    },
+    {
+      "title": "Courtyard count",
+      "day": 4,
+      "mins": 20,
+      "need": [
+        "paper",
+        "pencil",
+        "a window or courtyard"
+      ],
+      "steps": [
+        "Draw three columns and a title.",
+        "Sit for ten minutes and tally what passes.",
+        "Count the tallies in fives and write each total.",
+        "Say one fact the count shows. Say what it cannot show. Crows are often among the birds counted; in experiments in Germany trained carrion crows learned to caw one, two, three or four times to match a number. Ask your child 'Do crows tally? Who is doing the maths here?'"
+      ],
+      "outcome": "A tally of real things, with a total for each kind.",
+      "id": "a2"
+    },
+    {
+      "title": "Our survey chart",
+      "day": 6,
+      "mins": 25,
+      "need": [
+        "squared paper",
+        "coloured pencils",
+        "ruler"
+      ],
+      "steps": [
+        "Choose a question and the answer choices.",
+        "Ask five to ten people and tally their answers.",
+        "Draw a bar chart with a title and scale.",
+        "Draw a pictogram of the same data with a key.",
+        "Compare the two and say which is easier to read."
+      ],
+      "outcome": "A bar chart and a pictogram from a real survey.",
+      "id": "a3"
+    }
+  ],
+  "voices": [
+    {
+      "who": "John Venn (1834–1923), England",
+      "idea": "Venn was an English logician and a lecturer at Cambridge. In 1880 he published a clear way of drawing groups as overlapping circles, to show what several rules have in common. Earlier thinkers, such as the Swiss mathematician Leonhard Euler in the 1700s, had used circles for groups too, but Venn's overlapping circles with every region marked became the standard.",
+      "then": "Other logicians used them and many teachers took them up, and the diagrams were first called 'Venn diagrams' some decades after his paper.",
+      "now": "Venn diagrams are used today in maths, computer search and everyday sorting. The history is clear that Venn did not invent drawing groups as circles; he built on earlier work.",
+      "status": "accepted",
+      "ask": "Why do you think the rings overlap rather than sit apart? What would a ring with nothing in the overlap tell us?",
+      "day": 2,
+      "id": "v1"
+    }
+  ],
+  "check": [
+    {
+      "q": "What does the middle of a Venn diagram hold?",
+      "a": "Things that fit both rules."
+    },
+    {
+      "q": "What is outside both rings but inside the box?",
+      "a": "Things that fit neither rule."
+    },
+    {
+      "q": "How many is 卌 卌 |||?",
+      "a": "13."
+    },
+    {
+      "q": "Why do we tally in fives?",
+      "a": "We can count in fives and not lose our place."
+    },
+    {
+      "q": "What does a pictogram key tell you?",
+      "a": "How many things each symbol stands for."
+    },
+    {
+      "q": "What must a bar chart have?",
+      "a": "A title, labelled bars of equal width, and a scale."
+    },
+    {
+      "q": "A pictogram uses 1 symbol for 5. A row has 4 symbols. How many?",
+      "a": "20."
+    },
+    {
+      "q": "Name a group of people our survey might have missed.",
+      "a": "Anyone we did not ask, such as grandparents or people in other towns."
+    }
+  ]
+}

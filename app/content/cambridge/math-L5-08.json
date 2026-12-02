@@ -1,0 +1,855 @@
+{
+ "key": "cambridge|math|5|8",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 8,
+ "title": "Probability",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 8 'Probability' (pages 88-100)",
+ "summary": "Your child puts events on a likelihood scale from impossible to certain, decides when outcomes are equally likely, and tests ideas with real experiments: coins, two dice and bags. They then use a simulation to stand in for something real, such as kittens, weather or seeds, and see that results from a few tries are rough and get closer to the true chances with many tries. The big ideas: chance can be counted, and a result is not a promise.",
+ "goals": [
+  "By the end your child can place events on a likelihood scale from impossible to certain.",
+  "By the end your child can say when outcomes are equally likely and give the chance of an outcome from a bag or spinner.",
+  "By the end your child can list the outcomes of two coins and say that a game can be unfair.",
+  "By the end your child can run a simple experiment with a coin or two dice and show the results in a table and bar chart.",
+  "By the end your child can say what a simulation is and decide if a coin, dice or spinner is a good one.",
+  "By the end your child can say that short runs of results vary but longer runs come closer to the true chances."
+ ],
+ "words": [
+  [
+   "outcome",
+   "one possible result of an event"
+  ],
+  [
+   "certain",
+   "it will definitely happen"
+  ],
+  [
+   "impossible",
+   "it cannot happen"
+  ],
+  [
+   "unlikely",
+   "less chance than even, but could happen"
+  ],
+  [
+   "likely",
+   "more chance than even"
+  ],
+  [
+   "even chance",
+   "as likely to happen as not, like heads on a coin"
+  ],
+  [
+   "equally likely",
+   "outcomes that have the same chance"
+  ],
+  [
+   "likelihood scale",
+   "a line from impossible to certain used to show chance"
+  ],
+  [
+   "simulation",
+   "using something we can play with to copy a real situation"
+  ],
+  [
+   "experiment",
+   "a test we carry out and record"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Chance in your own day",
+   "goal": "Open Unit 8 with chances from your own life, and find out what your child already knows with the Getting started questions on page 88.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Will it rain today?",
+     "mins": 8,
+     "do": "Ask your child 'Will it rain this afternoon? How sure are you? Not sure, quite sure, certain?' Listen for words like 'maybe', 'probably', 'definitely not'. Write them on paper in a column from 'definitely not' to 'definitely'. Say 'Today we are going to put a name and a number on how sure we are. People chose these words so that we can talk about chance together.'"
+    },
+    {
+     "kind": "do",
+     "title": "Getting started question 1 (page 88)",
+     "mins": 10,
+     "do": "Do question 1 on page 88: six t-shirts hang on a line and you pick one without looking. Statements a to e use words like certain, no chance, even chance and poor chance. Ask your child to say true or false for each and to count the shirts of each kind first. If stuck, ask 'How many shirts are there? How many have flowers? Is that half?' An even chance means as likely as not, like a coin."
+    },
+    {
+     "kind": "do",
+     "title": "Getting started question 2: fifty coin flips (page 88)",
+     "mins": 15,
+     "do": "Question 2 gives the results of 50 computer coin flips, written h and t. Make a tally table with Heads and Tails, tally each result in groups of five, and total them. Ask 'Do you think heads and tails will be exactly 25 each?' Then count. Note the result. Say 'Real coins do not always give an exact half. We will find out why that is not a problem.'"
+    },
+    {
+     "kind": "talk",
+     "title": "The toss before a cricket match",
+     "mins": 12,
+     "do": "Ask 'Why do captains toss a coin before a cricket match?' Listen for 'it is fair, nobody can choose'. Ask 'Is it really fair? What if the coin was bent?' Say 'A fair coin has two equally likely sides. That is the heart of this unit.' Let your child toss a coin ten times and tally."
+    }
+   ],
+   "need": [
+    "a coin",
+    "paper and pencil",
+    "the book, page 88"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Risk, weather and likelihood words",
+   "goal": "Meet the words impossible, unlikely, even chance, likely and certain and use a weather forecast to decide when to do something (pages 89 and 90).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Risk signs and the astronomer (pages 89 and 90)",
+     "mins": 12,
+     "do": "Read pages 89 and 90 aloud. The book shows warning signs and an astronomer using a weather forecast with percentages of cloud and rain. Ask 'How can a sign tell you how likely something is?' and 'When is the best time to watch the stars, according to the forecast?' (when the chance of rain is smallest and the sky is clear; read the times from the page). Point at the words on the page: certain, impossible, outcome, equally likely."
+    },
+    {
+     "kind": "talk",
+     "title": "Words on a line",
+     "mins": 10,
+     "do": "Draw a long line on paper and write along it: impossible, unlikely, even chance, likely, certain. Read out these and let your child place them with a finger: 'the sun rising tomorrow' (certain), 'a dosa growing legs and walking off' (impossible), 'a coin landing on heads' (even chance), 'getting a 6 on a dice' (unlikely). Ask for one more of each. Say 'This is called a likelihood scale. The words are our own agreement, so we can all mean the same thing.'"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: a monsoon picnic (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1. You and your child plan a picnic or a play outside using a real weather forecast for your town. See the activity for steps.",
+     "ref": "a1"
+    },
+    {
+     "kind": "do",
+     "title": "Draw the scale",
+     "mins": 8,
+     "do": "Ask your child to draw their own likelihood scale and place five events from today on it, such as 'we will eat rice for lunch', 'it will snow here' (only in cold places), 'there will be a power cut'. Ask them to explain where each goes and why."
+    }
+   ],
+   "need": [
+    "paper",
+    "pencil",
+    "a weather forecast on a phone, paper or radio",
+    "the book, pages 89 and 90"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The likelihood scale",
+   "goal": "Use worked example 1 and Exercise 8.1 questions 1 and 2 to place events on a likelihood scale (pages 90 to 92).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Dice talk",
+     "mins": 6,
+     "do": "Show a dice. Ask 'How many possible outcomes (results) when you roll it?' (6). 'How many ways to roll a 5?' (1). Say 'One out of six: a small chance.' Write 1 out of 6 beside the word unlikely."
+    },
+    {
+     "kind": "read",
+     "title": "Worked example 1 (pages 90 and 91)",
+     "mins": 8,
+     "do": "Read worked example 1: draw arrows on the likelihood scale for rolling a 5 on a 6-sided dice (unlikely) and flipping heads on a coin (even chance). Ask 'Why is a coin even chance?' Good answer: two equally likely outcomes and one is heads. Draw the scale and arrows yourself on paper."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 8.1 questions 1 and 2 (pages 91 and 92)",
+     "mins": 15,
+     "do": "Question 1: draw arrows on the scale for rolling a 3, a coin landing tails, and it raining today; then write three statements of your own. Question 2: a spinner with numbers; mark the likelihood of scoring an odd number, an even number, less than 5, and more than 6. Read the numbers from the picture on page 92 and count: for each event, how many of the sections match out of the total? If the sections are all equal, then 'half the sections' means even chance. After the exercise, read the book's 'think about' box on page 91: did you choose events that are easy to place?"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws1: core",
+     "mins": 16,
+     "do": "Give your child worksheet ws1 on likelihood words and equal chances. Let them work alone. Then check together and ask them to say how they know an event is an even chance. Note any section to revisit.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "a dice",
+    "the book, pages 90 to 92",
+    "worksheet ws1"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Bags, tiles and two coins",
+   "goal": "Use bags of objects to compare chances, then test whether a game with two coins is fair (pages 92 and 93).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The bag game",
+     "mins": 8,
+     "do": "Put 3 red beans, 1 white bean and 1 black bean in a bag. Ask 'If I take one without looking, which colour is most likely? Is any colour impossible? Which two are equally likely?' (red most likely; white and black equally likely; green impossible). Say the sentence 'It is equally likely that I take white or black.'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 8.1 questions 3 to 5 (page 92)",
+     "mins": 12,
+     "do": "Question 3: which two shapes in a bag are equally likely to be taken. Question 4: Sofia's bag of letter tiles; fill in the sentences about the number of tiles, how many are the letter E, how likely E is, which letters are equally likely and which is most likely. She puts each tile back after taking it, so the chances stay the same each time. Question 5: your child writes two of their own sentences about chance. Look for words like 'likely', 'equally likely', 'unlikely'."
+    },
+    {
+     "kind": "exp",
+     "title": "Two coins, Sarah and Lou (page 93)",
+     "mins": 20,
+     "do": "Do experiment e1, the page 93 problem. First ask your child to predict who wins more often: Sarah (both coins heads) or Lou (one head and one tail). Flip two coins 50 times and tally. After the results ask 'Do you still think they are equally likely?' Then list all four ways two coins can land (HH, HT, TH, TT): Lou has two of the four ways, Sarah only one.",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "Language of chance",
+     "mins": 5,
+     "do": "Ask your child to read aloud their sentences about the game using words such as 'likely', 'equally likely', 'unlikely'. Say 'A game can look fair and not be fair; this is why we test, and then ask why.'"
+    }
+   ],
+   "need": [
+    "2 coins",
+    "3 red beans, 1 white, 1 black",
+    "a bag or cloth",
+    "the book, pages 92 and 93"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Simulations",
+   "goal": "Learn that a simulation uses something we can play with, like a coin, to stand for something real (pages 94 and 95).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Pretend play",
+     "mins": 7,
+     "do": "Ask 'If we want to know how many boys and girls will be in a family of 4 kittens, but we cannot wait for kittens, what could we do?' Listen for 'flip a coin'. Say 'This is called a simulation: using a coin or a dice or a computer to copy a real situation.'"
+    },
+    {
+     "kind": "read",
+     "title": "Simulation and worked example 2 (pages 94 and 95)",
+     "mins": 12,
+     "do": "Read pages 94 and 95. The book says simulations are used by computers that follow data from past events thousands of times, such as predicting if a goal is likely from different positions on a football pitch. Then read worked example 2: Marcus uses a coin to simulate male and female kittens. Ask 'Is a coin a good simulation? Why?' Good answer: the chance of male and female is nearly equal, and a coin has two equally likely outcomes. Say plainly that real kittens are not exactly half and half, but near enough to use a coin."
+    },
+    {
+     "kind": "act",
+     "title": "Simulate a family of four kittens",
+     "mins": 12,
+     "do": "Your child flips a coin 4 times for each of 10 pretend litters: heads is a male kitten and tails a female. Record each litter. Ask 'How many litters had exactly 2 males and 2 females?' Often fewer than half of them; say that this does not mean the coin is faulty."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws2: stretch",
+     "mins": 8,
+     "do": "Give your child worksheet ws2, which asks which tools give a fair simulation and checks Rachel's spreadsheet. Let them start on their own and finish next time if they need.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "watch",
+     "title": "The problem of the points (Voice v1)",
+     "mins": 6,
+     "do": "Read Voice v1 about Pascal and Fermat. Ask the question at the end.",
+     "ref": "v1"
+    }
+   ],
+   "need": [
+    "a coin",
+    "paper",
+    "worksheet ws2",
+    "the book, pages 94 and 95"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Two dice and the difference",
+   "goal": "Collect real data from rolling two dice and see that some outcomes are more likely than others (page 96).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Predict first",
+     "mins": 8,
+     "do": "Read Exercise 8.2 question 1 on page 96. Ask 'If you roll two dice and subtract the smaller number from the larger, what answers can you get?' (0, 1, 2, 3, 4, 5). Ask 'Do you think each answer is equally likely?' Write down the guess and a reason before rolling."
+    },
+    {
+     "kind": "exp",
+     "title": "Roll two dice thirty times (experiment e2)",
+     "mins": 22,
+     "do": "Do experiment e2. Make the table on page 96 with columns for the difference, tally and frequency. Roll 2 dice 30 times and record each difference. Then draw a bar chart. Ask 'Do your results suggest all differences are equally likely?' (usually no). Ask 'What could you do to check?' (roll many more times, or list every pair of numbers).",
+     "ref": "e2"
+    },
+    {
+     "kind": "talk",
+     "title": "Why is 0 common and 5 rare?",
+     "mins": 10,
+     "do": "Draw a 6 by 6 grid of all pairs of numbers. Colour pairs with difference 0 (the diagonal, 6 pairs) and difference 5 (1 and 6, 6 and 1, only 2 pairs). Ask 'Which is more likely? How many chances out of 36?' Show that difference 1 has 10 pairs, so it is the most likely. Say that the grid gives the exact chances, and the experiment only gives estimates."
+    },
+    {
+     "kind": "review",
+     "title": "What do more rolls do?",
+     "mins": 5,
+     "do": "Ask 'If we rolled 3000 times, would the bar chart look more even or less even?' Say that with more rolls the chart gets closer to the grid's chances."
+    }
+   ],
+   "need": [
+    "2 dice",
+    "squared paper",
+    "pencil",
+    "the book, page 96"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "What is in the bag? and spreadsheet mistakes",
+   "goal": "Use results to guess what is hidden, and spot why a computer simulation is not fair (page 97).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Mystery bag",
+     "mins": 10,
+     "do": "Without your child looking, put 5 objects in a bag (for example 2 beans, 2 coins and 1 button). Ask your child to draw one, look, put it back and record, 8 times. Ask 'What do you think is in the bag?' Say that a guess from results can be wrong, and that more draws make a better guess."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 8.2 questions 2 and 3 (page 97)",
+     "mins": 17,
+     "do": "Question 2: Arun draws a shape 8 times from a bag of five shapes. Decide true or false: there was at least one sphere (true if a sphere was seen), there was definitely not a triangular prism (false: it might be there and just not drawn), there might be more than one cube. Then your child sketches five shapes they think are in the bag and says why, and what would improve their prediction (take more draws). Question 3: Rachel's spreadsheet makes random numbers 1 to 3, odd for heads and even for tails. Count with your child: 17 evens and 33 odds in the list; the numbers 1 and 3 are odd and only 2 is even, so heads is twice as likely as tails, which is wrong for a coin. A better way: random numbers 1 or 2 only."
+    },
+    {
+     "kind": "act",
+     "title": "Seeds that do not grow (Activity a2)",
+     "mins": 13,
+     "do": "Do Activity a2. See the activity for the steps. It is about how living things live with chance.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Everyone lives with chance",
+     "mins": 5,
+     "do": "Ask 'A mango tree makes hundreds of fruits. Why does it not make just one?' Good answers: not every seed will grow. Say that trees do not count, but they live with chance, and many seeds is one way."
+    }
+   ],
+   "need": [
+    "a bag",
+    "5 small objects",
+    "2 coins",
+    "the book, page 97"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Weather, random numbers and the long run",
+   "goal": "Simulate a week of weather and see what 100 random numbers do (pages 98 and 99).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Exercise 8.2 question 4: simulating the weather (page 98)",
+     "mins": 15,
+     "do": "The forecast says an even chance of rain for the next 7 days. Sofia uses a dice: 1, 2, 3 for a rainy day and 4, 5, 6 for a dry one. Your child rolls 7 times and fills in a table of days. Count rainy and dry days. Then repeat once more. Ask 'Did you get exactly half rainy both times? Why not?' Then ask the book's question: what else could simulate an even chance? (a coin, a card colour, an odd or even number)."
+    },
+    {
+     "kind": "think",
+     "title": "Random numbers 1 to 20 (page 99)",
+     "mins": 15,
+     "do": "Do the 'Think like a mathematician' task on page 99, with or without a computer. Without one: write numbers 1 to 20 on slips, draw one, note it and put it back, 100 times; or use a spreadsheet or phone random number tool if you have one. Count how many 1s, how many numbers greater than 10 and how many less than 6. Then do another 100 and compare. Zara says all numbers will appear the same number of times; explain that chance does not give exact equal numbers, but the more numbers we make, the closer the shares come to equal. Expected: about 5 of each number in 100."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet ws3: challenge",
+     "mins": 8,
+     "do": "Give worksheet ws3, with the two-coin game and the seed simulation. Let your child work without help. Then discuss the writing items.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "watch",
+     "title": "How many trials? (Voice v2)",
+     "mins": 7,
+     "do": "Read Voice v2 about Jacob Bernoulli and talk about the question.",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "a dice",
+    "20 slips of paper",
+    "a bowl",
+    "the book, pages 98 and 99",
+    "worksheet ws3"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Do Check your progress on pages 99 and 100 and teach the unit back.",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Check your progress (pages 99 and 100)",
+     "mins": 20,
+     "do": "Do Check your progress. Question 1: draw a likelihood scale and place arrows for taking a strawberry, an orange or a banana sweet from the pile in the picture; count the sweets of each kind first. Question 2: compare the likelihood of a lemon and a lime sweet using words such as more likely, equally likely. Question 3: Marcus knows 1 seed in 4 does not grow and uses a 4-part spinner; count how many seeds he has, how many grow and how many do not, then say in words that the chance a seed grows is likely (3 out of 4). If a question is hard, go back to day 3."
+    },
+    {
+     "kind": "act",
+     "title": "Make your own game of chance",
+     "mins": 10,
+     "do": "Ask your child to design a simple game using a coin or a dice, with rules so that one player is more likely to win than the other, and a way to test it. Play it 20 times and tally. Ask if the game turned out fair."
+    },
+    {
+     "kind": "check",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Your child teaches you what the five words on the likelihood scale mean, how a coin can simulate rain or kittens, and why more tries give a better picture. Then ask the check questions in the pack aloud and note any to revisit."
+    }
+   ],
+   "need": [
+    "a coin",
+    "a dice",
+    "the book, pages 99 and 100"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Words of chance",
+   "day": 3,
+   "sections": [
+    [
+     "A. The likelihood scale",
+     [
+      {
+       "t": "mcq",
+       "p": "Rolling a 7 on a normal 6-sided dice is:",
+       "opts": [
+        "impossible",
+        "unlikely",
+        "even chance",
+        "certain"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A fair coin landing on heads is:",
+       "opts": [
+        "impossible",
+        "unlikely",
+        "even chance",
+        "certain"
+       ],
+       "a": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Rolling a number less than 7 on a 6-sided dice is:",
+       "opts": [
+        "impossible",
+        "unlikely",
+        "likely",
+        "certain"
+       ],
+       "a": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each event with the best word.",
+       "pairs": [
+        [
+         "Rolling a 6 on a dice",
+         "unlikely"
+        ],
+        [
+         "Rolling a number from 1 to 6",
+         "certain"
+        ],
+        [
+         "Rolling a 0",
+         "impossible"
+        ],
+        [
+         "A fair coin landing tails",
+         "even chance"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Bags and outcomes",
+     [
+      {
+       "t": "fill",
+       "p": "A bag holds 5 red, 3 blue and 2 green tiles. There are ____ tiles altogether.",
+       "a": [
+        "10"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "From that bag, which colour are you most likely to take?",
+       "opts": [
+        "red",
+        "blue",
+        "green",
+        "all equally likely"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each event into 'even chance' or 'less than even chance' for one roll of a 6-sided dice or one flip of a coin.",
+       "items": [
+        "Heads on a coin",
+        "6 on a dice",
+        "An even number on a dice",
+        "A number over 4 on a dice",
+        "Tails on a coin",
+        "An odd number on a dice"
+       ],
+       "cats": [
+        "Even chance",
+        "Less than even chance"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Write two sentences of your own about the tiles in the bag, using words from the likelihood scale.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Simulations and mistakes",
+   "day": 5,
+   "sections": [
+    [
+     "A. Good simulations",
+     [
+      {
+       "t": "mcq",
+       "p": "Which is a fair way to simulate an even chance of rain on one day?",
+       "opts": [
+        "Roll a dice: 1 means rain, 2 to 6 dry",
+        "Flip a coin: heads rain, tails dry",
+        "Pick a number from 1 to 10: only 1 is rain",
+        "Pick a number from 1 to 3: 1 is rain"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A seed has a 1 in 4 chance of not growing. Which is a good simulation?",
+       "opts": [
+        "a coin",
+        "a spinner with 4 equal parts, 1 part marked 'does not grow'",
+        "a dice where 1 to 3 do not grow",
+        "a spinner with 3 equal parts"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Two dice differences",
+     [
+      {
+       "t": "fill",
+       "p": "Rolling two dice and taking the difference: the smallest difference is ____ and the largest is ____.",
+       "a": [
+        "0",
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ pairs of numbers out of 36 that give a difference of 5 (1 and 6, 6 and 1).",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "There are ____ pairs out of 36 that give a difference of 0 (both dice the same).",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Are all the differences equally likely?",
+       "opts": [
+        "Yes",
+        "No, 0 can happen more ways than 5",
+        "No, 5 is the most likely",
+        "Cannot say"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "C. Rachel's list",
+     [
+      {
+       "t": "fill",
+       "p": "Rachel's list of 50 numbers (1 to 3) has 17 even numbers and ____ odd numbers.",
+       "a": [
+        "33"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Why is her simulation not a good model of a coin?",
+       "opts": [
+        "There are more even numbers",
+        "Two of the three numbers are odd, so heads is twice as likely as tails",
+        "Computers cannot flip coins",
+        "The numbers are too small"
+       ],
+       "a": 1
+      },
+      {
+       "t": "write",
+       "p": "How could Rachel fix her spreadsheet? Explain in two sentences.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "The two-coin game and the long run",
+   "day": 8,
+   "sections": [
+    [
+     "A. Sarah and Lou",
+     [
+      {
+       "t": "fill",
+       "p": "There are ____ equally likely ways two coins can land (HH, HT, TH, TT).",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Sarah scores when both are heads. Number of ways: ____",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Lou scores when one is a head and one a tail. Number of ways: ____",
+       "a": [
+        "2"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Over a very large number of games, who will score more often?",
+       "opts": [
+        "Sarah",
+        "Lou",
+        "Both exactly the same",
+        "Nobody"
+       ],
+       "a": 1
+      }
+     ]
+    ],
+    [
+     "B. Seeds and weather",
+     [
+      {
+       "t": "mcq",
+       "p": "A spinner is 3 green parts (grow) and 1 red (does not grow), all parts equal. The chance a seed grows is:",
+       "opts": [
+        "unlikely",
+        "even chance",
+        "likely",
+        "certain"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "Marcus has 16 seeds and 1 in 4 do not grow. About ____ seeds will not grow.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "The forecast says an even chance of rain for 7 days. Does that mean exactly 3.5 rainy days? Explain what it does mean.",
+       "lines": 4
+      }
+     ]
+    ],
+    [
+     "C. Random numbers",
+     [
+      {
+       "t": "fill",
+       "p": "A computer makes 100 random numbers from 1 to 20. About ____ times would we expect each number to appear?",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Zara says every number from 1 to 20 will appear the same number of times in 100 tries. Is she right? Explain what you would expect.",
+       "lines": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a game of chance of your own with a coin or dice that is not fair, and say which player is more likely to win."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Two coins: Sarah or Lou?",
+   "day": 4,
+   "question": "Are Sarah and Lou equally likely to win the game with two coins?",
+   "need": [
+    "2 coins",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Make a table with two rows: Sarah's score and Lou's score, with a tally column and a total column.",
+    "Flip both coins together, 50 times.",
+    "If both land heads, tally for Sarah. If one is heads and one tails, tally for Lou. If both are tails, nobody scores.",
+    "Count each total.",
+    "List all four ways the coins can land and compare with your results."
+   ],
+   "predict": "Ask your child before flipping: 'Will Sarah and Lou win about the same number of times?' and write the guess and the reason.",
+   "observe": "Lou usually scores about twice as often as Sarah, for example about 25 points to about 12. Exact totals will vary.",
+   "why": "Two coins can land in four equally likely ways: heads-heads, heads-tails, tails-heads and tails-tails. Sarah wins on one of these and Lou on two, so Lou's chance is 2 in 4 (even chance) and Sarah's is 1 in 4. Results from 50 flips are close to this but not exactly.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Two dice: the difference",
+   "day": 6,
+   "question": "When we roll two dice and find the difference between the numbers, are all the differences equally likely?",
+   "need": [
+    "2 dice",
+    "paper and pencil",
+    "squared paper"
+   ],
+   "steps": [
+    "Write the possible differences 0 to 5 in the first column of a table.",
+    "Roll the dice 30 times; each time subtract the smaller number from the larger.",
+    "Tally each difference and total each row.",
+    "Draw a bar chart with the difference along the bottom and the frequency up the side.",
+    "Draw the 6 by 6 grid of all pairs and count the pairs for each difference to compare."
+   ],
+   "predict": "Ask your child to say which difference they think will come most often and which least often, with a reason.",
+   "observe": "In 36 pairs: difference 0 has 6, difference 1 has 10, 2 has 8, 3 has 6, 4 has 4 and 5 has 2. In 30 rolls your bars will be close to this shape but not exact.",
+   "why": "Differences are not equally likely because some differences can be made by more pairs of dice numbers. 1 is the most likely and 5 the least. With only 30 rolls results are rough; more rolls give a picture closer to the exact counts.",
+   "safety": "",
+   "time": "25 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: a monsoon picnic",
+   "day": 2,
+   "mins": 15,
+   "need": [
+    "a weather forecast",
+    "paper",
+    "pencil"
+   ],
+   "steps": [
+    "Look at the forecast for the next three days for your town, with the chance of rain in percent if it is given.",
+    "Make a likelihood scale and place each day's chance of rain.",
+    "Choose the day that is the best for a picnic or a game outside and give a reason.",
+    "Decide a back-up plan for a rainy day.",
+    "Next week, check how the forecast did."
+   ],
+   "outcome": "A real decision made with chance, and a first look at how forecasts use percentages."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone lives with chance: seeds that do not grow",
+   "day": 7,
+   "mins": 13,
+   "need": [
+    "a coin",
+    "16 dried beans or seeds in a bowl",
+    "paper"
+   ],
+   "steps": [
+    "Say: of 4 seeds, 1 does not grow. Use two coin flips for each seed: two heads means the seed does not grow, anything else means it grows.",
+    "Do this for 16 seeds and tally.",
+    "Count how many seeds 'grew'.",
+    "Repeat and compare the two counts.",
+    "Talk: why does a tree make many seeds?"
+   ],
+   "outcome": "A simulation of seeds, results close to 12 growing and 4 not growing but not exact, and an honest idea: plants live with chance, but we are the ones counting."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Blaise Pascal (1623 to 1662) and Pierre de Fermat (about 1607 to 1665), France",
+   "idea": "In 1654 the two exchanged letters about how to divide the stake fairly in a game that stopped before the end (the 'problem of the points'), a question put to Pascal by a gambler, the Chevalier de Mere. Their way of listing all the equally likely outcomes is the start of probability as a part of mathematics.",
+   "then": "Gamblers had long known roughly which bets were better. Earlier, Gerolamo Cardano (1501 to 1576) had written about games of chance, but his book was published only in 1663. The new idea was to count outcomes and use the counts to decide.",
+   "now": "Probability is used in medicine, weather forecasts and insurance. Questions about what 'chance' really means, a count of equal outcomes or how often something happens, are still discussed by philosophers.",
+   "status": "accepted",
+   "ask": "Pascal and Fermat counted the equally likely ways. When you listed HH, HT, TH and TT for two coins, what were you counting? Is it always fair to say outcomes are equally likely?",
+   "day": 5
+  },
+  {
+   "id": "v2",
+   "who": "Jacob Bernoulli (1655 to 1705), Switzerland",
+   "idea": "Bernoulli proved that if you repeat an experiment many times, the share of times an outcome happens gets closer to its true chance. His book Ars Conjectandi (The Art of Conjecturing) was published after he died, in 1713.",
+   "then": "He worked on it for about twenty years and called it his 'golden theorem'. People used it later to justify using large samples.",
+   "now": "It is now called the law of large numbers. It does not say that short runs even out, or that after a run of heads, tails is due; each fair flip is a fresh chance.",
+   "status": "accepted",
+   "ask": "Zara thinks 100 random numbers should have every number the same number of times. What would Bernoulli say about 100 numbers? About 100000?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "Name the five words on the likelihood scale from least to most likely.",
+   "a": "Impossible, unlikely, even chance, likely, certain."
+  },
+  {
+   "q": "Why is flipping heads an even chance?",
+   "a": "A fair coin has two equally likely outcomes and heads is one of them."
+  },
+  {
+   "q": "A bag has 4 red, 4 blue and 2 green counters. Which colours are equally likely to be taken?",
+   "a": "Red and blue. Green is less likely."
+  },
+  {
+   "q": "What is a simulation?",
+   "a": "Using something we can play with, like a coin, dice or a computer, to copy a real situation."
+  },
+  {
+   "q": "Is a coin a good simulation for the sex of a kitten?",
+   "a": "Yes, nearly. Male and female are nearly equally likely, and a coin has two equally likely outcomes. It is an approximation."
+  },
+  {
+   "q": "Sarah scores for two heads, Lou for one head and one tail. Who wins more, and why?",
+   "a": "Lou: of the four equally likely results HH, HT, TH and TT, two are his and one is Sarah's."
+  },
+  {
+   "q": "When you roll two dice and take the difference, is 5 as likely as 1? Why?",
+   "a": "No. Only 2 of 36 pairs give 5 and 10 of 36 give 1."
+  },
+  {
+   "q": "If we make 100 random numbers from 1 to 20, will each appear exactly 5 times?",
+   "a": "Probably not. About 5 each is expected, and with more numbers the shares get closer to equal."
+  }
+ ]
+}

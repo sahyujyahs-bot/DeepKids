@@ -1,0 +1,880 @@
+{
+ "key": "cambridge|math|5|15",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 15,
+ "title": "Multiplying and dividing fractions and decimals",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 15 'Multiplying and dividing fractions and decimals' (pages 166-174)",
+ "summary": "Your child multiplies a unit fraction by a whole number as repeated addition, divides a unit fraction by a whole number by cutting the pieces smaller, and finds that multiplying by 1/n is the same as dividing by n. They then multiply a number with one decimal place by a whole number, using steps on a number line and the method of writing the decimal as a whole number divided by 10. The big ideas: the same amount can be written as a fraction or a decimal, and multiplying does not always make a number bigger.",
+ "goals": [
+  "By the end your child can multiply a unit fraction by a whole number and draw it as a bar or number line.",
+  "By the end your child can divide a unit fraction by a whole number and say why the pieces get smaller.",
+  "By the end your child can explain that multiplying by 1/n gives the same result as dividing by n.",
+  "By the end your child can multiply a number with one decimal place by a whole number, estimating first.",
+  "By the end your child can spot and correct a common mistake, such as multiplying the denominator.",
+  "By the end your child can say that multiplying by a number less than 1 gives a smaller answer."
+ ],
+ "words": [
+  [
+   "unit fraction",
+   "a fraction with 1 on top, such as 1/5"
+  ],
+  [
+   "numerator",
+   "the top number of a fraction: how many pieces we have"
+  ],
+  [
+   "denominator",
+   "the bottom number of a fraction: how many equal pieces make the whole"
+  ],
+  [
+   "repeated addition",
+   "adding the same number again and again, which is multiplying"
+  ],
+  [
+   "bar model",
+   "a drawn bar split into equal parts to show a fraction"
+  ],
+  [
+   "decimal",
+   "a number with a decimal point, such as 12.9"
+  ],
+  [
+   "decimal place",
+   "a digit after the decimal point; 12.9 has one"
+  ],
+  [
+   "estimate",
+   "a close guess, made before working out the answer"
+  ],
+  [
+   "product",
+   "the answer to a multiplication"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Sharing a dosa",
+   "goal": "Open the unit with sharing food, and recall the fractions and decimals you need.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "One dosa, then half of one",
+     "mins": 8,
+     "do": "Hold up a paper 'dosa' (a circle cut from paper). Ask 'If two of us share it equally, how much each?' (1/2). Fold one half again: 'If I share this half between two people, how much of the whole dosa is that?' Let your child fold and shade it. Listen for '1/4'. Say 'We just divided a fraction by a whole number, and today we start doing that on purpose.'"
+    },
+    {
+     "kind": "read",
+     "title": "Getting started (page 166)",
+     "mins": 15,
+     "do": "Work through page 166 with your child, talking rather than writing. Question 1: write fractions equal to 1/2 using the fraction wall (2/4, 3/6, 4/8). Question 2: the missing fraction in 4/9 + 2/9 + ? = 8/9 is 2/9. Question 3: Leroy splits 18 into 9 times 2 and then 9 times 2 times 5 is 9 times 10 = 90. Question 4: 3.4 times 10 is 34, and 68 times 7 is 476. Question 5: 58 divided by 10 is 5.8, and 12.7 is 127 divided by 10. Ask 'What happens to the digits when you multiply by 10?' (they move one place to the left). If stuck, write the digits on a place-value chart."
+    },
+    {
+     "kind": "talk",
+     "title": "Fractions and decimals in daily life (page 167)",
+     "mins": 12,
+     "do": "Look at the pictures on page 167: a recipe with fractions of a cup and a shop bill with decimals. Ask the page's question: 'When do we multiply or divide fractions and decimals?' Good answers: 'when we double a recipe', 'when we buy 3 of something', 'when we share a cake'. Ask your child to think of one from your home today (the milk bill, a measure of rice, the autorickshaw fare). Note that the book prices are in dollars; we will use rupees."
+    },
+    {
+     "kind": "do",
+     "title": "Make a fraction wall",
+     "mins": 10,
+     "do": "Cut paper strips of equal length and fold them into halves, thirds, quarters, sixths and eighths, like the wall on page 166. Colour and label them 1/2, 1/3, 1/4, 1/6, 1/8. Keep the wall for the next days. Ask 'Which pieces fit exactly on top of other pieces?' (2 sixths fit on 1 third.)"
+    }
+   ],
+   "need": [
+    "Textbook pages 166-167",
+    "paper circles, paper strips, scissors",
+    "colour pencils, ruler"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A unit fraction times a whole number",
+   "goal": "Multiply a unit fraction by a whole number as repeated addition.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Repeated addition",
+     "mins": 5,
+     "do": "Ask 'What is 1/2 + 1/2 + 1/2?' on a fraction wall. Listen for '3/2' or '1 and a half'. Then ask for 1/4 + 1/4 + 1/4 + 1/4 (1 whole). Say 'A unit fraction has 1 on top. Adding it again and again is multiplying.'"
+    },
+    {
+     "kind": "read",
+     "title": "Pages 168: the pictures and Worked example 1",
+     "mins": 15,
+     "do": "Read page 168 aloud. The pictures show 1/2 × 2 = 1, 1/3 × 3 = 1 and 1/4 × 4 = 1. Then Worked example 1: 1/5 × 4 is shown as a bar model (four fifths shaded) and as hops on a number line, and the answer is 4/5. Ask your child to say it as 'four jumps of one fifth'. Ask 'Is 4/5 bigger or smaller than 1?' (smaller). Say the numerator (top number) is multiplied by the whole number and the denominator (bottom number) stays: 'the size of each piece does not change, only how many pieces we have'."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 15.1, questions 1 and 2 (page 169)",
+     "mins": 15,
+     "do": "Question 1 asks for 1/4 × 3 with a diagram and question 2 for 1/5 × 6. Let your child choose a bar model or a number line. The answers are 3/4 and 6/5, which is 1 and 1/5. For 6/5, ask 'Is that more than one whole? How do you know?' If stuck, draw a bar of 5 boxes and then another bar next to it."
+    },
+    {
+     "kind": "think",
+     "title": "Question 3: three methods",
+     "mins": 10,
+     "do": "Question 3 shows 1/6 × 4 worked three ways by Amy (repeated addition), Kiki (a bar model) and Magda (a number line). Ask which your child prefers and why, and whether they all give 4/6. Say 'There is no best method, just the one that makes sense to you. A good mathematician can use all three.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 168-169",
+    "fraction wall",
+    "paper, pencil"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Mistakes and recipes",
+   "goal": "Spot a common mistake in multiplying a unit fraction, and use it in a recipe.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Recall",
+     "mins": 7,
+     "do": "Ask quick questions on the fraction wall: '1/3 × 2? 1/6 × 3? 1/8 × 4?' (2/3, 3/6 = 1/2, 4/8 = 1/2). Ask 'Which answers can be written simply?'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 15.1, questions 4 and 5 (page 170)",
+     "mins": 15,
+     "do": "Question 4 asks for 1/3 × 4 with a diagram (4/3, which is 1 and 1/3). Question 5 shows Arun writing 1/5 × 5 = 5/25. Ask 'What did Arun do wrong?' Good answer: 'he multiplied the bottom number too'. Ask 'What is the right answer and how do you know?' (5/5 which is 1: five fifths make a whole.) If stuck, show 5 fifth-pieces of the wall."
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the recipe (Activity a1)",
+     "mins": 15,
+     "do": "Do Activity a1: change a family recipe for different numbers of people, using unit fractions of a cup. Cook it if you can. Ask your child to say each calculation aloud before measuring.",
+     "ref": "a1"
+    },
+    {
+     "kind": "talk",
+     "title": "Five fifths make one",
+     "mins": 8,
+     "do": "Ask your child: 'Why does 1/5 × 5 equal 1?' Listen for 'five pieces of a fifth make the whole'. Then ask for a rule: 'a unit fraction times its own denominator is 1.' Test the rule with 1/7 × 7 and 1/10 × 10. Say that this idea is the root of division: 1/5 is the number which, taken 5 times, makes 1."
+    }
+   ],
+   "need": [
+    "Textbook page 170",
+    "a cup measure",
+    "recipe ingredients (optional)",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "A unit fraction divided by a whole number",
+   "goal": "Divide a unit fraction into equal parts, and see what happens to the size of the pieces.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Half a chapati for four",
+     "mins": 7,
+     "do": "Say 'There is half a chapati left and four people want to share it equally. How much of the whole chapati does each get?' Let your child draw a circle, shade half, and cut the half into four. Listen for '1/8'. Ask 'How many of those pieces make the whole chapati?' (8)."
+    },
+    {
+     "kind": "exp",
+     "title": "Fold the paper strip (Experiment e2)",
+     "mins": 18,
+     "do": "Do Experiment e2. Fold paper strips to show 1/2 ÷ 2, 1/3 ÷ 2 and 1/4 ÷ 3, and find each answer by counting how many pieces make the whole strip. Ask your child to predict the answer before each fold.",
+     "ref": "e2"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 15.1, question 6 and question 7 (page 170)",
+     "mins": 5,
+     "do": "Question 6 asks for diagrams to show 1/5 ÷ 2, 1/6 ÷ 3 and 1/4 ÷ 5. The answers are 1/10, 1/18 and 1/20. Question 7: Zara has 1/3 of a bottle of juice and shares it between 2 glasses. Each has 1/6 of the bottle."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 15,
+     "do": "Give your child Worksheet 1. Say they may draw a bar for any item. When they finish, ask them to explain the item about the chapati.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook page 170",
+    "paper strips",
+    "pencil, ruler"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Think like a mathematician: a pattern, and a sleeping elephant",
+   "goal": "Find the pattern that links multiplying by a unit fraction with dividing, and meet a unit fraction in an elephant's day.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Next number in the pattern",
+     "mins": 5,
+     "do": "On paper write 1/2 × 7 = 7/2 and 7 ÷ 2 = 7/2. Ask your child to say each in words and to say what they notice. Do not explain. Listen for 'they have the same answer'."
+    },
+    {
+     "kind": "think",
+     "title": "Think like a mathematician (page 170)",
+     "mins": 20,
+     "do": "Read the pattern on page 170: 1/2 × 7 = 7/2 and 7 ÷ 2 = 7/2, then 1/2 × 6 = 6/2 and 6 ÷ 2 = 6/2, and so on. Ask your child to write the next three rows (for 4, 3 and 2). Then ask: 'What do you notice about multiplying by 1/2 and dividing by 2?' Good answer: 'they give the same answer'. Then: 'What happens with 1/3 and ÷ 3?' Let them test with 12: 1/3 × 12 = 4 and 12 ÷ 3 = 4. Ask 'Will it work for every number? How do you know?' Say 'You are convincing me when your reason works for any number, not just one.'"
+    },
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the elephant's sleep (Activity a2)",
+     "mins": 12,
+     "do": "Do Activity a2. A study of wild African elephants found that they sleep only about 2 hours a day, much less than most animals. Ask your child to write this as a fraction of a day and to multiply it. Say honestly that other kinds of elephants and elephants in zoos and camps sleep differently.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Look back (page 170)",
+     "mins": 8,
+     "do": "Read the 'Look back at the work you have done in this section' box on page 170. Ask your child for the key points. Write them in their words, for example: 'A unit fraction times a whole number: the top number grows. A unit fraction divided by a whole number: the bottom number grows. Multiplying by 1/n is the same as dividing by n.'"
+    }
+   ],
+   "need": [
+    "Textbook page 170",
+    "paper and pencil",
+    "a clock or calendar"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "A decimal times a whole number",
+   "goal": "Multiply a number with one decimal place by a whole number using steps, number lines and the divide-by-ten method.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Milk glasses",
+     "mins": 5,
+     "do": "Say 'Four children each drink 0.3 of a litre of milk. How much milk altogether?' Let your child add 0.3 four times: 0.3, 0.6, 0.9, 1.2. Say 'Each jump is a decimal. This is multiplying 0.3 by 4.'"
+    },
+    {
+     "kind": "read",
+     "title": "Page 171 and Worked example 2 (page 172)",
+     "mins": 12,
+     "do": "Read page 171: the girl is 90 cm tall and the cat is 0.5 times as tall, so 0.5 × 90 = 45 cm. Ask 'Why is the answer smaller than 90?' (we took half). Now read Worked example 2 on page 172: 12.9 × 6. The book estimates first (between 60 and 120), writes 12.9 as 129 ÷ 10, swaps the order to 129 × 6 ÷ 10 = 774 ÷ 10 = 77.4, and checks the answer against the estimate. Ask your child to say each step, and why we divide by 10 at the end."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 15.2, questions 1 and 2 (page 172)",
+     "mins": 13,
+     "do": "Question 1: Sofia counts in steps of 0.3 to find 4 × 0.3 = 1.2. Question 2: draw number lines for 7 × 0.4 (2.8), 5 × 0.5 (2.5) and 3 × 0.9 (2.7). Let your child draw the jumps and write the numbers. If stuck, ask 'Where are we after one jump? After two?'"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the market bill (Activity a3)",
+     "mins": 15,
+     "do": "Do Activity a3: pretend to run a fruit and vegetable stall with a decimal weight and a whole price, and work out the bills. Check each answer by estimating first.",
+     "ref": "a3"
+    }
+   ],
+   "need": [
+    "Textbook pages 171-172",
+    "paper and pencil",
+    "a pretend scale and price cards"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "More decimal multiplication",
+   "goal": "Use the divide-by-ten method and check by estimating.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Estimate first",
+     "mins": 5,
+     "do": "Ask 'About how much is 4.9 × 6?' Listen for 'about 5 × 6, so 30'. Say 'Estimating first lets you catch silly mistakes. 4.9 is just under 5, so the answer will be just under 30.' (The answer is 29.4.)"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 15.2, questions 3 to 6 (pages 172-173)",
+     "mins": 20,
+     "do": "Question 3 is a multiplication grid with missing numbers: use row and column multiplication to find them. Question 4 is two calculations with boxes to fill in (0.8 × 9 = 8 × 9 ÷ 10 = 72 ÷ 10 = 7.2 and 1.3 × 7 = 13 × 7 ÷ 10 = 91 ÷ 10 = 9.1). Question 5: 0.6 × 7 = 4.2 and 1.4 × 5 = 7. In question 6, find the odd one out among five calculations: one gives an answer that is not a whole number (3.5 × 7 = 24.5). Ask your child to explain why before checking."
+    },
+    {
+     "kind": "do",
+     "title": "Questions 7 and 8 (page 173)",
+     "mins": 8,
+     "do": "Question 7: the product of 15.4 and 7 (107.8). Question 8 has multiplications written in columns with some digits missing. Let your child estimate each answer first, then work backwards. Praise estimates, even rough ones."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 12,
+     "do": "Give your child Worksheet 2. Remind them to estimate first. When they finish, ask them to explain the hint item aloud.",
+     "ref": "ws2"
+    }
+   ],
+   "need": [
+    "Textbook pages 172-173",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Digit cards and the story of the decimal point",
+   "goal": "Investigate arrangements of digit cards, and meet the people who gave us decimals.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Look back (page 173)",
+     "mins": 5,
+     "do": "Read the last box on page 173: 'Look back over the methods you have used... Which method do you prefer? Why?' Let your child choose from: repeated addition on a number line, or the divide-by-ten way. Ask 'Which would you use for 0.3 × 4? For 52.1 × 9?' (Listen for number line for small, divide-by-ten for big.)"
+    },
+    {
+     "kind": "exp",
+     "title": "Digit cards (Experiment e1)",
+     "mins": 20,
+     "do": "Do the 'Think like a mathematician' task on page 174 with the four cards 3, 5, 4 and 6, using the layout the book shows. Then try Experiment e1, a layout of your own. Ask for the biggest and the smallest answer and how many different answers there are. Ask them to predict where the biggest digits should go.",
+     "ref": "e1"
+    },
+    {
+     "kind": "talk",
+     "title": "Who gave us the decimal point? (Voice v1)",
+     "mins": 12,
+     "do": "Read Voice v1 in your own words. Ask the Ask question at the end. Say that no single person invented it: people in Baghdad, Samarkand, India, China and Europe all used pieces of the idea.",
+     "ref": "v1"
+    },
+    {
+     "kind": "think",
+     "title": "Does multiplying always make bigger?",
+     "mins": 8,
+     "do": "Ask your child 'Is 0.5 × 90 bigger or smaller than 90? Is 1/4 × 8 bigger or smaller than 8?' (smaller in both.) Say 'Many people think multiplying always makes things bigger. That is true when you multiply by a number bigger than 1. When you multiply by less than 1, it gets smaller.' Ask for another example from the kitchen (half of a cup of rice)."
+    }
+   ],
+   "need": [
+    "Textbook pages 173-174",
+    "four cards labelled 3, 4, 5, 6",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Check your progress and teach it back",
+   "goal": "Review fractions and decimals, check, and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Check your progress (page 174)",
+     "mins": 8,
+     "do": "Do questions 1 to 3 on page 174 aloud and on paper. 1: 1/6 × 5 = 5/6, 9 × 1/4 = 9/4 (2 and 1/4), 1/7 × 7 = 1. 2: 1/6 ÷ 3 = 1/18, 1/8 ÷ 7 = 1/56, 1/5 ÷ 6 = 1/30. 3: 3.7 × 3 = 11.1, 2.8 × 5 = 14, 52.1 × 9 = 468.9. Let your child draw if they wish. Ask them to spot a mistake if you say '1/6 ÷ 3 = 1/2'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 12,
+     "do": "Give your child Worksheet 3. For the writing items, ask them to say their reason aloud before writing. Say there is no race.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions, and Arun's fraction",
+     "mins": 10,
+     "do": "Do question 4 on page 174: Arun's unit fraction gives 1/2 when multiplied by 5 and 1 when multiplied by 10. Ask the child to guess and test. (It is 1/10: 5 tenths is a half and 10 tenths is a whole.) Then ask the check questions aloud. If an answer is wrong, ask 'Show me with the fraction wall.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 15,
+     "do": "Ask your child to teach a soft toy or another person: how to multiply a unit fraction by a whole number, how to divide it, and how to multiply a decimal by a whole number. Then ask the big question: 'Is a decimal a different kind of number from a fraction, or the same number written another way?' Listen. Say 'The number 0.5 and 1/2 are the same amount. They are written in two different ways, and each way is better at some jobs. Decimals suit money and measuring; fractions suit sharing.'"
+    }
+   ],
+   "need": [
+    "Textbook page 174",
+    "fraction wall",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Multiplying and dividing unit fractions",
+   "day": 4,
+   "sections": [
+    [
+     "A. Multiplying",
+     [
+      {
+       "t": "mcq",
+       "p": "1/5 × 3 =",
+       "opts": [
+        "3/15",
+        "3/5",
+        "1/15",
+        "5/3"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "1/4 × 3 = ____/4",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which shows 1/3 × 4 as repeated addition?",
+       "opts": [
+        "1/3 + 1/3 + 1/3 + 1/3",
+        "1/3 + 4",
+        "4/3 + 4/3",
+        "1/12"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Arun says 1/5 × 5 = 5/25. What is correct?",
+       "opts": [
+        "5/25 is right",
+        "5/5, which is 1",
+        "1/25",
+        "25/5"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "5 × 1/10 = ____/10",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match each calculation with its answer.",
+       "pairs": [
+        [
+         "1/2 × 3",
+         "3/2"
+        ],
+        [
+         "1/4 × 4",
+         "1"
+        ],
+        [
+         "1/6 × 5",
+         "5/6"
+        ],
+        [
+         "1/3 × 2",
+         "2/3"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Dividing",
+     [
+      {
+       "t": "mcq",
+       "p": "1/2 ÷ 2 =",
+       "opts": [
+        "1",
+        "1/4",
+        "2/2",
+        "1/2"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "1/3 ÷ 2 = 1/____",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1/5 ÷ 3 = 1/____",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Half a chapati is shared equally by 4 people. Each gets what fraction of the whole chapati?",
+       "opts": [
+        "1/6",
+        "1/8",
+        "1/4",
+        "2/4"
+       ],
+       "a": 1
+      },
+      {
+       "t": "draw",
+       "p": "Draw a bar to show 1/4 ÷ 2. Shade one piece and write what fraction of the whole bar it is."
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Decimals times whole numbers",
+   "day": 7,
+   "sections": [
+    [
+     "A. Calculate",
+     [
+      {
+       "t": "fill",
+       "p": "0.3 × 4 = ____",
+       "a": [
+        "1.2"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "0.5 × 7 = ____",
+       "a": [
+        "3.5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is the best estimate for 4.9 × 6?",
+       "opts": [
+        "about 30",
+        "about 24",
+        "about 40",
+        "about 300"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "1.4 × 5 = ____",
+       "a": [
+        "7"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "6.2 × 4 = ____",
+       "a": [
+        "24.8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is equal to 12.9 × 6?",
+       "opts": [
+        "129 × 6 ÷ 10",
+        "129 × 6 × 10",
+        "12 × 9 × 6",
+        "129 ÷ 6 ÷ 10"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Use it",
+     [
+      {
+       "t": "fill",
+       "p": "A tailor needs 2.5 m of cloth for one shirt. For 6 shirts he needs ____ m.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "1.5 kg of apples at 40 rupees a kilogram cost ____ rupees.",
+       "a": [
+        "60"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Cloth costs 80 rupees a metre. Fill in the cost for each length.",
+       "cols": [
+        "Length (m)",
+        "Cost (rupees)"
+       ],
+       "rows": 4,
+       "prefill": [
+        "0.5",
+        "1.5",
+        "2.5",
+        "3.5"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which calculation gives an answer that is NOT a whole number?",
+       "opts": [
+        "0.6 × 5",
+        "1.2 × 5",
+        "2.5 × 3",
+        "0.5 × 8"
+       ],
+       "a": 2
+      },
+      {
+       "t": "write",
+       "p": "12.9 is 129 ÷ 10. Use this to explain why 12.9 × 6 is the same as 129 × 6 ÷ 10.",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and reasons",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "1/12 × ____ = 1/2",
+       "a": [
+        "6"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A unit fraction multiplied by 4 gives 1/2. The fraction is 1/____.",
+       "a": [
+        "8"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is equal to 1/4 ÷ 3?",
+       "opts": [
+        "1/12",
+        "3/4",
+        "1/7",
+        "12"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "1/2 × 9 is the same as:",
+       "opts": [
+        "9 ÷ 2",
+        "9 ÷ 9",
+        "2 ÷ 9",
+        "9 × 2"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "0.2 × 25 = ____",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Which calculations give a whole number?",
+       "items": [
+        "0.5 × 8",
+        "1.5 × 3",
+        "2.5 × 4",
+        "0.3 × 7",
+        "1.2 × 5",
+        "0.4 × 3"
+       ],
+       "cats": [
+        "Whole number answer",
+        "Not a whole number"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Reason it out",
+     [
+      {
+       "t": "write",
+       "p": "Maya says '1/3 of a number is the same as the number ÷ 3.' Test it with 12 and 15 and explain why it works.",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Someone writes 0.4 × 6 = 24. Spot the mistake and give the correct answer.",
+       "lines": 2
+      },
+      {
+       "t": "write",
+       "p": "Does multiplying by a unit fraction make a number bigger or smaller? Try 8 × 1/4. Is it always so?",
+       "lines": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a number line from 0 to 2 and show 4 × 0.5 as jumps."
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Digit cards: biggest and smallest",
+   "day": 8,
+   "question": "If you place four digit cards into a calculation, which arrangement gives the biggest answer, and which the smallest?",
+   "need": [
+    "four cards: 3, 4, 5, 6",
+    "paper and pencil",
+    "a calculator for checking only"
+   ],
+   "steps": [
+    "Use the layout on page 174 first. Then try this layout of your own: two digits, a decimal point, one digit, times one digit, written like AB.C × D.",
+    "Choose an arrangement. Estimate the answer. Then work it out.",
+    "Try at least 8 different arrangements and write each answer in a table.",
+    "Look for the biggest and smallest. Say where the biggest and the smallest digits went.",
+    "Count how many different arrangements there are and whether any two give the same answer."
+   ],
+   "predict": "Ask: 'Where would you put the 6 to get the biggest answer? Why?'",
+   "observe": "For AB.C × D with 3, 4, 5, 6: the biggest answer is 54.3 × 6 = 325.8 and the smallest is 45.6 × 3 = 136.8. There are 24 arrangements, and all 24 answers are different.",
+   "why": "The multiplier scales the whole number, so a big multiplier helps, but so does a big tens digit. Here 6 is the multiplier and 5 the tens digit, and the next two digits follow in order. Ask your child to explain why swapping the 5 and the 6 gives a smaller answer (54.3 × 6 = 325.8 but 64.3 × 5 = 321.5). For the smallest answer, 3 is the multiplier: a smaller multiplier makes it smaller even though the other number gets bigger. A good mathematician tries cases, then looks for the rule.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Fold the paper strip",
+   "day": 4,
+   "question": "What happens to the size of a piece when you share a fraction into equal parts?",
+   "need": [
+    "4 paper strips of equal length",
+    "a pencil and coloured pencils"
+   ],
+   "steps": [
+    "Fold a strip in half. Shade one half. This is 1/2.",
+    "Fold the shaded half in half again. Shade one of the new pieces darker. Fold the whole strip the same way to see how many of those pieces make the whole strip. This is 1/2 ÷ 2.",
+    "On a new strip fold in thirds. Take one third and fold it in half. Count how many of the small pieces make the whole strip. This is 1/3 ÷ 2.",
+    "On a new strip, fold in quarters, take one quarter and fold it into three equal parts if you can, or fold it as near as you can and say what you find. Count how many pieces make the whole strip. This is 1/4 ÷ 3.",
+    "Write each answer as a fraction."
+   ],
+   "predict": "Ask: 'Will 1/3 ÷ 2 be bigger than 1/3 or smaller? What do you think the fraction will be?'",
+   "observe": "1/2 ÷ 2 = 1/4, 1/3 ÷ 2 = 1/6 and 1/4 ÷ 3 = 1/12. The pieces are smaller than the fraction you started with, and the number of pieces in the whole strip is the old bottom number times the number you divided by.",
+   "why": "Dividing a unit fraction by a whole number cuts each piece into more equal pieces, so the bottom number (the denominator) is multiplied by the divisor: 1/n ÷ m = 1/(n × m). Folding into three equal parts is hard to do exactly by hand, so we use the other counts to check the answer.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the recipe",
+   "day": 3,
+   "mins": 15,
+   "need": [
+    "a cup measure",
+    "the ingredients for payasam, rava kesari or a simple sweet",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Choose a recipe your family makes. Suppose it gives 1/4 cup of sugar or jaggery for each person.",
+    "Work out the amount for 2, 3, 4 and 6 people. Write each as a fraction times a whole number (1/4 × 6 = 6/4 = 1 and 1/2).",
+    "Try to measure 1 and 1/2 cups using only the 1/4 cup measure, and count how many scoops.",
+    "Now say that you have 1/2 cup of ghee to share equally among 3 dishes. Work out how much each dish gets.",
+    "Cook it and taste it."
+   ],
+   "outcome": "A recipe changed for different numbers of people, using multiplying and dividing of unit fractions."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: the elephant's sleep",
+   "day": 5,
+   "mins": 12,
+   "need": [
+    "paper and pencil"
+   ],
+   "steps": [
+    "Read this: a study of wild African elephants found that they sleep for only about 2 hours in a day, on average. Elephants of other kinds, and elephants kept by people, can sleep for a different number of hours.",
+    "Write 2 hours as a fraction of a day. Simplify it (2/24 = 1/12).",
+    "Find 1/12 of a day in hours. Then multiply: how much sleep, in days, over 5 days? (1/12 × 5 = 5/12 of a day, or 10 hours.)",
+    "Ask: how many days of sleep over 12 days? Why is the answer one whole day?",
+    "Talk: most animals sleep more than this. Scientists do not yet agree why sleep needs vary so much across beings."
+   ],
+   "outcome": "A unit fraction of a day, multiplied, and an open question about living beings."
+  },
+  {
+   "id": "a3",
+   "title": "Maths in life: the market bill",
+   "day": 6,
+   "mins": 15,
+   "need": [
+    "price cards",
+    "a bag of rice or lentils and a kitchen scale (optional)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Make price cards for 6 items, for example tomatoes 40 rupees a kilo, onions 30, bananas 60, coconut 25 each, rice 55 a kilo and moong dal 120 a kilo.",
+    "Decide how much of each to buy, using one decimal place: for example 2.5 kilos of tomatoes, 1.5 of onions, 0.5 of dal.",
+    "Estimate each bill first. Then work it out as decimal times whole number: 2.5 × 40, 1.5 × 30, 0.5 × 120.",
+    "Add the bills. Say how much change you get from 500 rupees.",
+    "Swap roles: your child is the shopkeeper and you are the customer. Check each other's bills."
+   ],
+   "outcome": "A shopping bill worked out with decimals, with estimates written beside it."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Simon Stevin (1548 to 1620), Flanders (now Belgium), with earlier people such as al-Uqlidisi (Damascus, around 950 CE) and al-Kashi (Samarkand, early 1400s)",
+   "idea": "Stevin wrote a short book, De Thiende ('The Tenth'), in 1585, showing that fractions can be written in the same place-value system as whole numbers, which made calculation much easier for traders and surveyors. Earlier scholars, such as al-Uqlidisi in Damascus and al-Kashi in Samarkand, had used decimal fractions in their own books.",
+   "then": "Many people kept using fractions, and the decimal point took a long time to become common. Different writers used different marks: Stevin's own notation used small circled numbers rather than a dot.",
+   "now": "Decimals are used everywhere, in money, measuring and calculators. The decimal place-value way of writing whole numbers with a zero came to the world from India and was carried by Arabic books. Stevin's name is common in European books, and the earlier names are often left out.",
+   "status": "accepted",
+   "ask": "Who should get credit for the decimal point: the first person to use it or the person who made it popular? What would you need to know to decide?",
+   "day": 8
+  }
+ ],
+ "check": [
+  {
+   "q": "What is 1/4 × 3? Show it with a picture.",
+   "a": "3/4. Three pieces of one quarter."
+  },
+  {
+   "q": "What is 1/5 × 5, and why?",
+   "a": "1. Five fifths make a whole."
+  },
+  {
+   "q": "What is 1/3 ÷ 2?",
+   "a": "1/6. Each third is cut in half, so six pieces make the whole."
+  },
+  {
+   "q": "Arun says 1/6 × 4 = 4/24. What mistake did he make?",
+   "a": "He multiplied the denominator as well. The pieces stay the same size, so 4 pieces of 1/6 is 4/6."
+  },
+  {
+   "q": "Write 12.9 × 6 using ÷ 10 and find the answer.",
+   "a": "12.9 × 6 = 129 × 6 ÷ 10 = 774 ÷ 10 = 77.4."
+  },
+  {
+   "q": "Estimate 4.9 × 6, then find the exact answer.",
+   "a": "About 30. The exact answer is 29.4."
+  },
+  {
+   "q": "What do 1/2 × 7 and 7 ÷ 2 have in common?",
+   "a": "They are the same: 7/2, or 3 and a half."
+  },
+  {
+   "q": "Is 0.5 × 90 bigger or smaller than 90? Why?",
+   "a": "Smaller: 45. Half of 90 is less than 90."
+  }
+ ]
+}

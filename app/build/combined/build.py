@@ -66,6 +66,13 @@ for it in data['items']:
     (it.get('c') or {}).pop('more', None)
     for w in (json.load(open(_fw)) if os.path.exists(_fw) else {}).get(it.get('k'), []):
         cdict(it).setdefault('more', []).append({k: w.get(k, '') for k in ('title', 'url', 'publisher', 'age', 'what')})
+# worksheets, games and activities from other sites for a chapter's topic (content/curriculum/resources_*.json), after the free sheets
+import glob as _glob
+_RES = {}
+for _rf in sorted(_glob.glob(os.path.join(APP, 'content', 'curriculum', 'resources_*.json'))): _RES.update(json.load(open(_rf)))
+for it in data['items']:
+    for w in (_RES.get(it.get('k', '').replace('cam|', 'cambridge|', 1)) or {}).get('links', []):
+        cdict(it).setdefault('more', []).append({k: w.get(k, '') for k in ('title', 'url', 'publisher', 'kind', 'age', 'what')})
 SUBL = [x for c in CURS.values() for x in c['subtopic_levels']]
 SUB = {x['id']: x for x in SUBL}
 SUBI = {x['id']: i for i, x in enumerate(SUBL)}   # curriculum order

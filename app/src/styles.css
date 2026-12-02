@@ -929,6 +929,11 @@ dialog.sheet::backdrop {
   text-decoration: line-through;
   color: var(--muted);
 }
+.taskacts {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
 .taskrow .meta {
   display: flex;
   gap: 8px;
@@ -3339,7 +3344,9 @@ a.btn {
   #main.enter > *,
   .nudge-card,
   .nudge-card .nb,
-  .tr.done .ck {
+  .tr.done .ck,
+  .lifethink i,
+  .lifethink .bob {
     animation: none !important;
   }
 }
@@ -6067,6 +6074,27 @@ header.top #backTop {
 }
 
 /* learning from life: the topics a moment links to */
+.lifethink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+.lifethink i {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dkdot 1s infinite;
+}
+.lifethink i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.lifethink i:nth-child(3) {
+  animation-delay: 0.3s;
+}
 .lifelinks {
   gap: 0;
 }

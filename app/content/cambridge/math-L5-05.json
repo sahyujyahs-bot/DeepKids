@@ -1,0 +1,844 @@
+{
+ "key": "cambridge|math|5|5",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 5,
+ "n": 5,
+ "title": "Addition and subtraction",
+ "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 5 'Addition and subtraction' (pages 57-66)",
+ "summary": "Your child adds and subtracts numbers with tenths and hundredths, always estimating first, using column sums and splitting numbers into parts. They solve puzzles where symbols stand for unknown numbers, then walk a number line below zero to add and subtract with negative numbers. The big ideas: an estimate protects you from silly mistakes, and a number below zero is a real number that people once argued about, found in temperatures, lift buttons and a shopkeeper's credit book.",
+ "goals": [
+  "By the end your child can estimate, then add and subtract numbers with up to two decimal places, using a written column method.",
+  "By the end your child can decompose and regroup numbers to make a calculation easier.",
+  "By the end your child can find the values of two unknown numbers shown as symbols from two related number sentences.",
+  "By the end your child can count and calculate on a number line below zero, such as 3 - 7 = -4 and -2 + 5 = 3.",
+  "By the end your child can use negative numbers to say temperatures, floors below ground and money owed, and say what the minus sign means in each."
+ ],
+ "words": [
+  [
+   "decompose",
+   "to split a number into parts, such as 9.75 = 9 + 0.7 + 0.05"
+  ],
+  [
+   "regroup",
+   "to put the parts back together in a different way, such as 12 tenths = 1 and 2 tenths"
+  ],
+  [
+   "estimate",
+   "a quick answer that is close, found by rounding first"
+  ],
+  [
+   "column method",
+   "writing the numbers one under another, lining up the places, and adding or subtracting place by place"
+  ],
+  [
+   "carry",
+   "to move a ten (or a tenth) to the next place on the left when a column adds to more than 9"
+  ],
+  [
+   "symbol",
+   "a shape or letter that stands for a number we do not know yet"
+  ],
+  [
+   "integer",
+   "a whole number, which can be positive, zero or negative"
+  ],
+  [
+   "negative number",
+   "a number less than zero, written with a minus sign, such as -5"
+  ],
+  [
+   "positive number",
+   "a number more than zero"
+  ],
+  [
+   "difference",
+   "how much bigger or smaller one number is than another"
+  ]
+ ],
+ "day_mins": 45,
+ "days": [
+  {
+   "n": 1,
+   "title": "Numbers below zero and numbers with a dot",
+   "goal": "Meet decimals and negative numbers in a shop and a weather report (pages 57-58).",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How much is left?",
+     "mins": 7,
+     "do": "Hold out ₹100 in pretend notes. Say 'You buy a pencil box for ₹63.50. How much change?' Let your child work it out aloud. Good answers: 'take 63 from 100, that is 37, and then take off the half rupee: 36.50'. Ask 'How did you do it? Did you do it in your head or in pieces?' Say 'There are many good ways. Today we collect them.'"
+    },
+    {
+     "kind": "do",
+     "title": "Getting started (page 57)",
+     "mins": 15,
+     "do": "Let your child try questions 1 to 4 aloud on page 57. q1: 100 - j = 37 gives 63; 131 + j = 190 gives 59. q2: 6 thousands and 708 ones is 6708 (six thousand seven hundred and eight) and can be regrouped, for example as 67 hundreds and 8 ones. q3 shows two column sums with mistakes; ask your child to say what went wrong, for example an unlined column or a missing carry, and to write the correct answers. q4: if -6 < j < -3, the whole numbers for j are -5 and -4. Do not teach; note which part needs work."
+    },
+    {
+     "kind": "read",
+     "title": "Weather, freezers and bank pages (page 58)",
+     "mins": 13,
+     "do": "Read page 58 together: weather reports with temperatures below zero, food stored below -10 degrees, and a bank statement with money taken out. Ask 'What does -5 degrees mean?' Good answer: '5 degrees below zero, colder than ice'. Look at the bank statement and ask 'When the balance goes from 240.00 to 90.00 after taking out 150.00, how do we see it?' (Subtract: 240 - 150 = 90.) Ask 'Where do you see numbers below zero near us?' (A freezer, lifts with basement buttons, Leh in winter.)"
+    },
+    {
+     "kind": "act",
+     "title": "Maths in life: the shop bill and the credit book (Activity a1)",
+     "mins": 10,
+     "do": "Do Activity a1: make a small bill of five things from the kitchen with rupees and paise, add them, and work out the change from ₹200. Then look at the credit book idea: the kirana shop writes down what a family owes.",
+     "ref": "a1"
+    }
+   ],
+   "need": [
+    "Textbook pages 57-58",
+    "pretend notes and coins",
+    "paper and pencil",
+    "a shop bill from home"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Adding decimals: estimate first",
+   "goal": "Add numbers with tenths and hundredths in two ways (pages 59-60).",
+   "steps": [
+    {
+     "kind": "read",
+     "title": "Gymnastics scores (page 59)",
+     "mins": 8,
+     "do": "Read page 59: three gymnasts have two scores each, such as 7.72 and 9.05, and the total of each is found by adding. Ask 'Why would a judge give 7.72 and not just 8?' Good answer: 'to tell close performances apart'. Ask your child to check the totals: 7.72 + 9.05 = 16.77, 6.81 + 8.15 = 14.96, 8.26 + 9.53 = 17.79."
+    },
+    {
+     "kind": "do",
+     "title": "Worked example 1: two methods (page 60)",
+     "mins": 15,
+     "do": "Read Worked example 1: 9.75 + 13.42. First the estimate: 10 + 13 = 23. Method 1: decompose: 9 + 0.7 + 0.05 and 10 + 3 + 0.4 + 0.02, add each kind of part (ones, tenths, hundredths) and regroup to get 23.17. Method 2: write in columns, lining up the decimal point, and carry. Ask 'Which method do you prefer? Do they give the same answer?' Let your child do 6.38 + 4.27 both ways (10.65). If they put the decimal points out of line, say 'Line up the dot first; every digit sits in its own place.'"
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 5.1 questions 1 and 2 (page 60)",
+     "mins": 15,
+     "do": "q1: what decimal number is 70 + 8 + 0.3 + 0.01? (78.31.) q2: estimate first, then calculate: a 28.2 + 13.4 = 41.6; b 12.46 + 1.31 = 13.77; c 13.41 + 4.39 = 17.80 (17.8); d 28.2 - 13.8 = 14.4; e 123.1 - 47.3 = 75.8; f 34.29 - 7.41 = 26.88. Today do a, b and c and leave d to f for tomorrow. Ask 'Was your estimate close?' Check with a calculator."
+    },
+    {
+     "kind": "review",
+     "title": "Compare methods (page 60)",
+     "mins": 7,
+     "do": "The book asks you to compare answers with a partner. Ask your child to explain one answer to you in their own way. Say 'There is no single right method; there is a right answer. Does it match your estimate?'"
+    }
+   ],
+   "need": [
+    "Textbook pages 59-60",
+    "paper and pencil",
+    "calculator for checking"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Subtracting decimals",
+   "goal": "Take away with decimals and mark someone else's homework (pages 60-61).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Questions d, e and f (page 60)",
+     "mins": 12,
+     "do": "Finish q2 d, e and f: 28.2 - 13.8, 123.1 - 47.3, 34.29 - 7.41. Show a trick for 123.1 - 47.3: add 0.7 to both to make 47.3 into 48, so 123.8 - 48 = 75.8. Ask 'Why does adding the same to both numbers keep the difference the same?' Good answer: 'both move the same distance on the number line'. For f, write 34.29 as 34.29 and 7.41 as 7.41 in columns, with a borrow."
+    },
+    {
+     "kind": "do",
+     "title": "Question 3: mark Alana's homework (page 61)",
+     "mins": 12,
+     "do": "Read question 3: two of Alana's sums have been worked in columns, 3.4 + 1.8 and 6.5 - 2.7, and have mistakes. The correct answers are 5.2 and 3.8. Ask your child to find each mistake, for example adding 3 + 1 and 4 + 8 as if there were no decimal point, or taking the smaller digit from the larger in each place instead of borrowing. Ask 'What advice would you give Alana?' Good answers: 'estimate first', 'line up the dots', 'check with an addition'."
+    },
+    {
+     "kind": "do",
+     "title": "Questions 4 and 5: money (page 61)",
+     "mins": 15,
+     "do": "q4: Fatima has 7.25 and gets 15.50: 22.75. q5: four books cost 6.65, 16.35, 15.50 and 8.70, and $2.25 is taken off each: 4.40, 14.10, 13.25, 6.45; the four sale prices add to 38.20. Check: the original total is 47.20 and 4 × 2.25 = 9.00, and 47.20 - 9.00 = 38.20. Ask 'Which way is quicker?' Then make your own with rupees: a toy at ₹349.50 with ₹50.25 off. (₹299.25.)"
+    },
+    {
+     "kind": "talk",
+     "title": "Check by the opposite",
+     "mins": 6,
+     "do": "Ask 'If 6.5 - 2.7 = 3.8, which addition proves it?' (3.8 + 2.7 = 6.5.) Say 'Addition and subtraction are opposites; use each to check the other.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 60-61",
+    "paper and pencil",
+    "calculator for checking"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Symbols for unknown numbers",
+   "goal": "Find two unknown numbers hidden in symbols (pages 61-62).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Experiment e1: cups hiding beans",
+     "mins": 20,
+     "do": "Do Experiment e1: hide beans under cups and find the unknown numbers from clues. Predict first.",
+     "ref": "e1"
+    },
+    {
+     "kind": "do",
+     "title": "Questions 6 to 8 (pages 61-62)",
+     "mins": 15,
+     "do": "q6: two puzzles with a pair of shapes. For a: j + j + j = 42, j + d = 23; j is 14 and d is 9. For b: m + m = 18 and m - d = 5; m is 9 and d is 4. q7: each symbol stands for a number, find all of them from the totals shown in the book. q8: j + j + j + m = 1.3 kg: if j is a number of tenths, then j = 0.1 and m = 1.0, or j = 0.2 and m = 0.7, or j = 0.3 and m = 0.4, or j = 0.4 and m = 0.1. Ask 'How do you know there are four answers?' Good answer: 'when j goes up by 0.1, m goes down by 0.3'."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core)",
+     "mins": 10,
+     "do": "Do Worksheet 1. Let your child estimate each decimal sum before working it out.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Textbook pages 61-62",
+    "3 cups, 12 to 20 beans",
+    "paper and pencil",
+    "Worksheet 1"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Below zero: the number line",
+   "goal": "Count up and down past zero and find that a negative number is a real number (pages 63-64).",
+   "steps": [
+    {
+     "kind": "exp",
+     "title": "Experiment e2: walk the number line",
+     "mins": 20,
+     "do": "Do Experiment e2: make a number line on the floor from -10 to 10 and walk it. Predict first.",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Lifts and worked example 2 (pages 63-64)",
+     "mins": 10,
+     "do": "Read page 63: a lift goes from floor 0 to floor -2 for the car park. Then Worked example 2: 6 less than 1 is -5 (start at 1, count back 6). Ask 'What are 6, 1 and -5 all called?' Good answer: integers (whole numbers, positive, zero or negative). Draw the line from -8 to 3 in your notebook and mark the jump."
+    },
+    {
+     "kind": "do",
+     "title": "Exercise 5.2 questions 1 to 3 (page 64)",
+     "mins": 15,
+     "do": "Use the number line on the page. q1: fill the two missing numbers on the line shown. q2: 5 less than 2 is -3; 4 more than -3 is 1; 400 more than -5 is 395; 30 less than 1 is -29. q3: -4 + 2 = -2; 2 - 6 = -4; -1 + 3 = 2. Ask 'Is 2 - 6 allowed? Can you take away more than you have?' Say 'In whole numbers from before, no. With negative numbers, yes: the answer is below zero.'"
+    }
+   ],
+   "need": [
+    "Textbook pages 63-64",
+    "masking tape or chalk",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Temperature and change",
+   "goal": "Use negative numbers for rises and falls of temperature and for sums that reach zero (pages 65).",
+   "steps": [
+    {
+     "kind": "do",
+     "title": "Exercise 5.2 questions 4 and 5 (page 65)",
+     "mins": 15,
+     "do": "q4: complete the table: 2 °C and a fall of 5 gives -3 °C; -3 °C and a rise of 8 gives 5 °C; 1 °C and a fall of 5 gives -4 °C; -4 °C and a rise of 2 gives -2 °C; 6 °C and a fall of 6 gives 0 °C. q5: read the two thermometers for London and Montreal; part b: London is 4 °C and Montreal is 16 degrees colder, so Montreal is -12 °C. Ask 'How did you count?' Good answer: 'down 4 to zero and then 12 more below zero'."
+    },
+    {
+     "kind": "do",
+     "title": "Questions 6 and 7 (page 65)",
+     "mins": 15,
+     "do": "q6: sort -4 + 4, -2 - 2, 4 + 0, 4 - 5, 6 - 6, 5 - 7, -3 - 1, -4 + 5 into groups by their answers: 0 for -4 + 4 and 6 - 6; -4 for -2 - 2 and -3 - 1; 4 for 4 + 0; -1 for 4 - 5; -2 for 5 - 7; 1 for -4 + 5. Ask 'What do you notice about -4 + 4?' (Zero: a number and its opposite cancel.) q7: 0 - 78 = -78; 45 - 150 = -105; -65 - 35 = -100; -13 + 79 = 66; -8 + 318 = 310; -20 + 370 = 350."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 10,
+     "do": "Do Worksheet 2 (stretch). Allow the number line on paper, and ask your child to say each answer in words, for example 'three take away seven is negative four'. Mark it together afterwards.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "review",
+     "title": "Number lines (page 66)",
+     "mins": 5,
+     "do": "Read the reflection at the top of page 66: 'When did you use a number line to help you? Did you draw it or imagine it?' Ask your child to answer and to say one case where they can see the line in their head."
+    }
+   ],
+   "need": [
+    "Textbook pages 65-66",
+    "paper and pencil",
+    "Worksheet 2",
+    "number line from -10 to 10"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Debts, frogs and who found negative numbers",
+   "goal": "See negative numbers in the life of a frog and in history (the book's page 58 and 66).",
+   "steps": [
+    {
+     "kind": "act",
+     "title": "Everyone does maths: the frog that freezes (Activity a2)",
+     "mins": 15,
+     "do": "Do Activity a2: use a temperature number line to compare a freezing winter, a frog that survives ice, and a Chennai summer.",
+     "ref": "a2"
+    },
+    {
+     "kind": "talk",
+     "title": "Voice: Brahmagupta and the first rules for debts",
+     "mins": 12,
+     "do": "Read Voice v1 aloud. Ask 'What is a debt? What is a fortune?' Good answers: 'a debt is money you owe; a fortune is money you have'. Write his rules in modern signs: debt = negative. Ask the voice's question.",
+     "ref": "v1"
+    },
+    {
+     "kind": "talk",
+     "title": "Voice: red and black rods",
+     "mins": 8,
+     "do": "Read Voice v2 aloud, about the counting rods in China. Ask 'Why would people keep a negative number apart from a positive one?' Ask the voice's question.",
+     "ref": "v2"
+    },
+    {
+     "kind": "do",
+     "title": "The kirana credit book",
+     "mins": 10,
+     "do": "Pretend to be a shopkeeper. Write four names and their balances: Amma +₹120, Ravi -₹80, Lakshmi -₹45, Kumar +₹30. Ask 'Who owes money? Who has paid in advance?' Then record: Ravi pays ₹50, Lakshmi buys ₹30 more. Update the numbers: Ravi -₹30, Lakshmi -₹75. Ask 'Who owes most now?'"
+    }
+   ],
+   "need": [
+    "a notebook or ledger-style pages",
+    "paper, pencil",
+    "a temperature number line"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "A decimal magic square and Check your progress",
+   "goal": "Solve the magic square and check what you know (pages 62 and 66).",
+   "steps": [
+    {
+     "kind": "think",
+     "title": "Think like a mathematician: the decimal magic square (page 62)",
+     "mins": 20,
+     "do": "Read the problem on page 62: put 0.1 to 0.9 in a 3 by 3 grid so every row, column and diagonal adds to 1.5. Tell your child 'It is easier if you first think about whole numbers 1 to 9 adding to 15 and then divide by 10.' The centre must be 0.5. One answer: 0.4, 0.9, 0.2 / 0.3, 0.5, 0.7 / 0.8, 0.1, 0.6. Ask 'How do you know the middle is 0.5?' Good answer: 'it is the middle number and four lines pass through it'. Say 'This square shape appears in many places; the same 3 by 3 pattern of 1 to 9 is old in China, and a 4 by 4 one is carved at the Parshvanath Jain temple in Khajuraho, India.'"
+    },
+    {
+     "kind": "review",
+     "title": "Check your progress (page 66)",
+     "mins": 20,
+     "do": "Let your child do q1 to q5 alone. q1: the same number in both boxes in 0.4 + _ + _ = 1; each is 0.3. q2: use the pictures to find the cost of one apple. q3: a sunflower grew from 3.9 m to 5.1 m, which is 1.2 m. q4: -7 + 2 = -5; 4 - 8 = -4; -1 + 204 = 203. q5: 65.98 + 32.75 = 98.73; 54.31 - 46.76 = 7.55. Ask them to estimate q5 first."
+    },
+    {
+     "kind": "review",
+     "title": "What was hardest?",
+     "mins": 5,
+     "do": "Ask 'Which question took the longest? Which method would you use again?' Write one sentence in the notebook."
+    }
+   ],
+   "need": [
+    "Textbook pages 62 and 66",
+    "paper and pencil",
+    "calculator for checking"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Review and teach it back",
+   "goal": "Go back over decimals and negative numbers and teach them.",
+   "steps": [
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 15,
+     "do": "Do Worksheet 3 (challenge). After each answer, ask 'How can you check?' and let your child say the check aloud before writing. The 'convince me' items have no single right answer; listen for a reason.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 7,
+     "do": "Ask rapidly: 'Estimate 18.9 + 11.2. What is 3 - 7? What is -4 + 6? What is 0 - 12?' Let your child use the number line if needed."
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 10,
+     "do": "Ask the check questions aloud. Let your child use paper and a number line. If an answer is wrong, ask 'Show me on the line.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 13,
+     "do": "Ask your child to teach a soft toy: 'How do you add 9.75 and 13.42? Why do we estimate first? What is -5? How do you find 3 - 7?' Then ask the big question: 'Is a debt of ₹50 a real thing, or only a number we wrote? Is -5 a real number?' Listen. Say 'Mathematicians say it is as real as any number: we agreed to use the minus sign so that we could say 'below zero' and 'owed'. Other rules could have been chosen, and for a long time some people did not accept it.'"
+    }
+   ],
+   "need": [
+    "Worksheet 3",
+    "paper and pencil",
+    "a soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Decimal sums",
+   "day": 4,
+   "sections": [
+    [
+     "A. Add and subtract",
+     [
+      {
+       "t": "fill",
+       "p": "4.6 + 2.8 = ____",
+       "a": [
+        "7.4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "12.45 + 3.2 = ____",
+       "a": [
+        "15.65"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "9.5 - 4.7 = ____",
+       "a": [
+        "4.8"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "20.00 - 7.35 = ____",
+       "a": [
+        "12.65"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The best estimate of 18.9 + 11.2 is:",
+       "opts": [
+        "20",
+        "30",
+        "40",
+        "28"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "₹45.50 + ₹12.75 = ₹ ____",
+       "a": [
+        "58.25"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Use it",
+     [
+      {
+       "t": "fill",
+       "p": "A bill is ₹63.40. You pay ₹100. The change is ₹ ____.",
+       "a": [
+        "36.60"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "6.5 - 2.7 =",
+       "opts": [
+        "3.8",
+        "4.2",
+        "4.8",
+        "3.2"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "j + j + j = 21 and j + d = 10. So j = ____ and d = ____.",
+       "a": [
+        "7",
+        "3"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "m + m = 1.4. So m = ____.",
+       "a": [
+        "0.7"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "Alana wrote 3.4 + 1.8 = 4.12. What did she do wrong? What is the right answer?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Below zero",
+   "day": 6,
+   "sections": [
+    [
+     "A. Work it out",
+     [
+      {
+       "t": "fill",
+       "p": "3 - 7 = ____",
+       "a": [
+        "-4"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "-2 + 5 = ____",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "-6 - 3 = ____",
+       "a": [
+        "-9"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "0 - 12 = ____",
+       "a": [
+        "-12"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The temperature is -2 °C and it falls by 5 degrees. It is now:",
+       "opts": [
+        "3 °C",
+        "-3 °C",
+        "-7 °C",
+        "7 °C"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A lift is on floor -1 (a basement). It goes up 4 floors. It is now on floor ____.",
+       "a": [
+        "3"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Sort each calculation by its answer.",
+       "items": [
+        "-3 + 3",
+        "5 - 8",
+        "-7 + 10",
+        "2 - 2",
+        "-1 - 1",
+        "4 - 6"
+       ],
+       "cats": [
+        "Negative answer",
+        "Zero",
+        "Positive answer"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Use it",
+     [
+      {
+       "t": "match",
+       "p": "Match each question to its answer.",
+       "pairs": [
+        [
+         "5 less than 2",
+         "-3"
+        ],
+        [
+         "4 more than -3",
+         "1"
+        ],
+        [
+         "6 less than 1",
+         "-5"
+        ],
+        [
+         "10 more than -10",
+         "0"
+        ]
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Suppose Leh is -9 °C one morning and Chennai is 28 °C. How many degrees warmer is Chennai?",
+       "opts": [
+        "19",
+        "37",
+        "28",
+        "9"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "A customer's balance in a credit book is -₹150. She pays ₹200. Her balance is ₹ ____.",
+       "a": [
+        "50"
+       ]
+      },
+      {
+       "t": "write",
+       "p": "What does the minus sign in -5 °C tell us? What does it tell us in a shopkeeper's book?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Puzzles and reasons",
+   "day": 9,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "The same number goes in both boxes: 0.6 + _ + _ = 2. The number is ____.",
+       "a": [
+        "0.7"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "3 pens and one eraser cost ₹40.50. The eraser costs ₹4.50. Each pen costs ₹ ____.",
+       "a": [
+        "12"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A plant is 2.8 m tall and a week later 4.15 m tall. It grew ____ m.",
+       "a": [
+        "1.35"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which calculation gives the smallest answer?",
+       "opts": [
+        "-4 - 3",
+        "-4 + 3",
+        "4 - 7",
+        "0 - 6"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A number line starts at -8 and jumps up 3 each time. The first number above zero is ____.",
+       "a": [
+        "1"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "54.31 - 46.76 = ____",
+       "a": [
+        "7.55"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "j + j + j + m = 1.3 kg, with j and m in tenths. Which pair works?",
+       "opts": [
+        "j = 0.3, m = 0.4",
+        "j = 0.5, m = 0.1",
+        "j = 0.2, m = 0.5",
+        "j = 0.4, m = 0.3"
+       ],
+       "a": 0
+      }
+     ]
+    ],
+    [
+     "B. Convince me",
+     [
+      {
+       "t": "write",
+       "p": "Is -5 + 5 the same as 5 - 5? What number is it? What does that say about -5 and 5?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "A friend says 'you cannot take a bigger number from a smaller one'. Use a lift or a thermometer to show when this is not true.",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "Why is it helpful to estimate first, even when you have a calculator?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Cups hiding beans",
+   "day": 4,
+   "question": "Can we find two unknown numbers from two clues?",
+   "need": [
+    "3 identical cups",
+    "12 to 20 beans or counters",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Parent secretly puts the same number of beans, say 4, under each of three cups. Put a loose pile of extra beans beside them (say 5). Tell your child: 'The three cups together hold 12 beans.'",
+    "Ask: how many beans are under one cup? Let your child reason. Lift a cup to check.",
+    "Now say: 'One cup and the pile together make 9.' How big is the pile? Check.",
+    "Do it again with new secret numbers: one cup is j, the pile is d. Clues: j + j = 14 and j - d = 3. Find j and d. Check.",
+    "Write each clue as a sum with symbols, like j + j + j = 12."
+   ],
+   "predict": "Before lifting a cup, ask: 'Do you think each cup holds more than 2 beans or fewer? Why?' Write the guess and the reason.",
+   "observe": "3 cups hold 12, so each holds 4. The pile is 9 - 4 = 5. For j + j = 14, j = 7, then j - d = 3 gives d = 4. The first clue gives one unknown, and then the second clue gives the other.",
+   "why": "This is the idea behind algebra: a symbol stands for a number we do not know yet. When the same symbol appears several times (j + j + j) it stands for the same number each time, so we can share the total equally. Once we know one, the second clue gives the other. Mathematicians call this solving a pair of equations.",
+   "safety": "",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Walk the number line",
+   "day": 5,
+   "question": "What happens when we walk left of zero?",
+   "need": [
+    "masking tape or chalk",
+    "a marker pen and paper for labels",
+    "a coin"
+   ],
+   "steps": [
+    "Make a floor number line from -10 to 10 with tape, one step per number. Mark zero.",
+    "Start at 3 and walk 5 steps backwards (down). Where do you stand? Write the sum 3 - 5.",
+    "Start at -2 and walk 6 steps up. Write the sum -2 + 6.",
+    "Predict then walk: -4 + 4, 0 - 7, -8 + 3, 5 - 9.",
+    "Take turns choosing a start number and flipping a coin: heads, go up 3; tails, go down 4. Do it five times. Where do you finish?",
+    "Write all your sums in a table."
+   ],
+   "predict": "Ask: 'If you start at 3 and take 5 steps down, will you stop before zero or past zero? Past by how much?' Write the guess.",
+   "observe": "3 - 5 = -2. -2 + 6 = 4. -4 + 4 = 0. 0 - 7 = -7. -8 + 3 = -5. 5 - 9 = -4. Going down from a positive number can go past zero into negative numbers; adding the opposite brings you back.",
+   "why": "A negative number is a place on the line to the left of zero. 'Taking away more than you have' just means going past zero. Plus means a step right and minus means a step left, and where you start decides where you end up. Mathematicians agreed this rule so that the line has no gaps.",
+   "safety": "Clear the floor of toys so nobody trips.",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the shop bill and the credit book",
+   "day": 1,
+   "mins": 10,
+   "need": [
+    "5 grocery items with prices on paper",
+    "pretend ₹200",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Write a bill with five items, each with rupees and paise (for example rice ₹62.50, dal ₹48.75, oil ₹135.00, tea ₹21.25, salt ₹14.50). Add them.",
+    "Estimate first by rounding each to the nearest 10 rupees. How close was the estimate?",
+    "Pay with ₹500. Work out the change.",
+    "In the old kirana shop, the shopkeeper wrote what each family owed in a credit book. Write a family's balance as a negative number.",
+    "Ask: when the family pays ₹100, what happens to the number?"
+   ],
+   "outcome": "A real bill added, estimated and checked, and a first use of a negative number for something owed."
+  },
+  {
+   "id": "a2",
+   "title": "Everyone does maths: the wood frog that freezes",
+   "day": 7,
+   "mins": 15,
+   "need": [
+    "a number line from -10 to 40 drawn on paper",
+    "pencil, coloured pencils"
+   ],
+   "steps": [
+    "Read: wood frogs live in cold parts of North America, including Alaska. In winter they stop breathing and their hearts stop, and ice forms inside their bodies. They survive because their cells fill with sugar that works like antifreeze. In spring they thaw and hop away.",
+    "Mark on your number line: 0 °C where water freezes; about -6 °C, a few degrees below zero, which we use as an example of a temperature wood frogs have been shown to survive frozen in laboratory studies; about 30 °C, a hot day in Chennai.",
+    "Calculate: how many degrees from the freezing frog to a Chennai summer? (30 - (-6) = 36.)",
+    "Ask: if the temperature falls 8 degrees from 3 °C, where is it? If it rises 10 degrees from -6 °C?",
+    "Talk: the frog does not do sums, but its body 'uses' the fact that water freezes at 0 °C. How is that like maths? How is it not?"
+   ],
+   "outcome": "A number line with real temperatures, sums done on it, and a creature that lives below zero."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Brahmagupta (born 598 CE), Bhinmal in Rajasthan, India",
+   "idea": "In 628 CE Brahmagupta wrote the Brahmasphutasiddhanta. It is one of the first books to give rules for calculating with zero and with debts and fortunes, which we call negative and positive numbers. He wrote that a debt taken away from zero is a fortune, and a fortune taken away from zero is a debt. These are the same as our rules 0 - (-5) = 5 and 0 - 5 = -5. His rule for dividing zero by zero, however, is not accepted today.",
+   "then": "Indian mathematicians used negative numbers to describe money owed. Many mathematicians elsewhere took a long time to accept them. In the 1500s in Europe some still called them 'absurd' or 'false'.",
+   "now": "The rules for adding and subtracting negative numbers are accepted everywhere. His rule that 0 divided by 0 is 0 is wrong: today we say it has no single answer.",
+   "status": "accepted",
+   "ask": "Brahmagupta used debts to make sense of negative numbers. Is there another real thing, such as temperature or lift floors, that helps you understand them? Why do different people choose different pictures?",
+   "day": 7
+  },
+  {
+   "id": "v2",
+   "who": "The mathematicians of ancient China, in The Nine Chapters on the Mathematical Art (compiled over centuries, in its final form by about the 1st century CE)",
+   "idea": "The Nine Chapters is a collection of problems on land, grain, taxes and engineering. It solves problems that need negative numbers, using counting rods on a board: red rods stood for positive numbers and black rods stood for negative ones, so a number and its opposite could not be mistaken.",
+   "then": "The rods let Chinese mathematicians add and subtract numbers on both sides of zero for hundreds of years, long before most European mathematicians used negative numbers.",
+   "now": "The Nine Chapters is accepted as one of the great ancient maths books. Historians do not know the names of most of its authors, which is a reminder of how many makers of knowledge are never named.",
+   "status": "accepted",
+   "ask": "The Chinese used red for positive and black for negative; accountants today often use red for money owed. Why do you think the colours can be swapped without changing the maths?",
+   "day": 7
+  }
+ ],
+ "check": [
+  {
+   "q": "Estimate and then work out 9.75 + 13.42.",
+   "a": "The estimate is 10 + 13 = 23. The answer is 23.17."
+  },
+  {
+   "q": "Work out 34.29 - 7.41.",
+   "a": "26.88."
+  },
+  {
+   "q": "j + j + j = 42 and j + d = 23. What are j and d?",
+   "a": "j = 14 and d = 9."
+  },
+  {
+   "q": "What is 3 - 7? Say how you count it on a number line.",
+   "a": "-4. Start at 3, go down 3 to reach zero, and 4 more below zero."
+  },
+  {
+   "q": "-4 + 6 = ?  -1 + 204 = ?",
+   "a": "2 and 203."
+  },
+  {
+   "q": "The temperature is 4 °C and then it falls 16 degrees. What is it now?",
+   "a": "-12 °C."
+  },
+  {
+   "q": "Why should you estimate before you calculate?",
+   "a": "The estimate shows whether the answer is sensible, so a slip with a decimal point or a carry is easy to spot."
+  },
+  {
+   "q": "What does a negative number mean for a temperature? For a shop's credit book?",
+   "a": "Below zero, colder than freezing. Money owed to the shop."
+  }
+ ]
+}

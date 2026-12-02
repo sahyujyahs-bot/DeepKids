@@ -1,0 +1,958 @@
+{
+ "key": "cambridge|math|2|13",
+ "board": "cambridge",
+ "subj": "math",
+ "level": 2,
+ "n": 13,
+ "title": "Measures (2)",
+ "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 13 'Measures (2)' (pages 193–208). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (193–208) alongside it.",
+ "summary": "Your child compares how heavy things are on a balance and a scale and meets grams and kilograms. They then read a thermometer in degrees Celsius and find that hands can be fooled. Finally they pour to compare capacity and measure with litres and millilitres. The big ideas: measures are human agreements, size does not tell mass, and living beings sense and manage temperature too.",
+ "goals": [
+  "By the end your child can compare and order things by mass and use grams and kilograms.",
+  "By the end your child can say that 1 kilogram is 1000 grams and half a kilogram is 500 grams.",
+  "By the end your child can read a thermometer in degrees Celsius.",
+  "By the end your child can compare capacity by pouring and use litres and millilitres.",
+  "By the end your child can say why we need a shared unit for measuring."
+ ],
+ "words": [
+  [
+   "mass",
+   "how much stuff is in a thing; we feel it as heavy or light"
+  ],
+  [
+   "gram",
+   "a small unit of mass"
+  ],
+  [
+   "kilogram",
+   "1000 grams"
+  ],
+  [
+   "balance",
+   "a tool that compares two masses"
+  ],
+  [
+   "temperature",
+   "how hot or cold something is"
+  ],
+  [
+   "degree Celsius",
+   "the unit of temperature, written °C"
+  ],
+  [
+   "thermometer",
+   "a tool that measures temperature"
+  ],
+  [
+   "capacity",
+   "how much a container can hold"
+  ],
+  [
+   "litre",
+   "a unit of capacity; 1000 millilitres"
+  ],
+  [
+   "millilitre",
+   "a small unit of capacity"
+  ]
+ ],
+ "day_mins": 35,
+ "days": [
+  {
+   "n": 1,
+   "title": "Heavy and light",
+   "goal": "Compare how heavy things are, first with hands and then with a balance, and find that hands can be wrong.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Heavy or light?",
+     "mins": 7,
+     "do": "Put out five things: a steel katori, a ball of cotton, a mango, a book, a full water bottle. Ask your child to pick them up one at a time and order them from lightest to heaviest. Then ask 'Are you sure? How could we check without our hands?' Listen for 'a scale' or 'a balance like the kirana shop'. Say 'The word we use is mass. Mass tells how much stuff is in a thing. We feel it as heavy or light.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Hanger balance (Experiment e1)",
+     "mins": 15,
+     "do": "Do Experiment e1: make a balance from a coat hanger and two bags. Compare pairs of objects. Ask 'Which side goes down? Is the bigger one always heavier?' Let your child try cotton against a stone.",
+     "ref": "e1"
+    },
+    {
+     "kind": "read",
+     "title": "Open the unit (start at page 193)",
+     "mins": 8,
+     "do": "Open the book at page 193 (the unit runs to page 208; the pages are a scan, so look at the pictures together). Ask 'What are they weighing or pouring? What would you like to measure?' Let your child choose two things from the page to measure later this week."
+    },
+    {
+     "kind": "think",
+     "title": "Same size, different heaviness",
+     "mins": 5,
+     "do": "Hold a small stone and a big sponge. Ask 'Which is bigger? Which is heavier?' Say 'Size and mass are different. A tiny stone can be heavier than a big sponge.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "a wire coat hanger, 2 small bags with string",
+    "katori, cotton, mango, book, water bottle, a stone and a sponge"
+   ],
+   "prep": [
+    {
+     "task": "Collect a wire coat hanger, two small cloth bags or paper cups with string, and some small things to weigh",
+     "when": "night before"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Grams and kilograms",
+   "goal": "Measure mass with a scale and meet grams and kilograms.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Guess and hold",
+     "mins": 5,
+     "do": "Give your child a 1 kg bag of rice or sugar to hold. Ask 'What do you think it weighs?' Say 'This is one kilogram, 1 kg. We use it for rice, dal, sugar and potatoes.'"
+    },
+    {
+     "kind": "do",
+     "title": "Kitchen scale hunt",
+     "mins": 15,
+     "do": "With a kitchen scale (or the one at the kirana shop), weigh things your child chooses: an onion, a potato, a katori of dal, a bag of rice. Write each as 'about ___ grams' or '___ kg'. Ask 'Which is the heaviest? Which unit do we use for small things? For big ones?' Show that 1 kg is 1000 g by weighing 1 kg of rice in a kg bag against 10 packets of 100 g if you have them. Say 'Grams are for small things, kilograms for big ones.'"
+    },
+    {
+     "kind": "read",
+     "title": "Grams and kilograms in the book",
+     "mins": 8,
+     "do": "Look at the book's pages on measuring mass. For each picture ask 'Is it grams or kilograms? How do you know?' Let your child say a reason. Good: 'a paper clip is very light, so grams'. If stuck, ask them to remember what the rice felt like."
+    },
+    {
+     "kind": "think",
+     "title": "Half and quarter kilogram",
+     "mins": 7,
+     "do": "Ask 'What is half a kilogram? A quarter?' Use a 1 kg bag split in two. Say 'Half a kilo is 500 grams and a quarter is 250 grams.' Let your child check by weighing two of them together to make 500 g."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "kitchen scale",
+    "1 kg rice or sugar",
+    "small things to weigh"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Weighing in the market",
+   "goal": "Weigh as a shopkeeper does and solve problems about mass and price.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "How many grams?",
+     "mins": 5,
+     "do": "Ask 'How many 100 g packets make 1 kg?' (10). 'How many 250 g?' (4). 'How many 500 g?' (2). Say 'Shopkeepers use these every day.'"
+    },
+    {
+     "kind": "act",
+     "title": "The kirana shop (Activity a1)",
+     "mins": 18,
+     "do": "Do Activity a1: set up a pretend kirana. Your child is the shopkeeper with a scale and bags of dal and sugar. A customer asks for 250 g, 500 g, 1 kg and 1 kg and a half. Write each order and price (use dal at ₹120 a kg and sugar at ₹40 a kg). Ask 'How much for 500 g of dal?' (₹60) 'For 250 g of sugar?' (₹10).",
+     "ref": "a1"
+    },
+    {
+     "kind": "read",
+     "title": "Mass problems in the book",
+     "mins": 8,
+     "do": "Pick three mass problems from the book's pages. Ask 'What is the question asking? Which operation do we need?' Let your child draw a bar. Good answers: 'together means add'. Check the answer with a real weight if you can."
+    },
+    {
+     "kind": "talk",
+     "title": "Who made the first kilo?",
+     "mins": 4,
+     "do": "Say 'Long ago different towns had different weights, which made buying and selling hard. People agreed on one kilogram that everyone uses. This was a choice that needed many people to agree.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "kitchen scale",
+    "dal and sugar",
+    "paper bags, pencil",
+    "play money"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Mass puzzles",
+   "goal": "Order and compare mass, and answer problems with grams and kilograms.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Order them",
+     "mins": 5,
+     "do": "Say '3 kg, 500 g, 1 kg, 250 g. Put in order from lightest to heaviest.' (250 g, 500 g, 1 kg, 3 kg). Ask 'Which are in grams and which in kilograms? How did you compare?' Good: 'change kilograms to grams'."
+    },
+    {
+     "kind": "do",
+     "title": "Make 1 kilogram",
+     "mins": 14,
+     "do": "Give 6 small things with marked grams (use scale, or label them: 100 g, 250 g, 500 g, 200 g, 300 g, 50 g). Ask your child to pick things that make exactly 1 kg. Several ways: 500 + 300 + 200, or 500 + 250 + 200 + 50. Ask 'How many ways can you find? Which uses fewest things?'"
+    },
+    {
+     "kind": "read",
+     "title": "Mass in the book",
+     "mins": 8,
+     "do": "Look at the book's pages comparing mass and weighing on a scale. Ask 'Which scale reads 2 kg? Which reads 500 g? How do we read between marks?' Let your child do two examples."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core), part A",
+     "mins": 8,
+     "do": "Do Worksheet 1 (core), section A (mass). Let your child say each answer first, then write.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "kitchen scale",
+    "things marked with grams",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Hot and cold: temperature",
+   "goal": "Meet temperature and the thermometer, and find that our hands can be tricked.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Hot or cold?",
+     "mins": 5,
+     "do": "Ask 'Name things that are hot. Things that are cold. Which one is hotter, a chai or a roti just off the tawa? How would you know?' Say 'Temperature tells how hot or cold something is.'"
+    },
+    {
+     "kind": "exp",
+     "title": "Three bowls of water (Experiment e2)",
+     "mins": 18,
+     "do": "Do Experiment e2 with three bowls of cold, room-temperature and comfortably warm water. Your child tries the hand trick and then reads a thermometer. Ask 'Why does the same water feel different to each hand?'",
+     "ref": "e2"
+    },
+    {
+     "kind": "read",
+     "title": "Thermometers in the book",
+     "mins": 7,
+     "do": "Look at the book's pages on thermometers. Ask 'Where is the liquid? Which number is it at? What does a higher mark mean?' Good: 'the higher the liquid, the warmer'. Let your child say a temperature in degrees Celsius."
+    },
+    {
+     "kind": "talk",
+     "title": "Why 0 and 100? (Voice v2)",
+     "mins": 5,
+     "do": "Read Voice v2 aloud. Ask 'Why did people choose water freezing and boiling for the marks?' Say 'Water is easy to find, and it freezes and boils at the same temperatures wherever you do it, as long as the air pressure is the same (near sea level).'",
+     "ref": "v2"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "3 bowls, ice, warm tap water",
+    "a thermometer (digital or alcohol, not a mercury one)",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Temperature around us",
+   "goal": "Read temperatures, make a weather chart, and notice how other living beings handle heat.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Reading numbers",
+     "mins": 5,
+     "do": "Show a thermometer in the room. Ask 'What does it read? Is that warm or cool for us?' Ask 'What is a hot day in our town? A cold day?' Say 'Weather people give the temperature in degrees Celsius, written °C.'"
+    },
+    {
+     "kind": "do",
+     "title": "Our weather chart",
+     "mins": 10,
+     "do": "Read the temperature in the room and outside in the shade at three times today (morning, noon, evening). Write them in a table. Ask 'When was it hottest? Coolest? By how many degrees?' If the thermometer is not safe outdoors, check with a family weather app and say so."
+    },
+    {
+     "kind": "outdoor",
+     "title": "Everyone does maths: cooling off (Activity a3)",
+     "mins": 10,
+     "do": "Do Activity a3: watch how animals handle heat (a dog panting, a buffalo in a pond, a crow with its beak open) and learn how honeybees fan their wings to cool the hive and elephants flap their ears. Ask 'Who is cooling off? How do you know?'",
+     "ref": "a3"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 1 (core), part B",
+     "mins": 10,
+     "do": "Finish Worksheet 1 (core), section B (temperature). Let your child answer aloud first and use the thermometer to check.",
+     "ref": "ws1"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "thermometer",
+    "paper and pencil",
+    "a window to look out of or a garden"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Full, empty and in between",
+   "goal": "Meet capacity: how much a container holds, by pouring.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Which holds more?",
+     "mins": 6,
+     "do": "Give two containers, a tall thin one and a short wide one. Ask 'Which holds more water?' Let your child guess. Then pour from one into the other to see. Say 'The amount a container can hold is its capacity.'"
+    },
+    {
+     "kind": "do",
+     "title": "Pour and compare",
+     "mins": 14,
+     "do": "Give a katori, a tumbler, a jug and a bucket. Ask your child to put them in order of what they think they hold (smallest to biggest). Then check by pouring: how many katoris fill the tumbler? How many tumblers fill the jug? Write each count. Ask 'Did the order change? What surprised you?'"
+    },
+    {
+     "kind": "read",
+     "title": "Capacity in the book",
+     "mins": 8,
+     "do": "Open the book at its capacity pages. Ask 'Which is empty, full, half full? Which holds the most?' Good: 'half full means half of what it can hold'. If unsure, pour water to half a tumbler and look."
+    },
+    {
+     "kind": "think",
+     "title": "Tall and thin or short and wide?",
+     "mins": 7,
+     "do": "Ask 'Does a tall container always hold more than a short one?' Let your child find a short wide one that holds more than a tall thin one. Say 'Height is only one part. How wide it is matters too.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "katori, tumbler, jug, bucket",
+    "water, a tray to catch spills",
+    "a tall thin and a short wide container"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Litres and millilitres",
+   "goal": "Measure with the litre and see how many katoris fill a litre.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "The litre bottle",
+     "mins": 5,
+     "do": "Show a 1 litre bottle. Ask 'Which things at home come in litres? Milk, cold drink, water, oil.' Say 'This is one litre. It is written 1 L.'"
+    },
+    {
+     "kind": "exp",
+     "title": "How many katoris in a litre? (Experiment e3)",
+     "mins": 12,
+     "do": "Do Experiment e3: use a litre bottle to measure how many katoris, tumblers and spoons fill a litre. Ask 'Which container needed the most pours? Why?' Let your child find that a smaller container takes more pours.",
+     "ref": "e3"
+    },
+    {
+     "kind": "act",
+     "title": "Make a litre of nimbu pani (Activity a2)",
+     "mins": 13,
+     "do": "Do Activity a2: make 1 litre of lemon water using the bottle to measure, then share it equally into 4 tumblers. Ask 'How much in each tumbler? (a quarter of a litre, 250 ml)'. Tell them 1 litre is 1000 millilitres, ml.",
+     "ref": "a2"
+    },
+    {
+     "kind": "read",
+     "title": "Litres in the book",
+     "mins": 5,
+     "do": "Look at the book's pages on litres. Ask 'Which is more than a litre? Less than a litre?' Say 'A small spoon is a few millilitres. A bucket holds many litres.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "1 litre bottle, katori, tumbler, spoon",
+    "3 lemons, sugar, salt, water"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Measure it all: mass, temperature, capacity",
+   "goal": "Bring the three measures together, solve problems, and meet the traditional grain measures of the South.",
+   "steps": [
+    {
+     "kind": "warmup",
+     "title": "Which unit?",
+     "mins": 5,
+     "do": "Ask 'Which unit for a mango? A bucket? A cup of tea? A cold day?' Good answers: 'grams, litres, millilitres, degrees'. Say 'Each thing we measure has its own unit.'"
+    },
+    {
+     "kind": "talk",
+     "title": "The padi and the marakkal (Voice v1)",
+     "mins": 8,
+     "do": "Read Voice v1 aloud. Ask 'Why would a trader want everyone to use one measure? What could go wrong with different measures?' Listen for 'cheating' or 'confusion'. Say 'Agreed measures are a shared tool, like words.'",
+     "ref": "v1"
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 2 (stretch)",
+     "mins": 16,
+     "do": "Do Worksheet 2 (stretch). Let your child use real containers and the scale for questions where possible. Ask 'How do you know?' after each answer.",
+     "ref": "ws2"
+    },
+    {
+     "kind": "do",
+     "title": "Word problems",
+     "mins": 6,
+     "do": "Give two stories in your own words: 'Paati buys 2 kg of rice at ₹50 a kg, how much?' (₹100) 'A bucket holds 10 litres and a pot holds 2. How many pots fill the bucket?' (5). Let your child draw or use objects."
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "scale, containers, thermometer",
+    "paper and pencil"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Review and teach it back",
+   "goal": "Review mass, temperature and capacity and teach it back.",
+   "steps": [
+    {
+     "kind": "review",
+     "title": "Quick-fire",
+     "mins": 6,
+     "do": "Ask rapid questions: 'How many grams in a kilo? What does a thermometer show? How many ml in a litre? Which is heavier, 1 kg of cotton or 1 kg of iron?' Accept answers with objects."
+    },
+    {
+     "kind": "ws",
+     "title": "Worksheet 3 (challenge)",
+     "mins": 14,
+     "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the last two questions say there is no single right answer; the reason is what matters.",
+     "ref": "ws3"
+    },
+    {
+     "kind": "check",
+     "title": "Check questions",
+     "mins": 8,
+     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with the scale, the thermometer or the jug.'"
+    },
+    {
+     "kind": "think",
+     "title": "Teach it back",
+     "mins": 7,
+     "do": "Ask your child to teach a soft toy how to measure how heavy, how hot and how much a container holds. Then ask 'If one kilogram looked different in every town, what would happen?' Listen. Say 'People can only trade fairly when they agree on the measure. Who decides what is fair is one of the oldest questions of the market.'"
+    }
+   ],
+   "need": [
+    "Learner's Book 2, pages 193–208",
+    "scale, thermometer, jug, soft toy"
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws1",
+   "tier": "core",
+   "title": "Mass and temperature",
+   "day": 6,
+   "sections": [
+    [
+     "A. Mass",
+     [
+      {
+       "t": "mcq",
+       "p": "Which is heavier?",
+       "opts": [
+        "A 1 kg bag of rice",
+        "A 500 g packet of dal",
+        "They are the same"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "1 kg = ____ g",
+       "a": [
+        "1000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Half a kilogram is ____ g.",
+       "a": [
+        "500"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which unit would you use for the mass of a mango?",
+       "opts": [
+        "grams",
+        "kilograms",
+        "litres",
+        "degrees"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "On a balance, the left side goes down. What is true?",
+       "opts": [
+        "The left side is heavier",
+        "The right side is heavier",
+        "They are equal",
+        "The left is bigger"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Would you use grams or kilograms?",
+       "items": [
+        "A pinch of salt",
+        "A sack of rice",
+        "A pencil",
+        "A watermelon",
+        "A coin"
+       ],
+       "cats": [
+        "Grams",
+        "Kilograms"
+       ]
+      },
+      {
+       "t": "match",
+       "p": "Match the same mass.",
+       "pairs": [
+        [
+         "1 kg",
+         "1000 g"
+        ],
+        [
+         "2 kg",
+         "2000 g"
+        ],
+        [
+         "half a kg",
+         "500 g"
+        ],
+        [
+         "quarter of a kg",
+         "250 g"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Temperature",
+     [
+      {
+       "t": "mcq",
+       "p": "At what temperature does water freeze to ice?",
+       "opts": [
+        "0 °C",
+        "10 °C",
+        "37 °C",
+        "100 °C"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A healthy person's body temperature is about ____ °C.",
+       "a": [
+        "37"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "The liquid in a thermometer goes up. The temperature is going:",
+       "opts": [
+        "up",
+        "down",
+        "nowhere"
+       ],
+       "a": 0
+      },
+      {
+       "t": "sort",
+       "p": "Hot or cold?",
+       "items": [
+        "Ice cream",
+        "Fresh chai",
+        "Chapati from the tawa",
+        "Water from the fridge"
+       ],
+       "cats": [
+        "Hot",
+        "Cold"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws2",
+   "tier": "stretch",
+   "title": "Capacity and all three measures",
+   "day": 9,
+   "sections": [
+    [
+     "A. Capacity",
+     [
+      {
+       "t": "mcq",
+       "p": "Which holds more?",
+       "opts": [
+        "A tumbler",
+        "A bucket",
+        "They are the same"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "1 litre = ____ ml",
+       "a": [
+        "1000"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "Half a litre = ____ ml",
+       "a": [
+        "500"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A water pot holds 5 litres. 3 pots hold ____ litres.",
+       "a": [
+        "15"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "4 equal tumblers fill a 1 litre bottle. Each holds ____ ml.",
+       "a": [
+        "250"
+       ]
+      },
+      {
+       "t": "sort",
+       "p": "Would you measure it in litres or millilitres?",
+       "items": [
+        "A bucket of water",
+        "A spoon of medicine",
+        "A tank of petrol",
+        "A cup of tea"
+       ],
+       "cats": [
+        "Litres",
+        "Millilitres"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Using the measures",
+     [
+      {
+       "t": "mcq",
+       "p": "One mango has a mass of 250 g. How many mangoes make 1 kg?",
+       "opts": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "Rice costs ₹50 a kilogram. 3 kg cost ₹____.",
+       "a": [
+        "150"
+       ]
+      },
+      {
+       "t": "table",
+       "p": "Choose 3 containers at home. Guess how many litres each holds, then measure.",
+       "cols": [
+        "Container",
+        "My guess",
+        "Measured"
+       ],
+       "rows": 3
+      },
+      {
+       "t": "write",
+       "p": "Why do all shopkeepers need to use the same kilogram?",
+       "lines": 3
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ws3",
+   "tier": "challenge",
+   "title": "Measure puzzles",
+   "day": 10,
+   "sections": [
+    [
+     "A. Puzzles",
+     [
+      {
+       "t": "fill",
+       "p": "A 5 kg bag of rice is put into 1 kg bags. It makes ____ bags.",
+       "a": [
+        "5"
+       ]
+      },
+      {
+       "t": "fill",
+       "p": "A tank holds 20 litres. A bucket holds 5 litres. It takes ____ buckets to fill the tank.",
+       "a": [
+        "4"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Water at 20 °C is warmed by 15 degrees. How warm is it now?",
+       "opts": [
+        "5 °C",
+        "15 °C",
+        "35 °C",
+        "45 °C"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "A day is 30 °C and the evening is 12 degrees cooler. The evening is ____ °C.",
+       "a": [
+        "18"
+       ]
+      },
+      {
+       "t": "mcq",
+       "p": "Which is heavier, 1 kg of cotton or 1 kg of iron?",
+       "opts": [
+        "Cotton",
+        "Iron",
+        "They are the same"
+       ],
+       "a": 2
+      },
+      {
+       "t": "fill",
+       "p": "Dal costs ₹120 a kg. 500 g costs ₹____.",
+       "a": [
+        "60"
+       ]
+      }
+     ]
+    ],
+    [
+     "B. Thinking",
+     [
+      {
+       "t": "write",
+       "p": "Spot the mistake: Ravi says 'The tall container always holds more.' What would you say to Ravi? How could you show him?",
+       "lines": 3
+      },
+      {
+       "t": "write",
+       "p": "Long ago a padi in one village was not the same as in the next. Why would that cause trouble in the market?",
+       "lines": 4
+      },
+      {
+       "t": "write",
+       "p": "Anders Celsius first set 0 for boiling and 100 for freezing, and the scale was later turned over. Does turning the scale over change how hot the water is? Why or why not?",
+       "lines": 4
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Hanger balance",
+   "day": 1,
+   "question": "Is bigger always heavier?",
+   "need": [
+    "a wire coat hanger",
+    "2 small bags or paper cups with string",
+    "small things: cotton ball, stone, katori, mango"
+   ],
+   "steps": [
+    "Hang the coat hanger from a door handle or a nail so it can swing.",
+    "Tie one bag to each end, so that they hang level.",
+    "Put a thing in the left bag and another in the right. See which side goes down.",
+    "Try the cotton ball and the stone, a katori and a mango.",
+    "Make a list: which is heavier in each pair?"
+   ],
+   "predict": "Ask: 'Which will be heavier, the big cotton ball or the small stone?' Write the guess.",
+   "observe": "The stone beats the big cotton ball, though the cotton is bigger. The side with the heavier thing goes down.",
+   "why": "A balance compares masses. The thing with more mass pulls its side down more. Size alone does not tell mass: it depends on what is inside and how packed it is.",
+   "safety": "Keep the hanger away from faces and the heavier things low.",
+   "time": "15 minutes"
+  },
+  {
+   "id": "e2",
+   "title": "Three bowls of water",
+   "day": 5,
+   "question": "Can our hands tell us the real temperature?",
+   "need": [
+    "3 bowls",
+    "cold water with ice, water from the tap, comfortably warm water (as warm as a bath, not hot)",
+    "a thermometer (digital or alcohol)",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Fill one bowl with cold water and ice, one with room-temperature water, and one with warm water.",
+    "Put your left hand in the cold bowl and your right hand in the warm bowl for one minute.",
+    "Now put both hands into the middle bowl. Say what each hand feels.",
+    "Read each bowl with the thermometer and write the temperatures.",
+    "Compare the readings to what your hands said."
+   ],
+   "predict": "Ask: 'Will the middle water feel the same to both hands?' Write the guess.",
+   "observe": "The middle bowl feels warm to the cold hand and cool to the warm hand, though it is the same water. The thermometer gives one number.",
+   "why": "Our skin feels the change in temperature, not the temperature itself. A thermometer measures it without being fooled. This is why we need measures.",
+   "safety": "Use only comfortably warm water, never hot. A grown-up must prepare the water.",
+   "time": "20 minutes"
+  },
+  {
+   "id": "e3",
+   "title": "How many katoris in a litre?",
+   "day": 8,
+   "question": "Does a smaller container need more pours to fill a litre?",
+   "need": [
+    "1 litre bottle with a mark",
+    "katori, tumbler, spoon",
+    "a basin of water and a tray"
+   ],
+   "steps": [
+    "Fill the litre bottle to the line.",
+    "Pour it into the katori. Count how many times the katori fills.",
+    "Do it again with the tumbler and with a spoon (count in tens for the spoon).",
+    "Write the counts.",
+    "Compare: which container needed the most pours?"
+   ],
+   "predict": "Ask: 'Which will need more pours, the katori or the tumbler?' Write the guess.",
+   "observe": "The spoon needs the most pours, then the katori, then the tumbler. Counts differ by container and are roughly 4 to 7 for a katori and 3 to 5 for a tumbler (it depends on your containers).",
+   "why": "Each pour is a unit. A smaller unit means more of them fill the same capacity. This is why we need a standard unit like the litre: so that everyone's count means the same thing.",
+   "safety": "",
+   "time": "20 minutes"
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maths in life: the kirana shop",
+   "day": 3,
+   "mins": 18,
+   "need": [
+    "scale",
+    "dal, sugar or rice",
+    "paper bags, pencil, play money"
+   ],
+   "steps": [
+    "Choose who is the shopkeeper and who is the customer.",
+    "The customer asks for 250 g, 500 g, 1 kg and 1 kg and a half of dal or sugar.",
+    "The shopkeeper weighs each and writes the price (dal ₹120 a kg, sugar ₹40 a kg).",
+    "The customer pays with play money and checks the change.",
+    "Swap roles and do four orders again."
+   ],
+   "outcome": "A real market task with weighing and money, with prices worked out together."
+  },
+  {
+   "id": "a2",
+   "title": "Maths in life: a litre of nimbu pani",
+   "day": 8,
+   "mins": 13,
+   "need": [
+    "1 litre bottle",
+    "3 lemons, sugar, salt",
+    "4 tumblers"
+   ],
+   "steps": [
+    "Fill the litre bottle with water to the line.",
+    "Squeeze in the lemons and add sugar and a pinch of salt to taste.",
+    "Share it equally into the 4 tumblers.",
+    "Ask: how much in each tumbler? (a quarter litre, 250 ml)",
+    "Ask: if 8 people come, how many litres do we make?"
+   ],
+   "outcome": "A drink made and shared, with a feel for a litre and a quarter of a litre."
+  },
+  {
+   "id": "a3",
+   "title": "Everyone does maths: cooling off",
+   "day": 6,
+   "mins": 10,
+   "need": [
+    "a garden or a street with animals",
+    "paper and pencil"
+   ],
+   "steps": [
+    "Watch a dog in the shade, a buffalo in water or a bird with its beak open on a hot day.",
+    "Notice what each does to keep cool.",
+    "Learn that honeybees fan their wings at the entrance to the hive to move air through it and cool it, and that elephants flap their ears, which have many blood vessels near the skin, to lose heat.",
+    "Draw one animal and an arrow showing how it cools.",
+    "Ask: who in this picture has a thermometer? How do they know when to start cooling?"
+   ],
+   "outcome": "A drawing of how other beings handle heat, and a feel for the idea that living things sense temperature."
+  }
+ ],
+ "voices": [
+  {
+   "id": "v1",
+   "who": "Traditional grain measures of South India (padi, marakkal, para)",
+   "idea": "In Tamil Nadu and Kerala traders and farmers measured grain in vessels with names such as padi, marakkal and para. The size of a padi or a para was not the same in every region and period.",
+   "then": "When many measures were used in one market, buyers and sellers had to trust each other, and disputes about whether a measure was full or fair were common. People who studied markets later argued for one common measure.",
+   "now": "India moved to the metric system of kilograms and litres in stages in the late 1950s and early 1960s. Old words such as padi are still used in some homes and recipes.",
+   "status": "accepted",
+   "ask": "Why does every shop need the same kilogram? Who should decide what a litre is?",
+   "day": 9
+  },
+  {
+   "id": "v2",
+   "who": "Anders Celsius (1701 to 1744), Sweden",
+   "idea": "Celsius, an astronomer, proposed in 1742 a scale with two fixed points from water, freezing and boiling, divided into 100 steps. He first had boiling at 0 and freezing at 100, so numbers went down as it got hotter.",
+   "then": "Soon after his death the scale was turned the other way up, so that hotter meant a bigger number. Who made the change is not certain.",
+   "now": "We use degrees Celsius, written °C, in most of the world, including India. It shows that a scale is a human choice, and that the real water does not change when we choose.",
+   "status": "accepted",
+   "ask": "If the scale were still upside down, what would be harder to remember? What stays the same either way?",
+   "day": 5
+  }
+ ],
+ "check": [
+  {
+   "q": "What does a balance tell us?",
+   "a": "Which of two things has more mass; the heavier side goes down."
+  },
+  {
+   "q": "How many grams in 1 kg, and in half a kg?",
+   "a": "1000 g and 500 g."
+  },
+  {
+   "q": "What does a thermometer measure, and in what unit?",
+   "a": "How hot or cold something is, in degrees Celsius."
+  },
+  {
+   "q": "At what temperature does water freeze?",
+   "a": "0 degrees Celsius."
+  },
+  {
+   "q": "How many millilitres in 1 litre?",
+   "a": "1000 ml."
+  },
+  {
+   "q": "Why do we need standard units like the litre?",
+   "a": "So that everyone's measure means the same."
+  },
+  {
+   "q": "Name one way another animal keeps cool.",
+   "a": "For example bees fan their wings, elephants flap their ears, dogs pant."
+  }
+ ]
+}

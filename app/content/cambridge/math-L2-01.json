@@ -1,0 +1,867 @@
+{
+  "key": "cambridge|math|2|1",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 1,
+  "title": "Numbers to 100",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 1 'Numbers to 100' (pages 10–27). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
+  "summary": "Your child counts, groups and compares numbers up to 100. They count in ones, twos, fives and tens, find odd and even numbers, understand tens and ones, and put numbers in order. The big ideas: grouping in tens makes counting easy, zero is a number with a long story from India, and other beings, such as honeybees, count too.",
+  "goals": [
+    "By the end your child can count forwards and backwards to 100 in ones and tens, and in steps of 2 and 5.",
+    "By the end your child can say a two-digit number as tens and ones.",
+    "By the end your child can tell odd numbers from even numbers.",
+    "By the end your child can compare two numbers using greater than, less than and equals.",
+    "By the end your child can order numbers and find one more, one less, ten more and ten less."
+  ],
+  "words": [
+    [
+      "tens",
+      "groups of ten; in 47 the 4 means 4 tens"
+    ],
+    [
+      "ones",
+      "single things left over; in 47 the 7 means 7 ones"
+    ],
+    [
+      "digit",
+      "one of the symbols 0 to 9 used to write numbers"
+    ],
+    [
+      "odd",
+      "a number that leaves one over when shared into pairs"
+    ],
+    [
+      "even",
+      "a number that makes pairs with none left over"
+    ],
+    [
+      "greater than",
+      "bigger than; the sign is >"
+    ],
+    [
+      "less than",
+      "smaller than; the sign is <"
+    ],
+    [
+      "estimate",
+      "a sensible guess that is near the real answer"
+    ],
+    [
+      "zero",
+      "the number that means none; also holds an empty place, as in 40"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "How many? Counting what is around us",
+      "goal": "Start Unit 1 by counting real things from home and noticing that grouping makes counting easier.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A handful of dal",
+          "mins": 8,
+          "do": "Pour a small heap of toor dal or rice on a plate (about 30 grains). Ask 'How many do you think there are? Guess first.' Write the guess. Then let your child count them one by one, touching each grain. Ask 'Was it easy? Did you lose count?' Listen for 'I counted one twice' or 'they moved'. Say 'Today we find a cleverer way than counting one by one.'"
+        },
+        {
+          "kind": "do",
+          "title": "Count in tens",
+          "mins": 12,
+          "do": "Pour a new heap of about 40 grains. Ask your child to push them into piles of ten, using a spoon, then count the piles. Ask 'How many tens? How many left over?' (for example 4 tens and 3 left, so 43). If stuck, line up one pile of ten against another so they can see the piles match. Ask 'Which way was quicker: one by one or tens? Why?' Good answer: 'Tens is quicker and I do not lose my place.'"
+        },
+        {
+          "kind": "read",
+          "title": "Start of the unit (page 10 onwards)",
+          "mins": 8,
+          "do": "Open the book at the first page of Unit 1 (page 10) and look at the pictures together. Read aloud any 'Let's talk' or 'Think like a mathematician' box on the first pages and let your child answer by talking. Follow the book's order, pages 10 and 11 today. If your child finds a question hard, bring back the dal piles to show it."
+        },
+        {
+          "kind": "talk",
+          "title": "Where do we see numbers to 100?",
+          "mins": 7,
+          "do": "Ask 'Where have you seen numbers up to 100 at home or in the street?' Good answers: page numbers, bus numbers, house numbers, cricket scores, a school roll number. Write three of them on paper. Ask 'Is 100 the end of the numbers?' (No: numbers keep going; 100 is just the place we are exploring this week.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 10–11",
+        "a small bowl of toor dal or rice",
+        "plate, spoon",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The hundred square",
+      "goal": "Count to 100 in ones and tens and find patterns on a hundred square.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count to 100 together",
+          "mins": 5,
+          "do": "Stand together and count aloud from 1 to 100, clapping on every tenth number. Ask 'Which numbers did we clap on?' (10, 20, 30...). If your child jumps from 39 to 50, say 'After 39 comes a new ten: 40' and say it slowly again."
+        },
+        {
+          "kind": "act",
+          "title": "Make a hundred square (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1: draw a 10 by 10 grid on paper and write 1 to 100 in order, ten numbers a row. Let your child do the writing, you only point where the next number goes. When done, ask 'What do you notice going down the last column?' (10, 20, 30, up to 100). 'What do you notice in the column that starts with 3?' (3, 13, 23, 33..., each is ten more). Colour the tens column red.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages for counting (from page 12)",
+          "mins": 8,
+          "do": "Follow the book from page 12, working through the next one or two pages in order. Use your hundred square instead of counting on fingers whenever the book asks to count forwards or backwards. Ask the page's questions aloud. If the answer is wrong, put a finger on the number and walk it along the square together."
+        },
+        {
+          "kind": "talk",
+          "title": "Why ten?",
+          "mins": 4,
+          "do": "Ask 'Why do we count in tens? What is ten about our body?' (Ten fingers.) Say 'Many people count in tens because they have ten fingers. This is a choice people made. Some people counted in other groups, and we will meet one on Day 9.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 12–13 (follow the book in order)",
+        "big sheet of paper, ruler, pencils",
+        "red colour pencil"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Counting in 2s, 5s and 10s; odd and even",
+      "goal": "Count in steps of 2, 5 and 10 and discover which numbers are odd and which are even.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Jump along the hundred square",
+          "mins": 7,
+          "do": "Use yesterday's square. Put a coin on 0 (or on 1) and make jumps of 10: 10, 20, 30... Ask 'Where do we land?' then jumps of 5: 5, 10, 15... Ask 'What do you see about the numbers we land on?' Listen for 'they end in 0 or 5'. Say it in a sing-song voice so the count has a rhythm."
+        },
+        {
+          "kind": "exp",
+          "title": "Odd or even? (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Give your child 20 beans or buttons and ask them to make pairs. Any left over? Do the same with other numbers up to 20. Record in a list which numbers have a lonely one left. Ask 'What do you notice about the last digit of the even numbers?' (0, 2, 4, 6 or 8). If stuck, count out only 7 beans and ask who is left without a partner.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Counting in steps (book from page 14)",
+          "mins": 8,
+          "do": "Open the book at the next pages of Unit 1 (from page 14) and work through the counting-in-steps questions in order. Whenever the book shows a number line or a row of objects, let your child touch each jump. If they count wrongly, return to the hundred square."
+        },
+        {
+          "kind": "talk",
+          "title": "Which count is fastest?",
+          "mins": 5,
+          "do": "Ask 'To count 40 beans, which is quicker: ones, twos, fives or tens?' Listen for 'tens, because there are fewer jumps'. Say 'Bigger groups mean fewer jumps. Remember this when we do times tables later.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 14–15",
+        "20 beans or buttons",
+        "hundred square from Day 2",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Tens and ones",
+      "goal": "Understand that a two-digit number is made of tens and ones, and practise on Worksheet 1.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Bundles of sticks",
+          "mins": 10,
+          "do": "Give your child 30 ice-lolly sticks or matchsticks and two rubber bands. Ask them to make bundles of ten with rubber bands. Say 'This bundle is one ten.' Now put out 3 bundles and 4 single sticks. Ask 'How many in all?' (34). Ask 'Which digit tells the tens and which the ones?' If stuck, count the bundles first, then the singles."
+        },
+        {
+          "kind": "do",
+          "title": "Show the number",
+          "mins": 10,
+          "do": "Say numbers aloud and let your child show them with bundles and sticks: 27, 40, 8, 61, 59. Ask each time 'How many tens? How many ones?' Then reverse: show 5 bundles and 2 singles and ask for the number. Ask 'Why is 40 written with a zero?' Good answer: 'There are 4 tens and no ones left; the zero keeps the place.'"
+        },
+        {
+          "kind": "read",
+          "title": "Place value pages (from page 16)",
+          "mins": 5,
+          "do": "Follow the book from page 16 on tens and ones for a page or two. Use your bundles when a question shows pictures of tens and ones. Read the 'Let's talk' box if the page has one."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: Tens and ones (core)",
+          "mins": 10,
+          "do": "Give Worksheet 1. Read each question aloud if your child prefers. For the table item, let them use the bundles to check. Afterwards ask 'Which one needed the bundles?' and talk about it.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 16",
+        "30 ice-lolly sticks or matchsticks",
+        "2–3 rubber bands",
+        "Worksheet 1"
+      ],
+      "prep": [
+        {
+          "task": "Buy ice-lolly sticks or collect 30 matchsticks",
+          "when": "night before"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Counting up to 100 things",
+      "goal": "Count and estimate groups of up to 100 objects, grouping to make it easier.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess then count",
+          "mins": 5,
+          "do": "Show a cup of about 25 beans for 5 seconds only. Ask 'About how many?' Write the guess. Say 'Guessing is called estimating: a sensible guess, not a wild one.' Then count them in tens. Ask 'How close were you?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: count 100 things (Activity a2)",
+          "mins": 20,
+          "do": "Do Activity a2. Choose a thing you really have at home, such as 100 steps around the house, dal grains, kolam dots or tamarind seeds. Count out exactly 100 using groups of ten, put each ten in a small bowl or on a spot on a plate. Ask 'How many bowls will we need?' (10). Then explain that a kolam is drawn on a grid of dots, and if the family draws one, count the dots in rows.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Counting objects (book from page 18)",
+          "mins": 7,
+          "do": "Open the book from page 18 and work in order through the counting-objects questions. Encourage your child to circle groups of ten with a pencil before counting. If they miss one, say 'Count the groups first, then the loose ones.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Estimating",
+          "mins": 3,
+          "do": "Ask 'When is a guess good enough and when must we count exactly?' Good answers: guess how many guests; count exactly when paying money. Say 'Both are real maths.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 18–19",
+        "a cup of beans",
+        "100 dal grains or seeds",
+        "10 small bowls or a plate",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "More, fewer, bigger, smaller",
+      "goal": "Compare two numbers and use the signs < , > and =.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Who has more?",
+          "mins": 7,
+          "do": "Make two heaps of beans, one of 23 and one of 32, without telling your child. Ask 'Which heap has more? How can you check without counting everything?' Good answers: line them up in pairs, or count tens first. Then count the tens: 2 tens and 3 ones against 3 tens and 2 ones. Say 'Compare the tens first. The bigger tens wins.'"
+        },
+        {
+          "kind": "do",
+          "title": "The hungry crocodile",
+          "mins": 12,
+          "do": "Draw a crocodile mouth that opens towards the bigger number: 45 > 38 (say '45 is greater than 38'), 29 < 61, 50 = 50. Write 10 pairs on cards and let your child place the mouth sign. Ask 'What if the tens are the same, like 74 and 78?' (Look at the ones: 8 is more than 4, so 78 is bigger.) If they mix up the sign, remind them the open mouth wants the bigger number."
+        },
+        {
+          "kind": "read",
+          "title": "Comparing numbers (book from page 20)",
+          "mins": 10,
+          "do": "Follow the book from page 20 for comparing numbers. Read aloud any talk or investigation box and let your child explain in their own words how they know which is bigger. If they answer by guessing, ask them to show the tens with their bundles."
+        },
+        {
+          "kind": "talk",
+          "title": "Is bigger always better?",
+          "mins": 6,
+          "do": "Ask 'Is a bigger number always better? Would you like 100 sour tamarinds or 5 mangoes?' Let them argue. Say 'Numbers say how many, not how good. We decide what is better.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 20–21",
+        "beans",
+        "cards for pairs of numbers",
+        "bundles from Day 4"
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Putting numbers in order",
+      "goal": "Order numbers on a number line, find one more, one less, ten more and ten less.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Human number line",
+          "mins": 8,
+          "do": "Write ten numbers between 10 and 99 on separate cards and shuffle them. Lay string across the floor and ask your child to peg or place them in order from smallest to biggest. Ask 'Which did you place first? How did you decide?' Listen for 'I looked at the tens first'. If a card is in the wrong place, ask 'Is 52 smaller or bigger than 47?'"
+        },
+        {
+          "kind": "do",
+          "title": "One more, one less, ten more, ten less",
+          "mins": 12,
+          "do": "Use the hundred square. Pick 37. Ask 'What is one more? One less? Ten more? Ten less?' (38, 36, 47, 27). Show that ten more is the number straight below and ten less is straight above. Try with five other numbers, then do them without the square. If stuck, say 'Ten more means one more bundle.'"
+        },
+        {
+          "kind": "read",
+          "title": "Ordering pages (book from page 22)",
+          "mins": 5,
+          "do": "Follow the book from page 22 for ordering. Let your child say each order aloud using the words smallest and largest."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Comparing and ordering (stretch)",
+          "mins": 10,
+          "do": "Give Worksheet 2. For the writing question about Zara, let your child talk first and then write. Ask 'What would you show Zara to help her see she is mistaken?' (Place 19 and 21 on a line: 21 is further along.)",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 22–23",
+        "10 number cards",
+        "string and pegs",
+        "hundred square",
+        "Worksheet 2"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Where do numbers come from? Zero and bees",
+      "goal": "See that zero is a number with its own history, and that other living beings count too.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The empty plate",
+          "mins": 5,
+          "do": "Put 3 pieces of banana on a plate and ask your child to eat them one at a time, saying how many are left: 3, 2, 1... then 'none'. Ask 'What do we write for none?' (0). Say 'Zero is a very clever number. It tells us when a place is empty, like the zero in 40.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Brahmagupta and zero (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 aloud and ask the 'ask' question. Say plainly that people in many places used a gap or a dot for 'nothing', and that in India Brahmagupta wrote rules for zero as a number in 628 CE. Ask your child 'What would happen to 40 and 4 if we had no zero?' (They would look the same.)",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Count like a bee (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Set 6 cups in a row, hide a sweet under the third cup and let your child find it by counting 'one, two, three' from the left. Then hide it under the sixth, and ask 'Is it harder?' Scientists found that honeybees can learn to count small numbers of landmarks, up to about four, to find food. After that it becomes hard, and people invented tens to go further.",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Book check-in (from page 24)",
+          "mins": 5,
+          "do": "Work through the next page or two of the book from page 24, in order. If any page has an investigation, do it aloud now."
+        }
+      ],
+      "need": [
+        "Textbook pages 24–25",
+        "3 banana pieces and a plate",
+        "6 cups and a small sweet",
+        "paper and pencil"
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Puzzles and other ways of counting",
+      "goal": "Use all the number ideas to solve puzzles, and see that counting in tens is a choice.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess my number",
+          "mins": 8,
+          "do": "Think of a number from 1 to 100 and give clues: 'It has 5 tens. It is odd. Its ones digit is more than 6.' (57 or 59.) Add 'It is less than 58' (57). Swap roles. Ask 'Which clue helped most?'"
+        },
+        {
+          "kind": "think",
+          "title": "Counting on finger joints",
+          "mins": 8,
+          "do": "Show how many people count to twelve on one hand: use the thumb to touch each of the three finger-joints on the four fingers (3 x 4 = 12). Count 1 to 12 this way and then use the other hand to count the twelves. Say 'This is another way people counted. It is still used in some places in Asia. Ten is not the only way to group.' Ask 'What would our numbers look like if we counted in twelves?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: Number puzzles (challenge)",
+          "mins": 12,
+          "do": "Give Worksheet 3. Let your child choose the puzzles in any order. For the written questions ask them to speak first. Do not give answers; ask 'How did you know?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "read",
+          "title": "Book pages (from page 26)",
+          "mins": 7,
+          "do": "Follow the book on the last pages of the unit (to page 27) in order. Ask your child which question was the hardest and why."
+        }
+      ],
+      "need": [
+        "Textbook pages 26–27",
+        "paper and pencil",
+        "Worksheet 3"
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review all of Unit 1 and show you understand by teaching it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask rapidly: count in tens to 100; count back in tens; count in fives from 35; is 47 odd or even; which is bigger, 64 or 46; one more than 59; ten less than 82. Praise the thinking, not only the answers. Return to bundles for any miss."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the Check questions aloud and listen for the good answers. Write down any your child misses and play them again at the end of the week."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to be the teacher and show you, a toy or a younger person how to count 47 beans quickly using tens. Ask them to write 47 and say its tens and ones. Ask 'What did you notice when you explained it?' Teaching shows what we really understand. If a step is missing, ask a question instead of telling."
+        },
+        {
+          "kind": "talk",
+          "title": "What we do not know",
+          "mins": 5,
+          "do": "Say 'Numbers go on forever. Nobody can write the biggest number, because there is always one more.' Ask 'Can you think of a bigger number than any I say?' Mathematicians ask whether some numbers are 'special' with no pattern. These are open questions."
+        }
+      ],
+      "need": [
+        "Check questions",
+        "paper and pencil"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Tens, ones and counting",
+      "day": 4,
+      "sections": [
+        [
+          "A. Counting",
+          [
+            {
+              "t": "mcq",
+              "p": "Count in tens: 10, 20, 30, ____",
+              "opts": [
+                "35",
+                "40",
+                "50",
+                "31"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5, 10, 15, ____, 25",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Count back in 2s: 20, 18, 16, ____",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is even?",
+              "opts": [
+                "17",
+                "23",
+                "30",
+                "45"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort these numbers.",
+              "items": [
+                "12",
+                "7",
+                "20",
+                "35",
+                "48",
+                "51"
+              ],
+              "cats": [
+                "Even",
+                "Odd"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tens and ones",
+          [
+            {
+              "t": "fill",
+              "p": "47 is ____ tens and ____ ones.",
+              "a": [
+                "4",
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is 6 tens and 2 ones?",
+              "opts": [
+                "26",
+                "62",
+                "60",
+                "602"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "3 tens and 5 ones make ____.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Fill the table.",
+              "cols": [
+                "Number",
+                "Tens",
+                "Ones"
+              ],
+              "rows": 3,
+              "prefill": [
+                "58",
+                "90",
+                "14"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw bundles and sticks to show 23."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Comparing and ordering",
+      "day": 7,
+      "sections": [
+        [
+          "A. Comparing",
+          [
+            {
+              "t": "mcq",
+              "p": "Which sign makes this true? 56 __ 65",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which sign makes this true? 83 __ 38",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "One more than 79 is ____",
+              "a": [
+                "80"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Ten less than 64 is ____",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each.",
+              "pairs": [
+                [
+                  "One more than 49",
+                  "50"
+                ],
+                [
+                  "Ten more than 49",
+                  "59"
+                ],
+                [
+                  "One less than 49",
+                  "48"
+                ],
+                [
+                  "Ten less than 49",
+                  "39"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Ordering",
+          [
+            {
+              "t": "fill",
+              "p": "Smallest to biggest: 9, 40, ____, ____ (numbers 45 and 54)",
+              "a": [
+                "45",
+                "54"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is between 67 and 69?",
+              "opts": [
+                "66",
+                "68",
+                "70",
+                "76"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "90, 80, ____, 60",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Zara says 19 is bigger than 21 because 9 is bigger than 1. What would you say to her?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Number puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "I have 4 tens. My ones digit is double my tens digit. I am ____",
+              "a": [
+                "48"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am odd, between 40 and 50, and my digits add to 9. I am ____",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Count in 5s: 35, 40, 45, ____, ____",
+              "a": [
+                "50",
+                "55"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is NOT in the count in 5s?",
+              "opts": [
+                "35",
+                "60",
+                "72",
+                "95"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "How many tens are in 100?",
+              "a": [
+                "10"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "A number is 10 more than 37. What is it?",
+              "opts": [
+                "38",
+                "47",
+                "57",
+                "27"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why is 100 written with three digits? Use tens and ones to explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Is 0 odd or even? Try making pairs with no beans. What do you think, and why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Odd or even?",
+      "day": 3,
+      "question": "Which numbers have a lonely one left when we make pairs?",
+      "need": [
+        "20 beans or buttons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take 2 beans and make pairs. Is anyone left over?",
+        "Take 3, then 4, then 5 beans, up to 20. Each time make pairs.",
+        "Write the numbers with no one left over in one list and the others in another.",
+        "Look at the last digit of every number in each list."
+      ],
+      "predict": "Ask 'Do you think 15 will have a lonely one? Why?' Write the guess.",
+      "observe": "Numbers 2, 4, 6, 8, 10, 12 ... have no bean left over; 1, 3, 5, 7, 9 ... always have one. The even numbers end in 0, 2, 4, 6 or 8; odd numbers end in 1, 3, 5, 7 or 9.",
+      "why": "Even numbers are numbers you can share into pairs with none left over. Because tens are always even, only the ones digit decides. Calling numbers even or odd is a rule people chose, and it works for every number.",
+      "safety": "Beans are small. Keep them away from the mouth and nose.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Make a hundred square",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "big sheet of paper",
+        "ruler",
+        "pencil",
+        "red colour pencil"
+      ],
+      "steps": [
+        "Rule a grid of 10 rows by 10 columns.",
+        "Write 1 to 100 in order, ten numbers in each row.",
+        "Colour the tens column in red.",
+        "Find three patterns and write them under the square."
+      ],
+      "outcome": "A hundred square your child made, with patterns spotted."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: count 100 things",
+      "day": 5,
+      "mins": 20,
+      "need": [
+        "100 dal grains, seeds or kolam dots",
+        "10 small bowls or a plate",
+        "paper"
+      ],
+      "steps": [
+        "Choose the thing: grains, steps or kolam dots.",
+        "Count out ten, put it in a bowl, and repeat until you have ten bowls.",
+        "Count the bowls in tens: 10, 20, 30 up to 100.",
+        "If you draw a kolam, count the dots in rows and write how many."
+      ],
+      "outcome": "Exactly 100 things, counted in tens, and a sense of how people count big sums."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: count like a bee",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "6 cups",
+        "a small sweet",
+        "paper"
+      ],
+      "steps": [
+        "Line up the cups in a row.",
+        "Hide the sweet under the third cup while your child looks away. Ask them to find it by counting only.",
+        "Hide it under the sixth cup. Is it harder?",
+        "Talk about how bees find flowers by counting landmarks."
+      ],
+      "outcome": "A feeling for why counting in small numbers is easy and big numbers need groups."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Brahmagupta (born 598 CE), India",
+      "idea": "In the book Brahmasphutasiddhanta (628 CE), Brahmagupta wrote rules for using zero as a number: what happens when you add it to a number, take it away, or multiply by it. Before this, zero was often just a gap in a place-value number.",
+      "then": "Other scholars learned of his rules later, and zero reached the Arab world and then Europe over centuries, where many people were first suspicious of it.",
+      "now": "Zero as a number is accepted everywhere. Brahmagupta's rules were right for adding, subtracting and multiplying; his rule for dividing by zero is not accepted today, because dividing by zero has no answer.",
+      "status": "accepted",
+      "ask": "Why do we need a symbol for 'nothing here'? Can you think of two numbers that would look the same without a zero?",
+      "day": 8
+    }
+  ],
+  "check": [
+    {
+      "q": "Count in tens from 30 to 100.",
+      "a": "30, 40, 50, 60, 70, 80, 90, 100."
+    },
+    {
+      "q": "How many tens and ones are in 64?",
+      "a": "6 tens and 4 ones."
+    },
+    {
+      "q": "Which is bigger, 47 or 74? How do you know?",
+      "a": "74, because it has 7 tens and 47 has only 4 tens."
+    },
+    {
+      "q": "What is ten more than 38 and ten less than 38?",
+      "a": "48 and 28."
+    },
+    {
+      "q": "Is 35 odd or even? How do you know?",
+      "a": "Odd. Pairs leave one over; it ends in 5."
+    },
+    {
+      "q": "Count in fives from 15 to 40.",
+      "a": "15, 20, 25, 30, 35, 40."
+    },
+    {
+      "q": "Why do we use a zero in 40?",
+      "a": "There are 4 tens and no ones; the zero keeps the tens in the tens place."
+    },
+    {
+      "q": "Teach back: how can you count 53 beans quickly?",
+      "a": "Make piles of ten; there are 5 tens and 3 ones, so 53."
+    }
+  ]
+}

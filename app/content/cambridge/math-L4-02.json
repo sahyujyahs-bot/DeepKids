@@ -1,0 +1,924 @@
+{
+  "key": "cambridge|math|4|2",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 4,
+  "n": 2,
+  "title": "Unit 1B: Measuring weight, Telling the time (1), Using timetables",
+  "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 1B core activities 4.1 to 6.2 (pages 24-33). The book is a scan: the plan follows its core activity titles.",
+  "summary": "Your child weighs things and reads scales in kilograms and grams, tells the time to the minute in 12-hour and 24-hour form, reads and makes timetables, and finds area by counting squares and with length times width. They find the perimeter of shapes and see that the same fence can hold different areas. The big ideas: units of weight and time are agreements people made, a balance compares weights directly, and area and perimeter measure different things.",
+  "goals": [
+    "By the end your child can read a scale in kilograms and grams and change between the two.",
+    "By the end your child can tell the time to the minute in 12-hour and 24-hour form.",
+    "By the end your child can read a timetable and find how long a journey takes.",
+    "By the end your child can find the area of a shape by counting squares and of a rectangle by multiplying.",
+    "By the end your child can find the perimeter of a shape and a missing side.",
+    "By the end your child can explain that two shapes can have the same perimeter and different areas."
+  ],
+  "words": [
+    [
+      "kilogram",
+      "a unit of weight: 1000 grams"
+    ],
+    [
+      "balance",
+      "a tool that compares two weights"
+    ],
+    [
+      "24-hour clock",
+      "a clock that counts hours from 0 to 24 with no am or pm"
+    ],
+    [
+      "timetable",
+      "a table of times when things happen"
+    ],
+    [
+      "area",
+      "how much flat surface a shape covers"
+    ],
+    [
+      "square centimetre",
+      "a unit of area: a square 1 cm by 1 cm"
+    ],
+    [
+      "perimeter",
+      "the distance all the way round a shape"
+    ],
+    [
+      "hexagon",
+      "a shape with six straight sides"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "title": "Measuring weight",
+      "goal": "Weigh things and read kilograms and grams from a scale (core activity 4.1, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Heavy or light?",
+          "mins": 8,
+          "do": "Collect five kitchen things (a lemon, a steel plate, a bag of rice, a bottle of oil, a spoon). Ask your child to line them up from lightest to heaviest by holding them. Then weigh each with the scale. Ask 'Were you right? Which was surprising?' Say 'Our hands can guess but a scale tells us for sure.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: weigh the groceries",
+          "mins": 14,
+          "do": "Do Activity a1. Weigh six things from the kitchen. Write the weight in kilograms and grams (for example 1 kg 250 g and also 1250 g). Order them. Ask 'Which weigh more than half a kilogram?' (500 g.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 4.1 Measuring weight",
+          "mins": 15,
+          "do": "Open the book at the start of the unit (page 24) at 'Core activity 4.1 Measuring weight' and follow the book's pages. Look at the scales: count how much each small mark is worth. Ask 'Between 1 kg and 2 kg there are 10 marks. How much is each mark?' (100 g.) 'Where would 1 kg 300 g be?' (Three marks past 1 kg.) Practise reading and writing weights both ways: 3 kg 400 g = 3400 g; 2750 g = 2 kg 750 g."
+        },
+        {
+          "kind": "do",
+          "title": "Convert and compare",
+          "mins": 8,
+          "do": "Write on cards: 2 kg 500 g, 2050 g, 2 kg 5 g, 2500 g, 2 kg 50 g. Ask your child to order them. (2 kg 5 g, 2 kg 50 g, 2050 g = 2 kg 50 g, 2 kg 500 g = 2500 g.) Notice two equal pairs. Ask 'How can you tell they are equal?'"
+        }
+      ],
+      "need": [
+        "a kitchen scale",
+        "kitchen things to weigh",
+        "paper and pencil",
+        "book (core activity 4.1)"
+      ],
+      "n": 1
+    },
+    {
+      "title": "Weights long ago and a homemade balance",
+      "goal": "Compare weights with a balance and see how people standardised weights (core activity 4.1, part 2).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "The coat-hanger balance",
+          "mins": 16,
+          "do": "Do Experiment e1. Your child makes a balance from a coat hanger and two cups, and finds how many marbles or coins weigh the same as a lemon and an egg.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "The weights of the Indus cities",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Show your child a cube of something (a sugar cube or small wooden block) as a stand-in for the stone cubes. Ask the ask-question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Weight problems",
+          "mins": 12,
+          "do": "Give: 4 bags of rice each 750 g (3 kg); a 5 kg sack with 1 kg 200 g used (3 kg 800 g); how many 250 g packets in 2 kg (8). Ask your child to draw a bar for each. Check by working backwards."
+        },
+        {
+          "kind": "do",
+          "title": "Estimate then weigh",
+          "mins": 7,
+          "do": "Ask your child to estimate the weight of five household things before weighing. Write the estimate and the true weight. Ask 'Which estimate was closest? What helped you?' (Comparing with something they know, like a 1 kg bag.)"
+        }
+      ],
+      "need": [
+        "a coat hanger, two cups, string",
+        "marbles or coins",
+        "a lemon and an egg",
+        "kitchen scale",
+        "book (core activity 4.1)"
+      ],
+      "n": 2
+    },
+    {
+      "title": "Telling the time (1)",
+      "goal": "Read analogue and digital time to the minute, with the 12-hour and 24-hour clock (core activity 5.1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What time is it?",
+          "mins": 8,
+          "do": "Set a clock with movable hands to different times: quarter past 4, 10 to 3, 7:42, 11:58. Ask your child to say each and write it as digital time (4:15, 2:50, 7:42, 11:58). Ask 'Which hand is the hour hand? How do you know?' (Shorter, and moves slowly.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 5.1 Telling the time (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 5.1 Telling the time (1)' and follow the book's pages. Read the clock faces to the minute: each small mark is one minute, each number is 5 minutes. Look at the 24-hour clock part: after 12:00 noon we count on, so 3:45 pm is 15:45 and 9:10 pm is 21:10. Ask 'Why do railways use the 24-hour clock?' (It avoids confusing 6 in the morning and 6 in the evening.)"
+        },
+        {
+          "kind": "do",
+          "title": "Two kinds of time",
+          "mins": 12,
+          "do": "Write times on cards in 12-hour form (6:50 am, 3:45 pm, 9:10 pm, 12:30 am) and ask your child to write the 24-hour form (06:50, 15:45, 21:10, 00:30). Then do it the other way. Ask 'What is 00:00?' (Midnight, the start of a day.) 'And 12:00?' (Noon.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Why 60 and 24?",
+          "mins": 11,
+          "do": "Ask 'Why are there 60 minutes in an hour and 24 hours in a day? Why not 10 or 100?' Listen. Say that the Babylonians counted in sixties, and that during the French Revolution some tried a ten-hour day, but people did not keep it. Say 'These are choices that people made. Nature gives us a day and a year, but not an hour or a minute.'"
+        }
+      ],
+      "need": [
+        "a clock with movable hands",
+        "cards for times",
+        "paper",
+        "book (core activity 5.1)"
+      ],
+      "n": 3
+    },
+    {
+      "title": "Using timetables",
+      "goal": "Read and use a timetable and find how long things take (core activity 5.2, part 1).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Core activity 5.2 Using timetables",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 5.2 Using timetables' and follow the book's pages. Find the rows and columns in the timetable. Ask 'What time does the first bus leave? When does it get to the last stop? How long does the whole journey take?' Find differences by counting on: 08:10 to 09:40 is 1 h 30 min."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: plan a journey",
+          "mins": 16,
+          "do": "Do Activity a2. Use a real timetable (bus, train or metro) from a paper or phone. Plan a day trip: choose the train to go, and one to return, with at least 30 minutes of waiting between two stops. Work out the journey time and the waiting time. Ask 'What if we miss the first train? When is the next one?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Night journey",
+          "mins": 7,
+          "do": "Ask 'A bus leaves at 22:45 and arrives at 02:10 the next day. How long is the journey?' (3 hours 25 minutes: 15 min to 23:00, 3 hours to 02:00, 10 more min.) Draw a number line to show it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: weight and time",
+          "mins": 8,
+          "do": "Start Worksheet 1 (core), section A on weight. Read each item aloud and let your child use the scale to check.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "a timetable (bus, train or metro)",
+        "paper and pencil",
+        "book (core activity 5.2)"
+      ],
+      "n": 4
+    },
+    {
+      "title": "Making a timetable",
+      "goal": "Write your own timetable and use it to plan (core activity 5.2, part 2).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Our timetable for a day",
+          "mins": 14,
+          "do": "Ask your child to write a timetable for tomorrow with at least eight events (get up, study, bath, eat, play, helping at home, sleep), with start and end times in 12-hour or 24-hour form. Ask 'How long is each? How much time do you play altogether? How much for study?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the timetable of winter visitors",
+          "mins": 14,
+          "do": "Do Activity a3. Tell your child that many birds fly to India in winter from far away, and that bird watchers keep records of the dates they first see each kind each year. Start a simple timetable: for a week, record the times of the day you see three kinds of birds near the house. Ask 'Do some birds come at the same time every day? Why might they?' (Food, light, temperature.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: time section",
+          "mins": 12,
+          "do": "Do the rest of Worksheet 1 (core), section B on time. Read each item aloud and use the clock for the 24-hour questions.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Timetables and fairness",
+          "mins": 5,
+          "do": "Ask 'Who decides the timetable of a school or a bus? Who is left waiting if the bus times are changed? Do all places have the same buses?' Listen. Say 'A timetable is a plan that people make for others, so who it helps is a good question to ask.'"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a clock",
+        "book (core activity 5.2)"
+      ],
+      "n": 5
+    },
+    {
+      "title": "Area (1)",
+      "goal": "Count squares to find area and measure area in square centimetres (core activity 6.1, part 1).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Cover the cover",
+          "mins": 8,
+          "do": "Ask your child to cover the cover of a notebook with sticky notes or small squares of paper, no gaps, no overlaps. Ask 'How many did you use? What is the area?' Say 'Area is how much flat surface a shape covers.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Hand area",
+          "mins": 15,
+          "do": "Do Experiment e2. Your child traces their hand on 1 cm squared paper and counts whole squares and half squares to find the area in square centimetres, then compares with someone else's.",
+          "ref": "e2"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 6.1 Area (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 6.1 Area (1)' and follow the book's pages. Count squares to find area: the unit is the square centimetre, written cm². Look at shapes made of squares and ask 'How can you count them quickly?' (Count the rows and multiply: 3 rows of 4 is 12.) Ask 'Are two shapes with the same area always the same shape?' (No: a 2 by 6 and a 3 by 4 rectangle both have area 12 cm².)"
+        },
+        {
+          "kind": "do",
+          "title": "Draw shapes with the same area",
+          "mins": 8,
+          "do": "On squared paper draw three different shapes, each with an area of 12 squares (a 3 by 4 rectangle, a 2 by 6, an L-shape). Check by counting. Ask 'How many different rectangles can have area 12 using whole numbers?' (1 by 12, 2 by 6, 3 by 4.)"
+        }
+      ],
+      "need": [
+        "1 cm squared paper",
+        "sticky notes or small paper squares",
+        "a notebook",
+        "book (core activity 6.1)"
+      ],
+      "n": 6
+    },
+    {
+      "title": "Area of rectangles",
+      "goal": "Use length times width for a rectangle and find missing sides (core activity 6.1, part 2).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Rectangle shortcut",
+          "mins": 14,
+          "do": "Return to 'Core activity 6.1' and follow the book's pages on rectangles. Show that a 6 cm by 4 cm rectangle has 4 rows of 6 squares: 24 cm². So area = length × width (for rectangles). Ask 'What is the area of a square of side 5 cm?' (25.) 'A rectangle has area 36 cm² and length 9 cm. What is the width?' (4, because 9 × 4 = 36.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the honeycomb",
+          "mins": 14,
+          "do": "Do Activity a4. Show a picture or a real piece of honeycomb. Ask 'What shape are the cells? How many sides?' (Hexagon: six.) Say that in 1999 the mathematician Thomas Hales proved the honeycomb idea: if you divide a flat surface into equal cells, regular hexagons use the least wall. Say honestly that scientists still discuss how much the bees plan the shape and how much comes from wax softening and flowing. Ask 'Why would less wall be good for bees?' (Less wax to make.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Area problems",
+          "mins": 10,
+          "do": "Give: a tile 20 cm by 20 cm (area 400 cm²); a table top 120 cm by 60 cm (7200 cm²); a courtyard 6 m by 5 m (30 m², square metres, which are much bigger squares). Ask your child how many 20 cm tiles cover the table top (6 by 3 = 18 tiles)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: area and perimeter",
+          "mins": 7,
+          "do": "Start Worksheet 2 (stretch), section A on area. Read each item aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "1 cm squared paper",
+        "a picture or piece of honeycomb",
+        "tape measure",
+        "book (core activity 6.1)"
+      ],
+      "n": 7
+    },
+    {
+      "title": "Perimeter (1)",
+      "goal": "Find the distance around a shape and compare it with area (core activity 6.2).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Walk the edge",
+          "mins": 8,
+          "do": "Ask your child to walk round the edge of the courtyard or a mat, counting steps. Say 'The distance all the way round a shape is its perimeter.' Ask 'Is perimeter the same as area?' (No: one is the length of the edge, the other is the flat surface inside.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 6.2 Perimeter (1)",
+          "mins": 14,
+          "do": "Open the book at 'Core activity 6.2 Perimeter (1)' and follow the book's pages. Perimeter of a rectangle 6 cm by 4 cm: 6 + 4 + 6 + 4 = 20 cm (or 2 × (6 + 4)). Perimeter of a square with side 5 cm: 20 cm. Ask 'If a rectangle's perimeter is 24 cm and its length is 8 cm, what is its width?' (4: 8 + 4 + 8 + 4 = 24.)"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: fence the vegetable patch",
+          "mins": 14,
+          "do": "Do Activity a5. You have 20 m of fence rope to fence a vegetable patch. Try on squared paper which rectangles with whole-number sides use exactly 20 m of fence (1 by 9, 2 by 8, 3 by 7, 4 by 6, 5 by 5), and find the area of each. Which gives the most space? (5 by 5: 25 m².) Ask 'Same fence, different area. Why?'",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: finish",
+          "mins": 9,
+          "do": "Finish Worksheet 2 (stretch), section B on perimeter. Check each answer with a drawing on squared paper.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "1 cm squared paper",
+        "string or rope",
+        "tape measure",
+        "book (core activity 6.2)"
+      ],
+      "n": 8
+    },
+    {
+      "title": "Review and check",
+      "goal": "Review weight, time, timetables, area and perimeter and check.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles",
+          "mins": 17,
+          "do": "Do Worksheet 3 (challenge). Read each item aloud. Let your child draw the rectangles and number lines. For the writing items, ask 'How do you know?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach you the difference between area and perimeter using a drawing, or how to read a 24-hour time. Listen for the units: cm², cm, kg, g, hours and minutes."
+        },
+        {
+          "kind": "talk",
+          "title": "Who set the units?",
+          "mins": 5,
+          "do": "Ask 'The cubes of the Indus cities, the hours of Babylon, the metre of the French: people had to agree. What happens in a market if everyone has a different kilo?' Say 'Units are agreements. That is why it matters who is at the table when they are made.'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 15,
+          "do": "Ask the check questions aloud one at a time. Note which ideas need more practice and revisit them over the next days."
+        }
+      ],
+      "need": [
+        "worksheets",
+        "check questions"
+      ],
+      "n": 9
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Weight and time",
+      "day": 4,
+      "sections": [
+        [
+          "A. Weight",
+          [
+            {
+              "t": "fill",
+              "p": "1 kg = ____ g",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 kg 400 g = ____ g",
+              "a": [
+                "3400"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2750 g = ____ kg ____ g",
+              "a": [
+                "2",
+                "750"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A scale goes up in 50 g steps and the pointer is 3 marks past 1 kg. It shows ____.",
+              "opts": [
+                "1 kg 30 g",
+                "1 kg 150 g",
+                "1 kg 300 g",
+                "1 kg 3 g"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "4 bags of 750 g of rice weigh ____ kg altogether.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "About how much does a mango weigh?",
+              "opts": [
+                "3 g",
+                "300 g",
+                "30 kg",
+                "3 kg"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Time",
+          [
+            {
+              "t": "fill",
+              "p": "3:45 pm in 24-hour time is ____.",
+              "a": [
+                "15:45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "21:10 in 12-hour time is ____ pm.",
+              "a": [
+                "9:10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A train leaves at 06:50 and arrives at 09:15. The journey takes ____.",
+              "opts": [
+                "2 h 25 min",
+                "3 h 25 min",
+                "2 h 15 min",
+                "2 h 35 min"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each time in words to digits.",
+              "pairs": [
+                [
+                  "quarter past 4",
+                  "4:15"
+                ],
+                [
+                  "quarter to 7",
+                  "6:45"
+                ],
+                [
+                  "half past 12",
+                  "12:30"
+                ],
+                [
+                  "10 to 3",
+                  "2:50"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bus leaves stop A at 08:10, reaches B at 08:55 and C at 09:40. From A to B takes ____ minutes.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From A to C takes ____ minutes.",
+              "a": [
+                "90"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do railways use the 24-hour clock? What confusion does it avoid?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Area and perimeter",
+      "day": 8,
+      "sections": [
+        [
+          "A. Area",
+          [
+            {
+              "t": "fill",
+              "p": "A rectangle 6 cm by 4 cm has area ____ cm².",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square with side 5 cm has area ____ cm².",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has area 36 cm² and length 9 cm. Its width is ____ cm.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Area is measured in ____.",
+              "opts": [
+                "square centimetres",
+                "centimetres",
+                "kilograms",
+                "litres"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "An L-shape has 3 rows of 4, 4 and 2 squares. Its area is ____ squares.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which has the bigger area?",
+              "opts": [
+                "a 3 by 8 rectangle",
+                "a 5 by 5 square",
+                "they are the same",
+                "cannot tell"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Perimeter",
+          [
+            {
+              "t": "fill",
+              "p": "The perimeter of a rectangle 6 cm by 4 cm is ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The perimeter of a square with side 5 cm is ____ cm.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has perimeter 24 cm and length 8 cm. Its width is ____ cm.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A triangle has sides 7 cm, 9 cm and 10 cm. Its perimeter is ____ cm.",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rectangle A is 6 by 4 and rectangle B is 8 by 2. Which is true?",
+              "opts": [
+                "Same perimeter, different area",
+                "Same area, different perimeter",
+                "Same perimeter and same area",
+                "Different perimeter and different area"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Can two shapes have the same perimeter but different areas? Show it with a drawing and numbers.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Area and perimeter puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "How many different rectangles with whole-number sides have an area of 12 squares?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Of those, the one with the smallest perimeter has a perimeter of ____.",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The one with the longest perimeter has a perimeter of ____.",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A field is 20 m by 15 m. It is fenced all round except for a 2 m gate. The fence is ____ m long.",
+              "a": [
+                "68"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "With a perimeter of 12 cm and whole-number sides, the biggest area is ____ cm².",
+              "a": [
+                "9"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Other puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "20 sacks of 50 kg weigh ____ kg altogether.",
+              "a": [
+                "1000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A night bus leaves at 22:45 and arrives at 02:10 the next day. The journey takes ____ hours ____ minutes.",
+              "a": [
+                "3",
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The Indus cities' weights seem to follow 1, 2, 4, 8, ... What comes next?",
+              "opts": [
+                "10",
+                "12",
+                "16",
+                "20"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "A honeycomb has hexagon cells. Why might a hexagon use less wax than other shapes that fit together with no gaps? Think of the length of the wall.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "You have 20 m of fence. Is a square or a long thin rectangle better for the largest space? Show the numbers.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "title": "The coat-hanger balance",
+      "day": 2,
+      "question": "Can we compare weights with a balance we make ourselves?",
+      "need": [
+        "a wire coat hanger",
+        "string",
+        "two small paper cups or bowls",
+        "marbles or coins (all the same)",
+        "a lemon and an egg"
+      ],
+      "steps": [
+        "Hang the coat hanger from a hook by its middle. Tie a cup to each end with string. Check it hangs level when both cups are empty.",
+        "Put the lemon in one cup. Add marbles to the other until the hanger is level. Count the marbles.",
+        "Do the same for the egg.",
+        "Compare: which weighs more, the lemon or the egg? By how many marbles?",
+        "Put the lemon on a kitchen scale to see its weight in grams. Say how many grams a marble is."
+      ],
+      "predict": "Ask 'How many marbles will balance the lemon? More or fewer than for the egg?'",
+      "observe": "When the hanger is level the two sides weigh the same. The count of marbles. The weight of one marble.",
+      "why": "A balance compares two weights directly, without needing numbers. If the two sides pull down equally, they have the same weight. A scale with numbers works because the weight stretches a spring or presses a sensor, and people agreed on units like the gram.",
+      "safety": "Keep the marbles away from small children and pets.",
+      "time": "20 minutes",
+      "id": "e1"
+    },
+    {
+      "title": "Hand area",
+      "day": 6,
+      "question": "What is the area of your hand?",
+      "need": [
+        "1 cm squared paper",
+        "a pencil",
+        "a helper"
+      ],
+      "steps": [
+        "Put your hand flat on the squared paper with fingers together. Trace round it.",
+        "Count the whole squares inside the outline. Mark them with a dot.",
+        "Count the squares that are about half or more covered as half, and count each pair of halves as 1.",
+        "Add the whole squares and the halves to get an estimate in cm².",
+        "Do the same for a helper's hand and compare."
+      ],
+      "predict": "Ask 'About how many cm² will your hand cover? More than 50?'",
+      "observe": "The estimate for each hand. Who has the bigger area? How sure are you of your count?",
+      "why": "Area is the number of unit squares that cover a surface. For a curved shape we cannot count exactly, so we estimate with whole squares and halves. A smaller square would give a better estimate.",
+      "safety": "",
+      "time": "20 minutes",
+      "id": "e2"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Maths in life: weigh the groceries",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "kitchen scale",
+        "six things from the kitchen",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Guess each weight in grams.",
+        "Weigh each and write in kg and g, and in g.",
+        "Order from lightest to heaviest.",
+        "Find the total weight of three things."
+      ],
+      "outcome": "A table of weights in two units.",
+      "id": "a1"
+    },
+    {
+      "title": "Maths in life: plan a journey",
+      "day": 4,
+      "mins": 16,
+      "need": [
+        "a timetable",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose a place you might go.",
+        "Find a train or bus there and a return.",
+        "Write the leaving and arrival times in 12-hour and 24-hour form.",
+        "Find the journey time and waiting time."
+      ],
+      "outcome": "A planned trip with times worked out.",
+      "id": "a2"
+    },
+    {
+      "title": "Everyone does maths: the timetable of winter visitors",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "notebook",
+        "pencil",
+        "a window or garden"
+      ],
+      "steps": [
+        "Choose three kinds of birds you often see.",
+        "For a week, write the time of day you see each.",
+        "Make a table with days across and birds down.",
+        "Say if any bird keeps a regular time. Do not guess why; note your ideas."
+      ],
+      "outcome": "A bird-watching timetable with times.",
+      "id": "a3"
+    },
+    {
+      "title": "Everyone does maths: the honeycomb",
+      "day": 7,
+      "mins": 14,
+      "need": [
+        "a picture or piece of honeycomb",
+        "paper",
+        "a ruler"
+      ],
+      "steps": [
+        "Look closely at the cells. Count the sides.",
+        "Draw a row of hexagons.",
+        "Try to cover a page with circles; what is left over?",
+        "Try with squares, triangles and hexagons. Which leave no gaps?",
+        "Say why no gaps is good for a honey store."
+      ],
+      "outcome": "A drawing of hexagons and a reason bees might use them.",
+      "id": "a4"
+    },
+    {
+      "title": "Maths in life: fence the vegetable patch",
+      "day": 8,
+      "mins": 14,
+      "need": [
+        "1 cm squared paper",
+        "pencil",
+        "string"
+      ],
+      "steps": [
+        "Draw rectangles with perimeter 20 squares: 1 by 9, 2 by 8, 3 by 7, 4 by 6, 5 by 5.",
+        "Count each area.",
+        "Make a table of length, width, perimeter and area.",
+        "Say which shape gives the most space."
+      ],
+      "outcome": "A table showing that the same fence can enclose different areas.",
+      "id": "a5"
+    }
+  ],
+  "voices": [
+    {
+      "who": "The Indus cities' weights (about 2600 to 1900 BCE)",
+      "idea": "In the cities of the Indus civilisation, such as Harappa, Mohenjo-daro and Lothal, archaeologists have found small stone weights shaped like cubes. Scholars say these weights follow a pattern: first a doubling set (1, 2, 4, 8, 16, 32, 64 ...), then bigger weights in a different pattern.",
+      "then": "The weights were found over a very wide area and matched each other closely. Archaeologists see this as a sign that people agreed on standards for trade.",
+      "now": "We do not know who set the standards or how they were kept, because the Indus script has not been read. It is also debated which exact numbers the weights followed.",
+      "status": "debated",
+      "ask": "If every trader in a market had a different weight, what would happen? Who needs a shared weight more, the buyer or the seller?",
+      "day": 2,
+      "id": "v1"
+    }
+  ],
+  "check": [
+    {
+      "q": "How many grams in 3 kg 400 g?",
+      "a": "3400 g."
+    },
+    {
+      "q": "Write 3:45 pm in the 24-hour clock.",
+      "a": "15:45."
+    },
+    {
+      "q": "A train leaves at 06:50 and arrives at 09:15. How long is the journey?",
+      "a": "2 hours 25 minutes."
+    },
+    {
+      "q": "What is the area of a rectangle 6 cm by 4 cm?",
+      "a": "24 cm²."
+    },
+    {
+      "q": "What is its perimeter?",
+      "a": "20 cm."
+    },
+    {
+      "q": "Can two rectangles have the same perimeter but different areas? Give an example.",
+      "a": "Yes: 6 by 4 and 8 by 2 both have perimeter 20 but areas 24 and 16."
+    },
+    {
+      "q": "What is the difference between area and perimeter?",
+      "a": "Area is the flat surface inside, in square units; perimeter is the distance round the edge."
+    },
+    {
+      "q": "Why do people agree on units of weight?",
+      "a": "So that buying and selling is fair and everyone gets the same answer."
+    }
+  ]
+}
