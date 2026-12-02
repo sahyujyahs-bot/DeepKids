@@ -97,9 +97,9 @@ SCENES.seminar = (c, t) => {
 // ---------- 5: the ashram under the banyan, golden hour ----------
 SCENES.ashram = (c, t, o = {}) => {
   c.fillStyle = lin(c, 0, 0, 0, H, [[0, '#b8602a'], [.4, '#e09048'], [.62, '#a8682c'], [1, '#2a1808']]); c.fillRect(0, 0, W, H);
-  const sx = 285, sy = 560;
-  glow(c, sx, sy, 460, 'rgba(255,210,120,A)', .6); glow(c, sx, sy, 110, 'rgba(255,245,210,A)', .8);
-  c.fillStyle = '#fff4d0'; c.beginPath(); c.arc(sx, sy, 30, 0, 6.3); c.fill();
+  const sx = 410, sy = 520;
+  glow(c, sx, sy, 300, 'rgba(255,190,100,A)', .3); glow(c, sx, sy, 60, 'rgba(255,240,200,A)', .45);
+  c.fillStyle = '#ffe8b8'; c.beginPath(); c.arc(sx, sy, 22, 0, 6.3); c.fill();
   wash(c, 'M380 700L440 664L500 700V730H380Z', '#5a3418', { alpha: .8, blur: 1.5 }); ink(c, 'M376 702L440 660L504 702', { w: 1.2, col: '#ffd890', alpha: .6 });
   wash(c, 'M-10 720C120 704 300 712 560 722V980H-10Z', lin(c, 0, 710, 0, 960, [[0, '#9a6230'], [1, '#2a1808']]));
   const rl = rng(31);
@@ -109,13 +109,16 @@ SCENES.ashram = (c, t, o = {}) => {
   for (let i = 0; i < 16; i++) { const x = 20 + i * 34 + rl() * 12, y0 = 230 + rl() * 40, y1 = 440 + rl() * 220; ink(c, `M${x} ${y0}C${x + 8} ${y0 + 60} ${x - 8} ${y1 - 60} ${x + Math.sin(i + t * .3) * 5} ${y1}`, { w: 1.2 + (i % 3) * .5, col: '#f3c37a', alpha: .7, seed: i, glow: 3 }); }
   const tr = 'M-20 190C30 230,60 360,40 500C24 620,50 700,60 760L-20 780Z';
   wash(c, tr, lin(c, -20, 0, 70, 0, [[0, '#1c1006'], [1, '#5a3818']])); for (let i = 0; i < 5; i++) ink(c, `M${-10 + i * 12} 210C${20 + i * 8} 380 ${i * 14} 560 ${28 + i * 7} 760`, { w: 1.3, col: '#f0c080', alpha: .6, seed: i + 9 });
-  [[1.35, 1.55], [1.75, 1.9], [2.2, 2.35]].forEach(([a, b]) => beam(c, sx, sy, a + 3.14, b + 3.14, 700, 'rgba(255,225,150,A)', .12, 'lighter', 7));
+  [[1.35, 1.55], [1.75, 1.9], [2.2, 2.35]].forEach(([a, b]) => beam(c, sx, sy, a + 3.14, b + 3.14, 700, 'rgba(255,225,150,A)', .07, 'lighter', 7));
   // smoke from the sacred fire, rising through the light
-  for (let i = 0; i < 3; i++) { let d = 'M' + (282 + i * 4) + ' 800'; for (let k = 1; k < 9; k++) d += `Q${282 + i * 4 + Math.sin(t * .8 + k + i) * 22} ${800 - k * 38 + 19} ${282 + i * 4 + Math.sin(t * .8 + k * 1.3 + i) * 28} ${800 - k * 38}`; ink(c, d, { w: 6 - i, col: '#b89a7a', alpha: .25, glow: 14, pass: 1 }); }
+  for (let i = 0; i < 3; i++) { let d = 'M' + (285 + i * 4) + ' 740'; for (let k = 1; k < 8; k++) d += `Q${285 + i * 4 + Math.sin(t * .8 + k + i) * 22} ${740 - k * 40 + 20} ${285 + i * 4 + Math.sin(t * .8 + k * 1.3 + i) * 28} ${740 - k * 40}`; ink(c, d, { w: 6 - i, col: '#b89a7a', alpha: .25, glow: 14, pass: 1 }); }
   // Uddalaka Aruni, seated, teaching
-  fig(c, 150, 470, 1.3, 1, 0, (lw) => {
+  fig(c, 110, 470, 1.08, 1, 0, (lw) => {
     const legs = 'M-96 326C-116 350,-112 404,-80 414L206 414C236 402,232 352,192 336C150 320,60 318,-60 322Z';
-    wash(c, legs, lin(c, 0, 320, 0, 414, [[0, '#f4ead4'], [1, '#a88a60']])); ['M-60 360C0 350,80 352,150 372', 'M-40 392C20 384,100 386,170 400'].forEach((d, i) => ink(c, d, { w: lw * 1.2, col: '#7a5a34', glow: 0, alpha: .6, seed: i })); ink(c, legs, { w: lw * 1.6, col: '#ffe8b0', glow: 4 });
+    wash(c, legs, lin(c, 0, 320, 0, 414, [[0, '#e2cfa8'], [.6, '#b89668'], [1, '#6a4a28']]), { seed: 11 }); hatch(c, legs, { ang: .2, gap: 4, alpha: .35, col: '#4a2a10', fade: [0, 414, 0, 330] });
+    ink(c, 'M-60 352C-20 334,40 334,80 352M40 352C90 336,170 336,200 356', { w: lw * 1.6, col: '#5a3a1a', glow: 0, alpha: .8 }); ink(c, 'M150 372C160 360,190 360,200 374', { w: lw * 1.4, col: '#5a3a1a', glow: 0 });
+    wash(c, 'M150 380C170 368,206 372,210 388C200 398,168 398,150 390Z', SKIN.sage[1]); ink(c, 'M150 380C170 368,206 372,210 388C200 398,168 398,150 390Z', { w: lw * 1.2, col: '#5a2a10', glow: 0 });
+    ink(c, legs, { w: lw * 1.6, col: '#ffe0a0', glow: 4 });
     const tor = 'M-36 92C-56 120,-66 200,-64 280C-62 310,-58 330,-56 340L96 340C96 300,92 250,84 200C76 150,62 118,44 104C30 96,14 92,0 92C-12 92,-24 92,-36 92Z';
     wash(c, tor, lin(c, -60, 0, 96, 0, [[0, SKIN.sage[0]], [.6, SKIN.sage[0]], [1, SKIN.sage[1]]]));
     wash(c, 'M-36 92C-20 130,10 200,40 340L-56 340C-60 250,-58 150,-36 92Z', '#efe4cc'); ink(c, 'M-36 92C-20 130,10 200,40 340', { w: lw * 1.4, col: '#a08860', glow: 0 });
@@ -124,9 +127,9 @@ SCENES.ashram = (c, t, o = {}) => {
     limb(c, 'M8 125Q20 200 30 252Q66 236 92 186', 26, SKIN.sage[1], lw, '#2a140c'); ink(c, 'M30 252Q66 236 92 186', { w: lw * 2, col: '#ffe0a0', glow: 4 });
     handS(c, 92, 186, -1.25, 1.6, SKIN.sage);
   });
-  profile(c, 150, 470, 1.3, { skin: SKIN.sage, hair: 'jata', hairCol: '#eae4d8', beard: true, eyes: 'open', talk: 'sage', rim: '#ffe0a0', brow: 'M18 -15Q28 -20 37 -12' });
+  profile(c, 110, 470, 1.08, { skin: SKIN.sage, hair: 'jata', hairCol: '#eae4d8', beard: true, eyes: 'open', talk: 'sage', rim: '#ffe0a0', brow: 'M18 -15Q28 -20 37 -12' });
   // Shvetaketu, listening
-  fig(c, 405, 575, 1.0, -1, 0, (lw) => {
+  fig(c, 450, 585, .84, -1, 0, (lw) => {
     const legs = 'M-70 232C-86 250,-84 290,-60 298L150 298C172 290,170 252,140 238C100 228,30 228,-70 232Z';
     wash(c, legs, lin(c, 0, 230, 0, 298, [[0, '#e8902c'], [1, '#8a4414']])); ink(c, legs, { w: lw * 1.6, col: '#ffd890', glow: 4 });
     const tor = 'M-30 88C-46 110,-52 170,-50 240L74 240C74 200,70 160,62 130C54 108,40 94,22 90C10 88,-10 86,-30 88Z';
@@ -135,11 +138,17 @@ SCENES.ashram = (c, t, o = {}) => {
     ink(c, 'M22 90C40 94,54 108,62 130C70 160,74 200,74 240', { w: lw * 2, col: '#ffe0a0', glow: 5 });
     limb(c, 'M6 115Q12 170 16 204Q40 216 66 222', 22, SKIN.boy[1], lw, '#2a140c'); handS(c, 64, 222, .05, 1.4, SKIN.boy);
   });
-  profile(c, 405, 575, 1.0, { dir: -1, skin: SKIN.boy, nose: .6, hair: 'knot', eyes: 'open', mouth: 'closed', rim: '#ffe0a0' });
-  // the fire between them
-  wash(c, 'M228 876L336 876L328 846L236 846Z', '#4a2a14'); ink(c, 'M228 876L336 876L328 846L236 846Z', { w: 1.3, col: '#e8b060' });
-  flame(c, 282, 842, 1.6, t, { a: .9, r: 130 }); flame(c, 262, 846, .9, t + 1, { a: .3 }); flame(c, 304, 846, .8, t + 2, { a: .3 });
+  profile(c, 450, 585, .84, { dir: -1, skin: SKIN.boy, nose: .6, hair: 'knot', eyes: 'open', mouth: 'closed', rim: '#ffe0a0' });
+  // the sacred fire between them: a square brick kund, logs laid crosswise, flames and sparks
+  const kx = 285, ky = 790;
+  glow(c, kx, ky - 40, 200, 'rgba(255,140,40,A)', .3);
+  wash(c, `M${kx - 74} ${ky}L${kx + 74} ${ky}L${kx + 62} ${ky + 50}L${kx - 62} ${ky + 50}Z`, lin(c, 0, ky, 0, ky + 50, [[0, '#b0502c'], [1, '#5a2410']]), { seed: 12 });
+  for (let r = 0; r < 3; r++) { const y = ky + 4 + r * 16; ink(c, `M${kx - 72 + r * 4} ${y}H${kx + 72 - r * 4}`, { w: 1, col: '#f0b080', glow: 0, alpha: .7 }); for (let i = 0; i < 6; i++) { const x = kx - 66 + r * 4 + i * 26 + (r % 2) * 13; ink(c, `M${x} ${y}V${y + 16}`, { w: 1, col: '#f0b080', glow: 0, alpha: .6 }); } }
+  ink(c, `M${kx - 74} ${ky}L${kx + 74} ${ky}L${kx + 62} ${ky + 50}L${kx - 62} ${ky + 50}Z`, { w: 1.6, col: '#ffd0a0', glow: 3 });
+  flame(c, kx, ky - 30, 1.7, t, { a: .45, r: 100 }); flame(c, kx - 26, ky - 20, .9, t + 1, { a: .2 }); flame(c, kx + 26, ky - 20, .85, t + 2, { a: .2 });
+  [[-52, -4, 50, -22], [-46, -22, 54, -2], [-38, -14, 40, -30], [-30, -30, 44, -12]].forEach(([x0, y0, x1, y1], i) => { ink(c, `M${kx + x0} ${ky + y0}L${kx + x1} ${ky + y1}`, { w: 9, col: '#4a2a14', glow: 0, pass: 1 }); ink(c, `M${kx + x0} ${ky + y0 - 3}L${kx + x1} ${ky + y1 - 3}`, { w: 2, col: '#ff9a40', glow: 6, alpha: .8 }); c.fillStyle = '#e0a870'; c.beginPath(); c.arc(kx + x1, ky + y1, 4.5, 0, 6.3); c.fill(); });
+  for (let i = 0; i < 14; i++) { const r2 = rng(i + 40), k = (t * (.4 + r2() * .4) + r2()) % 1; c.fillStyle = 'rgba(255,200,90,' + (1 - k) + ')'; c.beginPath(); c.arc(kx + (r2() - .5) * 60 + Math.sin(t * 3 + i) * 8, ky - 40 - k * 160, 1.6, 0, 6.3); c.fill(); }
   motes(c, t, { n: 160, seed: 8, size: 1, alpha: .9, col: '#fff0c0', vy: -5, vx: 4 });
-  cap(c, 'a tradition’s teaching · Chandogya Upanishad 6.8.1', 270, 40, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA) });
-  cap(c, '“...he is gone to his own (self): svapiti”', 270, 64, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA), col: '#ffe9b8' });
+  cap(c, 'a tradition’s teaching · Chandogya Upanishad 6.8.1', 270, 905, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA) });
+  cap(c, '“...he is gone to his own (self): svapiti”', 270, 928, { size: 17, a: .95 * (o.capA == null ? 1 : o.capA), col: '#ffe9b8' });
 };

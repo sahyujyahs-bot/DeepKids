@@ -1,6 +1,6 @@
 # Each phrase is spoken separately, then joined with short pauses: exact phrase times for the speech bubbles.
 import json, subprocess, numpy as np, wave, sys
-P = json.load(open('phrases.json')); GAP = 0.3; SR = 44100; out = {}
+P = json.load(open('phrases.json')); GAP = 0.45; SR = 44100; out = {}
 def run(*a): subprocess.run(a, check=True, capture_output=True)
 for k, v in P.items():
     pcs, t = [], 0.0; spans = []
