@@ -1,0 +1,720 @@
+{
+ "id": "sci.sound.doppler-and-shock.L5",
+ "title": "The Doppler effect and sonic booms: why a siren's note drops as it passes, and what happens when a plane outruns its own sound",
+ "level": 5,
+ "summary": {
+  "text": "An ambulance comes down the road with its siren on one steady note, yet you hear the note fall as it goes past. Did the siren change, or did something change for you? In this lesson you tap ripples from a moving finger and watch the waves crowd up in front and spread out behind. You use that one idea to explain the falling siren, how a radar reads the speed of a cricket ball, how bats hunt, and how astronomers know that galaxies are moving away. Then you move the finger faster than its own ripples and find the shape that makes a sonic boom.",
+  "art": "A wide steel plate of shallow water seen from above, a finger moving to the right, rings of ripples squeezed together ahead of the finger and stretched out behind it."
+ },
+ "intro": {
+  "hook": "Say 'eeeee-yowwww' the way children do when a racing car or a fast train goes by. Your voice went from a high note to a lower one. Why does everyone copy a passing vehicle that way, when the driver hears no change at all?",
+  "text": "You have heard this many times: a horn, a siren or an engine sounds higher as it comes and lower as it goes. The drop happens just as the vehicle passes you. It is called the Doppler effect, and it is not a trick of your ears. Today you will make the same thing happen with ripples in a plate of water, where you can see it. Then you will follow the idea out to bats, weather radar, spacecraft and the farthest galaxies.",
+  "art": "A child standing well back from a road with a hand cupped to one ear as an ambulance passes, with close-spaced curved lines ahead of the ambulance and wide-spaced lines behind."
+ },
+ "outcomes": [
+  "I can explain the Doppler effect: when a source of waves and a listener move towards each other the waves arrive more often, and when they move apart the waves arrive less often.",
+  "I can say why the siren's note drops for a person on the road but stays the same for the driver.",
+  "I can work out roughly how much a note changes, using the speed of the source and the speed of sound.",
+  "I can give three uses of the Doppler effect, in medicine, weather and space, and say how bats use it.",
+  "I can explain what redshift is and what it tells astronomers about stars and galaxies.",
+  "I can describe what happens to the waves when a source moves faster than the waves do, and draw the cone.",
+  "I can explain why a sonic boom follows a supersonic plane for the whole flight and is not a single bang.",
+  "I can name one question about redshift that scientists are still arguing over."
+ ],
+ "explanations": [
+  {
+   "concept": "The pitch you hear is the number of sound waves reaching your ear each second",
+   "status": "defined",
+   "definition": "Frequency is the number of waves that pass a point each second. It is measured in hertz. Pitch is how high or low a sound seems to a listener, and it follows the frequency of the waves arriving at the ear.",
+   "description": "A sound is a train of squeezes travelling through the air. Each squeeze is a place where the air is pressed a little tighter than usual. One squeeze and the gap after it make one wave. If 440 waves reach your eardrum each second, your eardrum is pushed in and out 440 times a second. You hear the note that musicians tune to. If more waves arrive each second, you hear a higher note. If fewer arrive, you hear a lower note. Notice where the counting happens. It happens at your ear. So anything that changes how often waves arrive at your ear changes the pitch you hear, even if the thing making the sound does exactly what it did before.",
+   "examples": [
+    "A mosquito's whine is around 400 to 600 wing beats a second, so that many waves reach you each second.",
+    "People with good hearing can hear from about 20 waves a second up to about 20,000.",
+    "The lessons on volume and pitch and on vibration explain how sounds are made high or low at the source."
+   ],
+   "perspectives": [],
+   "one_view": "That pitch follows the frequency arriving at the ear has been measured since the 1800s and is agreed.",
+   "art": "An ear with evenly spaced curved lines arriving at it, and a small counter beside the ear reading '440 each second'.",
+   "context": "This card reminds the child what pitch is and makes the key point that the count is made at the listener's ear."
+  },
+  {
+   "concept": "Sound leaves a moving thing at the speed the air allows, not faster",
+   "status": "defined",
+   "definition": "The speed of sound is set by the material the sound travels through and by its temperature. In air at 20 degrees Celsius it is about 343 metres per second. The speed does not depend on how fast the source is moving.",
+   "description": "Throw a ball forward from a moving cycle and the ball goes faster than if you threw it standing still. The cycle's speed is added. It is natural to think sound does the same. It does not. A sound wave is a squeeze passed from one bit of air to the next. Once the squeeze has left the horn, only the air decides how fast it is handed on. So the sound from a speeding train's horn and the sound from a parked train's horn cross the air at the same speed. In air at 20 degrees Celsius that is about 343 metres per second, or about 1,235 kilometres per hour. This one fact is what makes the Doppler effect happen.",
+   "examples": [
+    "On a 35 degree afternoon in Chennai, sound travels at about 352 metres per second. On a 0 degree night in Leh it travels at about 331.",
+    "Sound travels about four times faster in water than in air, and faster still in steel."
+   ],
+   "perspectives": [
+    {
+     "who": "Thinkers of the Nyaya and Vaisheshika schools of India, more than a thousand years ago",
+     "explanation": "They taught that a sound does not fly from the drum to the ear like an arrow. It spreads the way ripples spread on water, each ripple giving rise to the next one further out, until one reaches the ear. This is close to the modern picture of a wave handed on by the air."
+    },
+    {
+     "who": "Physicists since Isaac Newton and Pierre-Simon Laplace",
+     "explanation": "They worked out the speed of sound from the springiness and the weight of air. Newton's first sum, in 1687, came out too low. Laplace corrected it more than a century later by allowing for the air heating slightly as it is squeezed."
+    }
+   ],
+   "art": "A moving train and a parked train each with a horn, and one curved sound line leaving each horn with the same label '343 metres per second'.",
+   "context": "This card removes the assumption that a moving source throws its sound forward faster, which the next card depends on."
+  },
+  {
+   "concept": "A moving source squeezes its waves together in front and stretches them out behind",
+   "status": "defined",
+   "definition": "Wavelength is the distance from one wave to the next. When a source moves, the wavelength is shorter ahead of the source and longer behind it.",
+   "description": "Picture a horn that sends out one squeeze, then another a moment later. If the horn stays still, the squeezes spread out as evenly spaced rings. Now let the horn move forward. It sends out the first squeeze. Before sending the second, it has moved a little way after the first. So the second squeeze starts closer to the first than it would have. Ahead of the horn, every wave is a little too close to the one before. Behind the horn the opposite happens. Each new squeeze starts a little further from the last one going that way. All the waves still travel at the same speed. So a listener in front gets them more often, and a listener behind gets them less often.",
+   "examples": [
+    "Tap a finger steadily in shallow water while sliding the finger slowly along. The rings bunch up ahead and spread out behind.",
+    "A duck paddling across a still pond makes the same pattern: close ripples at the chest and wide ripples at the tail.",
+    "A person on a moving raft who drops a pebble into the lake every second sees the same thing in the rings."
+   ],
+   "perspectives": [],
+   "one_view": "This is geometry that can be seen directly in water and measured for sound.",
+   "art": "A top view of a moving dot with circles drawn around the places where each wave began, the circles crowded on the right where the dot is heading and far apart on the left.",
+   "context": "This card gives the one picture that explains the Doppler effect: crowded waves ahead, stretched waves behind."
+  },
+  {
+   "concept": "How big is the change? An ambulance at 72 kilometres per hour shifts its note by about two harmonium keys",
+   "status": "defined",
+   "definition": "The frequency heard from an approaching source equals the true frequency multiplied by the speed of sound and divided by the speed of sound minus the speed of the source. For a source going away, the two speeds are added.",
+   "description": "Take a siren that makes 1,000 waves a second. Standing still, its waves are 34.3 centimetres apart, because sound covers 343 metres in a second and 1,000 waves share that distance. Now the ambulance drives at 20 metres per second, which is 72 kilometres per hour. Between one wave and the next it moves forward 2 centimetres. In front, the waves are 32.3 centimetres apart. Behind, they are 36.3 centimetres apart. A listener in front receives 343 divided by 0.323, which is about 1,062 waves a second. A listener behind receives about 945. On a harmonium, counting black and white keys, those two notes are about two keys apart. That is about the step from Pa down to Ma.",
+   "examples": [
+    "At a walking speed of 1.5 metres per second the change is less than half of one percent. That is too small for most people to notice, which is why a walking friend's voice seems not to change.",
+    "A train passing at 90 kilometres per hour gives a drop of between two and three keys.",
+    "The faster the source, the bigger the drop. So the size of the drop tells you the speed."
+   ],
+   "perspectives": [],
+   "one_view": "This sum has been checked against measurements many times and is used every day in engineering.",
+   "art": "A harmonium keyboard with two keys marked, two apart, joined by a downward arrow, and above it an ambulance with '1,062' written ahead of it and '945' behind.",
+   "context": "This card puts numbers on the effect, so the child can see how the speed of the source sets the size of the drop."
+  },
+  {
+   "concept": "The siren never changes: the note is high and steady while it comes, and drops as it passes",
+   "status": "defined",
+   "definition": "For a source moving straight towards or away from a listener at a steady speed, the pitch heard is steady. The pitch changes only while the direction between source and listener is changing, which is at the moment of passing.",
+   "description": "Many people describe the sound of a passing siren as rising while it comes and falling while it goes. That is not what happens. While the ambulance drives straight towards you at a steady speed, you hear one steady note, higher than the true one. While it drives straight away, you hear one steady note, lower than the true one. The whole change happens in the moment of passing. If the ambulance passes a few metres to one side, the change is spread over a second or two and you hear a smooth slide down. What does rise and then fall is the loudness, because the siren gets nearer and then farther. Loudness and pitch are separate things, and it is easy to mix them up.",
+   "examples": [
+    "The driver and the patient travel with the siren. No waves bunch up for them, and they hear the true note all the way.",
+    "If you stand far to the side of a long straight road, the slide down in pitch is slow and gentle. If the vehicle nearly brushes past you, the drop is sudden.",
+    "A source moving in a circle around you stays at the same distance, and you hear no change at all."
+   ],
+   "perspectives": [],
+   "one_view": "Recordings of passing sirens show exactly this pattern, and the sums predict it.",
+   "art": "A graph-like strip with a flat high line, a short downward slope in the middle marked 'passing', and a flat low line, drawn above a road with an ambulance at three positions.",
+   "context": "This card corrects the common belief that the pitch climbs as a vehicle approaches, and separates pitch from loudness."
+  },
+  {
+   "concept": "A moving listener hears a shift too, and for sound it matters who is moving through the air",
+   "status": "defined",
+   "definition": "When a listener moves towards a still source, the listener meets the waves more often and hears a higher pitch. Moving away, the listener meets them less often and hears a lower pitch.",
+   "description": "Sit in a train that passes a level-crossing bell. The bell stands still, and its waves are evenly spaced in the air. But you are rushing into them, so you meet them more often and the bell sounds higher. After you pass, the waves have to catch you up, and the bell sounds lower. Here is a surprise. The sums for a moving listener and a moving source are slightly different. A 1,000 hertz bell heard from a train at 20 metres per second sounds like 1,058. A 1,000 hertz siren coming at you at the same speed sounds like 1,062. For sound, the air is a third player. The answer depends on how each of you moves through the air.",
+   "examples": [
+    "If you and a siren ride in the same vehicle, you move together through the air and hear the true note.",
+    "A steady wind blowing from a still siren towards a still listener changes no pitch, because the count of waves arriving each second stays the same.",
+    "A source moving towards you at nearly the speed of sound gives an enormous rise in pitch. A listener moving towards a still source at that speed hears the pitch only double."
+   ],
+   "perspectives": [],
+   "one_view": "The two cases have been measured and the small difference between them is as the sums predict.",
+   "art": "A train window with a child's ear at it, a still bell beside the track, and evenly spaced rings from the bell that the train is running into.",
+   "context": "This card shows that a moving listener also hears a shift, and that for sound the air decides whose motion counts."
+  },
+  {
+   "concept": "The Doppler effect happens to every kind of wave, and for light it changes the colour",
+   "status": "defined",
+   "definition": "Light is a wave, and its frequency decides its colour. Blue light has a higher frequency than red light. Light from a source moving towards the watcher is shifted towards blue, and light from a source moving away is shifted towards red. These are called blueshift and redshift.",
+   "description": "Nothing in the crowding of waves depends on the waves being sound. Ripples do it, and so does light. For light, the frequency you receive sets the colour you see. So a lamp rushing towards you should look a little bluer, and one rushing away a little redder. Christian Doppler said this in 1842. He then went too far. He thought the different colours of stars were caused by their motion. He was wrong about that, because the shift is tiny unless the speed is enormous. Light travels at about 300,000 kilometres per second. A star moving away at 30 kilometres per second, which is fast for a star, changes colour by only one part in 10,000. No eye can see that.",
+   "examples": [
+    "A star's colour comes mainly from how hot its surface is. Red stars are cooler and blue-white stars are hotter.",
+    "A car's tail lamps do not look redder as the car drives away. The car would need to move at a large part of the speed of light for that.",
+    "Radio waves are light that eyes cannot see, and they are shifted in the same way."
+   ],
+   "perspectives": [
+    {
+     "who": "Christian Doppler, a physicist working in Prague, in 1842",
+     "explanation": "He worked out that the frequency of any wave must change when the source or the watcher moves. He was right about that. He used it to explain the colours of double stars, and there he was mistaken."
+    },
+    {
+     "who": "Christophorus Buys Ballot, a Dutch scientist, in 1845",
+     "explanation": "He tested the idea with sound and found Doppler right. But he argued that it could not explain star colours. A shifted star would have invisible light moved into the visible range to replace what moved out, so the overall colour would hardly change. He was right too."
+    }
+   ],
+   "art": "A strip of rainbow colours from red to violet, and above it two identical stars with wave lines, the one moving right having closer waves tinted blue on its right side and wider waves tinted red on its left.",
+   "context": "This card carries the idea from sound to light, and tells honestly that Doppler's own first use of it was wrong."
+  },
+  {
+   "concept": "For light, there is no air to decide who is moving: only the motion between source and watcher counts",
+   "status": "defined",
+   "definition": "The Doppler shift of light in empty space depends only on the relative motion of the source and the watcher, which means how fast the distance between them is changing.",
+   "description": "For sound, a moving siren and a moving listener gave slightly different answers, because the air was a third player. Light crosses empty space and needs no material to carry it. So there is no third player. In 1905 Albert Einstein built his theory of relativity on this. For light, the question 'which of us is really moving?' has no answer. A star and the Earth are moving apart, and that is all that can be said. Both a watcher on Earth and a watcher near the star would see the other's light shifted by the same amount. Einstein's theory adds one more thing. A moving clock runs slow as seen by the watcher, and this changes the shift a little at very high speeds.",
+   "examples": [
+    "Two spacecraft drifting apart in deep space each see the other's lamp slightly reddened. Neither can claim to be the one standing still.",
+    "At 30 kilometres per second the extra effect from the slow-running clock is far too small to matter. Near the speed of light it becomes large."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists before 1905, including Hendrik Lorentz",
+     "explanation": "They believed light was carried by an invisible material filling all space, called the ether, much as air carries sound. On that view the ether would decide who was really moving. Careful experiments, most famously by Albert Michelson and Edward Morley in 1887, found no sign of it."
+    },
+    {
+     "who": "Albert Einstein, in 1905",
+     "explanation": "He dropped the ether and took as his starting point that light's speed is the same for every steadily moving watcher. From this it follows that only relative motion matters for light."
+    }
+   ],
+   "art": "Two small spacecraft in empty black space moving apart, each with a lamp and each seeing the other's lamp tinted slightly red, with a crossed-out label 'who is really moving?' between them.",
+   "context": "This card sets light against sound: with no carrying material, only the motion between source and watcher can matter."
+  },
+  {
+   "concept": "Dark lines in starlight act as fixed marks, so a tiny shift can be measured and a star's speed read off",
+   "status": "defined",
+   "definition": "A spectrum is light spread out into its colours in order. A star's spectrum is crossed by dark lines at exact positions, made by the kinds of atom in the star's outer layers. If all the lines sit a little towards the red or the blue of their usual places, the star is moving away or towards us.",
+   "description": "If the colour change is too small to see, how do astronomers measure it? They use marks. Spread a star's light into a rainbow and you find thin dark lines across it. Each kind of atom takes out light at its own exact frequencies, the same in a laboratory on Earth and in a star. Hydrogen's lines form a pattern as easy to recognise as a barcode. If the whole barcode is found shifted slightly towards the red, the star is moving away. The size of the shift gives the speed. The French physicist Hippolyte Fizeau pointed out in 1848 that the lines would shift. In 1868 the English astronomer William Huggins made the first attempt to measure the shift for the bright star Sirius.",
+   "examples": [
+    "The Sun spins. Light from the edge turning towards us is slightly blueshifted, and light from the edge turning away is slightly redshifted.",
+    "Margaret Huggins worked alongside William Huggins for decades and was a pioneer in photographing spectra.",
+    "The Giant Metrewave Radio Telescope near Pune maps hydrogen gas in distant galaxies by the Doppler shift of a radio wave that hydrogen gives out."
+   ],
+   "perspectives": [],
+   "one_view": "Reading speeds from shifted spectral lines is checked against other methods and is standard practice in astronomy.",
+   "art": "Two rainbow strips one above the other, each crossed by the same pattern of dark lines, the lower pattern moved a little towards the red end, with small arrows showing the shift.",
+   "context": "This card explains the trick that makes the Doppler effect of light measurable: fixed dark lines used as marks."
+  },
+  {
+   "concept": "Almost every galaxy shows a redshift, and the farther galaxies show more",
+   "status": "defined",
+   "definition": "The redshift of distant galaxies grows in step with their distance. Astronomers explain this by the expansion of the universe: the space between galaxies is stretching, and light crossing it is stretched to longer wavelengths.",
+   "description": "From 1912 the American astronomer Vesto Slipher measured the spectra of faint spiral patches in the sky, which we now know are galaxies. Most were redshifted, some by a great deal. To make sense of this, someone had to know how far away they were. Henrietta Leavitt had found, in 1912, a kind of star whose rate of pulsing reveals its true brightness. That gave astronomers a ruler. With it, Georges Lemaître in 1927 and Edwin Hubble in 1929 showed that the farther a galaxy is, the greater its redshift. The accepted explanation is not that galaxies are flying through space like sirens. Space itself is stretching, and the light is stretched on the way.",
+   "examples": [
+    "The Andromeda galaxy, our large neighbour, is blueshifted. Andromeda and our galaxy are falling towards each other faster than space stretches between them.",
+    "Light from the most distant galaxies seen so far set out as ultraviolet and visible light and arrives as infrared, stretched more than ten times."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers describing a nearby galaxy",
+     "explanation": "For galaxies that are close, treating the redshift as an ordinary Doppler shift from motion gives the right speed, and it is a handy way to speak."
+    },
+    {
+     "who": "Cosmologists, who study the universe as a whole",
+     "explanation": "For distant galaxies the Doppler picture breaks down. The galaxy is not moving through its own bit of space. The light's wavelength has grown because all of space has grown while the light was travelling."
+    }
+   ],
+   "art": "A rubber sheet with galaxies drawn on it being stretched by two hands, and a wavy line of light between two galaxies getting longer as the sheet stretches.",
+   "context": "This card tells how redshift led to the discovery that the universe is expanding, and credits Henrietta Leavitt's ruler."
+  },
+  {
+   "concept": "How fast is the universe expanding? Two careful ways of measuring disagree",
+   "status": "debated",
+   "definition": "",
+   "description": "The redshift of each galaxy can be measured very exactly. The hard part is the distance. One group of methods builds a ladder outward from nearby stars, using stars of known brightness and exploding stars. These give an expansion rate of about 73 in the units astronomers use. A second method starts from the oldest light in the universe and uses the standard theory to work out what the rate should be today. That gives about 67. Each number is claimed to be good to within one or two units. They ought to agree and they do not. The gap is called the Hubble tension. Either one of the measurements has a hidden error, or something is missing from the theory.",
+   "examples": [
+    "The unit is kilometres per second for each megaparsec of distance. A megaparsec is about 3.26 million light years.",
+    "A number of 70 means a galaxy 100 megaparsecs away moves off at about 7,000 kilometres per second."
+   ],
+   "perspectives": [
+    {
+     "who": "Adam Riess and his team, measuring with stars and exploding stars",
+     "explanation": "They have checked their ladder of distances many times, including with the James Webb Space Telescope, and keep getting about 73. They think the gap is real and points to new physics."
+    },
+    {
+     "who": "Wendy Freedman and her team",
+     "explanation": "Using different kinds of star as rulers, they have found values nearer 70, between the two camps. Freedman has argued that hidden errors in the distance ladder may still explain part of the gap."
+    },
+    {
+     "who": "Cosmologists working from the oldest light, measured by the Planck satellite",
+     "explanation": "Their value of about 67 rests on the standard theory of the universe. If the tension is real, something must be added to that theory, such as an unknown form of energy in the early universe."
+    }
+   ],
+   "art": "A balance scale with the number 73 on one pan beside a ladder of stars, the number 67 on the other pan beside a speckled map of the early universe, and the scale not level.",
+   "context": "This card presents a debate that is alive today among astronomers who use redshift."
+  },
+  {
+   "concept": "Radar reads speed by bouncing radio waves off a moving thing",
+   "status": "defined",
+   "definition": "A Doppler radar sends out radio waves of a known frequency and measures the frequency of the echo. The change in frequency gives the speed of the thing that reflected the waves, towards or away from the radar.",
+   "description": "You do not need the moving thing to make waves of its own. Send waves at it and listen to the echo. A ball coming towards the radar meets the waves more often than a still ball would. Then the ball sends them back as a moving source, crowded again. So the echo is shifted twice. The speed gun behind the bowler's arm at a cricket match works this way, and so do the speed guns used by traffic police. The change is less than one part in a million, but electronics can measure it easily. A weather radar does the same with raindrops. The radar shows where rain is falling and how fast the wind is carrying the drops towards or away from the dish.",
+   "examples": [
+    "The India Meteorological Department runs Doppler weather radars at many places, including Chennai, Kolkata and Visakhapatnam. Forecasters use them to follow cyclones coming in from the Bay of Bengal.",
+    "Inside a cyclone, rain on one side of the centre moves towards the radar and rain on the other side moves away. On the screen this shows as two patches of opposite colour side by side.",
+    "A Doppler radar measures only motion towards or away from itself. A ball moving straight across the beam shows no shift."
+   ],
+   "perspectives": [],
+   "one_view": "Doppler radar is everyday engineering and its readings are checked against other instruments.",
+   "art": "A radar dish on a tower sending curved lines at a spiral cyclone cloud, with the returning lines closer together from one side of the spiral and wider apart from the other.",
+   "context": "This card shows how the Doppler effect is turned into a speed-measuring tool by using echoes."
+  },
+  {
+   "concept": "Doctors use the Doppler shift of ultrasound to hear blood moving",
+   "status": "defined",
+   "definition": "Ultrasound is sound with a frequency too high for people to hear, above about 20,000 hertz. A Doppler ultrasound scanner sends ultrasound into the body and measures the shift in the echoes from moving blood cells.",
+   "description": "Blood cells are small moving things, and they reflect sound. A scanner sends ultrasound of a few million waves a second through the skin. Echoes from still tissue come back unchanged. Echoes from red blood cells moving in a vessel come back slightly shifted. The shift is usually a few hundred or a few thousand hertz, which happens to fall in the range people hear. So the machine can simply play the shift through a speaker. The whooshing sound in a clinic is this difference. A doctor can tell how fast blood is flowing, which way, and where a vessel is narrowed. The same method lets a health worker hear the heartbeat of a baby before birth.",
+   "examples": [
+    "On a colour scan, blood moving towards the probe is usually shown in red and blood moving away in blue. The colours show direction and have nothing to do with oxygen.",
+    "The Japanese physicist Shigeo Satomura is credited with the first medical use of Doppler ultrasound, in the 1950s."
+   ],
+   "perspectives": [],
+   "one_view": "Doppler ultrasound is standard medical practice, checked against direct measurements of blood flow.",
+   "art": "A hand holding an ultrasound probe on an arm, a cut-away view of a blood vessel with red cells moving, and wave lines going in evenly and coming back closer together.",
+   "context": "This card shows the Doppler effect at work inside the body."
+  },
+  {
+   "concept": "Some bats lower their own voice as they fly, so that the echo comes back at the pitch they hear best",
+   "status": "defined",
+   "definition": "Doppler shift compensation is the lowering of a flying bat's call so that the echo, raised by the bat's own motion, returns at a fixed pitch.",
+   "description": "Many bats find insects by calling and listening to the echoes. Horseshoe bats, who live across India, call on one long steady note far above human hearing. Their ears are tuned very sharply to one narrow band of pitch. Here is the difficulty. A flying bat is a moving source and a moving listener at once, so the echo from a wall or a leaf comes back higher than the call. The faster the bat flies, the further the echo would slide out of the band they hear best. The bats solve this themselves. As they speed up, they lower the pitch of their call by just the right amount. The echo then returns exactly on the best band. Against that steady background, the flutter of a moth's wings stands out as a quick wobble in pitch.",
+   "examples": [
+    "The German biologist Hans-Ulrich Schnitzler reported this behaviour in horseshoe bats in 1968. It is called Doppler shift compensation.",
+    "Leaf-nosed bats, also found in India, do a similar thing.",
+    "A beating moth wing moves towards the bat and then away many times a second, so each beat puts a tiny Doppler flicker on the echo."
+   ],
+   "perspectives": [
+    {
+     "who": "Bat researchers",
+     "explanation": "They describe compensation as a feedback loop: the bat hears the echo, compares the pitch with the preferred one, and adjusts the next call. The loop works within a fraction of a second."
+    },
+    {
+     "who": "Another way of saying the same thing",
+     "explanation": "The bat knows their own speed by ear and corrects for it in flight. A horseshoe bat was doing in the dark, long ago, what a radar engineer learnt to do in the 1900s. Some scientists prefer to avoid the word 'knows' for an animal. The behaviour is the same whichever word is used."
+    }
+   ],
+   "art": "A horseshoe bat in flight with wave lines going out to a moth and echoes coming back, and a small dial beside the bat's mouth being turned down as the bat speeds up.",
+   "context": "This card shows another being using the Doppler effect with great skill, in a way humans copied much later."
+  },
+  {
+   "concept": "Space agencies track a spacecraft's speed by the Doppler shift of its radio signal",
+   "status": "defined",
+   "definition": "Doppler tracking is finding the speed of a spacecraft towards or away from the Earth from the shift in the frequency of its radio signal.",
+   "description": "A spacecraft millions of kilometres away cannot be seen. Its radio signal can be heard. Ground stations know the exact frequency the spacecraft transmits. If the signal arrives a little low, the spacecraft is moving away. If a little high, it is coming closer. The method can detect changes in speed of less than a millimetre per second. Every space agency uses it, including the Indian Space Research Organisation, which tracks its deep-space missions from large dish antennas at Byalalu near Bengaluru. The idea began with the first satellite. In 1957 two American scientists, William Guier and George Weiffenbach, listened to the beeps of the Soviet satellite Sputnik and worked out its whole orbit from the Doppler shift alone.",
+   "examples": [
+    "The Chandrayaan-3 lander, which reached the Moon in 2023, carried an instrument called a laser Doppler velocimeter. It bounced laser light off the ground below to measure the lander's speed during the descent.",
+    "Turning Guier and Weiffenbach's idea around gave the first satellite navigation system: if you know the satellite's orbit, its Doppler shift tells you where you are."
+   ],
+   "perspectives": [],
+   "one_view": "Doppler tracking is routine in every space programme and is checked against other measurements.",
+   "art": "A large dish antenna under a night sky pointing at a tiny spacecraft near the Moon, with wave lines between them drawn slightly stretched.",
+   "context": "This card shows the Doppler effect used to steer and land spacecraft, with Indian examples."
+  },
+  {
+   "concept": "As a source nears the speed of sound, the waves in front pile up, and engineers count speed in Mach numbers",
+   "status": "defined",
+   "definition": "The Mach number of a moving thing is its speed divided by the speed of sound in the air around it. Mach 1 is exactly the speed of sound. A speed above Mach 1 is called supersonic.",
+   "description": "Go back to the crowding of waves in front of a moving source. At 20 metres per second the waves in front were 2 centimetres closer than normal. At 170 metres per second, half the speed of sound, they are at half their normal spacing. As the source's speed climbs towards 343 metres per second, the spacing in front shrinks towards nothing. At exactly the speed of sound, the source keeps up with its own waves. Every squeeze it makes sits on top of the one before, right at its nose. Aircraft engineers measure speed against the speed of sound for this reason. The air high up is very cold, so sound is slower there. At 11 kilometres up, Mach 1 is only about 1,060 kilometres per hour.",
+   "examples": [
+    "A passenger jet cruises at about Mach 0.8, a little below the speed of sound.",
+    "The number is named after the Austrian physicist Ernst Mach, who with Peter Salcher photographed the waves around a flying bullet in 1887.",
+    "Tap ripples in shallow water and move your finger at exactly the speed the ripples travel. The rings all touch at the front."
+   ],
+   "perspectives": [],
+   "one_view": "The Mach number is a definition used across aeronautics.",
+   "art": "Three top-view drawings of a moving dot and its rings: slow with rings slightly off-centre, faster with rings crowded at the front, and at Mach 1 with all rings touching at one point at the nose.",
+   "context": "This card follows the crowding of waves to its limit and introduces the Mach number."
+  },
+  {
+   "concept": "Faster than sound, the waves cannot get ahead, and they overlap along a cone",
+   "status": "defined",
+   "definition": "A shock wave is a very thin surface across which the pressure of the air jumps suddenly. A source moving faster than sound drags a cone-shaped shock wave behind it, called a Mach cone.",
+   "description": "Now let the source go faster than its own sound. Each squeeze still spreads out as a growing ball. But the source has already left the ball behind before the ball has grown far. Draw the balls made at one moment, two moments and three moments ago. They are of different sizes, and their edges all touch along two straight lines sloping back from the source. In space that shape is a cone, with the source at the tip. Along the cone, the edges of countless squeezes lie on top of each other and add up. The result is a sudden step in pressure. Ahead of the cone the air has no warning that anything is coming. The faster the source, the narrower the cone.",
+   "examples": [
+    "At Mach 2, each side of the cone makes an angle of 30 degrees with the line of flight.",
+    "A boat moving faster than water waves makes the same shape on the surface: a V-shaped wake.",
+    "Move your finger through shallow water faster than the ripples travel and a V appears, with the finger at the point."
+   ],
+   "perspectives": [],
+   "one_view": "The cone has been photographed around bullets and aircraft, and its angle matches the sum.",
+   "art": "A top-view drawing of a fast-moving dot with four circles of growing size behind it, and two straight lines touching all the circles and meeting at the dot to form a V.",
+   "context": "This card shows what replaces the Doppler pattern when a source outruns its waves: a cone of overlapped waves."
+  },
+  {
+   "concept": "A sonic boom is the cone sweeping past you, and it follows the plane for the whole supersonic flight",
+   "status": "defined",
+   "definition": "A sonic boom is the sound heard when the shock waves from a supersonic object pass a listener. It is heard along the whole path of the flight, not only at the place where the plane first went faster than sound.",
+   "description": "Many people think a plane makes one loud bang at the moment of 'breaking the sound barrier' and then flies on quietly. That is not so. The cone exists for as long as the plane is supersonic, and the plane drags it across the land like the wake behind a boat. Each person on the ground hears a boom at the moment the cone's edge reaches them. People further along the route hear theirs later. The strip of ground swept by the cone is called the boom carpet, and under a high-flying jet it can be tens of kilometres wide. The pilot hears no boom at all, because the pilot rides ahead of the cone.",
+   "examples": [
+    "The pressure step in a typical boom from a high jet is only about one part in a thousand of ordinary air pressure. Because it arrives all at once, it can still rattle windows.",
+    "A boom is often heard as a double thump. One shock wave comes from the nose and one from the tail, a fraction of a second apart.",
+    "Very loud sounds can harm hearing. The lesson on noise and our ears explains how to protect them."
+   ],
+   "perspectives": [],
+   "one_view": "Boom carpets have been mapped with rows of microphones under test flights since the 1950s.",
+   "art": "A side view of a jet high above a landscape with a cone trailing back to the ground, three houses in a row under the flight path, and a small label at each house showing a later time of hearing the boom.",
+   "context": "This card corrects the most common wrong belief about sonic booms: that they happen once."
+  },
+  {
+   "concept": "A supersonic thing arrives before its own sound",
+   "status": "defined",
+   "definition": "Because the sound of a supersonic object is confined inside the cone behind the object, a listener hears nothing until after the object has passed.",
+   "description": "Stand under the path of a supersonic jet and you would see it pass overhead in complete silence. The sound it made on the way to you is still behind it, inside the cone. Only after the jet has gone by does the edge of the cone reach you. Then the boom comes, followed by the ordinary roar of the engines. The same is true of anything faster than sound. A rifle bullet passes before the crack is heard. The tip of a long whip, in the hands of a skilled performer, can briefly travel faster than sound, and the crack of the whip is a small sonic boom. A large meteor entering the air is far faster than sound and can send a strong shock wave to the ground.",
+   "examples": [
+    "In 2013 a meteor broke up high over Chelyabinsk in Russia. People saw the bright streak and went to their windows. The shock wave arrived a minute or more later and broke a great deal of glass.",
+    "A cricket ball at 150 kilometres per hour is nowhere near the speed of sound, which is about 1,235.",
+    "Rockets launched from Sriharikota pass the speed of sound roughly a minute after lift-off."
+   ],
+   "perspectives": [],
+   "one_view": "This follows directly from the geometry of the cone and is observed.",
+   "art": "A child looking up at a jet directly overhead with no sound lines reaching the child yet, and the cone's edge drawn still some way behind on the ground.",
+   "context": "This card draws out a strange consequence of the cone: silence first, then the sound."
+  },
+  {
+   "concept": "The 'sound barrier' was never a wall",
+   "status": "defined",
+   "definition": "The sound barrier is a name given in the 1940s to the sharp rise in air resistance and loss of control that aircraft of the time met as they neared the speed of sound.",
+   "description": "In the 1940s, fast propeller planes that dived close to the speed of sound shook violently, and some broke up. Shock waves were forming on their wings and upsetting the flow of air. Newspapers began to write of a 'sound barrier', and some engineers wondered if a piloted plane could ever pass it. Others pointed out that bullets had been doing so for a long time. The answer was to shape aircraft differently: thin wings, a pointed nose and a tail that could be moved as one piece. In October 1947 the American pilot Chuck Yeager flew the rocket-powered Bell X-1 past Mach 1. In 1953 Jacqueline Cochran became the first woman to do so. There was no wall, only a design problem.",
+   "examples": [
+    "Photographs sometimes show a white cloud shaped like a cone around a fast jet. This is water vapour turning to mist where the air pressure drops suddenly. It can appear below the speed of sound and is not the shock wave itself.",
+    "Fighter aircraft built in India, such as the Tejas, fly faster than sound."
+   ],
+   "perspectives": [],
+   "one_view": "The history is well recorded, and supersonic flight has been routine for military aircraft since the 1950s.",
+   "art": "A drawing of an imagined brick wall in the sky labelled 'sound barrier' with a cross through it, and beside it a slim rocket plane with thin wings flying on unharmed.",
+   "context": "This card explains where the phrase 'sound barrier' came from and why it misleads."
+  },
+  {
+   "concept": "Who has to hear the boom? Rules, complaints and quieter designs",
+   "status": "defined",
+   "definition": "Many countries restrict supersonic flight by civil aircraft over land, because the sonic boom reaches everyone under the flight path.",
+   "description": "A person who flies supersonic gains time. Everyone under the boom carpet gets the noise and gains nothing. That is why many countries do not allow civil aircraft to fly supersonic over land. The Concorde, a passenger jet that flew at about Mach 2 from 1976 to 2003, kept below the speed of sound until it was out over the ocean. Military jets are usually told to go supersonic only at great height or over the sea. Engineers are now working on the shape of the boom itself. A long, slender nose can spread the shock waves out so they do not merge into one sharp step. NASA's X-59 research aircraft, which first flew in 2025, is built to test if the boom can be reduced to a soft thump.",
+   "examples": [
+    "In May 2020 a loud boom startled people across Bengaluru. The defence authorities said afterwards that it came from a test aircraft on a routine supersonic flight.",
+    "Sudden loud noise disturbs birds and other animals as well as people, and they have no way of knowing what it is."
+   ],
+   "perspectives": [
+    {
+     "who": "Companies building new supersonic passenger aircraft",
+     "explanation": "If the boom can be made no louder than a car door closing, they say the ban over land has no reason to continue, and long journeys could take half the time."
+    },
+    {
+     "who": "Community noise groups and many environmental scientists",
+     "explanation": "They point out that even a soft thump would be heard by millions of people many times a day, and that supersonic aircraft burn much more fuel for each passenger. They ask who would benefit and who would bear the cost."
+    }
+   ],
+   "art": "A map view of a coastline with a flight path drawn in a dotted line over land and a solid line over sea, and a shaded strip under the solid part marked 'boom carpet'.",
+   "context": "This card asks who gains and who pays when something flies faster than sound, and shows what engineers are trying."
+  },
+  {
+   "concept": "The same cone appears whenever anything outruns the waves it makes, even with light in water",
+   "status": "defined",
+   "definition": "Whenever a source moves through a material faster than waves travel in that material, the waves overlap along a cone or a V behind the source.",
+   "description": "The cone is not special to sound. It appears whenever a source moves faster than the waves it makes. A boat's V-shaped wake is one case. Light gives another. Nothing can travel faster than light does in empty space. But light slows down inside water, to about three-quarters of its top speed. A fast particle with electric charge, shot out by a radioactive atom, can travel through water faster than light does there. The particle then drags a cone of light behind it, just as a jet drags a cone of sound. The light is a blue glow, named after the Soviet physicist Pavel Cherenkov, who studied it in 1934. It can be seen in the water of pool-type nuclear research reactors.",
+   "examples": [
+    "India's first nuclear reactor, Apsara, which started in 1956 at Trombay near Mumbai, was of the pool type, with its core under several metres of water.",
+    "Observatories that study particles from space, such as the gamma-ray telescopes at Hanle in Ladakh, work by catching flashes of this light made high in the air."
+   ],
+   "perspectives": [],
+   "one_view": "Cherenkov light is well measured and its cone angle follows the same sum as the Mach cone.",
+   "art": "Three matching V shapes side by side: a boat's wake on water, a jet's cone in air, and a glowing blue cone behind a tiny particle in a pool of water.",
+   "context": "This card shows that the sonic-boom cone is one case of a pattern found in water waves and in light."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Thunder is a shock wave made by lightning.",
+   "evidence": "A lightning stroke heats a narrow channel of air to tens of thousands of degrees in a few millionths of a second. The air expands faster than sound can carry the pressure away, and a shock wave forms. It weakens into the ordinary sound we hear as thunder. Measurements of pressure near lightning strikes confirm this."
+  },
+  {
+   "text": "The Doppler shift of light includes a small extra part from moving clocks running slow, exactly as Einstein's theory says.",
+   "evidence": "In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and had hoped to show otherwise."
+  },
+  {
+   "text": "A star with a planet wobbles, and the wobble shows as a Doppler shift that swings between red and blue.",
+   "evidence": "In 1995 Michel Mayor and Didier Queloz in Switzerland found that the lines of the star 51 Pegasi shifted back and forth every 4.2 days. An unseen planet about half the mass of Jupiter was pulling the star to and fro. Hundreds of planets have since been found the same way."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The redshift of distant galaxies is caused by light slowly losing energy on a long journey, and the universe is not expanding. This is called 'tired light'.",
+   "who": "Fritz Zwicky, a Swiss astronomer, in 1929",
+   "for": "It explains why farther galaxies are redder without needing space to stretch, and at the time nobody could rule it out.",
+   "against": "If space is stretching, distant events should also appear to run in slow motion. Distant exploding stars do take longer to brighten and fade, by just the amount their redshift predicts. Tired light predicts no such slowing. No known process makes light lose energy without also blurring it.",
+   "status": "rejected",
+   "context": "This idea was reasonable when it was proposed and has been ruled out by later evidence. It is here to show how a rival explanation is tested."
+  },
+  {
+   "claim": "Some very large redshifts do not come from distance or expansion at all, but from something inside the object itself.",
+   "who": "The American astronomer Halton Arp from the 1960s, with the Indian astrophysicist Jayant Narlikar, who built a theory to explain it",
+   "for": "Arp photographed bright, highly redshifted objects called quasars that seemed to lie beside, or be joined to, nearby galaxies of much lower redshift. If they are really together, their redshifts cannot both mean distance.",
+   "against": "Large surveys of millions of galaxies and quasars find that the pairings Arp noticed are what chance alone would give. Quasars are now seen to sit inside faint, distant galaxies with the same redshift. Most astronomers do not accept the claim.",
+   "status": "minority",
+   "context": "This is a minority view held by a few respected scientists. It is here because it challenges the main reading of redshift, and because it shows evidence being weighed."
+  },
+  {
+   "claim": "Passenger aircraft should be allowed to fly faster than sound over land once their booms are quiet enough.",
+   "who": "Aircraft makers and some aviation regulators, opposed by community noise groups and some environmental scientists",
+   "for": "A boom reduced to a soft thump would disturb people far less than the old booms did, and faster travel has real value.",
+   "against": "Nobody yet knows how large numbers of people will react to many thumps a day, and the aircraft use more fuel for each passenger. Tests over communities are still being planned and carried out.",
+   "status": "debated",
+   "context": "This is a debate about what should be allowed, and the science of how people respond to quiet booms is not yet in."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The driver hears a steady note and you hear the note fall. Which of you hears the siren's real pitch?",
+   "kind": "deep",
+   "hint": "Ask what would have to be true for one of the two to count as 'real', and whether anything picks out one listener."
+  },
+  {
+   "q": "If nobody were standing by the road, would there still be a drop in pitch as the ambulance went by?",
+   "kind": "deep",
+   "hint": "Think about what a microphone on a post would record, and then about what 'pitch' means."
+  },
+  {
+   "q": "A horseshoe bat changes their own voice so that the echo stays the same. What does a bat have to 'know' to do that?",
+   "kind": "deep",
+   "hint": "List what the bat must sense and compare. Then decide what you mean by 'know'."
+  },
+  {
+   "q": "Doppler was right about the effect and wrong about the stars' colours. Does a mistake in how an idea is first used make the idea less good?",
+   "kind": "big",
+   "hint": "Think about who found the mistake, and what happened to the idea afterwards."
+  },
+  {
+   "q": "For sound, the air decides who is moving. For light, nothing does. Why should two kinds of wave differ in such a deep way?",
+   "kind": "deep",
+   "hint": "Ask what each wave is a wave in."
+  },
+  {
+   "q": "A few people fly faster and many people on the ground hear the boom. How should a fair rule be made when one group gains and another pays?",
+   "kind": "big",
+   "hint": "Imagine being in each group in turn. Include the birds and other animals under the path."
+  },
+  {
+   "q": "Everything we know about the motion of distant galaxies comes from tiny shifts in dark lines. How much can you trust knowledge that comes from one kind of clue?",
+   "kind": "big",
+   "hint": "Think about how the clue has been checked, and what it would take to make you doubt it."
+  },
+  {
+   "q": "The air ahead of a supersonic plane has no warning the plane is coming. Is there anything in your life that arrives before any sign of it can?",
+   "kind": "big",
+   "hint": "Think about how news of anything reaches you, and how fast that news can travel."
+  },
+  {
+   "q": "If two careful measurements of the universe's expansion disagree, is that a failure of science or science working well?",
+   "kind": "deep",
+   "hint": "Ask what scientists do next in each case."
+  }
+ ],
+ "story": {
+  "title": "The Horn That Fell",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near a railway level crossing on the edge of Chennai. Nila, Joseph and Revathi are imagined. What is real: the horn of a passing train is heard to drop in pitch by a listener beside the track and not by the people on the train, a faster train gives a bigger drop, and horseshoe bats lower their calls as they fly so that the echoes stay at one pitch. Children should watch trains only from well behind the gate, with a grown-up.",
+  "text": [
+   "The gate at the level crossing was down, and the evening express was late. Nila, who was ten, stood well back from it with her friend Joseph, who was nine. Nila had been blind since she was a baby. She knew this crossing by its sounds: the gate bell, the tea seller's kettle, the crows on the signal post.",
+   "'Here she comes,' said Nila, long before Joseph saw anything.",
+   "The horn was already sounding, one long high note. The ground began to hum. Then the engine was on them and past them in a rush of hot wind, and the note of the horn fell, the way it always did.",
+   "'Eeeee-yowww,' sang Nila, copying it. 'Down. Between two and three keys on the harmonium. That one was going fast.'",
+   "'The horn does not go down,' said Joseph. 'It is one horn with one button. Revathi akka told me.'",
+   "'It goes down. I just heard it.'",
+   "'It cannot.'",
+   "They were still arguing when they reached Nila's lane. Revathi lived three doors along. She drove suburban trains out of Chennai Beach station, and she was sitting on her step with a tumbler of coffee.",
+   "'Akka,' said Joseph, 'when you blow your horn and go past people, does the note go down?'",
+   "Revathi thought about it. 'Twelve years I have pressed that button,' she said. 'High note, steady, as long as I hold it. I have never once heard my own horn fall.'",
+   "Joseph looked pleased.",
+   "'But I have stood on a platform when another driver's train came through,' Revathi went on, 'and that horn fell. Every time.'",
+   "Nila sat down on the step. She was quiet in the way that meant she was working something out.",
+   "'When the train is coming,' she said slowly, 'it is chasing its own sound. So the pushes of sound reach me squashed up close. More of them every second. That is the high note. When it has gone past, it is running away from the sound it sends back to me. The pushes come stretched out. Fewer every second. Low note.'",
+   "'So who is right?' said Joseph. 'Akka or you?'",
+   "'Both,' said Revathi. 'I am riding along with the horn, so nothing is squashed for me. Nila is standing still, so she gets the squash and then the stretch.'",
+   "'Then what is the real note?' Joseph insisted.",
+   "Nobody answered straight away.",
+   "'For me there is something better than a real note,' said Nila. 'The fall tells me things. It tells me the exact moment the engine passes, even with my hands over my ears from the wind. And a big fall means a fast train. The goods trains hardly fall at all. I can tell an express from a goods train with my back turned. You need your eyes for that. I get it from the horn.'",
+   "Joseph had never thought of the falling note as something a person could use.",
+   "'There is a bat who does it the other way round,' said Revathi. 'My cousin studies them. Horseshoe bats. They call on one note and listen for the echo. But they are flying, so the echo comes back too high. So as they fly faster they sing lower, by exactly enough, and the echo comes back at the same pitch every time.'",
+   "'They fix it,' said Nila, delighted. 'I listen to the change, and they cancel the change.'",
+   "'Same law,' said Revathi. 'Two ways of living with it.'",
+   "Far off, another horn sounded, high and steady. Nila turned her face towards it and waited for the note to fall. Joseph found that he was waiting too. For the first time, he was listening for how much."
+  ],
+  "epiphany": "The horn makes one note, and each listener receives a count of waves that depends on how the horn and the listener are moving. The falling note is not a fault in the hearing. It carries news: the moment of passing and the speed. Nila reads that news, and the bat cancels it.",
+  "ask": [
+   "Revathi never hears her horn fall and Nila always does. Is there a 'real' note, and if so, whose is it?",
+   "Nila uses the fall in pitch to tell a fast train from a slow one. What else could a careful listener learn from it?",
+   "The bat changes their voice to keep the echo steady. Nila keeps still and listens to the change. Which would you rather be able to do, and why?"
+  ],
+  "art": [
+   "Two children standing well back from a closed level-crossing gate at dusk, a girl with her face turned towards the sound and a boy beside her, a train's headlamp far down the track.",
+   "The engine rushing past the gate with curved sound lines crowded ahead of it and stretched behind.",
+   "A woman in a railway uniform sitting on a house step with a steel tumbler, the two children beside her.",
+   "A horseshoe bat flying past a street lamp towards a moth, with wave lines out and back."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people took it for granted that the pitch of a note belongs to the thing that makes it. A bell rings one note, and that is the note everyone hears. This fitted daily life, because nothing moved fast enough to show otherwise. Then came railways. In 1842 Christian Doppler, teaching in Prague, argued on paper that the frequency of any wave must change when the source or the watcher moves. Many doubted it. In 1845 the Dutch scientist Christophorus Buys Ballot tested it on the new railway near Utrecht. Horn players rode an open wagon and held one note. Musicians with a trained sense of pitch stood beside the track and judged the note as the train came and went. Then they changed places. The note was heard higher on approach and lower on leaving, by about the predicted amount. In 1848 Hippolyte Fizeau showed how the same effect could be measured for light, using the dark lines in a spectrum. In 1887 Ernst Mach and Peter Salcher photographed the cone of waves around a bullet moving faster than sound.",
+  "who": "Christian Doppler, Christophorus Buys Ballot, Hippolyte Fizeau, Ernst Mach, Peter Salcher",
+  "when": "1842 to 1887",
+  "wrong_idea": "People believed that the pitch of a sound is fixed by the source alone and is the same for every listener, however anyone is moving."
+ },
+ "roots": {
+  "context": "You have seen waves crowd ahead of a moving source and spread out behind, and used that to explain a falling siren. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In Ripples from a Moving Finger, your finger tapped at one steady beat. The ripples reached the front edge of the plate close together and the back edge far apart. Each edge received a different count from the same tapping, and neither count was a mistake. A pitch is a count made where the waves arrive. So one siren has as many pitches as there are listeners moving in different ways.",
+   "habit": "We say 'the siren's note' as if the note sat inside the siren and reached every ear unchanged. That makes the drop we hear seem like a fault in our hearing. The ripples show that the count belongs to the place where the waves land.",
+   "evidence": "With the finger tapping steadily and moving, the rings at the leading edge of the plate were visibly closer than the rings at the trailing edge. Nothing about the tapping had changed."
+  },
+  "three": {
+   "who_am_i": "When a siren's note drops, part of what you hear comes from the siren and part from how you stand to it. You are not receiving a finished sound from outside. You are one end of the event, and your own motion is written into what you hear.",
+   "what_is_life": "A horseshoe bat reads the world from shifts in their own echo, and corrects their voice as they fly. Living beings do not simply receive signals. They are in motion among other moving things, and they find their way by the differences that motion makes.",
+   "what_is_this_world": "The light of a distant galaxy tells its motion only as a shift measured here, against the motion of the Earth. For light there is no way even to ask who is really moving. So what we know of the world is always a relation between a source and a receiver, and never a view from nowhere."
+  },
+  "thread": "The same horn is steady for the driver and falling for the child at the gate, and both are correct. For light, physics goes further and says only the motion between two things can be found. So a pitch or a colour is not a fact about a source alone. It is a fact about a source and a receiver together. Consciousness is the ground from which sources and receivers both arise, and each hearing is that ground meeting itself from one position. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Jain teaching of anekantavada, 'many-sidedness'",
+    "teaching": "Jain thinkers taught that a real thing has many sides, and that any one statement about it is true only from a standpoint. A careful speaker adds 'in a certain respect' to what they claim.",
+    "link": "The driver's statement 'the note is steady' and the child's statement 'the note fell' are each true from where they are and how they move. The lesson's science supplies the standpoints exactly. Jain teaching applies this to all of reality, which goes beyond what the science shows."
+   },
+   {
+    "source": "A story told of the Chinese Chan Buddhist teacher Huineng, in the Platform Sutra",
+    "teaching": "Two monks were arguing about a flag in the wind. One said the flag was moving. The other said the wind was moving. Huineng said that neither the flag nor the wind was moving, and that their minds were moving.",
+    "link": "The lesson's question has the same form: is the siren changing, or is the listener? Physics answers that the change lies in the motion between them. Huineng points to the questioner, which physics does not do."
+   },
+   {
+    "source": "Rig Veda, in a hymn of the first book",
+    "teaching": "The hymn says that what is real is one, and the wise speak of it in many ways.",
+    "link": "One steady horn is heard as many notes by many listeners. The hymn speaks of ultimate reality and not of sound. The lesson offers only a small, checkable case in which one source and many true reports go together."
+   }
+  ],
+  "science": [
+   {
+    "text": "For light in empty space, only the relative motion of source and watcher can be measured. No experiment has found a way to say which one is 'really' moving.",
+    "status": "settled"
+   },
+   {
+    "text": "Why two careful methods give different values for how fast the universe is expanding is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Most physicists and engineers",
+   "view": "A source does have a true frequency: the one measured by an instrument travelling along with it. Every other listener's count can be worked out from that number and the motion. On this view the many pitches are one fact seen through known corrections, and nothing about them points to any ground beyond physics."
+  },
+  "practice": {
+   "title": "Listening for what is yours",
+   "mins": 3,
+   "say": "Sit near an open window, away from the road, and close your eyes. For two minutes, listen for any sound that comes nearer and goes away: a vehicle, a bird, a person talking as they walk. Each time, notice two things separately. First, does the sound get louder and softer? Second, does its note change? Then turn your head slowly from side to side and notice what that changes. When the two minutes are up, ask yourself quietly: how much of what I heard was the sound, and how much was where I was?",
+   "kid": "Sit by a window, away from the road, with eyes closed. Listen for a sound that comes and goes. Notice if it gets louder. Notice if its note changes. Then turn your head slowly and listen again."
+  },
+  "ask": [
+   "Is there anything you know about the world that does not depend on where you are and how you are moving?",
+   "If every listener hears a different note and all are correct, what is the 'one' thing they are all hearing?",
+   "Nila uses the change in the note and the bat cancels it. Which is closer to how you treat the things that change around you?"
+  ],
+  "art": "A child sitting by an open window with eyes closed, and faint rings of sound arriving from a bird, a cycle bell and a distant train, each ring drawn slightly differently spaced."
+ },
+ "open_questions": [
+  {
+   "q": "Why do two careful methods give different values for the expansion rate of the universe?",
+   "why_open": "Measurements using nearby stars and exploding stars give about 73. The value worked out from the oldest light gives about 67. Either an unknown error remains in one method or the standard theory of the universe is missing something. Neither has been shown."
+  },
+  {
+   "q": "Can a sonic boom be made quiet enough that people under the flight path do not mind?",
+   "why_open": "Shaping the aircraft can soften the boom, and test aircraft are flying. How communities will react to repeated soft thumps has not yet been measured on a large scale."
+  },
+  {
+   "q": "How exactly does a horseshoe bat's brain hold the echo at one pitch while flying?",
+   "why_open": "The behaviour is well measured, and parts of the bat's hearing system tuned to the preferred pitch have been mapped. How the comparison is turned into a corrected call, call by call, is still being worked out."
+  },
+  {
+   "q": "What is making the expansion of the universe speed up?",
+   "why_open": "In 1998 redshifts of distant exploding stars showed that the expansion is getting faster. The cause has been given the name dark energy, but nobody knows what it is."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: truthful, many views, living beings are never 'it', say where science runs out"
+  ],
+  "science": [
+   "Standard school and first-year college physics on the Doppler effect for sound and light, Mach number, shock waves and sonic booms",
+   "Histories of physics on Christian Doppler (1842), Buys Ballot's railway test (1845), Fizeau (1848), Huggins (1868), Mach and Salcher (1887)",
+   "Hans-Ulrich Schnitzler's 1968 work on Doppler shift compensation in horseshoe bats",
+   "India Meteorological Department material on its Doppler weather radar network",
+   "Indian Space Research Organisation material on the Indian Deep Space Network and the Chandrayaan-3 lander's instruments",
+   "NASA material on sonic booms, boom carpets and the X-59 aircraft",
+   "Reviews of the Hubble tension by Adam Riess, Wendy Freedman and the Planck collaboration",
+   "Accounts of the Nyaya and Vaisheshika schools on the wave-like spreading of sound"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must hedge results. The main investigation is silent and uses water, so no loud sound is needed anywhere. Safety for whoever writes the hands-on parts: no activity makes a loud bang, a whip crack or any explosion, and whips, bullets and meteors are described only. Any listening to real vehicles or trains is done from well back, behind a gate or on a pavement, with a grown-up, never on or near a track or road edge. Do not hold a phone speaker or buzzer against an ear. If anyone is hurt, call 112. Loud sounds can harm hearing, and the lesson on noise and our ears covers protection.",
+  "main_investigation": "Ripples from a Moving Finger: a wide steel plate or tray holding water about one centimetre deep, lit from the side by a torch. Tap a fingertip or pencil end steadily about three times a second while sliding it slowly across, and compare the ring spacing ahead and behind. Then slide faster than the ripples travel and look for the V shape. Backup if ripples are hard to see: use a larger, darker tray, less water, and hold the torch lower.",
+  "verify": [
+   "Speed of sound in air: about 331 m/s at 0 degrees Celsius, 343 at 20, 352 at 35. 343 m/s is about 1,235 km/h. At 11 km up, Mach 1 is about 1,060 km/h.",
+   "Doppler sums: 1,000 Hz source at 20 m/s gives about 1,062 Hz approaching and 945 Hz receding, about two semitones apart. Listener moving at 20 m/s towards a still 1,000 Hz source hears about 1,058 Hz.",
+   "A train at 90 km/h gives a drop of about two and a half semitones.",
+   "The step from Pa down to Ma is two semitones.",
+   "Mosquito wing beat about 400 to 600 a second. Human hearing about 20 to 20,000 Hz.",
+   "Nyaya and Vaisheshika teaching that sound spreads like ripples on water.",
+   "Newton's speed of sound sum of 1687 was too low and Laplace corrected it.",
+   "Christian Doppler, Prague, 1842, and his mistaken explanation of star colours. Buys Ballot's test near Utrecht in 1845 with horn players on a wagon, and his objection about star colours.",
+   "A star moving at 30 km/s shifts its lines by one part in 10,000.",
+   "Michelson and Morley, 1887. Einstein, 1905.",
+   "Fizeau, 1848. William Huggins and Sirius, 1868. Margaret Huggins's work on photographing spectra.",
+   "The Giant Metrewave Radio Telescope near Pune maps hydrogen by its Doppler-shifted radio line.",
+   "Slipher's galaxy spectra from 1912. Leavitt's pulsing stars, 1912. Lemaître 1927 and Hubble 1929.",
+   "Andromeda is blueshifted. The most distant known galaxies have light stretched more than ten times.",
+   "Hubble tension: about 73 from the distance ladder (Riess), about 67 from the Planck satellite, Freedman's values near 70. A megaparsec is about 3.26 million light years.",
+   "The India Meteorological Department runs Doppler weather radars at Chennai, Kolkata and Visakhapatnam among other places.",
+   "Cricket and traffic speed guns are Doppler radars and the echo is shifted twice.",
+   "Medical Doppler ultrasound uses a few million hertz and the shift falls in the audible range. Shigeo Satomura's first medical use in the 1950s.",
+   "Horseshoe bats and leaf-nosed bats live in India and show Doppler shift compensation. Schnitzler, 1968.",
+   "The Indian Deep Space Network is at Byalalu near Bengaluru. Doppler tracking can detect speed changes below a millimetre per second.",
+   "Guier and Weiffenbach tracked Sputnik by Doppler in 1957, leading to the first satellite navigation system.",
+   "Chandrayaan-3's lander (2023) carried a laser Doppler velocimeter.",
+   "Passenger jets cruise near Mach 0.8. Mach and Salcher photographed bullet shock waves in 1887.",
+   "Mach cone half-angle is 30 degrees at Mach 2.",
+   "Boom pressure step is about one part in a thousand of air pressure. Boom carpets are tens of kilometres wide. The double thump comes from nose and tail shocks.",
+   "A whip's tip can exceed the speed of sound.",
+   "Chelyabinsk meteor, 2013: the shock wave arrived a minute or more after the flash and broke glass.",
+   "Rockets from Sriharikota pass Mach 1 roughly a minute after lift-off.",
+   "Chuck Yeager, Bell X-1, October 1947. Jacqueline Cochran, 1953. The vapour cone is condensation and not the shock wave.",
+   "The Tejas is supersonic.",
+   "Concorde flew passengers from 1976 to 2003 at about Mach 2 and stayed subsonic over land.",
+   "The Bengaluru boom of May 2020 was attributed by defence authorities to a test aircraft.",
+   "NASA's X-59 first flew in 2025.",
+   "Light in water travels at about three-quarters of its speed in empty space. Cherenkov, 1934. Apsara started in 1956 at Trombay and was a pool-type reactor.",
+   "Gamma-ray telescopes at Hanle in Ladakh detect Cherenkov light from the air.",
+   "Lightning heats air to tens of thousands of degrees.",
+   "Ives and Stilwell, 1938, and Ives's own rejection of relativity.",
+   "Mayor and Queloz, 51 Pegasi, 1995, 4.2-day period, about half Jupiter's mass.",
+   "Zwicky's tired light, 1929, and the slow-motion brightening of distant exploding stars.",
+   "Halton Arp's quasar pairings and Jayant Narlikar's theory.",
+   "Jain anekantavada. The flag and wind story of Huineng in the Platform Sutra. The Rig Veda line that what is real is one and the wise speak of it in many ways.",
+   "Accelerating expansion found in 1998.",
+   "India has women train drivers on suburban services. Chennai Beach is a suburban terminus."
+  ],
+  "flashcard_words": [
+   "wave",
+   "frequency",
+   "hertz",
+   "pitch",
+   "speed of sound",
+   "wavelength",
+   "source",
+   "Doppler effect",
+   "loudness",
+   "relative motion",
+   "light",
+   "redshift",
+   "blueshift",
+   "spectrum",
+   "spectral line",
+   "galaxy",
+   "expansion of the universe",
+   "Hubble tension",
+   "radar",
+   "echo",
+   "ultrasound",
+   "echolocation",
+   "Doppler shift compensation",
+   "Mach number",
+   "supersonic",
+   "shock wave",
+   "Mach cone",
+   "sonic boom",
+   "boom carpet",
+   "sound barrier",
+   "pressure",
+   "wake",
+   "Cherenkov light",
+   "thunder",
+   "ether"
+  ]
+ }
+}
