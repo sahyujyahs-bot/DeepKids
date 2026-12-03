@@ -1,0 +1,788 @@
+{
+ "id": "sci.energy.energy-in-living-things.L4",
+ "title": "Energy and living things: how sunlight becomes food, and how food becomes everything a body does",
+ "level": 4,
+ "summary": {
+  "text": "A moong seed shut in a dark cupboard grows a long shoot with no sunlight at all. Where does the energy come from? In this lesson you grow moong in the dark and beside a window, and compare the two. You find out how plants catch the Sun's energy in sugar, and how every living cell lets that energy out again a little at a time. Then you follow the energy along food chains, down to a place on the sea floor where sunlight never reaches.",
+  "art": "Two steel bowls of sprouting moong, one beside a sunny window with short green shoots and one inside an open cupboard with long pale shoots."
+ },
+ "intro": {
+  "hook": "Put your palm on your cheek. Your cheek is warm. You have not been near a stove or the Sun. So where is that heat coming from?",
+  "text": "The heat in your cheek comes from the food you ate. Your body is letting the energy of that food out, slowly, every second, in every part of you. The food got its energy from a plant, and the plant got it from sunlight. Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them.",
+  "art": "A child with a palm on a cheek, and faint arrows running back from the child to a plate of food, to a paddy plant and to the Sun."
+ },
+ "outcomes": [
+  "I can say why every living being needs energy all the time, even when asleep or waiting.",
+  "I can explain how a plant makes food from sunlight, air and water, and name this as photosynthesis.",
+  "I can tell respiration, which happens in every cell, apart from breathing, which moves air.",
+  "I can say where most of the energy from food ends up, and why my body is warm.",
+  "I can draw a food chain with the arrows showing the way energy goes, and say why there are fewer hunters than plant-eaters.",
+  "I can explain why a seed can grow in the dark, and what the seed runs out of.",
+  "I can give one example of living beings who do not depend on sunlight for their food, and say what they use.",
+  "I can say one thing about energy and life that science has not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "Every living being uses energy all the time, even when asleep or waiting",
+   "status": "defined",
+   "definition": "A living being needs a steady supply of energy to stay alive. The energy is used for moving, growing, mending the body and keeping every cell working.",
+   "description": "When you sleep, your heart still beats and your chest still rises. Your body is still mending a scraped knee and growing a little taller. All of this needs energy. A person who lies in bed all day still uses more than half the energy they would use on a normal day. Staying alive is the biggest job a body does. This is true of a neem tree, an ant and a mushroom as well. A dry moong seed in a tin is alive too. The seed uses energy very slowly while waiting for water.",
+   "examples": [
+    "A sleeping child's heart beats about 70 to 100 times each minute, all night.",
+    "A neem tree with no new leaves is still moving water up the trunk and mending bark.",
+    "Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.",
+    "A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat."
+   ],
+   "perspectives": [],
+   "one_view": "That living beings need a constant supply of energy is measured in every kind of life studied, and no scientist disputes it.",
+   "art": "A sleeping child, a still tree and a tin of dry moong seeds, each with a small glowing dot to show energy being used.",
+   "context": "This card says why a living being needs energy even when nothing seems to be happening."
+  },
+  {
+   "concept": "Energy is something science can count, but nobody can say what energy is",
+   "status": "idea",
+   "definition": "Scientists use the word energy for a number that can be worked out for anything that moves, heats, lights or grows. The total stays the same when things change. What energy is, underneath the number, is not known.",
+   "description": "We say food 'has energy' and a tired child 'has no energy'. In science, energy is a number you can work out. When a banana is eaten and a child runs, the numbers before and after add up to the same total. This counting has passed every test for almost two hundred years. But the number is all we have. No one can show you a piece of energy by itself. The physicist Richard Feynman told his students that physics has no knowledge of what energy is. What do you think energy is? How would you test your idea?",
+   "examples": [
+    "A food packet prints the energy inside as a number, but you cannot see or weigh the energy.",
+    "A running child, a hot dosa pan and a ringing bell all have energy, though they look nothing alike."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, given in the early 1960s",
+     "explanation": "Energy is a number that does not change when nature changes. He said we have no picture of energy as little lumps, and no knowledge of what energy is. We only know how to calculate it."
+    },
+    {
+     "who": "The Prashna Upanishad and the yoga traditions of India",
+     "explanation": "These speak of prana, the breath of life that moves in every living being. Prana is not the same idea as the physicist's energy, and cannot be counted in the same way. Both are attempts to name what makes a living body go."
+    },
+    {
+     "who": "Biologists who study how bodies use food",
+     "explanation": "For their work, the number is enough. They can measure how much energy a mouse takes in as food and gives out as heat, and the two match. They leave the question of what energy is to the physicists and philosophers."
+    }
+   ],
+   "art": "A balance with a banana on one side and a running child on the other, with an equals sign above and a large question mark behind.",
+   "context": "This card says honestly that energy can be counted but has no final definition."
+  },
+  {
+   "concept": "Food is stored energy, and food is also what a body is built from",
+   "status": "defined",
+   "definition": "Food holds energy in the links between its atoms. The energy in food is measured in kilocalories. One kilocalorie is the energy that heats one litre of water by one degree Celsius.",
+   "description": "Food does two jobs. Food gives a body material to build with, and food gives energy to run on. The energy is counted in kilocalories. One kilocalorie could heat a litre of water by one degree Celsius. A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to bath-hot, if all of it went into the water. A small spoon of oil holds about 40 kilocalories, because fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get this energy?",
+   "examples": [
+    "A food label in India prints 'Energy' in kilocalories, written kcal, for every 100 grams.",
+    "A gram of ghee or oil holds about 9 kilocalories. A gram of sugar or starch holds about 4.",
+    "Water and salt are needed by the body, but they give no energy at all."
+   ],
+   "perspectives": [],
+   "one_view": "The energy in a food can be measured by burning a sample in a closed chamber, and different laboratories get the same numbers.",
+   "art": "A banana beside a one-litre steel vessel of water with a thermometer, and the label '100 kcal'.",
+   "context": "This card says what it means for food to hold energy, with a number you can picture."
+  },
+  {
+   "concept": "Plants make food from sunlight, air and water, and this is called photosynthesis",
+   "status": "defined",
+   "definition": "Photosynthesis is the way plants, algae and some bacteria use the energy of light to join carbon dioxide and water into sugar. Oxygen is given out.",
+   "description": "A banana plant does not eat. They make their own food. Their leaves take in a gas from the air called carbon dioxide, through tiny openings. Their roots take in water. Inside the leaf, the energy of sunlight is used to join the carbon dioxide and the water into sugar. Oxygen, the gas we breathe in, is left over and goes out into the air. The light's energy is now held in the sugar. The plant uses some of the sugar, and stores some in fruits, seeds, roots and stems. Every banana, grain of rice and coconut began this way.",
+   "examples": [
+    "Rice grains are packed with starch, which the paddy plant made by joining many sugar units together.",
+    "Sugarcane stores sugar in the stem. Tapioca and sweet potato store starch in swollen roots.",
+    "A water plant kept in a bowl in sunlight often gives off small bubbles. The bubbles are mostly oxygen.",
+    "Seaweeds and the green film on a wet wall make food in the same way."
+   ],
+   "perspectives": [],
+   "one_view": "The raw materials and products of photosynthesis have been measured for more than two hundred years, and the main account is agreed.",
+   "art": "A leaf cut open to show sunlight arriving, carbon dioxide entering from below, water rising from the stem, and sugar and oxygen leaving.",
+   "context": "This card explains how the Sun's energy first gets into food."
+  },
+  {
+   "concept": "A plant's body is built mostly from air and water, and very little from soil",
+   "status": "defined",
+   "definition": "Most of the dry weight of a plant comes from carbon dioxide taken from the air. Water supplies much of the rest. Soil supplies a small but needed share of minerals.",
+   "description": "It seems obvious that a tree grows by eating soil. About 1640, a doctor in Brussels named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.",
+   "examples": [
+    "A coconut palm in a pot grows much heavier over the years, but the soil level in the pot hardly drops.",
+    "A wooden door, a cotton shirt and a sheet of paper are made mostly of material that plants took from the air.",
+    "Soil gives minerals such as nitrogen and iron. A plant needs only a little of each, but cannot grow without them."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle and the Greek thinkers who followed him, about the 4th century BCE",
+     "explanation": "Plants take ready-made food from the soil through their roots, as an animal takes food through the mouth. This fitted what people saw: plants die when pulled from the soil, and grow better in rich soil."
+    },
+    {
+     "who": "Jan Baptista van Helmont, whose willow test was published in 1648",
+     "explanation": "He weighed the soil before and after, and found that almost none had gone. He concluded that the whole tree came from water. His test was right, and his conclusion missed the air."
+    },
+    {
+     "who": "Farmers and soil scientists",
+     "explanation": "The soil's share is small in weight but decides the harvest. A field short of one mineral gives a poor crop however much sun and water it gets. So for a farmer, soil is far from unimportant."
+    }
+   ],
+   "art": "A small willow in a tub on a balance, and beside it the grown tree on a far bigger balance, with the same tub of soil below.",
+   "context": "This card shows, with a famous five-year test, that plants do not grow by eating soil."
+  },
+  {
+   "concept": "Chlorophyll catches the light, and a plant catches only a small share of the sunlight that falls on them",
+   "status": "defined",
+   "definition": "Chlorophyll is the green substance in leaves that takes in light energy for photosynthesis. Plants store only a few parts in a hundred of the sunlight that reaches them.",
+   "description": "Leaves are green because of chlorophyll. Chlorophyll takes in red and blue light and sends back most of the green, so green is what reaches your eye. Chlorophyll passes the light's energy on to the parts of the leaf that build sugar. Plants are not greedy catchers. Over a season, a field of crops usually stores only about one or two parts in a hundred of the sunlight that fell on the field. The rest is sent back, passes through, or heats the leaf. That small share is enough to feed nearly all life on land.",
+   "examples": [
+    "A croton or a red amaranth leaf still has chlorophyll. Other colours in the leaf hide the green.",
+    "A plant kept in a dark room for many days turns pale, because the leaves stop making new chlorophyll.",
+    "Tiny floating algae and bacteria in the sea have chlorophyll too. They make about half of the oxygen made on Earth each year."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who build solar panels",
+     "explanation": "A common rooftop solar panel turns about 20 parts in a hundred of the sunlight into electricity. By that measure a leaf looks wasteful."
+    },
+    {
+     "who": "Plant biologists",
+     "explanation": "A leaf does much more than catch light. A leaf builds the plant's whole body out of air, mends their own damage, makes more leaves, and feeds the forest when they fall. No panel does these things. A plant also turns extra light away on purpose, because too much light harms the leaf."
+    }
+   ],
+   "art": "White sunlight falling on a leaf, with red and blue rays going in, green rays bouncing off to an eye, and a small '1 or 2 in 100' marked on a bar.",
+   "context": "This card explains why leaves are green and how much of the Sun's energy plants store."
+  },
+  {
+   "concept": "Plants use their own sugar for energy, day and night",
+   "status": "defined",
+   "definition": "Plants release energy from sugar in all their living cells, all the time, taking in oxygen and giving out carbon dioxide as they do so.",
+   "description": "Many people learn that plants breathe in carbon dioxide and breathe out oxygen, while animals do the opposite. That is only half of what a plant does. A plant makes sugar in the light. A plant also needs energy to grow roots, open flowers and mend leaves. For that, every living cell of the plant takes in oxygen and lets the energy out of sugar, giving out carbon dioxide. This goes on all day and all night. In daylight the leaves make far more oxygen than the plant uses. At night only the using goes on.",
+   "examples": [
+    "Roots need oxygen. In a pot that is always flooded, water fills the air gaps in the soil, and the roots can die.",
+    "A sprouting seed has no green leaf yet, so all of their energy comes from using up stored food.",
+    "A banana keeps using their own sugar after being picked. That is one reason fruit kept cool lasts longer.",
+    "A potted plant in a bedroom gives out a little carbon dioxide at night. The amount is far smaller than a sleeping person gives out, and is no danger."
+   ],
+   "perspectives": [],
+   "one_view": "Gas measurements on plants in light and in darkness have shown this for over two hundred years, and no scientist disputes it.",
+   "art": "The same plant by day and by night: by day large oxygen arrows out and small ones in, by night only small oxygen arrows in and carbon dioxide out.",
+   "context": "This card corrects the common idea that plants only take in carbon dioxide and only give out oxygen."
+  },
+  {
+   "concept": "Respiration is how a cell gets energy out of food, and respiration is not the same as breathing",
+   "status": "defined",
+   "definition": "Respiration is the set of chemical steps inside a living cell that release the energy held in food. Breathing is the movement of air in and out of the body.",
+   "description": "A cell is the tiny living unit that every body is built from. You are made of many lakh crore cells. Each cell must get energy out of food for themselves. This is called respiration. In most cells, sugar and oxygen go in. Carbon dioxide and water come out, and energy is released. Breathing is different. Breathing only moves air in and out of the lungs. Blood then carries the oxygen to the cells, where respiration happens. A moong seed, a yeast and a mushroom have no lungs and do not breathe as we do. They all respire.",
+   "examples": [
+    "Breathe onto a cold steel plate. The mist is water, and some of that water was made in your cells during respiration.",
+    "After running, you breathe faster because your muscle cells are respiring faster and need more oxygen.",
+    "An earthworm has no lungs. Oxygen passes straight through the earthworm's damp skin to reach the cells.",
+    "A fish's gills take oxygen from water. The cells of the fish then respire as yours do."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors and nurses",
+     "explanation": "In a clinic, 'respiration' usually means breathing. A nurse who counts your 'respiratory rate' is counting breaths in a minute. Many school books use the word in this way too."
+    },
+    {
+     "who": "Biologists who study cells",
+     "explanation": "They keep 'respiration' for the chemistry inside the cell, and often say 'cellular respiration' to be clear. Breathing is one way of supplying that chemistry with oxygen, and many living beings respire without ever breathing."
+    }
+   ],
+   "art": "A child's body with lungs marked 'breathing: air in and out', and a zoomed-in cell from a leg muscle marked 'respiration: energy out of food'.",
+   "context": "This card separates two things that share a word: breathing, and the release of energy inside cells."
+  },
+  {
+   "concept": "Respiration ends where burning ends, but goes there in many small steps with no flame",
+   "status": "defined",
+   "definition": "In respiration, sugar joins with oxygen to give carbon dioxide and water, as in burning. In a cell this happens in many small steps at body temperature, each helped by an enzyme.",
+   "description": "Burn a spoon of sugar, and it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light. In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell does this in many small steps, at about 37 degrees Celsius, with no flame. Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none.",
+   "examples": [
+    "A matchstick gives out its energy in a few seconds. A banana gives you the same kind of energy over hours.",
+    "Sugar does not catch fire at body temperature in air. Enzymes make the slow, cool route possible.",
+    "If you count the heat given out by a resting animal and by a flame using the same amount of oxygen, the two are close."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and Pierre-Simon Laplace, in Paris in the early 1780s",
+     "explanation": "They kept a guinea pig in a chamber packed round with ice. They compared the ice the guinea pig's body melted with the ice melted by burning charcoal that gave off the same carbon dioxide. The two were close. Lavoisier wrote that respiration is a very slow burning. Marie-Anne Paulze Lavoisier kept the laboratory records and drew the apparatus."
+    },
+    {
+     "who": "Peter Mitchell, an English biochemist, in 1961",
+     "explanation": "He showed that the likeness to burning stops at the start and the end. Inside the cell, the energy of food is used to pile up tiny charged particles on one side of a thin skin, like water behind a dam. Their flow back makes the cell's energy carrier. Most biochemists rejected his idea for years. He received the Nobel Prize in 1978."
+    }
+   ],
+   "art": "On the left a spoon of sugar burning with one big flame arrow. On the right a staircase of many small steps inside a cell, with a small spark of energy at each step.",
+   "context": "This card compares the release of energy in a cell with burning, and says where the likeness ends."
+  },
+  {
+   "concept": "Cells carry energy about in small molecules called ATP",
+   "status": "defined",
+   "definition": "ATP is a small molecule that every known living cell uses to carry energy from where it is released to where it is needed.",
+   "description": "The energy in one sugar molecule is too large for most jobs in a cell. It is like a 500-rupee note at a shop where everything costs one rupee. So the cell changes the note for coins. During respiration, the energy from one sugar molecule is used to load about thirty small molecules called ATP. Each ATP carries a small, fixed amount of energy to wherever the cell needs it. A muscle fibre shortening, a root hair pulling in minerals and a firefly glowing all spend ATP. Once spent, ATP molecules are loaded again, over and over.",
+   "examples": [
+    "Bacteria, banyan trees, mushrooms and people all use ATP. No living cell has been found that does not.",
+    "By one common estimate, a person loads and spends about their own body weight in ATP every day. The body holds only a little at a time, and each molecule is reused many times.",
+    "A firefly's light comes from a reaction that spends ATP and oxygen."
+   ],
+   "perspectives": [],
+   "one_view": "ATP has been found doing this job in every kind of cell studied since the 1940s, and the account is agreed.",
+   "art": "A sugar molecule drawn as a large note being changed at a counter into a pile of small coins marked ATP, which roll off to a muscle, a root and a firefly.",
+   "context": "This card explains how a cell passes energy around in small amounts it can use."
+  },
+  {
+   "concept": "Mitochondria release most of a cell's energy, and their ancestors were free-living bacteria",
+   "status": "defined",
+   "definition": "Mitochondria are small parts inside the cells of animals, plants and fungi where most of the energy of food is released. They have their own DNA and descend from bacteria that began living inside other cells long ago.",
+   "description": "Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria who came to live inside larger cells, well over a thousand million years ago. About fifteen journals turned her paper down. Later studies of DNA showed she was right.",
+   "examples": [
+    "A heart muscle cell, which never rests, is packed with thousands of mitochondria.",
+    "In people, mitochondria are passed on almost entirely through the egg, so yours came from your birth mother.",
+    "The green parts inside leaf cells, called chloroplasts, also have their own DNA. Their ancestors were light-catching bacteria."
+   ],
+   "perspectives": [
+    {
+     "who": "Most biologists before the 1970s",
+     "explanation": "New living forms arise by small changes passed from parent to young. On this view the parts of a cell formed slowly inside the cell. The idea that one living being could come to live inside another and become a part of them seemed far-fetched."
+    },
+    {
+     "who": "Lynn Margulis in 1967, building on Konstantin Mereschkowski in 1905 and Ivan Wallin in the 1920s",
+     "explanation": "Some of the biggest steps in life came from different beings joining together. Mitochondria and chloroplasts look like bacteria, divide like bacteria and have DNA like bacteria, because that is what their ancestors were."
+    }
+   ],
+   "art": "A large cell with several bean-shaped mitochondria inside, and beside it a free bacterium of the same shape, with a dotted line joining the two.",
+   "context": "This card says where in the cell the energy is released, and tells the surprising history of that part."
+  },
+  {
+   "concept": "Without oxygen, some cells still get energy by fermentation, but they get far less",
+   "status": "defined",
+   "definition": "Fermentation is a way of releasing a little of the energy in sugar without using oxygen. The sugar is only partly broken down, so most of its energy stays in what is left over.",
+   "description": "Some living beings can get energy from sugar with no oxygen. This is called fermentation. Yeasts, who are tiny fungi, break sugar into alcohol and carbon dioxide. Many bacteria break sugar into lactic acid, which tastes sour. Fermentation loads only about two ATP from each sugar molecule, where respiration with oxygen loads about thirty. Most of the energy is left behind in the alcohol or the acid. Your own muscle cells can do this for a short time. In a hard sprint they need energy faster than oxygen arrives, and they make a substance called lactate.",
+   "examples": [
+    "Idli and dosa batter rises overnight because bacteria and yeasts in the batter ferment and give off carbon dioxide gas.",
+    "Milk turns to curd when bacteria ferment the milk sugar into lactic acid.",
+    "Bread dough rises because yeasts give off carbon dioxide. The small amount of alcohol leaves in the oven.",
+    "Bacteria living in the mud at the bottom of a pond, where there is no oxygen, live by fermentation and similar routes."
+   ],
+   "perspectives": [
+    {
+     "who": "Many older textbooks and sports coaches",
+     "explanation": "Lactic acid builds up in hard-working muscles as a waste, makes them burn, and causes the soreness felt the next day."
+    },
+    {
+     "who": "George Brooks at the University of California, Berkeley, and other exercise scientists since the 1980s",
+     "explanation": "Lactate is a fuel. Muscles and the heart take it up and use it for energy, and the extra is cleared within about an hour. The soreness that comes a day later is now put down to tiny damage in the muscle fibres and their repair."
+    }
+   ],
+   "art": "A vessel of idli batter at night and the same vessel in the morning risen to the brim, with a zoom-in of bacteria and yeasts giving off bubbles.",
+   "context": "This card shows that life has a way to get energy without oxygen, and what that way costs."
+  },
+  {
+   "concept": "Most of the energy from food ends up as heat",
+   "status": "defined",
+   "definition": "When a living being uses the energy of food, only a part does useful jobs such as moving and growing. In the end nearly all of it leaves the body as heat.",
+   "description": "Respiration is not perfect at catching energy. Less than half the energy in sugar is caught in ATP. The rest becomes heat straight away. Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end. This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel.",
+   "examples": [
+    "A room full of people gets warm even with no stove, because each body gives off heat.",
+    "When you shiver, your muscles are spending ATP only to make heat.",
+    "Honeybees crowd together in cold weather and shiver their flight muscles. This keeps the middle of the cluster warm.",
+    "The flower of the sacred lotus makes heat. Researchers have measured the flower staying at about 30 to 36 degrees Celsius while the air around cooled at night."
+   ],
+   "perspectives": [],
+   "one_view": "Heat given off by people, other animals, seeds and flowers has been measured directly, and matches the energy of the food used.",
+   "art": "A heat-camera style picture of a child after running, glowing brightest at the head and chest, with a lotus flower glowing beside a cool pond.",
+   "context": "This card answers the opening question: why your cheek is warm."
+  },
+  {
+   "concept": "Living beings store energy for later, in seeds, roots and fat",
+   "status": "defined",
+   "definition": "A living being can keep food energy in a compact form, such as starch, oil or fat, and use it when no fresh supply is coming in.",
+   "description": "A plant in sunlight often makes more sugar than they need that day. They join the sugar units into starch, or turn them into oil, and store these. A moong seed is a baby plant packed with such a store by the parent plant. The two thick halves of the seed are the store. When the seed gets water, the baby plant respires this food and grows, even in the dark. The store has to last until the first green leaves open and catch light. Animals store energy mostly as fat, which holds the most energy for the least weight.",
+   "examples": [
+    "In the Dark Cupboard Moong Test, the shoots in the cupboard should grow long with no light. The two seed halves usually shrink and wrinkle as their food is used.",
+    "A potato, a tapioca root and a coconut are all stores made by a plant for their own young or for a hard season.",
+    "A camel's hump is a store of fat, not of water.",
+    "Amur falcons feed heavily in Nagaland each autumn. They then fly across the Arabian Sea to Africa on stored fat, a sea crossing of about three thousand kilometres."
+   ],
+   "perspectives": [],
+   "one_view": "Stored starch, oil and fat can be weighed and measured before and after use, and the account is agreed.",
+   "art": "A moong seed split open to show the tiny baby plant between two thick halves, and the same seed five days later with a long shoot and shrunken halves.",
+   "context": "This card explains how a seed can grow with no sunlight, which the main test shows."
+  },
+  {
+   "concept": "A food chain shows who gets energy from whom, and each chain starts with a being who makes food",
+   "status": "defined",
+   "definition": "A food chain is a line of living beings in which each one gets energy by eating the one before. The first is a producer, who makes food. The rest are consumers, who eat food made by others.",
+   "description": "Grass makes food from sunlight. A chital deer eats the grass. A tiger eats the chital. This line is called a food chain. The arrow in a food chain points the way the energy goes, from the eaten to the eater: grass → chital → tiger. The first in any chain is a producer, a being who makes food. All the others are consumers. Trace any meal back and you reach a producer. Curd rice gives two chains. The rice came straight from a paddy plant. The curd came from milk, the milk from a cow, and the cow ate grass.",
+   "examples": [
+    "In a paddy field: paddy plant → grasshopper → frog → snake → crested serpent eagle.",
+    "In the sea off Kerala: floating algae → tiny drifting animals → sardine → seer fish → a person.",
+    "A mushroom's chain starts with a tree: the mushroom fed on dead wood, and the tree made the wood from sunlight and air.",
+    "Honey comes from nectar, which a flowering plant made from sugar."
+   ],
+   "perspectives": [
+    {
+     "who": "School textbooks",
+     "explanation": "A chain is a clear way to show one path of energy. It is easy to draw and to follow."
+    },
+    {
+     "who": "Ecologists, the scientists who study how living beings live together",
+     "explanation": "No being eats only one kind of food, and few are eaten by only one kind of hunter. A frog eats many kinds of insect, and is eaten by snakes, herons and fish. So real feeding links form a web. A chain is one thread pulled out of that web."
+    }
+   ],
+   "art": "A paddy field scene with arrows from paddy to grasshopper to frog to snake to eagle, and fainter side arrows hinting at a wider web.",
+   "context": "This card shows how energy passes from one living being to another, and which way to draw the arrows."
+  },
+  {
+   "concept": "Only about a tenth of the energy passes on at each step of a food chain",
+   "status": "defined",
+   "definition": "At each step of a food chain, most of the energy taken in is used by that living being and leaves as heat. Roughly one-tenth is built into the body and can pass to whoever eats them. The share varies a great deal.",
+   "description": "A chital eats grass all day. Most of the energy in that grass keeps the chital alive and leaves as heat. Some passes out undigested. Only a small share is built into the chital's body. That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step. So 10,000 kilocalories of grass make about 1,000 of chital and about 100 of tiger. The real share has been measured from a few parts in a hundred to about twenty.",
+   "examples": [
+    "A forest holds far more weight of grass and leaves than of deer, and far more deer than tigers.",
+    "A tiger needs about one deer-sized animal each week. That is why each tiger needs a large stretch of forest.",
+    "Food chains rarely have more than four or five steps. After that, too little energy is left to feed another hunter."
+   ],
+   "perspectives": [
+    {
+     "who": "School textbooks that teach 'the ten per cent law'",
+     "explanation": "One-tenth is a simple number that makes the sums easy and gives the right picture: each step up has much less energy."
+    },
+    {
+     "who": "Ecologists who measure real lakes, forests and seas",
+     "explanation": "No law fixes the share at ten. Animals who make their own body heat, such as deer, pass on only a few parts in a hundred. Fish and insects, who do not, can pass on much more. Ten is a rough middle, not a rule of nature."
+    }
+   ],
+   "art": "A pyramid of three layers: a very wide layer of grass marked 10,000, a narrower layer of chital marked 1,000 and a small top layer with one tiger marked 100.",
+   "context": "This card explains why there are always fewer hunters than plant-eaters, with a sum."
+  },
+  {
+   "concept": "Decomposers get their energy from dead bodies and waste, and give the materials back",
+   "status": "defined",
+   "definition": "Decomposers are living beings, mostly fungi and bacteria, who feed on dead plants, dead animals and waste. They release the last of the energy as heat and return the materials to soil, water and air.",
+   "description": "A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. They are called decomposers. Earthworms, termites and dung beetles help by breaking dead matter into small pieces. When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide, and the minerals are in the soil for roots to take up again. So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun.",
+   "examples": [
+    "The middle of a large compost heap can reach more than 50 degrees Celsius, heated by the respiration of crores of bacteria and fungi.",
+    "A fallen log in a wet forest in the Western Ghats is slowly eaten by bracket fungi over many years.",
+    "Without decomposers, dead leaves would pile up and the minerals in them would stay locked away."
+   ],
+   "perspectives": [],
+   "one_view": "The return of materials by decomposers and the one-way loss of energy as heat are measured and agreed.",
+   "art": "A forest floor with a rotting log, fungi, an earthworm and a termite, a round arrow for materials going back to a tree, and a straight wavy arrow for heat leaving.",
+   "context": "This card shows what happens to energy and to materials at the end of every food chain."
+  },
+  {
+   "concept": "Some living communities run on chemicals from inside the Earth, with no sunlight",
+   "status": "defined",
+   "definition": "Chemosynthesis is the making of food using energy from chemicals, such as hydrogen sulphide, in place of light. Some bacteria do this, and whole communities of animals live on what they make.",
+   "description": "For a long time, scientists thought every food chain began with sunlight. In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor. Around the cracks lived crowds of clams, crabs and red-tipped tube worms taller than a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis. In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them.",
+   "examples": [
+    "The chain at a hot vent runs: chemicals in the hot water → bacteria → tube worms and clams → crabs.",
+    "Similar bacteria live in hot springs and deep inside rock.",
+    "Even the vent animals are not fully cut off from the Sun. The oxygen they respire with was made by photosynthesis far above."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists before 1977",
+     "explanation": "All life depends on sunlight caught by plants and algae. The deep sea floor must be nearly empty, fed only by scraps sinking from above."
+    },
+    {
+     "who": "Astrobiologists, who study where else life might exist",
+     "explanation": "If life on Earth can run on chemicals in the dark, then dark oceans under the ice of Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, might hold life too. Nobody has found any yet."
+    }
+   ],
+   "art": "A dark sea floor with a chimney of hot cloudy water, tall tube worms with red tips, white clams and crabs, lit by a small submarine's lamps.",
+   "context": "This card gives the one known exception to 'all food comes from sunlight', and says how complete the exception is."
+  },
+  {
+   "concept": "Different kinds of bodies spend energy at very different speeds",
+   "status": "defined",
+   "definition": "Animals who make their own body heat, such as birds and mammals, use several times more energy than animals of the same size who take heat from their surroundings, such as snakes, frogs and fish. Small animals use more energy for each gram of body than large ones.",
+   "description": "A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat about their own weight in insects every day. An Asian elephant eats about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.",
+   "examples": [
+    "A python who has swallowed a large meal may not eat again for many weeks.",
+    "A purple sunbird visits flower after flower through the day, because a tiny warm body runs out of fuel quickly.",
+    "The heart of the smallest shrews beats more than a thousand times a minute. An elephant's heart beats about thirty times.",
+    "A hibernating Himalayan marmot lets the body cool, and so makes stored fat last through the winter."
+   ],
+   "perspectives": [
+    {
+     "who": "The everyday labels 'warm-blooded' and 'cold-blooded'",
+     "explanation": "Birds and mammals are called warm-blooded and reptiles cold-blooded. The labels are easy to remember."
+    },
+    {
+     "who": "Zoologists who measure the body temperature of reptiles",
+     "explanation": "A lizard basking on a hot rock can have blood warmer than yours. What differs is where the heat comes from: inside the body, or outside. So zoologists prefer to say which animals make their own heat and which collect it."
+    }
+   ],
+   "art": "A balance comparing one day's food beside a shrew, a sunbird, a garden lizard and an elephant, each pile drawn in proportion to the animal's body.",
+   "context": "This card shows that the cost of living depends on the kind of body and its size."
+  },
+  {
+   "concept": "A field feeds more people when they eat the plants than when animals eat the plants first",
+   "status": "debated",
+   "definition": "Because only a part of the energy passes on at each step of a food chain, food from animals needs more land and water than the same energy eaten as plants. What follows from this for how people should eat is argued over.",
+   "description": "If people eat rice, they get the energy the paddy stored. If the grain is fed to a chicken and people eat the chicken, most of that energy has already been used by the chicken to live. So the same field feeds fewer people. That much is agreed. What people should do about it is not. Land, health, custom, money and the lives of animals all come into the choice. Different families, places and traditions answer in different ways. What does your family eat, and what reasons would you give?",
+   "examples": [
+    "Much of the maize and soya grown in the world is fed to farm animals, not eaten by people.",
+    "A goat grazing a dry, stony hillside is eating plants that people cannot digest, on land that cannot grow rice."
+   ],
+   "perspectives": [
+    {
+     "who": "Ecologists and the United Nations Food and Agriculture Organization",
+     "explanation": "Animal foods use more land, water and feed for each kilocalorie than plant foods. Eating lower on the food chain leaves more room for forests and wild animals."
+    },
+    {
+     "who": "Herding peoples such as the Raika of Rajasthan, the Toda of the Nilgiris and the Changpa of Ladakh",
+     "explanation": "Camels, buffaloes, goats and yaks graze dry or high land where no crop will grow. They turn grass that people cannot digest into milk and wool. On such land, animals add food that would not exist otherwise."
+    },
+    {
+     "who": "The Jain tradition, in texts such as the Acharanga Sutra",
+     "explanation": "Every living being wishes to live, and none should be harmed where it can be avoided. This is ahimsa. For Jains the first reason to eat plants is the life of the animal, not the sum of energy."
+    },
+    {
+     "who": "Nutrition scientists",
+     "explanation": "A diet of plants can be healthy, but needs planning. Vitamin B12, for example, is not made by plants, so people who eat no animal foods need another source. Milk, eggs, fish and meat are important foods for many children who have little else."
+    }
+   ],
+   "art": "One field drawn twice: on the left the grain goes straight to ten plates, on the right the grain goes to chickens and then to a single plate, with a dry hillside and a goat herder at the edge.",
+   "context": "This card takes the one-tenth sum to the dinner plate and gives four honest views on what it means."
+  },
+  {
+   "concept": "Plants sense light and choose how to grow towards it",
+   "status": "defined",
+   "definition": "Plants detect the direction, colour and amount of light, and change their growth in response. Bending towards light is called phototropism.",
+   "description": "A plant has to find their own energy supply, and cannot walk to it. So plants sense light and decide how to grow. A plant on a windowsill bends towards the glass. A moong seedling in a dark cupboard does something different. The seedling stays pale and puts nearly all of the stored food into a long, thin stem, and very little into leaves. In a seed buried deep in soil, this choice reaches the light before the store runs out. Plants sense, remember and decide. Some scientists prefer to call these automatic responses.",
+   "examples": [
+    "In the Dark Cupboard Moong Test, the cupboard shoots should be longer, thinner and paler than the window shoots.",
+    "Young sunflower plants turn to face the Sun through the day, and turn back east during the night.",
+    "A money plant kept in a corner sends long stems towards the nearest window."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin and his son Francis Darwin, in 'The Power of Movement in Plants', 1880",
+     "explanation": "They covered the tips of grass seedlings with tiny caps, and the seedlings stopped bending to the light. Covering the lower stem made no difference. So the tip senses the light and sends a message down to the part that bends."
+    },
+    {
+     "who": "Jagadish Chandra Bose, in Kolkata in the early 1900s",
+     "explanation": "He built instruments that could record very small movements and electrical signals in plants. He argued that plants respond to the world as animals do, with signals that travel through the body. Many scientists of his time did not accept this."
+    },
+    {
+     "who": "Plant scientists such as Lincoln Taiz, who wrote on this in 2019",
+     "explanation": "The plant's bending is explained by light-sensing molecules and growth chemicals. Words such as 'decide' and 'choose' add nothing, and may mislead, because a plant has no brain. Others, such as Monica Gagliano, answer that deciding does not need a brain."
+    }
+   ],
+   "art": "A seedling on a windowsill bending to the light, and beside it a cupboard seedling with a long pale stem and tiny folded yellow leaves.",
+   "context": "This card explains why the moong in the cupboard grows long and pale, and gives the debate about plant choices."
+  },
+  {
+   "concept": "What is life? Science has no agreed definition, and the flow of energy is one of the best clues",
+   "status": "idea",
+   "definition": "There is no agreed scientific definition of life. One working idea is that a living being keeps themselves in order by taking in a steady flow of energy and giving out heat.",
+   "description": "A candle flame takes in wax and oxygen. A flame gives out heat and carbon dioxide, and keeps a shape while the materials pass through. A mouse does all of this too. Yet we call the mouse alive and the flame not. Why? Scientists have no agreed answer. A mouse mends their own body, makes more mice, and carries instructions in DNA. But for every rule that has been offered, someone has found a case that does not fit. What would your rule be? Try it on a seed, a virus, a flame and a river.",
+   "examples": [
+    "A virus has instructions and can make copies, but only inside another being's cell.",
+    "A dried moong seed, or the tiny animals called water bears, can lie for years with almost no energy use and then become active again.",
+    "A mule is alive but cannot have young, so 'able to reproduce' does not work as a rule."
+   ],
+   "perspectives": [
+    {
+     "who": "Erwin Schrödinger, a physicist, in his book 'What Is Life?' of 1944",
+     "explanation": "Things left alone fall into disorder. A living being stays in order by drawing order from their surroundings, through food and sunlight, and sending disorder out as heat. Stop the flow, and the body soon falls apart."
+    },
+    {
+     "who": "The American space agency NASA",
+     "explanation": "For its search for life, NASA uses a working definition: life is a chemical system that keeps itself going and can change over generations in the way Darwin described. It is a tool for the search, and NASA does not claim it is final."
+    },
+    {
+     "who": "Humberto Maturana and Francisco Varela, biologists in Chile, in the early 1970s",
+     "explanation": "A living being is one who keeps making themselves. A cell builds the very parts that build the cell. A flame does not build anything that makes the flame."
+    },
+    {
+     "who": "The Taittiriya Upanishad",
+     "explanation": "The text teaches that all beings are born from food, live by food, and pass into food when they die. In this teaching, life is not a thing kept apart from the world. It is the world's food taking one form after another."
+    }
+   ],
+   "art": "A candle flame and a mouse side by side, each with arrows for fuel and oxygen going in and heat coming out, and a question mark between them.",
+   "context": "This card says honestly that 'life' has no final definition, and shows what the flow of energy adds to the question."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The oxygen that plants give out comes from the water they take in, not from the carbon dioxide.",
+   "evidence": "In 1941 Samuel Ruben, Martin Kamen and their colleagues in California gave algae water made with a heavier kind of oxygen atom. The oxygen gas the algae gave off carried the heavy atoms. When the heavy atoms were put in the carbon dioxide and not in the water, the gas did not carry them."
+  },
+  {
+   "text": "When a person loses body fat, most of the lost weight leaves the body in the breath, as carbon dioxide.",
+   "evidence": "In 2014 Ruben Meerman and Andrew Brown in Australia followed every atom of fat through respiration. They worked out that of 10 kilograms of fat used, about 8.4 kilograms is breathed out as carbon dioxide and the rest leaves as water."
+  },
+  {
+   "text": "Plant cells carry the same energy-handling molecule, cytochrome c, that animal cells use in respiration.",
+   "evidence": "In the late 1930s Kamala Sohonie, working at Cambridge, found cytochrome c in the cells of potatoes and other plants. She went on to become the first Indian woman to earn a PhD in a science subject. Earlier she had been refused a place at the Indian Institute of Science because she was a woman, and was admitted only after she protested."
+  },
+  {
+   "text": "A firefly turns food energy into light with very little heat.",
+   "evidence": "The glow comes from a reaction between a substance called luciferin, oxygen and ATP, helped by an enzyme. Measurements show that nearly all of the energy of the reaction comes out as light, which is why a glowing firefly does not feel hot."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Trees in a forest pass sugar to one another, and to their own young, through threads of fungi joining their roots.",
+   "who": "Suzanne Simard, a Canadian forest scientist, from 1997 onwards",
+   "for": "Fungi do join the roots of many trees, and trade minerals for the trees' sugar. In field tests, carbon that was fed to one tree was later detected in a neighbour.",
+   "against": "In 2023 Justine Karst and other ecologists reviewed the studies. They found that the amounts moved were small, that other routes through the soil had not been ruled out, and that the idea of parent trees feeding their young had been stated more strongly than the evidence allows.",
+   "status": "debated",
+   "context": "This is a live argument about how separate one plant's energy supply is from another's. Both sides agree the fungi are there. They disagree on how much sugar really moves."
+  },
+  {
+   "claim": "The energy an animal uses follows one simple rule of body size, with a single cause.",
+   "who": "Max Kleiber, who measured it in 1932, and Geoffrey West, James Brown and Brian Enquist, who offered a cause in 1997",
+   "for": "From mice to elephants, the energy used each day rises with body weight along a smooth curve. West and his colleagues explained the curve by the branching tubes, such as blood vessels, that supply every cell.",
+   "against": "Other scientists, following Max Rubner in the 1880s, say the curve comes from the body's surface, through which heat is lost. Careful re-measurements find that different groups of animals follow slightly different curves. So there may be no single rule.",
+   "status": "debated",
+   "context": "Scientists agree that small animals use more energy for each gram. They do not agree on why, or on whether one rule fits all animals."
+  },
+  {
+   "claim": "The first living beings got their energy from chemicals at vents on the deep sea floor.",
+   "who": "Michael Russell, William Martin and Nick Lane, since the 1990s",
+   "for": "Some sea-floor vents make a natural difference in charge across thin walls of rock. This is very like the way every living cell loads ATP today. The oldest lines of microbes also use this kind of chemistry.",
+   "against": "David Deamer, Bruce Damer and others argue that the building blocks of life fall apart in sea water. They hold that life began in small pools on land that dried out and filled again, with energy from sunlight and hot springs. Nobody has yet made life from non-living chemicals either way.",
+   "status": "debated",
+   "context": "This is about where life's very first energy supply came from. There is evidence on each side and no agreed answer."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The energy that moves your arm left the Sun as light, months or years ago. Is it the same energy, or only the same amount?",
+   "kind": "deep",
+   "hint": "Think about what it would take to follow one bit of energy through a leaf, a grain and a muscle. Could you mark it in any way?"
+  },
+  {
+   "q": "A candle flame and a mouse both take in fuel and oxygen and give out heat. What does the mouse do that the flame does not?",
+   "kind": "deep",
+   "hint": "List what happens to each when the fuel stops, and when each is damaged."
+  },
+  {
+   "q": "A dry seed can wait for years and then grow. During the wait, is the seed alive?",
+   "kind": "deep",
+   "hint": "Decide first what you would measure to find out, and what result would change your mind."
+  },
+  {
+   "q": "Your mitochondria descend from bacteria who once lived free. So are you one being, or a community of beings?",
+   "kind": "big",
+   "hint": "Ask what would be left of 'you' without them, and what would be left of them without you."
+  },
+  {
+   "q": "Every animal lives by eating another living being, or something another being made. Can any living being live without taking from another?",
+   "kind": "big",
+   "hint": "Check the plants carefully. What do they need from fungi, bacteria and animals?"
+  },
+  {
+   "q": "Plants store only about one or two parts in a hundred of the sunlight that reaches them. Is that a failing, or is it enough?",
+   "kind": "deep",
+   "hint": "Think about what a leaf must do besides catching light, and what too much light does to a leaf."
+  },
+  {
+   "q": "When land is short and only a part of the energy passes on at each step, who should decide what is grown and who eats it?",
+   "kind": "big",
+   "hint": "Think of a rice farmer, a goat herder on dry land, a family with little money and a tiger. What does each need?"
+  },
+  {
+   "q": "When you say 'I have no energy today', is that the same energy that science counts in kilocalories?",
+   "kind": "big",
+   "hint": "Think of a day when you had eaten well and still felt you could not move. What was missing?"
+  },
+  {
+   "q": "Photosynthesis builds sugar, and respiration takes it apart again. Why does life do both, and not simply use the sunlight directly?",
+   "kind": "deep",
+   "hint": "Think about night, about roots under the soil, and about a seed in a cupboard."
+  }
+ ],
+ "story": {
+  "title": "The Night Lights of Kodagu",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a coffee estate near Madikeri in Kodagu, Karnataka. The people are imagined, and so is the old saying about the forest breathing light. What is real: the young of many kinds of firefly eat snails and slugs, a firefly's glow needs oxygen and ATP and gives very little heat, and a human body gives off heat that our eyes cannot see.",
+  "text": [
+   "The rain had stopped an hour ago, and the coffee bushes were still dripping. Ponnamma, who was nine, sat on the top step of the estate house. Her cousin Bopanna, who was six, sat one step below. Beside them sat Seetha, a forest guard who counted frogs and insects at night and wrote the numbers in a long green book.",
+   "The first firefly came on beside the jackfruit tree. Then ten more. Then the whole slope was blinking.",
+   "'They have tiny torches,' said Bopanna.",
+   "'Torches need cells,' said Ponnamma. 'Who changes the cells?'",
+   "'Good question,' said Seetha. 'A torch gets energy from a cell. Ask where the firefly gets theirs.'",
+   "A firefly landed on Bopanna's sleeve and went on blinking, green and steady. Bopanna held very still.",
+   "'From food,' said Ponnamma. 'Everybody gets energy from food.'",
+   "'Then what did this one eat?' asked Seetha. 'I will tell you, because it is hard to guess. A grown firefly of this kind eats almost nothing. Before they had wings, they lived for months in the wet leaves as a small crawling grub. And the grub hunted snails.'",
+   "'Snails!' said Bopanna, so loudly that the firefly left his sleeve.",
+   "'Snails. So where did the snail get energy?'",
+   "'Leaves,' said Ponnamma. 'Snails eat leaves. The rotten ones on the ground.' She looked up into the dark jackfruit tree. 'And the leaf made sugar from sunshine. In the day.' She stopped. 'In which day?'",
+   "'That leaf fell before the rains,' said Seetha. 'It grew last summer.'",
+   "Ponnamma said it slowly, to see if it would hold. 'So that blink is last summer's sunshine.'",
+   "'A crumb of it,' said Seetha. 'The leaf used most of the sunshine they caught just to stay alive. The snail used most of the leaf to crawl and grow. The grub used most of the snail. At every step, nearly all of it left as heat. What is blinking on that slope is what was left over.'",
+   "'It does not feel like a crumb,' said Bopanna. 'It is the whole hill.'",
+   "'Then think how much sunshine fell on the hill last summer,' said Seetha.",
+   "Bopanna thought about that. Then he found a fault. 'My torch gets hot. The firefly was not hot. I felt.'",
+   "'That is the cleverest thing about them,' said Seetha. 'A firefly breathes air in through tiny holes along the body. In the light-making part, oxygen meets a special substance, and the energy comes out almost all as light. Hardly any heat. No bulb people have made is as good.'",
+   "From the doorway came the voice of Kaveramma, the oldest woman on the estate, who had been listening. 'When I was small, we said the forest breathes in light all day and breathes a little out at night.'",
+   "'Is that true?' Ponnamma asked Seetha.",
+   "Seetha did not answer quickly. 'If I measured, I would say the amount that comes in as sunshine can be counted, and the firefly's share can be counted. But energy carries no name. I cannot prove this blink is that sunshine and not some other. I can only say the count matches. Kaveramma's way of saying it leaves that part out, and keeps the shape of the thing. I think both are useful.'",
+   "Ponnamma put her palm on her cheek, as she did when she was working something out. Her cheek was warm. For dinner she had eaten akki rotti and pumpkin curry. Rice from last year's paddy. Pumpkin from the vine behind the kitchen.",
+   "'I am doing it too,' she said. 'I am giving it out. Only mine comes out as heat, so nobody can see.'",
+   "'Some snakes could see you,' said Seetha. 'A pit viper has a small hollow on each side of the face that senses the heat of a warm body. To her, you are glowing right now.'",
+   "Bopanna pulled his feet up onto the step.",
+   "'Where does my heat go?' he asked after a while.",
+   "'Into the air. Then up, and out past the clouds, in the end.'",
+   "They watched the slope. Ponnamma had one more question, and it would not sit still. The sunshine came in, went through the leaf and the snail and the firefly, and left. All of it left. It went through her as well. So what was the part that stayed, and was called Ponnamma?",
+   "She did not ask it aloud. She wanted to keep it a little longer."
+  ],
+  "epiphany": "No living being makes energy or keeps it. Each one receives it, uses it for a while and lets it go as heat or light. The firefly's glow and the heat of a child's cheek are two endings of the same journey from the Sun.",
+  "ask": [
+   "Seetha said she could count the energy but could not prove that this blink was that sunshine. What did she mean?",
+   "Kaveramma and Seetha described the same hillside in different ways. What does each way tell you that the other does not?",
+   "If all the energy that comes into you leaves again, what is the part of you that stays?"
+  ],
+  "art": [
+   "A wet coffee estate slope at night, covered in small green firefly lights, with three figures sitting on house steps.",
+   "A firefly resting on a small boy's sleeve, glowing green, while he holds very still.",
+   "A girl with her palm on her cheek, and faint arrows running from the Sun to a leaf, a snail, a firefly grub and a glowing firefly."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. About 1640, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig and showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967 Lynn Margulis argued that mitochondria were once free bacteria. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food.",
+  "who": "Jan Baptista van Helmont, Joseph Priestley, Jan Ingenhousz, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Pierre-Simon Laplace, Julius Robert Mayer, Kamala Sohonie, Lynn Margulis, Colleen Cavanaugh",
+  "when": "About 1640 to 1981",
+  "wrong_idea": "Plants grow by eating soil through their roots, and breathing only cools the body. Both were believable. Plants do die when pulled from soil, and breath does feel cool on the hand."
+ },
+ "roots": {
+  "context": "You have followed energy from the Sun into a leaf, along a food chain and out again as heat. Now we ask what that journey says about you, about life and about the world.",
+  "deep_truth": {
+   "truth": "In the dark cupboard, the moong shoots grew longer each day while the seed halves shrank. The seed did not keep the energy stored inside. The seed spent it on growing, and it left as heat. Your body does the same with every meal. So a living being is someone energy keeps passing through, and never a box where energy stays.",
+   "habit": "We say 'I have energy' and 'full of energy', as if a body were a tin that holds energy the way a tin holds rice. That picture makes each living being look like a separate store with their own private supply. The moong shows a flow: in from the store or the Sun, through the body and out.",
+   "evidence": "The cupboard shoots grew with no light. The seed halves became thin and wrinkled as their food was used. The warm cheek at the start of the lesson is the same flow leaving a child's body as heat."
+  },
+  "three": {
+   "who_am_i": "The heat of your skin was sunlight on a paddy field some months ago. Tomorrow it will be different sunlight. So the energy in you is never the same from one week to the next, and yet you are still you. Knowing this, you can ask more exactly what 'you' means.",
+   "what_is_life": "Every living being you met in this lesson stays alive in one way. Energy comes in, does a little work and goes out as heat. A seed, a firefly and a tiger differ only in where they stand along the flow. Life looks less like a set of separate things and more like one stream with many bends.",
+   "what_is_this_world": "The Earth takes in sunlight by day and gives heat back to space day and night. In between, that energy passes through leaves, deer, fungi and you. The living world is what the sunlight does on the way through."
+  },
+  "thread": "Follow the heat in your cheek backwards and you never reach a place where it began in you. It came from a meal, a plant and the Sun, and it is already leaving. The tiger depends on the deer, the deer on the grass, the grass on the light, and the decomposers hand the materials round again. No living being stands outside this. Consciousness is the ground from which the Sun, the leaf and the one who eats all arise, and the flow of energy is one way of seeing that they were never apart. Many scientists stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad, in the part where Bhrigu is taught by his father Varuna",
+    "teaching": "Bhrigu is asked to find out what everything comes from. His first answer is food. From food all beings are born. By food they live. Into food they pass when they die. His teacher sends him back to look deeper, more than once.",
+    "link": "The lesson's food chain says the first part in the plain language of science: each body is built from, kept by and returned to food. The Upanishad treats this as the first step of an enquiry, not the end. Science, too, cannot yet say what the energy in the food is."
+   },
+   {
+    "source": "Thich Nhat Hanh, a Vietnamese Buddhist teacher, in 'The Heart of Understanding', 1988",
+    "teaching": "Look closely at a sheet of paper and you can see a cloud in the paper. Without the cloud there is no rain, without rain no tree, and without the tree no paper. The sunshine is in the paper too. He called this interbeing: nothing exists by itself alone.",
+    "link": "Tracing curd rice back to a paddy plant, a cow, grass and the Sun is the same exercise done with energy. The lesson can count the links. The teaching asks what follows if nothing in the chain can be taken away."
+   },
+   {
+    "source": "Thiruvalluvar, in the Tirukkural, in the chapter on not killing",
+    "teaching": "The poet says that to share your food and so protect many lives is the first of all the good things the wise have taught.",
+    "link": "The one-tenth sum shows that food is limited and that every eater draws on the same sunlight. The Kural draws a rule for living from that kind of fact. Science gives the sum and leaves the rule to us."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every food chain so far traced begins with a producer who takes energy from sunlight or from chemicals, and at every step most of the energy leaves as heat.",
+    "status": "settled"
+   },
+   {
+    "text": "Erwin Schrödinger's proposal that a living being keeps their order by drawing on a flow of energy is widely used, but it is not an agreed definition of life.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most biochemists, and the Charvaka school of ancient India",
+   "view": "The flow of energy through living beings is chemistry, fully described by the rules of matter. It needs no further ground and points to nothing beyond itself. That beings depend on one another for food is a fact about ecology. On this view it says nothing about oneness or consciousness, and a body's awareness is something the body's own chemistry does."
+  },
+  "practice": {
+   "title": "One warm hand",
+   "mins": 3,
+   "say": "Sit comfortably. Rub your palms together five times, then hold one palm a finger-width from your cheek without touching. Feel the heat between them. Breathe in slowly, and breathe out slowly, three times. Now think of the last thing you ate. Think of the plant it came from, standing in sunlight. Stay with that picture for a few breaths. When you are ready, put your hand down.",
+   "kid": "Rub your palms together five times. Hold one palm close to your cheek and feel the heat. Take three slow breaths. Think of the plant that made your last meal, standing in the Sun."
+  },
+  "ask": [
+   "If the energy in you today is not the energy that was in you last month, what has stayed the same?",
+   "The moong seed used up the store that the parent plant packed. What have you been given that you are using now?",
+   "Where does the heat of your body go after it leaves you, and does it ever stop being part of the world?"
+  ],
+  "art": "A child sitting cross-legged with one palm near a cheek, and a soft band of light running from the Sun through a paddy plant, through the child and upward into the night sky."
+ },
+ "open_questions": [
+  {
+   "q": "Where did the first living beings get their energy?",
+   "why_open": "Some scientists point to vents on the deep sea floor and others to small pools on land. Each idea has evidence for it. Nobody has yet made a living cell from non-living chemicals, so neither can be tested to the end."
+  },
+  {
+   "q": "Why do small animals use more energy for each gram of body than large ones?",
+   "why_open": "The pattern has been measured for about a hundred years. Some explain it by heat loss through the skin and others by the branching tubes that supply the cells. The measurements do not clearly favour one."
+  },
+  {
+   "q": "How much sugar really moves from tree to tree through fungi in a forest?",
+   "why_open": "The fungi and their trade with roots are well known. Following the sugar underground without disturbing the soil is very hard, and the studies so far disagree on the amounts."
+  },
+  {
+   "q": "What is energy?",
+   "why_open": "Physics can calculate energy and has never found the total to change. It has no account of what energy is underneath the number."
+  },
+  {
+   "q": "Is there life anywhere that uses neither sunlight nor chemical energy of the kinds we know?",
+   "why_open": "All life found so far uses one or the other, and all of it uses ATP. We have only looked closely at one planet."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids principles: oneness, all living beings sense and decide, many views, no false simplifying, India first."
+  ],
+  "science": [
+   "Jan Baptista van Helmont, Ortus Medicinae, 1648 (the willow test).",
+   "Jan Ingenhousz, Experiments upon Vegetables, 1779.",
+   "Antoine Lavoisier and Pierre-Simon Laplace, Memoir on Heat, early 1780s.",
+   "Raymond Lindeman, 'The trophic-dynamic aspect of ecology', Ecology, 1942.",
+   "Lynn Sagan (Margulis), 'On the origin of mitosing cells', Journal of Theoretical Biology, 1967.",
+   "Peter Mitchell, chemiosmotic hypothesis, Nature, 1961.",
+   "J. B. Corliss and others, 'Submarine thermal springs on the Galápagos Rift', Science, 1979, and Colleen Cavanaugh and others, Science, 1981.",
+   "Roger Seymour and Paul Schultze-Motel, 'Thermoregulating lotus flowers', Nature, 1996.",
+   "Ruben Meerman and Andrew Brown, 'When somebody loses weight, where does the fat go?', BMJ, 2014.",
+   "Justine Karst and others, review of common mycorrhizal network claims, Nature Ecology and Evolution, 2023.",
+   "Richard Feynman, The Feynman Lectures on Physics, volume 1, chapter 4.",
+   "Erwin Schrödinger, What Is Life?, 1944.",
+   "Charles Darwin and Francis Darwin, The Power of Movement in Plants, 1880."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation is written on paper and has not been tried. Moong usually sprouts in 2 to 4 days in warm weather and may take about a week in a cold room, so the later writer should give a range of days and a backup (keep the bowls in the warmest room, or use chana or methi seeds if the moong is old). The cupboard bowl and the window bowl need the same water and the same number of seeds. Expected result, hedged: the cupboard shoots should be longer, thinner and paler, and the seed halves in both bowls should shrink. Rinse the seeds daily so they do not smell. The story and the roots use the firefly and a warm cheek. No quiz answer should rest on a fact in the verify list until it is checked.",
+  "main_investigation": "The Dark Cupboard Moong Test: soak moong seeds, keep one bowl in a closed cupboard and one beside a window, with a third bowl of dry seeds, and compare shoot length, colour and the seed halves over about five days.",
+  "verify": [
+   "Van Helmont's willow: five years, gain of about 75 kg (164 pounds), soil loss of about 60 grams (2 ounces), published 1648, test begun about 1640.",
+   "A medium banana holds about 100 kilocalories, and 5 ml of oil about 40.",
+   "Crops usually store about 1 to 2 parts in 100 of the sunlight falling on the field over a season.",
+   "Ocean algae and bacteria make about half of Earth's yearly oxygen.",
+   "Common rooftop solar panels are about 20 parts in 100 efficient.",
+   "Respiration loads about 30 ATP per glucose and fermentation about 2. Less than half the energy of glucose is caught in ATP.",
+   "A person turns over about their own body weight of ATP each day (common estimate).",
+   "Lynn Margulis's 1967 paper was rejected by about fifteen journals. Mereschkowski 1905, Wallin 1920s.",
+   "Peter Mitchell proposed chemiosmosis in 1961, Nobel Prize 1978.",
+   "Lavoisier and Laplace guinea pig and ice test, early 1780s. Marie-Anne Paulze Lavoisier recorded and drew the experiments.",
+   "George Brooks's lactate work since the 1980s. Lactate cleared within about an hour. Next-day soreness put down to small damage in muscle fibres.",
+   "Sacred lotus flowers hold about 30 to 36 degrees Celsius (Seymour and Schultze-Motel, 1996).",
+   "Honeybee winter cluster heated by shivering flight muscles.",
+   "Amur falcons gather in Nagaland and cross the Arabian Sea, about 3,000 km over water.",
+   "Lindeman 1942 (Cedar Bog Lake). Measured transfer shares range from a few to about twenty in a hundred.",
+   "A tiger needs roughly one deer-sized animal a week.",
+   "Hot compost can pass 50 degrees Celsius.",
+   "Alvin dive of 1977 at about 2,500 m near the Galápagos. Colleen Cavanaugh's 1981 finding on tube worms as a graduate student.",
+   "Smallest shrews: heart above 1,000 beats a minute, eat about their own weight daily. Elephant heart about 30 beats a minute. Asian elephant eats about 150 kg a day.",
+   "Resting heart rate of a child about 70 to 100 beats a minute. More than half of daily energy goes on staying alive at rest.",
+   "Darwin 1880 seedling tip tests. J. C. Bose's instruments. Lincoln Taiz and others 2019, and Monica Gagliano's opposing view.",
+   "Schrödinger 1944. NASA's working definition of life. Maturana and Varela, early 1970s.",
+   "Ruben and Kamen 1941 heavy-oxygen test.",
+   "Meerman and Brown 2014: 10 kg of fat leaves as about 8.4 kg of carbon dioxide and 1.6 kg of water.",
+   "Kamala Sohonie: cytochrome c in plant tissue at Cambridge, PhD 1939, first refused by the Indian Institute of Science.",
+   "Firefly light: luciferin, luciferase, oxygen and ATP, with very little heat. Larvae of many species eat snails and slugs. Adults of many species eat little.",
+   "Pit vipers sense the heat of warm bodies with facial pits.",
+   "Simard 1997 and Karst and others 2023. Kleiber 1932, Rubner 1880s, West, Brown and Enquist 1997. Russell, Martin and Lane, and Deamer and Damer, on the origin of life.",
+   "Julius Robert Mayer, 1845, on plants storing sunlight's energy. Priestley's mint tests in the early 1770s. Ingenhousz 1779.",
+   "Taittiriya Upanishad (Bhrigu and Varuna, food as the first answer). Thich Nhat Hanh, The Heart of Understanding, 1988. Tirukkural, chapter on not killing, the verse on sharing food. Acharanga Sutra on ahimsa. Prashna Upanishad on prana.",
+   "Feynman's statement about energy in the Lectures on Physics, volume 1, chapter 4.",
+   "Vitamin B12 is not made by plants. Mitochondria in people are inherited almost entirely through the egg."
+  ],
+  "flashcard_words": [
+   "energy", "kilocalorie", "carbon dioxide", "oxygen", "photosynthesis", "sugar", "starch", "mineral", "chlorophyll", "cell", "respiration", "breathing", "enzyme", "protein", "ATP", "molecule", "mitochondria", "DNA", "bacteria", "chloroplast", "fermentation", "yeast", "lactic acid", "lactate", "seed halves (cotyledons)", "fat", "food chain", "producer", "consumer", "food web", "ecologist", "decomposer", "fungi", "compost", "chemosynthesis", "phototropism", "virus", "prana", "ahimsa"
+  ]
+ }
+}

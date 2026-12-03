@@ -1,0 +1,696 @@
+{
+ "id": "sci.states.expanding-when-hot.L3",
+ "title": "Expanding with heat: why bridges have gaps and a tight lid opens in hot water",
+ "level": 3,
+ "summary": {
+  "text": "A steel lid is stuck fast on a glass jar. A grown-up holds the lid under hot water for half a minute, and then the lid turns easily. Nothing was added to the lid, so what changed? In this lesson you find that almost every solid, liquid and gas takes up a little more room when heated and a little less when cooled. You follow that small change into railway lines, bridges, thermometers and sagging wires, and you meet water, which breaks the rule.",
+  "art": "A glass pickle jar with a steel lid held under a stream of steaming water by a grown-up's hand, and a child watching from one step back."
+ },
+ "intro": {
+  "hook": "Look at a long flyover or a railway line. The builders left gaps in it on purpose. Why would anyone build a bridge with gaps?",
+  "text": "A bridge is a little longer on a hot afternoon than on a cold morning. The change is too small for your eyes. But steel and concrete push very hard when they grow, so the builders leave room. Today you will catch this small change yourself, using a plastic bottle, a balloon and two bowls of water. Then you will find the same change in a jar lid, a thermometer and the wires above the street.",
+  "art": "A flyover seen from the side with a narrow toothed gap across the road, and a small arrow showing the two halves moving a little towards each other."
+ },
+ "outcomes": [
+  "I can say what expand and contract mean, and that heating usually makes a thing expand.",
+  "I can explain expanding with particles: the particles move harder and keep further apart, and nothing is added.",
+  "I can work out about how much a steel rail grows on a hot day.",
+  "I can say why gaps are left in bridges and railway lines, and why wires hang loose in summer.",
+  "I can explain why hot water loosens a tight steel lid on a glass jar, and say why a grown-up handles the hot water.",
+  "I can tell how a liquid thermometer uses expansion, and that gases expand more than liquids, and liquids more than solids.",
+  "I can say how water breaks the rule near freezing, and why that matters to beings who live in lakes."
+ ],
+ "explanations": [
+  {
+   "concept": "Heated things take up more room, and cooled things take up less",
+   "status": "defined",
+   "definition": "To expand is to take up more room. To contract is to take up less room. Most solids, liquids and gases expand when they are heated and contract when they are cooled.",
+   "description": "Heat a steel spoon, a cup of oil or the air in a bottle. Each one ends up a little bigger than before. Scientists say that each has expanded. Let them cool, and each goes back to its old size. Scientists say that each has contracted. Nothing is added when a thing expands, and nothing is taken away when it contracts. The same spoon simply takes up more room. In a solid the change is far too small to see, which is why most people never notice. You can catch it only where a small change matters, as in a lid that suddenly turns.",
+   "examples": [
+    "Two steel tumblers stuck one inside the other often come apart when the outer one is heated in hot water, because the outer tumbler expands.",
+    "A full pot of cold water set to heat can spill a little before it boils, because the water has expanded.",
+    "A wooden door that sticks in the monsoon is a different change. Wood swells because it takes in water from damp air, and heat is not the cause."
+   ],
+   "perspectives": [],
+   "one_view": "That most materials expand when heated has been measured for hundreds of materials, and scientists do not disagree about it. The exceptions come in later cards.",
+   "art": "A steel spoon drawn twice, cold and hot, with the hot one a hair longer and a tiny arrow marking the extra length.",
+   "context": "This card gives the two main words of the lesson, expand and contract, and says what they mean."
+  },
+  {
+   "concept": "The change is small, but it adds up over a long length",
+   "status": "defined",
+   "definition": "A steel bar grows by about 12 millionths of its length for each degree Celsius that it gets hotter. A millionth is one part out of ten lakh.",
+   "description": "Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.",
+   "examples": [
+    "The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.",
+    "A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.",
+    "The Eiffel Tower in Paris is made of iron and stands more than 10 centimetres taller on a hot summer day than on a cold winter day."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured numbers that engineers use every day, so there is one view.",
+   "art": "A 13-metre rail drawn at dawn and at noon, with a magnifying circle on the end showing 8 millimetres of extra length beside a fingernail for scale.",
+   "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges."
+  },
+  {
+   "concept": "A solid expands in every direction, so a hole in it grows too",
+   "status": "defined",
+   "definition": "A heated solid gets longer, wider and thicker, all by the same share. A hole in the solid gets bigger by that share as well.",
+   "description": "Many people guess that a heated steel ring swells inwards and makes its hole smaller. The opposite happens. Think of a steel plate with a circle drawn on it. Heat the plate, and the drawn circle grows along with everything else. Now cut the circle out. The hole that is left grows exactly as the drawn circle did. Teachers show this with a metal ball that just fails to pass through a metal ring. When the ring alone is heated, the ball drops through. When the ring cools, the ball sticks again.",
+   "examples": [
+    "The ball and ring test is usually credited to Willem 's Gravesande, a Dutch teacher of science in the early 1700s.",
+    "A heated steel nut turns more easily on a cold bolt, because the hole in the nut has grown.",
+    "The steel lid of a jar is a wide, shallow ring with a top on it. When it is heated, its opening grows."
+   ],
+   "perspectives": [],
+   "one_view": "The ball and ring test gives the same answer every time it is done, so scientists hold one view here.",
+   "art": "A metal ring on a handle and a metal ball on a chain, drawn twice: the ball resting on the cold ring, and the ball falling through the heated ring.",
+   "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller."
+  },
+  {
+   "concept": "Why things expand: their particles move harder and keep further apart",
+   "status": "defined",
+   "definition": "Everything is made of particles far too small to see, and they never stop moving. Heating makes them move harder, so on average they keep a little further apart.",
+   "description": "In a steel spoon the particles are packed in rows and they jiggle on the spot. When heat goes into the spoon, they jiggle harder. Each particle then needs a little more room, and pushes its neighbours a little further away. The particles themselves do not grow. There are no more of them than before. Only the spaces between them get bigger. That is why a heated spoon is bigger, and yet weighs the same on a balance.",
+   "examples": [
+    "Ten children standing still can fit on a small mat. Ask the same ten to jump and swing their arms, and they spread out over a bigger patch of floor.",
+    "A heated iron ball weighs the same as when it was cold, though it is a little bigger."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and many chemists in France in the 1780s",
+     "explanation": "They held that heat is an unseen fluid, which they named caloric. When caloric soaks into a thing, it pushes the particles apart, as water swells a sponge. This explained expanding so well that most scientists accepted it for about fifty years."
+    },
+    {
+     "who": "Benjamin Thompson, known as Count Rumford, in Munich in 1798",
+     "explanation": "He watched cannons being bored with a blunt drill. The metal gave out heat for as long as the drill turned, without any end. A fluid stored inside the metal would run out. So he argued that heat comes from motion and is not a stuff."
+    },
+    {
+     "who": "Physicists today",
+     "explanation": "Heat going into a solid makes its particles move harder. Expanding follows from that motion, and no heat fluid is needed. Later tests have supported this again and again."
+    }
+   ],
+   "art": "A zoom-in circle on a spoon showing rows of dots with short shake lines, and beside it the same rows with longer shake lines and slightly wider spacing.",
+   "context": "This card looks inside a heated thing and explains expanding by the motion of particles."
+  },
+  {
+   "concept": "Harder jiggling needs more room because particles resist a squeeze more than a stretch",
+   "status": "defined",
+   "definition": "Two neighbouring particles are very hard to push closer together and easier to pull a little apart. So when they jiggle harder, they swing further outwards than inwards.",
+   "description": "Why should harder jiggling push particles apart? They could swing in and out by the same amount and stay where they are on average. The reason is that the hold between two particles is lopsided. Try to push them closer than usual, and they push back very strongly. Pull them a little apart, and they pull back more gently. So each harder swing goes a long way out and only a short way in. On average the two particles now sit a little further apart. Add that tiny extra distance over all the particles along a rail, and the rail is 8 millimetres longer.",
+   "examples": [
+    "A child bouncing between a brick wall on one side and a soft curtain on the other drifts towards the curtain side as the bouncing gets harder.",
+    "Squeezing a steel ball smaller by hand is impossible, which shows how strongly its particles resist being pushed together."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists agree on this picture for ordinary solids. It also helps to explain why a few odd materials behave differently, as a later card shows.",
+   "art": "Two dots joined by a spring that is drawn stiff and tight on the inner side and long and loose on the outer side, with a short arrow in and a long arrow out.",
+   "context": "This card answers a deeper why: the reason that harder-moving particles end up further apart."
+  },
+  {
+   "concept": "Heat is the right word here, and nobody can yet say fully what energy is",
+   "status": "idea",
+   "definition": "Heat is energy passing from a hotter thing to a cooler thing. Temperature is the number that says how hot a thing is, measured in degrees Celsius.",
+   "description": "In everyday talk people say that a jar lid 'grows when warm'. Warm is how a thing feels to your skin. What passes from the hot water into the lid is heat, so heat is the word science uses. Heat is one form of energy. Physicists can calculate energy very exactly, and the number always adds up the same before and after a change. That is how they use the word. But science has no final answer to what energy is. You are allowed to find this strange and to ask about it. Such questions are how science grows.",
+   "examples": [
+    "The hot water gives heat to the lid, so the water ends up a little cooler and the lid hotter.",
+    "A steel tumbler and a wooden spoon in the same room are at the same temperature, yet the steel feels colder, because steel takes heat from your hand faster."
+   ],
+   "perspectives": [
+    {
+     "who": "James Joule, in Manchester in the 1840s",
+     "explanation": "He let a falling weight turn paddles in a tub of water and measured how much hotter the water got. The same fall always gave the same heating. So he showed that motion and heat can be changed into each other at a fixed rate."
+    },
+    {
+     "who": "Richard Feynman, a physicist, in his Lectures on Physics in the 1960s",
+     "explanation": "He told his students that physics today has no knowledge of what energy is. It has a number that stays the same through every change, and rules for working it out."
+    }
+   ],
+   "art": "A hot bowl of water and a cool lid with small arrows marked 'heat' going from the water into the lid, and a question mark above the word 'energy'.",
+   "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops."
+  },
+  {
+   "concept": "Different materials expand by different amounts",
+   "status": "defined",
+   "definition": "For the same heating, each material grows by its own share of its length. Aluminium grows about twice as much as steel, and some special glass grows only a quarter as much as steel.",
+   "description": "Heat one-metre bars of different materials by the same 100 degrees Celsius. An aluminium bar grows by about 2.3 millimetres. A brass bar grows by about 1.9 millimetres. A steel bar grows by about 1.2 millimetres, and a bar of ordinary glass by about 0.9 millimetres. The difference comes from how strongly the particles of each material hold on to one another. Where the hold is strong, harder jiggling moves them apart only a little. As a rough rule, a material that needs great heat to melt usually expands less.",
+   "examples": [
+    "Concrete and steel expand by nearly the same amount. That is one reason steel rods can be set inside concrete without cracking it when the weather changes.",
+    "Heat-proof borosilicate glass, used for laboratory beakers, grows only about 0.3 millimetres per metre for 100 degrees.",
+    "A grown-up cook may know that an aluminium lid on a steel vessel fits more tightly when both are hot."
+   ],
+   "perspectives": [],
+   "one_view": "These amounts are measured in laboratories and printed in engineers' tables, so there is one view.",
+   "art": "Four bars of equal length labelled aluminium, brass, steel and glass, each with a different small coloured tip showing its extra length after heating.",
+   "context": "This card shows that each material has its own amount of expanding, and gives the reason."
+  },
+  {
+   "concept": "A tight steel lid opens in hot water because steel expands more than glass",
+   "status": "defined",
+   "definition": "When a steel lid and a glass jar are heated together, the lid grows more than the glass neck, so the lid becomes a looser fit.",
+   "description": "A grown-up holds the lid of the stuck jar under hot water for about half a minute. The hot water reaches the lid first, so the lid heats before the glass does. Steel also expands more than glass for the same heating. Both things work the same way: the opening of the lid grows more than the neck of the jar. The lid is now a tiny bit loose, and it turns. Hot water can scald skin in a second, so only a grown-up handles it, and the lid is held with a dry cloth.",
+   "examples": [
+    "Stuck steel tumblers: a grown-up stands the outer tumbler in hot water and pours cold water into the inner one. The outer one expands, the inner one contracts, and they should slide apart.",
+    "A metal bottle cap that will not turn often loosens the same way."
+   ],
+   "perspectives": [
+    {
+     "who": "Food scientists who study sealed jars",
+     "explanation": "Expanding is only part of the story. A jar that was filled hot has less air pushing from inside, so the outside air presses the lid down. Dried food and the soft ring under the lid also grip the glass. Hot water softens that grip as well."
+    },
+    {
+     "who": "Physicists who measure expansion",
+     "explanation": "A lid with no food and no soft ring also loosens when heated, so the growing of the steel is a real cause by itself."
+    }
+   ],
+   "art": "A cut-through drawing of a jar neck and lid, cold and hot, with the hot lid showing a hair-thin gap all round the glass thread.",
+   "context": "This card explains the stuck lid from the start of the lesson, and says how hot water is handled safely."
+  },
+  {
+   "concept": "Two metals joined together bend when they are heated",
+   "status": "defined",
+   "definition": "A bimetallic strip is a strip of two different metals fixed together along their length. When heated, one metal grows more than the other, so the strip curls.",
+   "description": "Fix a strip of brass to a strip of steel so that they cannot slide. Heat them. The brass tries to grow more than the steel. Since they are joined, the only way both can fit is for the strip to bend, with the brass on the outside of the curve. Cool the strip, and it straightens again. Engineers use this bending as a switch that works by temperature. When the strip gets hot enough, it bends away from a metal contact and breaks an electric circuit.",
+   "examples": [
+    "Many clothes irons have a bimetallic strip inside. It cuts off the current when the iron is hot enough and joins it again when the iron cools.",
+    "Some dial thermometers on ovens use a coiled bimetallic strip that winds and unwinds to turn the needle.",
+    "John Harrison, an English clockmaker, is credited with making the first bimetallic strip in the 1750s for his sea clocks."
+   ],
+   "perspectives": [],
+   "one_view": "The bending follows directly from the two different amounts of expanding, so there is one view.",
+   "art": "A two-coloured strip drawn straight when cold and curved when hot, with the brass side marked on the outside of the curve.",
+   "context": "This card shows what happens when two materials that expand differently are forced to stay together."
+  },
+  {
+   "concept": "Liquids expand more than solids, and a liquid thermometer uses this",
+   "status": "defined",
+   "definition": "For the same heating, a liquid usually expands several times more than a solid. A liquid thermometer shows temperature by how far its liquid has expanded up a very thin tube.",
+   "description": "Water heated from just above freezing to boiling expands by about 4 parts in every 100. A steel pot heated the same way expands far less. That is why the water spills. A liquid thermometer has a small glass bulb full of coloured alcohol, joined to a tube as thin as a hair. When the bulb gets hotter, the alcohol expands more than the glass, and the extra alcohol has nowhere to go except up the tube. The tube is so thin that a tiny extra amount climbs a long way. That turns a change too small to see into one you can read.",
+   "examples": [
+    "Older thermometers used mercury, a silver liquid metal. Mercury is poisonous, so many countries have stopped using it in homes.",
+    "A digital thermometer works in another way. It measures how easily electricity passes through a small part that changes with temperature.",
+    "Petrol expands in heat too, so the same litre holds slightly less petrol on a hot afternoon than on a cold morning."
+   ],
+   "perspectives": [],
+   "one_view": "How a liquid thermometer works is settled and agreed.",
+   "art": "A thermometer with a fat bulb and a hair-thin tube, with a magnifying circle showing the liquid level rising between two marks.",
+   "context": "This card moves from solids to liquids, and shows how a thermometer makes a tiny expansion readable."
+  },
+  {
+   "concept": "Gases expand most of all, and every gas expands by the same share",
+   "status": "defined",
+   "definition": "A gas that is free to expand grows by about 1 part in 273 of its size at 0 degrees Celsius for each degree it is heated. This is true of air and of nearly every other gas.",
+   "description": "Stretch a balloon over the mouth of an empty plastic bottle. The bottle is full of air. A grown-up stands the bottle in a bowl of hot water. The air inside expands, pushes into the balloon and lifts it. In cold water the air contracts, and the balloon goes limp. Air heated from 20 to 60 degrees Celsius grows by about one part in seven. That is hundreds of times more than steel. There is a surprise here. Solids and liquids each expand by their own amount, but gases all expand by the same share.",
+   "examples": [
+    "A hot-air balloon rises because the heated air inside has expanded. A balloonful of hot air is lighter than the same balloonful of cool air.",
+    "A puri puffs up mostly for a different reason. Water in the dough turns into steam, and steam takes up far more room than the water did.",
+    "A football left in a cold room overnight feels softer in the morning, because the air inside has contracted."
+   ],
+   "perspectives": [
+    {
+     "who": "Jacques Charles, a French balloon maker and scientist, in about 1787",
+     "explanation": "He found that different gases expand by the same amount for the same heating. He did not publish his results."
+    },
+    {
+     "who": "Joseph Gay-Lussac, a French chemist, in 1802",
+     "explanation": "He measured the expanding of several gases carefully, published the rule, and gave Charles the credit for finding it first."
+    }
+   ],
+   "art": "A plastic bottle with a balloon on its mouth drawn twice: standing in a bowl of steaming water with the balloon upright, and in a bowl of ice water with the balloon hanging limp.",
+   "context": "This card shows expanding in a gas, where it is big enough to see, and gives the rule that all gases follow."
+  },
+  {
+   "concept": "When expanding is blocked, the push is very strong",
+   "status": "defined",
+   "definition": "A heated thing that has no room to grow pushes hard on whatever holds it. A solid may bend or crack, and a trapped gas presses harder on its container.",
+   "description": "A steel rail that grows 8 millimetres needs those 8 millimetres. If both ends are held fast, the rail pushes with a force of many tonnes. In extreme heat a railway track with no room can bend sideways into a curve. Railway workers call this buckling. A floor of tiles laid tightly with no gaps can lift up in the middle in a hot summer. A trapped gas cannot bend, so the pressure rises. Pressure is how hard the gas pushes on each bit of the wall. This is why spray cans carry the warning never to heat them.",
+   "examples": [
+    "A cycle tyre pumped very hard and left in strong sun can burst, because the heated air inside pushes harder on the tube.",
+    "Cement terraces and concrete roads are laid in slabs with narrow lines between them, so each slab has room to grow."
+   ],
+   "perspectives": [],
+   "one_view": "The forces are measured by engineers and there is no disagreement about them.",
+   "art": "A railway track bent sideways into a snake-like curve on a hot day, with a worker in an orange vest measuring the rail's temperature.",
+   "context": "This card shows why expanding cannot simply be stopped, and what happens when it has no room."
+  },
+  {
+   "concept": "A thick glass can crack with boiling water because one side expands before the other",
+   "status": "defined",
+   "definition": "Glass passes heat slowly. When very hot liquid touches one side of a thick glass, that side expands at once while the other side is still cold and has not grown.",
+   "description": "A grown-up pours boiling water into a thick glass tumbler, and the tumbler cracks. The inside of the glass was heated first and tried to expand. The outside was still cold and stayed the same size. The two layers are one piece of glass, so they pulled against each other until the glass gave way. A thin glass heats through faster, so the two sides stay closer in temperature. A steel tumbler passes heat quickly, and steel bends a little without breaking. This is one reason hot drinks in this lesson's tests go in steel or plastic, never in glass.",
+   "examples": [
+    "A hot glass lid put straight under a cold tap can crack for the same reason, the other way round: the outside contracts first.",
+    "Ice cubes dropped into a drink crack loudly, because their outside heats and expands before their middle does."
+   ],
+   "perspectives": [
+    {
+     "who": "Many families across India",
+     "explanation": "They stand a steel spoon in the glass before pouring hot tea or milk. The spoon takes in some of the heat, so the glass heats a little more gently. This may help, though it does not make a thick glass safe."
+    },
+    {
+     "who": "Otto Schott, a glass chemist in Jena, Germany, in the 1880s",
+     "explanation": "He changed the glass itself. By adding boron to the mix he made borosilicate glass, which expands only about a third as much as ordinary glass. With less expanding there is less pulling between the hot side and the cold side."
+    }
+   ],
+   "art": "A cut-through of a thick glass wall with the inside layer coloured red and marked 'expanding' and the outside layer coloured blue and marked 'still cold', with a crack starting between them.",
+   "context": "This card explains cracking: what happens when one part of a thing expands and another part does not."
+  },
+  {
+   "concept": "Builders leave room: gaps in bridges and railway lines",
+   "status": "defined",
+   "definition": "An expansion gap is a space left on purpose between two parts of a long structure, so that each part can grow in heat without pushing on the next.",
+   "description": "Walk along a flyover and you may find a metal strip across the road with teeth like two combs pushed together. That is an expansion gap. On a hot afternoon the teeth slide closer, and on a cold night they slide apart. Many bridges also rest on rollers or sliding pads at one end, so that the end is free to move. On older railway lines each rail is joined to the next by a flat steel bar called a fishplate, with a gap of a few millimetres between the rail ends. The clack-clack of a train is the sound of wheels crossing those gaps.",
+   "examples": [
+    "Long pipelines that carry hot steam or oil are built with big loops in them. The loops flex as the pipe grows and shrinks.",
+    "The bolt holes in a fishplate are made a little long, so that the rail ends can slide."
+   ],
+   "perspectives": [
+    {
+     "who": "Railway engineers who build jointed track",
+     "explanation": "Give every rail a gap at each end. The rail then grows freely and no great force builds up. The cost is that the joints wear out, and the ride is noisy and bumpy."
+    },
+    {
+     "who": "Railway engineers who build long welded rails, as on main lines of Indian Railways today",
+     "explanation": "Weld the rails into lengths of a kilometre or more and clamp them very firmly to heavy sleepers. The rail is not allowed to grow. It is fixed down at a chosen middle temperature, so it pushes in summer and pulls in winter, and the track is built strong enough to hold both."
+    }
+   ],
+   "art": "A close view of a toothed expansion gap in a flyover road, and beside it two rail ends joined by a fishplate with a narrow gap between them.",
+   "context": "This card shows two ways that engineers deal with expanding in bridges and railway lines."
+  },
+  {
+   "concept": "Wires sag in summer and pull tight in winter",
+   "status": "defined",
+   "definition": "An overhead wire is longer when hot and shorter when cold. Because its two ends are fixed to poles, the extra length shows up as a deeper sag.",
+   "description": "Look at the electricity wires between two poles. They never hang straight. They hang in a gentle curve. On a hot afternoon the wire has expanded, and the curve hangs lower. On a cold morning the wire has contracted, and the curve is shallower. An aluminium wire 100 metres long grows by about 7 centimetres when it gets 30 degrees Celsius hotter. Line workers hang wires with slack on purpose. A wire pulled straight in summer would contract in winter and could snap, or pull the poles over. Look from the ground only, and never go near any wire.",
+   "examples": [
+    "A little extra length makes a lot more sag. Hold a string straight between your hands, then bring your hands just a thumb-width closer, and see how far the middle drops.",
+    "A power line that carries a heavy current is heated by the current as well as by the Sun, so it hangs lowest on hot afternoons when many fans and coolers are running."
+   ],
+   "perspectives": [],
+   "one_view": "Line engineers work out the sag for each temperature from measured tables, so there is one view.",
+   "art": "Two poles with one wire drawn twice, a shallow blue curve marked 'winter morning' and a deeper red curve marked 'summer afternoon'.",
+   "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season."
+  },
+  {
+   "concept": "Expanding as a tool: the iron tyre that grips a wooden wheel",
+   "status": "defined",
+   "definition": "In a shrink fit, a metal part is made slightly too small, heated until it has expanded enough to slip on, and then cooled so that it contracts and grips.",
+   "description": "The wooden wheel of a bullock cart wears an iron hoop round its rim, called a tyre. Blacksmiths make the hoop a little smaller than the wheel on purpose. They heat the hoop in a ring of fire until it has grown enough to drop over the wheel. Then they pour water on it. The iron contracts and squeezes the wooden parts of the wheel tightly together. No nail or glue is needed. The people who worked this out were village smiths and wheel makers, whose names were mostly never written down.",
+   "examples": [
+    "Hot rivets work the same way. A rivet is a short metal pin hammered in while hot, and as the pin cools and contracts it pulls two steel plates together. The Howrah Bridge in Kolkata is held together by rivets.",
+    "Factories fit steel rings onto wheels and gears onto rods by heating the outer part, or by chilling the inner part, and letting them come to the same temperature."
+   ],
+   "perspectives": [
+    {
+     "who": "Blacksmiths and wheel makers in villages of India and many other lands",
+     "explanation": "They knew by long practice how much smaller to make the hoop and how hot to make it. They judged the heat by eye and the size by a knotted string. Their knowledge was passed on by showing, and it worked."
+    },
+    {
+     "who": "Engineers in factories today",
+     "explanation": "They work out the same fit with numbers: the expansion of the metal for each degree, and the exact temperature needed. The numbers let them fit parts that must never slip, such as wheels on railway axles."
+    }
+   ],
+   "art": "A hot iron hoop being lowered by three people with long tongs onto a wooden cart wheel lying flat, with pots of water standing ready.",
+   "context": "This card shows people using expansion on purpose, to make a grip stronger than nails."
+  },
+  {
+   "concept": "Water breaks the rule near freezing",
+   "status": "defined",
+   "definition": "Water takes up the least room at about 4 degrees Celsius. Cooled below that, water expands, and when water freezes into ice it takes up about 9 parts in 100 more room.",
+   "description": "Cool most liquids, and they keep contracting until they freeze. Water contracts only down to about 4 degrees Celsius. Then, as it cools further, it expands a little. On freezing it expands a lot. In ice the water particles lock into an open pattern with more space between them than in liquid water. So ice is lighter than the same amount of water, and floats. A lake in Ladakh or Kashmir therefore freezes from the top. The ice lid keeps the heat in, and under it fish and other water beings live through the winter in liquid water.",
+   "examples": [
+    "A plastic bottle filled to the brim with water and left in the freezer bulges or splits. Leave a gap at the top if you freeze water.",
+    "In places with freezing winters, water pipes can burst when the water in them turns to ice."
+   ],
+   "perspectives": [],
+   "one_view": "That water behaves this way is measured and agreed. Why it does so in full detail is still studied, and one disputed idea is given under the challenging views.",
+   "art": "A cut-through of a frozen mountain lake: a layer of ice on top, liquid water marked 4 degrees Celsius at the bottom, and fish swimming below the ice.",
+   "context": "This card gives the best-known exception to the rule of the lesson, and what it means for life in cold lakes."
+  },
+  {
+   "concept": "A few solids shrink when they are heated",
+   "status": "defined",
+   "definition": "Some materials contract when heated, because of the special way their particles are joined. A stretched rubber band is one.",
+   "description": "Rubber is made of very long, tangled particles shaped like chains. Stretch a rubber band, and the chains are pulled nearly straight. Heat the stretched band, and the chains shake harder. A shaking chain curls up, the way a skipping rope gets shorter between your hands when you shake it. So the heated band pulls shorter. Chemists have also found hard crystals that shrink in every direction when heated. One is called zirconium tungstate, and it was studied closely in the 1990s. So 'everything expands when heated' is a good rule with real exceptions.",
+   "examples": [
+    "Engineers mix materials that shrink with materials that grow, to make parts that hardly change size at all.",
+    "A metal called invar, a mix of iron and nickel, expands only about a tenth as much as steel. It is used in careful measuring tools and clocks."
+   ],
+   "perspectives": [],
+   "one_view": "These exceptions are measured and agreed, so there is one view.",
+   "art": "A stretched rubber band holding up a small weight, drawn cold and hot, with the hot band shorter and the weight lifted slightly.",
+   "context": "This card shows that the rule of expanding has exceptions besides water."
+  },
+  {
+   "concept": "Does the Sun's daily heat crack rocks? Scientists have argued about it",
+   "status": "debated",
+   "definition": "Rock expands by day and contracts by night. Scientists disagree about how much this daily change alone can crack a rock.",
+   "description": "In a desert a rock may be very hot at noon and cold before dawn. Each day the rock grows and shrinks a little, and the outside changes more than the inside. For a long time geologists said that this is how desert boulders split. Then laboratory tests in the early 1900s heated and cooled rock thousands of times and found no cracks, unless water was present. Many scientists dropped the idea. More recently, researchers fixed instruments to boulders outdoors and recorded tiny cracking sounds that followed the Sun through the day. The question is still open.",
+   "examples": [
+    "Stone workers in many lands have split rock by lighting a fire on it. The fast, uneven heating does crack rock, as a thick glass cracks with boiling water.",
+    "Boulders in dry places often have cracks that run roughly north to south, which some researchers link to the path of the Sun."
+   ],
+   "perspectives": [
+    {
+     "who": "David Griggs, an American geologist, in the 1930s",
+     "explanation": "He heated and cooled a block of granite in a laboratory many thousands of times and saw no damage. He concluded that daily heating alone is too gentle to crack rock, and that water must do the real work."
+    },
+    {
+     "who": "Martha-Cary Eppes and other field geologists, since about 2010",
+     "explanation": "They put sensors on real boulders in the open. The sensors picked up small cracking events that matched the daily heating by the Sun. They argue that over many years these small events add up."
+    }
+   ],
+   "art": "A desert boulder with a thin crack, a low Sun on one side, and a small sensor box taped to the rock with a wire to a recorder.",
+   "context": "This card shows a real argument among scientists about expanding and shrinking in nature."
+  },
+  {
+   "concept": "The same rule at the size of the Earth: a hotter sea stands higher",
+   "status": "defined",
+   "definition": "Sea water expands when it gets hotter, like any other liquid. Because the sea is so deep, a tiny share of expanding raises its surface.",
+   "description": "The sea is about 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that a large part of the recent rise comes from sea water expanding. Much of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean.",
+   "examples": [
+    "Tide gauges, which are measuring posts in harbours such as Mumbai, Kochi and Chennai, have recorded the sea's level for many decades.",
+    "Since the 1990s, satellites have measured the height of the sea surface from space."
+   ],
+   "perspectives": [],
+   "one_view": "The rise is measured in several separate ways that agree. How fast it will go on rising is less certain.",
+   "art": "A harbour wall with a tide gauge post showing two water marks, an older lower one and a newer higher one, with a small ship behind.",
+   "context": "This card follows expanding outwards, from a jar lid to the oceans of the Earth."
+  },
+  {
+   "concept": "What does heat do to the smallest parts? An old debate between two Indian schools",
+   "status": "idea",
+   "definition": "Two old Indian schools of thought, Vaisheshika and Nyaya, both held that things are made of tiny parts, and disagreed about how heat changes a thing.",
+   "description": "A raw clay pot is dark. After firing, the pot is red. Thinkers in India asked what the heat had done. Followers of the sage Kanada, in the Vaisheshika school, said that heat reaches each of the smallest parts of the clay and changes them one by one. On their view the pot comes apart into its smallest parts in the fire and is built again. Thinkers of the Nyaya school answered that the pot is porous, so heat can enter and change the whole pot while it stays one pot. They reasoned without instruments, more than 1,500 years ago.",
+   "examples": [
+    "A potter's kiln turns grey river clay into red pots and tiles all over India.",
+    "A rusting iron nail also turns red, slowly and without a fire, as the iron joins with part of the air."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school, following the sage Kanada",
+     "explanation": "Heat acts on the smallest parts of matter separately. The new colour appears in each tiny part first, and the parts then join into a new pot."
+    },
+    {
+     "who": "The Nyaya school of logic",
+     "explanation": "We watch the pot through a hole in the kiln and the pot is there the whole time. So the heat must change the whole pot at once, entering through its fine pores."
+    },
+    {
+     "who": "Chemists today",
+     "explanation": "Firing drives water out of the clay and makes its particles join in new ways. The red comes from iron in the clay joining with part of the air. The particles of modern chemistry are not the same as the smallest parts of the old schools, though the question the schools asked was a real one."
+    }
+   ],
+   "art": "A village kiln with a dark raw pot going in on one side and a red fired pot coming out on the other, and two thinkers seated in discussion beside it.",
+   "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now."
+  },
+  {
+   "concept": "No thing has just one size: even the world's master metre bar had its own temperature",
+   "status": "defined",
+   "definition": "Because nearly everything expands and contracts, a length is complete only when its temperature is stated.",
+   "description": "From 1889, the world's metre was the length of one special metal bar kept near Paris. The makers knew that the bar would change with heat. So the rule said that the metre was the length of that bar at 0 degrees Celsius, the temperature of melting ice. At any other temperature the bar was not exactly one metre. Careful steel measuring tapes today are marked for use at 20 degrees Celsius. Since 1983 the metre has been fixed by how far light travels in a tiny fraction of a second, which does not depend on any bar.",
+   "examples": [
+    "A surveyor measuring land on a very hot day with a steel tape must correct the reading, because the tape itself has grown.",
+    "The 13-metre rail of this lesson is 13 metres only at one temperature. At noon it is 13 metres and 8 millimetres."
+   ],
+   "perspectives": [],
+   "one_view": "The history of the metre and the reference temperature of measuring tools are matters of record, so there is one view.",
+   "art": "A metal bar with an X-shaped end resting in a tray of melting ice, with a label reading '1 metre at 0 degrees Celsius'.",
+   "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A mix of iron and nickel can be made that hardly expands at all.",
+   "evidence": "In 1896 the Swiss physicist Charles Édouard Guillaume tested many mixes of iron and nickel. He found that a mix with about 36 parts of nickel in 100 expands roughly a tenth as much as steel. He named it invar, and he received the Nobel Prize in Physics in 1920 for this work."
+  },
+  {
+   "text": "A clock with a metal pendulum runs slower in hot weather unless the pendulum is specially built.",
+   "evidence": "A pendulum is a weight swinging on a rod, and a longer rod swings more slowly. Clockmakers in the early 1700s found their best clocks losing time in summer. John Harrison built a pendulum from rods of two metals arranged so that one metal's growth lifted the weight as much as the other's lowered it. His clocks then kept time through the seasons."
+  },
+  {
+   "text": "A very fast aeroplane gets longer in flight.",
+   "evidence": "The passenger jet Concorde flew at about twice the speed of sound. Rubbing against the air heated its metal skin so much that the aeroplane grew by more than 15 centimetres during flight. Its builders designed the body and the floor to allow for this."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Heat is an unseen fluid that soaks into things and pushes their particles apart.",
+   "who": "Antoine Lavoisier and most chemists of the late 1700s",
+   "for": "Things do swell when heated, as a sponge swells with water. Heat does seem to flow from hot to cold, as a fluid flows downhill. The idea gave correct sums for many problems.",
+   "against": "Rumford's cannon boring in 1798 gave out heat without end, and a stored fluid would run out. Joule's paddle tests in the 1840s showed that motion turns into heat at a fixed rate. A heated thing also weighs the same as before.",
+   "status": "rejected",
+   "context": "This was the leading idea about heat for about fifty years. It is here because it explained expanding well and was still wrong."
+  },
+  {
+   "claim": "The Sun's daily heating and the night's cooling are enough to crack rocks.",
+   "who": "Field geologists such as Martha-Cary Eppes, against earlier laboratory work by David Griggs",
+   "for": "Sensors on real boulders have recorded cracking events that follow the Sun's daily path. Cracks in desert boulders often line up in directions that fit the Sun's heating.",
+   "against": "In laboratory tests, dry rock heated and cooled many thousands of times showed no damage. Water, salt and plant roots also crack rock, and it is hard to separate their work from the Sun's.",
+   "status": "debated",
+   "context": "This is an open argument about whether expanding and contracting alone can break rock in nature."
+  },
+  {
+   "claim": "Liquid water is a mixture of two different arrangements of water particles, and that is why it expands when cooled below 4 degrees Celsius.",
+   "who": "Wilhelm Röntgen in 1892, and some chemists and physicists who study water today",
+   "for": "If cold water holds more and more patches of an open, ice-like arrangement, that would explain why it takes up more room as it cools. Some measurements of very cold water fit this picture.",
+   "against": "Many researchers find that ordinary water behaves as one liquid whose arrangement changes smoothly. The key tests need water far colder than freezing, where it turns to ice almost at once, so they are very hard to do.",
+   "status": "minority",
+   "context": "Everyone agrees that water expands below 4 degrees Celsius. This claim is about the reason, and it is not settled."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Every ruler and tape also expands when heated. So how could anyone find the one true length of a bridge?",
+   "kind": "deep",
+   "hint": "Think about what you would have to hold steady, and whether there is anything that never changes size."
+  },
+  {
+   "q": "The balloon on the bottle stood up, yet no air went in. What exactly got bigger?",
+   "kind": "deep",
+   "hint": "Ask what there was more of afterwards, and what there was the same amount of."
+  },
+  {
+   "q": "A hole is a place where there is nothing. How can nothing get bigger when it is heated?",
+   "kind": "deep",
+   "hint": "Think about what gives a hole its size and shape."
+  },
+  {
+   "q": "If heat is particles moving harder, is cold a thing at all, or only less heat?",
+   "kind": "deep",
+   "hint": "Try to describe a cold spoon using only what its particles are doing."
+  },
+  {
+   "q": "Could there be a temperature so low that a thing stops shrinking? What would have to be true of its particles?",
+   "kind": "deep",
+   "hint": "Follow the particle picture downwards, degree by degree, and see where it leads."
+  },
+  {
+   "q": "Ice floats, and that keeps lake beings alive in winter. If water behaved like other liquids, would life in cold places have found another way?",
+   "kind": "big",
+   "hint": "Picture a lake freezing from the bottom up, and ask what the beings there could do."
+  },
+  {
+   "q": "Blacksmiths fitted iron tyres perfectly long before anyone spoke of particles. Did they understand expansion?",
+   "kind": "big",
+   "hint": "Ask what it means to understand something: to be able to do it, to explain it, or both."
+  },
+  {
+   "q": "Engineers leave gaps so that a bridge can change without breaking. Where else do people need to leave room for change?",
+   "kind": "big",
+   "hint": "Think of a plan, a friendship or a growing child, and what happens when there is no room."
+  }
+ ],
+ "story": {
+  "title": "The Tyre That Was Made Too Small",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Pollachi in Tamil Nadu. The people are imagined. What is real: blacksmiths in India and many other lands fitted iron tyres to wooden cart wheels by heating the hoop, dropping it on and cooling it with water, and loose wheels were sometimes soaked in a pond so that the wood swelled tight.",
+  "text": [
+   "The lane behind the weekly market smelt of smoke and wet earth. Anbu, who was eight, had come from Coimbatore to his aunt's village for the holidays. His cousin Ponni, who was nine, pulled him towards the forge. 'Muthulakshmi akka is tyring a wheel today,' she said. 'You have never seen anything like it.'",
+   "A wooden cart wheel lay flat on a ring of stones. Standing up, it would have reached Anbu's chest. Beside it lay an iron hoop, black and heavy. This was the tyre. Muthulakshmi the blacksmith was walking a knotted string round the rim of the wheel. Then she walked the same string round the inside of the hoop.",
+   "Anbu watched the string. 'Akka, the hoop is too small,' he said. 'The string does not reach. It is short by two fingers.' 'Two fingers and a little,' said Muthulakshmi. 'I made it so.' 'But then it will not go on.' 'Today's hoop will not go on,' she said. 'The hoop I am about to make will. Same iron.'",
+   "She and her helper Saravanan laid the hoop on a ring of coconut shells and wood, and lit it. The children were sent to stand by the tamarind tree, ten big steps away. The iron did not glow much. It only turned a dull grey, and the air above it shook.",
+   "'Why not hammer it bigger?' Anbu called. Ponni answered before the blacksmith could. 'Hammering makes it bigger for ever. Then it would be loose. Heat makes it bigger only for a while.'",
+   "'Listen to her,' said Muthulakshmi. 'This hoop has many sizes. It has a morning size and a noon size. It has a fire size. People ask me how big my tyre is. I ask them, at what heat?'",
+   "When the string said the hot hoop was big enough, three grown-ups lifted it with long tongs and dropped it over the wheel. It fell into place with room to spare, and the wood began to smoke where the iron touched. At once Saravanan and Muthulakshmi poured pots of water round the rim. Steam roared. Then came a sound Anbu did not expect. The wheel creaked and cracked like knuckles, all the way round.",
+   "'It is breaking!' he said. 'It is closing,' said Ponni. 'The iron is going back to its cold size. But the wood is in the way.'",
+   "When the steam cleared and the iron was cool, they were allowed near. Every joint in the wooden rim had shut so tight that Anbu could not slide a fingernail in. Not one nail held the tyre on. He pushed it. He kicked it. It did not move.",
+   "'What holds it?' he asked. 'Its own cold size,' said Muthulakshmi. 'Cold, this iron is two fingers smaller than the wheel. The wheel will not let it get there. So the iron squeezes, day and night, for twenty years. That squeeze is my nail.'",
+   "Ponni's grandmother Chellammal had come to watch, with a basket of groundnuts. 'In my mother's time,' she said, 'if a tyre worked loose in the dry months, we rolled the wheel into the pond for a night. By morning it was tight.' 'That is the wood, not the iron,' said Muthulakshmi. 'Wood drinks water and swells. Iron takes in heat and swells. Two different reasons, and one tight wheel.'",
+   "Anbu sat down with a handful of groundnuts and looked at the wheel for a long time. 'In my school we measured a desk,' he said. 'Ninety centimetres. We wrote it down as if it were finished. But the desk must have a morning size and a noon size too.' 'A very small difference,' said Ponni. 'Small is not none,' said Muthulakshmi. 'The railway people leave gaps for that small.'",
+   "'Then which is the hoop's real size?' Anbu asked. 'The cold one, the fire one, or the one on the wheel, where it can never get as small as its cold size?' Muthulakshmi wiped her hands. 'I have fitted tyres for thirty years,' she said. 'I can tell you which size is useful. Which one is real, you tell me when you find out.'",
+   "The cart left that evening behind two white bullocks. Anbu walked beside the new wheel as far as the main road, with one hand held near the iron, feeling the last of the heat leave it."
+  ],
+  "epiphany": "The tyre is held on by a size the iron cannot reach. A thing's size is not one fixed fact about it. Size goes with heat, and people who work with iron have long built with that.",
+  "ask": [
+   "Muthulakshmi says the hoop has a morning size, a noon size and a fire size. Which would you call its real size, and why?",
+   "The iron swelled with heat and the wood swelled with water. How could you tell the two kinds of swelling apart?",
+   "The blacksmith never spoke of particles. What did she know that a book could not easily teach?"
+  ],
+  "art": [
+   "A woman blacksmith walking a knotted string round a wooden cart wheel that lies flat on stones, with an iron hoop beside it and two children watching.",
+   "Three grown-ups lowering a hot iron hoop onto the wheel with long tongs, with pots of water ready and the children far back under a tamarind tree.",
+   "A boy sitting beside the finished wheel with groundnuts in his hand, looking closely at the tight joints in the wooden rim."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people saw that heated things swell, and had no way to measure it. In about 1600 CE in Italy, Galileo Galilei and others made the thermoscope. It was a glass bulb of air with a thin tube dipped in water. When the air was heated it expanded and pushed the water along the tube. His friend Santorio Santorio added a scale of marks. Around 1654, glassblowers working for Ferdinando II de' Medici in Florence sealed coloured alcohol inside glass and made thermometers that air pressure could not upset. Most of those glassblowers' names were not recorded. In the 1780s Antoine Lavoisier explained expanding with caloric, an unseen heat fluid that soaks into things. It was easy to believe, because a sponge swells with water in just that way. In 1798 Count Rumford, boring cannons in Munich, found that rubbing gave heat without end, which no stored fluid could do. In the 1840s James Joule measured how much motion makes how much heat. After that, scientists explained expanding by particles moving harder.",
+  "who": "Galileo Galilei, Santorio Santorio, the glassblowers of Florence, Antoine Lavoisier, Count Rumford, James Joule",
+  "when": "About 1600 CE to the 1840s",
+  "wrong_idea": "Heat is an unseen fluid called caloric, and a thing expands because this fluid soaks into it and pushes its parts apart."
+ },
+ "roots": {
+  "context": "You have seen air, steel and water change size with heat. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Bottle and Balloon test, the balloon sealed the bottle, so no air went in or out. Yet the balloon stood up in hot water and hung limp in cold water. The same air took more room when hot and less room when cold. So how big a thing is does not tell us how much of it there is. A thing's size goes with the heat it holds.",
+   "habit": "We treat 'bigger' as meaning 'more', and we treat a thing's size as a fixed fact about it, like its name. That habit makes each thing look finished and closed off. The test shows the same amount of air at several sizes, each one set by the heat passing between the air and the water around it.",
+   "evidence": "With the balloon on, nothing could enter or leave the bottle. The balloon rose in the hot bowl and fell in the cold bowl, and it did so again each time the bottle was moved."
+  },
+  "three": {
+   "who_am_i": "Your body is made of the same moving particles as the bottle's air. Your body keeps close to 37 degrees Celsius by passing heat in and out all day. So you are not a fixed block with an edge. You are a steady pattern kept up by heat flowing through you.",
+   "what_is_life": "Living beings sense heat and answer it. A lizard moves into the sun, and a fish in a frozen lake stays in the deeper water under the ice. Life does not stand apart from the rules of heat. Life works with them, and the odd way water freezes is part of what lets lake beings live.",
+   "what_is_this_world": "Nothing in the world keeps one size. A bridge, a wire, the sea and the air all grow and shrink as heat passes between them. So the world is less like a set of finished objects and more like one constant movement, in which each thing's size depends on its neighbours."
+  },
+  "thread": "The bottle's air could not have its size alone. The hot water gave heat, the air took it, and the size changed. The rail takes its length from the Sun and the day. The jar lid takes its fit from the water poured over it. In each case a fact we thought belonged to one thing turned out to be shared with what is around it. Consciousness is the ground from which every particle and every movement arises, and things that look separate are joined in it. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Heraclitus of Ephesus, a Greek thinker of about 500 BCE, as reported by later Greek writers",
+    "teaching": "He taught that everything flows and nothing stays still. A person cannot step into the same river twice, because new water is always arriving.",
+    "link": "The lesson gives a small, measurable case. A steel rail looks like the stillest thing there is, and yet it is a different length at dawn and at noon."
+   },
+   {
+    "source": "The Buddha's teaching on impermanence, called anicca in Pali, found throughout the early Buddhist texts",
+    "teaching": "Everything that is put together from parts is always changing. Nothing made of parts stays exactly as it is.",
+    "link": "A spoon is put together from particles that never stop moving. Its size is the result of that motion, and changes whenever the motion changes."
+   },
+   {
+    "source": "The Jain teaching of anekantavada, the many-sidedness of things, linked with Mahavira",
+    "teaching": "A thing has many sides, and any one statement about it is true only from one standpoint. Jain thinkers added 'in some respect' to their statements to keep this in mind.",
+    "link": "'The rail is 13 metres long' is true in one respect, at one temperature. The engineers' habit of stating the temperature beside the length follows the same care."
+   }
+  ],
+  "science": [
+   {
+    "text": "The particles of every solid, liquid and gas are always in motion, and their motion gets less as the temperature falls. Physicists have cooled matter to within a tiny fraction of a degree of the lowest possible temperature and still find some motion left.",
+    "status": "settled"
+   },
+   {
+    "text": "What energy is, underneath the numbers used to calculate it, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Most physicists and many philosophers who hold that only matter and energy exist",
+   "view": "Expanding is fully explained by particles moving harder and keeping further apart. That things affect one another through heat is true, and it needs no ground of consciousness behind it. On this view, a mind is something that certain bodies do, and a steel rail has none."
+  },
+  "practice": {
+   "title": "Heat passing through you",
+   "mins": 3,
+   "say": "Fill a steel tumbler with cool tap water and give it to your child. Say: 'Hold the tumbler in both hands and close your eyes. Feel the cool on your palms. Heat is leaving your hands and going into the steel and the water. Stay still for ten slow breaths. Now notice your breath. The air going in at your nose is cool. The air coming out is hotter, because your body has given it heat. For ten more breaths, just notice heat going out of you and coming into you.' Afterwards ask: 'Where does your body stop and the rest of the world start, for heat?'",
+   "kid": "Hold a steel tumbler of cool water in both hands. Close your eyes and feel heat leaving your palms. Breathe slowly ten times and notice that the air coming out of your nose is hotter than the air going in. Ask yourself where your body stops, for heat."
+  },
+  "ask": [
+   "If the same air can be many sizes, what is it that stays the same about the air?",
+   "Your body holds one temperature while everything round it changes. What does that take?",
+   "Is there anything you can think of that never changes at all?"
+  ],
+  "art": "A child sitting cross-legged with a steel tumbler held in both hands, eyes closed, with faint arrows of heat passing between the hands, the tumbler and the air."
+ },
+ "open_questions": [
+  {
+   "q": "Why exactly does liquid water take up the least room at about 4 degrees Celsius?",
+   "why_open": "Scientists agree that it has to do with the open, ice-like way water particles can join. They do not agree on the full picture. Some think water is a mix of two arrangements, and others think it is one liquid that changes smoothly. The deciding tests need water much colder than freezing, which is very hard to keep liquid."
+  },
+  {
+   "q": "How much does the daily heating and cooling by the Sun break up rocks?",
+   "why_open": "Laboratory tests found no cracking in dry rock, and outdoor sensors on boulders did record cracking that follows the Sun. Nobody has yet measured how much of a rock's breaking over thousands of years is due to this and how much to water, salt and living beings."
+  },
+  {
+   "q": "What is energy?",
+   "why_open": "Physicists can calculate energy and use it to predict what will happen. No accepted theory says what energy is, beyond the number that stays the same through every change."
+  },
+  {
+   "q": "Can people make cheap, strong building materials that do not change size with heat at all?",
+   "why_open": "Materials that hardly expand, such as invar, exist but cost far more than steel. Chemists are still looking for ways to mix shrinking and growing materials so that the result is strong, cheap and steady over a wide range of temperatures."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules: the stance on oneness, living beings and plain writing, and the rule to say where science runs out."
+  ],
+  "science": [
+   "NCERT science textbooks, the chapters on heat and on the states of matter.",
+   "Engineers' tables of thermal expansion for steel, aluminium, brass, glass, borosilicate glass and invar.",
+   "Richard Feynman, The Feynman Lectures on Physics, the chapter on conservation of energy.",
+   "Indian Railways manuals on long welded rails, for the two ways of laying track.",
+   "Reports of the Intergovernmental Panel on Climate Change, for sea level rise and the share from sea water expanding.",
+   "Published field studies of rock cracking by Martha-Cary Eppes and colleagues, and the 1936 laboratory study by David Griggs."
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done.",
+  "main_investigation": "Bottle, Balloon and Two Bowls: does the same air take up more room when hot?",
+  "verify": [
+   "Steel expands about 12 millionths per degree Celsius, aluminium about 23, brass about 19, ordinary glass about 9, borosilicate glass about 3, invar about 1.",
+   "A common rail length on Indian Railways is 13 metres, and rails in sun can reach about 60 degrees Celsius.",
+   "The Eiffel Tower is more than 10 centimetres taller in summer heat than in winter cold.",
+   "The ball and ring demonstration is credited to Willem 's Gravesande, early 1700s.",
+   "Lavoisier and caloric in the 1780s. Rumford's cannon boring in Munich in 1798. Joule's paddle experiments in the 1840s.",
+   "Feynman's statement that physics has no knowledge of what energy is.",
+   "John Harrison and the first bimetallic strip in the 1750s, and his two-metal pendulum.",
+   "Water expands about 4 percent between 4 and 100 degrees Celsius. Ice takes about 9 percent more room than water. Water is densest at about 4 degrees Celsius.",
+   "A gas expands by about 1 part in 273 per degree. Jacques Charles about 1787 and Gay-Lussac 1802.",
+   "A puri puffs mainly because of steam.",
+   "Otto Schott and borosilicate glass in Jena in the 1880s, expanding about a third as much as ordinary glass.",
+   "Long welded rails are used on main lines of Indian Railways and are fixed at a chosen temperature.",
+   "An aluminium wire 100 metres long grows about 7 centimetres for 30 degrees.",
+   "The Howrah Bridge is a riveted bridge.",
+   "A stretched rubber band contracts when heated. Zirconium tungstate shrinks when heated and was studied in the 1990s.",
+   "David Griggs's 1936 laboratory test on granite and Martha-Cary Eppes's field studies of boulders since about 2010.",
+   "Sea level has risen about 20 centimetres since 1900, with a large share of the recent rise from sea water expanding. The average depth of the sea is about 4 kilometres.",
+   "The Vaisheshika view that heat acts on the smallest parts and the Nyaya view that heat acts on the whole pot, and that both are more than 1,500 years old.",
+   "The 1889 metre bar was defined at 0 degrees Celsius. Steel tapes are marked for 20 degrees Celsius. The metre has been defined by light since 1983.",
+   "Guillaume found invar in 1896, with about 36 percent nickel, and received the Nobel Prize in Physics in 1920.",
+   "Concorde grew by more than 15 centimetres in flight.",
+   "Wilhelm Röntgen proposed in 1892 that water is a mixture of two arrangements.",
+   "Galileo's thermoscope in about 1600, Santorio's scale, and the sealed Florentine thermometers of about 1654.",
+   "The sayings credited to Heraclitus, the Buddha's teaching of anicca, and the Jain teaching of anekantavada are paraphrased and no verse is cited."
+  ],
+  "flashcard_words": [
+   "expand",
+   "contract",
+   "heat",
+   "temperature",
+   "degree Celsius",
+   "millionth",
+   "particle",
+   "energy",
+   "material",
+   "solid",
+   "liquid",
+   "gas",
+   "thermometer",
+   "bulb of a thermometer",
+   "expansion gap",
+   "rail",
+   "fishplate",
+   "sleeper",
+   "buckling",
+   "pressure",
+   "sag",
+   "bimetallic strip",
+   "circuit",
+   "borosilicate glass",
+   "invar",
+   "shrink fit",
+   "tyre of a cart wheel",
+   "rivet",
+   "freeze",
+   "caloric",
+   "sea level",
+   "tide gauge",
+   "pendulum",
+   "kiln",
+   "steam"
+  ]
+ }
+}
