@@ -751,6 +751,18 @@ function playerView() {
    <div class="row"><button class="btn soft" data-act="pstep" data-d="-1" ${P.i === 0 ? "disabled" : ""} aria-label="Previous step">${icon("back")}</button><button class="btn green wide" data-act="pdone">${x.ok ? "Next" : "Done! Next step"}${icon("next")}</button></div></section>`;
   return h;
 }
+// whether a chapter is in the family's plan, and the buttons that say so (or add it)
+function chapterPlanRow(u) {
+  const inPlan = everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k),
+    // a DeepKids-track topic is in the plan through its units, which are what Today schedules
+    viaUnits =
+      !inPlan &&
+      u.board === "combined" &&
+      (u.c?.units || []).some((x) => plannedUnits(u.subj).some((z) => z.k === "unit|" + x.id));
+  return `<div class="row">${inPlan ? `<span class="pill completed" style="align-self:center">✓ ${isNextUp(u) ? "Next up" : "In the plan · no. " + qPos(u)} in ${SUBJ[u.subj]}</span>${isNextUp(u) ? "" : `<button class="btn sm" data-act="qnext" data-s="${u.subj}" data-k="${u.k}">Do this next</button>`}<button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : viaUnits ? `<span class="pill completed" style="align-self:center">✓ In your plan, through its units</span><button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : u.board === "unit" && !dkUnitOpen(u.c?.unit) ? `<span class="xs muted">🔒 On the DeepKids track</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>`;
+}
+const chapterLogRow = (u) =>
+  `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[statusOf(u.k)] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
 function chapterPage() {
   const u = unitBy(ui.sheet.k);
   if (!u) return "";
@@ -802,16 +814,10 @@ function chapterPage() {
               plans: "Lesson plans",
               ...(resourcesFor(u).length ? { res: "Free resources" } : {}),
             };
-  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview",
-    inPlan = everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k),
-    // a DeepKids-track topic is in the plan through its units, which are what Today schedules
-    viaUnits =
-      !inPlan &&
-      u.board === "combined" &&
-      (c?.units || []).some((x) => plannedUnits(u.subj).some((z) => z.k === "unit|" + x.id));
+  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview";
   let h = `<section class="chero ${subjClass(u.subj)}"><span class="eyebrow">${u.board === "gen" ? "DeepKids track · Level " + u.level : esc(u.book)}</span><h1>${esc(u.title)}</h1><span class="sticker ${cs} self-start">${STATUS[cs]}${cs === "learning" && done(u.k) ? ` · Part ${done(u.k)} of ${sessionsFor(u)}` : ""}</span><p>${c?.p ? `${c.p.days.length} parts · about ${c.p.day_mins} minutes each` : `${fmtHours(hoursFor(u))} hours in all · ${sessionsFor(u)} lesson days at ${fmtHours(hpdOf(u.subj))} h a day`}</p>${sblob(u.subj, "happy", "mascot sway")}</section>
    ${u.board === "gen" && !u.gen.reviewed ? `<p class="note">Written by Claude when a parent searched for it. Not yet reviewed by DeepKids.</p>` : ""}
-   <div class="row">${inPlan ? `<span class="pill completed" style="align-self:center">✓ ${isNextUp(u) ? "Next up" : "In the plan · no. " + qPos(u)} in ${SUBJ[u.subj]}</span>${isNextUp(u) ? "" : `<button class="btn sm" data-act="qnext" data-s="${u.subj}" data-k="${u.k}">Do this next</button>`}<button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : viaUnits ? `<span class="pill completed" style="align-self:center">✓ In your plan, through its units</span><button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : u.board === "unit" && !dkUnitOpen(u.c?.unit) ? `<span class="xs muted">🔒 On the DeepKids track</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
+   ${chapterPlanRow(u)}
    
    ${
      Object.keys(tabs).length > 1
@@ -835,7 +841,7 @@ function chapterPage() {
       h += `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">What to learn</span>${x.learn.map((l, i) => `<div class="idea"><span class="k">${i + 1}</span><p>${esc(l)}</p></div>`).join("")}</section>`;
     if (m === "books" && c?.x?.cur)
       h += `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated resources</span>${c.x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b></a>`).join("")}</section>`;
-    h += `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[cs] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
+    h += chapterLogRow(u);
   }
   if (t === "plans") h += plansTab(u);
   if (c?.p) h += packTab(u, t) + combTab(u, t);
@@ -885,11 +891,138 @@ function chapterPage() {
     h += `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
   return h;
 }
+/* A board-track chapter with a daily plan (NCERT, NIOS, Cambridge) is one path, not a row of tabs: a short summary, the
+   parts in order with the next one open, then the extras. ui.ctab holds where the family is: "" the path, "p3" part 3, or
+   one of the extras (CHAPTER_MORE) */
+const boardPath = (u) => !!u?.c?.p && ["ncert", "cambridge", "nios"].includes(u.board);
+const CHAPTER_MORE = {
+  ws: "Worksheets",
+  lab: "Experiments and activities",
+  voices: "Other views",
+  vid: "Videos to watch together",
+  res: "More from other sites",
+};
+const partMins = (d) => d.steps.reduce((a, s) => a + s.mins, 0);
+// the first sentence of a text, and the rest of it
+const sentenceSplit = (t) => {
+  const m = /^(.{30,240}?[.!?])\s+([\s\S]*)$/.exec(String(t || ""));
+  return m ? [m[1], m[2]] : [String(t || ""), ""];
+};
+const chapterBack = (u, label) =>
+  `<button class="link cpback" data-act="ctab" data-k="${u.k}" data-t="">‹ ${esc(label)}</button>`;
+function chapterPathView(u) {
+  setSheetTitle(u.title);
+  const t = ui.ctab[u.k] || "";
+  if (/^p\d+$/.test(t)) return pathPart(u, +t.slice(1));
+  if (CHAPTER_MORE[t]) return pathMore(u, t);
+  return pathHome(u);
+}
+// how many parts are done, and which one is next
+function pathProgress(u) {
+  const n = u.c.p.days.length,
+    finished = rank[statusOf(u.k)] >= 2,
+    cur = finished ? n + 1 : Math.min(done(u.k) + 1, n);
+  return { n, finished, cur };
+}
+function pathHome(u) {
+  const P = u.c.p,
+    { n, finished, cur } = pathProgress(u),
+    [lead, rest] = sentenceSplit(P.summary),
+    goals = (P.goals || []).map((g) => g.replace(/^By the end your child can\s*/i, "")),
+    more =
+      (rest ? `<p class="sm">${esc(rest)}</p>` : "") +
+      (goals.length ? `<span class="eyebrow">Your child will learn to</span>${pkList(goals)}` : "") +
+      (P.words?.length
+        ? `<span class="eyebrow">Key words</span><div class="kv">${P.words.map(([w, m]) => `<span>${esc(w)}</span><b>${esc(m)}</b>`).join("")}</div>`
+        : "") +
+      (P.check?.length
+        ? `<span class="eyebrow">End-of-chapter check</span><ol class="sm">${P.check.map((c) => `<li>${esc(c.q)}</li>`).join("")}</ol>`
+        : ""),
+    V = u.c.vids || [],
+    T = u.c.tvids || [],
+    M = u.c.more || [],
+    U = u.c.units || [],
+    shelf = shelfFor(u),
+    extras = [
+      [
+        "📝",
+        "Worksheets",
+        `${(P.worksheets || []).length} to print or do on screen`,
+        "ws",
+        (P.worksheets || []).length,
+      ],
+      [
+        "🧪",
+        "Activities",
+        `${(P.experiments || []).length + (P.activities || []).length} to try`,
+        "lab",
+        (P.experiments || []).length + (P.activities || []).length,
+      ],
+      ["▶️", "Videos", `${V.length + T.length} to watch together`, "vid", V.length + T.length],
+      ["🗣️", "Other views", `${(P.voices || []).length} to read`, "voices", (P.voices || []).length],
+      [
+        "🔗",
+        "More from other sites",
+        `${resourcesFor(u).length + M.length} links`,
+        "res",
+        resourcesFor(u).length + M.length,
+      ],
+    ].filter((x) => x[4]),
+    node = (d) => {
+      const st = finished || d.n < cur ? "done" : d.n === cur ? "now" : "later";
+      return st === "now"
+        ? `<div class="cpn now" data-n="${d.n}"><b>Part ${d.n} · ${esc(d.title)}</b><small>${partMins(d)} min · next</small><p>${esc(d.goal)}</p><button class="btn big" data-act="ctab" data-k="${u.k}" data-t="p${d.n}">Start Part ${d.n}</button></div>`
+        : `<button class="cpn ${st}" data-n="${st === "done" ? "✓" : d.n}" data-act="ctab" data-k="${u.k}" data-t="p${d.n}"><b>${esc(d.title)}</b><small>Part ${d.n} · ${partMins(d)} min${st === "done" ? " · done" : ""}</small></button>`;
+    };
+  return `<div class="cp ${subjClass(u.subj)}"><header><span class="cpsub"><span class="cpchip">${SUBJ[u.subj]}</span>${esc(u.book)}</span><h1>${esc(u.title)}</h1>
+   <p class="cpabout">${esc(lead)}</p>${more ? `<details class="cpread"><summary>Read more</summary>${more}</details>` : ""}</header>
+   <section><h2>Your path · about ${P.day_mins} minutes a day</h2><div class="cpbar" role="img" aria-label="${finished ? n : cur - 1} of ${n} parts done">${P.days.map((d) => `<i class="${finished || d.n < cur ? "on" : ""}"></i>`).join("")}</div>
+   <div class="cppath">${P.days.map(node).join("")}<div class="cpn end" data-n="★"><b>Chapter done</b><small>${finished ? "Well done!" : `After all ${n} parts`}</small></div></div></section>
+   ${extras.length ? `<section><h2>Go further</h2><div class="cpextras">${extras.map(([e, t, sub, tab]) => `<button class="cpcard" data-act="ctab" data-k="${u.k}" data-t="${tab}"><span>${e}</span><b>${t}</b><small>${sub}</small></button>`).join("")}</div></section>` : ""}
+   ${shelf.length ? `<section class="card"><span class="eyebrow">From your shelf</span>${shelf.map((i) => `<div class="sm"><b>${esc(i.name)}</b>${i.note ? ` · <span class="muted">${esc(i.note)}</span>` : ""}</div>`).join("")}</section>` : ""}
+   ${U.length ? `<section class="card"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` : ""}
+   ${topicOverview(u, true)}
+   <section class="cpend">${chapterPlanRow(u)}${chapterLogRow(u)}</section></div>`;
+}
+// one part: what we need, then its steps in order with the first sentence of each and the rest one tap away
+function pathPart(u, n) {
+  const d = pkDay(u, n),
+    { n: total, finished, cur } = pathProgress(u),
+    step = (s) => {
+      const [, lab] = PKIND[s.kind] || ["", "Step"],
+        [lead, rest] = sentenceSplit(s.do),
+        ref = s.ref ? pkRef(u, s.ref) : "";
+      return `<div class="cps"><span class="cpk">${lab} <em>${s.mins} min</em></span><h3>${esc(s.title)}</h3><p>${esc(lead.replace(/\bDay (\d+)\b/g, "Part $1"))}</p>${rest || ref ? `<details class="cpread"><summary>Show the full steps</summary>${fmtPts(rest)}${ref}</details>` : ""}</div>`;
+    };
+  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, `All ${total} parts`)}<header><span class="cpsub"><span class="cpchip">Part ${d.n} of ${total}</span>${partMins(d)} minutes</span><h1>${esc(d.title)}</h1><p class="cpabout">${esc(d.goal)}</p></header>
+   ${d.need?.length ? `<div class="cpneed">${d.need.map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+   ${(d.prep || []).map((q) => `<p class="sm muted">Get ready (${esc(q.when)}): ${esc(q.task)}</p>`).join("")}
+   <div class="cpsteps">${d.steps.map(step).join("")}</div>
+   ${
+     d.n === cur
+       ? `<div class="cpfoot"><button class="btn big" data-act="partdone" data-k="${u.k}" data-n="${d.n}">✓ Done with Part ${d.n}</button></div>`
+       : `<p class="sm muted">${finished || d.n < cur ? "✓ Done" : `Comes after Part ${cur}`}</p>`
+   }</div>`;
+}
+// an extra: worksheets, activities, other views, videos or links from other sites
+function pathMore(u, t) {
+  const V = u.c.vids || [],
+    T = u.c.tvids || [],
+    M = u.c.more || [],
+    body =
+      t === "vid"
+        ? (V.length ? chapterVideos(V) : "") + (T.length ? topicVideos(T, !!V.length) : "")
+        : t === "res"
+          ? resTab(u) + (M.length ? moreFromOtherSites(M) : "")
+          : packTab(u, t);
+  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, u.title)}<header><h1>${CHAPTER_MORE[t]}</h1></header>${body}</div>`;
+}
 // A topic page has two parts, said plainly: the topic's own lesson (short parts that cover the whole topic) first, then
 // the units that go deeper into single ideas
 function chapterView() {
   const u = unitBy(ui.sheet.k);
   if (u?.live) return liveView(u.live);
+  if (boardPath(u)) return chapterPathView(u);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
     V = u?.c?.vids || [],
@@ -1068,6 +1201,16 @@ Object.assign(ACT, {
     sfx(b.dataset.s === "mastered" ? "win" : "tick");
     toast(`Marked: ${b.textContent.trim()}`);
     commit();
+  },
+  partdone(b, e, a, k) {
+    const u = unitBy(k);
+    if (!u) return;
+    logSession(u, "free");
+    sfx("win");
+    toast(`Part ${b.dataset.n} done`);
+    ui.ctab[k] = "";
+    commit();
+    renderSheet(true);
   },
   logk(b, e, a, k) {
     const u = unitBy(k);
